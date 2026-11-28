@@ -302,6 +302,16 @@ Chromeでは18場面×3設定の描画が、同じ設定のLua戦闘フレーム
 
 再生成には、無相の炎を報告済みの `work/thunder-pyro-scenes/pyro-complete.json` と、璃月の `work/liyue-fresh-route/earned-worksites-start.json` から `python -X utf8 tools/build_island_serpent_scenes.py` を実行する。ラボ起動後、`node test_fontaine_field_scenes.mjs --island-serpent` で各門と船からの入場・比較画面を再検査できる。 [Luaの入場、討伐、報告](../evidence/island-serpent-scenes-lua.json) · [ChromeのM地図](../evidence/island-serpent-scenes-browser.json)
 
+スメールの紫脈の石窟と機翼の間に各7場面を追加した。迅電樹は首落としの予告・着弾・走雷、2発目の雷弾、三点の落雷の予告と2番への着弾、根元の核を壊した後を見比べられる。ドレイクは双翼刃の予告と2撃目、胸砲のコア露出と3射目、低空突進の離陸と移動、コアで中断した後を表示する。
+
+ChromeのM地図では14場面×3設定が同画質のLuaフレームと画素単位で一致した。16色版は標準より画角内の矩形が69.4〜73.8%減り、元PNGとの輪郭の重なりは94.3〜96.3%だった。迅電樹の走雷の予告では画角外にある矩形を表示数の集計から外す。 [M地図の照合](../evidence/sumeru-cavern-scenes-browser.json)
+
+スメール到着時の獲得済みLv60から、水辺の葉橋を経て迅電樹へLv62で入場した。立体構造と観測所の地図の依頼を経て、ドレイクの門がLv62と65で閉じていることを確認し、Lv68で入場した。迅電樹は根元の核を別々の攻撃3回で破壊すると4秒ダウンする。ドレイクは胸部コアの露出が最大1.9秒続き、攻撃を当てると約2.5秒ダウンする。両方とも討伐報告と再出現待ちを保存から復元した。 [Luaの進行と戦闘](../evidence/sumeru-cavern-scenes-lua.json)
+
+実戦の矩形送信をまとめると、予告、迅電樹の落雷、ドレイクのコア露出を32色・16色で比較した8組すべてでCanvasの画素が一致し、gzip応答が23.5〜36.8%減った。両戦ともChromeで通常の門から入り、討伐・報告・再読み込みまで確認した。 [迅電樹の実戦](../evidence/sumeru-cavern-regisvine-browser.json) · [ドレイクの実戦](../evidence/sumeru-cavern-drake-browser.json)
+
+再生成はスメール到着時の `work/earned-inazuma-sumeru/sumeru-arrival.json` から `python -X utf8 tools/build_sumeru_cavern_scenes.py` を実行する。ラボを起動し、`node test_fontaine_field_scenes.mjs --sumeru-cavern` で通常の門から入り、M地図と同じ画質のLua描画を照合できる。
+
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
 ラボで「冒険の背景」の復号段階を選び、現在地のM地図から「この地点の背景を比較」を開くと、右側に選択中の段階が出る。左側の元PNGと比べながら、別の段階に切り替えられる。鯨の腹中と博士の裂け目の比較では、画質を保ったまま外側の会場に切り替えられる。

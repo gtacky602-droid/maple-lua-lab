@@ -7,7 +7,8 @@ import {waypointDriver} from './tools/browser_waypoint_test.mjs';
 const read=async file=>JSON.parse(await fs.readFile(file,'utf8'));
 const base=process.env.LAB_URL||'http://127.0.0.1:8769/';
 const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-maguu-scenes',
- '--thunder-pyro':'thunder-pyro-scenes','--island-serpent':'island-serpent-scenes'};
+ '--thunder-pyro':'thunder-pyro-scenes','--island-serpent':'island-serpent-scenes',
+ '--sumeru-cavern':'sumeru-cavern-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -40,7 +41,9 @@ const questHints={
  'pyro-hypostasis-field-terrace':['pyro-hypostasis-commission','炎蛇は同じ方向へ3射'],
  'hydro-hypostasis-field-cove':['hydro-hypostasis-commission','雨紋が示す3か所'],
  'wolflord-field-ruins':['wolflord-commission','黄金首は同じ向きに2発'],
- 'ruin-serpent-field-pit':['ruin-serpent-commission','床の「出現」の印から離れ']
+ 'ruin-serpent-field-pit':['ruin-serpent-commission','床の「出現」の印から離れ'],
+ 'electro-regisvine-field-cave':['electro-regisvine-commission','根元の核'],
+ 'aeonblight-field-chamber':['aeonblight-commission','胸部コア']
 };
 
 try{
@@ -81,6 +84,8 @@ try{
    const stages={};
    for(const [key,scene] of Object.entries(views).sort(([,a],[,b])=>a.order-b.order)){
     const layer=await read(`${output}/${id}-${key}.json`);
+    const offscreenCues=layer.png.filter(({kind,x,y,w,h})=>kind==='rect'
+      &&(x+w<=0||x>=960||y+h<=0||y>=540)).length;
     await view.selectOption('#weeklyScene',key);
     await waitScene(key,scene.camera);
     assert.deepEqual((await result()).placements,placements(scene));
@@ -90,8 +95,8 @@ try{
      await view.waitForFunction(profile=>window.mapArt?.ready&&window.mapArt.profile===profile,profile);
      const pixels=await compareOpeningPixels(view,layer.png,layer[profile],nodes[id],scene.camera);
      assert.deepEqual(pixels,{png:0,rect:0},`${id} ${key} ${profile}`);
-     const rectangles=layer[profile].filter(d=>d.kind==='rect').length;
-     assert.match(await view.locator('#viewportCost').innerText(),new RegExp(rectangles.toLocaleString('ja-JP')+'個'));
+     const rectangles=layer[profile].filter(d=>d.kind==='rect').length-offscreenCues;
+     assert.match(await view.locator('#viewportCost').innerText(),new RegExp('矩形 '+rectangles.toLocaleString('ja-JP')+'個'));
      comparison[profile]={rectangles,differentPixels:pixels};
      if(scene.parts.length){
       await view.locator('#measureSprite').click();

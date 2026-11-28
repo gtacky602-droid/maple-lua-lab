@@ -1,4 +1,421 @@
 {
+  "aeonblight-field-chamber": {
+    "cannon-core": {
+      "camera": 296,
+      "label": "胸砲の予告・胸部コア露出",
+      "move": "FAD02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.495,
+          "box": [
+            78,
+            502,
+            483,
+            330
+          ],
+          "file": "field-boss-packed/aeonblight-field-cannon-sprites-v1.json",
+          "flip": false,
+          "h": 159,
+          "hover": 0,
+          "id": "boss-24030301",
+          "marks": [
+            {
+              "color": "#fff1ba",
+              "h": 2,
+              "kind": "rect",
+              "w": 5,
+              "x": -43.99999999999994,
+              "y": -68.63999999999999
+            },
+            {
+              "color": "#fff1ba",
+              "h": 2,
+              "kind": "rect",
+              "w": 5,
+              "x": -43.99999999999994,
+              "y": -38.960000000000036
+            },
+            {
+              "color": "#fff1ba",
+              "h": 5,
+              "kind": "rect",
+              "w": 2,
+              "x": -43.99999999999994,
+              "y": -68.63999999999999
+            },
+            {
+              "color": "#fff1ba",
+              "h": 5,
+              "kind": "rect",
+              "w": 2,
+              "x": -43.99999999999994,
+              "y": -41.960000000000036
+            },
+            {
+              "color": "#fff1ba",
+              "h": 2,
+              "kind": "rect",
+              "w": 5,
+              "x": -17.319999999999993,
+              "y": -68.63999999999999
+            },
+            {
+              "color": "#fff1ba",
+              "h": 2,
+              "kind": "rect",
+              "w": 5,
+              "x": -17.319999999999993,
+              "y": -38.960000000000036
+            },
+            {
+              "color": "#fff1ba",
+              "h": 5,
+              "kind": "rect",
+              "w": 2,
+              "x": -14.319999999999993,
+              "y": -68.63999999999999
+            },
+            {
+              "color": "#fff1ba",
+              "h": 5,
+              "kind": "rect",
+              "w": 2,
+              "x": -14.319999999999993,
+              "y": -41.960000000000036
+            },
+            {
+              "color": "#aa5e31",
+              "h": 10,
+              "kind": "rect",
+              "w": 10,
+              "x": -33.15999999999997,
+              "y": -57.80000000000001
+            },
+            {
+              "color": "#fff1ba",
+              "h": 6,
+              "kind": "rect",
+              "w": 6,
+              "x": -31.159999999999968,
+              "y": -55.80000000000001
+            },
+            {
+              "color": "#302235",
+              "h": 5,
+              "kind": "rect",
+              "w": 32,
+              "x": -44.15999999999997,
+              "y": -32.960000000000036
+            },
+            {
+              "color": "#fff1ba",
+              "h": 3,
+              "kind": "rect",
+              "w": 30.0,
+              "x": -43.15999999999997,
+              "y": -31.960000000000036
+            },
+            {
+              "color": "#edb059",
+              "h": 4,
+              "kind": "rect",
+              "w": 6,
+              "x": -57,
+              "y": -80.0
+            },
+            {
+              "color": "#edb059",
+              "h": 4,
+              "kind": "rect",
+              "w": 6,
+              "x": -68,
+              "y": -80.0
+            },
+            {
+              "color": "#edb059",
+              "h": 4,
+              "kind": "rect",
+              "w": 6,
+              "x": -79,
+              "y": -80.0
+            }
+          ],
+          "name": "兆載永劫ドレイク",
+          "species": "field-scene-aeonblight-field-cannon",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 48
+    },
+    "charge-airborne": {
+      "camera": 456,
+      "label": "低空突進・離陸と走路の予告",
+      "move": "FAD03",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.491,
+          "behind": [
+            {
+              "color": "#edb059",
+              "h": 2,
+              "kind": "rect",
+              "w": 152.0999999999999,
+              "x": -121.29999999999995,
+              "y": 64.0
+            },
+            {
+              "color": "#edb059",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -121.29999999999995,
+              "y": 59.0
+            },
+            {
+              "color": "#edb059",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 28.799999999999955,
+              "y": 59.0
+            }
+          ],
+          "box": [
+            20,
+            914,
+            554,
+            279
+          ],
+          "file": "field-boss-packed/aeonblight-field-dash-sprites-v1.json",
+          "flip": false,
+          "h": 113,
+          "hover": 72.0,
+          "id": "boss-24030301",
+          "name": "兆載永劫ドレイク",
+          "species": "field-scene-aeonblight-field-dash",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 102
+    },
+    "charge-travel": {
+      "camera": 502,
+      "label": "低空突進・走路を移動",
+      "move": "FAD03",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.491,
+          "behind": [
+            {
+              "color": "#fff1ba",
+              "h": 2,
+              "kind": "rect",
+              "w": 152.0999999999999,
+              "x": -81.95217391304345,
+              "y": -8
+            },
+            {
+              "color": "#fff1ba",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -81.95217391304345,
+              "y": -13
+            },
+            {
+              "color": "#fff1ba",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 68.14782608695646,
+              "y": -13
+            }
+          ],
+          "box": [
+            20,
+            914,
+            554,
+            279
+          ],
+          "file": "field-boss-packed/aeonblight-field-dash-sprites-v1.json",
+          "flip": false,
+          "h": 113,
+          "hover": 0,
+          "id": "boss-24030301",
+          "name": "兆載永劫ドレイク",
+          "species": "field-scene-aeonblight-field-dash",
+          "x": 760.6521739130435,
+          "y": 480
+        }
+      ],
+      "tick": 130
+    },
+    "chest-core-down": {
+      "camera": 344,
+      "label": "胸部コアで中断・2.5秒ダウン",
+      "move": null,
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.309,
+          "box": [
+            651,
+            993,
+            551,
+            232
+          ],
+          "file": "field-boss-packed/aeonblight-field-down-sprites-v1.json",
+          "flip": false,
+          "h": 93,
+          "hover": 0,
+          "id": "boss-24030301",
+          "name": "兆載永劫ドレイク",
+          "species": "field-scene-aeonblight-field-down",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    },
+    "third-shot": {
+      "camera": 418,
+      "label": "胸砲の3射目・コアが閉じた後",
+      "move": "FAD02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.495,
+          "box": [
+            78,
+            502,
+            483,
+            330
+          ],
+          "file": "field-boss-packed/aeonblight-field-cannon-sprites-v1.json",
+          "flip": false,
+          "h": 159,
+          "hover": 0,
+          "id": "boss-24030301",
+          "name": "兆載永劫ドレイク",
+          "species": "field-scene-aeonblight-field-cannon",
+          "x": 709.5,
+          "y": 480
+        }
+      ],
+      "tick": 168
+    },
+    "wing-second": {
+      "camera": 226,
+      "label": "双翼刃の二連・2撃目",
+      "move": "FAD01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.445,
+          "behind": [
+            {
+              "color": "#fff1ba",
+              "h": 2,
+              "kind": "rect",
+              "w": 123.20000000000005,
+              "x": -145.20000000000005,
+              "y": -8
+            },
+            {
+              "color": "#fff1ba",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -145.20000000000005,
+              "y": -13
+            },
+            {
+              "color": "#fff1ba",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -24.0,
+              "y": -13
+            }
+          ],
+          "box": [
+            675,
+            96,
+            484,
+            322
+          ],
+          "file": "field-boss-packed/aeonblight-field-wing-second-sprites-v1.json",
+          "flip": false,
+          "h": 143,
+          "hover": 0,
+          "id": "boss-24030301",
+          "name": "兆載永劫ドレイク",
+          "species": "field-scene-aeonblight-field-wing-second",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 158
+    },
+    "wing-warning": {
+      "camera": 296,
+      "label": "双翼刃の二連・床の予告",
+      "move": "FAD01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.526,
+          "behind": [
+            {
+              "color": "#edb059",
+              "h": 2,
+              "kind": "rect",
+              "w": 123.20000000000005,
+              "x": -145.20000000000005,
+              "y": -8
+            },
+            {
+              "color": "#edb059",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -145.20000000000005,
+              "y": -13
+            },
+            {
+              "color": "#edb059",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -24.0,
+              "y": -13
+            }
+          ],
+          "box": [
+            23,
+            39,
+            576,
+            377
+          ],
+          "file": "field-boss-packed/aeonblight-field-wing-first-sprites-v1.json",
+          "flip": false,
+          "h": 145,
+          "hover": 0,
+          "id": "boss-24030301",
+          "name": "兆載永劫ドレイク",
+          "species": "field-scene-aeonblight-field-wing-first",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 48
+    }
+  },
   "cryo-field-grove": {
     "icicle-warning": {
       "camera": 288,
@@ -277,6 +694,1479 @@
         }
       ],
       "tick": null
+    }
+  },
+  "electro-regisvine-field-cave": {
+    "ground-spark": {
+      "camera": 520,
+      "label": "首落としから走雷へ",
+      "move": "FER01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.828,
+          "box": [
+            12,
+            695,
+            509,
+            211
+          ],
+          "file": "field-boss-packed/electro-regisvine-field-impact-sprites-v1.json",
+          "flip": false,
+          "h": 86,
+          "hover": 0,
+          "id": "boss-26020301",
+          "marks": [
+            {
+              "color": "#8459c9",
+              "h": 3,
+              "kind": "rect",
+              "w": 12,
+              "x": -188.60000000000002,
+              "y": -24.0
+            },
+            {
+              "color": "#c49cff",
+              "h": 8,
+              "kind": "rect",
+              "w": 16,
+              "x": -201.60000000000002,
+              "y": -26.0
+            },
+            {
+              "color": "#c49cff",
+              "h": 16,
+              "kind": "rect",
+              "w": 10,
+              "x": -198.60000000000002,
+              "y": -30.0
+            },
+            {
+              "color": "#fff3b1",
+              "h": 10,
+              "kind": "rect",
+              "w": 6,
+              "x": -196.60000000000002,
+              "y": -27.0
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -202.60000000000002,
+              "y": -18.0
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -189.60000000000002,
+              "y": -29.0
+            },
+            {
+              "color": "#714483",
+              "h": 12,
+              "kind": "rect",
+              "w": 16,
+              "x": -8,
+              "y": -36.80000000000001
+            },
+            {
+              "color": "#fff3b1",
+              "h": 8,
+              "kind": "rect",
+              "w": 8,
+              "x": -4,
+              "y": -34.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -13,
+              "y": -20.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -4,
+              "y": -20.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": 5,
+              "y": -20.80000000000001
+            }
+          ],
+          "name": "迅電樹",
+          "species": "field-scene-electro-regisvine-field-impact",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 120
+    },
+    "rain-warning": {
+      "camera": 288,
+      "label": "三点の落雷・番号順の予告",
+      "move": "FER03",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.501,
+          "box": [
+            72,
+            977,
+            403,
+            432
+          ],
+          "file": "field-boss-packed/electro-regisvine-field-rain-sprites-v1.json",
+          "flip": false,
+          "h": 178,
+          "hover": 0,
+          "id": "boss-26020301",
+          "marks": [
+            {
+              "color": "#c49cff",
+              "h": 2,
+              "kind": "rect",
+              "w": 48.40000000000009,
+              "x": -52.10000000000002,
+              "y": -6
+            },
+            {
+              "color": "#c49cff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -52.10000000000002,
+              "y": -12
+            },
+            {
+              "color": "#c49cff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -5.699999999999932,
+              "y": -12
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -28.899999999999977,
+              "y": -94
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -28.899999999999977,
+              "y": -80
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -28.899999999999977,
+              "y": -66
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -28.899999999999977,
+              "y": -52
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -28.899999999999977,
+              "y": -38
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -28.899999999999977,
+              "y": -24
+            },
+            {
+              "color": "#201c31",
+              "h": 20,
+              "kind": "rect",
+              "w": 22,
+              "x": -38.89999999999998,
+              "y": -122
+            },
+            {
+              "color": "#fff3b1",
+              "h": 2,
+              "kind": "rect",
+              "w": 22,
+              "x": -38.89999999999998,
+              "y": -102
+            },
+            {
+              "color": "#fff3b1",
+              "kind": "text",
+              "size": 16,
+              "text": "1",
+              "x": -27.899999999999977,
+              "y": -105
+            },
+            {
+              "color": "#c49cff",
+              "h": 9,
+              "kind": "rect",
+              "w": 3,
+              "x": -40.89999999999998,
+              "y": -19
+            },
+            {
+              "color": "#c49cff",
+              "h": 9,
+              "kind": "rect",
+              "w": 3,
+              "x": -17.899999999999977,
+              "y": -19
+            },
+            {
+              "color": "#c49cff",
+              "h": 2,
+              "kind": "rect",
+              "w": 48.40000000000009,
+              "x": -135.70000000000005,
+              "y": -6
+            },
+            {
+              "color": "#c49cff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -135.70000000000005,
+              "y": -12
+            },
+            {
+              "color": "#c49cff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -89.29999999999995,
+              "y": -12
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -112.5,
+              "y": -94
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -112.5,
+              "y": -80
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -112.5,
+              "y": -66
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -112.5,
+              "y": -52
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -112.5,
+              "y": -38
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -112.5,
+              "y": -24
+            },
+            {
+              "color": "#201c31",
+              "h": 20,
+              "kind": "rect",
+              "w": 22,
+              "x": -122.5,
+              "y": -122
+            },
+            {
+              "color": "#fff3b1",
+              "h": 2,
+              "kind": "rect",
+              "w": 22,
+              "x": -122.5,
+              "y": -102
+            },
+            {
+              "color": "#fff3b1",
+              "kind": "text",
+              "size": 16,
+              "text": "2",
+              "x": -111.5,
+              "y": -105
+            },
+            {
+              "color": "#c49cff",
+              "h": 9,
+              "kind": "rect",
+              "w": 3,
+              "x": -130.63333333333338,
+              "y": -19
+            },
+            {
+              "color": "#c49cff",
+              "h": 9,
+              "kind": "rect",
+              "w": 3,
+              "x": -95.36666666666662,
+              "y": -19
+            },
+            {
+              "color": "#c49cff",
+              "h": 2,
+              "kind": "rect",
+              "w": 48.40000000000009,
+              "x": -219.30000000000007,
+              "y": -6
+            },
+            {
+              "color": "#c49cff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -219.30000000000007,
+              "y": -12
+            },
+            {
+              "color": "#c49cff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -172.89999999999998,
+              "y": -12
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -196.10000000000002,
+              "y": -94
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -196.10000000000002,
+              "y": -80
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -196.10000000000002,
+              "y": -66
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -196.10000000000002,
+              "y": -52
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -196.10000000000002,
+              "y": -38
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -196.10000000000002,
+              "y": -24
+            },
+            {
+              "color": "#201c31",
+              "h": 20,
+              "kind": "rect",
+              "w": 22,
+              "x": -206.10000000000002,
+              "y": -122
+            },
+            {
+              "color": "#fff3b1",
+              "h": 2,
+              "kind": "rect",
+              "w": 22,
+              "x": -206.10000000000002,
+              "y": -102
+            },
+            {
+              "color": "#fff3b1",
+              "kind": "text",
+              "size": 16,
+              "text": "3",
+              "x": -195.10000000000002,
+              "y": -105
+            },
+            {
+              "color": "#c49cff",
+              "h": 9,
+              "kind": "rect",
+              "w": 3,
+              "x": -214.2333333333334,
+              "y": -19
+            },
+            {
+              "color": "#c49cff",
+              "h": 9,
+              "kind": "rect",
+              "w": 3,
+              "x": -178.96666666666664,
+              "y": -19
+            },
+            {
+              "color": "#714483",
+              "h": 12,
+              "kind": "rect",
+              "w": 16,
+              "x": -8,
+              "y": -36.80000000000001
+            },
+            {
+              "color": "#fff3b1",
+              "h": 8,
+              "kind": "rect",
+              "w": 8,
+              "x": -4,
+              "y": -34.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -13,
+              "y": -20.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -4,
+              "y": -20.80000000000001
+            }
+          ],
+          "name": "迅電樹",
+          "species": "field-scene-electro-regisvine-field-rain",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 48
+    },
+    "root-core-down": {
+      "camera": 330,
+      "label": "根元の核を破壊・4秒ダウン",
+      "move": null,
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.798,
+          "box": [
+            560,
+            1191,
+            479,
+            199
+          ],
+          "file": "field-boss-packed/electro-regisvine-field-down-sprites-v1.json",
+          "flip": false,
+          "h": 85,
+          "hover": 0,
+          "id": "boss-26020301",
+          "name": "迅電樹",
+          "species": "field-scene-electro-regisvine-field-down",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    },
+    "second-bolt": {
+      "camera": 282,
+      "label": "双枝の雷弾・2発目",
+      "move": "FER02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.474,
+          "box": [
+            604,
+            483,
+            431,
+            428
+          ],
+          "file": "field-boss-packed/electro-regisvine-field-branches-sprites-v1.json",
+          "flip": true,
+          "h": 172,
+          "hover": 0,
+          "id": "boss-26020301",
+          "marks": [
+            {
+              "color": "#8459c9",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -49.26666666666665,
+              "y": -63.60000000000002
+            },
+            {
+              "color": "#c49cff",
+              "h": 8,
+              "kind": "rect",
+              "w": 16,
+              "x": -62.26666666666665,
+              "y": -65.60000000000002
+            },
+            {
+              "color": "#c49cff",
+              "h": 16,
+              "kind": "rect",
+              "w": 10,
+              "x": -59.26666666666665,
+              "y": -69.60000000000002
+            },
+            {
+              "color": "#fff3b1",
+              "h": 10,
+              "kind": "rect",
+              "w": 6,
+              "x": -57.26666666666665,
+              "y": -66.60000000000002
+            },
+            {
+              "color": "#714483",
+              "h": 12,
+              "kind": "rect",
+              "w": 16,
+              "x": -8,
+              "y": -36.80000000000001
+            },
+            {
+              "color": "#fff3b1",
+              "h": 8,
+              "kind": "rect",
+              "w": 8,
+              "x": -4,
+              "y": -34.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": 7,
+              "y": -20.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -2,
+              "y": -20.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -11,
+              "y": -20.80000000000001
+            }
+          ],
+          "name": "迅電樹",
+          "species": "field-scene-electro-regisvine-field-branches",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 136
+    },
+    "second-strike": {
+      "camera": 117,
+      "label": "三点の落雷・2番への着弾",
+      "move": "FER03",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.501,
+          "box": [
+            72,
+            977,
+            403,
+            432
+          ],
+          "file": "field-boss-packed/electro-regisvine-field-rain-sprites-v1.json",
+          "flip": false,
+          "h": 178,
+          "hover": 0,
+          "id": "boss-26020301",
+          "marks": [
+            {
+              "color": "#fff3b1",
+              "h": 2,
+              "kind": "rect",
+              "w": 48.40000000000009,
+              "x": -135.70000000000005,
+              "y": -6
+            },
+            {
+              "color": "#fff3b1",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -135.70000000000005,
+              "y": -12
+            },
+            {
+              "color": "#fff3b1",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -89.29999999999995,
+              "y": -12
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -112.5,
+              "y": -94
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -112.5,
+              "y": -80
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -112.5,
+              "y": -66
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -112.5,
+              "y": -52
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -112.5,
+              "y": -38
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -112.5,
+              "y": -24
+            },
+            {
+              "color": "#201c31",
+              "h": 20,
+              "kind": "rect",
+              "w": 22,
+              "x": -122.5,
+              "y": -122
+            },
+            {
+              "color": "#fff3b1",
+              "h": 2,
+              "kind": "rect",
+              "w": 22,
+              "x": -122.5,
+              "y": -102
+            },
+            {
+              "color": "#fff3b1",
+              "kind": "text",
+              "size": 16,
+              "text": "2",
+              "x": -111.5,
+              "y": -105
+            },
+            {
+              "color": "#b77fff28",
+              "h": 114.39999999999998,
+              "kind": "rect",
+              "w": 48.40000000000009,
+              "x": -135.70000000000005,
+              "y": -114.39999999999998
+            },
+            {
+              "color": "#c49cff",
+              "h": 17.342857142857138,
+              "kind": "rect",
+              "w": 6,
+              "x": -120.5,
+              "y": -114.39999999999998
+            },
+            {
+              "color": "#fff3b1",
+              "h": 16.342857142857138,
+              "kind": "rect",
+              "w": 2,
+              "x": -118.5,
+              "y": -114.39999999999998
+            },
+            {
+              "color": "#c49cff",
+              "h": 17.342857142857138,
+              "kind": "rect",
+              "w": 6,
+              "x": -114.5,
+              "y": -98.05714285714282
+            },
+            {
+              "color": "#fff3b1",
+              "h": 16.342857142857138,
+              "kind": "rect",
+              "w": 2,
+              "x": -112.5,
+              "y": -98.05714285714282
+            },
+            {
+              "color": "#c49cff",
+              "h": 2,
+              "kind": "rect",
+              "w": 14,
+              "x": -118.5,
+              "y": -98.05714285714282
+            },
+            {
+              "color": "#c49cff",
+              "h": 17.342857142857138,
+              "kind": "rect",
+              "w": 6,
+              "x": -108.5,
+              "y": -81.71428571428572
+            },
+            {
+              "color": "#fff3b1",
+              "h": 16.342857142857138,
+              "kind": "rect",
+              "w": 2,
+              "x": -106.5,
+              "y": -81.71428571428572
+            },
+            {
+              "color": "#c49cff",
+              "h": 2,
+              "kind": "rect",
+              "w": 14,
+              "x": -118.5,
+              "y": -81.71428571428572
+            },
+            {
+              "color": "#c49cff",
+              "h": 17.342857142857138,
+              "kind": "rect",
+              "w": 6,
+              "x": -120.5,
+              "y": -65.37142857142857
+            },
+            {
+              "color": "#fff3b1",
+              "h": 16.342857142857138,
+              "kind": "rect",
+              "w": 2,
+              "x": -118.5,
+              "y": -65.37142857142857
+            },
+            {
+              "color": "#c49cff",
+              "h": 2,
+              "kind": "rect",
+              "w": 14,
+              "x": -118.5,
+              "y": -65.37142857142857
+            },
+            {
+              "color": "#c49cff",
+              "h": 17.342857142857138,
+              "kind": "rect",
+              "w": 6,
+              "x": -114.5,
+              "y": -49.02857142857141
+            },
+            {
+              "color": "#fff3b1",
+              "h": 16.342857142857138,
+              "kind": "rect",
+              "w": 2,
+              "x": -112.5,
+              "y": -49.02857142857141
+            },
+            {
+              "color": "#c49cff",
+              "h": 2,
+              "kind": "rect",
+              "w": 14,
+              "x": -118.5,
+              "y": -49.02857142857141
+            },
+            {
+              "color": "#c49cff",
+              "h": 17.342857142857138,
+              "kind": "rect",
+              "w": 6,
+              "x": -108.5,
+              "y": -32.68571428571431
+            },
+            {
+              "color": "#fff3b1",
+              "h": 16.342857142857138,
+              "kind": "rect",
+              "w": 2,
+              "x": -106.5,
+              "y": -32.68571428571431
+            },
+            {
+              "color": "#c49cff",
+              "h": 2,
+              "kind": "rect",
+              "w": 14,
+              "x": -118.5,
+              "y": -32.68571428571431
+            },
+            {
+              "color": "#c49cff",
+              "h": 17.342857142857138,
+              "kind": "rect",
+              "w": 6,
+              "x": -120.5,
+              "y": -16.342857142857156
+            },
+            {
+              "color": "#fff3b1",
+              "h": 16.342857142857138,
+              "kind": "rect",
+              "w": 2,
+              "x": -118.5,
+              "y": -16.342857142857156
+            },
+            {
+              "color": "#c49cff",
+              "h": 2,
+              "kind": "rect",
+              "w": 14,
+              "x": -118.5,
+              "y": -16.342857142857156
+            },
+            {
+              "color": "#c49cff",
+              "h": 2,
+              "kind": "rect",
+              "w": 48.40000000000009,
+              "x": -219.30000000000007,
+              "y": -6
+            },
+            {
+              "color": "#c49cff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -219.30000000000007,
+              "y": -12
+            },
+            {
+              "color": "#c49cff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -172.89999999999998,
+              "y": -12
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -196.10000000000002,
+              "y": -94
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -196.10000000000002,
+              "y": -80
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -196.10000000000002,
+              "y": -66
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -196.10000000000002,
+              "y": -52
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -196.10000000000002,
+              "y": -38
+            },
+            {
+              "color": "#fff3b1",
+              "h": 7,
+              "kind": "rect",
+              "opacity": 0.55,
+              "w": 2,
+              "x": -196.10000000000002,
+              "y": -24
+            },
+            {
+              "color": "#201c31",
+              "h": 20,
+              "kind": "rect",
+              "w": 22,
+              "x": -206.10000000000002,
+              "y": -122
+            },
+            {
+              "color": "#fff3b1",
+              "h": 2,
+              "kind": "rect",
+              "w": 22,
+              "x": -206.10000000000002,
+              "y": -102
+            },
+            {
+              "color": "#fff3b1",
+              "kind": "text",
+              "size": 16,
+              "text": "3",
+              "x": -195.10000000000002,
+              "y": -105
+            },
+            {
+              "color": "#c49cff",
+              "h": 9,
+              "kind": "rect",
+              "w": 3,
+              "x": -204.7666666666667,
+              "y": -19
+            },
+            {
+              "color": "#c49cff",
+              "h": 9,
+              "kind": "rect",
+              "w": 3,
+              "x": -188.43333333333334,
+              "y": -19
+            },
+            {
+              "color": "#714483",
+              "h": 12,
+              "kind": "rect",
+              "w": 16,
+              "x": -8,
+              "y": -36.80000000000001
+            },
+            {
+              "color": "#fff3b1",
+              "h": 8,
+              "kind": "rect",
+              "w": 8,
+              "x": -4,
+              "y": -34.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -13,
+              "y": -20.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -4,
+              "y": -20.80000000000001
+            }
+          ],
+          "name": "迅電樹",
+          "species": "field-scene-electro-regisvine-field-rain",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 152
+    },
+    "slam-impact": {
+      "camera": 464,
+      "label": "首落とし・花冠を地面へ",
+      "move": "FER01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.828,
+          "box": [
+            12,
+            695,
+            509,
+            211
+          ],
+          "file": "field-boss-packed/electro-regisvine-field-impact-sprites-v1.json",
+          "flip": false,
+          "h": 86,
+          "hover": 0,
+          "id": "boss-26020301",
+          "marks": [
+            {
+              "color": "#fff3b1",
+              "h": 2,
+              "kind": "rect",
+              "w": 105.59999999999991,
+              "x": -140.79999999999995,
+              "y": -6
+            },
+            {
+              "color": "#fff3b1",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -140.79999999999995,
+              "y": -12
+            },
+            {
+              "color": "#fff3b1",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -37.200000000000045,
+              "y": -12
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -347.6,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -327.6,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -307.6,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -287.6,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -267.6,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -247.60000000000002,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -227.60000000000002,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -207.60000000000002,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -187.60000000000002,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -167.60000000000002,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -147.60000000000002,
+              "y": -23.0
+            },
+            {
+              "color": "#714483",
+              "h": 12,
+              "kind": "rect",
+              "w": 16,
+              "x": -8,
+              "y": -36.80000000000001
+            },
+            {
+              "color": "#fff3b1",
+              "h": 8,
+              "kind": "rect",
+              "w": 8,
+              "x": -4,
+              "y": -34.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -13,
+              "y": -20.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -4,
+              "y": -20.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": 5,
+              "y": -20.80000000000001
+            }
+          ],
+          "name": "迅電樹",
+          "species": "field-scene-electro-regisvine-field-impact",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 98
+    },
+    "slam-warning": {
+      "camera": 288,
+      "label": "首落とし・床の予告",
+      "move": "FER01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.803,
+          "box": [
+            550,
+            87,
+            486,
+            342
+          ],
+          "file": "field-boss-packed/electro-regisvine-field-bowed-sprites-v1.json",
+          "flip": false,
+          "h": 137,
+          "hover": 0,
+          "id": "boss-26020301",
+          "marks": [
+            {
+              "color": "#c49cff",
+              "h": 2,
+              "kind": "rect",
+              "w": 105.59999999999991,
+              "x": -140.79999999999995,
+              "y": -6
+            },
+            {
+              "color": "#c49cff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -140.79999999999995,
+              "y": -12
+            },
+            {
+              "color": "#c49cff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -37.200000000000045,
+              "y": -12
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -347.6,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -327.6,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -307.6,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -287.6,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -267.6,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -247.60000000000002,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -227.60000000000002,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -207.60000000000002,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -187.60000000000002,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -167.60000000000002,
+              "y": -23.0
+            },
+            {
+              "color": "#896bb8",
+              "h": 2,
+              "kind": "rect",
+              "w": 7,
+              "x": -147.60000000000002,
+              "y": -23.0
+            },
+            {
+              "color": "#714483",
+              "h": 12,
+              "kind": "rect",
+              "w": 16,
+              "x": -8,
+              "y": -36.80000000000001
+            },
+            {
+              "color": "#fff3b1",
+              "h": 8,
+              "kind": "rect",
+              "w": 8,
+              "x": -4,
+              "y": -34.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -13,
+              "y": -20.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -4,
+              "y": -20.80000000000001
+            },
+            {
+              "color": "#c49cff",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": 5,
+              "y": -20.80000000000001
+            }
+          ],
+          "name": "迅電樹",
+          "species": "field-scene-electro-regisvine-field-bowed",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 48
     }
   },
   "field-generator-field-chamber": {

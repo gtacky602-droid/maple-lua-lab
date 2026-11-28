@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## スメールの迅電樹と兆載永劫ドレイクをM地図で比較
+
+水辺の葉橋の報告からLv62で迅電樹へ、観測所の地図の報告からLv68で兆載永劫ドレイクへ入場。迅電樹の根元の核の破壊、ドレイクの胸部コアでの中断、両戦の討伐報告と再出現待ちを保存から確認した。M地図に各7場面を追加し、14場面×3設定でLua描画と画素が一致。16色版は画角内の矩形を69.4〜73.8%削減した。実戦の矩形一括送信も8組で画素が一致し、gzip応答が23.5〜36.8%減った。 [Lua](evidence/sumeru-cavern-scenes-lua.json) · [M地図](evidence/sumeru-cavern-scenes-browser.json) · [迅電樹の実戦](evidence/sumeru-cavern-regisvine-browser.json) · [ドレイクの実戦](evidence/sumeru-cavern-drake-browser.json)
+
 ## 鶴観・海祇島のボスと遺跡サーペントをM地図で比較
 
 海祇島と鶴観へ獲得済みLv52・54で往復し、無相の水と黄金王獣を討伐して報告を読み戻した。遺跡サーペントはLv26で璃月から地下坑道と巨蛇岩穴の岩棚を通過。潜行中は通常攻撃が通らず、出現位置と床の印が一致し、3回の掘削弾も被ダメージ0で回避した。3会場18場面のうち、潜行中は床に残る予告を比較できる。 [Lua](evidence/island-serpent-scenes-lua.json) · [Chrome](evidence/island-serpent-scenes-browser.json)

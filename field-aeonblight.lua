@@ -1,5 +1,5 @@
 return function(C)
- local drake={}
+ local drake={packRectArt=true}
  local U=88
  local amber,white='#edb059','#fff1ba'
  local function clamp(x,a,b) return math.min(b,math.max(a,x)) end

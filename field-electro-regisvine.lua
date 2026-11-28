@@ -16,6 +16,7 @@ return function(C)
   return m.pattern=='bolts' and 'branches' or 'rain'
  end
  local vine=C.fieldRegisvine(C.electroRegisvineFieldArt,poseFor)
+ vine.packRectArt=true
  local spawn=vine.spawn
  function vine.spawn(b,s)
   spawn(b,s)

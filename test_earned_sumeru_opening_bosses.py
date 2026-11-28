@@ -21,8 +21,8 @@ BOSSES = (
 HISTORY = (*PREVIOUS, BATHYSMAL, SEIRAI, FLOOR, BEACONS)
 
 
-def save(trip, name):
-    (WORK/f'{name}.json').write_text(json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', encoding='utf8')
+def save(trip, name, work=WORK):
+    (work/f'{name}.json').write_text(json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', encoding='utf8')
 
 
 def leaf_crossing(trip):
@@ -59,7 +59,7 @@ def leaf_crossing(trip):
                 objectives=5, report=trip.reports[-1])
 
 
-def fight(trip, boss_id, expected):
+def fight(trip, boss_id, expected, observe=None):
     slot, actor = trip.state.fieldSlots[boss_id], trip.actor
     boss, state = slot.enemy, trip.state
     fixed = boss.coreHits is not None
@@ -83,6 +83,8 @@ def fight(trip, boss_id, expected):
         recovering = bool(cast and cast.tick>=cast.move.recover)
         if cast:
             m,t = cast.move,cast.tick
+            if observe:
+                observe(trip, m.id, t)
             if t==m.lock:
                 frame = trip.frame()
                 field = frame.fieldBoss
@@ -137,6 +139,8 @@ def fight(trip, boss_id, expected):
         trip.tick(1, controls[direction,attack])
         if fixed and boss.down>0:
             assert not slot.cast and trip.frame().fieldBoss.label=='核を破壊・ダウン'
+            if observe and longest_down == 0:
+                observe(trip, None, 0)
             longest_down = max(longest_down,boss.down)
             interrupted = interrupted or old_cast
         counter = counter or bool(attack and (recovering or fixed and boss.down>0) and boss.hp<before)
@@ -154,8 +158,8 @@ def fight(trip, boss_id, expected):
                 seconds=round(state.t-start,2), xp=state.progression.killXp-initial[1],mora=state.mora-mora)
 
 
-def run(source):
-    WORK.mkdir(parents=True, exist_ok=True)
+def run(source, *, observe=None, work=WORK):
+    work.mkdir(parents=True, exist_ok=True)
     trip = SurveyJourney(source,runtime())
     assert trip.state.story.node==HUB and trip.state.progression.level==60 and not trip.state.inventory.sampleKit
     assert all(trip.state.story.quests[q].status=='complete' for q in HISTORY)
@@ -168,16 +172,16 @@ def run(source):
     trip.travel(HUB)
     for name,boss,arena,level,expected in BOSSES:
         if name==second[0]:
-            save(trip,'leaf-bridge-ready')
+            save(trip,'leaf-bridge-ready',work)
             story = leaf_crossing(trip)
         assert trip.state.progression.level>=level
         quest = name+'-commission'
         trip.act('story_accept:'+quest)
         assert trip.state.story.quests[quest].status=='active'
-        save(trip,name+'-ready')
+        save(trip,name+'-ready',work)
         stops = trip.travel(arena)
         assert [r['id'] for r in stops]==[FOREST,arena]
-        result = fight(trip,boss,expected)
+        result = fight(trip,boss,expected,observe if name==second[0] else None)
         assert trip.state.story.quests[quest].count==1
         trip.travel(HUB)
         trip.report(quest)
@@ -189,7 +193,7 @@ def run(source):
         results[name] = dict(result,level=trip.state.progression.level, arena=arena,
                              report=trip.reports[-1],restoredCooldown=cooldown['waitTicks'])
     assert all(trip.state.story.quests[q].status=='complete' for q in HISTORY)
-    save(trip,'electro-regisvine-complete')
+    save(trip,'electro-regisvine-complete',work)
     return dict(sourceSha256=trip.source, trials=results, openingQuest=story, partyWipes=trip.state.returns)
 
 
