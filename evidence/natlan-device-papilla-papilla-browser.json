@@ -1,0 +1,173 @@
+{
+  "inputSha256": "c8d598be8e84d94f597188735b3105f0a6ba34f354fc227f1c156f5153997fc6",
+  "level": 200,
+  "journeys": [
+    [
+      "natlan-hub",
+      "natlan-quarry-road",
+      "walk"
+    ],
+    [
+      "natlan-quarry-road",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "papilla-field-hollow",
+      "walk"
+    ],
+    [
+      "papilla-field-hollow",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "papilla-field-hollow",
+      "walk"
+    ],
+    [
+      "natlan-hub",
+      "natlan-quarry-road",
+      "walk"
+    ],
+    [
+      "natlan-quarry-road",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "papilla-field-hollow",
+      "walk"
+    ],
+    [
+      "papilla-field-hollow",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "natlan-quarry-road",
+      "walk"
+    ],
+    [
+      "natlan-quarry-road",
+      "natlan-hub",
+      "walk"
+    ]
+  ],
+  "gear": {
+    "trialAttack": 7,
+    "restoredAttack": 74956
+  },
+  "hp": {
+    "initial": 1050,
+    "stem": 1036,
+    "wing": 1036,
+    "fungus": 1036,
+    "revisited": 1036,
+    "reloaded": 1036
+  },
+  "revisitAndReloadForm": "root",
+  "fungus": {
+    "locked": 762,
+    "actual": 762,
+    "airborneY": 408.98888888888894,
+    "playerDamage": 0,
+    "recoveryTicks": 143
+  },
+  "captures": {
+    "stem": {
+      "t": 94,
+      "hp": 1036,
+      "form": "stem",
+      "label": "樹影・正面の帯から離れる",
+      "badges": [],
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 3860,
+          "packedDraws": 11,
+          "legacyGzip": 85488,
+          "packedGzip": 66345,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 1688,
+          "packedDraws": 11,
+          "legacyGzip": 49414,
+          "packedGzip": 41077,
+          "identicalPixels": true
+        }
+      }
+    },
+    "wing": {
+      "t": 128,
+      "hp": 1036,
+      "form": "wing",
+      "label": "機竜影 1/2・予告の帯から離れる",
+      "badges": [
+        [
+          "1/2",
+          801.4,
+          501
+        ]
+      ],
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 4951,
+          "packedDraws": 16,
+          "legacyGzip": 96711,
+          "packedGzip": 74016,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 2118,
+          "packedDraws": 16,
+          "legacyGzip": 52466,
+          "packedGzip": 44162,
+          "identicalPixels": true
+        }
+      }
+    },
+    "fungus": {
+      "t": 112,
+      "hp": 1036,
+      "form": "airborne",
+      "label": "菌獣影・着地点から離れる",
+      "badges": [
+        [
+          "着地",
+          762,
+          501
+        ]
+      ],
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 4760,
+          "packedDraws": 14,
+          "legacyGzip": 94978,
+          "packedGzip": 73235,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 2070,
+          "packedDraws": 14,
+          "legacyGzip": 52942,
+          "packedGzip": 44003,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 8198,
+    "mora": 395
+  },
+  "fieldClears": 1,
+  "reported": 135,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}

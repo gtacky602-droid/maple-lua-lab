@@ -1,0 +1,145 @@
+{
+  "inputSha256": "5fc3b8003f6ce9c4ff46774c621fef1d3f6f7b5b8c379481a4ff14a272e72c72",
+  "level": 200,
+  "journeys": [
+    [
+      "natlan-hub",
+      "natlan-quarry-road",
+      "walk"
+    ],
+    [
+      "natlan-quarry-road",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "config-device-field-workshop",
+      "walk"
+    ],
+    [
+      "config-device-field-workshop",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "natlan-quarry-road",
+      "walk"
+    ],
+    [
+      "natlan-quarry-road",
+      "natlan-hub",
+      "walk"
+    ]
+  ],
+  "natural": {
+    "bounds": {
+      "left": 656.6,
+      "right": 797.4
+    },
+    "firedAt": 326,
+    "playerX": 825,
+    "playerDamage": 0,
+    "recoveryTicks": 144
+  },
+  "interrupted": {
+    "counts": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "breakTick": 254,
+    "downTicks": 180,
+    "wouldFireAt": 327,
+    "playerX": 818,
+    "bounds": {
+      "left": 754.6,
+      "right": 895.4
+    },
+    "playerDamage": 0,
+    "collectorRewards": 0
+  },
+  "captures": {
+    "collector": {
+      "label": "集積器に別々の攻撃をあと1回・受付あと2.5秒",
+      "tick": 152,
+      "marker": [
+        825,
+        501
+      ],
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 6024,
+          "packedDraws": 25,
+          "legacyGzip": 102782,
+          "packedGzip": 73477,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 2583,
+          "packedDraws": 25,
+          "legacyGzip": 53340,
+          "packedGzip": 43760,
+          "identicalPixels": true
+        }
+      }
+    },
+    "blast": {
+      "label": "球雷砲・着弾範囲から離れる",
+      "tick": 326,
+      "marker": [
+        727,
+        501
+      ],
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 6008,
+          "packedDraws": 9,
+          "legacyGzip": 111833,
+          "packedGzip": 82611,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 2567,
+          "packedDraws": 9,
+          "legacyGzip": 57128,
+          "packedGzip": 47774,
+          "identicalPixels": true
+        }
+      }
+    },
+    "down": {
+      "label": "球雷砲を中断・反撃の好機",
+      "tick": 327,
+      "marker": null,
+      "recoveryTicks": 107,
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 2019,
+          "packedDraws": 1,
+          "legacyGzip": 53569,
+          "packedGzip": 43207,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 838,
+          "packedDraws": 1,
+          "legacyGzip": 34881,
+          "packedGzip": 30603,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 7227,
+    "mora": 380
+  },
+  "fieldClears": 1,
+  "reported": 134,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}

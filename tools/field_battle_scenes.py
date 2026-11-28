@@ -83,6 +83,8 @@ class FieldBattleScenes:
         if summon:
             name = '金焔の羽根' if node == 'qucusaur-field-cavern' else '半人前'
             subjects = [*subjects, dict(id='boss-' + str(summon.id), name=name)]
+        if node == 'config-device-field-workshop' and len(indices) == 2:
+            subjects = [*subjects, dict(id='config-device-collector', name='集積器')]
         if node == 'maguu-field-dojo' and draws[indices[0]]['source'] == 'maguu-mask-source-v1.png':
             subjects = [dict(id='maguu-mask', name='押し出す仮面'), *subjects]
         if node in PROJECTILES:
@@ -113,6 +115,8 @@ class FieldBattleScenes:
                 subject = next(part for part in subjects if part['name'] == '元素の核')
             else:
                 subject = subjects[j]
+                if subject['id'] == 'config-device-collector':
+                    assert filename == 'config-device-field-collector-sprites-v1.json'
                 if shell_asset:
                     layer = 'core' if j == len(indices) - 1 else 'shell'
                     assert filename == f'{shell_asset}-{layer}-sprites.json', (node, filename)

@@ -75,7 +75,7 @@ async function capture(name,expectedLabel,{marker,saveBattle=false}={}){
    await pack.uncheck();
   });
   const packed=await captureRectTransfer(page,profile,true,()=>pack.check());
-  assert.equal(packed.raster,raw.raster,name+' '+profile+' changed packed pixels');
+  assert.ok(packed.raster===raw.raster,name+' '+profile+' changed packed pixels at tick '+pose.tick);
   assert.equal(raw.snapshot.t,t);
   assert.equal(packed.snapshot.t,t);
   assert.ok(packed.snapshot.fieldBoss.drawCount<raw.snapshot.fieldBoss.drawCount&&packed.gzipBytes<raw.gzipBytes);

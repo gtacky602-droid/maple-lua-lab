@@ -7172,6 +7172,1699 @@
       "tick": 48
     }
   },
+  "config-device-field-workshop": {
+    "beam-first": {
+      "camera": 397,
+      "captions": [
+        {
+          "color": "#16202c",
+          "h": 19,
+          "kind": "rect",
+          "w": 29,
+          "x": 744.0999999999999,
+          "y": 486
+        },
+        {
+          "color": "#ffb44d",
+          "h": 2,
+          "kind": "rect",
+          "w": 29,
+          "x": 744.0999999999999,
+          "y": 486
+        },
+        {
+          "color": "#fff3c9",
+          "kind": "text",
+          "size": 13,
+          "text": "1/2",
+          "x": 758.5999999999999,
+          "y": 501
+        }
+      ],
+      "label": "照準・一発目",
+      "move": "FSC02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.3952941176470588,
+          "behind": [
+            {
+              "color": "#ffb44d77",
+              "h": 35.19999999999999,
+              "kind": "rect",
+              "w": 171.60000000000002,
+              "x": 39.60000000000002,
+              "y": -43.19999999999999
+            },
+            {
+              "color": "#fff3c9",
+              "h": 4,
+              "kind": "rect",
+              "w": 171.60000000000002,
+              "x": 39.60000000000002,
+              "y": -27.600000000000023
+            }
+          ],
+          "box": [
+            1068,
+            54,
+            425,
+            373
+          ],
+          "file": "field-boss-packed/config-device-field-beam-sprites-v1.json",
+          "flip": true,
+          "h": 146,
+          "hover": 14,
+          "id": "boss-24090201",
+          "name": "秘源機兵・機巧デバイス",
+          "species": "field-scene-config-device-field-beam",
+          "x": 884.0,
+          "y": 480
+        }
+      ],
+      "tick": 113
+    },
+    "beam-second": {
+      "camera": 397,
+      "captions": [
+        {
+          "color": "#16202c",
+          "h": 19,
+          "kind": "rect",
+          "w": 29,
+          "x": 744.0999999999999,
+          "y": 486
+        },
+        {
+          "color": "#ffb44d",
+          "h": 2,
+          "kind": "rect",
+          "w": 29,
+          "x": 744.0999999999999,
+          "y": 486
+        },
+        {
+          "color": "#fff3c9",
+          "kind": "text",
+          "size": 13,
+          "text": "2/2",
+          "x": 758.5999999999999,
+          "y": 501
+        }
+      ],
+      "label": "照準・二発目",
+      "move": "FSC02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.3952941176470588,
+          "behind": [
+            {
+              "color": "#ffb44d77",
+              "h": 35.19999999999999,
+              "kind": "rect",
+              "w": 171.60000000000002,
+              "x": 39.60000000000002,
+              "y": -43.19999999999999
+            },
+            {
+              "color": "#fff3c9",
+              "h": 4,
+              "kind": "rect",
+              "w": 171.60000000000002,
+              "x": 39.60000000000002,
+              "y": -27.600000000000023
+            }
+          ],
+          "box": [
+            1068,
+            54,
+            425,
+            373
+          ],
+          "file": "field-boss-packed/config-device-field-beam-sprites-v1.json",
+          "flip": true,
+          "h": 146,
+          "hover": 14,
+          "id": "boss-24090201",
+          "name": "秘源機兵・機巧デバイス",
+          "species": "field-scene-config-device-field-beam",
+          "x": 884.0,
+          "y": 480
+        }
+      ],
+      "tick": 172
+    },
+    "beam-warning": {
+      "camera": 397,
+      "captions": [
+        {
+          "color": "#16202c",
+          "h": 19,
+          "kind": "rect",
+          "w": 29,
+          "x": 744.0999999999999,
+          "y": 486
+        },
+        {
+          "color": "#ffb44d",
+          "h": 2,
+          "kind": "rect",
+          "w": 29,
+          "x": 744.0999999999999,
+          "y": 486
+        },
+        {
+          "color": "#fff3c9",
+          "kind": "text",
+          "size": 13,
+          "text": "1/2",
+          "x": 758.5999999999999,
+          "y": 501
+        }
+      ],
+      "label": "照準・二連線の予告",
+      "move": "FSC02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.3952941176470588,
+          "behind": [
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 205.20000000000005,
+              "y": -25.600000000000023
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 193.20000000000005,
+              "y": -25.600000000000023
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 181.20000000000005,
+              "y": -25.600000000000023
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 169.20000000000005,
+              "y": -25.600000000000023
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 157.20000000000005,
+              "y": -25.600000000000023
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 145.20000000000005,
+              "y": -25.600000000000023
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 133.20000000000005,
+              "y": -25.600000000000023
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 121.20000000000005,
+              "y": -25.600000000000023
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 109.20000000000005,
+              "y": -25.600000000000023
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 97.20000000000005,
+              "y": -25.600000000000023
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 85.20000000000005,
+              "y": -25.600000000000023
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 73.20000000000005,
+              "y": -25.600000000000023
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 61.200000000000045,
+              "y": -25.600000000000023
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 49.200000000000045,
+              "y": -25.600000000000023
+            }
+          ],
+          "box": [
+            1068,
+            54,
+            425,
+            373
+          ],
+          "file": "field-boss-packed/config-device-field-beam-sprites-v1.json",
+          "flip": true,
+          "h": 146,
+          "hover": 14,
+          "id": "boss-24090201",
+          "name": "秘源機兵・機巧デバイス",
+          "species": "field-scene-config-device-field-beam",
+          "x": 884.0,
+          "y": 480
+        }
+      ],
+      "tick": 72
+    },
+    "cannon-impact": {
+      "camera": 498,
+      "captions": [
+        {
+          "color": "#16202c",
+          "h": 19,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#ffb44d",
+          "h": 2,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#fff3c9",
+          "kind": "text",
+          "size": 13,
+          "text": "着弾",
+          "x": 797.0,
+          "y": 501
+        }
+      ],
+      "label": "球雷砲・予告した帯に着弾",
+      "move": "FSC03",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.48711943793911006,
+          "behind": [
+            {
+              "color": "#ffb44d77",
+              "h": 105.60000000000002,
+              "kind": "rect",
+              "w": 140.79999999999995,
+              "x": 16.600000000000023,
+              "y": -91.60000000000002
+            },
+            {
+              "color": "#fff3c9",
+              "h": 105.60000000000002,
+              "kind": "rect",
+              "w": 4,
+              "x": 153.39999999999998,
+              "y": -91.60000000000002
+            },
+            {
+              "color": "#fff3c9",
+              "h": 105.60000000000002,
+              "kind": "rect",
+              "w": 4,
+              "x": 16.600000000000023,
+              "y": -91.60000000000002
+            },
+            {
+              "color": "#fff3c9",
+              "h": 5,
+              "kind": "rect",
+              "w": 124.79999999999995,
+              "x": 24.600000000000023,
+              "y": 5
+            }
+          ],
+          "box": [
+            45,
+            482,
+            427,
+            431
+          ],
+          "file": "field-boss-packed/config-device-field-charge-sprites-v1.json",
+          "flip": true,
+          "h": 166,
+          "hover": 14,
+          "id": "boss-24090201",
+          "name": "秘源機兵・機巧デバイス",
+          "species": "field-scene-config-device-field-charge",
+          "x": 884.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.49282296650717705,
+          "box": [
+            1166,
+            601,
+            209,
+            249
+          ],
+          "file": "field-boss-packed/config-device-field-collector-sprites-v1.json",
+          "flip": false,
+          "h": 47,
+          "hover": 7,
+          "id": "config-device-collector",
+          "name": "集積器",
+          "species": "field-scene-config-device-field-collector",
+          "x": 804.8,
+          "y": 480
+        }
+      ],
+      "tick": 330
+    },
+    "cannon-interrupted": {
+      "camera": 436,
+      "label": "球雷砲が中断・反撃",
+      "move": "FSC03",
+      "order": 13,
+      "parts": [
+        {
+          "anchorX": 0.5203488372093024,
+          "box": [
+            575,
+            489,
+            344,
+            430
+          ],
+          "file": "field-boss-packed/config-device-field-down-sprites-v1.json",
+          "flip": true,
+          "h": 109,
+          "hover": 0,
+          "id": "boss-24090201",
+          "name": "秘源機兵・機巧デバイス",
+          "species": "field-scene-config-device-field-down",
+          "x": 884.0,
+          "y": 480
+        }
+      ],
+      "tick": 146
+    },
+    "cannon-recovery": {
+      "camera": 495,
+      "label": "球雷砲の後に腕を下ろす・反撃",
+      "move": "FSC03",
+      "order": 10,
+      "parts": [
+        {
+          "anchorX": 0.5203488372093024,
+          "box": [
+            575,
+            489,
+            344,
+            430
+          ],
+          "file": "field-boss-packed/config-device-field-down-sprites-v1.json",
+          "flip": true,
+          "h": 109,
+          "hover": 8.399999999999977,
+          "id": "boss-24090201",
+          "name": "秘源機兵・機巧デバイス",
+          "species": "field-scene-config-device-field-down",
+          "x": 884.0,
+          "y": 480
+        }
+      ],
+      "tick": 360
+    },
+    "claws-first": {
+      "camera": 397,
+      "captions": [
+        {
+          "color": "#16202c",
+          "h": 19,
+          "kind": "rect",
+          "w": 29,
+          "x": 788.1,
+          "y": 486
+        },
+        {
+          "color": "#ffb44d",
+          "h": 2,
+          "kind": "rect",
+          "w": 29,
+          "x": 788.1,
+          "y": 486
+        },
+        {
+          "color": "#fff3c9",
+          "kind": "text",
+          "size": 13,
+          "text": "1/2",
+          "x": 802.6,
+          "y": 501
+        }
+      ],
+      "label": "鉤爪の交差打ち・一撃目",
+      "move": "FSC01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.3672566371681416,
+          "behind": [
+            {
+              "color": "#ffb44d77",
+              "h": 70.39999999999998,
+              "kind": "rect",
+              "w": 118.79999999999995,
+              "x": 22.0,
+              "y": -74
+            },
+            {
+              "color": "#fff3c9",
+              "h": 4,
+              "kind": "rect",
+              "w": 118.79999999999995,
+              "x": 22.0,
+              "y": -40.80000000000001
+            }
+          ],
+          "box": [
+            45,
+            54,
+            452,
+            375
+          ],
+          "file": "field-boss-packed/config-device-field-claw-a-sprites-v1.json",
+          "flip": true,
+          "h": 156,
+          "hover": 14,
+          "id": "boss-24090201",
+          "name": "秘源機兵・機巧デバイス",
+          "species": "field-scene-config-device-field-claw-a",
+          "x": 884.0,
+          "y": 480
+        }
+      ],
+      "tick": 108
+    },
+    "claws-second": {
+      "camera": 397,
+      "captions": [
+        {
+          "color": "#16202c",
+          "h": 19,
+          "kind": "rect",
+          "w": 29,
+          "x": 788.1,
+          "y": 486
+        },
+        {
+          "color": "#ffb44d",
+          "h": 2,
+          "kind": "rect",
+          "w": 29,
+          "x": 788.1,
+          "y": 486
+        },
+        {
+          "color": "#fff3c9",
+          "kind": "text",
+          "size": 13,
+          "text": "2/2",
+          "x": 802.6,
+          "y": 501
+        }
+      ],
+      "label": "鉤爪の交差打ち・二撃目",
+      "move": "FSC01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.28778467908902694,
+          "behind": [
+            {
+              "color": "#ffb44d77",
+              "h": 70.39999999999998,
+              "kind": "rect",
+              "w": 118.79999999999995,
+              "x": 22.0,
+              "y": -74
+            },
+            {
+              "color": "#fff3c9",
+              "h": 4,
+              "kind": "rect",
+              "w": 118.79999999999995,
+              "x": 22.0,
+              "y": -40.80000000000001
+            }
+          ],
+          "box": [
+            545,
+            54,
+            483,
+            373
+          ],
+          "file": "field-boss-packed/config-device-field-claw-b-sprites-v1.json",
+          "flip": true,
+          "h": 156,
+          "hover": 14,
+          "id": "boss-24090201",
+          "name": "秘源機兵・機巧デバイス",
+          "species": "field-scene-config-device-field-claw-b",
+          "x": 884.0,
+          "y": 480
+        }
+      ],
+      "tick": 168
+    },
+    "claws-warning": {
+      "camera": 397,
+      "captions": [
+        {
+          "color": "#16202c",
+          "h": 19,
+          "kind": "rect",
+          "w": 29,
+          "x": 788.1,
+          "y": 486
+        },
+        {
+          "color": "#ffb44d",
+          "h": 2,
+          "kind": "rect",
+          "w": 29,
+          "x": 788.1,
+          "y": 486
+        },
+        {
+          "color": "#fff3c9",
+          "kind": "text",
+          "size": 13,
+          "text": "1/2",
+          "x": 802.6,
+          "y": 501
+        }
+      ],
+      "label": "鉤爪の交差打ち・床の予告",
+      "move": "FSC01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.3672566371681416,
+          "behind": [
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 134.79999999999995,
+              "y": -38.80000000000001
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 122.79999999999995,
+              "y": -38.80000000000001
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 110.79999999999995,
+              "y": -38.80000000000001
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 98.79999999999995,
+              "y": -38.80000000000001
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 86.79999999999995,
+              "y": -38.80000000000001
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 74.79999999999995,
+              "y": -38.80000000000001
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 62.799999999999955,
+              "y": -38.80000000000001
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 50.799999999999955,
+              "y": -38.80000000000001
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 38.799999999999955,
+              "y": -38.80000000000001
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 26.799999999999955,
+              "y": -38.80000000000001
+            }
+          ],
+          "box": [
+            45,
+            54,
+            452,
+            375
+          ],
+          "file": "field-boss-packed/config-device-field-claw-a-sprites-v1.json",
+          "flip": true,
+          "h": 156,
+          "hover": 14,
+          "id": "boss-24090201",
+          "name": "秘源機兵・機巧デバイス",
+          "species": "field-scene-config-device-field-claw-a",
+          "x": 884.0,
+          "y": 480
+        }
+      ],
+      "tick": 64
+    },
+    "collector-closed": {
+      "camera": 498,
+      "captions": [
+        {
+          "color": "#16202c",
+          "h": 19,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#ffb44d",
+          "h": 2,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#fff3c9",
+          "kind": "text",
+          "size": 13,
+          "text": "着弾",
+          "x": 797.0,
+          "y": 501
+        }
+      ],
+      "label": "集積器の受付終了・着弾前",
+      "move": "FSC03",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.48711943793911006,
+          "behind": [
+            {
+              "color": "#ffb44d",
+              "h": 105.60000000000002,
+              "kind": "rect",
+              "w": 2,
+              "x": 155.39999999999998,
+              "y": -91.60000000000002
+            },
+            {
+              "color": "#ffb44d",
+              "h": 105.60000000000002,
+              "kind": "rect",
+              "w": 2,
+              "x": 16.600000000000023,
+              "y": -91.60000000000002
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 151.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 139.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 127.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 115.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 103.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 91.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 79.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 67.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 55.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 43.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 31.399999999999977,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 19.399999999999977,
+              "y": 11
+            }
+          ],
+          "box": [
+            45,
+            482,
+            427,
+            431
+          ],
+          "file": "field-boss-packed/config-device-field-charge-sprites-v1.json",
+          "flip": true,
+          "h": 166,
+          "hover": 14,
+          "id": "boss-24090201",
+          "name": "秘源機兵・機巧デバイス",
+          "species": "field-scene-config-device-field-charge",
+          "x": 884.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.49282296650717705,
+          "box": [
+            1166,
+            601,
+            209,
+            249
+          ],
+          "file": "field-boss-packed/config-device-field-collector-sprites-v1.json",
+          "flip": false,
+          "h": 47,
+          "hover": 7,
+          "id": "config-device-collector",
+          "name": "集積器",
+          "species": "field-scene-config-device-field-collector",
+          "x": 804.8,
+          "y": 480
+        }
+      ],
+      "tick": 307
+    },
+    "collector-one-left": {
+      "camera": 432,
+      "captions": [
+        {
+          "color": "#16202c",
+          "h": 19,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#ffb44d",
+          "h": 2,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#fff3c9",
+          "kind": "text",
+          "size": 13,
+          "text": "着弾",
+          "x": 797.0,
+          "y": 501
+        }
+      ],
+      "label": "集積器に2回命中・残り1回",
+      "move": "FSC03",
+      "order": 12,
+      "parts": [
+        {
+          "anchorX": 0.48711943793911006,
+          "behind": [
+            {
+              "color": "#ffb44d",
+              "h": 105.60000000000002,
+              "kind": "rect",
+              "w": 2,
+              "x": 155.39999999999998,
+              "y": -91.60000000000002
+            },
+            {
+              "color": "#ffb44d",
+              "h": 105.60000000000002,
+              "kind": "rect",
+              "w": 2,
+              "x": 16.600000000000023,
+              "y": -91.60000000000002
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 151.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 139.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 127.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 115.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 103.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 91.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 79.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 67.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 55.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 43.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 31.399999999999977,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 19.399999999999977,
+              "y": 11
+            }
+          ],
+          "box": [
+            45,
+            482,
+            427,
+            431
+          ],
+          "file": "field-boss-packed/config-device-field-charge-sprites-v1.json",
+          "flip": true,
+          "h": 166,
+          "hover": 14,
+          "id": "boss-24090201",
+          "name": "秘源機兵・機巧デバイス",
+          "species": "field-scene-config-device-field-charge",
+          "x": 884.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.49282296650717705,
+          "box": [
+            1166,
+            601,
+            209,
+            249
+          ],
+          "file": "field-boss-packed/config-device-field-collector-sprites-v1.json",
+          "flip": false,
+          "h": 47,
+          "hover": 7,
+          "id": "config-device-collector",
+          "marks": [
+            {
+              "color": "#16202c",
+              "h": 10,
+              "kind": "rect",
+              "w": 44,
+              "x": -22.0,
+              "y": -101
+            },
+            {
+              "color": "#ffb44d",
+              "h": 4,
+              "kind": "rect",
+              "w": 11,
+              "x": -19.0,
+              "y": -98
+            },
+            {
+              "color": "#53606a",
+              "h": 4,
+              "kind": "rect",
+              "w": 11,
+              "x": -6.0,
+              "y": -98
+            },
+            {
+              "color": "#53606a",
+              "h": 4,
+              "kind": "rect",
+              "w": 11,
+              "x": 7.0,
+              "y": -98
+            }
+          ],
+          "name": "集積器",
+          "species": "field-scene-config-device-field-collector",
+          "x": 804.8,
+          "y": 480
+        }
+      ],
+      "tick": 109
+    },
+    "collector-open": {
+      "camera": 397,
+      "captions": [
+        {
+          "color": "#16202c",
+          "h": 19,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#ffb44d",
+          "h": 2,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#fff3c9",
+          "kind": "text",
+          "size": 13,
+          "text": "着弾",
+          "x": 797.0,
+          "y": 501
+        }
+      ],
+      "label": "球雷砲を照準・集積器の受付開始",
+      "move": "FSC03",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.48711943793911006,
+          "behind": [
+            {
+              "color": "#ffb44d",
+              "h": 105.60000000000002,
+              "kind": "rect",
+              "w": 2,
+              "x": 155.39999999999998,
+              "y": -91.60000000000002
+            },
+            {
+              "color": "#ffb44d",
+              "h": 105.60000000000002,
+              "kind": "rect",
+              "w": 2,
+              "x": 16.600000000000023,
+              "y": -91.60000000000002
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 151.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 139.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 127.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 115.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 103.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 91.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 79.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 67.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 55.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 43.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 31.399999999999977,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 19.399999999999977,
+              "y": 11
+            }
+          ],
+          "box": [
+            45,
+            482,
+            427,
+            431
+          ],
+          "file": "field-boss-packed/config-device-field-charge-sprites-v1.json",
+          "flip": true,
+          "h": 166,
+          "hover": 14,
+          "id": "boss-24090201",
+          "name": "秘源機兵・機巧デバイス",
+          "species": "field-scene-config-device-field-charge",
+          "x": 884.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.49282296650717705,
+          "box": [
+            1166,
+            601,
+            209,
+            249
+          ],
+          "file": "field-boss-packed/config-device-field-collector-sprites-v1.json",
+          "flip": false,
+          "h": 47,
+          "hover": 7,
+          "id": "config-device-collector",
+          "marks": [
+            {
+              "color": "#16202c",
+              "h": 10,
+              "kind": "rect",
+              "w": 44,
+              "x": -22.0,
+              "y": -101
+            },
+            {
+              "color": "#ffb44d",
+              "h": 4,
+              "kind": "rect",
+              "w": 11,
+              "x": -19.0,
+              "y": -98
+            },
+            {
+              "color": "#ffb44d",
+              "h": 4,
+              "kind": "rect",
+              "w": 11,
+              "x": -6.0,
+              "y": -98
+            },
+            {
+              "color": "#ffb44d",
+              "h": 4,
+              "kind": "rect",
+              "w": 11,
+              "x": 7.0,
+              "y": -98
+            },
+            {
+              "color": "#ffb44d",
+              "h": 3,
+              "kind": "rect",
+              "w": 36,
+              "x": 61.200000000000045,
+              "y": -174
+            },
+            {
+              "color": "#fff3c9",
+              "h": 2,
+              "kind": "rect",
+              "w": 20,
+              "x": 69.20000000000005,
+              "y": -169
+            }
+          ],
+          "name": "集積器",
+          "species": "field-scene-config-device-field-collector",
+          "x": 804.8,
+          "y": 480
+        }
+      ],
+      "tick": 60
+    },
+    "collector-rising": {
+      "camera": 397,
+      "label": "集積器が出現・受付前",
+      "move": "FSC03",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.48711943793911006,
+          "box": [
+            45,
+            482,
+            427,
+            431
+          ],
+          "file": "field-boss-packed/config-device-field-charge-sprites-v1.json",
+          "flip": true,
+          "h": 166,
+          "hover": 14,
+          "id": "boss-24090201",
+          "name": "秘源機兵・機巧デバイス",
+          "species": "field-scene-config-device-field-charge",
+          "x": 884.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.49282296650717705,
+          "box": [
+            1166,
+            601,
+            209,
+            249
+          ],
+          "file": "field-boss-packed/config-device-field-collector-sprites-v1.json",
+          "flip": false,
+          "h": 47,
+          "hover": 7,
+          "id": "config-device-collector",
+          "name": "集積器",
+          "species": "field-scene-config-device-field-collector",
+          "x": 804.8,
+          "y": 480
+        }
+      ],
+      "tick": 52
+    },
+    "collector-two-left": {
+      "camera": 432,
+      "captions": [
+        {
+          "color": "#16202c",
+          "h": 19,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#ffb44d",
+          "h": 2,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#fff3c9",
+          "kind": "text",
+          "size": 13,
+          "text": "着弾",
+          "x": 797.0,
+          "y": 501
+        }
+      ],
+      "label": "集積器に1回命中・残り2回",
+      "move": "FSC03",
+      "order": 11,
+      "parts": [
+        {
+          "anchorX": 0.48711943793911006,
+          "behind": [
+            {
+              "color": "#ffb44d",
+              "h": 105.60000000000002,
+              "kind": "rect",
+              "w": 2,
+              "x": 155.39999999999998,
+              "y": -91.60000000000002
+            },
+            {
+              "color": "#ffb44d",
+              "h": 105.60000000000002,
+              "kind": "rect",
+              "w": 2,
+              "x": 16.600000000000023,
+              "y": -91.60000000000002
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 151.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 139.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 127.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 115.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 103.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 91.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 79.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 67.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 55.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 43.39999999999998,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 31.399999999999977,
+              "y": 11
+            },
+            {
+              "color": "#ffb44d",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 19.399999999999977,
+              "y": 11
+            }
+          ],
+          "box": [
+            45,
+            482,
+            427,
+            431
+          ],
+          "file": "field-boss-packed/config-device-field-charge-sprites-v1.json",
+          "flip": true,
+          "h": 166,
+          "hover": 14,
+          "id": "boss-24090201",
+          "name": "秘源機兵・機巧デバイス",
+          "species": "field-scene-config-device-field-charge",
+          "x": 884.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.49282296650717705,
+          "box": [
+            1166,
+            601,
+            209,
+            249
+          ],
+          "file": "field-boss-packed/config-device-field-collector-sprites-v1.json",
+          "flip": false,
+          "h": 47,
+          "hover": 7,
+          "id": "config-device-collector",
+          "marks": [
+            {
+              "color": "#16202c",
+              "h": 10,
+              "kind": "rect",
+              "w": 44,
+              "x": -22.0,
+              "y": -101
+            },
+            {
+              "color": "#ffb44d",
+              "h": 4,
+              "kind": "rect",
+              "w": 11,
+              "x": -19.0,
+              "y": -98
+            },
+            {
+              "color": "#ffb44d",
+              "h": 4,
+              "kind": "rect",
+              "w": 11,
+              "x": -6.0,
+              "y": -98
+            },
+            {
+              "color": "#53606a",
+              "h": 4,
+              "kind": "rect",
+              "w": 11,
+              "x": 7.0,
+              "y": -98
+            },
+            {
+              "color": "#ffb44d",
+              "h": 3,
+              "kind": "rect",
+              "w": 36,
+              "x": 61.200000000000045,
+              "y": -174
+            },
+            {
+              "color": "#fff3c9",
+              "h": 2,
+              "kind": "rect",
+              "w": 20,
+              "x": 69.20000000000005,
+              "y": -169
+            }
+          ],
+          "name": "集積器",
+          "species": "field-scene-config-device-field-collector",
+          "x": 804.8,
+          "y": 480
+        }
+      ],
+      "tick": 73
+    },
+    "device-stands": {
+      "camera": 436,
+      "label": "中断後に機体が浮き上がる",
+      "move": "FSC03",
+      "order": 14,
+      "parts": [
+        {
+          "anchorX": 0.5203488372093024,
+          "box": [
+            575,
+            489,
+            344,
+            430
+          ],
+          "file": "field-boss-packed/config-device-field-down-sprites-v1.json",
+          "flip": true,
+          "h": 109,
+          "hover": 5.833333333333314,
+          "id": "boss-24090201",
+          "name": "秘源機兵・機巧デバイス",
+          "species": "field-scene-config-device-field-down",
+          "x": 884.0,
+          "y": 480
+        }
+      ],
+      "tick": 335
+    }
+  },
   "cryo-field-grove": {
     "icicle-warning": {
       "camera": 288,
@@ -19124,6 +20817,1590 @@
         }
       ],
       "tick": 114
+    }
+  },
+  "papilla-field-hollow": {
+    "fungus-airborne": {
+      "camera": 397,
+      "captions": [
+        {
+          "color": "#2c253a",
+          "h": 19,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#bd96ff",
+          "h": 2,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#f4deff",
+          "kind": "text",
+          "size": 13,
+          "text": "着地",
+          "x": 797.0,
+          "y": 501
+        }
+      ],
+      "label": "菌獣影・跳躍の頂点",
+      "move": "FMP03",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.4449648711943794,
+          "behind": [
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 99.60000000000002,
+              "y": 70.03999999999996
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 87.60000000000002,
+              "y": 70.03999999999996
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 75.60000000000002,
+              "y": 70.03999999999996
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 63.60000000000002,
+              "y": 70.03999999999996
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 51.60000000000002,
+              "y": 70.03999999999996
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 39.60000000000002,
+              "y": 70.03999999999996
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 27.600000000000023,
+              "y": 70.03999999999996
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 15.600000000000023,
+              "y": 70.03999999999996
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 3.6000000000000227,
+              "y": 70.03999999999996
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -8.399999999999977,
+              "y": 70.03999999999996
+            }
+          ],
+          "box": [
+            600,
+            575,
+            427,
+            450
+          ],
+          "file": "field-boss-packed/papilla-field-fungus-ready-sprites-v1.json",
+          "flip": true,
+          "h": 154,
+          "hover": 73.03999999999996,
+          "id": "boss-22120101",
+          "name": "深遠なるミミックパピラ・I型",
+          "species": "field-scene-papilla-field-fungus-ready",
+          "x": 841.0,
+          "y": 480
+        }
+      ],
+      "tick": 114
+    },
+    "fungus-landing": {
+      "camera": 397,
+      "captions": [
+        {
+          "color": "#2c253a",
+          "h": 19,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#bd96ff",
+          "h": 2,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#f4deff",
+          "kind": "text",
+          "size": 13,
+          "text": "着地",
+          "x": 797.0,
+          "y": 501
+        }
+      ],
+      "label": "菌獣影・着地",
+      "move": "FMP03",
+      "order": 10,
+      "parts": [
+        {
+          "anchorX": 0.5416666666666666,
+          "behind": [
+            {
+              "color": "#bd96ff66",
+              "h": 57.19999999999999,
+              "kind": "rect",
+              "w": 123.20000000000005,
+              "x": -61.60000000000002,
+              "y": -57.19999999999999
+            },
+            {
+              "color": "#f4deff",
+              "h": 3,
+              "kind": "rect",
+              "w": 123.20000000000005,
+              "x": -61.60000000000002,
+              "y": -57.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 55.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 43.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 31.600000000000023,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 19.600000000000023,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 7.600000000000023,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -4.399999999999977,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -16.399999999999977,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -28.399999999999977,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -40.39999999999998,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -52.39999999999998,
+              "y": -3
+            }
+          ],
+          "box": [
+            1176,
+            575,
+            504,
+            325
+          ],
+          "file": "field-boss-packed/papilla-field-fungus-strike-sprites-v1.json",
+          "flip": true,
+          "h": 113,
+          "hover": 0,
+          "id": "boss-22120101",
+          "name": "深遠なるミミックパピラ・I型",
+          "species": "field-scene-papilla-field-fungus-strike",
+          "x": 797.0,
+          "y": 480
+        }
+      ],
+      "tick": 136
+    },
+    "fungus-recovery": {
+      "camera": 397,
+      "label": "菌獣影が動きを止める・反撃",
+      "move": "FMP03",
+      "order": 11,
+      "parts": [
+        {
+          "anchorX": 0.5416666666666666,
+          "box": [
+            1176,
+            575,
+            504,
+            325
+          ],
+          "file": "field-boss-packed/papilla-field-fungus-strike-sprites-v1.json",
+          "flip": true,
+          "h": 113,
+          "hover": 0,
+          "id": "boss-22120101",
+          "name": "深遠なるミミックパピラ・I型",
+          "species": "field-scene-papilla-field-fungus-strike",
+          "x": 797.0,
+          "y": 480
+        }
+      ],
+      "tick": 181
+    },
+    "fungus-warning": {
+      "camera": 397,
+      "captions": [
+        {
+          "color": "#2c253a",
+          "h": 19,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#bd96ff",
+          "h": 2,
+          "kind": "rect",
+          "w": 34,
+          "x": 780.0,
+          "y": 486
+        },
+        {
+          "color": "#f4deff",
+          "kind": "text",
+          "size": 13,
+          "text": "着地",
+          "x": 797.0,
+          "y": 501
+        }
+      ],
+      "label": "菌獣影・固定した着地印",
+      "move": "FMP03",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.4449648711943794,
+          "behind": [
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 143.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 131.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 119.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 107.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 95.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 83.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 71.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 59.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 47.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 35.60000000000002,
+              "y": -3
+            }
+          ],
+          "box": [
+            600,
+            575,
+            427,
+            450
+          ],
+          "file": "field-boss-packed/papilla-field-fungus-ready-sprites-v1.json",
+          "flip": true,
+          "h": 154,
+          "hover": 0,
+          "id": "boss-22120101",
+          "name": "深遠なるミミックパピラ・I型",
+          "species": "field-scene-papilla-field-fungus-ready",
+          "x": 885.0,
+          "y": 480
+        }
+      ],
+      "tick": 67
+    },
+    "root-return": {
+      "camera": 397,
+      "label": "菌獣影が縮んで暗い花へ戻る",
+      "move": "FMP03",
+      "order": 12,
+      "parts": [
+        {
+          "anchorX": 0.5197152245345017,
+          "behind": [
+            {
+              "color": "#6245a8",
+              "h": 5,
+              "kind": "rect",
+              "w": 4,
+              "x": 30.0,
+              "y": -5
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": 31.0,
+              "y": -8
+            },
+            {
+              "color": "#6245a8",
+              "h": 7,
+              "kind": "rect",
+              "w": 4,
+              "x": 14.0,
+              "y": -7
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": 15.0,
+              "y": -10
+            },
+            {
+              "color": "#6245a8",
+              "h": 9,
+              "kind": "rect",
+              "w": 4,
+              "x": -2.0,
+              "y": -9
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": -1.0,
+              "y": -12
+            },
+            {
+              "color": "#6245a8",
+              "h": 7,
+              "kind": "rect",
+              "w": 4,
+              "x": -18.0,
+              "y": -7
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": -17.0,
+              "y": -10
+            },
+            {
+              "color": "#6245a8",
+              "h": 5,
+              "kind": "rect",
+              "w": 4,
+              "x": -34.0,
+              "y": -5
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": -33.0,
+              "y": -8
+            }
+          ],
+          "box": [
+            101,
+            13,
+            913,
+            1350
+          ],
+          "file": "field-boss-packed/papilla-idle-sprites.json",
+          "flip": true,
+          "h": 120.39999999999999,
+          "hover": 0,
+          "id": "boss-22120101",
+          "name": "深遠なるミミックパピラ・I型",
+          "species": "field-scene-papilla-idle",
+          "x": 797.0,
+          "y": 480
+        }
+      ],
+      "tick": 314
+    },
+    "root-shrinks": {
+      "camera": 397,
+      "label": "暗い花が縮む・変身の始まり",
+      "move": "FMP01",
+      "order": 13,
+      "parts": [
+        {
+          "anchorX": 0.5197152245345017,
+          "behind": [
+            {
+              "color": "#6245a8",
+              "h": 5,
+              "kind": "rect",
+              "w": 4,
+              "x": -24.0,
+              "y": -5
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": -23.0,
+              "y": -8
+            },
+            {
+              "color": "#6245a8",
+              "h": 7,
+              "kind": "rect",
+              "w": 4,
+              "x": -13.0,
+              "y": -7
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": -12.0,
+              "y": -10
+            },
+            {
+              "color": "#6245a8",
+              "h": 9,
+              "kind": "rect",
+              "w": 4,
+              "x": -2.0,
+              "y": -9
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": -1.0,
+              "y": -12
+            },
+            {
+              "color": "#6245a8",
+              "h": 7,
+              "kind": "rect",
+              "w": 4,
+              "x": 9.0,
+              "y": -7
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": 10.0,
+              "y": -10
+            },
+            {
+              "color": "#6245a8",
+              "h": 5,
+              "kind": "rect",
+              "w": 4,
+              "x": 20.0,
+              "y": -5
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": 21.0,
+              "y": -8
+            }
+          ],
+          "box": [
+            101,
+            13,
+            913,
+            1350
+          ],
+          "file": "field-boss-packed/papilla-idle-sprites.json",
+          "flip": false,
+          "h": 128.14,
+          "hover": 0,
+          "id": "boss-22120101",
+          "name": "深遠なるミミックパピラ・I型",
+          "species": "field-scene-papilla-idle",
+          "x": 797.0,
+          "y": 480
+        }
+      ],
+      "tick": 17
+    },
+    "stem-morph": {
+      "camera": 397,
+      "label": "暗い花から樹影に変身",
+      "move": "FMP01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5359477124183006,
+          "behind": [
+            {
+              "color": "#6245a8",
+              "h": 5,
+              "kind": "rect",
+              "w": 4,
+              "x": 38.0,
+              "y": -5
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": 39.0,
+              "y": -8
+            },
+            {
+              "color": "#6245a8",
+              "h": 7,
+              "kind": "rect",
+              "w": 4,
+              "x": 18.0,
+              "y": -7
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": 19.0,
+              "y": -10
+            },
+            {
+              "color": "#6245a8",
+              "h": 9,
+              "kind": "rect",
+              "w": 4,
+              "x": -2.0,
+              "y": -9
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": -1.0,
+              "y": -12
+            },
+            {
+              "color": "#6245a8",
+              "h": 7,
+              "kind": "rect",
+              "w": 4,
+              "x": -22.0,
+              "y": -7
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": -21.0,
+              "y": -10
+            },
+            {
+              "color": "#6245a8",
+              "h": 5,
+              "kind": "rect",
+              "w": 4,
+              "x": -42.0,
+              "y": -5
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": -41.0,
+              "y": -8
+            }
+          ],
+          "box": [
+            24,
+            23,
+            306,
+            482
+          ],
+          "file": "field-boss-packed/papilla-field-stem-ready-sprites-v1.json",
+          "flip": true,
+          "h": 146.125,
+          "hover": 0,
+          "id": "boss-22120101",
+          "name": "深遠なるミミックパピラ・I型",
+          "species": "field-scene-papilla-field-stem-ready",
+          "x": 885.0,
+          "y": 480
+        }
+      ],
+      "tick": 37
+    },
+    "stem-returns": {
+      "camera": 397,
+      "label": "樹影から暗い花へ戻る",
+      "move": "FMP01",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.32495164410058025,
+          "behind": [
+            {
+              "color": "#6245a8",
+              "h": 5,
+              "kind": "rect",
+              "w": 4,
+              "x": 20.0,
+              "y": -5
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": 21.0,
+              "y": -8
+            },
+            {
+              "color": "#6245a8",
+              "h": 7,
+              "kind": "rect",
+              "w": 4,
+              "x": 9.0,
+              "y": -7
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": 10.0,
+              "y": -10
+            },
+            {
+              "color": "#6245a8",
+              "h": 9,
+              "kind": "rect",
+              "w": 4,
+              "x": -2.0,
+              "y": -9
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": -1.0,
+              "y": -12
+            },
+            {
+              "color": "#6245a8",
+              "h": 7,
+              "kind": "rect",
+              "w": 4,
+              "x": -13.0,
+              "y": -7
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": -12.0,
+              "y": -10
+            },
+            {
+              "color": "#6245a8",
+              "h": 5,
+              "kind": "rect",
+              "w": 4,
+              "x": -24.0,
+              "y": -5
+            },
+            {
+              "color": "#bd96ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 2,
+              "x": -23.0,
+              "y": -8
+            }
+          ],
+          "box": [
+            600,
+            23,
+            517,
+            363
+          ],
+          "file": "field-boss-packed/papilla-field-stem-strike-sprites-v1.json",
+          "flip": true,
+          "h": 93.48,
+          "hover": 0,
+          "id": "boss-22120101",
+          "name": "深遠なるミミックパピラ・I型",
+          "species": "field-scene-papilla-field-stem-strike",
+          "x": 885.0,
+          "y": 480
+        }
+      ],
+      "tick": 284
+    },
+    "stem-strike": {
+      "camera": 397,
+      "label": "樹影・首落とし",
+      "move": "FMP01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.32495164410058025,
+          "behind": [
+            {
+              "color": "#bd96ff66",
+              "h": 61.60000000000002,
+              "kind": "rect",
+              "w": 118.80000000000007,
+              "x": 30.799999999999955,
+              "y": -61.60000000000002
+            },
+            {
+              "color": "#f4deff",
+              "h": 3,
+              "kind": "rect",
+              "w": 118.80000000000007,
+              "x": 30.799999999999955,
+              "y": -61.60000000000002
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 143.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 131.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 119.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 107.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 95.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 83.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 71.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 59.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 47.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 35.60000000000002,
+              "y": -3
+            }
+          ],
+          "box": [
+            600,
+            23,
+            517,
+            363
+          ],
+          "file": "field-boss-packed/papilla-field-stem-strike-sprites-v1.json",
+          "flip": true,
+          "h": 123,
+          "hover": 0,
+          "id": "boss-22120101",
+          "name": "深遠なるミミックパピラ・I型",
+          "species": "field-scene-papilla-field-stem-strike",
+          "x": 885.0,
+          "y": 480
+        }
+      ],
+      "tick": 135
+    },
+    "stem-warning": {
+      "camera": 397,
+      "label": "樹影・正面の帯を予告",
+      "move": "FMP01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5359477124183006,
+          "behind": [
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 143.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 131.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 119.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 107.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 95.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 83.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 71.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 59.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 47.60000000000002,
+              "y": -3
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 35.60000000000002,
+              "y": -3
+            }
+          ],
+          "box": [
+            24,
+            23,
+            306,
+            482
+          ],
+          "file": "field-boss-packed/papilla-field-stem-ready-sprites-v1.json",
+          "flip": true,
+          "h": 175,
+          "hover": 0,
+          "id": "boss-22120101",
+          "name": "深遠なるミミックパピラ・I型",
+          "species": "field-scene-papilla-field-stem-ready",
+          "x": 885.0,
+          "y": 480
+        }
+      ],
+      "tick": 72
+    },
+    "wing-first": {
+      "camera": 397,
+      "captions": [
+        {
+          "color": "#2c253a",
+          "h": 19,
+          "kind": "rect",
+          "w": 34,
+          "x": 784.4,
+          "y": 486
+        },
+        {
+          "color": "#bd96ff",
+          "h": 2,
+          "kind": "rect",
+          "w": 34,
+          "x": 784.4,
+          "y": 486
+        },
+        {
+          "color": "#f4deff",
+          "kind": "text",
+          "size": 13,
+          "text": "1/2",
+          "x": 801.4,
+          "y": 501
+        }
+      ],
+      "label": "機竜影・翼の一撃目",
+      "move": "FMP02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.44594594594594594,
+          "behind": [
+            {
+              "color": "#bd96ff66",
+              "h": 74.80000000000001,
+              "kind": "rect",
+              "w": 123.20000000000005,
+              "x": 22.0,
+              "y": -88
+            },
+            {
+              "color": "#f4deff",
+              "h": 3,
+              "kind": "rect",
+              "w": 123.20000000000005,
+              "x": 22.0,
+              "y": -88
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 139.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 127.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 115.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 103.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 91.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 79.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 67.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 55.200000000000045,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 43.200000000000045,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 31.200000000000045,
+              "y": -16.19999999999999
+            }
+          ],
+          "box": [
+            24,
+            575,
+            518,
+            434
+          ],
+          "file": "field-boss-packed/papilla-field-wing-strike-sprites-v1.json",
+          "flip": true,
+          "h": 141,
+          "hover": 0,
+          "id": "boss-22120101",
+          "name": "深遠なるミミックパピラ・I型",
+          "species": "field-scene-papilla-field-wing-strike",
+          "x": 885.0,
+          "y": 480
+        }
+      ],
+      "tick": 131
+    },
+    "wing-recovery": {
+      "camera": 397,
+      "label": "機竜影が動きを止める・反撃",
+      "move": "FMP02",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.44594594594594594,
+          "box": [
+            24,
+            575,
+            518,
+            434
+          ],
+          "file": "field-boss-packed/papilla-field-wing-strike-sprites-v1.json",
+          "flip": true,
+          "h": 141,
+          "hover": 0,
+          "id": "boss-22120101",
+          "name": "深遠なるミミックパピラ・I型",
+          "species": "field-scene-papilla-field-wing-strike",
+          "x": 885.0,
+          "y": 480
+        }
+      ],
+      "tick": 219
+    },
+    "wing-second": {
+      "camera": 397,
+      "captions": [
+        {
+          "color": "#2c253a",
+          "h": 19,
+          "kind": "rect",
+          "w": 34,
+          "x": 784.4,
+          "y": 486
+        },
+        {
+          "color": "#bd96ff",
+          "h": 2,
+          "kind": "rect",
+          "w": 34,
+          "x": 784.4,
+          "y": 486
+        },
+        {
+          "color": "#f4deff",
+          "kind": "text",
+          "size": 13,
+          "text": "2/2",
+          "x": 801.4,
+          "y": 501
+        }
+      ],
+      "label": "機竜影・翼の二撃目",
+      "move": "FMP02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.44594594594594594,
+          "behind": [
+            {
+              "color": "#bd96ff66",
+              "h": 74.80000000000001,
+              "kind": "rect",
+              "w": 123.20000000000005,
+              "x": 22.0,
+              "y": -88
+            },
+            {
+              "color": "#f4deff",
+              "h": 3,
+              "kind": "rect",
+              "w": 123.20000000000005,
+              "x": 22.0,
+              "y": -88
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 139.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 127.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 115.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 103.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 91.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 79.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 67.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 55.200000000000045,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 43.200000000000045,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": 31.200000000000045,
+              "y": -16.19999999999999
+            }
+          ],
+          "box": [
+            24,
+            575,
+            518,
+            434
+          ],
+          "file": "field-boss-packed/papilla-field-wing-strike-sprites-v1.json",
+          "flip": true,
+          "h": 141,
+          "hover": 0,
+          "id": "boss-22120101",
+          "name": "深遠なるミミックパピラ・I型",
+          "species": "field-scene-papilla-field-wing-strike",
+          "x": 885.0,
+          "y": 480
+        }
+      ],
+      "tick": 191
+    },
+    "wing-warning": {
+      "camera": 397,
+      "captions": [
+        {
+          "color": "#2c253a",
+          "h": 19,
+          "kind": "rect",
+          "w": 34,
+          "x": 784.4,
+          "y": 486
+        },
+        {
+          "color": "#bd96ff",
+          "h": 2,
+          "kind": "rect",
+          "w": 34,
+          "x": 784.4,
+          "y": 486
+        },
+        {
+          "color": "#f4deff",
+          "kind": "text",
+          "size": 13,
+          "text": "1/2",
+          "x": 801.4,
+          "y": 501
+        }
+      ],
+      "label": "機竜影・刃翼の予告",
+      "move": "FMP02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.31403118040089084,
+          "behind": [
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -145.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -133.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -121.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -109.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -97.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -85.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -73.20000000000005,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -61.200000000000045,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -49.200000000000045,
+              "y": -16.19999999999999
+            },
+            {
+              "color": "#bd96ff",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -37.200000000000045,
+              "y": -16.19999999999999
+            }
+          ],
+          "box": [
+            1176,
+            23,
+            449,
+            450
+          ],
+          "file": "field-boss-packed/papilla-field-wing-ready-sprites-v1.json",
+          "flip": false,
+          "h": 153,
+          "hover": 0,
+          "id": "boss-22120101",
+          "name": "深遠なるミミックパピラ・I型",
+          "species": "field-scene-papilla-field-wing-ready",
+          "x": 885.0,
+          "y": 480
+        }
+      ],
+      "tick": 73
     }
   },
   "primo-field-vault": {

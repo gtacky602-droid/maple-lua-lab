@@ -1,0 +1,44 @@
+{
+  "firstRunAndReplay": true,
+  "warningsAndOpening": true,
+  "sameFrameComparison": true,
+  "moves": [
+    "SR01",
+    "SR02"
+  ],
+  "chargeMoved": true,
+  "lockedSplashMarks": [
+    846,
+    972
+  ],
+  "firstClearSaved": true,
+  "firstClearExp": 6826100,
+  "recordAndReport": true,
+  "noRepeatReward": true,
+  "scene": {
+    "key": "natlanSunset",
+    "file": "natlan-sunset-arena-background-v1.png",
+    "state": "ready"
+  },
+  "commands": {
+    "png": 22,
+    "standard": 4649,
+    "light": 1181,
+    "cue": "時間差の水柱を予告 あと1.0秒 ｜ 番号のついた印から横へ離れる"
+  },
+  "reward": [
+    8024394,
+    10800,
+    6
+  ],
+  "sourceSha256": "773f06da8185d1451523cf329eb7c96285f4dc2ad1ba4f9c116fbaec0aa608aa",
+  "startLevel": 104,
+  "reportedLevel": 109,
+  "restoredRecord": "夕映えの記録「二つの道と三つの印をつなぎ、模擬戦を終えた。」",
+  "firstClear": {
+    "clears": 1,
+    "companion": "emilie",
+    "bestTicks": 1150
+  },
+  "errors": []
+}
