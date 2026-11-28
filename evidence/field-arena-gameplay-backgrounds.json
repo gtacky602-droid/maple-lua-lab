@@ -1,0 +1,383 @@
+{
+  "sumeru-jadeplume-grove": {
+    "source": "jadeplume-grove-background-v1.png",
+    "journeys": [
+      [
+        "sumeru-field",
+        "sumeru-jadeplume-grove",
+        "walk"
+      ]
+    ],
+    "draws": {
+      "0": {
+        "file": "jadeplume-grove-background-v1.png",
+        "crop": null
+      },
+      "4096": {
+        "file": "jadeplume-grove-native-tiers-v1.webp",
+        "crop": [
+          0,
+          0,
+          512,
+          288
+        ]
+      },
+      "4608": {
+        "file": "jadeplume-grove-native-tiers-v1.webp",
+        "crop": [
+          512,
+          0,
+          512,
+          288
+        ]
+      },
+      "5120": {
+        "file": "jadeplume-grove-native-tiers-v1.webp",
+        "crop": [
+          0,
+          288,
+          512,
+          288
+        ]
+      },
+      "5632": {
+        "file": "jadeplume-grove-native-tiers-v1.webp",
+        "crop": [
+          512,
+          288,
+          512,
+          288
+        ]
+      },
+      "6144": {
+        "file": "jadeplume-grove-native-preview-v1.png",
+        "crop": null
+      }
+    }
+  },
+  "suanni-field-sanctum": {
+    "source": "suanni-field-background-v1.png",
+    "journeys": [
+      [
+        "chenyu-depth",
+        "suanni-field-sanctum",
+        "walk"
+      ]
+    ],
+    "draws": {
+      "0": {
+        "file": "suanni-field-background-v1.png",
+        "crop": null
+      },
+      "4096": {
+        "file": "suanni-field-native-tiers-v1.webp",
+        "crop": [
+          0,
+          0,
+          512,
+          288
+        ]
+      },
+      "4608": {
+        "file": "suanni-field-native-tiers-v1.webp",
+        "crop": [
+          512,
+          0,
+          512,
+          288
+        ]
+      },
+      "5120": {
+        "file": "suanni-field-native-tiers-v1.webp",
+        "crop": [
+          0,
+          288,
+          512,
+          288
+        ]
+      },
+      "5632": {
+        "file": "suanni-field-native-tiers-v1.webp",
+        "crop": [
+          512,
+          288,
+          512,
+          288
+        ]
+      },
+      "6144": {
+        "file": "suanni-field-native-preview-v1.png",
+        "crop": null
+      }
+    }
+  },
+  "nod-quiet-rim": {
+    "source": "nod-quiet-rim-background-v1.png",
+    "routeSuspended": true,
+    "checkedFrom": "nod-field"
+  },
+  "novo-ice-vault": {
+    "source": "novo-ice-vault-background-v1.png",
+    "journeys": [
+      [
+        "snezhnaya-field",
+        "novokichev-camp",
+        "walk"
+      ],
+      [
+        "novokichev-camp",
+        "novo-frozen-works",
+        "walk"
+      ],
+      [
+        "novo-frozen-works",
+        "novo-drift-passage",
+        "raised"
+      ],
+      [
+        "novo-drift-passage",
+        "novo-ice-vault",
+        "walk"
+      ]
+    ],
+    "draws": {
+      "0": {
+        "file": "novo-ice-vault-background-v1.png",
+        "crop": null
+      },
+      "4096": {
+        "file": "novo-ice-vault-native-tiers-v1.webp",
+        "crop": [
+          0,
+          0,
+          512,
+          288
+        ]
+      },
+      "4608": {
+        "file": "novo-ice-vault-native-tiers-v1.webp",
+        "crop": [
+          512,
+          0,
+          512,
+          288
+        ]
+      },
+      "5120": {
+        "file": "novo-ice-vault-native-tiers-v1.webp",
+        "crop": [
+          0,
+          288,
+          512,
+          288
+        ]
+      },
+      "5632": {
+        "file": "novo-ice-vault-native-tiers-v1.webp",
+        "crop": [
+          512,
+          288,
+          512,
+          288
+        ]
+      },
+      "6144": {
+        "file": "novo-ice-vault-native-preview-v1.png",
+        "crop": null
+      }
+    }
+  },
+  "chenyu-boulder-gully": {
+    "source": "chenyu-boulder-gully-background-v1.png",
+    "journeys": [
+      [
+        "chenyu-camp",
+        "chenyu-tea-terraces",
+        "walk"
+      ],
+      [
+        "chenyu-tea-terraces",
+        "chenyu-cart-road",
+        "walk"
+      ],
+      [
+        "chenyu-cart-road",
+        "chenyu-tea-pavilion",
+        "walk"
+      ],
+      [
+        "chenyu-tea-pavilion",
+        "chenyu-boulder-gully",
+        "walk"
+      ]
+    ],
+    "draws": {
+      "0": {
+        "file": "chenyu-boulder-gully-background-v1.png",
+        "crop": null
+      },
+      "4096": {
+        "file": "chenyu-boulder-gully-native-tiers-v1.webp",
+        "crop": [
+          0,
+          0,
+          512,
+          288
+        ]
+      },
+      "4608": {
+        "file": "chenyu-boulder-gully-native-tiers-v1.webp",
+        "crop": [
+          512,
+          0,
+          512,
+          288
+        ]
+      },
+      "5120": {
+        "file": "chenyu-boulder-gully-native-tiers-v1.webp",
+        "crop": [
+          0,
+          288,
+          512,
+          288
+        ]
+      },
+      "5632": {
+        "file": "chenyu-boulder-gully-native-tiers-v1.webp",
+        "crop": [
+          512,
+          288,
+          512,
+          288
+        ]
+      },
+      "6144": {
+        "file": "chenyu-boulder-gully-native-preview-v1.png",
+        "crop": null
+      }
+    }
+  },
+  "enkan-tablet-hollow": {
+    "source": "enkan-tablet-hollow-background-v1.png",
+    "journeys": [
+      [
+        "enkanomiya-camp",
+        "enkan-route-gallery",
+        "walk"
+      ],
+      [
+        "enkan-route-gallery",
+        "enkan-tablet-hollow",
+        "walk"
+      ]
+    ],
+    "draws": {
+      "0": {
+        "file": "enkan-tablet-hollow-background-v1.png",
+        "crop": null
+      },
+      "4096": {
+        "file": "enkan-tablet-hollow-native-tiers-v1.webp",
+        "crop": [
+          0,
+          0,
+          512,
+          288
+        ]
+      },
+      "4608": {
+        "file": "enkan-tablet-hollow-native-tiers-v1.webp",
+        "crop": [
+          512,
+          0,
+          512,
+          288
+        ]
+      },
+      "5120": {
+        "file": "enkan-tablet-hollow-native-tiers-v1.webp",
+        "crop": [
+          0,
+          288,
+          512,
+          288
+        ]
+      },
+      "5632": {
+        "file": "enkan-tablet-hollow-native-tiers-v1.webp",
+        "crop": [
+          512,
+          288,
+          512,
+          288
+        ]
+      },
+      "6144": {
+        "file": "enkan-tablet-hollow-native-preview-v1.png",
+        "crop": null
+      }
+    }
+  },
+  "bygone-bell-archive": {
+    "source": "bygone-resonance-background-v1.png",
+    "journeys": [
+      [
+        "bygone-camp",
+        "bygone-listening-gallery",
+        "walk"
+      ],
+      [
+        "bygone-listening-gallery",
+        "bygone-bell-archive",
+        "walk"
+      ]
+    ],
+    "draws": {
+      "0": {
+        "file": "bygone-resonance-background-v1.png",
+        "crop": null
+      },
+      "4096": {
+        "file": "bygone-resonance-native-tiers-v1.webp",
+        "crop": [
+          0,
+          0,
+          512,
+          288
+        ]
+      },
+      "4608": {
+        "file": "bygone-resonance-native-tiers-v1.webp",
+        "crop": [
+          512,
+          0,
+          512,
+          288
+        ]
+      },
+      "5120": {
+        "file": "bygone-resonance-native-tiers-v1.webp",
+        "crop": [
+          0,
+          288,
+          512,
+          288
+        ]
+      },
+      "5632": {
+        "file": "bygone-resonance-native-tiers-v1.webp",
+        "crop": [
+          512,
+          288,
+          512,
+          288
+        ]
+      },
+      "6144": {
+        "file": "bygone-resonance-native-preview-v1.png",
+        "crop": null
+      }
+    }
+  }
+}
