@@ -57,7 +57,7 @@ def show_cues(trip, cast, seen, recovery):
         recovery[move.id] = field.exposureTicks
 
 
-def clear(trip, slot):
+def clear(trip, slot, observe=None):
     lead, hero = slot.enemy, trip.actor
     partner = lead.fieldPartner
     start = trip.state.t
@@ -75,6 +75,8 @@ def clear(trip, slot):
         move, evade, jump = dx, False, False
         if cast:
             show_cues(trip, cast, seen, recovery)
+            if observe:
+                observe(trip, cast)
             move, evade, jump = dodge(hero, cast, dx)
         if jump and hero.ground:
             trip.act('jump')
@@ -89,7 +91,7 @@ def clear(trip, slot):
                 recoveryTicks=recovery, counterHit=counter_hit)
 
 
-def run():
+def run(observe=None):
     WORK.mkdir(parents=True,exist_ok=True)
     trip = Journey(SOURCE, runtime())
     assert trip.state.story.node==HUB and trip.state.progression.level==91
@@ -108,7 +110,7 @@ def run():
         boss = slot.enemy
         trip.approach(min(boss.x, boss.fieldPartner.x)-110,480,arena)
         kills, xp, mora = trip.state.kills, trip.state.progression.killXp, trip.state.mora
-        battle = clear(trip, slot)
+        battle = clear(trip, slot, observe)
         assert trip.state.kills==kills+1 and trip.state.mora==mora+325
         assert trip.state.progression.killXp>xp
         assert trip.state.story.quests[quest].count==1

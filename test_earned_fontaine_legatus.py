@@ -50,7 +50,7 @@ def movement(trip, boss, cast, dx):
     return dx, False
 
 
-def fight(trip, stop):
+def fight(trip, stop, observe=None):
     slot, hero = trip.state.fieldSlots[BOSS], trip.actor
     boss = slot.enemy
     trip.approach(boss.x-107,480,ARENA)
@@ -71,6 +71,8 @@ def fight(trip, stop):
         move, evade = dx, False
         if cast:
             m, t = cast.move, cast.tick
+            if observe:
+                observe(trip, cast, stop)
             moves.add(m.id)
             if m.resonator and timer is None and t==m.resonator.spawn:
                 timer = read_timer(trip)
@@ -98,7 +100,7 @@ def fight(trip, stop):
                 seconds=round(trip.state.t-start,2),hp=hero.hp,xp=trip.state.progression.killXp-before[1])
 
 
-def run():
+def run(observe=None):
     locked = SurveyJourney(ROOT/'work/earned-fontaine-icewind/icewind-complete.json',runtime())
     locked.confirm_lock(APPROACH,'必要レベル 92')
     trip = SurveyJourney(WORK/'photo-complete.json',runtime())
@@ -115,7 +117,7 @@ def run():
         if not stop:
             trip.act('hold_ally_fire')
         assert [leg['id'] for leg in trip.travel(ARENA)]==[APPROACH,ARENA]
-        battle = fight(trip,stop)
+        battle = fight(trip,stop,observe)
         trip.travel(HUB)
         trip.report(QUEST)
         trip.restore()

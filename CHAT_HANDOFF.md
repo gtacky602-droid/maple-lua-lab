@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## フォンテーヌの通常ボス5戦で、開幕と戦闘中の姿をM地図で比較
+
+獲得済みLv90〜92のセーブで、実験用フィールド生成装置、水形タルパ、氷風組曲の2演目、魔像レガトゥスを再走した。固有技、タルパの合流の成否、共鳴器を壊す場合と残す場合を確認し、各討伐依頼の報告と再出現待ちを読み戻した。M地図には実際のLua戦闘から取得した13場面を追加した。 [比較の操作と再現手順](docs/WORLD_ATLAS_WEB.md) · [Luaの試走](evidence/fontaine-field-scenes-lua.json) · [Chromeの描画照合](evidence/fontaine-field-scenes-browser.json)
+
 ## Lv200で短時間に決着した週ボス5戦を入門で再走
 
 必要Lvに近い獲得セーブで、北風の王狼の11技、若陀龍王の炎・雷吸収と三波の安全帯、雷電の花蕊5回充填と大太刀の防御、源焔の主の障壁破壊、偽月の異端者の裂け目と帰還を確認し、全5件を報告して保存から読み戻した。源焔の主は同じLv106でも、持ち込み装備では障壁後に決着し、羽を外した試走では双剣形態と最初の足場切断まで進んだ。 [5戦の通し記録](evidence/earned-weekly-entry-mechanics.json) · [源焔の主のChrome記録](evidence/earned-primal-entry-browser.json)

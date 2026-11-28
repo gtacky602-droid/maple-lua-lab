@@ -60,7 +60,7 @@ def compare_half(trip,remaining):
     return raw
 
 
-def encounter(trip,stop):
+def encounter(trip,stop,observe=None):
     slot=trip.state.fieldSlots[BOSS]
     boss,player=slot.enemy,trip.actor
     trip.approach(boss.x-105,480,ARENA)
@@ -87,6 +87,8 @@ def encounter(trip,stop):
         recovery=False
         if cast:
             m,t=cast.move,cast.tick
+            if observe:
+                observe(trip,cast,stop)
             recovery=t>=m.recover
             if t>=m.lock:
                 moves.add(m.id)
@@ -138,12 +140,12 @@ def encounter(trip,stop):
                 hpBefore=hp,hpAfter=player.hp,seconds=round(trip.state.t-start,2),xp=trip.state.progression.killXp-before[1])
 
 
-def scenario(source,stop,prior):
+def scenario(source,stop,prior,observe=None):
     trip=SurveyJourney(source,runtime())
     if not stop:
         trip.act('hold_ally_fire')
     assert [stop['id'] for stop in trip.travel(ARENA)]==[FIELD,ARENA]
-    fight=encounter(trip,stop)
+    fight=encounter(trip,stop,observe)
     assert trip.state.story.quests[QUEST].count==1
     trip.travel(HUB)
     trip.report(QUEST)
@@ -158,7 +160,7 @@ def scenario(source,stop,prior):
                 restoredCooldown=cooldown['waitTicks'],returns=trip.state.returns)
 
 
-def run(source):
+def run(source,observe=None):
     WORK.mkdir(parents=True,exist_ok=True)
     trip=SurveyJourney(source,runtime())
     assert trip.state.story.node==HUB and trip.state.progression.level==91 and not trip.state.inventory.sampleKit
@@ -170,7 +172,7 @@ def run(source):
     save(trip,'tulpa-ready')
     seed=WORK/'tulpa-ready.json'
     return dict(sourceSha256=trip.source,perfume=record,entryLevel=level,commissionCount=len(prior)+1,
-                stopped=scenario(seed,True,prior),merged=scenario(seed,False,prior))
+                stopped=scenario(seed,True,prior,observe),merged=scenario(seed,False,prior,observe))
 
 
 if __name__=='__main__':

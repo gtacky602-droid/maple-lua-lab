@@ -195,5 +195,6 @@ if earned:
                  postedPrint='菓子を囲む休憩写真',postedRestored=True)
     del proof['variantsRestoreAndDisplay'], proof['main1Required']
     report=ROOT/'evidence/earned-fontaine-navia-photo.json'
-report.write_text(json.dumps(proof,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
+if '--work-only' not in sys.argv:
+    report.write_text(json.dumps(proof,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
 print(quest,proof)

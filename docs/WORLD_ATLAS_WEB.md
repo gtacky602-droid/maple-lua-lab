@@ -262,6 +262,12 @@ M地図から背景比較を開くと、その地点の本編の敵配置を表�
 
 三会場と鯨の腹中の計十場面をLuaから取得し、Chromeで元PNGと標準・32色・16色の描画を照合した。王族二体の16色表示は14,844矩形から4,191矩形へ減少し、ポーン誘導の36矩形はどの画質でも同じ。再検証には `python tools/build_weekly_mechanisms.py` と、ラボ起動後の `node test_weekly_mechanisms.mjs` を使う。 [4会場の画素照合](../evidence/weekly-mechanism-placements.json)
 
+フォンテーヌの実験用フィールド生成装置、水形タルパ、氷風組曲の両演目、魔像レガトゥスにも「戦闘の場面」を追加した。各会場でM地図を開き、「この地点の背景を比較」から選択できる。生成装置は低重力場と三連震の2発目、タルパは半人前の出現と合流の成否、氷風組曲は終幕の回避順と反撃、レガトゥスは共鳴器の出現・中断・音波を切り替えられる。「開幕」に戻すと元の画角に戻る。
+
+Chromeで13場面×3設定を確認し、同じ設定のLua戦闘描画と画素が一致した。標準矩形からの削減率は中間32色で34.9〜40.2%、最軽量16色で71.0〜73.8%。16色版と元PNGの輪郭の重なりは92.2〜97.5%だった。輪郭は背景と予告を除き、不透明度50%以上の領域の積集合を和集合で割っている。
+
+場面を再生成するには、千年真珠の海駿を報告済みの継続セーブ（`work/earned-fontaine-seahorse/seahorse-complete.json`）を用意し、`python -X utf8 tools/build_fontaine_field_scenes.py` を実行する。別の保存先は `--from-save` で指定する。生成装置からナヴィアの写真とレガトゥスまで進め、比較データと検証用ファイルを生成する。続けてラボを起動し、`node test_fontaine_field_scenes.mjs` で入口・画素・描画量を再検査できる。 [Luaの討伐と報告](../evidence/fontaine-field-scenes-lua.json) · [Chromeの画素と描画量](../evidence/fontaine-field-scenes-browser.json)
+
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
 ラボで「冒険の背景」の復号段階を選び、現在地のM地図から「この地点の背景を比較」を開くと、右側に選択中の段階が出る。左側の元PNGと比べながら、別の段階に切り替えられる。鯨の腹中と博士の裂け目の比較では、画質を保ったまま外側の会場に切り替えられる。

@@ -112,7 +112,7 @@ def compare_pulse_display(trip):
     return order
 
 
-def generator(trip):
+def generator(trip, observe=None):
     slot=trip.state.fieldSlots[BOSS]
     boss,player=slot.enemy,trip.actor
     trip.approach(boss.x-104,480,ARENA)
@@ -133,6 +133,8 @@ def generator(trip):
                     if d.kind=='text' and d.size==13 and d.color=='#fff1c4' and d.text in ('1','2','3')]
             assert active==[1+(cast.tick-114)//32], (cast.tick,active)
             pulses.append(cast.tick)
+            if observe:
+                observe(trip, cast)
 
     controls={(dx,attack):trip.lua.table(left=dx<0,right=dx>0,attack=attack,jump=True)
               for dx in (-1,0,1) for attack in (False,True)}
@@ -141,6 +143,8 @@ def generator(trip):
             break
         cast=slot.cast
         recovery=False
+        if cast and observe:
+            observe(trip, cast)
         dx=boss.x-player.x
         move=dx
         if cast:
@@ -189,7 +193,7 @@ def generator(trip):
                 hpBefore=hp,hpAfter=player.hp,seconds=round(trip.state.t-start,2),xp=trip.state.progression.killXp-before[1])
 
 
-def run(source):
+def run(source, observe=None):
     WORK.mkdir(parents=True,exist_ok=True)
     trip=SurveyJourney(source,runtime())
     assert trip.state.progression.level==85 and trip.state.story.node==HUB
@@ -206,7 +210,7 @@ def run(source):
     trip.act('story_accept:'+QUEST)
     save(trip,'generator-ready')
     assert [stop['id'] for stop in trip.travel(ARENA)]==[FIELD,ARENA]
-    combat=generator(trip)
+    combat=generator(trip, observe)
     assert trip.state.story.quests[QUEST].count==1
     trip.travel(HUB)
     trip.report(QUEST)

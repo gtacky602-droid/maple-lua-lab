@@ -1,0 +1,517 @@
+{
+  "field-generator-field-chamber": {
+    "entryLevel": 90,
+    "route": [
+      "fontaine-hub",
+      "fontaine-field",
+      "field-generator-field-chamber"
+    ],
+    "stages": {
+      "gravity-field": {
+        "label": "低重力場・三連震の予告",
+        "move": "FFG03",
+        "tick": 72,
+        "camera": 372,
+        "comparison": {
+          "legacy": {
+            "rectangles": 5019,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.11565001380072,
+            "meanRgbError": 16.19477997252617
+          },
+          "h48c32": {
+            "rectangles": 3012,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.24395243952439,
+            "meanRgbError": 25.712871287128714
+          },
+          "h32c16": {
+            "rectangles": 1432,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 92.17086646004581,
+            "meanRgbError": 34.04751461988304
+          }
+        }
+      },
+      "second-pulse": {
+        "label": "三連震・2発目",
+        "move": "FFG03",
+        "tick": 146,
+        "camera": 372,
+        "comparison": {
+          "legacy": {
+            "rectangles": 4994,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.11565001380072,
+            "meanRgbError": 16.19477997252617
+          },
+          "h48c32": {
+            "rectangles": 2987,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.24395243952439,
+            "meanRgbError": 25.712871287128714
+          },
+          "h32c16": {
+            "rectangles": 1407,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 92.17086646004581,
+            "meanRgbError": 34.04751461988304
+          }
+        }
+      },
+      "recovery": {
+        "label": "重力場が消えた後の反撃",
+        "move": "FFG03",
+        "tick": 216,
+        "camera": 372,
+        "comparison": {
+          "legacy": {
+            "rectangles": 4210,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.21206467661692,
+            "meanRgbError": 15.654793942272176
+          },
+          "h48c32": {
+            "rectangles": 2625,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.57223839436188,
+            "meanRgbError": 25.082184460831463
+          },
+          "h32c16": {
+            "rectangles": 1138,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 92.95859776367483,
+            "meanRgbError": 30.97854356306892
+          }
+        }
+      }
+    },
+    "openingRestored": true,
+    "narrowViewport": true
+  },
+  "icewind-coppelia-field": {
+    "entryLevel": 91,
+    "route": [
+      "fontaine-hub",
+      "icewind-promenade",
+      "icewind-coppelia-field"
+    ],
+    "stages": {
+      "finale": {
+        "label": "終幕の予告・回避する順番",
+        "move": "FIC03",
+        "tick": 54,
+        "camera": 366,
+        "comparison": {
+          "legacy": {
+            "rectangles": 7145,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.68172554347827,
+            "meanRgbError": 14.108928105711554
+          },
+          "h48c32": {
+            "rectangles": 4408,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 96.3894044204488,
+            "meanRgbError": 20.50402590582881
+          },
+          "h32c16": {
+            "rectangles": 1991,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 93.49077860302094,
+            "meanRgbError": 27.64569014252135
+          }
+        }
+      },
+      "recovery": {
+        "label": "二人の動きが止まる反撃時間",
+        "move": "FIC03",
+        "tick": 228,
+        "camera": 369,
+        "comparison": {
+          "legacy": {
+            "rectangles": 6503,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.57620271759089,
+            "meanRgbError": 16.065173754861373
+          },
+          "h48c32": {
+            "rectangles": 4023,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.14023831347387,
+            "meanRgbError": 18.83100585016041
+          },
+          "h32c16": {
+            "rectangles": 1777,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.55798288731113,
+            "meanRgbError": 25.096875595351495
+          }
+        }
+      }
+    },
+    "openingRestored": true,
+    "narrowViewport": true
+  },
+  "icewind-coppelius-field": {
+    "entryLevel": 91,
+    "route": [
+      "fontaine-hub",
+      "icewind-promenade",
+      "icewind-coppelius-field"
+    ],
+    "stages": {
+      "finale": {
+        "label": "終幕の予告・回避する順番",
+        "move": "FIP03",
+        "tick": 54,
+        "camera": 250,
+        "comparison": {
+          "legacy": {
+            "rectangles": 6227,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.01060752169721,
+            "meanRgbError": 13.834990059642147
+          },
+          "h48c32": {
+            "rectangles": 3842,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 96.46459794408685,
+            "meanRgbError": 19.56571390631743
+          },
+          "h32c16": {
+            "rectangles": 1754,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 94.41176470588235,
+            "meanRgbError": 26.59260375841624
+          }
+        }
+      },
+      "recovery": {
+        "label": "二人の動きが止まる反撃時間",
+        "move": "FIP03",
+        "tick": 198,
+        "camera": 348,
+        "comparison": {
+          "legacy": {
+            "rectangles": 6503,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.0678995307756,
+            "meanRgbError": 11.921068267817494
+          },
+          "h48c32": {
+            "rectangles": 4023,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.25073313782991,
+            "meanRgbError": 18.91192360849353
+          },
+          "h32c16": {
+            "rectangles": 1777,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.56869881710647,
+            "meanRgbError": 25.786473705925292
+          }
+        }
+      }
+    },
+    "openingRestored": true,
+    "narrowViewport": true
+  },
+  "legatus-field-hall": {
+    "entryLevel": 92,
+    "route": [
+      "fontaine-hub",
+      "nostoi-castle-approach",
+      "legatus-field-hall"
+    ],
+    "stages": {
+      "resonator": {
+        "label": "共鳴器が出現・破壊までの残り時間",
+        "move": "FLG03",
+        "tick": 54,
+        "camera": 228,
+        "comparison": {
+          "legacy": {
+            "rectangles": 6848,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.66990291262135,
+            "meanRgbError": 16.654668480345993
+          },
+          "h48c32": {
+            "rectangles": 4134,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 96.89599023000204,
+            "meanRgbError": 21.53240205860729
+          },
+          "h32c16": {
+            "rectangles": 1816,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.06957047791893,
+            "meanRgbError": 30.078551985010783
+          }
+        }
+      },
+      "interrupted": {
+        "label": "共鳴器を破壊・反撃時間",
+        "move": "FLG03",
+        "tick": 65,
+        "camera": 266,
+        "comparison": {
+          "legacy": {
+            "rectangles": 7518,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.43678996637281,
+            "meanRgbError": 12.691441233496445
+          },
+          "h48c32": {
+            "rectangles": 4543,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 96.93306873534188,
+            "meanRgbError": 19.573360630312052
+          },
+          "h32c16": {
+            "rectangles": 1970,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.33739037050296,
+            "meanRgbError": 26.789104790512845
+          }
+        }
+      },
+      "release": {
+        "label": "共鳴器を残したときの音波",
+        "move": "FLG03",
+        "tick": 166,
+        "camera": 192,
+        "comparison": {
+          "legacy": {
+            "rectangles": 6840,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.66990291262135,
+            "meanRgbError": 16.654668480345993
+          },
+          "h48c32": {
+            "rectangles": 4126,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 96.89599023000204,
+            "meanRgbError": 21.53240205860729
+          },
+          "h32c16": {
+            "rectangles": 1808,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.06957047791893,
+            "meanRgbError": 30.078551985010783
+          }
+        }
+      }
+    },
+    "openingRestored": true,
+    "narrowViewport": true
+  },
+  "tulpa-field-grotto": {
+    "entryLevel": 91,
+    "route": [
+      "fontaine-hub",
+      "fontaine-field",
+      "tulpa-field-grotto"
+    ],
+    "stages": {
+      "half": {
+        "label": "半人前が出現・合流までの残り時間",
+        "move": "FHT03",
+        "tick": 54,
+        "camera": 338,
+        "comparison": {
+          "legacy": {
+            "rectangles": 6734,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.73936581593195,
+            "meanRgbError": 10.855512910890056
+          },
+          "h48c32": {
+            "rectangles": 4334,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.7789732554565,
+            "meanRgbError": 13.812072624381042
+          },
+          "h32c16": {
+            "rectangles": 1933,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 96.71243325705568,
+            "meanRgbError": 19.325551436758946
+          }
+        }
+      },
+      "blocked": {
+        "label": "合流を阻止した後の水波",
+        "move": "FHT03",
+        "tick": 174,
+        "camera": 358,
+        "comparison": {
+          "legacy": {
+            "rectangles": 5791,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.82963745160154,
+            "meanRgbError": 10.857596533404564
+          },
+          "h48c32": {
+            "rectangles": 3752,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.91757809082159,
+            "meanRgbError": 13.625830280284752
+          },
+          "h32c16": {
+            "rectangles": 1657,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.0217938699314,
+            "meanRgbError": 18.769524491378796
+          }
+        }
+      },
+      "merged": {
+        "label": "合流成功で広がった水波",
+        "move": "FHT03",
+        "tick": 174,
+        "camera": 358,
+        "comparison": {
+          "legacy": {
+            "rectangles": 9496,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.39120960637953,
+            "meanRgbError": 9.054094807275469
+          },
+          "h48c32": {
+            "rectangles": 6182,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.44061818350582,
+            "meanRgbError": 11.348514135747175
+          },
+          "h32c16": {
+            "rectangles": 2754,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.45743159060495,
+            "meanRgbError": 16.298232323232323
+          }
+        }
+      }
+    },
+    "openingRestored": true,
+    "narrowViewport": true
+  }
+}

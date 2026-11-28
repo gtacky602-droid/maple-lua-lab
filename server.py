@@ -48,6 +48,7 @@ STATIC_JSON = frozenset(ROOT / directory / name for directory, names in (
                  'field-boss-spawns.json', 'weekly-boss-spawns.json', 'enemy-placement-drafts.json',
                  'enemy-art-layout.json', 'boss-arena-index.json', 'field-boss-openings.json',
                  'group-legend-openings.json', 'stygian-openings.json', 'weekly-opening-parts.json', 'weekly-opening-visuals.json',
+                 'field-boss-scenes.json',
                  'worksite-props.json', 'toyac-quest-previews.json')),
 ) for name in names)
 PACKED_JSON_DIRS = frozenset(ROOT / 'assets' / name for name in (
