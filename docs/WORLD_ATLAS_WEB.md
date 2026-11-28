@@ -352,6 +352,14 @@ ChromeのM地図では19場面×3画質が同画質のLua戦闘フレームと�
 
 再生成は `python -X utf8 tools/build_inazuma_array_pair_scenes.py` で行う。稲妻到着時の `work/liyue-fresh-route/inazuma-save.json` と黄金王獣を報告済みの `work/island-serpent-scenes/wolflord-complete.json` を使う。ラボ起動後、`node test_fontaine_field_scenes.mjs --inazuma-array-pair` で地図の比較を再検査できる。
 
+熔殻の洞と真珠珊瑚の洞に計21場面を追加した。鉄甲熔炎帝王では熔弾①・②の落ちる順と、双角の噴火が終わって正面から反撃できる場面を確認できる。千年真珠の海駿では、真珠に1回命中した時点、2回目で跳躍を中断したとき、着地を避けて反撃したときを選べる。
+
+フォンテーヌの配送を報告したLv81のセーブから旧劇場の裏方依頼を進め、Lv84で鉄甲熔炎帝王に入場した。同じ進行でフリーナの稽古を報告し、Lv85で真珠を狙うルートと着地を避けるルートを再走した。3回のLua試走で討伐、報告、再出現待ちの読み戻しを確認した。 [進行と実戦](../evidence/fontaine-weakpoint-scenes-lua.json)
+
+21場面×3設定で、ChromeのM地図と同じ設定のLua戦闘描画の画素差は0。16色版は画角内の矩形が70.7〜73.1%減り、元PNGとの輪郭の重なりは94.3〜97.5%だった。通常戦闘の矩形の一括送信は、21場面を32色・16色で展開した42組が元のLua矩形列と一致。完走したChromeの実戦では12組で画素が一致し、gzip応答が21.5〜36.9%減った。最初の計測では帝王の噴火後と海駿の着地後で各1組に画素差が出た。再走の計測は数tickずれた場面で一致し、最初の差の原因は未特定。 [M地図](../evidence/fontaine-weakpoint-scenes-browser.json) · [帝王](../evidence/fontaine-weakpoint-emperor-browser.json) · [海駿の中断](../evidence/fontaine-weakpoint-seahorse-interrupt-browser.json) · [海駿の着地](../evidence/fontaine-weakpoint-seahorse-land-browser.json)
+
+再生成は `python -X utf8 tools/build_fontaine_weakpoint_scenes.py` で行う。配送を報告済みの `work/earned-fontaine-delivery/delivery-complete.json` を使う。ラボ起動後、`node test_fontaine_field_scenes.mjs --fontaine-weakpoints` で地図の比較を再検査できる。
+
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
 ラボで「冒険の背景」の復号段階を選び、現在地のM地図から「この地点の背景を比較」を開くと、右側に選択中の段階が出る。左側の元PNGと比べながら、別の段階に切り替えられる。鯨の腹中と博士の裂け目の比較では、画質を保ったまま外側の会場に切り替えられる。

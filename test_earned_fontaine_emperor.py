@@ -17,8 +17,8 @@ CHAPTER='fontaine-understage-crew'
 FIELD, ARENA, BOSS, QUEST = 'fontaine-field','emperor-field-cove','boss-26160302','emperor-commission'
 
 
-def save(trip,name):
-    (WORK/f'{name}.json').write_text(json.dumps(trip.snapshot(),ensure_ascii=False)+'\n','utf8')
+def save(trip,name,work):
+    (work/f'{name}.json').write_text(json.dumps(trip.snapshot(),ensure_ascii=False)+'\n','utf8')
 
 
 def reject_then_accept(trip,x,count,wrong,right):
@@ -90,7 +90,7 @@ def backstage(trip):
                 hpWithCover=protected,guards=trip.battles[-1],readback=True)
 
 
-def encounter(trip):
+def encounter(trip,observe=None):
     slot=trip.state.fieldSlots[BOSS]
     boss=slot.enemy
     player=trip.actor
@@ -110,6 +110,8 @@ def encounter(trip):
         exposed=boss.form=='exposed'
         if cast:
             m,t=cast.move,cast.tick
+            if observe:
+                observe(trip,cast)
             if t==m.lock:
                 moves.add(m.id)
                 if m.kind=='fire':
@@ -142,8 +144,8 @@ def encounter(trip):
                 hpBefore=hp,hpAfter=player.hp,seconds=round(trip.state.t-start,2),xp=trip.state.progression.killXp-before[1])
 
 
-def run(source):
-    WORK.mkdir(parents=True,exist_ok=True)
+def run(source,observe=None,*,work=WORK):
+    work.mkdir(parents=True,exist_ok=True)
     trip=SurveyJourney(source,runtime())
     assert trip.state.story.node==HUB and trip.state.progression.level==81
     previous=completed_commissions(trip)
@@ -156,10 +158,10 @@ def run(source):
     level=trip.state.progression.level
     assert level==84
     trip.act('story_accept:'+QUEST)
-    save(trip,'emperor-ready')
+    save(trip,'emperor-ready',work)
     route=trip.travel(ARENA)
     assert [stop['id'] for stop in route]==[FIELD,ARENA]
-    combat=encounter(trip)
+    combat=encounter(trip,observe)
     assert trip.state.story.quests[QUEST].count==1
     trip.travel(HUB)
     trip.report(QUEST)
@@ -168,7 +170,7 @@ def run(source):
     assert cooldown['waitTicks']>0 and trip.snapshot()['fieldBosses'][BOSS]==cooldown
     assert trip.state.story.quests[QUEST].cycles==trip.state.endgame.bosses[BOSS].clears==1
     assert set(completed_commissions(trip))=={*previous,QUEST}
-    save(trip,'emperor-complete')
+    save(trip,'emperor-complete',work)
     return dict(sourceSha256=trip.source,gateChecks=trip.locks,chapter=chapter,
                 entryLevel=level,combat=combat,report=trip.reports[-1],
                 restoredCooldown=cooldown['waitTicks'],commissionCount=len(previous)+1,returns=trip.state.returns)

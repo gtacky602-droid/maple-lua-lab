@@ -4,9 +4,7 @@ import json
 from argparse import ArgumentParser
 from pathlib import Path
 
-from field_battle_scenes import ROOT, FieldBattleScenes
-from runtime import native
-from test_coop_local import expand_rectangles
+from field_battle_scenes import ROOT, FieldBattleScenes, verify_packed_draws
 from test_earned_enkanomiya_bathysmal import ARENA as PAIR, BOSS as PAIR_ID, CAMP, DEPTH, run as run_pair
 from test_earned_inazuma_bosses import ENCOUNTERS, PORT, run as run_inazuma
 
@@ -36,25 +34,6 @@ SCENES = {
     ('FBH03', 236): ('thunder-landing', '跳躍リレー・雷②の着地'),
     ('FBH03', 270): ('pair-recovery', '二体が伏せる・共通HPへの反撃'),
 }
-
-
-def verify_packed_draws(trip):
-    """Check the full ordered rectangle stream at this captured combat state."""
-    state = trip.state
-    camera, packed = state.camera, state.packRectArt
-    counts = {}
-    try:
-        state.camera = round(camera)
-        for profile in ('h48c32', 'h32c16'):
-            state.packRectArt = False
-            plain = native(trip.core.frame(state, 'rect', profile))
-            state.packRectArt = True
-            packet = native(trip.core.frame(state, 'rect', profile))
-            assert list(expand_rectangles(packet)) == plain['draws'], (state.story.node, profile)
-            counts[profile] = len(plain['draws'])
-    finally:
-        state.camera, state.packRectArt = camera, packed
-    return counts
 
 
 def build(inazuma_save, pair_save):

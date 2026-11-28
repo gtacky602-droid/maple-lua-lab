@@ -1,0 +1,261 @@
+{
+  "emperor": {
+    "sourceSha256": "859374c8bb76973664c317afac34f5409ef5e7c2db7ca906ea4daee0c0a9f148",
+    "gateChecks": [
+      {
+        "node": "fontaine-field",
+        "target": "emperor-field-cove",
+        "reason": "必要レベル 82"
+      }
+    ],
+    "chapter": {
+      "reward": {
+        "quest": "fontaine-understage-crew",
+        "xp": 1921946,
+        "mora": 3900,
+        "ore": 4
+      },
+      "checkpoint": "fontaine-parcel-storeroom",
+      "hpBeforeCover": 384,
+      "hpWithCover": 370,
+      "guards": {
+        "node": "fontaine-understage-workfloor",
+        "targets": [
+          "fontaine-understage-guard-left",
+          "fontaine-understage-guard-right"
+        ],
+        "xp": 3452,
+        "kills": 2
+      },
+      "readback": true
+    },
+    "entryLevel": 84,
+    "combat": {
+      "moves": [
+        "FEC01",
+        "FEC02",
+        "FEC03"
+      ],
+      "order": [
+        [
+          "1",
+          455.0,
+          375
+        ],
+        [
+          "2",
+          345.0,
+          375
+        ]
+      ],
+      "timers": {
+        "168": 144,
+        "216": 96
+      },
+      "hitExposed": true,
+      "hpBefore": 384,
+      "hpAfter": 384,
+      "seconds": 19.85,
+      "xp": 98800
+    },
+    "report": {
+      "quest": "emperor-commission",
+      "xp": 5000,
+      "mora": 360
+    },
+    "restoredCooldown": 3382,
+    "commissionCount": 15,
+    "returns": 0
+  },
+  "seahorse": {
+    "sourceSha256": "90d20e25345ca9a906882448a7ae90615fece392366ed744788101dfc6bf5417",
+    "furina": {
+      "earlyCueRejected": true,
+      "restoredFirstRehearsal": true,
+      "report": {
+        "quest": "fon-furina-cues",
+        "xp": 610121,
+        "mora": 3300
+      }
+    },
+    "entryLevel": 85,
+    "interrupted": {
+      "fight": {
+        "moves": [
+          "FSH01",
+          "FSH02",
+          "FSH03"
+        ],
+        "weakpoint": [
+          42,
+          482.58000000000004,
+          412.88,
+          30.0
+        ],
+        "recovery": [
+          143,
+          490.5,
+          396,
+          29.791666666666668
+        ],
+        "pearlProgress": [
+          0,
+          1
+        ],
+        "interrupted": true,
+        "landed": false,
+        "hitDuringRecovery": true,
+        "bolts": [
+          1,
+          2
+        ],
+        "hpBefore": 384,
+        "hpAfter": 368,
+        "seconds": 15.65,
+        "xp": 113150
+      },
+      "heldAllyFire": false,
+      "report": {
+        "quest": "seahorse-commission",
+        "xp": 5200,
+        "mora": 370
+      },
+      "restoredCooldown": 3062,
+      "returns": 0
+    },
+    "landed": {
+      "fight": {
+        "moves": [
+          "FSH01",
+          "FSH02",
+          "FSH03"
+        ],
+        "weakpoint": [
+          42,
+          482.58000000000004,
+          412.88,
+          30.0
+        ],
+        "recovery": [
+          144,
+          385.0,
+          396,
+          30.0
+        ],
+        "pearlProgress": [
+          0
+        ],
+        "interrupted": false,
+        "landed": true,
+        "hitDuringRecovery": true,
+        "bolts": [
+          1,
+          2
+        ],
+        "hpBefore": 384,
+        "hpAfter": 368,
+        "seconds": 17.57,
+        "xp": 113150
+      },
+      "heldAllyFire": true,
+      "report": {
+        "quest": "seahorse-commission",
+        "xp": 5200,
+        "mora": 370
+      },
+      "restoredCooldown": 3062,
+      "returns": 0
+    },
+    "commissionCount": 16
+  },
+  "packedGeometry": {
+    "emperor-field-cove": {
+      "claw-warning": {
+        "h48c32": 7586,
+        "h32c16": 3270
+      },
+      "claw-strike": {
+        "h48c32": 7591,
+        "h32c16": 3275
+      },
+      "fire-order": {
+        "h48c32": 7384,
+        "h32c16": 3136
+      },
+      "first-arc": {
+        "h48c32": 7385,
+        "h32c16": 3137
+      },
+      "first-impact": {
+        "h48c32": 7379,
+        "h32c16": 3131
+      },
+      "second-arc": {
+        "h48c32": 7371,
+        "h32c16": 3123
+      },
+      "second-impact": {
+        "h48c32": 7361,
+        "h32c16": 3113
+      },
+      "eruption-warning": {
+        "h48c32": 7376,
+        "h32c16": 3128
+      },
+      "eruption": {
+        "h48c32": 7383,
+        "h32c16": 3135
+      },
+      "front-exposed": {
+        "h48c32": 5530,
+        "h32c16": 2376
+      }
+    },
+    "seahorse-field-cavern": {
+      "pearl-one-hit": {
+        "h48c32": 7194,
+        "h32c16": 3164
+      },
+      "interrupted-recovery": {
+        "h48c32": 4869,
+        "h32c16": 2087
+      },
+      "tail-warning": {
+        "h48c32": 6487,
+        "h32c16": 2858
+      },
+      "tail-sweep": {
+        "h48c32": 6491,
+        "h32c16": 2862
+      },
+      "bolt-warning": {
+        "h48c32": 6720,
+        "h32c16": 2977
+      },
+      "first-bolt": {
+        "h48c32": 6726,
+        "h32c16": 2983
+      },
+      "second-bolt": {
+        "h48c32": 6711,
+        "h32c16": 2968
+      },
+      "pearl-window": {
+        "h48c32": 6726,
+        "h32c16": 2983
+      },
+      "dive-airborne": {
+        "h48c32": 5156,
+        "h32c16": 2315
+      },
+      "dive-impact": {
+        "h48c32": 5153,
+        "h32c16": 2312
+      },
+      "landed-recovery": {
+        "h48c32": 4403,
+        "h32c16": 1908
+      }
+    }
+  }
+}

@@ -1,5 +1,5 @@
 return function(C)
- local emperor={}
+ local emperor={packRectArt=true}
  local U=88
  local amber,cream,dark='#ffad66','#fff2c6','#4d2928'
  local orderColor,exposureColor='#fff1b0','#a6eee7'

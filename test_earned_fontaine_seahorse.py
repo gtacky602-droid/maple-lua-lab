@@ -15,8 +15,8 @@ FURINA='fon-furina-cues'
 ARENA,BOSS,QUEST='seahorse-field-cavern','boss-26180101','seahorse-commission'
 
 
-def save(trip,name):
-    (WORK/f'{name}.json').write_text(json.dumps(trip.snapshot(),ensure_ascii=False)+'\n','utf8')
+def save(trip,name,work):
+    (work/f'{name}.json').write_text(json.dumps(trip.snapshot(),ensure_ascii=False)+'\n','utf8')
 
 
 def rehearse(trip):
@@ -60,7 +60,7 @@ def compare_timer(trip,key,expected):
     return list(old)
 
 
-def encounter(trip,interrupt):
+def encounter(trip,interrupt,observe=None):
     slot=trip.state.fieldSlots[BOSS]
     boss,player=slot.enemy,trip.actor
     trip.approach(boss.x-99,480,ARENA)
@@ -80,6 +80,8 @@ def encounter(trip,interrupt):
         allow=counter or stopped or landed
         if cast:
             m,t=cast.move,cast.tick
+            if observe:
+                observe(trip,cast,interrupt)
             if t==m.lock:
                 moves.add(m.id)
             if m.fire:
@@ -133,14 +135,14 @@ def encounter(trip,interrupt):
                 hpBefore=hp,hpAfter=player.hp,seconds=round(trip.state.t-start,2),xp=trip.state.progression.killXp-before[1])
 
 
-def campaign_clear(source,interrupt,prior):
+def campaign_clear(source,interrupt,prior,observe,work):
     trip=SurveyJourney(source,runtime())
     assert trip.state.story.quests[FURINA].status=='complete'
     if not interrupt:
         trip.act('hold_ally_fire')
     route=trip.travel(ARENA)
     assert [leg['id'] for leg in route]==[FIELD,ARENA]
-    fight=encounter(trip,interrupt)
+    fight=encounter(trip,interrupt,observe)
     assert trip.state.story.quests[QUEST].count==1
     trip.travel(HUB)
     trip.report(QUEST)
@@ -150,23 +152,24 @@ def campaign_clear(source,interrupt,prior):
     assert trip.state.story.quests[QUEST].cycles==trip.state.endgame.bosses[BOSS].clears==1
     assert set(completed_commissions(trip))=={*prior,QUEST}
     if interrupt:
-        save(trip,'seahorse-complete')
+        save(trip,'seahorse-complete',work)
     return dict(fight=fight,heldAllyFire=not interrupt,report=trip.reports[-1],
                 restoredCooldown=cooldown['waitTicks'],returns=trip.state.returns)
 
 
-def run(source):
-    WORK.mkdir(parents=True,exist_ok=True)
+def run(source,observe=None,*,work=WORK):
+    work.mkdir(parents=True,exist_ok=True)
     trip=SurveyJourney(source,runtime())
     assert trip.state.progression.level==84 and trip.state.story.node==HUB
     prior=completed_commissions(trip)
     assert len(prior)==15
     rehearsal=rehearse(trip)
     trip.act('story_accept:'+QUEST)
-    save(trip,'seahorse-ready')
-    start=WORK/'seahorse-ready.json'
+    save(trip,'seahorse-ready',work)
+    start=work/'seahorse-ready.json'
     return dict(sourceSha256=trip.source,furina=rehearsal,entryLevel=trip.state.progression.level,
-                interrupted=campaign_clear(start,True,prior),landed=campaign_clear(start,False,prior),
+                interrupted=campaign_clear(start,True,prior,observe,work),
+                landed=campaign_clear(start,False,prior,observe,work),
                 commissionCount=len(prior)+1)
 
 

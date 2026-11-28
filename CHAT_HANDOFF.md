@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## 鉄甲熔炎帝王と千年真珠の海駿をM地図で比較
+
+獲得済みのフォンテーヌ進行からLv84で帝王、Lv85で海駿へ通常入場した。熔弾①・②と噴火後の正面、真珠への1回目の命中、跳躍の中断と着地後を計21場面に収録。M地図は21場面×3設定で同画質のLua描画と全画素一致し、16色版の画角内の矩形は70.7〜73.1%減った。Chromeで3回の討伐・報告・保存復元を確認。完走した実戦の一括送信12組で画素が一致し、gzip応答は21.5〜36.9%減った。 [Lua](evidence/fontaine-weakpoint-scenes-lua.json) · [M地図](evidence/fontaine-weakpoint-scenes-browser.json) · [4人と2人の共闘](evidence/fontaine-weakpoint-scenes-coop.json)
+
 ## 恒常からくり陣形とアビサルヴィシャップの群れをM地図で比較
 
 稲妻の獲得済み進行からLv47で陣形、海祇島便と水路を経てLv54でヴィシャップへ通常入場。Luaで両戦ともHP384のまま討伐し、報告と再出現待ちを読み戻した。機刃・回転刃・機核の変形と、共有HPで交互に動く噛氷・吞雷を計19場面に収録。二体が伏せる場面は横幅と足元を戦闘画面に合わせた。M地図の19場面×3設定がLuaと画素一致。完走した実戦の一括送信は8組で画素が一致し、gzip応答が19.9〜35.3%減った。 [Lua](evidence/inazuma-array-pair-scenes-lua.json) · [M地図](evidence/inazuma-array-pair-scenes-browser.json) · [陣形の実戦](evidence/inazuma-array-live-browser.json) · [ヴィシャップの実戦](evidence/inazuma-pair-live-browser.json)

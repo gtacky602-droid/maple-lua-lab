@@ -2,9 +2,10 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
 import {captureNumberedFieldWarning} from './tools/browser_waypoint_test.mjs';
+import {compareFieldRectTransfer} from './tools/browser_rect_transfer.mjs';
 
 const earned=process.argv.includes('--earned');
-const output=earned?'work/earned-fontaine-emperor':'evidence';
+const output=process.env.LAB_FIELD_SCENE_OUTPUT||(earned?'work/earned-fontaine-emperor':'evidence');
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1200,height:910}});
 const canvas=page.locator('#game'), prefix='emperor-field';
@@ -128,13 +129,17 @@ try{
  assert.equal(original.boss,undefined);
  await canvas.screenshot({path:output+'/'+prefix+'-png.png'});
  await page.locator('#renderMode').selectOption('rect');
- await page.waitForFunction(()=>!window.lab.frame.draws.some(d=>d.source==='emperor-field-poses-source-v1.png'));
+ await page.locator('#packRectArt').uncheck();
+ await page.waitForFunction(()=>!window.lab.frame.rectBatches
+  &&!window.lab.frame.draws.some(d=>d.source==='emperor-field-poses-source-v1.png'));
  const standard=await frame();
  await page.locator('#renderMode').selectOption('h32c16');
  await page.waitForFunction(n=>window.lab.frame.commands<n*.64,standard.commands);
  const light=await frame();
  assert.deepEqual([standard.t,light.t,light.fieldBoss.tick],[original.t,original.t,original.fieldBoss.tick]);
  await canvas.screenshot({path:output+'/'+prefix+'-light.png'});
+ const packed=earned?{claw:await compareFieldRectTransfer(page,'鉄甲熔炎帝王 白鋏の予告')}:null;
+ await page.locator('#packRectArt').evaluate(input=>{if(input.checked)input.click()});
  await page.locator('#renderMode').selectOption('sprite');
  await pause(false);
  await fight();
@@ -173,6 +178,7 @@ try{
   assert.ok(timer(exposed));
   assert.deepEqual(timer(compressed),timer(exposed));
   await canvas.screenshot({path:output+'/'+prefix+'-exposed-light.png'});
+  packed.exposed=await compareFieldRectTransfer(page,'鉄甲熔炎帝王 双角の反撃時間');
   await page.locator('#renderMode').selectOption('sprite');
   await page.evaluate(()=>{window.emperorCounterReady=true});
  }
@@ -217,11 +223,13 @@ try{
  await page.setViewportSize({width:390,height:844});
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  assert.deepEqual(errors,[]);
- await fs.writeFile(earned?'evidence/earned-fontaine-emperor-browser.json':output+'/'+prefix+'-browser.json',JSON.stringify({
+ const reportPath=process.env.LAB_FIELD_SCENE_REPORT||
+  (earned?'evidence/earned-fontaine-emperor-browser.json':output+'/'+prefix+'-browser.json');
+ await fs.writeFile(reportPath,JSON.stringify({
   browser:'Chrome',play,fieldKill:{xp:killXp,mora:280},commissionReport:{xp:5000,mora:360},
   persistedCooldown:true,
   sameSceneCommands:{png:original.commands,standard:standard.commands,light:light.commands},guardedAndExposed:true,fallArcVisible:true,viewport390:true,errors,
-  ...(earned?{route,fireOrder,exposedRemainingTicks:exposed.fieldBoss.exposureTicks,restoredCommission:true}:{})
+  ...(earned?{route,fireOrder,packed,exposedRemainingTicks:exposed.fieldBoss.exposureTicks,restoredCommission:true}:{})
  },null,2)+'\n');
  console.log('Emperor field Chrome route, all moves, clear, report, save passed');
 }catch(error){

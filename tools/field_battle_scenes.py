@@ -7,6 +7,7 @@ from math import isclose
 
 from build_field_boss_openings import ROOT, read, sprite_files
 from runtime import native
+from test_coop_local import expand_rectangles
 
 SCENE_DATA = ROOT / 'content/field-boss-scenes.json'
 PROFILES = ('legacy', 'h48c32', 'h32c16')
@@ -16,6 +17,25 @@ PROJECTILES = {
     'wenut-field-cavern': ('wind-orb', '風弾'),
 }
 SHELL_ARENAS = {'anemo-field-basin': 'anemo', 'electro-field-shelf': 'electro'}
+
+
+def verify_packed_draws(trip):
+    """Compare the full ordered rectangle stream at a captured combat state."""
+    state = trip.state
+    packed = state.packRectArt
+    counts = {}
+    try:
+        for profile in PROFILES[1:]:
+            state.packRectArt = False
+            plain = native(trip.core.frame(state, 'rect', profile))
+            state.packRectArt = True
+            packet = native(trip.core.frame(state, 'rect', profile))
+            assert packet.get('rectBatches') and len(packet['draws']) < len(plain['draws'])
+            assert list(expand_rectangles(packet)) == plain['draws'], (state.story.node, profile)
+            counts[profile] = len(plain['draws'])
+    finally:
+        state.packRectArt = packed
+    return counts
 
 
 def draw_layer(trip, mode, profile):
