@@ -1,0 +1,192 @@
+{
+  "anemo": {
+    "entryLevel": 16,
+    "journeys": [
+      [
+        "mond-town",
+        "mond-road",
+        "walk"
+      ],
+      [
+        "mond-road",
+        "anemo-approach",
+        "walk"
+      ],
+      [
+        "anemo-approach",
+        "anemo-field-basin",
+        "walk"
+      ],
+      [
+        "anemo-field-basin",
+        "anemo-approach",
+        "walk"
+      ],
+      [
+        "anemo-approach",
+        "mond-road",
+        "walk"
+      ],
+      [
+        "mond-road",
+        "mond-town",
+        "walk"
+      ]
+    ],
+    "play": {
+      "cleared": true,
+      "seen": [
+        "FA01",
+        "FA02",
+        "FA03"
+      ],
+      "recovered": [
+        "FA01",
+        "FA02",
+        "FA03"
+      ],
+      "hp": 131,
+      "returns": 0,
+      "seconds": 67.58
+    },
+    "packed": {
+      "warning": {
+        "move": "FA01",
+        "tick": 49,
+        "comparison": {
+          "h48c32": {
+            "rawDraws": 6490,
+            "packedDraws": 11,
+            "rawGzip": 109063,
+            "packedGzip": 38038,
+            "identicalPixels": true
+          },
+          "h32c16": {
+            "rawDraws": 2809,
+            "packedDraws": 11,
+            "rawGzip": 52924,
+            "packedGzip": 22890,
+            "identicalPixels": true
+          }
+        }
+      },
+      "mechanism": {
+        "move": "FA02",
+        "tick": 120,
+        "comparison": {
+          "h48c32": {
+            "rawDraws": 570,
+            "packedDraws": 1,
+            "rawGzip": 43065,
+            "packedGzip": 30499,
+            "identicalPixels": true
+          },
+          "h32c16": {
+            "rawDraws": 243,
+            "packedDraws": 1,
+            "rawGzip": 25505,
+            "packedGzip": 19482,
+            "identicalPixels": true
+          }
+        }
+      }
+    },
+    "restored": true,
+    "cooldown": 2585
+  },
+  "electro": {
+    "entryLevel": 18,
+    "journeys": [
+      [
+        "mond-town",
+        "mond-road",
+        "walk"
+      ],
+      [
+        "mond-road",
+        "electro-approach",
+        "walk"
+      ],
+      [
+        "electro-approach",
+        "electro-field-shelf",
+        "walk"
+      ],
+      [
+        "electro-field-shelf",
+        "electro-approach",
+        "walk"
+      ],
+      [
+        "electro-approach",
+        "mond-road",
+        "walk"
+      ],
+      [
+        "mond-road",
+        "mond-town",
+        "walk"
+      ]
+    ],
+    "play": {
+      "cleared": true,
+      "seen": [
+        "FE01",
+        "FE02",
+        "FE03"
+      ],
+      "recovered": [
+        "FE01",
+        "FE02",
+        "FE03"
+      ],
+      "hp": 79,
+      "returns": 0,
+      "seconds": 64.77
+    },
+    "packed": {
+      "warning": {
+        "move": "FE01",
+        "tick": 49,
+        "comparison": {
+          "h48c32": {
+            "rawDraws": 7792,
+            "packedDraws": 11,
+            "rawGzip": 127742,
+            "packedGzip": 39551,
+            "identicalPixels": true
+          },
+          "h32c16": {
+            "rawDraws": 3436,
+            "packedDraws": 11,
+            "rawGzip": 62439,
+            "packedGzip": 23789,
+            "identicalPixels": true
+          }
+        }
+      },
+      "mechanism": {
+        "move": "FE02",
+        "tick": 89,
+        "comparison": {
+          "h48c32": {
+            "rawDraws": 7792,
+            "packedDraws": 11,
+            "rawGzip": 127159,
+            "packedGzip": 39761,
+            "identicalPixels": true
+          },
+          "h32c16": {
+            "rawDraws": 3436,
+            "packedDraws": 11,
+            "rawGzip": 62661,
+            "packedGzip": 23950,
+            "identicalPixels": true
+          }
+        }
+      }
+    },
+    "restored": true,
+    "cooldown": 2864
+  }
+}
