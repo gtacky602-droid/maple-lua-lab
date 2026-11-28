@@ -1,0 +1,151 @@
+{
+  "inputSha256": "2287fa43b42e24f978112b2ce4867dd75d3ca7acc8e5f71cee0afe249cc7c958",
+  "level": 200,
+  "journeys": [
+    [
+      "mond-town",
+      "mond-road",
+      "walk"
+    ],
+    [
+      "mond-road",
+      "dornman-camp",
+      "walk"
+    ],
+    [
+      "dornman-camp",
+      "windrest-vigil-court",
+      "walk"
+    ],
+    [
+      "windrest-vigil-court",
+      "dornman-camp",
+      "walk"
+    ],
+    [
+      "dornman-camp",
+      "windrest-vigil-court",
+      "walk"
+    ],
+    [
+      "windrest-vigil-court",
+      "dornman-camp",
+      "walk"
+    ]
+  ],
+  "gear": {
+    "trialAttack": 7,
+    "finishAttack": 259,
+    "originalAttack": 74956
+  },
+  "scenery": {
+    "key": "vigilField",
+    "file": "fallen-vigil-field-background-v1.png",
+    "state": "ready"
+  },
+  "descent": {
+    "x": 842.5,
+    "spearY": 448,
+    "airTicks": 36,
+    "heroDamage": 0
+  },
+  "natural": {
+    "recorded": [
+      "pyro",
+      "hydro"
+    ],
+    "recordTicks": [
+      69,
+      138
+    ],
+    "firstStarBrokenAt": 260,
+    "secondStarRemained": true,
+    "secondStarDamage": 0,
+    "counterDamage": 14,
+    "hpAfterReload": 589
+  },
+  "interruption": {
+    "tick": 289,
+    "starsBroken": 2,
+    "unchangedBodyHp": 589,
+    "noIndividualRewards": true
+  },
+  "captures": {
+    "air": {
+      "label": "槍落としと降下",
+      "tick": 155,
+      "form": "airborne",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 6929,
+          "packedDraws": 13,
+          "plainGzip": 138288,
+          "packedGzip": 91970,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 3008,
+          "packedDraws": 13,
+          "plainGzip": 69779,
+          "packedGzip": 52039,
+          "identicalPixels": true
+        }
+      }
+    },
+    "pair": {
+      "label": "二星の落光・星の残り 2 / 2層 あと2.9秒",
+      "tick": 220,
+      "form": "charging",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 10311,
+          "packedDraws": 11,
+          "plainGzip": 176338,
+          "packedGzip": 117838,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 4566,
+          "packedDraws": 11,
+          "plainGzip": 87224,
+          "packedGzip": 64108,
+          "identicalPixels": true
+        }
+      }
+    },
+    "release": {
+      "label": "二星の落光・星の残り 0 / 2層 あと0.6秒",
+      "tick": 363,
+      "form": "charging",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 9860,
+          "packedDraws": 16,
+          "plainGzip": 171529,
+          "packedGzip": 114726,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 4354,
+          "packedDraws": 16,
+          "plainGzip": 85106,
+          "packedGzip": 62880,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 38,
+    "mora": 155
+  },
+  "reportReward": {
+    "xp": 1400,
+    "mora": 220
+  },
+  "fieldClears": 1,
+  "reported": 145,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}

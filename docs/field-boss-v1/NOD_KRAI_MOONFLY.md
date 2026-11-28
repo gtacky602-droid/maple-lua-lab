@@ -10,7 +10,7 @@ Lv130・HP1,050の通常ルートでは、二連の回し蹴りと二つの月�
 
 Chromeで三波を被ダメージ0で避け、途中保存から本体HP1,036を引き継いだ。再戦ではHP331から339.9の回復で繭が外れた。討伐と報告を経て、別のChromeで報告143件を読み戻した。 [移動・回復・圧縮の記録](../../evidence/moonfly-standard-browser.json)
 
-## HP410万の比較
+## 短縮技案をラボで試す
 
 `-DraftBalance` で従来技を、`-DraftFieldMoves` で三連波を試せる。同じLv130のセーブを読み込むと、両方とも最大HP410万で比較できる。 [比較版の起動手順](../balance/FIELD_BALANCE_DRAFT_WEB.md#ナドクライの短縮技案を比較)
 

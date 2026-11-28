@@ -6,6 +6,7 @@ from test_coop_anemo import place, wait_cast
 from test_coop_inazuma_flight import check_adoption
 from test_coop_local import lab
 from test_coop_oceanid_maguu import check_http, exp, finish, hits, share, SPECS
+from test_draft_fallen_vigil_moves import monitoring_and_emissions, interruptions
 
 
 VIGIL = ('boss-24111101', 'dornman-camp', 'dornman-camp', 'fallen-vigil-commission')
@@ -29,7 +30,7 @@ def positions(states, center, offsets=(-89, -94, 155, 232)):
         place(state, center+offset)
 
 
-def check_vigil(lua, core):
+def check_legacy_vigil(lua, core):
     room, states, step = share(core, VIGIL)
     host, guest, observer, _ = states
     room.time, host.t, guest.t, observer.t = 300, 300, 2, 960
@@ -181,10 +182,13 @@ def check_flugel(lua, core):
 
 if __name__ == '__main__':
     lua, core = runtime()
-    result = {'vigil': {'lua': check_vigil(lua, core)}, 'flugel': {'lua': check_flugel(lua, core)}}
+    legacy_lua, legacy_core = runtime(draft_balance=True, draft_field_boss_hp=False)
+    result = {'vigil': {'lua': monitoring_and_emissions(lua, core) | interruptions(lua, core),
+                        'legacyLua': check_legacy_vigil(legacy_lua, legacy_core)},
+              'flugel': {'lua': check_flugel(lua, core)}}
     del lua, core
     with lab() as url:
-        result['vigil']['http'] = check_http(url, VIGIL, 'FV03', 60, 'vigil', 422, gate=970)
+        result['vigil']['http'] = check_http(url, VIGIL, 'FV03', 60, 'vigil', 218, gate=970)
     with lab() as url:
         result['flugel']['http'] = check_http(url, FLUGEL, 'FL03', 104, 'flugel', 110, gate=440)
     (ROOT/'evidence/coop-vigil-flugel-lua-http.json').write_text(

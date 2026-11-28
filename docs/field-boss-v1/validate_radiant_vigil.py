@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check design declarations and timing, not Lua behavior, geometry, or balance.
 
---check-runtime-source checks the current Moonfly and Moongecko moves and the pending Vigil snapshot.
+--check-runtime-source checks the standard Lua declarations against the design.
 Explicit exceptions keep all checks enabled under python -O.
 """
 import argparse
@@ -313,13 +313,14 @@ def validate(data, catalog, config=None):
           'catalog_reference_rows': 49, 'remaining_reference_rows': 49 - 42 - len(bosses), 'all_catalog_rows_detailed': False}
     fixed(data['counts'], counts, 'counts')
     if config is not None:
-        validate_source(config, bosses, moves, migration, data['moonstone_anchor'])
+        validate_source(config, bosses, moves, data)
     return {**counts, 'current_normal_rows': sum(r.get('kind') == 'normal' for r in originals.values())}
 
 
-def validate_source(config, bosses, moves, migration, anchor):
+def validate_source(config, bosses, moves, data):
     fields(config, ['fieldBosses'], 'runtime')
     source = rows(config['fieldBosses'], 'runtime.fieldBosses')
+    anchor, stars = data['moonstone_anchor'], data['elemental_stars']
     for boss_id, boss in bosses.items():
         require(boss_id in source, 'runtime missing ' + boss_id)
         old = fields(source[boss_id], ['moves'], 'runtime.' + boss_id)
@@ -327,42 +328,46 @@ def validate_source(config, bosses, moves, migration, anchor):
         old_moves = rows(old['moves'], 'runtime.' + boss_id + '.moves')
         members(list(old_moves), boss['attacks'], 'runtime.move_ids')
         for move_id, move in old_moves.items():
+            design = moves[move_id]
             fields(move, ['damage'], 'runtime.' + move_id)
-            for event in moves[move_id]['events']:
+            fixed(move, {'lock': design['lock'], 'active': [e['active'] for e in design['events']],
+                         'recover': design['recovery'][0], 'total': design['total']}, 'runtime.' + move_id)
+            for event in design['events']:
                 require(event['source_damage_comparison'] == move['damage'], 'runtime.' + move_id + '.damage')
             if move_id == 'FMF03':
-                design = moves[move_id]
-                fixed(move, {'kind': 'wingSequence', 'lock': design['lock'],
+                fixed(move, {'kind': 'wingSequence',
                              'flare': design['flame_wing_window'][0],
                              'charge': design['self_cocoon_window'][0],
-                             'active': [event['active'] for event in design['events']],
-                             'recover': design['recovery'][0], 'total': design['total'],
                              'height': design['events'][0]['shape']['z'][1],
                              'cocoonTicks': 180, 'cocoonFactor': 0.9}, 'runtime.' + move_id)
                 require(move.get('waves') == [
                     {'near': e['shape']['u'][0], 'far': e['shape']['u'][1], 'element': e['element']}
                     for e in design['events']], 'runtime.' + move_id + '.waves')
-            elif move_id in ('FMG02', 'FMG03'):
-                design = moves[move_id]
-                fixed(move, {'lock': design['lock'], 'active': [e['active'] for e in design['events']],
-                             'recover': design['recovery'][0], 'total': design['total']}, 'runtime.' + move_id)
-                if move_id == 'FMG02':
-                    fixed(move, {'air': design['air']}, 'runtime.' + move_id)
-                else:
-                    device = anchor['devices'][0]
-                    shape = design['events'][0]['shape']
-                    fixed(move, {'kind': 'sweep', 'near': shape['u'][0], 'far': shape['u'][1],
-                                 'height': shape['z'][1], 'deploy': anchor['spawn_tick'],
-                                 'anchorClose': anchor['cleanup_tick'],
-                                 'anchorHalfWidth': round(device['shape']['u'][1]-device['center_u'], 8),
-                                 'anchorHeight': device['shape']['z'][1], 'standTicks': anchor['interrupt']['standup_ticks']},
-                          'runtime.' + move_id)
-            elif move_id in migration['source_signature_totals']:
-                fixed(move, {'total': migration['source_signature_totals'][move_id]}, 'runtime.' + move_id)
-            if move_id in migration['source_air_ticks'] and move_id != 'FMG02':
-                fields(move, ['air', 'total'], 'runtime.' + move_id)
-                a, b = span(move['air'], move['total'], 'runtime.' + move_id + '.air')
-                require(b - a == migration['source_air_ticks'][move_id], 'runtime.' + move_id + '.air duration')
+            elif move_id == 'FMG03':
+                device = anchor['devices'][0]
+                shape = design['events'][0]['shape']
+                fixed(move, {'kind': 'sweep', 'near': shape['u'][0], 'far': shape['u'][1],
+                             'height': shape['z'][1], 'deploy': anchor['spawn_tick'],
+                             'anchorClose': anchor['cleanup_tick'],
+                             'anchorHalfWidth': round(device['shape']['u'][1]-device['center_u'], 8),
+                             'anchorHeight': device['shape']['z'][1], 'standTicks': anchor['interrupt']['standup_ticks']},
+                      'runtime.' + move_id)
+            elif move_id == 'FV03':
+                device = stars['devices'][0]
+                fixed(move, {'kind': 'dualStars', 'scans': data['monitor']['windows'],
+                             'deploy': stars['spawn_tick'], 'starClose': stars['cleanup_tick'],
+                             'starLayers': device['layers'], 'starHeight': device['shape']['z'][1],
+                             'height': design['events'][0]['shape']['z'][1],
+                             'starHalfWidth': round(device['shape']['u'][1]-device['center_u'], 8),
+                             'standTicks': stars['interrupt']['standup_ticks']}, 'runtime.' + move_id)
+                require(move.get('stars') == [
+                    {'offset': d['center_u'], 'near': e['shape']['u'][0], 'far': e['shape']['u'][1]}
+                    for d,e in zip(stars['devices'], design['events'])], 'runtime.' + move_id + '.stars')
+            if 'air' in design:
+                fixed(move, {'air': design['air']}, 'runtime.' + move_id)
+                require(number(move.get('lift')) and move['lift'] == design['lift_u'], 'runtime.' + move_id + '.lift')
+            if move_id == 'FV02':
+                fixed(move, {'spearStart': 88}, 'runtime.' + move_id)
         if boss_id == 'boss-26301101':
             require('cocoon' not in old, 'runtime: Moonfly must use first-wave binding')
         elif boss_id == 'boss-26302101':
@@ -373,9 +378,10 @@ def validate_source(config, bosses, moves, migration, anchor):
                                  'geoLayers': anchor['geo_direct_chip'], 'downTicks': anchor['interrupt']['down_ticks']},
                   'runtime.' + boss_id + '.anchor')
             require('backlashAttack' not in old['anchor'], 'runtime: Moongecko rock has no backlash')
-        elif boss_id in migration['source_bind_damage']:
-            fields(old, ['cocoon'], 'runtime.' + boss_id)
-            fixed(old['cocoon'], {'damage': migration['source_bind_damage'][boss_id]}, 'runtime.' + boss_id + '.cocoon')
+        elif boss_id == 'boss-24111101':
+            require('monitor' not in old and old.get('attackPulse') is True,
+                    'runtime: Vigil must use direct star contacts and the timed recording windows')
+            fixed(old, {'stars': {'downTicks': stars['interrupt']['down_ticks']}}, 'runtime.' + boss_id)
 
 
 def self_test(data, catalog, config=None):
@@ -429,7 +435,7 @@ def self_test(data, catalog, config=None):
     ]
     for name, error_text, edits in cases:
         try:
-            validate(changed(data, edits), catalog, config)
+            validate(changed(data, edits), catalog)
         except InvalidDesign as error:
             require(error_text in str(error), name + ': rejected for wrong reason: ' + str(error))
         else:
@@ -476,7 +482,7 @@ def main():
     print(f"PASS: 3 catalog IDs/names/placements checked; current catalog has {result['current_normal_rows']} normal rows")
     print('PASS: REC144, grounded spear then air, cocoon lifetime/healing, device contacts, monitor records, HP0/cleanup declarations')
     if config is not None:
-        print('PASS: 9 move IDs and preserved fields, standard Moonfly and Moongecko moves and pending Vigil snapshot match')
+        print('PASS: 9 standard Lua moves and preserved encounter fields match the design')
     if tests:
         print(f'PASS: {tests[0]} invalid design fixtures rejected / {tests[1]} valid boundary fixtures accepted / {tests[2]} invalid runtime-source fixtures rejected')
     print('LIMIT: static declarations only; Lua, visuals, damage geometry, evasion, and 45-90 second balance are not tested')

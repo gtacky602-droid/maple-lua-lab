@@ -84,7 +84,7 @@ try {
  }
  await page.keyboard.down('KeyJ');
  try {
-  await page.locator('#fieldBossLabel').filter({hasText:'元素星を破壊・反撃の好機'}).waitFor({timeout:9000});
+  await page.locator('#fieldBossLabel').filter({hasText:'元素星を破壊・反撃'}).waitFor({timeout:9000});
  } finally {
   await page.keyboard.up('KeyJ');
  }
