@@ -6,7 +6,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-from runtime import ROOT, native, runtime
+from runtime import HUNT_PACE_TRIALS, ROOT, native, runtime
 from savegame import validate_save
 from tools.waypoint_test import TrailWalk
 
@@ -19,6 +19,9 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--checkpoint', action='store_true', help='Reuse the earned Lv140 save instead of replaying from Lv1')
 parser.add_argument('--draft-balance', action='store_true', help='Continue the draft field balance profile')
 parser.add_argument('--after-revisits',action='store_true',help='Continue the adventure with the regional side stories')
+parser.add_argument('--checkpoint-source', type=Path, help='Continue the full route from this earned Lv140 save')
+parser.add_argument('--audit-dir', type=Path, help='Keep an alternate checkpoint replay separate from standard evidence')
+parser.add_argument('--hunt-pace-trial', choices=HUNT_PACE_TRIALS, help='Keep using the selected hunt trial')
 replay = parser.add_mutually_exclusive_group()
 replay.add_argument('--ticket-source', type=Path, help='Replay the first ticket and train from this Lv140 save')
 replay.add_argument('--footprints-source', type=Path, help='Continue from a Lv142 station save through the two side quests')
@@ -39,16 +42,22 @@ work_name, earned_source = next(((name, source) for name, source in (
 ) if source), ('snez-fresh-route' + suffix, None))
 if earned_source and (options.after_revisits or options.draft_balance or options.checkpoint):
     parser.error('Choose one standard-balance checkpoint')
-if not options.checkpoint and not options.after_revisits and not earned_source:
+if bool(options.checkpoint_source) != bool(options.audit_dir):
+    parser.error('--checkpoint-source and --audit-dir must be supplied together')
+if options.audit_dir and (earned_source or options.after_revisits or options.draft_balance or options.checkpoint):
+    parser.error('Checkpoint audit runs the full route from the supplied save')
+if options.hunt_pace_trial and not options.audit_dir:
+    parser.error('--hunt-pace-trial requires an audit directory')
+if not (options.checkpoint or options.after_revisits or earned_source or options.checkpoint_source):
     command = [sys.executable, str(ROOT / 'test_nod_fresh_route.py')]
     if draft:
         command.append('--draft-balance')
     subprocess.run(command, stdout=subprocess.DEVNULL, check=True)
 
-work = ROOT / 'work' / work_name
+work = options.audit_dir or ROOT / 'work' / work_name
 work.mkdir(parents=True, exist_ok=True)
 source_file = ROOT/'evidence/nod-revisit-save.json' if options.after_revisits else ROOT / 'work' / ('nod-fresh-route' + suffix) / 'snezhnaya-save.json'
-source=(earned_source or source_file).read_bytes()
+source=(options.checkpoint_source or earned_source or source_file).read_bytes()
 start = validate_save(json.loads(source))
 original_items = {item['id'] for item in start['inventory']['items']}
 hub, road, cut = 'snezhnaya-hub', 'snezhnaya-field', 'white-pass-cut'
@@ -78,7 +87,7 @@ data = read(ROOT / 'content/story-graph.json')
 nodes = {n['id']: n for n in data['nodes']}
 exits = {id: n['exits'] for id, n in nodes.items()}
 edges = {(id, e['to']): e for id, route in exits.items() for e in route}
-lua, core = runtime(draft_balance=draft)
+lua, core = runtime(draft_balance=draft, hunt_pace_trial=options.hunt_pace_trial)
 state = core.restore(lua.table_from(start, recursive=True), 12)
 trail = TrailWalk(lua, core, state, edges, exits)
 advance = lua.eval('''function(C,s,n,input)
@@ -626,6 +635,12 @@ if draft:
     assert core.equippedWeapon(restored, 'traveler') == 'SW07'
 assert state.returns == 0
 
+if options.audit_dir:
+    resumed = validate_save(native(core.checkpoint(restored)))
+    assert all(resumed['story']['quests'][id] == record for id, record in start['story']['quests'].items()
+               if record['status'] == 'complete')
+    assert all(resumed.get(key) == finished.get(key) for key in ('progression', 'inventory', 'weapons', 'endgame'))
+
 check = TrailWalk(lua, core, restored, edges, exits)
 check.cross(end)
 if restored.active != 1:
@@ -649,5 +664,9 @@ if options.after_revisits:
             assert finished['story']['quests'][id]==record
     result['sourceSha256']=sha256(source.replace(b'\r\n',b'\n')).hexdigest()
     (ROOT/'evidence/snez-revisit-save.json').write_bytes((json.dumps(finished,ensure_ascii=False,sort_keys=True)+'\n').encode('utf8'))
-(ROOT / 'evidence' / f'snez-fresh-route{suffix}.json').write_text(
+if options.audit_dir:
+    result.update(profile=options.hunt_pace_trial or 'standard',
+                  saveSha256=sha256((work/'white-pass-save.json').read_bytes()).hexdigest())
+output = work/'snez-fresh-route.json' if options.audit_dir else ROOT/'evidence'/f'snez-fresh-route{suffix}.json'
+output.write_text(
     json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf8')

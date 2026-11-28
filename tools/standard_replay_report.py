@@ -193,11 +193,86 @@ def compare_stopover_replays(root):
     return output
 
 
+def compare_hunt_trial_replays(root):
+    """Check the save chain and join the two Lv100–200 replays to their shared prefix."""
+    def read(path):
+        return json.loads((root/path).read_bytes())
+
+    standard = read('evidence/standard-campaign-checkpoints.json')
+    trial = read('evidence/hunt-pace-trial-campaign-lua.json')
+    prefix = round(sum(b['replaySeconds'] for b in standard['pace']['bands'] if b['toLevel'] <= 100), 2)
+    graph_digest = sha256((root/'content/story-graph.json').read_bytes()).hexdigest()
+    assert graph_digest == standard['worldGraphSha256']
+    checks = {row['level']:row for row in standard['checkpoints']}
+    assert checks[100]['saveSha256'] == trial['regions']['natlan']['sourceSha256']
+    work = Path('work/hunt-pace-cap')
+    routes = {}
+    for profile, seed, early_seconds, seed_digest in (
+        ('standard', Path('work/nod-fresh-route/snezhnaya-save.json'),
+         trial['totals']['standardSeconds'], checks[140]['saveSha256']),
+        ('combined', Path('work/hunt-pace-trial/campaign/nod/snezhnaya-save.json'),
+         trial['totals']['trialSeconds'], trial['endSaveSha256']),
+    ):
+        white_dir, cap_dir = work/profile/'white-pass', work/profile/'cap'
+        white = read(white_dir/'snez-fresh-route.json')
+        cap = read(cap_dir/'pace.json')
+        white_raw = (root/white_dir/'white-pass-save.json').read_bytes()
+        cap_raw = (root/cap_dir/'lv200-save.json').read_bytes()
+        assert white['profile'] == cap['profile'] == profile
+        assert sha256((root/seed).read_bytes()).hexdigest() == seed_digest == white['sourceSha256']
+        assert sha256(white_raw).hexdigest() == white['saveSha256'] == cap['sourceSha256']
+        assert sha256(cap_raw).hexdigest() == cap['saveSha256']
+        if profile == 'standard':
+            for level, raw, path in (
+                (160, white_raw, 'work/snez-fresh-route/white-pass-save.json'),
+                (200, cap_raw, 'work/cap-fresh-route/lv200-save.json'),
+            ):
+                reference = (root/path).read_bytes()
+                assert sha256(reference).hexdigest() == checks[level]['saveSha256']
+                # Lua can enumerate save keys in a different order for the same state.
+                assert json.loads(raw) == json.loads(reference)
+        start, finish = read(seed), json.loads(cap_raw)
+        prior = {qid:record for qid,record in start['story']['quests'].items() if record['status']=='complete'}
+        reported = {qid:record for qid,record in finish['story']['quests'].items() if record['status']=='complete'}
+        assert all(reported[qid] == record for qid,record in prior.items())
+        assert finish['progression']['level'] == 200 and finish['progression']['xp'] == 0
+        white_seconds = white['route'][-1]['seconds']
+        cap_bands = [{'endLevel':level, 'seconds':round(seconds,2),
+                      'huntSeconds':round(hunt_seconds,2), 'huntKills':kills}
+                     for level, seconds, hunt_seconds, kills in _route_segments('cap', cap, 200)]
+        full_seconds = round(prefix + early_seconds + white_seconds + sum(b['seconds'] for b in cap_bands), 2)
+        routes[profile] = dict(lv100To140Seconds=early_seconds, lv140To160Seconds=white_seconds,
+                               lateBands=cap_bands, lv1To200Seconds=full_seconds, retainedQuests=len(prior),
+                               completedQuests=len(reported), partyWipes=white['partyWipes']+cap['partyWipes'],
+                               equippedItems=sum(row['owner']>0 for row in finish['inventory']['items']),
+                               capHunt=cap['cap'], savedProgression=finish['progression'],
+                               saveSha256={140:seed_digest, 160:white['saveSha256'], 200:cap['saveSha256']})
+    assert routes['standard']['lv1To200Seconds'] == standard['pace']['totals']['replaySeconds']
+    playable = root/'evidence/hunt-pace-cap-save.json'
+    save_bytes = (json.dumps(read(work/'combined/cap/lv200-save.json'), ensure_ascii=False, sort_keys=True)+'\n').encode('utf8')
+    playable.write_bytes(save_bytes)
+    report = dict(worldGraphSha256=graph_digest, commonLv100SaveSha256=checks[100]['saveSha256'],
+                  commonLv1To100Seconds=prefix, routes=routes,
+                  trialSecondsAdded=round(routes['combined']['lv1To200Seconds']-routes['standard']['lv1To200Seconds'], 2),
+                  playableSave=dict(path=playable.relative_to(root).as_posix(), sha256=sha256(save_bytes).hexdigest()),
+                  clock='Lua time to the first Lv200 milestone; post-cap hunt tracked separately.')
+    output = root/'evidence/hunt-pace-cap-lua.json'
+    output.write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf8')
+    return output
+
+
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--through', type=int, choices=[row[2] for row in CHECKPOINTS], default=200)
-    parser.add_argument('--compare-stopover', action='store_true')
+    comparisons = parser.add_mutually_exclusive_group()
+    comparisons.add_argument('--compare-stopover', action='store_true')
+    comparisons.add_argument('--compare-hunt-trial', action='store_true')
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     command = f'python -m tools.standard_replay_report --through {args.through}'
-    print(compare_stopover_replays(root) if args.compare_stopover else record_standard_replay(root, command, args.through))
+    if args.compare_stopover:
+        print(compare_stopover_replays(root))
+    elif args.compare_hunt_trial:
+        print(compare_hunt_trial_replays(root))
+    else:
+        print(record_standard_replay(root, command, args.through))

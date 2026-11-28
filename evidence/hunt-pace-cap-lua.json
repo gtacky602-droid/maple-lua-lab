@@ -1,0 +1,111 @@
+{
+  "worldGraphSha256": "62a94834362247be8e6b31a908f1510ab3fd09fa3b763a614c32e2fc7a53ceb6",
+  "commonLv100SaveSha256": "490d58c7df67c437f145a362412dda7f589901450b49296ccf2889859de3a34e",
+  "commonLv1To100Seconds": 11889.45,
+  "routes": {
+    "standard": {
+      "lv100To140Seconds": 7706.58,
+      "lv140To160Seconds": 14482.62,
+      "lateBands": [
+        {
+          "endLevel": 180,
+          "seconds": 27739.0,
+          "huntSeconds": 26526.0,
+          "huntKills": 28451
+        },
+        {
+          "endLevel": 200,
+          "seconds": 39036.67,
+          "huntSeconds": 36812.99,
+          "huntKills": 39574
+        }
+      ],
+      "lv1To200Seconds": 100854.32,
+      "retainedQuests": 43,
+      "completedQuests": 56,
+      "partyWipes": 0,
+      "equippedItems": 10,
+      "capHunt": {
+        "node": "dawn-crystal-field",
+        "kills": 72,
+        "extraExp": 21338352,
+        "seconds": 60.0,
+        "overflow": 39040345,
+        "restored": true
+      },
+      "savedProgression": {
+        "overflowXp": 39040345,
+        "baseXp": 11501375575,
+        "curve": "maplesea-reference-v02",
+        "curveAdjustment": 0,
+        "xp": 0,
+        "total": 11501375575,
+        "killXp": 11072287989,
+        "level": 200,
+        "lastKills": 114976,
+        "questXp": 429087586,
+        "questRewarded": false
+      },
+      "saveSha256": {
+        "140": "c272ccb5f631b059c85f4f14232cf5ea15c07d666a68d66de1ffcc077943c5d4",
+        "160": "9c9c59ea6bcd07acdf5e8c8d4f80a0193febf04175e5b4f2146dcdbe8acc7055",
+        "200": "e785559b487ee8d18ca2904108e48db9c4fc5d0cc8728471c10d181588223f59"
+      }
+    },
+    "combined": {
+      "lv100To140Seconds": 10072.73,
+      "lv140To160Seconds": 14464.27,
+      "lateBands": [
+        {
+          "endLevel": 180,
+          "seconds": 27651.57,
+          "huntSeconds": 26481.29,
+          "huntKills": 28531
+        },
+        {
+          "endLevel": 200,
+          "seconds": 39047.88,
+          "huntSeconds": 36861.34,
+          "huntKills": 39645
+        }
+      ],
+      "lv1To200Seconds": 103125.9,
+      "retainedQuests": 43,
+      "completedQuests": 56,
+      "partyWipes": 0,
+      "equippedItems": 10,
+      "capHunt": {
+        "node": "dawn-crystal-field",
+        "kills": 72,
+        "extraExp": 21338352,
+        "seconds": 60.0,
+        "overflow": 38391722,
+        "restored": true
+      },
+      "savedProgression": {
+        "baseXp": 11500726952,
+        "questRewarded": false,
+        "level": 200,
+        "xp": 0,
+        "overflowXp": 38391722,
+        "killXp": 11071639366,
+        "curve": "maplesea-reference-v02",
+        "total": 11500726952,
+        "lastKills": 114960,
+        "questXp": 429087586,
+        "curveAdjustment": 0
+      },
+      "saveSha256": {
+        "140": "b7f98a392ecc99904cc4394e387eb1f901a8d195f13615b02e8145c67eee07da",
+        "160": "007274c1a62730e9de175d18a4694da7c283633c2a8f82b0fcd969f59da32b3c",
+        "200": "45c48150989405ad310df64cc6610016d9f7d99e85c6a0223c199bac7aa2e7d5"
+      }
+    }
+  },
+  "trialSecondsAdded": 2271.58,
+  "playableSave": {
+    "path": "evidence/hunt-pace-cap-save.json",
+    "sha256": "029270bde506ce89aaf5bd9b74b3d66ba5fa0314c118c72c6e064200f7397dd5"
+  },
+  "clock": "Lua time to the first Lv200 milestone; post-cap hunt tracked separately."
+}
