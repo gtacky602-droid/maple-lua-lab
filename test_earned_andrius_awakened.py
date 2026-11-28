@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 from runtime import ROOT, native, runtime
-from test_earned_weekly_mechanics import (capture_scene, expert_rematch, read,
+from test_earned_weekly_mechanics import (capture_scene, earned_entry, expert_rematch, read, report_entry,
                                          restore_rematch_equipment, verify_repeat)
 
 
@@ -16,11 +16,13 @@ cues = {
 }
 
 
-def replay(source, output, save_rematch=False, weapon='SW06'):
+def replay(source, output, save_rematch=False, weapon='SW06', *, entry=False):
     engine = runtime()
     driver = engine[0].execute((ROOT / 'tools/earned_boss_driver.lua').read_text(encoding='utf-8'))
     spec = next(b for b in read('content/weekly-boss-spawns.json')['weeklyBosses'] if b['controller'] == 'andrius')
-    trip, slot, start, loadout, mode, record_key, prior = expert_rematch(source.resolve(), engine, spec, weapon=weapon)
+    opener=earned_entry if entry else expert_rematch
+    trip, slot, start, loadout, mode, record_key, prior = opener(
+        source.resolve(), engine, spec, **({} if entry else {'weapon':weapon}))
     state = trip.state
     before = state.progression.total, state.mora
     opening = False
@@ -72,11 +74,15 @@ def replay(source, output, save_rematch=False, weapon='SW06'):
         draws = profile['packed']['draws']
         assert sum(draw['kind'] == 'rect_runs' for draw in draws) >= 2
     reward = native(trip.frame().weeklyBoss.reward)
-    verify_repeat(trip, before, start, mode, record_key, prior)
     output.mkdir(parents=True, exist_ok=True)
+    if entry:
+        record=report_entry(trip, before, start, spec, mode, record_key, output)
+    else:
+        verify_repeat(trip, before, start, mode, record_key, prior)
+        record=dict(expertClears=[prior,prior+1])
     (output / 'andrius-frames.json').write_text(json.dumps(frames, ensure_ascii=False, separators=(',', ':')) + '\n', 'utf-8')
     proof = dict(controller='andrius', boss=spec['id'], sourceSha256=trip.source, loadout=loadout,
-                 hpLossDuringLateCasts=contacts, expertClears=[prior, prior + 1], **outcome)
+                 hpLossDuringLateCasts=contacts, **record, **outcome)
     if save_rematch:
         saved = restore_rematch_equipment(trip, start, loadout, 'mond-town')
         assert saved['endgame']['bosses'][spec['id']] == start['endgame']['bosses'][spec['id']]
@@ -86,6 +92,7 @@ def replay(source, output, save_rematch=False, weapon='SW06'):
         (output / 'complete.json').write_text(json.dumps(saved, ensure_ascii=False) + '\n', 'utf-8')
     (output / 'weekly-mechanics.json').write_text(json.dumps([proof], ensure_ascii=False, indent=2) + '\n', 'utf-8')
     print('Andrius', outcome['ticks'], 'ticks;', len(outcome['moves']), 'moves;', contacts)
+    return proof
 
 
 if __name__ == '__main__':

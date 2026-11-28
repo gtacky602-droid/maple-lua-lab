@@ -6,16 +6,16 @@ import json
 from pathlib import Path
 
 from runtime import runtime
-from test_earned_weekly_mechanics import (capture_scene, expert_rematch, read,
+from test_earned_weekly_mechanics import (capture_scene, earned_entry, expert_rematch, read, report_entry,
                                          restore_rematch_equipment, verify_repeat)
 
 
-def replay(source, output, take_cover, shadow_goal, *, weapon='SW06', next_save=None):
+def replay(source, output, take_cover, shadow_goal, *, weapon='SW06', next_save=None, entry=False):
     spec = next(b for b in read('content/weekly-boss-spawns.json')['weeklyBosses']
                 if b['controller'] == 'false_moon')
-    trip, slot, start, loadout, mode, key, prior = expert_rematch(
-        source.resolve(), runtime(), spec, weapon=weapon, trial_flower=next_save is not None,
-        keep_pending_loot=next_save is not None)
+    opener=earned_entry if entry else expert_rematch
+    trial={} if entry else dict(weapon=weapon, trial_flower=next_save is not None, keep_pending_loot=next_save is not None)
+    trip, slot, start, loadout, mode, key, prior = opener(source.resolve(), runtime(), spec, **trial)
     state, hero = trip.state, trip.actor
     before = state.progression.total, state.mora
     rift = spec['rift']
@@ -139,7 +139,11 @@ def replay(source, output, take_cover, shadow_goal, *, weapon='SW06', next_save=
         case = 'false-moon-full' if shadow_goal == 3 else 'false-moon-early'
         label = '擬影を3体倒して帰還' if shadow_goal == 3 else '擬影を1体倒して早期帰還'
     hp_at_clear = [actor.hp for actor in state.actors.values()]
-    verify_repeat(trip, before, start, mode, key, prior)
+    if entry:
+        record=report_entry(trip, before, start, spec, mode, key, output)
+    else:
+        verify_repeat(trip, before, start, mode, key, prior)
+        record=dict(expertClears=[prior,prior+1])
     checkpoint = None
     if next_save:
         assert not loadout['sold']
@@ -159,9 +163,9 @@ def replay(source, output, take_cover, shadow_goal, *, weapon='SW06', next_save=
     print(case, tick, ward, settlement, declined, 'exposure', exposure, flush=True)
     return dict(controller='false_moon', case=case, label=label, ticks=tick, sourceSha256=trip.source,
                 ward=ward, scenes=scenes, pulses=pulse_hits, settlement=settlement, missedRift=declined,
-                exposureTicks=exposure, exposureDamage=exposure_damage, expertClears=[prior, prior + 1],
+                exposureTicks=exposure, exposureDamage=exposure_damage,
                 reward=dict(xp=mode.xp,mora=mode.mora), trialLoadout=loadout,
-                survivingHp=hp_at_clear, checkpointSha256=checkpoint)
+                survivingHp=hp_at_clear, checkpointSha256=checkpoint, **record)
 
 
 if __name__ == '__main__':

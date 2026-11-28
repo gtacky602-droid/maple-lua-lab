@@ -5,15 +5,16 @@ import json
 from pathlib import Path
 
 from runtime import runtime
-from test_earned_weekly_mechanics import (capture_scene, expert_rematch, read,
+from test_earned_weekly_mechanics import (capture_scene, earned_entry, expert_rematch, read, report_entry,
                                          restore_rematch_equipment, verify_repeat)
 
 
-def replay(source, output, route, *, weapon='SW06', next_save=None):
+def replay(source, output, route, *, weapon='SW06', next_save=None, entry=False):
     engine = runtime()
     spec = next(b for b in read('content/weekly-boss-spawns.json')['weeklyBosses'] if b['controller'] == 'raiden')
-    trip, slot, start, loadout, mode, record_key, prior = expert_rematch(
-        source.resolve(), engine, spec, weapon=weapon, trial_flower=next_save is not None)
+    opener=earned_entry if entry else expert_rematch
+    trip, slot, start, loadout, mode, record_key, prior = opener(
+        source.resolve(), engine, spec, **({} if entry else dict(weapon=weapon,trial_flower=next_save is not None)))
     state, hero = trip.state, trip.actor
     before = state.progression.total, state.mora
     frames, stages, charges, first_slash = {}, [], [], {}
@@ -55,14 +56,23 @@ def replay(source, output, route, *, weapon='SW06', next_save=None):
                 offset = spec['objects']['flowerRadius'] + 25
                 goal += offset if goal < 480 else -offset
             attack = False
+        elif entry and first_slash and stage=='armored' and cast:
+            goal = 28 if cast.dir>0 else 932
+        jump = False
+        if entry and move=='WR12':
+            nearest = next((wave for wave in cast.waves.values() if abs(wave.drawX-hero.x)<102),None)
+            jump = nearest is not None and hero.ground
+            if nearest and abs(nearest.drawX-hero.x)<48 and (hero.cd.dodge or 0)<=0:
+                trip.act('dodge')
         dx, delta = target - hero.x, goal - hero.x
         steer = delta if abs(delta) > 8 else dx if attack and dx * hero.dir < 0 else 0
-        controls = trip.lua.table(left=steer < 0, right=steer > 0, attack=attack and abs(dx) <= 108 and dx * hero.dir >= 0)
+        controls = trip.lua.table(left=steer < 0, right=steer > 0, jump=jump,
+                                  attack=attack and abs(dx) <= 108 and dx * hero.dir >= 0)
         hp = hero.hp
         trip.tick(1, controls)
         if slot.waitUntil:
             break
-        assert state.returns == 0 and hero.hp > 0
+        assert state.returns == 0 and hero.hp > 0, (tick, stage, move, hero.x, hp, charge_flower, first_slash)
 
         cast = slot.cast
         if cast and cast.id == 'WR14':
@@ -111,7 +121,11 @@ def replay(source, output, route, *, weapon='SW06', next_save=None):
     reward = trip.frame().weeklyBoss.reward
     payout = dict(xp=reward.xp, mora=reward.mora, first=reward.first)
     party_hp = [actor.hp for actor in state.actors.values()]
-    verify_repeat(trip, before, start, mode, record_key, prior)
+    if entry:
+        record=report_entry(trip, before, start, spec, mode, record_key, output)
+    else:
+        verify_repeat(trip, before, start, mode, record_key, prior)
+        record=dict(expertClears=[prior,prior+1])
     key = 'raiden-' + route
     title = {'protected': '雷電・充填済みの保護域内', 'outside': '雷電・充填済みの保護域外',
              'empty': '雷電・未充填'}[route]
@@ -119,8 +133,7 @@ def replay(source, output, route, *, weapon='SW06', next_save=None):
     print(key, tick, first_slash, 'stages', [row['stage'] for row in stages], flush=True)
     proof = dict(controller='raiden', case=key, label=title, ticks=tick, sourceSha256=trip.source,
                  stages=stages, loadout=loadout, charges=charges, slash=first_slash,
-                 downFrames=defense_frames, reward=payout, expertClears=[prior, prior + 1],
-                 partyHp=party_hp, returns=0)
+                 downFrames=defense_frames, reward=payout, partyHp=party_hp, returns=0, **record)
     if next_save:
         saved = restore_rematch_equipment(trip, start, loadout, 'inazuma-town')
         assert saved['azhdahaPair'] == start['azhdahaPair']

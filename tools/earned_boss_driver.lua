@@ -150,7 +150,11 @@ return function(C,s,encounter,kind,budget,route,options)
    input=beidou(C,s,b,a,route=='bait')
   elseif options and options.followAzhdahaSafeLane and spec and spec.controller=='azhdaha' then
    local cue=C.azhdahaSafeLaneCue(cast)
-   if cue then input=walkTo(a,(cue.lane-.5)*spec.width/3)
+   if options.retreatFromAzhdahaRoar and cast and cast.id=='WZ09' then
+    local safe=cast.origin+(a.x<cast.origin and -316 or 316)
+    if safe<30 then safe=cast.origin+316 elseif safe>spec.width-30 then safe=cast.origin-316 end
+    input=walkTo(a,safe)
+   elseif cue then input=walkTo(a,(cue.lane-.5)*spec.width/3)
    elseif jump then C.action(s,'jump') end
   elseif jump then C.action(s,'jump') end
   if options and options.canAttack and not options.canAttack() then input.attack=false end
