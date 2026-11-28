@@ -312,6 +312,16 @@ ChromeのM地図では14場面×3設定が同画質のLuaフレームと画素�
 
 再生成はスメール到着時の `work/earned-inazuma-sumeru/sumeru-arrival.json` から `python -X utf8 tools/build_sumeru_cavern_scenes.py` を実行する。ラボを起動し、`node test_fontaine_field_scenes.mjs --sumeru-cavern` で通常の門から入り、M地図と同じ画質のLua描画を照合できる。
 
+枯蔓の洞・風蝕の砂洞・三環の祭場に計24場面を追加した。無相の草は蔓鞭、蔓球の滞空と着地、着地後に開く核、草弾の予告と3発目を表示する。風蝕ウェネトは潜り始めから再出現までを追い、地中にいる間は砂の印と残り時間のゲージを表示する。深罪の浸礼者は番号付きの落晶と三環を見比べられ、予告には元素を示す色と印が出る。
+
+ドレイクを報告済みのLv69から続け、無相の草にLv69、風蝕ウェネトにLv72、深罪の浸礼者にLv74で通常入場した。蔓球の着地後に核が開く144tick、出現予告が尽きたtickと実際の出現座標、三つの元素環の番号・元素をLuaで照合した。3件の討伐報告と再出現待ちを保存から復元した。 [Luaの進行と戦闘](../evidence/sumeru-desert-scenes-lua.json)
+
+M地図は24場面×3設定が同画質のLuaフレームと画素単位で一致した。ドット絵が見える23場面の16色版は標準から画角内の矩形数を69.7〜73.9%削減し、元PNGとの輪郭の重なりは90.1〜96.5%だった。ウェネトの潜行中は全画質で23矩形の予告を表示する。浸礼者の16色版では元素の番号と色が残り、体の細い装飾が簡略化される。 [M地図の照合](../evidence/sumeru-desert-scenes-browser.json)
+
+通常戦闘では矩形データを一括送信し、予告、核露出、風弾、三環を32色と16色で比較した。完走したChrome検査の12組は対応する画質のCanvasが一致し、gzip応答が22.0〜35.7%減った。ウェネトの最初の予告比較では一度画素差が出ており、その後の完走2回では再現しなかった。 [無相の草](../evidence/sumeru-desert-dendro-browser.json) · [風蝕ウェネト](../evidence/sumeru-desert-wenut-browser.json) · [深罪の浸礼者](../evidence/sumeru-desert-baptist-browser.json)
+
+再生成はドレイクを報告済みの `work/sumeru-cavern-scenes/aeonblight-complete.json` から `python -X utf8 tools/build_sumeru_desert_scenes.py` を実行する。ラボを起動し、`node test_fontaine_field_scenes.mjs --sumeru-desert` で地図の比較を再検査できる。
+
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
 ラボで「冒険の背景」の復号段階を選び、現在地のM地図から「この地点の背景を比較」を開くと、右側に選択中の段階が出る。左側の元PNGと比べながら、別の段階に切り替えられる。鯨の腹中と博士の裂け目の比較では、画質を保ったまま外側の会場に切り替えられる。

@@ -19,8 +19,8 @@ BOSS, ARENA, QUEST='boss-26130101','wenut-field-cavern','wenut-commission'
 EARLY=(*EARLIER,CANOPY,SKY,DRAKE,'dendro-hypostasis-commission','asimon-commission','sum-collei-guide')
 
 
-def save(trip,name):
-    (WORK/f'{name}.json').write_text(json.dumps(trip.snapshot(),ensure_ascii=False)+'\n',encoding='utf8')
+def save(trip,name, work=WORK):
+    (work/f'{name}.json').write_text(json.dumps(trip.snapshot(),ensure_ascii=False)+'\n',encoding='utf8')
 
 
 def kaveh(trip):
@@ -96,7 +96,7 @@ def lock(trip):
     return dict(level=trip.state.progression.level,needed=72)
 
 
-def fight(trip):
+def fight(trip,observe=None):
     slot,actor=trip.state.fieldSlots[BOSS],trip.actor
     state,boss=trip.state,slot.enemy
     assert boss.hp==1080
@@ -117,6 +117,8 @@ def fight(trip):
         resting=bool(cast and cast.tick>=cast.move.recover)
         if cast:
             m,t=cast.move,cast.tick
+            if observe:
+                observe(trip, m.id, t)
             if t==m.lock:
                 assert trip.frame().fieldBoss.move==m.id
                 pivot=cast.dest-cast.dir*120 if m.hidden else cast.origin+cast.dir*(242 if m.kind=='stream' else 184)
@@ -172,24 +174,24 @@ def fight(trip):
                 seconds=round(state.t-start,2),xp=state.progression.killXp-before[1],mora=state.mora-mora)
 
 
-def run(source):
-    WORK.mkdir(parents=True,exist_ok=True)
+def run(source, *, observe=None, work=WORK):
+    work.mkdir(parents=True,exist_ok=True)
     trip=SurveyJourney(source,runtime())
     assert trip.state.story.node==HUB and trip.state.progression.level==70 and not trip.state.inventory.sampleKit
     assert all(trip.state.story.quests[q].status=='complete' for q in EARLY)
     locks=[lock(trip)]
-    save(trip,'kaveh-ready')
+    save(trip,'kaveh-ready',work)
     workshop=kaveh(trip)
     locks.append(lock(trip))
-    save(trip,'nahida-ready')
+    save(trip,'nahida-ready',work)
     discoveries=nahida(trip)
     assert trip.state.progression.level==72
     trip.act('story_accept:'+QUEST)
     assert trip.state.story.quests[QUEST].status=='active'
-    save(trip,'wenut-ready')
+    save(trip,'wenut-ready',work)
     stops=trip.travel(ARENA)
     assert [step['id'] for step in stops]==[ENTRY,ARENA]
-    combat=fight(trip)
+    combat=fight(trip,observe)
     assert trip.state.story.quests[QUEST].count==1
     trip.travel(HUB)
     trip.report(QUEST)
@@ -199,7 +201,7 @@ def run(source):
     assert trip.snapshot()['fieldBosses'][BOSS]==cooldown
     assert trip.state.story.quests[QUEST].cycles==1 and trip.state.endgame.bosses[BOSS].clears==1
     assert all(trip.state.story.quests[q].status=='complete' for q in (*EARLY,KAVEH,NAHIDA,QUEST))
-    save(trip,'wenut-complete')
+    save(trip,'wenut-complete',work)
     return dict(sourceSha256=trip.source,gateChecks=locks,workshop=workshop,discoveries=discoveries,
                 combat=combat,report=trip.reports[-1],restoredCooldown=cooldown['waitTicks'],returns=trip.state.returns)
 

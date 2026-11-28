@@ -9,6 +9,11 @@ from runtime import native
 
 SCENE_DATA = ROOT / 'content/field-boss-scenes.json'
 PROFILES = ('legacy', 'h48c32', 'h32c16')
+PROJECTILES = {
+    'wolflord-field-ruins': ('golden-skull', '黄金首'),
+    'ruin-serpent-field-pit': ('drill-shell', '掘削弾'),
+    'wenut-field-cavern': ('wind-orb', '風弾'),
+}
 
 
 def draw_layer(trip, mode, profile):
@@ -50,8 +55,8 @@ class FieldBattleScenes:
             subjects = [*subjects, dict(id='boss-' + str(summon.id), name='半人前')]
         if node == 'maguu-field-dojo' and draws[indices[0]]['source'] == 'maguu-mask-source-v1.png':
             subjects = [dict(id='maguu-mask', name='押し出す仮面'), *subjects]
-        if node in ('wolflord-field-ruins', 'ruin-serpent-field-pit'):
-            key, label = ('golden-skull', '黄金首') if node == 'wolflord-field-ruins' else ('drill-shell', '掘削弾')
+        if node in PROJECTILES:
+            key, label = PROJECTILES[node]
             count = len(indices) - len(subjects)
             shots = [dict(id=f'{key}-{i}', name=f'{label} {i}' if count>1 else label)
                      for i in range(1, count+1)]

@@ -1,0 +1,676 @@
+{
+  "dendro": {
+    "sourceSha256": "7e44807c16444f7463ade0a642975ecef8ed5285b09e694c852b7d91d0096a9a",
+    "matrixGate": {
+      "lockedAt": 69,
+      "requires": 70
+    },
+    "progression": {
+      "levelBefore": 69,
+      "levelAfter": 70,
+      "report": {
+        "quest": "sum-collei-guide",
+        "xp": 220004,
+        "mora": 2100
+      }
+    },
+    "trials": {
+      "dendro-hypostasis": {
+        "levelAtEntry": 69,
+        "levelAfterKill": 69,
+        "moves": {
+          "FHD01": {
+            "lock": 48,
+            "points": [],
+            "hpAtLock": 384,
+            "hpAfterAttack": 384
+          },
+          "FHD02": {
+            "lock": 54,
+            "points": [
+              702.5
+            ],
+            "hpAtLock": 384,
+            "hpAfterAttack": 384
+          },
+          "FHD03": {
+            "lock": 48,
+            "points": [],
+            "hpAtLock": 384,
+            "hpAfterAttack": 384
+          }
+        },
+        "recoveryLabels": [
+          "FHD01",
+          "FHD02",
+          "FHD03"
+        ],
+        "coreWindowTicks": 144,
+        "bolts": [
+          1,
+          2,
+          3
+        ],
+        "airborne": true,
+        "cloaked": false,
+        "normalHitDuringCloak": false,
+        "counterHit": true,
+        "hpBefore": 384,
+        "hpAfter": 344,
+        "seconds": 20.1,
+        "xp": 53350,
+        "mora": 240,
+        "report": {
+          "quest": "dendro-hypostasis-commission",
+          "xp": 4000,
+          "mora": 300
+        },
+        "restoredCooldown": 3101
+      },
+      "asimon": {
+        "levelAtEntry": 70,
+        "levelAfterKill": 70,
+        "moves": {
+          "FMT01": {
+            "lock": 48,
+            "points": [],
+            "hpAtLock": 384,
+            "hpAfterAttack": 384
+          },
+          "FMT02": {
+            "lock": 48,
+            "points": [
+              621.48,
+              713.0,
+              804.52
+            ],
+            "hpAtLock": 384,
+            "hpAfterAttack": 384
+          },
+          "FMT03": {
+            "lock": 54,
+            "points": [
+              713.0
+            ],
+            "hpAtLock": 384,
+            "hpAfterAttack": 384
+          }
+        },
+        "recoveryLabels": [
+          "FMT01",
+          "FMT02",
+          "FMT03"
+        ],
+        "coreWindowTicks": null,
+        "bolts": [],
+        "airborne": false,
+        "cloaked": true,
+        "normalHitDuringCloak": true,
+        "counterHit": true,
+        "hpBefore": 384,
+        "hpAfter": 299,
+        "seconds": 32.23,
+        "xp": 61650,
+        "mora": 245,
+        "report": {
+          "quest": "asimon-commission",
+          "xp": 4200,
+          "mora": 310
+        },
+        "restoredCooldown": 3340
+      }
+    },
+    "returns": 0
+  },
+  "wenut": {
+    "sourceSha256": "b3d4cdfecdc18910b8db38578899ab5366f1ff38a2d6d5bef0f71eae5b1c819c",
+    "gateChecks": [
+      {
+        "level": 70,
+        "needed": 72
+      },
+      {
+        "level": 71,
+        "needed": 72
+      }
+    ],
+    "workshop": {
+      "levelBefore": 70,
+      "levelAfter": 71,
+      "wrongSeatRejected": true,
+      "restoredLayout": {
+        "shelf": "wall",
+        "window": "inward",
+        "seat": "aisle"
+      },
+      "report": {
+        "quest": "sum-kaveh-model",
+        "xp": 293808,
+        "mora": 2450
+      }
+    },
+    "discoveries": {
+      "levelBefore": 71,
+      "levelAfter": 72,
+      "dewElevation": 394,
+      "restoredPostedMap": {
+        "sky": "canopy",
+        "dew": "gleam",
+        "leaf": "panel"
+      },
+      "report": {
+        "quest": "sum-nahida-map",
+        "xp": 386920,
+        "mora": 2600
+      }
+    },
+    "combat": {
+      "levelAtEntry": 72,
+      "levelAfterKill": 72,
+      "moves": {
+        "FWN01": {
+          "lock": 48,
+          "position": null,
+          "hpAtLock": 384,
+          "hpAfterAttack": 384
+        },
+        "FWN02": {
+          "lock": 54,
+          "position": null,
+          "hpAtLock": 384,
+          "hpAfterAttack": 384
+        },
+        "FWN03": {
+          "lock": 54,
+          "position": 755.0,
+          "hpAtLock": 384,
+          "hpAfterAttack": 384
+        }
+      },
+      "emergenceTimer": {
+        "54": 60,
+        "78": 36,
+        "98": 16,
+        "113": 1,
+        "114": 0
+      },
+      "orbs": [
+        1,
+        2
+      ],
+      "counterHit": true,
+      "hpBefore": 384,
+      "hpAfter": 362,
+      "seconds": 19.58,
+      "xp": 71200,
+      "mora": 250
+    },
+    "report": {
+      "quest": "wenut-commission",
+      "xp": 4400,
+      "mora": 320
+    },
+    "restoredCooldown": 3352,
+    "returns": 0
+  },
+  "baptist": {
+    "sourceSha256": "9120abdc840ca61df1d58f06505c1e7931fcd7074b57fe6ea2f6d5d1aa2ab5f3",
+    "gateChecks": [
+      {
+        "node": "sumeru-entry",
+        "target": "baptist-field-sanctuary",
+        "reason": "必要レベル 74"
+      }
+    ],
+    "visitors": {
+      "notes": [
+        349,
+        440,
+        392
+      ],
+      "objectives": 11,
+      "report": {
+        "quest": "sum-fungus-visitors",
+        "xp": 164740,
+        "mora": 2000
+      }
+    },
+    "wanderer": {
+      "objectives": 8,
+      "report": {
+        "quest": "sum-wanderer-observation",
+        "xp": 153247,
+        "mora": 1850
+      }
+    },
+    "surveys": {
+      "sum-mapped-north-quay": {
+        "objectives": 5,
+        "hub": "sumeru-hub",
+        "routes": [
+          {
+            "start": "sumeru-hub",
+            "destination": "sum-wp-28740",
+            "stops": [
+              {
+                "previewX": 1123,
+                "mode": "boat",
+                "id": "sum-wp-28740",
+                "hint": "大樹の広場と対岸を結ぶ渡し舟・移動に2.6秒",
+                "level": 63,
+                "name": "スメールの森林・大樹の対岸",
+                "approach": "現在地から右へ",
+                "label": "舟・寄港",
+                "region": "region-04",
+                "from": "sumeru-hub"
+              }
+            ]
+          },
+          {
+            "start": "sum-wp-28740",
+            "destination": "sum-wp-28741",
+            "stops": [
+              {
+                "previewX": 920,
+                "mode": "walk",
+                "id": "sum-wp-28741",
+                "level": 64,
+                "name": "スメールの森林・森林北の分岐",
+                "approach": "現在地から左へ",
+                "label": "徒歩",
+                "region": "region-04",
+                "from": "sum-wp-28740"
+              }
+            ]
+          },
+          {
+            "start": "sum-wp-28741",
+            "destination": "sum-wp-28701",
+            "stops": [
+              {
+                "previewX": 76,
+                "mode": "walk",
+                "id": "sum-wp-28701",
+                "level": 64,
+                "name": "スメールの森林・北の森の神像",
+                "approach": "現在地から左へ",
+                "label": "徒歩",
+                "region": "region-04",
+                "from": "sum-wp-28741"
+              }
+            ]
+          },
+          {
+            "start": "sum-wp-28701",
+            "destination": "sum-wp-69098",
+            "stops": [
+              {
+                "previewX": 734,
+                "mode": "walk",
+                "id": "sum-wp-69098",
+                "level": 67,
+                "name": "スメールの森林・バイダ港の船着き場",
+                "approach": "現在地から左へ",
+                "label": "徒歩",
+                "region": "region-04",
+                "from": "sum-wp-28701"
+              }
+            ]
+          },
+          {
+            "start": "sum-wp-69098",
+            "destination": "sumeru-hub",
+            "stops": [
+              {
+                "previewX": 76,
+                "mode": "walk",
+                "id": "sum-wp-28701",
+                "level": 64,
+                "name": "スメールの森林・北の森の神像",
+                "approach": "現在地から左へ",
+                "label": "徒歩",
+                "region": "region-04",
+                "from": "sum-wp-69098"
+              },
+              {
+                "previewX": 1392,
+                "mode": "walk",
+                "id": "sum-wp-28741",
+                "name": "スメールの森林・森林北の分岐",
+                "level": 64,
+                "label": "徒歩",
+                "region": "region-04",
+                "from": "sum-wp-28701"
+              },
+              {
+                "previewX": 953,
+                "mode": "walk",
+                "id": "sum-wp-28740",
+                "name": "スメールの森林・大樹の対岸",
+                "level": 63,
+                "label": "徒歩",
+                "region": "region-04",
+                "from": "sum-wp-28741"
+              },
+              {
+                "previewX": 1342,
+                "mode": "boat",
+                "id": "sumeru-hub",
+                "hint": "大樹の広場と対岸を結ぶ渡し舟・移動に2.6秒",
+                "name": "スメール・樹陰の広場",
+                "level": 60,
+                "label": "舟・寄港",
+                "region": "region-04",
+                "from": "sum-wp-28740"
+              }
+            ]
+          }
+        ]
+      },
+      "sum-mapped-twin-shaft": {
+        "objectives": 6,
+        "hub": "sumeru-hub",
+        "routes": [
+          {
+            "start": "sumeru-hub",
+            "destination": "sum-wp-32451",
+            "stops": [
+              {
+                "previewX": 1123,
+                "mode": "boat",
+                "id": "sum-wp-28740",
+                "hint": "大樹の広場と対岸を結ぶ渡し舟・移動に2.6秒",
+                "level": 63,
+                "name": "スメールの森林・大樹の対岸",
+                "approach": "入口のそばにいます",
+                "label": "舟・寄港",
+                "region": "region-04",
+                "from": "sumeru-hub"
+              },
+              {
+                "previewX": 76,
+                "mode": "walk",
+                "id": "sum-wp-28743",
+                "name": "スメールの森林・西の湖の東岸",
+                "level": 66,
+                "label": "徒歩",
+                "region": "region-04",
+                "from": "sum-wp-28740"
+              },
+              {
+                "previewX": 76,
+                "mode": "walk",
+                "id": "sum-wp-28708",
+                "name": "スメールの森林・古木の西の坂",
+                "level": 63,
+                "label": "徒歩",
+                "region": "region-04",
+                "from": "sum-wp-28743"
+              },
+              {
+                "previewX": 76,
+                "mode": "walk",
+                "id": "sum-wp-32451",
+                "name": "失われた苗畑・枯れた根元の神像",
+                "level": 68,
+                "label": "徒歩",
+                "region": "region-04",
+                "from": "sum-wp-28708"
+              }
+            ]
+          },
+          {
+            "start": "sum-wp-32451",
+            "destination": "sum-wp-32452",
+            "stops": [
+              {
+                "previewX": 973,
+                "mode": "lift",
+                "id": "sum-wp-32452",
+                "hint": "苗畑浅層の昇降機・移動に1.8秒",
+                "level": 70,
+                "name": "失われた苗畑・苗畑の浅層回廊",
+                "approach": "現在地から左へ",
+                "label": "昇降機",
+                "region": "region-04",
+                "from": "sum-wp-32451"
+              }
+            ]
+          },
+          {
+            "start": "sum-wp-32452",
+            "destination": "sum-wp-28709",
+            "stops": [
+              {
+                "previewX": 1412,
+                "mode": "lift",
+                "id": "sum-wp-28709",
+                "hint": "苗畑深層の昇降機・移動に1.8秒",
+                "level": 72,
+                "name": "失われた苗畑・苗畑の深層の根室",
+                "approach": "現在地から右へ",
+                "label": "昇降機",
+                "region": "region-04",
+                "from": "sum-wp-32452"
+              }
+            ]
+          },
+          {
+            "start": "sum-wp-28709",
+            "destination": "sum-wp-32452",
+            "stops": [
+              {
+                "previewX": 76,
+                "mode": "lift",
+                "id": "sum-wp-32452",
+                "hint": "苗畑深層の昇降機・移動に1.8秒",
+                "level": 70,
+                "name": "失われた苗畑・苗畑の浅層回廊",
+                "approach": "現在地から左へ",
+                "label": "昇降機",
+                "region": "region-04",
+                "from": "sum-wp-28709"
+              }
+            ]
+          },
+          {
+            "start": "sum-wp-32452",
+            "destination": "sum-wp-32451",
+            "stops": [
+              {
+                "previewX": 76,
+                "mode": "lift",
+                "id": "sum-wp-32451",
+                "hint": "苗畑浅層の昇降機・移動に1.8秒",
+                "level": 68,
+                "name": "失われた苗畑・枯れた根元の神像",
+                "approach": "現在地から左へ",
+                "label": "昇降機",
+                "region": "region-04",
+                "from": "sum-wp-32452"
+              }
+            ]
+          },
+          {
+            "start": "sum-wp-32451",
+            "destination": "sumeru-hub",
+            "stops": [
+              {
+                "previewX": 1422,
+                "mode": "walk",
+                "id": "sum-wp-28708",
+                "level": 63,
+                "name": "スメールの森林・古木の西の坂",
+                "approach": "現在地から右へ",
+                "label": "徒歩",
+                "region": "region-04",
+                "from": "sum-wp-32451"
+              },
+              {
+                "previewX": 1392,
+                "mode": "walk",
+                "id": "sum-wp-28743",
+                "name": "スメールの森林・西の湖の東岸",
+                "level": 66,
+                "label": "徒歩",
+                "region": "region-04",
+                "from": "sum-wp-28708"
+              },
+              {
+                "previewX": 1342,
+                "mode": "walk",
+                "id": "sum-wp-28740",
+                "name": "スメールの森林・大樹の対岸",
+                "level": 63,
+                "label": "徒歩",
+                "region": "region-04",
+                "from": "sum-wp-28743"
+              },
+              {
+                "previewX": 1342,
+                "mode": "boat",
+                "id": "sumeru-hub",
+                "hint": "大樹の広場と対岸を結ぶ渡し舟・移動に2.6秒",
+                "name": "スメール・樹陰の広場",
+                "level": 60,
+                "label": "舟・寄港",
+                "region": "region-04",
+                "from": "sum-wp-28740"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reports": [
+      {
+        "quest": "sum-fungus-visitors",
+        "xp": 164740,
+        "mora": 2000
+      },
+      {
+        "quest": "sum-wanderer-observation",
+        "xp": 153247,
+        "mora": 1850
+      },
+      {
+        "quest": "sum-mapped-north-quay",
+        "xp": 46200,
+        "mora": 5700
+      },
+      {
+        "quest": "sum-mapped-twin-shaft",
+        "xp": 56400,
+        "mora": 6500
+      },
+      {
+        "quest": "baptist-commission",
+        "xp": 4600,
+        "mora": 330
+      }
+    ],
+    "hunts": [
+      {
+        "kills": 156,
+        "xp": 178932,
+        "seconds": 74.67
+      },
+      {
+        "kills": 47,
+        "xp": 53794,
+        "seconds": 22.8
+      }
+    ],
+    "battle": {
+      "moves": {
+        "FIB01": {
+          "lock": 42,
+          "order": [
+            [
+              "1",
+              456.15999999999997,
+              390.4
+            ],
+            [
+              "2",
+              481.15999999999997,
+              390.4
+            ]
+          ]
+        },
+        "FIB02": {
+          "lock": 48,
+          "order": [
+            [
+              "1",
+              462.5,
+              375
+            ],
+            [
+              "2",
+              370.98,
+              375
+            ],
+            [
+              "3",
+              279.46000000000004,
+              375
+            ]
+          ]
+        },
+        "FIB03": {
+          "lock": 60,
+          "order": [
+            [
+              "1",
+              268.0,
+              375
+            ],
+            [
+              "2",
+              400.0,
+              375
+            ],
+            [
+              "3",
+              532.0,
+              375
+            ]
+          ]
+        }
+      },
+      "bolts": [
+        1,
+        2
+      ],
+      "recoveries": [
+        "FIB01",
+        "FIB02",
+        "FIB03"
+      ],
+      "counterHit": true,
+      "hpBefore": 384,
+      "hpAfter": 352,
+      "seconds": 19.18,
+      "xp": 82300
+    },
+    "restoredCooldown": 3048,
+    "reportedCommissions": [
+      "maguu-commission",
+      "array-commission",
+      "thunder-commission",
+      "pyro-hypostasis-commission",
+      "hydro-hypostasis-commission",
+      "wolflord-commission",
+      "bathysmal-commission",
+      "jadeplume-commission",
+      "electro-regisvine-commission",
+      "aeonblight-commission",
+      "dendro-hypostasis-commission",
+      "asimon-commission",
+      "wenut-commission",
+      "baptist-commission"
+    ],
+    "returns": 0
+  }
+}

@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## 無相の草・風蝕ウェネト・深罪の浸礼者の戦闘をM地図で比較
+
+獲得済みのLv69から、無相の草をLv69、風蝕ウェネトをLv72、深罪の浸礼者をLv74で再走。蔓球の着地後に核が露出する144tick、予告と一致したウェネトの出現位置、三環の番号と元素を確認し、3件の討伐報告と再出現待ちを復元した。M地図の24場面×3設定をLuaの戦闘フレームと画素単位で照合。16色版はドット絵が見える23場面で画角内の矩形が69.7〜73.9%減り、潜行中は全画質で予告の23矩形を表示する。 [Lua](evidence/sumeru-desert-scenes-lua.json) · [M地図](evidence/sumeru-desert-scenes-browser.json)
+
 ## スメールの迅電樹と兆載永劫ドレイクをM地図で比較
 
 水辺の葉橋の報告からLv62で迅電樹へ、観測所の地図の報告からLv68で兆載永劫ドレイクへ入場。迅電樹の根元の核の破壊、ドレイクの胸部コアでの中断、両戦の討伐報告と再出現待ちを保存から確認した。M地図に各7場面を追加し、14場面×3設定でLua描画と画素が一致。16色版は画角内の矩形を69.4〜73.8%削減した。実戦の矩形一括送信も8組で画素が一致し、gzip応答が23.5〜36.8%減った。 [Lua](evidence/sumeru-cavern-scenes-lua.json) · [M地図](evidence/sumeru-cavern-scenes-browser.json) · [迅電樹の実戦](evidence/sumeru-cavern-regisvine-browser.json) · [ドレイクの実戦](evidence/sumeru-cavern-drake-browser.json)

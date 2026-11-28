@@ -21,8 +21,8 @@ BOSSES=(
 )
 
 
-def save(trip,name):
-    (WORK/f'{name}.json').write_text(json.dumps(trip.snapshot(),ensure_ascii=False)+'\n',encoding='utf8')
+def save(trip,name, work=WORK):
+    (work/f'{name}.json').write_text(json.dumps(trip.snapshot(),ensure_ascii=False)+'\n',encoding='utf8')
 
 
 def collei(trip):
@@ -48,7 +48,7 @@ def collei(trip):
     return dict(levelBefore=before,levelAfter=trip.state.progression.level,report=trip.reports[-1])
 
 
-def fight(trip,boss_id,expected):
+def fight(trip,boss_id,expected,observe=None):
     slot,actor=trip.state.fieldSlots[boss_id],trip.actor
     state,boss=trip.state,slot.enemy
     trip.approach(boss.x-104,480,'encounter approach')
@@ -71,6 +71,8 @@ def fight(trip,boss_id,expected):
         during_cloak=False
         if cast:
             m,t=cast.move,cast.tick
+            if observe:
+                observe(trip, m.id, t)
             if t==m.lock:
                 frame=trip.frame()
                 assert frame.fieldBoss.move==m.id
@@ -142,8 +144,8 @@ def fight(trip,boss_id,expected):
                 xp=state.progression.killXp-before[1],mora=state.mora-mora)
 
 
-def run(source):
-    WORK.mkdir(parents=True,exist_ok=True)
+def run(source, *, observe=None, work=WORK):
+    work.mkdir(parents=True,exist_ok=True)
     trip=SurveyJourney(source,runtime())
     history=(*EARLIER,CANOPY,SKY,DRAKE)
     assert trip.state.story.node==HUB and trip.state.progression.level==69 and not trip.state.inventory.sampleKit
@@ -158,15 +160,15 @@ def run(source):
     progression=None
     for index,(name,boss,arena,approach,expected) in enumerate(BOSSES):
         if index:
-            save(trip,'collei-ready')
+            save(trip,'collei-ready',work)
             progression=collei(trip)
             assert trip.state.progression.level==70
         quest=name+'-commission'
         trip.act('story_accept:'+quest)
         assert trip.state.story.quests[quest].status=='active'
-        save(trip,name+'-ready')
+        save(trip,name+'-ready',work)
         assert [step['id'] for step in trip.travel(arena)]==[approach,arena]
-        result=fight(trip,boss,expected)
+        result=fight(trip,boss,expected,observe if index==0 else None)
         assert trip.state.story.quests[quest].count==1
         trip.travel(HUB)
         trip.report(quest)
@@ -177,7 +179,7 @@ def run(source):
         assert trip.snapshot()['fieldBosses'][boss]==cooldown
         results[name]=dict(result,report=trip.reports[-1],restoredCooldown=cooldown['waitTicks'])
     assert all(trip.state.story.quests[q].status=='complete' for q in (*history,COLLEI))
-    save(trip,'asimon-complete')
+    save(trip,'asimon-complete',work)
     return dict(sourceSha256=trip.source,matrixGate=dict(lockedAt=69,requires=70),progression=progression,
                 trials=results,returns=trip.state.returns)
 

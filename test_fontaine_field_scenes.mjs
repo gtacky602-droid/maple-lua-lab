@@ -8,7 +8,7 @@ const read=async file=>JSON.parse(await fs.readFile(file,'utf8'));
 const base=process.env.LAB_URL||'http://127.0.0.1:8769/';
 const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-maguu-scenes',
  '--thunder-pyro':'thunder-pyro-scenes','--island-serpent':'island-serpent-scenes',
- '--sumeru-cavern':'sumeru-cavern-scenes'};
+ '--sumeru-cavern':'sumeru-cavern-scenes','--sumeru-desert':'sumeru-desert-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -43,7 +43,10 @@ const questHints={
  'wolflord-field-ruins':['wolflord-commission','黄金首は同じ向きに2発'],
  'ruin-serpent-field-pit':['ruin-serpent-commission','床の「出現」の印から離れ'],
  'electro-regisvine-field-cave':['electro-regisvine-commission','根元の核'],
- 'aeonblight-field-chamber':['aeonblight-commission','胸部コア']
+ 'aeonblight-field-chamber':['aeonblight-commission','胸部コア'],
+ 'dendro-hypostasis-field-den':['dendro-hypostasis-commission','核が地表に降り'],
+ 'wenut-field-cavern':['wenut-commission','砂の出現印'],
+ 'baptist-field-sanctuary':['baptist-commission','床に出る番号']
 };
 
 try{
@@ -105,7 +108,8 @@ try{
       Object.assign(comparison[profile],{spriteOverlapPercent:overlapPercent,meanRgbError});
      }else{
       assert.ok(await view.locator('#fidelityControls').isHidden());
-      assert.ok(scene.captions.some(cue=>cue.text==='出現'));
+      assert.ok(scene.captions.some(cue=>id==='wenut-field-cavern'
+       ?cue.color==='#302235'&&cue.w===32:cue.text==='出現'));
       assert.ok(!layer.png.some(draw=>draw.kind==='boss_sprite'));
      }
     }

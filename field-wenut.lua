@@ -1,5 +1,5 @@
 return function(C)
- local wenut={}
+ local wenut={packRectArt=true}
  local U=88
  local mint,white,sand='#8fffdc','#eaffd8','#e3b572'
  local function clamp(x,a,b) return math.max(a,math.min(x,b)) end

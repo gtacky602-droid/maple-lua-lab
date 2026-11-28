@@ -1,10 +1,14 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
+import {compareFieldRectTransfer} from './tools/browser_rect_transfer.mjs';
 import {captureNumberedFieldWarning,verifySumeruBossGuide} from './tools/browser_waypoint_test.mjs';
 
 const earned=process.argv.includes('--earned');
-const output=earned?'work/earned-sumeru-baptist':'evidence';
+const source=process.env.SUMERU_FIELD_SAVES||'work/earned-sumeru-baptist';
+const output=process.env.SUMERU_FIELD_OUTPUT||(earned?source:'evidence');
+const packedTrials={};
+await fs.mkdir(output,{recursive:true});
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1200,height:910}});
 const canvas=page.locator('#game'), prefix='baptist-field';
@@ -85,7 +89,7 @@ try{
  await page.goto(process.env.LAB_URL||'http://127.0.0.1:8769/');
  await page.waitForFunction(()=>window.lab?.frame);
  await page.evaluate(raw=>localStorage.setItem('maple-lua-lab.checkpoint.v1',raw),
-  await fs.readFile(earned?output+'/baptist-ready.json':'work/'+prefix+'-fixture.json','utf8'));
+  await fs.readFile(earned?source+'/baptist-ready.json':'work/'+prefix+'-fixture.json','utf8'));
  await page.locator('#loadProgress').click();
  await page.waitForFunction(q=>window.lab.frame.story.quests[q]?.status==='active'&&window.lab.frame.story.node==='sumeru-hub',quest);
  const route=earned?await verifySumeruBossGuide(page,arena,'sumeru-entry'):null;
@@ -116,8 +120,10 @@ try{
  assert.ok(original.draws.some(d=>d.source==='baptist-field-poses-source-v1.png'));
  assert.equal(original.boss,undefined);
  await canvas.screenshot({path:output+'/'+prefix+'-png.png'});
+ if(earned)packedTrials.warning=await compareFieldRectTransfer(page,'深罪の浸礼者 予告');
  await page.locator('#renderMode').selectOption('rect');
- await page.waitForFunction(()=>!window.lab.frame.draws.some(d=>d.source==='baptist-field-poses-source-v1.png'));
+ await page.locator('#packRectArt').uncheck();
+ await page.waitForFunction(()=>window.lab.frame.fieldBoss?.drawCount>100);
  const standard=await frame();
  await page.locator('#renderMode').selectOption('h32c16');
  await page.waitForFunction(n=>window.lab.frame.commands<n*.64,standard.commands);
@@ -156,6 +162,7 @@ try{
  });
  await page.waitForFunction(()=>window.lab.frame.paused);
  await canvas.screenshot({path:output+'/'+prefix+'-burst.png'});
+ if(earned)packedTrials.burst=await compareFieldRectTransfer(page,'深罪の浸礼者 三環');
  await pause(false);
  await page.waitForFunction(()=>window.baptistFieldResult,undefined,{timeout:140000});
  const play=await page.evaluate(()=>window.baptistFieldResult);
@@ -198,10 +205,12 @@ try{
  await page.setViewportSize({width:390,height:844});
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  assert.deepEqual(errors,[]);
- await fs.writeFile(earned?'evidence/earned-sumeru-baptist-browser.json':output+'/'+prefix+'-browser.json',JSON.stringify({
+ const defaultReport=earned?'evidence/earned-sumeru-baptist-browser.json':output+'/'+prefix+'-browser.json';
+ const resultPath=process.env.SUMERU_FIELD_OUTPUT?output+'/baptist-browser.json':defaultReport;
+ await fs.writeFile(resultPath,JSON.stringify({
   browser:'Chrome',play,fieldKill:{xp:killXp,mora:255},commissionReport:{xp:4600,mora:330},
   persistedCooldown:true,
-  ...(earned?{route,numberSamples,reloadedLevel:74,restoredCommissionCycles:1,restoredBossClears:1}:{}),
+  ...(earned?{route,numberSamples,reloadedLevel:74,restoredCommissionCycles:1,restoredBossClears:1,packedTrials}:{}),
   sameSceneCommands:{png:original.commands,standard:standard.commands,light:light.commands},elementSlots:original.fieldBoss.elementSlots,threeMarksAndActiveRing:true,viewport390:true,errors
  },null,2)+'\n');
  console.log('Baptist field Chrome route, all moves, clear, report, save passed');
