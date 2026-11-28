@@ -1,11 +1,13 @@
 """Compare the two-element Flugel relay and both responses to the wind orb."""
 
+import argparse
 import json
 from math import isclose
 
-from runtime import ROOT, runtime
+from runtime import ROOT, native, runtime
+from savegame import validate_save
 from test_coop_anemo import place, wait_cast
-from test_coop_oceanid_maguu import share
+from test_coop_oceanid_maguu import party, share
 from test_coop_sumeru_field import attack, hurt
 from test_earned_branch_quests import Journey, core as prior_core, lua as prior_lua
 from test_earned_snezhnaya_bosses import ENCOUNTERS, Trial
@@ -48,10 +50,10 @@ def lock_relay(room,states,step,side):
     return cast
 
 
-def natural(lua,core):
+def natural(lua,core,max_hp=6000000):
     room,states,step=share(core,CASE)
     slot,boss=room.fieldSlot,room.fieldSlot.enemy
-    assert boss.hp==boss.maxhp==6000000 and boss.ward==0
+    assert boss.hp==boss.maxhp==max_hp and boss.ward==0
     base=attack(lua,core,states[0],boss,atk=100)
     assert base>0 and boss.form=='idle'
     for state in states:
@@ -202,11 +204,61 @@ def earned(short):
 
 
 def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--standard',action='store_true',help='Check the normal 1,180-HP route')
+    args=parser.parse_args()
+    if args.standard:
+        lua,core=runtime()
+        result=natural(lua,core,1180)|interrupt(lua,core)|edge_rehearsal(core)|standard_route(lua,core)
+        (ROOT/'evidence/flugel-standard-lua.json').write_text(
+            json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        print(json.dumps(result,ensure_ascii=False))
+        return
     short=runtime(draft_field_moves=True)
     result=natural(*short)|interrupt(*short)|edge_rehearsal(short[1])|earned(short)
     (ROOT/'evidence/draft-flugel-moves-lua.json').write_text(
         json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print('Lua: Flugel relay, wind orb deadline, edge reposition, both routes and earned commission verified.')
+
+
+def standard_route(lua,core):
+    state=party(core,CASE,accepted=True)
+    core.enterStoryNode(state,SPEC.hub)
+    for x,node in ((1380,CASE[2]),(440,SPEC.arena)):
+        place(state,x)
+        core.action(state,'story_nearby_portal')
+        assert state.story.node==node
+    slot=state.fieldSlots[SPEC.id]
+    boss,hero=slot.enemy,state.actors[1]
+    place(state,boss.x-88)
+    assert (boss.level,boss.hp)==(144,1180)
+    moves=set()
+    start=state.t
+    for _ in range(140*60):
+        if boss.hp<=0:
+            break
+        c=slot.cast
+        if c:
+            moves.add(c.move.id)
+            if hero.ground and any(w[1]-23<=c.tick<=w[1]-16 for w in c.move.active.values()):
+                core.action(state,'jump')
+        dx=boss.x-hero.x
+        turn=abs(dx)>8 and dx*hero.dir<0
+        inputs=lua.table_from(dict(right=dx>82 or (turn and dx>0),
+            left=dx<-82 or (turn and dx<0),attack=abs(dx)<116 and not turn,jump=True))
+        core.step(state,1/60,inputs)
+        assert state.returns==0
+    assert boss.hp==0 and moves=={'FL01','FL02','FL03'}
+    assert state.story.quests[SPEC.quest].count==1
+    snap=validate_save(native(core.checkpoint(state)))
+    assert 0<snap['fieldBosses'][SPEC.id]['waitTicks']<=3600
+    restored=core.restore(lua.table_from(snap,recursive=True),12)
+    xp,mora=restored.progression.questXp,restored.mora
+    for _ in range(2):
+        core.action(restored,'story_report:'+SPEC.quest)
+    assert (restored.progression.questXp-xp,restored.mora-mora)==(10400,710)
+    return dict(level=144,maxHp=1180,oneRewardAndReport=True,
+                normalAttackSolo=dict(seconds=round(state.t-start,2),hp=hero.hp))
 
 
 if __name__=='__main__':

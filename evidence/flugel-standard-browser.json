@@ -1,0 +1,185 @@
+{
+  "inputSha256": "250f8c7a36e85b96d5a30db4336191dc61bbfad5dde8dd03cfe67ac4c71c95a9",
+  "level": 200,
+  "journeys": [
+    [
+      "snezhnaya-hub",
+      "snezhnaya-field",
+      "walk"
+    ],
+    [
+      "snezhnaya-field",
+      "flugel-tundra-basin",
+      "walk"
+    ],
+    [
+      "flugel-tundra-basin",
+      "snezhnaya-field",
+      "walk"
+    ],
+    [
+      "snezhnaya-field",
+      "snezhnaya-hub",
+      "walk"
+    ],
+    [
+      "snezhnaya-hub",
+      "snezhnaya-field",
+      "walk"
+    ],
+    [
+      "snezhnaya-field",
+      "flugel-tundra-basin",
+      "walk"
+    ],
+    [
+      "flugel-tundra-basin",
+      "snezhnaya-field",
+      "walk"
+    ],
+    [
+      "snezhnaya-field",
+      "snezhnaya-hub",
+      "walk"
+    ]
+  ],
+  "gear": {
+    "trialAttack": 7,
+    "finishAttack": 259,
+    "originalAttack": 74956
+  },
+  "scenery": {
+    "key": "flugelField",
+    "file": "flugel-field-background-v1.png",
+    "state": "ready"
+  },
+  "leap": {
+    "x": 849.5,
+    "airTicks": 36,
+    "heroDamage": 0
+  },
+  "natural": {
+    "elements": [
+      "electro",
+      "anemo"
+    ],
+    "thunderLane": {
+      "element": "electro",
+      "left": 858.3,
+      "damage": 25,
+      "active": false,
+      "right": 1060.7
+    },
+    "heroDamage": 0,
+    "counterDamage": 14,
+    "hpAfterReload": 1166
+  },
+  "interruption": {
+    "tick": 282,
+    "orbLayersSeen": [
+      2,
+      1
+    ],
+    "unchangedBodyHp": 1166,
+    "noIndividualRewards": true
+  },
+  "captures": {
+    "air": {
+      "label": "翼刃の跳び込み",
+      "tick": 106,
+      "form": "airborne",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 7893,
+          "packedDraws": 13,
+          "plainGzip": 149647,
+          "packedGzip": 99286,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 3526,
+          "packedDraws": 13,
+          "plainGzip": 76088,
+          "packedGzip": 55744,
+          "identicalPixels": true
+        }
+      }
+    },
+    "thunder": {
+      "label": "招雷・予告範囲の外へ",
+      "tick": 134,
+      "form": "thundercall",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 7660,
+          "packedDraws": 19,
+          "plainGzip": 150130,
+          "packedGzip": 97032,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 3313,
+          "packedDraws": 19,
+          "plainGzip": 68363,
+          "packedGzip": 54429,
+          "identicalPixels": true
+        }
+      }
+    },
+    "orb": {
+      "label": "使風・風球 2打 あと2.1秒",
+      "tick": 197,
+      "form": "gathering",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 12015,
+          "packedDraws": 26,
+          "plainGzip": 210790,
+          "packedGzip": 130426,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 5379,
+          "packedDraws": 26,
+          "plainGzip": 98280,
+          "packedGzip": 69670,
+          "identicalPixels": true
+        }
+      }
+    },
+    "sweep": {
+      "label": "使風・予告範囲の外へ",
+      "tick": 350,
+      "form": "gathering",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 11271,
+          "packedDraws": 21,
+          "plainGzip": 202928,
+          "packedGzip": 124904,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 5058,
+          "packedDraws": 21,
+          "plainGzip": 95213,
+          "packedGzip": 67263,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 43983,
+    "mora": 540
+  },
+  "reportReward": {
+    "xp": 10400,
+    "mora": 710
+  },
+  "fieldClears": 1,
+  "reported": 146,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}

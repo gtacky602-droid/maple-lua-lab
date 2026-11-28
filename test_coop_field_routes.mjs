@@ -157,7 +157,7 @@ const cases={
  flugel:{hub:'snezhnaya-hub',arena:'flugel-tundra-basin',approach:'snezhnaya-field',
   boss:'boss-26310501',quest:'flugel-commission',hp:1180,mora:540,xp:1466100,scene:'flugelField',
   asset:'flugel-field',pose:'poses',label:'wind-orbs',fixture:'flugel-field',report:[10400,710],stance:78,
-  evade:{FL01:[99,169],FL02:[129,203],FL03:[171,247,323,485]}},
+  evade:{FL01:[99,169],FL02:[119,193],FL03:[127,343]}},
  'drifting-snow':{hub:'snezhnaya-hub',arena:'drifting-snow-court',approach:'snezhnaya-field',
   boss:'boss-25135202',quest:'drifting-snow-commission',hp:1200,mora:560,xp:1868400,scene:'driftingSnowField',
   asset:'drifting-snow-field',pose:'poses',label:'ice-coffin',fixture:'drifting-snow-field',report:[10800,730],stance:76,
@@ -237,7 +237,8 @@ async function fight(page,side,key,config) {
   let caught=false,escaped=false,peerEscaped=false,peerStillBound=false,anchorBroken=false,healX,nextHeal=0;
   const anchorLayouts=new Set();
   let firstBoundTick=null,clearTick=null;
-  let vigilDown=false,lastRecord=-Infinity,lionReady=false,wardDown=false,orbsDown=false,lastLionFire=-Infinity;
+  let vigilDown=false,lastRecord=-Infinity,windInterrupted=false;
+  const relayElements=new Set();
   let guardReady=false,guardDown=false,chantSeen=false,paidHp=0,lastGuardFire=-Infinity;
   function hold(code,on) {
    if(on===held.has(code)) return;
@@ -272,7 +273,7 @@ async function fight(page,side,key,config) {
      ...(hasCocoon?{caught,escaped,peerStillBound,firstBoundTick,clearTick}:{}),
      ...(key==='moongecko'?{anchorLayouts:[...anchorLayouts],anchorLayers:[...anchorLayers],anchorBroken}:{}),
      ...(key==='vigil'?{starLayouts:[...starLayouts],vigilDown}:{}),
-     ...(key==='flugel'?{orbLayouts:[...orbLayouts],wardDown,orbsDown}:{}),
+     ...(key==='flugel'?{orbLayouts:[...orbLayouts],relayElements:[...relayElements],windInterrupted}:{}),
      ...(config.sharedGuard?{guardAmounts:[...guardAmounts],guardDown,chantSeen,paidHp}:{}),
      ...(wavebinder?{drinkLevels:[...drinkLevels],valiantLevels:[...valiantLevels],drinkDown,valiantAnchor,valiantDown}:{})};
     return;
@@ -581,16 +582,13 @@ async function fight(page,side,key,config) {
     if(b.move==='FV03'&&b.tick>=207&&f.active===2) window.lab.action('swap');
     if(b.form==='down'&&b.recoveryTicks>0&&!stars) vigilDown=true;
    }
+   const relayOrb=key==='flugel'&&b.flugel.orb;
    if(key==='flugel'){
-    if(b.move==='FL01'&&b.tick>=125) lionReady=true;
-    if(b.flugel.downReason==='ward'&&b.form==='down') wardDown=true;
-    if(b.flugel.downReason==='orbs'&&b.form==='down'&&!b.summons) orbsDown=true;
-    if(b.flugel.mode==='anemo'&&b.summons?.length===5){
-     const sprites=f.draws.filter(d=>d.source===art).slice(1);
-     if(sprites.length===5&&sprites.every((d,i)=>Math.abs(d.x+f.camera-b.summons[i].x)<.001)){
-      orbLayouts.add(b.summons.map(u=>u.id).join(','));
-      visual=true;
-     }
+    if(b.flugel.wave?.element) relayElements.add(b.flugel.wave.element);
+    if(b.flugel.interrupted&&b.recoveryTicks>0&&!relayOrb) windInterrupted=true;
+    if(relayOrb?.layers===2&&f.draws.some(d=>d.source===art&&Math.abs(d.x+f.camera-relayOrb.x)<.001)){
+     orbLayouts.add(relayOrb.x.toFixed(3));
+     visual=true;
     }
    }
    const guard=config.sharedGuard;
@@ -642,17 +640,18 @@ async function fight(page,side,key,config) {
    const preferred=b.bodies?.[side===-1?0:1];
    const other=b.bodies?.[side===-1?1:0];
    const device=config.breakable&&b.summon&&(!config.breakable.pips||b.cannonBounds);
-   const sharedSummon=(key==='duckle'||key==='nightmare'||key==='flugel')&&
+   const sharedSummon=(key==='duckle'||key==='nightmare')&&
      b.summons?.at(side===-1?0:-1);
    const plate=key==='battleship'&&b.coolingPlate;
    const star=key==='vigil'&&b.vigil?.stars?.filter(e=>e.layers>0).at(side===-1?0:-1);
-   const target=device||sharedSummon||rock||star||(plate?{x:(plate.left+plate.right)/2}:
+   const target=device||sharedSummon||rock||star||relayOrb||(plate?{x:(plate.left+plate.right)/2}:
     config.bodies?(preferred?.y<450?other:preferred)??b:b);
    const dx=target.x-a.x;
    let desired=target.x+side*(device?65:config.stance??104);
    if(hasCocoon&&!escaped) desired=b.x-(side===-1?82:caught?340:170);
    if(rock) desired=rock.x+Math.sign(rock.x-b.x)*65;
    if(star) desired=star.x-Math.sign(star.x-b.x)*45;
+   if(relayOrb) desired=relayOrb.x+Math.sign(relayOrb.x-b.x)*65;
    if(healing) desired=healX;
    const gravityTurn=config.gravityJump&&b.move==='FFG03'&&b.tick<188;
    if(gravityTurn&&side===1) desired=(b.gravity?.right??b.x+264)+26;
@@ -680,10 +679,6 @@ async function fight(page,side,key,config) {
    if(key==='vigil'&&f.active===2&&b.vigil?.monitor&&!b.vigil.recorded&&inReach&&a.lock<=0&&f.t-lastRecord>.8){
     const skill=b.vigil.monitor===1?'skill1':'skill2';
     if((a.cd[skill]??0)===0){window.lab.action(skill);lastRecord=f.t}
-   }
-   if(key==='flugel'&&lionReady&&(sharedSummon||b.flugel.ward>0&&!wardDown)&&inReach&&
-      a.ground&&!f.macro&&f.t-lastLionFire>3.2){
-    window.lab.action('slot1');lastLionFire=f.t;
    }
    if(guardAmount>0&&b.tick>=84&&inReach&&a.ground&&!f.macro&&f.t-lastGuardFire>3.2){
     window.lab.action('slot1');lastGuardFire=f.t;
@@ -731,7 +726,7 @@ async function fight(page,side,key,config) {
    const watchGecko=key==='moongecko'&&!anchorBroken&&(rock?b.tick<96:b.hp<650);
    const watchCocoon=hasCocoon&&!sharedSummon&&(!escaped||!peerEscaped);
    const watchVigil=key==='vigil'&&!vigilDown&&(!star||b.tick<226);
-   const watchLion=key==='flugel'&&!sharedSummon&&(!lionReady||!orbsDown&&b.hp<620);
+   const watchLion=key==='flugel'&&!windInterrupted&&(!relayOrb||b.tick<204);
    const watchGuard=guard&&(!guardReady||b.move===guard.move&&b.tick<84||!guardDown&&guardAmount===0&&b.hp<500);
    const watchWave=wave&&!valiantDown&&!(breakDrink&&b.tick>=160);
    hold('KeyJ',!watchWave&&!watchRelay&&!watchGravity&&!watchEmperor&&!watchPearl&&!watchSuanni&&!watchBreak&&!watchYumka&&!watchPapilla&&
@@ -896,7 +891,8 @@ async function run(key,config) {
  }
  if(key==='flugel'){
   assert.ok(a.orbLayouts.some(layout=>b.orbLayouts.includes(layout)),JSON.stringify(results));
-  assert.ok(results.every(result=>result.wardDown&&result.orbsDown),JSON.stringify(results));
+  assert.ok(results.every(result=>result.windInterrupted&&
+   result.relayElements.includes('electro')&&result.relayElements.includes('anemo')),JSON.stringify(results));
  }
  if(config.sharedGuard){
   assert.ok(a.guardAmounts.some(amount=>b.guardAmounts.includes(amount)),JSON.stringify(results));

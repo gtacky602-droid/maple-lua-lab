@@ -7,6 +7,7 @@ from test_coop_inazuma_flight import check_adoption
 from test_coop_local import lab
 from test_coop_oceanid_maguu import check_http, exp, finish, hits, share, SPECS
 from test_draft_fallen_vigil_moves import monitoring_and_emissions, interruptions
+from test_draft_flugel_moves import natural, interrupt, edge_rehearsal
 
 
 VIGIL = ('boss-24111101', 'dornman-camp', 'dornman-camp', 'fallen-vigil-commission')
@@ -112,7 +113,7 @@ def check_legacy_vigil(lua, core):
                 onlyRemainingWaveHits=True, departingBreakerDoesNotDuplicateRewards=True)
 
 
-def check_flugel(lua, core):
+def check_legacy_flugel(lua, core):
     room, states, step = share(core, FLUGEL)
     host, guest, observer, _ = states
     room.time, host.t, guest.t, observer.t = 210, 210, 3, 900
@@ -185,12 +186,13 @@ if __name__ == '__main__':
     legacy_lua, legacy_core = runtime(draft_balance=True, draft_field_boss_hp=False)
     result = {'vigil': {'lua': monitoring_and_emissions(lua, core) | interruptions(lua, core),
                         'legacyLua': check_legacy_vigil(legacy_lua, legacy_core)},
-              'flugel': {'lua': check_flugel(lua, core)}}
+              'flugel': {'lua': natural(lua, core, 1180) | interrupt(lua, core) | edge_rehearsal(core),
+                         'legacyLua': check_legacy_flugel(legacy_lua, legacy_core)}}
     del lua, core
     with lab() as url:
         result['vigil']['http'] = check_http(url, VIGIL, 'FV03', 60, 'vigil', 218, gate=970)
     with lab() as url:
-        result['flugel']['http'] = check_http(url, FLUGEL, 'FL03', 104, 'flugel', 110, gate=440)
+        result['flugel']['http'] = check_http(url, FLUGEL, 'FL03', 132, 'flugel', 216, gate=440)
     (ROOT/'evidence/coop-vigil-flugel-lua-http.json').write_text(
         json.dumps(result, indent=2)+'\n', encoding='utf8')
     print(json.dumps(result))

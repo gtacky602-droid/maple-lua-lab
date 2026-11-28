@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate Snezhnaya design declarations, not playable Lua behavior or balance.
 
---check-runtime-source checks the old JSON/Lua migration baseline; omit after migration.
+--check-runtime-source checks the live Flugel declarations and the remaining migration snapshots.
 All failures use explicit exceptions, including under python -O. Standard library only.
 """
 import argparse
@@ -284,6 +284,30 @@ def validate_source(data, bosses, moves, config=None, lua_sources=None):
         for bid, boss in bosses.items():
             require(bid in source, 'runtime missing ' + bid)
             fixed(source[bid], boss['preserve_source_fields'], 'runtime.' + bid)
+            if bid == 'boss-26310501':
+                current = source[bid]
+                require(current.get('attackPulse') is True and 'ward' not in current and 'orbs' not in current,
+                        'runtime.Flugel: the short relay uses direct orb contact')
+                declared = rows(current['moves'], 'runtime.Flugel.moves')
+                members(list(declared), boss['attacks'], 'runtime.Flugel.move IDs')
+                for mid, move in declared.items():
+                    design = moves[mid]
+                    fixed(move, {'lock': design['lock'], 'total': design['total'], 'recover': design['recovery'][0],
+                                 'active': [e['active'] for e in design['events']]}, 'runtime.' + mid)
+                fixed(declared['FL02'], {'air': target_air}, 'runtime.FL02')
+                counter = rows(data['counters'], 'counters')['wind_orb']
+                device = counter['device']
+                relay = moves['FL03']
+                fixed(declared['FL03'], {
+                    'kind': 'relay', 'deploy': counter['window'][0], 'orbClose': counter['window'][1],
+                    'orbLayers': counter['required_units'], 'orbOffset': device['center_u'],
+                    'orbHalfWidth': round(device['shape']['u'][1]-device['center_u'], 8),
+                    'orbHeight': device['shape']['z'][1], 'height': relay['events'][0]['shape']['z'][1],
+                    'waves': [{'near': e['shape']['u'][0], 'far': e['shape']['u'][1],
+                               'element': e['element'], 'damage': e['source_damage_comparison']}
+                              for e in relay['events']],
+                }, 'runtime.FL03')
+                continue
             for key, expected in contract[bid].items():
                 fields(source[bid], [key], 'runtime.' + bid)
                 actual = source[bid][key]
@@ -473,7 +497,7 @@ def self_test(data, catalog, config=None, lua_sources=None):
         [(mp('FL02', 'air', 'active', 0), data['attacks'][positions['FL02']]['air']['active'][0] + 1), (('migration', 'target_air_ticks', 'FL02'), 35)],
     ]
     for edits in positives:
-        validate(changed(data, edits), catalog, config, lua_sources)
+        validate(changed(data, edits), catalog)
     source_count = 0
     if config is not None:
         for bid, key, value in [('boss-25140101', 'life', {}), ('boss-25135202', 'saveFlags', [])]:
@@ -521,11 +545,11 @@ def main():
     print('PASS: cumulative design 49 encounters / 147 cards / 49 reference rows / 0 remaining')
     print('PASS: master IDs equal the 49-row reference' if reference_checked else 'SKIP: roster/master files absent; reference equality not checked')
     if config is not None:
-        print('PASS: selected old config snapshots, preserved fields, 12 source move IDs, air duration, damage values, and 4 Lua hook snapshots')
+        print('PASS: standard Flugel relay, preserved fields, remaining config snapshots, and 4 Lua hook snapshots')
         print('PASS: short coffin declarations match the manifest when present')
     if tests:
         print(f'PASS: {tests[0]} invalid design fixtures rejected / {tests[1]} valid boundary fixtures accepted / {tests[2]} invalid source fixtures rejected')
-    print('LIMIT: static declarations and old-source markers only; no Lua execution, visual/geometry/evasion tests, or 45-90 second timing measurement')
+    print('LIMIT: static declarations and source markers only; no Lua execution, visual/geometry/evasion tests, or 45-90 second timing measurement')
 
 
 if __name__ == '__main__':

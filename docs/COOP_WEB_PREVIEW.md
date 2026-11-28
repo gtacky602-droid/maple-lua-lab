@@ -614,14 +614,14 @@ Luaの4人試験で、霊主の二波と魘夢の主の漁手の攻撃を参加�
 
 守護者・堕天はドーンマンポートの入口拠点から入る風息山の石庭にいる。各監視で最初に有効だった炎・水・雷・氷を参加者全員で共有し、対応する星の色と攻撃元素に反映する。星は各2層。片方を壊すと対応する落光が止まり、両方を壊すと3秒間反撃できる。 [元素星が出た画面](../evidence/coop-vigil-elemental-stars.png)
 
-フリューゲルレーヴェはスネージナヤの凍った街道から入る古獣の氷原の西谷にいる。招雷中の「雷の守り」は8層。破壊すると技が中断され、3秒間ダウンしてから使風に移る。使風中は風の球5個の位置と残り層を共有し、3個を壊すと集束が中断される。 [風の球が出た画面](../evidence/coop-flugel-wind-orbs.png)
+フリューゲルレーヴェはスネージナヤの凍った街道から入る古獣の氷原の西谷にいる。招雷の雷刃の後に使風へ移り、低い風球一つと残り二打を共有する。二打当てると風の放出を止めて2.4秒間反撃できる。 [風球が出た画面](../evidence/coop-flugel-wind-orbs.png)
 
 | ボス | Lv | HP | 討伐参加者一人あたり | 依頼を報告した人 |
 | --- | ---: | ---: | ---: | ---: |
 | 守護者・堕天 | 18 | 700 | 1,250 EXP・155モラ | 1,400 EXP・220モラ |
 | 合成獣・フリューゲルレーヴェ | 144 | 1,180 | 1,466,100 EXP・540モラ | 10,400 EXP・710モラ |
 
-Luaの4人試験で、時刻の異なる参加者の攻撃から炎・水を順に記録した。星の出現前に始めた攻撃は層に影響せず、片方を壊した場合は残った星だけが放出した。HTTPの2人試験で退避後の再合流を確認した。堕天戦のChrome2画面では二つの炎の星を共有し、両方の破壊、個別の討伐報酬、受注者の依頼報告を確認した。 [Lua・HTTPの検証](../evidence/coop-vigil-flugel-lua-http.json) · [堕天のChrome試走](../evidence/coop-vigil-browser.json) · [フリューゲルのChrome試走](../evidence/coop-flugel-browser.json)
+Luaの4人試験で、時刻の異なる参加者の攻撃から炎・水を順に記録した。星の出現前に始めた攻撃は層に影響せず、片方を壊した場合は残った星だけが放出した。HTTPの2人試験で退避後の再合流を確認した。Chromeの2画面では、堕天の二つの炎の星、フリューゲルレーヴェの風球の位置と中断を共有し、両戦の討伐報酬と受注者の依頼報告を確認した。 [Lua・HTTPの検証](../evidence/coop-vigil-flugel-lua-http.json) · [堕天のChrome試走](../evidence/coop-vigil-browser.json) · [フリューゲルのChrome試走](../evidence/coop-flugel-browser.json)
 
 `python test_fallen_vigil_field.py` と `python test_flugel_field.py` でセーブを作り、`LAB_URL` を指定して `node test_coop_field_routes.mjs vigil flugel` を実行すると再現できる。現在の共闘は既存のラボ試作を使用する。 [堕天の後続設計](field-boss-v1/RADIANT_VIGIL_MOVESETS.md) · [フリューゲルの後続設計](field-boss-v1/SNEZHNAYA_QUARTET_MOVESETS.md)
 

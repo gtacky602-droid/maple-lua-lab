@@ -1,5 +1,5 @@
 return function(C)
- local lion={}
+ local lion={packRectArt=true}
  local U=88
  local mint,purple,pale,ink='#52e3c1','#dc76ff','#ebfff9','#25303d'
  local effective={cryo=true,pyro=true,dendro=true}
@@ -15,8 +15,8 @@ return function(C)
   b.wardDown,b.downReason=0,nil
  end
  function lion.spawn(b,s)
-  if s.draftMoves then b.mode,b.ward,b.downReason='electro',0,nil
-  else arm(b,s,0) end
+  if s.ward then arm(b,s,0)
+  else b.mode,b.ward,b.downReason='electro',0,nil end
   place(b,s,'idle','idle')
  end
  local function clear(state,c)
@@ -30,12 +30,12 @@ return function(C)
  function lion.cancel(b,s,state,c) clear(state,c);lion.spawn(b,s) end
  function lion.onDefeat(state,b,s,c) lion.cancel(b,s,state,c) end
  function lion.damageFactor(_,_,b,s)
-  if s.draftMoves then return 1 end
+  if not s.ward then return 1 end
   if b.form=='down' then return s.ward.downFactor end
   return b.mode=='electro' and b.ward>0 and s.ward.damageFactor or 1
  end
  function lion.onHit(cast,b,s,_,element,_,party)
-  if s.draftMoves then return end
+  if not s.ward then return end
   if b.mode~='electro' or b.ward<=0 or b.wardContacts[cast] or cast.reaction or
      not C.fieldCastStartedSince(party,b.fieldBoss,cast,b.wardOpenedAt) then return end
   b.wardContacts[cast]=true
@@ -43,7 +43,7 @@ return function(C)
   b.ward=math.max(0,b.ward-amount)
  end
  function lion.preempt(b,s,slot)
-  if s.draftMoves then return false end
+  if not s.ward then return false end
   if b.mode=='electro' and b.ward<=0 and not b.wardBroken then
    b.wardBroken=true;b.wardDown=s.ward.downTicks;b.downReason='ward'
    slot.cast=nil
@@ -85,9 +85,14 @@ return function(C)
   else c.left,c.right=c.origin-m.radius*U,c.origin+m.radius*U end
  end
  local function canLock(state,c)
+  local margin=10+.10*U
   for i,active in ipairs(c.move.active) do
    local lane=c.waves and c.waves[i] or c
-   if not C.fieldGroundRetreat(state,c.dir,lane.left,lane.right,active[1]-c.move.lock) then return false end
+   local edge=c.dir>0 and lane.right+margin or lane.left-margin
+   if edge<20 or edge>state.worldwidth-20 then return false end
+   local ticks=active[1]-c.move.lock
+   if not C.fieldGroundRetreat(state,c.dir,lane.left,lane.right,ticks) and
+      not C.fieldGroundRetreat(state,-c.dir,lane.left,lane.right,ticks) then return false end
   end
   return true
  end
@@ -169,9 +174,9 @@ return function(C)
   if t<=m.lock and a then c.dir=a.x<c.origin and -1 or 1;b.facing=c.dir end
   if t==m.lock then
    lock(s,c,a)
-   if s.draftMoves and not canLock(state,c) then
+   if not s.ward and not canLock(state,c) then
     c.reposition=clamp(c.origin-c.dir*.65*U,32,state.worldwidth-32)
-    c.left,c.right,c.waves=nil,nil,nil
+    c.left,c.right,c.waves,c.center=nil,nil,nil,nil
     place(b,s,'reposition','ready')
     return false
    end
@@ -227,11 +232,15 @@ return function(C)
   place(b,s,'idle','idle');return true
  end
  function lion.label(b,c,s)
-  if s.draftMoves then
+  if not s.ward then
    if b.form=='reposition' then return '位置を変えて再予告' end
-   if c and c.broken then return '風を中断・反撃の隙' end
-   if b.form=='recover' then return '反撃の隙' end
-   if c and c.relayOrb then return '使風・風球 あと'..c.relayOrb.layers..'打' end
+   if c and c.broken then
+    return '風を中断・反撃 あと'..string.format('%.1f',(c.move.total-c.move.recover-c.tick+c.broken)/60)..'秒'
+   end
+   if b.form=='recover' then return '反撃 あと'..string.format('%.1f',(c.move.total-c.tick)/60)..'秒' end
+   if c and c.relayOrb then
+    return '使風・風球 '..c.relayOrb.layers..'打 あと'..string.format('%.1f',(c.move.orbClose-c.tick)/60)..'秒'
+   end
    if b.form=='gathering' then return '使風・予告範囲の外へ' end
    if b.form=='thundercall' then return '招雷・予告範囲の外へ' end
    return
@@ -245,17 +254,26 @@ return function(C)
   return '使風・翼と刃の動きに注意'
  end
  function lion.frame(f,b,s,c)
-  if s.draftMoves then
-   f.draftMoves=true
+  if not s.ward then
+   f.draftMoves=s.draftMoves or nil
    f.flugel={mode=b.mode,interrupted=c and c.broken~=nil or false}
+   if c and c.center and c.tick<c.move.active[#c.move.active][2] then
+    f.landing={x=c.center,left=c.left,right=c.right}
+   end
    if c and c.relayOrb then
     local orb=c.relayOrb
     f.flugel.orb={x=orb.x,left=orb.x-orb.hitHalfWidth,right=orb.x+orb.hitHalfWidth,
-                  top=orb.hitTop,layers=orb.layers,maxLayers=c.move.orbLayers}
+                  top=orb.hitTop,layers=orb.layers,maxLayers=c.move.orbLayers,remainingTicks=c.move.orbClose-c.tick}
    end
    if c and c.waves and not c.broken then
     local i=c.tick<c.move.deploy and 1 or 2
-    if c.tick<c.move.active[i][2] then f.flugel.wave=c.waves[i] end
+    local wave,w=c.waves[i],c.move.active[i]
+    if c.tick<w[2] then
+     f.flugel.wave={left=wave.left,right=wave.right,damage=wave.damage,element=wave.element,active=c.tick>=w[1]}
+    end
+   end
+   if c and b.form=='recover' then
+    f.recoveryTicks=c.broken and c.move.total-c.move.recover-(c.tick-c.broken) or c.move.total-c.tick
    end
    return
   end
@@ -275,6 +293,9 @@ return function(C)
     if c.tick<w[2] then
      if c.move.kind~='gale' or c.tick>=w[1]-60 then
       lane(f,c.left-cam,c.right-cam,y,c.move.height*U,color,c.tick>=w[1])
+      if c.center and not s.ward then
+       f.draws[#f.draws+1]={kind='text',x=c.center-cam,y=y+20,text='着地・追撃',size=13,color=pale}
+      end
      end
      break
     end
@@ -289,6 +310,8 @@ return function(C)
     local glow=wave.element=='electro' and purple or mint
     rect(f,left,y-height,2,height,glow);rect(f,right-2,y-height,2,height,glow)
     lane(f,left,right,y,height,glow,c.tick>=window[1])
+    f.draws[#f.draws+1]={kind='text',x=(left+right)/2,y=y+20,
+                        text=wave.element=='electro' and '招雷' or '使風',size=13,color=pale}
    end
   end
   C.drawFlugelFieldArt(f,b.x-cam,b.y,b.pose,mode,profile,b.facing>0)
@@ -318,6 +341,7 @@ return function(C)
    for i=1,c.move.orbLayers do
     rect(f,orb.x-cam-18+(i-1)*18,orb.hitTop-9,16,2,i<=orb.layers and mint or '#525066')
    end
+   C.drawFieldTimer(f,orb.x-cam,orb.hitTop+2,c.move.orbClose-c.tick,c.move.orbClose-c.move.deploy,mint)
   end
   if c and c.absorbedFrom and c.tick<c.move.orbClose+18 then
    local progress=(c.tick-c.move.orbClose)/18

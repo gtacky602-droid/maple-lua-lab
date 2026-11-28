@@ -1723,28 +1723,6 @@
     "electro": 0.4,
     "anemo": 0.4
   },
-  "ward": {
-    "layers": 8,
-    "effectiveLayers": 2,
-    "damageFactor": 0.75,
-    "downTicks": 180,
-    "downFactor": 1.2
-  },
-  "orbs": {
-    "offsets": [
-      -2.5,
-      -1.25,
-      0,
-      1.25,
-      2.5
-    ],
-    "required": 3,
-    "layers": 2,
-    "elementalLayers": 2,
-    "hover": 18,
-    "bodyHover": 24,
-    "downTicks": 180
-  },
   "moves": [
     {
       "id": "FL01",
@@ -1780,77 +1758,65 @@
       "height": 0.75,
       "air": [
         88,
-        134
+        124
       ],
       "lift": 1.0,
       "active": [
         [
-          134,
-          148
+          124,
+          138
         ],
         [
-          208,
-          222
+          198,
+          212
         ]
       ],
-      "recover": 246,
-      "total": 322,
+      "recover": 236,
+      "total": 312,
       "damage": 24
     },
     {
       "id": "FL03",
-      "kind": "ritual",
-      "title": "招雷と使風",
+      "kind": "relay",
+      "title": "招雷・使風の連奏",
       "reach": 230,
-      "electro": {
-        "id": "FL03",
-        "kind": "thunder",
-        "title": "招雷・三度の雷刃波",
-        "reach": 230,
-        "lock": 60,
-        "radius": 2.4,
-        "height": 0.74,
-        "active": [
-          [
-            176,
-            190
-          ],
-          [
-            252,
-            266
-          ],
-          [
-            328,
-            342
-          ]
+      "lock": 60,
+      "height": 0.74,
+      "deploy": 192,
+      "orbClose": 324,
+      "orbOffset": 1.25,
+      "orbHalfWidth": 0.35,
+      "orbHeight": 0.8,
+      "orbLayers": 2,
+      "active": [
+        [
+          132,
+          146
         ],
-        "recover": 360,
-        "total": 438,
-        "damage": 25
-      },
-      "anemo": {
-        "id": "FL03",
-        "kind": "gale",
-        "title": "使風・風の球の集束",
-        "reach": 230,
-        "lock": 60,
-        "radius": 2.4,
-        "deploy": 104,
-        "absorbStart": 220,
-        "absorbEnd": 460,
-        "height": 0.74,
-        "active": [
-          [
-            490,
-            508
-          ]
-        ],
-        "recover": 528,
-        "total": 610,
-        "damage": 34
-      }
+        [
+          348,
+          366
+        ]
+      ],
+      "recover": 384,
+      "total": 528,
+      "waves": [
+        {
+          "near": 0.1,
+          "far": 2.4,
+          "element": "electro",
+          "damage": 25
+        },
+        {
+          "near": 0.1,
+          "far": 2.7,
+          "element": "anemo",
+          "damage": 34
+        }
+      ]
     }
-  ]
+  ],
+  "attackPulse": true
 },
 {
   "id": "boss-25135202",
