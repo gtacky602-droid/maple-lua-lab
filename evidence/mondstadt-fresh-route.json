@@ -65,42 +65,57 @@
     },
     {
       "id": "lv20",
-      "seconds": 579.32,
+      "seconds": 560.93,
       "level": 20,
-      "total": 20648,
+      "total": 20649,
       "questXp": 15482,
-      "killXp": 5166,
-      "kills": 533
+      "killXp": 5167,
+      "kills": 544
     },
     {
       "id": "liyue-harbor",
-      "seconds": 598.35,
+      "seconds": 579.95,
       "level": 20,
-      "total": 20800,
+      "total": 20789,
       "questXp": 15482,
-      "killXp": 5318,
-      "kills": 545
+      "killXp": 5307,
+      "kills": 554
     }
   ],
   "hunt": {
     "scene": "sites-hunt-7137",
     "expeditions": [
       {
-        "seconds": 158.5,
-        "kills": 161,
-        "xp": 1771
+        "seconds": 83.42,
+        "kills": 117,
+        "xp": 1287
       },
       {
-        "seconds": 254.55,
-        "kills": 301,
-        "xp": 3311
+        "seconds": 57.02,
+        "kills": 73,
+        "xp": 803
+      },
+      {
+        "seconds": 73.4,
+        "kills": 101,
+        "xp": 1111
+      },
+      {
+        "seconds": 92.0,
+        "kills": 131,
+        "xp": 1441
+      },
+      {
+        "seconds": 30.43,
+        "kills": 39,
+        "xp": 429
       }
     ],
-    "seconds": 413.05,
-    "kills": 462,
-    "xp": 5082,
-    "recoveryTrips": 1,
-    "gateToLv20Seconds": 440.38
+    "seconds": 336.27,
+    "kills": 461,
+    "xp": 5071,
+    "recoveryTrips": 4,
+    "gateToLv20Seconds": 422.0
   },
   "partyWipes": 0,
   "savedAndRestored": true,

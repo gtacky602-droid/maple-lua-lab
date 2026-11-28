@@ -1,95 +1,95 @@
 {
-  "sourceSha256": "0990e8bb71d5e3d2a7feffcd9373f9c72bcdb567c3cbbabfadac057df9468c90",
+  "sourceSha256": "f7bf2d3fb23b9541729bf848d6535da0f8a889497ce0006118d186f3807dee2f",
   "route": [
     {
       "id": "columbina-coast-detour",
       "seconds": 27.57,
       "level": 120,
-      "total": 114074039,
+      "total": 114006820,
       "questXp": 46587841,
-      "killXp": 67486198,
+      "killXp": 67418979,
       "kills": 15734
     },
     {
       "id": "nod-first-treasure",
       "seconds": 45.1,
       "level": 122,
-      "total": 123835084,
+      "total": 123767865,
       "questXp": 56321040,
-      "killXp": 67514044,
+      "killXp": 67446825,
       "kills": 15737
     },
     {
       "id": "nod-moon-crossroads",
       "seconds": 74.95,
       "level": 123,
-      "total": 137484942,
+      "total": 137417723,
       "questXp": 69933770,
-      "killXp": 67551172,
+      "killXp": 67483953,
       "kills": 15741
     },
     {
       "id": "nod-moon-vault-quest",
       "seconds": 95.38,
       "level": 128,
-      "total": 184228987,
+      "total": 184161768,
       "questXp": 116260125,
-      "killXp": 67968862,
+      "killXp": 67901643,
       "kills": 15742
     },
     {
       "id": "nod-treasure-appraisal",
       "seconds": 129.38,
       "level": 129,
-      "total": 188644904,
+      "total": 188577685,
       "questXp": 120642626,
-      "killXp": 68002278,
+      "killXp": 67935059,
       "kills": 15746
     },
     {
       "id": "nod-lantern-patrol",
       "seconds": 163.15,
       "level": 130,
-      "total": 198059204,
+      "total": 197991985,
       "questXp": 129973387,
-      "killXp": 68085817,
+      "killXp": 68018598,
       "kills": 15750
     },
     {
       "id": "lv133",
-      "seconds": 3827.78,
+      "seconds": 1051.08,
       "level": 133,
-      "total": 236720841,
+      "total": 236967236,
       "questXp": 129973387,
-      "killXp": 106747454,
-      "kills": 17969
+      "killXp": 106993849,
+      "kills": 17987
     },
     {
       "id": "lv136",
-      "seconds": 9333.45,
+      "seconds": 1957.52,
       "level": 136,
-      "total": 283821789,
+      "total": 283773540,
       "questXp": 129973387,
-      "killXp": 153848402,
-      "kills": 20207
+      "killXp": 153800153,
+      "kills": 20211
     },
     {
       "id": "lv140",
-      "seconds": 12297.43,
+      "seconds": 4927.43,
       "level": 140,
-      "total": 362048360,
+      "total": 362050957,
       "questXp": 129973387,
-      "killXp": 232074973,
-      "kills": 23284
+      "killXp": 232077570,
+      "kills": 23290
     },
     {
       "id": "snezhnaya-hub",
-      "seconds": 12304.03,
+      "seconds": 4934.03,
       "level": 140,
-      "total": 362301448,
+      "total": 362327053,
       "questXp": 129973387,
-      "killXp": 232328061,
-      "kills": 23295
+      "killXp": 232353666,
+      "kills": 23302
     }
   ],
   "completedQuests": [
@@ -103,24 +103,24 @@
   "hunts": [
     {
       "stage": "nod-north-spruce-shelves",
-      "sorties": 47,
-      "kills": 1982,
-      "xp": 34532386,
-      "seconds": 3451.52
+      "sorties": 11,
+      "kills": 2129,
+      "xp": 37093567,
+      "seconds": 802.63
     },
     {
       "stage": "nod-west-frost-slope",
-      "sorties": 70,
-      "kills": 2212,
-      "xp": 46553752,
-      "seconds": 5159.1
+      "sorties": 12,
+      "kills": 2152,
+      "xp": 45290992,
+      "seconds": 808.57
     },
     {
       "stage": "winter-frontier-switchback",
       "sorties": 38,
-      "kills": 2990,
-      "xp": 76014770,
-      "seconds": 2800.2
+      "kills": 2994,
+      "xp": 76116462,
+      "seconds": 2806.22
     }
   ],
   "pathBackFromWestHighland": [

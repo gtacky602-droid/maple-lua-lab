@@ -35,6 +35,7 @@ class Journey(TrailWalk):
         raw = (ROOT / 'work/cap-fresh-route-draft' / file).read_bytes()
         self.source = sha256(raw).hexdigest()
         self.itineraries, self.reports, self.battles, self.locks = [], [], [], []
+        self.seconds_before_restore = 0
         state = runtime_core.restore(self.lua.table_from(validate_save(json.loads(raw)), recursive=True), 12)
         super().__init__(self.lua, runtime_core, state, edges, exits)
         if select_traveler and state.active != 1:
@@ -53,8 +54,14 @@ class Journey(TrailWalk):
     def snapshot(self):
         return validate_save(native(self.core.checkpoint(self.state)))
 
+    @property
+    def elapsed_seconds(self):
+        return self.seconds_before_restore + self.state.t
+
     def restore(self):
+        elapsed = self.elapsed_seconds
         self.state = self.core.restore(self.lua.table_from(self.snapshot(), recursive=True), 12)
+        self.seconds_before_restore = elapsed - self.state.t
 
     def warp(self, hub):
         assert self.state.story.visited[hub]

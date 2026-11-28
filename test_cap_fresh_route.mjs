@@ -8,16 +8,19 @@ const graph=JSON.parse(await fs.readFile('content/story-graph.json','utf8'));
 const nodes=Object.fromEntries(graph.nodes.map(node=>[node.id,node]));
 const draft=process.env.DRAFT_BALANCE==='1';
 const earned=process.argv.includes('--earned');
-assert.ok(!earned||!draft);
+const stopover=process.argv.includes('--stopover');
+assert.ok(Number(earned)+Number(draft)+Number(stopover)<=1);
 const suffix=draft?'-draft':'';
-const output=earned?'work/earned-aurora-cap':'evidence';
-const file=earned?`${output}/lv200-save.json`:`work/cap-fresh-route${suffix}/lv200-save.json`;
+const output=stopover?'work/campaign-pace-cadence/stopover':earned?'work/earned-aurora-cap':'evidence';
+const file=earned||stopover?`${output}/lv200-save.json`:`work/cap-fresh-route${suffix}/lv200-save.json`;
 const bytes=await fs.readFile(file);
 const saved=JSON.parse(bytes);
 const sourceSha256=createHash('sha256').update(bytes).digest('hex');
-const proof=JSON.parse(await fs.readFile(earned?`${output}/lua.json`:`evidence/cap-fresh-route${suffix}.json`,'utf8'));
+const proofFile=stopover?`${output}/pace.json`:earned?`${output}/lua.json`:`evidence/cap-fresh-route${suffix}.json`;
+const proof=JSON.parse(await fs.readFile(proofFile,'utf8'));
 const growthQuests=earned?['growth-light-release','growth-branch-visit','growth-light-echo',
  'growth-seven-strike','growth-next-goal']:proof.growthQuests;
+const stopoverQuests=stopover?proof.stopover.restoredReports:[];
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1240,height:920}});
 const drive=waypointDriver(page,nodes,{walkTimeout:22000});
@@ -57,6 +60,7 @@ try{
  assert.match(await status.textContent(),/共通Lv 200 MAX.*上限後のEXP.*累計EXP/);
  await page.locator('#progressionMeter').waitFor({state:'hidden'});
  for(const id of growthQuests)assert.equal(start.story.quests[id].status,'complete');
+ for(const id of stopoverQuests)assert.equal(start.story.quests[id].status,'complete');
  if(earned){
   assert.ok(await status.evaluate(el=>el.getBoundingClientRect().right<=390&&el.scrollWidth<=el.clientWidth));
   await page.setViewportSize({width:1240,height:920});
@@ -108,6 +112,14 @@ try{
  assert.deepEqual(reloaded.inventory,last.inventory);
  assert.deepEqual(reloaded.weapons,last.weapons);
  assert.deepEqual(reloaded.story.quests,last.story.quests);
+ if(stopover){
+  for(const id of stopoverQuests){
+   assert.deepEqual(reloaded.story.quests[id],saved.story.quests[id],id);
+  }
+  const boss='original-rubble-sifter';
+  assert.ok(saved.endgame.bosses[boss].clears>0);
+  assert.deepEqual(reloaded.endgame.bosses[boss],saved.endgame.bosses[boss]);
+ }
  const equippedItems=reloaded.inventory.items.filter(item=>item.owner>0).length;
  const completedQuests=Object.values(reloaded.story.quests).filter(q=>q.status==='complete').length;
  if(earned){
@@ -123,7 +135,8 @@ try{
  await fs.writeFile(`${output}/cap-fresh-route-browser${suffix}.json`,JSON.stringify({
   sourceSha256,imported:start.progression,route,growthQuests,cap:restored,
   addedExp:delta,gameSaveReload:true,equippedItems,completedQuests,inventoryAndQuestsRestored:true,
-  ...(earned?{mobileLevelMeter:true,travelersAttack:proof.travelerAttack,companion:reloaded.companion}:{}),errors
+  ...(earned?{mobileLevelMeter:true,travelersAttack:proof.travelerAttack,companion:reloaded.companion}:{}),
+  ...(stopover?{stopoverQuests,clears:reloaded.endgame.bosses['original-rubble-sifter'].clears}:{}),errors
  },null,2)+'\n');
  console.log('Chrome passed the earned Lv200 save, all nine gates, post-cap EXP and reload.');
 }finally{

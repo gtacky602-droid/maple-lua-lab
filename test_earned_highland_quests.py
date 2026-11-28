@@ -117,7 +117,9 @@ def ochkanatlan(trip=None):
         assert gate['status'] == 'blocked' and gate['requiredLevel'] == 182
         low_proof = verify_reports(low, first) | {'requiredLevelForCourt': gate['requiredLevel']}
         trip = Journey('lv200-save.json')
-    trip = survey(trip, 200)
+    level = trip.state.progression.level
+    assert level >= 185
+    trip = survey(trip, level)
 
     trip.act('story_accept:' + second)
     trip.travel(court)

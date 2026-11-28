@@ -1,253 +1,247 @@
 {
-  "sourceSha256": "b77dd129a4ef335ad6733173c072a1e2ace96299a30e3469df7b4abc8167b9d9",
+  "sourceSha256": "7d57fe19f0334462cf02297f1c0db44a09becef928cd59a1b145901911b8b636",
   "route": [
     {
       "id": "inazuma-moving-lantern",
       "seconds": 38.58,
       "level": 42,
-      "total": 509836,
+      "total": 509154,
       "questXp": 379916,
-      "killXp": 129920,
-      "kills": 1233
+      "killXp": 129238,
+      "kills": 1236
     },
     {
       "id": "inazuma-torii-maze",
       "seconds": 115.43,
       "level": 45,
-      "total": 698597,
+      "total": 697915,
       "questXp": 566477,
-      "killXp": 132120,
-      "kills": 1243
+      "killXp": 131438,
+      "kills": 1246
     },
     {
       "id": "inazuma-lantern-contest",
       "seconds": 161.18,
       "level": 52,
-      "total": 1419285,
+      "total": 1418603,
       "questXp": 1285779,
-      "killXp": 133506,
-      "kills": 1250
+      "killXp": 132824,
+      "kills": 1253
     },
     {
       "id": "ayaka-join",
       "seconds": 183.03,
       "level": 52,
-      "total": 1463050,
+      "total": 1462368,
       "questXp": 1328114,
-      "killXp": 134936,
-      "kills": 1260
+      "killXp": 134254,
+      "kills": 1263
     },
     {
       "id": "ina-sayu-quiet-route",
       "seconds": 202.43,
       "level": 53,
-      "total": 1541691,
+      "total": 1541009,
       "questXp": 1406469,
-      "killXp": 135222,
-      "kills": 1262
+      "killXp": 134540,
+      "kills": 1265
     },
     {
       "id": "ina-walking-teahouse",
       "seconds": 220.48,
       "level": 54,
-      "total": 1686718,
+      "total": 1686036,
       "questXp": 1551496,
-      "killXp": 135222,
-      "kills": 1262
+      "killXp": 134540,
+      "kills": 1265
     },
     {
       "id": "sumeru-level-gate",
       "seconds": 225.55,
       "level": 54,
-      "total": 1686718,
+      "total": 1686036,
       "questXp": 1551496,
-      "killXp": 135222,
-      "kills": 1262
+      "killXp": 134540,
+      "kills": 1265
     },
     {
       "id": "lv56",
-      "seconds": 891.87,
+      "seconds": 677.68,
       "level": 56,
-      "total": 1942827,
+      "total": 1940483,
       "questXp": 1551496,
-      "killXp": 391331,
+      "killXp": 388987,
       "kills": 1728
     },
     {
       "id": "lv60",
-      "seconds": 2015.67,
+      "seconds": 1730.9,
       "level": 60,
-      "total": 2737543,
+      "total": 2734445,
       "questXp": 1551496,
-      "killXp": 1186047,
-      "kills": 2782
+      "killXp": 1182949,
+      "kills": 2781
     },
     {
       "id": "sumeru-hub",
-      "seconds": 2034.25,
+      "seconds": 1749.48,
       "level": 60,
-      "total": 2740285,
+      "total": 2738928,
       "questXp": 1551496,
-      "killXp": 1188789,
-      "kills": 2786
+      "killXp": 1187432,
+      "kills": 2788
     }
   ],
   "hunting": [
     {
       "stage": "inazuma-outer-shore",
-      "kills": 23,
-      "xp": 12742,
-      "seconds": 75.02
+      "kills": 37,
+      "xp": 20498,
+      "seconds": 36.07
     },
     {
       "stage": "inazuma-outer-shore",
-      "kills": 77,
-      "xp": 42658,
-      "seconds": 75.02
-    },
-    {
-      "stage": "inazuma-outer-shore",
-      "kills": 33,
-      "xp": 18282,
-      "seconds": 39.93
-    },
-    {
-      "stage": "inazuma-outer-shore",
-      "kills": 33,
-      "xp": 18282,
-      "seconds": 39.4
-    },
-    {
-      "stage": "inazuma-outer-shore",
-      "kills": 33,
-      "xp": 18282,
-      "seconds": 39.4
-    },
-    {
-      "stage": "inazuma-outer-shore",
-      "kills": 26,
-      "xp": 14404,
-      "seconds": 75.02
+      "kills": 53,
+      "xp": 29362,
+      "seconds": 48.8
     },
     {
       "stage": "inazuma-outer-shore",
       "kills": 49,
       "xp": 27146,
-      "seconds": 51.75
+      "seconds": 43.35
     },
     {
       "stage": "inazuma-outer-shore",
-      "kills": 70,
-      "xp": 38780,
-      "seconds": 75.02
+      "kills": 37,
+      "xp": 20498,
+      "seconds": 42.75
     },
     {
       "stage": "inazuma-outer-shore",
-      "kills": 38,
-      "xp": 21052,
-      "seconds": 75.02
+      "kills": 60,
+      "xp": 33240,
+      "seconds": 50.98
     },
     {
       "stage": "inazuma-outer-shore",
-      "kills": 55,
-      "xp": 30470,
-      "seconds": 54.52
+      "kills": 32,
+      "xp": 17728,
+      "seconds": 32.78
+    },
+    {
+      "stage": "inazuma-outer-shore",
+      "kills": 60,
+      "xp": 33240,
+      "seconds": 50.65
+    },
+    {
+      "stage": "inazuma-outer-shore",
+      "kills": 57,
+      "xp": 31578,
+      "seconds": 52.58
+    },
+    {
+      "stage": "inazuma-outer-shore",
+      "kills": 39,
+      "xp": 21606,
+      "seconds": 36.92
+    },
+    {
+      "stage": "sites-hunt-18667",
+      "kills": 62,
+      "xp": 46748,
+      "seconds": 64.38
     },
     {
       "stage": "sites-hunt-18667",
       "kills": 75,
       "xp": 56550,
+      "seconds": 66.27
+    },
+    {
+      "stage": "sites-hunt-18667",
+      "kills": 57,
+      "xp": 42978,
+      "seconds": 55.15
+    },
+    {
+      "stage": "sites-hunt-18667",
+      "kills": 73,
+      "xp": 55042,
+      "seconds": 70.53
+    },
+    {
+      "stage": "sites-hunt-18667",
+      "kills": 27,
+      "xp": 20358,
+      "seconds": 29.65
+    },
+    {
+      "stage": "sites-hunt-18667",
+      "kills": 46,
+      "xp": 34684,
+      "seconds": 44.27
+    },
+    {
+      "stage": "sites-hunt-18667",
+      "kills": 71,
+      "xp": 53534,
+      "seconds": 62.43
+    },
+    {
+      "stage": "sites-hunt-18667",
+      "kills": 82,
+      "xp": 61828,
       "seconds": 75.02
-    },
-    {
-      "stage": "sites-hunt-18667",
-      "kills": 54,
-      "xp": 40716,
-      "seconds": 56.98
-    },
-    {
-      "stage": "sites-hunt-18667",
-      "kills": 75,
-      "xp": 56550,
-      "seconds": 75.02
-    },
-    {
-      "stage": "sites-hunt-18667",
-      "kills": 58,
-      "xp": 43732,
-      "seconds": 56.33
-    },
-    {
-      "stage": "sites-hunt-18667",
-      "kills": 70,
-      "xp": 52780,
-      "seconds": 72.55
-    },
-    {
-      "stage": "sites-hunt-18667",
-      "kills": 80,
-      "xp": 60320,
-      "seconds": 75.02
-    },
-    {
-      "stage": "sites-hunt-18667",
-      "kills": 51,
-      "xp": 38454,
-      "seconds": 54.82
     },
     {
       "stage": "sites-hunt-18667",
       "kills": 61,
       "xp": 45994,
-      "seconds": 58.48
+      "seconds": 61.87
     },
     {
       "stage": "sites-hunt-18667",
-      "kills": 75,
-      "xp": 56550,
+      "kills": 81,
+      "xp": 61074,
       "seconds": 75.02
     },
     {
       "stage": "sites-hunt-18667",
-      "kills": 78,
-      "xp": 58812,
+      "kills": 44,
+      "xp": 33176,
+      "seconds": 39.63
+    },
+    {
+      "stage": "sites-hunt-18667",
+      "kills": 86,
+      "xp": 64844,
       "seconds": 75.02
     },
     {
       "stage": "sites-hunt-18667",
-      "kills": 68,
-      "xp": 51272,
+      "kills": 46,
+      "xp": 34684,
+      "seconds": 44.33
+    },
+    {
+      "stage": "sites-hunt-18667",
+      "kills": 77,
+      "xp": 58058,
       "seconds": 75.02
     },
     {
       "stage": "sites-hunt-18667",
-      "kills": 42,
-      "xp": 31668,
-      "seconds": 44.13
+      "kills": 79,
+      "xp": 59566,
+      "seconds": 71.35
     },
     {
       "stage": "sites-hunt-18667",
-      "kills": 47,
-      "xp": 35438,
-      "seconds": 50.78
-    },
-    {
-      "stage": "sites-hunt-18667",
-      "kills": 62,
-      "xp": 46748,
-      "seconds": 75.02
-    },
-    {
-      "stage": "sites-hunt-18667",
-      "kills": 62,
-      "xp": 46748,
-      "seconds": 63.25
-    },
-    {
-      "stage": "sites-hunt-18667",
-      "kills": 49,
-      "xp": 36946,
-      "seconds": 50.88
+      "kills": 11,
+      "xp": 8294,
+      "seconds": 12.67
     }
   ],
   "recoveryTrips": 0,

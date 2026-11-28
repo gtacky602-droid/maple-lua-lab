@@ -1,95 +1,95 @@
 {
-  "sourceSha256": "d148337cae6f3b950c115c0e2c32179585da6e449a41af3e0e858de2b8fe1c6f",
+  "sourceSha256": "c8fe4cff00361def527a4fad5d1bd6ed32777327cb52a6c3773a3dc6b658bbe6",
   "route": [
     {
       "id": "sumeru-leaf-crossing",
-      "seconds": 20.55,
+      "seconds": 19.33,
       "level": 62,
-      "total": 3179964,
+      "total": 3178375,
       "questXp": 1989345,
-      "killXp": 1190619,
-      "kills": 2786
+      "killXp": 1189030,
+      "kills": 2790
     },
     {
       "id": "sumeru-forest-levels",
-      "seconds": 53.92,
+      "seconds": 52.7,
       "level": 64,
-      "total": 3706221,
+      "total": 3704632,
       "questXp": 2515602,
-      "killXp": 1190619,
-      "kills": 2786
+      "killXp": 1189030,
+      "kills": 2790
     },
     {
       "id": "sumeru-observatory-map",
-      "seconds": 103.83,
+      "seconds": 102.62,
       "level": 68,
-      "total": 4741783,
+      "total": 4740194,
       "questXp": 3548767,
-      "killXp": 1193016,
-      "kills": 2790
+      "killXp": 1191427,
+      "kills": 2794
     },
     {
       "id": "sum-collei-guide",
-      "seconds": 125.17,
+      "seconds": 123.95,
       "level": 69,
-      "total": 4961787,
+      "total": 4960198,
       "questXp": 3768771,
-      "killXp": 1193016,
-      "kills": 2790
+      "killXp": 1191427,
+      "kills": 2794
     },
     {
       "id": "sum-wanderer-observation",
-      "seconds": 144.23,
+      "seconds": 143.02,
       "level": 69,
-      "total": 5115034,
+      "total": 5113445,
       "questXp": 3922018,
-      "killXp": 1193016,
-      "kills": 2790
+      "killXp": 1191427,
+      "kills": 2794
     },
     {
       "id": "sum-mapped-north-quay",
-      "seconds": 171.6,
+      "seconds": 170.38,
       "level": 69,
-      "total": 5161234,
+      "total": 5159645,
       "questXp": 3968218,
-      "killXp": 1193016,
-      "kills": 2790
+      "killXp": 1191427,
+      "kills": 2794
     },
     {
       "id": "lv74",
-      "seconds": 3480.72,
+      "seconds": 1844.27,
       "level": 74,
-      "total": 6756049,
+      "total": 6757786,
       "questXp": 3968218,
-      "killXp": 2787831,
-      "kills": 4179
+      "killXp": 2789568,
+      "kills": 4186
     },
     {
       "id": "lv79",
-      "seconds": 6566.97,
+      "seconds": 3839.18,
       "level": 79,
-      "total": 9384546,
+      "total": 9383156,
       "questXp": 3968218,
-      "killXp": 5416328,
-      "kills": 5776
+      "killXp": 5414938,
+      "kills": 5781
     },
     {
       "id": "lv80",
-      "seconds": 7060.28,
+      "seconds": 4234.0,
       "level": 80,
-      "total": 10026448,
+      "total": 10022749,
       "questXp": 3968218,
-      "killXp": 6058230,
-      "kills": 6054
+      "killXp": 6054531,
+      "kills": 6058
     },
     {
       "id": "fontaine-hub",
-      "seconds": 7075.63,
+      "seconds": 4249.35,
       "level": 80,
-      "total": 10034573,
+      "total": 10030874,
       "questXp": 3968218,
-      "killXp": 6066355,
-      "kills": 6059
+      "killXp": 6062656,
+      "kills": 6063
     }
   ],
   "completedQuests": [
@@ -103,429 +103,213 @@
   "hunts": [
     {
       "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 31,
-      "xp": 35557,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 17,
-      "xp": 19499,
-      "seconds": 38.83
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 31,
-      "xp": 35557,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 31,
-      "xp": 35557,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 6,
-      "xp": 6882,
-      "seconds": 13.18
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 31,
-      "xp": 35557,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 27,
-      "xp": 30969,
-      "seconds": 68.02
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 31,
-      "xp": 35557,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 4,
-      "xp": 4588,
-      "seconds": 6.53
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 23,
-      "xp": 26381,
-      "seconds": 55.97
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 65,
-      "xp": 74555,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 31,
-      "xp": 35557,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 3,
-      "xp": 3441,
-      "seconds": 4.92
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 4,
-      "xp": 4588,
-      "seconds": 5.95
+      "kills": 26,
+      "xp": 29822,
+      "seconds": 31.88
     },
     {
       "stage": "sumeru-north-forest-floor",
       "kills": 42,
       "xp": 48174,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 3,
-      "xp": 3441,
-      "seconds": 6.33
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 12,
-      "xp": 13764,
-      "seconds": 29.83
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 31,
-      "xp": 35557,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 3,
-      "xp": 3441,
-      "seconds": 5.17
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 38,
-      "xp": 43586,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 3,
-      "xp": 3441,
-      "seconds": 5.17
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 41,
-      "xp": 47027,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 24,
-      "xp": 27528,
-      "seconds": 31.52
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
+      "seconds": 43.9
     },
     {
       "stage": "sumeru-north-forest-floor",
       "kills": 46,
       "xp": 52762,
-      "seconds": 75.0
+      "seconds": 47.6
     },
     {
       "stage": "sumeru-north-forest-floor",
-      "kills": 10,
-      "xp": 11470,
-      "seconds": 22.15
+      "kills": 47,
+      "xp": 53909,
+      "seconds": 50.63
     },
     {
       "stage": "sumeru-north-forest-floor",
-      "kills": 30,
-      "xp": 34410,
-      "seconds": 75.0
+      "kills": 50,
+      "xp": 57350,
+      "seconds": 53.57
     },
     {
       "stage": "sumeru-north-forest-floor",
-      "kills": 29,
-      "xp": 33263,
-      "seconds": 75.0
+      "kills": 48,
+      "xp": 55056,
+      "seconds": 49.78
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 73,
+      "xp": 83731,
+      "seconds": 67.3
     },
     {
       "stage": "sumeru-north-forest-floor",
       "kills": 31,
       "xp": 35557,
+      "seconds": 34.52
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 34,
+      "xp": 38998,
+      "seconds": 39.35
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 62,
+      "xp": 71114,
+      "seconds": 68.87
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 35,
+      "xp": 40145,
+      "seconds": 38.87
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 48,
+      "xp": 55056,
+      "seconds": 58.37
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 52,
+      "xp": 59644,
+      "seconds": 56.0
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 55,
+      "xp": 63085,
+      "seconds": 54.85
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 78,
+      "xp": 89466,
       "seconds": 75.0
     },
     {
       "stage": "sumeru-north-forest-floor",
       "kills": 3,
       "xp": 3441,
-      "seconds": 5.17
+      "seconds": 6.92
     },
     {
       "stage": "sumeru-north-forest-floor",
-      "kills": 31,
-      "xp": 35557,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-forest-floor",
-      "kills": 21,
-      "xp": 24087,
-      "seconds": 50.88
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 17,
-      "xp": 27982,
-      "seconds": 22.62
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 22,
-      "xp": 36212,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 41,
-      "xp": 67486,
-      "seconds": 55.47
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 22,
-      "xp": 36212,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 22,
-      "xp": 36212,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 55,
-      "xp": 90530,
-      "seconds": 65.47
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 67,
-      "xp": 110282,
-      "seconds": 70.87
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 22,
-      "xp": 36212,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 35,
-      "xp": 57610,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
       "kills": 50,
-      "xp": 82300,
-      "seconds": 64.25
+      "xp": 57350,
+      "seconds": 58.05
     },
     {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 23,
-      "xp": 37858,
-      "seconds": 75.0
+      "stage": "sumeru-north-forest-floor",
+      "kills": 34,
+      "xp": 38998,
+      "seconds": 38.8
     },
     {
-      "stage": "sumeru-north-bank-terraces",
+      "stage": "sumeru-north-forest-floor",
+      "kills": 46,
+      "xp": 52762,
+      "seconds": 55.3
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 38,
+      "xp": 43586,
+      "seconds": 46.32
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 64,
+      "xp": 73408,
+      "seconds": 70.32
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
       "kills": 40,
-      "xp": 65840,
+      "xp": 45880,
+      "seconds": 46.15
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 15,
+      "xp": 17205,
+      "seconds": 19.2
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 45,
+      "xp": 51615,
       "seconds": 49.22
     },
     {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 38,
+      "xp": 43586,
+      "seconds": 46.32
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 29,
+      "xp": 33263,
+      "seconds": 33.7
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 49,
+      "xp": 56203,
+      "seconds": 53.25
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 75,
+      "xp": 86025,
+      "seconds": 75.0
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 52,
+      "xp": 59644,
+      "seconds": 54.7
+    },
+    {
+      "stage": "sumeru-north-forest-floor",
+      "kills": 27,
+      "xp": 30739,
+      "seconds": 30.82
+    },
+    {
       "stage": "sumeru-north-bank-terraces",
       "kills": 23,
       "xp": 37858,
-      "seconds": 75.0
+      "seconds": 28.68
     },
     {
       "stage": "sumeru-north-bank-terraces",
-      "kills": 36,
-      "xp": 59256,
-      "seconds": 43.73
+      "kills": 53,
+      "xp": 87238,
+      "seconds": 55.13
     },
     {
       "stage": "sumeru-north-bank-terraces",
-      "kills": 22,
-      "xp": 36212,
-      "seconds": 75.0
+      "kills": 33,
+      "xp": 54318,
+      "seconds": 45.52
     },
     {
       "stage": "sumeru-north-bank-terraces",
-      "kills": 32,
-      "xp": 52672,
-      "seconds": 42.27
+      "kills": 25,
+      "xp": 41150,
+      "seconds": 29.87
     },
     {
       "stage": "sumeru-north-bank-terraces",
-      "kills": 41,
-      "xp": 67486,
-      "seconds": 49.82
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 43,
-      "xp": 70778,
-      "seconds": 49.25
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 22,
-      "xp": 36212,
-      "seconds": 30.47
+      "kills": 52,
+      "xp": 85592,
+      "seconds": 54.13
     },
     {
       "stage": "sumeru-north-bank-terraces",
@@ -535,234 +319,258 @@
     },
     {
       "stage": "sumeru-north-bank-terraces",
-      "kills": 29,
-      "xp": 47734,
-      "seconds": 42.52
+      "kills": 12,
+      "xp": 19752,
+      "seconds": 16.03
     },
     {
       "stage": "sumeru-north-bank-terraces",
-      "kills": 21,
-      "xp": 34566,
-      "seconds": 30.47
+      "kills": 28,
+      "xp": 46088,
+      "seconds": 34.43
     },
     {
       "stage": "sumeru-north-bank-terraces",
-      "kills": 36,
-      "xp": 59256,
-      "seconds": 75.0
+      "kills": 25,
+      "xp": 41150,
+      "seconds": 29.87
     },
     {
       "stage": "sumeru-north-bank-terraces",
-      "kills": 22,
-      "xp": 36212,
-      "seconds": 75.0
+      "kills": 56,
+      "xp": 92176,
+      "seconds": 60.87
     },
     {
       "stage": "sumeru-north-bank-terraces",
-      "kills": 9,
-      "xp": 14814,
-      "seconds": 13.42
+      "kills": 28,
+      "xp": 46088,
+      "seconds": 29.87
     },
     {
       "stage": "sumeru-north-bank-terraces",
-      "kills": 21,
-      "xp": 34566,
-      "seconds": 75.0
+      "kills": 27,
+      "xp": 44442,
+      "seconds": 35.07
     },
     {
       "stage": "sumeru-north-bank-terraces",
       "kills": 32,
       "xp": 52672,
-      "seconds": 42.97
+      "seconds": 37.62
     },
     {
       "stage": "sumeru-north-bank-terraces",
-      "kills": 31,
-      "xp": 51026,
-      "seconds": 43.73
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 57,
-      "xp": 93822,
+      "kills": 67,
+      "xp": 110282,
       "seconds": 75.0
     },
     {
       "stage": "sumeru-north-bank-terraces",
-      "kills": 4,
-      "xp": 6584,
-      "seconds": 8.7
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 22,
-      "xp": 36212,
-      "seconds": 32.82
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 26,
-      "xp": 42796,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 16,
-      "xp": 26336,
-      "seconds": 23.22
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 46,
-      "xp": 75716,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 24,
-      "xp": 39504,
-      "seconds": 34.6
+      "kills": 15,
+      "xp": 24690,
+      "seconds": 19.75
     },
     {
       "stage": "sumeru-north-bank-terraces",
       "kills": 41,
       "xp": 67486,
-      "seconds": 54.73
+      "seconds": 50.78
     },
     {
       "stage": "sumeru-north-bank-terraces",
-      "kills": 25,
-      "xp": 41150,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 22,
-      "xp": 36212,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 67,
-      "xp": 110282,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 4,
-      "xp": 6584,
-      "seconds": 7.15
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 25,
-      "xp": 41150,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 22,
-      "xp": 36212,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 67,
-      "xp": 110282,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 4,
-      "xp": 6584,
-      "seconds": 7.15
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 25,
-      "xp": 41150,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 22,
-      "xp": 36212,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 67,
-      "xp": 110282,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 4,
-      "xp": 6584,
-      "seconds": 7.15
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 25,
-      "xp": 41150,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 22,
-      "xp": 36212,
-      "seconds": 75.0
-    },
-    {
-      "stage": "sumeru-north-bank-terraces",
-      "kills": 21,
-      "xp": 34401,
-      "seconds": 26.48
-    },
-    {
-      "stage": "sites-hunt-28753",
-      "kills": 28,
-      "xp": 64652,
-      "seconds": 51.02
-    },
-    {
-      "stage": "sites-hunt-28753",
       "kills": 43,
-      "xp": 99287,
-      "seconds": 75.0
+      "xp": 70778,
+      "seconds": 50.42
     },
     {
-      "stage": "sites-hunt-28753",
-      "kills": 42,
-      "xp": 96978,
-      "seconds": 75.0
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 30,
+      "xp": 49380,
+      "seconds": 36.98
     },
     {
-      "stage": "sites-hunt-28753",
-      "kills": 38,
-      "xp": 87742,
-      "seconds": 69.9
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 33,
+      "xp": 54318,
+      "seconds": 42.17
     },
     {
-      "stage": "sites-hunt-28753",
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 60,
+      "xp": 98760,
+      "seconds": 66.55
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 33,
+      "xp": 54318,
+      "seconds": 37.48
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
       "kills": 49,
-      "xp": 113141,
-      "seconds": 70.88
+      "xp": 80654,
+      "seconds": 65.1
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 34,
+      "xp": 55964,
+      "seconds": 39.62
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 49,
+      "xp": 80654,
+      "seconds": 54.03
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 46,
+      "xp": 75716,
+      "seconds": 47.2
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 35,
+      "xp": 57610,
+      "seconds": 41.92
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 31,
+      "xp": 51026,
+      "seconds": 35.92
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 33,
+      "xp": 54318,
+      "seconds": 33.18
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 26,
+      "xp": 42796,
+      "seconds": 35.35
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 56,
+      "xp": 92176,
+      "seconds": 56.6
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 29,
+      "xp": 47734,
+      "seconds": 33.7
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 34,
+      "xp": 55964,
+      "seconds": 37.62
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 63,
+      "xp": 103698,
+      "seconds": 66.4
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 33,
+      "xp": 54318,
+      "seconds": 39.95
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 35,
+      "xp": 57610,
+      "seconds": 41.92
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 31,
+      "xp": 51026,
+      "seconds": 35.92
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 33,
+      "xp": 54318,
+      "seconds": 33.18
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 26,
+      "xp": 42796,
+      "seconds": 35.35
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 56,
+      "xp": 92176,
+      "seconds": 56.6
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 29,
+      "xp": 47734,
+      "seconds": 33.7
+    },
+    {
+      "stage": "sumeru-north-bank-terraces",
+      "kills": 6,
+      "xp": 9876,
+      "seconds": 9.13
     },
     {
       "stage": "sites-hunt-28753",
-      "kills": 43,
-      "xp": 99287,
+      "kills": 59,
+      "xp": 136231,
+      "seconds": 73.15
+    },
+    {
+      "stage": "sites-hunt-28753",
+      "kills": 29,
+      "xp": 66961,
+      "seconds": 42.1
+    },
+    {
+      "stage": "sites-hunt-28753",
+      "kills": 57,
+      "xp": 131613,
+      "seconds": 70.73
+    },
+    {
+      "stage": "sites-hunt-28753",
+      "kills": 30,
+      "xp": 69270,
+      "seconds": 41.35
+    },
+    {
+      "stage": "sites-hunt-28753",
+      "kills": 65,
+      "xp": 150085,
       "seconds": 75.0
     },
     {
       "stage": "sites-hunt-28753",
-      "kills": 25,
-      "xp": 57725,
-      "seconds": 42.78
+      "kills": 12,
+      "xp": 27708,
+      "seconds": 18.98
+    },
+    {
+      "stage": "sites-hunt-28753",
+      "kills": 16,
+      "xp": 36944,
+      "seconds": 19.13
     }
   ],
-  "recoveryTrips": 41,
+  "recoveryTrips": 71,
   "partyWipes": 0,
   "savedAndRestored": true,
   "firstFontaineQuestAvailable": "fontaine-moon-parcel",

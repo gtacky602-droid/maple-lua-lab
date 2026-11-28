@@ -1,95 +1,95 @@
 {
-  "sourceSha256": "bb481026ab7670116638e0c7823b4acad2aeb3accecc0d9828dba135a78b190e",
+  "sourceSha256": "7ec0f7d9fd304345a8658597b0d688fb833033e7282733103129fc892ebdfe78",
   "route": [
     {
       "id": "fontaine-moon-parcel",
       "seconds": 36.8,
       "level": 81,
-      "total": 11367910,
+      "total": 11364211,
       "questXp": 5298103,
-      "killXp": 6069807,
-      "kills": 6061
+      "killXp": 6066108,
+      "kills": 6065
     },
     {
       "id": "fontaine-understage-crew",
       "seconds": 71.5,
       "level": 84,
-      "total": 13293308,
+      "total": 13289609,
       "questXp": 7220049,
-      "killXp": 6073259,
-      "kills": 6063
+      "killXp": 6069560,
+      "kills": 6067
     },
     {
       "id": "fon-furina-cues",
       "seconds": 84.98,
       "level": 84,
-      "total": 13903429,
+      "total": 13899730,
       "questXp": 7830170,
-      "killXp": 6073259,
-      "kills": 6063
+      "killXp": 6069560,
+      "kills": 6067
     },
     {
       "id": "fontaine-grand-finale",
       "seconds": 127.8,
       "level": 90,
-      "total": 20478271,
+      "total": 20474572,
       "questXp": 14401560,
-      "killXp": 6076711,
-      "kills": 6066
+      "killXp": 6073012,
+      "kills": 6070
     },
     {
       "id": "fon-emilie-scent",
       "seconds": 159.6,
       "level": 91,
-      "total": 20954605,
+      "total": 20950906,
       "questXp": 14867020,
-      "killXp": 6087585,
-      "kills": 6067
+      "killXp": 6083886,
+      "kills": 6071
     },
     {
       "id": "fon-navia-photo",
       "seconds": 173.08,
       "level": 91,
-      "total": 21754348,
+      "total": 21750649,
       "questXp": 15666763,
-      "killXp": 6087585,
-      "kills": 6067
+      "killXp": 6083886,
+      "kills": 6071
     },
     {
       "id": "lv95",
-      "seconds": 2806.92,
+      "seconds": 1844.1,
       "level": 95,
-      "total": 27145089,
+      "total": 27141390,
       "questXp": 15666763,
-      "killXp": 11478326,
-      "kills": 7566
+      "killXp": 11474627,
+      "kills": 7570
     },
     {
       "id": "lv99",
-      "seconds": 5980.43,
+      "seconds": 4039.22,
       "level": 99,
-      "total": 35258601,
+      "total": 35241009,
       "questXp": 15666763,
-      "killXp": 19591838,
-      "kills": 9318
+      "killXp": 19574246,
+      "kills": 9319
     },
     {
       "id": "lv100",
-      "seconds": 6451.37,
+      "seconds": 4509.8,
       "level": 100,
-      "total": 37605659,
+      "total": 37617852,
       "questXp": 15666763,
-      "killXp": 21938896,
-      "kills": 9712
+      "killXp": 21951089,
+      "kills": 9718
     },
     {
       "id": "natlan-hub",
-      "seconds": 6484.62,
+      "seconds": 4543.05,
       "level": 100,
-      "total": 37615277,
+      "total": 37651298,
       "questXp": 15666763,
-      "killXp": 21948514,
-      "kills": 9715
+      "killXp": 21984535,
+      "kills": 9725
     }
   ],
   "completedQuests": [
@@ -117,27 +117,27 @@
   "hunts": [
     {
       "stage": "fontaine-beryl-bank",
-      "sorties": 39,
-      "kills": 1454,
-      "xp": 5234400,
-      "seconds": 2386.2
+      "sorties": 23,
+      "kills": 1447,
+      "xp": 5209200,
+      "seconds": 1492.47
     },
     {
       "stage": "fontaine-beryl-foothills",
-      "sorties": 54,
-      "kills": 1689,
-      "xp": 7821759,
-      "seconds": 2880.23
+      "sorties": 40,
+      "kills": 1636,
+      "xp": 7576316,
+      "seconds": 1909.7
     },
     {
       "stage": "sites-hunt-50034",
       "sorties": 7,
       "kills": 383,
       "xp": 2281531,
-      "seconds": 401.07
+      "seconds": 397.57
     }
   ],
-  "recoveryTrips": 76,
+  "recoveryTrips": 66,
   "partyWipes": 0,
   "noWorkfloorWallInStoreroom": true,
   "savedAndRestored": true,

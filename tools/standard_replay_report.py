@@ -119,9 +119,85 @@ def record_standard_replay(root, command='python test_cap_fresh_route.py --repla
     return output
 
 
+def compare_stopover_replays(root):
+    """Join the two measured Lv160–200 runs to their shared Lv1–160 campaign."""
+    standard = json.loads((root/'evidence/standard-campaign-checkpoints.json').read_bytes())
+    source = (root/'work/snez-fresh-route/white-pass-save.json').read_bytes()
+    source_digest = sha256(source).hexdigest()
+    original_quests = json.loads(source)['story']['quests']
+    graph_digest = sha256((root/'content/story-graph.json').read_bytes()).hexdigest()
+    assert standard['worldGraphSha256'] == graph_digest
+    early_saves = [row for row in standard['checkpoints'] if row['level'] <= 160]
+    assert early_saves[-1]['saveSha256'] == source_digest
+    opening_reports = early_saves[-1]['completedQuests']
+    early_bands = [row for row in standard['pace']['bands'] if row['toLevel'] <= 160]
+    standard_end = (root/'work/cap-fresh-route/lv200-save.json').read_bytes()
+    assert sha256(standard_end).hexdigest() == standard['checkpoints'][-1]['saveSha256']
+    early_seconds = sum(row['replaySeconds'] for row in early_bands)
+    early_hunting = sum(row['huntSeconds'] for row in early_bands)
+    early_kills = sum(row['huntKills'] for row in early_bands)
+    routes, through_185 = {}, None
+    for name in ('direct', 'stopover'):
+        directory = root/'work/campaign-pace-cadence'/name
+        run = json.loads((directory/'pace.json').read_bytes())
+        assert run['sourceSha256'] == source_digest and run['startingLevel'] == 160 and run['endLevel'] == 200
+        assert run['partyWipes'] == 0
+        raw_save = (directory/'lv200-save.json').read_bytes()
+        end = json.loads(raw_save)
+        if name == 'direct':
+            assert end == json.loads(standard_end)
+        reported = {id for id, row in end['story']['quests'].items() if row['status'] == 'complete'}
+        assert all(end['story']['quests'][id] == row for id, row in original_quests.items() if row['status'] == 'complete')
+        milestones = {row['id']: row for row in run['milestones']}
+        shared_route = run['milestones'][:list(milestones).index('lv185')+1]
+        if through_185 is None:
+            through_185 = shared_route
+        else:
+            assert through_185 == shared_route
+        before_cap = milestones['lv200']
+        assert abs(sum(before_cap['activitySeconds'].values())+before_cap['otherSeconds']-before_cap['seconds']) <= .04
+        assert abs(sum(hunt['autoSeconds'] for hunt in run['hunts'])-before_cap['activitySeconds']['hunt']) <= .04
+        quests = run.get('stopover', {}).get('reports', [])
+        assert len(quests) == (3 if name == 'stopover' else 0)
+        assert all(row['quest'] in reported and end['story']['quests'][row['quest']]['cycles'] == 1 for row in quests)
+        assert len(reported)-opening_reports == len(run['growthQuests']) + len(quests)
+        total = round(early_seconds + before_cap['seconds'], 2)
+        hunting = round(early_hunting + before_cap['activitySeconds']['hunt'], 2)
+        hunt_kills = early_kills + sum(hunt['autoKills'] for hunt in run['hunts'])
+        routes[name] = dict(
+            fullCampaign=dict(seconds=total,huntSeconds=hunting,otherSeconds=round(total-hunting,2),
+                              huntKills=hunt_kills,completedQuests=len(reported)),
+            lateGame=before_cap, inventoryStops=run['inventoryStops'], equipmentChanges=len(run['equipment']),
+            partyWipes=run['partyWipes'], endSaveSha256=sha256(raw_save).hexdigest(),
+            stopoverReports=quests, milestones=list(milestones.values()),
+        )
+        if name == 'stopover':
+            routes[name]['stopover'] = {key: run['stopover'][key] for key in (
+                'seconds', 'resumedFerryArrivedAt', 'remainingVoyageSeconds', 'restoredReports',
+            )}
+    design = standard['pace']['totals']
+    assert abs(routes['direct']['fullCampaign']['seconds'] - design['replaySeconds']) <= .02
+    report = dict(
+        level160SaveSha256=source_digest, worldGraphSha256=graph_digest, startingReports=opening_reports,
+        standardEndSaveSha256=sha256(standard_end).hexdigest(), directSaveStateMatchesStandard=True,
+        openingCampaign=dict(seconds=round(early_seconds,2),huntSeconds=round(early_hunting,2),
+                             huntKills=early_kills,checkpoints=early_saves),
+        fork=through_185[-1], routes=routes,
+        target={key:design[key] for key in ('designSeconds','designHuntSeconds','designOtherRouteSeconds')},
+        clock='Lua time before first reaching Lv200. Built-in auto battle for hunts, normal inputs for the detour. '
+              'Movement during other activities is attributed to travel, except the entire stopover is measured together. '
+              'Menu decisions, reading and player input latency are outside this clock.',
+    )
+    output = root/'evidence/campaign-pace-stopover-lua.json'
+    output.write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf8')
+    return output
+
+
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--through', type=int, choices=[row[2] for row in CHECKPOINTS], default=200)
+    parser.add_argument('--compare-stopover', action='store_true')
     args = parser.parse_args()
+    root = Path(__file__).resolve().parents[1]
     command = f'python -m tools.standard_replay_report --through {args.through}'
-    print(record_standard_replay(Path(__file__).resolve().parents[1], command, args.through))
+    print(compare_stopover_replays(root) if args.compare_stopover else record_standard_replay(root, command, args.through))
