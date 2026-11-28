@@ -1,0 +1,2032 @@
+{
+  "save": {
+    "path": "evidence/stygian-tier-expedition-save.json",
+    "sha256": "ca0ce822fda1ebf17adfacd9ea80388330cb788487dc7c30c1e2b3671465a00c",
+    "level": 200,
+    "openings": 16,
+    "weeklyRecords": 14
+  },
+  "weeklyBosses": 16,
+  "arenasChecked": 18,
+  "playedTransitions": 2,
+  "liveBackgroundDraws": 108,
+  "mapTierDraws": 90,
+  "pairedRoomLinks": 4,
+  "minQualityModulesBytes": 280456,
+  "maxQualityModulesBytes": 479922,
+  "arenas": {
+    "dvalin-sky-arena": {
+      "name": "空を裂く魔龍・トワリン",
+      "node": "dvalin-sky-arena",
+      "boss": "boss-29010101",
+      "hp": 600,
+      "maxhp": 600,
+      "phase": "available",
+      "entrance": [
+        [
+          "mond-wp-24",
+          "sites-hunt-7111",
+          "raised"
+        ],
+        [
+          "sites-hunt-7111",
+          "dvalin-sky-arena",
+          "raised"
+        ]
+      ],
+      "source": "dvalin-weekly-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "dvalin-weekly-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "dvalin-weekly-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "dvalin-weekly-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "dvalin-weekly-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "dvalin-weekly-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "dvalin-weekly-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "dvalin-weekly-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "dvalin-weekly-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "dvalin-weekly-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "dvalin-weekly-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "dvalin-weekly-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 14896,
+        "4608": 18102,
+        "5120": 21173,
+        "5632": 24255,
+        "6144": 26103
+      }
+    },
+    "andrius-wolf-ring": {
+      "name": "北風の王狼・アンドリアス",
+      "node": "andrius-wolf-ring",
+      "boss": "boss-29020101",
+      "hp": 900,
+      "maxhp": 900,
+      "phase": "available",
+      "entrance": [
+        [
+          "mond-road",
+          "andrius-wolf-ring",
+          "walk"
+        ]
+      ],
+      "source": "andrius-weekly-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "andrius-weekly-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "andrius-weekly-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "andrius-weekly-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "andrius-weekly-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "andrius-weekly-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "andrius-weekly-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "andrius-weekly-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "andrius-weekly-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "andrius-weekly-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "andrius-weekly-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "andrius-weekly-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 16413,
+        "4608": 19693,
+        "5120": 22860,
+        "5632": 26012,
+        "6144": 27760
+      }
+    },
+    "tide-calibration-hall": {
+      "name": "測潮機関士",
+      "node": "tide-calibration-hall",
+      "boss": "original-tide-surveyor",
+      "hp": 650,
+      "maxhp": 650,
+      "phase": "available",
+      "entrance": [
+        [
+          "liyue-harbor",
+          "tide-calibration-hall",
+          "walk"
+        ]
+      ],
+      "source": "tide-calibration-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "tide-calibration-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "tide-calibration-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "tide-calibration-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 16177,
+        "4608": 19499,
+        "5120": 22690,
+        "5632": 25884,
+        "6144": 27830
+      }
+    },
+    "buried-weaving-room": {
+      "name": "双杼織機",
+      "node": "buried-weaving-room",
+      "boss": "original-twin-shuttle-loom",
+      "hp": 250,
+      "maxhp": 250,
+      "phase": "available",
+      "entrance": [
+        [
+          "liyue-harbor",
+          "buried-weaving-room",
+          "walk"
+        ]
+      ],
+      "source": "buried-weaving-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "buried-weaving-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "buried-weaving-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "buried-weaving-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 15777,
+        "4608": 18999,
+        "5120": 22100,
+        "5632": 25192,
+        "6144": 26766
+      }
+    },
+    "childe-golden-house-arena": {
+      "name": "「公子」",
+      "node": "childe-golden-house-arena",
+      "boss": "boss-29030101",
+      "hp": 960,
+      "maxhp": 960,
+      "phase": "available",
+      "entrance": [
+        [
+          "liyue-harbor",
+          "childe-golden-house-arena",
+          "walk"
+        ]
+      ],
+      "source": "li-golden-vault-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "li-golden-vault-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "li-golden-vault-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "li-golden-vault-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "li-golden-vault-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "li-golden-vault-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "li-golden-vault-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "li-golden-vault-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "li-golden-vault-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "li-golden-vault-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "li-golden-vault-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "li-golden-vault-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 18382,
+        "4608": 21874,
+        "5120": 25263,
+        "5632": 28641,
+        "6144": 30535
+      }
+    },
+    "azhdaha-dragon-seal-arena": {
+      "name": "若陀龍王",
+      "node": "azhdaha-dragon-seal-arena",
+      "boss": "boss-29040101",
+      "hp": 1500,
+      "maxhp": 1500,
+      "phase": "available",
+      "entrance": [
+        [
+          "liyue-harbor",
+          "azhdaha-dragon-seal-arena",
+          "walk"
+        ]
+      ],
+      "source": "li-sealed-cavern-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "li-sealed-cavern-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "li-sealed-cavern-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "li-sealed-cavern-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "li-sealed-cavern-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "li-sealed-cavern-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "li-sealed-cavern-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "li-sealed-cavern-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "li-sealed-cavern-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "li-sealed-cavern-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "li-sealed-cavern-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "li-sealed-cavern-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 17757,
+        "4608": 21267,
+        "5120": 24640,
+        "5632": 28008,
+        "6144": 29966
+      }
+    },
+    "signora-ten-shrine-arena": {
+      "name": "淑女",
+      "node": "signora-ten-shrine-arena",
+      "boss": "boss-29050101",
+      "hp": 1280,
+      "maxhp": 1280,
+      "phase": "available",
+      "entrance": [
+        [
+          "inazuma-town",
+          "signora-ten-shrine-arena",
+          "walk"
+        ]
+      ],
+      "source": "tenshukaku-duel-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "tenshukaku-duel-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "tenshukaku-duel-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "tenshukaku-duel-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "tenshukaku-duel-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "tenshukaku-duel-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "tenshukaku-duel-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "tenshukaku-duel-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "tenshukaku-duel-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "tenshukaku-duel-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "tenshukaku-duel-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "tenshukaku-duel-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 16156,
+        "4608": 19414,
+        "5120": 22565,
+        "5632": 25731,
+        "6144": 27397
+      }
+    },
+    "raiden-thunder-echo-arena": {
+      "name": "禍津御建鳴神命",
+      "node": "raiden-thunder-echo-arena",
+      "boss": "boss-29060201",
+      "hp": 1500,
+      "maxhp": 1500,
+      "phase": "normal",
+      "entrance": [
+        [
+          "inazuma-town",
+          "raiden-thunder-echo-arena",
+          "walk"
+        ]
+      ],
+      "source": "euthymia-duel-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "euthymia-duel-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "euthymia-duel-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "euthymia-duel-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "euthymia-duel-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "euthymia-duel-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "euthymia-duel-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "euthymia-duel-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "euthymia-duel-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "euthymia-duel-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "euthymia-duel-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "euthymia-duel-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 14358,
+        "4608": 17474,
+        "5120": 20549,
+        "5632": 23533,
+        "6144": 25175
+      }
+    },
+    "shouki-godmaking-arena": {
+      "name": "正機の神",
+      "node": "shouki-godmaking-arena",
+      "boss": "boss-29070101",
+      "hp": 1630,
+      "maxhp": 1630,
+      "phase": "p1",
+      "entrance": [
+        [
+          "sumeru-hub",
+          "shouki-godmaking-arena",
+          "walk"
+        ]
+      ],
+      "source": "godmaking-hall-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "godmaking-hall-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "godmaking-hall-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "godmaking-hall-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "godmaking-hall-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "godmaking-hall-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "godmaking-hall-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "godmaking-hall-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "godmaking-hall-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "godmaking-hall-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "godmaking-hall-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "godmaking-hall-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 16429,
+        "4608": 19685,
+        "5120": 22794,
+        "5632": 25936,
+        "6144": 27304
+      }
+    },
+    "apep-oasis-heart-arena": {
+      "name": "アペプのオアシス守護者",
+      "node": "apep-oasis-heart-arena",
+      "boss": "boss-29080101",
+      "hp": 1580,
+      "maxhp": 1580,
+      "phase": "dark",
+      "entrance": [
+        [
+          "sumeru-hub",
+          "apep-oasis-heart-arena",
+          "walk"
+        ]
+      ],
+      "source": "oasis-heart-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "oasis-heart-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "oasis-heart-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "oasis-heart-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "oasis-heart-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "oasis-heart-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "oasis-heart-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "oasis-heart-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "oasis-heart-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "oasis-heart-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "oasis-heart-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "oasis-heart-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 17172,
+        "4608": 20562,
+        "5120": 23811,
+        "5632": 27045,
+        "6144": 29101
+      }
+    },
+    "narwhal-star-sea": {
+      "name": "呑星の鯨・星海の再現戦",
+      "node": "narwhal-star-sea",
+      "boss": "boss-29090101",
+      "hp": 2200,
+      "maxhp": 2200,
+      "phase": "outer",
+      "entrance": [
+        [
+          "fontaine-hub",
+          "narwhal-star-sea",
+          "walk"
+        ]
+      ],
+      "pairedRoom": {
+        "id": "narwhal-inner-echo",
+        "source": "narwhal-inner-background-v1.png"
+      },
+      "source": "narwhal-star-sea-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "narwhal-star-sea-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "narwhal-star-sea-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "narwhal-star-sea-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "narwhal-star-sea-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "narwhal-star-sea-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "narwhal-star-sea-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "narwhal-star-sea-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "narwhal-star-sea-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "narwhal-star-sea-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "narwhal-star-sea-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "narwhal-star-sea-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 17285,
+        "4608": 20799,
+        "5120": 24202,
+        "5632": 27580,
+        "6144": 29220
+      }
+    },
+    "narwhal-inner-echo": {
+      "name": "呑星の鯨・呑星の鯨・腹中",
+      "node": "narwhal-inner-echo",
+      "boss": "boss-29090101",
+      "hp": 1743,
+      "maxhp": 2200,
+      "phase": "inner",
+      "entrance": {
+        "from": "narwhal-star-sea",
+        "via": "swallow"
+      },
+      "pairedRoom": {
+        "id": "narwhal-star-sea",
+        "source": "narwhal-star-sea-background-v1.png"
+      },
+      "source": "narwhal-inner-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "narwhal-inner-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "narwhal-inner-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "narwhal-inner-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "narwhal-inner-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "narwhal-inner-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "narwhal-inner-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "narwhal-inner-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "narwhal-inner-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "narwhal-inner-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "narwhal-inner-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "narwhal-inner-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 13862,
+        "4608": 17012,
+        "5120": 20015,
+        "5632": 22985,
+        "6144": 24331
+      }
+    },
+    "knave-crimson-court": {
+      "name": "召使",
+      "node": "knave-crimson-court",
+      "boss": "boss-29091001",
+      "hp": 2400,
+      "maxhp": 2400,
+      "phase": "available",
+      "entrance": [
+        [
+          "fontaine-hub",
+          "knave-crimson-court",
+          "walk"
+        ]
+      ],
+      "source": "crimson-moon-court-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "crimson-moon-court-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "crimson-moon-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "crimson-moon-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "crimson-moon-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "crimson-moon-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "crimson-moon-court-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "crimson-moon-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "crimson-moon-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "crimson-moon-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "crimson-moon-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "crimson-moon-court-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 13849,
+        "4608": 16933,
+        "5120": 19918,
+        "5632": 22860,
+        "6144": 23830
+      }
+    },
+    "primal-fire-sundered-forge": {
+      "name": "蝕まれし源焔の主",
+      "node": "primal-fire-sundered-forge",
+      "boss": "boss-29091101",
+      "hp": 2900,
+      "maxhp": 2900,
+      "phase": "available",
+      "entrance": [
+        [
+          "natlan-hub",
+          "primal-fire-sundered-forge",
+          "walk"
+        ]
+      ],
+      "source": "sundered-forge-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "sundered-forge-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "sundered-forge-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "sundered-forge-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "sundered-forge-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "sundered-forge-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "sundered-forge-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "sundered-forge-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "sundered-forge-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "sundered-forge-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "sundered-forge-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "sundered-forge-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 17019,
+        "4608": 20419,
+        "5120": 23716,
+        "5632": 27012,
+        "6144": 28728
+      }
+    },
+    "mond-gate-chess-court": {
+      "name": "扉に通ずる対局",
+      "node": "mond-gate-chess-court",
+      "boss": "boss-29122000",
+      "hp": 3620,
+      "maxhp": 3620,
+      "phase": "available",
+      "entrance": [
+        [
+          "mond-town",
+          "mond-gate-chess-court",
+          "walk"
+        ]
+      ],
+      "source": "gate-court-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "gate-court-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "gate-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "gate-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "gate-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "gate-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "gate-court-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "gate-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "gate-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "gate-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "gate-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "gate-court-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 12829,
+        "4608": 15811,
+        "5120": 18692,
+        "5632": 21582,
+        "6144": 22842
+      }
+    },
+    "nod-false-moon-court": {
+      "name": "「博士」・偽月の異端者・偽月の再現戦・外界",
+      "node": "nod-false-moon-court",
+      "boss": "boss-29130201",
+      "hp": 3400,
+      "maxhp": 3400,
+      "phase": "available",
+      "entrance": [
+        [
+          "nod-town",
+          "nod-false-moon-court",
+          "walk"
+        ]
+      ],
+      "pairedRoom": {
+        "id": "nod-false-moon-rift",
+        "source": "false-moon-rift-background-v1.png"
+      },
+      "source": "false-moon-court-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "false-moon-court-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "false-moon-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "false-moon-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "false-moon-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "false-moon-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "false-moon-court-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "false-moon-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "false-moon-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "false-moon-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "false-moon-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "false-moon-court-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 13711,
+        "4608": 16773,
+        "5120": 19710,
+        "5632": 22634,
+        "6144": 24054
+      }
+    },
+    "nod-false-moon-rift": {
+      "name": "「博士」・偽月の異端者・偽月の再現戦・異界",
+      "node": "nod-false-moon-rift",
+      "boss": "boss-29130201",
+      "hp": 3249,
+      "maxhp": 3400,
+      "phase": "inner",
+      "entrance": {
+        "from": "nod-false-moon-court",
+        "via": "WM13"
+      },
+      "pairedRoom": {
+        "id": "nod-false-moon-court",
+        "source": "false-moon-court-background-v1.png"
+      },
+      "source": "false-moon-rift-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "false-moon-rift-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "false-moon-rift-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "false-moon-rift-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 12294,
+        "4608": 15264,
+        "5120": 18069,
+        "5632": 20811,
+        "6144": 21607
+      }
+    },
+    "sumeru-heretic-lattice": {
+      "name": "ドットーレ・左道の真諦者",
+      "node": "sumeru-heretic-lattice",
+      "boss": "boss-29150101",
+      "hp": 1650,
+      "maxhp": 1650,
+      "phase": "available",
+      "entrance": [
+        [
+          "sumeru-hub",
+          "sumeru-heretic-lattice",
+          "walk"
+        ]
+      ],
+      "source": "heretic-lattice-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "heretic-lattice-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "heretic-lattice-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "heretic-lattice-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "heretic-lattice-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "heretic-lattice-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "heretic-lattice-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "heretic-lattice-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "heretic-lattice-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "heretic-lattice-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "heretic-lattice-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "heretic-lattice-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "bytes": {
+        "4096": 16090,
+        "4608": 19506,
+        "5120": 22783,
+        "5632": 26041,
+        "6144": 27373
+      }
+    }
+  }
+}

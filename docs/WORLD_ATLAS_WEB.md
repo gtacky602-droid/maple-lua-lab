@@ -248,6 +248,12 @@ M地図から背景比較を開くと、その地点の本編の敵配置を表�
 
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
+ラボで「冒険の背景」の復号段階を選び、現在地のM地図から「この地点の背景を比較」を開くと、右側に選択中の段階が出る。左側の元PNGと比べながら、別の段階に切り替えられる。鯨の腹中と博士の裂け目の比較では、画質を保ったまま外側の会場に切り替えられる。
+
+Chromeで16戦に門から入場し、鯨の腹中・博士の裂け目は戦闘中の遷移で入った。18会場の戦闘画面で元PNGと復号5段階を計108件描画し、M地図の復号90件と画像・切り出し位置を照合した。18枚の背景Lua書き出しの合計は4,096矩形で280,456 B、6,144矩形で479,922 B（41.6%減）。 [通常入場と戦闘中の遷移](../evidence/weekly-live-backdrops-browser.json)
+
+再検証はラボ起動後に `node test_weekly_live_backdrops.mjs` を実行する。腹中と裂け目は `LAB_WEEKLY_BACKDROPS_OUTPUT` に同じ出力先を指定し、`node test_narwhal_weekly.mjs --backdrops-only` と `node test_false_moon_weekly.mjs` を実行する。戦闘用のセーブがなければ対応する `test_narwhal_weekly.py` と `test_false_moon_weekly.py` で用意できる。
+
 稲妻の御前試合場では淑女の氷形態が床に立ち、鳴神追憶では変身前の雷電が左を向いて薙刀を持つ。薙刀は手の位置を基準にした10個の矩形で、Lua戦闘とM地図が同じ配置データを読む。背景だけを比較するには「キャラは両方とも元PNG」を選び、ドット絵も比較するには解除する。御前試合場は4,096矩形で16,156 B、鳴神追憶は14,358 B。どちらも5段階から選んでLuaを書き出せる。[背景の5段階](../evidence/inazuma-weekly-background-tiers-browser.json) · [原画の生成指示](../assets/inazuma-weekly-background-generation.json)
 
 正機の神・トワリン・アンドリアスの3会場で、M地図から実際の開戦時の姿を比較できる。造神工房は新しい仮背景を使い、風龍の空域と奔狼領は既存の原画を5段階に変換した。トワリンは床から150 px浮いた開戦時の姿、アンドリアスは接地した待機姿を表示する。正機の神は床とくびれを合わせた上半身を幅約1,393 pxで描く。元PNGと3段階の機体表示を、Luaの座標と矩形列から描いた画像に照合した。[3会場の照合](../evidence/weekly-opening-poses-browser.json) · [背景の5段階](../evidence/weekly-opening-background-tiers-browser.json)
