@@ -1,0 +1,664 @@
+{
+  "save": {
+    "path": "evidence/stygian-tier-expedition-save.json",
+    "sha256": "ca0ce822fda1ebf17adfacd9ea80388330cb788487dc7c30c1e2b3671465a00c",
+    "earnedRecordsPreserved": 28
+  },
+  "openingTicksHeld": true,
+  "difficultyStarts": 28,
+  "liveDraws": 168,
+  "mapVisits": 14,
+  "arenas": {
+    "liyue-stygian-deck": {
+      "match": "beidou",
+      "name": "北斗・反撃読み合い",
+      "source": "beidou-stygian-deck-background-v1.png",
+      "entry": [
+        "liyue-harbor",
+        "liyue-stygian-deck",
+        "walk"
+      ],
+      "launchModes": [
+        {
+          "id": "normal",
+          "name": "通常",
+          "hp": 690
+        },
+        {
+          "id": "hard",
+          "name": "ハード",
+          "hp": 1250
+        },
+        {
+          "id": "master",
+          "name": "マスター",
+          "hp": 1830
+        },
+        {
+          "id": "extreme",
+          "name": "極限",
+          "hp": 2860
+        }
+      ],
+      "draws": {
+        "0": {
+          "file": "beidou-stygian-deck-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "beidou-stygian-deck-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "beidou-stygian-deck-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "beidou-stygian-deck-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "beidou-stygian-deck-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "beidou-stygian-deck-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "0": {
+          "file": "beidou-stygian-deck-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "beidou-stygian-deck-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        }
+      }
+    },
+    "sne-stygian-frost-court": {
+      "match": "capitano",
+      "name": "隊長・凍天の演武",
+      "source": "capitano-court-background-v1.png",
+      "entry": [
+        "snezhnaya-hub",
+        "sne-stygian-frost-court",
+        "walk"
+      ],
+      "launchModes": [
+        {
+          "id": "normal",
+          "name": "通常",
+          "hp": 2430
+        },
+        {
+          "id": "hard",
+          "name": "ハード",
+          "hp": 3250
+        },
+        {
+          "id": "master",
+          "name": "マスター",
+          "hp": 4150
+        },
+        {
+          "id": "extreme",
+          "name": "極限",
+          "hp": 5400
+        }
+      ],
+      "draws": {
+        "0": {
+          "file": "capitano-court-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "capitano-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "capitano-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "capitano-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "capitano-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "capitano-court-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "0": {
+          "file": "capitano-court-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "capitano-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        }
+      }
+    },
+    "natlan-solar-court": {
+      "match": "xbalanque",
+      "name": "シュバランケ・烈日の手合わせ",
+      "source": "xbalanque-court-background-v1.png",
+      "entry": [
+        "natlan-hub",
+        "natlan-solar-court",
+        "walk"
+      ],
+      "launchModes": [
+        {
+          "id": "normal",
+          "name": "通常",
+          "hp": 1780
+        },
+        {
+          "id": "hard",
+          "name": "ハード",
+          "hp": 2510
+        },
+        {
+          "id": "master",
+          "name": "マスター",
+          "hp": 3410
+        },
+        {
+          "id": "extreme",
+          "name": "極限",
+          "hp": 4480
+        }
+      ],
+      "draws": {
+        "0": {
+          "file": "xbalanque-court-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "xbalanque-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "xbalanque-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "xbalanque-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "xbalanque-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "xbalanque-court-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "0": {
+          "file": "xbalanque-court-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "xbalanque-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        }
+      }
+    },
+    "nod-stygian-hunt": {
+      "match": "rerir",
+      "name": "レリル・霧と月の狩場",
+      "source": "false-moon-rift-background-v1.png",
+      "entry": [
+        "nod-town",
+        "nod-stygian-hunt",
+        "walk"
+      ],
+      "launchModes": [
+        {
+          "id": "normal",
+          "name": "通常",
+          "hp": 2180
+        },
+        {
+          "id": "hard",
+          "name": "ハード",
+          "hp": 3050
+        },
+        {
+          "id": "master",
+          "name": "マスター",
+          "hp": 4240
+        },
+        {
+          "id": "extreme",
+          "name": "極限",
+          "hp": 5500
+        }
+      ],
+      "draws": {
+        "0": {
+          "file": "false-moon-rift-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "false-moon-rift-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "0": {
+          "file": "false-moon-rift-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        }
+      }
+    },
+    "sne-stygian-last-gate": {
+      "match": "ronova",
+      "name": "死の執政・ロノヴァ",
+      "source": "false-moon-rift-background-v1.png",
+      "entry": [
+        "snezhnaya-hub",
+        "sne-stygian-last-gate",
+        "walk"
+      ],
+      "launchModes": [
+        {
+          "id": "normal",
+          "name": "通常",
+          "hp": 5460
+        },
+        {
+          "id": "hard",
+          "name": "ハード",
+          "hp": 7340
+        },
+        {
+          "id": "master",
+          "name": "マスター",
+          "hp": 9610
+        },
+        {
+          "id": "extreme",
+          "name": "極限",
+          "hp": 12300
+        }
+      ],
+      "draws": {
+        "0": {
+          "file": "false-moon-rift-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "false-moon-rift-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "0": {
+          "file": "false-moon-rift-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "false-moon-rift-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        }
+      }
+    },
+    "sumeru-stygian-windcourt": {
+      "match": "wanderer",
+      "name": "放浪者・空中決闘",
+      "source": "wanderer-windcourt-background-v1.png",
+      "entry": [
+        "sumeru-hub",
+        "sumeru-stygian-windcourt",
+        "walk"
+      ],
+      "launchModes": [
+        {
+          "id": "normal",
+          "name": "通常",
+          "hp": 1550
+        },
+        {
+          "id": "hard",
+          "name": "ハード",
+          "hp": 2340
+        },
+        {
+          "id": "master",
+          "name": "マスター",
+          "hp": 3380
+        },
+        {
+          "id": "extreme",
+          "name": "極限",
+          "hp": 4850
+        }
+      ],
+      "draws": {
+        "0": {
+          "file": "wanderer-windcourt-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "wanderer-windcourt-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "wanderer-windcourt-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "wanderer-windcourt-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "wanderer-windcourt-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "wanderer-windcourt-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "0": {
+          "file": "wanderer-windcourt-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "wanderer-windcourt-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        }
+      }
+    },
+    "mond-stygian-dual-court": {
+      "match": "farka",
+      "name": "ファルカ・二刀の鍛錬",
+      "source": "farka-dual-court-background-v1.png",
+      "entry": [
+        "mond-town",
+        "mond-stygian-dual-court",
+        "walk"
+      ],
+      "launchModes": [
+        {
+          "id": "normal",
+          "name": "通常",
+          "hp": 670
+        },
+        {
+          "id": "hard",
+          "name": "ハード",
+          "hp": 1880
+        },
+        {
+          "id": "master",
+          "name": "マスター",
+          "hp": 3460
+        },
+        {
+          "id": "extreme",
+          "name": "極限",
+          "hp": 5520
+        }
+      ],
+      "draws": {
+        "0": {
+          "file": "farka-dual-court-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "farka-dual-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "farka-dual-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "farka-dual-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "farka-dual-court-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "farka-dual-court-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "0": {
+          "file": "farka-dual-court-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "farka-dual-court-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        }
+      }
+    }
+  }
+}

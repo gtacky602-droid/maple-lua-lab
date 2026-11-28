@@ -18,6 +18,7 @@ const expFormat = new Intl.NumberFormat('ja-JP');
 
 export function initAtlas(action, clearKeys) {
  const open = document.getElementById('atlasOpen');
+ const playBackgroundTier = document.getElementById('playBackgroundTier');
  const dialog = document.getElementById('worldAtlas');
  const close = document.getElementById('atlasClose');
  const current = document.getElementById('atlasCurrent');
@@ -464,7 +465,11 @@ export function initAtlas(action, clearKeys) {
   if(poseLink.hidden)poseLink.removeAttribute('href');
   else if(selected.boss.kind==='stygian'){
    poseLink.textContent='開幕の元絵・32色・16色を並べる（別タブ）';
-   poseLink.href='map-art.html?'+new URLSearchParams({node:selected.id,placements:'live',background:'original'})+'#stygianPoses';
+   const params=new URLSearchParams({node:selected.id,placements:'live'});
+   const tier=selected.current?playBackgroundTier.value:'0';
+   if(tier==='0')params.set('background','original');
+   else params.set('tier',tier);
+   poseLink.href='map-art.html?'+params+'#stygianPoses';
   }else{
    poseLink.textContent='この会場の姿と入口を見る（別タブ）';
    const query=new URLSearchParams({group:selected.boss.kind==='weekly'?'weekly':'field',node:selected.id,
