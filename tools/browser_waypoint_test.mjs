@@ -164,6 +164,35 @@ export async function verifySumeruBossGuide(page,arena,approach='sumeru-field'){
  return guide.stops.map(stop=>stop.id);
 }
 
+export async function stopBetweenFieldMarkers(page,points,halfWidth){
+ const target=(points[0]+points[1])/2;
+ const gap=await page.evaluate(target=>new Promise((resolve,reject)=>{
+  let key;
+  const deadline=performance.now()+4000;
+  const input=(type,code)=>window.dispatchEvent(new KeyboardEvent(type,{code,bubbles:true,cancelable:true}));
+  function move(){
+   const {actors:[actor],fieldBoss}=window.lab.frame;
+   const dx=target-actor.x,next=Math.abs(dx)<=6?null:dx<0?'KeyA':'KeyD';
+   if(performance.now()>deadline){
+    if(key)input('keyup',key);
+    reject(new Error('Could not stop between the two field markers'));
+    return;
+   }
+   if(key!==next){
+    if(key)input('keyup',key);
+    if(next)input('keydown',next);
+    key=next;
+   }
+   if(!key&&!actor.walk)resolve({x:actor.x,tick:fieldBoss.tick});
+   else requestAnimationFrame(move);
+  }
+  requestAnimationFrame(move);
+ }),target);
+ // Field area checks include ten pixels on either side of the actor's center.
+ assert.ok(points.every(x=>Math.abs(x-gap.x)>halfWidth+10));
+ return gap;
+}
+
 export async function captureNumberedFieldWarning(page,{move,before,color,output,count=3}){
  await page.waitForFunction(({move,before,color,count})=>{
   const f=window.lab.frame,b=f.fieldBoss;

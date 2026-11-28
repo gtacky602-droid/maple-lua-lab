@@ -1,0 +1,152 @@
+{
+  "inputSha256": "809c40115b9b886d712c70243f1c06566cdafef87111915fdfdcb55cb1f657de",
+  "level": 200,
+  "journeys": [
+    [
+      "natlan-hub",
+      "natlan-quarry-road",
+      "walk"
+    ],
+    [
+      "natlan-quarry-road",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "yumka-field-ravine",
+      "walk"
+    ],
+    [
+      "yumka-field-ravine",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "natlan-quarry-road",
+      "walk"
+    ],
+    [
+      "natlan-quarry-road",
+      "natlan-hub",
+      "walk"
+    ]
+  ],
+  "belly": {
+    "locked": 770.8166666666666,
+    "landed": 770.8166666666666,
+    "airborneY": 406.9111111111111,
+    "playerDamage": 0,
+    "recoveryTicks": 143
+  },
+  "fruit": {
+    "points": [
+      858.8166666666666,
+      946.8166666666666
+    ],
+    "gap": {
+      "x": 902,
+      "tick": 71
+    },
+    "firstFlightY": 370.69135802469134,
+    "secondFlightY": 376.6358024691358,
+    "impacts": [
+      130,
+      183
+    ],
+    "playerDamage": 0
+  },
+  "captures": {
+    "belly": {
+      "label": "腹落ち・着地点から離れる",
+      "tick": 107,
+      "marks": [
+        [
+          "着地",
+          770.8166666666666,
+          501
+        ]
+      ],
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 4015,
+          "packedDraws": 13,
+          "legacyGzip": 102843,
+          "packedGzip": 69440,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 1775,
+          "packedDraws": 13,
+          "legacyGzip": 54675,
+          "packedGzip": 42230,
+          "identicalPixels": true
+        }
+      }
+    },
+    "fruit": {
+      "label": "炎の実 1/2・床の番号から離れる",
+      "tick": 107,
+      "marks": [
+        [
+          "1",
+          858.8166666666666,
+          501
+        ],
+        [
+          "2",
+          946.8166666666666,
+          501
+        ]
+      ],
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 4820,
+          "packedDraws": 17,
+          "legacyGzip": 110121,
+          "packedGzip": 75853,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 2096,
+          "packedDraws": 17,
+          "legacyGzip": 57777,
+          "packedGzip": 44844,
+          "identicalPixels": true
+        }
+      }
+    },
+    "recovery": {
+      "label": "前脚をつく・反撃",
+      "tick": 205,
+      "marks": [],
+      "recoveryTicks": 107,
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 3726,
+          "packedDraws": 1,
+          "legacyGzip": 96516,
+          "packedGzip": 67258,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 1499,
+          "packedDraws": 1,
+          "legacyGzip": 51422,
+          "packedGzip": 40318,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 6372,
+    "mora": 370
+  },
+  "fieldClears": 1,
+  "reported": 133,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}

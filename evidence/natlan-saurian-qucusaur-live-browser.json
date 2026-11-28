@@ -1,0 +1,158 @@
+{
+  "inputSha256": "0318e4f24ca2929151f905e9b4d70a7995c79ec4a1d0601835a6828021c22f39",
+  "level": 200,
+  "journeys": [
+    [
+      "natlan-hub",
+      "natlan-quarry-road",
+      "walk"
+    ],
+    [
+      "natlan-quarry-road",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "qucusaur-field-cavern",
+      "walk"
+    ],
+    [
+      "qucusaur-field-cavern",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "natlan-quarry-road",
+      "walk"
+    ],
+    [
+      "natlan-quarry-road",
+      "natlan-hub",
+      "walk"
+    ]
+  ],
+  "natural": {
+    "points": [
+      695.5,
+      503.65999999999997
+    ],
+    "gap": {
+      "x": 604.5,
+      "tick": 111
+    },
+    "actual": [
+      695.5,
+      503.65999999999997
+    ],
+    "playerDamage": 0,
+    "recoveryTicks": 144
+  },
+  "interrupted": {
+    "featherHpBefore": 14,
+    "breakTick": 100,
+    "groundedTick": 124,
+    "recoveryTicks": 143,
+    "clearedDivePoints": true,
+    "featherRewards": 0,
+    "playerDamage": 0
+  },
+  "captures": {
+    "feather": {
+      "label": "羽根を壊すと飛行が止まる・羽根が消えるまであと1.8秒",
+      "tick": 79,
+      "marks": [
+        [
+          "1",
+          695.5,
+          501
+        ],
+        [
+          "2",
+          503.65999999999997,
+          501
+        ]
+      ],
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 3186,
+          "packedDraws": 30,
+          "legacyGzip": 82902,
+          "packedGzip": 62179,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 1436,
+          "packedDraws": 30,
+          "legacyGzip": 47602,
+          "packedGzip": 39796,
+          "identicalPixels": true
+        }
+      }
+    },
+    "dive": {
+      "label": "降下 1/2・番号の位置から離れる",
+      "tick": 205,
+      "marks": [
+        [
+          "1",
+          695.5,
+          501
+        ],
+        [
+          "2",
+          503.65999999999997,
+          501
+        ]
+      ],
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 3013,
+          "packedDraws": 27,
+          "legacyGzip": 81033,
+          "packedGzip": 60902,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 1347,
+          "packedDraws": 27,
+          "legacyGzip": 47441,
+          "packedGzip": 39261,
+          "identicalPixels": true
+        }
+      }
+    },
+    "recovery": {
+      "label": "地上で翼を休める・反撃",
+      "tick": 124,
+      "marks": [],
+      "recoveryTicks": 143,
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 2474,
+          "packedDraws": 1,
+          "legacyGzip": 75231,
+          "packedGzip": 57011,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 1035,
+          "packedDraws": 1,
+          "legacyGzip": 44085,
+          "packedGzip": 37024,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 6372,
+    "mora": 360
+  },
+  "fieldClears": 1,
+  "reported": 132,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}

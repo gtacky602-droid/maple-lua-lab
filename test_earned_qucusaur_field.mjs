@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {chromium} from 'playwright';
 import {captureRectTransfer} from './tools/browser_rect_transfer.mjs';
-import {waypointDriver} from './tools/browser_waypoint_test.mjs';
+import {stopBetweenFieldMarkers,waypointDriver} from './tools/browser_waypoint_test.mjs';
 
 const source=process.env.QUCUSAUR_EARNED_SAVE||'work/earned-ruin-serpent/complete.json';
 const out=process.env.QUCUSAUR_OUTPUT||'work/earned-qucusaur';
@@ -115,10 +115,10 @@ try{
  assert.ok(Math.abs(first-second)>172);
  assert.ok(firstFlight.boss.y<400);
  const feather=await capture('feather',/羽根を壊すと飛行が止まる.*羽根が消えるまであと/,[first,second]);
- await drive.walk((first+second)/2);
+ const gap=await stopBetweenFieldMarkers(page,[first,second],74.8);
  const incoming=await at('FQT03',205,216);
  assert.ok(!incoming.boss.summon&&!incoming.boss.flightInterrupted&&incoming.boss.y<480);
- assert.ok(Math.min(Math.abs(incoming.actor.x-first),Math.abs(incoming.actor.x-second))>74.8);
+ assert.equal(incoming.actor.x,gap.x);
  const dive=await capture('dive',/降下 1\/2・番号の位置から離れる/,[first,second]);
  const landing1=await at('FQT03',220,232);
  assert.deepEqual([landing1.boss.x,landing1.boss.y],[first,480]);
@@ -200,7 +200,7 @@ try{
  assert.equal(reported,Object.values(input.story.quests).filter(q=>q.status==='complete').length+1);
  assert.deepEqual(errors,[]);
  const result={inputSha256:createHash('sha256').update(rawSave).digest('hex'),level:defeated.progression.level,
-  journeys:drive.journeys,natural:{points:[first,second],actual:[landing1.boss.x,landing2.boss.x],
+  journeys:drive.journeys,natural:{points:[first,second],gap,actual:[landing1.boss.x,landing2.boss.x],
    playerDamage:firstFlight.actor.hp-landing2.actor.hp,recoveryTicks:natural.boss.recoveryTicks},
   interrupted:{featherHpBefore:target.hp,breakTick:falling.fieldBoss.tick,groundedTick:grounded.fieldBoss.tick,
    recoveryTicks:grounded.fieldBoss.recoveryTicks,clearedDivePoints:true,featherRewards:0,playerDamage:preBreak.actor.hp-grounded.actor.hp},
