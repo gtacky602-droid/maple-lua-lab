@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 from runtime import ROOT, native, runtime
-from test_earned_weekly_mechanics import (capture_scene, expert_rematch, read,
+from test_earned_weekly_mechanics import (capture_scene, earned_entry, expert_rematch, read, report_entry,
                                          restore_rematch_equipment, verify_repeat)
 
 
@@ -14,11 +14,12 @@ names = {'pyro': '炎', 'hydro': '水', 'cryo': '氷', 'electro': '雷'}
 cue_ticks = {'WZ09': 90, 'WZ10': 134, 'WZ11': 94, 'WZ12': 181}
 
 
-def replay(source, engine, driver, spec, pair, output, *, weapon='SW06', next_save=None):
+def replay(source, engine, driver, spec, pair, output, *, weapon='SW06', next_save=None, entry=False):
     first, second = pair
     lobby = f'azhdaha_pair:{first}:{second}'
-    trip, slot, start, loadout, mode, record_key, prior = expert_rematch(
-        source, engine, spec, lobby, weapon=weapon, trial_flower=next_save is not None)
+    opener=earned_entry if entry else expert_rematch
+    trip, slot, start, loadout, mode, record_key, prior = opener(
+        source, engine, spec, lobby, **({} if entry else dict(weapon=weapon,trial_flower=next_save is not None)))
     assert list(slot.pair.values()) == list(pair)
     state = trip.state
     before = state.progression.total, state.mora
@@ -30,7 +31,7 @@ def replay(source, engine, driver, spec, pair, output, *, weapon='SW06', next_sa
     frames = {}
     lead = {}
     safe_waves = {}
-    dodge_trials = next_save is not None and second == 'electro'
+    dodge_trials = (entry or next_save is not None) and second == 'electro'
 
     def sample(tick, stage, move, move_tick):
         cast = slot.cast
@@ -74,7 +75,8 @@ def replay(source, engine, driver, spec, pair, output, *, weapon='SW06', next_sa
             return phase_two in completed
         return phase_three <= completed
 
-    options = trip.lua.table(sample=sample, canAttack=can_attack, followAzhdahaSafeLane=dodge_trials)
+    options = trip.lua.table(sample=sample, canAttack=can_attack, followAzhdahaSafeLane=dodge_trials,
+                             retreatFromAzhdahaRoar=entry)
     result = native(driver(trip.core, state, slot, 'weekly', 60 * 600, 'mechanics', options))
     assert result['status'] == 'clear', (pair, loadout, completed, result)
     assert phase_three | {phase_two} <= completed, (pair, completed)
@@ -92,19 +94,23 @@ def replay(source, engine, driver, spec, pair, output, *, weapon='SW06', next_sa
     assert events.get('azhdaha:WZ14:impact', 0) >= 2 and events.get('azhdaha:WZ14:secondary', 0) >= 2
     assert events.get(f'azhdaha:mark:{first}', 0) and events.get(f'azhdaha:mark:{second}', 0)
     for move, element in (('WZ10', first), ('WZ11', second), ('WZ12', second), ('WZ14', second)):
-        if next_save is not None and move in ('WZ11', 'WZ12', 'WZ14'):
+        if (entry or next_save is not None) and move in ('WZ11', 'WZ12', 'WZ14'):
             # A chained replay proves that the moves resolve and can be avoided.
             # Independent mechanics runs still check their actual hit events.
             continue
         assert events.get(f'azhdaha:{move}:hit:{element}', 0), (pair, move, element)
     reward = native(trip.frame().weeklyBoss.reward)
-    verify_repeat(trip, before, start, mode, record_key, prior)
+    if entry:
+        record=report_entry(trip, before, start, spec, mode, record_key, output)
+    else:
+        verify_repeat(trip, before, start, mode, record_key, prior)
+        record=dict(expertClears=[prior,prior+1])
     key = 'azhdaha-' + '-'.join(pair)
     (output / f'{key}-frames.json').write_text(json.dumps(frames, ensure_ascii=False, separators=(',', ':')) + '\n', 'utf-8')
     print(key, result['ticks'], 'ticks;', len(completed), 'completed variants', flush=True)
     proof = dict(controller='azhdaha', case=key, label=f'若陀龍王・{names[first]}＋{names[second]}', pair=pair,
                  sourceSha256=trip.source, completeVariants=sorted(completed), variantStarts=casts,
-                 loadout=loadout, expertClears=[prior, prior + 1], repeatReward=reward, **result)
+                 loadout=loadout, **record, **({'repeatReward':reward} if not entry else {}), **result)
     if dodge_trials:
         proof.update(safeLaneLead=lead, safeWaves=safe_waves, travelerTailFieldHits=0)
     if next_save:

@@ -1,0 +1,962 @@
+{
+  "balance": "standard",
+  "entryReplays": {
+    "andrius": {
+      "source": "work/earned-inazuma-thunder-pyro/thunder-ready.json",
+      "sourceSha256": "b0a14b3dda56cad951713d73d29c5bdc628b3bbec6d217876c9ded199c2408de",
+      "quest": "andrius-weekly-commission",
+      "ticks": 3138,
+      "firstReward": {
+        "mora": 272250,
+        "xp": 31241,
+        "first": true
+      },
+      "report": {
+        "quest": "andrius-weekly-commission",
+        "xp": 1600,
+        "mora": 390
+      },
+      "loadout": {
+        "attack": [
+          44,
+          3
+        ],
+        "maxHp": [
+          384,
+          150
+        ],
+        "level": 48,
+        "entryLevel": 40,
+        "allyFireHeld": true,
+        "route": [
+          "mond-road",
+          "andrius-wolf-ring"
+        ]
+      },
+      "mechanics": {
+        "phases": [
+          {
+            "id": "P1",
+            "tick": 0
+          },
+          {
+            "id": "INTERLUDE",
+            "tick": 955
+          },
+          {
+            "id": "P2",
+            "tick": 1578
+          },
+          {
+            "id": "finished",
+            "tick": 3138
+          }
+        ],
+        "moves": [
+          {
+            "id": "WA01",
+            "tick": 49
+          },
+          {
+            "id": "WA02",
+            "tick": 187
+          },
+          {
+            "id": "WA03",
+            "tick": 343
+          },
+          {
+            "id": "WA04",
+            "tick": 559
+          },
+          {
+            "id": "WA05",
+            "tick": 763
+          },
+          {
+            "id": "WA06",
+            "tick": 955
+          },
+          {
+            "id": "WA07",
+            "tick": 1579
+          },
+          {
+            "id": "WA08",
+            "tick": 1819
+          },
+          {
+            "id": "WA09",
+            "tick": 2227
+          },
+          {
+            "id": "WA10",
+            "tick": 2563
+          },
+          {
+            "id": "WA11",
+            "tick": 2815
+          }
+        ],
+        "hpLossDuringLateCasts": {
+          "WA09": [
+            {
+              "tick": 168,
+              "hpLost": 18
+            }
+          ],
+          "WA10": [
+            {
+              "tick": 108,
+              "hpLost": 12
+            },
+            {
+              "tick": 168,
+              "hpLost": 12
+            }
+          ],
+          "WA11": [
+            {
+              "tick": 94,
+              "hpLost": 18
+            }
+          ]
+        }
+      }
+    },
+    "azhdaha": {
+      "source": "work/earned-inazuma-thunder-pyro/thunder-ready.json",
+      "sourceSha256": "b0a14b3dda56cad951713d73d29c5bdc628b3bbec6d217876c9ded199c2408de",
+      "quest": "azhdaha-weekly-commission",
+      "ticks": 9224,
+      "firstReward": {
+        "first": true,
+        "xp": 31241,
+        "mora": 272250
+      },
+      "report": {
+        "quest": "azhdaha-weekly-commission",
+        "xp": 24000,
+        "mora": 2200
+      },
+      "loadout": {
+        "attack": [
+          44,
+          3
+        ],
+        "maxHp": [
+          384,
+          150
+        ],
+        "level": 48,
+        "entryLevel": 40,
+        "allyFireHeld": true,
+        "route": [
+          "azhdaha-dragon-seal-arena"
+        ]
+      },
+      "mechanics": {
+        "phases": [
+          {
+            "id": 1,
+            "tick": 0
+          },
+          {
+            "id": 2,
+            "tick": 588
+          },
+          {
+            "id": 3,
+            "tick": 4140
+          }
+        ],
+        "completeVariants": [
+          "WZ01",
+          "WZ02",
+          "WZ03",
+          "WZ04",
+          "WZ04.infused",
+          "WZ05",
+          "WZ05.electro",
+          "WZ06",
+          "WZ07",
+          "WZ08",
+          "WZ09",
+          "WZ10",
+          "WZ11",
+          "WZ12",
+          "WZ14"
+        ],
+        "safeWaves": {
+          "1": {
+            "tick": 180,
+            "lane": 1,
+            "x": 181.0
+          },
+          "2": {
+            "tick": 300,
+            "lane": 2,
+            "x": 520.5
+          },
+          "3": {
+            "tick": 420,
+            "lane": 3,
+            "x": 874.0
+          }
+        },
+        "travelerTailFieldHits": 0
+      }
+    },
+    "raiden": {
+      "source": "work/earned-inazuma-thunder-pyro/pyro-complete.json",
+      "sourceSha256": "fc831ca2ee26027799ccf823484547e9ebc9131b156adef548abdd4c7e482782",
+      "quest": "raiden-weekly-commission",
+      "ticks": 8868,
+      "firstReward": {
+        "xp": 57797,
+        "mora": 344925,
+        "first": true
+      },
+      "report": {
+        "quest": "raiden-weekly-commission",
+        "xp": 44000,
+        "mora": 3400
+      },
+      "loadout": {
+        "attack": [
+          44,
+          3
+        ],
+        "maxHp": [
+          384,
+          150
+        ],
+        "level": 50,
+        "entryLevel": 48,
+        "allyFireHeld": true,
+        "route": [
+          "raiden-thunder-echo-arena"
+        ]
+      },
+      "mechanics": {
+        "charges": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "slash": {
+          "charge": 5,
+          "inside": true,
+          "hpLoss": 0,
+          "event": "raiden:WR15:protected",
+          "moveTick": 60,
+          "elapsedTicks": 4910,
+          "heroX": 199.0,
+          "flowerX": 192
+        },
+        "downFrames": 480
+      }
+    },
+    "false_moon": {
+      "source": "work/earned-nod-snow-border/hunt-lv133.json",
+      "sourceSha256": "926ae362229a02d2833f743463ac539fd1017a41363f72ec0d1f6a2eb903e12b",
+      "quest": "false-moon-weekly-commission",
+      "ticks": 3916,
+      "firstReward": {
+        "xp": 3348515,
+        "first": true,
+        "mora": 1413473
+      },
+      "report": {
+        "quest": "false-moon-weekly-commission",
+        "xp": 840000,
+        "mora": 21200
+      },
+      "loadout": {
+        "attack": [
+          44,
+          4
+        ],
+        "maxHp": [
+          384,
+          150
+        ],
+        "level": 133,
+        "entryLevel": 132,
+        "allyFireHeld": true,
+        "route": [
+          "nod-false-moon-court"
+        ]
+      },
+      "mechanics": {
+        "ward": {
+          "tick": 1022,
+          "moveTick": 360,
+          "x": 169.0,
+          "hpLoss": 0,
+          "event": "false-moon:WM08:ward"
+        },
+        "scenes": [
+          {
+            "tick": 1467,
+            "node": "nod-false-moon-rift",
+            "epoch": 1
+          },
+          {
+            "tick": 2020,
+            "node": "nod-false-moon-court",
+            "epoch": 2
+          }
+        ],
+        "settlement": {
+          "tick": 2026,
+          "defeated": 3,
+          "bossHpBefore": 3400,
+          "bossHpAfter": 2992,
+          "loss": 408
+        },
+        "exposureTicks": 360,
+        "exposureDamage": 118
+      }
+    },
+    "primal_fire": {
+      "source": "evidence/natlan-forge-access-save.json",
+      "sourceSha256": "da9ac4646722f952e72c717c42460fff49fdc77cf2f38d3992358acd05973ad4",
+      "level": 106,
+      "entryLevel": 104,
+      "route": [
+        {
+          "label": "徒歩",
+          "level": 104,
+          "previewX": 351,
+          "region": "region-06",
+          "id": "primal-fire-sundered-forge",
+          "approach": "現在地から右へ",
+          "name": "源焔の再現戦",
+          "from": "natlan-hub",
+          "mode": "walk"
+        }
+      ],
+      "firstReward": {
+        "xp": 701796,
+        "mora": 1036778,
+        "first": true
+      },
+      "report": {
+        "xp": 420000,
+        "mora": 12800
+      },
+      "barrierExposureTicks": 480,
+      "untouchedGearCuts": 0,
+      "pacedWithFeatherRemoved": {
+        "ticks": 5220,
+        "views": {
+          "flame": {
+            "height": 314,
+            "blades": [
+              [
+                -92,
+                -130,
+                20,
+                11,
+                "#af4f38"
+              ],
+              [
+                -85,
+                -132,
+                7,
+                15,
+                "#ffc17d"
+              ],
+              [
+                -91,
+                -131.82,
+                9,
+                9,
+                "#af4f38"
+              ],
+              [
+                -90,
+                -131.82,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -96,
+                -134.14,
+                9,
+                9,
+                "#af4f38"
+              ],
+              [
+                -95,
+                -134.14,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -101,
+                -138.46,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -100,
+                -138.46,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -106,
+                -140.78,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -105,
+                -140.78,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -111,
+                -143.1,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -110,
+                -143.1,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -116,
+                -145.42,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -115,
+                -145.42,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -121,
+                -147.74,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -120,
+                -147.74,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -126,
+                -150.06,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -125,
+                -150.06,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -131,
+                -152.38,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -130,
+                -152.38,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -136,
+                -154.7,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -135,
+                -154.7,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -141,
+                -156.02,
+                9,
+                11,
+                "#af4f38"
+              ],
+              [
+                -140,
+                -156.02,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -146,
+                -156.34,
+                9,
+                7,
+                "#af4f38"
+              ],
+              [
+                -145,
+                -156.34,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -151,
+                -156.66,
+                9,
+                3,
+                "#af4f38"
+              ],
+              [
+                -150,
+                -156.66,
+                7,
+                3,
+                "#ffc17d"
+              ]
+            ],
+            "tick": 49,
+            "form": "炎剣"
+          },
+          "dual": {
+            "height": 314,
+            "blades": [
+              [
+                -92,
+                -130,
+                20,
+                11,
+                "#af4f38"
+              ],
+              [
+                -85,
+                -132,
+                7,
+                15,
+                "#ffc17d"
+              ],
+              [
+                -91,
+                -131.82,
+                9,
+                9,
+                "#af4f38"
+              ],
+              [
+                -90,
+                -131.82,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -96,
+                -134.14,
+                9,
+                9,
+                "#af4f38"
+              ],
+              [
+                -95,
+                -134.14,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -101,
+                -138.46,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -100,
+                -138.46,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -106,
+                -140.78,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -105,
+                -140.78,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -111,
+                -143.1,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -110,
+                -143.1,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -116,
+                -145.42,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -115,
+                -145.42,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -121,
+                -147.74,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -120,
+                -147.74,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -126,
+                -150.06,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -125,
+                -150.06,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -131,
+                -152.38,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -130,
+                -152.38,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -136,
+                -154.7,
+                9,
+                13,
+                "#af4f38"
+              ],
+              [
+                -135,
+                -154.7,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -141,
+                -156.02,
+                9,
+                11,
+                "#af4f38"
+              ],
+              [
+                -140,
+                -156.02,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -146,
+                -156.34,
+                9,
+                7,
+                "#af4f38"
+              ],
+              [
+                -145,
+                -156.34,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                -151,
+                -156.66,
+                9,
+                3,
+                "#af4f38"
+              ],
+              [
+                -150,
+                -156.66,
+                7,
+                3,
+                "#ffc17d"
+              ],
+              [
+                36,
+                -113,
+                20,
+                11,
+                "#7047b2"
+              ],
+              [
+                43,
+                -115,
+                7,
+                15,
+                "#bd9aff"
+              ],
+              [
+                47,
+                -114.82,
+                9,
+                9,
+                "#7047b2"
+              ],
+              [
+                48,
+                -114.82,
+                7,
+                3,
+                "#bd9aff"
+              ],
+              [
+                52,
+                -117.14,
+                9,
+                9,
+                "#7047b2"
+              ],
+              [
+                53,
+                -117.14,
+                7,
+                3,
+                "#bd9aff"
+              ],
+              [
+                57,
+                -121.46,
+                9,
+                13,
+                "#7047b2"
+              ],
+              [
+                58,
+                -121.46,
+                7,
+                3,
+                "#bd9aff"
+              ],
+              [
+                62,
+                -123.78,
+                9,
+                13,
+                "#7047b2"
+              ],
+              [
+                63,
+                -123.78,
+                7,
+                3,
+                "#bd9aff"
+              ],
+              [
+                67,
+                -126.1,
+                9,
+                13,
+                "#7047b2"
+              ],
+              [
+                68,
+                -126.1,
+                7,
+                3,
+                "#bd9aff"
+              ],
+              [
+                72,
+                -128.42,
+                9,
+                13,
+                "#7047b2"
+              ],
+              [
+                73,
+                -128.42,
+                7,
+                3,
+                "#bd9aff"
+              ],
+              [
+                77,
+                -130.74,
+                9,
+                13,
+                "#7047b2"
+              ],
+              [
+                78,
+                -130.74,
+                7,
+                3,
+                "#bd9aff"
+              ],
+              [
+                82,
+                -133.06,
+                9,
+                13,
+                "#7047b2"
+              ],
+              [
+                83,
+                -133.06,
+                7,
+                3,
+                "#bd9aff"
+              ],
+              [
+                87,
+                -135.38,
+                9,
+                13,
+                "#7047b2"
+              ],
+              [
+                88,
+                -135.38,
+                7,
+                3,
+                "#bd9aff"
+              ],
+              [
+                92,
+                -137.7,
+                9,
+                13,
+                "#7047b2"
+              ],
+              [
+                93,
+                -137.7,
+                7,
+                3,
+                "#bd9aff"
+              ],
+              [
+                97,
+                -139.02,
+                9,
+                11,
+                "#7047b2"
+              ],
+              [
+                98,
+                -139.02,
+                7,
+                3,
+                "#bd9aff"
+              ],
+              [
+                102,
+                -139.34,
+                9,
+                7,
+                "#7047b2"
+              ],
+              [
+                103,
+                -139.34,
+                7,
+                3,
+                "#bd9aff"
+              ],
+              [
+                107,
+                -139.66,
+                9,
+                3,
+                "#7047b2"
+              ],
+              [
+                108,
+                -139.66,
+                7,
+                3,
+                "#bd9aff"
+              ]
+            ],
+            "tick": 2390,
+            "form": "双剣"
+          }
+        }
+      }
+    }
+  }
+}

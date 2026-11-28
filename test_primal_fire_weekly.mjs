@@ -13,8 +13,10 @@ const frame=()=>page.evaluate(()=>window.lab.frame);
 const canvas=page.locator('#game'),prefix=process.env.LAB_WEEKLY_EVIDENCE || 'evidence/primal-fire-weekly';
 const hub='natlan-hub',node='primal-fire-sundered-forge',quest='primal-fire-weekly-commission',id='boss-29091101';
 const expertSource=process.env.LAB_EARNED_SAVE;
+const entrySource=process.env.LAB_WEEKLY_ENTRY_SAVE;
 const expectedWins=Number(process.env.LAB_EARNED_WINS||0);
 assert.ok(!expectedWins||expertSource);
+assert.ok(!(entrySource&&expertSource));
 const expert=id+':expert',knave='boss-29091001:expert';
 const existingGear=save=>save.inventory.items.filter(item=>item.owner);
 const events=f=>Object.values(f?.events||{});
@@ -40,6 +42,18 @@ async function openExpertSave(){
  return {seed,drive,sourceSha256:createHash('sha256').update(raw).digest('hex')};
 }
 
+async function openEntrySave(){
+ const raw=await fs.readFile(entrySource,'utf8'),seed=JSON.parse(raw);
+ const {nodes}=JSON.parse(await fs.readFile('content/story-graph.json','utf8'));
+ const drive=waypointDriver(page,Object.fromEntries(nodes.map(n=>[n.id,n])));
+ assert.equal(seed.story.node,hub);
+ assert.ok(!seed.story.quests[quest]);
+ await page.locator('#importSave').setInputFiles(entrySource);
+ await wait(level=>window.lab.frame.story?.node==='natlan-hub'&&window.lab.frame.progression.level===level,
+  seed.progression.level);
+ return {seed,drive,sourceSha256:createHash('sha256').update(raw).digest('hex')};
+}
+
 async function restoreExpert({drive,sourceSha256}){
  const f=await frame();
  assert.equal(f.endgame.weekly[expert].clears,expectedWins);
@@ -60,6 +74,7 @@ async function restoreExpert({drive,sourceSha256}){
 
 async function play(){
  const earned=expertSource&&await openExpertSave();
+ const entry=entrySource&&await openEntrySave();
  if(expectedWins){
   await restoreExpert(earned);
   return;
@@ -68,6 +83,10 @@ async function play(){
   assert.ok(!earned.seed.endgame.weekly[expert]&&!earned.seed.story.quests[quest]);
   await page.evaluate(()=>{window.lab.action('artifact_remove:602');window.lab.action('artifact_equip:1187');});
   await wait(()=>window.lab.frame.actors[0].atk===259);
+  await page.locator('#allyFire').click();
+  await wait(()=>window.lab.frame.holdAllyFire);
+ }else if(entry){
+  assert.ok(!(await frame()).holdAllyFire);
   await page.locator('#allyFire').click();
   await wait(()=>window.lab.frame.holdAllyFire);
  }else{
@@ -80,7 +99,7 @@ async function play(){
  await row.getByRole('button',{name:'受注',exact:true}).click();
  await wait(q=>window.lab.frame.story.quests[q]?.status==='active',quest);
  let mode,guide;
- if(earned){
+ if(earned||entry){
   await canvas.click();
   await page.keyboard.press('KeyM');
   const atlas=page.locator('#worldAtlas');
@@ -93,11 +112,12 @@ async function play(){
   await atlas.screenshot({path:prefix+'-atlas.png'});
   await page.keyboard.press('Escape');
   await atlas.waitFor({state:'hidden'});
-  await earned.drive.walk(351);
+  await (earned||entry).drive.walk(351);
   await page.locator('#weeklyDesk').waitFor();
-  await page.locator('#weeklyDifficulty').selectOption('expert');
+  const difficulty=earned?'expert':'entry';
+  await page.locator('#weeklyDifficulty').selectOption(difficulty);
   await wait(()=>!document.getElementById('weeklyChallengeStart').disabled);
-  mode=(await frame()).weeklyDesk.modes.find(m=>m.id==='expert');
+  mode=(await frame()).weeklyDesk.modes.find(m=>m.id===difficulty);
   assert.ok(mode.available&&!mode.record);
   await page.locator('#weeklyChallengeStart').click();
  }else{
@@ -200,47 +220,59 @@ async function play(){
  assert.equal(events(exposed).filter(e=>e.kind==='primal:WG17').length,1);
  await page.locator('.game').screenshot({path:prefix+'-exposed.png'});
  await page.evaluate(()=>{window.primalStage='battle'});
- await wait(()=>window.lab.frame.weeklyBoss?.primal.cuts>=1);
- const first=await frame();
- assert.deepEqual([first.weeklyBoss.primal.left,first.platforms[0].x,first.platforms[0].w],[128,128,792]);
- await page.locator('.game').screenshot({path:prefix+'-cut.png'});
- await wait(()=>window.lab.frame.weeklyBoss?.primal.cuts===3,null,130000);
- const third=await frame();
- assert.deepEqual([third.weeklyBoss.primal.left,third.platforms[0].x,third.platforms[0].w],[304,304,616]);
- await page.locator('.game').screenshot({path:prefix+'-narrow.png'});
+ if(!entry){
+  await wait(()=>window.lab.frame.weeklyBoss?.primal.cuts>=1);
+  const first=await frame();
+  assert.deepEqual([first.weeklyBoss.primal.left,first.platforms[0].x,first.platforms[0].w],[128,128,792]);
+  await page.locator('.game').screenshot({path:prefix+'-cut.png'});
+  await wait(()=>window.lab.frame.weeklyBoss?.primal.cuts===3,null,130000);
+  const third=await frame();
+  assert.deepEqual([third.weeklyBoss.primal.left,third.platforms[0].x,third.platforms[0].w],[304,304,616]);
+  await page.locator('.game').screenshot({path:prefix+'-narrow.png'});
+ }
  await wait(()=>window.lab.frame.weeklyBoss?.phase==='respawn',null,65000);
  const finished=await frame();
+ if(entry)assert.equal(finished.weeklyBoss.generation,1);
  assert.equal(finished.returns,0);
  let firstReward;
- if(earned){
+ if(earned||entry){
   firstReward={xp:mode.xp+mode.firstXp,mora:mode.mora+mode.firstMora,first:true};
-  assert.equal(finished.endgame.weekly[expert].clears,1);
+  assert.equal(finished.endgame.weekly[id+':'+mode.id].clears,1);
   assert.deepEqual(finished.weeklyBoss.reward,firstReward);
-  assert.equal(finished.progression.overflowXp-opening.progression.overflowXp,firstReward.xp);
+  assert.equal(finished.progression.total-opening.progression.total,firstReward.xp);
   assert.equal(finished.mora-opening.mora,firstReward.mora);
  }else assert.equal(finished.endgame.bosses[id].clears,1);
  assert.equal(finished.story.quests[quest].count,1);
  const cuts=await page.evaluate(()=>window.primalCuts);
  const trials=await page.evaluate(()=>window.primalTrials);
- assert.deepEqual(cuts.map(c=>c.left),[40,128,216,304]);
  assert.ok(cuts.every(c=>c.left===c.collisionLeft));
- assert.ok(trials.includes('WG05')&&trials.includes('WG14'));
+ assert.ok(trials.includes('WG05'));
  const cues=await page.evaluate(()=>({cut:window.primalCutCue,pillars:window.primalPillarCue,
   brokenPillars:Object.keys(window.primalPillarBreaks).map(Number)}));
- assert.match(cues.cut.text,/白線の右側を維持.*床切断まで\d+\.\d秒/);
- assert.match(cues.pillars,/左の柱.*中央の柱.*右の柱/);
- assert.equal(cues.brokenPillars.length,3);
+ if(!entry){
+  assert.deepEqual(cuts.map(c=>c.left),[40,128,216,304]);
+  assert.ok(trials.includes('WG14'));
+  assert.match(cues.cut.text,/白線の右側を維持.*床切断まで\d+\.\d秒/);
+  assert.match(cues.pillars,/左の柱.*中央の柱.*右の柱/);
+  assert.equal(cues.brokenPillars.length,3);
+ }else{
+  assert.ok(events(finished).some(e=>e.kind==='hit'&&e.actor===1&&e.target===29091101&&e.value>0));
+ }
  await page.getByRole('button',{name:'拠点へ：ナタ・谷の集落',exact:true}).click();
  await wait(hub=>window.lab.frame.story.node===hub,hub);
  const beforeReport=await frame();
  await row.getByRole('button',{name:'報告',exact:true}).click();
  await wait(q=>window.lab.frame.story.quests[q]?.status==='complete',quest);
  const reported=await frame();
- const payout=earned&&{xp:reported.progression.overflowXp-beforeReport.progression.overflowXp,mora:reported.mora-beforeReport.mora};
+ const payout=(earned||entry)&&{xp:reported.progression.total-beforeReport.progression.total,mora:reported.mora-beforeReport.mora};
  if(earned){
   assert.deepEqual(payout,{xp:420000,mora:12800});
   await page.evaluate(()=>{window.lab.action('artifact_equip:10');window.lab.action('artifact_equip:602');});
   await wait(()=>window.lab.frame.actors[0].atk===74956);
+ }
+ if(entry){
+  await page.locator('#allyFire').click();
+  await wait(()=>!window.lab.frame.holdAllyFire);
  }
  await page.locator('#saveProgress').click();
  await wait(()=>document.getElementById('saveStatus').textContent.includes('冒険を保存しました'));
@@ -250,13 +282,14 @@ async function play(){
  await wait(q=>window.lab.frame.story?.quests[q]?.status==='complete',quest);
  const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('maple-lua-lab.checkpoint.v1')));
  assert.equal(saved.weeklyBosses[id].hp,0);
- if(earned){
-  assert.equal((await frame()).endgame.weekly[expert].clears,1);
-  assert.deepEqual(saved.weapons,earned.seed.weapons);
-  assert.deepEqual(existingGear(saved),existingGear(earned.seed));
-  assert.equal(saved.companion,earned.seed.companion);
-  for(const [key,record] of Object.entries(earned.seed.endgame.weekly))assert.deepEqual(saved.endgame.weekly[key],record,key);
-  for(const [key,record] of Object.entries(earned.seed.story.quests)){
+ if(earned||entry){
+  const seed=(earned||entry).seed;
+  assert.equal((await frame()).endgame.weekly[id+':'+mode.id].clears,1);
+  assert.deepEqual(saved.weapons,seed.weapons);
+  assert.deepEqual(existingGear(saved),existingGear(seed));
+  assert.equal(saved.companion,seed.companion);
+  for(const [key,record] of Object.entries(seed.endgame?.weekly??{}))assert.deepEqual(saved.endgame.weekly[key],record,key);
+  for(const [key,record] of Object.entries(seed.story.quests)){
    if(record.status==='complete')assert.deepEqual(saved.story.quests[key],record,key);
   }
   await fs.writeFile(path.join(path.dirname(prefix),'primal-complete.json'),JSON.stringify(saved,null,2)+'\n');
@@ -266,8 +299,12 @@ async function play(){
   trialStatus,firstExposedTicks:exposed.weeklyBoss.primal.exposure,commands:{png:gate.commands,standard:standard.commands,light:reduced.commands},
   viewport390:true,clearReportRestore:true,remainingHp:finished.actors[0].hp,
   ...(earned&&{sourceSha256:earned.sourceSha256,guide:guide.stops,expertWins:1,firstReward,payout,transfer,
-   trialAttack:opening.actors[0].atk,trialHp:opening.actors[0].maxhp}),errors},null,2)+'\n');
- console.log('Primal Fire Chrome: gate, three real cuts, defeat, report, save and visual profiles passed');
+   trialAttack:opening.actors[0].atk,trialHp:opening.actors[0].maxhp}),
+  ...(entry&&{sourceSha256:entry.sourceSha256,guide:guide.stops,level:entry.seed.progression.level,
+   entryLevel:mode.level,entryWins:1,firstReward,payout,trialAttack:opening.actors[0].atk,
+   equipmentPreserved:true,clearedAfterBarrier:true}),errors},null,2)+'\n');
+ console.log(entry?'Primal Fire Chrome: earned entry, barrier and reloaded report passed':
+  'Primal Fire Chrome: gate, three real cuts, defeat, report, save and visual profiles passed');
 }
 
 try{

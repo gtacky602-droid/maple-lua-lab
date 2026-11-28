@@ -1,0 +1,64 @@
+{
+  "scenery": {
+    "key": "sunderedForge",
+    "file": "sundered-forge-background-v1.png",
+    "state": "ready"
+  },
+  "trials": [
+    "WG05"
+  ],
+  "cuts": [
+    {
+      "left": 40,
+      "width": 880,
+      "collisionLeft": 40
+    }
+  ],
+  "cues": {
+    "cut": null,
+    "pillars": null,
+    "brokenPillars": []
+  },
+  "gatePrompt": "足場 10/10 ｜ 障壁 12/12 ｜ 受付終了まで12.0秒",
+  "physicalBarrierConfirmed": true,
+  "trialStatus": "足場 10/10 ｜ 障壁を破壊 ｜ 反撃できる時間 7.7秒",
+  "firstExposedTicks": 480,
+  "commands": {
+    "png": 172,
+    "standard": 15624,
+    "light": 4342
+  },
+  "viewport390": true,
+  "clearReportRestore": true,
+  "remainingHp": 6193,
+  "sourceSha256": "da9ac4646722f952e72c717c42460fff49fdc77cf2f38d3992358acd05973ad4",
+  "guide": [
+    {
+      "label": "徒歩",
+      "level": 104,
+      "previewX": 351,
+      "region": "region-06",
+      "id": "primal-fire-sundered-forge",
+      "approach": "現在地から右へ",
+      "name": "源焔の再現戦",
+      "from": "natlan-hub",
+      "mode": "walk"
+    }
+  ],
+  "level": 106,
+  "entryLevel": 104,
+  "entryWins": 1,
+  "firstReward": {
+    "xp": 701796,
+    "mora": 1036778,
+    "first": true
+  },
+  "payout": {
+    "xp": 420000,
+    "mora": 12800
+  },
+  "trialAttack": 1210,
+  "equipmentPreserved": true,
+  "clearedAfterBarrier": true,
+  "errors": []
+}

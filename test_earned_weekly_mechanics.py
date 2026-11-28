@@ -132,6 +132,64 @@ def verify_repeat(trip, before, start, mode, record_key, prior):
     assert trip.state.returns == 0
 
 
+def earned_entry(source, engine, spec, lobby_action=None):
+    trip = SurveyJourney(source.resolve(), engine, select_traveler=True)
+    start = trip.snapshot()
+    quest = next(q for q in quests.values() if q.get('target') == spec['storyChallenge'])
+    hub, node = quest['hub'], spec['node']
+    assert not start['story']['quests'].get(quest['id'])
+    trip.warp(hub)
+    if lobby_action:
+        trip.act(lobby_action)
+    trip.act('story_accept:' + quest['id'])
+    assert trip.state.story.quests[quest['id']].status == 'active'
+    if not trip.state.holdAllyFire:
+        trip.act('hold_ally_fire')
+    origin, gate = next((n['id'], g) for n in nodes.values() for g in n['exits'] if g['to'] == node)
+    path = trip.travel(origin)
+    trip.approach(gate['x'], gate.get('y', 480), node)
+    frame = trip.frame()
+    assert frame.storyNearbyPortal.to == node and frame.weeklyDesk.remaining == 0
+    mode = next(row for row in frame.weeklyDesk.modes.values() if row.id == 'entry')
+    assert mode.available and not mode.record
+    assert 0 <= start['progression']['level']-mode.level <= 8
+    key = spec['id'] + ':entry'
+    trip.act('weekly_start:' + key)
+    slot, _ = trip.core.currentWeeklyBoss(trip.state)
+    assert trip.state.story.node == node and slot.mode.id == 'entry'
+    assert slot.primary.hp == slot.primary.maxhp == mode.hp
+    loadout = dict(attack=[a.atk for a in trip.state.actors.values()],
+                   maxHp=[a.maxhp for a in trip.state.actors.values()],
+                   level=start['progression']['level'], entryLevel=mode.level, allyFireHeld=True,
+                   route=[step['id'] for step in path] + [node])
+    return trip, slot, start, loadout, mode, key, 0
+
+
+def report_entry(trip, before, start, spec, mode, record_key, output):
+    award=native(trip.frame().weeklyBoss.reward)
+    assert award==dict(xp=mode.xp+mode.firstXp,mora=mode.mora+mode.firstMora,first=True)
+    assert (trip.state.progression.total-before[0],trip.state.mora-before[1])==(award['xp'],award['mora'])
+    quest=next(q for q in quests.values() if q.get('target')==spec['storyChallenge'])
+    assert trip.state.story.quests[quest['id']].count==quest['goal']
+    trip.warp(quest['hub'])
+    trip.report(quest['id'])
+    if trip.state.holdAllyFire and not start.get('partyCombat',{}).get('holdAllyFire'):
+        trip.act('hold_ally_fire')
+    trip.restore()
+    saved=trip.snapshot()
+    assert saved['endgame']['weekly'][record_key]['clears']==1
+    assert saved['story']['quests'][quest['id']]['status']=='complete'
+    assert saved.get('weapons')==start.get('weapons') and saved['companion']==start['companion']
+    assert [i for i in saved['inventory']['items'] if i['owner']]==[i for i in start['inventory']['items'] if i['owner']]
+    assert all(saved['story']['quests'][key]==q for key,q in start['story']['quests'].items()
+               if q['status']=='complete')
+    assert all(saved['endgame']['weekly'][key]==row for key,row in start.get('endgame',{}).get('weekly',{}).items())
+    assert trip.state.returns==0
+    (output/f'{spec["controller"]}-entry-save.json').write_text(json.dumps(saved,ensure_ascii=False)+'\n','utf8')
+    return dict(entryClears=1,quest=quest['id'],reportRestored=True,equipmentPreserved=True,
+                report=trip.reports[-1],firstReward=award)
+
+
 def restore_rematch_equipment(trip, start, loadout, hub):
     trip.warp(hub)
     removed = set(loadout['removed'])
