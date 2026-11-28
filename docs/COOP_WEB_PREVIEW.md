@@ -629,14 +629,14 @@ Luaの4人試験で、時刻の異なる参加者の攻撃から炎・水を順�
 
 スネージナヤの凍った街道から氷冠の雪庭へ進むと、游雪のブレードガーディアンと戦える。本体HPが55％以下になると、一戦に一度だけ氷棺を展開する。本体HPを削る新しい直接攻撃の回数を全員で共有し、三回で中断する。期限を過ぎると残りの氷攻撃が進み、回避した後も2.4秒間反撃できる。ソロ戦の途中から部屋を作って抜けても、棺の使用済みの記録を保持する。 [氷の棺の画面](../evidence/coop-drifting-snow-ice-coffin.png)
 
-赤葉の根洞の不滅の副産物は、自分のHPを最大96使って蘇生の守りを張る。守りは6層で、直接攻撃2回につき1層が割れて次の小波を止める。全層を壊せば灼焔の華も中断できる。小波や灼焔の華が命中した際の回復は、何人に当たっても1回の展開につき最大72 HP。 [蘇生の守りの画面](../evidence/coop-immortal-construct-resurrection-guard.png)
+赤葉の根洞の不滅の副産物は、根爪と赤葉の種の後に灼焔の華を放つ。120〜299tickに新しい直接攻撃で本体HPを減らした回数は全員で共有する。三回で残りの攻撃を中断し、2.4秒間反撃できる。二波と本開花を横へ避けた場合も同じ長さの反撃時間がある。 [開花の受付画面](../evidence/coop-immortal-construct-bloom-counter.png)
 
 | ボス | Lv | HP | 討伐参加者一人あたり | 依頼を報告した人 |
 | --- | ---: | ---: | ---: | ---: |
 | 游雪のブレードガーディアン | 148 | 1,200 | 1,868,400 EXP・560モラ | 10,800 EXP・730モラ |
 | 不滅の副産物 | 142 | 1,260 | 1,298,650 EXP・550モラ | 10,600 EXP・720モラ |
 
-Luaの4人試験で、展開前に始めた技や同じ技の多段ヒットを重ねて数えず、別々の参加者の攻撃を共有することを確認した。HTTPの2人試験では退避後の再合流と保存を検査した。Chromeの2画面で游雪の氷棺の残り打数と中断、不滅の副産物の守りの残り層とダウンを照合し、各自の報酬と受注者の依頼報告を確認した。 [Lua・HTTPの検証](../evidence/coop-snez-life-lua-http.json) · [游雪のChrome試走](../evidence/coop-drifting-snow-browser.json) · [不滅の副産物のChrome試走](../evidence/coop-immortal-construct-browser.json)
+Luaの4人試験で、展開前に始めた技や同じ技の多段ヒットを重ねて数えず、別々の参加者の攻撃を共有することを確認した。HTTPの2人試験では退避後の再合流と保存を検査した。Chromeの2画面で游雪の氷棺と不滅の副産物の開花で、それぞれの残り打数と中断を照合し、各自の報酬と受注者の依頼報告を確認した。 [Lua・HTTPの検証](../evidence/coop-snez-life-lua-http.json) · [游雪のChrome試走](../evidence/coop-drifting-snow-browser.json) · [不滅の副産物のChrome試走](../evidence/coop-immortal-construct-browser.json)
 
 `python test_drifting_snow_field.py` と `python test_immortal_construct_field.py` でセーブを作り、`LAB_URL` を指定して `node test_coop_field_routes.mjs drifting-snow immortal-construct` を実行すると再現できる。現在の共闘は既存のラボ試作を使用する。 [後続の動作設計](field-boss-v1/SNEZHNAYA_QUARTET_MOVESETS.md)
 

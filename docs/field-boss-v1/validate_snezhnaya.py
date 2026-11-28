@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate Snezhnaya design declarations, not playable Lua behavior or balance.
 
---check-runtime-source checks the live Flugel relay, the short coffin declarations and remaining migration snapshots.
+--check-runtime-source checks the live Flugel relay, the short coffin and bloom declarations and remaining migration snapshots.
 All failures use explicit exceptions, including under python -O. Standard library only.
 """
 import argparse
@@ -308,6 +308,30 @@ def validate_source(data, bosses, moves, config=None, lua_sources=None):
                               for e in relay['events']],
                 }, 'runtime.FL03')
                 continue
+            if bid == 'boss-25140101':
+                current = source[bid]
+                require('life' not in current, 'runtime.' + bid + '.life: short bloom has no life shield')
+                declared = rows(current['moves'], 'runtime.ImmortalConstruct.moves')
+                members(list(declared), boss['attacks'], 'runtime.ImmortalConstruct.move IDs')
+                for mid, move in declared.items():
+                    design = moves[mid]
+                    fixed(move, {'lock': design['lock'], 'total': design['total'], 'recover': design['recovery'][0],
+                                 'active': [e['active'] for e in design['events']]}, 'runtime.' + mid)
+                lanes = [e['shape']['u'] for e in moves['IC02']['events']]
+                fixed(declared['IC02'], {'offsets': [round((left+right)/2, 8) for left,right in lanes],
+                                         'width': round(lanes[0][1]-lanes[0][0], 8)}, 'runtime.IC02')
+                counter = rows(data['counters'], 'counters')['life_bloom']
+                bloom = moves['IC03']
+                fixed(declared['IC03'], {
+                    'kind': 'bloomSequence', 'title': bloom['name'],
+                    'glowAt': bloom['life_pose_window'][0], 'chantAt': bloom['bloom_charge_window'][0],
+                    'counterOpen': counter['window'][0], 'counterClose': counter['window'][1],
+                    'hitsToBreak': counter['required_units'],
+                    'waves': [{'near': e['shape']['u'][0], 'far': e['shape']['u'][1],
+                               'height': e['shape']['z'][1], 'damage': e['source_damage_comparison']}
+                              for e in bloom['events']],
+                }, 'runtime.IC03')
+                continue
             for key, expected in contract[bid].items():
                 fields(source[bid], [key], 'runtime.' + bid)
                 actual = source[bid][key]
@@ -519,6 +543,10 @@ def self_test(data, catalog, config=None, lua_sources=None):
             bad = changed(config, [(('fieldBosses', snow, 'coffin', 'shortMove', 'deadline'), 301)])
             rejected(lambda: validate(data, catalog, bad, lua_sources), 'short coffin differs from design', 'short coffin deadline')
             source_count += 1
+        beast = next(i for i, b in enumerate(config['fieldBosses']) if b['id'] == 'boss-25140101')
+        bad = changed(config, [(('fieldBosses', beast, 'moves', 2, 'counterClose'), 301)])
+        rejected(lambda: validate(data, catalog, bad, lua_sources), 'runtime.IC03.counterClose', 'short bloom deadline')
+        source_count += 1
         for filename in ['field-flugel.lua', 'field-wavebinder.lua']:
             bad = dict(lua_sources)
             bad[filename] = bad[filename].replace(OLD_HOOKS[filename][0], 'missing_old_hook(')
@@ -555,7 +583,7 @@ def main():
     print('PASS: master IDs equal the 49-row reference' if reference_checked else 'SKIP: roster/master files absent; reference equality not checked')
     if config is not None:
         print('PASS: standard Flugel relay, preserved fields, remaining config snapshots, and 4 Lua hook snapshots')
-        print('PASS: short coffin declarations match the manifest when present')
+        print('PASS: short coffin and standard bloom declarations match the manifest')
     if tests:
         print(f'PASS: {tests[0]} invalid design fixtures rejected / {tests[1]} valid boundary fixtures accepted / {tests[2]} invalid source fixtures rejected')
     print('LIMIT: static declarations and source markers only; no Lua execution, visual/geometry/evasion tests, or 45-90 second timing measurement')

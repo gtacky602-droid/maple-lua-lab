@@ -49,6 +49,30 @@
   "immortalConstruct": {
     "lua": {
       "participants": 4,
+      "openingAt120AndPreviousCastRejected": true,
+      "baseDamageAcrossForms": 95,
+      "noSelfCostOrHealing": true,
+      "partialProgressKeptBothWaves": true,
+      "deadlineAt300BodyDamageStillApplies": true,
+      "naturalHitsAt": [
+        144,
+        228,
+        324
+      ],
+      "naturalRecoveryTicks": 144,
+      "threeDistinctHitsFromTwoParties": true,
+      "multihitReactionDoTMissAndImmuneExclude": true,
+      "lastContactAcceptedAt299": true,
+      "cancelledFirstWaveAt144": true,
+      "interruptRecoveryTicks": 144,
+      "wallRepositionRecreatesCast": true,
+      "staleBeforeRetryExcluded": true,
+      "checkpointKeepsHpWithoutCounter": true,
+      "hpZeroWins": true,
+      "soloBloomHitPreservedOnJoin": true
+    },
+    "legacyLua": {
+      "participants": 4,
       "independentSlashesAndSeeds": true,
       "paidHp": 96,
       "sharedGuardUnits": 12,
@@ -56,8 +80,7 @@
       "segmentBreakCancelsOneWave": true,
       "lastUnitCancelsBloom": true,
       "sharedHealingCap": 72,
-      "individualRewards": true,
-      "soloBloomHitPreservedOnJoin": true
+      "individualRewards": true
     },
     "http": {
       "participants": 2,

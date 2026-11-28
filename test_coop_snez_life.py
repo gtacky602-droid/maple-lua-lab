@@ -6,6 +6,7 @@ from test_coop_anemo import TICK, place, wait_cast
 from test_coop_inazuma_flight import check_adoption, place_all
 from test_coop_local import lab
 from test_coop_oceanid_maguu import check_http, finish, hits, party, share
+from test_draft_immortal_construct_moves import natural, interrupt, retreat_and_save
 from test_draft_drifting_snow_moves import opening_and_interrupt, natural_and_deadline, persistence_and_reposition
 
 
@@ -165,22 +166,24 @@ def check_life(lua,core):
                 lastUnitCancelsBloom=True, sharedHealingCap=72, individualRewards=True)
 
 
-def check_live_bloom_adoption(core):
+def check_live_bloom_adoption(core,legacy=False):
     host,guest=party(core,BEAST),party(core,BEAST)
     slot=host.fieldSlots[BEAST[0]]
     step=lambda:core.step(host,TICK)
     wait_cast(step,slot,'IC03',60)
     boss=slot.enemy
     place(host,boss.x+265)
-    wait_cast(step,slot,'IC03',515)
-    place(host,boss.x-60)
+    release=516 if legacy else 324
+    wait_cast(step,slot,'IC03',release-1)
+    lane=boss.x-60 if legacy else slot.cast.waves[3].left+45
+    place(host,lane)
     host.actors[1].hp=host.actors[1].maxhp
-    wait_cast(step,slot,'IC03',516)
+    wait_cast(step,slot,'IC03',release)
     assert hits(host,boss)[-1]==32
     room=core.newCoop(host)
     for state in (host,guest):
         core.attachCoop(room,state)
-        place(state,boss.x-60)
+        place(state,lane)
     mark=host.seq
     core.stepCoop(room,TICK)
     assert not hits(host,boss,mark) and hits(guest,boss)==[32]
@@ -192,9 +195,11 @@ if __name__ == '__main__':
     result={'driftingSnow':{'lua':opening_and_interrupt(lua,core,1200)|natural_and_deadline(lua,core)|
                                  persistence_and_reposition(lua,core,1200),
                             'legacyLua':check_legacy_coffin(legacy_lua,legacy_core)},
-            'immortalConstruct':{'lua':check_life(lua,core)}}
+            'immortalConstruct':{'lua':natural(lua,core,1260)|interrupt(lua,core)|retreat_and_save(lua,core,1260),
+                                 'legacyLua':check_life(legacy_lua,legacy_core)}}
     check_coffin_adoption(lua,core)
     check_live_bloom_adoption(core)
+    check_live_bloom_adoption(legacy_core,legacy=True)
     result['driftingSnow']['lua']['soloOneUseFlagPreserved']=True
     result['immortalConstruct']['lua']['soloBloomHitPreservedOnJoin']=True
     del lua,core
