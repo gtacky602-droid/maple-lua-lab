@@ -1,5 +1,5 @@
 return function(C)
- local pyro={}
+ local pyro={packRectArt=true}
  local U=88
  local function clamp(x,a,b) return math.min(b,math.max(a,x)) end
  local function place(b,y)

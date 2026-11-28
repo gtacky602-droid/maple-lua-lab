@@ -284,6 +284,14 @@ Chromeで13場面×3設定を確認し、同じ設定のLua戦闘描画と画素
 
 再生成は `work/liyue-fresh-route/ferry-ready-save.json` と `work/earned-inazuma-bosses/maguu-ready.json` を用意して `python -X utf8 tools/build_oceanid_maguu_scenes.py` を実行する。ラボ起動後、`node test_fontaine_field_scenes.mjs --oceanid-maguu` で門から比較まで再検査できる。 [Luaの再走](../evidence/oceanid-maguu-scenes-lua.json) · [Chromeの画素と描画量](../evidence/oceanid-maguu-scenes-browser.json)
 
+雷音権現と無相の炎は各6場面。雷音権現は翼の一旋の予告と攻撃、雷羽の3発目、雷走の上昇と突進、反撃時間を表示する。無相の炎は炎猪の予告と突進、炎蛇の3発目、炎拳の滞空と着地、核の反撃時間を表示する。12場面×3設定はChromeで同じ設定のLua戦闘描画と画素が一致した。16色版は標準から矩形数72.1〜74.2%減り、元PNGとの輪郭の重なりは93.2〜97.9%だった。
+
+獲得済みLv47の進行から、一斗の三つの遊びを報告してLv48で雷音権現へ入場。討伐後も無相の炎の門はLv50まで閉じており、歩く茶屋の依頼を報告すると開いた。両戦で3技と反撃を試し、報告・再出現待ちと装備を保存から復元した。討伐依頼の説明から雷走・炎蛇・炎拳の予告と反撃方法を確認できる。
+
+両戦の通常画面にも矩形データの一括送信を適用した。予告と攻撃中の4場面で32色・16色を比較し、同画質の8組すべてでCanvasが一致した。gzip応答は20.0〜32.6%減少。雷走の上昇中の32色版はボスの描画命令が2,128件から4件になり、応答は72,702 Bから48,979 Bになった。 [Chromeの実戦と通信量](../evidence/earned-thunder-pyro-packed-browser.json)
+
+再生成は魔偶剣鬼と恒常からくり陣形を報告済みのLv47セーブ（`work/earned-inazuma-bosses/array-complete.json`）から `python -X utf8 tools/build_thunder_pyro_scenes.py` を実行する。ラボ起動後、`node test_fontaine_field_scenes.mjs --thunder-pyro` で比較画面を再検査できる。 [Luaの入場と討伐](../evidence/thunder-pyro-scenes-lua.json) · [ChromeのM地図](../evidence/thunder-pyro-scenes-browser.json)
+
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
 ラボで「冒険の背景」の復号段階を選び、現在地のM地図から「この地点の背景を比較」を開くと、右側に選択中の段階が出る。左側の元PNGと比べながら、別の段階に切り替えられる。鯨の腹中と博士の裂け目の比較では、画質を保ったまま外側の会場に切り替えられる。

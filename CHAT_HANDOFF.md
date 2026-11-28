@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## 雷音権現と無相の炎の12場面を比較し、実戦描画を軽量化
+
+Lv47の進行から一斗と茶屋の依頼を進め、必要Lv48・50でそれぞれ入場した。雷音権現は固定された雷走、無相の炎は炎猪・炎蛇・炎拳を回避して反撃し、両依頼の報告と再出現待ちを再読込した。戦闘から抽出した各6場面をM地図に追加。通常戦闘では矩形データを一括送信し、32色・16色の同画質8組の画素を保ったままgzip応答が20.0〜32.6%減った。 [Lua](evidence/thunder-pyro-scenes-lua.json) · [M地図](evidence/thunder-pyro-scenes-browser.json) · [Chromeの討伐と通信量](evidence/earned-thunder-pyro-packed-browser.json)
+
 ## 純水精霊と魔偶剣鬼の幻形・仮面をM地図で比較
 
 純水精霊はLv40で幻形3種に同じHPが引き継がれ、水蛙の着地後に攻撃が通ることを確認。魔偶剣鬼はLv44で技の向きが決まってから反対側へ回り、3技を被ダメージ0で回避して納刀中に反撃した。両依頼の討伐報告と再出現待ちを復元し、実際の戦闘から抽出した計10場面をM地図に追加した。 [Lua](evidence/oceanid-maguu-scenes-lua.json) · [Chrome](evidence/oceanid-maguu-scenes-browser.json)

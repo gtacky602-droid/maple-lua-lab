@@ -11123,10 +11123,10 @@
       "goal": 1,
       "xp": 4000,
       "mora": 300,
-      "note": "雷鳴の岩峰、または本編入口の挑戦碑での討伐が対象。"
+      "note": "雷鳴の岩峰、または本編入口の挑戦碑での討伐が対象。雷走は床の予告が出た方向へ進む。線から外れ、翼を下ろしたら反撃できる。"
     },
     {"id":"cryo-hypostasis-commission","name":"無相の氷の討伐調査","hub":"dragonspine-camp","target":"cryo-hypostasis","kind":"boss","goal":1,"xp":1500,"mora":300,"note":"霜輪の窪地での討伐が対象。"},
-    {"id":"pyro-hypostasis-commission","name":"無相の炎の討伐調査","hub":"inazuma-town","target":"pyro-hypostasis","kind":"boss","goal":1,"xp":4000,"mora":300,"note":"燎火の石浜での討伐が対象。"},
+    {"id":"pyro-hypostasis-commission","name":"無相の炎の討伐調査","hub":"inazuma-town","target":"pyro-hypostasis","kind":"boss","goal":1,"xp":4000,"mora":300,"note":"燎火の石浜での討伐が対象。炎蛇は同じ方向へ3射する。炎拳では床の着地予告から離れ、炎がほどける間に反撃できる。"},
     {"id":"hydro-hypostasis-commission","name":"無相の水の討伐調査","hub":"inazuma-port","target":"hydro-hypostasis","kind":"boss","goal":1,"xp":4000,"mora":300,"note":"海祇島の浜から進む潮紋の洞での討伐が対象。"},
     {"id":"wolflord-commission","name":"黄金王獣の討伐調査","hub":"inazuma-port","target":"wolflord","kind":"boss","goal":1,"xp":4000,"mora":300,"note":"鶴観の浜から進む霧浜遺跡での討伐が対象。"},
     {"id":"ruin-serpent-commission","name":"遺跡サーペントの討伐調査","hub":"chasm-camp","target":"ruin-serpent","kind":"boss","goal":1,"xp":4000,"mora":300,"note":"巨蛇岩穴の岩棚を越えた掘削場での討伐が対象。"},

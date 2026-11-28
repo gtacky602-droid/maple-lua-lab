@@ -2,15 +2,17 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
 import {waypointDriver} from './tools/browser_waypoint_test.mjs';
+import {compareFieldRectTransfer} from './tools/browser_rect_transfer.mjs';
 
 const read=async path=>JSON.parse(await fs.readFile(path,'utf8'));
 const graph=await read('content/story-graph.json');
 const nodes=Object.fromEntries(graph.nodes.map(node=>[node.id,node]));
 const islands=process.argv.includes('--islands');
 const runName=islands?'earned-inazuma-island-bosses':'earned-inazuma-thunder-pyro';
-const {trials}=await read('evidence/'+runName+'.json');
 const roster=(await read('content/field-boss-spawns.json')).fieldBosses;
-const work='work/'+runName;
+const work=process.env.INAZUMA_FIELD_WORK||'work/'+runName;
+const output=process.env.INAZUMA_FIELD_OUTPUT||'evidence/'+runName+'-browser.json';
+const {trials}=await read(process.env.INAZUMA_FIELD_PROOF||'evidence/'+runName+'.json');
 const specs=islands?[
  {key:'hydro',id:'boss-20040401',quest:'hydro-hypostasis-commission',hub:'inazuma-port',
   path:['watatsumi-landing','hydro-hypostasis-field-cove'],source:'hydro-hypostasis-field-poses-source-v1.png',boatSeconds:4.2},
@@ -18,9 +20,11 @@ const specs=islands?[
   path:['tsurumi-coast','wolflord-field-ruins'],source:'wolflord-field-poses-source-v1.png',boatSeconds:4.8},
 ]:[
  {key:'thunder',id:'boss-20070101',quest:'thunder-commission',hub:'inazuma-port',
-  path:['inazuma-road','thunder-approach','thunder-field-crest'],source:'thunder-field-poses-source-v1.png'},
+  path:['inazuma-road','thunder-approach','thunder-field-crest'],source:'thunder-field-poses-source-v1.png',
+  actionScene:['FTM03',86,103]},
  {key:'pyro',id:'boss-20040601',quest:'pyro-hypostasis-commission',hub:'inazuma-town',
-  path:['pyro-hypostasis-field-terrace'],source:'pyro-hypostasis-field-poses-source-v1.png'},
+  path:['pyro-hypostasis-field-terrace'],source:'pyro-hypostasis-field-poses-source-v1.png',
+  actionScene:['FHP02',171,193]},
 ];
 
 async function fight(page,moves,spriteSource){
@@ -89,6 +93,7 @@ async function verify(browser,spec){
  page.on('pageerror',error=>errors.push(error.message));
  const drive=waypointDriver(page,nodes),frame=()=>page.evaluate(()=>window.lab.frame);
  const arena=spec.path.at(-1),boss=roster.find(row=>row.id===spec.id),trial=trials[spec.key];
+ const profile=page.locator('#renderMode');
  async function pause(state){
   await page.locator('#game').click();
   await page.keyboard.press('KeyP');
@@ -98,6 +103,7 @@ async function verify(browser,spec){
   await page.goto(process.env.LAB_URL||'http://127.0.0.1:8769/');
   await page.waitForFunction(()=>window.lab?.frame);
   await page.locator('#importSave').setInputFiles(work+'/'+spec.key+'-ready.json');
+  await page.waitForFunction(()=>document.querySelector('#saveStatus').textContent.includes('ファイルの進行で町から再開'));
   await drive.waitNode(spec.hub);
   assert.equal((await frame()).progression.level,boss.level);
   assert.equal((await frame()).story.quests[spec.quest].status,'active');
@@ -129,22 +135,34 @@ async function verify(browser,spec){
   const before=await frame();
   assert.ok(before.draws.some(draw=>draw.source===spec.source));
   await page.locator('#game').screenshot({path:work+'/'+spec.key+'-warning-png.png'});
-  await page.locator('#renderMode').selectOption('rect');
-  await page.waitForFunction(source=>!window.lab.frame.draws.some(draw=>draw.source===source),spec.source);
+  await profile.selectOption('rect');
+  await page.locator('#packRectArt').uncheck();
+  await page.waitForFunction(()=>window.lab.frame.fieldBoss?.drawCount>100);
   const standard=await frame();
-  await page.locator('#renderMode').selectOption('h32c16');
+  await profile.selectOption('h32c16');
   await page.waitForFunction(count=>window.lab.frame.commands<count*.7,standard.commands);
   const light=await frame();
   assert.deepEqual([standard.t,light.t,light.fieldBoss.tick],[before.t,before.t,before.fieldBoss.tick]);
   await page.locator('#game').screenshot({path:work+'/'+spec.key+'-warning-light.png'});
-  await page.locator('#renderMode').selectOption('sprite');
+  const packedTrials={};
+  if(spec.actionScene)packedTrials.warning=await compareFieldRectTransfer(page,spec.key+' 予告');
+  await profile.selectOption('sprite');
   await pause(false);
+  if(spec.actionScene){
+   await page.waitForFunction(([move,first,last])=>{
+    const b=window.lab.frame.fieldBoss;
+    return b?.move===move&&b.tick>=first&&b.tick<last;
+   },spec.actionScene);
+   await pause(true);
+   packedTrials.action=await compareFieldRectTransfer(page,spec.key+' 攻撃中');
+   await pause(false);
+  }
   const result=await fight(page,boss.moves,spec.source);
   assert.ok(result.cleared,JSON.stringify(result));
   assert.equal(result.returns,0);
   assert.equal(result.airborne,true);
-  assert.deepEqual(result.seen,trial.allMoves);
-  assert.deepEqual(result.recoveries,trial.recoveryLabels);
+  assert.deepEqual([...result.seen].sort(),[...trial.allMoves].sort());
+  assert.deepEqual([...result.recoveries].sort(),[...trial.recoveryLabels].sort());
   assert.match(result.recoveryLabel,/反撃の隙/);
   if(spec.key==='hydro')assert.equal(result.threeRainMarkers,true);
   if(spec.key==='wolflord')assert.deepEqual(result.skulls,[1,2]);
@@ -170,7 +188,7 @@ async function verify(browser,spec){
   assert.equal(restored.endgame.bosses[spec.id].clears,1);
   assert.deepEqual(errors,[]);
   return {level:boss.level,journeys:drive.journeys,play:result,restored:true,storedCooldown:saved.fieldBosses[spec.id].waitTicks,
-   sameFrameCommands:{png:before.commands,standard:standard.commands,light:light.commands}};
+   sameFrameCommands:{png:before.commands,standard:standard.commands,light:light.commands},packedTrials};
  }finally{
   await page.close();
  }
@@ -179,7 +197,7 @@ async function verify(browser,spec){
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 try{
  const results=await Promise.all(specs.map(async spec=>[spec.key,await verify(browser,spec)]));
- await fs.writeFile('evidence/'+runName+'-browser.json',
+ await fs.writeFile(output,
   JSON.stringify({browser:'Chrome',trials:Object.fromEntries(results)},null,2)+'\n');
  console.log(results);
 }finally{

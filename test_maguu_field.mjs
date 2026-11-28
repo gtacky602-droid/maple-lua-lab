@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
-import {captureRectTransfer} from './tools/browser_rect_transfer.mjs';
+import {compareFieldRectTransfer} from './tools/browser_rect_transfer.mjs';
 
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1200,height:910}});
@@ -47,26 +47,6 @@ async function pause(value){
  await canvas.click();
  await page.keyboard.press('KeyP');
  await page.waitForFunction(value=>window.lab.frame.paused===value,value);
-}
-
-async function comparePacked(name){
- const initial=await frame();
- const comparison={};
- for(const profile of ['h48c32','h32c16']){
-  const raw=await captureRectTransfer(page,profile,false,async()=>{
-   await profileSelect.selectOption(profile);
-   await pack.uncheck();
-  });
-  const packed=await captureRectTransfer(page,profile,true,()=>pack.check());
-  assert.ok(raw.raster===packed.raster,name+' '+profile+' changed pixels');
-  assert.equal(raw.snapshot.t,initial.t);
-  assert.equal(packed.snapshot.t,initial.t);
-  assert.ok(packed.snapshot.fieldBoss.drawCount<raw.snapshot.fieldBoss.drawCount&&packed.gzipBytes<raw.gzipBytes);
-  comparison[profile]={rawDraws:raw.snapshot.fieldBoss.drawCount,packedDraws:packed.snapshot.fieldBoss.drawCount,
-   rawGzip:raw.gzipBytes,packedGzip:packed.gzipBytes,identicalPixels:true};
- }
- await profileSelect.selectOption('sprite');
- return {move:initial.fieldBoss.move,tick:initial.fieldBoss.tick,comparison};
 }
 
 async function fight(){
@@ -160,7 +140,7 @@ try{
  assert.deepEqual([standard.t,light.t,light.fieldBoss.tick],[original.t,original.t,original.fieldBoss.tick]);
  await canvas.screenshot({path:shotPrefix+'-light.png'});
  const packedTrials={};
- if(earned)packedTrials.warning=await comparePacked('居合の予告');
+ if(earned)packedTrials.warning=await compareFieldRectTransfer(page,'居合の予告');
  await profileSelect.selectOption('sprite');
  await pause(false);
  if(earned){
@@ -170,7 +150,7 @@ try{
   });
   await pause(true);
   assert.ok((await frame()).draws.some(d=>d.source==='maguu-mask-source-v1.png'));
-  packedTrials.movingMask=await comparePacked('仮面の移動');
+  packedTrials.movingMask=await compareFieldRectTransfer(page,'仮面の移動');
   await pause(false);
  }
  await fight();

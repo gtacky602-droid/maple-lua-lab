@@ -1,0 +1,193 @@
+{
+  "browser": "Chrome",
+  "trials": {
+    "thunder": {
+      "level": 48,
+      "journeys": [
+        [
+          "inazuma-port",
+          "inazuma-road",
+          "walk"
+        ],
+        [
+          "inazuma-road",
+          "thunder-approach",
+          "walk"
+        ],
+        [
+          "thunder-approach",
+          "thunder-field-crest",
+          "walk"
+        ],
+        [
+          "thunder-field-crest",
+          "thunder-approach",
+          "walk"
+        ],
+        [
+          "thunder-approach",
+          "inazuma-road",
+          "walk"
+        ],
+        [
+          "inazuma-road",
+          "inazuma-port",
+          "walk"
+        ]
+      ],
+      "play": {
+        "cleared": true,
+        "seen": [
+          "FTM03",
+          "FTM01",
+          "FTM02"
+        ],
+        "recoveries": [
+          "FTM03",
+          "FTM01",
+          "FTM02"
+        ],
+        "airborne": true,
+        "threeRainMarkers": false,
+        "skulls": [],
+        "returns": 0,
+        "hp": 323,
+        "seconds": 17.63,
+        "recoveryLabel": "雷音権現（Lv48） ｜ HP 9 / 940 ｜ 反撃の隙・翼を下ろす"
+      },
+      "restored": true,
+      "storedCooldown": 2616,
+      "sameFrameCommands": {
+        "png": 14,
+        "standard": 6786,
+        "light": 1712
+      },
+      "packedTrials": {
+        "warning": {
+          "move": "FTM01",
+          "tick": 65,
+          "comparison": {
+            "h48c32": {
+              "rawDraws": 1528,
+              "packedDraws": 4,
+              "rawGzip": 61522,
+              "packedGzip": 43488,
+              "identicalPixels": true
+            },
+            "h32c16": {
+              "rawDraws": 658,
+              "packedDraws": 4,
+              "rawGzip": 33877,
+              "packedGzip": 26461,
+              "identicalPixels": true
+            }
+          }
+        },
+        "action": {
+          "move": "FTM03",
+          "tick": 88,
+          "comparison": {
+            "h48c32": {
+              "rawDraws": 2128,
+              "packedDraws": 4,
+              "rawGzip": 72702,
+              "packedGzip": 48979,
+              "identicalPixels": true
+            },
+            "h32c16": {
+              "rawDraws": 872,
+              "packedDraws": 4,
+              "rawGzip": 39217,
+              "packedGzip": 29165,
+              "identicalPixels": true
+            }
+          }
+        }
+      }
+    },
+    "pyro": {
+      "level": 50,
+      "journeys": [
+        [
+          "inazuma-town",
+          "pyro-hypostasis-field-terrace",
+          "walk"
+        ],
+        [
+          "pyro-hypostasis-field-terrace",
+          "inazuma-town",
+          "walk"
+        ]
+      ],
+      "play": {
+        "cleared": true,
+        "seen": [
+          "FHP02",
+          "FHP03",
+          "FHP01"
+        ],
+        "recoveries": [
+          "FHP02",
+          "FHP03",
+          "FHP01"
+        ],
+        "airborne": true,
+        "threeRainMarkers": false,
+        "skulls": [],
+        "returns": 0,
+        "hp": 312,
+        "seconds": 17.07,
+        "recoveryLabel": "無相の炎（Lv50） ｜ HP 14 / 990 ｜ 反撃の隙・炎がほどける"
+      },
+      "restored": true,
+      "storedCooldown": 3353,
+      "sameFrameCommands": {
+        "png": 15,
+        "standard": 7602,
+        "light": 1942
+      },
+      "packedTrials": {
+        "warning": {
+          "move": "FHP01",
+          "tick": 65,
+          "comparison": {
+            "h48c32": {
+              "rawDraws": 2075,
+              "packedDraws": 5,
+              "rawGzip": 62859,
+              "packedGzip": 46678,
+              "identicalPixels": true
+            },
+            "h32c16": {
+              "rawDraws": 888,
+              "packedDraws": 5,
+              "rawGzip": 34352,
+              "packedGzip": 27490,
+              "identicalPixels": true
+            }
+          }
+        },
+        "action": {
+          "move": "FHP02",
+          "tick": 200,
+          "comparison": {
+            "h48c32": {
+              "rawDraws": 1740,
+              "packedDraws": 4,
+              "rawGzip": 61101,
+              "packedGzip": 44609,
+              "identicalPixels": true
+            },
+            "h32c16": {
+              "rawDraws": 749,
+              "packedDraws": 4,
+              "rawGzip": 34266,
+              "packedGzip": 26998,
+              "identicalPixels": true
+            }
+          }
+        }
+      }
+    }
+  }
+}
