@@ -1,0 +1,663 @@
+{
+  "level160SaveSha256": "306b7024f97ebe5801da7f4c375caacc4973bab2b0d11fe36e6aded3b7a921a7",
+  "worldGraphSha256": "62a94834362247be8e6b31a908f1510ab3fd09fa3b763a614c32e2fc7a53ceb6",
+  "startingReports": 51,
+  "standardEndSaveSha256": "c1e7ada259c1e3459d7c8a7432b23e5cf367a62c35260537e993a4094a5439a9",
+  "directSaveStateMatchesStandard": true,
+  "openingCampaign": {
+    "seconds": 34078.65,
+    "huntSeconds": 29707.39,
+    "huntKills": 37270,
+    "checkpoints": [
+      {
+        "segment": "mondstadt",
+        "arrival": "liyue-harbor",
+        "level": 20,
+        "totalExp": 20789,
+        "completedQuests": 6,
+        "kills": 554,
+        "saveSha256": "186d57aca34903366fc7ab8b03ed30889e96e8c188c917556a76f312e7efe09a"
+      },
+      {
+        "segment": "liyue",
+        "arrival": "inazuma-port",
+        "level": 40,
+        "totalExp": 383578,
+        "completedQuests": 13,
+        "kills": 1221,
+        "saveSha256": "7d57fe19f0334462cf02297f1c0db44a09becef928cd59a1b145901911b8b636",
+        "sourceSha256": "186d57aca34903366fc7ab8b03ed30889e96e8c188c917556a76f312e7efe09a"
+      },
+      {
+        "segment": "inazuma",
+        "arrival": "sumeru-hub",
+        "level": 60,
+        "totalExp": 2738928,
+        "completedQuests": 19,
+        "kills": 2788,
+        "saveSha256": "c8fe4cff00361def527a4fad5d1bd6ed32777327cb52a6c3773a3dc6b658bbe6",
+        "sourceSha256": "7d57fe19f0334462cf02297f1c0db44a09becef928cd59a1b145901911b8b636"
+      },
+      {
+        "segment": "sumeru",
+        "arrival": "fontaine-hub",
+        "level": 80,
+        "totalExp": 10030874,
+        "completedQuests": 25,
+        "kills": 6063,
+        "saveSha256": "7ec0f7d9fd304345a8658597b0d688fb833033e7282733103129fc892ebdfe78",
+        "sourceSha256": "c8fe4cff00361def527a4fad5d1bd6ed32777327cb52a6c3773a3dc6b658bbe6"
+      },
+      {
+        "segment": "fontaine",
+        "arrival": "natlan-hub",
+        "level": 100,
+        "totalExp": 37651298,
+        "completedQuests": 31,
+        "kills": 9725,
+        "saveSha256": "490d58c7df67c437f145a362412dda7f589901450b49296ccf2889859de3a34e",
+        "sourceSha256": "7ec0f7d9fd304345a8658597b0d688fb833033e7282733103129fc892ebdfe78"
+      },
+      {
+        "segment": "natlan",
+        "arrival": "nod-town",
+        "level": 120,
+        "totalExp": 110572354,
+        "completedQuests": 37,
+        "kills": 15731,
+        "saveSha256": "f7bf2d3fb23b9541729bf848d6535da0f8a889497ce0006118d186f3807dee2f",
+        "sourceSha256": "490d58c7df67c437f145a362412dda7f589901450b49296ccf2889859de3a34e"
+      },
+      {
+        "segment": "nod",
+        "arrival": "snezhnaya-hub",
+        "level": 140,
+        "totalExp": 362327053,
+        "completedQuests": 43,
+        "kills": 23302,
+        "saveSha256": "c272ccb5f631b059c85f4f14232cf5ea15c07d666a68d66de1ffcc077943c5d4",
+        "sourceSha256": "f7bf2d3fb23b9541729bf848d6535da0f8a889497ce0006118d186f3807dee2f"
+      },
+      {
+        "segment": "snez",
+        "arrival": "white-pass-station",
+        "level": 160,
+        "totalExp": 1222847410,
+        "completedQuests": 51,
+        "kills": 39788,
+        "saveSha256": "306b7024f97ebe5801da7f4c375caacc4973bab2b0d11fe36e6aded3b7a921a7",
+        "sourceSha256": "c272ccb5f631b059c85f4f14232cf5ea15c07d666a68d66de1ffcc077943c5d4"
+      }
+    ]
+  },
+  "fork": {
+    "id": "lv185",
+    "node": "dawn-vein-mine",
+    "level": 185,
+    "exp": 5238068068,
+    "kills": 81309,
+    "seconds": 37400.87,
+    "activitySeconds": {
+      "hunt": 35681.32,
+      "travel": 1675.02,
+      "growth": 7.27,
+      "equipment": 37.27,
+      "stopover": 0
+    },
+    "otherSeconds": -0.0,
+    "questXp": 6550000,
+    "killXp": 4008670658
+  },
+  "routes": {
+    "direct": {
+      "fullCampaign": {
+        "seconds": 100854.32,
+        "huntSeconds": 93046.37,
+        "otherSeconds": 7807.95,
+        "huntKills": 105295,
+        "completedQuests": 56
+      },
+      "lateGame": {
+        "id": "lv200",
+        "node": "dawn-glass-divide",
+        "level": 200,
+        "exp": 11462341737,
+        "kills": 114706,
+        "seconds": 66775.67,
+        "activitySeconds": {
+          "hunt": 63338.98,
+          "travel": 3367.88,
+          "growth": 7.27,
+          "equipment": 61.53,
+          "stopover": 0
+        },
+        "otherSeconds": 0.0,
+        "questXp": 6550000,
+        "killXp": 10232944327
+      },
+      "inventoryStops": 28,
+      "equipmentChanges": 68,
+      "partyWipes": 0,
+      "endSaveSha256": "b49a042e9a1e98e24fcffc2ab850f30d9bbf6e57a9298975c0a63272209ec918",
+      "stopoverReports": [],
+      "milestones": [
+        {
+          "id": "release-and-exploration",
+          "node": "white-pass-station",
+          "level": 160,
+          "exp": 1225860804,
+          "kills": 39822,
+          "seconds": 31.75,
+          "activitySeconds": {
+            "hunt": 0,
+            "travel": 26.65,
+            "growth": 0,
+            "equipment": 4.33,
+            "stopover": 0
+          },
+          "otherSeconds": 0.77,
+          "questXp": 2450000,
+          "killXp": 563394
+        },
+        {
+          "id": "lv165",
+          "node": "aurora-ice-cut",
+          "level": 165,
+          "exp": 1656500832,
+          "kills": 47466,
+          "seconds": 6998.98,
+          "activitySeconds": {
+            "hunt": 6737.5,
+            "travel": 251.18,
+            "growth": 0.77,
+            "equipment": 9.53,
+            "stopover": 0
+          },
+          "otherSeconds": 0.0,
+          "questXp": 2450000,
+          "killXp": 431203422
+        },
+        {
+          "id": "lv170",
+          "node": "aurora-ice-shelf",
+          "level": 170,
+          "exp": 2243975727,
+          "kills": 55197,
+          "seconds": 14102.92,
+          "activitySeconds": {
+            "hunt": 13564.78,
+            "travel": 520.9,
+            "growth": 0.77,
+            "equipment": 16.47,
+            "stopover": 0
+          },
+          "otherSeconds": 0.0,
+          "questXp": 2450000,
+          "killXp": 1018678317
+        },
+        {
+          "id": "live-light-echo",
+          "node": "white-pass-station",
+          "level": 170,
+          "exp": 2250758777,
+          "kills": 55269,
+          "seconds": 14134.32,
+          "activitySeconds": {
+            "hunt": 13564.78,
+            "travel": 549.6,
+            "growth": 0.77,
+            "equipment": 16.47,
+            "stopover": 0
+          },
+          "otherSeconds": 2.7,
+          "questXp": 4150000,
+          "killXp": 1023761367
+        },
+        {
+          "id": "lv175",
+          "node": "aurora-steam-channel",
+          "level": 175,
+          "exp": 3010629436,
+          "kills": 62794,
+          "seconds": 20887.42,
+          "activitySeconds": {
+            "hunt": 20014.53,
+            "travel": 846.02,
+            "growth": 3.47,
+            "equipment": 23.4,
+            "stopover": 0
+          },
+          "otherSeconds": 0.0,
+          "questXp": 4150000,
+          "killXp": 1783632026
+        },
+        {
+          "id": "lv180",
+          "node": "aurora-mineral-terraces",
+          "level": 180,
+          "exp": 3989143269,
+          "kills": 70456,
+          "seconds": 27739.0,
+          "activitySeconds": {
+            "hunt": 26526.0,
+            "travel": 1179.2,
+            "growth": 3.47,
+            "equipment": 30.33,
+            "stopover": 0
+          },
+          "otherSeconds": 0.0,
+          "questXp": 4150000,
+          "killXp": 2762145859
+        },
+        {
+          "id": "live-seven-strike",
+          "node": "white-pass-station",
+          "level": 180,
+          "exp": 3999583329,
+          "kills": 70556,
+          "seconds": 27779.53,
+          "activitySeconds": {
+            "hunt": 26526.0,
+            "travel": 1215.93,
+            "growth": 3.47,
+            "equipment": 30.33,
+            "stopover": 0
+          },
+          "otherSeconds": 3.8,
+          "questXp": 6550000,
+          "killXp": 2770185919
+        },
+        {
+          "id": "lv185",
+          "node": "dawn-vein-mine",
+          "level": 185,
+          "exp": 5238068068,
+          "kills": 81309,
+          "seconds": 37400.87,
+          "activitySeconds": {
+            "hunt": 35681.32,
+            "travel": 1675.02,
+            "growth": 7.27,
+            "equipment": 37.27,
+            "stopover": 0
+          },
+          "otherSeconds": -0.0,
+          "questXp": 6550000,
+          "killXp": 4008670658
+        },
+        {
+          "id": "lv190",
+          "node": "dawn-vein-deep",
+          "level": 190,
+          "exp": 6831835656,
+          "kills": 92280,
+          "seconds": 47200.22,
+          "activitySeconds": {
+            "hunt": 44957.58,
+            "travel": 2189.43,
+            "growth": 7.27,
+            "equipment": 45.93,
+            "stopover": 0
+          },
+          "otherSeconds": -0.0,
+          "questXp": 6550000,
+          "killXp": 5602438246
+        },
+        {
+          "id": "lv195",
+          "node": "dawn-glass-ridge",
+          "level": 195,
+          "exp": 8870888788,
+          "kills": 103500,
+          "seconds": 56972.15,
+          "activitySeconds": {
+            "hunt": 54134.4,
+            "travel": 2777.62,
+            "growth": 7.27,
+            "equipment": 52.87,
+            "stopover": 0
+          },
+          "otherSeconds": -0.0,
+          "questXp": 6550000,
+          "killXp": 7641491378
+        },
+        {
+          "id": "lv200",
+          "node": "dawn-glass-divide",
+          "level": 200,
+          "exp": 11462341737,
+          "kills": 114706,
+          "seconds": 66775.67,
+          "activitySeconds": {
+            "hunt": 63338.98,
+            "travel": 3367.88,
+            "growth": 7.27,
+            "equipment": 61.53,
+            "stopover": 0
+          },
+          "otherSeconds": 0.0,
+          "questXp": 6550000,
+          "killXp": 10232944327
+        },
+        {
+          "id": "lv200-post-cap",
+          "node": "white-pass-station",
+          "level": 200,
+          "exp": 11501375575,
+          "kills": 114976,
+          "seconds": 66906.95,
+          "activitySeconds": {
+            "hunt": 63338.98,
+            "travel": 3439.17,
+            "growth": 7.27,
+            "equipment": 61.53,
+            "stopover": 0
+          },
+          "otherSeconds": 60.0,
+          "questXp": 6550000,
+          "killXp": 10271978165
+        }
+      ]
+    },
+    "stopover": {
+      "fullCampaign": {
+        "seconds": 100686.05,
+        "huntSeconds": 92702.56,
+        "otherSeconds": 7983.49,
+        "huntKills": 104992,
+        "completedQuests": 59
+      },
+      "lateGame": {
+        "id": "lv200",
+        "node": "dawn-glass-divide",
+        "level": 200,
+        "exp": 11462466675,
+        "kills": 114439,
+        "seconds": 66607.4,
+        "activitySeconds": {
+          "hunt": 62995.17,
+          "travel": 3359.2,
+          "growth": 7.27,
+          "equipment": 63.27,
+          "stopover": 182.5
+        },
+        "otherSeconds": 0.0,
+        "questXp": 41903565,
+        "killXp": 10197715700
+      },
+      "inventoryStops": 28,
+      "equipmentChanges": 67,
+      "partyWipes": 0,
+      "endSaveSha256": "ac5375f12225729116352487f22385bf8add103787c495af4dc08586260980b2",
+      "stopoverReports": [
+        {
+          "quest": "ochka-stopover-survey",
+          "xp": 11200000,
+          "mora": 5100
+        },
+        {
+          "quest": "ochka-wall-marks",
+          "xp": 15500000,
+          "mora": 6800
+        },
+        {
+          "quest": "ochka-sifter-clear",
+          "xp": 8653565,
+          "mora": 797220
+        }
+      ],
+      "milestones": [
+        {
+          "id": "release-and-exploration",
+          "node": "white-pass-station",
+          "level": 160,
+          "exp": 1225860804,
+          "kills": 39822,
+          "seconds": 31.75,
+          "activitySeconds": {
+            "hunt": 0,
+            "travel": 26.65,
+            "growth": 0,
+            "equipment": 4.33,
+            "stopover": 0
+          },
+          "otherSeconds": 0.77,
+          "questXp": 2450000,
+          "killXp": 563394
+        },
+        {
+          "id": "lv165",
+          "node": "aurora-ice-cut",
+          "level": 165,
+          "exp": 1656500832,
+          "kills": 47466,
+          "seconds": 6998.98,
+          "activitySeconds": {
+            "hunt": 6737.5,
+            "travel": 251.18,
+            "growth": 0.77,
+            "equipment": 9.53,
+            "stopover": 0
+          },
+          "otherSeconds": 0.0,
+          "questXp": 2450000,
+          "killXp": 431203422
+        },
+        {
+          "id": "lv170",
+          "node": "aurora-ice-shelf",
+          "level": 170,
+          "exp": 2243975727,
+          "kills": 55197,
+          "seconds": 14102.92,
+          "activitySeconds": {
+            "hunt": 13564.78,
+            "travel": 520.9,
+            "growth": 0.77,
+            "equipment": 16.47,
+            "stopover": 0
+          },
+          "otherSeconds": 0.0,
+          "questXp": 2450000,
+          "killXp": 1018678317
+        },
+        {
+          "id": "live-light-echo",
+          "node": "white-pass-station",
+          "level": 170,
+          "exp": 2250758777,
+          "kills": 55269,
+          "seconds": 14134.32,
+          "activitySeconds": {
+            "hunt": 13564.78,
+            "travel": 549.6,
+            "growth": 0.77,
+            "equipment": 16.47,
+            "stopover": 0
+          },
+          "otherSeconds": 2.7,
+          "questXp": 4150000,
+          "killXp": 1023761367
+        },
+        {
+          "id": "lv175",
+          "node": "aurora-steam-channel",
+          "level": 175,
+          "exp": 3010629436,
+          "kills": 62794,
+          "seconds": 20887.42,
+          "activitySeconds": {
+            "hunt": 20014.53,
+            "travel": 846.02,
+            "growth": 3.47,
+            "equipment": 23.4,
+            "stopover": 0
+          },
+          "otherSeconds": 0.0,
+          "questXp": 4150000,
+          "killXp": 1783632026
+        },
+        {
+          "id": "lv180",
+          "node": "aurora-mineral-terraces",
+          "level": 180,
+          "exp": 3989143269,
+          "kills": 70456,
+          "seconds": 27739.0,
+          "activitySeconds": {
+            "hunt": 26526.0,
+            "travel": 1179.2,
+            "growth": 3.47,
+            "equipment": 30.33,
+            "stopover": 0
+          },
+          "otherSeconds": 0.0,
+          "questXp": 4150000,
+          "killXp": 2762145859
+        },
+        {
+          "id": "live-seven-strike",
+          "node": "white-pass-station",
+          "level": 180,
+          "exp": 3999583329,
+          "kills": 70556,
+          "seconds": 27779.53,
+          "activitySeconds": {
+            "hunt": 26526.0,
+            "travel": 1215.93,
+            "growth": 3.47,
+            "equipment": 30.33,
+            "stopover": 0
+          },
+          "otherSeconds": 3.8,
+          "questXp": 6550000,
+          "killXp": 2770185919
+        },
+        {
+          "id": "lv185",
+          "node": "dawn-vein-mine",
+          "level": 185,
+          "exp": 5238068068,
+          "kills": 81309,
+          "seconds": 37400.87,
+          "activitySeconds": {
+            "hunt": 35681.32,
+            "travel": 1675.02,
+            "growth": 7.27,
+            "equipment": 37.27,
+            "stopover": 0
+          },
+          "otherSeconds": -0.0,
+          "questXp": 6550000,
+          "killXp": 4008670658
+        },
+        {
+          "id": "ochkanatlan",
+          "node": "white-pass-station",
+          "level": 185,
+          "exp": 5288783268,
+          "kills": 81399,
+          "seconds": 37590.42,
+          "activitySeconds": {
+            "hunt": 35681.32,
+            "travel": 1682.07,
+            "growth": 7.27,
+            "equipment": 37.27,
+            "stopover": 182.5
+          },
+          "otherSeconds": -0.0,
+          "questXp": 41903565,
+          "killXp": 4024032293
+        },
+        {
+          "id": "lv190",
+          "node": "dawn-vein-deep",
+          "level": 190,
+          "exp": 6831962915,
+          "kills": 92028,
+          "seconds": 47027.2,
+          "activitySeconds": {
+            "hunt": 44617.45,
+            "travel": 2174.05,
+            "growth": 7.27,
+            "equipment": 45.93,
+            "stopover": 182.5
+          },
+          "otherSeconds": -0.0,
+          "questXp": 41903565,
+          "killXp": 5567211940
+        },
+        {
+          "id": "lv195",
+          "node": "dawn-glass-ridge",
+          "level": 195,
+          "exp": 8866086524,
+          "kills": 103130,
+          "seconds": 56733.73,
+          "activitySeconds": {
+            "hunt": 53779.43,
+            "travel": 2709.93,
+            "growth": 7.27,
+            "equipment": 54.6,
+            "stopover": 182.5
+          },
+          "otherSeconds": -0.0,
+          "questXp": 41903565,
+          "killXp": 7601335549
+        },
+        {
+          "id": "lv200",
+          "node": "dawn-glass-divide",
+          "level": 200,
+          "exp": 11462466675,
+          "kills": 114439,
+          "seconds": 66607.4,
+          "activitySeconds": {
+            "hunt": 62995.17,
+            "travel": 3359.2,
+            "growth": 7.27,
+            "equipment": 63.27,
+            "stopover": 182.5
+          },
+          "otherSeconds": 0.0,
+          "questXp": 41903565,
+          "killXp": 10197715700
+        },
+        {
+          "id": "lv200-post-cap",
+          "node": "white-pass-station",
+          "level": 200,
+          "exp": 11498259452,
+          "kills": 114688,
+          "seconds": 66738.93,
+          "activitySeconds": {
+            "hunt": 62995.17,
+            "travel": 3430.73,
+            "growth": 7.27,
+            "equipment": 63.27,
+            "stopover": 182.5
+          },
+          "otherSeconds": 60.0,
+          "questXp": 41903565,
+          "killXp": 10233508477
+        }
+      ],
+      "stopover": {
+        "seconds": 182.5,
+        "resumedFerryArrivedAt": "nod-port",
+        "remainingVoyageSeconds": 40,
+        "restoredReports": [
+          "ochka-stopover-survey",
+          "ochka-wall-marks",
+          "ochka-sifter-clear"
+        ]
+      }
+    }
+  },
+  "target": {
+    "designSeconds": 180000.0,
+    "designHuntSeconds": 98136.0,
+    "designOtherRouteSeconds": 81864.0
+  },
+  "clock": "Lua time before first reaching Lv200. Built-in auto battle for hunts, normal inputs for the detour. Movement during other activities is attributed to travel, except the entire stopover is measured together. Menu decisions, reading and player input latency are outside this clock."
+}

@@ -1,5 +1,11 @@
 # ChatGPTへの引き継ぎ
 
+## 現行のLv1→200を再計測し、Lv185の寄港ルートを比較
+
+Lv1から56件を報告してLv200に達する通常ルートは28時間0分54秒。狩り25.85時間、移動・依頼・装備整理など2.17時間で、8回のセーブ引き継ぎをハッシュで照合した。前回32.95時間との差の約7割はナタとナド・クライの狩りで生じた。 [現行の区間別計測](evidence/standard-campaign-checkpoints.json)
+
+同じLv160セーブから、Lv185でオシカ・ナタの寄港依頼3件を進めると、Lua内で3分2.5秒、報告35,353,565 EXP。Lv200までの狩りは5分43.81秒、全体は2分48.27秒短くなった。Chromeで寄港の報告59件、選鉱炉1勝、上限後EXPを読み戻した。 [2ルートの内訳](evidence/campaign-pace-stopover-lua.json) · [Chromeの再開](evidence/campaign-pace-stopover-browser.json)
+
 ## 週ボス16戦・18会場の背景を戦闘画面とM地図で比較
 
 Lv200の獲得済みセーブで16戦の門を通り、鯨の腹中と博士の裂け目は戦闘中に移動して確認した。18会場の戦闘画面で元PNGと復号5段階を描き、M地図で90段階の参照画像・切り出しを照合。戦闘で選んだ段階が現在地の比較に引き継がれる。腹中と裂け目の比較から、画質を保って外側の会場へ戻れる。18枚の背景Luaの合計は4,096矩形で280,456 B、6,144矩形で479,922 B。 [戦闘画面の検証](evidence/weekly-live-backdrops-browser.json)
@@ -378,7 +384,7 @@ Lv52の雪壁の風よけ道は地上の岩殻虫2体と上段14体。地上を�
 
 雪原の入口、凍った街道、郊外の観測路をM地図の「狩場・任意戦」へ追加した。通常敵を計28体追加し、横幅960pxの最多画角は順に6→15体、6→15体、5→15体。新規通常敵の接触ダメージ16と再攻撃待ち3.2秒はラボの試作値。門19経路とワープ2地点で着地と巡回範囲を照合した。 [狩場・日課・進行の検証](evidence/snezhnaya-entry-density-20261128.json)
 
-新規Lv1からLv200まで再走し、Lua内32.95時間、依頼56件、全滅0回。8回のセーブ受け渡しをSHA-256で照合した。白峠の列車は9秒。上限到達後は暁晶原で60秒間狩り、17,781,960 EXPを記録した。Chromeで終着駅に帰ってEXP・装備・依頼を読み直した。 [現行の9区間と計測](evidence/standard-campaign-checkpoints.json) · [上限到達後のChrome検査](evidence/cap-fresh-route-browser.json)
+新規Lv1からLv200まで再走し、Lua内32.95時間、依頼56件、全滅0回。8回のセーブ受け渡しをSHA-256で照合した。白峠の列車は9秒。上限到達後は暁晶原で60秒間狩り、17,781,960 EXPを記録した。Chromeで終着駅に帰ってEXP・装備・依頼を読み直した。 [当時の9区間と計測](https://github.com/gtacky602-droid/maple-lua-lab/blob/0732e1bd1bd4a9c1547b838de376aefca46a7939/evidence/standard-campaign-checkpoints.json) · [当時のChrome検査](https://github.com/gtacky602-droid/maple-lua-lab/blob/0732e1bd1bd4a9c1547b838de376aefca46a7939/evidence/cap-fresh-route-browser.json)
 
 ## ナド・クライ本編の月明かりの道・部品置き場・林の外周を通常狩場にする
 

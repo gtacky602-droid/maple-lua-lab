@@ -1,5 +1,6 @@
 """Play the late game using the equipment and records earned from the Lv1 route."""
 import argparse
+from contextlib import contextmanager
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -21,6 +22,8 @@ parser.add_argument('--replay', action='store_true', help='Regenerate the upstre
 parser.add_argument('--draft-balance', action='store_true', help='Continue the draft field balance profile')
 parser.add_argument('--checkpoint-165', action='store_true', help='Stop after earning the Lv165 checkpoint')
 parser.add_argument('--after-revisits',action='store_true',help='Continue the adventure with the regional side stories')
+parser.add_argument('--pace-audit', choices=('direct', 'stopover'),
+                    help='Measure the Lv160–200 route from the earned Lv160 checkpoint')
 earned = parser.add_mutually_exclusive_group()
 earned.add_argument('--light-source', type=Path, help='Continue the earned Lv160 light quests and reach the ice shelf')
 earned.add_argument('--echo-source', type=Path, help='Continue the earned Lv165 ice shelf save to the steam channel')
@@ -33,6 +36,9 @@ if options.after_revisits and options.draft_balance:
     parser.error('The revisit route uses standard balance')
 if earned_source and (options.replay or options.after_revisits or options.draft_balance):
     parser.error('The earned route supplies its own standard-balance save')
+if options.pace_audit and (earned_source or options.replay or options.after_revisits
+                           or options.draft_balance or options.checkpoint_165):
+    parser.error('Pace audit uses an existing standard Lv160 checkpoint and plays to Lv200')
 draft = options.draft_balance
 suffix = '-after-revisits' if options.after_revisits else '-draft' if draft else ''
 if options.replay:
@@ -60,6 +66,8 @@ elif options.light_source:
     work_name, start_nodes, start_level, hunts = 'earned-light-aurora-shelf', (station, town), 160, (1,)
 else:
     work_name, start_nodes, start_level, hunts = 'cap-fresh-route' + suffix, (station,), 160, ()
+if options.pace_audit:
+    work_name = 'campaign-pace-cadence/' + options.pace_audit
 work = ROOT / 'work' / work_name
 work.mkdir(parents=True, exist_ok=True)
 source_file = ROOT/'evidence/snez-revisit-save.json' if options.after_revisits else ROOT / 'work' / ('snez-fresh-route' + suffix) / 'white-pass-save.json'
@@ -92,6 +100,22 @@ original_items = {item['id'] for item in initial['inventory']['items']}
 state = core.restore(lua.table_from(initial, recursive=True), 12)
 trail = TrailWalk(lua, core, state, edges, exits)
 attack = lua.table_from({'attack': True})
+elapsed_before_restore = 0
+activity = {name: 0 for name in ('hunt', 'travel', 'growth', 'equipment', 'stopover')}
+
+
+def elapsed_seconds():
+    return elapsed_before_restore + state.t
+
+
+@contextmanager
+def count_time(kind):
+    if not options.pace_audit:
+        yield
+        return
+    started, assigned = elapsed_seconds(), sum(activity.values())
+    yield
+    activity[kind] += elapsed_seconds() - started - (sum(activity.values()) - assigned)
 
 
 def act(command):
@@ -102,15 +126,18 @@ def tick(n, controls=idle):
     advance(core, state, n, controls)
 
 
+@count_time('travel')
 def near(x, y=480):
     trail.approach(x, y, 'late-game route')
 
 
+@count_time('travel')
 def cross(*nodes):
     for node in nodes:
         trail.cross(node)
 
 
+@count_time('travel')
 def fast(node):
     if state.story.node != node:
         act('story_fast:' + node)
@@ -147,7 +174,12 @@ def save(name):
 def write_progress(label):
     p = state.progression
     row = dict(id=label, node=state.story.node, level=p.level, exp=p.total, kills=state.kills,
-               seconds=round(state.t, 2))
+               seconds=round(elapsed_seconds(), 2))
+    if options.pace_audit:
+        row['activitySeconds'] = {name: round(value, 2) for name, value in activity.items()}
+        row['otherSeconds'] = round(elapsed_seconds()-sum(activity.values()), 2)
+        row['questXp'] = p.questXp-initial['progression']['questXp']
+        row['killXp'] = p.killXp-initial['progression']['killXp']
     progression['milestones'].append(row)
     print(row, flush=True)
 
@@ -172,6 +204,7 @@ def report(id):
     assert state.progression.questXp == before
 
 
+@count_time('equipment')
 def renew_equipment():
     items = list(state.inventory['items'].values())
     for slot in (1, 2):
@@ -193,6 +226,7 @@ def renew_equipment():
     traveler()
 
 
+@count_time('equipment')
 def resupply():
     toggle_auto(False)
     fast(station)
@@ -235,7 +269,8 @@ def hunt(index, level):
         near(265)
         before = state.kills
         toggle_auto(True)
-        work_ticks += farm(core, state, level, 5400, idle, draft)
+        with count_time('hunt'):
+            work_ticks += farm(core, state, level, 5400, idle, draft)
         auto_kills += state.kills-before
         toggle_auto(False)
         if state.progression.level >= level:
@@ -292,6 +327,7 @@ def use_light():
     tick(23)
 
 
+@count_time('growth')
 def learn_release():
     fast(town)
     accept(release)
@@ -325,6 +361,7 @@ def learn_release():
     write_progress('release-and-exploration')
 
 
+@count_time('growth')
 def learn_echo():
     assert state.story.quests[echo] is None and core.growthSkillCondition(state, 'SK59') is True
     configure('SK09', 'SK59')
@@ -348,6 +385,7 @@ def learn_echo():
     write_progress('live-light-echo')
 
 
+@count_time('growth')
 def learn_seven():
     assert state.story.quests[seven] is None and core.growthSkillCondition(state, 'SK60') is True
     configure('SK01', 'SK02', 'SK60')
@@ -376,6 +414,25 @@ def gear_goal():
     if state.story.quests[personal].count == 2:
         report(personal)
     fast(station)
+
+@count_time('stopover')
+def finish_ochkanatlan():
+    from test_earned_branch_quests import Journey
+    from test_earned_highland_quests import ochkanatlan
+
+    global state, elapsed_before_restore
+    assert state.returns == 0
+    save('before-stopover')
+    before = elapsed_seconds()
+    trip = Journey(work/'before-stopover.json', (lua, core), select_traveler=True)
+    proof = ochkanatlan(trip)
+    trip.warp(station)
+    state = trail.state = trip.state
+    elapsed_before_restore = before + trip.elapsed_seconds - state.t
+    assert state.progression.level == 185 and not state.returns
+    save('after-stopover')
+    progression['stopover'] = proof | {'seconds': round(trip.elapsed_seconds, 2)}
+
 
 def record_cap_hunt():
     assert state.progression.level == 200 and state.progression.xp == 0
@@ -475,6 +532,9 @@ for index, level in enumerate(range(165, 201, 5), start=1):
             learn_seven()
             gear_goal()
             save('lv180-save')
+        elif level == 185 and options.pace_audit == 'stopover':
+            finish_ochkanatlan()
+            write_progress('ochkanatlan')
         if level > 180 and state.story.quests[personal].status != 'complete':
             fast(town)
             renew_equipment()
@@ -504,13 +564,19 @@ progression.update(
 write_progress('lv200-post-cap')
 if draft:
     progression['draftBalance'] = True
-if options.after_revisits:
+if options.after_revisits or options.pace_audit:
     for id,record in initial['story']['quests'].items():
         if record['status']=='complete':
-            assert cap['story']['quests'][id]==record
+            assert roundtrip['story']['quests'][id]==record
+if options.after_revisits:
     progression['sourceSha256']=sha256(source.replace(b'\r\n',b'\n')).hexdigest()
     (ROOT/'evidence/cap-revisit-save.json').write_bytes((json.dumps(cap,ensure_ascii=False,sort_keys=True)+'\n').encode('utf8'))
-(ROOT / 'evidence' / f'cap-fresh-route{suffix}.json').write_text(
+if options.pace_audit:
+    stopover_reports = progression.get('stopover', {}).get('restoredReports', ())
+    assert len(stopover_reports) == (3 if options.pace_audit == 'stopover' else 0)
+    assert all(roundtrip['story']['quests'][id]['cycles'] == 1 for id in stopover_reports)
+output = work/'pace.json' if options.pace_audit else ROOT/'evidence'/f'cap-fresh-route{suffix}.json'
+output.write_text(
     json.dumps(progression,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
 
 if options.replay and not draft and not options.after_revisits:
