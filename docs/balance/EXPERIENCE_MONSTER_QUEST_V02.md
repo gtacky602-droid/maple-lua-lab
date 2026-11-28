@@ -183,6 +183,24 @@ Chromeでは段丘の赤土棚と冬越えの折返し道で同じ編成を読�
 
 試作の起動は `python server.py --port 51394 --hunt-pace-trial combined`。`respawn` と `patrol` も選べる。試作ではランキング対象の新規冒険を受け付けない。5分計測は `python measure_regional_hunt_pace.py --hunt-trial combined` で再実行できる。通し試走は `test_natlan_fresh_route.py` と `test_nod_fresh_route.py` に同じ `--hunt-pace-trial combined` と各 `--hunt-audit` 出力先を指定し、ナド・クライ側の `--hunt-natlan-save` にナタ側の `nod-save.json` を渡す。
 
+#### 白虹峠からLv200までの引き継ぎ
+
+ナド・クライで作った各Lv140セーブから白虹峠へ進み、そこで獲得したLv160セーブを終盤ルートへ渡す。試作側は両区間とも `--hunt-pace-trial combined` を指定する。既存の3狩場だけに再出現と巡回の変更が入るため、Lv140より後の差には、持ち込んだEXPや装備の違いも含まれる。時刻は初めてLv200に達したところで区切り、上限後EXPは別に記録する。
+
+| Luaの試走 | 標準 | 再出現24秒＋自動巡回 |
+| --- | ---: | ---: |
+| Lv100→140 | 7,706.58秒 | 10,072.73秒 |
+| Lv140→160 | 14,482.62秒 | 14,464.27秒 |
+| Lv160→180 | 27,739.00秒 | 27,651.57秒 |
+| Lv180→200 | 39,036.67秒 | 39,047.88秒 |
+| 共通のLv1→100を含む全体 | 100,854.32秒 | 103,125.90秒 |
+
+差は37分51.58秒。両方とも報告56件・装備中の聖遺物10個・全滅0回で、試作のLv140時点までに報告した43件を保持した。暁晶原のLv200自動戦闘では、各60秒で72体を倒し21,338,352 EXPを追加。Lv200とレベル内EXP 0を保ったまま、超過EXP、装備と報告をLuaの保存から復元した。全体時間は自動戦闘とスクリプト入力によるLuaの計測値。 [区間とセーブの照合](../../evidence/hunt-pace-cap-lua.json) · [試作のLv200セーブ](../../evidence/hunt-pace-cap-save.json)
+
+Chromeでは試作のLv200セーブを読み込み、M地図の案内どおり9区間を移動した。暁晶原で自動戦闘を始めてから1,185,464 EXPを追加し、終着駅で保存。ページの再読込後にLv200と超過EXP、装備、依頼報告56件を確認した。 [Chromeでの保存と復元](../../evidence/hunt-pace-cap-browser.json)
+
+再計測では `test_snez_fresh_route.py --checkpoint-source <Lv140セーブ> --audit-dir <白虹峠の出力先>` で作った `white-pass-save.json` を、`test_cap_fresh_route.py --pace-audit direct --checkpoint-source <Lv160セーブ> --audit-dir <終盤の出力先>` に渡す。集計は `python -m tools.standard_replay_report --compare-hunt-trial`。標準のLv140には `work/nod-fresh-route/snezhnaya-save.json`、試作側には `work/hunt-pace-trial/campaign/nod/snezhnaya-save.json` を使用。出力先は各々 `work/hunt-pace-cap/{standard,combined}/white-pass` と `work/hunt-pace-cap/{standard,combined}/cap`。集計は現行マップと保存ファイルのハッシュおよび依頼記録を照合する。
+
 ### Lv185で寄港するルートの比較
 
 Lv1から通した標準ルートの同じLv160セーブを使い、Lv185まで同じ操作で進める。そこで一方は狩場へ戻り、もう一方はオシカ・ナタに寄港して調査・運搬機・選鉱炉の3件を報告してから戻る。寄港には船での途中下船と再乗船、地形の調査、討伐、依頼の途中保存と再開を含める。Luaの経過時間は、保存前と再開後の両方を足す。

@@ -8,7 +8,7 @@ import subprocess
 import sys
 
 from experience import LEVELS
-from runtime import ROOT, native, runtime
+from runtime import HUNT_PACE_TRIALS, ROOT, native, runtime
 from savegame import validate_save
 from tools.waypoint_test import TrailWalk
 
@@ -24,6 +24,9 @@ parser.add_argument('--checkpoint-165', action='store_true', help='Stop after ea
 parser.add_argument('--after-revisits',action='store_true',help='Continue the adventure with the regional side stories')
 parser.add_argument('--pace-audit', choices=('direct', 'stopover'),
                     help='Measure the Lv160–200 route from the earned Lv160 checkpoint')
+parser.add_argument('--checkpoint-source', type=Path, help='Continue the full route from this earned Lv160 save')
+parser.add_argument('--audit-dir', type=Path, help='Keep an alternate checkpoint replay separate from standard evidence')
+parser.add_argument('--hunt-pace-trial', choices=HUNT_PACE_TRIALS, help='Keep using the selected hunt trial')
 earned = parser.add_mutually_exclusive_group()
 earned.add_argument('--light-source', type=Path, help='Continue the earned Lv160 light quests and reach the ice shelf')
 earned.add_argument('--echo-source', type=Path, help='Continue the earned Lv165 ice shelf save to the steam channel')
@@ -39,6 +42,10 @@ if earned_source and (options.replay or options.after_revisits or options.draft_
 if options.pace_audit and (earned_source or options.replay or options.after_revisits
                            or options.draft_balance or options.checkpoint_165):
     parser.error('Pace audit uses an existing standard Lv160 checkpoint and plays to Lv200')
+if bool(options.checkpoint_source) != bool(options.audit_dir) or (options.audit_dir and not options.pace_audit):
+    parser.error('Alternate checkpoint audits require --checkpoint-source, --audit-dir and --pace-audit')
+if options.hunt_pace_trial and not options.audit_dir:
+    parser.error('--hunt-pace-trial requires an audit directory')
 draft = options.draft_balance
 suffix = '-after-revisits' if options.after_revisits else '-draft' if draft else ''
 if options.replay:
@@ -68,10 +75,10 @@ else:
     work_name, start_nodes, start_level, hunts = 'cap-fresh-route' + suffix, (station,), 160, ()
 if options.pace_audit:
     work_name = 'campaign-pace-cadence/' + options.pace_audit
-work = ROOT / 'work' / work_name
+work = options.audit_dir or ROOT / 'work' / work_name
 work.mkdir(parents=True, exist_ok=True)
 source_file = ROOT/'evidence/snez-revisit-save.json' if options.after_revisits else ROOT / 'work' / ('snez-fresh-route' + suffix) / 'white-pass-save.json'
-source=(earned_source or source_file).read_bytes()
+source=(options.checkpoint_source or earned_source or source_file).read_bytes()
 initial = validate_save(json.loads(source))
 assert initial['story']['node'] in start_nodes
 assert initial['progression']['level'] == start_level
@@ -80,7 +87,7 @@ release, branch, echo, seven, personal = ('growth-' + key for key in
     ('light-release', 'branch-visit', 'light-echo', 'seven-strike', 'next-goal'))
 exits = {n['id']: n['exits'] for n in read('content/story-graph.json')['nodes']}
 edges = {(id, e['to']): e for id, gates in exits.items() for e in gates}
-lua, core = runtime(draft_balance=draft)
+lua, core = runtime(draft_balance=draft, hunt_pace_trial=options.hunt_pace_trial)
 idle = lua.table()
 advance = lua.eval('''function(C,s,n,input)
     for _=1,n do C.step(s,1/60,input) end
@@ -575,6 +582,10 @@ if options.pace_audit:
     stopover_reports = progression.get('stopover', {}).get('restoredReports', ())
     assert len(stopover_reports) == (3 if options.pace_audit == 'stopover' else 0)
     assert all(roundtrip['story']['quests'][id]['cycles'] == 1 for id in stopover_reports)
+if options.audit_dir:
+    assert roundtrip['endgame'] == cap['endgame']
+    progression.update(profile=options.hunt_pace_trial or 'standard',
+                       saveSha256=sha256((work/'lv200-save.json').read_bytes()).hexdigest())
 output = work/'pace.json' if options.pace_audit else ROOT/'evidence'/f'cap-fresh-route{suffix}.json'
 output.write_text(
     json.dumps(progression,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
