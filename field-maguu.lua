@@ -1,5 +1,5 @@
 return function(C)
- local maguu={}
+ local maguu={packRectArt=true}
  local U=88
  local maskStart,maskEnd=90,144
  local function aim(b,c,a)

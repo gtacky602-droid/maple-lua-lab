@@ -1,5 +1,11 @@
 # ChatGPTへの引き継ぎ
 
+## 純水精霊と魔偶剣鬼の幻形・仮面をM地図で比較
+
+純水精霊はLv40で幻形3種に同じHPが引き継がれ、水蛙の着地後に攻撃が通ることを確認。魔偶剣鬼はLv44で技の向きが決まってから反対側へ回り、3技を被ダメージ0で回避して納刀中に反撃した。両依頼の討伐報告と再出現待ちを復元し、実際の戦闘から抽出した計10場面をM地図に追加した。 [Lua](evidence/oceanid-maguu-scenes-lua.json) · [Chrome](evidence/oceanid-maguu-scenes-browser.json)
+
+魔偶剣鬼にも矩形データの一括送信を適用。居合の予告と移動中の仮面を32色・16色で比べ、同画質の4組の画素が一致し、gzip応答は27.6〜35.8%減った。Chromeで現行の門・討伐報告・保存の再開と模擬戦への入場を確認した。 [実戦の通信量](evidence/earned-maguu-packed-browser.json)
+
 ## モンド・璃月の通常ボス3戦で、核と柱の対処をM地図で比較
 
 急凍樹Lv16、爆炎樹Lv28、無相の岩Lv35で通常の門を通過し、固有の予告と反撃、討伐報告・再出現待ちの復元を確認した。M地図に首落とし、火走り、柱の震動、核破壊など11場面を追加。爆炎樹は同じLv28セーブで初期剣182.9秒、獲得済みの港の護送剣+5で61.2秒。準備に使える武器を依頼の説明に加えた。 [操作と再現手順](docs/WORLD_ATLAS_WEB.md) · [Lua](evidence/early-field-scenes-lua.json) · [Chrome](evidence/early-field-scenes-browser.json)

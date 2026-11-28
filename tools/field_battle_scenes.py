@@ -19,7 +19,7 @@ def draw_layer(trip, mode, profile):
 
 @lru_cache(maxsize=64)
 def pose_file(filename):
-    for folder in ('field-boss-packed/', 'placement-packed/', ''):
+    for folder in ('field-boss-packed/', 'motion-packed/', 'placement-packed/', ''):
         path = folder + filename
         if (ROOT / 'assets' / path).is_file():
             data = read('assets/' + path)
@@ -38,13 +38,15 @@ class FieldBattleScenes:
 
     def parts(self, draws, node, camera, summon):
         indices = [i for i, draw in enumerate(draws) if draw['kind'] == 'boss_sprite']
+        assert indices, node
         subjects = self.openings[node]['parts']
         geo = node == 'geo-field-court'
         if summon:
             subjects = [*subjects, dict(id='boss-' + str(summon.id), name='半人前')]
+        if node == 'maguu-field-dojo' and draws[indices[0]]['source'] == 'maguu-mask-source-v1.png':
+            subjects = [dict(id='maguu-mask', name='押し出す仮面'), *subjects]
         if not geo:
             assert len(indices) == len(subjects), (node, indices)
-        assert indices, node
         floor = self.nodes[node]['platforms'][0]['y']
         parts = []
         shells = 0
@@ -65,6 +67,9 @@ class FieldBattleScenes:
                 subject = next(part for part in subjects if part['name'] == '元素の核')
             else:
                 subject = subjects[j]
+            if node == 'oceanid-field-reservoir' and j == 1:
+                name = {'boar': '水猪', 'crane': '水鶴', 'frog': '水蛙'}[filename.split('-')[1]]
+                subject = dict(subject, name='水の幻形・' + name)
             part = dict(id=subject['id'], name=subject['name'],
                         species='field-scene-' + filename.split('-sprites')[0],
                         file=path, box=draw['box'], x=draw['x'] + camera, y=floor,

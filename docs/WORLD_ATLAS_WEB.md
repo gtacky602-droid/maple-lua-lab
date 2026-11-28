@@ -276,6 +276,14 @@ Chromeで13場面×3設定を確認し、同じ設定のLua戦闘描画と画素
 
 再生成はモンド・璃月の新規冒険検証で出力した `work/mondstadt-fresh-route/lv16-save.json`、`work/liyue-fresh-route/earned-worksites-start.json`、`work/liyue-fresh-route/earned-worksite-plan.json` から `python -X utf8 tools/build_early_field_scenes.py` を実行する。ラボ起動後、`node test_fontaine_field_scenes.mjs --early` で3会場の表示を再検査できる。 [Luaの再走と装備比較](../evidence/early-field-scenes-lua.json) · [Chromeの画素と描画量](../evidence/early-field-scenes-browser.json)
 
+純水精霊と魔偶剣鬼は各5場面を比較できる。純水精霊は水猪の突進、水鶴への変化と水波の2発目、水蛙の滞空と着地を選べる。魔偶剣鬼は居合の予告、二段斬りの各発、移動中の仮面と納刀を選べる。「比較する個体」で純水精霊の本体と幻形、魔偶剣鬼の本体と仮面を切り替えられる。Chromeで10場面×3設定を同じ設定のLua戦闘描画に照合した。最軽量の16色は標準より矩形数70.8〜73.6%減、元PNGとの輪郭の重なりは90.5〜95.4%。移動中の仮面を含む場面は6,941矩形から1,952矩形になる。
+
+純水精霊はLv40で、小さな水猪に攻撃した後のHP880を水鶴・水蛙へ引き継ぎ、着地後に再び攻撃できた。魔偶剣鬼はLv44で、向きが決まってから反対側に回り、居合・二段斬り・仮面の被ダメージを0にできた。両方とも入場前の進行を持ち込み、討伐報告・再出現待ちを読み戻した。
+
+魔偶剣鬼の通常戦闘にも既存の矩形データの一括送信を適用した。居合の予告と移動中の仮面を固定し、32色・16色の各設定で一括送信の前後を比較した。Chromeの描画は4組とも画素が一致し、1フレームのgzip応答は27.6〜35.8%減った。移動中の仮面の32色版ではボスの描画命令4,225件が2件になり、応答は99,520 Bから64,499 Bになった。 [魔偶剣鬼の実戦比較と報告](../evidence/earned-maguu-packed-browser.json)
+
+再生成は `work/liyue-fresh-route/ferry-ready-save.json` と `work/earned-inazuma-bosses/maguu-ready.json` を用意して `python -X utf8 tools/build_oceanid_maguu_scenes.py` を実行する。ラボ起動後、`node test_fontaine_field_scenes.mjs --oceanid-maguu` で門から比較まで再検査できる。 [Luaの再走](../evidence/oceanid-maguu-scenes-lua.json) · [Chromeの画素と描画量](../evidence/oceanid-maguu-scenes-browser.json)
+
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
 ラボで「冒険の背景」の復号段階を選び、現在地のM地図から「この地点の背景を比較」を開くと、右側に選択中の段階が出る。左側の元PNGと比べながら、別の段階に切り替えられる。鯨の腹中と博士の裂け目の比較では、画質を保ったまま外側の会場に切り替えられる。

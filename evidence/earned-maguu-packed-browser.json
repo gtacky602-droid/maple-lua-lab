@@ -1,0 +1,81 @@
+{
+  "browser": "Chrome",
+  "earned": true,
+  "restoredCommission": true,
+  "play": {
+    "seconds": 13.85,
+    "moves": [
+      "FMK03",
+      "FMK01",
+      "FMK02"
+    ],
+    "recoveries": [
+      "FMK03",
+      "FMK01",
+      "FMK02"
+    ],
+    "dodges": 3,
+    "finished": true,
+    "hp": 306,
+    "returns": 0
+  },
+  "fieldKill": {
+    "xp": 14950,
+    "mora": 180
+  },
+  "commissionReport": {
+    "xp": 4000,
+    "mora": 300
+  },
+  "persistedCooldown": true,
+  "directTrialHp": 700,
+  "sameSceneCommands": {
+    "png": 16,
+    "standard": 9914,
+    "light": 2647
+  },
+  "packedTrials": {
+    "warning": {
+      "move": "FMK01",
+      "tick": 65,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 3467,
+          "packedDraws": 2,
+          "rawGzip": 89908,
+          "packedGzip": 57757,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 1589,
+          "packedDraws": 2,
+          "rawGzip": 46108,
+          "packedGzip": 33179,
+          "identicalPixels": true
+        }
+      }
+    },
+    "movingMask": {
+      "move": "FMK03",
+      "tick": 103,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 4225,
+          "packedDraws": 2,
+          "rawGzip": 99520,
+          "packedGzip": 64499,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 1952,
+          "packedDraws": 2,
+          "rawGzip": 50914,
+          "packedGzip": 36854,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "viewport390": true,
+  "errors": []
+}

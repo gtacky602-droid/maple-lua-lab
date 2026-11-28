@@ -1,0 +1,118 @@
+{
+  "oceanid-field-reservoir": {
+    "sourceSha256": "7308bd0ca508c5aa8a28c274d8ae66494b094ae3fe1556f6ac8516697f979e14",
+    "route": [
+      "liyue-harbor",
+      "liyue-field",
+      "oceanid-approach",
+      "oceanid-field-reservoir"
+    ],
+    "entryLevel": 40,
+    "entryAtk": 10,
+    "weapon": {
+      "id": "SW02",
+      "upgrade": 5,
+      "spent": 1200
+    },
+    "battle": {
+      "seconds": 33.7,
+      "startHP": 140,
+      "finishHP": 140,
+      "forms": {
+        "boar": {
+          "entity": 20050101,
+          "hp": 880
+        },
+        "crane": {
+          "entity": 20050101,
+          "hp": 880
+        },
+        "frog": {
+          "entity": 20050101,
+          "hp": 880,
+          "airborneY": 368.0,
+          "landingX": 762.0
+        }
+      },
+      "waveTicks": [
+        78,
+        126
+      ],
+      "landedHit": 10
+    },
+    "rewards": {
+      "mora": 170,
+      "xp": 12250
+    },
+    "report": {
+      "quest": "oceanid-commission",
+      "xp": 4000,
+      "mora": 300
+    },
+    "restoredCooldown": 2711,
+    "returns": 0
+  },
+  "maguu-field-dojo": {
+    "sourceSha256": "3943db61b357d6ba74f6eb38b6dad1b0df204c5af6c5a158f7b083a8c1440c26",
+    "route": [
+      "inazuma-port",
+      "inazuma-road",
+      "maguu-approach",
+      "maguu-field-dojo"
+    ],
+    "entryLevel": 44,
+    "entryAtk": 44,
+    "weapon": null,
+    "battle": {
+      "seconds": 23.32,
+      "startHP": 384,
+      "finishHP": 384,
+      "evaded": {
+        "FMK01": {
+          "warningTick": 54,
+          "activeEndTick": 138,
+          "hp": 384,
+          "avoidedByCrossing": true
+        },
+        "FMK02": {
+          "warningTick": 42,
+          "activeEndTick": 150,
+          "hp": 384,
+          "avoidedByCrossing": true
+        },
+        "FMK03": {
+          "warningTick": 48,
+          "activeEndTick": 144,
+          "hp": 384,
+          "avoidedByCrossing": true
+        }
+      },
+      "recoveryLabels": [
+        "FMK01",
+        "FMK02",
+        "FMK03"
+      ],
+      "counterHit": true,
+      "airborneSeen": false,
+      "killXp": 14950,
+      "killMora": 180,
+      "maskPositions": {
+        "90": 816.0,
+        "102": 763.2,
+        "143": 582.8,
+        "144": null
+      }
+    },
+    "rewards": {
+      "mora": 180,
+      "xp": 14950
+    },
+    "report": {
+      "quest": "maguu-commission",
+      "xp": 4000,
+      "mora": 300
+    },
+    "restoredCooldown": 2662,
+    "returns": 0
+  }
+}
