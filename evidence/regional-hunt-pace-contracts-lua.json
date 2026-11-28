@@ -1,0 +1,245 @@
+{
+  "sourceSha256": "c1e7ada259c1e3459d7c8a7432b23e5cf367a62c35260537e993a4094a5439a9",
+  "contracts": [
+    {
+      "field": "mond-road",
+      "cycle": 1,
+      "quests": [
+        "mond-patrol",
+        "mond-contract"
+      ],
+      "guidedSpawns": [
+        "mond-road-1",
+        "mond-road-regular-1",
+        "mond-road-regular-3",
+        "mond-road-regular-4",
+        "mond-road-regular-7",
+        "mond-road-regular-8"
+      ]
+    },
+    {
+      "field": "liyue-field",
+      "cycle": 1,
+      "quests": [
+        "liyue-supply",
+        "liyue-contract"
+      ],
+      "guidedSpawns": [
+        "liyue-field-2",
+        "liyue-field-regular-1",
+        "liyue-field-regular-5",
+        "liyue-field-regular-6",
+        "liyue-field-regular-7",
+        "liyue-field-regular-8",
+        "liyue-field-regular-9"
+      ]
+    },
+    {
+      "field": "inazuma-road",
+      "cycle": 1,
+      "quests": [
+        "inazuma-contract"
+      ],
+      "guidedSpawns": [
+        "inazuma-road-5",
+        "inazuma-road-regular-2",
+        "inazuma-road-regular-3",
+        "inazuma-road-regular-4",
+        "inazuma-road-regular-5",
+        "inazuma-road-regular-6",
+        "inazuma-road-regular-7",
+        "inazuma-road-regular-8"
+      ]
+    },
+    {
+      "field": "sumeru-field",
+      "cycle": 1,
+      "quests": [
+        "sumeru-contract"
+      ],
+      "guidedSpawns": [
+        "sumeru-field-3",
+        "sumeru-field-4",
+        "sumeru-field-5",
+        "sumeru-field-6",
+        "sumeru-field-regular-1",
+        "sumeru-field-regular-2",
+        "sumeru-field-regular-3",
+        "sumeru-field-regular-5",
+        "sumeru-field-regular-6",
+        "sumeru-field-regular-9"
+      ]
+    },
+    {
+      "field": "fontaine-field",
+      "cycle": 1,
+      "quests": [
+        "emilie-join",
+        "fontaine-contract"
+      ],
+      "guidedSpawns": [
+        "fontaine-field-2",
+        "fontaine-field-3",
+        "fontaine-field-4",
+        "fontaine-field-6",
+        "fontaine-field-fatui-wind-operative",
+        "fontaine-field-regular-1",
+        "fontaine-field-regular-4",
+        "fontaine-field-regular-5",
+        "fontaine-field-regular-6",
+        "fontaine-field-regular-8"
+      ]
+    },
+    {
+      "field": "natlan-field",
+      "cycle": 1,
+      "quests": [
+        "natlan-contract"
+      ],
+      "guidedSpawns": [
+        "natlan-field-2",
+        "natlan-field-3",
+        "natlan-field-regular-1",
+        "natlan-field-regular-3",
+        "natlan-field-regular-4",
+        "natlan-field-regular-5",
+        "natlan-field-regular-6",
+        "natlan-field-regular-8",
+        "natlan-field-regular-9"
+      ]
+    },
+    {
+      "field": "nod-field",
+      "cycle": 1,
+      "quests": [
+        "nod-contract"
+      ],
+      "guidedSpawns": [
+        "nod-field-1",
+        "nod-field-2",
+        "nod-field-3",
+        "nod-field-4",
+        "nod-field-5",
+        "nod-field-6",
+        "nod-field-oprichniki-fireblade-shock-trooper",
+        "nod-field-regular-1",
+        "nod-field-regular-2",
+        "nod-field-regular-4",
+        "nod-field-regular-6",
+        "nod-field-regular-7"
+      ]
+    },
+    {
+      "field": "snezhnaya-field",
+      "cycle": 1,
+      "quests": [
+        "snezhnaya-contract"
+      ],
+      "guidedSpawns": [
+        "snezhnaya-field-1",
+        "snezhnaya-field-4",
+        "snezhnaya-field-6",
+        "snezhnaya-field-regular-1",
+        "snezhnaya-field-regular-2",
+        "snezhnaya-field-regular-4",
+        "snezhnaya-field-regular-5",
+        "snezhnaya-field-regular-7",
+        "snezhnaya-field-regular-8"
+      ]
+    },
+    {
+      "field": "snow-rail-transfer",
+      "cycle": 1,
+      "quests": [
+        "snow-rail-clear"
+      ],
+      "guidedSpawns": [
+        "snow-rail-cart-1",
+        "snow-rail-cart-2"
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "quest": "mond-patrol",
+      "xp": 500,
+      "mora": 200
+    },
+    {
+      "quest": "mond-contract",
+      "xp": 2500,
+      "mora": 200
+    },
+    {
+      "quest": "liyue-supply",
+      "xp": 800,
+      "mora": 300
+    },
+    {
+      "quest": "liyue-contract",
+      "xp": 6500,
+      "mora": 350
+    },
+    {
+      "quest": "inazuma-contract",
+      "xp": 12000,
+      "mora": 400
+    },
+    {
+      "quest": "sumeru-contract",
+      "xp": 20000,
+      "mora": 500
+    },
+    {
+      "quest": "emilie-join",
+      "xp": 6000,
+      "mora": 300
+    },
+    {
+      "quest": "fontaine-contract",
+      "xp": 30000,
+      "mora": 500
+    },
+    {
+      "quest": "natlan-contract",
+      "xp": 42000,
+      "mora": 500
+    },
+    {
+      "quest": "nod-contract",
+      "xp": 60000,
+      "mora": 600
+    },
+    {
+      "quest": "snezhnaya-contract",
+      "xp": 80000,
+      "mora": 700
+    },
+    {
+      "quest": "snow-rail-clear",
+      "xp": 8400,
+      "mora": 460
+    }
+  ],
+  "savedCounts": {
+    "mond-patrol": 2,
+    "mond-contract": 2,
+    "liyue-supply": 3,
+    "liyue-contract": 3,
+    "inazuma-contract": 3,
+    "sumeru-contract": 4,
+    "emilie-join": 2,
+    "fontaine-contract": 2,
+    "natlan-contract": 1,
+    "nod-contract": 1,
+    "snezhnaya-contract": 2,
+    "snow-rail-clear": 1
+  },
+  "observedRespawnSeconds": {
+    "fontaine-field": 1,
+    "snezhnaya-field": 1
+  },
+  "wrongField": null,
+  "routeLegs": 33,
+  "returns": 0
+}

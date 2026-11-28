@@ -5,10 +5,12 @@ from hashlib import sha256
 import json
 import subprocess
 import sys
+from pathlib import Path
 
 from experience import LEVELS
 from runtime import ROOT, native, runtime
 from savegame import validate_save
+from tools.hunt_pace_checkpoints import write_checkpoint
 from tools.waypoint_test import TrailWalk
 
 
@@ -21,15 +23,18 @@ parser.add_argument('--draft-balance', action='store_true',
                     help='Continue the existing Lv120 checkpoint earned in the draft Natlan recovery route')
 parser.add_argument('--checkpoint', action='store_true', help='Use the existing earned Lv120 checkpoint')
 parser.add_argument('--after-revisits',action='store_true',help='Continue the earned eight-quest Natlan adventure')
+parser.add_argument('--hunt-audit', type=Path, help='Write earned hunt entry checkpoints using the saved standard Lv120 route')
 args=parser.parse_args()
 draft=args.draft_balance
 if draft and args.after_revisits:
     parser.error('The revisit route uses standard balance')
+if args.hunt_audit and (draft or args.after_revisits):
+    parser.error('Hunt audit uses the standard campaign route')
 suffix = '-after-revisits' if args.after_revisits else '-draft' if draft else ''
 hub = 'nod-town'
-work = ROOT / 'work' / ('nod-fresh-route' + suffix)
+work = args.hunt_audit or ROOT / 'work' / ('nod-fresh-route' + suffix)
 work.mkdir(parents=True, exist_ok=True)
-if not (draft or args.after_revisits or args.checkpoint):
+if not (draft or args.after_revisits or args.checkpoint or args.hunt_audit):
     subprocess.run([sys.executable, str(ROOT / 'test_natlan_fresh_route.py')], stdout=subprocess.DEVNULL, check=True)
 source_dir = 'natlan-fresh-route-draft-empty' if draft else 'natlan-fresh-route'
 source_file = ROOT/'evidence/natlan-revisit-save.json' if args.after_revisits else ROOT/'work'/source_dir/'nod-save.json'
@@ -388,6 +393,8 @@ for stage, parent, threshold in ((spruce, forest_path, 133), (frost, west, 136),
             if parent != hub:
                 act('story_fast:' + parent)
                 assert state.story.node == parent
+        if args.hunt_audit and totals['sorties'] == 0:
+            write_checkpoint(work, stage, parent, {frost:555, switchback:260}.get(stage), core, state)
         cross(stage)
         before_kills, before_xp = state.kills, state.progression.killXp
         if stage == frost:
@@ -453,4 +460,5 @@ if args.after_revisits:
             assert saved['story']['quests'][id]==record
     result['sourceSha256']=sha256(source.replace(b'\r\n',b'\n')).hexdigest()
     (ROOT/'evidence/nod-revisit-save.json').write_bytes((json.dumps(saved,ensure_ascii=False,sort_keys=True)+'\n').encode('utf8'))
-(ROOT / 'evidence' / f'nod-fresh-route{suffix}.json').write_text(json.dumps(result, indent=2) + '\n', encoding='utf8')
+result_path = (work if args.hunt_audit else ROOT/'evidence') / f'nod-fresh-route{suffix}.json'
+result_path.write_text(json.dumps(result, indent=2) + '\n', encoding='utf8')

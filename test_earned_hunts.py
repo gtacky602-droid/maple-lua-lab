@@ -8,9 +8,9 @@ from runtime import runtime
 from test_earned_branch_quests import Journey, ROOT, quests
 
 CHASE = """
-function(C,s,e)
+function(C,s,e,ticks)
  local climbX,climbY
- for i=1,1800 do
+ for i=1,ticks or 1800 do
   if e.hp<=0 then return i end
   local a=s.actors[s.active]
   local dx,dy=e.x-a.x,e.y-a.y
@@ -35,10 +35,11 @@ function(C,s,e)
     if edge then break end
    end
   end
-  if a.ground and dy < -38 and (math.abs(dx)<105 or edge) then C.action(s,'jump') end
-  local move=math.abs(dx)>40 or dx*a.dir<0
-  if dy>48 and a.ground then C.action(s,'drop') end
-  C.step(s,1/60,{left=move and dx<0,right=move and dx>0,jump=dy < -38 or a.vy<0,attack=math.abs(e.x-a.x)<110})
+  local jump=dy < -38 and math.abs(dx)<105 or edge and dy<48
+  if a.ground and jump then C.action(s,'jump') end
+  local move=math.abs(dx)>(climbX and 8 or 40) or dx*a.dir<0
+  if dy>48 and a.ground and math.abs(dx)<110 then C.action(s,'drop') end
+  C.step(s,1/60,{left=move and dx<0,right=move and dx>0,jump=jump or dy < -38 or a.vy<0,attack=math.abs(e.x-a.x)<110})
  end
  return 0
 end

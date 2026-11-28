@@ -1,0 +1,1121 @@
+{
+  "worldGraphSha256": "62a94834362247be8e6b31a908f1510ab3fd09fa3b763a614c32e2fc7a53ceb6",
+  "targetSecondsPerRun": 300,
+  "campaignSortieSeconds": 75,
+  "ordinaryHp": "standard",
+  "sourceSaveSha256": {
+    "natlan": "490d58c7df67c437f145a362412dda7f589901450b49296ccf2889859de3a34e",
+    "nod": "f7bf2d3fb23b9541729bf848d6535da0f8a889497ce0006118d186f3807dee2f"
+  },
+  "scope": "Lua comparison using identical earned checkpoints per field. Scripted normal attack, run and jump inputs, with the companion AI active, versus either sustained auto or timed gate re-entry. Post-entry elapsed time includes recovery, returns and re-entry. No human playtime measured.",
+  "fields": [
+    {
+      "region": "natlan",
+      "node": "natlan-terrace-red-clay",
+      "name": "ナタ・段丘の赤土棚",
+      "checkpointSha256": "2ee5d484c5938328cba9f6908b5285dd13c591774d06baedcd8b8eb6e1e60ab3",
+      "start": {
+        "sourceNode": "nat-wp-72440",
+        "parent": "nat-wp-72440",
+        "level": 110,
+        "startExp": 65463956,
+        "actors": [
+          {
+            "id": 1,
+            "atk": 1244,
+            "hp": 7134,
+            "maxhp": 7134,
+            "x": 92,
+            "y": 480
+          },
+          {
+            "id": 2,
+            "atk": 1404,
+            "hp": 5156,
+            "maxhp": 5156,
+            "x": 52,
+            "y": 480
+          }
+        ],
+        "equippedArtifacts": [
+          30,
+          58,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          78,
+          79
+        ],
+        "weapon": "SW01",
+        "companion": "amber",
+        "activeActor": 2,
+        "placed": 32,
+        "enemyHpRange": [
+          41,
+          41
+        ],
+        "inventoryItems": 62,
+        "pendingLoot": 0
+      },
+      "campaign": {
+        "stage": "natlan-terrace-red-clay",
+        "sorties": 15,
+        "kills": 2800,
+        "xp": 17354400,
+        "seconds": 1066.42,
+        "killsPerMinute": 157.54
+      },
+      "samples": {
+        "normal": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 854,
+          "killsPerMinute": 170.8,
+          "killExp": 5293092,
+          "finalLevel": 111,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 246,
+            "companion": 608,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 32,
+          "playerXRange": [
+            52,
+            2040.0
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 854,
+              "killExp": 5293092,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ]
+        },
+        "auto": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 875,
+          "killsPerMinute": 175.0,
+          "killExp": 5423250,
+          "finalLevel": 111,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 430,
+            "companion": 445,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 32,
+          "playerXRange": [
+            52,
+            1844.0
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 875,
+              "killExp": 5423250,
+              "lowHp": false,
+              "pendingLoot": 1,
+              "next": "finish"
+            }
+          ]
+        },
+        "auto_reentry": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 284.05,
+          "kills": 724,
+          "killsPerMinute": 144.8,
+          "killExp": 4487352,
+          "finalLevel": 111,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 3,
+          "killsByActor": {
+            "traveler": 335,
+            "companion": 389,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 29,
+          "playerXRange": [
+            52,
+            1427.5
+          ],
+          "runs": [
+            {
+              "seconds": 75.0,
+              "kills": 206,
+              "killExp": 1276788,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 204,
+              "killExp": 1264392,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 199,
+              "killExp": 1233402,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 59.05,
+              "kills": 115,
+              "killExp": 712770,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "region": "natlan",
+      "node": "natlan-east-valley-rocks",
+      "name": "ナタ・東谷の岩棚",
+      "checkpointSha256": "63fd150898b07eea9b3a2c5d7d5dc30665749b6668f1ff515eb6578cd683a97c",
+      "start": {
+        "sourceNode": "nat-wp-72414",
+        "parent": "nat-wp-72414",
+        "level": 115,
+        "startExp": 83471004,
+        "actors": [
+          {
+            "id": 1,
+            "atk": 1244,
+            "hp": 7106,
+            "maxhp": 7134,
+            "x": 92,
+            "y": 480
+          },
+          {
+            "id": 2,
+            "atk": 1404,
+            "hp": 5156,
+            "maxhp": 5156,
+            "x": 52,
+            "y": 480
+          }
+        ],
+        "equippedArtifacts": [
+          30,
+          58,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          78,
+          79
+        ],
+        "weapon": "SW01",
+        "companion": "amber",
+        "activeActor": 2,
+        "placed": 35,
+        "enemyHpRange": [
+          46,
+          46
+        ],
+        "inventoryItems": 70,
+        "pendingLoot": 0
+      },
+      "campaign": {
+        "stage": "natlan-east-valley-rocks",
+        "sorties": 13,
+        "kills": 2350,
+        "xp": 19956200,
+        "seconds": 960.65,
+        "killsPerMinute": 146.78
+      },
+      "samples": {
+        "normal": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 870,
+          "killsPerMinute": 174.0,
+          "killExp": 7388040,
+          "finalLevel": 116,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 198,
+            "companion": 672,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 35,
+          "playerXRange": [
+            52,
+            2246.5
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 870,
+              "killExp": 7388040,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ]
+        },
+        "auto": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 855,
+          "killsPerMinute": 171.0,
+          "killExp": 7260660,
+          "finalLevel": 116,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 367,
+            "companion": 488,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 35,
+          "playerXRange": [
+            52,
+            2005.0
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 855,
+              "killExp": 7260660,
+              "lowHp": false,
+              "pendingLoot": 1,
+              "next": "finish"
+            }
+          ]
+        },
+        "auto_reentry": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 282.88,
+          "kills": 693,
+          "killsPerMinute": 138.6,
+          "killExp": 5884956,
+          "finalLevel": 116,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 3,
+          "killsByActor": {
+            "traveler": 321,
+            "companion": 372,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 35,
+          "playerXRange": [
+            52,
+            2064.5
+          ],
+          "runs": [
+            {
+              "seconds": 75.0,
+              "kills": 193,
+              "killExp": 1638956,
+              "lowHp": false,
+              "pendingLoot": 1,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 165,
+              "killExp": 1401180,
+              "lowHp": false,
+              "pendingLoot": 1,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 191,
+              "killExp": 1621972,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 57.88,
+              "kills": 144,
+              "killExp": 1222848,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "region": "natlan",
+      "node": "sites-hunt-73159",
+      "name": "東の秘境周辺",
+      "checkpointSha256": "2be7945210f943292a5517aabe27b2570f91c0ed529027def1ade8ef31c53643",
+      "start": {
+        "sourceNode": "nat-wp-72414",
+        "parent": "nat-wp-72414",
+        "level": 119,
+        "startExp": 104293388,
+        "actors": [
+          {
+            "id": 1,
+            "atk": 1244,
+            "hp": 7106,
+            "maxhp": 7134,
+            "x": 403.5,
+            "y": 480
+          },
+          {
+            "id": 2,
+            "atk": 1404,
+            "hp": 5156,
+            "maxhp": 5156,
+            "x": 363.5,
+            "y": 480
+          }
+        ],
+        "equippedArtifacts": [
+          30,
+          58,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          78,
+          79
+        ],
+        "weapon": "SW01",
+        "companion": "amber",
+        "activeActor": 2,
+        "placed": 36,
+        "enemyHpRange": [
+          53,
+          53
+        ],
+        "inventoryItems": 80,
+        "pendingLoot": 9
+      },
+      "campaign": {
+        "stage": "sites-hunt-73159",
+        "sorties": 3,
+        "kills": 542,
+        "xp": 5921350,
+        "seconds": 199.08,
+        "killsPerMinute": 163.35
+      },
+      "samples": {
+        "normal": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 296.68,
+          "kills": 831,
+          "killsPerMinute": 166.2,
+          "killExp": 9078675,
+          "finalLevel": 120,
+          "wipes": 0,
+          "inventoryReturns": 1,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 226,
+            "companion": 605,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 36,
+          "playerXRange": [
+            363.5,
+            2327.0
+          ],
+          "runs": [
+            {
+              "seconds": 62.75,
+              "kills": 183,
+              "killExp": 1999275,
+              "lowHp": false,
+              "pendingLoot": 12,
+              "next": "inventory"
+            },
+            {
+              "seconds": 233.93,
+              "kills": 648,
+              "killExp": 7079400,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ]
+        },
+        "auto": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 296.68,
+          "kills": 696,
+          "killsPerMinute": 139.2,
+          "killExp": 7603800,
+          "finalLevel": 120,
+          "wipes": 0,
+          "inventoryReturns": 1,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 268,
+            "companion": 428,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 20,
+          "playerXRange": [
+            363.5,
+            1088.0
+          ],
+          "runs": [
+            {
+              "seconds": 71.8,
+              "kills": 182,
+              "killExp": 1988350,
+              "lowHp": false,
+              "pendingLoot": 12,
+              "next": "inventory"
+            },
+            {
+              "seconds": 224.88,
+              "kills": 514,
+              "killExp": 5615450,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ]
+        },
+        "auto_reentry": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 285.92,
+          "kills": 730,
+          "killsPerMinute": 146.0,
+          "killExp": 7975250,
+          "finalLevel": 120,
+          "wipes": 0,
+          "inventoryReturns": 1,
+          "recoveryReturns": 0,
+          "reentries": 2,
+          "killsByActor": {
+            "traveler": 273,
+            "companion": 457,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 31,
+          "playerXRange": [
+            363.5,
+            1819.5
+          ],
+          "runs": [
+            {
+              "seconds": 71.8,
+              "kills": 182,
+              "killExp": 1988350,
+              "lowHp": false,
+              "pendingLoot": 12,
+              "next": "inventory"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 182,
+              "killExp": 1988350,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 200,
+              "killExp": 2185000,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 64.12,
+              "kills": 166,
+              "killExp": 1813550,
+              "lowHp": false,
+              "pendingLoot": 1,
+              "next": "finish"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "region": "nod",
+      "node": "nod-north-spruce-shelves",
+      "name": "ナド・クライ・北の林縁のトウヒ棚",
+      "checkpointSha256": "9455542ef37220080e50ca0a18e61958de4a0248358e73102e7d72ef9e27aef4",
+      "start": {
+        "sourceNode": "nod-wp-88145",
+        "parent": "nod-wp-88145",
+        "level": 130,
+        "startExp": 197991985,
+        "actors": [
+          {
+            "id": 1,
+            "atk": 1244,
+            "hp": 7134,
+            "maxhp": 7134,
+            "x": 92,
+            "y": 480
+          },
+          {
+            "id": 2,
+            "atk": 1404,
+            "hp": 5156,
+            "maxhp": 5156,
+            "x": 52,
+            "y": 480
+          }
+        ],
+        "equippedArtifacts": [
+          30,
+          58,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          78,
+          79
+        ],
+        "weapon": "SW01",
+        "companion": "amber",
+        "activeActor": 2,
+        "placed": 32,
+        "enemyHpRange": [
+          45,
+          45
+        ],
+        "inventoryItems": 58,
+        "pendingLoot": 0
+      },
+      "campaign": {
+        "stage": "nod-north-spruce-shelves",
+        "sorties": 11,
+        "kills": 2129,
+        "xp": 37093567,
+        "seconds": 802.63,
+        "killsPerMinute": 159.15
+      },
+      "samples": {
+        "normal": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 855,
+          "killsPerMinute": 171.0,
+          "killExp": 14896665,
+          "finalLevel": 131,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 228,
+            "companion": 627,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 32,
+          "playerXRange": [
+            52,
+            2015.5
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 855,
+              "killExp": 14896665,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ]
+        },
+        "auto": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 763,
+          "killsPerMinute": 152.6,
+          "killExp": 13293749,
+          "finalLevel": 131,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 354,
+            "companion": 409,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 32,
+          "playerXRange": [
+            52,
+            1861.5
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 763,
+              "killExp": 13293749,
+              "lowHp": false,
+              "pendingLoot": 1,
+              "next": "finish"
+            }
+          ]
+        },
+        "auto_reentry": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 281.6,
+          "kills": 726,
+          "killsPerMinute": 145.2,
+          "killExp": 12649098,
+          "finalLevel": 131,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 3,
+          "killsByActor": {
+            "traveler": 328,
+            "companion": 398,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 32,
+          "playerXRange": [
+            52,
+            1858.0
+          ],
+          "runs": [
+            {
+              "seconds": 75.0,
+              "kills": 197,
+              "killExp": 3432331,
+              "lowHp": false,
+              "pendingLoot": 1,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 168,
+              "killExp": 2927064,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 220,
+              "killExp": 3833060,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 56.6,
+              "kills": 141,
+              "killExp": 2456643,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "region": "nod",
+      "node": "nod-west-frost-slope",
+      "name": "ナド・クライ・西の高台の霜斜面",
+      "checkpointSha256": "d18313fa8b508c25178cfb59fd5c1238924757ee460993160e7b5893cede318a",
+      "start": {
+        "sourceNode": "nod-wp-88144",
+        "parent": "nod-wp-88144",
+        "level": 133,
+        "startExp": 237030374,
+        "actors": [
+          {
+            "id": 1,
+            "atk": 1244,
+            "hp": 7078,
+            "maxhp": 7134,
+            "x": 519.0,
+            "y": 406.3333333333333
+          },
+          {
+            "id": 2,
+            "atk": 1404,
+            "hp": 5156,
+            "maxhp": 5156,
+            "x": 549.0,
+            "y": 480
+          }
+        ],
+        "equippedArtifacts": [
+          30,
+          58,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          78,
+          79
+        ],
+        "weapon": "SW01",
+        "companion": "amber",
+        "activeActor": 2,
+        "placed": 34,
+        "enemyHpRange": [
+          48,
+          48
+        ],
+        "inventoryItems": 80,
+        "pendingLoot": 0
+      },
+      "campaign": {
+        "stage": "nod-west-frost-slope",
+        "sorties": 12,
+        "kills": 2152,
+        "xp": 45290992,
+        "seconds": 808.57,
+        "killsPerMinute": 159.69
+      },
+      "samples": {
+        "normal": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 878,
+          "killsPerMinute": 175.6,
+          "killExp": 18478388,
+          "finalLevel": 134,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 191,
+            "companion": 687,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 34,
+          "playerXRange": [
+            549.0,
+            2215.0
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 878,
+              "killExp": 18478388,
+              "lowHp": false,
+              "pendingLoot": 7,
+              "next": "finish"
+            }
+          ]
+        },
+        "auto": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 811,
+          "killsPerMinute": 162.2,
+          "killExp": 17068306,
+          "finalLevel": 134,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 410,
+            "companion": 401,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 34,
+          "playerXRange": [
+            549.0,
+            1966.5
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 811,
+              "killExp": 17068306,
+              "lowHp": false,
+              "pendingLoot": 5,
+              "next": "finish"
+            }
+          ]
+        },
+        "auto_reentry": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 276.57,
+          "kills": 717,
+          "killsPerMinute": 143.4,
+          "killExp": 15089982,
+          "finalLevel": 134,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 3,
+          "killsByActor": {
+            "traveler": 343,
+            "companion": 374,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 34,
+          "playerXRange": [
+            549.0,
+            1903.5
+          ],
+          "runs": [
+            {
+              "seconds": 75.0,
+              "kills": 187,
+              "killExp": 3935602,
+              "lowHp": false,
+              "pendingLoot": 1,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 196,
+              "killExp": 4125016,
+              "lowHp": false,
+              "pendingLoot": 3,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 214,
+              "killExp": 4503844,
+              "lowHp": false,
+              "pendingLoot": 5,
+              "next": "reentry"
+            },
+            {
+              "seconds": 51.57,
+              "kills": 120,
+              "killExp": 2525520,
+              "lowHp": false,
+              "pendingLoot": 5,
+              "next": "finish"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "region": "nod",
+      "node": "winter-frontier-switchback",
+      "name": "冬越えの折返し道",
+      "checkpointSha256": "6ff7bf19d187ca82ad76fa23ecda4431565cc58e0f8a3d836de9c4b68427ba46",
+      "start": {
+        "sourceNode": "nod-town",
+        "parent": "nod-town",
+        "level": 136,
+        "startExp": 283849809,
+        "actors": [
+          {
+            "id": 1,
+            "atk": 1244,
+            "hp": 7134,
+            "maxhp": 7134,
+            "x": 160.0,
+            "y": 333.02777777777777
+          },
+          {
+            "id": 2,
+            "atk": 1404,
+            "hp": 5156,
+            "maxhp": 5156,
+            "x": 253.0,
+            "y": 480
+          }
+        ],
+        "equippedArtifacts": [
+          30,
+          58,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          78,
+          79
+        ],
+        "weapon": "SW01",
+        "companion": "amber",
+        "activeActor": 2,
+        "placed": 28,
+        "enemyHpRange": [
+          9,
+          9
+        ],
+        "inventoryItems": 74,
+        "pendingLoot": 0
+      },
+      "campaign": {
+        "stage": "winter-frontier-switchback",
+        "sorties": 38,
+        "kills": 2994,
+        "xp": 76116462,
+        "seconds": 2806.22,
+        "killsPerMinute": 64.01
+      },
+      "samples": {
+        "normal": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 777,
+          "killsPerMinute": 155.4,
+          "killExp": 19753671,
+          "finalLevel": 137,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 183,
+            "companion": 594,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 28,
+          "playerXRange": [
+            228.5,
+            1485.0
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 777,
+              "killExp": 19753671,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ]
+        },
+        "auto": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 294,
+          "killsPerMinute": 58.8,
+          "killExp": 7474362,
+          "finalLevel": 136,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 114,
+            "companion": 180,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 10,
+          "playerXRange": [
+            253.0,
+            312.5
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 294,
+              "killExp": 7474362,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ]
+        },
+        "auto_reentry": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 287.87,
+          "kills": 297,
+          "killsPerMinute": 59.4,
+          "killExp": 7550631,
+          "finalLevel": 136,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 3,
+          "killsByActor": {
+            "traveler": 110,
+            "companion": 187,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 10,
+          "playerXRange": [
+            253.0,
+            428.0
+          ],
+          "runs": [
+            {
+              "seconds": 75.0,
+              "kills": 77,
+              "killExp": 1957571,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 77,
+              "killExp": 1957571,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 76,
+              "killExp": 1932148,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 62.87,
+              "kills": 67,
+              "killExp": 1703341,
+              "lowHp": false,
+              "pendingLoot": 1,
+              "next": "finish"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

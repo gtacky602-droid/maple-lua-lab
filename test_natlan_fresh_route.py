@@ -11,6 +11,7 @@ from pathlib import Path
 from experience import LEVELS, RUNTIME_EXP
 from runtime import ROOT, native, runtime
 from savegame import validate_save
+from tools.hunt_pace_checkpoints import write_checkpoint
 from tools.ridge_watch_test import earn_ridge_watch_pair
 from tools.waypoint_test import TrailWalk
 
@@ -25,19 +26,22 @@ parser.add_argument('--draft-gear', choices=('carried', 'empty', 'empty-late-ref
 parser.add_argument('--checkpoint', action='store_true', help='Use the existing earned Lv100 checkpoint')
 parser.add_argument('--after-revisits', action='store_true', help='Continue the earned eight-quest Fontaine adventure')
 parser.add_argument('--earned-start', type=Path, help='Continue the Lv111 save after the Natlan festival quests')
+parser.add_argument('--hunt-audit', type=Path, help='Write earned hunt entry checkpoints using the saved standard Lv100 route')
 args = parser.parse_args()
-if args.earned_start and (args.checkpoint or args.after_revisits or args.draft_gear):
+if args.earned_start and (args.checkpoint or args.after_revisits or args.draft_gear or args.hunt_audit):
     parser.error('--earned-start selects its own standard-balance checkpoint')
 if args.after_revisits and args.draft_gear:
     parser.error('The earned revisits route uses the carried inventory and standard balance')
+if args.hunt_audit and (args.after_revisits or args.draft_gear):
+    parser.error('Hunt audit uses the standard campaign route')
 draft = args.draft_gear is not None
 empty_start = args.draft_gear in ('empty', 'empty-late-refresh')
 
 hub = 'natlan-hub'
 suffix = '-after-revisits' if args.after_revisits else f'-draft-{args.draft_gear}' if draft else ''
-work = ROOT / 'work' / ('earned-natlan-port' if args.earned_start else 'natlan-fresh-route' + suffix)
+work = args.hunt_audit or ROOT / 'work' / ('earned-natlan-port' if args.earned_start else 'natlan-fresh-route' + suffix)
 work.mkdir(parents=True, exist_ok=True)
-if not (draft or args.after_revisits or args.checkpoint or args.earned_start):
+if not (draft or args.after_revisits or args.checkpoint or args.earned_start or args.hunt_audit):
     subprocess.run([sys.executable, str(ROOT / 'test_fontaine_fresh_route.py')], stdout=subprocess.DEVNULL, check=True)
 source_file = args.earned_start or ('evidence/fontaine-revisit-save.json' if args.after_revisits else 'work/fontaine-fresh-route/natlan-save.json')
 source = (ROOT/source_file).read_bytes()
@@ -466,6 +470,8 @@ for stage, parent, threshold in route_hunts:
                 recovery_trips += 1
             act('story_fast:' + parent)
             assert state.story.node == parent
+        if args.hunt_audit and totals['sorties'] == 0:
+            write_checkpoint(work, stage, parent, 370 if stage == domain else None, core, state)
         cross(stage)
         before_kills, before_xp, before_hits = state.kills, state.progression.killXp, state.hits
         if stage == domain:
@@ -600,5 +606,5 @@ if args.earned_start:
                   carriedArtifacts=len(carried_ids), levelGuides=level_guides)
     result_path = ROOT / 'evidence/earned-natlan-port-lua.json'
 else:
-    result_path = ROOT / 'evidence' / f'natlan-fresh-route{suffix}.json'
+    result_path = (work if args.hunt_audit else ROOT/'evidence') / f'natlan-fresh-route{suffix}.json'
 result_path.write_text(json.dumps(result, indent=2) + '\n', encoding='utf8')
