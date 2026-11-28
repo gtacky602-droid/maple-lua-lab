@@ -149,7 +149,7 @@ const cases={
  moongecko:{hub:'nod-town',arena:'nod-gecko-depths',approach:'nod-field',
   boss:'boss-26302101',quest:'moongecko-commission',hp:1160,mora:495,xp:988100,scene:'moongeckoField',
   asset:'moongecko-field',pose:'poses',label:'moonstone-anchor',report:[9600,670],stance:78,
-  evade:{FMG01:[99,169],FMG02:[129],FMG03:[475]}},
+  evade:{FMG01:[99,169],FMG02:[121],FMG03:[319]}},
  vigil:{hub:'dornman-camp',arena:'windrest-vigil-court',approach:'dornman-camp',
   boss:'boss-24111101',quest:'fallen-vigil-commission',hp:700,mora:155,xp:1250,scene:'vigilField',
   asset:'fallen-vigil-field',pose:'poses',label:'elemental-stars',fixture:'fallen-vigil-field',report:[1400,220],stance:70,
@@ -218,8 +218,7 @@ async function fight(page,side,key,config) {
   const repairLayouts=new Set(),coolingLayouts=new Set(),coolingLayers=new Set();
   const herraLanes=new Set(),herraWaveMarks=new Set(),fisherLayouts=new Set(),fisherCounts=new Set();
   const anchorLayers=new Set();
-  const hasCocoon=key==='moonfly'||key==='moongecko';
-  const shortCocoon=key==='moonfly';
+  const hasCocoon=key==='moonfly';
   const wavebinder=key==='wavebinder';
   const jumpEvade=hasCocoon||key==='vigil'||key==='flugel'||wavebinder||config.sharedGuard;
   const drinkLevels=new Set(),valiantLevels=new Set();
@@ -235,7 +234,8 @@ async function fight(page,side,key,config) {
   let echoRecovery=false;
   let machineDown=false;
   let herraRecovery=false,fisherInterrupted=false,lastFisherSkill=-Infinity;
-  let caught=false,escaped=false,peerEscaped=false,peerStillBound=false,anchorBroken=false,geoExposure=false,healX,nextHeal=0;
+  let caught=false,escaped=false,peerEscaped=false,peerStillBound=false,anchorBroken=false,healX,nextHeal=0;
+  const anchorLayouts=new Set();
   let firstBoundTick=null,clearTick=null;
   let vigilDown=false,lastRecord=-Infinity,lionReady=false,wardDown=false,orbsDown=false,lastLionFire=-Infinity;
   let guardReady=false,guardDown=false,chantSeen=false,paidHp=0,lastGuardFire=-Infinity;
@@ -269,8 +269,8 @@ async function fight(page,side,key,config) {
      repairLayouts:[...repairLayouts],coolingLayouts:[...coolingLayouts],coolingLayers:[...coolingLayers],machineDown,
      ...(key==='herra'?{herraLanes:[...herraLanes],herraWaveMarks:[...herraWaveMarks],herraRecovery}:{}),
      ...(key==='nightmare'?{fisherLayouts:[...fisherLayouts],fisherCounts:[...fisherCounts],fisherInterrupted}:{}),
-     ...(hasCocoon?{caught,escaped,peerStillBound,anchorLayers:[...anchorLayers],anchorBroken,geoExposure}:{}),
-     ...(shortCocoon?{firstBoundTick,clearTick}:{}),
+     ...(hasCocoon?{caught,escaped,peerStillBound,firstBoundTick,clearTick}:{}),
+     ...(key==='moongecko'?{anchorLayouts:[...anchorLayouts],anchorLayers:[...anchorLayers],anchorBroken}:{}),
      ...(key==='vigil'?{starLayouts:[...starLayouts],vigilDown}:{}),
      ...(key==='flugel'?{orbLayouts:[...orbLayouts],wardDown,orbsDown}:{}),
      ...(config.sharedGuard?{guardAmounts:[...guardAmounts],guardDown,chantSeen,paidHp}:{}),
@@ -546,34 +546,30 @@ async function fight(page,side,key,config) {
    }
    const mark=hasCocoon&&f.radiantCocoons?.find(m=>m.actor===f.active);
    const peer=hasCocoon&&f.coop.peers[0]?.actors[0];
-   const peerTag=peer&&f.draws.find(d=>(d.text==='集光の繭'||d.text==='脱出')&&
+   const peerTag=peer&&f.draws.find(d=>d.text==='集光の繭'&&
     Math.abs(d.x+f.camera-peer.x)<.001&&Math.abs(d.y-(peer.y-65))<.001);
    if(hasCocoon){
-    if(peerTag?.text==='脱出') peerEscaped=true;
-    if(mark?.bound) caught=true;
-    if(mark&&!mark.bound){
+    visual=Boolean(mark?.bound&&peerTag);
+    if(mark?.bound){
+     caught=true;
+     firstBoundTick??=b.tick;
+     if(side===-1) healX??=a.x;
+    }
+    if(caught&&!mark&&!escaped){
      escaped=true;
-     if(peerTag?.text==='集光の繭') peerStillBound=true;
+     clearTick=b.tick;
+     if(peerTag) peerStillBound=true;
     }
-    if(shortCocoon){
-     visual=Boolean(mark?.bound&&peerTag?.text==='集光の繭');
-     if(mark?.bound) firstBoundTick??=b.tick;
-     if(side===-1&&mark?.bound) healX??=a.x;
-     if(caught&&!mark&&!escaped){
-      escaped=true;
-      clearTick=b.tick;
-      if(peerTag?.text==='集光の繭') peerStillBound=true;
-     }
-     if(caught&&peer&&!peerTag) peerEscaped=true;
-    }
-    if(b.summon&&f.draws.some(d=>d.source===art&&Math.abs(d.x+f.camera-b.summon.x)<.001)){
-     anchorLayers.add(b.summon.hp);
-     visual=Boolean(mark?.bound);
-    }
-    if(key==='moongecko'&&b.form==='down'&&!b.summon) anchorBroken=true;
-    if(b.geoExposureTicks>0) geoExposure=true;
-    if(!shortCocoon&&mark?.bound&&anchorBroken&&
-       (side===-1||peerEscaped)) healX??=b.x+side*295;
+    if(caught&&peer&&!peerTag) peerEscaped=true;
+   }
+   const rock=key==='moongecko'&&b.anchor;
+   if(rock&&f.draws.some(d=>d.source===art&&Math.abs(d.x+f.camera-rock.x)<.001)){
+    anchorLayers.add(rock.layers);
+    anchorLayouts.add(rock.x.toFixed(3));
+    visual=true;
+   }
+   if(key==='moongecko'&&b.form==='down'&&b.recoveryTicks>0&&!b.anchor&&!b.sweep){
+    anchorBroken=true;
    }
    if(key==='vigil'){
     if(b.summons?.length===2&&b.vigil.records.every(e=>e==='pyro')&&
@@ -645,15 +641,15 @@ async function fight(page,side,key,config) {
    const preferred=b.bodies?.[side===-1?0:1];
    const other=b.bodies?.[side===-1?1:0];
    const device=config.breakable&&b.summon&&(!config.breakable.pips||b.cannonBounds);
-   const sharedSummon=key==='moongecko'?b.summon:
-    (key==='duckle'||key==='nightmare'||key==='vigil'||key==='flugel')&&
+   const sharedSummon=(key==='duckle'||key==='nightmare'||key==='vigil'||key==='flugel')&&
      b.summons?.at(side===-1?0:-1);
    const plate=key==='battleship'&&b.coolingPlate;
-   const target=device||sharedSummon||(plate?{x:(plate.left+plate.right)/2}:
+   const target=device||sharedSummon||rock||(plate?{x:(plate.left+plate.right)/2}:
     config.bodies?(preferred?.y<450?other:preferred)??b:b);
    const dx=target.x-a.x;
    let desired=target.x+side*(device?65:config.stance??104);
-   if(shortCocoon&&!escaped) desired=b.x-(side===-1?82:caught?340:170);
+   if(hasCocoon&&!escaped) desired=b.x-(side===-1?82:caught?340:170);
+   if(rock) desired=rock.x+Math.sign(rock.x-b.x)*65;
    if(healing) desired=healX;
    const gravityTurn=config.gravityJump&&b.move==='FFG03'&&b.tick<188;
    if(gravityTurn&&side===1) desired=(b.gravity?.right??b.x+264)+26;
@@ -729,13 +725,14 @@ async function fight(page,side,key,config) {
    const watchShip=key==='battleship'&&!machineDown&&(plate?b.tick<105:b.hp<570);
    const watchHerra=key==='herra'&&!herraRecovery&&b.hp<680;
    const watchNightmare=key==='nightmare'&&!fisherInterrupted&&(sharedSummon?b.tick<103:b.hp<640);
+   const watchGecko=key==='moongecko'&&!anchorBroken&&(rock?b.tick<96:b.hp<650);
    const watchCocoon=hasCocoon&&!sharedSummon&&(!escaped||!peerEscaped);
    const watchVigil=key==='vigil'&&!vigilDown&&!sharedSummon;
    const watchLion=key==='flugel'&&!sharedSummon&&(!lionReady||!orbsDown&&b.hp<620);
    const watchGuard=guard&&(!guardReady||b.move===guard.move&&b.tick<84||!guardDown&&guardAmount===0&&b.hp<500);
    const watchWave=wave&&!valiantDown&&!(breakDrink&&b.tick>=160);
    hold('KeyJ',!watchWave&&!watchRelay&&!watchGravity&&!watchEmperor&&!watchPearl&&!watchSuanni&&!watchBreak&&!watchYumka&&!watchPapilla&&
-    !watchLava&&!watchOverseer&&!watchEchoes&&!watchDuck&&!watchShip&&!watchHerra&&!watchNightmare&&
+    !watchLava&&!watchOverseer&&!watchEchoes&&!watchDuck&&!watchShip&&!watchHerra&&!watchNightmare&&!watchGecko&&
     !watchCocoon&&!watchVigil&&!watchLion&&!watchGuard&&!healing&&inReach&&(!device||Math.abs(dx)<96));
    requestAnimationFrame(control);
   }
@@ -881,15 +878,14 @@ async function run(key,config) {
   assert.ok(a.fisherLayouts.some(layout=>b.fisherLayouts.includes(layout)),JSON.stringify(results));
   assert.ok(a.fisherInterrupted&&b.fisherInterrupted,JSON.stringify(results));
  }
- if(key==='moonfly'||key==='moongecko'){
-  assert.ok(a.peerStillBound&&results.every(result=>result.caught&&result.escaped),JSON.stringify(results));
- }
  if(key==='moonfly'){
+  assert.ok(a.peerStillBound&&results.every(result=>result.caught&&result.escaped),JSON.stringify(results));
   assert.ok(a.clearTick<300&&b.clearTick>=312&&b.clearTick<=318,JSON.stringify(results));
  }
  if(key==='moongecko'){
-  assert.ok(a.anchorLayers.some(layers=>b.anchorLayers.includes(layers)),JSON.stringify(results));
-  assert.ok(results.every(result=>result.anchorBroken&&result.geoExposure),JSON.stringify(results));
+  assert.ok(a.anchorLayouts.some(x=>b.anchorLayouts.includes(x)),JSON.stringify(results));
+  assert.ok(results.every(result=>result.anchorBroken&&result.anchorLayers.includes(5)&&
+   result.anchorLayers.some(layers=>layers<5)),JSON.stringify(results));
  }
  if(key==='vigil'){
   assert.ok(a.starLayouts.some(layout=>b.starLayouts.includes(layout)),JSON.stringify(results));

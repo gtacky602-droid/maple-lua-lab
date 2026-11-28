@@ -4,19 +4,19 @@
   "bossHp": 1160,
   "results": [
     {
-      "seconds": 36.83,
-      "hp": 453,
+      "seconds": 26.03,
+      "hp": 423,
       "kills": 1,
-      "startingMora": 0,
+      "startingMora": 20,
       "mora": 495,
-      "startingXp": 0,
+      "startingXp": 12066,
       "xp": 988100,
       "moves": [
         "FMG01",
         "FMG02",
         "FMG03"
       ],
-      "manualDamage": 228,
+      "manualDamage": 248,
       "cloaked": false,
       "markers": [],
       "emerged": [],
@@ -52,28 +52,26 @@
       "coolingTime": null,
       "purgeLayouts": [],
       "cooledFlows": [],
-      "reflectionLayouts": [],
-      "reflectionLayers": [],
-      "reflectionBroken": false,
+      "echoLayouts": [],
+      "echoRecovery": false,
       "repairLayouts": [],
-      "thermalStates": [],
+      "coolingLayouts": [],
+      "coolingLayers": [],
       "machineDown": false,
-      "caught": true,
-      "escaped": true,
-      "peerStillBound": true,
+      "anchorLayouts": [
+        "902.900"
+      ],
       "anchorLayers": [
         5,
         4,
         3,
-        2,
         1
       ],
-      "anchorBroken": true,
-      "geoExposure": true
+      "anchorBroken": true
     },
     {
-      "seconds": 36.83,
-      "hp": 453,
+      "seconds": 26.03,
+      "hp": 465,
       "kills": 1,
       "startingMora": 0,
       "mora": 495,
@@ -84,7 +82,7 @@
         "FMG02",
         "FMG03"
       ],
-      "manualDamage": 160,
+      "manualDamage": 260,
       "cloaked": false,
       "markers": [],
       "emerged": [],
@@ -120,24 +118,22 @@
       "coolingTime": null,
       "purgeLayouts": [],
       "cooledFlows": [],
-      "reflectionLayouts": [],
-      "reflectionLayers": [],
-      "reflectionBroken": false,
+      "echoLayouts": [],
+      "echoRecovery": false,
       "repairLayouts": [],
-      "thermalStates": [],
+      "coolingLayouts": [],
+      "coolingLayers": [],
       "machineDown": false,
-      "caught": true,
-      "escaped": true,
-      "peerStillBound": false,
+      "anchorLayouts": [
+        "902.900"
+      ],
       "anchorLayers": [
         5,
         4,
         3,
-        2,
         1
       ],
-      "anchorBroken": true,
-      "geoExposure": true
+      "anchorBroken": true
     }
   ],
   "questCounts": [
@@ -147,8 +143,8 @@
   "saves": [
     {
       "clears": 1,
-      "mora": 495,
-      "xp": 988100,
+      "mora": 515,
+      "xp": 1000166,
       "respawn": true
     },
     {

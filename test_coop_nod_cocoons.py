@@ -8,6 +8,7 @@ from test_coop_local import lab
 from test_coop_oceanid_maguu import check_http, exp, finish, hits, party, share, SPECS
 from test_coop_sumeru_field import attack
 from test_draft_moonfly_moves import waves_and_expiration, protection_and_cleanup
+from test_draft_moongecko_moves import natural_release, interruption
 
 
 FLY = ('boss-26301101', 'nod-town', 'nod-field', 'moonfly-commission')
@@ -73,7 +74,7 @@ def anchor_cast(lua, party, unit, **options):
                                startedAt=party.t, critRate=0, targetId=unit.id) | options)
 
 
-def check_gecko(lua, core):
+def check_legacy_gecko(lua, core):
     room, states, step = share(core, GECKO)
     host, guest, observer, _ = states
     room.time, host.t, guest.t, observer.t = 300, 300, 2, 960
@@ -158,18 +159,19 @@ def write_fixture(core, case, key, attack_skill):
 if __name__ == '__main__':
     lua, core = runtime()
     result = {'moonfly': {'lua': waves_and_expiration(lua, core) | protection_and_cleanup(lua, core)},
-              'moongecko': {'lua': check_gecko(lua, core)}}
+              'moongecko': {'lua': natural_release(lua, core, 1160) | interruption(lua, core)}}
     legacy_lua, legacy_core = runtime(draft_balance=True, draft_field_boss_hp=False)
     result['moonfly']['legacyLua'] = check_legacy_fly(legacy_lua, legacy_core)
-    check_disconnected_breaker(lua, core)
-    result['moongecko']['lua']['lethalBacklashAfterBreakerLeavesSettlesOnce'] = True
+    result['moongecko']['legacyLua'] = check_legacy_gecko(legacy_lua, legacy_core)
+    check_disconnected_breaker(legacy_lua, legacy_core)
+    result['moongecko']['legacyLua']['lethalBacklashAfterBreakerLeavesSettlesOnce'] = True
     write_fixture(core, FLY, 'moonfly', 'SK17')
     write_fixture(core, GECKO, 'moongecko', 'SK05')
     del lua, core
     with lab() as url:
         result['moonfly']['http'] = check_http(url, FLY, 'FMF03', 132, 'wingWave', 216, gate=180)
     with lab() as url:
-        result['moongecko']['http'] = check_http(url, GECKO, 'FMG03', 112, 'summon', 140, gate=1260)
+        result['moongecko']['http'] = check_http(url, GECKO, 'FMG03', 84, 'anchor', 140, gate=1260)
     (ROOT/'evidence/coop-nod-cocoons-lua-http.json').write_text(
         json.dumps(result, indent=2)+'\n', encoding='utf8')
     print(json.dumps(result))

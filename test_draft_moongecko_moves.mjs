@@ -66,7 +66,7 @@ try {
  }
  await page.keyboard.down('KeyJ');
  try {
-  await page.locator('#fieldBossLabel').filter({hasText:'掃蕩を中断・反撃の隙'}).waitFor({timeout:12000});
+  await page.locator('#fieldBossLabel').filter({hasText:'掃蕩を中断・反撃'}).waitFor({timeout:12000});
  } finally {
   await page.keyboard.up('KeyJ');
  }

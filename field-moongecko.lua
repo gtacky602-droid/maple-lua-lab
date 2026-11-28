@@ -1,5 +1,5 @@
 return function(C)
- local gecko={}
+ local gecko={packRectArt=true}
  local U=88
  local gold,pale,ink='#ffc440','#fff1bc','#25283b'
  local function clamp(n,lo,hi) return math.max(lo,math.min(hi,n)) end
@@ -13,7 +13,7 @@ return function(C)
  end
  function gecko.cancel(b,s,state,c)
   C.clearFieldSummon(state,c)
-  if not s.draftMoves then C.clearEncounterCocoons(state) end
+  if s.cocoon then C.clearEncounterCocoons(state) end
   if c then c.rock,c.rockContacts=nil,nil end
   gecko.spawn(b,s)
  end
@@ -38,20 +38,37 @@ return function(C)
  function gecko.frame(f,b,s,c,state)
   f.geoExposureTicks=math.max(0,math.ceil(exposureRemaining(state,b)*60-1e-7))
   f.draftMoves=s.draftMoves or nil
+  if c and c.center and c.tick<c.move.active[1][2] then
+   f.landing={x=c.center,left=c.left,right=c.right,active=c.tick>=c.move.active[1][1]}
+  end
   if c and c.rock and c.rock.layers>0 then
    local rock=c.rock
    f.anchor={x=rock.x,left=rock.x-rock.hitHalfWidth,right=rock.x+rock.hitHalfWidth,
-             top=rock.hitTop,layers=rock.layers,maxLayers=s.anchor.layers,close=c.move.anchorClose}
+             top=rock.hitTop,layers=rock.layers,maxLayers=s.anchor.layers,close=c.move.anchorClose,
+             remainingTicks=c.move.anchorClose-c.tick}
   end
-  if c and c.move.kind=='sweep' and c.left and not c.broken then
-   f.sweep={left=c.left,right=c.right,top=s.floorY-c.move.height*U}
+  if c and c.move.kind=='sweep' and c.left and not c.broken and c.tick<c.move.active[1][2] then
+   f.sweep={left=c.left,right=c.right,top=s.floorY-c.move.height*U,active=c.tick>=c.move.active[1][1]}
+  end
+  if c and c.move.kind=='sweep' then
+   if c.broken and b.form=='down' then
+    f.recoveryTicks=s.anchor.downTicks-(c.tick-c.broken)
+   elseif b.form=='recover' then
+    f.recoveryTicks=c.move.total-c.tick
+   end
   end
  end
- local function lock(c,s,a)
+ local function lock(c,s,a,state)
   local m=c.move
   if m.kind=='tail' or m.kind=='sweep' then
    local near,far=c.origin+c.dir*m.near*U,c.origin+c.dir*m.far*U
    c.left,c.right=math.min(near,far),math.max(near,far)
+   if m.kind=='sweep' and not s.draftMoves and
+      (c.left<s.arenaMin or c.right>s.arenaMax or
+       not C.fieldGroundRetreat(state,c.dir,c.left,c.right,m.active[1][1]-m.lock,c.origin)) then
+    c.left,c.right=nil,nil
+    return false
+   end
   elseif m.kind=='leap' then
    local radius=m.width*U/2
    local dx=clamp((a and a.x or c.origin)-c.origin,-m.distance*U,m.distance*U)
@@ -60,6 +77,7 @@ return function(C)
   else
    c.left,c.right=c.origin-m.radius*U,c.origin+m.radius*U
   end
+  return true
  end
  local function deployRock(state,s,c)
   local m,offset=c.move,s.anchor.offset*U
@@ -107,6 +125,12 @@ return function(C)
  end
  function gecko.tick(state,b,s,c,a)
   local m,t=c.move,c.tick+1
+  if c.reposition then
+   b.facing=s.home>b.x and 1 or -1
+   b.x=b.x+b.facing*math.min(math.abs(s.home-b.x),s.walkSpeed/60)
+   if b.x==s.home then c.origin,c.tick,c.reposition=b.x,0,nil end
+   return false
+  end
   c.tick=t
   if c.rock and (c.rock.layers==0 or t>=m.anchorClose) then
    if c.rock.layers==0 then c.broken=t end
@@ -128,7 +152,11 @@ return function(C)
    return true
   end
   if t<=m.lock and a then c.dir=a.x<c.origin and -1 or 1;b.facing=c.dir end
-  if t==m.lock then lock(c,s,a) end
+  if t==m.lock and not lock(c,s,a,state) then
+   place(b,s,'idle','idle')
+   c.reposition=true
+   return false
+  end
   local form,pose,y='attack','ready',s.floorY
   if m.kind=='leap' and t>=m.air[1] then
    local q=clamp((t-m.air[1])/(m.air[2]-m.air[1]),0,1)
@@ -162,9 +190,17 @@ return function(C)
   return true
  end
  function gecko.label(b,c,s,state)
-  if b.form=='down' then return s.draftMoves and '掃蕩を中断・反撃の隙' or '月石の錨を破壊・反撃の好機' end
+  if b.form=='down' then
+   if c.move.kind=='sweep' then
+    return '掃蕩を中断・反撃 あと'..string.format('%.1f',(s.anchor.downTicks-c.tick+c.broken)/60)..'秒'
+   end
+   return '月石の錨を破壊・反撃の好機'
+  end
   if b.form=='standing' then return '起き上がり' end
-  if c and c.rock and c.rock.layers>0 then return '錨月の岩 '..c.rock.layers..'／'..s.anchor.layers..'・岩攻撃で2層' end
+  if c and c.rock and c.rock.layers>0 then
+   return '錨月の岩 '..c.rock.layers..'／'..s.anchor.layers..'・岩攻撃で2層 あと'..
+    string.format('%.1f',(c.move.anchorClose-c.tick)/60)..'秒'
+  end
   if c and c.move.kind=='sweep' and b.form=='charging' then return '空虚な掃蕩・床の印から退避' end
   local mark=C.radiantCocoonEffect(state,state.active)
   if c and c.summon then
@@ -173,6 +209,9 @@ return function(C)
   if mark and mark.bound then return '集光の繭・HPを満タンまで回復' end
   if exposureRemaining(state,b)>1e-8 then return '脱出・岩ダメージが通りやすい' end
   if b.form=='charging' then return '月石に集光・予告範囲から退避' end
+  if b.form=='recover' and c.move.kind=='sweep' then
+   return '掃蕩の後・反撃 あと'..string.format('%.1f',(c.move.total-c.tick)/60)..'秒'
+  end
   if b.form=='recover' then return '集光がほどけた・反撃の好機' end
  end
  local function rect(f,x,y,w,h,color)
@@ -192,6 +231,9 @@ return function(C)
     if #c.move.active>1 then
      f.draws[#f.draws+1]={kind='text',x=(l+r)/2,y=y-c.move.height*U-7,
                          text=i..' / '..#c.move.active,size=13,color=pale}
+    elseif c.move.kind=='leap' or c.move.kind=='sweep' then
+     f.draws[#f.draws+1]={kind='text',x=(l+r)/2,y=y+20,
+                         text=c.move.kind=='leap' and '着地' or '掃蕩',size=13,color=pale}
     end
     return
    end
@@ -210,6 +252,9 @@ return function(C)
    rect(f,x-36,hudY,72,8,ink)
    for i=1,s.anchor.layers do
     rect(f,x-34+(i-1)*14,hudY+2,12,4,i<=(unit.layers or unit.hp) and gold or '#555164')
+   end
+   if c.rock then
+    C.drawFieldTimer(f,x,hudY+13,c.move.anchorClose-c.tick,c.move.anchorClose-c.move.deploy,gold)
    end
   end
  end
