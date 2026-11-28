@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## モンド・璃月の通常ボス3戦で、核と柱の対処をM地図で比較
+
+急凍樹Lv16、爆炎樹Lv28、無相の岩Lv35で通常の門を通過し、固有の予告と反撃、討伐報告・再出現待ちの復元を確認した。M地図に首落とし、火走り、柱の震動、核破壊など11場面を追加。爆炎樹は同じLv28セーブで初期剣182.9秒、獲得済みの港の護送剣+5で61.2秒。準備に使える武器を依頼の説明に加えた。 [操作と再現手順](docs/WORLD_ATLAS_WEB.md) · [Lua](evidence/early-field-scenes-lua.json) · [Chrome](evidence/early-field-scenes-browser.json)
+
 ## フォンテーヌの通常ボス5戦で、開幕と戦闘中の姿をM地図で比較
 
 獲得済みLv90〜92のセーブで、実験用フィールド生成装置、水形タルパ、氷風組曲の2演目、魔像レガトゥスを再走した。固有技、タルパの合流の成否、共鳴器を壊す場合と残す場合を確認し、各討伐依頼の報告と再出現待ちを読み戻した。M地図には実際のLua戦闘から取得した13場面を追加した。 [比較の操作と再現手順](docs/WORLD_ATLAS_WEB.md) · [Luaの試走](evidence/fontaine-field-scenes-lua.json) · [Chromeの描画照合](evidence/fontaine-field-scenes-browser.json)

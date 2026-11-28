@@ -1,0 +1,173 @@
+{
+  "cryo-field-grove": {
+    "source": "mondstadt-fresh-route/lv16-save.json",
+    "sourceSha256": "ec070ca9e6d77627fcadb64f05902cfbf81c3115b6a030ace73455d6fac16f6d",
+    "entryLevel": 16,
+    "entryAtk": 4,
+    "route": [
+      "mond-town",
+      "mond-road",
+      "mond-border",
+      "cryo-approach",
+      "cryo-field-grove"
+    ],
+    "locked": null,
+    "hunt": null,
+    "weapon": null,
+    "battle": {
+      "seconds": 58.67,
+      "hpBefore": 140,
+      "hpAfter": 90,
+      "coreHits": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "staggerTicks": 240,
+      "downHit": 2
+    },
+    "reward": {
+      "xp": 900,
+      "mora": 125
+    },
+    "report": {
+      "quest": "cryo-commission",
+      "xp": 1500,
+      "mora": 300
+    },
+    "restoredCooldown": 2384,
+    "returns": 0
+  },
+  "pyro-field-grotto": {
+    "source": "liyue-fresh-route/earned-worksites-start.json",
+    "sourceSha256": "9483edfa9573312fb84844f6d5d0a2968e2cf8be6694fb60388ca4b78a8db5af",
+    "entryLevel": 28,
+    "entryAtk": 4,
+    "route": [
+      "liyue-harbor",
+      "liyue-field",
+      "pyro-approach",
+      "pyro-field-grotto"
+    ],
+    "locked": {
+      "node": "pyro-approach",
+      "target": "pyro-field-grotto",
+      "reason": "必要レベル 28"
+    },
+    "hunt": {
+      "kills": 685,
+      "level": 28
+    },
+    "weapon": null,
+    "battle": {
+      "seconds": 182.9,
+      "hpBefore": 140,
+      "hpAfter": 84,
+      "jumpDamage": 0,
+      "coreHits": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "staggerTicks": 240,
+      "downHit": 2
+    },
+    "reward": {
+      "xp": 4900,
+      "mora": 150
+    },
+    "report": {
+      "quest": "pyro-commission",
+      "xp": 4000,
+      "mora": 300
+    },
+    "restoredCooldown": 2660,
+    "returns": 0,
+    "upgradedReplay": {
+      "source": "early-field-scenes/pyro-ready.json",
+      "sourceSha256": "f0d229e74d6763b237031872203f9f5c3bd9a6071c19b658db4fa3bcb43c1361",
+      "entryLevel": 28,
+      "entryAtk": 10,
+      "route": [
+        "liyue-harbor",
+        "liyue-field",
+        "pyro-approach",
+        "pyro-field-grotto"
+      ],
+      "locked": null,
+      "hunt": null,
+      "weapon": {
+        "id": "SW02",
+        "upgrade": 5,
+        "spent": 1200
+      },
+      "battle": {
+        "seconds": 61.2,
+        "hpBefore": 140,
+        "hpAfter": 84,
+        "jumpDamage": 0,
+        "coreHits": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "staggerTicks": 240,
+        "downHit": 7
+      },
+      "reward": {
+        "xp": 4900,
+        "mora": 150
+      },
+      "report": {
+        "quest": "pyro-commission",
+        "xp": 4000,
+        "mora": 300
+      },
+      "restoredCooldown": 2718,
+      "returns": 0
+    }
+  },
+  "geo-field-court": {
+    "source": "liyue-fresh-route/earned-worksite-plan.json",
+    "sourceSha256": "a068793eac76b6bc3d991e5c67f5fc757778a5e80fa674be5bb277d025c068cf",
+    "entryLevel": 35,
+    "entryAtk": 4,
+    "route": [
+      "liyue-harbor",
+      "liyue-field",
+      "geo-approach",
+      "geo-field-court"
+    ],
+    "locked": null,
+    "hunt": null,
+    "weapon": null,
+    "battle": {
+      "seconds": 76.28,
+      "hpBefore": 140,
+      "hpAfter": 34,
+      "jumpDamage": 0,
+      "pillarHits": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "exposedTicks": 150,
+      "downHit": 4
+    },
+    "reward": {
+      "xp": 5900,
+      "mora": 160
+    },
+    "report": {
+      "quest": "geo-commission",
+      "xp": 4000,
+      "mora": 300
+    },
+    "restoredCooldown": 3040,
+    "returns": 0
+  }
+}

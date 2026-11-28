@@ -268,6 +268,14 @@ Chromeで13場面×3設定を確認し、同じ設定のLua戦闘描画と画素
 
 場面を再生成するには、千年真珠の海駿を報告済みの継続セーブ（`work/earned-fontaine-seahorse/seahorse-complete.json`）を用意し、`python -X utf8 tools/build_fontaine_field_scenes.py` を実行する。別の保存先は `--from-save` で指定する。生成装置からナヴィアの写真とレガトゥスまで進め、比較データと検証用ファイルを生成する。続けてラボを起動し、`node test_fontaine_field_scenes.mjs` で入口・画素・描画量を再検査できる。 [Luaの討伐と報告](../evidence/fontaine-field-scenes-lua.json) · [Chromeの画素と描画量](../evidence/fontaine-field-scenes-browser.json)
 
+急凍樹は首落とし・二つの氷弾・核破壊・ダウン、爆炎樹は火走り・核破壊・ダウン、無相の岩は石弾・柱が立つ場面・震動・核の静止を表示する。無相の岩では「比較する個体」で柱、外殻、核を選べる。初期剣で急凍樹をLv16、爆炎樹をLv28、無相の岩をLv35で再走し、三戦とも報告と再出現待ちを保存から復元した。
+
+11場面×3設定の描画をChromeでLuaの戦闘フレームと照合した。16色版の矩形数は標準より71.1〜73.4%減り、元PNGとの輪郭の重なりは94.9〜97.3%。柱が立つ場面は13,423矩形から3,569矩形になった。
+
+爆炎樹はLv26で施錠を確認し、狩りでLv28に達して入場した。同じ入場前セーブから、港の配達依頼で獲得した港の護送剣を町で+5にすると、1,200モラで旅人の攻撃力が4から10へ上がった。火走り回避と核破壊を含む決着は初期剣の182.9秒から61.2秒に短縮された。討伐依頼の説明から報酬の入手元と武器の準備を確認できる。
+
+再生成はモンド・璃月の新規冒険検証で出力した `work/mondstadt-fresh-route/lv16-save.json`、`work/liyue-fresh-route/earned-worksites-start.json`、`work/liyue-fresh-route/earned-worksite-plan.json` から `python -X utf8 tools/build_early_field_scenes.py` を実行する。ラボ起動後、`node test_fontaine_field_scenes.mjs --early` で3会場の表示を再検査できる。 [Luaの再走と装備比較](../evidence/early-field-scenes-lua.json) · [Chromeの画素と描画量](../evidence/early-field-scenes-browser.json)
+
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
 ラボで「冒険の背景」の復号段階を選び、現在地のM地図から「この地点の背景を比較」を開くと、右側に選択中の段階が出る。左側の元PNGと比べながら、別の段階に切り替えられる。鯨の腹中と博士の裂け目の比較では、画質を保ったまま外側の会場に切り替えられる。
