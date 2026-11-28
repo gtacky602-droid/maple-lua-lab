@@ -7,6 +7,7 @@ const load=async name=>JSON.parse(await readFile('content/'+name,'utf8'));
 const index=await load('field-sprite-index.json');
 const spawns=(await load('enemy-spawns.json')).nodes;
 const byNode=new Map();
+for(const species of index.species)assert.equal(species.count,species.places.reduce((sum,[,count])=>sum+count,0),species.id);
 for(const species of index.species)for(const [node,count] of species.places){
  if(!byNode.has(node))byNode.set(node,new Map());
  byNode.get(node).set(species.id,count);

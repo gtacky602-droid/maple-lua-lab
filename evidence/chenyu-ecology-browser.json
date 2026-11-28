@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "branch-hunt-64827": {
+      "population": {
+        "hilichurl": 36
+      },
+      "comparison": {
+        "hilichurl": "1体を1回描く矩形数は32色版で692個、16色版で280個。差は412個減（59.5%）。"
+      }
+    },
+    "branch-hunt-64828": {
+      "population": {
+        "dendro-fungus": 12,
+        "hilichurl": 6,
+        "hydro-slime": 18
+      },
+      "comparison": {
+        "hydro-slime": "1体を1回描く矩形数は32色版で415個、16色版で164個。差は251個減（60.5%）。",
+        "dendro-fungus": "1体を1回描く矩形数は32色版で559個、16色版で246個。差は313個減（56.0%）。",
+        "hilichurl": "1体を1回描く矩形数は32色版で692個、16色版で280個。差は412個減（59.5%）。"
+      }
+    },
+    "branch-hunt-64829": {
+      "population": {
+        "cryo-slime": 30,
+        "hilichurl": 6
+      },
+      "comparison": {
+        "cryo-slime": "1体を1回描く矩形数は32色版で505個、16色版で207個。差は298個減（59.0%）。",
+        "hilichurl": "1体を1回描く矩形数は32色版で692個、16色版で280個。差は412個減（59.5%）。"
+      }
+    }
+  },
+  "errors": []
+}

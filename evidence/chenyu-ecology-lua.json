@@ -1,0 +1,67 @@
+{
+  "scope": "Prepared Lv90 and visited host waypoints. Lua guide, real gates and normal defeat settlement.",
+  "rockShieldFields": [
+    "teyvat:64827",
+    "teyvat:64849"
+  ],
+  "visits": [
+    {
+      "stage": "branch-hunt-64827",
+      "arts": {
+        "hilichurl": 36
+      },
+      "defeated": 36,
+      "restoredCount": 36
+    },
+    {
+      "stage": "branch-hunt-64828",
+      "arts": {
+        "hydro-slime": 18,
+        "dendro-fungus": 12,
+        "hilichurl": 6
+      },
+      "defeated": 36,
+      "restoredCount": 72
+    },
+    {
+      "stage": "branch-hunt-64829",
+      "arts": {
+        "cryo-slime": 30,
+        "hilichurl": 6
+      },
+      "defeated": 36,
+      "restoredCount": 108
+    },
+    {
+      "stage": "branch-hunt-64835",
+      "arts": {
+        "treasure-scout": 18,
+        "dendro-fungus": 18
+      },
+      "defeated": 36,
+      "restoredCount": 144
+    },
+    {
+      "stage": "branch-hunt-66770",
+      "arts": {
+        "hydro-slime": 24,
+        "hilichurl": 12
+      },
+      "defeated": 36,
+      "restoredCount": 180
+    },
+    {
+      "stage": "branch-hunt-66979",
+      "arts": {
+        "cryo-slime": 18,
+        "dendro-fungus": 12,
+        "hilichurl": 6
+      },
+      "defeated": 20,
+      "restoredCount": 200
+    }
+  ],
+  "paidExp": 4200,
+  "paidMora": 760,
+  "duplicatePayoutPrevented": true
+}
