@@ -1,0 +1,88 @@
+{
+  "browser": "Chrome",
+  "play": {
+    "coreInterrupted": true,
+    "seconds": 17.22,
+    "moves": [
+      "FAD01",
+      "FAD02",
+      "FAD03"
+    ],
+    "dodgeWindows": 3,
+    "finished": true,
+    "hp": 384,
+    "returns": 0
+  },
+  "levelAtEntry": 68,
+  "route": [
+    "sumeru-field",
+    "aeonblight-field-chamber"
+  ],
+  "coreCommands": {
+    "png": 31,
+    "standard": 14867,
+    "light": 3920,
+    "remaining": 114
+  },
+  "commissionRestored": true,
+  "packedTrials": {
+    "warning": {
+      "move": "FAD01",
+      "tick": 64,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 4429,
+          "packedDraws": 4,
+          "rawGzip": 92910,
+          "packedGzip": 66243,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 1883,
+          "packedDraws": 4,
+          "rawGzip": 47469,
+          "packedGzip": 36331,
+          "identicalPixels": true
+        }
+      }
+    },
+    "core": {
+      "move": "FAD02",
+      "tick": 48,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 6586,
+          "packedDraws": 16,
+          "rawGzip": 122750,
+          "packedGzip": 83021,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 2861,
+          "packedDraws": 16,
+          "rawGzip": 59304,
+          "packedGzip": 44270,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "fieldKill": {
+    "xp": 46150,
+    "mora": 235
+  },
+  "commissionReport": {
+    "xp": 4000,
+    "mora": 300
+  },
+  "persistedCooldown": true,
+  "sameSceneCommands": {
+    "png": 14,
+    "standard": 11266,
+    "light": 2937
+  },
+  "coreGeometryMatched": true,
+  "airbornePoseTracksBody": true,
+  "viewport390": true,
+  "errors": []
+}

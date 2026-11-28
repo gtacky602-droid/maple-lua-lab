@@ -22,8 +22,8 @@ CORE_BAR_BACKGROUND = '#302235'
 EARLIER = (*HISTORY, LEAF, 'jadeplume-commission', 'electro-regisvine-commission')
 
 
-def save(trip, name):
-    (WORK/f'{name}.json').write_text(json.dumps(trip.snapshot(),ensure_ascii=False)+'\n',encoding='utf8')
+def save(trip, name, work=WORK):
+    (work/f'{name}.json').write_text(json.dumps(trip.snapshot(),ensure_ascii=False)+'\n',encoding='utf8')
 
 
 def follow(trip, *nodes):
@@ -117,7 +117,7 @@ def observatory(trip):
                 canopyBossClears=1,readback=True)
 
 
-def fight_drake(trip):
+def fight_drake(trip, observe=None):
     state, actor = trip.state, trip.actor
     slot = state.fieldSlots[BOSS]
     boss = slot.enemy
@@ -139,6 +139,8 @@ def fight_drake(trip):
         recovering=bool(cast and cast.tick>=cast.move.recover)
         if cast:
             m,t=cast.move,cast.tick
+            if observe:
+                observe(trip, m.id, t)
             if t==m.lock:
                 frame=trip.frame().fieldBoss
                 if m.kind=='cannon':
@@ -192,6 +194,8 @@ def fight_drake(trip):
             frame=trip.frame().fieldBoss
             assert frame.label=='胸部コアで中断・ダウン' and not frame.coreWindowTicks
             assert not slot.cast and frame.downTicks in (149,150) and boss.y==480
+            if observe:
+                observe(trip, None, 0)
             down=dict(ticks=frame.downTicks,interrupted=True)
     assert set(moves)=={'FAD01','FAD02','FAD03'} and len(recovered)==3, (moves,recovered)
     assert all('hpAfterAttack' in move for move in moves.values())
@@ -202,23 +206,23 @@ def fight_drake(trip):
                 seconds=round(state.t-start,2),xp=state.progression.killXp-before[1],mora=state.mora-mora)
 
 
-def run(source):
-    WORK.mkdir(parents=True,exist_ok=True)
+def run(source, *, observe=None, work=WORK):
+    work.mkdir(parents=True,exist_ok=True)
     trip=SurveyJourney(source,runtime())
     assert trip.state.story.node==HUB and trip.state.progression.level==62 and not trip.state.inventory.sampleKit
     assert all(trip.state.story.quests[q].status=='complete' for q in EARLIER)
     locks=[approach_gate(trip,ARENA,66)]
-    save(trip,'canopy-ready')
+    save(trip,'canopy-ready',work)
     route1=canopy(trip)
     locks.append(approach_gate(trip,ARENA,66))
     route2=observatory(trip)
     assert trip.state.progression.level>=66
     trip.act('story_accept:'+QUEST)
     assert trip.state.story.quests[QUEST].status=='active'
-    save(trip,'aeonblight-ready')
+    save(trip,'aeonblight-ready',work)
     stops=trip.travel(ARENA)
     assert [s['id'] for s in stops]==[FOREST,ARENA]
-    combat=fight_drake(trip)
+    combat=fight_drake(trip,observe)
     assert trip.state.story.quests[QUEST].count==1
     trip.travel(HUB)
     trip.report(QUEST)
@@ -228,7 +232,7 @@ def run(source):
     assert trip.snapshot()['fieldBosses'][BOSS]==cooldown
     assert trip.state.story.quests[QUEST].cycles==1 and trip.state.endgame.bosses[BOSS].clears==1
     assert all(trip.state.story.quests[q].status=='complete' for q in (*EARLIER,CANOPY,SKY,QUEST))
-    save(trip,'aeonblight-complete')
+    save(trip,'aeonblight-complete',work)
     return dict(sourceSha256=trip.source,forest=route1,observatory=route2,locks=locks,combat=combat,
                 report=trip.reports[-1],restoredCooldown=cooldown['waitTicks'],returns=trip.state.returns)
 
