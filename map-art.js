@@ -201,9 +201,11 @@ try{
   assets[shadow.species]={...assets[boss.mapIdleArt],h:shadow.height,hover:0,opacity:shadow.opacity};
   $('species').append(new Option(shadow.name,shadow.species));
  }
- const [mechanismScenes,legendScenes,fieldScenes,stygianScenes,questPreviews,worksiteArt]=await Promise.all([json('content/weekly-opening-parts.json'),json('content/group-legend-openings.json'),json('content/field-boss-openings.json'),json('content/stygian-openings.json'),json('content/toyac-quest-previews.json'),json('content/worksite-props.json')]);
+ const [mechanismScenes,legendScenes,fieldScenes,stygianScenes,questPreviews,worksiteArt,fieldBattleViews]=await Promise.all([json('content/weekly-opening-parts.json'),json('content/group-legend-openings.json'),json('content/field-boss-openings.json'),json('content/stygian-openings.json'),json('content/toyac-quest-previews.json'),json('content/worksite-props.json'),liveView?json('content/field-boss-scenes.json'):{}]);
  const weeklyScene=$('weeklyScene');
- const mechanismView=id=>mechanismScenes[id]?.views?.[weeklyScene.value]??mechanismScenes[id];
+ const battleViews=id=>fieldBattleViews[id]??mechanismScenes[id]?.views;
+ const mechanismView=id=>battleViews(id)?.[weeklyScene.value]??mechanismScenes[id];
+ let openingCamera;
  const festival=worksiteArt.festival;
  questPreviews[festival.node]={stages:festival.stages.map(stage=>({...stage,visible:[],focusX:480}))};
  const courseArt=new Map(),teaArt=new Map();
@@ -350,7 +352,8 @@ try{
  const fieldPoseLoads=new Map();
  const patrolArt=new Map(),surveyPropArt=new Map();
  const totemArt={poseFile:'quest-packed/night-trial-totem-field-idle-sprites-v1.json',openingPose:true};
- for(const scene of Object.values(trialScenes)){
+ const battlePoses=Object.values(fieldBattleViews).flatMap(views=>Object.values(views));
+ for(const scene of [...Object.values(trialScenes),...battlePoses]){
   for(const part of scene.parts){
    if(!part.file || assets[part.species])continue;
    const cached=galleryFiles[part.file];
@@ -444,7 +447,7 @@ try{
  $('candidateIdle').onchange=render;
  function openingPart(e){
   const id=node().id;
-  const scene=openings[id]??(liveView&&mechanismView(id));
+  const scene=liveView?(mechanismView(id)??openings[id]):openings[id];
   return scene?.parts?.find(p=>p.id===e.id&&p.species===e.species);
  }
  function placementSource(e,part){
@@ -781,6 +784,7 @@ try{
   });
   const members=mechanismView(n.id)?.parts??arena?.openingParts;
   const groupOpening=members?.length>1;
+  const fieldBattleScene=liveView&&fieldBattleViews[n.id]&&weeklyScene.value;
   const fieldEnemies=!arena && !openings[n.id] && visibleItems.length>0;
   $('fidelityControls').hidden=!(liveView && (measureGate || surveyProps.length || visibleItems.length) && !matchedSprites);
   const propName=surveyProps.length===1?surveyProps[0].name:null;
@@ -802,7 +806,11 @@ try{
     const body=spriteBounds(a,a.h),rear=a.rear&&spriteBounds(a.rear,a.rear.height,a.rear.bottom);
     const paintMarks=marks=>{
      for(const mark of marks??[]){
+      if(omitCombatDraw(mark))continue;
+      const alpha=ctx.globalAlpha;
+      ctx.globalAlpha=alpha*combatOpacity(mark);
       paintMechanismMark(ctx,mark,x,y,flip);
+      ctx.globalAlpha=alpha;
       if(quality && mark.kind==='rect'){
        cost.total++;
        const left=x+(flip?-mark.x-mark.w:mark.x);
@@ -877,7 +885,7 @@ try{
      return cost.visible;
     }
     for(const e of visibleItems){
-     if(!openings[n.id] || groupOpening){
+     if(!fieldBattleScene && (!openings[n.id] || groupOpening)){
       paintFieldPlacement(ctx,e,quality,cost);
       continue;
      }
@@ -1172,7 +1180,7 @@ try{
  function updateLiveSubject(n){
   subject.replaceChildren(new Option('全員を表示',''));
   const names=new Map((liveSource.nodes[n.id]??[]).map(e=>[e.id,e.name]));
-  for(const p of (openings[n.id]??mechanismView(n.id))?.parts??[])names.set(p.id,p.name);
+  for(const p of (mechanismView(n.id)??openings[n.id])?.parts??[])names.set(p.id,p.name);
   for(const e of liveItems){
    const name=names.get(e.id)||assets[e.species]?.displayName||layouts[e.species]?.name||e.species;
    subject.add(new Option(name+'（'+e.x+', '+e.y+'）',e.id));
@@ -1186,6 +1194,16 @@ try{
  }
  weeklyScene.onchange=()=>{
   const n=node();
+  if(fieldBattleViews[n.id]){
+   const camera=$('camera'),scene=mechanismView(n.id);
+   if(scene){
+    openingCamera??=camera.value;
+    camera.value=scene.camera;
+   }else if(openingCamera!==undefined){
+    camera.value=openingCamera;
+    openingCamera=undefined;
+   }
+  }
   liveItems=liveArrangement(n);
   updateLiveSubject(n);
   render();
@@ -1292,7 +1310,8 @@ try{
    stageSelect.value=String(index);
    camera.value=preview.stages[index].focusX-480;
   }
-  const views=mechanismScenes[n.id]?.views;
+  const views=battleViews(n.id);
+  openingCamera=undefined;
   $('weeklySceneControl').hidden=!(liveView&&views);
   weeklyScene.replaceChildren(new Option('開幕',''));
   if(liveView&&views){
@@ -1323,6 +1342,12 @@ try{
     if(liveItems.length && (openingBoss || !liveItems.some(e=>e.x>=0 && e.x<960))){
      const focusX=openingBoss?(liveItems[0].x+liveItems.at(-1).x)/2:liveItems[0].x;
      camera.value=Math.min(Number(camera.max),Math.max(0,focusX-480));
+    }
+    if(weeklyScene.value&&fieldBattleViews[n.id]){
+     const parts=fieldScenes[n.id].parts;
+     const focusX=(parts[0].x+parts.at(-1).x)/2;
+     openingCamera=Math.min(Number(camera.max),Math.max(0,focusX-480));
+     camera.value=mechanismView(n.id).camera;
     }
    }catch(error){liveError='本編配置を表示できません：'+error.message}
    updateLiveSubject(n);

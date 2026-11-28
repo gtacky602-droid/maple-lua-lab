@@ -1,0 +1,371 @@
+{
+  "generator": {
+    "sourceSha256": "7036ab59ea7435d5f7f3dc527170932b2815dfa21a203b42fcd7afc7724a3062",
+    "gateChecks": [
+      {
+        "node": "fontaine-field",
+        "target": "field-generator-field-chamber",
+        "reason": "必要レベル 86"
+      }
+    ],
+    "chapter": {
+      "stagePlan": "deck",
+      "firstClearXp": 3020570,
+      "report": {
+        "quest": "fontaine-grand-finale",
+        "xp": 3550820,
+        "mora": 6100
+      },
+      "rehearsedPhases": [
+        "lights",
+        "wave",
+        "bow"
+      ],
+      "recordAfterReload": true
+    },
+    "entryLevel": 90,
+    "finishLevel": 91,
+    "combat": {
+      "moves": [
+        "FFG01",
+        "FFG02",
+        "FFG03"
+      ],
+      "order": [
+        [
+          "1",
+          462.5,
+          151,
+          "#a9deeb"
+        ],
+        [
+          "2",
+          487.5,
+          151,
+          "#a9deeb"
+        ],
+        [
+          "3",
+          512.5,
+          151,
+          "#a9deeb"
+        ]
+      ],
+      "bolts": [
+        1,
+        2
+      ],
+      "pulseTicks": [
+        114,
+        146,
+        178
+      ],
+      "jumpHeight": {
+        "normal": 157.08,
+        "inside": 290.06
+      },
+      "gravityEnded": true,
+      "counterHit": true,
+      "hpBefore": 384,
+      "hpAfter": 367,
+      "seconds": 21.1,
+      "xp": 129550
+    },
+    "report": {
+      "quest": "field-generator-commission",
+      "xp": 5400,
+      "mora": 380
+    },
+    "restoredCooldown": 3004,
+    "commissionCount": 17,
+    "returns": 0
+  },
+  "tulpa": {
+    "sourceSha256": "4013a711119f226d4913dfca99ee60dcf45ee0c94e19c13f545be14f4cb36909",
+    "perfume": {
+      "report": {
+        "quest": "fon-emilie-scent",
+        "xp": 465460,
+        "mora": 2900
+      },
+      "recipe": "花のやわらかさ",
+      "bottleAfterReload": true
+    },
+    "entryLevel": 91,
+    "commissionCount": 18,
+    "stopped": {
+      "fight": {
+        "moves": [
+          "FHT01",
+          "FHT02",
+          "FHT03"
+        ],
+        "hammerOrder": [
+          [
+            "1",
+            458.08000000000004,
+            375
+          ],
+          [
+            "2",
+            341.91999999999996,
+            375
+          ]
+        ],
+        "summonTimer": [
+          626.8,
+          120,
+          274.29999999999995,
+          412,
+          30.0
+        ],
+        "outcome": "blocked",
+        "surgeWidth": 158.4,
+        "halfPaysNoRewards": true,
+        "counterHit": true,
+        "hpBefore": 384,
+        "hpAfter": 384,
+        "seconds": 19.13,
+        "xp": 148300
+      },
+      "report": {
+        "quest": "tulpa-commission",
+        "xp": 5600,
+        "mora": 390
+      },
+      "heldAllyFire": false,
+      "restoredCooldown": 3378,
+      "returns": 0
+    },
+    "merged": {
+      "fight": {
+        "moves": [
+          "FHT01",
+          "FHT02",
+          "FHT03"
+        ],
+        "hammerOrder": [
+          [
+            "1",
+            458.08000000000004,
+            375
+          ],
+          [
+            "2",
+            341.91999999999996,
+            375
+          ]
+        ],
+        "summonTimer": [
+          626.8,
+          120,
+          253.29999999999995,
+          412,
+          30.0
+        ],
+        "outcome": "merged",
+        "surgeWidth": 316.8,
+        "halfPaysNoRewards": true,
+        "counterHit": true,
+        "hpBefore": 384,
+        "hpAfter": 384,
+        "seconds": 20.2,
+        "xp": 148300
+      },
+      "report": {
+        "quest": "tulpa-commission",
+        "xp": 5600,
+        "mora": 390
+      },
+      "heldAllyFire": true,
+      "restoredCooldown": 3378,
+      "returns": 0
+    }
+  },
+  "icewind": {
+    "sourceSha256": "ee0a3dea4e1b3a33c0cebd754b4ec19a9a5b3d8c51112a5a8e3f8fd9b2c65b2e",
+    "startLevel": 91,
+    "endLevel": 91,
+    "reportedCommissions": 20,
+    "returns": 0,
+    "separateRecords": {
+      "icewind-coppelia": {
+        "battle": {
+          "seconds": 19.03,
+          "hp": 384,
+          "marks": {
+            "FIC01": [
+              [
+                "1",
+                379.4000000000001,
+                301
+              ]
+            ],
+            "FIC02": [
+              [
+                "1",
+                493.28,
+                301
+              ],
+              [
+                "2",
+                306.72,
+                301
+              ]
+            ],
+            "FIC03": [
+              [
+                "1",
+                350.78,
+                301
+              ],
+              [
+                "2",
+                482.78,
+                301
+              ],
+              [
+                "3",
+                614.78,
+                301
+              ]
+            ]
+          },
+          "recoveryTicks": {
+            "FIC01": 120,
+            "FIC02": 100,
+            "FIC03": 144
+          },
+          "counterHit": true
+        },
+        "report": {
+          "quest": "icewind-coppelia-commission",
+          "xp": 6000,
+          "mora": 400
+        },
+        "restoredCooldown": 3376
+      },
+      "icewind-coppelius": {
+        "battle": {
+          "seconds": 18.8,
+          "hp": 367,
+          "marks": {
+            "FIP01": [
+              [
+                "1",
+                635.5,
+                301
+              ],
+              [
+                "2",
+                605.5,
+                301
+              ]
+            ],
+            "FIP02": [
+              [
+                "1",
+                306.72,
+                301
+              ],
+              [
+                "2",
+                493.28,
+                301
+              ]
+            ],
+            "FIP03": [
+              [
+                "1",
+                301.22,
+                301
+              ],
+              [
+                "2",
+                333.22,
+                301
+              ]
+            ]
+          },
+          "recoveryTicks": {
+            "FIP01": 90,
+            "FIP02": 96,
+            "FIP03": 144
+          },
+          "counterHit": true
+        },
+        "report": {
+          "quest": "icewind-coppelius-commission",
+          "xp": 6000,
+          "mora": 400
+        },
+        "restoredCooldown": 3062
+      }
+    }
+  },
+  "legatus": {
+    "sourceSha256": "fbfb9b852bad876e7b2009ccd81c13a5699ee719c87e07cfc5a602268a802116",
+    "gateAt91": "必要レベル 92",
+    "entryLevel": 92,
+    "postedPhoto": "菓子を囲む休憩写真",
+    "reportedCommissions": 21,
+    "runs": {
+      "interrupt": {
+        "battle": {
+          "moves": [
+            "FLG01",
+            "FLG02",
+            "FLG03"
+          ],
+          "timer": [
+            112,
+            511.9,
+            407,
+            30.0
+          ],
+          "interrupted": true,
+          "recoveryTicks": 144,
+          "counterHit": true,
+          "seconds": 17.05,
+          "hp": 384,
+          "xp": 191700
+        },
+        "report": {
+          "quest": "legatus-commission",
+          "xp": 6200,
+          "mora": 420
+        },
+        "cooldown": 3096,
+        "returns": 0
+      },
+      "release": {
+        "battle": {
+          "moves": [
+            "FLG01",
+            "FLG02",
+            "FLG03"
+          ],
+          "timer": [
+            112,
+            511.9,
+            407,
+            30.0
+          ],
+          "interrupted": false,
+          "recoveryTicks": 144,
+          "counterHit": true,
+          "seconds": 19.38,
+          "hp": 384,
+          "xp": 191700
+        },
+        "report": {
+          "quest": "legatus-commission",
+          "xp": 6200,
+          "mora": 420
+        },
+        "cooldown": 3106,
+        "returns": 0
+      }
+    }
+  }
+}
