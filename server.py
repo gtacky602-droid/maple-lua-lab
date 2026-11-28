@@ -6,7 +6,7 @@ from io import BytesIO
 from http.cookies import CookieError, SimpleCookie
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from pathlib import Path
-from runtime import ROOT, runtime, native
+from runtime import ROOT, HUNT_PACE_TRIALS, runtime, native
 from farka_idle import render_farka_idle
 from firework_preview import firework_comparison
 from savegame import validate_save
@@ -67,10 +67,13 @@ class LabServer(ThreadingHTTPServer):
     request_queue_size = 64
 
     def __init__(self, *args, daily_path=None, daily_period=period_at,
-                 ranking_path=None, ranking_week=week_start, draft_balance=False, draft_field_moves=False, **kwargs):
+                 ranking_path=None, ranking_week=week_start, draft_balance=False, draft_field_moves=False,
+                 hunt_pace_trial=None, **kwargs):
         self.draft_balance = draft_balance or draft_field_moves
         self.draft_field_moves = draft_field_moves
-        if self.draft_balance:
+        self.hunt_pace_trial = hunt_pace_trial
+        self.comparison_mode = self.draft_balance or hunt_pace_trial is not None
+        if self.comparison_mode:
             daily_path = ranking_path = ':memory:'
         if ranking_path is None:
             ranking_path = ':memory:' if daily_path == ':memory:' else default_path()
@@ -163,8 +166,10 @@ class Handler(SimpleHTTPRequestHandler):
 
     def do_GET(self):
         if self.path == '/api/lab-info':
-            self.send_json(200, {'draftBalance': self.server.draft_balance,
-                                 'draftFieldMoves': self.server.draft_field_moves})
+            info = {'draftBalance': self.server.draft_balance,'draftFieldMoves': self.server.draft_field_moves}
+            if self.server.hunt_pace_trial is not None:
+                info['huntPaceTrial'] = self.server.hunt_pace_trial
+            self.send_json(200, info)
             return
         if self.path != '/api/exp-ranking':
             super().do_GET()
@@ -207,7 +212,7 @@ class Handler(SimpleHTTPRequestHandler):
             saved = validate_save(raw_save) if 'restore' in req else None
             proof = raw_save.get('rankProof') if saved is not None else None
             ranked_start = req.get('rankedStart') is True
-            if self.server.draft_balance and ranked_start:
+            if self.server.comparison_mode and ranked_start:
                 raise ValueError('バランス比較版の冒険はランキング集計対象外です')
             if ranked_start and saved is not None:
                 raise ValueError('ランキングの新規冒険と保存再開は個別に行ってください')
@@ -247,13 +252,14 @@ class Handler(SimpleHTTPRequestHandler):
                     if len(SESSIONS) - int(sid in SESSIONS) >= 12:
                         raise ValueError('Too many sessions')
                     verified_save = saved is not None and rank_store.verify(player, saved, proof)
-                    ranked_restore = verified_save and not lab_mode
+                    ranked_restore = verified_save and not lab_mode and not self.server.comparison_mode
                     restore_daily_store = self.server.ranked_daily_store if ranked_restore else self.server.daily_store
                     if (saved_daily and saved_daily['ledger']['period'] > period
                             and restore_daily_store.load(saved_profile) is None):
                         raise ValueError('日次依頼の保存日時がラボの更新日より先です')
                     lua,core=runtime(draft_balance=self.server.draft_balance,
-                                     draft_field_moves=self.server.draft_field_moves)
+                                     draft_field_moves=self.server.draft_field_moves,
+                                     hunt_pace_trial=self.server.hunt_pace_trial)
                     density=int(req.get('density',16));density=density if density in (12,16,20,40) else 16
                     state = core.restore(lua.table_from(saved, recursive=True), density) if saved is not None else core.new(density)
                     rank_player = None
@@ -383,8 +389,11 @@ if __name__=='__main__':
     parser.add_argument('--draft-balance', action='store_true', help='Use provisional enemy HP and weapon ATK')
     parser.add_argument('--draft-field-moves', action='store_true',
                         help='Use provisional balance and alternate field boss moves')
+    parser.add_argument('--hunt-pace-trial',choices=HUNT_PACE_TRIALS,
+                        help='Run the provisional solo hunting comparison')
     args=parser.parse_args()
     with LabServer(('127.0.0.1',args.port),Handler,daily_path=args.daily_store, ranking_path=args.ranking_store,
-                   draft_balance=args.draft_balance, draft_field_moves=args.draft_field_moves) as server:
+                   draft_balance=args.draft_balance, draft_field_moves=args.draft_field_moves,
+                   hunt_pace_trial=args.hunt_pace_trial) as server:
         print(f'Lua lab: http://127.0.0.1:{server.server_port}',flush=True)
         server.serve_forever()

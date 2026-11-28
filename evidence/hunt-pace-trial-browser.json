@@ -1,0 +1,48 @@
+{
+  "checkpointSha256": "6ff7bf19d187ca82ad76fa23ecda4431565cc58e0f8a3d836de9c4b68427ba46",
+  "stage": "winter-frontier-switchback",
+  "start": {
+    "x": 246,
+    "time": 4.149999999999991,
+    "kills": 20216,
+    "xp": 153927268,
+    "returns": 0,
+    "auto": false,
+    "field": "winter-frontier-switchback"
+  },
+  "east": {
+    "x": 1401,
+    "time": 9.716666666666729,
+    "kills": 20234,
+    "xp": 154384882,
+    "returns": 0,
+    "auto": true,
+    "field": "winter-frontier-switchback"
+  },
+  "west": {
+    "x": 326.5,
+    "time": 15.800000000000365,
+    "kills": 20235,
+    "xp": 154410305,
+    "returns": 0,
+    "auto": true,
+    "field": "winter-frontier-switchback"
+  },
+  "end": {
+    "x": 319.5,
+    "time": 15.866666666667035,
+    "kills": 20235,
+    "xp": 154410305,
+    "returns": 0,
+    "auto": false,
+    "field": "winter-frontier-switchback"
+  },
+  "rankedStartStatus": 400,
+  "trialLabel": "狩りの比較試作・再出現間隔と自動巡回 ｜ 再出現 24秒 ／ 自動戦闘で狩場を往復",
+  "campaign": {
+    "saveSha256": "b7f98a392ecc99904cc4394e387eb1f901a8d195f13615b02e8145c67eee07da",
+    "level": 140,
+    "node": "snezhnaya-hub",
+    "reportedQuests": 43
+  }
+}

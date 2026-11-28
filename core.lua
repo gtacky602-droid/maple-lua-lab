@@ -639,6 +639,8 @@ function C.step(s,dt,input)
      elseif nearest.immune==skillElement or not C.attack(s,a,'skill1') then C.attack(s,a,'normal') end
      s.growthAIActor=nil
     elseif abs(leader.x-a.x)>75 then move=leader.x>a.x and 1 or -1 end
+    local patrol=not avoid and C.huntPatrolTarget and C.huntPatrolTarget(s,a)
+    if patrol then move=patrol>a.x and 1 or -1 end
     if abs(leader.x-a.x)>650 or abs(leader.y-a.y)>200 then a.x=leader.x-45;a.y=leader.y;a.vy=0 end
    elseif input.attack then C.attack(s,a,'normal') end
    physics(s,a,dt,move,a.leap>0 or (manual and input.jump or not manual),manual)

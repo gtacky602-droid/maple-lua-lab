@@ -1,0 +1,343 @@
+{
+  "profile": "combined",
+  "config": {
+    "status": "provisional_lab",
+    "fields": {
+      "natlan-terrace-red-clay": {
+        "respawnSeconds": 24,
+        "patrol": [
+          160,
+          2230
+        ]
+      },
+      "natlan-east-valley-rocks": {
+        "respawnSeconds": 24,
+        "patrol": [
+          160,
+          2400
+        ]
+      },
+      "winter-frontier-switchback": {
+        "respawnSeconds": 24,
+        "patrol": [
+          180,
+          1510
+        ]
+      }
+    }
+  },
+  "regions": {
+    "natlan": {
+      "startLevel": 100,
+      "endLevel": 120,
+      "arrival": "nod-town",
+      "sourceSha256": "490d58c7df67c437f145a362412dda7f589901450b49296ccf2889859de3a34e",
+      "saveSha256": "0a7c4f4f7e44185e86c249a37efbdad7ac6a0d3f5c99b3d920406fd054df2fd2",
+      "reportedQuests": 37,
+      "inventoryTrips": 2,
+      "recoveryTrips": 0,
+      "wipes": 0,
+      "standardSeconds": 2772.55,
+      "trialSeconds": 5231.48,
+      "standardHunts": [
+        {
+          "stage": "natlan-terrace-red-clay",
+          "sorties": 15,
+          "kills": 2800,
+          "xp": 17354400,
+          "seconds": 1066.42
+        },
+        {
+          "stage": "natlan-east-valley-rocks",
+          "sorties": 13,
+          "kills": 2350,
+          "xp": 19956200,
+          "seconds": 960.65
+        },
+        {
+          "stage": "sites-hunt-73159",
+          "sorties": 3,
+          "kills": 542,
+          "xp": 5921350,
+          "seconds": 199.08
+        }
+      ],
+      "trialHunts": [
+        {
+          "stage": "natlan-terrace-red-clay",
+          "sorties": 34,
+          "kills": 2805,
+          "xp": 17385390,
+          "seconds": 2480.98
+        },
+        {
+          "stage": "natlan-east-valley-rocks",
+          "sorties": 24,
+          "kills": 2260,
+          "xp": 19191920,
+          "seconds": 1733.72
+        },
+        {
+          "stage": "sites-hunt-73159",
+          "sorties": 4,
+          "kills": 531,
+          "xp": 5801175,
+          "seconds": 212.68
+        }
+      ],
+      "route": [
+        {
+          "id": "natlan-ridge-flag",
+          "seconds": 29.78,
+          "level": 101,
+          "total": 41424472,
+          "questXp": 19435689,
+          "killXp": 21988783,
+          "kills": 9726
+        },
+        {
+          "id": "natlan-two-trials",
+          "seconds": 83.8,
+          "level": 103,
+          "total": 45822190,
+          "questXp": 23799423,
+          "killXp": 22022767,
+          "kills": 9734
+        },
+        {
+          "id": "natlan-sunset-duel",
+          "seconds": 115.73,
+          "level": 109,
+          "total": 60672684,
+          "questXp": 38649917,
+          "killXp": 22022767,
+          "kills": 9735
+        },
+        {
+          "id": "natlan-kachina-charms",
+          "seconds": 130.92,
+          "level": 109,
+          "total": 61999454,
+          "questXp": 39969041,
+          "killXp": 22030413,
+          "kills": 9737
+        },
+        {
+          "id": "natlan-mualani-surf",
+          "seconds": 143.7,
+          "level": 109,
+          "total": 63404321,
+          "questXp": 41373908,
+          "killXp": 22030413,
+          "kills": 9737
+        },
+        {
+          "id": "natlan-kinich-ambush",
+          "seconds": 170.97,
+          "level": 110,
+          "total": 65238396,
+          "questXp": 43181221,
+          "killXp": 22057175,
+          "kills": 9738
+        },
+        {
+          "id": "lv115",
+          "seconds": 2861.32,
+          "level": 115,
+          "total": 83454270,
+          "questXp": 43181221,
+          "killXp": 40273049,
+          "kills": 12682
+        },
+        {
+          "id": "lv119",
+          "seconds": 4861.68,
+          "level": 119,
+          "total": 104327606,
+          "questXp": 43181221,
+          "killXp": 61146385,
+          "kills": 15140
+        },
+        {
+          "id": "lv120",
+          "seconds": 5096.27,
+          "level": 120,
+          "total": 110358206,
+          "questXp": 43181221,
+          "killXp": 67176985,
+          "kills": 15692
+        },
+        {
+          "id": "nod-town",
+          "seconds": 5231.48,
+          "level": 120,
+          "total": 110530097,
+          "questXp": 43181221,
+          "killXp": 67348876,
+          "kills": 15727
+        }
+      ]
+    },
+    "nod": {
+      "startLevel": 120,
+      "endLevel": 140,
+      "arrival": "snezhnaya-hub",
+      "sourceSha256": "0a7c4f4f7e44185e86c249a37efbdad7ac6a0d3f5c99b3d920406fd054df2fd2",
+      "saveSha256": "b7f98a392ecc99904cc4394e387eb1f901a8d195f13615b02e8145c67eee07da",
+      "reportedQuests": 43,
+      "inventoryTrips": 2,
+      "recoveryTrips": 0,
+      "wipes": 0,
+      "standardSeconds": 4934.03,
+      "trialSeconds": 4841.25,
+      "standardHunts": [
+        {
+          "stage": "nod-north-spruce-shelves",
+          "sorties": 11,
+          "kills": 2129,
+          "xp": 37093567,
+          "seconds": 802.63
+        },
+        {
+          "stage": "nod-west-frost-slope",
+          "sorties": 12,
+          "kills": 2152,
+          "xp": 45290992,
+          "seconds": 808.57
+        },
+        {
+          "stage": "winter-frontier-switchback",
+          "sorties": 38,
+          "kills": 2994,
+          "xp": 76116462,
+          "seconds": 2806.22
+        }
+      ],
+      "trialHunts": [
+        {
+          "stage": "nod-north-spruce-shelves",
+          "sorties": 11,
+          "kills": 2132,
+          "xp": 37145836,
+          "seconds": 803.2
+        },
+        {
+          "stage": "nod-west-frost-slope",
+          "sorties": 12,
+          "kills": 2148,
+          "xp": 45206808,
+          "seconds": 814.6
+        },
+        {
+          "stage": "winter-frontier-switchback",
+          "sorties": 38,
+          "kills": 3066,
+          "xp": 77946918,
+          "seconds": 2733.25
+        }
+      ],
+      "route": [
+        {
+          "id": "columbina-coast-detour",
+          "seconds": 27.57,
+          "level": 120,
+          "total": 113964563,
+          "questXp": 46587841,
+          "killXp": 67376722,
+          "kills": 15730
+        },
+        {
+          "id": "nod-first-treasure",
+          "seconds": 45.1,
+          "level": 121,
+          "total": 123725608,
+          "questXp": 56321040,
+          "killXp": 67404568,
+          "kills": 15733
+        },
+        {
+          "id": "nod-moon-crossroads",
+          "seconds": 74.95,
+          "level": 123,
+          "total": 137375466,
+          "questXp": 69933770,
+          "killXp": 67441696,
+          "kills": 15737
+        },
+        {
+          "id": "nod-moon-vault-quest",
+          "seconds": 95.38,
+          "level": 128,
+          "total": 184119511,
+          "questXp": 116260125,
+          "killXp": 67859386,
+          "kills": 15738
+        },
+        {
+          "id": "nod-treasure-appraisal",
+          "seconds": 129.38,
+          "level": 129,
+          "total": 188535428,
+          "questXp": 120642626,
+          "killXp": 67892802,
+          "kills": 15742
+        },
+        {
+          "id": "nod-lantern-patrol",
+          "seconds": 163.15,
+          "level": 130,
+          "total": 197949728,
+          "questXp": 129973387,
+          "killXp": 67976341,
+          "kills": 15746
+        },
+        {
+          "id": "lv133",
+          "seconds": 1051.5,
+          "level": 133,
+          "total": 236959825,
+          "questXp": 129973387,
+          "killXp": 106986438,
+          "kills": 17985
+        },
+        {
+          "id": "lv136",
+          "seconds": 1956.62,
+          "level": 136,
+          "total": 283724037,
+          "questXp": 129973387,
+          "killXp": 153750650,
+          "kills": 20207
+        },
+        {
+          "id": "lv140",
+          "seconds": 4834.65,
+          "level": 140,
+          "total": 362001454,
+          "questXp": 129973387,
+          "killXp": 232028067,
+          "kills": 23286
+        },
+        {
+          "id": "snezhnaya-hub",
+          "seconds": 4841.25,
+          "level": 140,
+          "total": 362277550,
+          "questXp": 129973387,
+          "killXp": 232304163,
+          "kills": 23298
+        }
+      ]
+    }
+  },
+  "totals": {
+    "standardSeconds": 7706.58,
+    "trialSeconds": 10072.73,
+    "endLevel": 140,
+    "reportedQuests": 43,
+    "inventoryTrips": 4,
+    "recoveryTrips": 0,
+    "wipes": 0
+  },
+  "endSaveSha256": "b7f98a392ecc99904cc4394e387eb1f901a8d195f13615b02e8145c67eee07da"
+}

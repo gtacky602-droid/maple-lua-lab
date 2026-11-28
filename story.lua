@@ -1231,6 +1231,7 @@ return function(C,data,delivery,rail,cooking,book,stone,construction,lantern,for
      e.contactDamage=placement.contactDamage;e.contactCooldown=placement.contactCooldown
      e.barrier=n.barrier or 0;if e.barrier>0 then e.hp=60;e.maxhp=60 end
      if C.applyOrdinaryFieldHp then C.applyOrdinaryFieldHp(e,n,placement) end
+     if C.applyHuntPaceTrial then C.applyHuntPaceTrial(s,e,n,placement) end
      s.enemies[#s.enemies+1]=e
     end
    end
