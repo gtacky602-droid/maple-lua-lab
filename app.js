@@ -480,7 +480,16 @@ function hud(f,calls,renderMs){
    '比較版（試作）　通常敵と一部のボスのHP、報酬剣のATKを調整しています。';
   if(balanceNote.textContent!==text)balanceNote.textContent=text;
  }
- $('expRanking').hidden=!!balance;
+ const huntTrial=f.huntPaceTrial,huntTrialNote=$('huntPaceTrial');
+ huntTrialNote.hidden=!huntTrial;
+ if(huntTrial){
+  const mode={respawn:'再出現間隔',patrol:'自動巡回',combined:'再出現間隔と自動巡回'}[huntTrial.mode];
+  const rules=[huntTrial.respawnSeconds&&`再出現 ${huntTrial.respawnSeconds}秒`,
+   huntTrial.patrolLeft!=null&&'自動戦闘で狩場を往復'].filter(Boolean);
+  const text=`狩りの比較試作・${mode}${rules.length?' ｜ '+rules.join(' ／ '):' ｜ 対象は赤土棚・東谷・冬越えの折返し道'}`;
+  if(huntTrialNote.textContent!==text)huntTrialNote.textContent=text;
+ }
+ $('expRanking').hidden=!!balance||!!huntTrial;
  updateAtlas(f);
  updateDelivery(f);
  updateCooking(f.storyCooking);

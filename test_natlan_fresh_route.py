@@ -9,7 +9,7 @@ from math import ceil
 from pathlib import Path
 
 from experience import LEVELS, RUNTIME_EXP
-from runtime import ROOT, native, runtime
+from runtime import HUNT_PACE_TRIALS, ROOT, native, runtime
 from savegame import validate_save
 from tools.hunt_pace_checkpoints import write_checkpoint
 from tools.ridge_watch_test import earn_ridge_watch_pair
@@ -27,6 +27,7 @@ parser.add_argument('--checkpoint', action='store_true', help='Use the existing 
 parser.add_argument('--after-revisits', action='store_true', help='Continue the earned eight-quest Fontaine adventure')
 parser.add_argument('--earned-start', type=Path, help='Continue the Lv111 save after the Natlan festival quests')
 parser.add_argument('--hunt-audit', type=Path, help='Write earned hunt entry checkpoints using the saved standard Lv100 route')
+parser.add_argument('--hunt-pace-trial', choices=HUNT_PACE_TRIALS, help='Replay with the selected hunting trial into the audit folder')
 args = parser.parse_args()
 if args.earned_start and (args.checkpoint or args.after_revisits or args.draft_gear or args.hunt_audit):
     parser.error('--earned-start selects its own standard-balance checkpoint')
@@ -34,6 +35,8 @@ if args.after_revisits and args.draft_gear:
     parser.error('The earned revisits route uses the carried inventory and standard balance')
 if args.hunt_audit and (args.after_revisits or args.draft_gear):
     parser.error('Hunt audit uses the standard campaign route')
+if args.hunt_pace_trial and not args.hunt_audit:
+    parser.error('--hunt-pace-trial requires an audit output folder')
 draft = args.draft_gear is not None
 empty_start = args.draft_gear in ('empty', 'empty-late-refresh')
 
@@ -62,7 +65,7 @@ graph = read('content/story-graph.json')
 nodes = {node['id']: node for node in graph['nodes']}
 exits = {id: node['exits'] for id, node in nodes.items()}
 edges = {(id, edge['to']): edge for id, gates in exits.items() for edge in gates}
-lua, core = runtime(draft_balance=draft)
+lua, core = runtime(draft_balance=draft,hunt_pace_trial=args.hunt_pace_trial)
 state = core.restore(lua.table_from(checkpoint, recursive=True), 12)
 trail = TrailWalk(lua, core, state, edges, exits)
 attack = {dx: lua.table_from(dict(left=dx < 0, right=dx > 0, attack=True)) for dx in (-1, 0, 1)}
@@ -607,4 +610,6 @@ if args.earned_start:
     result_path = ROOT / 'evidence/earned-natlan-port-lua.json'
 else:
     result_path = (work if args.hunt_audit else ROOT/'evidence') / f'natlan-fresh-route{suffix}.json'
+if args.hunt_pace_trial:
+    result['huntPaceTrial'] = args.hunt_pace_trial
 result_path.write_text(json.dumps(result, indent=2) + '\n', encoding='utf8')

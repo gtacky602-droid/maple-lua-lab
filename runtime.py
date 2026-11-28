@@ -8,6 +8,7 @@ from packed_poses import deferred_grid, load_pose_pack, read_packed_pose, shared
 from experience import LEVELS, RUNTIME_EXP, resolve_story_exp, resolve_stygian_exp, resolve_weekly_rewards
 from story_scope import suspended_stage_returns
 ROOT = Path(__file__).resolve().parent
+HUNT_PACE_TRIALS = ('respawn', 'patrol', 'combined')
 sys.path.insert(0, str(ROOT.parent / 'lua-limit-break-20261026-r1/work/python'))
 from lupa.lua53 import LuaRuntime
 
@@ -73,7 +74,7 @@ def field_art(lua, prefix, poses, *, idle=None, idle_anchor=None, variants=None,
     return loader(read, asset_entries, prepare_grid)
 
 
-def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=False):
+def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=False, hunt_pace_trial=None):
     draft_balance = draft_balance or draft_field_moves
     lua = LuaRuntime(unpack_returned_tuples=True)
     core = lua.execute((ROOT / 'core.lua').read_text(encoding='utf-8'))
@@ -556,6 +557,14 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
     lua.execute((ROOT/'weapons.lua').read_text(encoding='utf8'))(core,lua.table_from(weapons,recursive=True))
     if draft_balance:
         lua.execute((ROOT/'field-balance.lua').read_text(encoding='utf8'))(core,lua.table_from(balance,recursive=True))
+    if hunt_pace_trial is not None:
+        if hunt_pace_trial not in HUNT_PACE_TRIALS:
+            raise ValueError('Invalid hunt pace trial')
+        trial = json.loads((ROOT/'content/hunt-pace-trial.json').read_bytes())['fields']
+        if set(trial) & coop['nodes'].keys():
+            raise ValueError('The hunt pace trial requires solo fields')
+        lua.execute((ROOT/'hunt-pace-trial.lua').read_text(encoding='utf8'))(
+            core,hunt_pace_trial,lua.table_from(trial,recursive=True))
     lua.execute((ROOT/'party-checkpoint.lua').read_text(encoding='utf8'))(core)
     lua.execute((ROOT/'party-presets.lua').read_text(encoding='utf8'))(core)
     return lua, core

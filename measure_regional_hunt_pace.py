@@ -4,7 +4,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
-from runtime import ROOT, runtime
+from runtime import HUNT_PACE_TRIALS, ROOT, native, runtime
 from savegame import validate_save
 from test_earned_hunts import CHASE
 from tools.waypoint_test import TrailWalk
@@ -20,7 +20,7 @@ def read(path):
     return json.loads(path.read_bytes())
 
 
-def measure(lua, core, graph, fixture, mode, duration, begin_kill_count, end_kill_count):
+def measure(lua, core, graph, fixture, mode, duration, begin_kill_count, end_kill_count, daily=None):
     """Retain the earned gear and play through the same entrance for every mode."""
     advance = lua.eval('function(C,s,n,input) for _=1,n do C.step(s,1/60,input) end end')
     chase = lua.eval(CHASE)
@@ -73,6 +73,12 @@ def measure(lua, core, graph, fixture, mode, duration, begin_kill_count, end_kil
                 return
         advance(core,state,count,trail.idle)
 
+    if daily:
+        warp(hub)
+        assert hub == daily['hub']
+        core.dailyBind(state, '0123456789abcdef0123456789abcdef', 2)
+        action('daily_accept:'+daily['id'])
+        assert state.daily.ledger.activeSlots[1].id == daily['id']
     enter()
     start = state.t
     enemy_hp = [enemy.maxhp for enemy in state.enemies.values()]
@@ -135,7 +141,7 @@ def measure(lua, core, graph, fixture, mode, duration, begin_kill_count, end_kil
     kills = sum(row['kills'] for row in runs)
     assert state.returns>=defeats
     assert sum(actor_kills) == kills, (node,mode,actor_kills,kills)
-    return proof, dict(
+    result = dict(
         elapsedSeconds=round(elapsed,2), combatSeconds=round(sum(row['seconds'] for row in runs),2),
         kills=kills, killsPerMinute=round(kills*60/elapsed,2), killExp=sum(row['killExp'] for row in runs),
         finalLevel=state.progression.level, wipes=state.returns-defeats,
@@ -146,10 +152,28 @@ def measure(lua, core, graph, fixture, mode, duration, begin_kill_count, end_kil
         distinctDefeatedSpawns=len(defeated_spawns), playerXRange=[round(min_x,1),round(max_x,1)],
         runs=runs,
     )
+    if daily:
+        status = state.daily.ledger.activeSlots[1]
+        count = status.count
+        assert 0 <= count <= daily['goal']
+        warp(hub)
+        xp = state.progression.questXp
+        for _ in range(2):
+            action('daily_claim:'+daily['id'])
+            core.dailySettle(state)
+        reward = state.progression.questXp-xp
+        assert reward == (daily['xp'] if count==daily['goal'] else 0)
+        restored = core.restore(lua.table_from(validate_save(native(core.checkpoint(state))),recursive=True),12)
+        assert restored.daily.ledger.activeSlots[1].count == count
+        assert restored.daily.ledger.activeSlots[1].claimed == status.claimed
+        assert restored.progression.questXp == state.progression.questXp
+        result['daily'] = dict(id=daily['id'],count=count,goal=daily['goal'],claimed=bool(status.claimed),
+                               rewardExp=reward,restored=True)
+    return proof, result
 
 
-def main(directory, output, duration, draft_hp):
-    lua, core = runtime()
+def main(directory, output, duration, draft_hp, trial):
+    lua, core = runtime(hunt_pace_trial=trial if trial!='standard' else None)
     if draft_hp:
         apply_hp = lua.execute((ROOT/'field-balance.lua').read_text(encoding='utf8'))
         apply_hp(core, lua.table_from(read(ROOT/'content/field-balance-draft.json'), recursive=True))
@@ -176,6 +200,9 @@ def main(directory, output, duration, draft_hp):
     """)(core)
     graph_path = ROOT/'content/story-graph.json'
     graph = {node['id']:node for node in read(graph_path)['nodes']}
+    trial_fields = read(ROOT/'content/hunt-pace-trial.json')['fields'] if trial else None
+    regional_daily = {'natlan':'daily-nat-training','nod':'daily-nod-night-patrol'}
+    quests = {q['id']:q for q in read(ROOT/'content/daily-quests.json')['quests']}
     campaign = read(ROOT/'evidence/standard-campaign-checkpoints.json')
     graph_digest = sha256(graph_path.read_bytes()).hexdigest()
     assert campaign['worldGraphSha256'] == graph_digest
@@ -188,6 +215,8 @@ def main(directory, output, duration, draft_hp):
         assert route['hunts'] == reference['hunts'], region
         for past in route['hunts']:
             stage = past['stage']
+            if trial_fields and stage not in trial_fields:
+                continue
             filename = directory/region/f'{stage}-entry.json'
             raw = filename.read_bytes()
             fixture = json.loads(raw)
@@ -196,6 +225,7 @@ def main(directory, output, duration, draft_hp):
             for mode in MODES:
                 entry, variants[mode] = measure(
                     lua, core, graph, fixture, mode, duration, begin_kill_count, end_kill_count,
+                    quests[regional_daily[region]] if trial else None,
                 )
                 if not draft_hp:
                     assert variants[mode]['kills']>0,(stage,mode)
@@ -215,6 +245,9 @@ def main(directory, output, duration, draft_hp):
               'Post-entry elapsed time includes recovery, returns and re-entry. No human playtime measured.',
         fields=results,
     )
+    if trial:
+        report['huntTrial'] = trial
+        report['trialFields'] = trial_fields
     output.write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf8')
 
 
@@ -223,9 +256,13 @@ if __name__ == '__main__':
     parser.add_argument('--checkpoints', type=Path, default=ROOT/'work/regional-hunt-pace')
     parser.add_argument('--output', type=Path)
     parser.add_argument('--draft-hp', action='store_true', help='Apply only the ordinary enemy HP preset')
+    parser.add_argument('--hunt-trial',choices=('standard', *HUNT_PACE_TRIALS),help='Measure the three pace trial fields and their daily contracts')
     parser.add_argument('--seconds', type=int, default=300)
     args = parser.parse_args()
     if args.seconds <= 0:
         parser.error('--seconds must be positive')
-    filename = 'regional-hunt-pace-draft-hp-lua.json' if args.draft_hp else 'regional-hunt-pace-lua.json'
-    main(args.checkpoints, args.output or ROOT/'evidence'/filename, args.seconds, args.draft_hp)
+    if args.draft_hp and args.hunt_trial:
+        parser.error('Measure HP and hunt pace separately')
+    filename = ('regional-hunt-pace-draft-hp-lua.json' if args.draft_hp else
+                f'hunt-pace-trial-{args.hunt_trial}-lua.json' if args.hunt_trial else 'regional-hunt-pace-lua.json')
+    main(args.checkpoints, args.output or ROOT/'evidence'/filename, args.seconds, args.draft_hp,args.hunt_trial)

@@ -1,0 +1,655 @@
+{
+  "worldGraphSha256": "62a94834362247be8e6b31a908f1510ab3fd09fa3b763a614c32e2fc7a53ceb6",
+  "targetSecondsPerRun": 300,
+  "campaignSortieSeconds": 75,
+  "ordinaryHp": "standard",
+  "sourceSaveSha256": {
+    "natlan": "490d58c7df67c437f145a362412dda7f589901450b49296ccf2889859de3a34e",
+    "nod": "f7bf2d3fb23b9541729bf848d6535da0f8a889497ce0006118d186f3807dee2f"
+  },
+  "scope": "Lua comparison using identical earned checkpoints per field. Scripted normal attack, run and jump inputs, with the companion AI active, versus either sustained auto or timed gate re-entry. Post-entry elapsed time includes recovery, returns and re-entry. No human playtime measured.",
+  "fields": [
+    {
+      "region": "natlan",
+      "node": "natlan-terrace-red-clay",
+      "name": "ナタ・段丘の赤土棚",
+      "checkpointSha256": "2ee5d484c5938328cba9f6908b5285dd13c591774d06baedcd8b8eb6e1e60ab3",
+      "start": {
+        "sourceNode": "nat-wp-72440",
+        "parent": "nat-wp-72440",
+        "level": 110,
+        "startExp": 65463956,
+        "actors": [
+          {
+            "id": 1,
+            "atk": 1244,
+            "hp": 7134,
+            "maxhp": 7134,
+            "x": 92,
+            "y": 480
+          },
+          {
+            "id": 2,
+            "atk": 1404,
+            "hp": 5156,
+            "maxhp": 5156,
+            "x": 52,
+            "y": 480
+          }
+        ],
+        "equippedArtifacts": [
+          30,
+          58,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          78,
+          79
+        ],
+        "weapon": "SW01",
+        "companion": "amber",
+        "activeActor": 2,
+        "placed": 32,
+        "enemyHpRange": [
+          41,
+          41
+        ],
+        "inventoryItems": 62,
+        "pendingLoot": 0
+      },
+      "campaign": {
+        "stage": "natlan-terrace-red-clay",
+        "sorties": 15,
+        "kills": 2800,
+        "xp": 17354400,
+        "seconds": 1066.42,
+        "killsPerMinute": 157.54
+      },
+      "samples": {
+        "normal": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 352,
+          "killsPerMinute": 70.4,
+          "killExp": 2181696,
+          "finalLevel": 111,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 74,
+            "companion": 278,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 32,
+          "playerXRange": [
+            52,
+            2040.0
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 352,
+              "killExp": 2181696,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ],
+          "daily": {
+            "id": "daily-nat-training",
+            "count": 200,
+            "goal": 200,
+            "claimed": true,
+            "rewardExp": 339840,
+            "restored": true
+          }
+        },
+        "auto": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 275,
+          "killsPerMinute": 55.0,
+          "killExp": 1704450,
+          "finalLevel": 110,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 123,
+            "companion": 152,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 32,
+          "playerXRange": [
+            52,
+            1882.5
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 275,
+              "killExp": 1704450,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ],
+          "daily": {
+            "id": "daily-nat-training",
+            "count": 200,
+            "goal": 200,
+            "claimed": true,
+            "rewardExp": 339840,
+            "restored": true
+          }
+        },
+        "auto_reentry": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 283.07,
+          "kills": 217,
+          "killsPerMinute": 43.4,
+          "killExp": 1344966,
+          "finalLevel": 110,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 3,
+          "killsByActor": {
+            "traveler": 106,
+            "companion": 111,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 32,
+          "playerXRange": [
+            52,
+            1840.5
+          ],
+          "runs": [
+            {
+              "seconds": 75.0,
+              "kills": 63,
+              "killExp": 390474,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 59,
+              "killExp": 365682,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 54,
+              "killExp": 334692,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 58.07,
+              "kills": 41,
+              "killExp": 254118,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ],
+          "daily": {
+            "id": "daily-nat-training",
+            "count": 200,
+            "goal": 200,
+            "claimed": true,
+            "rewardExp": 339840,
+            "restored": true
+          }
+        }
+      }
+    },
+    {
+      "region": "natlan",
+      "node": "natlan-east-valley-rocks",
+      "name": "ナタ・東谷の岩棚",
+      "checkpointSha256": "63fd150898b07eea9b3a2c5d7d5dc30665749b6668f1ff515eb6578cd683a97c",
+      "start": {
+        "sourceNode": "nat-wp-72414",
+        "parent": "nat-wp-72414",
+        "level": 115,
+        "startExp": 83471004,
+        "actors": [
+          {
+            "id": 1,
+            "atk": 1244,
+            "hp": 7106,
+            "maxhp": 7134,
+            "x": 92,
+            "y": 480
+          },
+          {
+            "id": 2,
+            "atk": 1404,
+            "hp": 5156,
+            "maxhp": 5156,
+            "x": 52,
+            "y": 480
+          }
+        ],
+        "equippedArtifacts": [
+          30,
+          58,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          78,
+          79
+        ],
+        "weapon": "SW01",
+        "companion": "amber",
+        "activeActor": 2,
+        "placed": 35,
+        "enemyHpRange": [
+          46,
+          46
+        ],
+        "inventoryItems": 70,
+        "pendingLoot": 0
+      },
+      "campaign": {
+        "stage": "natlan-east-valley-rocks",
+        "sorties": 13,
+        "kills": 2350,
+        "xp": 19956200,
+        "seconds": 960.65,
+        "killsPerMinute": 146.78
+      },
+      "samples": {
+        "normal": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 390,
+          "killsPerMinute": 78.0,
+          "killExp": 3311880,
+          "finalLevel": 115,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 50,
+            "companion": 340,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 35,
+          "playerXRange": [
+            52,
+            2253.5
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 390,
+              "killExp": 3311880,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ],
+          "daily": {
+            "id": "daily-nat-training",
+            "count": 200,
+            "goal": 200,
+            "claimed": true,
+            "rewardExp": 339840,
+            "restored": true
+          }
+        },
+        "auto": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 174,
+          "killsPerMinute": 34.8,
+          "killExp": 1477608,
+          "finalLevel": 115,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 94,
+            "companion": 80,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 20,
+          "playerXRange": [
+            52,
+            738.0
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 174,
+              "killExp": 1477608,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ],
+          "daily": {
+            "id": "daily-nat-training",
+            "count": 174,
+            "goal": 200,
+            "claimed": false,
+            "rewardExp": 0,
+            "restored": true
+          }
+        },
+        "auto_reentry": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 279.77,
+          "kills": 179,
+          "killsPerMinute": 35.8,
+          "killExp": 1520068,
+          "finalLevel": 115,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 3,
+          "killsByActor": {
+            "traveler": 83,
+            "companion": 96,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 35,
+          "playerXRange": [
+            52,
+            1907.0
+          ],
+          "runs": [
+            {
+              "seconds": 75.0,
+              "kills": 29,
+              "killExp": 246268,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 67,
+              "killExp": 568964,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 65,
+              "killExp": 551980,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 54.77,
+              "kills": 18,
+              "killExp": 152856,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ],
+          "daily": {
+            "id": "daily-nat-training",
+            "count": 198,
+            "goal": 200,
+            "claimed": false,
+            "rewardExp": 0,
+            "restored": true
+          }
+        }
+      }
+    },
+    {
+      "region": "nod",
+      "node": "winter-frontier-switchback",
+      "name": "冬越えの折返し道",
+      "checkpointSha256": "6ff7bf19d187ca82ad76fa23ecda4431565cc58e0f8a3d836de9c4b68427ba46",
+      "start": {
+        "sourceNode": "nod-town",
+        "parent": "nod-town",
+        "level": 136,
+        "startExp": 283849809,
+        "actors": [
+          {
+            "id": 1,
+            "atk": 1244,
+            "hp": 7134,
+            "maxhp": 7134,
+            "x": 160.0,
+            "y": 333.02777777777777
+          },
+          {
+            "id": 2,
+            "atk": 1404,
+            "hp": 5156,
+            "maxhp": 5156,
+            "x": 253.0,
+            "y": 480
+          }
+        ],
+        "equippedArtifacts": [
+          30,
+          58,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          78,
+          79
+        ],
+        "weapon": "SW01",
+        "companion": "amber",
+        "activeActor": 2,
+        "placed": 28,
+        "enemyHpRange": [
+          9,
+          9
+        ],
+        "inventoryItems": 74,
+        "pendingLoot": 0
+      },
+      "campaign": {
+        "stage": "winter-frontier-switchback",
+        "sorties": 38,
+        "kills": 2994,
+        "xp": 76116462,
+        "seconds": 2806.22,
+        "killsPerMinute": 64.01
+      },
+      "samples": {
+        "normal": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 316,
+          "killsPerMinute": 63.2,
+          "killExp": 8033668,
+          "finalLevel": 136,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 28,
+            "companion": 288,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 28,
+          "playerXRange": [
+            228.5,
+            1457.0
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 316,
+              "killExp": 8033668,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ],
+          "daily": {
+            "id": "daily-nod-night-patrol",
+            "count": 200,
+            "goal": 200,
+            "claimed": true,
+            "rewardExp": 742560,
+            "restored": true
+          }
+        },
+        "auto": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 300.0,
+          "kills": 82,
+          "killsPerMinute": 16.4,
+          "killExp": 2084686,
+          "finalLevel": 136,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 0,
+          "killsByActor": {
+            "traveler": 19,
+            "companion": 63,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 10,
+          "playerXRange": [
+            253.0,
+            302.0
+          ],
+          "runs": [
+            {
+              "seconds": 300.0,
+              "kills": 82,
+              "killExp": 2084686,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ],
+          "daily": {
+            "id": "daily-nod-night-patrol",
+            "count": 85,
+            "goal": 200,
+            "claimed": false,
+            "rewardExp": 0,
+            "restored": true
+          }
+        },
+        "auto_reentry": {
+          "elapsedSeconds": 300.0,
+          "combatSeconds": 287.53,
+          "kills": 107,
+          "killsPerMinute": 21.4,
+          "killExp": 2720261,
+          "finalLevel": 136,
+          "wipes": 0,
+          "inventoryReturns": 0,
+          "recoveryReturns": 0,
+          "reentries": 3,
+          "killsByActor": {
+            "traveler": 41,
+            "companion": 66,
+            "other": 0
+          },
+          "distinctDefeatedSpawns": 16,
+          "playerXRange": [
+            253.0,
+            438.5
+          ],
+          "runs": [
+            {
+              "seconds": 75.0,
+              "kills": 28,
+              "killExp": 711844,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 28,
+              "killExp": 711844,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 75.0,
+              "kills": 23,
+              "killExp": 584729,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "reentry"
+            },
+            {
+              "seconds": 62.53,
+              "kills": 28,
+              "killExp": 711844,
+              "lowHp": false,
+              "pendingLoot": 0,
+              "next": "finish"
+            }
+          ],
+          "daily": {
+            "id": "daily-nod-night-patrol",
+            "count": 119,
+            "goal": 200,
+            "claimed": false,
+            "rewardExp": 0,
+            "restored": true
+          }
+        }
+      }
+    }
+  ],
+  "huntTrial": "respawn",
+  "trialFields": {
+    "natlan-terrace-red-clay": {
+      "respawnSeconds": 24,
+      "patrol": [
+        160,
+        2230
+      ]
+    },
+    "natlan-east-valley-rocks": {
+      "respawnSeconds": 24,
+      "patrol": [
+        160,
+        2400
+      ]
+    },
+    "winter-frontier-switchback": {
+      "respawnSeconds": 24,
+      "patrol": [
+        180,
+        1510
+      ]
+    }
+  }
+}

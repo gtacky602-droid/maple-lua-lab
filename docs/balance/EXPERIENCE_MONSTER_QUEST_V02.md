@@ -167,6 +167,22 @@ Chromeでは段丘の赤土棚と冬越えの折返し道で同じ編成を読�
 
 再計測する場合は、標準ルートの獲得済みLv100・120セーブを用意し、`python test_natlan_fresh_route.py --hunt-audit work/regional-hunt-pace/natlan` と `python test_nod_fresh_route.py --hunt-audit work/regional-hunt-pace/nod` を実行する。続けて `python measure_regional_hunt_pace.py` を実行する。`--draft-hp` を付けると、既存の試作設定から通常敵HPだけを適用する。Chromeはラボ起動後に `node test_regional_hunt_pace.mjs` で確認できる。
 
+### 再出現間隔と自動巡回を分けた試作
+
+赤土棚・東谷・冬越えの折返し道を対象に、通常の6秒を24秒にする条件と、自動戦闘中の操作キャラが狩場を往復する条件を比較した。24秒と各狩場の巡回範囲は試作値。再出現の待ち時間は同じ冒険中に門を出入りしても進む。保存ファイルを読み込むと、新しいセッションの敵配置から始まる。 [試作の設定](../../content/hunt-pace-trial.json)
+
+| 狩場 | 標準の自動 | 24秒のみ | 巡回のみ | 24秒＋巡回 | 24秒＋巡回で通常入力 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 段丘の赤土棚 | 175.0 | 55.0 | 176.0 | 68.2 | 70.4 |
+| 東谷の岩棚 | 171.0 | 34.8 | 183.0 | 77.4 | 78.0 |
+| 冬越えの折返し道 | 58.8 | 16.4 | 132.2 | 67.8 | 63.2 |
+
+単位は5分の試走での体／分。24秒だけの条件では、東谷と冬越えの自動戦闘で日次200体に届かなかった。組み合わせた条件では、通常入力・自動・75秒ごとに再入場する自動の全9本で日次200体を達成した。日次報酬の再受取を防ぎ、報告済み状態を保存から復元した。4条件で計36本を走り、回復帰還・全滅は0回。 [標準](../../evidence/hunt-pace-trial-standard-lua.json) · [24秒のみ](../../evidence/hunt-pace-trial-respawn-lua.json) · [巡回のみ](../../evidence/hunt-pace-trial-patrol-lua.json) · [組み合わせ](../../evidence/hunt-pace-trial-combined-lua.json)
+
+組み合わせた試作を、同じ獲得済みLv100セーブからLv140まで通した。区間の合計は標準の2時間8分27秒から2時間47分53秒になった。ナタは40分59秒延び、ナド・クライは1分33秒短縮した。12件を新たに報告し、報告43件のLv140セーブをChromeで復元できた。 [Lv100→140の通し計測](../../evidence/hunt-pace-trial-campaign-lua.json) · [Chromeの巡回と再開](../../evidence/hunt-pace-trial-browser.json)
+
+試作の起動は `python server.py --port 51394 --hunt-pace-trial combined`。`respawn` と `patrol` も選べる。試作ではランキング対象の新規冒険を受け付けない。5分計測は `python measure_regional_hunt_pace.py --hunt-trial combined` で再実行できる。通し試走は `test_natlan_fresh_route.py` と `test_nod_fresh_route.py` に同じ `--hunt-pace-trial combined` と各 `--hunt-audit` 出力先を指定し、ナド・クライ側の `--hunt-natlan-save` にナタ側の `nod-save.json` を渡す。
+
 ### Lv185で寄港するルートの比較
 
 Lv1から通した標準ルートの同じLv160セーブを使い、Lv185まで同じ操作で進める。そこで一方は狩場へ戻り、もう一方はオシカ・ナタに寄港して調査・運搬機・選鉱炉の3件を報告してから戻る。寄港には船での途中下船と再乗船、地形の調査、討伐、依頼の途中保存と再開を含める。Luaの経過時間は、保存前と再開後の両方を足す。

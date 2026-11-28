@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 from experience import LEVELS
-from runtime import ROOT, native, runtime
+from runtime import HUNT_PACE_TRIALS, ROOT, native, runtime
 from savegame import validate_save
 from tools.hunt_pace_checkpoints import write_checkpoint
 from tools.waypoint_test import TrailWalk
@@ -24,12 +24,18 @@ parser.add_argument('--draft-balance', action='store_true',
 parser.add_argument('--checkpoint', action='store_true', help='Use the existing earned Lv120 checkpoint')
 parser.add_argument('--after-revisits',action='store_true',help='Continue the earned eight-quest Natlan adventure')
 parser.add_argument('--hunt-audit', type=Path, help='Write earned hunt entry checkpoints using the saved standard Lv120 route')
+parser.add_argument('--hunt-pace-trial', choices=HUNT_PACE_TRIALS, help='Replay with the selected hunting trial into the audit folder')
+parser.add_argument('--hunt-natlan-save',type=Path,help='Continue the Lv120 save from the matching Natlan trial')
 args=parser.parse_args()
 draft=args.draft_balance
 if draft and args.after_revisits:
     parser.error('The revisit route uses standard balance')
 if args.hunt_audit and (draft or args.after_revisits):
     parser.error('Hunt audit uses the standard campaign route')
+if args.hunt_pace_trial and not args.hunt_audit:
+    parser.error('--hunt-pace-trial requires an audit output folder')
+if args.hunt_natlan_save and not args.hunt_pace_trial:
+    parser.error('--hunt-natlan-save requires a hunt pace trial')
 suffix = '-after-revisits' if args.after_revisits else '-draft' if draft else ''
 hub = 'nod-town'
 work = args.hunt_audit or ROOT / 'work' / ('nod-fresh-route' + suffix)
@@ -37,7 +43,8 @@ work.mkdir(parents=True, exist_ok=True)
 if not (draft or args.after_revisits or args.checkpoint or args.hunt_audit):
     subprocess.run([sys.executable, str(ROOT / 'test_natlan_fresh_route.py')], stdout=subprocess.DEVNULL, check=True)
 source_dir = 'natlan-fresh-route-draft-empty' if draft else 'natlan-fresh-route'
-source_file = ROOT/'evidence/natlan-revisit-save.json' if args.after_revisits else ROOT/'work'/source_dir/'nod-save.json'
+source_file = (args.hunt_natlan_save or
+               (ROOT/'evidence/natlan-revisit-save.json' if args.after_revisits else ROOT/'work'/source_dir/'nod-save.json'))
 source=source_file.read_bytes()
 checkpoint = validate_save(json.loads(source))
 assert checkpoint['story']['node'] == hub and checkpoint['progression']['level'] == 120
@@ -46,7 +53,7 @@ graph = read('content/story-graph.json')
 nodes = {node['id']: node for node in graph['nodes']}
 exits = {id: node['exits'] for id, node in nodes.items()}
 edges = {(id, edge['to']): edge for id, gates in exits.items() for edge in gates}
-lua, core = runtime(draft_balance=draft)
+lua, core = runtime(draft_balance=draft,hunt_pace_trial=args.hunt_pace_trial)
 state = core.restore(lua.table_from(checkpoint, recursive=True), 12)
 trail = TrailWalk(lua, core, state, edges, exits)
 attack = {dx: lua.table_from(dict(left=dx < 0, right=dx > 0, attack=True)) for dx in (-1, 0, 1)}
@@ -461,4 +468,6 @@ if args.after_revisits:
     result['sourceSha256']=sha256(source.replace(b'\r\n',b'\n')).hexdigest()
     (ROOT/'evidence/nod-revisit-save.json').write_bytes((json.dumps(saved,ensure_ascii=False,sort_keys=True)+'\n').encode('utf8'))
 result_path = (work if args.hunt_audit else ROOT/'evidence') / f'nod-fresh-route{suffix}.json'
+if args.hunt_pace_trial:
+    result['huntPaceTrial'] = args.hunt_pace_trial
 result_path.write_text(json.dumps(result, indent=2) + '\n', encoding='utf8')
