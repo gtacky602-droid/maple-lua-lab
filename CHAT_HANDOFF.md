@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## 金焔のクク竜と山王のユムカ竜をM地図で比較
+
+ナタの獲得済みLv103でクク竜の二度の降下と羽根で中断するルートを再走。カチーナの依頼を報告したLv104ではユムカ竜の門を通った。Luaで3戦ともHP384を保って討伐し、報告と再出現待ちを読み戻した。M地図で26場面×3設定の画素差0。16色の矩形は69.6〜74.3%減。Lv200で別に行ったChromeの実戦では、羽根の破壊と、腹落ち・炎の実の着弾位置を確認し、既存の矩形一括送信12組の画素が一致。gzip応答は16.0〜32.5%減った。 [Lua](evidence/natlan-saurian-scenes-lua.json) · [M地図](evidence/natlan-saurian-scenes-browser.json) · [共闘](evidence/natlan-saurian-scenes-coop.json)
+
 ## 鉄甲熔炎帝王と千年真珠の海駿をM地図で比較
 
 獲得済みのフォンテーヌ進行からLv84で帝王、Lv85で海駿へ通常入場した。熔弾①・②と噴火後の正面、真珠への1回目の命中、跳躍の中断と着地後を計21場面に収録。M地図は21場面×3設定で同画質のLua描画と全画素一致し、16色版の画角内の矩形は70.7〜73.1%減った。Chromeで3回の討伐・報告・保存復元を確認。完走した実戦の一括送信12組で画素が一致し、gzip応答は21.5〜36.9%減った。 [Lua](evidence/fontaine-weakpoint-scenes-lua.json) · [M地図](evidence/fontaine-weakpoint-scenes-browser.json) · [4人と2人の共闘](evidence/fontaine-weakpoint-scenes-coop.json)

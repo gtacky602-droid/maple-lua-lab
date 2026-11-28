@@ -360,6 +360,14 @@ ChromeのM地図では19場面×3画質が同画質のLua戦闘フレームと�
 
 再生成は `python -X utf8 tools/build_fontaine_weakpoint_scenes.py` で行う。配送を報告済みの `work/earned-fontaine-delivery/delivery-complete.json` を使う。ラボ起動後、`node test_fontaine_field_scenes.mjs --fontaine-weakpoints` で地図の比較を再検査できる。
 
+金焔の岩窟と山王の峡谷に計26場面を追加した。クク竜の飛行中は、金焔の羽根とクク竜をそれぞれ選べる。羽根を壊して落下する場合と、①・②に順に着地する場合の両方を収録した。ユムカ竜は腹落ちの着地印、離陸と着地、炎の実が空中にある時と①・②の着弾、前脚をつく反撃時間を選べる。
+
+ナタの二つの試練を終えたLv103のセーブから、クク竜の二つの飛行ルートを再走した。Lv103では山王の峡谷の門が閉じており、カチーナの石飾りを報告したLv104で入場できた。Luaで3回とも旅人のHP384を保って討伐し、報告と再出現待ちを読み戻した。 [進行と戦闘](../evidence/natlan-saurian-scenes-lua.json)
+
+M地図の26場面×3設定は同画質のLua描画と全画素一致。16色の矩形は69.6〜74.3%減り、元PNGとの輪郭の重なりは92.2〜97.9%だった。既存の一括送信を展開した52組はLuaの描画順と座標に一致した。Lv200のChrome実戦では、クク竜の羽根・降下・反撃とユムカ竜の腹落ち・空中の実・反撃の12組が同画質で一致し、gzip応答が16.0〜32.5%減った。クク竜の回避検査では、予告範囲の外に旅人の両端が収まる位置まで移動してから着地を待つようにした。 [M地図](../evidence/natlan-saurian-scenes-browser.json) · [クク竜](../evidence/natlan-saurian-qucusaur-live-browser.json) · [ユムカ竜](../evidence/natlan-saurian-yumka-live-browser.json)
+
+再生成は `python -X utf8 tools/build_natlan_saurian_scenes.py` で行う。二つの試練を報告済みの `work/earned-natlan-two-trials/high-first-complete.json` を使う。ラボ起動後、`node test_fontaine_field_scenes.mjs --natlan-saurians` で地図の比較を再検査できる。
+
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
 ラボで「冒険の背景」の復号段階を選び、現在地のM地図から「この地点の背景を比較」を開くと、右側に選択中の段階が出る。左側の元PNGと比べながら、別の段階に切り替えられる。鯨の腹中と博士の裂け目の比較では、画質を保ったまま外側の会場に切り替えられる。

@@ -10,7 +10,8 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--thunder-pyro':'thunder-pyro-scenes','--island-serpent':'island-serpent-scenes',
  '--sumeru-cavern':'sumeru-cavern-scenes','--sumeru-desert':'sumeru-desert-scenes',
  '--mondstadt-hypostasis':'mondstadt-hypostasis-scenes','--cryo-primo':'cryo-primo-field-scenes',
- '--inazuma-array-pair':'inazuma-array-pair-scenes','--fontaine-weakpoints':'fontaine-weakpoint-scenes'};
+ '--inazuma-array-pair':'inazuma-array-pair-scenes','--fontaine-weakpoints':'fontaine-weakpoint-scenes',
+ '--natlan-saurians':'natlan-saurian-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -56,7 +57,9 @@ const questHints={
  'array-field-court':['array-commission','機核が着地'],
  'bathysmal-field-sanctum':['bathysmal-commission','氷①・雷②'],
  'emperor-field-cove':['emperor-commission','双角の噴火の後'],
- 'seahorse-field-cavern':['seahorse-commission','真珠に直接攻撃を2回']
+ 'seahorse-field-cavern':['seahorse-commission','真珠に直接攻撃を2回'],
+ 'qucusaur-field-cavern':['qucusaur-commission','羽根を壊すと'],
+ 'yumka-field-ravine':['yumka-commission','炎の実は床の①から②の順']
 };
 
 try{
@@ -124,7 +127,8 @@ try{
      }
     }
     if(scene.parts.length>1){
-     const selectBoth=['oceanid-field-reservoir','maguu-field-dojo','bathysmal-field-sanctum'].includes(id);
+     const selectBoth=['oceanid-field-reservoir','maguu-field-dojo','bathysmal-field-sanctum',
+      'qucusaur-field-cavern','yumka-field-ravine'].includes(id);
      const subjects=selectBoth?scene.parts:scene.parts.slice(-1);
      for(const part of subjects){
       await view.selectOption('#liveSubject',part.id);

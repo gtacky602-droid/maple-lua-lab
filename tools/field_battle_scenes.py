@@ -15,6 +15,7 @@ PROJECTILES = {
     'wolflord-field-ruins': ('golden-skull', '黄金首'),
     'ruin-serpent-field-pit': ('drill-shell', '掘削弾'),
     'wenut-field-cavern': ('wind-orb', '風弾'),
+    'yumka-field-ravine': ('yumka-flame-fruit', '炎の実'),
 }
 SHELL_ARENAS = {'anemo-field-basin': 'anemo', 'electro-field-shelf': 'electro'}
 
@@ -80,7 +81,8 @@ class FieldBattleScenes:
                         for i in range(1, len(indices))]
             subjects.append(core_subject)
         if summon:
-            subjects = [*subjects, dict(id='boss-' + str(summon.id), name='半人前')]
+            name = '金焔の羽根' if node == 'qucusaur-field-cavern' else '半人前'
+            subjects = [*subjects, dict(id='boss-' + str(summon.id), name=name)]
         if node == 'maguu-field-dojo' and draws[indices[0]]['source'] == 'maguu-mask-source-v1.png':
             subjects = [dict(id='maguu-mask', name='押し出す仮面'), *subjects]
         if node in PROJECTILES:

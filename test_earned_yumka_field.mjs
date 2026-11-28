@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {chromium} from 'playwright';
 import {captureRectTransfer} from './tools/browser_rect_transfer.mjs';
-import {waypointDriver} from './tools/browser_waypoint_test.mjs';
+import {stopBetweenFieldMarkers,waypointDriver} from './tools/browser_waypoint_test.mjs';
 
 const source=process.env.YUMKA_EARNED_SAVE||'work/earned-qucusaur/complete.json';
 const out=process.env.YUMKA_OUTPUT||'work/earned-yumka';
@@ -85,31 +85,6 @@ async function importSave(view,file){
  await view.waitForFunction(()=>document.querySelector('#saveStatus').textContent.includes('ファイルの進行で町から再開'));
 }
 
-async function stopInGap(target){
- return page.evaluate(target=>new Promise((resolve,reject)=>{
-  let key;
-  const deadline=performance.now()+4000;
-  const input=(type,code)=>window.dispatchEvent(new KeyboardEvent(type,{code,bubbles:true,cancelable:true}));
-  function move(){
-   const {actors:[a],fieldBoss:b}=window.lab.frame;
-   const dx=target-a.x, next=Math.abs(dx)<=6?null:dx<0?'KeyA':'KeyD';
-   if(performance.now()>deadline){
-    if(key)input('keyup',key);
-    reject(new Error('Could not stop between the two fruit markers'));
-    return;
-   }
-   if(key!==next){
-    if(key)input('keyup',key);
-    if(next)input('keydown',next);
-    key=next;
-   }
-   if(!key&&!a.walk)resolve({x:a.x,tick:b.tick});
-   else requestAnimationFrame(move);
-  }
-  requestAnimationFrame(move);
- }),target);
-}
-
 try{
  await importSave(page,source);
  if(await drive.node()!==hub)await drive.warp(hub);
@@ -139,8 +114,8 @@ try{
  const locked=await at('FYM03',54,71);
  const [first,second]=locked.boss.firePoints;
  assert.equal(Math.abs(first-second),88);
- const gap=await stopInGap((first+second)/2);
- assert.ok(gap.tick<120&&Math.min(Math.abs(first-gap.x),Math.abs(second-gap.x))>26.4);
+ const gap=await stopBetweenFieldMarkers(page,[first,second],26.4);
+ assert.ok(gap.tick<120);
  const throw1=await at('FYM03',106,122);
  assert.ok(throw1.fruitY<480&&!throw1.boss.summon);
  assert.equal(throw1.actor.hp,locked.actor.hp);

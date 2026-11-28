@@ -1,0 +1,202 @@
+{
+  "sourceSha256": "60e752833304523488c20c53e102056191faf65bd1bf291cd4a9205be7922589",
+  "levelGate": [
+    {
+      "node": "natlan-field",
+      "target": "yumka-field-ravine",
+      "reason": "必要レベル 104"
+    }
+  ],
+  "natural": {
+    "level": 103,
+    "combat": {
+      "seconds": 34.25,
+      "hpBefore": 384,
+      "hpAfter": 384,
+      "events": {
+        "landing220": 671.0,
+        "landing300": 862.84
+      }
+    },
+    "route": [
+      "natlan-hub",
+      "natlan-quarry-road",
+      "natlan-field",
+      "qucusaur-field-cavern"
+    ],
+    "report": {
+      "quest": "qucusaur-commission",
+      "xp": 7200,
+      "mora": 460
+    },
+    "restoredCooldown": 2771,
+    "sourceSha256": "1ebe2348c34f2de0f3f3d562b98d0a5c3d5ce4a159cc01ef1dde1fab96dd763b"
+  },
+  "interrupted": {
+    "level": 103,
+    "combat": {
+      "seconds": 26.53,
+      "hpBefore": 384,
+      "hpAfter": 384,
+      "events": {
+        "interrupted": 79
+      }
+    },
+    "route": [
+      "natlan-hub",
+      "natlan-quarry-road",
+      "natlan-field",
+      "qucusaur-field-cavern"
+    ],
+    "report": {
+      "quest": "qucusaur-commission",
+      "xp": 7200,
+      "mora": 460
+    },
+    "restoredCooldown": 2771,
+    "sourceSha256": "1ebe2348c34f2de0f3f3d562b98d0a5c3d5ce4a159cc01ef1dde1fab96dd763b"
+  },
+  "kachina": {
+    "quest": "natlan-kachina-charms",
+    "xp": 1319124,
+    "mora": 4800
+  },
+  "yumka": {
+    "level": 104,
+    "combat": {
+      "seconds": 26.12,
+      "hpBefore": 384,
+      "hpAfter": 384,
+      "events": {
+        "bellyLandingX": 807.5,
+        "fruitCenters": [
+          895.5,
+          983.5
+        ]
+      }
+    },
+    "route": [
+      "natlan-hub",
+      "natlan-quarry-road",
+      "natlan-field",
+      "yumka-field-ravine"
+    ],
+    "report": {
+      "quest": "yumka-commission",
+      "xp": 7400,
+      "mora": 470
+    },
+    "restoredCooldown": 2858,
+    "sourceSha256": "8e1aaf82befe1a210cd45de3076519d22638928d4c335b14ce86e98763a9d4e1"
+  },
+  "packedGeometry": {
+    "qucusaur-field-cavern": {
+      "wing-warning": {
+        "h48c32": 6185,
+        "h32c16": 2595
+      },
+      "wing-sweep": {
+        "h48c32": 6187,
+        "h32c16": 2597
+      },
+      "quill-warning": {
+        "h48c32": 5749,
+        "h32c16": 2490
+      },
+      "first-quill": {
+        "h48c32": 5751,
+        "h32c16": 2492
+      },
+      "second-quill": {
+        "h48c32": 5732,
+        "h32c16": 2473
+      },
+      "gold-rise": {
+        "h48c32": 4551,
+        "h32c16": 2024
+      },
+      "gold-feather": {
+        "h48c32": 4916,
+        "h32c16": 2186
+      },
+      "first-dive": {
+        "h48c32": 4743,
+        "h32c16": 2097
+      },
+      "first-landing": {
+        "h48c32": 4553,
+        "h32c16": 2026
+      },
+      "second-dive": {
+        "h48c32": 4736,
+        "h32c16": 2081
+      },
+      "second-landing": {
+        "h48c32": 4864,
+        "h32c16": 2128
+      },
+      "landed-recovery": {
+        "h48c32": 4210,
+        "h32c16": 1782
+      },
+      "feather-fall": {
+        "h48c32": 4719,
+        "h32c16": 2073
+      },
+      "feather-recovery": {
+        "h48c32": 4206,
+        "h32c16": 1787
+      }
+    },
+    "yumka-field-ravine": {
+      "tail-warning": {
+        "h48c32": 6184,
+        "h32c16": 2678
+      },
+      "tail-sweep": {
+        "h48c32": 6186,
+        "h32c16": 2680
+      },
+      "belly-warning": {
+        "h48c32": 6154,
+        "h32c16": 2772
+      },
+      "belly-airborne": {
+        "h48c32": 5745,
+        "h32c16": 2525
+      },
+      "belly-landing": {
+        "h48c32": 5470,
+        "h32c16": 2263
+      },
+      "belly-recovery": {
+        "h48c32": 5456,
+        "h32c16": 2249
+      },
+      "fruit-order": {
+        "h48c32": 6361,
+        "h32c16": 2759
+      },
+      "first-fruit-flight": {
+        "h48c32": 6550,
+        "h32c16": 2846
+      },
+      "first-fruit-impact": {
+        "h48c32": 6362,
+        "h32c16": 2760
+      },
+      "second-fruit-flight": {
+        "h48c32": 6250,
+        "h32c16": 2759
+      },
+      "second-fruit-impact": {
+        "h48c32": 6062,
+        "h32c16": 2673
+      },
+      "fruit-recovery": {
+        "h48c32": 5456,
+        "h32c16": 2249
+      }
+    }
+  }
+}
