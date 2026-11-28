@@ -5336,6 +5336,842 @@
       "tick": null
     }
   },
+  "pyro-hypostasis-field-terrace": {
+    "boar-charge": {
+      "camera": 512,
+      "label": "炎猪の駆け抜け・突進中",
+      "move": "FHP01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.57,
+          "behind": [
+            {
+              "color": "#553943",
+              "h": 3,
+              "kind": "rect",
+              "w": 156.79999999999998,
+              "x": -94.22608695652175,
+              "y": -4
+            },
+            {
+              "color": "#ffedba",
+              "h": 2,
+              "kind": "rect",
+              "w": 156.79999999999998,
+              "x": -94.22608695652175,
+              "y": -3
+            },
+            {
+              "color": "#ffedba",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -94.22608695652175,
+              "y": -10
+            },
+            {
+              "color": "#ffedba",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": 60.57391304347823,
+              "y": -10
+            },
+            {
+              "color": "#ed6c3e",
+              "h": 7,
+              "kind": "rect",
+              "w": 7,
+              "x": -24.0,
+              "y": -9
+            },
+            {
+              "color": "#ffd17f",
+              "h": 4,
+              "kind": "rect",
+              "w": 3,
+              "x": -23.0,
+              "y": -7
+            },
+            {
+              "color": "#ed6c3e",
+              "h": 11,
+              "kind": "rect",
+              "w": 7,
+              "x": -12.0,
+              "y": -13
+            },
+            {
+              "color": "#ffd17f",
+              "h": 8,
+              "kind": "rect",
+              "w": 3,
+              "x": -11.0,
+              "y": -11
+            },
+            {
+              "color": "#ed6c3e",
+              "h": 15,
+              "kind": "rect",
+              "w": 7,
+              "x": 0.0,
+              "y": -17
+            },
+            {
+              "color": "#ffd17f",
+              "h": 12,
+              "kind": "rect",
+              "w": 3,
+              "x": 1.0,
+              "y": -15
+            },
+            {
+              "color": "#ed6c3e",
+              "h": 11,
+              "kind": "rect",
+              "w": 7,
+              "x": 12.0,
+              "y": -13
+            },
+            {
+              "color": "#ffd17f",
+              "h": 8,
+              "kind": "rect",
+              "w": 3,
+              "x": 13.0,
+              "y": -11
+            },
+            {
+              "color": "#ed6c3e",
+              "h": 7,
+              "kind": "rect",
+              "w": 7,
+              "x": 24.0,
+              "y": -9
+            },
+            {
+              "color": "#ffd17f",
+              "h": 4,
+              "kind": "rect",
+              "w": 3,
+              "x": 25.0,
+              "y": -7
+            }
+          ],
+          "box": [
+            76,
+            181,
+            501,
+            364
+          ],
+          "file": "field-boss-packed/pyro-hypostasis-field-boar-sprites-v1.json",
+          "flip": false,
+          "h": 72,
+          "hover": 3,
+          "id": "boss-20040601",
+          "name": "無相の炎",
+          "species": "field-scene-pyro-hypostasis-field-boar",
+          "x": 808.8260869565217,
+          "y": 480
+        }
+      ],
+      "tick": 116
+    },
+    "boar-warning": {
+      "camera": 341,
+      "label": "炎猪の駆け抜け・走路の予告",
+      "move": "FHP01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.57,
+          "behind": [
+            {
+              "color": "#553943",
+              "h": 3,
+              "kind": "rect",
+              "w": 156.79999999999995,
+              "x": -130.39999999999998,
+              "y": -4
+            },
+            {
+              "color": "#ee9557",
+              "h": 2,
+              "kind": "rect",
+              "w": 156.79999999999995,
+              "x": -130.39999999999998,
+              "y": -3
+            },
+            {
+              "color": "#ee9557",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -130.39999999999998,
+              "y": -10
+            },
+            {
+              "color": "#ee9557",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": 24.399999999999977,
+              "y": -10
+            }
+          ],
+          "box": [
+            76,
+            181,
+            501,
+            364
+          ],
+          "file": "field-boss-packed/pyro-hypostasis-field-boar-sprites-v1.json",
+          "flip": false,
+          "h": 72,
+          "hover": 3,
+          "id": "boss-20040601",
+          "name": "無相の炎",
+          "species": "field-scene-pyro-hypostasis-field-boar",
+          "x": 845,
+          "y": 480
+        }
+      ],
+      "tick": 54
+    },
+    "core-recovery": {
+      "camera": 274,
+      "label": "炎がほどける・反撃時間",
+      "move": "FHP03",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            781,
+            826,
+            330,
+            240
+          ],
+          "file": "field-boss-packed/pyro-hypostasis-field-recover-sprites-v1.json",
+          "flip": false,
+          "h": 68,
+          "hover": 13.0,
+          "id": "boss-20040601",
+          "name": "無相の炎",
+          "species": "field-scene-pyro-hypostasis-field-recover",
+          "x": 818.0,
+          "y": 480
+        }
+      ],
+      "tick": 144
+    },
+    "fist-airborne": {
+      "camera": 274,
+      "label": "炎拳の滞空と着地点",
+      "move": "FHP03",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#553943",
+              "h": 3,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -27.5,
+              "y": 118.0
+            },
+            {
+              "color": "#ee9557",
+              "h": 2,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -27.5,
+              "y": 119.0
+            },
+            {
+              "color": "#ee9557",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -27.5,
+              "y": 112.0
+            },
+            {
+              "color": "#ee9557",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": 102.5,
+              "y": 112.0
+            }
+          ],
+          "box": [
+            163,
+            723,
+            312,
+            395
+          ],
+          "file": "field-boss-packed/pyro-hypostasis-field-fist-sprites-v1.json",
+          "flip": false,
+          "h": 102,
+          "hover": 125.0,
+          "id": "boss-20040601",
+          "name": "無相の炎",
+          "species": "field-scene-pyro-hypostasis-field-fist",
+          "x": 779.5,
+          "y": 480
+        }
+      ],
+      "tick": 96
+    },
+    "fist-landing": {
+      "camera": 274,
+      "label": "炎拳が着地・飛沫の範囲",
+      "move": "FHP03",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#553943",
+              "h": 3,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -66.0,
+              "y": 6.0
+            },
+            {
+              "color": "#ffedba",
+              "h": 2,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -66.0,
+              "y": 7.0
+            },
+            {
+              "color": "#ffedba",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -66.0,
+              "y": 0.0
+            },
+            {
+              "color": "#ffedba",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": 64.0,
+              "y": 0.0
+            },
+            {
+              "color": "#ed6c3e",
+              "h": 7,
+              "kind": "rect",
+              "w": 7,
+              "x": -24.0,
+              "y": 1.0
+            },
+            {
+              "color": "#ffd17f",
+              "h": 4,
+              "kind": "rect",
+              "w": 3,
+              "x": -23.0,
+              "y": 3.0
+            },
+            {
+              "color": "#ed6c3e",
+              "h": 11,
+              "kind": "rect",
+              "w": 7,
+              "x": -12.0,
+              "y": -3.0
+            },
+            {
+              "color": "#ffd17f",
+              "h": 8,
+              "kind": "rect",
+              "w": 3,
+              "x": -11.0,
+              "y": -1.0
+            },
+            {
+              "color": "#ed6c3e",
+              "h": 15,
+              "kind": "rect",
+              "w": 7,
+              "x": 0.0,
+              "y": -7.0
+            },
+            {
+              "color": "#ffd17f",
+              "h": 12,
+              "kind": "rect",
+              "w": 3,
+              "x": 1.0,
+              "y": -5.0
+            },
+            {
+              "color": "#ed6c3e",
+              "h": 11,
+              "kind": "rect",
+              "w": 7,
+              "x": 12.0,
+              "y": -3.0
+            },
+            {
+              "color": "#ffd17f",
+              "h": 8,
+              "kind": "rect",
+              "w": 3,
+              "x": 13.0,
+              "y": -1.0
+            },
+            {
+              "color": "#ed6c3e",
+              "h": 7,
+              "kind": "rect",
+              "w": 7,
+              "x": 24.0,
+              "y": 1.0
+            },
+            {
+              "color": "#ffd17f",
+              "h": 4,
+              "kind": "rect",
+              "w": 3,
+              "x": 25.0,
+              "y": 3.0
+            }
+          ],
+          "box": [
+            163,
+            723,
+            312,
+            395
+          ],
+          "file": "field-boss-packed/pyro-hypostasis-field-fist-sprites-v1.json",
+          "flip": false,
+          "h": 102,
+          "hover": 13.0,
+          "id": "boss-20040601",
+          "name": "無相の炎",
+          "species": "field-scene-pyro-hypostasis-field-fist",
+          "x": 818.0,
+          "y": 480
+        }
+      ],
+      "tick": 116
+    },
+    "snake-third-shot": {
+      "camera": 418,
+      "label": "炎蛇の三射・3発目",
+      "move": "FHP02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.59,
+          "behind": [
+            {
+              "color": "#d7694a",
+              "h": 5,
+              "kind": "rect",
+              "w": 12,
+              "x": -69.44000000000005,
+              "y": -51.60000000000002
+            },
+            {
+              "color": "#ffac61",
+              "h": 16,
+              "kind": "rect",
+              "w": 18,
+              "x": -86.44000000000005,
+              "y": -56.60000000000002
+            },
+            {
+              "color": "#ffe5a7",
+              "h": 10,
+              "kind": "rect",
+              "w": 10,
+              "x": -82.44000000000005,
+              "y": -53.60000000000002
+            }
+          ],
+          "box": [
+            763,
+            103,
+            319,
+            463
+          ],
+          "file": "field-boss-packed/pyro-hypostasis-field-snake-sprites-v1.json",
+          "flip": false,
+          "h": 99,
+          "hover": 13,
+          "id": "boss-20040601",
+          "name": "無相の炎",
+          "species": "field-scene-pyro-hypostasis-field-snake",
+          "x": 741.0,
+          "y": 480
+        }
+      ],
+      "tick": 174
+    }
+  },
+  "thunder-field-crest": {
+    "dash-airborne": {
+      "camera": 400,
+      "label": "低空の雷走・行き先が固定",
+      "move": "FTM03",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.4,
+          "behind": [
+            {
+              "color": "#da98ee",
+              "h": 3,
+              "kind": "rect",
+              "w": 128.09999999999997,
+              "x": -97.29999999999995,
+              "y": 97.19999999999999
+            },
+            {
+              "color": "#da98ee",
+              "h": 9,
+              "kind": "rect",
+              "w": 2,
+              "x": 28.80000000000001,
+              "y": 88.19999999999999
+            },
+            {
+              "color": "#da98ee",
+              "h": 9,
+              "kind": "rect",
+              "w": 2,
+              "x": -97.29999999999995,
+              "y": 88.19999999999999
+            }
+          ],
+          "box": [
+            75,
+            597,
+            612,
+            302
+          ],
+          "file": "field-boss-packed/thunder-field-dash-sprites-v1.json",
+          "flip": true,
+          "h": 89,
+          "hover": 101.19999999999999,
+          "id": "boss-20070101",
+          "name": "雷音権現",
+          "species": "field-scene-thunder-field-dash",
+          "x": 860,
+          "y": 480
+        }
+      ],
+      "tick": 90
+    },
+    "dash-travel": {
+      "camera": 394,
+      "label": "低空の雷走・突進中",
+      "move": "FTM03",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.4,
+          "behind": [
+            {
+              "color": "#fbdaff",
+              "h": 3,
+              "kind": "rect",
+              "w": 128.09999999999997,
+              "x": -68.38695652173908,
+              "y": 31.19999999999999
+            },
+            {
+              "color": "#fbdaff",
+              "h": 9,
+              "kind": "rect",
+              "w": 2,
+              "x": 57.713043478260886,
+              "y": 22.19999999999999
+            },
+            {
+              "color": "#fbdaff",
+              "h": 9,
+              "kind": "rect",
+              "w": 2,
+              "x": -68.38695652173908,
+              "y": 22.19999999999999
+            },
+            {
+              "color": "#fbdaff",
+              "h": 4,
+              "kind": "rect",
+              "w": 27,
+              "x": 18.0,
+              "y": -14.800000000000011
+            },
+            {
+              "color": "#fbdaff",
+              "h": 4,
+              "kind": "rect",
+              "w": 27,
+              "x": 6.0,
+              "y": -19.80000000000001
+            },
+            {
+              "color": "#fbdaff",
+              "h": 4,
+              "kind": "rect",
+              "w": 27,
+              "x": -6.0,
+              "y": -24.80000000000001
+            },
+            {
+              "color": "#fbdaff",
+              "h": 4,
+              "kind": "rect",
+              "w": 27,
+              "x": -18.0,
+              "y": -29.80000000000001
+            }
+          ],
+          "box": [
+            75,
+            597,
+            612,
+            302
+          ],
+          "file": "field-boss-packed/thunder-field-dash-sprites-v1.json",
+          "flip": true,
+          "h": 89,
+          "hover": 35.19999999999999,
+          "id": "boss-20070101",
+          "name": "雷音権現",
+          "species": "field-scene-thunder-field-dash",
+          "x": 888.9130434782609,
+          "y": 480
+        }
+      ],
+      "tick": 118
+    },
+    "third-feather": {
+      "camera": 526,
+      "label": "三枚の雷羽・3発目",
+      "move": "FTM02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#ab64e3",
+              "h": 6,
+              "kind": "rect",
+              "w": 20,
+              "x": -82.15999999999997,
+              "y": -25.0
+            },
+            {
+              "color": "#f9e1ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 12,
+              "x": -78.15999999999997,
+              "y": -24.0
+            }
+          ],
+          "box": [
+            719,
+            70,
+            778,
+            385
+          ],
+          "file": "field-boss-packed/thunder-field-feathers-sprites-v1.json",
+          "flip": false,
+          "h": 118,
+          "hover": 35.19999999999999,
+          "id": "boss-20070101",
+          "name": "雷音権現",
+          "species": "field-scene-thunder-field-feathers",
+          "x": 860,
+          "y": 480
+        }
+      ],
+      "tick": 138
+    },
+    "wing-down": {
+      "camera": 394,
+      "label": "翼を下ろす・反撃時間",
+      "move": "FTM03",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            824,
+            549,
+            579,
+            429
+          ],
+          "file": "field-boss-packed/thunder-field-recover-sprites-v1.json",
+          "flip": false,
+          "h": 108,
+          "hover": 35.19999999999999,
+          "id": "boss-20070101",
+          "name": "雷音権現",
+          "species": "field-scene-thunder-field-recover",
+          "x": 926.5,
+          "y": 480
+        }
+      ],
+      "tick": 156
+    },
+    "wing-strike": {
+      "camera": 306,
+      "label": "翼の一旋・羽を広げる",
+      "move": "FTM01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#fbdaff",
+              "h": 3,
+              "kind": "rect",
+              "w": 246.40000000000003,
+              "x": -123.19999999999999,
+              "y": 31.19999999999999
+            },
+            {
+              "color": "#fbdaff",
+              "h": 9,
+              "kind": "rect",
+              "w": 2,
+              "x": -123.19999999999999,
+              "y": 22.19999999999999
+            },
+            {
+              "color": "#fbdaff",
+              "h": 9,
+              "kind": "rect",
+              "w": 2,
+              "x": 121.20000000000005,
+              "y": 22.19999999999999
+            },
+            {
+              "color": "#fbdaff",
+              "h": 4,
+              "kind": "rect",
+              "w": 27,
+              "x": -123.19999999999999,
+              "y": -14.800000000000011
+            },
+            {
+              "color": "#fbdaff",
+              "h": 4,
+              "kind": "rect",
+              "w": 27,
+              "x": -111.19999999999999,
+              "y": -19.80000000000001
+            },
+            {
+              "color": "#fbdaff",
+              "h": 4,
+              "kind": "rect",
+              "w": 27,
+              "x": -99.19999999999999,
+              "y": -24.80000000000001
+            },
+            {
+              "color": "#fbdaff",
+              "h": 4,
+              "kind": "rect",
+              "w": 27,
+              "x": -87.19999999999999,
+              "y": -29.80000000000001
+            }
+          ],
+          "box": [
+            719,
+            70,
+            778,
+            385
+          ],
+          "file": "field-boss-packed/thunder-field-feathers-sprites-v1.json",
+          "flip": false,
+          "h": 118,
+          "hover": 35.19999999999999,
+          "id": "boss-20070101",
+          "name": "雷音権現",
+          "species": "field-scene-thunder-field-feathers",
+          "x": 860,
+          "y": 480
+        }
+      ],
+      "tick": 101
+    },
+    "wing-warning": {
+      "camera": 358,
+      "label": "翼の一旋・床の予告",
+      "move": "FTM01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#da98ee",
+              "h": 3,
+              "kind": "rect",
+              "w": 246.40000000000003,
+              "x": -123.19999999999999,
+              "y": 31.19999999999999
+            },
+            {
+              "color": "#da98ee",
+              "h": 9,
+              "kind": "rect",
+              "w": 2,
+              "x": -123.19999999999999,
+              "y": 22.19999999999999
+            },
+            {
+              "color": "#da98ee",
+              "h": 9,
+              "kind": "rect",
+              "w": 2,
+              "x": 121.20000000000005,
+              "y": 22.19999999999999
+            }
+          ],
+          "box": [
+            217,
+            57,
+            316,
+            410
+          ],
+          "file": "field-boss-packed/thunder-field-wing-sprites-v1.json",
+          "flip": false,
+          "h": 92,
+          "hover": 35.19999999999999,
+          "id": "boss-20070101",
+          "name": "雷音権現",
+          "species": "field-scene-thunder-field-wing",
+          "x": 860,
+          "y": 480
+        }
+      ],
+      "tick": 48
+    }
+  },
   "tulpa-field-grotto": {
     "blocked": {
       "camera": 358,

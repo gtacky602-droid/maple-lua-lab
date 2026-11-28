@@ -1,5 +1,5 @@
 return function(C)
- local thunder={}
+ local thunder={packRectArt=true}
  local U=88
  local function place(b,s,lift,height)
   b.y=s.floorY-lift

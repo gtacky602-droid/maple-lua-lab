@@ -71,11 +71,11 @@ def teahouse(trip):
     trip.cross(TOWN)
 
 
-def save(trip, name):
-    (WORK/f'{name}.json').write_text(json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', encoding='utf8')
+def save(trip, name, work=WORK):
+    (work/f'{name}.json').write_text(json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', encoding='utf8')
 
 
-def field_fight(trip, boss_id, expected):
+def field_fight(trip, boss_id, expected, observe=None):
     state, actor = trip.state, trip.actor
     slot = state.fieldSlots[boss_id]
     boss = slot.enemy
@@ -98,6 +98,8 @@ def field_fight(trip, boss_id, expected):
         dx = boss.x-actor.x
         if cast:
             move, tick = cast.move, cast.tick
+            if observe:
+                observe(trip, boss, cast)
             if tick == move.lock:
                 frame = trip.frame().fieldBoss
                 assert frame.move == move.id and frame.label == move.title
@@ -157,8 +159,8 @@ def field_fight(trip, boss_id, expected):
                 mora=state.mora-initial_mora)
 
 
-def run(source):
-    WORK.mkdir(parents=True, exist_ok=True)
+def run(source, observe=None, work=WORK):
+    work.mkdir(parents=True, exist_ok=True)
     trip = Journey(source, engine=runtime())
     assert trip.state.story.node == PORT and trip.state.progression.level == 47
     assert not trip.state.inventory.sampleKit
@@ -176,10 +178,12 @@ def run(source):
         trip.travel(hub)
         trip.act('story_accept:'+quest)
         assert trip.state.story.quests[quest].status == 'active'
-        save(trip, name+'-ready')
+        entry_level = trip.state.progression.level
+        entry = trip.snapshot()
+        save(trip, name+'-ready', work)
         route = [entry['id'] for entry in trip.travel(arena)]
         expected = ('FTM01', 'FTM02', 'FTM03') if name == 'thunder' else ('FHP01', 'FHP02', 'FHP03')
-        fight = field_fight(trip, boss, expected)
+        fight = field_fight(trip, boss, expected, observe)
         assert fight['dodged'][expected[1]]['bolts'] == 3
         assert trip.state.story.quests[quest].count == 1
         trip.travel(hub)
@@ -189,11 +193,15 @@ def run(source):
         trip.restore()
         assert trip.state.story.quests[quest].status == 'complete'
         assert trip.state.story.quests[quest].cycles == 1 and trip.state.endgame.bosses[boss].clears == 1
-        assert trip.snapshot()['fieldBosses'][boss] == recorded
-        trials[name] = dict(fight, level=trip.state.progression.level, gateLevel=level, route=route,
+        restored = trip.snapshot()
+        assert restored['fieldBosses'][boss] == recorded
+        assert restored.get('weapons') == entry.get('weapons')
+        assert ([i for i in restored['inventory']['items'] if i['owner']] ==
+                [i for i in entry['inventory']['items'] if i['owner']])
+        trials[name] = dict(fight, entryLevel=entry_level, level=trip.state.progression.level, gateLevel=level, route=route,
                             report=trip.reports[-1], restoredCooldown=recorded['waitTicks'])
         print(name, trials[name]['level'], fight['seconds'], fight['hpAfter'], flush=True)
-    save(trip,'pyro-complete')
+    save(trip,'pyro-complete', work)
     return dict(sourceSha256=trip.source, locks=trip.locks, progression=quests_done, trials=trials,
                 returns=trip.state.returns)
 

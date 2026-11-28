@@ -6,9 +6,10 @@ import {waypointDriver} from './tools/browser_waypoint_test.mjs';
 
 const read=async file=>JSON.parse(await fs.readFile(file,'utf8'));
 const base=process.env.LAB_URL||'http://127.0.0.1:8769/';
-const early=process.argv.includes('--early');
-const oceanidMaguu=process.argv.includes('--oceanid-maguu');
-const output=early?'work/early-field-scenes':oceanidMaguu?'work/oceanid-maguu-scenes':'work/fontaine-field-scenes';
+const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-maguu-scenes',
+ '--thunder-pyro':'thunder-pyro-scenes'};
+const routeOutput=routeOutputs[process.argv[2]];
+const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
 const openings=await read('content/field-boss-openings.json');
 const graph=await read('content/story-graph.json');
@@ -20,9 +21,9 @@ const fontaineEntrances={
  'icewind-coppelius-field':['icewind','icewind-promenade'],
  'legatus-field-hall':['legatus','nostoi-castle-approach']
 };
-const cases=early||oceanidMaguu
- ?Object.entries(await read(output+'/route.json')).map(([id,{route,report}])=>({
-   id,route,source:output+'/'+report.quest.replace('-commission','')+'-ready.json'
+const cases=routeOutput
+ ?Object.entries(await read(output+'/route.json')).map(([id,{route,report,saveKey}])=>({
+   id,route,source:output+'/'+(saveKey??report.quest.replace('-commission',''))+'-ready.json'
  }))
  :Object.entries(fontaineEntrances).map(([id,[seed,entrance]])=>({
    id,route:['fontaine-hub',entrance,id],source:'work/earned-fontaine-'+seed+'/'+seed+'-ready.json'
@@ -34,7 +35,9 @@ const report={};
 const questHints={
  'pyro-field-grotto':['pyro-commission','港の護送剣'],
  'oceanid-field-reservoir':['oceanid-commission','攻撃が通るのは水の幻形'],
- 'maguu-field-dojo':['maguu-commission','納刀中に反撃']
+ 'maguu-field-dojo':['maguu-commission','納刀中に反撃'],
+ 'thunder-field-crest':['thunder-commission','床の予告が出た方向へ進む'],
+ 'pyro-hypostasis-field-terrace':['pyro-hypostasis-commission','炎蛇は同じ方向へ3射']
 };
 
 try{
