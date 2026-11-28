@@ -14,6 +14,7 @@ PROJECTILES = {
     'ruin-serpent-field-pit': ('drill-shell', '掘削弾'),
     'wenut-field-cavern': ('wind-orb', '風弾'),
 }
+SHELL_ARENAS = {'anemo-field-basin': 'anemo', 'electro-field-shelf': 'electro'}
 
 
 def draw_layer(trip, mode, profile):
@@ -51,6 +52,12 @@ class FieldBattleScenes:
             return []
         subjects = self.openings[node]['parts']
         geo = node == 'geo-field-court'
+        shell_asset = SHELL_ARENAS.get(node)
+        if shell_asset:
+            core_subject = subjects[-1]
+            subjects = [dict(id=f"{core_subject['id']}-shell-{i}", name=f'外殻 {i}')
+                        for i in range(1, len(indices))]
+            subjects.append(core_subject)
         if summon:
             subjects = [*subjects, dict(id='boss-' + str(summon.id), name='半人前')]
         if node == 'maguu-field-dojo' and draws[indices[0]]['source'] == 'maguu-mask-source-v1.png':
@@ -83,6 +90,9 @@ class FieldBattleScenes:
                 subject = next(part for part in subjects if part['name'] == '元素の核')
             else:
                 subject = subjects[j]
+                if shell_asset:
+                    layer = 'core' if j == len(indices) - 1 else 'shell'
+                    assert filename == f'{shell_asset}-{layer}-sprites.json', (node, filename)
             if node == 'oceanid-field-reservoir' and j == 1:
                 name = {'boar': '水猪', 'crane': '水鶴', 'frog': '水蛙'}[filename.split('-')[1]]
                 subject = dict(subject, name='水の幻形・' + name)

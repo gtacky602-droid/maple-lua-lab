@@ -322,6 +322,16 @@ M地図は24場面×3設定が同画質のLuaフレームと画素単位で一�
 
 再生成はドレイクを報告済みの `work/sumeru-cavern-scenes/aeonblight-complete.json` から `python -X utf8 tools/build_sumeru_desert_scenes.py` を実行する。ラボを起動し、`node test_fontaine_field_scenes.mjs --sumeru-desert` で地図の比較を再検査できる。
 
+モンドの風鳴りの広場と雷紋の岩棚に計17場面を追加した。無相の風では挟み掌の予告と閉じる瞬間、落圧の降下と着地、二つの小旋風、核だけが残る反撃時間を選べる。無相の雷ではグー・チョキ・パーの各姿勢、直進ドリルの走路と移動、雷波2発、足元の核に反撃できる時間を選べる。
+
+獲得済みのLv16・18のセーブからモンド城、モンド街道、それぞれの会場へ歩き、攻撃力4の装備で3技と反撃を確認した。両戦の討伐報告と再出現待ちを保存から復元した。 [Luaの進行と戦闘](../evidence/mondstadt-hypostasis-scenes-lua.json)
+
+ChromeのM地図では17場面×3設定が同画質のLua戦闘フレームと画素単位で一致した。16色版は画角内の矩形数が70.6〜74.2%減り、元PNGとの輪郭の重なりは95.1〜97.8%だった。 [M地図の照合](../evidence/mondstadt-hypostasis-scenes-browser.json)
+
+通常戦闘の既存の一括送信では、同じ外殻の矩形データを1フレーム内で共有し、部位ごとの座標と大きさを別に指定する。Chromeで予告2場面、落圧後の核、ドリル突進を32色・16色で照合し、8組で画素が一致した。gzip応答は23.6〜69.0%減少。無相の雷の32色の予告では、ボス由来の描画命令が7,792件から11件に減った。討伐報告と再出現待ちもChromeから読み戻した。 [実戦と通信量](../evidence/mondstadt-hypostasis-live-browser.json)
+
+再生成はモンド編の獲得済みセーブ `work/mondstadt-fresh-route/lv16-save.json` と `lv18-save.json` から `python -X utf8 tools/build_mondstadt_hypostasis_scenes.py` を実行する。ラボ起動後、`node test_fontaine_field_scenes.mjs --mondstadt-hypostasis` でM地図の描画を検査できる。
+
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
 ラボで「冒険の背景」の復号段階を選び、現在地のM地図から「この地点の背景を比較」を開くと、右側に選択中の段階が出る。左側の元PNGと比べながら、別の段階に切り替えられる。鯨の腹中と博士の裂け目の比較では、画質を保ったまま外側の会場に切り替えられる。

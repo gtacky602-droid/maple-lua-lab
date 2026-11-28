@@ -18,11 +18,11 @@ ENCOUNTERS = (
 )
 
 
-def save_for_browser(trip, filename):
-    (WORK/filename).write_text(json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', encoding='utf8')
+def save_for_browser(trip, filename, work=WORK):
+    (work/filename).write_text(json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', encoding='utf8')
 
 
-def clear_encounter(engine, encounter):
+def clear_encounter(engine, encounter, *, observe=None, work=None):
     name, id, arena, hub, path = encounter
     quest = name+'-commission'
     trip = Journey(path, engine=engine)
@@ -33,9 +33,11 @@ def clear_encounter(engine, encounter):
         trip.act('artifact_equip:2')
         trip.act('artifact_equip:10')
         assert trip.actor.atk > 4 and trip.actor.maxhp > 140
-        save_for_browser(trip, 'earned-jadeplume-ready.json')
+        save_for_browser(trip, 'earned-jadeplume-ready.json', work or WORK)
     trip.act('story_accept:'+quest)
     assert trip.state.story.quests[quest].status == 'active'
+    if work is not None:
+        save_for_browser(trip, name+'-ready.json', work)
     path = [stop['id'] for stop in trip.travel(arena)]
     slot = trip.state.fieldSlots[id]
     boss = slot.enemy
@@ -59,9 +61,12 @@ def clear_encounter(engine, encounter):
         dx = boss.x-actor.x
         if cast:
             seen.add(cast.move.id)
+            if observe:
+                observe(trip, cast.move.id, cast.tick)
             if cast.tick >= cast.move.recover and cast.move.id not in recovery:
                 frame = trip.frame().fieldBoss
-                assert frame.recovering and '反撃の隙' in frame.label
+                hint = '核が静止' if name == 'anemo' else '反撃の隙'
+                assert frame.recovering and hint in frame.label
                 recovery.add(cast.move.id)
         down = down or (name == 'cryo' and boss.down > 0)
         if name == 'cryo' and cast and cast.move.id == 'FC01' and not dodged_slam:
@@ -112,10 +117,13 @@ def clear_encounter(engine, encounter):
         result['nucleusBrokenByGroundAttacks'] = down
     trip.travel(hub)
     trip.report(quest)
+    cooldown = trip.snapshot()['fieldBosses'][id]
+    assert cooldown['hp'] == 0 and cooldown['waitTicks'] > 0
     trip.restore()
+    assert trip.snapshot()['fieldBosses'][id] == cooldown
     assert trip.state.endgame.bosses[id].clears == 1
     assert trip.state.story.quests[quest].status == 'complete'
-    return dict(result, commission=trip.reports[0], restored=True)
+    return dict(result, commission=trip.reports[0], restored=True, restoredCooldown=cooldown['waitTicks'])
 
 
 if __name__ == '__main__':

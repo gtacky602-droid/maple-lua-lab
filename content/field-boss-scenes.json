@@ -416,6 +416,1251 @@
       "tick": 48
     }
   },
+  "anemo-field-basin": {
+    "both-vortices": {
+      "camera": 316,
+      "label": "二つの小旋風・2本が通過",
+      "move": "FA03",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 59.624078127964935,
+          "id": "boss-20040201-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-anemo-shell",
+          "x": 764.2278951615033,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 77.13137731155518,
+          "id": "boss-20040201-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-anemo-shell",
+          "x": 752.7805560213279,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 89.50729918359025,
+          "id": "boss-20040201-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-anemo-shell",
+          "x": 788.5526608598245,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 84.37592187203506,
+          "id": "boss-20040201-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-anemo-shell",
+          "x": 835.7721048384966,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 66.86862268844487,
+          "id": "boss-20040201-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-anemo-shell",
+          "x": 847.2194439786721,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 54.49270081640975,
+          "id": "boss-20040201-shell-6",
+          "marks": [
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 16.632,
+              "x": -164.61802698417375,
+              "y": 36.89270081640973
+            },
+            {
+              "color": "#a5fff0",
+              "h": 3,
+              "kind": "rect",
+              "w": 10.632000000000001,
+              "x": -161.61802698417375,
+              "y": 37.89270081640973
+            },
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 24.156,
+              "x": -180.22278724786588,
+              "y": 19.292700816409763
+            },
+            {
+              "color": "#a5fff0",
+              "h": 3,
+              "kind": "rect",
+              "w": 18.156,
+              "x": -177.22278724786588,
+              "y": 20.292700816409763
+            },
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 31.680000000000003,
+              "x": -185.13250857177349,
+              "y": 1.6927008164097401
+            },
+            {
+              "color": "#a5fff0",
+              "h": 3,
+              "kind": "rect",
+              "w": 25.680000000000003,
+              "x": -182.13250857177349,
+              "y": 2.69270081640974
+            },
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 39.204,
+              "x": -185.32382911355336,
+              "y": -15.907299183590226
+            },
+            {
+              "color": "#a5fff0",
+              "h": 3,
+              "kind": "rect",
+              "w": 33.204,
+              "x": -182.32382911355336,
+              "y": -14.907299183590226
+            },
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 16.632,
+              "x": -76.83177806777746,
+              "y": 36.89270081640973
+            },
+            {
+              "color": "#a5fff0",
+              "h": 3,
+              "kind": "rect",
+              "w": 10.632000000000001,
+              "x": -73.83177806777746,
+              "y": 37.89270081640973
+            },
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 24.156,
+              "x": -92.50915382875957,
+              "y": 19.292700816409763
+            },
+            {
+              "color": "#a5fff0",
+              "h": 3,
+              "kind": "rect",
+              "w": 18.156,
+              "x": -89.50915382875957,
+              "y": 20.292700816409763
+            },
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 31.680000000000003,
+              "x": -97.09419408725967,
+              "y": 1.6927008164097401
+            },
+            {
+              "color": "#a5fff0",
+              "h": 3,
+              "kind": "rect",
+              "w": 25.680000000000003,
+              "x": -94.09419408725967,
+              "y": 2.69270081640974
+            },
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 39.204,
+              "x": -97.31602468056087,
+              "y": -15.907299183590226
+            },
+            {
+              "color": "#a5fff0",
+              "h": 3,
+              "kind": "rect",
+              "w": 33.204,
+              "x": -94.31602468056087,
+              "y": -14.907299183590226
+            }
+          ],
+          "name": "外殻 6",
+          "species": "field-scene-anemo-shell",
+          "x": 811.4473391401754,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            206,
+            296,
+            710,
+            878
+          ],
+          "file": "anemo-core-sprites.json",
+          "flip": false,
+          "h": 44,
+          "hover": 18,
+          "id": "boss-20040201",
+          "name": "元素の核",
+          "species": "field-scene-anemo-core",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 104
+    },
+    "clap-shut": {
+      "camera": 316,
+      "label": "挟み掌・左右の外殻が閉じる",
+      "move": "FA01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#603b36",
+              "h": 4,
+              "kind": "rect",
+              "w": 105.6,
+              "x": -38.80000000000001,
+              "y": 11.5
+            },
+            {
+              "color": "#ffd1a0",
+              "h": 2,
+              "kind": "rect",
+              "w": 101.6,
+              "x": -36.80000000000001,
+              "y": 12.5
+            },
+            {
+              "color": "#ffd1a0",
+              "h": 10,
+              "kind": "rect",
+              "w": 3,
+              "x": -38.80000000000001,
+              "y": 3.5
+            },
+            {
+              "color": "#ffd1a0",
+              "h": 10,
+              "kind": "rect",
+              "w": 3,
+              "x": 63.80000000000001,
+              "y": 3.5
+            }
+          ],
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 16.5,
+          "id": "boss-20040201-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-anemo-shell",
+          "x": 702.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 42.5,
+          "id": "boss-20040201-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-anemo-shell",
+          "x": 702.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 68.5,
+          "id": "boss-20040201-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-anemo-shell",
+          "x": 711.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 16.5,
+          "id": "boss-20040201-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-anemo-shell",
+          "x": 730.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 42.5,
+          "id": "boss-20040201-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-anemo-shell",
+          "x": 730.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 68.5,
+          "id": "boss-20040201-shell-6",
+          "marks": [
+            {
+              "color": "#d5ffee",
+              "h": 2,
+              "kind": "rect",
+              "w": 40.833333333333336,
+              "x": -25.416666666666686,
+              "y": 60.5
+            }
+          ],
+          "name": "外殻 6",
+          "species": "field-scene-anemo-shell",
+          "x": 721.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            206,
+            296,
+            710,
+            878
+          ],
+          "file": "anemo-core-sprites.json",
+          "flip": false,
+          "h": 44,
+          "hover": 18,
+          "id": "boss-20040201",
+          "name": "元素の核",
+          "species": "field-scene-anemo-core",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 85
+    },
+    "clap-warning": {
+      "camera": 316,
+      "label": "挟み掌・地面の予告",
+      "move": "FA01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#603b36",
+              "h": 4,
+              "kind": "rect",
+              "w": 105.6,
+              "x": 24.19999999999999,
+              "y": 11.5
+            },
+            {
+              "color": "#ff875f",
+              "h": 2,
+              "kind": "rect",
+              "w": 101.6,
+              "x": 26.19999999999999,
+              "y": 12.5
+            },
+            {
+              "color": "#ff875f",
+              "h": 10,
+              "kind": "rect",
+              "w": 3,
+              "x": 24.19999999999999,
+              "y": 3.5
+            },
+            {
+              "color": "#ff875f",
+              "h": 10,
+              "kind": "rect",
+              "w": 3,
+              "x": 126.80000000000001,
+              "y": 3.5
+            }
+          ],
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 16.5,
+          "id": "boss-20040201-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-anemo-shell",
+          "x": 639.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 42.5,
+          "id": "boss-20040201-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-anemo-shell",
+          "x": 639.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 68.5,
+          "id": "boss-20040201-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-anemo-shell",
+          "x": 648.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 16.5,
+          "id": "boss-20040201-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-anemo-shell",
+          "x": 793.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 42.5,
+          "id": "boss-20040201-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-anemo-shell",
+          "x": 793.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 68.5,
+          "id": "boss-20040201-shell-6",
+          "name": "外殻 6",
+          "species": "field-scene-anemo-shell",
+          "x": 784.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            206,
+            296,
+            710,
+            878
+          ],
+          "file": "anemo-core-sprites.json",
+          "flip": false,
+          "h": 44,
+          "hover": 18,
+          "id": "boss-20040201",
+          "name": "元素の核",
+          "species": "field-scene-anemo-core",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 42
+    },
+    "drop-descent": {
+      "camera": 316,
+      "label": "落圧・外殻が降りる",
+      "move": "FA02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#603b36",
+              "h": 4,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -115.49300250097906,
+              "y": 36.34867489564084
+            },
+            {
+              "color": "#ff875f",
+              "h": 2,
+              "kind": "rect",
+              "w": 128.0,
+              "x": -113.49300250097906,
+              "y": 37.34867489564084
+            },
+            {
+              "color": "#ff875f",
+              "h": 10,
+              "kind": "rect",
+              "w": 3,
+              "x": -115.49300250097906,
+              "y": 28.34867489564084
+            },
+            {
+              "color": "#ff875f",
+              "h": 10,
+              "kind": "rect",
+              "w": 3,
+              "x": 13.50699749902094,
+              "y": 28.34867489564084
+            }
+          ],
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 41.34867489564084,
+          "id": "boss-20040201-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-anemo-shell",
+          "x": 765.9930025009791,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 33.6312106341087,
+          "id": "boss-20040201-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-anemo-shell",
+          "x": 740.52571863516,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 33.7825357384678,
+          "id": "boss-20040201-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-anemo-shell",
+          "x": 691.0327161341811,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 41.65132510435916,
+          "id": "boss-20040201-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-anemo-shell",
+          "x": 667.0069974990209,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 49.3687893658913,
+          "id": "boss-20040201-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-anemo-shell",
+          "x": 692.47428136484,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 49.2174642615322,
+          "id": "boss-20040201-shell-6",
+          "name": "外殻 6",
+          "species": "field-scene-anemo-shell",
+          "x": 741.9672838658189,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            206,
+            296,
+            710,
+            878
+          ],
+          "file": "anemo-core-sprites.json",
+          "flip": false,
+          "h": 44,
+          "hover": 18,
+          "id": "boss-20040201",
+          "name": "元素の核",
+          "species": "field-scene-anemo-core",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 84
+    },
+    "drop-impact": {
+      "camera": 316,
+      "label": "落圧・着地の衝撃",
+      "move": "FA02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#603b36",
+              "h": 4,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -86.76538549120534,
+              "y": -1.8783335679644324
+            },
+            {
+              "color": "#ffd1a0",
+              "h": 2,
+              "kind": "rect",
+              "w": 128.0,
+              "x": -84.76538549120534,
+              "y": -0.8783335679644324
+            },
+            {
+              "color": "#ffd1a0",
+              "h": 10,
+              "kind": "rect",
+              "w": 3,
+              "x": -86.76538549120534,
+              "y": -9.878333567964432
+            },
+            {
+              "color": "#ffd1a0",
+              "h": 10,
+              "kind": "rect",
+              "w": 3,
+              "x": 42.234614508794664,
+              "y": -9.878333567964432
+            }
+          ],
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 3.1216664320355676,
+          "id": "boss-20040201-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-anemo-shell",
+          "x": 737.2653854912053,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 3.2197458491851876,
+          "id": "boss-20040201-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-anemo-shell",
+          "x": 694.2736591191483,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 7.598079417149563,
+          "id": "boss-20040201-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-anemo-shell",
+          "x": 673.508273627943,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 11.878333567964432,
+          "id": "boss-20040201-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-anemo-shell",
+          "x": 695.7346145087947,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 11.780254150814812,
+          "id": "boss-20040201-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-anemo-shell",
+          "x": 738.7263408808517,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 7.401920582850437,
+          "id": "boss-20040201-shell-6",
+          "name": "外殻 6",
+          "species": "field-scene-anemo-shell",
+          "x": 759.491726372057,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            206,
+            296,
+            710,
+            878
+          ],
+          "file": "anemo-core-sprites.json",
+          "flip": false,
+          "h": 44,
+          "hover": 18,
+          "id": "boss-20040201",
+          "name": "元素の核",
+          "species": "field-scene-anemo-core",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 98
+    },
+    "first-vortex": {
+      "camera": 316,
+      "label": "二つの小旋風・1発目",
+      "move": "FA03",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 71.09771382212091,
+          "id": "boss-20040201-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-anemo-shell",
+          "x": 830.7065809072567,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 55.979996652842885,
+          "id": "boss-20040201-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-anemo-shell",
+          "x": 814.0186010610031,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 56.88228283072198,
+          "id": "boss-20040201-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-anemo-shell",
+          "x": 783.3120201537464,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 72.90228617787909,
+          "id": "boss-20040201-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-anemo-shell",
+          "x": 769.2934190927433,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 88.02000334715711,
+          "id": "boss-20040201-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-anemo-shell",
+          "x": 785.9813989389969,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            251,
+            260,
+            736,
+            766
+          ],
+          "file": "placement-packed/anemo-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 87.11771716927802,
+          "id": "boss-20040201-shell-6",
+          "marks": [
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 16.632,
+              "x": -67.51910437891075,
+              "y": 69.517717169278
+            },
+            {
+              "color": "#a5fff0",
+              "h": 3,
+              "kind": "rect",
+              "w": 10.632000000000001,
+              "x": -64.51910437891075,
+              "y": 70.517717169278
+            },
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 24.156,
+              "x": -76.0842551339951,
+              "y": 51.917717169278035
+            },
+            {
+              "color": "#a5fff0",
+              "h": 3,
+              "kind": "rect",
+              "w": 18.156,
+              "x": -73.0842551339951,
+              "y": 52.917717169278035
+            },
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 31.680000000000003,
+              "x": -86.76407237035266,
+              "y": 34.31771716927801
+            },
+            {
+              "color": "#a5fff0",
+              "h": 3,
+              "kind": "rect",
+              "w": 25.680000000000003,
+              "x": -83.76407237035266,
+              "y": 35.31771716927801
+            },
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 39.204,
+              "x": -88.05856239096676,
+              "y": 16.717717169278046
+            },
+            {
+              "color": "#a5fff0",
+              "h": 3,
+              "kind": "rect",
+              "w": 33.204,
+              "x": -85.05856239096676,
+              "y": 17.717717169278046
+            },
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 8.4,
+              "x": -94.81184447476778,
+              "y": 13.617717169278023
+            },
+            {
+              "color": "#80d8c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 2.4000000000000004,
+              "x": -91.81184447476778,
+              "y": 14.617717169278023
+            },
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 12.2,
+              "x": -98.26615750021807,
+              "y": 8.117717169278023
+            },
+            {
+              "color": "#80d8c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 6.199999999999999,
+              "x": -95.26615750021807,
+              "y": 9.117717169278023
+            },
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 16.0,
+              "x": -96.45445521396232,
+              "y": 2.6177171692780234
+            },
+            {
+              "color": "#80d8c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 10.0,
+              "x": -93.45445521396232,
+              "y": 3.6177171692780234
+            },
+            {
+              "color": "#276c62",
+              "h": 6,
+              "kind": "rect",
+              "w": 19.8,
+              "x": -98.49598176735356,
+              "y": -2.8822828307219766
+            },
+            {
+              "color": "#80d8c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 13.8,
+              "x": -95.49598176735356,
+              "y": -1.8822828307219766
+            }
+          ],
+          "name": "外殻 6",
+          "species": "field-scene-anemo-shell",
+          "x": 816.6879798462536,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            206,
+            296,
+            710,
+            878
+          ],
+          "file": "anemo-core-sprites.json",
+          "flip": false,
+          "h": 44,
+          "hover": 18,
+          "id": "boss-20040201",
+          "name": "元素の核",
+          "species": "field-scene-anemo-core",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 76
+    },
+    "wind-core": {
+      "camera": 316,
+      "label": "核が静止・足元から反撃",
+      "move": "FA03",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            206,
+            296,
+            710,
+            878
+          ],
+          "file": "anemo-core-sprites.json",
+          "flip": false,
+          "h": 44,
+          "hover": 18,
+          "id": "boss-20040201",
+          "name": "元素の核",
+          "species": "field-scene-anemo-core",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 168
+    }
+  },
   "baptist-field-sanctuary": {
     "bolt-second": {
       "camera": 324,
@@ -5145,6 +6390,1746 @@
         }
       ],
       "tick": 48
+    }
+  },
+  "electro-field-shelf": {
+    "drill-travel": {
+      "camera": 400,
+      "label": "直進ドリル・突進の途中",
+      "move": "FE02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#573157",
+              "h": 4,
+              "kind": "rect",
+              "w": 235.83999999999992,
+              "x": -190.96347826086946,
+              "y": 27.782200046862386
+            },
+            {
+              "color": "#fff0b5",
+              "h": 2,
+              "kind": "rect",
+              "w": 231.83999999999992,
+              "x": -188.96347826086946,
+              "y": 28.782200046862386
+            },
+            {
+              "color": "#fff0b5",
+              "h": 11,
+              "kind": "rect",
+              "w": 3,
+              "x": -190.96347826086946,
+              "y": 20.782200046862386
+            },
+            {
+              "color": "#fff0b5",
+              "h": 11,
+              "kind": "rect",
+              "w": 3,
+              "x": 41.87652173913045,
+              "y": 20.782200046862386
+            }
+          ],
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 18,
+          "hover": 33.782200046862386,
+          "id": "boss-20040101-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-electro-shell",
+          "x": 1019.8434782608695,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 18,
+          "hover": 20.217799953137614,
+          "id": "boss-20040101-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-electro-shell",
+          "x": 1019.8434782608695,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 40.470171960699986,
+          "id": "boss-20040101-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-electro-shell",
+          "x": 986.8434782608695,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 7.529828039300014,
+          "id": "boss-20040101-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-electro-shell",
+          "x": 986.8434782608695,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 30,
+          "hover": 45.993980507572076,
+          "id": "boss-20040101-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-electro-shell",
+          "x": 953.8434782608695,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 30,
+          "hover": 0,
+          "id": "boss-20040101-shell-6",
+          "name": "外殻 6",
+          "species": "field-scene-electro-shell",
+          "x": 953.8434782608695,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            267,
+            207,
+            727,
+            843
+          ],
+          "file": "electro-core-sprites.json",
+          "flip": false,
+          "h": 46,
+          "hover": 18,
+          "id": "boss-20040101",
+          "name": "元素の核",
+          "species": "field-scene-electro-core",
+          "x": 967.8434782608695,
+          "y": 480
+        }
+      ],
+      "tick": 98
+    },
+    "drill-warning": {
+      "camera": 400,
+      "label": "直進ドリル・走路の予告",
+      "move": "FE02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#573157",
+              "h": 4,
+              "kind": "rect",
+              "w": 235.83999999999992,
+              "x": -73.12,
+              "y": 24.029765909391188
+            },
+            {
+              "color": "#ffab72",
+              "h": 2,
+              "kind": "rect",
+              "w": 231.83999999999992,
+              "x": -71.12,
+              "y": 25.029765909391188
+            },
+            {
+              "color": "#ffab72",
+              "h": 11,
+              "kind": "rect",
+              "w": 3,
+              "x": -73.12,
+              "y": 17.029765909391188
+            },
+            {
+              "color": "#ffab72",
+              "h": 11,
+              "kind": "rect",
+              "w": 3,
+              "x": 159.7199999999999,
+              "y": 17.029765909391188
+            }
+          ],
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 18,
+          "hover": 30.029765909391188,
+          "id": "boss-20040101-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-electro-shell",
+          "x": 902,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 18,
+          "hover": 23.970234090608812,
+          "id": "boss-20040101-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-electro-shell",
+          "x": 902,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 36.74428523808092,
+          "id": "boss-20040101-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-electro-shell",
+          "x": 869,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 11.25571476191908,
+          "id": "boss-20040101-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-electro-shell",
+          "x": 869,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 30,
+          "hover": 44.60553364652645,
+          "id": "boss-20040101-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-electro-shell",
+          "x": 836,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 30,
+          "hover": 0,
+          "id": "boss-20040101-shell-6",
+          "name": "外殻 6",
+          "species": "field-scene-electro-shell",
+          "x": 836,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            267,
+            207,
+            727,
+            843
+          ],
+          "file": "electro-core-sprites.json",
+          "flip": false,
+          "h": 46,
+          "hover": 18,
+          "id": "boss-20040101",
+          "name": "元素の核",
+          "species": "field-scene-electro-core",
+          "x": 850,
+          "y": 480
+        }
+      ],
+      "tick": 42
+    },
+    "first-wave": {
+      "camera": 520,
+      "label": "二つの低い雷波・1発目",
+      "move": "FE03",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 39.260268635168586,
+          "id": "boss-20040101-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-electro-shell",
+          "x": 1102.655286453596,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 19.023397526957922,
+          "id": "boss-20040101-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-electro-shell",
+          "x": 1086.360362388511,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 13.763128891789336,
+          "id": "boss-20040101-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-electro-shell",
+          "x": 1027.3050759349148,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 28.73973136483147,
+          "id": "boss-20040101-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-electro-shell",
+          "x": 984.5447135464037,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 48.97660247304208,
+          "id": "boss-20040101-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-electro-shell",
+          "x": 1000.8396376114887,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 54.236871108210664,
+          "id": "boss-20040101-shell-6",
+          "marks": [
+            {
+              "color": "#b480ce",
+              "h": 3,
+              "kind": "rect",
+              "w": 240.53333333333342,
+              "x": -287.6282573984183,
+              "y": 49.236871108210664
+            },
+            {
+              "color": "#622694",
+              "h": 9,
+              "kind": "rect",
+              "w": 8,
+              "x": -91.21492406508497,
+              "y": 46.31687110821065
+            },
+            {
+              "color": "#f2ceff",
+              "h": 6,
+              "kind": "rect",
+              "w": 4,
+              "x": -89.21492406508497,
+              "y": 47.31687110821065
+            },
+            {
+              "color": "#622694",
+              "h": 9,
+              "kind": "rect",
+              "w": 8,
+              "x": -81.37492406508494,
+              "y": 38.39687110821069
+            },
+            {
+              "color": "#f2ceff",
+              "h": 6,
+              "kind": "rect",
+              "w": 4,
+              "x": -79.37492406508494,
+              "y": 39.39687110821069
+            },
+            {
+              "color": "#622694",
+              "h": 9,
+              "kind": "rect",
+              "w": 8,
+              "x": -91.21492406508497,
+              "y": 30.476871108210673
+            },
+            {
+              "color": "#f2ceff",
+              "h": 6,
+              "kind": "rect",
+              "w": 4,
+              "x": -89.21492406508497,
+              "y": 31.476871108210673
+            },
+            {
+              "color": "#622694",
+              "h": 9,
+              "kind": "rect",
+              "w": 8,
+              "x": -81.37492406508494,
+              "y": 22.556871108210657
+            },
+            {
+              "color": "#f2ceff",
+              "h": 6,
+              "kind": "rect",
+              "w": 4,
+              "x": -79.37492406508494,
+              "y": 23.556871108210657
+            },
+            {
+              "color": "#622694",
+              "h": 9,
+              "kind": "rect",
+              "w": 8,
+              "x": -91.21492406508497,
+              "y": 14.636871108210642
+            },
+            {
+              "color": "#f2ceff",
+              "h": 6,
+              "kind": "rect",
+              "w": 4,
+              "x": -89.21492406508497,
+              "y": 15.636871108210642
+            },
+            {
+              "color": "#e0b2ff",
+              "h": 8,
+              "kind": "rect",
+              "w": 8,
+              "x": -81.29492406508496,
+              "y": 23.236871108210664
+            }
+          ],
+          "name": "外殻 6",
+          "species": "field-scene-electro-shell",
+          "x": 1059.894924065085,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            267,
+            207,
+            727,
+            843
+          ],
+          "file": "electro-core-sprites.json",
+          "flip": false,
+          "h": 46,
+          "hover": 18,
+          "id": "boss-20040101",
+          "name": "元素の核",
+          "species": "field-scene-electro-core",
+          "x": 1043.6,
+          "y": 480
+        }
+      ],
+      "tick": 90
+    },
+    "fist-impact": {
+      "camera": 504,
+      "label": "三形の連撃・グー",
+      "move": "FE01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#573157",
+              "h": 4,
+              "kind": "rect",
+              "w": 119.67999999999995,
+              "x": -40.799999999999955,
+              "y": 2.0
+            },
+            {
+              "color": "#fff0b5",
+              "h": 2,
+              "kind": "rect",
+              "w": 115.67999999999995,
+              "x": -38.799999999999955,
+              "y": 3.0
+            },
+            {
+              "color": "#fff0b5",
+              "h": 11,
+              "kind": "rect",
+              "w": 3,
+              "x": -40.799999999999955,
+              "y": -5.0
+            },
+            {
+              "color": "#fff0b5",
+              "h": 11,
+              "kind": "rect",
+              "w": 3,
+              "x": 75.88,
+              "y": -5.0
+            }
+          ],
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 30,
+          "hover": 8.0,
+          "id": "boss-20040101-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-electro-shell",
+          "x": 750,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 30,
+          "hover": 30.0,
+          "id": "boss-20040101-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-electro-shell",
+          "x": 743,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 30,
+          "hover": 52.0,
+          "id": "boss-20040101-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-electro-shell",
+          "x": 750,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 34,
+          "hover": 20.0,
+          "id": "boss-20040101-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-electro-shell",
+          "x": 781,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 34,
+          "hover": 42.0,
+          "id": "boss-20040101-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-electro-shell",
+          "x": 781,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 27.0,
+          "id": "boss-20040101-shell-6",
+          "name": "外殻 6",
+          "species": "field-scene-electro-shell",
+          "x": 806,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            267,
+            207,
+            727,
+            843
+          ],
+          "file": "electro-core-sprites.json",
+          "flip": false,
+          "h": 46,
+          "hover": 18,
+          "id": "boss-20040101",
+          "name": "元素の核",
+          "species": "field-scene-electro-core",
+          "x": 850,
+          "y": 480
+        }
+      ],
+      "tick": 80
+    },
+    "fist-warning": {
+      "camera": 500,
+      "label": "三形の連撃・グーの予告",
+      "move": "FE01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#573157",
+              "h": 4,
+              "kind": "rect",
+              "w": 119.67999999999995,
+              "x": -73.43888888888887,
+              "y": 2.0
+            },
+            {
+              "color": "#ffab72",
+              "h": 2,
+              "kind": "rect",
+              "w": 115.67999999999995,
+              "x": -71.43888888888887,
+              "y": 3.0
+            },
+            {
+              "color": "#ffab72",
+              "h": 11,
+              "kind": "rect",
+              "w": 3,
+              "x": -73.43888888888887,
+              "y": -5.0
+            },
+            {
+              "color": "#ffab72",
+              "h": 11,
+              "kind": "rect",
+              "w": 3,
+              "x": 43.24111111111108,
+              "y": -5.0
+            }
+          ],
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 30,
+          "hover": 8.0,
+          "id": "boss-20040101-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-electro-shell",
+          "x": 782.6388888888889,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 30,
+          "hover": 30.0,
+          "id": "boss-20040101-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-electro-shell",
+          "x": 775.6388888888889,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 30,
+          "hover": 52.0,
+          "id": "boss-20040101-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-electro-shell",
+          "x": 782.6388888888889,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 34,
+          "hover": 20.0,
+          "id": "boss-20040101-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-electro-shell",
+          "x": 813.6388888888889,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 34,
+          "hover": 42.0,
+          "id": "boss-20040101-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-electro-shell",
+          "x": 813.6388888888889,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 27.0,
+          "id": "boss-20040101-shell-6",
+          "name": "外殻 6",
+          "species": "field-scene-electro-shell",
+          "x": 838.6388888888889,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            267,
+            207,
+            727,
+            843
+          ],
+          "file": "electro-core-sprites.json",
+          "flip": false,
+          "h": 46,
+          "hover": 18,
+          "id": "boss-20040101",
+          "name": "元素の核",
+          "species": "field-scene-electro-core",
+          "x": 850,
+          "y": 480
+        }
+      ],
+      "tick": 53
+    },
+    "lightning-core": {
+      "camera": 520,
+      "label": "足元の核に反撃・1秒",
+      "move": "FE03",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            267,
+            207,
+            727,
+            843
+          ],
+          "file": "electro-core-sprites.json",
+          "flip": false,
+          "h": 46,
+          "hover": 18,
+          "id": "boss-20040101",
+          "name": "元素の核",
+          "species": "field-scene-electro-core",
+          "x": 1043.6,
+          "y": 480
+        }
+      ],
+      "tick": 210
+    },
+    "palm-impact": {
+      "camera": 504,
+      "label": "三形の連撃・パー",
+      "move": "FE01",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#573157",
+              "h": 4,
+              "kind": "rect",
+              "w": 123.19999999999993,
+              "x": -19.599999999999966,
+              "y": 15.5
+            },
+            {
+              "color": "#fff0b5",
+              "h": 2,
+              "kind": "rect",
+              "w": 119.19999999999993,
+              "x": -17.599999999999966,
+              "y": 16.5
+            },
+            {
+              "color": "#fff0b5",
+              "h": 11,
+              "kind": "rect",
+              "w": 3,
+              "x": -19.599999999999966,
+              "y": 8.5
+            },
+            {
+              "color": "#fff0b5",
+              "h": 11,
+              "kind": "rect",
+              "w": 3,
+              "x": 100.59999999999997,
+              "y": 8.5
+            }
+          ],
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 25,
+          "hover": 21.5,
+          "id": "boss-20040101-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-electro-shell",
+          "x": 689.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 25,
+          "hover": 28.5,
+          "id": "boss-20040101-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-electro-shell",
+          "x": 710.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 25,
+          "hover": 35.5,
+          "id": "boss-20040101-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-electro-shell",
+          "x": 731.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 25,
+          "hover": 28.5,
+          "id": "boss-20040101-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-electro-shell",
+          "x": 752.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 25,
+          "hover": 21.5,
+          "id": "boss-20040101-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-electro-shell",
+          "x": 773.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 32,
+          "hover": 8.0,
+          "id": "boss-20040101-shell-6",
+          "name": "外殻 6",
+          "species": "field-scene-electro-shell",
+          "x": 714.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 32,
+          "hover": 8.0,
+          "id": "boss-20040101-shell-7",
+          "marks": [
+            {
+              "color": "#edc5ff",
+              "h": 5,
+              "kind": "rect",
+              "w": 5,
+              "x": -56.93333333333331,
+              "y": -6.666666666666686
+            },
+            {
+              "color": "#edc5ff",
+              "h": 5,
+              "kind": "rect",
+              "w": 5,
+              "x": -38.26666666666662,
+              "y": -11.666666666666686
+            },
+            {
+              "color": "#edc5ff",
+              "h": 5,
+              "kind": "rect",
+              "w": 5,
+              "x": -19.599999999999966,
+              "y": -1.6666666666666856
+            },
+            {
+              "color": "#edc5ff",
+              "h": 5,
+              "kind": "rect",
+              "w": 5,
+              "x": -0.9333333333333087,
+              "y": -6.666666666666686
+            },
+            {
+              "color": "#edc5ff",
+              "h": 5,
+              "kind": "rect",
+              "w": 5,
+              "x": 17.73333333333335,
+              "y": -11.666666666666686
+            }
+          ],
+          "name": "外殻 7",
+          "species": "field-scene-electro-shell",
+          "x": 743.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            267,
+            207,
+            727,
+            843
+          ],
+          "file": "electro-core-sprites.json",
+          "flip": false,
+          "h": 46,
+          "hover": 18,
+          "id": "boss-20040101",
+          "name": "元素の核",
+          "species": "field-scene-electro-core",
+          "x": 850,
+          "y": 480
+        }
+      ],
+      "tick": 206
+    },
+    "palm-warning": {
+      "camera": 500,
+      "label": "三形の連撃・パーの予告",
+      "move": "FE01",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#573157",
+              "h": 4,
+              "kind": "rect",
+              "w": 123.19999999999993,
+              "x": -19.599999999999966,
+              "y": 76.5
+            },
+            {
+              "color": "#ffab72",
+              "h": 2,
+              "kind": "rect",
+              "w": 119.19999999999993,
+              "x": -17.599999999999966,
+              "y": 77.5
+            },
+            {
+              "color": "#ffab72",
+              "h": 11,
+              "kind": "rect",
+              "w": 3,
+              "x": -19.599999999999966,
+              "y": 69.5
+            },
+            {
+              "color": "#ffab72",
+              "h": 11,
+              "kind": "rect",
+              "w": 3,
+              "x": 100.59999999999997,
+              "y": 69.5
+            }
+          ],
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 25,
+          "hover": 82.5,
+          "id": "boss-20040101-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-electro-shell",
+          "x": 689.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 25,
+          "hover": 89.5,
+          "id": "boss-20040101-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-electro-shell",
+          "x": 710.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 25,
+          "hover": 96.5,
+          "id": "boss-20040101-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-electro-shell",
+          "x": 731.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 25,
+          "hover": 89.5,
+          "id": "boss-20040101-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-electro-shell",
+          "x": 752.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 25,
+          "hover": 82.5,
+          "id": "boss-20040101-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-electro-shell",
+          "x": 773.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 32,
+          "hover": 69.0,
+          "id": "boss-20040101-shell-6",
+          "name": "外殻 6",
+          "species": "field-scene-electro-shell",
+          "x": 714.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 32,
+          "hover": 69.0,
+          "id": "boss-20040101-shell-7",
+          "name": "外殻 7",
+          "species": "field-scene-electro-shell",
+          "x": 743.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            267,
+            207,
+            727,
+            843
+          ],
+          "file": "electro-core-sprites.json",
+          "flip": false,
+          "h": 46,
+          "hover": 18,
+          "id": "boss-20040101",
+          "name": "元素の核",
+          "species": "field-scene-electro-core",
+          "x": 850,
+          "y": 480
+        }
+      ],
+      "tick": 177
+    },
+    "second-wave": {
+      "camera": 520,
+      "label": "二つの低い雷波・2発目",
+      "move": "FE03",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 54.7898968531901,
+          "id": "boss-20040101-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-electro-shell",
+          "x": 1034.9927886256746,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 46.96110150567819,
+          "id": "boss-20040101-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-electro-shell",
+          "x": 1091.595408971512,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 26.171204652488086,
+          "id": "boss-20040101-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-electro-shell",
+          "x": 1100.2026203458372,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 13.2101031468099,
+          "id": "boss-20040101-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-electro-shell",
+          "x": 1052.2072113743252,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 21.038898494321813,
+          "id": "boss-20040101-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-electro-shell",
+          "x": 995.6045910284879,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 24,
+          "hover": 41.828795347511914,
+          "id": "boss-20040101-shell-6",
+          "marks": [
+            {
+              "color": "#622694",
+              "h": 9,
+              "kind": "rect",
+              "w": 8,
+              "x": -18.31737965416272,
+              "y": 33.9087953475119
+            },
+            {
+              "color": "#f2ceff",
+              "h": 6,
+              "kind": "rect",
+              "w": 4,
+              "x": -16.31737965416272,
+              "y": 34.9087953475119
+            },
+            {
+              "color": "#622694",
+              "h": 9,
+              "kind": "rect",
+              "w": 8,
+              "x": -8.47737965416269,
+              "y": 25.98879534751194
+            },
+            {
+              "color": "#f2ceff",
+              "h": 6,
+              "kind": "rect",
+              "w": 4,
+              "x": -6.477379654162689,
+              "y": 26.98879534751194
+            },
+            {
+              "color": "#622694",
+              "h": 9,
+              "kind": "rect",
+              "w": 8,
+              "x": -18.31737965416272,
+              "y": 18.068795347511923
+            },
+            {
+              "color": "#f2ceff",
+              "h": 6,
+              "kind": "rect",
+              "w": 4,
+              "x": -16.31737965416272,
+              "y": 19.068795347511923
+            },
+            {
+              "color": "#622694",
+              "h": 9,
+              "kind": "rect",
+              "w": 8,
+              "x": -8.47737965416269,
+              "y": 10.148795347511907
+            },
+            {
+              "color": "#f2ceff",
+              "h": 6,
+              "kind": "rect",
+              "w": 4,
+              "x": -6.477379654162689,
+              "y": 11.148795347511907
+            },
+            {
+              "color": "#622694",
+              "h": 9,
+              "kind": "rect",
+              "w": 8,
+              "x": -18.31737965416272,
+              "y": 2.228795347511891
+            },
+            {
+              "color": "#f2ceff",
+              "h": 6,
+              "kind": "rect",
+              "w": 4,
+              "x": -16.31737965416272,
+              "y": 3.228795347511891
+            }
+          ],
+          "name": "外殻 6",
+          "species": "field-scene-electro-shell",
+          "x": 986.9973796541626,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            267,
+            207,
+            727,
+            843
+          ],
+          "file": "electro-core-sprites.json",
+          "flip": false,
+          "h": 46,
+          "hover": 18,
+          "id": "boss-20040101",
+          "name": "元素の核",
+          "species": "field-scene-electro-core",
+          "x": 1043.6,
+          "y": 480
+        }
+      ],
+      "tick": 162
+    },
+    "shears-impact": {
+      "camera": 504,
+      "label": "三形の連撃・チョキ",
+      "move": "FE01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#573157",
+              "h": 4,
+              "kind": "rect",
+              "w": 140.79999999999995,
+              "x": -105.39999999999998,
+              "y": 34.5
+            },
+            {
+              "color": "#fff0b5",
+              "h": 2,
+              "kind": "rect",
+              "w": 136.79999999999995,
+              "x": -103.39999999999998,
+              "y": 35.5
+            },
+            {
+              "color": "#fff0b5",
+              "h": 11,
+              "kind": "rect",
+              "w": 3,
+              "x": -105.39999999999998,
+              "y": 27.5
+            },
+            {
+              "color": "#fff0b5",
+              "h": 11,
+              "kind": "rect",
+              "w": 3,
+              "x": 32.39999999999998,
+              "y": 27.5
+            }
+          ],
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 40.5,
+          "id": "boss-20040101-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-electro-shell",
+          "x": 797,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 23,
+          "hover": 44.5,
+          "id": "boss-20040101-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-electro-shell",
+          "x": 765,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 19,
+          "hover": 48.5,
+          "id": "boss-20040101-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-electro-shell",
+          "x": 733,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 27,
+          "hover": 22.5,
+          "id": "boss-20040101-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-electro-shell",
+          "x": 797,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 23,
+          "hover": 22.5,
+          "id": "boss-20040101-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-electro-shell",
+          "x": 765,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            229,
+            201,
+            803,
+            828
+          ],
+          "file": "placement-packed/electro-shell-sprites.json",
+          "flip": false,
+          "h": 19,
+          "hover": 22.5,
+          "id": "boss-20040101-shell-6",
+          "name": "外殻 6",
+          "species": "field-scene-electro-shell",
+          "x": 733,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            267,
+            207,
+            727,
+            843
+          ],
+          "file": "electro-core-sprites.json",
+          "flip": false,
+          "h": 46,
+          "hover": 18,
+          "id": "boss-20040101",
+          "name": "元素の核",
+          "species": "field-scene-electro-core",
+          "x": 850,
+          "y": 480
+        }
+      ],
+      "tick": 140
     }
   },
   "electro-regisvine-field-cave": {

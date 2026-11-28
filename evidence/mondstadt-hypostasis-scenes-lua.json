@@ -1,0 +1,74 @@
+{
+  "anemo": {
+    "level": 16,
+    "arena": "anemo-field-basin",
+    "route": [
+      "mond-road",
+      "anemo-approach",
+      "anemo-field-basin"
+    ],
+    "sourceSha256": "ec070ca9e6d77627fcadb64f05902cfbf81c3115b6a030ace73455d6fac16f6d",
+    "attack": 4,
+    "startHp": 140,
+    "finishHp": 26,
+    "seconds": 38.55,
+    "moves": [
+      "FA01",
+      "FA02",
+      "FA03"
+    ],
+    "recoveryLabels": [
+      "FA01",
+      "FA02",
+      "FA03"
+    ],
+    "counterHit": true,
+    "rewards": [
+      900,
+      125
+    ],
+    "commission": {
+      "quest": "anemo-commission",
+      "xp": 1500,
+      "mora": 300
+    },
+    "restored": true,
+    "restoredCooldown": 2724
+  },
+  "electro": {
+    "level": 18,
+    "arena": "electro-field-shelf",
+    "route": [
+      "mond-road",
+      "electro-approach",
+      "electro-field-shelf"
+    ],
+    "sourceSha256": "f396a65cff8abedba7e5c740b0c6243183198220e5237cf5e80c16e611387037",
+    "attack": 4,
+    "startHp": 140,
+    "finishHp": 140,
+    "seconds": 36.683,
+    "moves": [
+      "FE01",
+      "FE02",
+      "FE03"
+    ],
+    "recoveryLabels": [
+      "FE01",
+      "FE02",
+      "FE03"
+    ],
+    "counterHit": true,
+    "rewards": [
+      1250,
+      140
+    ],
+    "commission": {
+      "quest": "electro-commission",
+      "xp": 1500,
+      "mora": 300
+    },
+    "restored": true,
+    "restoredCooldown": 3001
+  }
+}
