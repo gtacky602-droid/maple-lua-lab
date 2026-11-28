@@ -376,6 +376,14 @@ M地図の26場面×3設定は同画質のLua描画と全画素一致。16色の
 
 再生成には `work/natlan-device-papilla-scenes` を用意する。ラボ起動後に `LAB_SUNSET_CHECKPOINT` を `work/natlan-saurian-scenes/yumka-complete.json`、`LAB_SUNSET_OUTPUT` を `work/natlan-device-papilla-scenes/sunset` に設定し、`node test_natlan_sunset_duel.mjs` を実行する。そのセーブを使って `python -X utf8 tools/build_natlan_device_papilla_scenes.py` を実行する。M地図は `node test_fontaine_field_scenes.mjs --natlan-device-papilla` で再検査できる。
 
+アトクパンの溶岩棚と統御の遺構では、岩腕と地割れ、熔焰の突進と二連噴出、過燃焼と水冷後の姿を見比べられる。統御デバイスは水刃の三連、滑走する水刃、三連噴流の①②③と氷で液流が減る場面を収録した。滑走水刃と噴流は本体から個別に選べる。
+
+パピラを報告したLv109で溶岩棚の門を、ムアラニの依頼を報告したLv110で統御の遺構の門を確認した。さらにキィニチ、シロネン、イアンサの依頼を報告し、Lv112で両戦へ入場した。龍像の試走は羽の聖遺物を外して炎と水を当て、報告後に羽を戻した。統御デバイスは最初の掃討で液流が上がるのを待ち、次の掃討で綾華の氷刃斬を当てた。液流は1から0に下がり、減少後の蓄積停止を確認した。旅人は両戦で開始時のHPを保った。統御戦では綾華が戦闘不能になった。両戦の報告と再出現待ちを保存から読み戻した。 [Luaの戦闘と報告](../evidence/atocpan-boss-scenes-lua.json) · [Lv109〜112の依頼](../evidence/atocpan-boss-progression-browser.json)
+
+龍像18場面・統御デバイス13場面のM地図は、3設定で同じ画質のLua戦闘描画と全画素一致。16色版は画角内の矩形が69.4〜74.2%減り、元PNGとの輪郭の重なりは95.5〜98.5%だった。既存の一括送信は62組を展開して描画の順序と座標が一致した。別のLv200セーブを使ったChrome実戦12組も画素が一致し、gzip応答は20.1〜33.4%減った。 [M地図](../evidence/atocpan-boss-scenes-browser.json) · [龍像の実戦](../evidence/atocpan-boss-lava-browser.json) · [統御デバイスの実戦](../evidence/atocpan-boss-overseer-browser.json) · [LuaとHTTPの共闘](../evidence/atocpan-boss-scenes-coop.json)
+
+再生成は `python -X utf8 tools/build_atocpan_boss_scenes.py` で行う。Lv109のパピラ討伐済みセーブから、ムアラニの水上訓練、キィニチの狩り、シロネンの試走、イアンサの訓練を順に報告する。既存の `test_natlan_mualani_surf.mjs`、`test_natlan_kinich_ambush.mjs`、`test_natlan_xilonen_course.mjs`、`test_natlan_iansan_training.mjs` はそれぞれの入力セーブを環境変数で受け取り、試走後のセーブを書き出す。既定の入力は `work/atocpan-boss-scenes/mualani-complete.json` と `work/atocpan-boss-scenes/iansan-complete.json`。ラボ起動後に `node test_fontaine_field_scenes.mjs --atocpan` でM地図を再検査できる。
+
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
 ラボで「冒険の背景」の復号段階を選び、現在地のM地図から「この地点の背景を比較」を開くと、右側に選択中の段階が出る。左側の元PNGと比べながら、別の段階に切り替えられる。鯨の腹中と博士の裂け目の比較では、画質を保ったまま外側の会場に切り替えられる。

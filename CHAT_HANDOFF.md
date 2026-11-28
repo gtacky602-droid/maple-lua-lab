@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## アトクパンの溶岩の龍像と統御デバイスをM地図で比較
+
+パピラ報告済みLv109の進行から4件の依頼を報告し、Lv112で両戦へ通常入場した。岩と熔焰の龍、過燃焼、水冷後の姿、統御デバイスの滑走水刃・三連噴流と綾華の氷刃斬による冷却を計31場面に収録した。M地図は3設定でLuaと画素が一致。16色版の矩形は69.4〜74.2%減。別のLv200のChrome実戦の一括送信は12組で画素が一致し、gzip応答が20.1〜33.4%減った。 [依頼の進行](evidence/atocpan-boss-progression-browser.json) · [Lua](evidence/atocpan-boss-scenes-lua.json) · [M地図](evidence/atocpan-boss-scenes-browser.json)
+
 ## 機巧デバイスとミミックパピラI型をM地図で比較
 
 ユムカ竜を報告済みのLv104ではLv106とLv108の門が閉じていた。夕映えの模擬戦を報告したLv109で両戦に入場し、機巧デバイスを球雷砲の発射と中断の両方で攻略した。中断を報告した進行を引き継ぎ、パピラの三形態と暗い花への戻りを確認。M地図に29場面を追加し、3画質で同じLua描画と画素が一致した。16色の矩形は71.8〜74.3%減。Lv200のChrome再走は完走した12組で画素が一致し、gzip応答は12.3〜28.5%減った。 [Lua](evidence/natlan-device-papilla-scenes-lua.json) · [M地図](evidence/natlan-device-papilla-scenes-browser.json) · [共闘](evidence/natlan-device-papilla-scenes-coop.json)

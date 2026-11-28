@@ -16,6 +16,7 @@ PROJECTILES = {
     'ruin-serpent-field-pit': ('drill-shell', '掘削弾'),
     'wenut-field-cavern': ('wind-orb', '風弾'),
     'yumka-field-ravine': ('yumka-flame-fruit', '炎の実'),
+    'atocpan-overseer-ruin': ('overseer-water', '水の攻撃'),
 }
 SHELL_ARENAS = {'anemo-field-basin': 'anemo', 'electro-field-shelf': 'electro'}
 
@@ -123,6 +124,9 @@ class FieldBattleScenes:
             if node == 'oceanid-field-reservoir' and j == 1:
                 name = {'boar': '水猪', 'crane': '水鶴', 'frog': '水蛙'}[filename.split('-')[1]]
                 subject = dict(subject, name='水の幻形・' + name)
+            if node == 'atocpan-overseer-ruin' and subject['id'].startswith('overseer-water-'):
+                kind = filename.removeprefix('overseer-field-').split('-sprites')[0]
+                subject = dict(subject, name={'crest': '滑走水刃', 'plume': '噴流'}[kind])
             part = dict(id=subject['id'], name=subject['name'],
                         species='field-scene-' + filename.split('-sprites')[0],
                         file=path, box=draw['box'], x=draw['x'] + camera, y=floor,

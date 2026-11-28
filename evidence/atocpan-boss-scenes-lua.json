@@ -1,0 +1,228 @@
+{
+  "sourceSha256": "1f18024f94d6b4e4da4959551630fafbb1e892c910e2c0fc62ceb2da86f19640",
+  "lockedSourceSha256": "381d24ba6e0aacb685221f93153269aa868056ce51b6516fec9d78c2e3db8c55",
+  "earlySourceSha256": "52b45418e8bc0421646e365f23627aaceb72d55cac145cec5442f5bce8d60552",
+  "levelGates": [
+    {
+      "node": "natlan-field",
+      "target": "atocpan-lava-field",
+      "reason": "必要レベル 110"
+    },
+    {
+      "node": "atocpan-lava-field",
+      "target": "atocpan-overseer-ruin",
+      "reason": "必要レベル 112"
+    }
+  ],
+  "lava": {
+    "level": 112,
+    "combat": {
+      "seconds": 95.57,
+      "hpBefore": 356,
+      "hpAfter": 356,
+      "heatPath": [
+        [
+          "rock",
+          0
+        ],
+        [
+          "rock",
+          1
+        ],
+        [
+          "molten",
+          2
+        ],
+        [
+          "molten",
+          3
+        ],
+        [
+          "overburn",
+          4
+        ]
+      ],
+      "cooledBy": "SK17",
+      "completed": true
+    },
+    "route": [
+      "natlan-hub",
+      "natlan-quarry-road",
+      "natlan-field",
+      "atocpan-lava-field"
+    ],
+    "report": {
+      "quest": "lava-dragon-commission",
+      "xp": 8000,
+      "mora": 520
+    },
+    "restoredCooldown": 2758,
+    "sourceSha256": "42202c00788bfa300fc3f77f000491d85f024243e56665f0a0cc069af2cb8717",
+    "trialFeatherRemoved": 2
+  },
+  "overseer": {
+    "level": 112,
+    "combat": {
+      "seconds": 45.93,
+      "travelerHpBefore": 384,
+      "travelerHpAfter": 384,
+      "allyHpAfter": 0,
+      "uncoolDamage": [
+        24,
+        27,
+        33
+      ],
+      "cooling": {
+        "tick": 133,
+        "flowAfter": 0,
+        "chilledTicks": 71,
+        "flowBefore": 1,
+        "skill": "ayaka:skill2"
+      }
+    },
+    "route": [
+      "natlan-hub",
+      "natlan-quarry-road",
+      "natlan-field",
+      "atocpan-lava-field",
+      "atocpan-overseer-ruin"
+    ],
+    "report": {
+      "quest": "overseer-commission",
+      "xp": 8200,
+      "mora": 540
+    },
+    "restoredCooldown": 2687,
+    "sourceSha256": "9e59bda50c04edf5b6e49da05f9d63788e2b7e8f01554a9479f54395462948b8"
+  },
+  "packedGeometry": {
+    "atocpan-lava-field": {
+      "slam-warning": {
+        "h48c32": 8802,
+        "h32c16": 3655
+      },
+      "slam-impact": {
+        "h48c32": 8289,
+        "h32c16": 3580
+      },
+      "slam-recovery": {
+        "h48c32": 9303,
+        "h32c16": 4184
+      },
+      "fissure-warning": {
+        "h48c32": 8818,
+        "h32c16": 3810
+      },
+      "fissure-first": {
+        "h48c32": 8820,
+        "h32c16": 3812
+      },
+      "fissure-second": {
+        "h48c32": 8810,
+        "h32c16": 3802
+      },
+      "heat-one": {
+        "h48c32": 9306,
+        "h32c16": 4187
+      },
+      "molten-start": {
+        "h48c32": 6376,
+        "h32c16": 2941
+      },
+      "lunge-warning": {
+        "h48c32": 6407,
+        "h32c16": 2767
+      },
+      "lunge-active": {
+        "h48c32": 6395,
+        "h32c16": 2755
+      },
+      "lunge-recovery": {
+        "h48c32": 6378,
+        "h32c16": 2934
+      },
+      "heat-three": {
+        "h48c32": 6380,
+        "h32c16": 2936
+      },
+      "eruption-warning": {
+        "h48c32": 6579,
+        "h32c16": 2872
+      },
+      "eruption-first": {
+        "h48c32": 6584,
+        "h32c16": 2877
+      },
+      "eruption-second": {
+        "h48c32": 6575,
+        "h32c16": 2868
+      },
+      "eruption-recovery": {
+        "h48c32": 6377,
+        "h32c16": 2933
+      },
+      "overburn": {
+        "h48c32": 5987,
+        "h32c16": 2532
+      },
+      "cooled-rock": {
+        "h48c32": 9317,
+        "h32c16": 4189
+      }
+    },
+    "atocpan-overseer-ruin": {
+      "blades-warning": {
+        "h48c32": 6092,
+        "h32c16": 2792
+      },
+      "blade-first": {
+        "h48c32": 6731,
+        "h32c16": 2915
+      },
+      "blade-second": {
+        "h48c32": 6731,
+        "h32c16": 2915
+      },
+      "blade-third": {
+        "h48c32": 6731,
+        "h32c16": 2915
+      },
+      "wave-warning": {
+        "h48c32": 6096,
+        "h32c16": 2796
+      },
+      "wave-start": {
+        "h48c32": 6903,
+        "h32c16": 2985
+      },
+      "wave-end": {
+        "h48c32": 6903,
+        "h32c16": 2985
+      },
+      "purge-warning": {
+        "h48c32": 7493,
+        "h32c16": 3235
+      },
+      "purge-first": {
+        "h48c32": 8810,
+        "h32c16": 3844
+      },
+      "purge-second": {
+        "h48c32": 8801,
+        "h32c16": 3835
+      },
+      "purge-third": {
+        "h48c32": 8792,
+        "h32c16": 3826
+      },
+      "purge-recovery": {
+        "h48c32": 6275,
+        "h32c16": 2732
+      },
+      "cryo-cooled": {
+        "h48c32": 5943,
+        "h32c16": 2623
+      }
+    }
+  }
+}
