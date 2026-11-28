@@ -148,6 +148,10 @@ Lv1の開始地点から、87戦すべてに通行条件付きの道順が出る
 
 7.2の台帳にある通常49戦を、現地の門での入場、初回と再戦の討伐報酬、保存後の再出現、討伐依頼49件の報告と報告後の保存再開までLuaで検証した。開始Lvと開始地点を用意し、戦闘の決着を試験で作って報酬を確かめた。 [49戦の入場・報酬・復元](../evidence/normal-boss-lifecycle-lua.json) · [戦闘ごとの既存の試験](../evidence/boss-roster-lua-audit.json)
 
+現行の標準ラボを獲得済みセーブから再走し、通常49戦、週16戦、幽境7戦で、依頼の受注から入場・討伐・報告・保存の読み戻しまで確認した。Lv200の通し試走で69件を報告。呑星の鯨はLv94の獲得セーブからChromeで腹中へ入り、幻形の核を通常攻撃4回で中断し、星海へ帰還、討伐した。測潮機関士と双杼織機は璃月から稲妻へ到着したLv40セーブから再走し、双杼織機は左右の杼を破壊して露出した芯を倒した。 [72戦の照合](../evidence/adventure-roster.json) · [69戦の道順と戦闘](../evidence/current-boss-commission-tour-lua.json) · [呑星の鯨](../evidence/current-narwhal-commission-browser.json) · [独自週ボス2戦](../evidence/earned-original-weeklies-lv40-lua.json)
+
+Lv200の試走では週ボス5戦が1秒以内に決着した。戦闘の長さと出た技は試走記録に記載している。別の保存記録では、現在遊べる142戦の討伐と依頼276件の報告を照合した。休止中のナド・クライ特別地域に属する戦闘1件と依頼4件は、その集計から外している。 [現行の件数と保存記録](../evidence/adventure-roster.json)
+
 ラボ独自の通常15戦・週2戦は個別シナリオを再試験した。週ボス14戦の56難易度枠と幽境7戦の28難易度枠も、初回・再戦・保存再開の報酬試験を実行した。 [ラボ独自17戦の試験](../evidence/original-encounter-scenarios-lua.json) · [週ボス56枠](../evidence/weekly-difficulty-rewards-lua.json) · [幽境28枠](../evidence/stygian-clear-rewards-lua.json)
 
 独自の通常ボス15戦は、依頼を報告して保存を読み込んだ後の挙動まで確認した。13戦は門から再入場し、待機時間が終わると全快で再出現する。再討伐の記録は保存され、依頼報酬は一度だけ受け取れる。検証では門の前に立つ座標を用意し、再戦はクールダウンの最後の1ティックと討伐精算をLuaで実行した。 [ドラゴンスパイン](../evidence/original-rime-hare-lifecycle-lua.json) · [トゥニギ](../evidence/original-wind-ring-lifecycle-lua.json) · [月渡りの岩窟](../evidence/original-moon-crab-lifecycle-lua.json)
