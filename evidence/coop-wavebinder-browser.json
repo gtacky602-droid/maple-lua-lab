@@ -4,7 +4,7 @@
   "bossHp": 1160,
   "results": [
     {
-      "seconds": 68.27,
+      "seconds": 82.15,
       "hp": 140,
       "kills": 1,
       "startingMora": 0,
@@ -16,7 +16,7 @@
         "WB02",
         "WB03"
       ],
-      "manualDamage": 171,
+      "manualDamage": 580,
       "cloaked": false,
       "markers": [],
       "emerged": [],
@@ -52,37 +52,26 @@
       "coolingTime": null,
       "purgeLayouts": [],
       "cooledFlows": [],
-      "reflectionLayouts": [],
-      "reflectionLayers": [],
-      "reflectionBroken": false,
+      "echoLayouts": [],
+      "echoRecovery": false,
       "repairLayouts": [],
-      "thermalStates": [],
+      "coolingLayouts": [],
+      "coolingLayers": [],
       "machineDown": false,
       "drinkLevels": [
-        4,
-        8
-      ],
-      "valiantLevels": [
-        12,
-        11,
-        10,
-        9,
-        8,
-        7,
-        6,
-        5,
-        4,
-        3,
+        0,
         2,
-        1
+        4,
+        1,
+        3
       ],
       "drinkDown": true,
-      "valiantAnchor": true,
-      "valiantDown": true
+      "anchorReturned": true,
+      "sweepRecovered": true
     },
     {
-      "seconds": 68.27,
-      "hp": 126,
+      "seconds": 82.18,
+      "hp": 140,
       "kills": 1,
       "startingMora": 0,
       "mora": 570,
@@ -93,7 +82,7 @@
         "WB02",
         "WB03"
       ],
-      "manualDamage": 171,
+      "manualDamage": 580,
       "cloaked": false,
       "markers": [],
       "emerged": [],
@@ -129,33 +118,22 @@
       "coolingTime": null,
       "purgeLayouts": [],
       "cooledFlows": [],
-      "reflectionLayouts": [],
-      "reflectionLayers": [],
-      "reflectionBroken": false,
+      "echoLayouts": [],
+      "echoRecovery": false,
       "repairLayouts": [],
-      "thermalStates": [],
+      "coolingLayouts": [],
+      "coolingLayers": [],
       "machineDown": false,
       "drinkLevels": [
-        4,
-        8
-      ],
-      "valiantLevels": [
-        12,
-        11,
-        10,
-        9,
-        8,
-        7,
-        6,
-        5,
-        4,
-        3,
+        0,
+        1,
         2,
-        1
+        3,
+        4
       ],
       "drinkDown": true,
-      "valiantAnchor": true,
-      "valiantDown": true
+      "anchorReturned": true,
+      "sweepRecovered": true
     }
   ],
   "questCounts": [

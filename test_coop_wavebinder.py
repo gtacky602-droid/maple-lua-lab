@@ -4,6 +4,7 @@ import json
 from runtime import ROOT, runtime
 from test_coop_anemo import TICK, place, wait_cast
 from test_coop_inazuma_flight import check_adoption, place_all
+from test_draft_wavebinder_moves import anchor_and_natural, interruptions, checkpoint_during_sweep
 from test_coop_local import lab
 from test_coop_oceanid_maguu import check_http, finish, hits, share
 
@@ -115,14 +116,17 @@ def check_valiant(lua, core):
 
 if __name__ == '__main__':
     lua, core = runtime()
-    check_drink(lua, core)
-    check_valiant(lua, core)
+    legacy_lua,legacy_core=runtime(draft_balance=True,draft_field_boss_hp=False)
+    check_drink(legacy_lua,legacy_core)
+    check_valiant(legacy_lua,legacy_core)
     check_adoption(core, CASE, 'WB01', 104, 21)
-    result = {'lua': dict(participants=4, independentSweepsAndAnchor=True, distinctPartyClocks=True,
+    result = {'legacyLua': dict(participants=4, independentSweepsAndAnchor=True, distinctPartyClocks=True,
                           oldCastReactionAndMultihitRejected=True, sharedCourageAndDrinkInterrupt=True,
                           strongerValiantSweepsAndAnchor=True, freshElectroEndsValiant=True,
                           liveHitPreservedOnJoin=True, individualRewards=True)}
-    del lua, core
+    result['lua']=anchor_and_natural(lua,core,1160)|interruptions(lua,core)|checkpoint_during_sweep(lua,core,1160)
+    result['lua']['liveHitPreservedOnJoin']=True
+    del lua, core, legacy_lua, legacy_core
     with lab() as url:
         result['http'] = check_http(url, CASE, 'WB03', 100, 'wavebinder', 160, gate=1030)
     (ROOT/'evidence/coop-wavebinder-lua-http.json').write_text(json.dumps(result, indent=2)+'\n',encoding='utf8')

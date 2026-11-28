@@ -1,5 +1,5 @@
 return function(C)
- local sailor={}
+ local sailor={packRectArt=true}
  local U=88
  local cyan,navy,gold='#37d8ff','#20344e','#ffc46d'
  local function clamp(n,lo,hi) return math.max(lo,math.min(hi,n)) end
@@ -20,13 +20,13 @@ return function(C)
  end
  function sailor.onDefeat(_,b,s) sailor.cancel(b,s) end
  function sailor.damageFactor(_,_,b,s)
-  if s.draftMoves then return 1 end
+  if not s.courage then return 1 end
   if b.form=='down' then return s.courage.downFactor end
   return b.valiant and s.courage.damageFactor or 1
  end
  function sailor.onHit(cast,b,s,slot,element,damage,party)
   if cast.reaction or not cast.startedAt then return end
-  if s.draftMoves then
+  if not s.courage then
    local c=slot.cast
    if not c or c.move.kind~='drinkSweep' or c.breakRequested or c.reposition or c.restart or
       damage<=0 or cast.persistentTarget or c.contacts[cast] then return end
@@ -37,8 +37,8 @@ return function(C)
    local t=math.floor((now-c.startTime)*60+.5)
    if t<m.open or t>=m.close or not C.fieldCastStartedSince(party,b.fieldBoss,cast,c.startTime+m.open/60) then return end
    c.contacts[cast]=true
-   c.hits=math.min(s.courage.drinkHits,c.hits+(element=='electro' and s.courage.electroDrinkHits or 1))
-   if c.hits==s.courage.drinkHits then c.breakRequested=t end
+   c.hits=math.min(m.hitsToBreak,c.hits+(element=='electro' and m.electroHits or 1))
+   if c.hits==m.hitsToBreak then c.breakRequested=t end
    return
   end
   if element=='electro' and not b.courageContacts[cast] and
@@ -54,7 +54,7 @@ return function(C)
   C.shareFieldHits(c.seen,actors)
  end
  function sailor.preempt(b,s,slot,state,target)
-  if s.draftMoves then
+  if not s.courage then
    local c=slot.cast
    if c and c.restart then
     slot.cast=sailor.begin(b,s,c.move,target,state)
@@ -151,7 +151,7 @@ return function(C)
   if t<=m.lock and a then c.dir=a.x<c.origin and -1 or 1;b.facing=c.dir end
   if t==m.lock then
    lock(s,c,a)
-   if s.draftMoves and not safeLane(state,c) then
+   if not s.courage and not safeLane(state,c) then
     c.reposition=clamp(c.origin-c.dir*.65*U,32,state.worldwidth-32)
     c.left,c.right,c.center,c.pullLeft,c.pullRight=nil,nil,nil,nil,nil
     place(b,s,'reposition','ready')
@@ -190,11 +190,11 @@ return function(C)
   place(b,s,'idle','idle');return true
  end
  function sailor.label(b,c,s)
-  if s.draftMoves then
+  if not s.courage then
    if b.form=='reposition' then return '位置を変えて再予告' end
    if c and c.broken then return '飲み物を中断・反撃の隙' end
    if b.form=='recover' then return '反撃の隙' end
-   if b.form=='drinking' then return '熱い飲み物・中断 '..c.hits..' / '..s.courage.drinkHits..'・雷で2' end
+   if b.form=='drinking' then return '熱い飲み物・中断 '..c.hits..' / '..c.move.hitsToBreak..'・雷で'..c.move.electroHits end
    if b.form=='valiant' then return '勇躍・三連錨の予告範囲から退避' end
    return c and c.move.title
   end
@@ -204,12 +204,16 @@ return function(C)
   return c and c.move.title
  end
  function sailor.frame(f,b,s,c)
-  if s.draftMoves then
-   f.draftMoves=true
+  if not s.courage then
+   if s.draftMoves then f.draftMoves=true end
    local view={valiant=b.form=='valiant',drinkOpen=b.form=='drinking',
-    drinkHits=c and c.hits or 0,drinkRequired=s.courage.drinkHits,drinkInterrupts=b.drinkInterrupts,
+    drinkHits=c and c.hits or 0,drinkRequired=c and c.move.hitsToBreak,drinkInterrupts=b.drinkInterrupts,
     interrupted=c and c.broken~=nil or false}
    f.wavebinder=view
+   if c and b.form=='recover' then
+    local m=c.move
+    f.recoveryTicks=c.broken and m.total-m.recover-(c.tick-c.broken) or m.total-c.tick
+   end
    if c and c.move.returnEnd then
     local x,y=anchorPosition(c,s.floorY)
     if x then view.anchor={x=x,y=y,returning=c.tick>=c.move.returnStart} end
@@ -256,10 +260,10 @@ return function(C)
    end
   end
   C.drawWavebinderFieldArt(f,b.x-cam,b.y,b.pose,mode,profile,b.facing>0)
-  if s.draftMoves and b.form=='drinking' then
+  if not s.courage and b.form=='drinking' then
    local top=b.y-C.wavebinderFieldArt[b.pose].profiles.legacy.height-14
    rect(f,b.x-cam-30,top-2,56,9,navy)
-   for i=1,s.courage.drinkHits do
+   for i=1,c.move.hitsToBreak do
     rect(f,b.x-cam-28+(i-1)*14,top,10,5,i<=c.hits and gold or '#8bd4ef')
    end
   elseif b.courage>0 or c and c.move.kind=='drink' then

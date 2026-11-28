@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate Snezhnaya design declarations, not playable Lua behavior or balance.
 
---check-runtime-source checks the live Flugel relay, the short coffin and bloom declarations and remaining migration snapshots.
+--check-runtime-source checks the live Flugel relay, the short coffin, bloom and drink declarations and remaining migration snapshots.
 All failures use explicit exceptions, including under python -O. Standard library only.
 """
 import argparse
@@ -332,6 +332,34 @@ def validate_source(data, bosses, moves, config=None, lua_sources=None):
                               for e in bloom['events']],
                 }, 'runtime.IC03')
                 continue
+            if bid == 'boss-25134601':
+                current = source[bid]
+                require('courage' not in current, 'runtime.' + bid + '.courage: no persistent courage')
+                declared = rows(current['moves'], 'runtime.Wavebinder.moves')
+                members(list(declared), boss['attacks'], 'runtime.Wavebinder.move IDs')
+                for mid, move in declared.items():
+                    design = moves[mid]
+                    require('valiant' not in move, 'runtime.' + mid + ': no persistent valiant variant')
+                    fixed(move, {'lock': design['lock'], 'total': design['total'], 'recover': design['recovery'][0],
+                                 'active': [e['active'] for e in design['events']]}, 'runtime.' + mid)
+                    first = design['events'][0]
+                    fixed(move, {'height': first['shape']['z'][1],
+                                 'damage': first['source_damage_comparison']}, 'runtime.' + mid)
+                throw = moves['WB02']
+                fixed(declared['WB02'], {
+                    'flight': throw['anchor_visual_flight'][0], 'land': throw['anchor_visual_flight'][1],
+                    'returnStart': throw['chain_visual_returns'][0], 'returnEnd': throw['chain_visual_returns'][1],
+                    'distance': throw['events'][0]['shape']['center_u_bounds'][1],
+                    'width': throw['events'][0]['shape']['width_u'],
+                    'chainMargin': throw['events'][1]['shape']['endpoint_margin_u'],
+                }, 'runtime.WB02')
+                counter = rows(data['counters'], 'counters')['hot_drink']
+                lane = moves['WB03']['events'][0]['shape']['u']
+                fixed(declared['WB03'], {'kind': 'drinkSweep', 'open': counter['window'][0],
+                                         'close': counter['window'][1], 'hitsToBreak': counter['required_units'],
+                                         'electroHits': counter['element_bonuses']['electro'],
+                                         'near': lane[0], 'far': lane[1]}, 'runtime.WB03')
+                continue
             for key, expected in contract[bid].items():
                 fields(source[bid], [key], 'runtime.' + bid)
                 actual = source[bid][key]
@@ -547,6 +575,10 @@ def self_test(data, catalog, config=None, lua_sources=None):
         bad = changed(config, [(('fieldBosses', beast, 'moves', 2, 'counterClose'), 301)])
         rejected(lambda: validate(data, catalog, bad, lua_sources), 'runtime.IC03.counterClose', 'short bloom deadline')
         source_count += 1
+        sailor = next(i for i, b in enumerate(config['fieldBosses']) if b['id'] == 'boss-25134601')
+        bad = changed(config, [(('fieldBosses', sailor, 'moves', 2, 'close'), 241)])
+        rejected(lambda: validate(data, catalog, bad, lua_sources), 'runtime.WB03.close', 'short drink deadline')
+        source_count += 1
         for filename in ['field-flugel.lua', 'field-wavebinder.lua']:
             bad = dict(lua_sources)
             bad[filename] = bad[filename].replace(OLD_HOOKS[filename][0], 'missing_old_hook(')
@@ -583,7 +615,7 @@ def main():
     print('PASS: master IDs equal the 49-row reference' if reference_checked else 'SKIP: roster/master files absent; reference equality not checked')
     if config is not None:
         print('PASS: standard Flugel relay, preserved fields, remaining config snapshots, and 4 Lua hook snapshots')
-        print('PASS: short coffin and standard bloom declarations match the manifest')
+        print('PASS: short coffin, standard bloom and drink declarations match the manifest')
     if tests:
         print(f'PASS: {tests[0]} invalid design fixtures rejected / {tests[1]} valid boundary fixtures accepted / {tests[2]} invalid source fixtures rejected')
     print('LIMIT: static declarations and source markers only; no Lua execution, visual/geometry/evasion tests, or 45-90 second timing measurement')
