@@ -1,5 +1,5 @@
 return function(C)
- local dendro={}
+ local dendro={packRectArt=true}
  local U=88
  local leaf,lime='#a1cb5e','#edffad'
  local function clamp(x,a,b) return math.min(b,math.max(a,x)) end

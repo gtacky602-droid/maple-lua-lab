@@ -1,0 +1,88 @@
+{
+  "browser": "Chrome",
+  "play": {
+    "seconds": 23.12,
+    "moves": [
+      "FWN01",
+      "FWN02",
+      "FWN03"
+    ],
+    "dodgeWindows": 4,
+    "finished": true,
+    "hp": 384,
+    "returns": 0
+  },
+  "levelAtEntry": 72,
+  "route": [
+    "sumeru-entry",
+    "wenut-field-cavern"
+  ],
+  "emergenceCommands": {
+    "png": 24,
+    "standard": 8470,
+    "light": 2286,
+    "emergenceX": 958.5,
+    "hiddenCountdown": 22
+  },
+  "commissionRestored": true,
+  "packedTrials": {
+    "warning": {
+      "move": "FWN01",
+      "tick": 65,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 3124,
+          "packedDraws": 10,
+          "rawGzip": 88560,
+          "packedGzip": 56966,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 1445,
+          "packedDraws": 10,
+          "rawGzip": 45740,
+          "packedGzip": 33505,
+          "identicalPixels": true
+        }
+      }
+    },
+    "orb": {
+      "move": "FWN03",
+      "tick": 150,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 2756,
+          "packedDraws": 14,
+          "rawGzip": 85861,
+          "packedGzip": 55435,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 1235,
+          "packedDraws": 14,
+          "rawGzip": 45907,
+          "packedGzip": 33210,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "fieldKill": {
+    "xp": 71200,
+    "mora": 250
+  },
+  "commissionReport": {
+    "xp": 4400,
+    "mora": 320
+  },
+  "persistedCooldown": true,
+  "sameSceneCommands": {
+    "png": 20,
+    "standard": 8999,
+    "light": 2499
+  },
+  "hiddenWithMarker": true,
+  "visibleHeadAndFirstWindOrb": true,
+  "viewport390": true,
+  "errors": []
+}

@@ -1,5 +1,5 @@
 return function(C)
- local baptist={}
+ local baptist={packRectArt=true}
  local U=88
  local white,dark='#f7edff','#2a1736'
  local orderColor='#fff1b0'

@@ -16,8 +16,8 @@ SURVEYS = ('sum-mapped-north-quay', 'sum-mapped-twin-shaft')
 ORDER_COLOR = '#fff1b0'
 
 
-def save(trip, name):
-    (WORK/f'{name}.json').write_text(json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', 'utf8')
+def save(trip, name, work=WORK):
+    (work/f'{name}.json').write_text(json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', 'utf8')
 
 
 def completed_commissions(trip):
@@ -116,7 +116,7 @@ def markers(trip, expected):
     return original
 
 
-def fight(trip):
+def fight(trip,observe=None):
     state, player = trip.state, trip.actor
     slot = state.fieldSlots[BOSS]
     enemy = slot.enemy
@@ -135,6 +135,8 @@ def fight(trip):
         recovery = False
         if cast:
             move,tick = cast.move,cast.tick
+            if observe:
+                observe(trip, move.id, tick)
             recovery = tick>=move.recover
             if tick==move.lock:
                 count = 2 if move.fire else 3
@@ -172,8 +174,8 @@ def fight(trip):
                 hpBefore=hp, hpAfter=player.hp, seconds=round(state.t-start,2), xp=state.progression.killXp-before[1])
 
 
-def run(source):
-    WORK.mkdir(parents=True,exist_ok=True)
+def run(source, *, observe=None, work=WORK):
+    work.mkdir(parents=True,exist_ok=True)
     trip = SurveyJourney(source, runtime())
     state = trip.state
     assert state.story.node==HUB and state.progression.level==72 and not state.inventory.sampleKit
@@ -184,9 +186,9 @@ def run(source):
     assert trip.guide(ARENA)['status']=='blocked'
     trip.confirm_lock(ARENA,'必要レベル 74')
     trip.cross(HUB)
-    save(trip,'visitors-ready')
+    save(trip,'visitors-ready',work)
     visitors = visit(trip)
-    save(trip,'wanderer-ready')
+    save(trip,'wanderer-ready',work)
     wanderer = wander(trip)
     surveys = {}
     for key in SURVEYS:
@@ -195,10 +197,10 @@ def run(source):
     sorties = hunt_to_level(trip, 'sum-wp-28741', 'sumeru-north-forest-floor', 74)
     assert state.progression.level==74
     trip.act('story_accept:'+QUEST)
-    save(trip,'baptist-ready')
+    save(trip,'baptist-ready',work)
     route = trip.travel(ARENA)
     assert [step['id'] for step in route]==[ENTRY,ARENA]
-    combat = fight(trip)
+    combat = fight(trip,observe)
     assert state.story.quests[QUEST].count==1
     trip.travel(HUB)
     trip.report(QUEST)
@@ -209,7 +211,7 @@ def run(source):
     assert trip.state.story.quests[QUEST].cycles==1 and trip.state.endgame.bosses[BOSS].clears==1
     assert all(trip.state.story.quests[key].status=='complete' for key in (WENUT,VISITORS,WANDERER,*SURVEYS,QUEST))
     assert completed_commissions(trip)==[*completed,QUEST]
-    save(trip,'baptist-complete')
+    save(trip,'baptist-complete',work)
     return dict(sourceSha256=trip.source, gateChecks=trip.locks, visitors=visitors, wanderer=wanderer,
                 surveys=surveys, reports=trip.reports, hunts=sorties, battle=combat,
                 restoredCooldown=cooldown['waitTicks'], reportedCommissions=[*completed,QUEST], returns=trip.state.returns)

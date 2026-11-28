@@ -1,0 +1,87 @@
+{
+  "browser": "Chrome",
+  "play": {
+    "seconds": 18.87,
+    "moves": [
+      "FHD01",
+      "FHD02",
+      "FHD03"
+    ],
+    "dodgeWindows": 6,
+    "finished": true,
+    "hp": 350,
+    "returns": 0
+  },
+  "levelAtEntry": 69,
+  "route": [
+    "sumeru-field",
+    "dendro-hypostasis-field-den"
+  ],
+  "coreCommands": {
+    "png": 13,
+    "standard": 7382,
+    "light": 1852,
+    "remaining": 141
+  },
+  "commissionRestored": true,
+  "packedTrials": {
+    "warning": {
+      "move": "FHD01",
+      "tick": 75,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 3969,
+          "packedDraws": 4,
+          "rawGzip": 89718,
+          "packedGzip": 62837,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 1722,
+          "packedDraws": 4,
+          "rawGzip": 46934,
+          "packedGzip": 35257,
+          "identicalPixels": true
+        }
+      }
+    },
+    "core": {
+      "move": "FHD02",
+      "tick": 147,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 1877,
+          "packedDraws": 3,
+          "rawGzip": 64912,
+          "packedGzip": 47567,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 801,
+          "packedDraws": 3,
+          "rawGzip": 37502,
+          "packedGzip": 29111,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "fieldKill": {
+    "xp": 53350,
+    "mora": 240
+  },
+  "commissionReport": {
+    "xp": 4000,
+    "mora": 300
+  },
+  "persistedCooldown": true,
+  "sameSceneCommands": {
+    "png": 15,
+    "standard": 10468,
+    "light": 2777
+  },
+  "threeSeedsInTell": true,
+  "airborneBallVisible": true,
+  "viewport390": true,
+  "errors": []
+}

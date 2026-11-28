@@ -1,0 +1,111 @@
+{
+  "browser": "Chrome",
+  "play": {
+    "seconds": 18.22,
+    "moves": [
+      "FIB01",
+      "FIB02",
+      "FIB03"
+    ],
+    "recoveries": [
+      "FIB01",
+      "FIB02",
+      "FIB03"
+    ],
+    "dodgeWindows": 8,
+    "finished": true,
+    "hp": 384,
+    "returns": 0
+  },
+  "fieldKill": {
+    "xp": 82300,
+    "mora": 255
+  },
+  "commissionReport": {
+    "xp": 4600,
+    "mora": 330
+  },
+  "persistedCooldown": true,
+  "route": [
+    "sumeru-entry",
+    "baptist-field-sanctuary"
+  ],
+  "numberSamples": {
+    "bolts": {
+      "png": 54,
+      "standard": 8092,
+      "light": 2101,
+      "warningTick": 44
+    },
+    "crystals": {
+      "png": 88,
+      "standard": 9103,
+      "light": 2399,
+      "warningTick": 48
+    },
+    "rings": {
+      "png": 95,
+      "standard": 9680,
+      "light": 2548,
+      "warningTick": 61
+    }
+  },
+  "reloadedLevel": 74,
+  "restoredCommissionCycles": 1,
+  "restoredBossClears": 1,
+  "packedTrials": {
+    "warning": {
+      "move": "FIB01",
+      "tick": 66,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 2265,
+          "packedDraws": 40,
+          "rawGzip": 73344,
+          "packedGzip": 50792,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 1043,
+          "packedDraws": 40,
+          "rawGzip": 40048,
+          "packedGzip": 31243,
+          "identicalPixels": true
+        }
+      }
+    },
+    "burst": {
+      "move": "FIB03",
+      "tick": 159,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 3188,
+          "packedDraws": 65,
+          "rawGzip": 85482,
+          "packedGzip": 58802,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 1477,
+          "packedDraws": 65,
+          "rawGzip": 48259,
+          "packedGzip": 35834,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "sameSceneCommands": {
+    "png": 52,
+    "standard": 8090,
+    "light": 2099
+  },
+  "elementSlots": [
+    "pyro",
+    "cryo",
+    "electro"
+  ],
+  "threeMarksAndActiveRing": true,
+  "viewport390": true,
+  "errors": []
+}
