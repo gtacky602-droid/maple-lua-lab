@@ -108,7 +108,8 @@ try{
  assert.equal(original.boss,undefined);
  await canvas.screenshot({path:'evidence/'+prefix+'-png.png'});
  await page.locator('#renderMode').selectOption('rect');
- await page.waitForFunction(()=>!window.lab.frame.draws.some(d=>d.source==='bathysmal-field-poses-source-v1.png'));
+ await page.locator('#packRectArt').uncheck();
+ await page.waitForFunction(()=>window.lab.frame.fieldBoss?.drawCount>100);
  const standard=await frame();
  await page.locator('#renderMode').selectOption('h32c16');
  await page.waitForFunction(n=>window.lab.frame.commands<n*.64,standard.commands);

@@ -1,5 +1,5 @@
 return function(C)
- local herd={}
+ local herd={packRectArt=true}
  local U=88
  local ice,thunder='#83eeff','#dcabff'
  local function clamp(x,a,b) return math.min(b,math.max(a,x)) end

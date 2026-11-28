@@ -11112,7 +11112,7 @@
       "goal": 1,
       "xp": 4000,
       "mora": 300,
-      "note": "機巧の石庭、または本編入口の挑戦碑での討伐が対象。"
+      "note": "機巧の石庭、または本編入口の挑戦碑での討伐が対象。石庭では回転刃の走路から離れ、跳躍した機核が着地してから反撃。"
     },
     {
       "id": "thunder-commission",
@@ -11130,7 +11130,7 @@
     {"id":"hydro-hypostasis-commission","name":"無相の水の討伐調査","hub":"inazuma-port","target":"hydro-hypostasis","kind":"boss","goal":1,"xp":4000,"mora":300,"note":"海祇島の浜から進む潮紋の洞での討伐が対象。海豚の着地点と、雨紋が示す3か所から離れる。"},
     {"id":"wolflord-commission","name":"黄金王獣の討伐調査","hub":"inazuma-port","target":"wolflord","kind":"boss","goal":1,"xp":4000,"mora":300,"note":"鶴観の浜から進む霧浜遺跡での討伐が対象。黄金首は同じ向きに2発。射線から外れ、頭を下げたら反撃できる。"},
     {"id":"ruin-serpent-commission","name":"遺跡サーペントの討伐調査","hub":"chasm-camp","target":"ruin-serpent","kind":"boss","goal":1,"xp":4000,"mora":300,"note":"巨蛇岩穴の岩棚を越えた掘削場での討伐が対象。潜行中は床の「出現」の印から離れ、地表で頭が止まったら反撃する。"},
-    {"id":"bathysmal-commission","name":"アビサルヴィシャップの群れの討伐調査","hub":"enkanomiya-camp","target":"bathysmal-herd","kind":"boss","goal":1,"xp":4000,"mora":300,"note":"探索路の奥にある双影の石庭での討伐が対象。"},
+    {"id":"bathysmal-commission","name":"アビサルヴィシャップの群れの討伐調査","hub":"enkanomiya-camp","target":"bathysmal-herd","kind":"boss","goal":1,"xp":4000,"mora":300,"note":"探索路の奥にある双影の石庭へ。氷①・雷②の番号で次に跳ぶ個体と着地点を確認。二体のHPは共通で、伏せたら近い方へ反撃。"},
     {"id":"jadeplume-commission","name":"菌傘の谷の討伐調査","giver":"植物の観測係","hub":"sumeru-hub","target":"jadeplume","kind":"boss","level":60,"goal":1,"xp":4000,"mora":300,"briefing":"雨林の道から菌傘の谷へ。跳びかかる前に地面に出る印から離れ、着地して体勢を立て直す間に攻撃してください。"},
     {"id":"electro-regisvine-commission","name":"迅電樹の討伐調査","hub":"sumeru-hub","target":"electro-regisvine","kind":"boss","goal":1,"xp":4000,"mora":300,"note":"雨林の道の奥にある紫脈の石窟へ。三点の落雷は床の番号順。根元の核に近づき、別々の攻撃を3回当てるとダウンする。"},
     {"id":"aeonblight-commission","name":"兆載永劫ドレイクの討伐調査","hub":"sumeru-hub","target":"aeonblight","kind":"boss","goal":1,"xp":4000,"mora":300,"note":"雨林の道から機翼の間へ。胸砲を構えたときに露出する胸部コアに攻撃を当てると中断できる。低空突進は着地を待って反撃。"},

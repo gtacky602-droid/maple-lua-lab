@@ -342,6 +342,16 @@ Chromeの実戦検査は別のLv200のセーブで行った。無相の氷では
 
 再生成は `python -X utf8 tools/build_cryo_primo_field_scenes.py` で実行する。モンド編の `liyue-save.json`、璃月編の `earned-shortcut-lift.json`、純水精霊討伐済みの `work/earned-oceanid/complete.json` を使う。ラボ起動後、`node test_fontaine_field_scenes.mjs --cryo-primo` でM地図を再検査できる。
 
+機巧の石庭と淵下宮の双影の石庭に計19場面を追加した。恒常からくり陣形は機刃・回転刃・機核の予告と動き、着地後の反撃を選べる。アビサルヴィシャップの群れは尾を振る個体の番号、氷①と雷②の弾、二体の着地点と順番、共通HPへ反撃する場面を表示する。二体が伏せる場面では、横幅と足元の位置を保って背を低くする戦闘画面の描画に合わせた。
+
+ChromeのM地図では19場面×3画質が同画質のLua戦闘フレームと画素単位で一致した。16色版は画角内の矩形が69.8〜74.2%減り、元PNGとの輪郭の重なりは94.5〜96.9%だった。跳躍リレーでは噛氷と吞雷を選び、個別の姿勢と予告も確認できる。 [M地図の照合](../evidence/inazuma-array-pair-scenes-browser.json)
+
+稲妻到着時のLv40から灯籠、早柚、綾華、鳥居の依頼を進め、Lv47で陣形に入場した。Lv54の別の獲得済みセーブでは、稲妻の港から海祇島へ船で4.2秒、渦口から淵下宮へ水路で3.8秒かけて進んだ。両戦とも接近して反撃し、旅人HP384を保って討伐した。報告と再出現待ちを保存から読み戻し、ヴィシャップ戦後は水路と船を使って稲妻の港まで戻った。 [Luaの進行と戦闘](../evidence/inazuma-array-pair-scenes-lua.json)
+
+通常戦闘に矩形の一括送信を適用した。19場面を32色・16色で展開した38組は、Luaの矩形の順序と座標まで一致した。完走したChromeの実戦検査でも、機刃の予告、機核の滞空、跳躍リレー、二体が伏せる反撃時間の8組で画素が一致し、gzip応答が19.9〜35.3%減った。陣形の滞空中に初回だけ画素差が出ており、同じtickの再走2回では再現しなかった。 [陣形の実戦](../evidence/inazuma-array-live-browser.json) · [ヴィシャップの実戦](../evidence/inazuma-pair-live-browser.json)
+
+再生成は `python -X utf8 tools/build_inazuma_array_pair_scenes.py` で行う。稲妻到着時の `work/liyue-fresh-route/inazuma-save.json` と黄金王獣を報告済みの `work/island-serpent-scenes/wolflord-complete.json` を使う。ラボ起動後、`node test_fontaine_field_scenes.mjs --inazuma-array-pair` で地図の比較を再検査できる。
+
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
 ラボで「冒険の背景」の復号段階を選び、現在地のM地図から「この地点の背景を比較」を開くと、右側に選択中の段階が出る。左側の元PNGと比べながら、別の段階に切り替えられる。鯨の腹中と博士の裂け目の比較では、画質を保ったまま外側の会場に切り替えられる。

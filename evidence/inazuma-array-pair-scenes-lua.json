@@ -1,0 +1,355 @@
+{
+  "inazuma": {
+    "sourceSha256": "7d57fe19f0334462cf02297f1c0db44a09becef928cd59a1b145901911b8b636",
+    "obtainedEquipment": [
+      {
+        "id": 10,
+        "level": 60,
+        "slot": 1
+      },
+      {
+        "id": 2,
+        "level": 31,
+        "slot": 2
+      }
+    ],
+    "sayuReadbackAndAyakaSight": true,
+    "training": [
+      {
+        "quest": "inazuma-moving-lantern",
+        "xp": 120956,
+        "mora": 350,
+        "startLevel": 40,
+        "finishLevel": 42
+      },
+      {
+        "quest": "ina-sayu-quiet-route",
+        "xp": 78355,
+        "mora": 1050,
+        "startLevel": 42,
+        "finishLevel": 43
+      },
+      {
+        "quest": "ayaka-join",
+        "xp": 42335,
+        "mora": 200,
+        "startLevel": 43,
+        "finishLevel": 44
+      },
+      {
+        "quest": "inazuma-torii-maze",
+        "xp": 186561,
+        "mora": 440,
+        "startLevel": 44,
+        "finishLevel": 47
+      }
+    ],
+    "locks": [
+      {
+        "node": "maguu-approach",
+        "target": "maguu-field-dojo",
+        "reason": "必要レベル 44",
+        "atLevel": 40,
+        "gateLevel": 44,
+        "atlasReason": "必要Lv44"
+      },
+      {
+        "node": "array-approach",
+        "target": "array-field-court",
+        "reason": "必要レベル 46",
+        "atLevel": 40,
+        "gateLevel": 46,
+        "atlasReason": "必要Lv46"
+      },
+      {
+        "node": "array-approach",
+        "target": "array-field-court",
+        "reason": "必要レベル 46",
+        "atLevel": 44,
+        "gateLevel": 46,
+        "atlasReason": "必要Lv46"
+      }
+    ],
+    "trials": {
+      "maguu": {
+        "seconds": 19.7,
+        "startHP": 384,
+        "finishHP": 384,
+        "evaded": {
+          "FMK01": {
+            "warningTick": 54,
+            "activeEndTick": 138,
+            "hp": 384,
+            "avoidedByCrossing": true
+          },
+          "FMK02": {
+            "warningTick": 42,
+            "activeEndTick": 150,
+            "hp": 384,
+            "avoidedByCrossing": true
+          },
+          "FMK03": {
+            "warningTick": 48,
+            "activeEndTick": 144,
+            "hp": 384,
+            "avoidedByCrossing": true
+          }
+        },
+        "recoveryLabels": [
+          "FMK01",
+          "FMK02",
+          "FMK03"
+        ],
+        "counterHit": true,
+        "airborneSeen": false,
+        "killXp": 14950,
+        "killMora": 180,
+        "arena": "maguu-field-dojo",
+        "route": [
+          "inazuma-road",
+          "maguu-approach",
+          "maguu-field-dojo"
+        ],
+        "level": 44,
+        "gateLevel": 44,
+        "report": {
+          "quest": "maguu-commission",
+          "xp": 4000,
+          "mora": 300
+        },
+        "restored": true
+      },
+      "array": {
+        "seconds": 19.58,
+        "startHP": 384,
+        "finishHP": 384,
+        "evaded": {
+          "FPA01": {
+            "warningTick": 48,
+            "activeEndTick": 108,
+            "hp": 384,
+            "avoidedByCrossing": true
+          },
+          "FPA02": {
+            "warningTick": 42,
+            "activeEndTick": 126,
+            "hp": 384,
+            "avoidedByCrossing": true
+          },
+          "FPA03": {
+            "warningTick": 54,
+            "activeEndTick": 126,
+            "hp": 384,
+            "avoidedByCrossing": true
+          }
+        },
+        "recoveryLabels": [
+          "FPA01",
+          "FPA02",
+          "FPA03"
+        ],
+        "counterHit": true,
+        "airborneSeen": true,
+        "killXp": 17450,
+        "killMora": 185,
+        "arena": "array-field-court",
+        "route": [
+          "inazuma-road",
+          "array-approach",
+          "array-field-court"
+        ],
+        "level": 47,
+        "gateLevel": 46,
+        "report": {
+          "quest": "array-commission",
+          "xp": 4000,
+          "mora": 300
+        },
+        "restored": true
+      }
+    },
+    "returns": 0
+  },
+  "bathysmal": {
+    "sourceSha256": "412d5aacedd74cecc75ae3fe85e4af3e976fc375181d22f379118b7217c22236",
+    "level": 54,
+    "route": [
+      "watatsumi-landing",
+      "ina-wp-15942",
+      "enkanomiya-camp",
+      "enkanomiya-depth",
+      "bathysmal-field-sanctum"
+    ],
+    "rides": [
+      {
+        "origin": "inazuma-port",
+        "destination": "watatsumi-landing",
+        "seconds": 4.2,
+        "restoredMidSailAt": "inazuma-port"
+      },
+      {
+        "origin": "ina-wp-15942",
+        "destination": "enkanomiya-camp",
+        "seconds": 3.8,
+        "restoredAt": "inazuma-port"
+      },
+      {
+        "origin": "enkanomiya-camp",
+        "destination": "ina-wp-15942",
+        "seconds": 3.8,
+        "restoredAt": "enkanomiya-camp"
+      },
+      {
+        "origin": "watatsumi-landing",
+        "destination": "inazuma-port",
+        "seconds": 4.2,
+        "restoredMidSailAt": "inazuma-port"
+      }
+    ],
+    "combat": {
+      "sharedInitialHp": 1120,
+      "hpBefore": 384,
+      "hpAfter": 384,
+      "moveOrder": [
+        "FBH01",
+        "FBH02",
+        "FBH03"
+      ],
+      "finalActiveTicks": {
+        "FBH01": 108,
+        "FBH02": 210,
+        "FBH03": 246
+      },
+      "recoveryTicks": {
+        "FBH01": 132,
+        "FBH02": 228,
+        "FBH03": 270
+      },
+      "locks": {
+        "FBH01": {
+          "hp": 384,
+          "tick": 42,
+          "target": 624,
+          "landings": []
+        },
+        "FBH02": {
+          "hp": 384,
+          "tick": 48,
+          "target": 428.0,
+          "landings": []
+        },
+        "FBH03": {
+          "hp": 384,
+          "tick": 54,
+          "target": 471.53999999999996,
+          "landings": [
+            577.54,
+            691.94
+          ]
+        }
+      },
+      "bolts": [
+        1,
+        2
+      ],
+      "airborne": [
+        1,
+        2
+      ],
+      "counterHit": true,
+      "seconds": 23.02,
+      "xp": 15705,
+      "mora": 195
+    },
+    "report": {
+      "quest": "bathysmal-commission",
+      "xp": 4000,
+      "mora": 300
+    },
+    "restoredCooldown": 3135,
+    "finishedAt": "inazuma-port",
+    "returns": 0
+  },
+  "packedGeometry": {
+    "array-field-court": {
+      "blade-warning": {
+        "h48c32": 4178,
+        "h32c16": 1730
+      },
+      "blade-swipe": {
+        "h48c32": 4491,
+        "h32c16": 1847
+      },
+      "wheel-warning": {
+        "h48c32": 4837,
+        "h32c16": 2032
+      },
+      "wheel-travel": {
+        "h48c32": 4517,
+        "h32c16": 1912
+      },
+      "rocket-warning": {
+        "h48c32": 3969,
+        "h32c16": 1696
+      },
+      "rocket-airborne": {
+        "h48c32": 4364,
+        "h32c16": 1841
+      },
+      "rocket-impact": {
+        "h48c32": 4158,
+        "h32c16": 1795
+      },
+      "array-recovery": {
+        "h48c32": 4128,
+        "h32c16": 1736
+      }
+    },
+    "bathysmal-field-sanctum": {
+      "tail-warning": {
+        "h48c32": 10512,
+        "h32c16": 4747
+      },
+      "tail-sweep": {
+        "h48c32": 10517,
+        "h32c16": 4743
+      },
+      "volley-warning": {
+        "h48c32": 10937,
+        "h32c16": 4998
+      },
+      "ice-bolt": {
+        "h48c32": 11260,
+        "h32c16": 5112
+      },
+      "thunder-bolt": {
+        "h48c32": 11208,
+        "h32c16": 5124
+      },
+      "relay-warning": {
+        "h48c32": 10515,
+        "h32c16": 4750
+      },
+      "ice-airborne": {
+        "h48c32": 10751,
+        "h32c16": 4828
+      },
+      "ice-landing": {
+        "h48c32": 10590,
+        "h32c16": 4795
+      },
+      "thunder-airborne": {
+        "h48c32": 10448,
+        "h32c16": 4800
+      },
+      "thunder-landing": {
+        "h48c32": 10446,
+        "h32c16": 4798
+      },
+      "pair-recovery": {
+        "h48c32": 12495,
+        "h32c16": 5794
+      }
+    }
+  }
+}

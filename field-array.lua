@@ -1,5 +1,5 @@
 return function(C)
- local array={}
+ local array={packRectArt=true}
  local U=88
  local function place(b,s,y)
   b.y=y

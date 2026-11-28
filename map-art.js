@@ -459,7 +459,7 @@ try{
   const part=openingPart(e),art=placementSource(e,part);
   const boss=arenaPreviews.get(node().id);
   if(part && previewCandidate(e))return {...art,h:part.h,hover:part.hover,openingPose:true,mirrorSource:true};
-  if(part)return {...art,h:part.h,hover:part.hover??0,anchorX:part.anchorX,marks:part.marks,weaponMarks:part.weaponMarks,behind:part.behind,rotation:part.rotation,anchorY:part.anchorY,bodyBand:part.bodyBand,openingPose:true,mirrorSource:true,rear:null};
+  if(part)return {...art,h:part.h,drawWidth:part.w,hover:part.hover??0,anchorX:part.anchorX,marks:part.marks,weaponMarks:part.weaponMarks,behind:part.behind,rotation:part.rotation,anchorY:part.anchorY,bodyBand:part.bodyBand,openingPose:true,mirrorSource:true,rear:null};
   if(boss?.artHeight && e.id===boss.id && e.species===boss.mapIdleArt){
    if(boss.controller==='branchLegend' && boss.openingPose){
     const h=boss.artScale?art.box[3]*boss.artScale:Math.round(boss.artHeight*(boss.poseHeights?.idle??1));

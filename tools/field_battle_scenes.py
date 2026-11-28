@@ -3,6 +3,7 @@
 import json
 from collections import defaultdict
 from functools import lru_cache
+from math import isclose
 
 from build_field_boss_openings import ROOT, read, sprite_files
 from runtime import native
@@ -101,6 +102,9 @@ class FieldBattleScenes:
                         file=path, box=draw['box'], x=draw['x'] + camera, y=floor,
                         hover=floor - draw['y'], h=draw['h'], flip=draw['flip'],
                         anchorX=draw['anchorX'])
+            # Some recovery poses lower the body without narrowing the sprite.
+            if not isclose(draw['w'], draw['h'] * draw['box'][2] / draw['box'][3]):
+                part['w'] = draw['w']
             stop = indices[j + 1] if j + 1 < len(indices) else len(draws)
             layers = {'marks': draws[i + 1:stop]}
             if j == 0:

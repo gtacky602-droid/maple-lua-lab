@@ -1,13 +1,17 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
+import {compareFieldRectTransfer} from './tools/browser_rect_transfer.mjs';
 import {waypointDriver} from './tools/browser_waypoint_test.mjs';
 
 const read=async path=>JSON.parse(await fs.readFile(path,'utf8'));
 const graph=await read('content/story-graph.json');
 const nodes=Object.fromEntries(graph.nodes.map(node=>[node.id,node]));
-const evidence=await read('evidence/earned-enkanomiya-bathysmal.json');
-const work='work/earned-enkanomiya-bathysmal';
+const evidence=await read(process.env.BATHYSMAL_FIELD_PROOF||'evidence/earned-enkanomiya-bathysmal.json');
+const work=process.env.BATHYSMAL_FIELD_OUTPUT||'work/earned-enkanomiya-bathysmal';
+const source=process.env.BATHYSMAL_FIELD_SAVE||'work/earned-inazuma-island-bosses/wolflord-complete.json';
+const resultPath=process.env.BATHYSMAL_FIELD_OUTPUT?work+'/bathysmal-browser.json':'evidence/earned-enkanomiya-bathysmal-browser.json';
+await fs.mkdir(work,{recursive:true});
 const port='inazuma-port', camp='enkanomiya-camp', arena='bathysmal-field-sanctum';
 const boss='bathysmal-herd', quest='bathysmal-commission';
 const errors=[];
@@ -105,7 +109,7 @@ async function play(){
 try{
  await page.goto(process.env.LAB_URL||'http://127.0.0.1:8769/');
  await page.waitForFunction(()=>window.lab?.frame);
- await page.locator('#importSave').setInputFiles('work/earned-inazuma-island-bosses/wolflord-complete.json');
+ await page.locator('#importSave').setInputFiles(source);
  await drive.waitNode(port);
  assert.equal((await frame()).progression.level,54);
  await followMap('ina-wp-15942','region-03','all',[['watatsumi-landing','boat'],['ina-wp-15942','walk']]);
@@ -129,8 +133,10 @@ try{
  assert.equal(png.fieldBoss.bodies[1].y,480);
  assert.ok(png.draws.some(d=>d.source==='bathysmal-field-poses-source-v1.png'));
  await canvas.screenshot({path:work+'/relay-png.png'});
+ const packed={relay:await compareFieldRectTransfer(page,'アビサルヴィシャップ 跳躍リレー')};
  await page.locator('#renderMode').selectOption('rect');
- await page.waitForFunction(()=>!window.lab.frame.draws.some(d=>d.kind==='boss_sprite'));
+ await page.locator('#packRectArt').uncheck();
+ await page.waitForFunction(()=>window.lab.frame.fieldBoss?.drawCount>100);
  const standard=await frame();
  await page.locator('#renderMode').selectOption('h32c16');
  await page.waitForFunction(n=>window.lab.frame.commands<n*.75,standard.commands);
@@ -147,6 +153,7 @@ try{
  const recovery=await frame();
  assert.equal(recovery.draws.filter(d=>d.kind==='boss_sprite'&&d.h===94&&d.y===480).length,2);
  await canvas.screenshot({path:work+'/recovery-png.png'});
+ packed.recovery=await compareFieldRectTransfer(page,'アビサルヴィシャップ 二体が伏せる');
  await pause(false);
  await page.waitForFunction(()=>window.pairResult!==undefined,undefined,{timeout:80000});
  const playResult=await page.evaluate(()=>window.pairResult);
@@ -184,8 +191,8 @@ try{
  assert.deepEqual(errors,[]);
  const result={browser:'Chrome',level:54,journeys:drive.journeys,play:playResult,restored:true,
   cooldown:saved.fieldBosses[boss].waitTicks,finishedAt:port,
-  sameFrameCommands:{png:png.commands,standard:standard.commands,light:light.commands}};
- await fs.writeFile('evidence/earned-enkanomiya-bathysmal-browser.json',JSON.stringify(result,null,2)+'\n');
+  sameFrameCommands:{png:png.commands,standard:standard.commands,light:light.commands},packed};
+ await fs.writeFile(resultPath,JSON.stringify(result,null,2)+'\n');
  console.log(result);
 }finally{
  await browser.close();
