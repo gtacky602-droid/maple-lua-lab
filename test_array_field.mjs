@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
+import {compareFieldRectTransfer} from './tools/browser_rect_transfer.mjs';
 
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1200,height:910}});
@@ -9,8 +10,12 @@ const id='boss-24021101', arena='array-field-court', entry='array-approach', que
 const {killXp}=JSON.parse(await fs.readFile('evidence/array-field-lua.json','utf8'));
 const earned=process.argv.includes('--earned');
 const resultPrefix=earned?'earned-'+prefix:prefix;
-const shotPrefix=earned?'work/earned-inazuma-bosses/'+prefix:'evidence/'+prefix;
-const sourceSave=earned?'work/earned-inazuma-bosses/array-ready.json':'work/'+prefix+'-fixture.json';
+const output=process.env.ARRAY_FIELD_OUTPUT||(earned?'work/earned-inazuma-bosses':'evidence');
+const shotPrefix=output+'/'+prefix;
+const resultPath=process.env.ARRAY_FIELD_OUTPUT?output+'/array-browser.json':'evidence/'+resultPrefix+'-browser.json';
+const sourceSave=earned?(process.env.ARRAY_FIELD_SAVE||'work/earned-inazuma-bosses/array-ready.json'):'work/'+prefix+'-fixture.json';
+const packed={};
+await fs.mkdir(output,{recursive:true});
 const errors=[];
 page.on('pageerror',error=>errors.push(error.message));
 page.setDefaultTimeout(20000);
@@ -124,8 +129,10 @@ try{
  assert.ok(original.draws.some(d=>d.source==='array-field-poses-source-v1.png'&&d.h===82));
  assert.equal(original.boss,undefined);
  await canvas.screenshot({path:shotPrefix+'-png.png'});
+ if(earned)packed.warning=await compareFieldRectTransfer(page,'恒常からくり陣形 機刃の予告');
  await page.locator('#renderMode').selectOption('rect');
- await page.waitForFunction(()=>!window.lab.frame.draws.some(d=>d.source==='array-field-poses-source-v1.png'));
+ await page.locator('#packRectArt').uncheck();
+ await page.waitForFunction(()=>window.lab.frame.fieldBoss?.drawCount>100);
  const standard=await frame();
  await page.locator('#renderMode').selectOption('h32c16');
  await page.waitForFunction(n=>window.lab.frame.commands<n*.64,standard.commands);
@@ -138,15 +145,20 @@ try{
  if(earned){
   await page.waitForFunction(()=>window.lab.frame.fieldBoss?.recovering);
   assert.match(await page.locator('#fieldBossLabel').textContent(),/反撃の隙/);
-  await page.locator('#fieldBoss').screenshot({path:'work/earned-inazuma-bosses/'+prefix+'-recovery.png'});
+  await page.locator('#fieldBoss').screenshot({path:shotPrefix+'-recovery.png'});
  }
  await page.waitForFunction(()=>{
   const b=window.lab.frame.fieldBoss;
   return b?.move==='FPA03'&&b.y<397;
  });
+ if(earned)await pause(true);
  const rocket=await frame();
  assert.ok(rocket.draws.some(d=>d.source==='array-field-poses-source-v1.png'&&d.h===108&&d.y<rocket.fieldBoss.y));
  await canvas.screenshot({path:shotPrefix+'-rocket.png'});
+ if(earned){
+  packed.rocket=await compareFieldRectTransfer(page,'恒常からくり陣形 機核の滞空');
+  await pause(false);
+ }
  await page.waitForFunction(()=>window.arrayFieldResult,undefined,{timeout:140000});
  const play=await page.evaluate(()=>window.arrayFieldResult);
  assert.ok(play.finished,JSON.stringify(play));
@@ -189,10 +201,10 @@ try{
  await page.setViewportSize({width:390,height:844});
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  assert.deepEqual(errors,[]);
- await fs.writeFile('evidence/'+resultPrefix+'-browser.json',JSON.stringify({
+ await fs.writeFile(resultPath,JSON.stringify({
   browser:'Chrome',earned,restoredCommission:earned,play,fieldKill:{xp:killXp,mora:185},commissionReport:{xp:4000,mora:300},
   persistedCooldown:true,directTrialHp:800,
-  sameSceneCommands:{png:original.commands,standard:standard.commands,light:light.commands},airborneSprite:true,viewport390:true,errors
+  sameSceneCommands:{png:original.commands,standard:standard.commands,light:light.commands},...(earned?{packed}:{}),airborneSprite:true,viewport390:true,errors
  },null,2)+'\n');
  console.log('Array field Chrome route, all moves, clear, report, save and legacy trial passed');
 }catch(error){

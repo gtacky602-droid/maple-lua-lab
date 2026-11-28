@@ -1,0 +1,134 @@
+{
+  "browser": "Chrome",
+  "level": 54,
+  "journeys": [
+    [
+      "inazuma-port",
+      "watatsumi-landing",
+      "boat"
+    ],
+    [
+      "watatsumi-landing",
+      "ina-wp-15942",
+      "walk"
+    ],
+    [
+      "ina-wp-15942",
+      "enkanomiya-camp",
+      "waterway"
+    ],
+    [
+      "enkanomiya-camp",
+      "enkanomiya-depth",
+      "walk"
+    ],
+    [
+      "enkanomiya-depth",
+      "bathysmal-field-sanctum",
+      "walk"
+    ],
+    [
+      "bathysmal-field-sanctum",
+      "enkanomiya-depth",
+      "walk"
+    ],
+    [
+      "enkanomiya-depth",
+      "enkanomiya-camp",
+      "walk"
+    ],
+    [
+      "enkanomiya-camp",
+      "ina-wp-15942",
+      "waterway"
+    ],
+    [
+      "ina-wp-15942",
+      "watatsumi-landing",
+      "walk"
+    ],
+    [
+      "watatsumi-landing",
+      "inazuma-port",
+      "boat"
+    ]
+  ],
+  "play": {
+    "finished": true,
+    "moves": [
+      "FBH01",
+      "FBH02",
+      "FBH03"
+    ],
+    "recoveries": [
+      "FBH01",
+      "FBH02",
+      "FBH03"
+    ],
+    "airborne": [
+      1,
+      2
+    ],
+    "bolts": [
+      1,
+      2
+    ],
+    "marks": [
+      591.54,
+      705.94
+    ],
+    "returns": 0,
+    "hp": 384,
+    "seconds": 22.65
+  },
+  "restored": true,
+  "cooldown": 3049,
+  "finishedAt": "inazuma-port",
+  "sameFrameCommands": {
+    "png": 24,
+    "standard": 17158,
+    "light": 4750
+  },
+  "packed": {
+    "relay": {
+      "move": "FBH03",
+      "tick": 90,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 7921,
+          "packedDraws": 12,
+          "rawGzip": 144306,
+          "packedGzip": 94528,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 3659,
+          "packedDraws": 12,
+          "rawGzip": 69736,
+          "packedGzip": 51144,
+          "identicalPixels": true
+        }
+      }
+    },
+    "recovery": {
+      "move": "FBH03",
+      "tick": 274,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 9981,
+          "packedDraws": 2,
+          "rawGzip": 173545,
+          "packedGzip": 112253,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 4741,
+          "packedDraws": 2,
+          "rawGzip": 82166,
+          "packedGzip": 59801,
+          "identicalPixels": true
+        }
+      }
+    }
+  }
+}

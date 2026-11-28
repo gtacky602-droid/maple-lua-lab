@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## 恒常からくり陣形とアビサルヴィシャップの群れをM地図で比較
+
+稲妻の獲得済み進行からLv47で陣形、海祇島便と水路を経てLv54でヴィシャップへ通常入場。Luaで両戦ともHP384のまま討伐し、報告と再出現待ちを読み戻した。機刃・回転刃・機核の変形と、共有HPで交互に動く噛氷・吞雷を計19場面に収録。二体が伏せる場面は横幅と足元を戦闘画面に合わせた。M地図の19場面×3設定がLuaと画素一致。完走した実戦の一括送信は8組で画素が一致し、gzip応答が19.9〜35.3%減った。 [Lua](evidence/inazuma-array-pair-scenes-lua.json) · [M地図](evidence/inazuma-array-pair-scenes-browser.json) · [陣形の実戦](evidence/inazuma-array-live-browser.json) · [ヴィシャップの実戦](evidence/inazuma-pair-live-browser.json)
+
 ## 無相の氷とエンシェントヴィシャップ・岩をM地図で比較
 
 Lv20・36の獲得済みセーブから通常の門で入場し、Luaでは両戦ともHP140を保って討伐報告と再出現待ちを読み戻した。氷輪、双掌、番号順の落氷、前爪二連、尾払い、原岩の噴出を計17場面に収録。Lv200の別セーブでは水鏡の盾で噴出の22を吸収し、反撃2秒→3秒と延長中の通常攻撃を確認した。Chromeの実戦の一括送信は同画質12組で画素が一致し、gzip応答が11.7〜40.9%減。 [Lua](evidence/cryo-primo-field-scenes-lua.json) · [M地図](evidence/cryo-primo-field-scenes-browser.json) · [ヴィシャップの実戦](evidence/cryo-primo-primo-live-browser.json)

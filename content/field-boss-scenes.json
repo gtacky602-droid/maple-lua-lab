@@ -1661,6 +1661,526 @@
       "tick": 168
     }
   },
+  "array-field-court": {
+    "array-recovery": {
+      "camera": 614,
+      "label": "機核が着地・反撃時間",
+      "move": "FPA03",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            661,
+            745,
+            535,
+            354
+          ],
+          "file": "field-boss-packed/array-field-core-sprites-v1.json",
+          "flip": false,
+          "h": 70,
+          "hover": 39.60000000000002,
+          "id": "boss-24021101",
+          "name": "恒常からくり陣形",
+          "species": "field-scene-array-field-core",
+          "x": 796.2,
+          "y": 480
+        }
+      ],
+      "tick": 150
+    },
+    "blade-swipe": {
+      "camera": 534,
+      "label": "機刃の横断・攻撃中",
+      "move": "FPA01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.7,
+          "behind": [
+            {
+              "color": "#fff1b2",
+              "h": 3,
+              "kind": "rect",
+              "w": 151.60000000000002,
+              "x": -177,
+              "y": 33.60000000000002
+            },
+            {
+              "color": "#fff1b2",
+              "h": 7,
+              "kind": "rect",
+              "w": 20,
+              "x": -22,
+              "y": -27.399999999999977
+            },
+            {
+              "color": "#fff1b2",
+              "h": 7,
+              "kind": "rect",
+              "w": 20,
+              "x": -39,
+              "y": -30.399999999999977
+            },
+            {
+              "color": "#fff1b2",
+              "h": 7,
+              "kind": "rect",
+              "w": 20,
+              "x": -56,
+              "y": -33.39999999999998
+            },
+            {
+              "color": "#fff1b2",
+              "h": 7,
+              "kind": "rect",
+              "w": 20,
+              "x": -73,
+              "y": -36.39999999999998
+            },
+            {
+              "color": "#fff1b2",
+              "h": 7,
+              "kind": "rect",
+              "w": 20,
+              "x": -90,
+              "y": -39.39999999999998
+            },
+            {
+              "color": "#fff1b2",
+              "h": 7,
+              "kind": "rect",
+              "w": 20,
+              "x": -107,
+              "y": -42.39999999999998
+            }
+          ],
+          "box": [
+            33,
+            128,
+            594,
+            346
+          ],
+          "file": "field-boss-packed/array-field-blade-sprites-v1.json",
+          "flip": false,
+          "h": 82,
+          "hover": 39.60000000000002,
+          "id": "boss-24021101",
+          "name": "恒常からくり陣形",
+          "species": "field-scene-array-field-blade",
+          "x": 860,
+          "y": 480
+        }
+      ],
+      "tick": 98
+    },
+    "blade-warning": {
+      "camera": 358,
+      "label": "機刃の横断・床の予告",
+      "move": "FPA01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.7,
+          "behind": [
+            {
+              "color": "#f0ae68",
+              "h": 3,
+              "kind": "rect",
+              "w": 151.60000000000002,
+              "x": -177,
+              "y": 33.60000000000002
+            },
+            {
+              "color": "#f0ae68",
+              "h": 7,
+              "kind": "rect",
+              "w": 20,
+              "x": -22,
+              "y": -27.399999999999977
+            },
+            {
+              "color": "#f0ae68",
+              "h": 7,
+              "kind": "rect",
+              "w": 20,
+              "x": -39,
+              "y": -30.399999999999977
+            },
+            {
+              "color": "#f0ae68",
+              "h": 7,
+              "kind": "rect",
+              "w": 20,
+              "x": -56,
+              "y": -33.39999999999998
+            },
+            {
+              "color": "#f0ae68",
+              "h": 7,
+              "kind": "rect",
+              "w": 20,
+              "x": -73,
+              "y": -36.39999999999998
+            },
+            {
+              "color": "#f0ae68",
+              "h": 7,
+              "kind": "rect",
+              "w": 20,
+              "x": -90,
+              "y": -39.39999999999998
+            },
+            {
+              "color": "#f0ae68",
+              "h": 7,
+              "kind": "rect",
+              "w": 20,
+              "x": -107,
+              "y": -42.39999999999998
+            }
+          ],
+          "box": [
+            33,
+            128,
+            594,
+            346
+          ],
+          "file": "field-boss-packed/array-field-blade-sprites-v1.json",
+          "flip": false,
+          "h": 82,
+          "hover": 39.60000000000002,
+          "id": "boss-24021101",
+          "name": "恒常からくり陣形",
+          "species": "field-scene-array-field-blade",
+          "x": 860,
+          "y": 480
+        }
+      ],
+      "tick": 48
+    },
+    "rocket-airborne": {
+      "camera": 530,
+      "label": "機核の跳躍落下・滞空中",
+      "move": "FPA03",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#f0ae68",
+              "h": 3,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -137.39999999999998,
+              "y": 136.60000000000002
+            },
+            {
+              "color": "#ffbb64",
+              "h": 18,
+              "kind": "rect",
+              "w": 14,
+              "x": -7.0,
+              "y": 0.6000000000000227
+            }
+          ],
+          "box": [
+            145,
+            591,
+            348,
+            627
+          ],
+          "file": "field-boss-packed/array-field-rocket-sprites-v1.json",
+          "flip": false,
+          "h": 108,
+          "hover": 142.60000000000002,
+          "id": "boss-24021101",
+          "name": "恒常からくり陣形",
+          "species": "field-scene-array-field-rocket",
+          "x": 866.6,
+          "y": 480
+        }
+      ],
+      "tick": 96
+    },
+    "rocket-impact": {
+      "camera": 607,
+      "label": "機核の跳躍落下・着地",
+      "move": "FPA03",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#fff1b2",
+              "h": 3,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -67.0,
+              "y": 33.60000000000002
+            }
+          ],
+          "box": [
+            145,
+            591,
+            348,
+            627
+          ],
+          "file": "field-boss-packed/array-field-rocket-sprites-v1.json",
+          "flip": false,
+          "h": 108,
+          "hover": 39.60000000000002,
+          "id": "boss-24021101",
+          "name": "恒常からくり陣形",
+          "species": "field-scene-array-field-rocket",
+          "x": 796.2,
+          "y": 480
+        }
+      ],
+      "tick": 118
+    },
+    "rocket-warning": {
+      "camera": 383,
+      "label": "機核の跳躍落下・着地点の予告",
+      "move": "FPA03",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#f0ae68",
+              "h": 3,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -207.79999999999995,
+              "y": 33.60000000000002
+            }
+          ],
+          "box": [
+            145,
+            591,
+            348,
+            627
+          ],
+          "file": "field-boss-packed/array-field-rocket-sprites-v1.json",
+          "flip": false,
+          "h": 108,
+          "hover": 39.60000000000002,
+          "id": "boss-24021101",
+          "name": "恒常からくり陣形",
+          "species": "field-scene-array-field-rocket",
+          "x": 937.0,
+          "y": 480
+        }
+      ],
+      "tick": 54
+    },
+    "wheel-travel": {
+      "camera": 383,
+      "label": "回転刃の一走・突進中",
+      "move": "FPA02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#fff1b2",
+              "h": 3,
+              "kind": "rect",
+              "w": 175.79999999999995,
+              "x": -73.60000000000002,
+              "y": -1
+            },
+            {
+              "color": "#fff1b2",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": -38.90982471693843,
+              "y": -20.79597315805512
+            },
+            {
+              "color": "#fff1b2",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": -51.99981941011623,
+              "y": -49.11332220224557
+            },
+            {
+              "color": "#fff1b2",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": -38.72953019718807,
+              "y": -77.36428863727855
+            },
+            {
+              "color": "#fff1b2",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": -6.872512522473755,
+              "y": -88.99983947565886
+            },
+            {
+              "color": "#fff1b2",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": 24.909824716938374,
+              "y": -77.20402684194488
+            },
+            {
+              "color": "#fff1b2",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": 37.99981941011629,
+              "y": -48.88667779775449
+            },
+            {
+              "color": "#fff1b2",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": 24.72953019718807,
+              "y": -20.63571136272145
+            },
+            {
+              "color": "#fff1b2",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": -7.127487477526245,
+              "y": -9.00016052434114
+            }
+          ],
+          "box": [
+            691,
+            43,
+            519,
+            504
+          ],
+          "file": "field-boss-packed/array-field-wheel-sprites-v1.json",
+          "flip": false,
+          "h": 90,
+          "hover": 5,
+          "id": "boss-24021101",
+          "name": "恒常からくり陣形",
+          "species": "field-scene-array-field-wheel",
+          "x": 884.2,
+          "y": 480
+        }
+      ],
+      "tick": 101
+    },
+    "wheel-warning": {
+      "camera": 526,
+      "label": "回転刃の一走・走路の予告",
+      "move": "FPA02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#f0ae68",
+              "h": 3,
+              "kind": "rect",
+              "w": 175.79999999999995,
+              "x": -49.39999999999998,
+              "y": -1
+            },
+            {
+              "color": "#f0ae68",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": 24.280291953378537,
+              "y": -20.244158197386923
+            },
+            {
+              "color": "#f0ae68",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": -7.756625521795797,
+              "y": -9.0056545446634
+            },
+            {
+              "color": "#f0ae68",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": -39.35032202793968,
+              "y": -21.19529604144128
+            },
+            {
+              "color": "#f0ae68",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": -51.993638637253696,
+              "y": -49.67255601937404
+            },
+            {
+              "color": "#f0ae68",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": -38.28029195337848,
+              "y": -77.75584180261313
+            },
+            {
+              "color": "#f0ae68",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": -6.2433744782042595,
+              "y": -88.9943454553366
+            },
+            {
+              "color": "#f0ae68",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": 25.350322027939683,
+              "y": -76.80470395855872
+            },
+            {
+              "color": "#f0ae68",
+              "h": 10,
+              "kind": "rect",
+              "w": 14,
+              "x": 37.993638637253696,
+              "y": -48.32744398062596
+            }
+          ],
+          "box": [
+            691,
+            43,
+            519,
+            504
+          ],
+          "file": "field-boss-packed/array-field-wheel-sprites-v1.json",
+          "flip": false,
+          "h": 90,
+          "hover": 5,
+          "id": "boss-24021101",
+          "name": "恒常からくり陣形",
+          "species": "field-scene-array-field-wheel",
+          "x": 860,
+          "y": 480
+        }
+      ],
+      "tick": 45
+    }
+  },
   "baptist-field-sanctuary": {
     "bolt-second": {
       "camera": 324,
@@ -5487,6 +6007,1169 @@
         }
       ],
       "tick": 60
+    }
+  },
+  "bathysmal-field-sanctum": {
+    "ice-airborne": {
+      "camera": 156,
+      "label": "跳躍リレー・氷①が先に跳ぶ",
+      "move": "FBH03",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.34,
+          "behind": [
+            {
+              "color": "#83eeff",
+              "h": 2,
+              "kind": "rect",
+              "w": 96.79999999999995,
+              "x": -54.56000000000006,
+              "y": 73.0
+            },
+            {
+              "color": "#83eeff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -54.56000000000006,
+              "y": 68.0
+            },
+            {
+              "color": "#83eeff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 40.239999999999895,
+              "y": 68.0
+            },
+            {
+              "color": "#83eeff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -6.160000000000082,
+              "y": 66.0
+            }
+          ],
+          "box": [
+            78,
+            619,
+            626,
+            363
+          ],
+          "file": "field-boss-packed/rimebiter-field-leap-sprites-v1.json",
+          "flip": false,
+          "h": 108,
+          "hover": 80.0,
+          "id": "bathysmal-herd",
+          "marks": [
+            {
+              "color": "#173241",
+              "h": 14,
+              "kind": "rect",
+              "w": 24,
+              "x": -12.0,
+              "y": -113.0
+            },
+            {
+              "color": "#83eeff",
+              "kind": "text",
+              "size": 13,
+              "text": "1",
+              "x": 0.0,
+              "y": -101.0
+            },
+            {
+              "color": "#dcabff",
+              "h": 2,
+              "kind": "rect",
+              "w": 96.79999999999995,
+              "x": 59.84000000000003,
+              "y": 73.0
+            },
+            {
+              "color": "#dcabff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 59.84000000000003,
+              "y": 68.0
+            },
+            {
+              "color": "#dcabff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 154.64,
+              "y": 68.0
+            },
+            {
+              "color": "#dcabff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 108.24000000000001,
+              "y": 66.0
+            }
+          ],
+          "name": "アビサルヴィシャップ・噛氷",
+          "species": "field-scene-rimebiter-field-leap",
+          "x": 583.7,
+          "y": 480
+        },
+        {
+          "anchorX": 0.35101651842439646,
+          "box": [
+            83,
+            15,
+            1574,
+            915
+          ],
+          "file": "field-boss-packed/bolteater-idle-sprites.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "bathysmal-herd-partner",
+          "name": "アビサルヴィシャップ・吞雷",
+          "species": "field-scene-bolteater-idle",
+          "x": 815.14,
+          "y": 480
+        }
+      ],
+      "tick": 96
+    },
+    "ice-bolt": {
+      "camera": 152,
+      "label": "氷雷の二吐息・氷①の弾",
+      "move": "FBH02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.35,
+          "behind": [
+            {
+              "color": "#83eeff",
+              "h": 10,
+              "kind": "rect",
+              "w": 16,
+              "x": -50.5333333333333,
+              "y": -62.19999999999999
+            },
+            {
+              "color": "#83eeff",
+              "h": 16,
+              "kind": "rect",
+              "w": 10,
+              "x": -47.5333333333333,
+              "y": -65.19999999999999
+            },
+            {
+              "color": "#eaffff",
+              "h": 6,
+              "kind": "rect",
+              "w": 6,
+              "x": -45.5333333333333,
+              "y": -60.19999999999999
+            }
+          ],
+          "box": [
+            21,
+            377,
+            726,
+            227
+          ],
+          "file": "field-boss-packed/rimebiter-field-breath-sprites-v1.json",
+          "flip": false,
+          "h": 78,
+          "hover": 0,
+          "id": "bathysmal-herd",
+          "marks": [
+            {
+              "color": "#173241",
+              "h": 14,
+              "kind": "rect",
+              "w": 24,
+              "x": -12.0,
+              "y": -113
+            },
+            {
+              "color": "#83eeff",
+              "kind": "text",
+              "size": 13,
+              "text": "1",
+              "x": 0.0,
+              "y": -101
+            },
+            {
+              "color": "#dcabff",
+              "h": 2,
+              "kind": "rect",
+              "w": 68.0,
+              "x": 36.0,
+              "y": -7
+            },
+            {
+              "color": "#dcabff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 36.0,
+              "y": -12
+            },
+            {
+              "color": "#dcabff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 102.0,
+              "y": -12
+            },
+            {
+              "color": "#dcabff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 70.0,
+              "y": -14
+            }
+          ],
+          "name": "アビサルヴィシャップ・噛氷",
+          "species": "field-scene-rimebiter-field-breath",
+          "x": 790.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.35101651842439646,
+          "box": [
+            83,
+            15,
+            1574,
+            915
+          ],
+          "file": "field-boss-packed/bolteater-idle-sprites.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "bathysmal-herd-partner",
+          "name": "アビサルヴィシャップ・吞雷",
+          "species": "field-scene-bolteater-idle",
+          "x": 916.0,
+          "y": 480
+        }
+      ],
+      "tick": 88
+    },
+    "ice-landing": {
+      "camera": 86,
+      "label": "跳躍リレー・氷①の着地",
+      "move": "FBH03",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.34,
+          "behind": [
+            {
+              "color": "#83eeff",
+              "h": 5,
+              "kind": "rect",
+              "w": 96.79999999999995,
+              "x": -48.39999999999998,
+              "y": -7
+            },
+            {
+              "color": "#83eeff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -48.39999999999998,
+              "y": -12
+            },
+            {
+              "color": "#83eeff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 46.39999999999998,
+              "y": -12
+            },
+            {
+              "color": "#83eeff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 0.0,
+              "y": -14
+            }
+          ],
+          "box": [
+            78,
+            619,
+            626,
+            363
+          ],
+          "file": "field-boss-packed/rimebiter-field-leap-sprites-v1.json",
+          "flip": false,
+          "h": 108,
+          "hover": 0,
+          "id": "bathysmal-herd",
+          "marks": [
+            {
+              "color": "#173241",
+              "h": 14,
+              "kind": "rect",
+              "w": 24,
+              "x": -12.0,
+              "y": -113
+            },
+            {
+              "color": "#83eeff",
+              "kind": "text",
+              "size": 13,
+              "text": "1",
+              "x": 0.0,
+              "y": -101
+            },
+            {
+              "color": "#dcabff",
+              "h": 2,
+              "kind": "rect",
+              "w": 96.79999999999995,
+              "x": 66.00000000000011,
+              "y": -7
+            },
+            {
+              "color": "#dcabff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 66.00000000000011,
+              "y": -12
+            },
+            {
+              "color": "#dcabff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 160.80000000000007,
+              "y": -12
+            },
+            {
+              "color": "#dcabff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 114.40000000000009,
+              "y": -14
+            }
+          ],
+          "name": "アビサルヴィシャップ・噛氷",
+          "species": "field-scene-rimebiter-field-leap",
+          "x": 577.54,
+          "y": 480
+        },
+        {
+          "anchorX": 0.35101651842439646,
+          "box": [
+            83,
+            15,
+            1574,
+            915
+          ],
+          "file": "field-boss-packed/bolteater-idle-sprites.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "bathysmal-herd-partner",
+          "name": "アビサルヴィシャップ・吞雷",
+          "species": "field-scene-bolteater-idle",
+          "x": 815.14,
+          "y": 480
+        }
+      ],
+      "tick": 116
+    },
+    "pair-recovery": {
+      "camera": 78,
+      "label": "二体が伏せる・共通HPへの反撃",
+      "move": "FBH03",
+      "order": 10,
+      "parts": [
+        {
+          "anchorX": 0.3793706293706294,
+          "box": [
+            62,
+            48,
+            1430,
+            932
+          ],
+          "file": "field-boss-packed/rimebiter-idle-sprites.json",
+          "flip": false,
+          "h": 94,
+          "hover": 0,
+          "id": "bathysmal-herd",
+          "name": "アビサルヴィシャップ・噛氷",
+          "species": "field-scene-rimebiter-idle",
+          "w": 168.77682403433477,
+          "x": 577.54,
+          "y": 480
+        },
+        {
+          "anchorX": 0.35101651842439646,
+          "box": [
+            83,
+            15,
+            1574,
+            915
+          ],
+          "file": "field-boss-packed/bolteater-idle-sprites.json",
+          "flip": false,
+          "h": 94,
+          "hover": 0,
+          "id": "bathysmal-herd-partner",
+          "name": "アビサルヴィシャップ・吞雷",
+          "species": "field-scene-bolteater-idle",
+          "w": 189.224043715847,
+          "x": 691.94,
+          "y": 480
+        }
+      ],
+      "tick": 270
+    },
+    "relay-warning": {
+      "camera": 302,
+      "label": "跳躍リレー・二つの着地点",
+      "move": "FBH03",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.36,
+          "behind": [
+            {
+              "color": "#83eeff",
+              "h": 2,
+              "kind": "rect",
+              "w": 96.79999999999998,
+              "x": -60.720000000000056,
+              "y": -7
+            },
+            {
+              "color": "#83eeff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -60.720000000000056,
+              "y": -12
+            },
+            {
+              "color": "#83eeff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 34.07999999999993,
+              "y": -12
+            },
+            {
+              "color": "#83eeff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -12.32000000000005,
+              "y": -14
+            }
+          ],
+          "box": [
+            127,
+            11,
+            538,
+            335
+          ],
+          "file": "field-boss-packed/rimebiter-field-tail-sprites-v1.json",
+          "flip": false,
+          "h": 103,
+          "hover": 0,
+          "id": "bathysmal-herd",
+          "marks": [
+            {
+              "color": "#173241",
+              "h": 14,
+              "kind": "rect",
+              "w": 24,
+              "x": -12.0,
+              "y": -113
+            },
+            {
+              "color": "#83eeff",
+              "kind": "text",
+              "size": 13,
+              "text": "1",
+              "x": 0.0,
+              "y": -101
+            },
+            {
+              "color": "#dcabff",
+              "h": 2,
+              "kind": "rect",
+              "w": 96.79999999999995,
+              "x": 53.680000000000064,
+              "y": -7
+            },
+            {
+              "color": "#dcabff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 53.680000000000064,
+              "y": -12
+            },
+            {
+              "color": "#dcabff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 148.48000000000002,
+              "y": -12
+            },
+            {
+              "color": "#dcabff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 102.08000000000004,
+              "y": -14
+            }
+          ],
+          "name": "アビサルヴィシャップ・噛氷",
+          "species": "field-scene-rimebiter-field-tail",
+          "x": 589.86,
+          "y": 480
+        },
+        {
+          "anchorX": 0.35101651842439646,
+          "box": [
+            83,
+            15,
+            1574,
+            915
+          ],
+          "file": "field-boss-packed/bolteater-idle-sprites.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "bathysmal-herd-partner",
+          "name": "アビサルヴィシャップ・吞雷",
+          "species": "field-scene-bolteater-idle",
+          "x": 815.14,
+          "y": 480
+        }
+      ],
+      "tick": 54
+    },
+    "tail-sweep": {
+      "camera": 229,
+      "label": "交代する旋尾・尾を振る範囲",
+      "move": "FBH01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.36,
+          "behind": [
+            {
+              "color": "#83eeff",
+              "h": 5,
+              "kind": "rect",
+              "w": 228.79999999999995,
+              "x": -114.39999999999998,
+              "y": -7
+            },
+            {
+              "color": "#83eeff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -114.39999999999998,
+              "y": -12
+            },
+            {
+              "color": "#83eeff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 112.39999999999998,
+              "y": -12
+            },
+            {
+              "color": "#83eeff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 0.0,
+              "y": -14
+            }
+          ],
+          "box": [
+            127,
+            11,
+            538,
+            335
+          ],
+          "file": "field-boss-packed/rimebiter-field-tail-sprites-v1.json",
+          "flip": false,
+          "h": 103,
+          "hover": 0,
+          "id": "bathysmal-herd",
+          "marks": [
+            {
+              "color": "#173241",
+              "h": 14,
+              "kind": "rect",
+              "w": 24,
+              "x": -12,
+              "y": -113
+            },
+            {
+              "color": "#83eeff",
+              "kind": "text",
+              "size": 13,
+              "text": "1",
+              "x": 0,
+              "y": -101
+            }
+          ],
+          "name": "アビサルヴィシャップ・噛氷",
+          "species": "field-scene-rimebiter-field-tail",
+          "x": 780,
+          "y": 480
+        },
+        {
+          "anchorX": 0.35101651842439646,
+          "box": [
+            83,
+            15,
+            1574,
+            915
+          ],
+          "file": "field-boss-packed/bolteater-idle-sprites.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "bathysmal-herd-partner",
+          "name": "アビサルヴィシャップ・吞雷",
+          "species": "field-scene-bolteater-idle",
+          "x": 932,
+          "y": 480
+        }
+      ],
+      "tick": 92
+    },
+    "tail-warning": {
+      "camera": 278,
+      "label": "交代する旋尾・振る個体の番号",
+      "move": "FBH01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.36,
+          "behind": [
+            {
+              "color": "#83eeff",
+              "h": 2,
+              "kind": "rect",
+              "w": 228.79999999999995,
+              "x": -114.39999999999998,
+              "y": -7
+            },
+            {
+              "color": "#83eeff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -114.39999999999998,
+              "y": -12
+            },
+            {
+              "color": "#83eeff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 112.39999999999998,
+              "y": -12
+            },
+            {
+              "color": "#83eeff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 0.0,
+              "y": -14
+            }
+          ],
+          "box": [
+            127,
+            11,
+            538,
+            335
+          ],
+          "file": "field-boss-packed/rimebiter-field-tail-sprites-v1.json",
+          "flip": false,
+          "h": 103,
+          "hover": 0,
+          "id": "bathysmal-herd",
+          "marks": [
+            {
+              "color": "#173241",
+              "h": 14,
+              "kind": "rect",
+              "w": 24,
+              "x": -12,
+              "y": -113
+            },
+            {
+              "color": "#83eeff",
+              "kind": "text",
+              "size": 13,
+              "text": "1",
+              "x": 0,
+              "y": -101
+            }
+          ],
+          "name": "アビサルヴィシャップ・噛氷",
+          "species": "field-scene-rimebiter-field-tail",
+          "x": 780,
+          "y": 480
+        },
+        {
+          "anchorX": 0.35101651842439646,
+          "box": [
+            83,
+            15,
+            1574,
+            915
+          ],
+          "file": "field-boss-packed/bolteater-idle-sprites.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "bathysmal-herd-partner",
+          "name": "アビサルヴィシャップ・吞雷",
+          "species": "field-scene-bolteater-idle",
+          "x": 932,
+          "y": 480
+        }
+      ],
+      "tick": 42
+    },
+    "thunder-airborne": {
+      "camera": 78,
+      "label": "跳躍リレー・雷②が次に跳ぶ",
+      "move": "FBH03",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.3793706293706294,
+          "box": [
+            62,
+            48,
+            1430,
+            932
+          ],
+          "file": "field-boss-packed/rimebiter-idle-sprites.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "bathysmal-herd",
+          "marks": [
+            {
+              "color": "#dcabff",
+              "h": 2,
+              "kind": "rect",
+              "w": 96.79999999999995,
+              "x": 66.00000000000011,
+              "y": -7
+            },
+            {
+              "color": "#dcabff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 66.00000000000011,
+              "y": -12
+            },
+            {
+              "color": "#dcabff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 160.80000000000007,
+              "y": -12
+            },
+            {
+              "color": "#dcabff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 114.40000000000009,
+              "y": -14
+            }
+          ],
+          "name": "アビサルヴィシャップ・噛氷",
+          "species": "field-scene-rimebiter-idle",
+          "x": 577.54,
+          "y": 480
+        },
+        {
+          "anchorX": 0.34,
+          "box": [
+            861,
+            618,
+            642,
+            361
+          ],
+          "file": "field-boss-packed/bolteater-field-leap-sprites-v1.json",
+          "flip": false,
+          "h": 108,
+          "hover": 80.0,
+          "id": "bathysmal-herd-partner",
+          "marks": [
+            {
+              "color": "#173241",
+              "h": 14,
+              "kind": "rect",
+              "w": 24,
+              "x": -12.0,
+              "y": -113.0
+            },
+            {
+              "color": "#dcabff",
+              "kind": "text",
+              "size": 13,
+              "text": "2",
+              "x": 0.0,
+              "y": -101.0
+            }
+          ],
+          "name": "アビサルヴィシャップ・吞雷",
+          "species": "field-scene-bolteater-field-leap",
+          "x": 753.54,
+          "y": 480
+        }
+      ],
+      "tick": 216
+    },
+    "thunder-bolt": {
+      "camera": 33,
+      "label": "氷雷の二吐息・雷②の弾",
+      "move": "FBH02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.3793706293706294,
+          "box": [
+            62,
+            48,
+            1430,
+            932
+          ],
+          "file": "field-boss-packed/rimebiter-idle-sprites.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "bathysmal-herd",
+          "marks": [
+            {
+              "color": "#dcabff",
+              "h": 5,
+              "kind": "rect",
+              "w": 13,
+              "x": 74.4666666666667,
+              "y": -63.19999999999999
+            },
+            {
+              "color": "#dcabff",
+              "h": 5,
+              "kind": "rect",
+              "w": 12,
+              "x": 80.4666666666667,
+              "y": -59.19999999999999
+            },
+            {
+              "color": "#f2dbff",
+              "h": 6,
+              "kind": "rect",
+              "w": 4,
+              "x": 85.4666666666667,
+              "y": -54.19999999999999
+            }
+          ],
+          "name": "アビサルヴィシャップ・噛氷",
+          "species": "field-scene-rimebiter-idle",
+          "x": 790.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.35,
+          "box": [
+            787,
+            380,
+            736,
+            224
+          ],
+          "file": "field-boss-packed/bolteater-field-breath-sprites-v1.json",
+          "flip": false,
+          "h": 78,
+          "hover": 0,
+          "id": "bathysmal-herd-partner",
+          "marks": [
+            {
+              "color": "#173241",
+              "h": 14,
+              "kind": "rect",
+              "w": 24,
+              "x": -12.0,
+              "y": -113
+            },
+            {
+              "color": "#dcabff",
+              "kind": "text",
+              "size": 13,
+              "text": "2",
+              "x": 0.0,
+              "y": -101
+            }
+          ],
+          "name": "アビサルヴィシャップ・吞雷",
+          "species": "field-scene-bolteater-field-breath",
+          "x": 916.0,
+          "y": 480
+        }
+      ],
+      "tick": 160
+    },
+    "thunder-landing": {
+      "camera": 78,
+      "label": "跳躍リレー・雷②の着地",
+      "move": "FBH03",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.3793706293706294,
+          "box": [
+            62,
+            48,
+            1430,
+            932
+          ],
+          "file": "field-boss-packed/rimebiter-idle-sprites.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "bathysmal-herd",
+          "marks": [
+            {
+              "color": "#dcabff",
+              "h": 5,
+              "kind": "rect",
+              "w": 96.79999999999995,
+              "x": 66.00000000000011,
+              "y": -7
+            },
+            {
+              "color": "#dcabff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 66.00000000000011,
+              "y": -12
+            },
+            {
+              "color": "#dcabff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 160.80000000000007,
+              "y": -12
+            },
+            {
+              "color": "#dcabff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 114.40000000000009,
+              "y": -14
+            }
+          ],
+          "name": "アビサルヴィシャップ・噛氷",
+          "species": "field-scene-rimebiter-idle",
+          "x": 577.54,
+          "y": 480
+        },
+        {
+          "anchorX": 0.34,
+          "box": [
+            861,
+            618,
+            642,
+            361
+          ],
+          "file": "field-boss-packed/bolteater-field-leap-sprites-v1.json",
+          "flip": false,
+          "h": 108,
+          "hover": 0,
+          "id": "bathysmal-herd-partner",
+          "marks": [
+            {
+              "color": "#173241",
+              "h": 14,
+              "kind": "rect",
+              "w": 24,
+              "x": -12.0,
+              "y": -113
+            },
+            {
+              "color": "#dcabff",
+              "kind": "text",
+              "size": 13,
+              "text": "2",
+              "x": 0.0,
+              "y": -101
+            }
+          ],
+          "name": "アビサルヴィシャップ・吞雷",
+          "species": "field-scene-bolteater-field-leap",
+          "x": 691.94,
+          "y": 480
+        }
+      ],
+      "tick": 236
+    },
+    "volley-warning": {
+      "camera": 292,
+      "label": "氷雷の二吐息・二体の射線",
+      "move": "FBH02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.35,
+          "behind": [
+            {
+              "color": "#83eeff",
+              "h": 2,
+              "kind": "rect",
+              "w": 68.0,
+              "x": -90.0,
+              "y": -7
+            },
+            {
+              "color": "#83eeff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -90.0,
+              "y": -12
+            },
+            {
+              "color": "#83eeff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": -24.0,
+              "y": -12
+            },
+            {
+              "color": "#83eeff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -56.0,
+              "y": -14
+            }
+          ],
+          "box": [
+            21,
+            377,
+            726,
+            227
+          ],
+          "file": "field-boss-packed/rimebiter-field-breath-sprites-v1.json",
+          "flip": false,
+          "h": 78,
+          "hover": 0,
+          "id": "bathysmal-herd",
+          "marks": [
+            {
+              "color": "#173241",
+              "h": 14,
+              "kind": "rect",
+              "w": 24,
+              "x": -12.0,
+              "y": -113
+            },
+            {
+              "color": "#83eeff",
+              "kind": "text",
+              "size": 13,
+              "text": "1",
+              "x": 0.0,
+              "y": -101
+            },
+            {
+              "color": "#dcabff",
+              "h": 2,
+              "kind": "rect",
+              "w": 68.0,
+              "x": 36.0,
+              "y": -7
+            },
+            {
+              "color": "#dcabff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 36.0,
+              "y": -12
+            },
+            {
+              "color": "#dcabff",
+              "h": 6,
+              "kind": "rect",
+              "w": 2,
+              "x": 102.0,
+              "y": -12
+            },
+            {
+              "color": "#dcabff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 70.0,
+              "y": -14
+            }
+          ],
+          "name": "アビサルヴィシャップ・噛氷",
+          "species": "field-scene-rimebiter-field-breath",
+          "x": 790.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.35101651842439646,
+          "box": [
+            83,
+            15,
+            1574,
+            915
+          ],
+          "file": "field-boss-packed/bolteater-idle-sprites.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "bathysmal-herd-partner",
+          "name": "アビサルヴィシャップ・吞雷",
+          "species": "field-scene-bolteater-idle",
+          "x": 916.0,
+          "y": 480
+        }
+      ],
+      "tick": 48
     }
   },
   "cryo-field-grove": {

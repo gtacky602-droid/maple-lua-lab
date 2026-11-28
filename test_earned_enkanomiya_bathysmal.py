@@ -45,7 +45,7 @@ def waterway(trip, destination, checkpoint):
     return dict(origin=origin, destination=destination, seconds=3.8, restoredAt=checkpoint)
 
 
-def fight(trip):
+def fight(trip, observe=None):
     state, actor = trip.state, trip.actor
     slot = state.fieldSlots[BOSS]
     first, second = slot.enemy, slot.enemy.fieldPartner
@@ -69,6 +69,8 @@ def fight(trip):
         direction, attack = 0, False
         if cast and not cast.prepare:
             move, tick = cast.move, cast.tick
+            if observe:
+                observe(trip, move.id, tick)
             if tick == move.lock:
                 frame = trip.frame().fieldBoss
                 assert frame.move == move.id and frame.label == move.title
@@ -126,8 +128,8 @@ def fight(trip):
                 seconds=round(state.t-began, 2), xp=state.progression.killXp-start[1], mora=state.mora-mora)
 
 
-def run(source):
-    WORK.mkdir(parents=True, exist_ok=True)
+def run(source, *, observe=None, work=WORK):
+    work.mkdir(parents=True, exist_ok=True)
     trip = Journey(source, engine=runtime())
     assert trip.state.story.node == PORT and trip.state.progression.level == 54
     assert not trip.state.inventory.sampleKit
@@ -139,12 +141,14 @@ def run(source):
     trip.cross(WHIRLPOOL)
     outbound = waterway(trip, CAMP, PORT)
     trip.act('story_accept:'+QUEST)
+    if observe:
+        (work/'bathysmal-ready.json').write_text(json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', encoding='utf8')
     arena_guide = trip.guide(ARENA)
     assert arena_guide['status'] == 'ready'
     assert [step['id'] for step in arena_guide['stops']] == [DEPTH, ARENA]
     trip.cross(DEPTH)
     trip.cross(ARENA)
-    combat = fight(trip)
+    combat = fight(trip, observe)
     assert trip.state.story.quests[QUEST].count == 1
     trip.cross(DEPTH)
     trip.cross(CAMP)
@@ -159,7 +163,7 @@ def run(source):
     trip.cross(SHORE)
     inbound_boat = sail(trip, PORT, 4.2)
     assert all(trip.state.story.quests[q].status == 'complete' for q in (*PREVIOUS, QUEST))
-    (WORK/'bathysmal-complete.json').write_text(json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', encoding='utf8')
+    (work/'bathysmal-complete.json').write_text(json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', encoding='utf8')
     return dict(sourceSha256=trip.source, level=trip.state.progression.level,
                 route=[SHORE, WHIRLPOOL, CAMP, DEPTH, ARENA], rides=[outbound_boat, outbound, inbound, inbound_boat],
                 combat=combat, report=trip.reports[-1], restoredCooldown=before['waitTicks'], finishedAt=PORT,

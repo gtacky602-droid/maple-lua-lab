@@ -1,5 +1,5 @@
 export function spriteBounds(art,height,bottom=0){
- const width=height*art.box[2]/art.box[3];
+ const width=art.drawWidth??height*art.box[2]/art.box[3];
  return {x:-width*(art.anchorX??.5),y:bottom-height,width,height};
 }
 

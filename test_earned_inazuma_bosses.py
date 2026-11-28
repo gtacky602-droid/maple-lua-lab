@@ -23,8 +23,8 @@ def collect(trip, x, y=480):
     trip.act('story_collect')
 
 
-def save_replay(trip, name):
-    (WORK/f'{name}.json').write_text(json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', encoding='utf8')
+def save_replay(trip, name, work=WORK):
+    (work/f'{name}.json').write_text(json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', encoding='utf8')
 
 
 def lantern(trip):
@@ -195,8 +195,8 @@ def fight(trip, boss_id, name, observe=None):
                 killXp=state.progression.killXp-before['xp'], killMora=state.mora-before['mora'])
 
 
-def run(source):
-    WORK.mkdir(parents=True, exist_ok=True)
+def run(source, *, observe_array=None, work=WORK):
+    work.mkdir(parents=True, exist_ok=True)
     trip = Journey(source, engine=runtime())
     state = trip.state
     assert state.story.node == PORT and state.progression.level == 40 and not state.inventory.sampleKit
@@ -223,10 +223,10 @@ def run(source):
             training.append(progress(trip, 'inazuma-torii-maze', forest, 47))
         actual_level = trip.state.progression.level
         assert actual_level >= level
-        save_replay(trip, f'{name}-ready')
+        save_replay(trip, f'{name}-ready', work)
         route = [stop['id'] for stop in trip.travel(arena)]
         assert route[-2:] == [entry, arena]
-        result = fight(trip, boss, name)
+        result = fight(trip, boss, name, observe=observe_array if name == 'array' else None)
         quest = name+'-commission'
         assert trip.state.story.quests[quest].count == quests[quest]['goal']
         trip.travel(PORT)
@@ -241,7 +241,7 @@ def run(source):
         trials[name] = dict(result, arena=arena, route=route, level=actual_level, gateLevel=level,
                             report=trip.reports[-1], restored=True)
         print(name, actual_level, result['seconds'], result['finishHP'], list(result['evaded']), flush=True)
-    save_replay(trip, 'array-complete')
+    save_replay(trip, 'array-complete', work)
     return dict(sourceSha256=trip.source, obtainedEquipment=equipped, sayuReadbackAndAyakaSight=True, training=training,
                 locks=trip.locks, trials=trials, returns=trip.state.returns)
 
