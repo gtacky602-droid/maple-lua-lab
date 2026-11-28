@@ -1,11 +1,13 @@
 """Exercise the short Moongecko fight with earned gear and a four-member room."""
 
+import argparse
 import json
 from math import isclose
 
-from runtime import ROOT, runtime
+from runtime import ROOT, native, runtime
+from savegame import validate_save
 from test_coop_anemo import place, wait_cast
-from test_coop_oceanid_maguu import share
+from test_coop_oceanid_maguu import party, share
 from test_coop_sumeru_field import attack, hurt
 from test_draft_nod_boss_balance import SAVES, SPECS
 from test_earned_branch_quests import Journey, core as prior_core, lua as prior_lua
@@ -42,10 +44,10 @@ def lock_sweep(room, states, step, side=1):
     return cast
 
 
-def natural_release(lua, core):
+def natural_release(lua, core, max_hp=4500000):
     room, states, step = share(core,CASE)
     slot,boss = room.fieldSlot,room.fieldSlot.enemy
-    assert boss.maxhp == 4500000
+    assert boss.maxhp == max_hp
     for state in states:
         place(state,boss.x+88)
     wait_cast(step,slot,'FMG02',90)
@@ -186,11 +188,78 @@ def earned(short):
 
 
 def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--standard', action='store_true', help='Check the normal 1,160-HP route')
+    args=parser.parse_args()
+    if args.standard:
+        lua, core = runtime()
+        result = natural_release(lua, core, 1160) | interruption(lua, core) | standard_route(lua, core)
+        (ROOT/'evidence/moongecko-standard-lua.json').write_text(
+            json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        print(json.dumps(result,ensure_ascii=False))
+        return
     short=runtime(draft_field_moves=True)
     result=natural_release(*short)|interruption(*short)|earned(short)
     (ROOT/'evidence/draft-moongecko-moves-lua.json').write_text(
         json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print('Lua: Moongecko leap, rock deadline, local sweep, both counter options and earned quest verified.')
+
+
+def standard_route(lua, core):
+    def make():
+        state = party(core, CASE, accepted=True)
+        core.enterStoryNode(state, SPEC.hub)
+        for x, node in ((60, CASE[2]), (1260, 'nod-gecko-depths')):
+            place(state, x)
+            core.action(state, 'story_nearby_portal')
+            assert state.story.node == node
+        slot = state.fieldSlots[SPEC.id]
+        place(state, slot.enemy.x-88)
+        return state, slot, state.actors[1]
+
+    state, slot, hero = make()
+    boss = slot.enemy
+    assert (boss.level, boss.hp) == (132, 1160)
+    step = lambda: core.step(state, 1/60)
+    wait_cast(step, slot, SIGNATURE, 1)
+    edge = slot.cast
+    boss.x = edge.origin = 405
+    place(state, 345)
+    wait_cast(step, slot, SIGNATURE, 60)
+    assert edge.reposition and edge.left is None and edge.rock is None
+    for _ in range(100):
+        step()
+    assert boss.x > 405 and hero.hp > 0 and edge.rock is None
+
+    state, slot, hero = make()
+    boss = slot.enemy
+    moves = set()
+    start = state.t
+    for _ in range(150*60):
+        if boss.hp <= 0:
+            break
+        c = slot.cast
+        if c:
+            moves.add(c.move.id)
+            if hero.ground and any(w[1]-23 <= c.tick <= w[1]-16 for w in c.move.active.values()):
+                core.action(state, 'jump')
+        dx = boss.x-hero.x
+        turn = abs(dx)>8 and dx*hero.dir<0
+        inputs = lua.table_from(dict(right=dx>82 or (turn and dx>0),
+            left=dx<-82 or (turn and dx<0), attack=abs(dx)<116 and not turn, jump=True))
+        core.step(state, 1/60, inputs)
+        assert state.returns == 0
+    assert boss.hp == 0 and moves == {'FMG01', 'FMG02', 'FMG03'}
+    assert state.story.quests[SPEC.quest].count == 1
+    snap = validate_save(native(core.checkpoint(state)))
+    assert 0 < snap['fieldBosses'][SPEC.id]['waitTicks'] <= 3600
+    restored = core.restore(lua.table_from(snap, recursive=True), 12)
+    xp, mora = restored.progression.questXp, restored.mora
+    for _ in range(2):
+        core.action(restored, 'story_report:'+SPEC.quest)
+    assert (restored.progression.questXp-xp, restored.mora-mora) == (9600, 670)
+    return dict(level=132, maxHp=1160, edgeReposition=True, oneRewardAndReport=True,
+                normalAttackSolo=dict(seconds=round(state.t-start, 2), hp=hero.hp))
 
 
 if __name__=='__main__':

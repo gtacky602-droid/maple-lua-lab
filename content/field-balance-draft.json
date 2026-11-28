@@ -43,6 +43,16 @@
       "moves": {"FBT03": null},
       "coolingMove":{"id":"FBT03","kind":"ward","title":"氷バリア・冷却放出","pose":"ward","lock":60,"distance":2.05,"width":2.0,"height":1.17,"active":[[252,270]],"recover":340,"total":424,"damage":33,"element":"cryo","coolEvery":84}
     },
+    "boss-26302101": {
+      "attackPulse":false,
+      "cocoon":{"damage":12,"damageFactor":0.75,"healFactor":0.7,"escapeFactor":1.2,"escapeTicks":480,
+                "geoEscapeFactor":1.5,"color":"#ffc440"},
+      "anchor":{"layers":5,"geoLayers":2,"offset":1.2,"downTicks":180,"backlashAttack":80},
+      "moves": {
+        "FMG02":{"id":"FMG02","kind":"leap","title":"岩尾の跳び込み","reach":220,"lock":56,"distance":1.55,"width":1.8,"height":0.78,"air":[90,134],"lift":1.0,"active":[[134,148]],"recover":182,"total":286,"damage":26,"element":"geo"},
+        "FMG03":{"id":"FMG03","kind":"anchor","title":"月石の錨・空虚の残響","reach":230,"lock":60,"radius":2.4,"bind":96,"deploy":112,"height":0.74,"active":[[480,496]],"recover":520,"total":640,"damage":34,"element":"geo"}
+      }
+    },
     "boss-26301101": {
       "cocoon":{"damage":12,"damageFactor":0.75,"healFactor":0.7,"escapeFactor":1.2,"escapeTicks":480},
       "moves": {
@@ -107,14 +117,7 @@
         ]
       }
     },
-    "boss-26302101": {
-      "FMG02": { "air": [90, 126], "active": [[126, 140]], "recover": 174, "total": 278 },
-      "FMG03": {
-        "kind": "sweep", "title": "錨月の岩・空虚な掃蕩", "near": 0.10, "far": 2.70,
-        "deploy": 84, "anchorClose": 300, "anchorHalfWidth": 0.35, "anchorHeight": 0.90,
-        "active": [[324, 342]], "recover": 360, "total": 504, "standTicks": 24
-      }
-    },
+    "boss-26302101": {},
     "boss-26301101": {},
     "boss-24100101": {
       "FDK03": { "repairHp": 55000 }

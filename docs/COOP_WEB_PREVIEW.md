@@ -597,16 +597,16 @@ Luaの4人試験で、霊主の二波と魘夢の主の漁手の攻撃を参加�
 
 ## 集光の幻月蝶と集光の月ヤモリ
 
-ナド・クライの月明かりの道から、幻月蝶の岩窟と波追いの峠の月石洞に入れる。幻月蝶の三連波は範囲と順番を共有する。第一波でHPが減ったキャラクターにだけ繭が付き、最大3秒か、HPが少しでも回復した時点で解除される。月ヤモリの繭はHPが満タンになると脱出し、そのキャラクターの与ダメージが8秒間増える。 [幻月蝶の試作](field-boss-v1/NOD_KRAI_MOONFLY.md)
+ナド・クライの月明かりの道から、幻月蝶の岩窟と波追いの峠の月石洞に入れる。幻月蝶の三連波は範囲と順番を共有する。第一波でHPが減ったキャラクターにだけ繭が付き、最大3秒か、HPが少しでも回復した時点で解除される。 [幻月蝶の試作](field-boss-v1/NOD_KRAI_MOONFLY.md)
 
-月ヤモリの月石の錨は5層。新しい直接攻撃で1層、岩攻撃で2層削れる。層は全員で共有する。錨が壊れると、最後の層を削った参加者の攻撃として本体に反動ダメージが入り、3秒間ダウンする。誰かが繭から脱出すると、本体に岩ダメージが通りやすい時間を8秒に更新する。 [月ヤモリ戦の月石の錨](../evidence/coop-moongecko-moonstone-anchor.png)
+月ヤモリの錨月の岩は5層。新しい直接攻撃で1層、岩攻撃で2層削れる。岩の位置と残り層を全員で共有し、期限内に壊すと掃蕩が止まって3秒間反撃できる。岩の破壊前後で本体HPと討伐報酬を保持する。 [月ヤモリの試作](field-boss-v1/NOD_KRAI_MOONGECKO.md) · [共闘中の錨月の岩](../evidence/coop-moongecko-moonstone-anchor.png)
 
 | ボス | Lv | HP | 討伐参加者一人あたり | 依頼を報告した人 |
 | --- | ---: | ---: | ---: | ---: |
 | 集光の幻月蝶 | 130 | 1,050 | 871,150 EXP・485モラ | 9,400 EXP・650モラ |
 | 集光の月ヤモリ | 132 | 1,160 | 988,100 EXP・495モラ | 9,600 EXP・670モラ |
 
-幻月蝶戦では、Chromeの2画面で両プレイヤーが草波を受けた。片方は水の領域で回復して195tickで解除し、離れていたもう片方の繭は312tickで自然に外れた。両者の報酬と受注者の報告を保存した。月ヤモリ戦では、錨を壊した人に本体への反動が付く。破壊直後にその人が退場しても、その場にいる討伐条件を満たした人の報酬を一度だけ記録する。 [Lua・HTTPの検証](../evidence/coop-nod-cocoons-lua-http.json) · [幻月蝶のChrome試走](../evidence/coop-moonfly-browser.json) · [幻月蝶戦の繭](../evidence/coop-moonfly-cocoons.png) · [月ヤモリのChrome試走](../evidence/coop-moongecko-browser.json)
+幻月蝶戦では、Chromeの2画面で両プレイヤーが草波を受けた。片方は水の領域で回復して195tickで解除し、離れていたもう片方の繭は312tickで自然に外れた。両者の報酬と受注者の報告を保存した。月ヤモリ戦のLua4人試験では、岩攻撃2回と通常攻撃1回で残り層を3、1、0と減らした。299tickの命中で中断し、300tickに解決した攻撃は期限切れになることを確認した。Chromeの2画面で岩の同じ位置と残り層を確認し、両者の討伐報酬と受注者の報告を保存した。 [Lua・HTTPの検証](../evidence/coop-nod-cocoons-lua-http.json) · [幻月蝶のChrome試走](../evidence/coop-moonfly-browser.json) · [幻月蝶戦の繭](../evidence/coop-moonfly-cocoons.png) · [月ヤモリのChrome試走](../evidence/coop-moongecko-browser.json)
 
 `python test_coop_nod_cocoons.py` で未強化のアイテムLv68の花を装備した試験用セーブを作り、`LAB_URL` を指定して `node test_coop_field_routes.mjs moonfly moongecko` を実行すると再現できる。技の時間や数値は現行のラボ試作を使う。
 

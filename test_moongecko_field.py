@@ -6,7 +6,8 @@ from runtime import ROOT, native, runtime
 from savegame import validate_save
 
 
-lua,core=runtime()
+# The full-HP escape and backlash remain playable through the comparison profile.
+lua,core=runtime(draft_balance=True,draft_field_boss_hp=False)
 boss_id,quest='boss-26302101','moongecko-commission'
 hub,road,arena='nod-town','nod-field','nod-gecko-depths'
 empty=lua.table()

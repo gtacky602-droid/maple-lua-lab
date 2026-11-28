@@ -1,0 +1,162 @@
+{
+  "inputSha256": "ee437c407dbd21648a1425149d6c5925466e5b2d8cd9fa0f12c58ed0a6510de8",
+  "level": 200,
+  "journeys": [
+    [
+      "nod-town",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-gecko-depths",
+      "walk"
+    ],
+    [
+      "nod-gecko-depths",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-town",
+      "walk"
+    ],
+    [
+      "nod-town",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-gecko-depths",
+      "walk"
+    ],
+    [
+      "nod-gecko-depths",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-town",
+      "walk"
+    ]
+  ],
+  "gear": {
+    "trialAttack": 7,
+    "finishAttack": 259,
+    "originalAttack": 74956
+  },
+  "scenery": {
+    "key": "moongeckoField",
+    "file": "moongecko-field-background-v1.png",
+    "state": "ready"
+  },
+  "leap": {
+    "x": 842.5,
+    "airTicks": 36,
+    "heroDamage": 0
+  },
+  "natural": {
+    "lane": {
+      "left": 851.3,
+      "right": 1080.1,
+      "active": false,
+      "top": 414.88
+    },
+    "heroDamage": 0,
+    "counterDamage": 14,
+    "hpAfterReload": 1146
+  },
+  "interruption": {
+    "tick": 284,
+    "rockLayersSeen": [
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "unchangedBodyHp": 1146,
+    "noIndividualRewards": true
+  },
+  "captures": {
+    "air": {
+      "label": "岩尾の跳び込み",
+      "tick": 105,
+      "form": "airborne",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 5459,
+          "packedDraws": 13,
+          "plainGzip": 122664,
+          "packedGzip": 80339,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2400,
+          "packedDraws": 13,
+          "plainGzip": 62397,
+          "packedGzip": 47335,
+          "identicalPixels": true
+        }
+      }
+    },
+    "rock": {
+      "label": "錨月の岩 5／5・岩攻撃で2層 あと3.1秒",
+      "tick": 114,
+      "form": "charging",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 6720,
+          "packedDraws": 29,
+          "plainGzip": 131298,
+          "packedGzip": 89490,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2930,
+          "packedDraws": 29,
+          "plainGzip": 68887,
+          "packedGzip": 50783,
+          "identicalPixels": true
+        }
+      }
+    },
+    "sweep": {
+      "label": "空虚な掃蕩・床の印から退避",
+      "tick": 327,
+      "form": "charging",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 5460,
+          "packedDraws": 21,
+          "plainGzip": 116359,
+          "packedGzip": 80295,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2371,
+          "packedDraws": 21,
+          "plainGzip": 63084,
+          "packedGzip": 46872,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 29643,
+    "mora": 495
+  },
+  "reportReward": {
+    "xp": 9600,
+    "mora": 670
+  },
+  "fieldClears": 1,
+  "reported": 144,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}

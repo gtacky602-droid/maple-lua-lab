@@ -1,195 +1,279 @@
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import fs from 'node:fs/promises';
+import path from 'node:path';
 import {chromium} from 'playwright';
+import {captureRectTransfer} from './tools/browser_rect_transfer.mjs';
+import {waypointDriver} from './tools/browser_waypoint_test.mjs';
+
+const source=process.env.MOONGECKO_EARNED_SAVE??'work/earned-moonfly/complete.json';
+const out=process.env.MOONGECKO_OUTPUT??'work/earned-moongecko';
+const url=process.env.LAB_URL??'http://127.0.0.1:51373/';
+const bytes=await fs.readFile(source),input=JSON.parse(bytes);
+const graph=JSON.parse(await fs.readFile('content/story-graph.json','utf8'));
+const [hub,road,arena]=['nod-town','nod-field','nod-gecko-depths'];
+const boss='boss-26302101',quest='moongecko-commission',sprite='moongecko-field-poses-source-v1.png';
+const equipment=save=>save.inventory.items.filter(item=>item.owner>0).sort((a,b)=>a.id-b.id);
+const feather=equipment(input).find(item=>item.owner===1&&item.slot===2), weapon=input.weapons.equipped.traveler;
+const reports=save=>Object.values(save.story.quests).filter(q=>q.status==='complete').length;
+assert.ok(feather&&weapon&&!input.endgame.bosses[boss]&&!input.story.quests[quest]);
+await fs.mkdir(out,{recursive:true});
 
 const browser=await chromium.launch({headless:true,channel:'chrome'});
-const page=await browser.newPage({viewport:{width:1200,height:910}});
-const canvas=page.locator('#game'),id='boss-26302101',quest='moongecko-commission';
-const hub='nod-town',road='nod-field',arena='nod-gecko-depths';
-const prefix='evidence/moongecko-field',source='moongecko-field-poses-source-v1.png';
-const errors=[],frame=()=>page.evaluate(()=>window.lab.frame);
+const page=await browser.newPage({viewport:{width:1200,height:940}});
+page.setDefaultTimeout(40000);
+const errors=[];
 page.on('pageerror',error=>errors.push(error.message));
-page.setDefaultTimeout(45000);
+const drive=waypointDriver(page,Object.fromEntries(graph.nodes.map(node=>[node.id,node])));
+const canvas=page.locator('#game'),quality=page.locator('#renderMode'),pack=page.locator('#packRectArt');
+const read=()=>page.evaluate(()=>{
+ const {fieldBoss,actors:[actor],radiantCocoons,t,story,progression,mora,returns}=window.lab.frame;
+ return {boss:fieldBoss,actor,mark:radiantCocoons?.find(m=>m.actor===1),t,node:story.node,progression,mora,returns};
+});
+const stored=view=>view.evaluate(()=>JSON.parse(localStorage.getItem('maple-lua-lab.checkpoint.v1')));
 
-async function gate(x,node){
- const f=await frame(),east=f.actors[f.active-1].x<x,key=east?'KeyD':'KeyA';
- await canvas.click();
+async function importSave(view,file){
+ await view.goto(url);
+ await view.waitForFunction(()=>window.lab?.frame);
+ await view.locator('#importSave').setInputFiles(file);
+ await view.waitForFunction(()=>document.querySelector('#saveStatus').textContent.includes('ファイルの進行で町から再開'));
+}
+
+async function saveProgress(){
+ await page.locator('#saveProgress').click();
+ await page.waitForFunction(()=>document.querySelector('#saveStatus').textContent.includes('保存しました'));
+ return stored(page);
+}
+
+async function gear(actions,weapon){
+ const oldAtk=(await read()).actor.atk;
+ await page.evaluate(actions=>actions.forEach(action=>window.lab.action(action)),actions);
+ await page.waitForFunction(([id,oldAtk])=>window.lab.frame.weaponView?.traveler===id && window.lab.frame.actors[0].atk!==oldAtk,[weapon,oldAtk]);
+ return (await read()).actor.atk;
+}
+
+async function enter(){
+ if(!await page.evaluate(()=>window.lab.frame.holdAllyFire))await page.locator('#allyFire').click();
+ await page.waitForFunction(()=>window.lab.frame.holdAllyFire);
+ for(const id of [road,arena])await drive.cross(id);
+}
+
+async function at(move,first,last=504){
+ await page.waitForFunction(([move,first])=>{
+  const b=window.lab.frame.fieldBoss;
+  return b?.move===move&&b.tick>=first;
+ },[move,first]);
+ const state=await read();
+ assert.ok(state.boss.tick<last,move+' reached tick '+state.boss.tick);
+ return state;
+}
+
+async function face(x){
+ const {actor}=await read();
+ const dir=Math.sign(x-actor.x);
+ if(dir===actor.dir||!dir)return;
+ const key=dir<0?'KeyA':'KeyD';
  await page.keyboard.down(key);
- try{
-  await page.waitForFunction(({x,east})=>{
-   const f=window.lab.frame,a=f.actors[f.active-1];
-   return east?a.x>=x-8:a.x<=x+8;
-  },{x,east});
- }finally{await page.keyboard.up(key)}
- await page.waitForFunction(node=>{
-  const p=window.lab.frame.storyNearbyPortal;
-  return p?.to===node&&p.available;
- },node);
- await page.keyboard.press('KeyF');
- await page.waitForFunction(node=>window.lab.frame.story.node===node,node);
+ try{await page.waitForFunction(dir=>window.lab.frame.actors[0].dir===dir,dir)}
+ finally{await page.keyboard.up(key)}
 }
 
-async function freeze(form,afterTick=0){
- await page.waitForFunction(({form,afterTick})=>{
-  const f=window.lab.frame,b=f.fieldBoss;
-  if(b?.form!==form||b.tick<afterTick||f.paused)return false;
-  window.lab.action('pause');
-  return true;
- },{form,afterTick},{timeout:90000});
- await page.waitForFunction(()=>window.lab.frame.paused);
- const current=await frame();
- assert.equal(current.fieldBoss.id,id);
- assert.equal(current.fieldBoss.form,form);
- assert.equal(current.fieldBoss.maxhp,1160);
- assert.equal(current.draws.filter(d=>d.source===source).length,form==='charging'?2:1);
- return current;
-}
-
-async function resume(){
- await canvas.click();
+async function pause(value){
+ await page.evaluate(()=>document.activeElement.blur());
  await page.keyboard.press('KeyP');
- await page.waitForFunction(()=>!window.lab.frame.paused);
+ await page.waitForFunction(value=>window.lab.frame.paused===value,value);
+}
+
+async function capture(name,move,check){
+ await pause(true);
+ const {t,boss:phase}=await read();
+ assert.equal(phase.move,move);
+ check(phase,await page.evaluate(()=>window.lab.frame.draws.filter(d=>d.kind==='text').map(d=>d.text)));
+ await canvas.screenshot({path:path.join(out,name+'-png.png')});
+ const profiles={};
+ for(const profile of ['h48c32','h32c16']){
+  const raw=await captureRectTransfer(page,profile,false,async()=>{
+   await quality.selectOption(profile);
+   await pack.uncheck();
+  });
+  const packed=await captureRectTransfer(page,profile,true,()=>pack.check());
+  assert.equal(packed.raster,raw.raster,name+' '+profile);
+  assert.equal(raw.snapshot.t,t);
+  assert.equal(packed.snapshot.t,t);
+  assert.ok(packed.snapshot.fieldBoss.drawCount<raw.snapshot.fieldBoss.drawCount&&packed.gzipBytes<raw.gzipBytes);
+  profiles[profile]={plainDraws:raw.snapshot.fieldBoss.drawCount,packedDraws:packed.snapshot.fieldBoss.drawCount,
+   plainGzip:raw.gzipBytes,packedGzip:packed.gzipBytes,identicalPixels:true};
+  await canvas.screenshot({path:path.join(out,name+'-'+profile+'.png')});
+ }
+ await quality.selectOption('sprite');
+ await page.waitForFunction(src=>window.lab.frame.draws.some(d=>d.source===src),sprite);
+ await pause(false);
+ return {label:phase.label,tick:phase.tick,form:phase.form,profiles};
+}
+
+async function strike(previousHp,form,finish=false){
+ await page.keyboard.down('KeyJ');
+ try{
+  await page.waitForFunction(hp=>window.lab.frame.fieldBoss?.hp<hp,previousHp,{timeout:2400});
+  const hit=await read();
+  assert.equal(hit.boss.form,form);
+  if(finish)await page.waitForFunction(()=>window.lab.frame.fieldBoss?.phase==='respawn',null,{timeout:9000});
+  return hit;
+ }finally{await page.keyboard.up('KeyJ')}
 }
 
 try{
- await page.goto(process.env.LAB_URL||'http://127.0.0.1:8769/');
- await page.waitForFunction(()=>window.lab?.frame);
- await page.evaluate(raw=>localStorage.setItem('maple-lua-lab.checkpoint.v1',raw),
-  await fs.readFile('work/moongecko-field-fixture.json','utf8'));
- await page.locator('#loadProgress').click();
- await page.waitForFunction(hub=>window.lab.frame.story.node===hub,hub);
- const start=await frame();
- assert.equal(start.companion.id,'wanderer');
- assert.deepEqual(start.loadout.slice(0,2),[['SK18'],['SK05']]);
- const row=page.locator('[data-quest="'+quest+'"]');
- await row.getByRole('button',{name:'受注',exact:true}).click();
- await page.waitForFunction(q=>window.lab.frame.story.quests[q]?.status==='active',quest);
- await gate(60,road);
- await gate(1260,arena);
- assert.match((await frame()).location,/波追いの峠の月石洞/);
+ await importSave(page,source);
+ await drive.waitNode(hub);
+ const originalAttack=(await read()).actor.atk;
+ const trialAttack=await gear(['artifact_remove:'+feather.id,'weapon_equip:traveler:SW04'],'SW04');
+ assert.ok(trialAttack>0&&trialAttack<originalAttack/4);
+ await drive.accept(quest);
+ await enter();
+ await drive.walk(855);
+ const initial=await read();
+ assert.deepEqual([initial.progression.level,initial.boss.maxhp,initial.boss.draftMoves],[200,1160,undefined]);
  const scenery=await page.evaluate(async()=>{
-  const {sceneryStatus,backgroundReady}=await import('./scenery.js');
-  await backgroundReady;
+  const {loadScenery,sceneryStatus}=await import('./scenery.js');
+  await loadScenery(window.lab.frame);
   return sceneryStatus(window.lab.frame);
  });
  assert.deepEqual(scenery,{key:'moongeckoField',file:'moongecko-field-background-v1.png',state:'ready'});
- await page.evaluate(async name=>{
-  const img=new Image();
-  img.src='./assets/'+name;
-  await img.decode();
- },source);
- const beforeFight=await frame();
- await page.evaluate(()=>{
-  const held=new Set(),moves=new Set(),start=window.lab.frame.t;
-  let escaped=false,healed=false,anchorBroken=false,healX;
-  function hold(code,on){
-   if(on===held.has(code))return;
-   if(on)held.add(code);else held.delete(code);
-   window.dispatchEvent(new KeyboardEvent(on?'keydown':'keyup',{code,bubbles:true,cancelable:true}));
-  }
-  function control(){
-   const f=window.lab.frame,b=f.fieldBoss,a=f.actors[f.active-1];
-   const mark=f.radiantCocoons?.find(m=>m.actor===f.active);
-   if(mark&&!mark.bound)escaped=true;
-   if(b?.form==='down')anchorBroken=true;
-   if(b?.phase==='respawn'||f.returns>0||f.t-start>170){
-    for(const code of [...held])hold(code,false);
-    window.moongeckoResult={won:b?.phase==='respawn',seconds:+(f.t-start).toFixed(2),moves:[...moves],
-     hp:a.hp,returns:f.returns,healed,escaped,anchorBroken};
-    return;
-   }
-   if(f.paused){requestAnimationFrame(control);return}
-   if(b?.move)moves.add(b.move);
-   const t=b?.tick,open=(first,last)=>t>=first&&t<last;
-   const healing=window.moongeckoHeal&&!escaped&&anchorBroken;
-   if(healing&&healX===undefined)healX=(b?.x??940)+280;
-   let destination=(b?.x??940)-82;
-   if(b?.summon)destination=b.summon.x-12;
-   if(healing)destination=healX;
-   const dx=destination-a.x,attackDx=(b?.x??920)-a.x;
-   const turn=Math.abs(attackDx)>8&&attackDx*a.dir<0;
-   const jump=!healing&&(b?.move==='FMG01'&&(open(84,105)||open(154,175))||
-    b?.move==='FMG02'&&open(114,135)||b?.move==='FMG03'&&open(460,481));
-   if(healing&&a.x>=healX-15&&a.ground&&!f.macro&&!healed){
-    window.lab.action('slot1');
-    healed=true;
-   }
-   hold('Space',jump);
-   let steer=0;
-   if(Math.abs(dx)>12)steer=Math.sign(dx);
-   else if(!healing&&turn)steer=Math.sign(attackDx);
-   hold('KeyA',steer<0);
-   hold('KeyD',steer>0);
-   hold('KeyJ',(escaped||window.moongeckoHeal&&!anchorBroken)&&Math.abs(attackDx)<135&&!turn);
-   requestAnimationFrame(control);
-  }
-  requestAnimationFrame(control);
- });
- const png=await freeze('charging',114);
- assert.match(png.fieldBoss.label,/月石の錨/);
- assert.ok(png.fieldBoss.summon.hp>0);
- assert.ok(png.radiantCocoons.some(m=>m.actor===png.active&&m.bound));
- await canvas.screenshot({path:prefix+'-png.png'});
- await page.locator('#renderMode').selectOption('rect');
- await page.waitForFunction(()=>window.lab.frame.commands>1000);
- const standard=await frame();
- await page.locator('#renderMode').selectOption('h32c16');
- await page.waitForFunction(n=>window.lab.frame.commands<n*.65,standard.commands);
- const light=await frame();
- assert.deepEqual([standard.t,light.t,light.fieldBoss.tick],[png.t,png.t,png.fieldBoss.tick]);
- await canvas.screenshot({path:prefix+'-light.png'});
- await page.locator('#renderMode').selectOption('sprite');
- await page.evaluate(()=>{window.moongeckoHeal=true});
- await resume();
- const down=await freeze('down');
- assert.ok(down.fieldBoss.tick<480);
- assert.match(down.fieldBoss.label,/月石の錨を破壊/);
- await canvas.screenshot({path:prefix+'-down.png'});
- await resume();
- await page.waitForFunction(()=>{
-  const f=window.lab.frame;
-  if(f.paused||!f.radiantCocoons?.some(m=>m.actor===f.active&&!m.bound))return false;
-  window.lab.action('pause');
-  return true;
- },undefined,{timeout:90000});
- await page.waitForFunction(()=>window.lab.frame.paused);
- const escaped=await frame();
- assert.equal(escaped.actors[escaped.active-1].hp,escaped.actors[escaped.active-1].maxhp);
- assert.match(escaped.fieldBoss.label,/脱出/);
- await canvas.screenshot({path:prefix+'-escape.png'});
- await resume();
 
- await page.waitForFunction(()=>window.moongeckoResult,undefined,{timeout:210000});
- const play=await page.evaluate(()=>window.moongeckoResult);
- assert.ok(play.won&&play.healed&&play.escaped&&play.anchorBroken,JSON.stringify(play));
- assert.deepEqual(play.moves,['FMG01','FMG02','FMG03']);
- const defeated=await frame();
- assert.equal(defeated.mora-beforeFight.mora,495);
- assert.equal(defeated.story.quests[quest].count,1);
- await gate(65,road);
- await gate(1380,hub);
- const beforeReport=await frame();
- await row.getByRole('button',{name:'報告',exact:true}).click();
- await page.waitForFunction(q=>window.lab.frame.story.quests[q].status==='complete',quest);
- const report=await frame();
- assert.deepEqual([report.progression.questXp-beforeReport.progression.questXp,
-                   report.mora-beforeReport.mora],[9600,670]);
- await page.locator('#saveProgress').click();
- await page.waitForFunction(()=>document.querySelector('#saveStatus').textContent.includes('保存しました'));
- const save=await page.evaluate(()=>JSON.parse(localStorage.getItem('maple-lua-lab.checkpoint.v1')));
- assert.equal(save.fieldBosses[id].hp,0);
- assert.ok(save.fieldBosses[id].waitTicks>0);
- await page.setViewportSize({width:390,height:844});
- assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ const ready=await at('FMG02',58,90);
+ const landing=ready.boss.landing;
+ await drive.walk(landing.right+42);
+ const safeLeap=await read();
+ assert.ok(safeLeap.actor.x-10>landing.right);
+ await at('FMG02',104,122);
+ const air=await capture('air','FMG02',(phase,labels)=>{
+  assert.equal(phase.form,'airborne');
+  assert.equal(phase.landing.x,landing.x);
+  assert.ok(phase.y<480&&labels.includes('着地'));
+ });
+ const landed=await at('FMG02',145,174);
+ assert.deepEqual([landed.boss.x,landed.boss.y],[landing.x,480]);
+ assert.equal(landed.actor.hp,safeLeap.actor.hp);
+
+ const warning=await at('FMG03',62,83);
+ const lane=warning.boss.sweep;
+ const side=Math.sign((lane.left+lane.right)/2-warning.boss.x);
+ const safeX=warning.boss.x-side*72;
+ await drive.walk(safeX);
+ const outside=await read();
+ assert.ok(side<0?outside.actor.x-10>lane.right:outside.actor.x+10<lane.left);
+ await at('FMG03',90,150);
+ const rock=await capture('rock','FMG03',(phase,labels)=>{
+  assert.equal(phase.anchor.layers,5);
+  assert.ok(phase.anchor.remainingTicks>0&&labels.includes('掃蕩'));
+  assert.match(phase.label,/錨月の岩/);
+ });
+ const ended=await at('FMG03',302,321);
+ assert.equal(ended.boss.anchor,undefined);
+ await at('FMG03',326,340);
+ const sweep=await capture('sweep','FMG03',(phase,labels)=>{
+  assert.equal(phase.anchor,undefined);
+  assert.deepEqual(phase.sweep,{...lane,active:true});
+  assert.ok(labels.includes('掃蕩'));
+ });
+ const recovery=await at('FMG03',361,393);
+ assert.equal(recovery.actor.hp,outside.actor.hp);
+ assert.ok(recovery.boss.recoveryTicks>0);
+ await face(recovery.boss.x);
+ const counter=await strike(recovery.boss.hp,'recover');
+ for(const id of [road,hub])await drive.cross(id);
+ const partial=await saveProgress();
+ assert.ok(partial.fieldBosses[boss].hp>0&&partial.fieldBosses[boss].hp<=counter.boss.hp);
+ await fs.writeFile(path.join(out,'mid-fight.json'),JSON.stringify(partial,null,2)+'\n');
+ await page.locator('#loadProgress').click();
+ await page.waitForFunction(()=>document.querySelector('#saveStatus').textContent.includes('保存した進行で町から再開'));
+ await drive.waitNode(hub);
+ const finishAttack=await gear(['weapon_equip:traveler:'+weapon],weapon);
+ await enter();
+ await drive.walk(505);
+ const reload=await read();
+ assert.equal(reload.boss.hp,partial.fieldBosses[boss].hp);
+ assert.equal(reload.boss.form,'idle');
+ assert.equal(reload.boss.anchor,undefined);
+ await drive.walk(850);
+
+ const opened=await at('FMG03',86,118);
+ const target=opened.boss.anchor;
+ assert.equal(target.layers,5);
+ const rockSide=Math.sign(target.x-opened.boss.x);
+ await drive.walk(target.x+rockSide*66);
+ await face(target.x);
+ const aimed=await read();
+ assert.ok(Math.abs(aimed.actor.x-aimed.boss.x)>131&&Math.abs(aimed.actor.x-target.x)<115);
+ await page.evaluate(()=>{
+  window.moongeckoLayers=[5];
+  const collect=()=>{
+   const rock=window.lab.frame.fieldBoss?.anchor;
+   if(!rock)return;
+   if(window.moongeckoLayers.at(-1)!==rock.layers)window.moongeckoLayers.push(rock.layers);
+   requestAnimationFrame(collect);
+  };
+  requestAnimationFrame(collect);
+ });
+ await page.keyboard.down('KeyJ');
+ try{
+  await page.waitForFunction(()=>window.lab.frame.fieldBoss?.form==='down',null,{timeout:4300});
+ }finally{await page.keyboard.up('KeyJ')}
+ const down=await read();
+ const layers=await page.evaluate(()=>window.moongeckoLayers);
+ assert.ok(layers.length>1&&layers.every((value,i)=>!i||value<layers[i-1]));
+ assert.equal(down.boss.anchor,undefined);
+ assert.equal(down.boss.sweep,undefined);
+ assert.equal(down.boss.hp,opened.boss.hp);
+ assert.ok(down.boss.tick<=300&&down.boss.recoveryTicks>0);
+ assert.equal(down.mark,undefined);
+ assert.deepEqual([down.mora,down.progression.killXp],[opened.mora,opened.progression.killXp]);
+ await canvas.screenshot({path:path.join(out,'interrupted-png.png')});
+
+ await drive.walk(down.boss.x+rockSide*71);
+ await face(down.boss.x);
+ await strike(down.boss.hp,'down',true);
+ const defeated=await read();
+ assert.equal(defeated.returns,0);
+ const reward={xp:defeated.progression.killXp-reload.progression.killXp,mora:defeated.mora-reload.mora};
+ assert.ok(reward.xp>0);
+ assert.equal(reward.mora,495);
+ await drive.count(quest,1);
+ for(const id of [road,hub])await drive.cross(id);
+ assert.equal(await gear(['artifact_equip:'+feather.id],weapon),originalAttack);
+ const pre=await read();
+ await drive.report(quest);
+ const post=await read();
+ assert.deepEqual([post.progression.questXp-pre.progression.questXp,post.mora-pre.mora],[9600,670]);
+ const saved=await saveProgress();
+ assert.deepEqual(saved.weapons,input.weapons);
+ assert.deepEqual(saved.loadout,input.loadout);
+ assert.deepEqual(equipment(saved),equipment(input));
+ const checkpoint=path.join(out,'complete.json');
+ await fs.writeFile(checkpoint,JSON.stringify(saved,null,2)+'\n');
+ const fresh=await browser.newPage();
+ fresh.on('pageerror',error=>errors.push(error.message));
+ await importSave(fresh,checkpoint);
+ const restored=await stored(fresh);
+ assert.equal(restored.endgame.bosses[boss].clears,1);
+ assert.deepEqual(restored.endgame.bosses['boss-26301101'],input.endgame.bosses['boss-26301101']);
+ assert.deepEqual(restored.endgame.weekly,input.endgame.weekly);
+ assert.equal(restored.story.quests[quest].status,'complete');
+ assert.equal(reports(restored),reports(input)+1);
  assert.deepEqual(errors,[]);
- await fs.writeFile(prefix+'-browser.json',JSON.stringify({
-  browser:'Chrome',companion:'wanderer',play,scenery,questAcceptedInUi:true,
-  questReport:{xp:9600,mora:670},sameSceneCommands:{png:png.commands,standard:standard.commands,light:light.commands},
-  healedToFull:true,escapedAt:escaped.t,cocoonActor:png.active,anchorBrokenTick:down.fieldBoss.tick,savedRespawn:true,viewport390:true,errors
- },null,2)+'\n');
- console.log('Radiant Moongecko Chrome route, cocoon, anchor, healing and escape, comparison, quest and save passed.');
+ const result={inputSha256:createHash('sha256').update(bytes).digest('hex'),level:defeated.progression.level,
+  journeys:drive.journeys,gear:{trialAttack,finishAttack,originalAttack},scenery,
+  leap:{x:landing.x,airTicks:36,heroDamage:safeLeap.actor.hp-landed.actor.hp},
+  natural:{lane,heroDamage:outside.actor.hp-recovery.actor.hp,
+   counterDamage:recovery.boss.hp-partial.fieldBosses[boss].hp,hpAfterReload:reload.boss.hp},
+  interruption:{tick:down.boss.tick,rockLayersSeen:layers,unchangedBodyHp:down.boss.hp,noIndividualRewards:true},
+  captures:{air,rock,sweep},reward,reportReward:{xp:9600,mora:670},fieldClears:1,
+  reported:reports(restored),priorWeeklyRecordsPreserved:true,returns:defeated.returns,errors};
+ await fs.writeFile(path.join(out,'browser.json'),JSON.stringify(result,null,2)+'\n');
+ console.log('Verified Moongecko clear, quest report '+result.reported+' and six pixel-identical transfers.');
 }catch(error){
- console.error(await page.evaluate(()=>({node:window.lab?.frame.story.node,field:window.lab?.frame.fieldBoss,
-  play:window.moongeckoResult,nearby:window.lab?.frame.storyNearbyPortal})),errors);
+ const state=await read().catch(()=>null);
+ const status=await page.locator('#status').textContent().catch(()=>null);
+ console.error({node:state?.node,boss:state?.boss,x:state?.actor.x,y:state?.actor.y,hp:state?.actor.hp,status,errors});
  throw error;
 }finally{await browser.close()}
