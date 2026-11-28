@@ -50,11 +50,13 @@ for q in cases:
         for a in spare[:max(0,len(items)+len(bag.ground)+2-80)]:
             trip.act('artifact_sell:'+str(a.id))
         trip.act('artifact_recover')
+    route_start = len(trip.itineraries)
     if target in field:
         kind='field'
         b=field[target]
         trip.travel(b['node'])
         slot=s.fieldSlots[b['id']]
+        started, moves = s.t, set()
         for tick in range(18000):
             if s.story.quests[key].count>=q['goal']:break
             enemy=slot.enemy
@@ -66,7 +68,10 @@ for q in cases:
             if tick%45==0:trip.act('skill1')
             if tick%90==0:trip.act('skill2')
             trip.tick(1,trip.lua.table(left=move and dx<0,right=move and dx>0,jump=enemy.y<trip.actor.y-50,attack=True))
+            if slot.cast:
+                moves.add(slot.cast.move.id)
             assert s.story.node==b['node']
+        battle = dict(seconds=round(s.t-started, 2), moves=sorted(moves))
     else:
         if target in weekly:
             kind='weekly'
@@ -93,13 +98,15 @@ for q in cases:
         assert (mode is None or mode.available) and encounter,key
         outcome=fight(trip.core,s,encounter,kind,60*240,'mechanics')
         assert outcome.status=='clear',(key,outcome.status)
+        battle = dict(seconds=round(outcome.elapsed, 2), moves=[move.id for move in outcome.moves.values()])
     assert s.story.quests[key].count==q['goal'],(key,s.story.quests[key].count)
     if kind=='stygian':trip.restore()
     trip.warp(hub)
     trip.report(key)
     trip.restore()
     assert trip.state.story.quests[key].status=='complete'
-    rows.append(dict(**trip.reports[-1],kind=kind,node=b['node'],name=q['name'],hub=hub))
+    rows.append(dict(**trip.reports[-1],kind=kind,node=b['node'],name=q['name'],hub=hub,
+                     battle=battle, approaches=trip.itineraries[route_start:]))
     if args.output_dir:
         write(args.output_dir.resolve() / 'commission-save.json', trip.snapshot())
         write(args.output_dir.resolve() / 'commission-proof.json', dict(seed=source.name, sourceSha256=trip.source, reports=rows))
