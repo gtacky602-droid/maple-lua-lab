@@ -1,0 +1,213 @@
+{
+  "inputSha256": "3546370f2d5af67d754b067280c43ae80af305a3363b074e11e76ef4e76f0cb5",
+  "level": 200,
+  "journeys": [
+    [
+      "snezhnaya-hub",
+      "snezhnaya-field",
+      "walk"
+    ],
+    [
+      "snezhnaya-field",
+      "novokichev-camp",
+      "walk"
+    ],
+    [
+      "novokichev-camp",
+      "novokichev-depth",
+      "walk"
+    ],
+    [
+      "novokichev-depth",
+      "wavebinder-tide-cavern",
+      "walk"
+    ],
+    [
+      "novokichev-camp",
+      "novokichev-depth",
+      "walk"
+    ],
+    [
+      "novokichev-depth",
+      "wavebinder-tide-cavern",
+      "walk"
+    ],
+    [
+      "novokichev-camp",
+      "novokichev-depth",
+      "walk"
+    ],
+    [
+      "novokichev-depth",
+      "wavebinder-tide-cavern",
+      "walk"
+    ],
+    [
+      "wavebinder-tide-cavern",
+      "novokichev-depth",
+      "walk"
+    ],
+    [
+      "novokichev-depth",
+      "novokichev-camp",
+      "walk"
+    ]
+  ],
+  "gear": {
+    "trialAttack": 259,
+    "companionAttack": 4,
+    "originalAttack": 74956
+  },
+  "scenery": {
+    "key": "wavebinderField",
+    "file": "wavebinder-field-background-v1.png",
+    "state": "ready"
+  },
+  "interruption": {
+    "tick": 121,
+    "points": [
+      0,
+      2,
+      4
+    ],
+    "element": "electro",
+    "parentHpBefore": 1160,
+    "parentHpAfter": 1151
+  },
+  "natural": {
+    "heroDamage": 0,
+    "bossHp": 1160,
+    "finalHp": 1160
+  },
+  "restoredDrink": {
+    "savedDuringCounter": true,
+    "savedPoints": 2,
+    "hp": 1157,
+    "restartedAt": 0,
+    "moves": [
+      "WB01",
+      "WB02",
+      "WB03"
+    ]
+  },
+  "captures": {
+    "anchor": {
+      "label": "投錨と鎖の引き戻し",
+      "tick": 193,
+      "form": "attack",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 7891,
+          "packedDraws": 17,
+          "plainGzip": 142337,
+          "packedGzip": 97781,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 3499,
+          "packedDraws": 17,
+          "plainGzip": 71649,
+          "packedGzip": 55225,
+          "identicalPixels": true
+        }
+      }
+    },
+    "drink": {
+      "label": "熱い飲み物・中断 0 / 4・雷で2",
+      "tick": 115,
+      "form": "drinking",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 7389,
+          "packedDraws": 6,
+          "plainGzip": 134857,
+          "packedGzip": 93915,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 3264,
+          "packedDraws": 6,
+          "plainGzip": 71744,
+          "packedGzip": 53387,
+          "identicalPixels": true
+        }
+      }
+    },
+    "first": {
+      "label": "勇躍・三連錨の予告範囲から退避",
+      "tick": 290,
+      "form": "valiant",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 5864,
+          "packedDraws": 16,
+          "plainGzip": 116531,
+          "packedGzip": 82735,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2551,
+          "packedDraws": 16,
+          "plainGzip": 62123,
+          "packedGzip": 48254,
+          "identicalPixels": true
+        }
+      }
+    },
+    "second": {
+      "label": "勇躍・三連錨の予告範囲から退避",
+      "tick": 357,
+      "form": "valiant",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 5864,
+          "packedDraws": 16,
+          "plainGzip": 116445,
+          "packedGzip": 82688,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2551,
+          "packedDraws": 16,
+          "plainGzip": 62086,
+          "packedGzip": 48302,
+          "identicalPixels": true
+        }
+      }
+    },
+    "third": {
+      "label": "勇躍・三連錨の予告範囲から退避",
+      "tick": 423,
+      "form": "valiant",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 5864,
+          "packedDraws": 16,
+          "plainGzip": 106722,
+          "packedGzip": 72947,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2551,
+          "packedDraws": 16,
+          "plainGzip": 57693,
+          "packedGzip": 43866,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 71435,
+    "mora": 570
+  },
+  "reportReward": {
+    "xp": 11200,
+    "mora": 750
+  },
+  "fieldClears": 1,
+  "reported": 149,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}

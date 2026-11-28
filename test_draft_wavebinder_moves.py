@@ -1,5 +1,6 @@
 """Verify anchor travel, both drinks counters, and the natural triple sweep."""
 
+import argparse
 import json
 from math import isclose
 
@@ -46,11 +47,11 @@ def lock_drink(room,states,step,side):
     return cast
 
 
-def anchor_and_natural(lua,core):
+def anchor_and_natural(lua,core,max_hp=6800000):
     room,states,step=share(core,CASE)
     host,guest,observer,safe=states
     slot,boss=room.fieldSlot,room.fieldSlot.enemy
-    assert boss.maxhp==6800000
+    assert boss.maxhp==max_hp
     base=attack(lua,core,host,boss,atk=100)
     face(states,boss,1,168)
     wait_cast(step,slot,'WB02',1)
@@ -167,7 +168,7 @@ def interruptions(lua,core):
         interruptedRecoveryTicks=144,noExtraMultiplierOrReward=True)
 
 
-def checkpoint_during_sweep(lua,core):
+def checkpoint_during_sweep(lua,core,max_hp=6800000):
     state=party(core,CASE,accepted=True)
     slot=state.fieldSlots[SPEC.id]
     boss=slot.enemy
@@ -188,7 +189,9 @@ def checkpoint_during_sweep(lua,core):
     assert slot.cast.hits==0 and boss.form=='valiant'
     saved=validate_save(native(core.checkpoint(state)))
     record=saved['fieldBosses'][SPEC.id]
-    for engine,engine_core in ((lua,core),(prior_lua,prior_core)):
+    assert record.get('maxHp',1160)==max_hp
+    comparison=(prior_lua,prior_core) if max_hp==6800000 else runtime(draft_balance=True,draft_field_boss_hp=False)
+    for engine,engine_core in ((lua,core),comparison):
         restored=engine_core.restore(engine.table_from(saved,recursive=True),12)
         current=restored.fieldSlots[SPEC.id]
         assert current.enemy.hp==record['hp'] and current.cast is None and not current.enemy.valiant
@@ -243,6 +246,15 @@ def earned(short):
 
 
 def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--standard',action='store_true',help='Check the normal 1,160-HP route')
+    if parser.parse_args().standard:
+        lua,core=runtime()
+        data=anchor_and_natural(lua,core,1160)|interruptions(lua,core)|checkpoint_during_sweep(lua,core,1160)
+        (ROOT/'evidence/wavebinder-standard-lua.json').write_text(
+            json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+        print(json.dumps(data,ensure_ascii=False))
+        return
     short=runtime(draft_field_moves=True)
     data=anchor_and_natural(*short)|interruptions(*short)|checkpoint_during_sweep(*short)|earned(short)
     (ROOT/'evidence/draft-wavebinder-moves-lua.json').write_text(

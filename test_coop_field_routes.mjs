@@ -170,8 +170,8 @@ const cases={
   evade:{IC01:[99,169],IC02:[123,203],IC03:[135,215,295]}},
  wavebinder:{hub:'novokichev-camp',arena:'wavebinder-tide-cavern',approach:'novokichev-depth',
   boss:'boss-25134601',quest:'wavebinder-commission',hp:1160,mora:570,xp:2381150,scene:'wavebinderField',
-  asset:'wavebinder-field',pose:'poses',label:'valiant-anchor',fixture:'wavebinder-field',fixtureCompanion:'ayaka',report:[11200,750],stance:76,
-  evade:{WB01:[99,169,239],WB02:[121,199],WB03:[]}}
+  asset:'wavebinder-field',pose:'poses',label:'returning-anchor',fixture:'wavebinder-field',fixtureCompanion:'ayaka',report:[11200,750],stance:76,
+  evade:{WB01:[99,169],WB02:[121,199],WB03:[283,349,415]}}
 };
 const saveKey='maple-lua-lab.checkpoint.v1';
 const graph=JSON.parse(await fs.readFile('content/story-graph.json','utf8'));
@@ -221,8 +221,8 @@ async function fight(page,side,key,config) {
   const hasCocoon=key==='moonfly';
   const wavebinder=key==='wavebinder';
   const jumpEvade=hasCocoon||key==='vigil'||key==='flugel'||wavebinder||config.sharedGuard;
-  const drinkLevels=new Set(),valiantLevels=new Set();
-  let drinkDown=false,valiantAnchor=false,valiantDown=false,waveRageAt,lastWaveFire=-Infinity;
+  const drinkLevels=new Set();
+  let drinkDown=false,anchorReturned=false,sweepRecovered=false,lastWaveFire=-Infinity;
   const starLayouts=new Set(),orbLayouts=new Set();
   const guardAmounts=new Set();
   const art=config.pose&&config.asset+'-'+config.pose+'-source-v1.png';
@@ -275,7 +275,7 @@ async function fight(page,side,key,config) {
      ...(key==='vigil'?{starLayouts:[...starLayouts],vigilDown}:{}),
      ...(key==='flugel'?{orbLayouts:[...orbLayouts],relayElements:[...relayElements],windInterrupted}:{}),
      ...(config.sharedGuard?{guardAmounts:[...guardAmounts],guardDown}:{}),
-     ...(wavebinder?{drinkLevels:[...drinkLevels],valiantLevels:[...valiantLevels],drinkDown,valiantAnchor,valiantDown}:{})};
+     ...(wavebinder?{drinkLevels:[...drinkLevels],drinkDown,anchorReturned,sweepRecovered}:{})};
     return;
    }
    if(!b) {
@@ -605,17 +605,13 @@ async function fight(page,side,key,config) {
    }
    const wave=b.wavebinder;
    if(wave){
-    if(wave.drinkOpen&&wave.courage>0) drinkLevels.add(wave.courage);
-    if(wave.downReason==='drink') drinkDown=true;
-    if(wave.valiant){
-     waveRageAt=f.t-wave.rageAge/60;
-     valiantLevels.add(wave.courage);
-     if(b.move==='WB02'&&b.tick>=84&&b.tick<174&&f.draws.filter(d=>d.source===art).length===2){
-      valiantAnchor=true;
-      visual=true;
-     }
+    if(wave.drinkOpen||wave.interrupted)drinkLevels.add(wave.drinkHits);
+    if(wave.interrupted&&b.recoveryTicks>0)drinkDown=true;
+    if(wave.anchor?.returning&&f.draws.filter(d=>d.source===art).length===2){
+     anchorReturned=true;
+     visual=true;
     }
-    if(wave.downReason==='valiant'&&valiantAnchor&&f.t-waveRageAt<11.8) valiantDown=true;
+    if(b.move==='WB03'&&b.form==='recover'&&!wave.interrupted)sweepRecovered=true;
    }
    if(config.observeRecovery&&b.recovering&&sprite) recovered=true;
    if(visual&&!capture&&side===-1){
@@ -682,9 +678,8 @@ async function fight(page,side,key,config) {
    if(guardAmount>0&&b.tick>=guard.counterStart&&inReach&&a.ground&&!f.macro&&f.t-lastGuardFire>3.2){
     window.lab.action('slot1');lastGuardFire=f.t;
    }
-   const breakDrink=wave?.drinkOpen&&!wave.drinkInterrupts&&b.tick>=116;
-   const breakValiant=wave?.valiant&&valiantAnchor&&b.move==='WB02'&&b.tick>=97;
-   if((breakDrink||breakValiant||valiantDown)&&inReach&&!f.macro&&f.t-lastWaveFire>3.2){
+   const breakDrink=wave?.drinkOpen&&sweepRecovered&&!drinkDown&&b.tick>=72;
+   if(breakDrink&&inReach&&!f.macro&&f.t-lastWaveFire>3.2){
     window.lab.action('slot1');lastWaveFire=f.t;
    }
    if(healing&&Math.abs(position)<15&&a.ground&&!f.macro&&f.t>=nextHeal){
@@ -727,7 +722,7 @@ async function fight(page,side,key,config) {
    const watchVigil=key==='vigil'&&!vigilDown&&(!star||b.tick<226);
    const watchLion=key==='flugel'&&!windInterrupted&&(!relayOrb||b.tick<204);
    const watchGuard=guard&&(!guardReady||b.move===guard.move&&b.tick<guard.counterStart||!guardDown&&guardAmount===0&&b.hp<500);
-   const watchWave=wave&&!valiantDown&&!(breakDrink&&b.tick>=160);
+   const watchWave=wave&&!drinkDown&&!breakDrink;
    hold('KeyJ',!watchWave&&!watchRelay&&!watchGravity&&!watchEmperor&&!watchPearl&&!watchSuanni&&!watchBreak&&!watchYumka&&!watchPapilla&&
     !watchLava&&!watchOverseer&&!watchEchoes&&!watchDuck&&!watchShip&&!watchHerra&&!watchNightmare&&!watchGecko&&
     !watchCocoon&&!watchVigil&&!watchLion&&!watchGuard&&!healing&&inReach&&(!device||Math.abs(dx)<96));
@@ -772,6 +767,13 @@ async function run(key,config) {
  if(key==='vigil'){
   await host.evaluate(()=>window.lab.action('swap'));
   await host.waitForFunction(()=>window.lab.frame.active===2);
+ }
+ if(key==='wavebinder'){
+  // Leave the first drink alone so both clients can observe all three sweeps.
+  await Promise.all(players.map(async({page})=>{
+   if(!await page.evaluate(()=>window.lab.frame.holdAllyFire))await page.locator('#allyFire').click();
+   await page.waitForFunction(()=>window.lab.frame.holdAllyFire);
+  }));
  }
  await Promise.all([fight(host,-1,key,config),fight(guest,1,key,config)]);
  try{
@@ -899,8 +901,7 @@ async function run(key,config) {
  }
  if(key==='wavebinder'){
   assert.ok(a.drinkLevels.some(value=>b.drinkLevels.includes(value)),JSON.stringify(results));
-  assert.ok(a.valiantLevels.some(value=>b.valiantLevels.includes(value)),JSON.stringify(results));
-  assert.ok(results.every(r=>r.drinkDown&&r.valiantAnchor&&r.valiantDown),JSON.stringify(results));
+  assert.ok(results.every(r=>r.drinkLevels.includes(4)&&r.drinkDown&&r.anchorReturned&&r.sweepRecovered),JSON.stringify(results));
  }
  if(key==='immortal-construct'){
   assert.ok(results.every(result=>Math.max(...result.guardAmounts)===3),JSON.stringify(results));
