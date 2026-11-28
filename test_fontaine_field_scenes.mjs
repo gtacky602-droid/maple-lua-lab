@@ -6,39 +6,50 @@ import {waypointDriver} from './tools/browser_waypoint_test.mjs';
 
 const read=async file=>JSON.parse(await fs.readFile(file,'utf8'));
 const base=process.env.LAB_URL||'http://127.0.0.1:8769/';
-const output='work/fontaine-field-scenes';
+const early=process.argv.includes('--early');
+const output=early?'work/early-field-scenes':'work/fontaine-field-scenes';
 const scenes=await read('content/field-boss-scenes.json');
 const openings=await read('content/field-boss-openings.json');
 const graph=await read('content/story-graph.json');
 const nodes=Object.fromEntries(graph.nodes.map(node=>[node.id,node]));
-const entrances={
+const fontaineEntrances={
  'field-generator-field-chamber':['generator','fontaine-field'],
  'tulpa-field-grotto':['tulpa','fontaine-field'],
  'icewind-coppelia-field':['icewind','icewind-promenade'],
  'icewind-coppelius-field':['icewind','icewind-promenade'],
  'legatus-field-hall':['legatus','nostoi-castle-approach']
 };
+const cases=early
+ ?Object.entries(await read(output+'/route.json')).map(([id,{route,report}])=>({
+   id,route,source:output+'/'+report.quest.replace('-commission','')+'-ready.json'
+ }))
+ :Object.entries(fontaineEntrances).map(([id,[seed,entrance]])=>({
+   id,route:['fontaine-hub',entrance,id],source:'work/earned-fontaine-'+seed+'/'+seed+'-ready.json'
+ }));
 const profiles=['legacy','h48c32','h32c16'];
 const placements=({parts})=>parts.map(({id,species,x,y,flip})=>({id,species,x,y,flip}));
 const browser=await chromium.launch({channel:'chrome',args:['--disable-accelerated-2d-canvas']});
 const report={};
 
 try{
- for(const [id,views] of Object.entries(scenes)){
+ for(const {id,route,source} of cases){
+  const views=scenes[id];
   const context=await browser.newContext({viewport:{width:1400,height:900}});
   try{
    const page=await context.newPage();
    const errors=[];
    page.on('pageerror',error=>errors.push(error.message));
    const drive=waypointDriver(page,nodes,{walkTimeout:25000});
-   const [seed,entrance]=entrances[id];
    await page.goto(base);
    await page.waitForFunction(()=>window.lab?.frame);
-   await page.locator('#importSave').setInputFiles(`work/earned-fontaine-${seed}/${seed}-ready.json`);
-   await drive.waitNode('fontaine-hub');
+   await page.locator('#importSave').setInputFiles(source);
+   await page.waitForFunction(()=>document.querySelector('#saveStatus').textContent.includes('ファイルの進行で町から再開'));
+   await drive.waitNode(route[0]);
    const entryLevel=await page.evaluate(()=>window.lab.frame.progression.level);
-   await drive.cross(entrance);
-   await drive.cross(id);
+   if(id==='pyro-field-grotto'){
+    await page.locator('[data-quest="pyro-commission"] small').filter({hasText:'港の護送剣'}).waitFor({state:'attached'});
+   }
+   for(const stop of route.slice(1))await drive.cross(stop);
    await page.locator('#game').click();
    await page.keyboard.press('KeyM');
    const [view]=await Promise.all([page.waitForEvent('popup'),page.locator('#atlasBackgroundCompare').click()]);
@@ -90,7 +101,7 @@ try{
     return png.width===rect.width&&png.bottom<=rect.top&&rect.right<=innerWidth;
    }));
    assert.deepEqual(errors,[]);
-   report[id]={entryLevel,route:['fontaine-hub',entrance,id],stages,openingRestored:true,narrowViewport:true};
+   report[id]={entryLevel,route,stages,openingRestored:true,narrowViewport:true};
    console.log(id,Object.keys(stages).length,'scenes matched');
   }finally{
    await context.close();

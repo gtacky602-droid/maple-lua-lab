@@ -1,4 +1,284 @@
 {
+  "cryo-field-grove": {
+    "icicle-warning": {
+      "camera": 288,
+      "label": "二つの氷弾の予告",
+      "move": "FC03",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.54,
+          "behind": [
+            {
+              "color": "#bfeaff",
+              "h": 8,
+              "kind": "rect",
+              "w": 8,
+              "x": -44,
+              "y": -72.0
+            },
+            {
+              "color": "#82afc9",
+              "h": 2,
+              "kind": "rect",
+              "w": 240,
+              "x": -286,
+              "y": -66.0
+            },
+            {
+              "color": "#bfeaff",
+              "h": 8,
+              "kind": "rect",
+              "w": 8,
+              "x": -56,
+              "y": -72.0
+            },
+            {
+              "color": "#82afc9",
+              "h": 2,
+              "kind": "rect",
+              "w": 240,
+              "x": -286,
+              "y": -66.0
+            }
+          ],
+          "box": [
+            563,
+            578,
+            388,
+            397
+          ],
+          "file": "field-boss-packed/cryo-field-bolts-sprites-v1.json",
+          "flip": false,
+          "h": 164,
+          "hover": 0,
+          "id": "boss-26020101",
+          "marks": [
+            {
+              "color": "#5476a1",
+              "h": 14,
+              "kind": "rect",
+              "w": 16,
+              "x": -8,
+              "y": -37.80000000000001
+            },
+            {
+              "color": "#fff3cb",
+              "h": 8,
+              "kind": "rect",
+              "w": 10,
+              "x": -5,
+              "y": -34.80000000000001
+            },
+            {
+              "color": "#f4d296",
+              "h": 4,
+              "kind": "rect",
+              "w": 6,
+              "x": -13,
+              "y": -19.80000000000001
+            },
+            {
+              "color": "#f4d296",
+              "h": 4,
+              "kind": "rect",
+              "w": 6,
+              "x": -4,
+              "y": -19.80000000000001
+            },
+            {
+              "color": "#f4d296",
+              "h": 4,
+              "kind": "rect",
+              "w": 6,
+              "x": 5,
+              "y": -19.80000000000001
+            }
+          ],
+          "name": "急凍樹",
+          "species": "field-scene-cryo-field-bolts",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 36
+    },
+    "nucleus-broken": {
+      "camera": 320,
+      "label": "核を破壊・攻撃が終わるまで待つ",
+      "move": "FC01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.71,
+          "behind": [
+            {
+              "color": "#f8d499",
+              "h": 4,
+              "kind": "rect",
+              "w": 123.19999999999993,
+              "x": -158.39999999999998,
+              "y": -4
+            },
+            {
+              "color": "#f8d499",
+              "h": 57.19999999999999,
+              "kind": "rect",
+              "w": 3,
+              "x": -158.39999999999998,
+              "y": -57.19999999999999
+            },
+            {
+              "color": "#f8d499",
+              "h": 57.19999999999999,
+              "kind": "rect",
+              "w": 3,
+              "x": -38.200000000000045,
+              "y": -57.19999999999999
+            }
+          ],
+          "box": [
+            539,
+            274,
+            422,
+            209
+          ],
+          "file": "field-boss-packed/cryo-field-slam-sprites-v1.json",
+          "flip": false,
+          "h": 86,
+          "hover": 0,
+          "id": "boss-26020101",
+          "name": "急凍樹",
+          "species": "field-scene-cryo-field-slam",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 73
+    },
+    "slam-warning": {
+      "camera": 285,
+      "label": "首落としの予告",
+      "move": "FC01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.54,
+          "behind": [
+            {
+              "color": "#e88356",
+              "h": 4,
+              "kind": "rect",
+              "w": 123.19999999999993,
+              "x": -158.39999999999998,
+              "y": -4
+            },
+            {
+              "color": "#e88356",
+              "h": 57.19999999999999,
+              "kind": "rect",
+              "w": 3,
+              "x": -158.39999999999998,
+              "y": -57.19999999999999
+            },
+            {
+              "color": "#e88356",
+              "h": 57.19999999999999,
+              "kind": "rect",
+              "w": 3,
+              "x": -38.200000000000045,
+              "y": -57.19999999999999
+            }
+          ],
+          "box": [
+            112,
+            13,
+            314,
+            470
+          ],
+          "file": "field-boss-packed/cryo-field-slam-ready-sprites-v1.json",
+          "flip": false,
+          "h": 193,
+          "hover": 0,
+          "id": "boss-26020101",
+          "marks": [
+            {
+              "color": "#5476a1",
+              "h": 14,
+              "kind": "rect",
+              "w": 16,
+              "x": -8,
+              "y": -37.80000000000001
+            },
+            {
+              "color": "#fff3cb",
+              "h": 8,
+              "kind": "rect",
+              "w": 10,
+              "x": -5,
+              "y": -34.80000000000001
+            },
+            {
+              "color": "#f4d296",
+              "h": 4,
+              "kind": "rect",
+              "w": 6,
+              "x": -13,
+              "y": -19.80000000000001
+            },
+            {
+              "color": "#f4d296",
+              "h": 4,
+              "kind": "rect",
+              "w": 6,
+              "x": -4,
+              "y": -19.80000000000001
+            },
+            {
+              "color": "#f4d296",
+              "h": 4,
+              "kind": "rect",
+              "w": 6,
+              "x": 5,
+              "y": -19.80000000000001
+            }
+          ],
+          "name": "急凍樹",
+          "species": "field-scene-cryo-field-slam-ready",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 36
+    },
+    "stagger": {
+      "camera": 320,
+      "label": "根元の核を破壊してダウン",
+      "move": "FC01",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.68,
+          "box": [
+            1034,
+            827,
+            470,
+            152
+          ],
+          "file": "field-boss-packed/cryo-field-down-sprites-v1.json",
+          "flip": false,
+          "h": 69,
+          "hover": 0,
+          "id": "boss-26020101",
+          "name": "急凍樹",
+          "species": "field-scene-cryo-field-down",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": null
+    }
+  },
   "field-generator-field-chamber": {
     "gravity-field": {
       "camera": 372,
@@ -1196,6 +1476,920 @@
         }
       ],
       "tick": 146
+    }
+  },
+  "geo-field-court": {
+    "pillar-broken": {
+      "camera": 355,
+      "label": "柱を破壊・核が静止",
+      "move": "FG03",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 12,
+          "hover": 2.0,
+          "id": "geo-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-geo-shell",
+          "x": 791.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 12,
+          "hover": 2.0,
+          "id": "geo-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-geo-shell",
+          "x": 820.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 12,
+          "hover": 2.0,
+          "id": "geo-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-geo-shell",
+          "x": 849.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 12,
+          "hover": 2.0,
+          "id": "geo-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-geo-shell",
+          "x": 878.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            462,
+            170,
+            612,
+            684
+          ],
+          "file": "geo-core-sprites.json",
+          "flip": false,
+          "h": 48,
+          "hover": 44.0,
+          "id": "boss-20040301",
+          "name": "元素の核",
+          "species": "field-scene-geo-core",
+          "x": 835,
+          "y": 480
+        }
+      ],
+      "tick": 108
+    },
+    "pillar-ready": {
+      "camera": 355,
+      "label": "岩の柱が立つ・攻撃受付中",
+      "move": "FG03",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#4e372a",
+              "h": 5,
+              "kind": "rect",
+              "w": 281.59999999999997,
+              "x": -140.8,
+              "y": -7
+            },
+            {
+              "color": "#e6a260",
+              "h": 2,
+              "kind": "rect",
+              "w": 277.59999999999997,
+              "x": -138.8,
+              "y": -5
+            },
+            {
+              "color": "#e6a260",
+              "h": 10,
+              "kind": "rect",
+              "w": 3,
+              "x": -140.8,
+              "y": -15
+            },
+            {
+              "color": "#e6a260",
+              "h": 10,
+              "kind": "rect",
+              "w": 3,
+              "x": 137.79999999999995,
+              "y": -15
+            },
+            {
+              "color": "#4e372a",
+              "h": 36.6,
+              "kind": "rect",
+              "w": 57.2,
+              "x": -28.600000000000023,
+              "y": -36.60000000000002
+            },
+            {
+              "color": "#77553a",
+              "h": 35.6,
+              "kind": "rect",
+              "w": 49.2,
+              "x": -24.600000000000023,
+              "y": -39.60000000000002
+            },
+            {
+              "color": "#aa7850",
+              "h": 7,
+              "kind": "rect",
+              "w": 57.2,
+              "x": -28.600000000000023,
+              "y": -7
+            }
+          ],
+          "box": [
+            275,
+            92,
+            473,
+            1354
+          ],
+          "file": "geo-pillar-sprites.json",
+          "flip": false,
+          "h": 39.6,
+          "hover": 0,
+          "id": "geo-pillar",
+          "marks": [
+            {
+              "color": "#574035",
+              "h": 3,
+              "kind": "rect",
+              "w": 5,
+              "x": -21,
+              "y": -20
+            },
+            {
+              "color": "#574035",
+              "h": 5,
+              "kind": "rect",
+              "w": 4,
+              "x": -18,
+              "y": -17
+            },
+            {
+              "color": "#574035",
+              "h": 3,
+              "kind": "rect",
+              "w": 4,
+              "x": -19,
+              "y": -12
+            },
+            {
+              "color": "#574035",
+              "h": 3,
+              "kind": "rect",
+              "w": 5,
+              "x": -4,
+              "y": -20
+            },
+            {
+              "color": "#574035",
+              "h": 5,
+              "kind": "rect",
+              "w": 4,
+              "x": -1,
+              "y": -17
+            },
+            {
+              "color": "#574035",
+              "h": 3,
+              "kind": "rect",
+              "w": 4,
+              "x": -2,
+              "y": -12
+            },
+            {
+              "color": "#574035",
+              "h": 3,
+              "kind": "rect",
+              "w": 5,
+              "x": 13,
+              "y": -20
+            },
+            {
+              "color": "#574035",
+              "h": 5,
+              "kind": "rect",
+              "w": 4,
+              "x": 16,
+              "y": -17
+            },
+            {
+              "color": "#574035",
+              "h": 3,
+              "kind": "rect",
+              "w": 4,
+              "x": 15,
+              "y": -12
+            }
+          ],
+          "name": "岩の柱",
+          "species": "field-scene-geo-pillar",
+          "x": 835,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 23,
+          "hover": 68.32761300677777,
+          "id": "geo-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-geo-shell",
+          "x": 779.9391791933155,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 23,
+          "hover": 87.64505898472629,
+          "id": "geo-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-geo-shell",
+          "x": 794.7032467738039,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 23,
+          "hover": 92.81744597794852,
+          "id": "geo-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-geo-shell",
+          "x": 849.7640675804885,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 23,
+          "hover": 78.67238699322223,
+          "id": "geo-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-geo-shell",
+          "x": 890.0608208066845,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 23,
+          "hover": 59.35494101527371,
+          "id": "geo-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-geo-shell",
+          "x": 875.2967532261961,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 23,
+          "hover": 54.18255402205148,
+          "id": "geo-shell-6",
+          "name": "外殻 6",
+          "species": "field-scene-geo-shell",
+          "x": 820.2359324195115,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            462,
+            170,
+            612,
+            684
+          ],
+          "file": "geo-core-sprites.json",
+          "flip": false,
+          "h": 48,
+          "hover": 44.0,
+          "id": "boss-20040301",
+          "name": "元素の核",
+          "species": "field-scene-geo-core",
+          "x": 835,
+          "y": 480
+        }
+      ],
+      "tick": 48
+    },
+    "pillar-shock": {
+      "camera": 355,
+      "label": "柱を残したときの震動",
+      "move": "FG03",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#4e372a",
+              "h": 5,
+              "kind": "rect",
+              "w": 281.59999999999997,
+              "x": -140.8,
+              "y": -7
+            },
+            {
+              "color": "#fff0af",
+              "h": 2,
+              "kind": "rect",
+              "w": 277.59999999999997,
+              "x": -138.8,
+              "y": -5
+            },
+            {
+              "color": "#fff0af",
+              "h": 10,
+              "kind": "rect",
+              "w": 3,
+              "x": -140.8,
+              "y": -15
+            },
+            {
+              "color": "#fff0af",
+              "h": 10,
+              "kind": "rect",
+              "w": 3,
+              "x": 137.79999999999995,
+              "y": -15
+            },
+            {
+              "color": "#4e372a",
+              "h": 36.6,
+              "kind": "rect",
+              "w": 57.2,
+              "x": -28.600000000000023,
+              "y": -36.60000000000002
+            },
+            {
+              "color": "#77553a",
+              "h": 35.6,
+              "kind": "rect",
+              "w": 49.2,
+              "x": -24.600000000000023,
+              "y": -39.60000000000002
+            },
+            {
+              "color": "#aa7850",
+              "h": 7,
+              "kind": "rect",
+              "w": 57.2,
+              "x": -28.600000000000023,
+              "y": -7
+            }
+          ],
+          "box": [
+            275,
+            92,
+            473,
+            1354
+          ],
+          "file": "geo-pillar-sprites.json",
+          "flip": false,
+          "h": 39.6,
+          "hover": 0,
+          "id": "geo-pillar",
+          "marks": [
+            {
+              "color": "#574035",
+              "h": 3,
+              "kind": "rect",
+              "w": 5,
+              "x": -21,
+              "y": -20
+            },
+            {
+              "color": "#574035",
+              "h": 5,
+              "kind": "rect",
+              "w": 4,
+              "x": -18,
+              "y": -17
+            },
+            {
+              "color": "#574035",
+              "h": 3,
+              "kind": "rect",
+              "w": 4,
+              "x": -19,
+              "y": -12
+            },
+            {
+              "color": "#574035",
+              "h": 3,
+              "kind": "rect",
+              "w": 5,
+              "x": -4,
+              "y": -20
+            },
+            {
+              "color": "#574035",
+              "h": 5,
+              "kind": "rect",
+              "w": 4,
+              "x": -1,
+              "y": -17
+            },
+            {
+              "color": "#574035",
+              "h": 3,
+              "kind": "rect",
+              "w": 4,
+              "x": -2,
+              "y": -12
+            },
+            {
+              "color": "#574035",
+              "h": 3,
+              "kind": "rect",
+              "w": 5,
+              "x": 13,
+              "y": -20
+            },
+            {
+              "color": "#574035",
+              "h": 5,
+              "kind": "rect",
+              "w": 4,
+              "x": 16,
+              "y": -17
+            },
+            {
+              "color": "#574035",
+              "h": 3,
+              "kind": "rect",
+              "w": 4,
+              "x": 15,
+              "y": -12
+            }
+          ],
+          "name": "岩の柱",
+          "species": "field-scene-geo-pillar",
+          "x": 835,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 23,
+          "hover": 65.25763029516486,
+          "id": "geo-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-geo-shell",
+          "x": 783.0655750725734,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 23,
+          "hover": 85.1600542065604,
+          "id": "geo-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-geo-shell",
+          "x": 788.6891981137409,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 23,
+          "hover": 93.40242391139554,
+          "id": "geo-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-geo-shell",
+          "x": 840.6236230411674,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 23,
+          "hover": 81.74236970483514,
+          "id": "geo-shell-4",
+          "name": "外殻 4",
+          "species": "field-scene-geo-shell",
+          "x": 886.9344249274266,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 23,
+          "hover": 61.8399457934396,
+          "id": "geo-shell-5",
+          "name": "外殻 5",
+          "species": "field-scene-geo-shell",
+          "x": 881.3108018862591,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 23,
+          "hover": 53.597576088604455,
+          "id": "geo-shell-6",
+          "name": "外殻 6",
+          "species": "field-scene-geo-shell",
+          "x": 829.3763769588325,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            462,
+            170,
+            612,
+            684
+          ],
+          "file": "geo-core-sprites.json",
+          "flip": false,
+          "h": 48,
+          "hover": 44.0,
+          "id": "boss-20040301",
+          "name": "元素の核",
+          "species": "field-scene-geo-core",
+          "x": 835,
+          "y": 480
+        }
+      ],
+      "tick": 150
+    },
+    "three-bolts": {
+      "camera": 355,
+      "label": "三つの石弾・1発目",
+      "move": "FG02",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -346.1333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -328.1333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -310.1333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -292.1333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -274.1333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -256.1333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -238.13333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -220.13333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -202.13333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -184.13333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -166.13333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -148.13333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -130.13333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -112.13333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -94.13333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -76.13333333333333,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -58.133333333333326,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -40.133333333333326,
+              "y": -11.0
+            },
+            {
+              "color": "#b88c5f",
+              "h": 2,
+              "kind": "rect",
+              "w": 9,
+              "x": -22.133333333333326,
+              "y": -11.0
+            },
+            {
+              "color": "#d7a573",
+              "h": 3,
+              "kind": "rect",
+              "w": 18,
+              "x": -9.0,
+              "y": -11.0
+            }
+          ],
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 20,
+          "hover": 51.60000000000002,
+          "id": "geo-shell-1",
+          "name": "外殻 1",
+          "species": "field-scene-geo-shell",
+          "x": 788.36,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 22,
+          "hover": 50.60000000000002,
+          "id": "geo-shell-2",
+          "name": "外殻 2",
+          "species": "field-scene-geo-shell",
+          "x": 751,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            248,
+            187,
+            809,
+            837
+          ],
+          "file": "placement-packed/geo-shell-sprites.json",
+          "flip": false,
+          "h": 22,
+          "hover": 50.60000000000002,
+          "id": "geo-shell-3",
+          "name": "外殻 3",
+          "species": "field-scene-geo-shell",
+          "x": 727,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            462,
+            170,
+            612,
+            684
+          ],
+          "file": "geo-core-sprites.json",
+          "flip": false,
+          "h": 48,
+          "hover": 44.0,
+          "id": "boss-20040301",
+          "name": "元素の核",
+          "species": "field-scene-geo-core",
+          "x": 835,
+          "y": 480
+        }
+      ],
+      "tick": 72
     }
   },
   "icewind-coppelia-field": {
@@ -2629,6 +3823,423 @@
         }
       ],
       "tick": 54
+    }
+  },
+  "pyro-field-grotto": {
+    "low-flame": {
+      "camera": 240,
+      "label": "低い火走りを跳び越える",
+      "move": "FP01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.78880407,
+          "behind": [
+            {
+              "color": "#a94323",
+              "h": 4,
+              "kind": "rect",
+              "w": 24,
+              "x": -208.20000000000005,
+              "y": -24.0
+            },
+            {
+              "color": "#623042",
+              "h": 20,
+              "kind": "rect",
+              "w": 12,
+              "x": -217.20000000000005,
+              "y": -32.0
+            },
+            {
+              "color": "#623042",
+              "h": 12,
+              "kind": "rect",
+              "w": 20,
+              "x": -221.20000000000005,
+              "y": -28.0
+            },
+            {
+              "color": "#fa6d26",
+              "h": 10,
+              "kind": "rect",
+              "w": 16,
+              "x": -219.20000000000005,
+              "y": -27.0
+            },
+            {
+              "color": "#ff9140",
+              "h": 16,
+              "kind": "rect",
+              "w": 10,
+              "x": -216.20000000000005,
+              "y": -30.0
+            },
+            {
+              "color": "#ffe0a3",
+              "h": 8,
+              "kind": "rect",
+              "w": 8,
+              "x": -215.20000000000005,
+              "y": -26.0
+            }
+          ],
+          "box": [
+            887,
+            215,
+            393,
+            194
+          ],
+          "file": "field-boss-packed/pyro-field-impact-sprites-v1.json",
+          "flip": false,
+          "h": 93,
+          "hover": 0,
+          "id": "boss-26020201",
+          "marks": [
+            {
+              "color": "#743c3f",
+              "h": 14,
+              "kind": "rect",
+              "w": 16,
+              "x": -8,
+              "y": -37.80000000000001
+            },
+            {
+              "color": "#fff0b8",
+              "h": 8,
+              "kind": "rect",
+              "w": 10,
+              "x": -5,
+              "y": -34.80000000000001
+            },
+            {
+              "color": "#ffc478",
+              "h": 4,
+              "kind": "rect",
+              "w": 6,
+              "x": -13,
+              "y": -19.80000000000001
+            },
+            {
+              "color": "#ffc478",
+              "h": 4,
+              "kind": "rect",
+              "w": 6,
+              "x": -4,
+              "y": -19.80000000000001
+            },
+            {
+              "color": "#ffc478",
+              "h": 4,
+              "kind": "rect",
+              "w": 6,
+              "x": 5,
+              "y": -19.80000000000001
+            }
+          ],
+          "name": "爆炎樹",
+          "species": "field-scene-pyro-field-impact",
+          "x": 840,
+          "y": 480
+        }
+      ],
+      "tick": 112
+    },
+    "nucleus-broken": {
+      "camera": 362,
+      "label": "核を破壊・攻撃が終わるまで待つ",
+      "move": "FP01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.61052632,
+          "behind": [
+            {
+              "color": "#452c35",
+              "h": 5,
+              "kind": "rect",
+              "w": 105.59999999999991,
+              "x": -140.79999999999995,
+              "y": -6
+            },
+            {
+              "color": "#ffd197",
+              "h": 2,
+              "kind": "rect",
+              "w": 101.59999999999991,
+              "x": -138.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffd197",
+              "h": 9,
+              "kind": "rect",
+              "w": 3,
+              "x": -140.79999999999995,
+              "y": -13
+            },
+            {
+              "color": "#ffd197",
+              "h": 9,
+              "kind": "rect",
+              "w": 3,
+              "x": -38.200000000000045,
+              "y": -13
+            },
+            {
+              "color": "#554032",
+              "h": 4,
+              "kind": "rect",
+              "w": 12,
+              "x": -400.4000000000001,
+              "y": -14
+            },
+            {
+              "color": "#e9b184",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -400.4000000000001,
+              "y": -13
+            },
+            {
+              "color": "#554032",
+              "h": 4,
+              "kind": "rect",
+              "w": 12,
+              "x": -380.4000000000001,
+              "y": -14
+            },
+            {
+              "color": "#e9b184",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -380.4000000000001,
+              "y": -13
+            },
+            {
+              "color": "#554032",
+              "h": 4,
+              "kind": "rect",
+              "w": 12,
+              "x": -360.4000000000001,
+              "y": -14
+            },
+            {
+              "color": "#e9b184",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -360.4000000000001,
+              "y": -13
+            },
+            {
+              "color": "#554032",
+              "h": 4,
+              "kind": "rect",
+              "w": 12,
+              "x": -340.4000000000001,
+              "y": -14
+            },
+            {
+              "color": "#e9b184",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -340.4000000000001,
+              "y": -13
+            },
+            {
+              "color": "#554032",
+              "h": 4,
+              "kind": "rect",
+              "w": 12,
+              "x": -320.4000000000001,
+              "y": -14
+            },
+            {
+              "color": "#e9b184",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -320.4000000000001,
+              "y": -13
+            },
+            {
+              "color": "#554032",
+              "h": 4,
+              "kind": "rect",
+              "w": 12,
+              "x": -300.4000000000001,
+              "y": -14
+            },
+            {
+              "color": "#e9b184",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -300.4000000000001,
+              "y": -13
+            },
+            {
+              "color": "#554032",
+              "h": 4,
+              "kind": "rect",
+              "w": 12,
+              "x": -280.4000000000001,
+              "y": -14
+            },
+            {
+              "color": "#e9b184",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -280.4000000000001,
+              "y": -13
+            },
+            {
+              "color": "#554032",
+              "h": 4,
+              "kind": "rect",
+              "w": 12,
+              "x": -260.4000000000001,
+              "y": -14
+            },
+            {
+              "color": "#e9b184",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -260.4000000000001,
+              "y": -13
+            },
+            {
+              "color": "#554032",
+              "h": 4,
+              "kind": "rect",
+              "w": 12,
+              "x": -240.4000000000001,
+              "y": -14
+            },
+            {
+              "color": "#e9b184",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -240.4000000000001,
+              "y": -13
+            },
+            {
+              "color": "#554032",
+              "h": 4,
+              "kind": "rect",
+              "w": 12,
+              "x": -220.4000000000001,
+              "y": -14
+            },
+            {
+              "color": "#e9b184",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -220.4000000000001,
+              "y": -13
+            },
+            {
+              "color": "#554032",
+              "h": 4,
+              "kind": "rect",
+              "w": 12,
+              "x": -200.4000000000001,
+              "y": -14
+            },
+            {
+              "color": "#e9b184",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -200.4000000000001,
+              "y": -13
+            },
+            {
+              "color": "#554032",
+              "h": 4,
+              "kind": "rect",
+              "w": 12,
+              "x": -180.4000000000001,
+              "y": -14
+            },
+            {
+              "color": "#e9b184",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -180.4000000000001,
+              "y": -13
+            },
+            {
+              "color": "#554032",
+              "h": 4,
+              "kind": "rect",
+              "w": 12,
+              "x": -160.4000000000001,
+              "y": -14
+            },
+            {
+              "color": "#e9b184",
+              "h": 2,
+              "kind": "rect",
+              "w": 6,
+              "x": -160.4000000000001,
+              "y": -13
+            }
+          ],
+          "box": [
+            465,
+            110,
+            380,
+            299
+          ],
+          "file": "field-boss-packed/pyro-field-bowed-sprites-v1.json",
+          "flip": false,
+          "h": 144,
+          "hover": 0,
+          "id": "boss-26020201",
+          "name": "爆炎樹",
+          "species": "field-scene-pyro-field-bowed",
+          "x": 840,
+          "y": 480
+        }
+      ],
+      "tick": 73
+    },
+    "stagger": {
+      "camera": 362,
+      "label": "根元の核を破壊してダウン",
+      "move": "FP01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.78920308,
+          "box": [
+            1339,
+            287,
+            389,
+            122
+          ],
+          "file": "field-boss-packed/pyro-field-down-sprites-v1.json",
+          "flip": false,
+          "h": 59,
+          "hover": 0,
+          "id": "boss-26020201",
+          "name": "爆炎樹",
+          "species": "field-scene-pyro-field-down",
+          "x": 840,
+          "y": 480
+        }
+      ],
+      "tick": null
     }
   },
   "tulpa-field-grotto": {

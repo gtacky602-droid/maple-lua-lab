@@ -1,0 +1,427 @@
+{
+  "cryo-field-grove": {
+    "entryLevel": 16,
+    "route": [
+      "mond-town",
+      "mond-road",
+      "mond-border",
+      "cryo-approach",
+      "cryo-field-grove"
+    ],
+    "stages": {
+      "slam-warning": {
+        "label": "首落としの予告",
+        "move": "FC01",
+        "tick": 36,
+        "camera": 285,
+        "comparison": {
+          "legacy": {
+            "rectangles": 7349,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.62029746281715,
+            "meanRgbError": 13.849286013025035
+          },
+          "h48c32": {
+            "rectangles": 4575,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 96.97840473702543,
+            "meanRgbError": 18.812786208135044
+          },
+          "h32c16": {
+            "rectangles": 2032,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.14613328735236,
+            "meanRgbError": 26.049232813821433
+          }
+        }
+      },
+      "icicle-warning": {
+        "label": "二つの氷弾の予告",
+        "move": "FC03",
+        "tick": 36,
+        "camera": 288,
+        "comparison": {
+          "legacy": {
+            "rectangles": 7316,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.44269586041737,
+            "meanRgbError": 13.799174931975774
+          },
+          "h48c32": {
+            "rectangles": 4502,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 96.76866375246422,
+            "meanRgbError": 18.391733097136107
+          },
+          "h32c16": {
+            "rectangles": 2035,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.42799085598172,
+            "meanRgbError": 25.851920858841275
+          }
+        }
+      },
+      "nucleus-broken": {
+        "label": "核を破壊・攻撃が終わるまで待つ",
+        "move": "FC01",
+        "tick": 73,
+        "camera": 320,
+        "comparison": {
+          "legacy": {
+            "rectangles": 5775,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.8217602830606,
+            "meanRgbError": 13.160657096567574
+          },
+          "h48c32": {
+            "rectangles": 3503,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.302356309183,
+            "meanRgbError": 19.092942552148166
+          },
+          "h32c16": {
+            "rectangles": 1601,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.7044485736146,
+            "meanRgbError": 26.82560529922339
+          }
+        }
+      },
+      "stagger": {
+        "label": "根元の核を破壊してダウン",
+        "move": "FC01",
+        "tick": null,
+        "camera": 320,
+        "comparison": {
+          "legacy": {
+            "rectangles": 5268,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 99.59677419354838,
+            "meanRgbError": 7.592481203007519
+          },
+          "h48c32": {
+            "rectangles": 3329,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.70861833105336,
+            "meanRgbError": 17.507758721269397
+          },
+          "h32c16": {
+            "rectangles": 1432,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 96.3373276056975,
+            "meanRgbError": 24.609481342407886
+          }
+        }
+      }
+    },
+    "openingRestored": true,
+    "narrowViewport": true
+  },
+  "pyro-field-grotto": {
+    "entryLevel": 28,
+    "route": [
+      "liyue-harbor",
+      "liyue-field",
+      "pyro-approach",
+      "pyro-field-grotto"
+    ],
+    "stages": {
+      "low-flame": {
+        "label": "低い火走りを跳び越える",
+        "move": "FP01",
+        "tick": 112,
+        "camera": 240,
+        "comparison": {
+          "legacy": {
+            "rectangles": 5399,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.19864649681529,
+            "meanRgbError": 10.594033985338333
+          },
+          "h48c32": {
+            "rectangles": 3326,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.26874003189792,
+            "meanRgbError": 13.581779053084649
+          },
+          "h32c16": {
+            "rectangles": 1448,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.83661417322834,
+            "meanRgbError": 20.693129300605936
+          }
+        }
+      },
+      "nucleus-broken": {
+        "label": "核を破壊・攻撃が終わるまで待つ",
+        "move": "FP01",
+        "tick": 73,
+        "camera": 362,
+        "comparison": {
+          "legacy": {
+            "rectangles": 6543,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.63574351978171,
+            "meanRgbError": 10.14080763702438
+          },
+          "h48c32": {
+            "rectangles": 4124,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.14627341570346,
+            "meanRgbError": 13.440250540193102
+          },
+          "h32c16": {
+            "rectangles": 1894,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.98704479026779,
+            "meanRgbError": 21.371190299838148
+          }
+        }
+      },
+      "stagger": {
+        "label": "根元の核を破壊してダウン",
+        "move": "FP01",
+        "tick": null,
+        "camera": 362,
+        "comparison": {
+          "legacy": {
+            "rectangles": 4272,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.37409298575652,
+            "meanRgbError": 10.90902882119929
+          },
+          "h48c32": {
+            "rectangles": 2590,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 96.87708527959428,
+            "meanRgbError": 15.169352987096477
+          },
+          "h32c16": {
+            "rectangles": 1147,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.23809523809524,
+            "meanRgbError": 22.455309325946445
+          }
+        }
+      }
+    },
+    "openingRestored": true,
+    "narrowViewport": true
+  },
+  "geo-field-court": {
+    "entryLevel": 35,
+    "route": [
+      "liyue-harbor",
+      "liyue-field",
+      "geo-approach",
+      "geo-field-court"
+    ],
+    "stages": {
+      "three-bolts": {
+        "label": "三つの石弾・1発目",
+        "move": "FG02",
+        "tick": 72,
+        "camera": 355,
+        "comparison": {
+          "legacy": {
+            "rectangles": 6068,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.21763602251407,
+            "meanRgbError": 18.935370900986946
+          },
+          "h48c32": {
+            "rectangles": 3912,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 96.91101890272014,
+            "meanRgbError": 19.010624801776085
+          },
+          "h32c16": {
+            "rectangles": 1648,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 94.89284085727314,
+            "meanRgbError": 23.501041166106038
+          }
+        }
+      },
+      "pillar-ready": {
+        "label": "岩の柱が立つ・攻撃受付中",
+        "move": "FG03",
+        "tick": 48,
+        "camera": 355,
+        "comparison": {
+          "legacy": {
+            "rectangles": 13423,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.53372434017595,
+            "meanRgbError": 21.237463924963926
+          },
+          "h48c32": {
+            "rectangles": 8601,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.86110377607605,
+            "meanRgbError": 21.624212987947473
+          },
+          "h32c16": {
+            "rectangles": 3569,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.31508291655699,
+            "meanRgbError": 24.25164547831575
+          }
+        }
+      },
+      "pillar-shock": {
+        "label": "柱を残したときの震動",
+        "move": "FG03",
+        "tick": 150,
+        "camera": 355,
+        "comparison": {
+          "legacy": {
+            "rectangles": 13423,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.36757669575007,
+            "meanRgbError": 21.670100143061518
+          },
+          "h48c32": {
+            "rectangles": 8601,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.65886287625418,
+            "meanRgbError": 21.76826484018265
+          },
+          "h32c16": {
+            "rectangles": 3569,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 96.99916643512087,
+            "meanRgbError": 24.83462236226487
+          }
+        }
+      },
+      "pillar-broken": {
+        "label": "柱を破壊・核が静止",
+        "move": "FG03",
+        "tick": 108,
+        "camera": 355,
+        "comparison": {
+          "legacy": {
+            "rectangles": 7801,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.84511784511784,
+            "meanRgbError": 18.26863959623767
+          },
+          "h48c32": {
+            "rectangles": 5001,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 96.25,
+            "meanRgbError": 18.713830029619505
+          },
+          "h32c16": {
+            "rectangles": 2080,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.19736842105263,
+            "meanRgbError": 23.315134761575674
+          }
+        }
+      }
+    },
+    "openingRestored": true,
+    "narrowViewport": true
+  }
+}
