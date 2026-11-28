@@ -423,7 +423,10 @@ export function initAtlas(action, clearKeys) {
   if (compare.hidden) compare.removeAttribute('href');
   else {
    const params=new URLSearchParams({node:selected.id,placements:'live'});
-   if(measured)params.set('compare','background');
+   if(measured){
+    params.set('compare','background');
+    if(selected.current&&playBackgroundTier.value!=='0')params.set('tier',playBackgroundTier.value);
+   }
    if(selected.afterReport)params.set('phase','after');
    for(const id of selected.absentSpawns??[])params.append('absent',id);
    compare.href='map-art.html?'+params;

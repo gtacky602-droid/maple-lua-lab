@@ -5,6 +5,8 @@ import {chromium} from 'playwright';
 import {checkWeeklyAtlas} from './tools/browser_weekly_atlas.mjs';
 import {waypointDriver} from './tools/browser_waypoint_test.mjs';
 import {captureRectTransfer} from './tools/browser_rect_transfer.mjs';
+import {instrumentSceneryDraws} from './tools/browser_scenery_draws.mjs';
+import {captureWeeklyBackdrop,weeklyBackdropSources} from './tools/browser_weekly_backdrops.mjs';
 
 const earned=process.argv.includes('--earned');
 const expertSource=process.env.LAB_EARNED_SAVE;
@@ -12,6 +14,9 @@ const expectedWins=Number(process.env.LAB_EARNED_WINS||0);
 assert.ok(!expectedWins||expertSource);
 const source=expertSource||(earned?'work/earned-fontaine-access/access-complete.json':'work/narwhal-weekly-gear.json');
 const output=process.env.LAB_WEEKLY_EVIDENCE||(expertSource?'work/earned-narwhal':earned?'work/earned-fontaine-narwhal':'evidence');
+const backdropOutput=process.env.LAB_WEEKLY_BACKDROPS_OUTPUT;
+const backdropsOnly=process.argv.includes('--backdrops-only');
+assert.ok(!backdropsOnly||backdropOutput);
 await fs.mkdir(output,{recursive:true});
 const rawSave=await fs.readFile(source,'utf8');
 const sourceSha256=createHash('sha256').update(rawSave).digest('hex');
@@ -182,6 +187,21 @@ async function play(){
   }
   requestAnimationFrame(run);
  });
+ if(backdropsOnly){
+  await wait(inner=>{
+   const f=window.lab.frame;
+   return f.story.node===inner&&f.weeklyBoss?.narwhalStage==='inner';
+  },inner);
+  await page.locator('#pause').click();
+  await wait(()=>window.lab.frame.paused);
+  const sources=await weeklyBackdropSources();
+  await captureWeeklyBackdrop(page,inner,sources[inner],backdropOutput,{
+   entrance:{from:outer,via:'swallow'},pairedRoom:{id:outer,source:sources[outer]},
+  });
+  assert.deepEqual(errors,[]);
+  console.log(inner+' live 6 / map 5');
+  return;
+ }
  await wait(()=>{
   const b=window.lab.frame.weeklyBoss;
   return b?.narwhal.object?.kind==='eye'&&b.narwhal.object.hp>0;
@@ -317,6 +337,10 @@ async function play(){
 }
 
 try{
+ if(backdropsOnly){
+  await fs.mkdir(backdropOutput,{recursive:true});
+  await instrumentSceneryDraws(page.context());
+ }
  await page.goto(process.env.LAB_URL||'http://127.0.0.1:8949/');
  await wait(()=>window.lab?.frame);
  await play();

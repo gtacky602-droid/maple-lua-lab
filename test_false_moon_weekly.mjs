@@ -6,12 +6,15 @@ import {chromium} from 'playwright';
 import {checkWeeklyAtlas} from './tools/browser_weekly_atlas.mjs';
 import {waypointDriver} from './tools/browser_waypoint_test.mjs';
 import {captureRectTransfer} from './tools/browser_rect_transfer.mjs';
+import {instrumentSceneryDraws} from './tools/browser_scenery_draws.mjs';
+import {captureWeeklyBackdrop,weeklyBackdropSources} from './tools/browser_weekly_backdrops.mjs';
 
 const browser=await chromium.launch({headless:true,channel:'chrome',args:['--disable-gpu']});
 const page=await browser.newPage({viewport:{width:1240,height:940}});
 const wait=(fn,arg,timeout=65000)=>page.waitForFunction(fn,arg,{timeout});
 const frame=()=>page.evaluate(()=>window.lab.frame);
 const canvas=page.locator('#game'),prefix=(process.env.LAB_WEEKLY_EVIDENCE||'evidence')+'/false-moon-weekly';
+const backdropOutput=process.env.LAB_WEEKLY_BACKDROPS_OUTPUT;
 const hub='nod-town',outer='nod-false-moon-court',inner='nod-false-moon-rift';
 const quest='false-moon-weekly-commission',id='boss-29130201';
 const expertSource=process.env.LAB_EARNED_SAVE;
@@ -69,6 +72,10 @@ async function restoreExpert({drive,sourceSha256}){
 }
 
 async function play(){
+ if(backdropOutput){
+  await fs.mkdir(backdropOutput,{recursive:true});
+  await instrumentSceneryDraws(page.context());
+ }
  await page.addInitScript(()=>{
   const draw=CanvasRenderingContext2D.prototype.drawImage;
   CanvasRenderingContext2D.prototype.drawImage=function(image,...args){
@@ -216,6 +223,12 @@ async function play(){
  await page.keyboard.press('KeyP');
  await wait(()=>window.lab.frame.paused);
  const shadow=await frame();
+ if(backdropOutput){
+  const sources=await weeklyBackdropSources();
+  await captureWeeklyBackdrop(page,inner,sources[inner],backdropOutput,{
+   entrance:{from:outer,via:'WM13'},pairedRoom:{id:outer,source:sources[outer]},
+  });
+ }
  assert.equal(shadow.weeklyBoss.falseMoon.shadows.length,3);
  const png=await capture('png');
  await page.locator('#renderMode').selectOption('rect');
