@@ -202,6 +202,8 @@ try{
   $('species').append(new Option(shadow.name,shadow.species));
  }
  const [mechanismScenes,legendScenes,fieldScenes,stygianScenes,questPreviews,worksiteArt]=await Promise.all([json('content/weekly-opening-parts.json'),json('content/group-legend-openings.json'),json('content/field-boss-openings.json'),json('content/stygian-openings.json'),json('content/toyac-quest-previews.json'),json('content/worksite-props.json')]);
+ const weeklyScene=$('weeklyScene');
+ const mechanismView=id=>mechanismScenes[id]?.views?.[weeklyScene.value]??mechanismScenes[id];
  const festival=worksiteArt.festival;
  questPreviews[festival.node]={stages:festival.stages.map(stage=>({...stage,visible:[],focusX:480}))};
  const courseArt=new Map(),teaArt=new Map();
@@ -336,7 +338,8 @@ try{
  }
  for(const [node,scene] of Object.entries(mechanismScenes)){
   arenaPreviews.set(node,{node,openingParts:scene.parts,openingPose:true});
-  for(const part of scene.parts){
+  for(const part of [scene,...Object.values(scene.views??{})].flatMap(view=>view.parts)){
+   if(assets[part.species])continue;
    const data=part.file?galleryFiles['weekly/'+part.file]:{box:part.box};
    assets[part.species]={...data,h:part.h,hover:0,anchorX:part.anchorX??.5,openingPose:true,
     marks:part.marks,bodyBand:part.bodyBand,displayName:part.name};
@@ -439,7 +442,11 @@ try{
  function placements(){return drafts.nodes[node().id]??[]}
  function previewCandidate(e){return liveView && $('candidateIdle').checked && idleCandidates.has(e.id)}
  $('candidateIdle').onchange=render;
- function openingPart(e){return openings[node().id]?.parts.find(p=>p.id===e.id&&p.species===e.species)}
+ function openingPart(e){
+  const id=node().id;
+  const scene=openings[id]??(liveView&&mechanismView(id));
+  return scene?.parts?.find(p=>p.id===e.id&&p.species===e.species);
+ }
  function placementSource(e,part){
   const original=assets[e.species];
   if(part)return previewCandidate(e)?assets[idleCandidates.get(e.id)]:original;
@@ -449,7 +456,7 @@ try{
   const part=openingPart(e),art=placementSource(e,part);
   const boss=arenaPreviews.get(node().id);
   if(part && previewCandidate(e))return {...art,h:part.h,hover:part.hover,openingPose:true,mirrorSource:true};
-  if(part)return {...art,h:part.h,hover:part.hover,anchorX:part.anchorX,marks:part.marks,weaponMarks:part.weaponMarks,behind:part.behind,rotation:part.rotation,anchorY:part.anchorY,bodyBand:part.bodyBand,openingPose:true,mirrorSource:true,rear:null};
+  if(part)return {...art,h:part.h,hover:part.hover??0,anchorX:part.anchorX,marks:part.marks,weaponMarks:part.weaponMarks,behind:part.behind,rotation:part.rotation,anchorY:part.anchorY,bodyBand:part.bodyBand,openingPose:true,mirrorSource:true,rear:null};
   if(boss?.artHeight && e.id===boss.id && e.species===boss.mapIdleArt){
    if(boss.controller==='branchLegend' && boss.openingPose){
     const h=boss.artScale?art.box[3]*boss.artScale:Math.round(boss.artHeight*(boss.poseHeights?.idle??1));
@@ -749,7 +756,7 @@ try{
   const visibleItems=liveView && subject.value ? sceneItems.filter(e=>e.id===subject.value) : sceneItems;
   const fidelity=$('spriteFidelity');
   const propKey=surveyProps.map(p=>[p.file,p.x,p.y,p.height].join(':')).join(',');
-  const poseKey=[n.id,camera,subject.value,matchedSprites,$('candidateIdle').checked,propKey,measureGate?.to,measureGate&&sealed(measureGate)].join('/');
+  const poseKey=[n.id,weeklyScene.value,camera,subject.value,matchedSprites,$('candidateIdle').checked,propKey,measureGate?.to,measureGate&&sealed(measureGate)].join('/');
   const currentKey=poseKey+'/'+profile;
   if(fidelityKey!==currentKey){
    $('differenceCrops').hidden=true;fidelity.textContent='';delete fidelity.dataset.result;fidelityKey=currentKey;
@@ -771,7 +778,7 @@ try{
   if(!shoukiGallery.hidden)shoukiGallery.href='bosses-art.html?'+new URLSearchParams({
    q:'shouki',both:'1',pixels:'1',profile,pose:coreState.value==='exposed'?'armored':coreState.value
   });
-  const members=arena?.openingParts;
+  const members=mechanismView(n.id)?.parts??arena?.openingParts;
   const groupOpening=members?.length>1;
   const fieldEnemies=!arena && !openings[n.id] && visibleItems.length>0;
   $('fidelityControls').hidden=!(liveView && (measureGate || surveyProps.length || visibleItems.length) && !matchedSprites);
@@ -845,6 +852,22 @@ try{
     if(quality){cost.total++;if(x+dx+w>0&&x+dx<960){cost.visible++;cost.standard++}}
    }
   }
+  function paintMechanismCaptions(ctx,quality,cost){
+   if(!liveView||subject.value)return;
+   for(const mark of mechanismView(n.id)?.captions??[]){
+    if(omitCombatDraw(mark))continue;
+    ctx.save();
+    ctx.globalAlpha=combatOpacity(mark);
+    paintMechanismMark(ctx,mark,-camera,0,false);
+    ctx.restore();
+    if(quality&&mark.kind==='rect'){
+     cost.total++;
+     if(mark.x-camera+mark.w>0&&mark.x-camera<960&&mark.y+mark.h>0&&mark.y<540){
+      cost.visible++;cost.standard++;
+     }
+    }
+   }
+  }
   function paintMeasuredSprites(ctx,quality){
     const cost={total:0,visible:0,standard:0};
     if(measureGate){paintFieldGate(ctx,measureGate,quality,cost);return cost.visible}
@@ -862,6 +885,7 @@ try{
      paintPlacementLayer(ctx,art,spriteBounds(art,art.h),quality,x,y,e.flip,cost);
      if(art.weaponMarks)for(const mark of art.marks)paintMechanismMark(ctx,mark,x,y,e.flip);
     }
+    paintMechanismCaptions(ctx,quality,cost);
     return cost.visible;
   }
   $('measureSprite').onclick=()=>{
@@ -1042,9 +1066,7 @@ try{
      ctx.fillStyle='#ffffff';ctx.fillRect(x-3,e.y-1,6,2);
     }
    }
-   if(liveView && !subject.value){
-    for(const mark of mechanismScenes[n.id]?.captions??[])paintMechanismMark(ctx,mark,-camera,0,false);
-   }
+   paintMechanismCaptions(ctx,mode==='rect'&&!matchedSprites,cost);
    if(n.localLight){
     if(!darkRoom(n)){
      const bridge=n.localLight.bridge;
@@ -1116,7 +1138,8 @@ try{
   $('status').textContent=`配置${items.length}体 ／ ${placementCost} ／ ${valid?'全個体の配置基準点が足場上':'足場外の配置あり'}`;$('undo').disabled=!(histories[n.id]?.length);$('redo').disabled=!(redos[n.id]?.length);
   if(liveView){
    const boss=arenaPreviews.get(n.id);
-   const label=visibleItems.some(previewCandidate)?'通常敵と輪郭を共用する待機絵の候補':stygianScenes[n.id]?'幽境・4難度に共通する開始時の配置':fieldScenes[n.id]?(fieldScenes[n.id].quest?'依頼戦が開いた時の姿':n.id.startsWith('icewind-')?'演目開始時の主役と相方':'本編で最初に見えるボスの配置'):legendScenes[n.id]?'地方伝説が最初に見えたときの配置':boss?.openingParts?'戦闘開始時の本体・機構':boss?.innerNode===n.id?'異界の影の出現位置':boss?.storyWindow?'依頼戦・再戦が開いた時のボス位置':boss?'開戦時のボス位置・待機絵で比較':weeklyArenaNodes.has(n.id)&&!items.length?'週ボス会場の背景比較（ボス配置のプレビューは準備中）':'本編の敵配置 '+items.length+'体';
+   const mechanismLabel=weeklyScene.value?mechanismView(n.id)?.label:null;
+   const label=mechanismLabel??(visibleItems.some(previewCandidate)?'通常敵と輪郭を共用する待機絵の候補':stygianScenes[n.id]?'幽境・4難度に共通する開始時の配置':fieldScenes[n.id]?(fieldScenes[n.id].quest?'依頼戦が開いた時の姿':n.id.startsWith('icewind-')?'演目開始時の主役と相方':'本編で最初に見えるボスの配置'):legendScenes[n.id]?'地方伝説が最初に見えたときの配置':boss?.openingParts?'戦闘開始時の本体・機構':boss?.innerNode===n.id?'異界の影の出現位置':boss?.storyWindow?'依頼戦・再戦が開いた時のボス位置':boss?'開戦時のボス位置・待機絵で比較':weeklyArenaNodes.has(n.id)&&!items.length?'週ボス会場の背景比較（ボス配置のプレビューは準備中）':'本編の敵配置 '+items.length+'体');
    const snapshot=n.id===query.get('node')&&absent.size?'地図を開いた時点の入場配置 ｜ ':'';
    $('status').textContent=liveError||(snapshot+label+' ｜ '+placementCost);
   }
@@ -1132,7 +1155,7 @@ try{
    const rear=a.rear&&{source:a.rear.source,top:y+a.rear.bottom-a.rear.height,bottom:y+a.rear.bottom};
    return {id:e.id,source:a.source,y,hover:a.hover,height:a.h,...(a.opacity!==undefined && {opacity:a.opacity}),...(rear&&{rear})};
   });
-  window.mapArt={diff,dirty,liveView,ready:true,node:n.id,nodeCount:nodes.size,camera,profile,count:items.length,shownCount:visibleItems.length,selected,editMode:$('editMode').value,placements:structuredClone(items),visuals,grounded:valid,background:background.key,backgroundFallback:!mapped,backgroundState:background.state,backgroundFile:background.file,requestedDecodedBackground:preview?.file,decodedBackgroundFile:decoded,decodedBackgroundRectangles:decoded?tier:undefined};
+  window.mapArt={diff,dirty,liveView,ready:true,node:n.id,nodeCount:nodes.size,camera,profile,weeklyScene:weeklyScene.value,count:items.length,shownCount:visibleItems.length,selected,editMode:$('editMode').value,placements:structuredClone(items),visuals,grounded:valid,background:background.key,backgroundFallback:!mapped,backgroundState:background.state,backgroundFile:background.file,requestedDecodedBackground:preview?.file,decodedBackgroundFile:decoded,decodedBackgroundRectangles:decoded?tier:undefined};
  }
  function remember(id){const history=histories[id]??=[];history.push(structuredClone(drafts.nodes[id]??[]));if(history.length>100)history.shift();delete redos[id]}
  function restoreHistory(from,to){
@@ -1144,6 +1167,27 @@ try{
    from[id].pop();drafts=next;render();
   }catch(e){$('fileStatus').textContent='履歴を復元できません：'+e.message+' 編集案と履歴は保持しています。'}
  }
+ function updateLiveSubject(n){
+  subject.replaceChildren(new Option('全員を表示',''));
+  const names=new Map((liveSource.nodes[n.id]??[]).map(e=>[e.id,e.name]));
+  for(const p of (openings[n.id]??mechanismView(n.id))?.parts??[])names.set(p.id,p.name);
+  for(const e of liveItems){
+   const name=names.get(e.id)||assets[e.species]?.displayName||layouts[e.species]?.name||e.species;
+   subject.add(new Option(name+'（'+e.x+', '+e.y+'）',e.id));
+  }
+  $('liveSubjectControl').hidden=liveItems.length<2;
+ }
+ function liveArrangement(n){
+  const scene=mechanismView(n.id);
+  const boss=scene?{node:n.id,openingParts:scene.parts,openingPose:true}:arenaPreviews.get(n.id);
+  return liveNodeDraft(liveSource,graph,n.id,Object.keys(assets),boss);
+ }
+ weeklyScene.onchange=()=>{
+  const n=node();
+  liveItems=liveArrangement(n);
+  updateLiveSubject(n);
+  render();
+ };
  function select(){
   colorResult.textContent='';
   selected=null;
@@ -1246,10 +1290,20 @@ try{
    stageSelect.value=String(index);
    camera.value=preview.stages[index].focusX-480;
   }
+  const views=mechanismScenes[n.id]?.views;
+  $('weeklySceneControl').hidden=!(liveView&&views);
+  weeklyScene.replaceChildren(new Option('開幕',''));
+  if(liveView&&views){
+   for(const [key,scene] of Object.entries(views).sort(([,a],[,b])=>a.order-b.order)){
+    weeklyScene.add(new Option(scene.label,key));
+   }
+   const requested=n===openingNode?query.get('weeklyScene'):null;
+   if(Object.hasOwn(views,requested))weeklyScene.value=requested;
+  }
   if(liveView){
    liveItems=[];liveError='';
    try{
-    liveItems=liveNodeDraft(liveSource,graph,n.id,Object.keys(assets),arenaPreviews.get(n.id));
+    liveItems=liveArrangement(n);
     if(n===openingNode && n.id===query.get('node')){
      const hunt=questsById.get(query.get('chase'));
      if(hunt?.chase&&hunt.target===n.id){
@@ -1269,14 +1323,7 @@ try{
      camera.value=Math.min(Number(camera.max),Math.max(0,focusX-480));
     }
    }catch(error){liveError='本編配置を表示できません：'+error.message}
-   subject.replaceChildren(new Option('全員を表示',''));
-   const names=new Map((liveSource.nodes[n.id]??[]).map(e=>[e.id,e.name]));
-   for(const p of openings[n.id]?.parts??[])names.set(p.id,p.name);
-   for(const e of liveItems){
-    const name=names.get(e.id)||assets[e.species]?.displayName||layouts[e.species]?.name||e.species;
-    subject.add(new Option(name+'（'+e.x+', '+e.y+'）',e.id));
-   }
-   $('liveSubjectControl').hidden=liveItems.length<2;
+   updateLiveSubject(n);
   }
   gatePreview.reset(n,nodes,n.id===openingNode.id,Boolean(afterReport(n)));
   if(gatePreview.darkGate() && query.get('light')!=='bright')$('lampMode').value='dark';

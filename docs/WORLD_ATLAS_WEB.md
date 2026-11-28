@@ -236,7 +236,9 @@ M地図から背景比較を開くと、その地点の本編の敵配置を表�
 
 フィールドボス48会場で、同じ512×288の原画を4,096、4,608、5,120、5,632、6,144矩形で比較できる。48会場合計の背景Luaは最軽量で729,677 B、最高精細で1,262,197 B。元絵に対するRGB各成分の平均絶対誤差は0～255の尺度で3.29と2.60だった。会場・地域・ボス名で絞り込んでから、背景を拡大すると個々の地形の輪郭を見比べられる。[48会場の最軽量版](../evidence/field-arenas-4096-gallery.webp) · [240段階の表示検査](../evidence/field-arena-backgrounds-browser.json)
 
-織房・潮位較正室・扉の対局・鯨の腹中では、Luaの戦闘コントローラから取得した開幕の本体・付属物・表示を個別に比較できる。織房では中央の本体と左右の杼を合わせて標準10,760矩形、16色では2,964矩形。再検証するときは `python tools/build_weekly_mechanisms.py` で照合用のLua描画命令を書き出し、ラボを起動して `node test_weekly_mechanisms.mjs` を実行する。[比較画像](../evidence/weekly-mechanisms-gallery.png) · [4会場の画素照合](../evidence/weekly-mechanism-placements.json)
+扉の対局、潮位較正室、織房でM地図の「この地点の背景を比較」を開き、「戦闘の場面」を選ぶ。対局はポーンの誘導と王族二体、較正室は振り子と排水制御、織房は左の杼の破損と芯の露出を開幕と見比べられる。「比較する個体」で駒、解除床、杼などを一つずつ表示できる。
+
+三会場と鯨の腹中の計十場面をLuaから取得し、Chromeで元PNGと標準・32色・16色の描画を照合した。王族二体の16色表示は14,844矩形から4,191矩形へ減少し、ポーン誘導の36矩形はどの画質でも同じ。再検証には `python tools/build_weekly_mechanisms.py` と、ラボ起動後の `node test_weekly_mechanisms.mjs` を使う。 [4会場の画素照合](../evidence/weekly-mechanism-placements.json)
 
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
