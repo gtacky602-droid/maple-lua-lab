@@ -45,7 +45,275 @@
           "rect": 0
         }
       }
+    },
+    "enteredFrom": "liyue-harbor",
+    "views": {
+      "left-broken": {
+        "parts": [
+          {
+            "id": "original-twin-shuttle-loom",
+            "species": "loom-body",
+            "x": 480,
+            "y": 480,
+            "flip": false
+          },
+          {
+            "id": "boss-99000003",
+            "species": "loom-shuttle-left-broken",
+            "x": 298,
+            "y": 480,
+            "flip": false
+          },
+          {
+            "id": "boss-99000004",
+            "species": "loom-shuttle-right",
+            "x": 662,
+            "y": 480,
+            "flip": false
+          }
+        ],
+        "profiles": {
+          "legacy": {
+            "rectangles": 10453,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          },
+          "h48c32": {
+            "rectangles": 6875,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          },
+          "h32c16": {
+            "rectangles": 2871,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          }
+        }
+      },
+      "core-open": {
+        "parts": [
+          {
+            "id": "original-twin-shuttle-loom",
+            "species": "loom-body-open",
+            "x": 480,
+            "y": 480,
+            "flip": false
+          },
+          {
+            "id": "boss-99000003",
+            "species": "loom-shuttle-left-broken",
+            "x": 298,
+            "y": 480,
+            "flip": false
+          },
+          {
+            "id": "boss-99000004",
+            "species": "loom-shuttle-right-broken",
+            "x": 662,
+            "y": 480,
+            "flip": false
+          }
+        ],
+        "profiles": {
+          "legacy": {
+            "rectangles": 10471,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          },
+          "h48c32": {
+            "rectangles": 6806,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          },
+          "h32c16": {
+            "rectangles": 2996,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          }
+        }
+      }
     }
+  },
+  "mond-gate-chess-court": {
+    "parts": [
+      {
+        "id": "boss-29122001",
+        "species": "gate-king-piece",
+        "x": 198.4,
+        "y": 480,
+        "flip": false
+      }
+    ],
+    "profiles": {
+      "legacy": {
+        "rectangles": 8,
+        "differentPixels": {
+          "png": 0,
+          "rect": 0
+        }
+      },
+      "h48c32": {
+        "rectangles": 8,
+        "differentPixels": {
+          "png": 0,
+          "rect": 0
+        }
+      },
+      "h32c16": {
+        "rectangles": 8,
+        "differentPixels": {
+          "png": 0,
+          "rect": 0
+        }
+      }
+    },
+    "enteredFrom": "mond-town",
+    "views": {
+      "pawns": {
+        "parts": [
+          {
+            "id": "boss-29122001",
+            "species": "gate-king-piece",
+            "x": 110.4,
+            "y": 480,
+            "flip": false
+          },
+          {
+            "id": "gate-pawn-1",
+            "species": "gate-pawn-1",
+            "x": 304,
+            "y": 480,
+            "flip": false
+          },
+          {
+            "id": "gate-pawn-2",
+            "species": "gate-pawn-2",
+            "x": 480,
+            "y": 480,
+            "flip": false
+          },
+          {
+            "id": "gate-pawn-3",
+            "species": "gate-pawn-3",
+            "x": 656,
+            "y": 480,
+            "flip": false
+          }
+        ],
+        "profiles": {
+          "legacy": {
+            "rectangles": 36,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          },
+          "h48c32": {
+            "rectangles": 36,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          },
+          "h32c16": {
+            "rectangles": 36,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          }
+        }
+      },
+      "royal": {
+        "parts": [
+          {
+            "id": "boss-29122001",
+            "species": "gate-royal-king",
+            "x": 295.2,
+            "y": 480,
+            "flip": false
+          },
+          {
+            "id": "boss-29122002",
+            "species": "gate-royal-queen",
+            "x": 638.4,
+            "y": 480,
+            "flip": false
+          }
+        ],
+        "profiles": {
+          "legacy": {
+            "rectangles": 14844,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          },
+          "h48c32": {
+            "rectangles": 9038,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          },
+          "h32c16": {
+            "rectangles": 4191,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "narwhal-inner-echo": {
+    "parts": [
+      {
+        "id": "boss-29090110",
+        "species": "narwhal-inner-phantom",
+        "x": 480,
+        "y": 480,
+        "flip": true
+      }
+    ],
+    "profiles": {
+      "legacy": {
+        "rectangles": 4450,
+        "differentPixels": {
+          "png": 0,
+          "rect": 0
+        }
+      },
+      "h48c32": {
+        "rectangles": 2753,
+        "differentPixels": {
+          "png": 0,
+          "rect": 0
+        }
+      },
+      "h32c16": {
+        "rectangles": 1349,
+        "differentPixels": {
+          "png": 0,
+          "rect": 0
+        }
+      }
+    },
+    "enteredFrom": null,
+    "views": {}
   },
   "tide-calibration-hall": {
     "parts": [
@@ -93,72 +361,103 @@
           "rect": 0
         }
       }
-    }
-  },
-  "mond-gate-chess-court": {
-    "parts": [
-      {
-        "id": "boss-29122001",
-        "species": "gate-king-piece",
-        "x": 198.4,
-        "y": 480,
-        "flip": false
-      }
-    ],
-    "profiles": {
-      "legacy": {
-        "rectangles": 8,
-        "differentPixels": {
-          "png": 0,
-          "rect": 0
+    },
+    "enteredFrom": "liyue-harbor",
+    "views": {
+      "pendulum": {
+        "parts": [
+          {
+            "id": "calibration-pad-left",
+            "species": "calibration-pad-left",
+            "x": 160,
+            "y": 480,
+            "flip": false
+          },
+          {
+            "id": "calibration-pad-right",
+            "species": "calibration-pad-right",
+            "x": 800,
+            "y": 480,
+            "flip": false
+          },
+          {
+            "id": "original-tide-surveyor",
+            "species": "surveyor-pendulum",
+            "x": 480,
+            "y": 480,
+            "flip": false
+          }
+        ],
+        "profiles": {
+          "legacy": {
+            "rectangles": 3702,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          },
+          "h48c32": {
+            "rectangles": 2366,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          },
+          "h32c16": {
+            "rectangles": 1077,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          }
         }
       },
-      "h48c32": {
-        "rectangles": 8,
-        "differentPixels": {
-          "png": 0,
-          "rect": 0
-        }
-      },
-      "h32c16": {
-        "rectangles": 8,
-        "differentPixels": {
-          "png": 0,
-          "rect": 0
-        }
-      }
-    }
-  },
-  "narwhal-inner-echo": {
-    "parts": [
-      {
-        "id": "boss-29090110",
-        "species": "narwhal-inner-phantom",
-        "x": 480,
-        "y": 480,
-        "flip": true
-      }
-    ],
-    "profiles": {
-      "legacy": {
-        "rectangles": 4450,
-        "differentPixels": {
-          "png": 0,
-          "rect": 0
-        }
-      },
-      "h48c32": {
-        "rectangles": 2753,
-        "differentPixels": {
-          "png": 0,
-          "rect": 0
-        }
-      },
-      "h32c16": {
-        "rectangles": 1349,
-        "differentPixels": {
-          "png": 0,
-          "rect": 0
+      "drain": {
+        "parts": [
+          {
+            "id": "calibration-pad-left",
+            "species": "calibration-pad-left",
+            "x": 160,
+            "y": 480,
+            "flip": false
+          },
+          {
+            "id": "calibration-pad-right",
+            "species": "calibration-pad-right",
+            "x": 800,
+            "y": 480,
+            "flip": false
+          },
+          {
+            "id": "original-tide-surveyor",
+            "species": "surveyor-stand",
+            "x": 480,
+            "y": 480,
+            "flip": false
+          }
+        ],
+        "profiles": {
+          "legacy": {
+            "rectangles": 3990,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          },
+          "h48c32": {
+            "rectangles": 2443,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          },
+          "h32c16": {
+            "rectangles": 1059,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            }
+          }
         }
       }
     }

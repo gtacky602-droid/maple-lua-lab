@@ -52,7 +52,10 @@ def build_placement_pose_index(assets):
     weekly = json.loads((content / 'weekly-boss-spawns.json').read_bytes())['weeklyBosses']
     mechanisms = json.loads((content / 'weekly-opening-parts.json').read_bytes())
     opening_files = {b['openingPose']['file'] for b in weekly if b.get('openingPose')}
-    opening_files.update(p['file'] for scene in mechanisms.values() for p in scene['parts'] if p.get('file'))
+    opening_files.update(
+        p['file'] for scene in mechanisms.values() for view in (scene, *scene.get('views', {}).values())
+        for p in view['parts'] if p.get('file')
+    )
     for name in sorted(opening_files):
         path = assets / 'weekly-packed' / name
         pose = json.loads(path.read_bytes())
