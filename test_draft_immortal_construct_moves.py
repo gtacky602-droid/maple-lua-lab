@@ -1,5 +1,6 @@
 """Verify the fixed bloom sequence, counter window, and both earned fight routes."""
 
+import argparse
 import json
 from math import isclose
 
@@ -48,12 +49,12 @@ def lock_bloom(room,states,step,side):
     return cast
 
 
-def natural(lua,core):
+def natural(lua,core,max_hp=6500000):
     room,states,step=share(core,CASE)
     host,guest,observer,safe=states
     slot,boss=room.fieldSlot,room.fieldSlot.enemy
     guest.t=19.5
-    assert boss.hp==boss.maxhp==6500000
+    assert boss.hp==boss.maxhp==max_hp
     base=attack(lua,core,host,boss,atk=100)
     face(states,boss,1)
     wait_cast(step,slot,'IC02',1)
@@ -66,7 +67,7 @@ def natural(lua,core):
     wait_cast(step,slot,SIGNATURE,60)
     assert boss.form=='life' and boss.hp==before and boss.lifeUnits==0 and boss.y==480
     frame=core.frame(host).fieldBoss
-    assert frame.draftMoves and not frame.immortalConstruct.hitsLeft
+    assert bool(frame.draftMoves)==(max_hp==6500000) and not frame.immortalConstruct.hitsLeft
     wait_cast(step,slot,SIGNATURE,119)
     old=packet(lua,guest,boss)
     opening=packet(lua,host,boss,startedAt=host.t+1/60)
@@ -168,7 +169,7 @@ def interrupt(lua,core):
         lastContactAcceptedAt299=True,cancelledFirstWaveAt144=True,interruptRecoveryTicks=144)
 
 
-def retreat_and_save(lua,core):
+def retreat_and_save(lua,core,max_hp=6500000):
     state=party(core,CASE,accepted=True)
     slot=state.fieldSlots[SPEC.id]
     boss=slot.enemy
@@ -193,8 +194,9 @@ def retreat_and_save(lua,core):
     assert phase.bloomRemaining==2
     saved=validate_save(native(core.checkpoint(state)))
     stored=saved['fieldBosses'][SPEC.id]
-    assert stored['hp']==boss.hp and stored['maxHp']==6500000 and 'flags' not in stored
-    for engine,engine_core in ((lua,core),(prior_lua,prior_core)):
+    assert stored['hp']==boss.hp and stored.get('maxHp',1260)==max_hp and 'flags' not in stored
+    comparison=(prior_lua,prior_core) if max_hp==6500000 else runtime(draft_balance=True,draft_field_boss_hp=False)
+    for engine,engine_core in ((lua,core),comparison):
         restored=engine_core.restore(engine.table_from(saved,recursive=True),12)
         local_slot=restored.fieldSlots[SPEC.id]
         assert local_slot.cast is None and local_slot.enemy.hp==stored['hp']
@@ -245,6 +247,15 @@ def earned(short):
 
 
 def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--standard',action='store_true',help='Check the normal 1,260-HP route')
+    if parser.parse_args().standard:
+        lua,core=runtime()
+        data=natural(lua,core,1260)|interrupt(lua,core)|retreat_and_save(lua,core,1260)
+        (ROOT/'evidence/immortal-construct-standard-lua.json').write_text(
+            json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        print(json.dumps(data,ensure_ascii=False))
+        return
     short=runtime(draft_field_moves=True)
     data=natural(*short)|interrupt(*short)|retreat_and_save(*short)|earned(short)
     (ROOT/'evidence/draft-immortal-construct-moves-lua.json').write_text(

@@ -1970,18 +1970,6 @@
   "contactDamage": 0,
   "keepHpOnExit": true,
   "resist": {},
-  "life": {
-    "cost": 96,
-    "layers": 6,
-    "unitsPerLayer": 2,
-    "chantUnits": 4,
-    "damageFactor": 0.85,
-    "healOnHit": 18,
-    "healBudget": 72,
-    "layerStaggerTicks": 36,
-    "downTicks": 180,
-    "downFactor": 1.2
-  },
   "moves": [
     {
       "id": "IC01",
@@ -2012,8 +2000,8 @@
       "title": "赤葉の二粒",
       "reach": 250,
       "lock": 48,
-      "spacing": 1.2,
-      "width": 1.4,
+      "offsets": [0.85, 2.15],
+      "width": 1.0,
       "height": 0.6,
       "active": [
         [
@@ -2031,36 +2019,51 @@
     },
     {
       "id": "IC03",
-      "kind": "life",
-      "title": "輝かしき命の姿と灼焔の華",
+      "kind": "bloomSequence",
+      "title": "輝かしき命の姿・灼焔の華",
       "reach": 230,
       "lock": 48,
-      "near": 0.1,
-      "far": 2.2,
-      "deploy": 60,
-      "chantAt": 360,
-      "waveRadius": 1.8,
-      "radius": 2.5,
-      "height": 0.68,
+      "glowAt": 60,
+      "chantAt": 240,
+      "counterOpen": 120,
+      "counterClose": 300,
+      "hitsToBreak": 3,
       "active": [
         [
-          140,
-          154
+          144,
+          158
         ],
         [
-          220,
-          234
+          228,
+          242
         ],
         [
-          300,
-          314
+          324,
+          342
         ]
       ],
-      "damage": 22,
-      "releaseDelay": 156,
-      "releaseTicks": 18,
-      "releaseDamage": 32,
-      "recovery": 96
+      "recover": 360,
+      "total": 504,
+      "waves": [
+        {
+          "near": 0.1,
+          "far": 2.2,
+          "height": 0.68,
+          "damage": 22
+        },
+        {
+          "near": 0.1,
+          "far": 2.2,
+          "height": 0.68,
+          "damage": 22
+        },
+        {
+          "near": 0.1,
+          "far": 2.6,
+          "height": 0.72,
+          "damage": 32
+        }
+      ]
     }
   ]
 },

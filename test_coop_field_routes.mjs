@@ -161,12 +161,12 @@ const cases={
  'drifting-snow':{hub:'snezhnaya-hub',arena:'drifting-snow-court',approach:'snezhnaya-field',
   boss:'boss-25135202',quest:'drifting-snow-commission',hp:1200,mora:560,xp:1868400,scene:'driftingSnowField',
   asset:'drifting-snow-field',pose:'poses',label:'ice-coffin',fixture:'drifting-snow-field',report:[10800,730],stance:76,
-  sharedGuard:{view:'driftingSnow',value:'hitsLeft',readyMove:'FDS02',move:'FDS03',shortCoffin:true},
+  sharedGuard:{view:'driftingSnow',value:'hitsLeft',readyMove:'FDS02',move:'FDS03',counterStart:84},
   evade:{FDS01:[99,169],FDS02:[123,203],FDS03:[139,223,325]}},
  'immortal-construct':{hub:'snezhnaya-hub',arena:'immortal-construct-root-hollow',approach:'snezhnaya-field',
   boss:'boss-25140101',quest:'immortal-construct-commission',hp:1260,mora:550,xp:1298650,scene:'immortalConstructField',
-  asset:'immortal-construct-field',pose:'poses',label:'resurrection-guard',fixture:'immortal-construct-field',report:[10600,720],stance:76,
-  sharedGuard:{view:'immortalConstruct',value:'units',readyMove:'IC02',move:'IC03'},
+  asset:'immortal-construct-field',pose:'poses',label:'bloom-counter',fixture:'immortal-construct-field',report:[10600,720],stance:76,
+  sharedGuard:{view:'immortalConstruct',value:'hitsLeft',readyMove:'IC02',move:'IC03',counterStart:120},
   evade:{IC01:[99,169],IC02:[123,203],IC03:[135,215,295]}},
  wavebinder:{hub:'novokichev-camp',arena:'wavebinder-tide-cavern',approach:'novokichev-depth',
   boss:'boss-25134601',quest:'wavebinder-commission',hp:1160,mora:570,xp:2381150,scene:'wavebinderField',
@@ -239,7 +239,7 @@ async function fight(page,side,key,config) {
   let firstBoundTick=null,clearTick=null;
   let vigilDown=false,lastRecord=-Infinity,windInterrupted=false;
   const relayElements=new Set();
-  let guardReady=false,guardDown=false,chantSeen=false,paidHp=0,lastGuardFire=-Infinity;
+  let guardReady=false,guardDown=false,lastGuardFire=-Infinity;
   function hold(code,on) {
    if(on===held.has(code)) return;
    if(on) held.add(code); else held.delete(code);
@@ -274,7 +274,7 @@ async function fight(page,side,key,config) {
      ...(key==='moongecko'?{anchorLayouts:[...anchorLayouts],anchorLayers:[...anchorLayers],anchorBroken}:{}),
      ...(key==='vigil'?{starLayouts:[...starLayouts],vigilDown}:{}),
      ...(key==='flugel'?{orbLayouts:[...orbLayouts],relayElements:[...relayElements],windInterrupted}:{}),
-     ...(config.sharedGuard?{guardAmounts:[...guardAmounts],guardDown,chantSeen,paidHp}:{}),
+     ...(config.sharedGuard?{guardAmounts:[...guardAmounts],guardDown}:{}),
      ...(wavebinder?{drinkLevels:[...drinkLevels],valiantLevels:[...valiantLevels],drinkDown,valiantAnchor,valiantDown}:{})};
     return;
    }
@@ -600,9 +600,7 @@ async function fight(page,side,key,config) {
      guardAmounts.add(guardAmount);
      visual=true;
     }
-    if(guardState.chantStart) chantSeen=true;
-    if(guardState.spent) paidHp=guardState.spent;
-    if((guard.shortCoffin?guardState.interrupted&&b.recoveryTicks>0:b.form==='down')&&
+    if(guardState.interrupted&&b.recoveryTicks>0&&
        guardAmount===0&&guardAmounts.size) guardDown=true;
    }
    const wave=b.wavebinder;
@@ -681,7 +679,7 @@ async function fight(page,side,key,config) {
     const skill=b.vigil.monitor===1?'skill1':'skill2';
     if((a.cd[skill]??0)===0){window.lab.action(skill);lastRecord=f.t}
    }
-   if(guardAmount>0&&b.tick>=84&&inReach&&a.ground&&!f.macro&&f.t-lastGuardFire>3.2){
+   if(guardAmount>0&&b.tick>=guard.counterStart&&inReach&&a.ground&&!f.macro&&f.t-lastGuardFire>3.2){
     window.lab.action('slot1');lastGuardFire=f.t;
    }
    const breakDrink=wave?.drinkOpen&&!wave.drinkInterrupts&&b.tick>=116;
@@ -728,7 +726,7 @@ async function fight(page,side,key,config) {
    const watchCocoon=hasCocoon&&!sharedSummon&&(!escaped||!peerEscaped);
    const watchVigil=key==='vigil'&&!vigilDown&&(!star||b.tick<226);
    const watchLion=key==='flugel'&&!windInterrupted&&(!relayOrb||b.tick<204);
-   const watchGuard=guard&&(!guardReady||b.move===guard.move&&b.tick<84||!guardDown&&guardAmount===0&&b.hp<500);
+   const watchGuard=guard&&(!guardReady||b.move===guard.move&&b.tick<guard.counterStart||!guardDown&&guardAmount===0&&b.hp<500);
    const watchWave=wave&&!valiantDown&&!(breakDrink&&b.tick>=160);
    hold('KeyJ',!watchWave&&!watchRelay&&!watchGravity&&!watchEmperor&&!watchPearl&&!watchSuanni&&!watchBreak&&!watchYumka&&!watchPapilla&&
     !watchLava&&!watchOverseer&&!watchEchoes&&!watchDuck&&!watchShip&&!watchHerra&&!watchNightmare&&!watchGecko&&
@@ -905,7 +903,7 @@ async function run(key,config) {
   assert.ok(results.every(r=>r.drinkDown&&r.valiantAnchor&&r.valiantDown),JSON.stringify(results));
  }
  if(key==='immortal-construct'){
-  assert.ok(results.every(result=>result.chantSeen&&result.paidHp===96),JSON.stringify(results));
+  assert.ok(results.every(result=>Math.max(...result.guardAmounts)===3),JSON.stringify(results));
  }
  if(config.fallTell) assert.ok(a.fallLayouts.some(x=>b.fallLayouts.includes(x)),JSON.stringify(results));
  if(config.observeRecovery) assert.ok(a.recovered&&b.recovered,JSON.stringify(results));

@@ -1,5 +1,5 @@
 return function(C)
- local beast={}
+ local beast={packRectArt=true}
  local U=88
  local gold,pink,ink='#ffce71','#e46a91','#35283a'
  local function clamp(n,lo,hi) return math.max(lo,math.min(hi,n)) end
@@ -18,12 +18,12 @@ return function(C)
  end
  function beast.onDefeat(_,b,s) beast.cancel(b,s) end
  function beast.damageFactor(_,_,b,s)
-  if s.draftMoves then return 1 end
+  if not s.life then return 1 end
   if b.form=='down' then return s.life.downFactor end
   return b.lifeUnits>0 and s.life.damageFactor or 1
  end
  function beast.onHit(cast,b,s,slot,_,damage,party)
-  if s.draftMoves then
+  if not s.life then
    local c=slot.cast
    if not c or not c.move.waves or c.breakRequested or c.reposition or c.restart
       or damage<=0 or cast.reaction or cast.persistentTarget or c.bloomHits[cast] then return end
@@ -50,7 +50,7 @@ return function(C)
  end
  function beast.preempt(b,s,slot,state,target)
   local c=slot.cast
-  if s.draftMoves then
+  if not s.life then
    if c and c.restart then
     slot.cast=beast.begin(b,s,c.move,target,state)
     place(b,s,'attack','ready')
@@ -187,7 +187,7 @@ return function(C)
   if t<=m.lock and a then c.dir=a.x<c.origin and -1 or 1;b.facing=c.dir end
   if t==m.lock then
    lock(s,c,a)
-   if s.draftMoves and not safeLane(state,c) then
+   if not s.life and not safeLane(state,c) then
     c.reposition=clamp(c.origin-c.dir*.65*U,32,state.worldwidth-32)
     c.left,c.right,c.centers,c.waves=nil,nil,nil,nil
     place(b,s,'reposition','ready')
@@ -222,7 +222,7 @@ return function(C)
   beast.cancel(b,s);return true
  end
  function beast.label(b,c,s)
-  if s.draftMoves then
+  if not s.life then
    if b.form=='reposition' then return '位置を変えて再予告' end
    if c and c.broken then return '開花を中断・反撃の隙' end
    if b.form=='recover' then return '反撃の隙' end
@@ -245,12 +245,14 @@ return function(C)
   return c and c.move.title
  end
  function beast.frame(f,b,s,c)
-  if s.draftMoves then
-   f.draftMoves=true
+  if not s.life then
+   if s.draftMoves then f.draftMoves=true end
    f.immortalConstruct={interrupted=c and c.broken~=nil or false}
    if c and c.move.waves then
     local m=c.move
-    if not c.broken and not c.reposition and c.tick>=m.counterOpen and c.tick<m.counterClose then
+    if b.form=='recover' then
+     f.recoveryTicks=c.broken and m.total-m.recover-(c.tick-c.broken) or m.total-c.tick
+    elseif not c.reposition and c.tick>=m.counterOpen and c.tick<m.counterClose then
      f.immortalConstruct.hitsLeft=c.bloomRemaining
      f.immortalConstruct.required=m.hitsToBreak
     end
@@ -269,7 +271,7 @@ return function(C)
  end
  function beast.draw(f,state,b,s,c,mode,profile)
   local cam,y=state.camera,s.floorY
-  if c and not c.broken and (c.left or s.draftMoves and (c.centers or c.waves)) then
+  if c and not c.broken and (c.left or not s.life and (c.centers or c.waves)) then
    local m=c.move
    if m.kind=='life' and c.chantStart then
     local elapsed=c.tick-c.chantStart
@@ -282,7 +284,7 @@ return function(C)
        lane(f,left-cam,right-cam,y,height*U,c.tick>=w[1])
        if m.kind=='seeds' and c.tick>=w[1]-24 then
         local x=(left+right)/2
-        if s.draftMoves then
+        if m.offsets then
          local q=clamp((c.tick-w[1]+24)/24,0,1)
          x=c.origin+(x-c.origin)*q
         end
@@ -295,7 +297,7 @@ return function(C)
    end
   end
   C.drawImmortalConstructFieldArt(f,b.x-cam,b.y,b.pose,mode,profile,b.facing>0)
-  if s.draftMoves and c and c.move.waves and not c.broken and not c.reposition then
+  if c and c.move.waves and not c.broken and not c.reposition then
    local m=c.move
    if c.tick>=m.glowAt and c.tick<m.active[3][2] then
     local t=c.tick-m.glowAt

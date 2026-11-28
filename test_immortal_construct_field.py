@@ -4,7 +4,8 @@ from experience import LEVELS
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 
-lua,core=runtime()
+# Exercise the six-layer shield and its healing in the comparison ruleset.
+lua,core=runtime(draft_balance=True,draft_field_boss_hp=False)
 boss_id,quest='boss-25140101','immortal-construct-commission'
 hub,road,arena='snezhnaya-hub','snezhnaya-field','immortal-construct-root-hollow'
 empty=lua.table()
