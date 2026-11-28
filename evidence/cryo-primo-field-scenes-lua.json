@@ -1,0 +1,140 @@
+{
+  "trials": {
+    "cryo-hypostasis-field-basin": {
+      "entryLevel": 20,
+      "cameFrom": [
+        "liyue-harbor",
+        "liyue-entry",
+        "mond-border",
+        "dragonspine-camp"
+      ],
+      "route": [
+        "dragonspine-camp",
+        "dragonspine-depth",
+        "cryo-hypostasis-field-basin"
+      ],
+      "saveKey": "cryo",
+      "sourceSha256": "186d57aca34903366fc7ab8b03ed30889e96e8c188c917556a76f312e7efe09a",
+      "battle": {
+        "seconds": 61.78,
+        "hpBefore": 140,
+        "hpAfter": 140,
+        "locks": {
+          "FHC01": {
+            "tick": 54,
+            "x": 744.5,
+            "points": [],
+            "hp": 140
+          },
+          "FHC02": {
+            "tick": 42,
+            "x": null,
+            "points": [],
+            "hp": 140
+          },
+          "FHC03": {
+            "tick": 48,
+            "x": null,
+            "points": [
+              748.7,
+              669.5,
+              590.3
+            ],
+            "hp": 140,
+            "hpAfterThreeFalls": 140
+          }
+        },
+        "recoveryMoves": [
+          "FHC01",
+          "FHC02",
+          "FHC03"
+        ],
+        "counterHit": true
+      },
+      "reward": {
+        "xp": 1150,
+        "mora": 145
+      },
+      "report": {
+        "quest": "cryo-hypostasis-commission",
+        "xp": 1500,
+        "mora": 300
+      },
+      "restoredCooldown": 3034
+    },
+    "primo-field-vault": {
+      "entryLevel": 36,
+      "cameFrom": [
+        "liyue-harbor"
+      ],
+      "route": [
+        "liyue-harbor",
+        "liyue-field",
+        "primo-approach",
+        "primo-field-vault"
+      ],
+      "saveKey": "primo",
+      "sourceSha256": "9e4285aec39a349fce462b292310550c47cd6dad829d5f81414b8eef740b29ad",
+      "battle": {
+        "seconds": 84.67,
+        "hpBefore": 140,
+        "hpAfter": 140,
+        "locks": {
+          "FV01": {
+            "tick": 42,
+            "x": null,
+            "points": [],
+            "hp": 140
+          },
+          "FV02": {
+            "tick": 42,
+            "x": null,
+            "points": [],
+            "hp": 140
+          },
+          "FV03": {
+            "tick": 66,
+            "x": null,
+            "points": [],
+            "hp": 140
+          }
+        },
+        "recoveryMoves": [
+          "FV01",
+          "FV02",
+          "FV03"
+        ],
+        "counterHit": true
+      },
+      "reward": {
+        "xp": 8500,
+        "mora": 165
+      },
+      "report": {
+        "quest": "primo-commission",
+        "xp": 4000,
+        "mora": 300
+      },
+      "restoredCooldown": 3029
+    }
+  },
+  "shield": {
+    "route": [
+      "liyue-harbor",
+      "liyue-field",
+      "primo-approach",
+      "primo-field-vault"
+    ],
+    "level": 200,
+    "element": "hydro",
+    "generation": 1,
+    "ordinaryTicks": 120,
+    "guardedTicks": 180,
+    "guardTick": 132,
+    "ordinaryDamage": 22,
+    "shieldHpConsumed": 22,
+    "guardedDamage": 0,
+    "waterShieldCounterDamage": 112,
+    "bossDamageFromExtension": 0
+  }
+}

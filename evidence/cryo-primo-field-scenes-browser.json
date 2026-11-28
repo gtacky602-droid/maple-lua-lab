@@ -1,0 +1,622 @@
+{
+  "cryo-hypostasis-field-basin": {
+    "entryLevel": 20,
+    "route": [
+      "dragonspine-camp",
+      "dragonspine-depth",
+      "cryo-hypostasis-field-basin"
+    ],
+    "stages": {
+      "wheel-warning": {
+        "label": "氷輪の直走・走路の予告",
+        "move": "FHC01",
+        "tick": 54,
+        "camera": 344,
+        "comparison": {
+          "legacy": {
+            "rectangles": 3762,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 99.9058734939759,
+            "meanRgbError": 4.665096413541863
+          },
+          "h48c32": {
+            "rectangles": 2234,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.57643549589858,
+            "meanRgbError": 17.00611387084448
+          },
+          "h32c16": {
+            "rectangles": 951,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.19383014309608,
+            "meanRgbError": 24.621988527724664
+          }
+        }
+      },
+      "wheel-travel": {
+        "label": "氷輪の直走・突進中",
+        "move": "FHC01",
+        "tick": 125,
+        "camera": 246,
+        "comparison": {
+          "legacy": {
+            "rectangles": 3767,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 99.81178242047807,
+            "meanRgbError": 4.847633415048086
+          },
+          "h48c32": {
+            "rectangles": 2239,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.44736351779393,
+            "meanRgbError": 17.08789037603569
+          },
+          "h32c16": {
+            "rectangles": 956,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.17472118959108,
+            "meanRgbError": 24.79743687834736
+          }
+        }
+      },
+      "clap-warning": {
+        "label": "双掌の氷挟み・床の予告",
+        "move": "FHC02",
+        "tick": 50,
+        "camera": 254,
+        "comparison": {
+          "legacy": {
+            "rectangles": 5096,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 99.52243307779314,
+            "meanRgbError": 5.819000715578566
+          },
+          "h48c32": {
+            "rectangles": 3147,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.48129675810473,
+            "meanRgbError": 14.242090901338791
+          },
+          "h32c16": {
+            "rectangles": 1351,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.92187691929739,
+            "meanRgbError": 19.580227942118068
+          }
+        }
+      },
+      "clap-impact": {
+        "label": "双掌の氷挟み・攻撃範囲",
+        "move": "FHC02",
+        "tick": 94,
+        "camera": 254,
+        "comparison": {
+          "legacy": {
+            "rectangles": 5098,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 99.52243307779314,
+            "meanRgbError": 5.819000715578566
+          },
+          "h48c32": {
+            "rectangles": 3149,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.48129675810473,
+            "meanRgbError": 14.242090901338791
+          },
+          "h32c16": {
+            "rectangles": 1353,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.92187691929739,
+            "meanRgbError": 19.580227942118068
+          }
+        }
+      },
+      "fall-warning": {
+        "label": "三本の落氷・番号順の予告",
+        "move": "FHC03",
+        "tick": 48,
+        "camera": 254,
+        "comparison": {
+          "legacy": {
+            "rectangles": 2177,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.15328467153284,
+            "meanRgbError": 14.76199243121612
+          },
+          "h48c32": {
+            "rectangles": 1321,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.16607354685647,
+            "meanRgbError": 16.223641840656487
+          },
+          "h32c16": {
+            "rectangles": 583,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 91.23063431745103,
+            "meanRgbError": 22.718679910285164
+          }
+        }
+      },
+      "fall-second": {
+        "label": "三本の落氷・2番への着弾",
+        "move": "FHC03",
+        "tick": 146,
+        "camera": 236,
+        "comparison": {
+          "legacy": {
+            "rectangles": 2175,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.15328467153284,
+            "meanRgbError": 14.76199243121612
+          },
+          "h48c32": {
+            "rectangles": 1319,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 95.16607354685647,
+            "meanRgbError": 16.223641840656487
+          },
+          "h32c16": {
+            "rectangles": 581,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 91.23063431745103,
+            "meanRgbError": 22.718679910285164
+          }
+        }
+      },
+      "ice-core": {
+        "label": "殻がほどける・低い核へ反撃",
+        "move": "FHC03",
+        "tick": 198,
+        "camera": 236,
+        "comparison": {
+          "legacy": {
+            "rectangles": 4103,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 100,
+            "meanRgbError": 3.4051793775243526
+          },
+          "h48c32": {
+            "rectangles": 2584,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.86209825853037,
+            "meanRgbError": 12.691502700617283
+          },
+          "h32c16": {
+            "rectangles": 1100,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 96.97054698457222,
+            "meanRgbError": 16.690820557323306
+          }
+        }
+      }
+    },
+    "openingRestored": true,
+    "narrowViewport": true
+  },
+  "primo-field-vault": {
+    "entryLevel": 36,
+    "route": [
+      "liyue-harbor",
+      "liyue-field",
+      "primo-approach",
+      "primo-field-vault"
+    ],
+    "stages": {
+      "claw-warning": {
+        "label": "前爪二連・前方の予告",
+        "move": "FV01",
+        "tick": 45,
+        "camera": 369,
+        "comparison": {
+          "legacy": {
+            "rectangles": 12458,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 99.70695970695971,
+            "meanRgbError": 7.046641562576537
+          },
+          "h48c32": {
+            "rectangles": 7726,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.64280183995992,
+            "meanRgbError": 11.801529772073195
+          },
+          "h32c16": {
+            "rectangles": 3318,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.60430321384985,
+            "meanRgbError": 16.84763580790071
+          }
+        }
+      },
+      "claw-first": {
+        "label": "前爪二連・1発目",
+        "move": "FV01",
+        "tick": 86,
+        "camera": 369,
+        "comparison": {
+          "legacy": {
+            "rectangles": 13819,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 99.91738268341044,
+            "meanRgbError": 5.6176065266523345
+          },
+          "h48c32": {
+            "rectangles": 8596,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.16202054934709,
+            "meanRgbError": 11.857103141506812
+          },
+          "h32c16": {
+            "rectangles": 3699,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.33051192317083,
+            "meanRgbError": 17.3833514507902
+          }
+        }
+      },
+      "claw-second": {
+        "label": "前爪二連・2発目",
+        "move": "FV01",
+        "tick": 146,
+        "camera": 369,
+        "comparison": {
+          "legacy": {
+            "rectangles": 12360,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 99.06481641096363,
+            "meanRgbError": 8.534998042371775
+          },
+          "h48c32": {
+            "rectangles": 7796,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.11936453413482,
+            "meanRgbError": 11.193010093937803
+          },
+          "h32c16": {
+            "rectangles": 3220,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.67371990214173,
+            "meanRgbError": 16.383281334680905
+          }
+        }
+      },
+      "tail-warning": {
+        "label": "後方の尾払い・後ろの予告",
+        "move": "FV02",
+        "tick": 50,
+        "camera": 369,
+        "comparison": {
+          "legacy": {
+            "rectangles": 13470,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 99.09203466776724,
+            "meanRgbError": 8.621671525753158
+          },
+          "h48c32": {
+            "rectangles": 8382,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.00254818955243,
+            "meanRgbError": 12.14061648144265
+          },
+          "h32c16": {
+            "rectangles": 3529,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.5705682330288,
+            "meanRgbError": 16.33054809091927
+          }
+        }
+      },
+      "tail-sweep": {
+        "label": "後方の尾払い・攻撃範囲",
+        "move": "FV02",
+        "tick": 100,
+        "camera": 369,
+        "comparison": {
+          "legacy": {
+            "rectangles": 14259,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 99.32332581473128,
+            "meanRgbError": 8.287287914382668
+          },
+          "h48c32": {
+            "rectangles": 8807,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.37990775551336,
+            "meanRgbError": 11.33148170035063
+          },
+          "h32c16": {
+            "rectangles": 3740,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.53253272579836,
+            "meanRgbError": 16.147425238208356
+          }
+        }
+      },
+      "shower-warning": {
+        "label": "原岩の噴出・床の予告",
+        "move": "FV03",
+        "tick": 90,
+        "camera": 369,
+        "comparison": {
+          "legacy": {
+            "rectangles": 12737,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 99.94861913937058,
+            "meanRgbError": 5.902111982178812
+          },
+          "h48c32": {
+            "rectangles": 7920,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.34813183089045,
+            "meanRgbError": 15.759515520742674
+          },
+          "h32c16": {
+            "rectangles": 3377,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.00874561662934,
+            "meanRgbError": 18.23595081515033
+          }
+        }
+      },
+      "shower-active": {
+        "label": "原岩の噴出・着弾範囲",
+        "move": "FV03",
+        "tick": 135,
+        "camera": 369,
+        "comparison": {
+          "legacy": {
+            "rectangles": 13219,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 99.00948188283103,
+            "meanRgbError": 9.567764001710133
+          },
+          "h48c32": {
+            "rectangles": 8222,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.27171942840282,
+            "meanRgbError": 12.273481176453767
+          },
+          "h32c16": {
+            "rectangles": 3552,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.63865546218487,
+            "meanRgbError": 16.52127262816651
+          }
+        }
+      },
+      "ordinary-recovery": {
+        "label": "息継ぎ・反撃2秒",
+        "move": "FV03",
+        "tick": 168,
+        "camera": 369,
+        "comparison": {
+          "legacy": {
+            "rectangles": 13019,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 99.67440850879098,
+            "meanRgbError": 7.97585656213705
+          },
+          "h48c32": {
+            "rectangles": 8017,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.07112718505124,
+            "meanRgbError": 11.914156935054292
+          },
+          "h32c16": {
+            "rectangles": 3368,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.55793991416309,
+            "meanRgbError": 16.143709764931884
+          }
+        }
+      },
+      "shield-impact": {
+        "label": "原岩の噴出・盾で受けた瞬間",
+        "move": "FV03",
+        "tick": 134,
+        "camera": 369,
+        "comparison": {
+          "legacy": {
+            "rectangles": 13221,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 99.00948188283103,
+            "meanRgbError": 9.567764001710133
+          },
+          "h48c32": {
+            "rectangles": 8224,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.27171942840282,
+            "meanRgbError": 12.273481176453767
+          },
+          "h32c16": {
+            "rectangles": 3554,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.63865546218487,
+            "meanRgbError": 16.52127262816651
+          }
+        }
+      },
+      "shield-extension": {
+        "label": "盾で受けて延びた反撃時間",
+        "move": "FV03",
+        "tick": 294,
+        "camera": 369,
+        "comparison": {
+          "legacy": {
+            "rectangles": 13019,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 99.67440850879098,
+            "meanRgbError": 7.97585656213705
+          },
+          "h48c32": {
+            "rectangles": 8017,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 98.07112718505124,
+            "meanRgbError": 11.914156935054292
+          },
+          "h32c16": {
+            "rectangles": 3368,
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "spriteOverlapPercent": 97.55793991416309,
+            "meanRgbError": 16.143709764931884
+          }
+        }
+      }
+    },
+    "openingRestored": true,
+    "narrowViewport": true
+  }
+}

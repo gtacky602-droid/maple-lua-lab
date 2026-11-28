@@ -9,7 +9,7 @@ const base=process.env.LAB_URL||'http://127.0.0.1:8769/';
 const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-maguu-scenes',
  '--thunder-pyro':'thunder-pyro-scenes','--island-serpent':'island-serpent-scenes',
  '--sumeru-cavern':'sumeru-cavern-scenes','--sumeru-desert':'sumeru-desert-scenes',
- '--mondstadt-hypostasis':'mondstadt-hypostasis-scenes'};
+ '--mondstadt-hypostasis':'mondstadt-hypostasis-scenes','--cryo-primo':'cryo-primo-field-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -49,7 +49,9 @@ const questHints={
  'wenut-field-cavern':['wenut-commission','砂の出現印'],
  'baptist-field-sanctuary':['baptist-commission','床に出る番号'],
  'anemo-field-basin':['anemo-commission','核が静止'],
- 'electro-field-shelf':['electro-commission','足元の核']
+ 'electro-field-shelf':['electro-commission','足元の核'],
+ 'cryo-hypostasis-field-basin':['cryo-hypostasis-commission','三本の落氷'],
+ 'primo-field-vault':['primo-commission','反撃時間が1秒延び']
 };
 
 try{
