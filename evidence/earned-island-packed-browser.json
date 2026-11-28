@@ -1,0 +1,196 @@
+{
+  "browser": "Chrome",
+  "trials": {
+    "hydro": {
+      "level": 52,
+      "journeys": [
+        [
+          "inazuma-port",
+          "watatsumi-landing",
+          "boat"
+        ],
+        [
+          "watatsumi-landing",
+          "hydro-hypostasis-field-cove",
+          "walk"
+        ],
+        [
+          "hydro-hypostasis-field-cove",
+          "watatsumi-landing",
+          "walk"
+        ],
+        [
+          "watatsumi-landing",
+          "inazuma-port",
+          "boat"
+        ]
+      ],
+      "play": {
+        "cleared": true,
+        "seen": [
+          "FHH01",
+          "FHH02",
+          "FHH03"
+        ],
+        "recoveries": [
+          "FHH01",
+          "FHH02",
+          "FHH03"
+        ],
+        "airborne": true,
+        "threeRainMarkers": true,
+        "skulls": [],
+        "returns": 0,
+        "hp": 349,
+        "seconds": 17.97,
+        "recoveryLabel": "無相の水（Lv52） ｜ HP 1 / 1010 ｜ 反撃の隙・水が引く"
+      },
+      "restored": true,
+      "storedCooldown": 2993,
+      "sameFrameCommands": {
+        "png": 24,
+        "standard": 7106,
+        "light": 1850
+      },
+      "packedTrials": {
+        "warning": {
+          "move": "FHH01",
+          "tick": 64,
+          "comparison": {
+            "h48c32": {
+              "rawDraws": 1731,
+              "packedDraws": 5,
+              "rawGzip": 66160,
+              "packedGzip": 45032,
+              "identicalPixels": true
+            },
+            "h32c16": {
+              "rawDraws": 787,
+              "packedDraws": 5,
+              "rawGzip": 36143,
+              "packedGzip": 27492,
+              "identicalPixels": true
+            }
+          }
+        },
+        "action": {
+          "move": "FHH01",
+          "tick": 99,
+          "comparison": {
+            "h48c32": {
+              "rawDraws": 1731,
+              "packedDraws": 5,
+              "rawGzip": 65414,
+              "packedGzip": 45100,
+              "identicalPixels": true
+            },
+            "h32c16": {
+              "rawDraws": 787,
+              "packedDraws": 5,
+              "rawGzip": 36374,
+              "packedGzip": 27559,
+              "identicalPixels": true
+            }
+          }
+        }
+      }
+    },
+    "wolflord": {
+      "level": 54,
+      "journeys": [
+        [
+          "inazuma-port",
+          "tsurumi-coast",
+          "boat"
+        ],
+        [
+          "tsurumi-coast",
+          "wolflord-field-ruins",
+          "walk"
+        ],
+        [
+          "wolflord-field-ruins",
+          "tsurumi-coast",
+          "walk"
+        ],
+        [
+          "tsurumi-coast",
+          "inazuma-port",
+          "boat"
+        ]
+      ],
+      "play": {
+        "cleared": true,
+        "seen": [
+          "FWL01",
+          "FWL02",
+          "FWL03"
+        ],
+        "recoveries": [
+          "FWL01",
+          "FWL02",
+          "FWL03"
+        ],
+        "airborne": true,
+        "threeRainMarkers": false,
+        "skulls": [
+          1,
+          2
+        ],
+        "returns": 0,
+        "hp": 362,
+        "seconds": 35.35,
+        "recoveryLabel": "黄金王獣（Lv54） ｜ HP 92 / 1100 ｜ 反撃の隙・頭を下げる"
+      },
+      "restored": true,
+      "storedCooldown": 2972,
+      "sameFrameCommands": {
+        "png": 12,
+        "standard": 8830,
+        "light": 2360
+      },
+      "packedTrials": {
+        "warning": {
+          "move": "FWL01",
+          "tick": 76,
+          "comparison": {
+            "h48c32": {
+              "rawDraws": 3319,
+              "packedDraws": 5,
+              "rawGzip": 77934,
+              "packedGzip": 52921,
+              "identicalPixels": true
+            },
+            "h32c16": {
+              "rawDraws": 1482,
+              "packedDraws": 5,
+              "rawGzip": 41538,
+              "packedGzip": 30777,
+              "identicalPixels": true
+            }
+          }
+        },
+        "action": {
+          "move": "FWL01",
+          "tick": 103,
+          "comparison": {
+            "h48c32": {
+              "rawDraws": 3319,
+              "packedDraws": 5,
+              "rawGzip": 78686,
+              "packedGzip": 52960,
+              "identicalPixels": true
+            },
+            "h32c16": {
+              "rawDraws": 1482,
+              "packedDraws": 5,
+              "rawGzip": 42147,
+              "packedGzip": 30813,
+              "identicalPixels": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

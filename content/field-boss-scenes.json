@@ -2392,6 +2392,415 @@
       "tick": 72
     }
   },
+  "hydro-hypostasis-field-cove": {
+    "dolphin-airborne": {
+      "camera": 495,
+      "label": "海豚の滞空と着地点",
+      "move": "FHH01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.56,
+          "behind": [
+            {
+              "color": "#426277",
+              "h": 3,
+              "kind": "rect",
+              "w": 123.20000000000005,
+              "x": -112.60000000000002,
+              "y": 122.0
+            },
+            {
+              "color": "#e7ad7b",
+              "h": 2,
+              "kind": "rect",
+              "w": 123.20000000000005,
+              "x": -112.60000000000002,
+              "y": 121.0
+            },
+            {
+              "color": "#e7ad7b",
+              "h": 7,
+              "kind": "rect",
+              "w": 2,
+              "x": -112.60000000000002,
+              "y": 116.0
+            },
+            {
+              "color": "#e7ad7b",
+              "h": 7,
+              "kind": "rect",
+              "w": 2,
+              "x": 8.600000000000023,
+              "y": 116.0
+            }
+          ],
+          "box": [
+            99,
+            47,
+            504,
+            434
+          ],
+          "file": "field-boss-packed/hydro-hypostasis-field-dolphin-sprites-v1.json",
+          "flip": false,
+          "h": 94,
+          "hover": 127.0,
+          "id": "boss-20040401",
+          "name": "無相の水",
+          "species": "field-scene-hydro-hypostasis-field-dolphin",
+          "x": 799.0,
+          "y": 480
+        }
+      ],
+      "tick": 96
+    },
+    "dolphin-landing": {
+      "camera": 516,
+      "label": "海豚の着地と水しぶき",
+      "move": "FHH01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.56,
+          "behind": [
+            {
+              "color": "#426277",
+              "h": 3,
+              "kind": "rect",
+              "w": 123.20000000000005,
+              "x": -61.60000000000002,
+              "y": 10.0
+            },
+            {
+              "color": "#d5ffff",
+              "h": 2,
+              "kind": "rect",
+              "w": 123.20000000000005,
+              "x": -61.60000000000002,
+              "y": 9.0
+            },
+            {
+              "color": "#d5ffff",
+              "h": 7,
+              "kind": "rect",
+              "w": 2,
+              "x": -61.60000000000002,
+              "y": 4.0
+            },
+            {
+              "color": "#d5ffff",
+              "h": 7,
+              "kind": "rect",
+              "w": 2,
+              "x": 59.60000000000002,
+              "y": 4.0
+            },
+            {
+              "color": "#7edfff",
+              "h": 15,
+              "kind": "rect",
+              "w": 6,
+              "x": -39.96000000000001,
+              "y": -3.0
+            },
+            {
+              "color": "#ddfcff",
+              "h": 11,
+              "kind": "rect",
+              "w": 2,
+              "x": -37.96000000000001,
+              "y": -3.0
+            },
+            {
+              "color": "#7edfff",
+              "h": 15,
+              "kind": "rect",
+              "w": 6,
+              "x": -15.319999999999993,
+              "y": -3.0
+            },
+            {
+              "color": "#ddfcff",
+              "h": 11,
+              "kind": "rect",
+              "w": 2,
+              "x": -13.319999999999993,
+              "y": -3.0
+            },
+            {
+              "color": "#7edfff",
+              "h": 15,
+              "kind": "rect",
+              "w": 6,
+              "x": 9.319999999999993,
+              "y": -3.0
+            },
+            {
+              "color": "#ddfcff",
+              "h": 11,
+              "kind": "rect",
+              "w": 2,
+              "x": 11.319999999999993,
+              "y": -3.0
+            },
+            {
+              "color": "#7edfff",
+              "h": 15,
+              "kind": "rect",
+              "w": 6,
+              "x": 33.960000000000036,
+              "y": -3.0
+            },
+            {
+              "color": "#ddfcff",
+              "h": 11,
+              "kind": "rect",
+              "w": 2,
+              "x": 35.960000000000036,
+              "y": -3.0
+            }
+          ],
+          "box": [
+            99,
+            47,
+            504,
+            434
+          ],
+          "file": "field-boss-packed/hydro-hypostasis-field-dolphin-sprites-v1.json",
+          "flip": false,
+          "h": 94,
+          "hover": 15.0,
+          "id": "boss-20040401",
+          "name": "無相の水",
+          "species": "field-scene-hydro-hypostasis-field-dolphin",
+          "x": 748.0,
+          "y": 480
+        }
+      ],
+      "tick": 118
+    },
+    "rain-marks": {
+      "camera": 425,
+      "label": "三点の雨紋・落下する順番",
+      "move": "FHH03",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#426277",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.799999999999955,
+              "x": -30.360000000000014,
+              "y": 10.0
+            },
+            {
+              "color": "#e7ad7b",
+              "h": 2,
+              "kind": "rect",
+              "w": 52.799999999999955,
+              "x": -30.360000000000014,
+              "y": 9.0
+            },
+            {
+              "color": "#e7ad7b",
+              "h": 7,
+              "kind": "rect",
+              "w": 2,
+              "x": -30.360000000000014,
+              "y": 4.0
+            },
+            {
+              "color": "#e7ad7b",
+              "h": 7,
+              "kind": "rect",
+              "w": 2,
+              "x": 20.43999999999994,
+              "y": 4.0
+            },
+            {
+              "color": "#ffdfac",
+              "kind": "text",
+              "size": 11,
+              "text": "1",
+              "x": -3.9600000000000364,
+              "y": 2.0
+            },
+            {
+              "color": "#426277",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.799999999999955,
+              "x": 50.60000000000002,
+              "y": 10.0
+            },
+            {
+              "color": "#e7ad7b",
+              "h": 2,
+              "kind": "rect",
+              "w": 52.799999999999955,
+              "x": 50.60000000000002,
+              "y": 9.0
+            },
+            {
+              "color": "#e7ad7b",
+              "h": 7,
+              "kind": "rect",
+              "w": 2,
+              "x": 50.60000000000002,
+              "y": 4.0
+            },
+            {
+              "color": "#e7ad7b",
+              "h": 7,
+              "kind": "rect",
+              "w": 2,
+              "x": 101.39999999999998,
+              "y": 4.0
+            },
+            {
+              "color": "#ffdfac",
+              "kind": "text",
+              "size": 11,
+              "text": "2",
+              "x": 77.0,
+              "y": 2.0
+            },
+            {
+              "color": "#426277",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.799999999999955,
+              "x": 131.56000000000006,
+              "y": 10.0
+            },
+            {
+              "color": "#e7ad7b",
+              "h": 2,
+              "kind": "rect",
+              "w": 52.799999999999955,
+              "x": 131.56000000000006,
+              "y": 9.0
+            },
+            {
+              "color": "#e7ad7b",
+              "h": 7,
+              "kind": "rect",
+              "w": 2,
+              "x": 131.56000000000006,
+              "y": 4.0
+            },
+            {
+              "color": "#e7ad7b",
+              "h": 7,
+              "kind": "rect",
+              "w": 2,
+              "x": 182.36,
+              "y": 4.0
+            },
+            {
+              "color": "#ffdfac",
+              "kind": "text",
+              "size": 11,
+              "text": "3",
+              "x": 157.96000000000004,
+              "y": 2.0
+            }
+          ],
+          "box": [
+            120,
+            577,
+            492,
+            478
+          ],
+          "file": "field-boss-packed/hydro-hypostasis-field-rain-sprites-v1.json",
+          "flip": false,
+          "h": 106,
+          "hover": 15.0,
+          "id": "boss-20040401",
+          "name": "無相の水",
+          "species": "field-scene-hydro-hypostasis-field-rain",
+          "x": 748.0,
+          "y": 480
+        }
+      ],
+      "tick": 48
+    },
+    "ray-wave": {
+      "camera": 425,
+      "label": "水翼の叩き波",
+      "move": "FHH02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.41,
+          "behind": [
+            {
+              "color": "#77d7ff",
+              "h": 8,
+              "kind": "rect",
+              "w": 24,
+              "x": -179.20000000000005,
+              "y": -15.0
+            },
+            {
+              "color": "#d9f9ff",
+              "h": 5,
+              "kind": "rect",
+              "w": 16,
+              "x": -175.20000000000005,
+              "y": -20.0
+            }
+          ],
+          "box": [
+            760,
+            105,
+            612,
+            387
+          ],
+          "file": "field-boss-packed/hydro-hypostasis-field-ray-sprites-v1.json",
+          "flip": false,
+          "h": 99,
+          "hover": 15.0,
+          "id": "boss-20040401",
+          "name": "無相の水",
+          "species": "field-scene-hydro-hypostasis-field-ray",
+          "x": 748.0,
+          "y": 480
+        }
+      ],
+      "tick": 116
+    },
+    "water-recovery": {
+      "camera": 282,
+      "label": "水が引く・反撃時間",
+      "move": "FHH03",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            788,
+            648,
+            518,
+            356
+          ],
+          "file": "field-boss-packed/hydro-hypostasis-field-recover-sprites-v1.json",
+          "flip": false,
+          "h": 69,
+          "hover": 15.0,
+          "id": "boss-20040401",
+          "name": "無相の水",
+          "species": "field-scene-hydro-hypostasis-field-recover",
+          "x": 748.0,
+          "y": 480
+        }
+      ],
+      "tick": 210
+    }
+  },
   "icewind-coppelia-field": {
     "finale": {
       "camera": 366,
@@ -5822,6 +6231,658 @@
       "tick": 174
     }
   },
+  "ruin-serpent-field-pit": {
+    "bomb-flight": {
+      "camera": 341,
+      "captions": [
+        {
+          "color": "#2f2625",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 600.4,
+          "y": 486
+        },
+        {
+          "color": "#ed9e57",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 600.4,
+          "y": 486
+        },
+        {
+          "color": "#ffd286",
+          "kind": "text",
+          "size": 13,
+          "text": "1",
+          "x": 610.4,
+          "y": 501
+        },
+        {
+          "color": "#2f2625",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 684.0,
+          "y": 486
+        },
+        {
+          "color": "#ed9e57",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 684.0,
+          "y": 486
+        },
+        {
+          "color": "#ffd286",
+          "kind": "text",
+          "size": 13,
+          "text": "2",
+          "x": 694.0,
+          "y": 501
+        },
+        {
+          "color": "#2f2625",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 767.6,
+          "y": 486
+        },
+        {
+          "color": "#ed9e57",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 767.6,
+          "y": 486
+        },
+        {
+          "color": "#ffd286",
+          "kind": "text",
+          "size": 13,
+          "text": "3",
+          "x": 777.6,
+          "y": 501
+        }
+      ],
+      "label": "三点の掘削弾・1発目の飛行",
+      "move": "FRS03",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.488,
+          "behind": [
+            {
+              "color": "#ed9e57",
+              "h": 3,
+              "kind": "rect",
+              "w": 48.40000000000009,
+              "x": -65.58750000000003,
+              "y": 115.171875
+            },
+            {
+              "color": "#ed9e57",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": -65.58750000000003,
+              "y": 109.171875
+            },
+            {
+              "color": "#ed9e57",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": -20.187499999999943,
+              "y": 109.171875
+            }
+          ],
+          "box": [
+            1023,
+            770,
+            125,
+            240
+          ],
+          "file": "field-boss-packed/ruin-serpent-field-drill-sprites-v1.json",
+          "flip": false,
+          "h": 28,
+          "hover": 122.171875,
+          "id": "drill-shell-1",
+          "marks": [
+            {
+              "color": "#ed9e57",
+              "h": 3,
+              "kind": "rect",
+              "w": 48.40000000000009,
+              "x": 18.01249999999999,
+              "y": 115.171875
+            },
+            {
+              "color": "#ed9e57",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": 18.01249999999999,
+              "y": 109.171875
+            },
+            {
+              "color": "#ed9e57",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": 63.41250000000008,
+              "y": 109.171875
+            },
+            {
+              "color": "#ed9e57",
+              "h": 3,
+              "kind": "rect",
+              "w": 48.40000000000009,
+              "x": 101.61250000000001,
+              "y": 115.171875
+            },
+            {
+              "color": "#ed9e57",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": 101.61250000000001,
+              "y": 109.171875
+            },
+            {
+              "color": "#ed9e57",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": 147.0125000000001,
+              "y": 109.171875
+            }
+          ],
+          "name": "掘削弾",
+          "species": "field-scene-ruin-serpent-field-drill",
+          "x": 651.7874999999999,
+          "y": 480
+        },
+        {
+          "anchorX": 0.133,
+          "box": [
+            45,
+            761,
+            724,
+            288
+          ],
+          "file": "field-boss-packed/ruin-serpent-field-bombs-sprites-v1.json",
+          "flip": true,
+          "h": 116,
+          "hover": 8,
+          "id": "boss-24010401",
+          "name": "遺跡サーペント",
+          "species": "field-scene-ruin-serpent-field-bombs",
+          "x": 685.0,
+          "y": 480
+        }
+      ],
+      "tick": 94
+    },
+    "dive": {
+      "camera": 285,
+      "captions": [
+        {
+          "color": "#2f2625",
+          "h": 19,
+          "kind": "rect",
+          "w": 34,
+          "x": 668.0,
+          "y": 486
+        },
+        {
+          "color": "#ed9e57",
+          "h": 2,
+          "kind": "rect",
+          "w": 34,
+          "x": 668.0,
+          "y": 486
+        },
+        {
+          "color": "#ffd286",
+          "kind": "text",
+          "size": 13,
+          "text": "出現",
+          "x": 685.0,
+          "y": 501
+        }
+      ],
+      "label": "潜行前・出現地点が決まる",
+      "move": "FRS02",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.13,
+          "behind": [
+            {
+              "color": "#ed9e57",
+              "h": 3,
+              "kind": "rect",
+              "w": 123.20000000000005,
+              "x": -166.60000000000002,
+              "y": -7.0
+            },
+            {
+              "color": "#ed9e57",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": -166.60000000000002,
+              "y": -13.0
+            },
+            {
+              "color": "#ed9e57",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": -46.39999999999998,
+              "y": -13.0
+            }
+          ],
+          "box": [
+            81,
+            397,
+            614,
+            307
+          ],
+          "file": "field-boss-packed/ruin-serpent-field-dive-sprites-v1.json",
+          "flip": false,
+          "h": 89.33333333333334,
+          "hover": 0.0,
+          "id": "boss-24010401",
+          "name": "遺跡サーペント",
+          "species": "field-scene-ruin-serpent-field-dive",
+          "x": 790,
+          "y": 480
+        }
+      ],
+      "tick": 64
+    },
+    "emerge": {
+      "camera": 369,
+      "captions": [
+        {
+          "color": "#2f2625",
+          "h": 19,
+          "kind": "rect",
+          "w": 34,
+          "x": 668.0,
+          "y": 486
+        },
+        {
+          "color": "#ed9e57",
+          "h": 2,
+          "kind": "rect",
+          "w": 34,
+          "x": 668.0,
+          "y": 486
+        },
+        {
+          "color": "#ffd286",
+          "kind": "text",
+          "size": 13,
+          "text": "出現",
+          "x": 685.0,
+          "y": 501
+        }
+      ],
+      "label": "地表に戻る・掘り上げの予告",
+      "move": "FRS02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.297,
+          "behind": [
+            {
+              "color": "#ed9e57",
+              "h": 3,
+              "kind": "rect",
+              "w": 123.20000000000005,
+              "x": -61.60000000000002,
+              "y": -7.0
+            },
+            {
+              "color": "#ed9e57",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": -61.60000000000002,
+              "y": -13.0
+            },
+            {
+              "color": "#ed9e57",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": 58.60000000000002,
+              "y": -13.0
+            }
+          ],
+          "box": [
+            877,
+            368,
+            323,
+            323
+          ],
+          "file": "field-boss-packed/ruin-serpent-field-emerge-sprites-v1.json",
+          "flip": false,
+          "h": 69.43,
+          "hover": 0.0,
+          "id": "boss-24010401",
+          "name": "遺跡サーペント",
+          "species": "field-scene-ruin-serpent-field-emerge",
+          "x": 685.0,
+          "y": 480
+        }
+      ],
+      "tick": 120
+    },
+    "head-open": {
+      "camera": 369,
+      "label": "地表に停止・頭に反撃",
+      "move": "FRS02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.134,
+          "box": [
+            48,
+            125,
+            651,
+            209
+          ],
+          "file": "field-boss-packed/ruin-serpent-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 92,
+          "hover": 8,
+          "id": "boss-24010401",
+          "name": "遺跡サーペント",
+          "species": "field-scene-ruin-serpent-field-idle",
+          "x": 685.0,
+          "y": 480
+        }
+      ],
+      "tick": 168
+    },
+    "roll-warning": {
+      "camera": 285,
+      "label": "横転の一薙ぎ・床の帯",
+      "move": "FRS01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.125,
+          "behind": [
+            {
+              "color": "#ed9e57",
+              "h": 3,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -158.39999999999998,
+              "y": 4
+            },
+            {
+              "color": "#ed9e57",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": -158.39999999999998,
+              "y": -2
+            },
+            {
+              "color": "#ed9e57",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": -29.399999999999977,
+              "y": -2
+            }
+          ],
+          "box": [
+            733,
+            66,
+            673,
+            255
+          ],
+          "file": "field-boss-packed/ruin-serpent-field-roll-sprites-v1.json",
+          "flip": false,
+          "h": 112,
+          "hover": 11,
+          "id": "boss-24010401",
+          "name": "遺跡サーペント",
+          "species": "field-scene-ruin-serpent-field-roll",
+          "x": 790,
+          "y": 480
+        }
+      ],
+      "tick": 48
+    },
+    "second-impact": {
+      "camera": 341,
+      "captions": [
+        {
+          "color": "#2f2625",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 684.0,
+          "y": 486
+        },
+        {
+          "color": "#ed9e57",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 684.0,
+          "y": 486
+        },
+        {
+          "color": "#ffd286",
+          "kind": "text",
+          "size": 13,
+          "text": "2",
+          "x": 694.0,
+          "y": 501
+        },
+        {
+          "color": "#2f2625",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 767.6,
+          "y": 486
+        },
+        {
+          "color": "#ed9e57",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 767.6,
+          "y": 486
+        },
+        {
+          "color": "#ffd286",
+          "kind": "text",
+          "size": 13,
+          "text": "3",
+          "x": 777.6,
+          "y": 501
+        }
+      ],
+      "label": "三点の掘削弾・2発目の着弾",
+      "move": "FRS03",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.133,
+          "behind": [
+            {
+              "color": "#fff0a8",
+              "h": 3,
+              "kind": "rect",
+              "w": 48.40000000000009,
+              "x": -33.200000000000045,
+              "y": 1
+            },
+            {
+              "color": "#fff0a8",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": 12.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#fff0a8",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": -33.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#fff0a8",
+              "h": 9,
+              "kind": "rect",
+              "w": 6,
+              "x": 2.5200000000000387,
+              "y": -20
+            },
+            {
+              "color": "#fff0a8",
+              "h": 9,
+              "kind": "rect",
+              "w": 6,
+              "x": -7.159999999999968,
+              "y": -9
+            },
+            {
+              "color": "#fff0a8",
+              "h": 9,
+              "kind": "rect",
+              "w": 6,
+              "x": -16.840000000000032,
+              "y": -20
+            },
+            {
+              "color": "#fff0a8",
+              "h": 9,
+              "kind": "rect",
+              "w": 6,
+              "x": -26.52000000000004,
+              "y": -9
+            },
+            {
+              "color": "#ed9e57",
+              "h": 3,
+              "kind": "rect",
+              "w": 48.40000000000009,
+              "x": -116.80000000000007,
+              "y": 1
+            },
+            {
+              "color": "#ed9e57",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": -71.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ed9e57",
+              "h": 6,
+              "kind": "rect",
+              "w": 3,
+              "x": -116.80000000000007,
+              "y": -5
+            }
+          ],
+          "box": [
+            45,
+            761,
+            724,
+            288
+          ],
+          "file": "field-boss-packed/ruin-serpent-field-bombs-sprites-v1.json",
+          "flip": true,
+          "h": 116,
+          "hover": 8,
+          "id": "boss-24010401",
+          "name": "遺跡サーペント",
+          "species": "field-scene-ruin-serpent-field-bombs",
+          "x": 685.0,
+          "y": 480
+        }
+      ],
+      "tick": 150
+    },
+    "underground": {
+      "camera": 285,
+      "captions": [
+        {
+          "color": "#ed9e57",
+          "h": 3,
+          "kind": "rect",
+          "w": 123.20000000000005,
+          "x": 623.4,
+          "y": 473
+        },
+        {
+          "color": "#ed9e57",
+          "h": 6,
+          "kind": "rect",
+          "w": 3,
+          "x": 623.4,
+          "y": 467
+        },
+        {
+          "color": "#ed9e57",
+          "h": 6,
+          "kind": "rect",
+          "w": 3,
+          "x": 743.6,
+          "y": 467
+        },
+        {
+          "color": "#2f2625",
+          "h": 19,
+          "kind": "rect",
+          "w": 34,
+          "x": 668.0,
+          "y": 486
+        },
+        {
+          "color": "#ed9e57",
+          "h": 2,
+          "kind": "rect",
+          "w": 34,
+          "x": 668.0,
+          "y": 486
+        },
+        {
+          "color": "#ffd286",
+          "kind": "text",
+          "size": 13,
+          "text": "出現",
+          "x": 685.0,
+          "y": 501
+        }
+      ],
+      "label": "潜行中・床に残る出現の印",
+      "move": "FRS02",
+      "order": 2,
+      "parts": [],
+      "tick": 80
+    }
+  },
   "thunder-field-crest": {
     "dash-airborne": {
       "camera": 400,
@@ -6801,6 +7862,382 @@
         }
       ],
       "tick": 174
+    }
+  },
+  "wolflord-field-ruins": {
+    "first-skull": {
+      "camera": 414,
+      "label": "黄金首・1発目",
+      "move": "FWL03",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.368,
+          "box": [
+            1037,
+            745,
+            253,
+            218
+          ],
+          "file": "field-boss-packed/wolflord-field-skull-sprites-v1.json",
+          "flip": false,
+          "h": 27,
+          "hover": 48.60000000000002,
+          "id": "golden-skull-1",
+          "marks": [
+            {
+              "color": "#e9b77e",
+              "h": 4,
+              "kind": "rect",
+              "w": 7,
+              "x": -9.17333333333329,
+              "y": -24.0
+            }
+          ],
+          "name": "黄金首",
+          "species": "field-scene-wolflord-field-skull",
+          "x": 705.1733333333333,
+          "y": 480
+        },
+        {
+          "anchorX": 0.105,
+          "box": [
+            799,
+            412,
+            678,
+            251
+          ],
+          "file": "field-boss-packed/wolflord-field-jaw-sprites-v1.json",
+          "flip": false,
+          "h": 97,
+          "hover": 14,
+          "id": "boss-22060101",
+          "name": "黄金王獣",
+          "species": "field-scene-wolflord-field-jaw",
+          "x": 748.0,
+          "y": 480
+        }
+      ],
+      "tick": 86
+    },
+    "head-down": {
+      "camera": 414,
+      "label": "頭を下げる・反撃時間",
+      "move": "FWL03",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.096,
+          "box": [
+            60,
+            780,
+            785,
+            182
+          ],
+          "file": "field-boss-packed/wolflord-field-recover-sprites-v1.json",
+          "flip": false,
+          "h": 84,
+          "hover": 34,
+          "id": "boss-22060101",
+          "name": "黄金王獣",
+          "species": "field-scene-wolflord-field-recover",
+          "x": 748.0,
+          "y": 480
+        }
+      ],
+      "tick": 180
+    },
+    "ram-airborne": {
+      "camera": 495,
+      "label": "低空突進前の滞空",
+      "move": "FWL01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.091,
+          "behind": [
+            {
+              "color": "#4b3e53",
+              "h": 3,
+              "kind": "rect",
+              "w": 163.5999999999999,
+              "x": -132.79999999999995,
+              "y": 109.0
+            },
+            {
+              "color": "#e8aa63",
+              "h": 2,
+              "kind": "rect",
+              "w": 163.5999999999999,
+              "x": -132.79999999999995,
+              "y": 108.0
+            },
+            {
+              "color": "#e8aa63",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -132.79999999999995,
+              "y": 102.0
+            },
+            {
+              "color": "#e8aa63",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": 28.799999999999955,
+              "y": 102.0
+            }
+          ],
+          "box": [
+            712,
+            116,
+            798,
+            195
+          ],
+          "file": "field-boss-packed/wolflord-field-ram-sprites-v1.json",
+          "flip": false,
+          "h": 86,
+          "hover": 114.0,
+          "id": "boss-22060101",
+          "name": "黄金王獣",
+          "species": "field-scene-wolflord-field-ram",
+          "x": 850,
+          "y": 480
+        }
+      ],
+      "tick": 102
+    },
+    "ram-travel": {
+      "camera": 516,
+      "label": "低空の蛇行突進",
+      "move": "FWL01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.091,
+          "behind": [
+            {
+              "color": "#4b3e53",
+              "h": 3,
+              "kind": "rect",
+              "w": 163.5999999999999,
+              "x": -86.17142857142858,
+              "y": 39
+            },
+            {
+              "color": "#fff1b0",
+              "h": 2,
+              "kind": "rect",
+              "w": 163.5999999999999,
+              "x": -86.17142857142858,
+              "y": 38
+            },
+            {
+              "color": "#fff1b0",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -86.17142857142858,
+              "y": 32
+            },
+            {
+              "color": "#fff1b0",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": 75.42857142857133,
+              "y": 32
+            },
+            {
+              "color": "#fad389",
+              "h": 3,
+              "kind": "rect",
+              "w": 27,
+              "x": -18.0,
+              "y": 2
+            },
+            {
+              "color": "#fad389",
+              "h": 3,
+              "kind": "rect",
+              "w": 27,
+              "x": -5.0,
+              "y": -2
+            },
+            {
+              "color": "#fad389",
+              "h": 3,
+              "kind": "rect",
+              "w": 27,
+              "x": 8.0,
+              "y": -6
+            },
+            {
+              "color": "#fad389",
+              "h": 3,
+              "kind": "rect",
+              "w": 27,
+              "x": 21.0,
+              "y": -10
+            }
+          ],
+          "box": [
+            712,
+            116,
+            798,
+            195
+          ],
+          "file": "field-boss-packed/wolflord-field-ram-sprites-v1.json",
+          "flip": false,
+          "h": 86,
+          "hover": 44,
+          "id": "boss-22060101",
+          "name": "黄金王獣",
+          "species": "field-scene-wolflord-field-ram",
+          "x": 803.3714285714286,
+          "y": 480
+        }
+      ],
+      "tick": 136
+    },
+    "second-skull": {
+      "camera": 414,
+      "label": "黄金首・2発目",
+      "move": "FWL03",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.368,
+          "box": [
+            1037,
+            745,
+            253,
+            218
+          ],
+          "file": "field-boss-packed/wolflord-field-skull-sprites-v1.json",
+          "flip": false,
+          "h": 27,
+          "hover": 48.60000000000002,
+          "id": "golden-skull-1",
+          "name": "黄金首",
+          "species": "field-scene-wolflord-field-skull",
+          "x": 715.44,
+          "y": 480
+        },
+        {
+          "anchorX": 0.105,
+          "box": [
+            799,
+            412,
+            678,
+            251
+          ],
+          "file": "field-boss-packed/wolflord-field-jaw-sprites-v1.json",
+          "flip": false,
+          "h": 97,
+          "hover": 14,
+          "id": "boss-22060101",
+          "name": "黄金王獣",
+          "species": "field-scene-wolflord-field-jaw",
+          "x": 748.0,
+          "y": 480
+        }
+      ],
+      "tick": 120
+    },
+    "tail-sweep": {
+      "camera": 296,
+      "label": "尾の一薙ぎ",
+      "move": "FWL02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.243,
+          "behind": [
+            {
+              "color": "#4b3e53",
+              "h": 3,
+              "kind": "rect",
+              "w": 140.79999999999995,
+              "x": 35.200000000000045,
+              "y": -13
+            },
+            {
+              "color": "#fff1b0",
+              "h": 2,
+              "kind": "rect",
+              "w": 140.79999999999995,
+              "x": 35.200000000000045,
+              "y": -14
+            },
+            {
+              "color": "#fff1b0",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": 35.200000000000045,
+              "y": -20
+            },
+            {
+              "color": "#fff1b0",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": 174.0,
+              "y": -20
+            },
+            {
+              "color": "#fad389",
+              "h": 3,
+              "kind": "rect",
+              "w": 27,
+              "x": 35.200000000000045,
+              "y": -50
+            },
+            {
+              "color": "#fad389",
+              "h": 3,
+              "kind": "rect",
+              "w": 27,
+              "x": 48.200000000000045,
+              "y": -54
+            },
+            {
+              "color": "#fad389",
+              "h": 3,
+              "kind": "rect",
+              "w": 27,
+              "x": 61.200000000000045,
+              "y": -58
+            },
+            {
+              "color": "#fad389",
+              "h": 3,
+              "kind": "rect",
+              "w": 27,
+              "x": 74.20000000000005,
+              "y": -62
+            }
+          ],
+          "box": [
+            48,
+            377,
+            675,
+            279
+          ],
+          "file": "field-boss-packed/wolflord-field-tail-sprites-v1.json",
+          "flip": false,
+          "h": 100,
+          "hover": -8,
+          "id": "boss-22060101",
+          "name": "黄金王獣",
+          "species": "field-scene-wolflord-field-tail",
+          "x": 748.0,
+          "y": 480
+        }
+      ],
+      "tick": 111
     }
   }
 }

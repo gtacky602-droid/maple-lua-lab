@@ -6,13 +6,22 @@ export async function captureRectTransfer(page, profile, packed, change) {
     const request = response.request().postDataJSON();
     return request?.profile === profile && request.packRectArt === packed;
   });
-  await change();
-  const response = await pending;
+  const [response] = await Promise.all([pending, change()]);
   assert.ok(response.ok());
   assert.equal(response.headers()['content-encoding'], 'gzip');
   const snapshot = await response.json();
-  await page.waitForFunction(count => window.lab.frame?.draws.length === count, snapshot.draws.length);
-  const raster = await page.locator('#game').evaluate(canvas => canvas.toDataURL());
+  // Paused requests may share a draw count across profiles or packed batches.
+  // Read the canvas in the same callback that observes the requested geometry.
+  const signature = JSON.stringify([snapshot.t, snapshot.draws, snapshot.rectBatches]);
+  const rendered = await page.waitForFunction(expected => {
+    const current = window.lab.frame;
+    if (current && JSON.stringify([current.t, current.draws, current.rectBatches]) === expected) {
+      return document.querySelector('#game').toDataURL();
+    }
+    return false;
+  }, signature);
+  const raster = await rendered.jsonValue();
+  await rendered.dispose();
   return {snapshot, raster, gzipBytes:Number(response.headers()['content-length'])};
 }
 

@@ -14,7 +14,10 @@ PROFILES = ('legacy', 'h48c32', 'h32c16')
 def draw_layer(trip, mode, profile):
     frame = trip.core.frame(trip.state, mode, profile)
     assert frame.fieldBoss and frame.fieldBoss.drawCount
-    return [native(frame.draws[i]) for i in range(1, frame.fieldBoss.drawCount + 1)]
+    count = frame.fieldBoss.overlayDrawCount or 0
+    body = [native(frame.draws[i]) for i in range(1, frame.fieldBoss.drawCount - count + 1)]
+    overlay = [native(frame.draws[i]) for i in range(frame.commands - count + 1, frame.commands + 1)]
+    return body, overlay
 
 
 @lru_cache(maxsize=64)
@@ -38,13 +41,21 @@ class FieldBattleScenes:
 
     def parts(self, draws, node, camera, summon):
         indices = [i for i, draw in enumerate(draws) if draw['kind'] == 'boss_sprite']
-        assert indices, node
+        if not indices:
+            assert draws and all(draw['kind'] in ('rect', 'text') for draw in draws), node
+            return []
         subjects = self.openings[node]['parts']
         geo = node == 'geo-field-court'
         if summon:
             subjects = [*subjects, dict(id='boss-' + str(summon.id), name='半人前')]
         if node == 'maguu-field-dojo' and draws[indices[0]]['source'] == 'maguu-mask-source-v1.png':
             subjects = [dict(id='maguu-mask', name='押し出す仮面'), *subjects]
+        if node in ('wolflord-field-ruins', 'ruin-serpent-field-pit'):
+            key, label = ('golden-skull', '黄金首') if node == 'wolflord-field-ruins' else ('drill-shell', '掘削弾')
+            count = len(indices) - len(subjects)
+            shots = [dict(id=f'{key}-{i}', name=f'{label} {i}' if count>1 else label)
+                     for i in range(1, count+1)]
+            subjects = [*shots, *subjects]
         if not geo:
             assert len(indices) == len(subjects), (node, indices)
         floor = self.nodes[node]['platforms'][0]['y']
@@ -100,14 +111,19 @@ class FieldBattleScenes:
         camera = round(previous_camera)
         try:
             trip.state.camera, trip.state.packRectArt = camera, False
-            png = draw_layer(trip, 'sprite', 'legacy')
-            parts = self.parts(png, node, camera, summon)
-            refs = {profile: draw_layer(trip, 'rect', profile) for profile in PROFILES}
+            body, overlay = draw_layer(trip, 'sprite', 'legacy')
+            parts = self.parts(body, node, camera, summon)
+            refs = {profile: sum(draw_layer(trip, 'rect', profile), []) for profile in PROFILES}
         finally:
             trip.state.camera, trip.state.packRectArt = previous_camera, packed
         (self.work / f'{node}-{key}.json').write_text(
-            json.dumps(dict(png=png, **refs), ensure_ascii=False, separators=(',', ':')), 'utf8')
-        views[key] = dict(label=label, order=len(views), camera=camera, parts=parts, move=move, tick=tick)
+            json.dumps(dict(png=body + overlay, **refs), ensure_ascii=False, separators=(',', ':')), 'utf8')
+        view = dict(label=label, order=len(views), camera=camera, parts=parts, move=move, tick=tick)
+        captions = overlay if parts else body + overlay
+        if captions:
+            assert all(mark['kind'] in ('rect', 'text') for mark in captions)
+            view['captions'] = [dict(mark, x=mark['x'] + camera) for mark in captions]
+        views[key] = view
 
     def write(self):
         data = read('content/field-boss-scenes.json')

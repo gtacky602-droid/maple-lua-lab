@@ -15,9 +15,11 @@ const output=process.env.INAZUMA_FIELD_OUTPUT||'evidence/'+runName+'-browser.jso
 const {trials}=await read(process.env.INAZUMA_FIELD_PROOF||'evidence/'+runName+'.json');
 const specs=islands?[
  {key:'hydro',id:'boss-20040401',quest:'hydro-hypostasis-commission',hub:'inazuma-port',
-  path:['watatsumi-landing','hydro-hypostasis-field-cove'],source:'hydro-hypostasis-field-poses-source-v1.png',boatSeconds:4.2},
+  path:['watatsumi-landing','hydro-hypostasis-field-cove'],source:'hydro-hypostasis-field-poses-source-v1.png',
+  boatSeconds:4.2,actionScene:['FHH01',96,108]},
  {key:'wolflord',id:'boss-22060101',quest:'wolflord-commission',hub:'inazuma-port',
-  path:['tsurumi-coast','wolflord-field-ruins'],source:'wolflord-field-poses-source-v1.png',boatSeconds:4.8},
+  path:['tsurumi-coast','wolflord-field-ruins'],source:'wolflord-field-poses-source-v1.png',
+  boatSeconds:4.8,actionScene:['FWL01',100,114]},
 ]:[
  {key:'thunder',id:'boss-20070101',quest:'thunder-commission',hub:'inazuma-port',
   path:['inazuma-road','thunder-approach','thunder-field-crest'],source:'thunder-field-poses-source-v1.png',
@@ -27,8 +29,8 @@ const specs=islands?[
   actionScene:['FHP02',171,193]},
 ];
 
-async function fight(page,moves,spriteSource){
- await page.evaluate(({moves,spriteSource})=>{
+async function fight(page,moves,spriteSource,watchSkulls){
+ await page.evaluate(({moves,spriteSource,watchSkulls})=>{
   const held=new Set(),seen=new Set(),recoveries=new Set(),skulls=new Set();
   let lastFrame,pivot,previousMove,lastTick,airborne=false,threeRainMarkers=false;
   const began=window.lab.frame.t;
@@ -60,6 +62,8 @@ async function fight(page,moves,spriteSource){
     if(b.flying)airborne=true;
     if(b.fallPoints?.length===3)threeRainMarkers=true;
     for(const skull of Object.values(b.skulls??{}))skulls.add(skull.index);
+    const mechanicsSeen=seen.size===moves.length&&(!watchSkulls||skulls.size===2);
+    if(watchSkulls&&mechanicsSeen&&f.holdAllyFire)window.lab.action('hold_ally_fire');
     let direction=0,attack=false;
     if(move&&b.tick>=move.lock&&!b.recovering){
      if(pivot===undefined){
@@ -72,7 +76,7 @@ async function fight(page,moves,spriteSource){
       }
      }
      if(Math.abs(pivot-a.x)>17)direction=Math.sign(pivot-a.x);
-    }else if(seen.size===moves.length){
+    }else if(mechanicsSeen){
      const dx=b.x-a.x,face=a.dir*dx>=0;
      direction=Math.abs(dx)>96||!face?Math.sign(dx):0;
      attack=face&&Math.abs(dx)<122;
@@ -82,7 +86,7 @@ async function fight(page,moves,spriteSource){
    requestAnimationFrame(play);
   }
   requestAnimationFrame(play);
- },{moves,spriteSource});
+ },{moves,spriteSource,watchSkulls});
  await page.waitForFunction(()=>window.earnedFight,undefined,{timeout:120000});
  return page.evaluate(()=>({...window.earnedFight,recoveryLabel:window.lastRecoveryLabel}));
 }
@@ -107,6 +111,11 @@ async function verify(browser,spec){
   await drive.waitNode(spec.hub);
   assert.equal((await frame()).progression.level,boss.level);
   assert.equal((await frame()).story.quests[spec.quest].status,'active');
+  const watchSkulls=spec.key==='wolflord';
+  if(watchSkulls&&!(await frame()).holdAllyFire){
+   await page.locator('#allyFire').click();
+   await page.waitForFunction(()=>window.lab.frame.holdAllyFire);
+  }
 
   await page.keyboard.press('KeyM');
   await page.locator('#worldAtlas').waitFor();
@@ -157,7 +166,7 @@ async function verify(browser,spec){
    packedTrials.action=await compareFieldRectTransfer(page,spec.key+' 攻撃中');
    await pause(false);
   }
-  const result=await fight(page,boss.moves,spec.source);
+  const result=await fight(page,boss.moves,spec.source,watchSkulls);
   assert.ok(result.cleared,JSON.stringify(result));
   assert.equal(result.returns,0);
   assert.equal(result.airborne,true);
@@ -196,7 +205,10 @@ async function verify(browser,spec){
 
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 try{
- const results=await Promise.all(specs.map(async spec=>[spec.key,await verify(browser,spec)]));
+ const completed=await Promise.allSettled(specs.map(async spec=>[spec.key,await verify(browser,spec)]));
+ const failures=completed.filter(test=>test.status==='rejected').map(test=>test.reason);
+ if(failures.length)throw new AggregateError(failures,'Could not complete all regional boss trials');
+ const results=completed.map(test=>test.value);
  await fs.writeFile(output,
   JSON.stringify({browser:'Chrome',trials:Object.fromEntries(results)},null,2)+'\n');
  console.log(results);

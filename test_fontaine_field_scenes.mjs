@@ -7,7 +7,7 @@ import {waypointDriver} from './tools/browser_waypoint_test.mjs';
 const read=async file=>JSON.parse(await fs.readFile(file,'utf8'));
 const base=process.env.LAB_URL||'http://127.0.0.1:8769/';
 const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-maguu-scenes',
- '--thunder-pyro':'thunder-pyro-scenes'};
+ '--thunder-pyro':'thunder-pyro-scenes','--island-serpent':'island-serpent-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -37,7 +37,10 @@ const questHints={
  'oceanid-field-reservoir':['oceanid-commission','攻撃が通るのは水の幻形'],
  'maguu-field-dojo':['maguu-commission','納刀中に反撃'],
  'thunder-field-crest':['thunder-commission','床の予告が出た方向へ進む'],
- 'pyro-hypostasis-field-terrace':['pyro-hypostasis-commission','炎蛇は同じ方向へ3射']
+ 'pyro-hypostasis-field-terrace':['pyro-hypostasis-commission','炎蛇は同じ方向へ3射'],
+ 'hydro-hypostasis-field-cove':['hydro-hypostasis-commission','雨紋が示す3か所'],
+ 'wolflord-field-ruins':['wolflord-commission','黄金首は同じ向きに2発'],
+ 'ruin-serpent-field-pit':['ruin-serpent-commission','床の「出現」の印から離れ']
 };
 
 try{
@@ -89,10 +92,17 @@ try{
      assert.deepEqual(pixels,{png:0,rect:0},`${id} ${key} ${profile}`);
      const rectangles=layer[profile].filter(d=>d.kind==='rect').length;
      assert.match(await view.locator('#viewportCost').innerText(),new RegExp(rectangles.toLocaleString('ja-JP')+'個'));
-     await view.locator('#measureSprite').click();
-     const {overlapPercent,meanRgbError}=JSON.parse(await view.locator('#spriteFidelity').getAttribute('data-result'));
-     assert.ok(Number.isFinite(overlapPercent)&&Number.isFinite(meanRgbError));
-     comparison[profile]={rectangles,differentPixels:pixels,spriteOverlapPercent:overlapPercent,meanRgbError};
+     comparison[profile]={rectangles,differentPixels:pixels};
+     if(scene.parts.length){
+      await view.locator('#measureSprite').click();
+      const {overlapPercent,meanRgbError}=JSON.parse(await view.locator('#spriteFidelity').getAttribute('data-result'));
+      assert.ok(Number.isFinite(overlapPercent)&&Number.isFinite(meanRgbError));
+      Object.assign(comparison[profile],{spriteOverlapPercent:overlapPercent,meanRgbError});
+     }else{
+      assert.ok(await view.locator('#fidelityControls').isHidden());
+      assert.ok(scene.captions.some(cue=>cue.text==='出現'));
+      assert.ok(!layer.png.some(draw=>draw.kind==='boss_sprite'));
+     }
     }
     if(scene.parts.length>1){
      const subjects=id==='oceanid-field-reservoir'||id==='maguu-field-dojo'?scene.parts:scene.parts.slice(-1);
