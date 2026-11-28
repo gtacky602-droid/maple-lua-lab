@@ -684,7 +684,11 @@ return function(C,configs,controllers)
    if behavior.drawOverlay then
     local start=#layer.draws
     behavior.drawOverlay(layer,s,spec,cast)
-    f.fieldBoss.drawCount=f.fieldBoss.drawCount+#layer.draws-start
+    local count=#layer.draws-start
+    if count>0 then
+     f.fieldBoss.overlayDrawCount=count
+     f.fieldBoss.drawCount=f.fieldBoss.drawCount+count
+    end
    end
    f.draws=layer.draws;f.commands=#f.draws
   end

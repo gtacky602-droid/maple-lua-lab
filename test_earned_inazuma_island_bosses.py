@@ -127,12 +127,12 @@ def sail(trip, destination, seconds):
                 restoredMidSailAt=restored.story.node)
 
 
-def save(trip, name):
-    (WORK/f'{name}.json').write_text(json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', encoding='utf8')
+def save(trip, name, work=WORK):
+    (work/f'{name}.json').write_text(json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', encoding='utf8')
 
 
-def run(source):
-    WORK.mkdir(parents=True, exist_ok=True)
+def run(source, observe=None, work=WORK):
+    work.mkdir(parents=True, exist_ok=True)
     trip = Journey(source, engine=runtime())
     assert trip.state.story.node == TOWN and trip.state.progression.level == 50
     assert not trip.state.inventory.sampleKit
@@ -154,14 +154,14 @@ def run(source):
                               CONTRACT if name == 'hydro' else None))
         trip.act('story_accept:'+quest)
         assert trip.state.story.quests[quest].status == 'active'
-        save(trip, name+'-ready')
+        save(trip, name+'-ready', work)
         guide = trip.guide(arena)
         assert guide['status'] == 'ready'
         assert [(leg['id'], leg['mode']) for leg in guide['stops']] == [(shore, 'boat'), (arena, 'walk')]
         assert f'移動に{seconds:g}秒' in guide['stops'][0]['hint']
         outbound = sail(trip, shore, seconds)
         trip.cross(arena)
-        fight = field_fight(trip, boss, expected)
+        fight = field_fight(trip, boss, expected, observe)
         if name == 'hydro':
             assert len(fight['dodged']['FHH03']['lockedFallPoints']) == 3
         else:
@@ -181,7 +181,7 @@ def run(source):
                             restoredCooldown=saved['waitTicks'])
         print(name, level, fight['seconds'], fight['hpAfter'], flush=True)
     assert trip.state.story.quests[CONTRACT].status == 'complete'
-    save(trip, 'wolflord-complete')
+    save(trip, 'wolflord-complete', work)
     contract = next(r for r in trip.reports if r['quest'] == CONTRACT)
     return dict(sourceSha256=trip.source, locks=trip.locks, extraReports=[side_report,contract],
                 training=training, trials=trials, returns=trip.state.returns)

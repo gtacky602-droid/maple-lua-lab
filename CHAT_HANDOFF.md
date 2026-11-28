@@ -1,5 +1,11 @@
 # ChatGPTへの引き継ぎ
 
+## 鶴観・海祇島のボスと遺跡サーペントをM地図で比較
+
+海祇島と鶴観へ獲得済みLv52・54で往復し、無相の水と黄金王獣を討伐して報告を読み戻した。遺跡サーペントはLv26で璃月から地下坑道と巨蛇岩穴の岩棚を通過。潜行中は通常攻撃が通らず、出現位置と床の印が一致し、3回の掘削弾も被ダメージ0で回避した。3会場18場面のうち、潜行中は床に残る予告を比較できる。 [Lua](evidence/island-serpent-scenes-lua.json) · [Chrome](evidence/island-serpent-scenes-browser.json)
+
+無相の水と黄金王獣の矩形一括送信は、Chromeで同画質8組のCanvasを保ち、gzip応答を23.9〜32.7%削減した。遺跡サーペントの既存の一括送信も別のLv200セーブで再浮上・掘削弾・反撃時間を表示し、同画質6組のCanvasが一致した。 [島のボスの実戦](evidence/earned-island-packed-browser.json) · [遺跡サーペントの実戦](evidence/earned-serpent-overlay-browser.json)
+
 ## 雷音権現と無相の炎の12場面を比較し、実戦描画を軽量化
 
 Lv47の進行から一斗と茶屋の依頼を進め、必要Lv48・50でそれぞれ入場した。雷音権現は固定された雷走、無相の炎は炎猪・炎蛇・炎拳を回避して反撃し、両依頼の報告と再出現待ちを再読込した。戦闘から抽出した各6場面をM地図に追加。通常戦闘では矩形データを一括送信し、32色・16色の同画質8組の画素を保ったままgzip応答が20.0〜32.6%減った。 [Lua](evidence/thunder-pyro-scenes-lua.json) · [M地図](evidence/thunder-pyro-scenes-browser.json) · [Chromeの討伐と通信量](evidence/earned-thunder-pyro-packed-browser.json)

@@ -2,6 +2,9 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
 
+const output=process.env.FIELD_BOSS_OUTPUT||'evidence';
+await fs.mkdir(output,{recursive:true});
+
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1200,height:910}});
 const canvas=page.locator('#game'), prefix='hydro-hypostasis-field';
@@ -102,15 +105,16 @@ try{
  assert.equal(original.fieldBoss.maxhp,1010);
  assert.ok(original.draws.some(d=>d.source==='hydro-hypostasis-field-poses-source-v1.png'&&d.h===94));
  assert.equal(original.boss,undefined);
- await canvas.screenshot({path:'evidence/'+prefix+'-png.png'});
+ await canvas.screenshot({path:output+'/'+prefix+'-png.png'});
  await page.locator('#renderMode').selectOption('rect');
- await page.waitForFunction(()=>!window.lab.frame.draws.some(d=>d.source==='hydro-hypostasis-field-poses-source-v1.png'));
+ await page.locator('#packRectArt').uncheck();
+ await page.waitForFunction(()=>window.lab.frame.fieldBoss?.drawCount>100);
  const standard=await frame();
  await page.locator('#renderMode').selectOption('h32c16');
  await page.waitForFunction(n=>window.lab.frame.commands<n*.64,standard.commands);
  const light=await frame();
  assert.deepEqual([standard.t,light.t,light.fieldBoss.tick],[original.t,original.t,original.fieldBoss.tick]);
- await canvas.screenshot({path:'evidence/'+prefix+'-light.png'});
+ await canvas.screenshot({path:output+'/'+prefix+'-light.png'});
  await page.locator('#renderMode').selectOption('sprite');
  await pause(false);
  await fight();
@@ -120,7 +124,7 @@ try{
  });
  const dolphin=await frame();
  assert.ok(dolphin.draws.some(d=>d.source==='hydro-hypostasis-field-poses-source-v1.png'&&d.h===94&&d.y<dolphin.fieldBoss.y));
- await canvas.screenshot({path:'evidence/'+prefix+'-dolphin.png'});
+ await canvas.screenshot({path:output+'/'+prefix+'-dolphin.png'});
  await page.waitForFunction(()=>window.hydroHypostasisFieldResult,undefined,{timeout:140000});
  const play=await page.evaluate(()=>window.hydroHypostasisFieldResult);
  assert.ok(play.finished,JSON.stringify(play));
@@ -151,7 +155,7 @@ try{
  await page.setViewportSize({width:390,height:844});
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  assert.deepEqual(errors,[]);
- await fs.writeFile('evidence/'+prefix+'-browser.json',JSON.stringify({
+ await fs.writeFile(output+'/'+prefix+'-browser.json',JSON.stringify({
   browser:'Chrome',play,fieldKill:{xp:killXp,mora:200},commissionReport:{xp:4000,mora:300},
   persistedCooldown:true,
   sameSceneCommands:{png:original.commands,standard:standard.commands,light:light.commands},airborneDolphinSprite:true,viewport390:true,errors

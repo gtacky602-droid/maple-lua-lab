@@ -292,6 +292,16 @@ Chromeで13場面×3設定を確認し、同じ設定のLua戦闘描画と画素
 
 再生成は魔偶剣鬼と恒常からくり陣形を報告済みのLv47セーブ（`work/earned-inazuma-bosses/array-complete.json`）から `python -X utf8 tools/build_thunder_pyro_scenes.py` を実行する。ラボ起動後、`node test_fontaine_field_scenes.mjs --thunder-pyro` で比較画面を再検査できる。 [Luaの入場と討伐](../evidence/thunder-pyro-scenes-lua.json) · [ChromeのM地図](../evidence/thunder-pyro-scenes-browser.json)
 
+黄金王獣は低空の滞空と突進、尾の一薙ぎ、黄金首の1・2発目、頭を下げた反撃時間を選べる。無相の水は海豚の滞空と着地、水翼の波、三点の雨紋と反撃を見比べられる。獲得済みLv50から育成し、Lv52で4.2秒の海祇島便、Lv54で4.8秒の鶴観便を往復した。航行中に保存した場合は稲妻の港から再開する。
+
+遺跡サーペントでは、潜り始め・潜行中・再浮上・頭を攻撃できる時間と掘削弾を見比べられる。潜行中の場面は床の「出現」の印だけが残る。璃月のLv26セーブで港の護送剣+5を用意し、地下坑道と巨蛇岩穴の岩棚を越えて入場した。潜行中の通常攻撃は0ダメージ。出現予告と実際の出現座標が一致し、掘削弾が落ちる3地点の間で回避して討伐した。
+
+Chromeでは18場面×3設定の描画が、同じ設定のLua戦闘フレームと画素単位で一致した。ボスが画面に出ている17場面の16色版は標準より矩形数71.2〜73.4%減、元PNGとの輪郭の重なり93.0〜96.8%。潜行中は全画質とも床の予告に5矩形を使う。
+
+無相の水と黄金王獣の通常戦闘にも矩形データの一括送信を適用した。予告中と滞空中に32色・16色をそれぞれ比較し、同画質8組でCanvasが一致した。gzip応答は23.9〜32.7%減少。遺跡サーペントでは、Lv200の別セーブから既存の一括送信を再検査し、再浮上・掘削弾・反撃時間の同画質6組でもCanvasが一致した。 [海祇島と鶴観の実戦](../evidence/earned-island-packed-browser.json) · [遺跡サーペントの実戦](../evidence/earned-serpent-overlay-browser.json)
+
+再生成には、無相の炎を報告済みの `work/thunder-pyro-scenes/pyro-complete.json` と、璃月の `work/liyue-fresh-route/earned-worksites-start.json` から `python -X utf8 tools/build_island_serpent_scenes.py` を実行する。ラボ起動後、`node test_fontaine_field_scenes.mjs --island-serpent` で各門と船からの入場・比較画面を再検査できる。 [Luaの入場、討伐、報告](../evidence/island-serpent-scenes-lua.json) · [ChromeのM地図](../evidence/island-serpent-scenes-browser.json)
+
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
 ラボで「冒険の背景」の復号段階を選び、現在地のM地図から「この地点の背景を比較」を開くと、右側に選択中の段階が出る。左側の元PNGと比べながら、別の段階に切り替えられる。鯨の腹中と博士の裂け目の比較では、画質を保ったまま外側の会場に切り替えられる。
