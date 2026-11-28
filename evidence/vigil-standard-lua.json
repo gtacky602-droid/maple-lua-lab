@@ -1,0 +1,48 @@
+{
+  "participants": 4,
+  "spearHitAt112": 18,
+  "airTicks": 36,
+  "groundedAt178": true,
+  "landingHitAt178": 18,
+  "openedSecondWindowAt132": true,
+  "secondWindowRejectedEarlierMultiHit": true,
+  "recordedElements": [
+    "pyro",
+    "hydro"
+  ],
+  "received": [
+    [
+      [
+        26,
+        "pyro"
+      ]
+    ],
+    [
+      [
+        26,
+        "hydro"
+      ]
+    ],
+    [],
+    []
+  ],
+  "expiredAt": 396,
+  "validFirstContactAt216": true,
+  "stoppedFirstOnTick288": true,
+  "secondStillHitAt360": true,
+  "lateBreakAt395": true,
+  "downTicks": 180,
+  "standTicks": 24,
+  "noBacklashOrModifier": true,
+  "repeatedElementRecorded": true,
+  "wideMatchingCastOncePerStar": true,
+  "bossDefeatPrioritized": true,
+  "level": 18,
+  "maxHp": 700,
+  "edgeRepositionResetsMonitorClock": true,
+  "oneRewardAndReport": true,
+  "normalAttackSolo": {
+    "seconds": 52.82,
+    "hp": 140
+  }
+}

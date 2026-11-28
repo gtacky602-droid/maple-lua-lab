@@ -153,7 +153,7 @@ const cases={
  vigil:{hub:'dornman-camp',arena:'windrest-vigil-court',approach:'dornman-camp',
   boss:'boss-24111101',quest:'fallen-vigil-commission',hp:700,mora:155,xp:1250,scene:'vigilField',
   asset:'fallen-vigil-field',pose:'poses',label:'elemental-stars',fixture:'fallen-vigil-field',report:[1400,220],stance:70,
-  evade:{FV01:[99,169],FV02:[107,173],FV03:[925,1005]}},
+  evade:{FV01:[99,169],FV02:[107,173],FV03:[283,355]}},
  flugel:{hub:'snezhnaya-hub',arena:'flugel-tundra-basin',approach:'snezhnaya-field',
   boss:'boss-26310501',quest:'flugel-commission',hp:1180,mora:540,xp:1466100,scene:'flugelField',
   asset:'flugel-field',pose:'poses',label:'wind-orbs',fixture:'flugel-field',report:[10400,710],stance:78,
@@ -572,13 +572,14 @@ async function fight(page,side,key,config) {
     anchorBroken=true;
    }
    if(key==='vigil'){
-    if(b.summons?.length===2&&b.vigil.records.every(e=>e==='pyro')&&
-       f.draws.filter(d=>d.source===art).length===3){
-     starLayouts.add(b.summons.map(u=>`${u.x.toFixed(2)}:${u.element}:${u.maxhp}`).join(','));
+    const stars=b.vigil?.stars;
+    if(stars?.every(u=>u.layers===2&&u.element==='pyro')&&
+       stars.every(u=>f.draws.some(d=>d.text==='炎'&&Math.abs(d.x+f.camera-u.x)<.001))){
+     starLayouts.add(stars.map(u=>`${u.x.toFixed(2)}:${u.element}:${u.layers}`).join(','));
      visual=true;
     }
-    if(b.move==='FV03'&&b.tick>=402&&f.active===2) window.lab.action('swap');
-    if(b.form==='down'&&!b.summons) vigilDown=true;
+    if(b.move==='FV03'&&b.tick>=207&&f.active===2) window.lab.action('swap');
+    if(b.form==='down'&&b.recoveryTicks>0&&!stars) vigilDown=true;
    }
    if(key==='flugel'){
     if(b.move==='FL01'&&b.tick>=125) lionReady=true;
@@ -641,15 +642,17 @@ async function fight(page,side,key,config) {
    const preferred=b.bodies?.[side===-1?0:1];
    const other=b.bodies?.[side===-1?1:0];
    const device=config.breakable&&b.summon&&(!config.breakable.pips||b.cannonBounds);
-   const sharedSummon=(key==='duckle'||key==='nightmare'||key==='vigil'||key==='flugel')&&
+   const sharedSummon=(key==='duckle'||key==='nightmare'||key==='flugel')&&
      b.summons?.at(side===-1?0:-1);
    const plate=key==='battleship'&&b.coolingPlate;
-   const target=device||sharedSummon||rock||(plate?{x:(plate.left+plate.right)/2}:
+   const star=key==='vigil'&&b.vigil?.stars?.filter(e=>e.layers>0).at(side===-1?0:-1);
+   const target=device||sharedSummon||rock||star||(plate?{x:(plate.left+plate.right)/2}:
     config.bodies?(preferred?.y<450?other:preferred)??b:b);
    const dx=target.x-a.x;
    let desired=target.x+side*(device?65:config.stance??104);
    if(hasCocoon&&!escaped) desired=b.x-(side===-1?82:caught?340:170);
    if(rock) desired=rock.x+Math.sign(rock.x-b.x)*65;
+   if(star) desired=star.x-Math.sign(star.x-b.x)*45;
    if(healing) desired=healX;
    const gravityTurn=config.gravityJump&&b.move==='FFG03'&&b.tick<188;
    if(gravityTurn&&side===1) desired=(b.gravity?.right??b.x+264)+26;
@@ -727,7 +730,7 @@ async function fight(page,side,key,config) {
    const watchNightmare=key==='nightmare'&&!fisherInterrupted&&(sharedSummon?b.tick<103:b.hp<640);
    const watchGecko=key==='moongecko'&&!anchorBroken&&(rock?b.tick<96:b.hp<650);
    const watchCocoon=hasCocoon&&!sharedSummon&&(!escaped||!peerEscaped);
-   const watchVigil=key==='vigil'&&!vigilDown&&!sharedSummon;
+   const watchVigil=key==='vigil'&&!vigilDown&&(!star||b.tick<226);
    const watchLion=key==='flugel'&&!sharedSummon&&(!lionReady||!orbsDown&&b.hp<620);
    const watchGuard=guard&&(!guardReady||b.move===guard.move&&b.tick<84||!guardDown&&guardAmount===0&&b.hp<500);
    const watchWave=wave&&!valiantDown&&!(breakDrink&&b.tick>=160);

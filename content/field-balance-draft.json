@@ -43,6 +43,15 @@
       "moves": {"FBT03": null},
       "coolingMove":{"id":"FBT03","kind":"ward","title":"氷バリア・冷却放出","pose":"ward","lock":60,"distance":2.05,"width":2.0,"height":1.17,"active":[[252,270]],"recover":340,"total":424,"damage":33,"element":"cryo","coolEvery":84}
     },
+    "boss-24111101": {
+      "attackPulse": false,
+      "monitor": {"hits":3,"repeatHits":6},
+      "stars": {"activeLayers":3,"inertLayers":5,"opposedLayers":2,"offset":1.55,"hover":16,"downTicks":180,"downFactor":1.2,"backlashAttack":32},
+      "moves": {
+        "FV02": {"id":"FV02","kind":"descent","title":"槍落としと降下","reach":225,"lock":54,"distance":1.5,"width":1.8,"height":0.74,"air":[112,178],"lift":0.9,"active":[[112,126],[178,192]],"recover":218,"total":306,"damage":18,"element":"physical"},
+        "FV03": {"id":"FV03","kind":"monitor","title":"元素の監視・現象の譫妄","reach":230,"lock":60,"scans":[[60,210],[240,390]],"deploy":420,"radius":2.4,"height":0.72,"active":[[930,946],[1010,1026]],"recover":1060,"total":1150,"damage":26,"element":"physical"}
+      }
+    },
     "boss-26302101": {
       "attackPulse":false,
       "cocoon":{"damage":12,"damageFactor":0.75,"healFactor":0.7,"escapeFactor":1.2,"escapeTicks":480,
@@ -104,19 +113,7 @@
         ]
       }
     },
-    "boss-24111101": {
-      "FV02": { "air": [142, 178], "spearStart": 88 },
-      "FV03": {
-        "kind": "dualStars", "title": "監視統制・二星の落光",
-        "scans": [[60, 132], [132, 204]], "deploy": 216, "starClose": 396,
-        "starHeight": 0.80, "starHalfWidth": 0.35, "starLayers": 2, "standTicks": 24,
-        "active": [[288, 300], [360, 372]], "recover": 408, "total": 552,
-        "stars": [
-          { "offset": 0.80, "near": 0.30, "far": 1.30 },
-          { "offset": 2.20, "near": 1.70, "far": 2.70 }
-        ]
-      }
-    },
+    "boss-24111101": {},
     "boss-26302101": {},
     "boss-26301101": {},
     "boss-24100101": {

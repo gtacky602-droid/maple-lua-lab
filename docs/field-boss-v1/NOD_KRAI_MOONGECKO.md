@@ -10,7 +10,7 @@ Lv132・HP1,160の通常ルートでは、二連の尾のあと、36tickの跳�
 
 Chromeで跳び込みと掃蕩を被ダメージ0で避け、途中保存を経て本体HP1,146を引き継いだ。再戦は通常攻撃で岩を壊して掃蕩を中断し、討伐と報告を経て別のChromeで報告144件を読み戻した。 [移動・中断・圧縮の検証](../../evidence/moongecko-standard-browser.json)
 
-## HP450万の比較
+## 短縮技案をラボで試す
 
 `-DraftBalance` で従来技を、`-DraftFieldMoves` で短い跳び込みと掃蕩を試せる。同じ獲得Lv133のセーブを読み込むと、両方とも最大HP450万で戦える。 [比較版の起動手順](../balance/FIELD_BALANCE_DRAFT_WEB.md#ナドクライの短縮技案を比較)
 

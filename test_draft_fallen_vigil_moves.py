@@ -1,11 +1,13 @@
 """Test the short Fallen Vigil monitors, star contacts, and earned commission."""
 
+import argparse
 import json
 from math import isclose
 
-from runtime import ROOT, runtime
+from runtime import ROOT, native, runtime
+from savegame import validate_save
 from test_coop_anemo import place, wait_cast
-from test_coop_oceanid_maguu import share
+from test_coop_oceanid_maguu import party, share
 from test_coop_sumeru_field import attack, hurt
 from test_earned_branch_quests import Journey, core as prior_core, lua as prior_lua
 from test_earned_snezhnaya_bosses import Encounter, Trial
@@ -44,6 +46,7 @@ def signature(room,states,step,side):
 def monitoring_and_emissions(lua,core):
     room,states,step=share(core,CASE)
     host,guest=states[:2]
+    room.time,host.t,guest.t,states[2].t=300,300,2,960
     slot,boss=room.fieldSlot,room.fieldSlot.enemy
     assert boss.hp==boss.maxhp==700
     wait_cast(step,slot,'FV02',111)
@@ -199,11 +202,86 @@ def earned(short):
 
 
 def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--standard', action='store_true', help='Check the standard Lv18 route')
+    args=parser.parse_args()
+    if args.standard:
+        lua,core=runtime()
+        result=monitoring_and_emissions(lua,core)|interruptions(lua,core)|standard_route(lua,core)
+        (ROOT/'evidence/vigil-standard-lua.json').write_text(
+            json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        print(json.dumps(result,ensure_ascii=False))
+        return
     short=runtime(draft_field_moves=True)
     results=monitoring_and_emissions(*short)|interruptions(*short)|earned(short)
     (ROOT/'evidence/draft-fallen-vigil-moves-lua.json').write_text(
         json.dumps(results,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print('Lua: Fallen Vigil ground landing, monitor boundaries, independent star attacks and earned commission verified.')
+
+
+def standard_route(lua,core):
+    def make():
+        state=party(core,CASE,accepted=True)
+        core.enterStoryNode(state,SPEC.hub)
+        place(state,970)
+        core.action(state,'story_nearby_portal')
+        assert state.story.node==SPEC.arena
+        slot=state.fieldSlots[SPEC.id]
+        place(state,slot.enemy.x-88)
+        return state,slot,state.actors[1]
+
+    state,slot,hero=make()
+    boss=slot.enemy
+    step=lambda: core.step(state,1/60)
+    wait_cast(step,slot,SIGNATURE,1)
+    cast=slot.cast
+    boss.x=cast.origin=405
+    place(state,342)
+    wait_cast(step,slot,SIGNATURE,60)
+    assert cast.reposition and cast.starDevices is None and core.frame(state).fieldBoss.vigil is None
+    for _ in range(100):
+        step()
+    assert boss.x>405 and hero.hp>0 and cast.starDevices is None
+    place(state,850)
+    for _ in range(600):
+        if not cast.reposition:
+            break
+        step()
+    assert not cast.reposition and cast.tick==0
+    wait_cast(step,slot,SIGNATURE,60)
+    assert cast.origin==940 and list(cast.records.values())==['none','none']
+    damage=attack(lua,core,state,boss,element='pyro',atk=1,startedAt=state.t)
+    assert damage>0 and cast.records[1]=='pyro', (damage,state.t,cast.startTime,cast.tick,hero.hp,boss.hp)
+
+    state,slot,hero=make()
+    boss=slot.enemy
+    moves=set()
+    start=state.t
+    for _ in range(130*60):
+        if boss.hp<=0:
+            break
+        c=slot.cast
+        if c:
+            moves.add(c.move.id)
+            if hero.ground and any(w[1]-23<=c.tick<=w[1]-16 for w in c.move.active.values()):
+                core.action(state,'jump')
+        dx=boss.x-hero.x
+        turn=abs(dx)>8 and dx*hero.dir<0
+        inputs=lua.table_from(dict(right=dx>82 or (turn and dx>0),
+            left=dx<-82 or (turn and dx<0),attack=abs(dx)<116 and not turn,jump=True))
+        core.step(state,1/60,inputs)
+        assert state.returns==0
+    assert boss.hp==0 and moves=={'FV01','FV02','FV03'}
+    assert state.story.quests[SPEC.quest].count==1
+    snap=validate_save(native(core.checkpoint(state)))
+    assert 0<snap['fieldBosses'][SPEC.id]['waitTicks']<=3600
+    restored=core.restore(lua.table_from(snap,recursive=True),12)
+    xp,mora=restored.progression.questXp,restored.mora
+    for _ in range(2):
+        core.action(restored,'story_report:'+SPEC.quest)
+    assert (restored.progression.questXp-xp,restored.mora-mora)==(1400,220)
+    return dict(level=18,maxHp=700,edgeRepositionResetsMonitorClock=True,oneRewardAndReport=True,
+                normalAttackSolo=dict(seconds=round(state.t-start,2),hp=hero.hp))
 
 
 if __name__=='__main__':

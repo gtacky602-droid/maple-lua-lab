@@ -4,8 +4,8 @@
   "bossHp": 700,
   "results": [
     {
-      "seconds": 23.58,
-      "hp": 94,
+      "seconds": 23.33,
+      "hp": 112,
       "kills": 1,
       "startingMora": 0,
       "mora": 155,
@@ -16,7 +16,7 @@
         "FV02",
         "FV03"
       ],
-      "manualDamage": 322,
+      "manualDamage": 310,
       "cloaked": false,
       "markers": [],
       "emerged": [],
@@ -52,19 +52,19 @@
       "coolingTime": null,
       "purgeLayouts": [],
       "cooledFlows": [],
-      "reflectionLayouts": [],
-      "reflectionLayers": [],
-      "reflectionBroken": false,
+      "echoLayouts": [],
+      "echoRecovery": false,
       "repairLayouts": [],
-      "thermalStates": [],
+      "coolingLayouts": [],
+      "coolingLayers": [],
       "machineDown": false,
       "starLayouts": [
-        "867.10:pyro:3,1139.90:pyro:3"
+        "1070.40:pyro:2,1193.60:pyro:2"
       ],
       "vigilDown": true
     },
     {
-      "seconds": 23.6,
+      "seconds": 23.3,
       "hp": 140,
       "kills": 1,
       "startingMora": 0,
@@ -76,7 +76,7 @@
         "FV02",
         "FV03"
       ],
-      "manualDamage": 50,
+      "manualDamage": 68,
       "cloaked": false,
       "markers": [],
       "emerged": [],
@@ -112,14 +112,14 @@
       "coolingTime": null,
       "purgeLayouts": [],
       "cooledFlows": [],
-      "reflectionLayouts": [],
-      "reflectionLayers": [],
-      "reflectionBroken": false,
+      "echoLayouts": [],
+      "echoRecovery": false,
       "repairLayouts": [],
-      "thermalStates": [],
+      "coolingLayouts": [],
+      "coolingLayers": [],
       "machineDown": false,
       "starLayouts": [
-        "867.10:pyro:3,1139.90:pyro:3"
+        "1070.40:pyro:2,1193.60:pyro:2"
       ],
       "vigilDown": true
     }

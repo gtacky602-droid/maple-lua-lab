@@ -1,5 +1,5 @@
 return function(C)
- local vigil={}
+ local vigil={packRectArt=true}
  local U=88
  local gold,pale,ink='#ffd685','#fff1c4','#332d36'
  local colors={pyro='#ff7847',hydro='#50c6ee',electro='#c586f6',cryo='#b7edff',none='#d4d5dc'}
@@ -22,7 +22,7 @@ return function(C)
  function vigil.cancel(b,s,state,c) clear(state,c);vigil.spawn(b,s) end
  function vigil.onDefeat(state,b,s,c) vigil.cancel(b,s,state,c) end
  function vigil.damageFactor(_,_,b,s)
-  return not s.draftMoves and b.form=='down' and s.stars.downFactor or 1
+  return b.form=='down' and s.stars.downFactor or 1
  end
  function vigil.begin(b,s,m,_,state)
   return {move=m,tick=0,origin=b.x,dir=b.facing,seen={{},{}},records={'none','none'},counts={},
@@ -49,7 +49,7 @@ return function(C)
  end
  function vigil.onHit(cast,b,s,slot,element,damage,party)
   local c=slot.cast
-  if not c or damage<=0 or not colors[element] or element=='none' then return end
+  if not c or c.reposition or damage<=0 or not colors[element] or element=='none' then return end
   if c.move.stars then
    local window,opening=scan(c,encounterTime(party,b,c))
    if window and c.records[window]=='none' and direct(party,b,cast,c.startTime+opening/60) then
@@ -126,7 +126,7 @@ return function(C)
  end
  function vigil.onAttackPulse(party,cast,b,c,_,left,right)
   local m=c.move
-  if not m.stars or c.broken then return end
+  if not m.stars or c.broken or c.reposition then return end
   local t=encounterTime(party,b,c)
   if t<m.deploy or t>=m.starClose or not direct(party,b,cast,c.startTime+m.deploy/60) then return end
   deployStars(c)
@@ -137,7 +137,7 @@ return function(C)
    end
   end
  end
- local function lock(s,c,a)
+ local function lock(s,c,a,state)
   local m=c.move
   if m.kind=='lunge' then
    local near,far=c.origin+c.dir*m.near*U,c.origin+c.dir*m.far*U
@@ -146,13 +146,35 @@ return function(C)
    local half=m.width*U/2
    c.center=clamp(c.origin+clamp((a and a.x or c.origin)-c.origin,-m.distance*U,m.distance*U),s.arenaMin+half,s.arenaMax-half)
    c.left,c.right=c.center-half,c.center+half
-  elseif not m.stars then c.left,c.right=c.origin-m.radius*U,c.origin+m.radius*U end
+  elseif m.stars then
+   local near=c.origin+c.dir*m.stars[1].near*U
+   local far=c.origin+c.dir*m.stars[#m.stars].far*U
+   local left,right=math.min(near,far),math.max(near,far)
+   if not s.draftMoves and (left<s.arenaMin or right>s.arenaMax or
+      not C.fieldGroundRetreat(state,c.dir,left,right,m.active[1][1]-m.lock,c.origin)) then
+    return false
+   end
+  else c.left,c.right=c.origin-m.radius*U,c.origin+m.radius*U end
+  return true
  end
  function vigil.tick(state,b,s,c,a)
   local m,t=c.move,c.tick+1
+  if c.reposition then
+   b.facing=s.home>b.x and 1 or -1
+   b.x=b.x+b.facing*math.min(math.abs(s.home-b.x),s.walkSpeed/60)
+   if b.x==s.home then
+    c.origin,c.tick,c.startTime,c.reposition=b.x,0,state.t,nil
+    c.records={'none','none'}
+   end
+   return false
+  end
   c.tick=t
   if t<=m.lock and a then c.dir=a.x<c.origin and -1 or 1;b.facing=c.dir end
-  if t==m.lock then lock(s,c,a) end
+  if t==m.lock and not lock(s,c,a,state) then
+   vigil.spawn(b,s)
+   c.reposition=true
+   return false
+  end
   if m.kind=='monitor' then
    c.monitor=nil
    for i,w in ipairs(m.scans) do
@@ -191,7 +213,7 @@ return function(C)
    if t>=m.air[1] then
     local q=clamp((t-m.air[1])/(m.air[2]-m.air[1]),0,1)
     b.x=c.origin+(c.center-c.origin)*q
-    if s.draftMoves then y=s.floorY-(1-q)*s.hover end
+    if m.spearStart then y=s.floorY-(1-q)*s.hover end
     y=y-4*q*(1-q)*m.lift*U
     if q<1 then form='airborne' else pose='lunge' end
    end
@@ -220,14 +242,20 @@ return function(C)
   if t==m.recover then clear(state,c) end
   if t>=m.recover then
    form,pose='recover','down'
-   if m.stars then y=s.floorY end
+   if m.stars or m.spearStart then y=s.floorY end
   end
   place(b,s,form,pose,y)
   if t<m.total then return false end
   vigil.spawn(b,s);return true
  end
  function vigil.label(b,c,s)
-  if b.form=='down' then return '元素星を破壊・反撃の好機' end
+  if c and c.reposition then return '予告範囲を取り直す' end
+  if b.form=='down' then
+   if c.move.stars then
+    return '元素星を破壊・反撃 あと'..string.format('%.1f',(s.stars.downTicks-c.tick+c.broken)/60)..'秒'
+   end
+   return '元素星を破壊・反撃の好機'
+  end
   if b.form=='standing' then return '起き上がり' end
   if b.form=='recover' then return '監視を解いた・反撃の好機' end
   if c and c.move.stars then
@@ -235,7 +263,8 @@ return function(C)
    if window and c.records[window]=='none' then return '元素を監視 '..window..' / 2' end
    if c.tick<c.move.deploy then return '監視の記録：'..names[c.records[1]]..' / '..names[c.records[2]] end
    if c.starDevices then
-    return '二星の落光・星の残り '..c.starDevices[1].layers..' / '..c.starDevices[2].layers..'層'
+    return '二星の落光・星の残り '..c.starDevices[1].layers..' / '..c.starDevices[2].layers..'層 あと'..
+     string.format('%.1f',(c.move.starClose-c.tick)/60)..'秒'
    end
   end
   if c and c.move.kind=='monitor' then
@@ -249,16 +278,27 @@ return function(C)
    return '現象の譫妄・2つの元素星を壊す'
   end
  end
- function vigil.frame(f,_,s,c)
+ function vigil.frame(f,b,s,c)
   f.draftMoves=s.draftMoves or nil
-  if c and c.move.stars then
+  if c and c.center and c.move.spearStart and c.tick<c.move.active[2][2] then
+   f.landing={x=c.center,left=c.left,right=c.right}
+  end
+  if c and c.move.stars and not c.reposition then
    local window=scan(c,c.tick)
    f.vigil={records=c.records,monitor=window,recorded=window and c.records[window]~='none' or false}
+   if b.form=='down' then
+    f.recoveryTicks=s.stars.downTicks-(c.tick-c.broken)
+   elseif b.form=='recover' then
+    f.recoveryTicks=c.move.total-c.tick
+   end
    if c.starDevices then
+    f.vigil.remainingTicks=c.move.starClose-c.tick
     f.vigil.stars={}
     for i,device in ipairs(c.starDevices) do
+     local w=c.move.active[i]
      f.vigil.stars[i]={x=device.x,y=device.y,element=device.element,color=colors[device.element],
-                      left=device.left,right=device.right,layers=device.layers}
+                      left=device.left,right=device.right,layers=device.layers,
+                      active=device.layers>0 and c.tick>=w[1] and c.tick<w[2]}
     end
    end
   end
@@ -319,6 +359,9 @@ return function(C)
     if show and c.tick<w[2] then
      local color=c.move.kind=='monitor' and colors[c.records[i]] or gold
      lane(f,c.left-cam,c.right-cam,y,c.move.height*U,color,c.tick>=w[1])
+     if c.move.spearStart then
+      f.draws[#f.draws+1]={kind='text',x=c.center-cam,y=y+20,text=i==1 and '槍' or '着地',size=13,color=pale}
+     end
      break
     end
    end
@@ -337,6 +380,7 @@ return function(C)
      local color=colors[device.element]
      rect(f,left,y-height,2,height,color);rect(f,right-2,y-height,2,height,color)
      lane(f,left,right,y,height,color,c.tick>=w[1])
+     f.draws[#f.draws+1]={kind='text',x=(left+right)/2,y=y+20,text=tostring(i),size=13,color=pale}
     end
    end
   end
