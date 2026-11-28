@@ -69,7 +69,9 @@ def write_report(output):
                                route=primal['guide'],firstReward=primal['firstReward'],report=primal['payout'],
                                barrierExposureTicks=primal['firstExposedTicks'],
                                untouchedGearCuts=len(primal['cuts'])-1,
-                               pacedWithFeatherRemoved=dict(ticks=access['pacedTicks'],views=access['views']))
+                               pacedWithFeatherRemoved=dict(ticks=access['pacedTicks'],forms={
+                                   key:dict(name=view['form'],height=view['height'],weaponRects=len(view['blades']))
+                                   for key,view in access['views'].items()}))
     for path,data in (
         ('earned-primal-entry-browser.json',primal),
         ('earned-weekly-entry-mechanics.json',dict(balance='standard',entryReplays=cases)),
