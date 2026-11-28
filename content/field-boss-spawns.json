@@ -1850,12 +1850,6 @@
   ],
   "coffin": {
     "threshold": 0.55,
-    "layers": 8,
-    "effectiveLayers": 2,
-    "damageFactor": 0.75,
-    "heal": 96,
-    "downTicks": 180,
-    "downFactor": 1.2,
     "shortMove": {
       "id": "FDS03",
       "kind": "coffinBurst",
@@ -1866,44 +1860,36 @@
       "hitsToBreak": 3,
       "height": 0.68,
       "damage": 25,
-      "active": [[144,158],[228,242],[330,346]],
-      "lanes": [[0.10,2.20],[0.10,2.20],[0.15,2.80]],
-      "recover": 366,
-      "total": 510
-    },
-    "move": {
-      "id": "FDS03",
-      "kind": "coffin",
-      "title": "氷の棺と氷剣の反撃",
-      "reach": 230,
-      "lock": 48,
-      "near": 0.15,
-      "far": 3.1,
-      "radius": 2.2,
-      "deploy": 60,
-      "deadline": 420,
-      "height": 0.68,
       "active": [
         [
-          182,
-          196
+          144,
+          158
         ],
         [
-          292,
-          306
+          228,
+          242
         ],
         [
-          462,
-          476
-        ],
-        [
-          534,
-          548
+          330,
+          346
         ]
       ],
-      "recover": 562,
-      "total": 642,
-      "damage": 25
+      "lanes": [
+        [
+          0.1,
+          2.2
+        ],
+        [
+          0.1,
+          2.2
+        ],
+        [
+          0.15,
+          2.8
+        ]
+      ],
+      "recover": 366,
+      "total": 510
     }
   },
   "moves": [
@@ -1936,8 +1922,7 @@
       "title": "二条の氷剣",
       "reach": 250,
       "lock": 48,
-      "spacing": 1.2,
-      "width": 1.4,
+      "width": 1.0,
       "height": 0.6,
       "active": [
         [
@@ -1951,7 +1936,11 @@
       ],
       "recover": 250,
       "total": 326,
-      "damage": 23
+      "damage": 23,
+      "offsets": [
+        0.85,
+        2.15
+      ]
     }
   ]
 },

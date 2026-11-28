@@ -1,0 +1,36 @@
+{
+  "participants": 4,
+  "thresholdHp": 660,
+  "waitedForExistingRecovery": true,
+  "preservedNormalOrder": true,
+  "acceptedWindowStartAt60": true,
+  "cryoHitCountsOnce": true,
+  "earlierMultihitReactionsAndDoTExcluded": true,
+  "cancelledFirstWaveAt144": true,
+  "unchangedPhysicalDamage": 9,
+  "interruptedRecoveryTicks": 144,
+  "acceptedAt299": true,
+  "deadlineAt300DamageStillApplies": true,
+  "noHealing": true,
+  "naturalHitsAt": [
+    144,
+    228,
+    330
+  ],
+  "naturalRecoveryTicks": 144,
+  "normalOrderAfterNaturalEnd": true,
+  "safePlacementBeforeConsumption": true,
+  "preLockRetryReplacesParent": true,
+  "saveWithExplicitFlagAndLegacyInference": true,
+  "legacyHpRescales": true,
+  "exitRetainsFlag": true,
+  "newGenerationResetsFlag": true,
+  "bossDefeatPrioritized": true,
+  "level": 148,
+  "maxHp": 1200,
+  "oneRewardAndReport": true,
+  "normalAttackSolo": {
+    "seconds": 89.55,
+    "hp": 140
+  }
+}

@@ -161,8 +161,8 @@ const cases={
  'drifting-snow':{hub:'snezhnaya-hub',arena:'drifting-snow-court',approach:'snezhnaya-field',
   boss:'boss-25135202',quest:'drifting-snow-commission',hp:1200,mora:560,xp:1868400,scene:'driftingSnowField',
   asset:'drifting-snow-field',pose:'poses',label:'ice-coffin',fixture:'drifting-snow-field',report:[10800,730],stance:76,
-  sharedGuard:{view:'driftingSnow',value:'layers',readyMove:'FDS02',move:'FDS03'},
-  evade:{FDS01:[99,169],FDS02:[123,203],FDS03:[177,287,457,529]}},
+  sharedGuard:{view:'driftingSnow',value:'hitsLeft',readyMove:'FDS02',move:'FDS03',shortCoffin:true},
+  evade:{FDS01:[99,169],FDS02:[123,203],FDS03:[139,223,325]}},
  'immortal-construct':{hub:'snezhnaya-hub',arena:'immortal-construct-root-hollow',approach:'snezhnaya-field',
   boss:'boss-25140101',quest:'immortal-construct-commission',hp:1260,mora:550,xp:1298650,scene:'immortalConstructField',
   asset:'immortal-construct-field',pose:'poses',label:'resurrection-guard',fixture:'immortal-construct-field',report:[10600,720],stance:76,
@@ -593,7 +593,7 @@ async function fight(page,side,key,config) {
    }
    const guard=config.sharedGuard;
    const guardState=guard&&b[guard.view];
-   const guardAmount=guardState?guardState[guard.value]:0;
+   const guardAmount=guardState?.[guard?.value]??0;
    if(guardState){
     if(b.move===guard.readyMove&&b.tick>=225) guardReady=true;
     if(guardAmount>0&&sprite){
@@ -602,7 +602,8 @@ async function fight(page,side,key,config) {
     }
     if(guardState.chantStart) chantSeen=true;
     if(guardState.spent) paidHp=guardState.spent;
-    if(b.form==='down'&&guardAmount===0&&guardAmounts.size) guardDown=true;
+    if((guard.shortCoffin?guardState.interrupted&&b.recoveryTicks>0:b.form==='down')&&
+       guardAmount===0&&guardAmounts.size) guardDown=true;
    }
    const wave=b.wavebinder;
    if(wave){

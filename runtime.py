@@ -177,7 +177,8 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
             if scaled and scaled[0] in spec:
                 key, fields = scaled
                 for field in fields:
-                    spec[key][field] = round(spec[key][field] * ratio)
+                    if field in spec[key]:
+                        spec[key][field] = round(spec[key][field] * ratio)
     if draft_field_moves:
         for spec in field_specs:
             overrides = balance['fieldBossMoveOverrides'].get(spec['id'])

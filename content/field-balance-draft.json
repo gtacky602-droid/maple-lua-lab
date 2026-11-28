@@ -43,6 +43,10 @@
       "moves": {"FBT03": null},
       "coolingMove":{"id":"FBT03","kind":"ward","title":"氷バリア・冷却放出","pose":"ward","lock":60,"distance":2.05,"width":2.0,"height":1.17,"active":[[252,270]],"recover":340,"total":424,"damage":33,"element":"cryo","coolEvery":84}
     },
+    "boss-25135202": {
+      "coffin": {"threshold":0.55,"layers":8,"effectiveLayers":2,"damageFactor":0.75,"heal":96,"downTicks":180,"downFactor":1.2,"move":{"id":"FDS03","kind":"coffin","title":"氷の棺と氷剣の反撃","reach":230,"lock":48,"near":0.15,"far":3.1,"radius":2.2,"deploy":60,"deadline":420,"height":0.68,"active":[[182,196],[292,306],[462,476],[534,548]],"recover":562,"total":642,"damage":25}},
+      "moves": {"FDS02":{"id":"FDS02","kind":"projectiles","title":"二条の氷剣","reach":250,"lock":48,"spacing":1.2,"width":1.4,"height":0.6,"active":[[128,144],[208,224]],"recover":250,"total":326,"damage":23}}
+    },
     "boss-26310501": {
       "attackPulse": false,
       "ward": {"layers":8,"effectiveLayers":2,"damageFactor":0.75,"downTicks":180,"downFactor":1.2},
@@ -107,9 +111,7 @@
         ]
       }
     },
-    "boss-25135202": {
-      "FDS02": { "offsets": [0.85, 2.15], "width": 1.0 }
-    },
+    "boss-25135202": {},
     "boss-26310501": {},
     "boss-24111101": {},
     "boss-26302101": {},

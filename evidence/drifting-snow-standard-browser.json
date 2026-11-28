@@ -1,0 +1,181 @@
+{
+  "inputSha256": "811f3ea0659ecbba47117c534a40ef5e28fa7c50a23a5beb0fb03181a06b2e3f",
+  "level": 200,
+  "journeys": [
+    [
+      "snezhnaya-hub",
+      "snezhnaya-field",
+      "walk"
+    ],
+    [
+      "snezhnaya-field",
+      "drifting-snow-court",
+      "walk"
+    ],
+    [
+      "snezhnaya-hub",
+      "snezhnaya-field",
+      "walk"
+    ],
+    [
+      "snezhnaya-field",
+      "drifting-snow-court",
+      "walk"
+    ],
+    [
+      "snezhnaya-hub",
+      "snezhnaya-field",
+      "walk"
+    ],
+    [
+      "snezhnaya-field",
+      "drifting-snow-court",
+      "walk"
+    ],
+    [
+      "drifting-snow-court",
+      "snezhnaya-field",
+      "walk"
+    ],
+    [
+      "snezhnaya-field",
+      "snezhnaya-hub",
+      "walk"
+    ]
+  ],
+  "gear": {
+    "trialAttack": 259,
+    "companionAttack": 4,
+    "originalAttack": 74956
+  },
+  "scenery": {
+    "key": "driftingSnowField",
+    "file": "drifting-snow-field-background-v1.png",
+    "state": "ready"
+  },
+  "interruption": {
+    "tick": 169,
+    "hitsLeft": [
+      3,
+      2,
+      1
+    ],
+    "parentHpBefore": 658,
+    "parentHpAfter": 643,
+    "noIndividualRewards": true
+  },
+  "natural": {
+    "heroDamage": 0,
+    "bossHp": 658,
+    "finalHp": 658
+  },
+  "restoredCoffin": {
+    "savedDuringActiveCoffin": true,
+    "usedFlag": true,
+    "hp": 658,
+    "moves": [
+      "FDS01",
+      "FDS02",
+      "FDS01"
+    ]
+  },
+  "captures": {
+    "coffin": {
+      "label": "氷の棺・本体にあと3打 あと4.0秒",
+      "tick": 63,
+      "form": "coffin",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 5754,
+          "packedDraws": 6,
+          "plainGzip": 121995,
+          "packedGzip": 83433,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2554,
+          "packedDraws": 6,
+          "plainGzip": 62774,
+          "packedGzip": 49023,
+          "identicalPixels": true
+        }
+      }
+    },
+    "first": {
+      "label": "氷の棺・本体にあと3打 あと2.5秒",
+      "tick": 148,
+      "form": "coffin",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 5769,
+          "packedDraws": 21,
+          "plainGzip": 118546,
+          "packedGzip": 82909,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2569,
+          "packedDraws": 21,
+          "plainGzip": 61906,
+          "packedGzip": 48709,
+          "identicalPixels": true
+        }
+      }
+    },
+    "second": {
+      "label": "氷の棺・本体にあと3打 あと1.1秒",
+      "tick": 231,
+      "form": "coffin",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 5769,
+          "packedDraws": 21,
+          "plainGzip": 118346,
+          "packedGzip": 82792,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2569,
+          "packedDraws": 21,
+          "plainGzip": 61832,
+          "packedGzip": 48675,
+          "identicalPixels": true
+        }
+      }
+    },
+    "sword": {
+      "label": "氷剣・予告範囲の外へ",
+      "tick": 333,
+      "form": "release",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 5498,
+          "packedDraws": 21,
+          "plainGzip": 114668,
+          "packedGzip": 80275,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2543,
+          "packedDraws": 21,
+          "plainGzip": 61258,
+          "packedGzip": 48104,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 56052,
+    "mora": 560
+  },
+  "reportReward": {
+    "xp": 10800,
+    "mora": 730
+  },
+  "fieldClears": 1,
+  "reported": 147,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}
