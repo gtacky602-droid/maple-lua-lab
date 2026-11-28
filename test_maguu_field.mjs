@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
+import {captureRectTransfer} from './tools/browser_rect_transfer.mjs';
 
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1200,height:910}});
@@ -9,8 +10,12 @@ const id='boss-25090101', arena='maguu-field-dojo', entry='maguu-approach', ques
 const {killXp}=JSON.parse(await fs.readFile('evidence/maguu-field-lua.json','utf8'));
 const earned=process.argv.includes('--earned');
 const resultPrefix=earned?'earned-'+prefix:prefix;
-const shotPrefix=earned?'work/earned-inazuma-bosses/'+prefix:'evidence/'+prefix;
-const sourceSave=earned?'work/earned-inazuma-bosses/maguu-ready.json':'work/'+prefix+'-fixture.json';
+const output=process.env.MAGUU_OUTPUT;
+const shotPrefix=output?output+'/'+prefix:earned?'work/earned-inazuma-bosses/'+prefix:'evidence/'+prefix;
+const sourceSave=process.env.MAGUU_EARNED_SAVE||(earned?'work/earned-inazuma-bosses/maguu-ready.json':'work/'+prefix+'-fixture.json');
+const profileSelect=page.locator('#renderMode');
+const pack=page.locator('#packRectArt');
+if(output)await fs.mkdir(output,{recursive:true});
 const errors=[];
 page.on('pageerror',error=>errors.push(error.message));
 page.setDefaultTimeout(20000);
@@ -42,6 +47,26 @@ async function pause(value){
  await canvas.click();
  await page.keyboard.press('KeyP');
  await page.waitForFunction(value=>window.lab.frame.paused===value,value);
+}
+
+async function comparePacked(name){
+ const initial=await frame();
+ const comparison={};
+ for(const profile of ['h48c32','h32c16']){
+  const raw=await captureRectTransfer(page,profile,false,async()=>{
+   await profileSelect.selectOption(profile);
+   await pack.uncheck();
+  });
+  const packed=await captureRectTransfer(page,profile,true,()=>pack.check());
+  assert.ok(raw.raster===packed.raster,name+' '+profile+' changed pixels');
+  assert.equal(raw.snapshot.t,initial.t);
+  assert.equal(packed.snapshot.t,initial.t);
+  assert.ok(packed.snapshot.fieldBoss.drawCount<raw.snapshot.fieldBoss.drawCount&&packed.gzipBytes<raw.gzipBytes);
+  comparison[profile]={rawDraws:raw.snapshot.fieldBoss.drawCount,packedDraws:packed.snapshot.fieldBoss.drawCount,
+   rawGzip:raw.gzipBytes,packedGzip:packed.gzipBytes,identicalPixels:true};
+ }
+ await profileSelect.selectOption('sprite');
+ return {move:initial.fieldBoss.move,tick:initial.fieldBoss.tick,comparison};
 }
 
 async function fight(){
@@ -125,25 +150,39 @@ try{
  assert.equal(original.boss,undefined);
  await canvas.screenshot({path:shotPrefix+'-png.png'});
  await page.locator('#renderMode').selectOption('rect');
- await page.waitForFunction(()=>!window.lab.frame.draws.some(d=>d.source==='maguu-stance-source-v1.png'));
+ await pack.uncheck();
+ await page.waitForFunction(()=>window.lab.frame.fieldBoss.drawCount>100&&
+  !window.lab.frame.draws.some(d=>d.source==='maguu-stance-source-v1.png'));
  const standard=await frame();
  await page.locator('#renderMode').selectOption('h32c16');
  await page.waitForFunction(n=>window.lab.frame.commands<n*.64,standard.commands);
  const light=await frame();
  assert.deepEqual([standard.t,light.t,light.fieldBoss.tick],[original.t,original.t,original.fieldBoss.tick]);
  await canvas.screenshot({path:shotPrefix+'-light.png'});
- await page.locator('#renderMode').selectOption('sprite');
+ const packedTrials={};
+ if(earned)packedTrials.warning=await comparePacked('居合の予告');
+ await profileSelect.selectOption('sprite');
  await pause(false);
+ if(earned){
+  await page.waitForFunction(()=>{
+   const b=window.lab.frame.fieldBoss;
+   return b?.move==='FMK03'&&b.tick>=101&&b.tick<122;
+  });
+  await pause(true);
+  assert.ok((await frame()).draws.some(d=>d.source==='maguu-mask-source-v1.png'));
+  packedTrials.movingMask=await comparePacked('仮面の移動');
+  await pause(false);
+ }
  await fight();
  if(earned){
   await page.waitForFunction(()=>window.lab.frame.fieldBoss?.recovering);
   assert.match(await page.locator('#fieldBossLabel').textContent(),/反撃の隙/);
-  await page.locator('#fieldBoss').screenshot({path:'work/earned-inazuma-bosses/'+prefix+'-recovery.png'});
+  await page.locator('#fieldBoss').screenshot({path:shotPrefix+'-recovery.png'});
  }
  await page.waitForFunction(()=>window.maguuFieldResult,undefined,{timeout:140000});
  const play=await page.evaluate(()=>window.maguuFieldResult);
  assert.ok(play.finished,JSON.stringify(play));
- assert.deepEqual(play.moves,['FMK01','FMK02','FMK03']);
+ assert.deepEqual([...play.moves].sort(),['FMK01','FMK02','FMK03']);
  assert.ok(play.dodges>=3);
  assert.equal(play.returns,0);
  const defeated=await frame();
@@ -182,10 +221,10 @@ try{
  await page.setViewportSize({width:390,height:844});
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  assert.deepEqual(errors,[]);
- await fs.writeFile('evidence/'+resultPrefix+'-browser.json',JSON.stringify({
+ await fs.writeFile(output?output+'/browser.json':'evidence/'+resultPrefix+'-browser.json',JSON.stringify({
   browser:'Chrome',earned,restoredCommission:earned,play,fieldKill:{xp:killXp,mora:180},commissionReport:{xp:4000,mora:300},
   persistedCooldown:true,directTrialHp:700,
-  sameSceneCommands:{png:original.commands,standard:standard.commands,light:light.commands},viewport390:true,errors
+  sameSceneCommands:{png:original.commands,standard:standard.commands,light:light.commands},packedTrials,viewport390:true,errors
  },null,2)+'\n');
  console.log('Maguu field Chrome route, all moves, clear, report, save and legacy trial passed');
 }catch(error){

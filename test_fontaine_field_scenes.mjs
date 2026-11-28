@@ -7,7 +7,8 @@ import {waypointDriver} from './tools/browser_waypoint_test.mjs';
 const read=async file=>JSON.parse(await fs.readFile(file,'utf8'));
 const base=process.env.LAB_URL||'http://127.0.0.1:8769/';
 const early=process.argv.includes('--early');
-const output=early?'work/early-field-scenes':'work/fontaine-field-scenes';
+const oceanidMaguu=process.argv.includes('--oceanid-maguu');
+const output=early?'work/early-field-scenes':oceanidMaguu?'work/oceanid-maguu-scenes':'work/fontaine-field-scenes';
 const scenes=await read('content/field-boss-scenes.json');
 const openings=await read('content/field-boss-openings.json');
 const graph=await read('content/story-graph.json');
@@ -19,7 +20,7 @@ const fontaineEntrances={
  'icewind-coppelius-field':['icewind','icewind-promenade'],
  'legatus-field-hall':['legatus','nostoi-castle-approach']
 };
-const cases=early
+const cases=early||oceanidMaguu
  ?Object.entries(await read(output+'/route.json')).map(([id,{route,report}])=>({
    id,route,source:output+'/'+report.quest.replace('-commission','')+'-ready.json'
  }))
@@ -30,6 +31,11 @@ const profiles=['legacy','h48c32','h32c16'];
 const placements=({parts})=>parts.map(({id,species,x,y,flip})=>({id,species,x,y,flip}));
 const browser=await chromium.launch({channel:'chrome',args:['--disable-accelerated-2d-canvas']});
 const report={};
+const questHints={
+ 'pyro-field-grotto':['pyro-commission','港の護送剣'],
+ 'oceanid-field-reservoir':['oceanid-commission','攻撃が通るのは水の幻形'],
+ 'maguu-field-dojo':['maguu-commission','納刀中に反撃']
+};
 
 try{
  for(const {id,route,source} of cases){
@@ -46,8 +52,9 @@ try{
    await page.waitForFunction(()=>document.querySelector('#saveStatus').textContent.includes('ファイルの進行で町から再開'));
    await drive.waitNode(route[0]);
    const entryLevel=await page.evaluate(()=>window.lab.frame.progression.level);
-   if(id==='pyro-field-grotto'){
-    await page.locator('[data-quest="pyro-commission"] small').filter({hasText:'港の護送剣'}).waitFor({state:'attached'});
+   if(questHints[id]){
+    const [quest,hint]=questHints[id];
+    await page.locator(`[data-quest="${quest}"] small`).filter({hasText:hint}).waitFor({state:'attached'});
    }
    for(const stop of route.slice(1))await drive.cross(stop);
    await page.locator('#game').click();
@@ -85,8 +92,12 @@ try{
      comparison[profile]={rectangles,differentPixels:pixels,spriteOverlapPercent:overlapPercent,meanRgbError};
     }
     if(scene.parts.length>1){
-     await view.selectOption('#liveSubject',scene.parts.at(-1).id);
-     assert.equal((await result()).shownCount,1);
+     const subjects=id==='oceanid-field-reservoir'||id==='maguu-field-dojo'?scene.parts:scene.parts.slice(-1);
+     for(const part of subjects){
+      await view.selectOption('#liveSubject',part.id);
+      assert.equal((await result()).shownCount,1);
+      assert.ok((await view.locator('#liveSubject option:checked').innerText()).includes(part.name));
+     }
      await view.selectOption('#liveSubject','');
     }
     await view.locator('main').screenshot({path:`${output}/${id}-${key}.png`});

@@ -116,7 +116,7 @@ def confirm_lock(trip, arrival, arena, level):
     trip.travel(PORT)
 
 
-def fight(trip, boss_id, name):
+def fight(trip, boss_id, name, observe=None):
     state, actor = trip.state, trip.actor
     slot = state.fieldSlots[boss_id]
     boss = slot.enemy
@@ -145,6 +145,8 @@ def fight(trip, boss_id, name):
         if cast:
             move = cast.move
             code, t = move.id, cast.tick
+            if observe:
+                observe(trip, boss, cast)
             recovering = t >= move.recover
             if next_cast != code:
                 next_cast, strike_hp, alternate_x = code, None, None
