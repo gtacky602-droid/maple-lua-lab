@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## 機巧デバイスとミミックパピラI型をM地図で比較
+
+ユムカ竜を報告済みのLv104ではLv106とLv108の門が閉じていた。夕映えの模擬戦を報告したLv109で両戦に入場し、機巧デバイスを球雷砲の発射と中断の両方で攻略した。中断を報告した進行を引き継ぎ、パピラの三形態と暗い花への戻りを確認。M地図に29場面を追加し、3画質で同じLua描画と画素が一致した。16色の矩形は71.8〜74.3%減。Lv200のChrome再走は完走した12組で画素が一致し、gzip応答は12.3〜28.5%減った。 [Lua](evidence/natlan-device-papilla-scenes-lua.json) · [M地図](evidence/natlan-device-papilla-scenes-browser.json) · [共闘](evidence/natlan-device-papilla-scenes-coop.json)
+
 ## 金焔のクク竜と山王のユムカ竜をM地図で比較
 
 ナタの獲得済みLv103でクク竜の二度の降下と羽根で中断するルートを再走。カチーナの依頼を報告したLv104ではユムカ竜の門を通った。Luaで3戦ともHP384を保って討伐し、報告と再出現待ちを読み戻した。M地図で26場面×3設定の画素差0。16色の矩形は69.6〜74.3%減。Lv200で別に行ったChromeの実戦では、羽根の破壊と、腹落ち・炎の実の着弾位置を確認し、既存の矩形一括送信12組の画素が一致。gzip応答は16.0〜32.5%減った。 [Lua](evidence/natlan-saurian-scenes-lua.json) · [M地図](evidence/natlan-saurian-scenes-browser.json) · [共闘](evidence/natlan-saurian-scenes-coop.json)

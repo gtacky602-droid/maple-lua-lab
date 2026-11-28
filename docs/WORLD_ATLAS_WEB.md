@@ -368,6 +368,14 @@ M地図の26場面×3設定は同画質のLua描画と全画素一致。16色の
 
 再生成は `python -X utf8 tools/build_natlan_saurian_scenes.py` で行う。二つの試練を報告済みの `work/earned-natlan-two-trials/high-first-complete.json` を使う。ラボ起動後、`node test_fontaine_field_scenes.mjs --natlan-saurians` で地図の比較を再検査できる。
 
+秘源の機構室と紫影の石窟の29場面を追加した。機巧デバイスでは集積器の受付前・受付中・終了後を比較できる。受け付けた攻撃が1回、2回と増えると残りの目盛りが減り、3回で球雷砲が中断する。集積器だけを選んで表示することもできる。ミミックパピラは暗い花が縮むところから樹影・機竜影・菌獣影への変化と、菌獣影の固定着地、暗い花に戻る姿を確認できる。
+
+ユムカ竜を報告済みのLv104では機巧デバイスのLv106門とパピラのLv108門が閉じていた。同じセーブで夕映えの模擬戦を報告し、Lv109で両戦へ通常入場した。機巧デバイスは球雷砲を撃たせる回と中断する回を別々に討伐し、中断を報告した進行をパピラへ引き継いだ。3戦の依頼報告と再出現待ちを保存から復元した。 [進行と戦闘](../evidence/natlan-device-papilla-scenes-lua.json) · [夕映えの模擬戦](../evidence/natlan-device-papilla-sunset-browser.json)
+
+29場面×3設定のM地図は同じ画質のLua戦闘描画と全画素一致。16色版の画角内の矩形が71.8〜74.3%減り、元PNGとの輪郭の重なりは93.0〜96.6%だった。既存の一括送信を展開した58組は、Luaの矩形の順序と座標に一致した。Lv200のChrome実戦では、完走した12組で画素が一致し、gzip応答が12.3〜28.5%減った。パピラの樹影で最初の32色計測に画素差が出た。再走の計測は一致し、最初の差の原因は未特定。 [M地図](../evidence/natlan-device-papilla-scenes-browser.json) · [機巧デバイス](../evidence/natlan-device-papilla-device-browser.json) · [パピラ](../evidence/natlan-device-papilla-papilla-browser.json) · [共闘](../evidence/natlan-device-papilla-scenes-coop.json)
+
+再生成には `work/natlan-device-papilla-scenes` を用意する。ラボ起動後に `LAB_SUNSET_CHECKPOINT` を `work/natlan-saurian-scenes/yumka-complete.json`、`LAB_SUNSET_OUTPUT` を `work/natlan-device-papilla-scenes/sunset` に設定し、`node test_natlan_sunset_duel.mjs` を実行する。そのセーブを使って `python -X utf8 tools/build_natlan_device_papilla_scenes.py` を実行する。M地図は `node test_fontaine_field_scenes.mjs --natlan-device-papilla` で再検査できる。
+
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
 ラボで「冒険の背景」の復号段階を選び、現在地のM地図から「この地点の背景を比較」を開くと、右側に選択中の段階が出る。左側の元PNGと比べながら、別の段階に切り替えられる。鯨の腹中と博士の裂け目の比較では、画質を保ったまま外側の会場に切り替えられる。
