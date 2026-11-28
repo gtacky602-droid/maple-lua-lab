@@ -1,0 +1,199 @@
+{
+  "inputSha256": "77ffaf6fcea0dda63780ae865016fb948c35849a7d7d627dbad9aa1575588cae",
+  "level": 200,
+  "journeys": [
+    [
+      "natlan-hub",
+      "natlan-quarry-road",
+      "walk"
+    ],
+    [
+      "natlan-quarry-road",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "atocpan-lava-field",
+      "walk"
+    ],
+    [
+      "atocpan-lava-field",
+      "atocpan-overseer-ruin",
+      "walk"
+    ],
+    [
+      "natlan-hub",
+      "natlan-quarry-road",
+      "walk"
+    ],
+    [
+      "natlan-quarry-road",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "atocpan-lava-field",
+      "walk"
+    ],
+    [
+      "atocpan-lava-field",
+      "atocpan-overseer-ruin",
+      "walk"
+    ],
+    [
+      "atocpan-overseer-ruin",
+      "atocpan-lava-field",
+      "walk"
+    ],
+    [
+      "atocpan-lava-field",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "natlan-quarry-road",
+      "walk"
+    ],
+    [
+      "natlan-quarry-road",
+      "natlan-hub",
+      "walk"
+    ]
+  ],
+  "gear": {
+    "trialAttack": 7,
+    "originalAttack": 74956
+  },
+  "purge": {
+    "points": [
+      850.6733333333333,
+      762.6733333333333,
+      672.9133333333333
+    ],
+    "hitTick": 137,
+    "flowBefore": 1,
+    "flowAfter": 0,
+    "pausedUntilTick": 209,
+    "flowAtSecondJet": 1,
+    "heroDamage": 0,
+    "recoveryTicks": 144,
+    "hpAfterReload": 1080
+  },
+  "captures": {
+    "wave": {
+      "label": "滑走水刃・低い進路から離れる",
+      "tick": 134,
+      "marks": [],
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 4874,
+          "packedDraws": 7,
+          "plainGzip": 106144,
+          "packedGzip": 74821,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2088,
+          "packedDraws": 7,
+          "plainGzip": 58538,
+          "packedGzip": 44539,
+          "identicalPixels": true
+        }
+      }
+    },
+    "purge": {
+      "label": "掃討モード・液流 1／5・1/3の範囲から離れる",
+      "tick": 132,
+      "flow": {
+        "max": 5,
+        "level": 1,
+        "chilledTicks": 0
+      },
+      "marks": [
+        [
+          "1",
+          850.6733333333333
+        ],
+        [
+          "2",
+          762.6733333333333
+        ],
+        [
+          "3",
+          672.9133333333333
+        ]
+      ],
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 5062,
+          "packedDraws": 34,
+          "plainGzip": 118794,
+          "packedGzip": 79144,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2195,
+          "packedDraws": 34,
+          "plainGzip": 59314,
+          "packedGzip": 46429,
+          "identicalPixels": true
+        }
+      }
+    },
+    "chilled": {
+      "label": "冷却中・液流 0／5・蓄積停止あと0.8秒・1/3の範囲から離れる",
+      "tick": 164,
+      "flow": {
+        "max": 5,
+        "level": 0,
+        "chilledTicks": 45
+      },
+      "marks": [
+        [
+          "1",
+          850.6733333333333
+        ],
+        [
+          "2",
+          762.6733333333333
+        ],
+        [
+          "3",
+          672.9133333333333
+        ]
+      ],
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 5674,
+          "packedDraws": 36,
+          "plainGzip": 117131,
+          "packedGzip": 81055,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2505,
+          "packedDraws": 36,
+          "plainGzip": 62487,
+          "packedGzip": 47979,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 10545,
+    "mora": 420
+  },
+  "reportReward": {
+    "xp": 8200,
+    "mora": 540
+  },
+  "fieldClears": 1,
+  "reported": 137,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}

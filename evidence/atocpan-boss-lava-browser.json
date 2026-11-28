@@ -1,0 +1,189 @@
+{
+  "inputSha256": "9f95e7ae5ef99609360ef02bebfea55ac826ab97e6df7daee5101ef28ae7a8e2",
+  "level": 200,
+  "journeys": [
+    [
+      "natlan-hub",
+      "natlan-quarry-road",
+      "walk"
+    ],
+    [
+      "natlan-quarry-road",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "atocpan-lava-field",
+      "walk"
+    ],
+    [
+      "natlan-hub",
+      "natlan-quarry-road",
+      "walk"
+    ],
+    [
+      "natlan-quarry-road",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "atocpan-lava-field",
+      "walk"
+    ],
+    [
+      "atocpan-lava-field",
+      "natlan-field",
+      "walk"
+    ],
+    [
+      "natlan-field",
+      "natlan-quarry-road",
+      "walk"
+    ],
+    [
+      "natlan-quarry-road",
+      "natlan-hub",
+      "walk"
+    ]
+  ],
+  "gear": {
+    "trialAttack": 7,
+    "restoredAttack": 74956
+  },
+  "heat": [
+    {
+      "heat": 1,
+      "form": "rock",
+      "hp": 1061,
+      "beforeTick": 153,
+      "changedTime": 22.98333333333331
+    },
+    {
+      "heat": 2,
+      "form": "molten",
+      "hp": 1016,
+      "beforeTick": 36,
+      "changedTime": 26.0499999999998
+    },
+    {
+      "heat": 3,
+      "form": "molten",
+      "hp": 977,
+      "beforeTick": 156,
+      "changedTime": 29.416666666666277
+    },
+    {
+      "heat": 4,
+      "form": "overburn",
+      "hp": 932,
+      "beforeTick": 155,
+      "changedTime": 34.59999999999932
+    }
+  ],
+  "eruption": {
+    "points": [
+      819.1333333333336,
+      951.1333333333336
+    ],
+    "playerDamage": 0,
+    "secondCancelled": true
+  },
+  "cooling": {
+    "elapsedSeconds": 1.5666666666665776,
+    "overburnNormalDamage": 9,
+    "hpAfterCooling": 882,
+    "hpAfterReload": 882
+  },
+  "captures": {
+    "rock": {
+      "label": "アースゴーレム・熱 0/4・岩腕の打ち下ろし",
+      "tick": 61,
+      "hp": 1100,
+      "heat": 0,
+      "marks": [],
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 7068,
+          "packedDraws": 17,
+          "legacyGzip": 131534,
+          "packedGzip": 92061,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 2901,
+          "packedDraws": 17,
+          "legacyGzip": 64989,
+          "packedGzip": 50976,
+          "identicalPixels": true
+        }
+      }
+    },
+    "molten": {
+      "label": "熔焰の龍・熱 3/4・熔岩の二連噴出 1/2・床の番号から離れる",
+      "tick": 133,
+      "hp": 977,
+      "heat": 3,
+      "marks": [
+        [
+          "1",
+          819.1333333333336,
+          501
+        ],
+        [
+          "2",
+          951.1333333333336,
+          501
+        ]
+      ],
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 4843,
+          "packedDraws": 29,
+          "legacyGzip": 109454,
+          "packedGzip": 75455,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 2125,
+          "packedDraws": 29,
+          "legacyGzip": 59851,
+          "packedGzip": 45255,
+          "identicalPixels": true
+        }
+      }
+    },
+    "overburn": {
+      "label": "過燃焼・熱 4/4・反撃の好機",
+      "hp": 932,
+      "heat": 4,
+      "marks": [],
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 4242,
+          "packedDraws": 6,
+          "legacyGzip": 103832,
+          "packedGzip": 71172,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 1776,
+          "packedDraws": 6,
+          "legacyGzip": 53942,
+          "packedGzip": 43113,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 9297,
+    "mora": 410
+  },
+  "fieldClears": 1,
+  "reported": 136,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}

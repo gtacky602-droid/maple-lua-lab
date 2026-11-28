@@ -1,0 +1,140 @@
+{
+  "mualani": {
+    "waveFallRecovery": true,
+    "courseSaveAndResume": true,
+    "jumpOverBothWaves": true,
+    "missAndRethrow": true,
+    "landingMarkerAllProfiles": true,
+    "keyboardRally": true,
+    "mobileRallyButton": true,
+    "replayExitAndReport": true,
+    "mementoOnReload": true,
+    "sourceSha256": "381d24ba6e0aacb685221f93153269aa868056ce51b6516fec9d78c2e3db8c55",
+    "startLevel": 109,
+    "reportedLevel": 110,
+    "companion": "emilie",
+    "priorCompleted": 85,
+    "reward": [
+      1404867,
+      4900
+    ],
+    "calls": {
+      "png": 15,
+      "rect": 4759,
+      "light": 1389
+    },
+    "errors": [],
+    "savedSha256": "52b45418e8bc0421646e365f23627aaceb72d55cac145cec5442f5bce8d60552"
+  },
+  "kinich": {
+    "slopeAfterReload": true,
+    "directWithoutClues": true,
+    "actualJumpToLedge": true,
+    "atlasAmbushSites": true,
+    "turnCountdown": true,
+    "differentDialogue": true,
+    "shortcutBothWays": true,
+    "mobileFits": true,
+    "sourceSha256": "52b45418e8bc0421646e365f23627aaceb72d55cac145cec5442f5bce8d60552",
+    "startLevel": 110,
+    "reportedLevel": 110,
+    "priorCompleted": 86,
+    "reward": [
+      1807313,
+      5600,
+      5
+    ],
+    "calls": {
+      "png": 24,
+      "rect": 17994,
+      "light": 4770
+    },
+    "errors": [],
+    "savedSha256": "6a4949a8cb62d054d9364b75f9a655c78f910ae511548dbde5e5930b35281cb5"
+  },
+  "xilonen": {
+    "samplingWithKeyboardAndTouch": true,
+    "draftReload": true,
+    "ceilingRecovery": true,
+    "configuredLapAndReport": true,
+    "bestAndReplayAfterReload": true,
+    "mobilePlanner": true,
+    "plannerReadsDraftRecord": true,
+    "sourceSha256": "6a4949a8cb62d054d9364b75f9a655c78f910ae511548dbde5e5930b35281cb5",
+    "startLevel": 110,
+    "reportedLevel": 111,
+    "priorCompleted": 87,
+    "reward": [
+      2325046,
+      5900
+    ],
+    "heights": {
+      "low": 64,
+      "high": 152
+    },
+    "best": {
+      "high-low-high": 499,
+      "high-low-low": 444
+    },
+    "calls": {
+      "png": 16,
+      "rect": 7155,
+      "light": 1672
+    },
+    "errors": [],
+    "savedSha256": "3990f908035af7b72d96b7ce05af5e9089ac989366b479ef99a50d22c5caff0e"
+  },
+  "iansan": {
+    "ordinaryTargetsAndUpperMarker": true,
+    "actualHitAndWaterStop": true,
+    "oneRecommendation": true,
+    "focusAndLogsAfterReload": true,
+    "slowerRetestReported": true,
+    "mobileTableFits": true,
+    "replayAfterReport": true,
+    "baselineDelta": true,
+    "replayComparison": true,
+    "sourceSha256": "3990f908035af7b72d96b7ce05af5e9089ac989366b479ef99a50d22c5caff0e",
+    "startLevel": 111,
+    "reportedLevel": 112,
+    "priorCompleted": 88,
+    "baseline": {
+      "hits": 1,
+      "ticks": 608,
+      "stopped": [
+        74,
+        83,
+        32
+      ]
+    },
+    "retest": {
+      "stopped": [
+        696,
+        64,
+        0
+      ],
+      "ticks": 1161,
+      "hits": 2
+    },
+    "replay": {
+      "stopped": [
+        51,
+        65,
+        0
+      ],
+      "hits": 0,
+      "ticks": 517
+    },
+    "reward": [
+      2991093,
+      6300
+    ],
+    "calls": {
+      "png": 14,
+      "rect": 12402,
+      "light": 2988
+    },
+    "errors": [],
+    "savedSha256": "1f18024f94d6b4e4da4959551630fafbb1e892c910e2c0fc62ceb2da86f19640"
+  }
+}
