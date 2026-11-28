@@ -1,5 +1,5 @@
 return function(C)
- local seahorse={}
+ local seahorse={packRectArt=true}
  local U=88
  local blue,pink,white,dark='#b9cdfc','#e1a0ff','#f6edff','#392853'
  local timerColor='#a6eee7'

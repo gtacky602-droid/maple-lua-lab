@@ -1,9 +1,10 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
+import {compareFieldRectTransfer} from './tools/browser_rect_transfer.mjs';
 
 const route=process.argv.includes('--interrupt')?'interrupt':process.argv.includes('--land')?'land':null;
-const output=route?'work/earned-fontaine-seahorse':'evidence';
+const output=process.env.LAB_FIELD_SCENE_OUTPUT||(route?'work/earned-fontaine-seahorse':'evidence');
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1200,height:910}});
 const canvas=page.locator('#game'), prefix='seahorse-field';
@@ -124,7 +125,9 @@ try{
  assert.equal(original.boss,undefined);
  await screenshot('png');
  await page.locator('#renderMode').selectOption('rect');
- await page.waitForFunction(()=>!window.lab.frame.draws.some(d=>d.source==='seahorse-field-poses-source-v1.png'));
+ await page.locator('#packRectArt').uncheck();
+ await page.waitForFunction(()=>!window.lab.frame.rectBatches
+  &&!window.lab.frame.draws.some(d=>d.source==='seahorse-field-poses-source-v1.png'));
  const standard=await frame();
  await page.locator('#renderMode').selectOption('h32c16');
  await page.waitForFunction(n=>window.lab.frame.commands<n*.64,standard.commands);
@@ -148,6 +151,7 @@ try{
  assert.match(await page.locator('#fieldBossLabel').textContent(),/あと\d+\.\d秒/);
  await screenshot('charge');
  let chargeProfiles;
+ const packed={};
  if(route){
   const menu=page.locator('#renderMode');
   const timer=f=>f.draws.find(d=>d.kind==='rect'&&d.color==='#a6eee7'&&d.h===3);
@@ -168,10 +172,22 @@ try{
   }
   chargeProfiles={png:charge.commands,standard:rect.commands,light:low.commands};
   await screenshot('charge-light');
+  if(route==='interrupt')packed.charge=await compareFieldRectTransfer(page,'千年真珠の海駿 真珠の予告');
   await menu.selectOption('sprite');
   await page.waitForFunction(n=>window.lab.frame.commands===n,charge.commands);
  }
  await pause(false);
+ if(route==='land'){
+  await page.waitForFunction(()=>{
+   const b=window.lab.frame.fieldBoss;
+   if(b?.move!=='FSH03'||!b.flying||b.tick<102||b.tick>=126)return false;
+   window.lab.action('pause');
+   return true;
+  });
+  await page.waitForFunction(()=>window.lab.frame.paused);
+  packed.flight=await compareFieldRectTransfer(page,'千年真珠の海駿 跳躍中');
+  await pause(false);
+ }
  await page.waitForFunction(()=>{
   const {fieldBoss:b,draws}=window.lab.frame;
   if(b?.move!=='FSH03'||b.form!=='dim'||b.tick<173||b.tick>=250||
@@ -189,6 +205,7 @@ try{
  if(route==='interrupt')assert.equal(recovery,'真珠が消灯・反撃');
  if(route==='land')assert.equal(recovery,'着地して真珠が消灯・反撃');
  await screenshot('dim');
+ if(route)packed.recovery=await compareFieldRectTransfer(page,'千年真珠の海駿 '+recovery);
  await pause(false);
  await page.waitForFunction(()=>window.seahorseFieldResult,undefined,{timeout:140000});
  const play=await page.evaluate(()=>window.seahorseFieldResult);
@@ -232,13 +249,14 @@ try{
  await page.setViewportSize({width:390,height:844});
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  assert.deepEqual(errors,[]);
- const reportPath=route?`evidence/earned-fontaine-seahorse-${route}-browser.json`:'evidence/'+prefix+'-browser.json';
+ const reportPath=process.env.LAB_FIELD_SCENE_REPORT||
+  (route?`evidence/earned-fontaine-seahorse-${route}-browser.json`:'evidence/'+prefix+'-browser.json');
  await fs.writeFile(reportPath,JSON.stringify({
   browser:'Chrome',play,fieldKill:{xp:killXp,mora:290},commissionReport:{xp:5200,mora:370},
   persistedCooldown:true,
   sameSceneCommands:{png:original.commands,standard:standard.commands,light:light.commands},
   chargeAndWeakpoint:true,recovery,viewport390:true,errors,
-  ...(route?{route,chargeProfiles,restoredCommission:true}:{}),
+  ...(route?{route,chargeProfiles,packed,restoredCommission:true}:{}),
   ...(route==='land'?{heldAllyFire:true}:{})
  },null,2)+'\n');
  console.log('Seahorse field Chrome route, all moves, clear, report, save passed');

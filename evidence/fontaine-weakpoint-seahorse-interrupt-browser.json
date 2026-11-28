@@ -1,0 +1,85 @@
+{
+  "browser": "Chrome",
+  "play": {
+    "seconds": 14.73,
+    "moves": [
+      "FSH01",
+      "FSH02",
+      "FSH03"
+    ],
+    "dodgeWindows": 3,
+    "finished": true,
+    "hp": 368,
+    "returns": 0,
+    "interrupted": true,
+    "flew": false,
+    "landed": false
+  },
+  "fieldKill": {
+    "xp": 113150,
+    "mora": 290
+  },
+  "commissionReport": {
+    "xp": 5200,
+    "mora": 370
+  },
+  "persistedCooldown": true,
+  "sameSceneCommands": {
+    "png": 20,
+    "standard": 10999,
+    "light": 3037
+  },
+  "chargeAndWeakpoint": true,
+  "recovery": "真珠が消灯・反撃",
+  "viewport390": true,
+  "errors": [],
+  "route": "interrupt",
+  "chargeProfiles": {
+    "png": 35,
+    "standard": 11661,
+    "light": 3156
+  },
+  "packed": {
+    "charge": {
+      "move": "FSH03",
+      "tick": 60,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 4680,
+          "packedDraws": 22,
+          "rawGzip": 112980,
+          "packedGzip": 71306,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 2102,
+          "packedDraws": 22,
+          "rawGzip": 58361,
+          "packedGzip": 41117,
+          "identicalPixels": true
+        }
+      }
+    },
+    "recovery": {
+      "move": "FSH03",
+      "tick": 176,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 2355,
+          "packedDraws": 3,
+          "rawGzip": 80996,
+          "packedGzip": 53829,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 1025,
+          "packedDraws": 3,
+          "rawGzip": 44459,
+          "packedGzip": 33188,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "restoredCommission": true
+}

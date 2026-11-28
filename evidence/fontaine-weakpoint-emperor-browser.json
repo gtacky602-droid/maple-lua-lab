@@ -1,0 +1,93 @@
+{
+  "browser": "Chrome",
+  "play": {
+    "seconds": 28.22,
+    "moves": [
+      "FEC01",
+      "FEC02",
+      "FEC03"
+    ],
+    "dodgeWindows": 4,
+    "finished": true,
+    "hp": 365,
+    "returns": 0
+  },
+  "fieldKill": {
+    "xp": 98800,
+    "mora": 280
+  },
+  "commissionReport": {
+    "xp": 5000,
+    "mora": 360
+  },
+  "persistedCooldown": true,
+  "sameSceneCommands": {
+    "png": 30,
+    "standard": 12225,
+    "light": 3275
+  },
+  "guardedAndExposed": true,
+  "fallArcVisible": true,
+  "viewport390": true,
+  "errors": [],
+  "route": [
+    [
+      "fontaine-field",
+      "walk"
+    ],
+    [
+      "emperor-field-cove",
+      "walk"
+    ]
+  ],
+  "fireOrder": {
+    "png": 47,
+    "standard": 11914,
+    "light": 3135,
+    "warningTick": 49
+  },
+  "packed": {
+    "claw": {
+      "move": "FEC01",
+      "tick": 65,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 5081,
+          "packedDraws": 16,
+          "rawGzip": 103737,
+          "packedGzip": 72371,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 2217,
+          "packedDraws": 16,
+          "rawGzip": 54352,
+          "packedGzip": 40300,
+          "identicalPixels": true
+        }
+      }
+    },
+    "exposed": {
+      "move": "FEC03",
+      "tick": 181,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 3020,
+          "packedDraws": 3,
+          "rawGzip": 83277,
+          "packedGzip": 58520,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 1318,
+          "packedDraws": 3,
+          "rawGzip": 45558,
+          "packedGzip": 35175,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "exposedRemainingTicks": 131,
+  "restoredCommission": true
+}

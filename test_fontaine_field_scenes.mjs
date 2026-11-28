@@ -10,7 +10,7 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--thunder-pyro':'thunder-pyro-scenes','--island-serpent':'island-serpent-scenes',
  '--sumeru-cavern':'sumeru-cavern-scenes','--sumeru-desert':'sumeru-desert-scenes',
  '--mondstadt-hypostasis':'mondstadt-hypostasis-scenes','--cryo-primo':'cryo-primo-field-scenes',
- '--inazuma-array-pair':'inazuma-array-pair-scenes'};
+ '--inazuma-array-pair':'inazuma-array-pair-scenes','--fontaine-weakpoints':'fontaine-weakpoint-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -54,7 +54,9 @@ const questHints={
  'cryo-hypostasis-field-basin':['cryo-hypostasis-commission','三本の落氷'],
  'primo-field-vault':['primo-commission','反撃時間が1秒延び'],
  'array-field-court':['array-commission','機核が着地'],
- 'bathysmal-field-sanctum':['bathysmal-commission','氷①・雷②']
+ 'bathysmal-field-sanctum':['bathysmal-commission','氷①・雷②'],
+ 'emperor-field-cove':['emperor-commission','双角の噴火の後'],
+ 'seahorse-field-cavern':['seahorse-commission','真珠に直接攻撃を2回']
 };
 
 try{

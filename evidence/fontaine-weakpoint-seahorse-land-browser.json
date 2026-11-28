@@ -1,0 +1,86 @@
+{
+  "browser": "Chrome",
+  "play": {
+    "seconds": 17.18,
+    "moves": [
+      "FSH01",
+      "FSH02",
+      "FSH03"
+    ],
+    "dodgeWindows": 4,
+    "finished": true,
+    "hp": 363,
+    "returns": 0,
+    "interrupted": false,
+    "flew": true,
+    "landed": true
+  },
+  "fieldKill": {
+    "xp": 113150,
+    "mora": 290
+  },
+  "commissionReport": {
+    "xp": 5200,
+    "mora": 370
+  },
+  "persistedCooldown": true,
+  "sameSceneCommands": {
+    "png": 11,
+    "standard": 10202,
+    "light": 2858
+  },
+  "chargeAndWeakpoint": true,
+  "recovery": "着地して真珠が消灯・反撃",
+  "viewport390": true,
+  "errors": [],
+  "route": "land",
+  "chargeProfiles": {
+    "png": 29,
+    "standard": 10783,
+    "light": 2983
+  },
+  "packed": {
+    "flight": {
+      "move": "FSH03",
+      "tick": 103,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 3110,
+          "packedDraws": 13,
+          "rawGzip": 77053,
+          "packedGzip": 53757,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 1434,
+          "packedDraws": 13,
+          "rawGzip": 41803,
+          "packedGzip": 32795,
+          "identicalPixels": true
+        }
+      }
+    },
+    "recovery": {
+      "move": "FSH03",
+      "tick": 174,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 2355,
+          "packedDraws": 3,
+          "rawGzip": 68639,
+          "packedGzip": 48580,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 1025,
+          "packedDraws": 3,
+          "rawGzip": 38356,
+          "packedGzip": 29967,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "restoredCommission": true,
+  "heldAllyFire": true
+}
