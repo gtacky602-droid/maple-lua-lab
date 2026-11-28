@@ -332,6 +332,16 @@ ChromeのM地図では17場面×3設定が同画質のLua戦闘フレームと�
 
 再生成はモンド編の獲得済みセーブ `work/mondstadt-fresh-route/lv16-save.json` と `lv18-save.json` から `python -X utf8 tools/build_mondstadt_hypostasis_scenes.py` を実行する。ラボ起動後、`node test_fontaine_field_scenes.mjs --mondstadt-hypostasis` でM地図の描画を検査できる。
 
+霜輪の窪地と伏竜の石窟に計17場面を追加した。無相の氷の氷輪の走路、双掌の予告と攻撃、番号順の落氷、殻がほどける反撃時間を表示する。エンシェントヴィシャップ・岩は前爪の2発と後ろの尾払い、原岩の噴出の予告と着弾、通常の息継ぎと盾で延びた反撃時間を選べる。
+
+ChromeのM地図では17場面×3画質が、対応するLua戦闘フレームと画素単位で一致した。16色版は画角内の矩形が73.1〜74.7%減り、元PNGとの輪郭の重なりは91.2〜97.7%だった。ヴィシャップでは甲殻の細い筋が簡略化され、落氷の番号や噴出の範囲は同じ描画で確認できる。 [M地図の照合](../evidence/cryo-primo-field-scenes-browser.json)
+
+近い入場Lvでの再走では、Lv20で璃月港からドラゴンスパインまで歩いて無相の氷へ、Lv36で璃月港から伏竜の石窟へ進んだ。攻撃を位置取りとジャンプで避け、どちらも旅人HP140を保って討伐。通常の報告と再出現待ちを保存から復元した。別のLv200の進行で盾を確認し、原岩の噴出を水鏡の盾で22吸収すると、旅人へのダメージは0になり、反撃時間は120tickから180tickに延びた。盾スキル自体の反撃は通常の水元素攻撃として記録される。 [Luaの進行と戦闘](../evidence/cryo-primo-field-scenes-lua.json)
+
+Chromeの実戦検査は別のLv200のセーブで行った。無相の氷では氷輪が予告位置へ進み、落氷の3地点の間で無傷だった。ヴィシャップは通常の反撃時間が終わったtick288より後のtick298でも、盾で延びた反撃時間に通常攻撃が通った。両者の一括送信は同画質12組でCanvasが一致し、gzip応答が11.7〜40.9%減った。 [無相の氷の実戦](../evidence/cryo-primo-cryo-live-browser.json) · [ヴィシャップの実戦](../evidence/cryo-primo-primo-live-browser.json)
+
+再生成は `python -X utf8 tools/build_cryo_primo_field_scenes.py` で実行する。モンド編の `liyue-save.json`、璃月編の `earned-shortcut-lift.json`、純水精霊討伐済みの `work/earned-oceanid/complete.json` を使う。ラボ起動後、`node test_fontaine_field_scenes.mjs --cryo-primo` でM地図を再検査できる。
+
 週ボス配置表の18会場すべてに、4,096～6,144矩形の5段階を用意した。アペプの地下聖所、呑星の鯨の星海、召使の凶月、源焔の炉は専用の仮原画を新しく作った。鯨の腹中、左道の結合格子、扉の再現盤、織房、潮位較正室には既存の原画を使った。元画像と復号画像を並べ、気に入った段階のLuaをその場で書き出せる。[9会場の4,096矩形版](../evidence/weekly-arenas-4096-gallery.png) · [45段階の画素照合](../evidence/weekly-arenas-background-tiers-browser.json) · [原画・生成指示](../assets/weekly-arenas-background-generation.json)
 
 ラボで「冒険の背景」の復号段階を選び、現在地のM地図から「この地点の背景を比較」を開くと、右側に選択中の段階が出る。左側の元PNGと比べながら、別の段階に切り替えられる。鯨の腹中と博士の裂け目の比較では、画質を保ったまま外側の会場に切り替えられる。

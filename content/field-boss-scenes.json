@@ -5769,6 +5769,601 @@
       "tick": null
     }
   },
+  "cryo-hypostasis-field-basin": {
+    "clap-impact": {
+      "camera": 254,
+      "label": "双掌の氷挟み・攻撃範囲",
+      "move": "FHC02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#314861",
+              "h": 3,
+              "kind": "rect",
+              "w": 105.59999999999991,
+              "x": -52.799999999999955,
+              "y": 7
+            },
+            {
+              "color": "#e1fbff",
+              "h": 2,
+              "kind": "rect",
+              "w": 103.59999999999991,
+              "x": -51.799999999999955,
+              "y": 6
+            },
+            {
+              "color": "#e1fbff",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -52.799999999999955,
+              "y": 1
+            },
+            {
+              "color": "#e1fbff",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": 50.799999999999955,
+              "y": 1
+            },
+            {
+              "color": "#a2def4",
+              "h": 7,
+              "kind": "rect",
+              "w": 20,
+              "x": -10.0,
+              "y": -67
+            },
+            {
+              "color": "#e4fbff",
+              "h": 54,
+              "kind": "rect",
+              "w": 4,
+              "x": -2.0,
+              "y": -70
+            }
+          ],
+          "box": [
+            593,
+            167,
+            631,
+            341
+          ],
+          "file": "field-boss-packed/cryo-hypostasis-field-clap-sprites-v1.json",
+          "flip": false,
+          "h": 89,
+          "hover": 13,
+          "id": "boss-20040501",
+          "name": "無相の氷",
+          "species": "field-scene-cryo-hypostasis-field-clap",
+          "x": 744.5,
+          "y": 480
+        }
+      ],
+      "tick": 94
+    },
+    "clap-warning": {
+      "camera": 254,
+      "label": "双掌の氷挟み・床の予告",
+      "move": "FHC02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#314861",
+              "h": 3,
+              "kind": "rect",
+              "w": 105.59999999999991,
+              "x": -52.799999999999955,
+              "y": 7
+            },
+            {
+              "color": "#f5a86b",
+              "h": 2,
+              "kind": "rect",
+              "w": 103.59999999999991,
+              "x": -51.799999999999955,
+              "y": 6
+            },
+            {
+              "color": "#f5a86b",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -52.799999999999955,
+              "y": 1
+            },
+            {
+              "color": "#f5a86b",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": 50.799999999999955,
+              "y": 1
+            }
+          ],
+          "box": [
+            593,
+            167,
+            631,
+            341
+          ],
+          "file": "field-boss-packed/cryo-hypostasis-field-clap-sprites-v1.json",
+          "flip": false,
+          "h": 89,
+          "hover": 13,
+          "id": "boss-20040501",
+          "name": "無相の氷",
+          "species": "field-scene-cryo-hypostasis-field-clap",
+          "x": 744.5,
+          "y": 480
+        }
+      ],
+      "tick": 50
+    },
+    "fall-second": {
+      "camera": 236,
+      "label": "三本の落氷・2番への着弾",
+      "move": "FHC03",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#314861",
+              "h": 3,
+              "kind": "rect",
+              "w": 44.0,
+              "x": -97.0,
+              "y": 7
+            },
+            {
+              "color": "#e1fbff",
+              "h": 2,
+              "kind": "rect",
+              "w": 42.0,
+              "x": -96.0,
+              "y": 6
+            },
+            {
+              "color": "#e1fbff",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -97.0,
+              "y": 1
+            },
+            {
+              "color": "#e1fbff",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -55.0,
+              "y": 1
+            },
+            {
+              "color": "#78d6f5",
+              "h": 28,
+              "kind": "rect",
+              "w": 12,
+              "x": -81.0,
+              "y": -39.80000000000001
+            },
+            {
+              "color": "#def8ff",
+              "h": 27,
+              "kind": "rect",
+              "w": 4,
+              "x": -77.0,
+              "y": -34.80000000000001
+            },
+            {
+              "color": "#314861",
+              "h": 3,
+              "kind": "rect",
+              "w": 44.0,
+              "x": -176.20000000000005,
+              "y": 7
+            },
+            {
+              "color": "#f5a86b",
+              "h": 2,
+              "kind": "rect",
+              "w": 42.0,
+              "x": -175.20000000000005,
+              "y": 6
+            },
+            {
+              "color": "#f5a86b",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -176.20000000000005,
+              "y": 1
+            },
+            {
+              "color": "#f5a86b",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -134.20000000000005,
+              "y": 1
+            },
+            {
+              "color": "#ffdfa6",
+              "kind": "text",
+              "size": 11,
+              "text": "3",
+              "x": -154.20000000000005,
+              "y": 1
+            }
+          ],
+          "box": [
+            135,
+            693,
+            335,
+            388
+          ],
+          "file": "field-boss-packed/cryo-hypostasis-field-fall-sprites-v1.json",
+          "flip": false,
+          "h": 104,
+          "hover": 13,
+          "id": "boss-20040501",
+          "name": "無相の氷",
+          "species": "field-scene-cryo-hypostasis-field-fall",
+          "x": 744.5,
+          "y": 480
+        }
+      ],
+      "tick": 146
+    },
+    "fall-warning": {
+      "camera": 254,
+      "label": "三本の落氷・番号順の予告",
+      "move": "FHC03",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#314861",
+              "h": 3,
+              "kind": "rect",
+              "w": 44.0,
+              "x": -17.799999999999955,
+              "y": 7
+            },
+            {
+              "color": "#f5a86b",
+              "h": 2,
+              "kind": "rect",
+              "w": 42.0,
+              "x": -16.799999999999955,
+              "y": 6
+            },
+            {
+              "color": "#f5a86b",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -17.799999999999955,
+              "y": 1
+            },
+            {
+              "color": "#f5a86b",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": 24.200000000000045,
+              "y": 1
+            },
+            {
+              "color": "#ffdfa6",
+              "kind": "text",
+              "size": 11,
+              "text": "1",
+              "x": 4.2000000000000455,
+              "y": 1
+            },
+            {
+              "color": "#314861",
+              "h": 3,
+              "kind": "rect",
+              "w": 44.0,
+              "x": -97.0,
+              "y": 7
+            },
+            {
+              "color": "#f5a86b",
+              "h": 2,
+              "kind": "rect",
+              "w": 42.0,
+              "x": -96.0,
+              "y": 6
+            },
+            {
+              "color": "#f5a86b",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -97.0,
+              "y": 1
+            },
+            {
+              "color": "#f5a86b",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -55.0,
+              "y": 1
+            },
+            {
+              "color": "#ffdfa6",
+              "kind": "text",
+              "size": 11,
+              "text": "2",
+              "x": -75.0,
+              "y": 1
+            },
+            {
+              "color": "#314861",
+              "h": 3,
+              "kind": "rect",
+              "w": 44.0,
+              "x": -176.20000000000005,
+              "y": 7
+            },
+            {
+              "color": "#f5a86b",
+              "h": 2,
+              "kind": "rect",
+              "w": 42.0,
+              "x": -175.20000000000005,
+              "y": 6
+            },
+            {
+              "color": "#f5a86b",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -176.20000000000005,
+              "y": 1
+            },
+            {
+              "color": "#f5a86b",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -134.20000000000005,
+              "y": 1
+            },
+            {
+              "color": "#ffdfa6",
+              "kind": "text",
+              "size": 11,
+              "text": "3",
+              "x": -154.20000000000005,
+              "y": 1
+            }
+          ],
+          "box": [
+            135,
+            693,
+            335,
+            388
+          ],
+          "file": "field-boss-packed/cryo-hypostasis-field-fall-sprites-v1.json",
+          "flip": false,
+          "h": 104,
+          "hover": 13,
+          "id": "boss-20040501",
+          "name": "無相の氷",
+          "species": "field-scene-cryo-hypostasis-field-fall",
+          "x": 744.5,
+          "y": 480
+        }
+      ],
+      "tick": 48
+    },
+    "ice-core": {
+      "camera": 236,
+      "label": "殻がほどける・低い核へ反撃",
+      "move": "FHC03",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            575,
+            891,
+            629,
+            187
+          ],
+          "file": "field-boss-packed/cryo-hypostasis-field-recover-sprites-v1.json",
+          "flip": false,
+          "h": 55,
+          "hover": 13,
+          "id": "boss-20040501",
+          "name": "無相の氷",
+          "species": "field-scene-cryo-hypostasis-field-recover",
+          "x": 744.5,
+          "y": 480
+        }
+      ],
+      "tick": 198
+    },
+    "wheel-travel": {
+      "camera": 246,
+      "label": "氷輪の直走・突進中",
+      "move": "FHC01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#314861",
+              "h": 3,
+              "kind": "rect",
+              "w": 178.5,
+              "x": -90.5428571428572,
+              "y": -4
+            },
+            {
+              "color": "#e1fbff",
+              "h": 2,
+              "kind": "rect",
+              "w": 176.5,
+              "x": -89.5428571428572,
+              "y": -5
+            },
+            {
+              "color": "#e1fbff",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -90.5428571428572,
+              "y": -10
+            },
+            {
+              "color": "#e1fbff",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": 85.9571428571428,
+              "y": -10
+            },
+            {
+              "color": "#baf5ff",
+              "h": 5,
+              "kind": "rect",
+              "w": 6,
+              "x": 29.548075039663786,
+              "y": -20.514590736678713
+            },
+            {
+              "color": "#baf5ff",
+              "h": 5,
+              "kind": "rect",
+              "w": 6,
+              "x": -13.37593016370272,
+              "y": -4.405584547196895
+            },
+            {
+              "color": "#baf5ff",
+              "h": 5,
+              "kind": "rect",
+              "w": 6,
+              "x": -41.960752545727416,
+              "y": -40.250782726304635
+            },
+            {
+              "color": "#baf5ff",
+              "h": 5,
+              "kind": "rect",
+              "w": 6,
+              "x": -16.703139136830828,
+              "y": -78.51333972395099
+            },
+            {
+              "color": "#baf5ff",
+              "h": 5,
+              "kind": "rect",
+              "w": 6,
+              "x": 27.49174680659712,
+              "y": -66.31570226586877
+            }
+          ],
+          "box": [
+            78,
+            107,
+            459,
+            471
+          ],
+          "file": "field-boss-packed/cryo-hypostasis-field-wheel-sprites-v1.json",
+          "flip": false,
+          "h": 86,
+          "hover": 2,
+          "id": "boss-20040501",
+          "name": "無相の氷",
+          "species": "field-scene-cryo-hypostasis-field-wheel",
+          "x": 791.0428571428572,
+          "y": 480
+        }
+      ],
+      "tick": 125
+    },
+    "wheel-warning": {
+      "camera": 344,
+      "label": "氷輪の直走・走路の予告",
+      "move": "FHC01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#314861",
+              "h": 3,
+              "kind": "rect",
+              "w": 178.5,
+              "x": -134.5,
+              "y": -4
+            },
+            {
+              "color": "#f5a86b",
+              "h": 2,
+              "kind": "rect",
+              "w": 176.5,
+              "x": -133.5,
+              "y": -5
+            },
+            {
+              "color": "#f5a86b",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": -134.5,
+              "y": -10
+            },
+            {
+              "color": "#f5a86b",
+              "h": 8,
+              "kind": "rect",
+              "w": 2,
+              "x": 42.0,
+              "y": -10
+            }
+          ],
+          "box": [
+            78,
+            107,
+            459,
+            471
+          ],
+          "file": "field-boss-packed/cryo-hypostasis-field-wheel-sprites-v1.json",
+          "flip": false,
+          "h": 86,
+          "hover": 2,
+          "id": "boss-20040501",
+          "name": "無相の氷",
+          "species": "field-scene-cryo-hypostasis-field-wheel",
+          "x": 835,
+          "y": 480
+        }
+      ],
+      "tick": 54
+    }
+  },
   "dendro-hypostasis-field-den": {
     "exposed-core": {
       "camera": 428,
@@ -14652,6 +15247,878 @@
         }
       ],
       "tick": 114
+    }
+  },
+  "primo-field-vault": {
+    "claw-first": {
+      "camera": 369,
+      "label": "前爪二連・1発目",
+      "move": "FV01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            788,
+            15,
+            634,
+            223
+          ],
+          "file": "field-boss-packed/primo-field-claw-first-sprites-v1.json",
+          "flip": false,
+          "h": 128,
+          "hover": 0,
+          "id": "boss-26050101",
+          "marks": [
+            {
+              "color": "#523530",
+              "h": 5,
+              "kind": "rect",
+              "w": 118.80000000000007,
+              "x": -145.20000000000005,
+              "y": -22.600000000000023
+            },
+            {
+              "color": "#fff2b9",
+              "h": 2,
+              "kind": "rect",
+              "w": 114.80000000000007,
+              "x": -143.20000000000005,
+              "y": -21.600000000000023
+            },
+            {
+              "color": "#fff2b9",
+              "h": 88.0,
+              "kind": "rect",
+              "w": 3,
+              "x": -145.20000000000005,
+              "y": -105.60000000000002
+            },
+            {
+              "color": "#fff2b9",
+              "h": 88.0,
+              "kind": "rect",
+              "w": 3,
+              "x": -29.399999999999977,
+              "y": -105.60000000000002
+            },
+            {
+              "color": "#e6dbce",
+              "h": 3,
+              "kind": "rect",
+              "w": 38,
+              "x": -104.80000000000001,
+              "y": -92.60000000000002
+            },
+            {
+              "color": "#e6dbce",
+              "h": 3,
+              "kind": "rect",
+              "w": 38,
+              "x": -96.80000000000001,
+              "y": -81.60000000000002
+            },
+            {
+              "color": "#e6dbce",
+              "h": 3,
+              "kind": "rect",
+              "w": 38,
+              "x": -88.80000000000001,
+              "y": -70.60000000000002
+            }
+          ],
+          "name": "エンシェントヴィシャップ・岩",
+          "species": "field-scene-primo-field-claw-first",
+          "x": 880,
+          "y": 480
+        }
+      ],
+      "tick": 86
+    },
+    "claw-second": {
+      "camera": 369,
+      "label": "前爪二連・2発目",
+      "move": "FV01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.48,
+          "box": [
+            97,
+            267,
+            603,
+            227
+          ],
+          "file": "field-boss-packed/primo-field-claw-second-sprites-v1.json",
+          "flip": false,
+          "h": 130,
+          "hover": 0,
+          "id": "boss-26050101",
+          "marks": [
+            {
+              "color": "#523530",
+              "h": 5,
+              "kind": "rect",
+              "w": 118.80000000000007,
+              "x": -145.20000000000005,
+              "y": -22.600000000000023
+            },
+            {
+              "color": "#fff2b9",
+              "h": 2,
+              "kind": "rect",
+              "w": 114.80000000000007,
+              "x": -143.20000000000005,
+              "y": -21.600000000000023
+            },
+            {
+              "color": "#fff2b9",
+              "h": 88.0,
+              "kind": "rect",
+              "w": 3,
+              "x": -145.20000000000005,
+              "y": -105.60000000000002
+            },
+            {
+              "color": "#fff2b9",
+              "h": 88.0,
+              "kind": "rect",
+              "w": 3,
+              "x": -29.399999999999977,
+              "y": -105.60000000000002
+            },
+            {
+              "color": "#e6dbce",
+              "h": 3,
+              "kind": "rect",
+              "w": 38,
+              "x": -104.80000000000001,
+              "y": -92.60000000000002
+            },
+            {
+              "color": "#e6dbce",
+              "h": 3,
+              "kind": "rect",
+              "w": 38,
+              "x": -96.80000000000001,
+              "y": -81.60000000000002
+            },
+            {
+              "color": "#e6dbce",
+              "h": 3,
+              "kind": "rect",
+              "w": 38,
+              "x": -88.80000000000001,
+              "y": -70.60000000000002
+            }
+          ],
+          "name": "エンシェントヴィシャップ・岩",
+          "species": "field-scene-primo-field-claw-second",
+          "x": 880,
+          "y": 480
+        }
+      ],
+      "tick": 146
+    },
+    "claw-warning": {
+      "camera": 369,
+      "label": "前爪二連・前方の予告",
+      "move": "FV01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.49,
+          "box": [
+            183,
+            9,
+            492,
+            229
+          ],
+          "file": "field-boss-packed/primo-field-windup-sprites-v1.json",
+          "flip": false,
+          "h": 132,
+          "hover": 0,
+          "id": "boss-26050101",
+          "marks": [
+            {
+              "color": "#523530",
+              "h": 5,
+              "kind": "rect",
+              "w": 118.80000000000007,
+              "x": -145.20000000000005,
+              "y": -22.600000000000023
+            },
+            {
+              "color": "#e8a072",
+              "h": 2,
+              "kind": "rect",
+              "w": 114.80000000000007,
+              "x": -143.20000000000005,
+              "y": -21.600000000000023
+            },
+            {
+              "color": "#e8a072",
+              "h": 88.0,
+              "kind": "rect",
+              "w": 3,
+              "x": -145.20000000000005,
+              "y": -105.60000000000002
+            },
+            {
+              "color": "#e8a072",
+              "h": 88.0,
+              "kind": "rect",
+              "w": 3,
+              "x": -29.399999999999977,
+              "y": -105.60000000000002
+            }
+          ],
+          "name": "エンシェントヴィシャップ・岩",
+          "species": "field-scene-primo-field-windup",
+          "x": 880,
+          "y": 480
+        }
+      ],
+      "tick": 45
+    },
+    "ordinary-recovery": {
+      "camera": 369,
+      "label": "息継ぎ・反撃2秒",
+      "move": "FV03",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.52,
+          "box": [
+            846,
+            790,
+            595,
+            213
+          ],
+          "file": "field-boss-packed/primo-field-down-sprites-v1.json",
+          "flip": false,
+          "h": 123,
+          "hover": 0,
+          "id": "boss-26050101",
+          "name": "エンシェントヴィシャップ・岩",
+          "species": "field-scene-primo-field-down",
+          "x": 880,
+          "y": 480
+        }
+      ],
+      "tick": 168
+    },
+    "shield-extension": {
+      "camera": 369,
+      "label": "盾で受けて延びた反撃時間",
+      "move": "FV03",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.52,
+          "box": [
+            846,
+            790,
+            595,
+            213
+          ],
+          "file": "field-boss-packed/primo-field-down-sprites-v1.json",
+          "flip": false,
+          "h": 123,
+          "hover": 0,
+          "id": "boss-26050101",
+          "name": "エンシェントヴィシャップ・岩",
+          "species": "field-scene-primo-field-down",
+          "x": 880,
+          "y": 480
+        }
+      ],
+      "tick": 294
+    },
+    "shield-impact": {
+      "camera": 369,
+      "label": "原岩の噴出・盾で受けた瞬間",
+      "move": "FV03",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.48,
+          "box": [
+            89,
+            782,
+            620,
+            223
+          ],
+          "file": "field-boss-packed/primo-field-burst-sprites-v1.json",
+          "flip": false,
+          "h": 127,
+          "hover": 0,
+          "id": "boss-26050101",
+          "marks": [
+            {
+              "color": "#523530",
+              "h": 5,
+              "kind": "rect",
+              "w": 387.19999999999993,
+              "x": -193.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#fff2b9",
+              "h": 2,
+              "kind": "rect",
+              "w": 383.19999999999993,
+              "x": -191.60000000000002,
+              "y": -4
+            },
+            {
+              "color": "#fff2b9",
+              "h": 57.19999999999999,
+              "kind": "rect",
+              "w": 3,
+              "x": -193.60000000000002,
+              "y": -57.19999999999999
+            },
+            {
+              "color": "#fff2b9",
+              "h": 57.19999999999999,
+              "kind": "rect",
+              "w": 3,
+              "x": 190.5999999999999,
+              "y": -57.19999999999999
+            },
+            {
+              "color": "#83d6ea",
+              "h": 23,
+              "kind": "rect",
+              "w": 14,
+              "x": -115,
+              "y": -23
+            },
+            {
+              "color": "#fff1cf",
+              "h": 18,
+              "kind": "rect",
+              "w": 6,
+              "x": -111,
+              "y": -18
+            },
+            {
+              "color": "#83d6ea",
+              "h": 31,
+              "kind": "rect",
+              "w": 14,
+              "x": -79,
+              "y": -31
+            },
+            {
+              "color": "#fff1cf",
+              "h": 26,
+              "kind": "rect",
+              "w": 6,
+              "x": -75,
+              "y": -26
+            },
+            {
+              "color": "#83d6ea",
+              "h": 39,
+              "kind": "rect",
+              "w": 14,
+              "x": -43,
+              "y": -39
+            },
+            {
+              "color": "#fff1cf",
+              "h": 34,
+              "kind": "rect",
+              "w": 6,
+              "x": -39,
+              "y": -34
+            },
+            {
+              "color": "#83d6ea",
+              "h": 47,
+              "kind": "rect",
+              "w": 14,
+              "x": -7,
+              "y": -47
+            },
+            {
+              "color": "#fff1cf",
+              "h": 42,
+              "kind": "rect",
+              "w": 6,
+              "x": -3,
+              "y": -42
+            },
+            {
+              "color": "#83d6ea",
+              "h": 39,
+              "kind": "rect",
+              "w": 14,
+              "x": 29,
+              "y": -39
+            },
+            {
+              "color": "#fff1cf",
+              "h": 34,
+              "kind": "rect",
+              "w": 6,
+              "x": 33,
+              "y": -34
+            },
+            {
+              "color": "#83d6ea",
+              "h": 31,
+              "kind": "rect",
+              "w": 14,
+              "x": 65,
+              "y": -31
+            },
+            {
+              "color": "#fff1cf",
+              "h": 26,
+              "kind": "rect",
+              "w": 6,
+              "x": 69,
+              "y": -26
+            },
+            {
+              "color": "#83d6ea",
+              "h": 23,
+              "kind": "rect",
+              "w": 14,
+              "x": 101,
+              "y": -23
+            },
+            {
+              "color": "#fff1cf",
+              "h": 18,
+              "kind": "rect",
+              "w": 6,
+              "x": 105,
+              "y": -18
+            },
+            {
+              "color": "#f9f5d2",
+              "h": 4,
+              "kind": "rect",
+              "w": 29,
+              "x": -50,
+              "y": -57
+            },
+            {
+              "color": "#f2d592",
+              "h": 20,
+              "kind": "rect",
+              "w": 7,
+              "x": -39,
+              "y": -65
+            }
+          ],
+          "name": "エンシェントヴィシャップ・岩",
+          "species": "field-scene-primo-field-burst",
+          "x": 880,
+          "y": 480
+        }
+      ],
+      "tick": 134
+    },
+    "shower-active": {
+      "camera": 369,
+      "label": "原岩の噴出・着弾範囲",
+      "move": "FV03",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.48,
+          "box": [
+            89,
+            782,
+            620,
+            223
+          ],
+          "file": "field-boss-packed/primo-field-burst-sprites-v1.json",
+          "flip": false,
+          "h": 127,
+          "hover": 0,
+          "id": "boss-26050101",
+          "marks": [
+            {
+              "color": "#523530",
+              "h": 5,
+              "kind": "rect",
+              "w": 387.19999999999993,
+              "x": -193.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#fff2b9",
+              "h": 2,
+              "kind": "rect",
+              "w": 383.19999999999993,
+              "x": -191.60000000000002,
+              "y": -4
+            },
+            {
+              "color": "#fff2b9",
+              "h": 57.19999999999999,
+              "kind": "rect",
+              "w": 3,
+              "x": -193.60000000000002,
+              "y": -57.19999999999999
+            },
+            {
+              "color": "#fff2b9",
+              "h": 57.19999999999999,
+              "kind": "rect",
+              "w": 3,
+              "x": 190.5999999999999,
+              "y": -57.19999999999999
+            },
+            {
+              "color": "#83d6ea",
+              "h": 21,
+              "kind": "rect",
+              "w": 14,
+              "x": -121,
+              "y": -21
+            },
+            {
+              "color": "#fff1cf",
+              "h": 16,
+              "kind": "rect",
+              "w": 6,
+              "x": -117,
+              "y": -16
+            },
+            {
+              "color": "#83d6ea",
+              "h": 29,
+              "kind": "rect",
+              "w": 14,
+              "x": -83,
+              "y": -29
+            },
+            {
+              "color": "#fff1cf",
+              "h": 24,
+              "kind": "rect",
+              "w": 6,
+              "x": -79,
+              "y": -24
+            },
+            {
+              "color": "#83d6ea",
+              "h": 37,
+              "kind": "rect",
+              "w": 14,
+              "x": -45,
+              "y": -37
+            },
+            {
+              "color": "#fff1cf",
+              "h": 32,
+              "kind": "rect",
+              "w": 6,
+              "x": -41,
+              "y": -32
+            },
+            {
+              "color": "#83d6ea",
+              "h": 45,
+              "kind": "rect",
+              "w": 14,
+              "x": -7,
+              "y": -45
+            },
+            {
+              "color": "#fff1cf",
+              "h": 40,
+              "kind": "rect",
+              "w": 6,
+              "x": -3,
+              "y": -40
+            },
+            {
+              "color": "#83d6ea",
+              "h": 37,
+              "kind": "rect",
+              "w": 14,
+              "x": 31,
+              "y": -37
+            },
+            {
+              "color": "#fff1cf",
+              "h": 32,
+              "kind": "rect",
+              "w": 6,
+              "x": 35,
+              "y": -32
+            },
+            {
+              "color": "#83d6ea",
+              "h": 29,
+              "kind": "rect",
+              "w": 14,
+              "x": 69,
+              "y": -29
+            },
+            {
+              "color": "#fff1cf",
+              "h": 24,
+              "kind": "rect",
+              "w": 6,
+              "x": 73,
+              "y": -24
+            },
+            {
+              "color": "#83d6ea",
+              "h": 21,
+              "kind": "rect",
+              "w": 14,
+              "x": 107,
+              "y": -21
+            },
+            {
+              "color": "#fff1cf",
+              "h": 16,
+              "kind": "rect",
+              "w": 6,
+              "x": 111,
+              "y": -16
+            }
+          ],
+          "name": "エンシェントヴィシャップ・岩",
+          "species": "field-scene-primo-field-burst",
+          "x": 880,
+          "y": 480
+        }
+      ],
+      "tick": 135
+    },
+    "shower-warning": {
+      "camera": 369,
+      "label": "原岩の噴出・床の予告",
+      "move": "FV03",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.46,
+          "box": [
+            850,
+            512,
+            589,
+            236
+          ],
+          "file": "field-boss-packed/primo-field-charge-sprites-v1.json",
+          "flip": false,
+          "h": 135,
+          "hover": 0,
+          "id": "boss-26050101",
+          "marks": [
+            {
+              "color": "#523530",
+              "h": 5,
+              "kind": "rect",
+              "w": 387.19999999999993,
+              "x": -193.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#e8a072",
+              "h": 2,
+              "kind": "rect",
+              "w": 383.19999999999993,
+              "x": -191.60000000000002,
+              "y": -4
+            },
+            {
+              "color": "#e8a072",
+              "h": 57.19999999999999,
+              "kind": "rect",
+              "w": 3,
+              "x": -193.60000000000002,
+              "y": -57.19999999999999
+            },
+            {
+              "color": "#e8a072",
+              "h": 57.19999999999999,
+              "kind": "rect",
+              "w": 3,
+              "x": 190.5999999999999,
+              "y": -57.19999999999999
+            },
+            {
+              "color": "#83d6ea",
+              "h": 9,
+              "kind": "rect",
+              "w": 12,
+              "x": -59.40909090909088,
+              "y": -69.5
+            },
+            {
+              "color": "#fbf3cf",
+              "h": 4,
+              "kind": "rect",
+              "w": 6,
+              "x": -56.40909090909088,
+              "y": -67.5
+            }
+          ],
+          "name": "エンシェントヴィシャップ・岩",
+          "species": "field-scene-primo-field-charge",
+          "x": 880,
+          "y": 480
+        }
+      ],
+      "tick": 90
+    },
+    "tail-sweep": {
+      "camera": 369,
+      "label": "後方の尾払い・攻撃範囲",
+      "move": "FV02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.45,
+          "box": [
+            82,
+            531,
+            644,
+            218
+          ],
+          "file": "field-boss-packed/primo-field-tail-sweep-sprites-v1.json",
+          "flip": false,
+          "h": 124,
+          "hover": 0,
+          "id": "boss-26050101",
+          "marks": [
+            {
+              "color": "#523530",
+              "h": 5,
+              "kind": "rect",
+              "w": 127.60000000000014,
+              "x": 30.799999999999955,
+              "y": -13.800000000000011
+            },
+            {
+              "color": "#fff2b9",
+              "h": 2,
+              "kind": "rect",
+              "w": 123.60000000000014,
+              "x": 32.799999999999955,
+              "y": -12.800000000000011
+            },
+            {
+              "color": "#fff2b9",
+              "h": 48.39999999999998,
+              "kind": "rect",
+              "w": 3,
+              "x": 30.799999999999955,
+              "y": -57.19999999999999
+            },
+            {
+              "color": "#fff2b9",
+              "h": 48.39999999999998,
+              "kind": "rect",
+              "w": 3,
+              "x": 155.4000000000001,
+              "y": -57.19999999999999
+            },
+            {
+              "color": "#e6dbce",
+              "h": 3,
+              "kind": "rect",
+              "w": 62,
+              "x": 63.60000000000002,
+              "y": -44.19999999999999
+            },
+            {
+              "color": "#e6dbce",
+              "h": 3,
+              "kind": "rect",
+              "w": 62,
+              "x": 71.60000000000002,
+              "y": -33.19999999999999
+            },
+            {
+              "color": "#e6dbce",
+              "h": 3,
+              "kind": "rect",
+              "w": 62,
+              "x": 79.60000000000002,
+              "y": -22.19999999999999
+            }
+          ],
+          "name": "エンシェントヴィシャップ・岩",
+          "species": "field-scene-primo-field-tail-sweep",
+          "x": 880,
+          "y": 480
+        }
+      ],
+      "tick": 100
+    },
+    "tail-warning": {
+      "camera": 369,
+      "label": "後方の尾払い・後ろの予告",
+      "move": "FV02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.49,
+          "box": [
+            887,
+            259,
+            490,
+            235
+          ],
+          "file": "field-boss-packed/primo-field-tail-ready-sprites-v1.json",
+          "flip": false,
+          "h": 135,
+          "hover": 0,
+          "id": "boss-26050101",
+          "marks": [
+            {
+              "color": "#523530",
+              "h": 5,
+              "kind": "rect",
+              "w": 127.60000000000014,
+              "x": 30.799999999999955,
+              "y": -13.800000000000011
+            },
+            {
+              "color": "#e8a072",
+              "h": 2,
+              "kind": "rect",
+              "w": 123.60000000000014,
+              "x": 32.799999999999955,
+              "y": -12.800000000000011
+            },
+            {
+              "color": "#e8a072",
+              "h": 48.39999999999998,
+              "kind": "rect",
+              "w": 3,
+              "x": 30.799999999999955,
+              "y": -57.19999999999999
+            },
+            {
+              "color": "#e8a072",
+              "h": 48.39999999999998,
+              "kind": "rect",
+              "w": 3,
+              "x": 155.4000000000001,
+              "y": -57.19999999999999
+            }
+          ],
+          "name": "エンシェントヴィシャップ・岩",
+          "species": "field-scene-primo-field-tail-ready",
+          "x": 880,
+          "y": 480
+        }
+      ],
+      "tick": 50
     }
   },
   "pyro-field-grotto": {

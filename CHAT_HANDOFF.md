@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## 無相の氷とエンシェントヴィシャップ・岩をM地図で比較
+
+Lv20・36の獲得済みセーブから通常の門で入場し、Luaでは両戦ともHP140を保って討伐報告と再出現待ちを読み戻した。氷輪、双掌、番号順の落氷、前爪二連、尾払い、原岩の噴出を計17場面に収録。Lv200の別セーブでは水鏡の盾で噴出の22を吸収し、反撃2秒→3秒と延長中の通常攻撃を確認した。Chromeの実戦の一括送信は同画質12組で画素が一致し、gzip応答が11.7〜40.9%減。 [Lua](evidence/cryo-primo-field-scenes-lua.json) · [M地図](evidence/cryo-primo-field-scenes-browser.json) · [ヴィシャップの実戦](evidence/cryo-primo-primo-live-browser.json)
+
 ## モンドの無相の風と無相の雷をM地図で比較
 
 攻撃力4の獲得済みLv16・18で通常の門から入場し、両戦の討伐報告と再出現待ちをLuaとChromeで読み戻した。挟み掌・落圧・小旋風、グー・チョキ・パー・ドリル・雷波、核だけが残る反撃を計17場面に収録した。M地図の17場面×3設定が同画質のLua描画と一致。16色版は画角内の矩形が70.6〜74.2%減り、実戦の一括送信も8組で画素を保ってgzip応答が23.6〜69.0%減った。 [Lua](evidence/mondstadt-hypostasis-scenes-lua.json) · [M地図](evidence/mondstadt-hypostasis-scenes-browser.json) · [実戦と通信量](evidence/mondstadt-hypostasis-live-browser.json)

@@ -11090,7 +11090,7 @@
       "goal": 1,
       "xp": 4000,
       "mora": 300,
-      "note": "伏竜の石窟、または本編入口の挑戦碑での討伐が対象。"
+      "note": "伏竜の石窟、または本編入口の挑戦碑での討伐が対象。石窟の原岩の噴出は跳び越せる。盾で吸収すると反撃時間が1秒延びる。"
     },
     {
       "id": "maguu-commission",
@@ -11125,7 +11125,7 @@
       "mora": 300,
       "note": "雷鳴の岩峰、または本編入口の挑戦碑での討伐が対象。雷走は床の予告が出た方向へ進む。線から外れ、翼を下ろしたら反撃できる。"
     },
-    {"id":"cryo-hypostasis-commission","name":"無相の氷の討伐調査","hub":"dragonspine-camp","target":"cryo-hypostasis","kind":"boss","goal":1,"xp":1500,"mora":300,"note":"霜輪の窪地での討伐が対象。"},
+    {"id":"cryo-hypostasis-commission","name":"無相の氷の討伐調査","hub":"dragonspine-camp","target":"cryo-hypostasis","kind":"boss","goal":1,"xp":1500,"mora":300,"note":"霜輪の窪地へ。三本の落氷は床の番号順に落ちる。殻がほどけている間に低い核へ反撃。"},
     {"id":"pyro-hypostasis-commission","name":"無相の炎の討伐調査","hub":"inazuma-town","target":"pyro-hypostasis","kind":"boss","goal":1,"xp":4000,"mora":300,"note":"燎火の石浜での討伐が対象。炎蛇は同じ方向へ3射する。炎拳では床の着地予告から離れ、炎がほどける間に反撃できる。"},
     {"id":"hydro-hypostasis-commission","name":"無相の水の討伐調査","hub":"inazuma-port","target":"hydro-hypostasis","kind":"boss","goal":1,"xp":4000,"mora":300,"note":"海祇島の浜から進む潮紋の洞での討伐が対象。海豚の着地点と、雨紋が示す3か所から離れる。"},
     {"id":"wolflord-commission","name":"黄金王獣の討伐調査","hub":"inazuma-port","target":"wolflord","kind":"boss","goal":1,"xp":4000,"mora":300,"note":"鶴観の浜から進む霧浜遺跡での討伐が対象。黄金首は同じ向きに2発。射線から外れ、頭を下げたら反撃できる。"},
