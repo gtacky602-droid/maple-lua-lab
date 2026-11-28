@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate Snezhnaya design declarations, not playable Lua behavior or balance.
 
---check-runtime-source checks the live Flugel declarations and the remaining migration snapshots.
+--check-runtime-source checks the live Flugel relay, the short coffin declarations and remaining migration snapshots.
 All failures use explicit exceptions, including under python -O. Standard library only.
 """
 import argparse
@@ -327,6 +327,15 @@ def validate_source(data, bosses, moves, config=None, lua_sources=None):
                     }
                     require(json.dumps(short, sort_keys=True) == json.dumps(wanted, sort_keys=True),
                             'runtime.' + bid + '.coffin.shortMove: short coffin differs from design')
+                    if 'move' not in actual:
+                        expected = {'threshold': expected['threshold']}
+                elif bid == 'boss-25135202' and key == 'moves' and 'move' not in source[bid]['coffin']:
+                    expected = copy.deepcopy(expected)
+                    sword = next(move for move in expected if move['id'] == 'FDS02')
+                    lanes = [e['shape']['u'] for e in moves['FDS02']['events']]
+                    sword.pop('spacing')
+                    sword['offsets'] = [round((left+right)/2, 8) for left,right in lanes]
+                    sword['width'] = round(lanes[0][1]-lanes[0][0], 8)
                 require(json.dumps(actual, sort_keys=True) == json.dumps(expected, sort_keys=True),
                         'runtime.' + bid + '.' + key + ': snapshot differs')
         fields(lua_sources, OLD_HOOKS, 'runtime.Lua')

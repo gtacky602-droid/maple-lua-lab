@@ -4,19 +4,19 @@
   "bossHp": 1200,
   "results": [
     {
-      "seconds": 27.87,
+      "seconds": 29.38,
       "hp": 140,
       "kills": 1,
-      "startingMora": 40,
+      "startingMora": 50,
       "mora": 560,
-      "startingXp": 82828,
+      "startingXp": 103535,
       "xp": 1868400,
       "moves": [
         "FDS01",
         "FDS02",
         "FDS03"
       ],
-      "manualDamage": 230,
+      "manualDamage": 216,
       "cloaked": false,
       "markers": [],
       "emerged": [],
@@ -52,35 +52,35 @@
       "coolingTime": null,
       "purgeLayouts": [],
       "cooledFlows": [],
-      "reflectionLayouts": [],
-      "reflectionLayers": [],
-      "reflectionBroken": false,
+      "echoLayouts": [],
+      "echoRecovery": false,
       "repairLayouts": [],
-      "thermalStates": [],
+      "coolingLayouts": [],
+      "coolingLayers": [],
       "machineDown": false,
       "guardAmounts": [
-        8,
-        4,
-        2
+        3,
+        2,
+        1
       ],
       "guardDown": true,
       "chantSeen": false,
       "paidHp": 0
     },
     {
-      "seconds": 27.88,
+      "seconds": 29.42,
       "hp": 140,
       "kills": 1,
-      "startingMora": 0,
+      "startingMora": 30,
       "mora": 560,
-      "startingXp": 0,
+      "startingXp": 62121,
       "xp": 1868400,
       "moves": [
         "FDS01",
         "FDS02",
         "FDS03"
       ],
-      "manualDamage": 228,
+      "manualDamage": 224,
       "cloaked": false,
       "markers": [],
       "emerged": [],
@@ -116,15 +116,15 @@
       "coolingTime": null,
       "purgeLayouts": [],
       "cooledFlows": [],
-      "reflectionLayouts": [],
-      "reflectionLayers": [],
-      "reflectionBroken": false,
+      "echoLayouts": [],
+      "echoRecovery": false,
       "repairLayouts": [],
-      "thermalStates": [],
+      "coolingLayouts": [],
+      "coolingLayers": [],
       "machineDown": false,
       "guardAmounts": [
-        8,
-        4
+        3,
+        1
       ],
       "guardDown": true,
       "chantSeen": false,
@@ -138,14 +138,14 @@
   "saves": [
     {
       "clears": 1,
-      "mora": 600,
-      "xp": 1951228,
+      "mora": 610,
+      "xp": 1971935,
       "respawn": true
     },
     {
       "clears": 1,
-      "mora": 560,
-      "xp": 1868400,
+      "mora": 590,
+      "xp": 1930521,
       "respawn": true
     }
   ],

@@ -4,7 +4,8 @@ from experience import LEVELS
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 
-lua,core=runtime()
+# The eight-layer coffin and its timeout healing belong to the comparison mode.
+lua,core=runtime(draft_balance=True,draft_field_boss_hp=False)
 boss_id,quest='boss-25135202','drifting-snow-commission'
 hub,road,arena='snezhnaya-hub','snezhnaya-field','drifting-snow-court'
 empty=lua.table()

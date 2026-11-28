@@ -2,14 +2,43 @@
   "driftingSnow": {
     "lua": {
       "participants": 4,
+      "thresholdHp": 660,
+      "waitedForExistingRecovery": true,
+      "preservedNormalOrder": true,
+      "acceptedWindowStartAt60": true,
+      "cryoHitCountsOnce": true,
+      "earlierMultihitReactionsAndDoTExcluded": true,
+      "cancelledFirstWaveAt144": true,
+      "unchangedPhysicalDamage": 9,
+      "interruptedRecoveryTicks": 144,
+      "acceptedAt299": true,
+      "deadlineAt300DamageStillApplies": true,
+      "noHealing": true,
+      "naturalHitsAt": [
+        144,
+        228,
+        330
+      ],
+      "naturalRecoveryTicks": 144,
+      "normalOrderAfterNaturalEnd": true,
+      "safePlacementBeforeConsumption": true,
+      "preLockRetryReplacesParent": true,
+      "saveWithExplicitFlagAndLegacyInference": true,
+      "legacyHpRescales": true,
+      "exitRetainsFlag": true,
+      "newGenerationResetsFlag": true,
+      "bossDefeatPrioritized": true,
+      "soloOneUseFlagPreserved": true
+    },
+    "legacyLua": {
+      "participants": 4,
       "independentSlashesAndSeeds": true,
       "sharedLayerCount": true,
       "distinctPartyClocks": true,
       "oldCastReactionAndMultihitRejected": true,
       "finalTickBreakPreventsHeal": true,
       "unbrokenCoffinHealsOnce": 96,
-      "individualRewards": true,
-      "soloOneUseFlagPreserved": true
+      "individualRewards": true
     },
     "http": {
       "participants": 2,

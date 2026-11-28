@@ -1,5 +1,6 @@
 """Verify the one-use coffin, exact cast windows and both earned responses."""
 
+import argparse
 from copy import deepcopy
 import json
 from math import isclose
@@ -21,7 +22,7 @@ THRESHOLD=2750000
 
 
 def packet(lua,state,boss,**changes):
-    return lua.table_from(dict(id=1,atk=100,x=boss.x,y=480,dir=1,radial=True,range=24,limit=1,
+    return lua.table_from(dict(id=1,atk=10,x=boss.x,y=480,dir=1,radial=True,range=24,limit=1,
         mult=1,critRate=0,color='#60dfff',gain=0,element='physical',startedAt=state.t,targetId=boss.id)|changes)
 
 
@@ -35,22 +36,23 @@ def start(room,states,step):
     for state in states:
         place(state,boss.x+77)
     wait_cast(step,slot,'FDS01',56)
-    boss.hp=THRESHOLD
+    boss.hp=int(boss.maxhp*.55)
     step()
     assert slot.cast.move.id==SIGNATURE and slot.cast.tick==0 and boss.coffinUsed
     return slot.cast
 
 
-def opening_and_interrupt(lua,core):
+def opening_and_interrupt(lua,core,max_hp=5000000):
     room,states,step=share(core,CASE)
     host,guest=states[:2]
     slot,boss=room.fieldSlot,room.fieldSlot.enemy
-    assert boss.maxhp==5000000
+    assert boss.maxhp==max_hp
+    threshold=int(max_hp*.55)
     guest.t=17.5
     for state in states:
         place(state,boss.x+82)
-    baseline=attack(lua,core,host,boss,atk=100)
-    ice=attack(lua,core,host,boss,atk=100,element='cryo')
+    baseline=attack(lua,core,host,boss,atk=10)
+    ice=attack(lua,core,host,boss,atk=10,element='cryo')
     assert baseline>ice>0
     wait_cast(step,slot,'FDS02',1)
     for state in states:
@@ -59,10 +61,10 @@ def opening_and_interrupt(lua,core):
     neutral=slot.cast
     assert neutral.dir==1 and list(neutral.centers.values())==[neutral.origin+u*88 for u in (.85,2.15)]
     wait_cast(step,slot,'FDS02',250)
-    boss.hp=THRESHOLD+1
+    boss.hp=threshold+1
     step()
     assert neutral.tick==251 and not boss.coffinUsed
-    assert attack(lua,core,host,boss,atk=1)==1 and boss.hp==THRESHOLD
+    assert attack(lua,core,host,boss,atk=1)==1 and boss.hp==threshold
     wait_cast(step,slot,'FDS02',325)
     assert not boss.coffinUsed and boss.form=='recover'
     step()
@@ -97,7 +99,7 @@ def opening_and_interrupt(lua,core):
     step()
     assert cast.tick==cast.broken==144 and boss.form=='recover' and last.impactEvent==1
     assert boss.hp==before-baseline and not any(hurt(state,mark,boss) for state,mark in zip(states,seq))
-    assert attack(lua,core,host,boss,atk=100)==baseline
+    assert attack(lua,core,host,boss,atk=10)==baseline
     wait_cast(step,slot,SIGNATURE,287)
     assert boss.form=='recover'
     step()
@@ -106,7 +108,7 @@ def opening_and_interrupt(lua,core):
         place(state,boss.x+83)
     wait_cast(step,slot,'FDS01',1)
     assert boss.coffinUsed
-    return dict(participants=4,thresholdHp=THRESHOLD,waitedForExistingRecovery=True,
+    return dict(participants=4,thresholdHp=threshold,waitedForExistingRecovery=True,
         preservedNormalOrder=True,acceptedWindowStartAt60=True,cryoHitCountsOnce=True,
         earlierMultihitReactionsAndDoTExcluded=True,cancelledFirstWaveAt144=True,
         unchangedPhysicalDamage=baseline,interruptedRecoveryTicks=144)
@@ -154,7 +156,7 @@ def natural_and_deadline(lua,core):
                 naturalHitsAt=[144,228,330],naturalRecoveryTicks=144,normalOrderAfterNaturalEnd=True)
 
 
-def persistence_and_reposition(lua,core):
+def persistence_and_reposition(lua,core,max_hp=5000000):
     state=party(core,CASE,accepted=True)
     slot=state.fieldSlots[SPEC.id]
     boss=slot.enemy
@@ -162,7 +164,8 @@ def persistence_and_reposition(lua,core):
     step=lambda:core.step(state,1/60,idle)
     boss.x=1517
     place(state,1574)
-    boss.hp=THRESHOLD
+    threshold=int(max_hp*.55)
+    boss.hp=threshold
     for _ in range(90):
         step()
         if boss.form=='reposition':
@@ -174,22 +177,22 @@ def persistence_and_reposition(lua,core):
     saved=validate_save(native(core.checkpoint(state)))
     record=saved['fieldBosses'][SPEC.id]
     assert record['flags']=={'coffinUsed':True}
-    assert record['maxHp']==5000000 and record['hp']==THRESHOLD
+    assert record.get('maxHp',1200)==max_hp and record['hp']==threshold
     old=deepcopy(saved)
     del old['fieldBosses'][SPEC.id]['flags']
     original_scale=deepcopy(old)
-    del original_scale['fieldBosses'][SPEC.id]['maxHp']
+    original_scale['fieldBosses'][SPEC.id].pop('maxHp',None)
     original_scale['fieldBosses'][SPEC.id]['hp']=660
     explicit=deepcopy(saved)
     explicit['fieldBosses'][SPEC.id]['flags']['coffinUsed']=False
-    for engine,engine_core in ((lua,core),(prior_lua,prior_core)):
+    for engine,engine_core,hp in ((lua,core,threshold),(prior_lua,prior_core,THRESHOLD)):
         for data,expected in ((saved,True),(old,True),(original_scale,True),(explicit,False)):
             restored=engine_core.restore(engine.table_from(data,recursive=True),12)
             there=restored.fieldSlots[SPEC.id]
-            assert there.cast is None and there.enemy.hp==THRESHOLD and there.enemy.coffinUsed==expected
+            assert there.cast is None and there.enemy.hp==hp and there.enemy.coffinUsed==expected
     core.enterStoryNode(state,'snezhnaya-field')
     core.enterStoryNode(state,SPEC.arena)
-    assert slot.cast is None and boss.coffinUsed and boss.hp==THRESHOLD
+    assert slot.cast is None and boss.coffinUsed and boss.hp==threshold
     place(state,boss.x-82)
     wait_cast(step,slot,'FDS01',56)
     assert slot.cast!=slot_before
@@ -198,13 +201,13 @@ def persistence_and_reposition(lua,core):
     place(state,65)
     step_many=lua.eval('function(stepCore,state,input,steps) for _=1,steps do stepCore(state,1/60,input) end end')
     step_many(core.step,state,idle,3601)
-    assert slot.generation==2 and not slot.enemy.coffinUsed and slot.enemy.hp==5000000
+    assert slot.generation==2 and not slot.enemy.coffinUsed and slot.enemy.hp==max_hp
 
     restart=party(core,CASE,accepted=True)
     slot=restart.fieldSlots[SPEC.id]
     boss=slot.enemy
     boss.x=1517
-    boss.hp=THRESHOLD
+    boss.hp=threshold
     place(restart,1430)
     tick=lambda:core.step(restart,1/60,idle)
     wait_cast(tick,slot,SIGNATURE,12)
@@ -266,11 +269,60 @@ def earned(short):
 
 
 def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--standard',action='store_true',help='Check the normal 1,200-HP route')
+    args=parser.parse_args()
+    if args.standard:
+        lua,core=runtime()
+        data=opening_and_interrupt(lua,core,1200)|natural_and_deadline(lua,core)|persistence_and_reposition(lua,core,1200)|standard_route(lua,core)
+        (ROOT/'evidence/drifting-snow-standard-lua.json').write_text(
+            json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        print(json.dumps(data,ensure_ascii=False))
+        return
     short=runtime(draft_field_moves=True)
     data=opening_and_interrupt(*short)|natural_and_deadline(*short)|persistence_and_reposition(*short)|earned(short)
     (ROOT/'evidence/draft-drifting-snow-moves-lua.json').write_text(
         json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print('Lua: one-use coffin, both responses, expiry, positioning and earned commission verified.')
+
+
+def standard_route(lua,core):
+    state=party(core,CASE,accepted=True)
+    core.enterStoryNode(state,SPEC.hub)
+    for x,node in ((1380,CASE[2]),(1030,SPEC.arena)):
+        place(state,x)
+        core.action(state,'story_nearby_portal')
+        assert state.story.node==node
+    slot=state.fieldSlots[SPEC.id]
+    boss,hero=slot.enemy,state.actors[1]
+    place(state,boss.x-88)
+    assert (boss.level,boss.hp)==(148,1200)
+    moves=set()
+    start=state.t
+    for _ in range(150*60):
+        if boss.hp<=0:
+            break
+        c=slot.cast
+        if c:
+            moves.add(c.move.id)
+            if hero.ground and any(w[1]-23<=c.tick<=w[1]-16 for w in c.move.active.values()):
+                core.action(state,'jump')
+        dx=boss.x-hero.x
+        turn=abs(dx)>8 and dx*hero.dir<0
+        inputs=lua.table_from(dict(right=dx>82 or (turn and dx>0),
+            left=dx<-82 or (turn and dx<0),attack=abs(dx)<116 and not turn,jump=True))
+        core.step(state,1/60,inputs)
+        assert state.returns==0
+    assert boss.hp==0 and moves=={'FDS01','FDS02','FDS03'}
+    assert state.story.quests[SPEC.quest].count==1
+    snap=validate_save(native(core.checkpoint(state)))
+    restored=core.restore(lua.table_from(snap,recursive=True),12)
+    xp,mora=restored.progression.questXp,restored.mora
+    for _ in range(2):
+        core.action(restored,'story_report:'+SPEC.quest)
+    assert (restored.progression.questXp-xp,restored.mora-mora)==(10800,730)
+    return dict(level=148,maxHp=1200,oneRewardAndReport=True,
+                normalAttackSolo=dict(seconds=round(state.t-start,2),hp=hero.hp))
 
 
 if __name__=='__main__':

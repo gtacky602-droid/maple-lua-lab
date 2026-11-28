@@ -6,6 +6,7 @@ from test_coop_anemo import TICK, place, wait_cast
 from test_coop_inazuma_flight import check_adoption, place_all
 from test_coop_local import lab
 from test_coop_oceanid_maguu import check_http, finish, hits, party, share
+from test_draft_drifting_snow_moves import opening_and_interrupt, natural_and_deadline, persistence_and_reposition
 
 
 SNOW = ('boss-25135202', 'snezhnaya-hub', 'snezhnaya-field', 'drifting-snow-commission')
@@ -40,7 +41,7 @@ def opening(core, states, step, slot, prefix):
     assert [hits(s,boss,mark) for s,mark in zip(states,marks)] == [[23],[23],[],[]]
 
 
-def check_coffin(lua, core):
+def check_legacy_coffin(lua, core):
     room,states,step=share(core,SNOW)
     host,guest,observer,_=states
     room.time,host.t,guest.t,observer.t=210,210,3,900
@@ -102,7 +103,7 @@ def check_coffin_adoption(lua,core):
     assert saved['flags']['coffinUsed'] and saved['hp']==658
     core.detachCoop(member)
     personal=solo.fieldSlots[SNOW[0]]
-    assert personal.enemy.coffinUsed and personal.enemy.coffinLayers==0
+    assert personal.enemy.coffinUsed and personal.enemy.coffinLayers==0 and personal.cast is None
     place(solo,personal.enemy.x-90)
     wait_cast(lambda:core.step(solo,TICK),personal,'FDS01',1)
 
@@ -187,7 +188,11 @@ def check_live_bloom_adoption(core):
 
 if __name__ == '__main__':
     lua,core=runtime()
-    result={'driftingSnow':{'lua':check_coffin(lua,core)},'immortalConstruct':{'lua':check_life(lua,core)}}
+    legacy_lua,legacy_core=runtime(draft_balance=True,draft_field_boss_hp=False)
+    result={'driftingSnow':{'lua':opening_and_interrupt(lua,core,1200)|natural_and_deadline(lua,core)|
+                                 persistence_and_reposition(lua,core,1200),
+                            'legacyLua':check_legacy_coffin(legacy_lua,legacy_core)},
+            'immortalConstruct':{'lua':check_life(lua,core)}}
     check_coffin_adoption(lua,core)
     check_live_bloom_adoption(core)
     result['driftingSnow']['lua']['soloOneUseFlagPreserved']=True

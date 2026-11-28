@@ -1,5 +1,5 @@
 return function(C)
- local guardian={}
+ local guardian={packRectArt=true}
  local U=88
  local blue,pale,ink='#60dfff','#e1f8ff','#26344e'
  local effective={pyro=true,electro=true,anemo=true}
@@ -26,12 +26,12 @@ return function(C)
   else b.coffinUsed=b.hp<=math.floor(s.hp*s.coffin.threshold) end
  end
  function guardian.damageFactor(_,_,b,s)
-  if s.draftMoves then return 1 end
+  if s.coffin.shortMove then return 1 end
   if b.form=='down' then return s.coffin.downFactor end
   return b.coffinLayers>0 and s.coffin.damageFactor or 1
  end
  function guardian.onHit(cast,b,s,slot,element,damage,party)
-  if s.draftMoves then
+  if s.coffin.shortMove then
    local c=slot.cast
    if not c or not c.move.lanes or c.broken or c.breakRequested or c.reposition or c.restart
       or damage<=0 or cast.reaction or cast.persistentTarget or c.coffinHits[cast] then return end
@@ -116,7 +116,11 @@ return function(C)
    local from,to=bounds(c,i)
    left,right=math.min(left,from),math.max(right,to)
   end
-  return C.fieldGroundRetreat(state,c.dir,left,right,m.active[1][1]-m.lock)
+  local margin=10+.10*U
+  local edge=c.dir>0 and right+margin or left-margin
+  if edge<20 or edge>state.worldwidth-20 then return false end
+  local ticks=m.active[1][1]-m.lock
+  return C.fieldGroundRetreat(state,c.dir,left,right,ticks) or C.fieldGroundRetreat(state,-c.dir,left,right,ticks)
  end
  local function retreatPosition(state,origin,dir)
   return clamp(origin-dir*.65*U,32,state.worldwidth-32)
@@ -128,7 +132,7 @@ return function(C)
   return b.x==goal
  end
  function guardian.preempt(b,s,slot,state,target)
-  if not s.draftMoves then return legacyPreempt(b,s,slot) end
+  if not s.coffin.shortMove then return legacyPreempt(b,s,slot) end
   local c=slot.cast
   if c and c.restart then
    slot.cast=guardian.begin(b,s,c.move,target,state)
@@ -159,7 +163,7 @@ return function(C)
   if t<=m.lock and a then c.dir=a.x<c.origin and -1 or 1;b.facing=c.dir end
   if t==m.lock then
    lock(s,c,a)
-   if s.draftMoves and not groundPlan(state,c) then
+   if s.coffin.shortMove and not groundPlan(state,c) then
     c.reposition=retreatPosition(state,c.origin,c.dir)
     c.left,c.right,c.centers,c.lanes=nil,nil,nil,nil
     place(b,s,'reposition','ready')
@@ -204,11 +208,16 @@ return function(C)
   guardian.cancel(b,s);return true
  end
  function guardian.label(b,c,s)
-  if s.draftMoves then
+  if s.coffin.shortMove then
    if b.form=='reposition' then return '位置を変えて再予告' end
-   if c and c.broken then return '氷の棺を中断・反撃の隙' end
-   if b.form=='recover' then return '反撃の隙' end
-   if b.form=='coffin' then return '氷の棺・本体にあと'..c.coffinRemaining..'打' end
+   if c and c.broken then
+    return '氷の棺を中断・反撃 あと'..string.format('%.1f',(c.move.total-c.move.recover-c.tick+c.broken)/60)..'秒'
+   end
+   if b.form=='recover' then return '反撃 あと'..string.format('%.1f',(c.move.total-c.tick)/60)..'秒' end
+   if b.form=='coffin' then
+    return '氷の棺・本体にあと'..c.coffinRemaining..'打 あと'..
+     string.format('%.1f',(c.move.deadline-c.tick)/60)..'秒'
+   end
    if b.form=='release' then return '氷剣・予告範囲の外へ' end
    return c and c.move.title
   end
@@ -221,13 +230,26 @@ return function(C)
   return b.form=='recover' and '剣を下ろす・反撃の好機' or c and c.move.title
  end
  function guardian.frame(f,b,s,c)
-  if s.draftMoves then
-   f.draftMoves=true
+  if s.coffin.shortMove then
+   f.draftMoves=s.draftMoves or nil
    f.driftingSnow={coffinUsed=b.coffinUsed,repositioning=b.form=='reposition',
     interrupted=c and c.broken~=nil or false}
    if c and b.form=='coffin' then
     f.driftingSnow.hitsLeft=c.coffinRemaining
     f.driftingSnow.required=c.move.hitsToBreak
+    f.driftingSnow.remainingTicks=c.move.deadline-c.tick
+   end
+   if c and c.lanes and not c.broken then
+    for i,w in ipairs(c.move.active) do
+     if c.tick<w[2] then
+      local left,right=bounds(c,i)
+      f.driftingSnow.wave={index=i,left=left,right=right,active=c.tick>=w[1]}
+      break
+     end
+    end
+   end
+   if c and b.form=='recover' then
+    f.recoveryTicks=c.broken and c.move.total-c.move.recover-(c.tick-c.broken) or c.move.total-c.tick
    end
    return
   end
@@ -241,17 +263,21 @@ return function(C)
  end
  function guardian.draw(f,state,b,s,c,mode,profile)
   local cam,y=state.camera,s.floorY
-  if c and not c.broken and (c.left or s.draftMoves and (c.centers or c.lanes)) then
+  if c and not c.broken and (c.left or s.coffin.shortMove and (c.centers or c.lanes)) then
    local m=c.move
    for i,w in ipairs(m.active) do
     if c.tick<w[2] then
      local left,right=bounds(c,i)
      if (m.kind~='coffin' and not m.lanes) or c.tick>=w[1]-60 then
       lane(f,left-cam,right-cam,y,m.height*U,c.tick>=w[1])
+      if m.lanes then
+       f.draws[#f.draws+1]={kind='text',x=(left+right)/2-cam,y=y+20,
+                           text=i==3 and '氷剣' or tostring(i),size=13,color=pale}
+      end
       if m.kind=='projectiles' or (m.kind=='coffin' or m.lanes) and i>2 then
        if c.tick>=w[1]-28 then
         local x=(left+right)/2
-        if s.draftMoves then
+        if s.coffin.shortMove then
          local q=clamp((c.tick-w[1]+28)/28,0,1)
          x=c.origin+(x-c.origin)*q
         end
@@ -264,11 +290,13 @@ return function(C)
    end
   end
   C.drawDriftingSnowFieldArt(f,b.x-cam,b.y,b.pose,mode,profile,b.facing>0)
-  if s.draftMoves and b.form=='coffin' then
+  if s.coffin.shortMove and b.form=='coffin' then
+   local x=b.x-cam
    local top=b.hitTop-16
    for i=1,c.move.hitsToBreak do
     rect(f,b.x-cam-22+(i-1)*15,top,10,6,i<=c.coffinRemaining and pale or '#525b77')
    end
+   C.drawFieldTimer(f,x,top+10,c.move.deadline-c.tick,c.move.deadline-c.move.deploy,blue)
   elseif b.coffinLayers>0 then
    local top=b.hitTop-18
    rect(f,b.x-cam-47,top,94,8,ink)
