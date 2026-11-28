@@ -1,0 +1,165 @@
+{
+  "seconds": 20,
+  "fields": [
+    {
+      "stage": "natlan-terrace-red-clay",
+      "checkpointSha256": "2ee5d484c5938328cba9f6908b5285dd13c591774d06baedcd8b8eb6e1e60ab3",
+      "normal": {
+        "start": {
+          "time": 2.083333333333331,
+          "kills": 9779,
+          "killExp": 22282735,
+          "level": 110,
+          "atk": [
+            1244,
+            1404
+          ],
+          "actors": 2,
+          "x": 52,
+          "actor": 2,
+          "allyFireHeld": false,
+          "auto": false,
+          "returns": 0,
+          "node": "natlan-terrace-red-clay",
+          "field": 32
+        },
+        "end": {
+          "time": 22.28333333333335,
+          "kills": 9823,
+          "killExp": 22555447,
+          "level": 110,
+          "atk": [
+            1244,
+            1404
+          ],
+          "actors": 2,
+          "x": 157,
+          "actor": 2,
+          "allyFireHeld": false,
+          "auto": false,
+          "returns": 0,
+          "node": "natlan-terrace-red-clay",
+          "field": 32
+        }
+      },
+      "auto": {
+        "start": {
+          "time": 2.166666666666664,
+          "kills": 9779,
+          "killExp": 22282735,
+          "level": 110,
+          "atk": [
+            1244,
+            1404
+          ],
+          "actors": 2,
+          "x": 59,
+          "actor": 2,
+          "allyFireHeld": false,
+          "auto": true,
+          "returns": 0,
+          "node": "natlan-terrace-red-clay",
+          "field": 32
+        },
+        "end": {
+          "time": 22.333333333333346,
+          "kills": 9827,
+          "killExp": 22580239,
+          "level": 110,
+          "atk": [
+            1244,
+            1404
+          ],
+          "actors": 2,
+          "x": 927,
+          "actor": 2,
+          "allyFireHeld": false,
+          "auto": true,
+          "returns": 0,
+          "node": "natlan-terrace-red-clay",
+          "field": 32
+        }
+      }
+    },
+    {
+      "stage": "winter-frontier-switchback",
+      "checkpointSha256": "6ff7bf19d187ca82ad76fa23ecda4431565cc58e0f8a3d836de9c4b68427ba46",
+      "normal": {
+        "start": {
+          "time": 4.133333333333324,
+          "kills": 20216,
+          "killExp": 153927268,
+          "level": 136,
+          "atk": [
+            1244,
+            1404
+          ],
+          "actors": 2,
+          "x": 256.5,
+          "actor": 2,
+          "allyFireHeld": false,
+          "auto": false,
+          "returns": 0,
+          "node": "winter-frontier-switchback",
+          "field": 28
+        },
+        "end": {
+          "time": 24.333333333333233,
+          "kills": 20270,
+          "killExp": 155300110,
+          "level": 136,
+          "atk": [
+            1244,
+            1404
+          ],
+          "actors": 2,
+          "x": 288,
+          "actor": 2,
+          "allyFireHeld": false,
+          "auto": false,
+          "returns": 0,
+          "node": "winter-frontier-switchback",
+          "field": 28
+        }
+      },
+      "auto": {
+        "start": {
+          "time": 4.383333333333323,
+          "kills": 20216,
+          "killExp": 153927268,
+          "level": 136,
+          "atk": [
+            1244,
+            1404
+          ],
+          "actors": 2,
+          "x": 249.5,
+          "actor": 2,
+          "allyFireHeld": false,
+          "auto": true,
+          "returns": 0,
+          "node": "winter-frontier-switchback",
+          "field": 28
+        },
+        "end": {
+          "time": 24.516666666666556,
+          "kills": 20242,
+          "killExp": 154588266,
+          "level": 136,
+          "atk": [
+            1244,
+            1404
+          ],
+          "actors": 2,
+          "x": 333.5,
+          "actor": 2,
+          "allyFireHeld": false,
+          "auto": true,
+          "returns": 0,
+          "node": "winter-frontier-switchback",
+          "field": 28
+        }
+      }
+    }
+  ]
+}
