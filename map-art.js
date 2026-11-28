@@ -1114,7 +1114,7 @@ try{
   if(!duelPanel.hidden&&duelPanel.open){
    for(const [id,quality] of [['duelPng',null],['duel32','h48c32'],['duel16','h32c16']]){
     const ctx=$(id).getContext('2d');
-    ctx.clearRect(0,0,960,540);scenery(ctx,frame);ctx.imageSmoothingEnabled=false;
+    ctx.clearRect(0,0,960,540);scenery(ctx,frame,decoded,decoded?tierTile:undefined);ctx.imageSmoothingEnabled=false;
     paintDuelStage(ctx);
     const cost={visible:0,total:0,standard:0};
     for(const item of visibleItems)paintFieldPlacement(ctx,item,quality,cost);
