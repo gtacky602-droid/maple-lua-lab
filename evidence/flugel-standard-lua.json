@@ -1,0 +1,43 @@
+{
+  "participants": 4,
+  "airTicks": 36,
+  "bodyDamageAcrossForms": 95,
+  "received": [
+    [
+      [
+        25,
+        "electro"
+      ]
+    ],
+    [
+      [
+        34,
+        "anemo"
+      ]
+    ],
+    [],
+    []
+  ],
+  "windOrbClosedAt": 324,
+  "absorptionCausesNoDamage": true,
+  "naturalRecoveryTicks": 144,
+  "restAfterRecovery": 0,
+  "acceptedContactsAt": [
+    192,
+    323
+  ],
+  "rejectedDuplicateEarlierAndIndirect": true,
+  "cancelledWind": true,
+  "interruptRecoveryTicks": 144,
+  "noBacklashOrMultiplier": true,
+  "unsafeOrigin": 1517,
+  "restartedOrigin": 1459.8,
+  "groundEscapeX": 1716.2,
+  "level": 144,
+  "maxHp": 1180,
+  "oneRewardAndReport": true,
+  "normalAttackSolo": {
+    "seconds": 89.55,
+    "hp": 140
+  }
+}

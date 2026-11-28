@@ -46,7 +46,7 @@ try {
  assert.ok(wind.boss.draftMoves&&orb.layers===2&&!wind.boss.summons);
  assert.equal(wind.boss.flugel.mode,'anemo');
  assert.equal(wind.boss.flugel.wave.element,'anemo');
- await page.locator('#fieldBossLabel').filter({hasText:'風球 あと2打'}).waitFor();
+ await page.locator('#fieldBossLabel').filter({hasText:'風球 2打'}).waitFor();
  const canvas=page.locator('#game');
  await page.locator('#renderMode').selectOption('rect');
  await page.waitForFunction(() => {
@@ -76,7 +76,7 @@ try {
  }
  await page.keyboard.down('KeyJ');
  try {
-  await page.locator('#fieldBossLabel').filter({hasText:'風を中断・反撃の隙'}).waitFor({timeout:9000});
+  await page.locator('#fieldBossLabel').filter({hasText:'風を中断・反撃'}).waitFor({timeout:9000});
  } finally {
   await page.keyboard.up('KeyJ');
  }

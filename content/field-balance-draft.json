@@ -43,6 +43,15 @@
       "moves": {"FBT03": null},
       "coolingMove":{"id":"FBT03","kind":"ward","title":"氷バリア・冷却放出","pose":"ward","lock":60,"distance":2.05,"width":2.0,"height":1.17,"active":[[252,270]],"recover":340,"total":424,"damage":33,"element":"cryo","coolEvery":84}
     },
+    "boss-26310501": {
+      "attackPulse": false,
+      "ward": {"layers":8,"effectiveLayers":2,"damageFactor":0.75,"downTicks":180,"downFactor":1.2},
+      "orbs": {"offsets":[-2.5,-1.25,0,1.25,2.5],"required":3,"layers":2,"elementalLayers":2,"hover":18,"bodyHover":24,"downTicks":180},
+      "moves": {
+        "FL02": {"id":"FL02","kind":"dive","title":"翼刃の跳び込み","reach":225,"lock":54,"distance":1.6,"width":1.8,"height":0.75,"air":[88,134],"lift":1.0,"active":[[134,148],[208,222]],"recover":246,"total":322,"damage":24},
+        "FL03": {"id":"FL03","kind":"ritual","title":"招雷と使風","reach":230,"electro":{"id":"FL03","kind":"thunder","title":"招雷・三度の雷刃波","reach":230,"lock":60,"radius":2.4,"height":0.74,"active":[[176,190],[252,266],[328,342]],"recover":360,"total":438,"damage":25},"anemo":{"id":"FL03","kind":"gale","title":"使風・風の球の集束","reach":230,"lock":60,"radius":2.4,"deploy":104,"absorbStart":220,"absorbEnd":460,"height":0.74,"active":[[490,508]],"recover":528,"total":610,"damage":34}}
+      }
+    },
     "boss-24111101": {
       "attackPulse": false,
       "monitor": {"hits":3,"repeatHits":6},
@@ -101,18 +110,7 @@
     "boss-25135202": {
       "FDS02": { "offsets": [0.85, 2.15], "width": 1.0 }
     },
-    "boss-26310501": {
-      "FL02": { "air": [88, 124], "active": [[124, 138], [198, 212]], "recover": 236, "total": 312 },
-      "FL03": {
-        "kind": "relay", "title": "招雷・使風の連奏", "lock": 60, "height": 0.74,
-        "deploy": 192, "orbClose": 324, "orbOffset": 1.25, "orbHalfWidth": 0.35, "orbHeight": 0.80, "orbLayers": 2,
-        "active": [[132, 146], [348, 366]], "recover": 384, "total": 528,
-        "waves": [
-          { "near": 0.10, "far": 2.40, "element": "electro", "damage": 25 },
-          { "near": 0.10, "far": 2.70, "element": "anemo", "damage": 34 }
-        ]
-      }
-    },
+    "boss-26310501": {},
     "boss-24111101": {},
     "boss-26302101": {},
     "boss-26301101": {},

@@ -4,19 +4,19 @@
   "bossHp": 1180,
   "results": [
     {
-      "seconds": 30,
+      "seconds": 38.37,
       "hp": 140,
       "kills": 1,
-      "startingMora": 20,
+      "startingMora": 50,
       "mora": 540,
-      "startingXp": 46016,
+      "startingXp": 115040,
       "xp": 1466100,
       "moves": [
         "FL01",
         "FL02",
         "FL03"
       ],
-      "manualDamage": 339,
+      "manualDamage": 268,
       "cloaked": false,
       "markers": [],
       "emerged": [],
@@ -52,32 +52,36 @@
       "coolingTime": null,
       "purgeLayouts": [],
       "cooledFlows": [],
-      "reflectionLayouts": [],
-      "reflectionLayers": [],
-      "reflectionBroken": false,
+      "echoLayouts": [],
+      "echoRecovery": false,
       "repairLayouts": [],
-      "thermalStates": [],
+      "coolingLayouts": [],
+      "coolingLayers": [],
       "machineDown": false,
       "orbLayouts": [
-        "-26310502,-26310503,-26310504,-26310505,-26310506"
+        "1124.000",
+        "827.000"
       ],
-      "wardDown": true,
-      "orbsDown": true
+      "relayElements": [
+        "electro",
+        "anemo"
+      ],
+      "windInterrupted": true
     },
     {
-      "seconds": 30,
+      "seconds": 38.37,
       "hp": 140,
       "kills": 1,
-      "startingMora": 0,
+      "startingMora": 70,
       "mora": 540,
-      "startingXp": 0,
+      "startingXp": 161056,
       "xp": 1466100,
       "moves": [
         "FL01",
         "FL02",
         "FL03"
       ],
-      "manualDamage": 356,
+      "manualDamage": 260,
       "cloaked": false,
       "markers": [],
       "emerged": [],
@@ -113,17 +117,21 @@
       "coolingTime": null,
       "purgeLayouts": [],
       "cooledFlows": [],
-      "reflectionLayouts": [],
-      "reflectionLayers": [],
-      "reflectionBroken": false,
+      "echoLayouts": [],
+      "echoRecovery": false,
       "repairLayouts": [],
-      "thermalStates": [],
+      "coolingLayouts": [],
+      "coolingLayers": [],
       "machineDown": false,
       "orbLayouts": [
-        "-26310502,-26310503,-26310504,-26310505,-26310506"
+        "1124.000",
+        "827.000"
       ],
-      "wardDown": true,
-      "orbsDown": true
+      "relayElements": [
+        "electro",
+        "anemo"
+      ],
+      "windInterrupted": true
     }
   ],
   "questCounts": [
@@ -133,14 +141,14 @@
   "saves": [
     {
       "clears": 1,
-      "mora": 560,
-      "xp": 1512116,
+      "mora": 590,
+      "xp": 1581140,
       "respawn": true
     },
     {
       "clears": 1,
-      "mora": 540,
-      "xp": 1466100,
+      "mora": 610,
+      "xp": 1627156,
       "respawn": true
     }
   ],
