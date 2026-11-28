@@ -42,7 +42,16 @@ export function setupMapNodePicker({graph,liveView=false,fieldBosses=[],weeklyBo
   const active=graph.nodes.find(n=>n.id===select.value),placed=graph.nodes.filter(n=>count(n)>0).length;
   status.textContent=`${matches.length} / ${graph.nodes.length}地点${liveView?'':` ／ 配置あり ${placed}地点`} ／ 表示中：${active?.name??''}${matches.some(n=>n.id===select.value)?'':'（絞り込み対象外）'}`;
   list.replaceChildren();
-  for(const n of matches){const button=document.createElement('button');button.type='button';button.dataset.node=n.id;button.textContent=`${n.region}｜${n.name}${liveView?'':`：${count(n)}体`}`;button.setAttribute('aria-pressed',String(n.id===select.value));button.onclick=()=>{select.value=n.id;onChoose()};list.append(button)}
+  for(const n of matches){
+   const button=document.createElement('button');
+   const paused=liveView&&Object.hasOwn(graph.suspendedRegions??{},n.region);
+   button.type='button';
+   button.dataset.node=n.id;
+   button.textContent=`${n.region}｜${n.name}${paused?'［本編ルート休止中］':''}${liveView?'':`：${count(n)}体`}`;
+   button.setAttribute('aria-pressed',String(n.id===select.value));
+   button.onclick=()=>{select.value=n.id;onChoose()};
+   list.append(button);
+  }
   if(!matches.length){const empty=document.createElement('p');empty.textContent='該当する地点がありません。絞り込みを解除してください。';list.append(empty)}
   clear.disabled=!arena.value&&!measured.checked&&!region.value&&!search.value&&populated.value==='all';
  }
