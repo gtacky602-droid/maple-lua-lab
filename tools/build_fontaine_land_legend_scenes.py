@@ -90,10 +90,11 @@ def build(source, lake=False):
                 part, = scenes.views[arena][key]['parts']
                 assert part['id'] == spec['id']
                 assert part['file'] == f"{asset_prefix}{pose}-sprites-v{spec['artRevision']}.json", (key, part)
-                if spec.get('warningNumberGap') and key in ('warning', 'first-strike'):
+                gap = spec.get('warningNumberGap')
+                if gap is not None and key in ('warning', 'first-strike'):
                     labels = [mark for mark in part['behind'] if mark['kind'] == 'text']
                     assert [mark['text'] for mark in labels] == ['1', '2']
-                    assert labels[0]['y'] - labels[1]['y'] >= spec['warningNumberGap']
+                    assert abs(labels[0]['y'] - labels[1]['y']) >= max(16, gap)
         defeat(trip, slot, before[2])
         xp = int(LEVELS[spec['level']-1]['normal_enemy_base_exp'] * RUNTIME_EXP['roles']['field_boss'] + .5)
         assert trip.totals() == (before[0]+1, before[1]+xp, before[2])

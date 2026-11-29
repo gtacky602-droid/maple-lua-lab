@@ -186,7 +186,7 @@ return function(C)
       local labelX,labelY=x+width*.5,y-step.height-7
       if spec.warningNumberGap then
        labelY=labelY-(i-1)*spec.warningNumberGap
-       rect(f,labelX-8,labelY-13,16,16,spec.warningOutline)
+       rect(f,labelX-8,labelY-13,16,16,spec.warningOutline or '#17344c')
       end
       f.draws[#f.draws+1]={kind='text',x=labelX,y=labelY,text=tostring(i),size=14,color=color}
      end
