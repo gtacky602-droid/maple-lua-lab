@@ -1,0 +1,90 @@
+{
+  "sourceSha256": "806431242a5a3619b591710c575fb9c4963340bbdf85bc3566aaef6187e8024c",
+  "quest": "sne-mapped-works-wire",
+  "level": 153,
+  "route": [
+    [
+      "novokichev-camp",
+      "sne-wp-106204",
+      "walk"
+    ],
+    [
+      "sne-wp-106204",
+      "sne-wp-106200",
+      "lift"
+    ],
+    [
+      "sne-wp-106200",
+      "sne-wp-106201",
+      "walk"
+    ],
+    [
+      "sne-wp-106201",
+      "sne-wp-106200",
+      "walk"
+    ],
+    [
+      "sne-wp-106200",
+      "sne-wp-106204",
+      "lift"
+    ],
+    [
+      "sne-wp-106204",
+      "novokichev-camp",
+      "walk"
+    ]
+  ],
+  "scenery": [
+    {
+      "node": "sne-wp-106204",
+      "key": "snowRailTransfer",
+      "file": "snow-rail-transfer-background-v1.png",
+      "state": "ready"
+    },
+    {
+      "node": "sne-wp-106200",
+      "key": "novoFrozenWorks",
+      "file": "novo-frozen-works-background-v1.png",
+      "state": "ready"
+    },
+    {
+      "node": "sne-wp-106201",
+      "key": "novoFrozenWorks",
+      "file": "novo-frozen-works-background-v1.png",
+      "state": "ready"
+    },
+    {
+      "node": "sne-wp-106200",
+      "key": "novoFrozenWorks",
+      "file": "novo-frozen-works-background-v1.png",
+      "state": "ready"
+    }
+  ],
+  "preview": {
+    "node": "sne-wp-106201",
+    "x": 862,
+    "y": 480,
+    "point": [
+      [
+        133,
+        255,
+        223,
+        255
+      ],
+      [
+        133,
+        255,
+        223,
+        255
+      ]
+    ],
+    "objectiveNote": "調査位置「旧線の配線札」 （862, 480） ／ 記録を取る"
+  },
+  "reward": [
+    1360000,
+    36900
+  ],
+  "savedReport": true,
+  "savedBossClear": true,
+  "errors": []
+}

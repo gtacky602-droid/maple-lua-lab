@@ -1,0 +1,396 @@
+{
+  "sourceSha256": "76274f2dd79c502f46dc333971bb65d078127bfd20c61d0058fb1cb24f645a22",
+  "approach": [
+    "snezhnaya-hub",
+    "snezhnaya-field",
+    "novokichev-camp"
+  ],
+  "approachSurvey": {
+    "objectives": 1,
+    "hub": "novokichev-camp",
+    "routes": [
+      {
+        "start": "novokichev-camp",
+        "destination": "novokichev-depth",
+        "stops": [
+          {
+            "mode": "walk",
+            "id": "novokichev-depth",
+            "label": "徒歩",
+            "approach": "現在地から右へ",
+            "level": 140,
+            "name": "ノヴォキッチェヴ（仮構造）・探索路",
+            "previewX": 1380,
+            "region": "branch-09",
+            "from": "novokichev-camp"
+          }
+        ]
+      },
+      {
+        "start": "novokichev-depth",
+        "destination": "novokichev-camp",
+        "stops": [
+          {
+            "mode": "walk",
+            "id": "novokichev-camp",
+            "label": "徒歩",
+            "approach": "現在地から左へ",
+            "name": "ノヴォキッチェヴ（仮構造）・入口拠点",
+            "level": 140,
+            "previewX": 60,
+            "hint": "探索路から入口拠点へ",
+            "region": "branch-09",
+            "from": "novokichev-depth"
+          }
+        ]
+      }
+    ]
+  },
+  "gates": [
+    {
+      "node": "novokichev-depth",
+      "target": "wavebinder-tide-cavern",
+      "reason": "必要レベル 152"
+    },
+    {
+      "node": "sne-wp-106204",
+      "target": "sne-wp-106200",
+      "reason": "必要レベル 153"
+    }
+  ],
+  "hunts": [
+    {
+      "start": 150,
+      "level": 152,
+      "stage": "white-pass-woods",
+      "kills": 2045,
+      "xp": 76417560,
+      "ticks": 59781,
+      "sorties": 15,
+      "sold": [
+        14,
+        17,
+        20,
+        13,
+        27,
+        33,
+        47,
+        48,
+        37,
+        49,
+        42,
+        44,
+        45,
+        253,
+        251,
+        259,
+        252,
+        258,
+        250,
+        254,
+        255,
+        264,
+        261,
+        267,
+        273,
+        271,
+        265,
+        270,
+        277,
+        274,
+        279,
+        280,
+        281,
+        256,
+        257,
+        282,
+        284,
+        283,
+        287,
+        272
+      ]
+    },
+    {
+      "start": 152,
+      "level": 153,
+      "stage": "white-pass-woods",
+      "kills": 1197,
+      "xp": 44729496,
+      "ticks": 35414,
+      "sorties": 8,
+      "sold": [
+        52,
+        290,
+        291,
+        55,
+        293,
+        292,
+        294,
+        295
+      ]
+    }
+  ],
+  "entryLevel": 152,
+  "route": [
+    "novokichev-camp",
+    "novokichev-depth",
+    "wavebinder-tide-cavern"
+  ],
+  "battle": {
+    "seconds": 41.22,
+    "hpBefore": 384,
+    "hpAfter": 363,
+    "throw": {
+      "landing": [
+        991.1,
+        1131.9
+      ],
+      "chain": [
+        926.68,
+        1073.82
+      ],
+      "damage": 0,
+      "anchors": {
+        "101": [
+          1000.25,
+          409.6
+        ],
+        "133": [
+          1061.5,
+          480
+        ],
+        "188": [
+          1035.7105263157894,
+          480
+        ],
+        "211": [
+          961.5657894736842,
+          480
+        ]
+      }
+    },
+    "natural": {
+      "damage": 0,
+      "lane": [
+        736.6,
+        930.2
+      ],
+      "strikes": [
+        288,
+        354,
+        420
+      ]
+    },
+    "interruption": {
+      "tick": 109,
+      "score": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "electroSkill": "SK09"
+    }
+  },
+  "battleReport": {
+    "quest": "wavebinder-commission",
+    "xp": 11200,
+    "mora": 750
+  },
+  "restoredCooldown": 3052,
+  "trialWeapon": {
+    "weapon": "SW04",
+    "attack": 48,
+    "restored": "SW07"
+  },
+  "wire": {
+    "objectives": 5,
+    "hub": "novokichev-camp",
+    "routes": [
+      {
+        "start": "novokichev-camp",
+        "destination": "sne-wp-106204",
+        "stops": [
+          {
+            "mode": "walk",
+            "id": "sne-wp-106204",
+            "label": "徒歩",
+            "approach": "現在地から右へ",
+            "level": 152,
+            "name": "東部の雪原と工業区・東の工区の貨物口",
+            "previewX": 797,
+            "region": "branch-09",
+            "from": "novokichev-camp"
+          }
+        ]
+      },
+      {
+        "start": "sne-wp-106204",
+        "destination": "sne-wp-106200",
+        "stops": [
+          {
+            "mode": "lift",
+            "id": "sne-wp-106200",
+            "label": "昇降機",
+            "approach": "現在地から左へ",
+            "name": "東部の雪原と工業区・東の工区・地下の旧線入口",
+            "level": 153,
+            "previewX": 552,
+            "hint": "貨物口から地下の旧線へ・移動に2.5秒",
+            "region": "branch-09",
+            "from": "sne-wp-106204"
+          }
+        ]
+      },
+      {
+        "start": "sne-wp-106200",
+        "destination": "sne-wp-106201",
+        "stops": [
+          {
+            "mode": "walk",
+            "id": "sne-wp-106201",
+            "label": "徒歩",
+            "approach": "現在地から左へ",
+            "level": 153,
+            "name": "東部の雪原と工業区・東の工区・地下の旧線の奥",
+            "previewX": 77,
+            "region": "branch-09",
+            "from": "sne-wp-106200"
+          }
+        ]
+      },
+      {
+        "start": "sne-wp-106201",
+        "destination": "sne-wp-106200",
+        "stops": [
+          {
+            "mode": "walk",
+            "id": "sne-wp-106200",
+            "label": "徒歩",
+            "approach": "現在地から右へ",
+            "level": 153,
+            "name": "東部の雪原と工業区・東の工区・地下の旧線入口",
+            "previewX": 1503,
+            "region": "branch-09",
+            "from": "sne-wp-106201"
+          }
+        ]
+      },
+      {
+        "start": "sne-wp-106200",
+        "destination": "novokichev-camp",
+        "stops": [
+          {
+            "mode": "lift",
+            "id": "sne-wp-106204",
+            "label": "昇降機",
+            "approach": "現在地から右へ",
+            "name": "東部の雪原と工業区・東の工区の貨物口",
+            "level": 152,
+            "previewX": 1503,
+            "hint": "貨物口から地下の旧線へ・移動に2.5秒",
+            "region": "branch-09",
+            "from": "sne-wp-106200"
+          },
+          {
+            "mode": "walk",
+            "id": "novokichev-camp",
+            "label": "徒歩",
+            "level": 140,
+            "name": "ノヴォキッチェヴ（仮構造）・入口拠点",
+            "previewX": 1503,
+            "region": "branch-09",
+            "from": "sne-wp-106204"
+          }
+        ]
+      }
+    ]
+  },
+  "wireReport": {
+    "quest": "sne-mapped-works-wire",
+    "xp": 1360000,
+    "mora": 36900
+  },
+  "packed": {
+    "sweep-ready": {
+      "h48c32": 8864,
+      "h32c16": 3936
+    },
+    "sweep-first": {
+      "h48c32": 7697,
+      "h32c16": 3370
+    },
+    "sweep-second": {
+      "h48c32": 7697,
+      "h32c16": 3370
+    },
+    "sweep-recover": {
+      "h48c32": 9112,
+      "h32c16": 3972
+    },
+    "throw-ready": {
+      "h48c32": 8002,
+      "h32c16": 3615
+    },
+    "throw-air": {
+      "h48c32": 10070,
+      "h32c16": 4421
+    },
+    "throw-landing": {
+      "h48c32": 9894,
+      "h32c16": 4407
+    },
+    "anchor-rest": {
+      "h48c32": 9736,
+      "h32c16": 4321
+    },
+    "chain-reel": {
+      "h48c32": 9734,
+      "h32c16": 4319
+    },
+    "chain-hit": {
+      "h48c32": 9728,
+      "h32c16": 4313
+    },
+    "throw-recover": {
+      "h48c32": 9351,
+      "h32c16": 4033
+    },
+    "drink-open": {
+      "h48c32": 9358,
+      "h32c16": 4111
+    },
+    "triple-ready": {
+      "h48c32": 8665,
+      "h32c16": 3836
+    },
+    "triple-first": {
+      "h48c32": 7697,
+      "h32c16": 3370
+    },
+    "triple-second": {
+      "h48c32": 7697,
+      "h32c16": 3370
+    },
+    "triple-third": {
+      "h48c32": 7697,
+      "h32c16": 3370
+    },
+    "triple-recover": {
+      "h48c32": 8955,
+      "h32c16": 3887
+    },
+    "drink-hits-1": {
+      "h48c32": 9230,
+      "h32c16": 4082
+    },
+    "drink-hits-3": {
+      "h48c32": 9234,
+      "h32c16": 4086
+    },
+    "drink-interrupted": {
+      "h48c32": 8962,
+      "h32c16": 3894
+    }
+  }
+}

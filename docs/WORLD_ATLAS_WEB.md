@@ -376,6 +376,16 @@ M地図の26場面×3設定は同画質のLua描画と全画素一致。16色の
 
 再生成には `work/natlan-device-papilla-scenes` を用意する。ラボ起動後に `LAB_SUNSET_CHECKPOINT` を `work/natlan-saurian-scenes/yumka-complete.json`、`LAB_SUNSET_OUTPUT` を `work/natlan-device-papilla-scenes/sunset` に設定し、`node test_natlan_sunset_duel.mjs` を実行する。そのセーブを使って `python -X utf8 tools/build_natlan_device_papilla_scenes.py` を実行する。M地図は `node test_fontaine_field_scenes.mjs --natlan-device-papilla` で再検査できる。
 
+西港の潮洞（仮配置）では、M地図から「この地点の背景を比較」を開き、「戦闘の場面」で錨の飛行・着弾・引き戻しを見られる。投げた錨だけを個別に表示できる。飲み切ると同じ範囲に三連錨が来る。飲み始めてから通常攻撃・雷の直接攻撃・通常攻撃を当てると、中断の表示は0→1→3→4と進み、三連錨を止められる。
+
+白虹峠の雪合戦を報告したLv150の獲得セーブから、凍った街道、ノヴォキッチェヴの入口拠点、探索路を歩いた。探索路の訪問を報告し、Lv152の潮洞の門が閉まっていることを確認。樹林の道で通常狩りをしてLv152になってから潮洞へ入り、討伐・依頼報告・再出現待ちを復元した。試走では中断を確認するために武器を一段弱いものへ持ち替え、報告前に白虹峠の剣へ戻した。 [Luaの進行](../evidence/wavebinder-atlas-lua.json) · [Chrome実戦](../evidence/wavebinder-atlas-live-browser.json) · [共闘](../evidence/wavebinder-atlas-coop.json)
+
+「工区の地下に残る旧線」は、Lv152で地下入口の門が閉じていることを確認してから、同じ進行でLv153まで狩って受注した。貨物口から地下へ降り、配線札を調べて報告した。地下入口と旧線の奥には、岩壁と凍結した設備が見える既存の仮背景を使っている。Chromeでは追跡中の依頼の「調査位置を見る」で、旧線の奥の座標862, 480に元PNGと矩形版で同じ調査マーカーが出ることを確認。5目標・報告報酬・討伐記録を読み戻した。 [旧線調査のChrome記録](../evidence/novokichev-old-line-browser.json)
+
+波濤の投錨者の20場面は、元PNG・標準矩形・軽量矩形のそれぞれで、M地図と同じ画質のLua戦闘描画が一致した。16色版は画角内矩形が71.6〜72.7%減り、元PNGとの輪郭の重なりは96.3〜97.6%。Luaの矩形一括送信40組の展開結果が一致し、Lv200のChrome実戦10組で画素が一致してgzip応答が19.4〜29.3%減った。 [M地図の比較](../evidence/wavebinder-atlas-browser.json)
+
+再生成は、雪合戦を報告した `work/earned-white-pass-snow/snow-complete.json` を使い、`python -X utf8 tools/build_wavebinder_scenes.py` を実行する。ラボ起動後に `node test_fontaine_field_scenes.mjs --wavebinder` と `node test_novokichev_wire_field.mjs` で再検査できる。
+
 赤葉の根洞、古獣の氷原の西谷、氷冠の雪庭では、M地図から「この地点の背景を比較」を開き、「戦闘の場面」で選ぶ。不滅の副産物は花の発光、赤葉の種、開花と通常攻撃での中断を表示する。フリューゲルレーヴェは着地と追撃、招雷、風球の吸収と使風、風球を2打で破壊した後を確認できる。游雪のブレードガーディアンは氷の棺の残り打数と、一波目・二波目・最後の氷剣の軌道を表示する。赤葉の種、風球、氷剣は本体から個別に選べる。
 
 Lv140で3か所の入場条件を確認。白虹峠の乗車券を報告した別の獲得Lv142セーブから、雪線の切通しの通常狩りを挟んでLv142・144・148の3戦を順に攻略した。氷の棺はHPが55%以下になってから一戦に一度だけ開く。戦闘前のセーブを読み込み直して、氷剣の返しを回避する場合と3打で中断する場合を試した。両分岐で棺の使用済みフラグを保存できることと、3戦の報告・再出現待ちの復元を確認した。 [Luaの試走と進行](../evidence/snez-boss-scenes-lua.json) · [不滅の副産物のChrome実戦](../evidence/snez-boss-immortal-live-browser.json) · [フリューゲルレーヴェのChrome実戦](../evidence/snez-boss-flugel-live-browser.json) · [ブレードガーディアンのChrome実戦](../evidence/snez-boss-snow-live-browser.json) · [共闘](../evidence/snez-boss-scenes-coop.json)

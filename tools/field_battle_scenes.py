@@ -20,6 +20,7 @@ PROJECTILES = {
     'spiritspeaker-field-grotto': ('spiritspeaker-echo', '影'),
     'immortal-construct-root-hollow': ('immortal-seed', '赤葉の種'),
     'drifting-snow-court': ('drifting-ice-sword', '氷剣'),
+    'wavebinder-tide-cavern': ('wavebinder-thrown-anchor', '投げた錨'),
 }
 SHELL_ARENAS = {'anemo-field-basin': 'anemo', 'electro-field-shelf': 'electro'}
 
