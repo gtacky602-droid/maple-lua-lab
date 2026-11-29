@@ -1,0 +1,1560 @@
+{
+  "base": "de7ab888aba8b6d23eddd5e7e02adbb19e45108e",
+  "matchedTicks": 5510,
+  "species": 29,
+  "directionsPerSpecies": 2,
+  "packedComparisons": 696,
+  "sharedRoomGuestContactAndRespawn": true,
+  "framesWithContact": {
+    "legacy": 69274,
+    "h48c32": 43352,
+    "h32c16": 20669
+  },
+  "rectReduction32To16Percent": 52.32,
+  "regression": [
+    "idle art: 34 species",
+    "overhead UI: 35 layouts",
+    "authored spawns: 1528 nodes",
+    "ordinary legend placements",
+    "packed archive profile reconstruction"
+  ],
+  "speciesResults": {
+    "hydro-slime": {
+      "node": "nod-north-spruce-shelves",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 728,
+            "h48c32": 415,
+            "h32c16": 164
+          },
+          "windup": {
+            "legacy": 728,
+            "h48c32": 415,
+            "h32c16": 164
+          },
+          "contact": {
+            "legacy": 728,
+            "h48c32": 415,
+            "h32c16": 164
+          },
+          "recovery": {
+            "legacy": 728,
+            "h48c32": 415,
+            "h32c16": 164
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 728,
+            "h48c32": 415,
+            "h32c16": 164
+          },
+          "windup": {
+            "legacy": 728,
+            "h48c32": 415,
+            "h32c16": 164
+          },
+          "contact": {
+            "legacy": 728,
+            "h48c32": 415,
+            "h32c16": 164
+          },
+          "recovery": {
+            "legacy": 728,
+            "h48c32": 415,
+            "h32c16": 164
+          }
+        }
+      }
+    },
+    "hilichurl": {
+      "node": "inazuma-outer-shore",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1175,
+            "h48c32": 692,
+            "h32c16": 280
+          },
+          "windup": {
+            "legacy": 1207,
+            "h48c32": 800,
+            "h32c16": 385
+          },
+          "contact": {
+            "legacy": 1207,
+            "h48c32": 800,
+            "h32c16": 385
+          },
+          "recovery": {
+            "legacy": 1207,
+            "h48c32": 800,
+            "h32c16": 385
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1175,
+            "h48c32": 692,
+            "h32c16": 280
+          },
+          "windup": {
+            "legacy": 1207,
+            "h48c32": 800,
+            "h32c16": 385
+          },
+          "contact": {
+            "legacy": 1207,
+            "h48c32": 800,
+            "h32c16": 385
+          },
+          "recovery": {
+            "legacy": 1207,
+            "h48c32": 800,
+            "h32c16": 385
+          }
+        }
+      }
+    },
+    "ruin-guard": {
+      "node": "branch-hunt-64824-pocket-2",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 6177,
+            "h48c32": 3826,
+            "h32c16": 1717
+          },
+          "windup": {
+            "legacy": 6262,
+            "h48c32": 3885,
+            "h32c16": 1748
+          },
+          "contact": {
+            "legacy": 6262,
+            "h48c32": 3885,
+            "h32c16": 1748
+          },
+          "recovery": {
+            "legacy": 6262,
+            "h48c32": 3885,
+            "h32c16": 1748
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 6177,
+            "h48c32": 3826,
+            "h32c16": 1717
+          },
+          "windup": {
+            "legacy": 6262,
+            "h48c32": 3885,
+            "h32c16": 1748
+          },
+          "contact": {
+            "legacy": 6262,
+            "h48c32": 3885,
+            "h32c16": 1748
+          },
+          "recovery": {
+            "legacy": 6262,
+            "h48c32": 3885,
+            "h32c16": 1748
+          }
+        }
+      }
+    },
+    "nobushi": {
+      "node": "sites-hunt-12778",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1658,
+            "h48c32": 958,
+            "h32c16": 435
+          },
+          "windup": {
+            "legacy": 1700,
+            "h48c32": 1039,
+            "h32c16": 534
+          },
+          "contact": {
+            "legacy": 1700,
+            "h48c32": 1039,
+            "h32c16": 534
+          },
+          "recovery": {
+            "legacy": 1700,
+            "h48c32": 1039,
+            "h32c16": 534
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1658,
+            "h48c32": 958,
+            "h32c16": 435
+          },
+          "windup": {
+            "legacy": 1700,
+            "h48c32": 1039,
+            "h32c16": 534
+          },
+          "contact": {
+            "legacy": 1700,
+            "h48c32": 1039,
+            "h32c16": 534
+          },
+          "recovery": {
+            "legacy": 1700,
+            "h48c32": 1039,
+            "h32c16": 534
+          }
+        }
+      }
+    },
+    "treasure-scout": {
+      "node": "liyue-quarry-scree",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1318,
+            "h48c32": 799,
+            "h32c16": 323
+          },
+          "windup": {
+            "legacy": 1348,
+            "h48c32": 819,
+            "h32c16": 402
+          },
+          "contact": {
+            "legacy": 1348,
+            "h48c32": 819,
+            "h32c16": 402
+          },
+          "recovery": {
+            "legacy": 1348,
+            "h48c32": 819,
+            "h32c16": 402
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1318,
+            "h48c32": 799,
+            "h32c16": 323
+          },
+          "windup": {
+            "legacy": 1348,
+            "h48c32": 819,
+            "h32c16": 402
+          },
+          "contact": {
+            "legacy": 1348,
+            "h48c32": 819,
+            "h32c16": 402
+          },
+          "recovery": {
+            "legacy": 1348,
+            "h48c32": 819,
+            "h32c16": 402
+          }
+        }
+      }
+    },
+    "armored-crab": {
+      "node": "fontaine-beryl-bank",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1451,
+            "h48c32": 900,
+            "h32c16": 432
+          },
+          "windup": {
+            "legacy": 1511,
+            "h48c32": 942,
+            "h32c16": 457
+          },
+          "contact": {
+            "legacy": 1511,
+            "h48c32": 942,
+            "h32c16": 457
+          },
+          "recovery": {
+            "legacy": 1511,
+            "h48c32": 942,
+            "h32c16": 457
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1451,
+            "h48c32": 900,
+            "h32c16": 432
+          },
+          "windup": {
+            "legacy": 1511,
+            "h48c32": 942,
+            "h32c16": 457
+          },
+          "contact": {
+            "legacy": 1511,
+            "h48c32": 942,
+            "h32c16": 457
+          },
+          "recovery": {
+            "legacy": 1511,
+            "h48c32": 942,
+            "h32c16": 457
+          }
+        }
+      }
+    },
+    "sternshield-crab": {
+      "node": "fontaine-beryl-foothills",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 2809,
+            "h48c32": 1827,
+            "h32c16": 942
+          },
+          "windup": {
+            "legacy": 2928,
+            "h48c32": 1895,
+            "h32c16": 987
+          },
+          "contact": {
+            "legacy": 2928,
+            "h48c32": 1895,
+            "h32c16": 987
+          },
+          "recovery": {
+            "legacy": 2928,
+            "h48c32": 1895,
+            "h32c16": 987
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 2809,
+            "h48c32": 1827,
+            "h32c16": 942
+          },
+          "windup": {
+            "legacy": 2928,
+            "h48c32": 1895,
+            "h32c16": 987
+          },
+          "contact": {
+            "legacy": 2928,
+            "h48c32": 1895,
+            "h32c16": 987
+          },
+          "recovery": {
+            "legacy": 2928,
+            "h48c32": 1895,
+            "h32c16": 987
+          }
+        }
+      }
+    },
+    "frostarm-lawachurl": {
+      "node": "dragonspine-depth",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 4663,
+            "h48c32": 2860,
+            "h32c16": 1267
+          },
+          "windup": {
+            "legacy": 4775,
+            "h48c32": 2939,
+            "h32c16": 1301
+          },
+          "contact": {
+            "legacy": 4775,
+            "h48c32": 2939,
+            "h32c16": 1301
+          },
+          "recovery": {
+            "legacy": 4775,
+            "h48c32": 2939,
+            "h32c16": 1301
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 4663,
+            "h48c32": 2860,
+            "h32c16": 1267
+          },
+          "windup": {
+            "legacy": 4775,
+            "h48c32": 2939,
+            "h32c16": 1301
+          },
+          "contact": {
+            "legacy": 4775,
+            "h48c32": 2939,
+            "h32c16": 1301
+          },
+          "recovery": {
+            "legacy": 4775,
+            "h48c32": 2939,
+            "h32c16": 1301
+          }
+        }
+      }
+    },
+    "dendro-fungus": {
+      "node": "sumeru-north-forest-floor",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 882,
+            "h48c32": 559,
+            "h32c16": 246
+          },
+          "windup": {
+            "legacy": 937,
+            "h48c32": 599,
+            "h32c16": 317
+          },
+          "contact": {
+            "legacy": 937,
+            "h48c32": 599,
+            "h32c16": 317
+          },
+          "recovery": {
+            "legacy": 937,
+            "h48c32": 599,
+            "h32c16": 317
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 882,
+            "h48c32": 559,
+            "h32c16": 246
+          },
+          "windup": {
+            "legacy": 937,
+            "h48c32": 599,
+            "h32c16": 317
+          },
+          "contact": {
+            "legacy": 937,
+            "h48c32": 599,
+            "h32c16": 317
+          },
+          "recovery": {
+            "legacy": 937,
+            "h48c32": 599,
+            "h32c16": 317
+          }
+        }
+      }
+    },
+    "grounded-geoshroom": {
+      "node": "sumeru-north-forest-floor",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 2040,
+            "h48c32": 1232,
+            "h32c16": 513
+          },
+          "windup": {
+            "legacy": 2114,
+            "h48c32": 1291,
+            "h32c16": 548
+          },
+          "contact": {
+            "legacy": 2114,
+            "h48c32": 1291,
+            "h32c16": 548
+          },
+          "recovery": {
+            "legacy": 2114,
+            "h48c32": 1291,
+            "h32c16": 548
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 2040,
+            "h48c32": 1232,
+            "h32c16": 513
+          },
+          "windup": {
+            "legacy": 2114,
+            "h48c32": 1291,
+            "h32c16": 548
+          },
+          "contact": {
+            "legacy": 2114,
+            "h48c32": 1291,
+            "h32c16": 548
+          },
+          "recovery": {
+            "legacy": 2114,
+            "h48c32": 1291,
+            "h32c16": 548
+          }
+        }
+      }
+    },
+    "hunter-seeker": {
+      "node": "natlan-east-valley-rocks",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 4462,
+            "h48c32": 2876,
+            "h32c16": 1337
+          },
+          "windup": {
+            "legacy": 4580,
+            "h48c32": 2932,
+            "h32c16": 1389
+          },
+          "contact": {
+            "legacy": 4580,
+            "h48c32": 2932,
+            "h32c16": 1389
+          },
+          "recovery": {
+            "legacy": 4580,
+            "h48c32": 2932,
+            "h32c16": 1389
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 4462,
+            "h48c32": 2876,
+            "h32c16": 1337
+          },
+          "windup": {
+            "legacy": 4580,
+            "h48c32": 2932,
+            "h32c16": 1389
+          },
+          "contact": {
+            "legacy": 4580,
+            "h48c32": 2932,
+            "h32c16": 1389
+          },
+          "recovery": {
+            "legacy": 4580,
+            "h48c32": 2932,
+            "h32c16": 1389
+          }
+        }
+      }
+    },
+    "fanged-beast": {
+      "node": "natlan-terrace-red-clay",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 4382,
+            "h48c32": 2780,
+            "h32c16": 1250
+          },
+          "windup": {
+            "legacy": 4474,
+            "h48c32": 2844,
+            "h32c16": 1366
+          },
+          "contact": {
+            "legacy": 4474,
+            "h48c32": 2844,
+            "h32c16": 1366
+          },
+          "recovery": {
+            "legacy": 4474,
+            "h48c32": 2844,
+            "h32c16": 1366
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 4382,
+            "h48c32": 2780,
+            "h32c16": 1250
+          },
+          "windup": {
+            "legacy": 4474,
+            "h48c32": 2844,
+            "h32c16": 1366
+          },
+          "contact": {
+            "legacy": 4474,
+            "h48c32": 2844,
+            "h32c16": 1366
+          },
+          "recovery": {
+            "legacy": 4474,
+            "h48c32": 2844,
+            "h32c16": 1366
+          }
+        }
+      }
+    },
+    "geovishap": {
+      "node": "branch-hunt-64835-pocket-2",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 5065,
+            "h48c32": 3132,
+            "h32c16": 1585
+          },
+          "windup": {
+            "legacy": 5188,
+            "h48c32": 3238,
+            "h32c16": 1649
+          },
+          "contact": {
+            "legacy": 5188,
+            "h48c32": 3238,
+            "h32c16": 1649
+          },
+          "recovery": {
+            "legacy": 5188,
+            "h48c32": 3238,
+            "h32c16": 1649
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 5065,
+            "h48c32": 3132,
+            "h32c16": 1585
+          },
+          "windup": {
+            "legacy": 5188,
+            "h48c32": 3238,
+            "h32c16": 1649
+          },
+          "contact": {
+            "legacy": 5188,
+            "h48c32": 3238,
+            "h32c16": 1649
+          },
+          "recovery": {
+            "legacy": 5188,
+            "h48c32": 3238,
+            "h32c16": 1649
+          }
+        }
+      }
+    },
+    "fatui-skirmisher-cryogunner": {
+      "node": "sites-hunt-7218",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 3207,
+            "h48c32": 2006,
+            "h32c16": 901
+          },
+          "windup": {
+            "legacy": 3332,
+            "h48c32": 2090,
+            "h32c16": 958
+          },
+          "contact": {
+            "legacy": 3332,
+            "h48c32": 2090,
+            "h32c16": 958
+          },
+          "recovery": {
+            "legacy": 3332,
+            "h48c32": 2090,
+            "h32c16": 958
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 3207,
+            "h48c32": 2006,
+            "h32c16": 901
+          },
+          "windup": {
+            "legacy": 3332,
+            "h48c32": 2090,
+            "h32c16": 958
+          },
+          "contact": {
+            "legacy": 3332,
+            "h48c32": 2090,
+            "h32c16": 958
+          },
+          "recovery": {
+            "legacy": 3332,
+            "h48c32": 2090,
+            "h32c16": 958
+          }
+        }
+      }
+    },
+    "fatui-skirmisher-pyroslinger": {
+      "node": "sites-hunt-68347",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 2817,
+            "h48c32": 1636,
+            "h32c16": 648
+          },
+          "windup": {
+            "legacy": 2876,
+            "h48c32": 1679,
+            "h32c16": 686
+          },
+          "contact": {
+            "legacy": 2876,
+            "h48c32": 1679,
+            "h32c16": 686
+          },
+          "recovery": {
+            "legacy": 2876,
+            "h48c32": 1679,
+            "h32c16": 686
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 2817,
+            "h48c32": 1636,
+            "h32c16": 648
+          },
+          "windup": {
+            "legacy": 2876,
+            "h48c32": 1679,
+            "h32c16": 686
+          },
+          "contact": {
+            "legacy": 2876,
+            "h48c32": 1679,
+            "h32c16": 686
+          },
+          "recovery": {
+            "legacy": 2876,
+            "h48c32": 1679,
+            "h32c16": 686
+          }
+        }
+      }
+    },
+    "tainted-water-spouting-phantasm": {
+      "node": "fontaine-beryl-foothills",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 384,
+            "h48c32": 274,
+            "h32c16": 213
+          },
+          "windup": {
+            "legacy": 450,
+            "h48c32": 322,
+            "h32c16": 270
+          },
+          "contact": {
+            "legacy": 450,
+            "h48c32": 322,
+            "h32c16": 270
+          },
+          "recovery": {
+            "legacy": 450,
+            "h48c32": 322,
+            "h32c16": 270
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 384,
+            "h48c32": 274,
+            "h32c16": 213
+          },
+          "windup": {
+            "legacy": 450,
+            "h48c32": 322,
+            "h32c16": 270
+          },
+          "contact": {
+            "legacy": 450,
+            "h48c32": 322,
+            "h32c16": 270
+          },
+          "recovery": {
+            "legacy": 450,
+            "h48c32": 322,
+            "h32c16": 270
+          }
+        }
+      }
+    },
+    "tainted-water-splitting-phantasm": {
+      "node": "sites-hunt-50034-pocket-1",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 425,
+            "h48c32": 291,
+            "h32c16": 248
+          },
+          "windup": {
+            "legacy": 497,
+            "h48c32": 347,
+            "h32c16": 319
+          },
+          "contact": {
+            "legacy": 497,
+            "h48c32": 347,
+            "h32c16": 319
+          },
+          "recovery": {
+            "legacy": 497,
+            "h48c32": 347,
+            "h32c16": 319
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 425,
+            "h48c32": 291,
+            "h32c16": 248
+          },
+          "windup": {
+            "legacy": 497,
+            "h48c32": 347,
+            "h32c16": 319
+          },
+          "contact": {
+            "legacy": 497,
+            "h48c32": 347,
+            "h32c16": 319
+          },
+          "recovery": {
+            "legacy": 497,
+            "h48c32": 347,
+            "h32c16": 319
+          }
+        }
+      }
+    },
+    "anemo-slime": {
+      "node": "sites-hunt-7111",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 925,
+            "h48c32": 595,
+            "h32c16": 242
+          },
+          "windup": {
+            "legacy": 925,
+            "h48c32": 595,
+            "h32c16": 242
+          },
+          "contact": {
+            "legacy": 925,
+            "h48c32": 595,
+            "h32c16": 242
+          },
+          "recovery": {
+            "legacy": 925,
+            "h48c32": 595,
+            "h32c16": 242
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 925,
+            "h48c32": 595,
+            "h32c16": 242
+          },
+          "windup": {
+            "legacy": 925,
+            "h48c32": 595,
+            "h32c16": 242
+          },
+          "contact": {
+            "legacy": 925,
+            "h48c32": 595,
+            "h32c16": 242
+          },
+          "recovery": {
+            "legacy": 925,
+            "h48c32": 595,
+            "h32c16": 242
+          }
+        }
+      }
+    },
+    "pyro-slime": {
+      "node": "natlan-terrace-red-clay",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 848,
+            "h48c32": 486,
+            "h32c16": 193
+          },
+          "windup": {
+            "legacy": 848,
+            "h48c32": 486,
+            "h32c16": 193
+          },
+          "contact": {
+            "legacy": 848,
+            "h48c32": 486,
+            "h32c16": 193
+          },
+          "recovery": {
+            "legacy": 848,
+            "h48c32": 486,
+            "h32c16": 193
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 848,
+            "h48c32": 486,
+            "h32c16": 193
+          },
+          "windup": {
+            "legacy": 848,
+            "h48c32": 486,
+            "h32c16": 193
+          },
+          "contact": {
+            "legacy": 848,
+            "h48c32": 486,
+            "h32c16": 193
+          },
+          "recovery": {
+            "legacy": 848,
+            "h48c32": 486,
+            "h32c16": 193
+          }
+        }
+      }
+    },
+    "cryo-slime": {
+      "node": "nod-west-frost-slope",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 750,
+            "h48c32": 505,
+            "h32c16": 207
+          },
+          "windup": {
+            "legacy": 750,
+            "h48c32": 505,
+            "h32c16": 207
+          },
+          "contact": {
+            "legacy": 750,
+            "h48c32": 505,
+            "h32c16": 207
+          },
+          "recovery": {
+            "legacy": 750,
+            "h48c32": 505,
+            "h32c16": 207
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 750,
+            "h48c32": 505,
+            "h32c16": 207
+          },
+          "windup": {
+            "legacy": 750,
+            "h48c32": 505,
+            "h32c16": 207
+          },
+          "contact": {
+            "legacy": 750,
+            "h48c32": 505,
+            "h32c16": 207
+          },
+          "recovery": {
+            "legacy": 750,
+            "h48c32": 505,
+            "h32c16": 207
+          }
+        }
+      }
+    },
+    "sled-maintenance-cart": {
+      "node": "snow-rail-transfer",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1004,
+            "h48c32": 624,
+            "h32c16": 260
+          },
+          "windup": {
+            "legacy": 1074,
+            "h48c32": 678,
+            "h32c16": 290
+          },
+          "contact": {
+            "legacy": 1074,
+            "h48c32": 678,
+            "h32c16": 290
+          },
+          "recovery": {
+            "legacy": 1074,
+            "h48c32": 678,
+            "h32c16": 290
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1004,
+            "h48c32": 624,
+            "h32c16": 260
+          },
+          "windup": {
+            "legacy": 1074,
+            "h48c32": 678,
+            "h32c16": 290
+          },
+          "contact": {
+            "legacy": 1074,
+            "h48c32": 678,
+            "h32c16": 290
+          },
+          "recovery": {
+            "legacy": 1074,
+            "h48c32": 678,
+            "h32c16": 290
+          }
+        }
+      }
+    },
+    "snow-mantle-beetle": {
+      "node": "nod-west-frost-slope",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1835,
+            "h48c32": 1137,
+            "h32c16": 495
+          },
+          "windup": {
+            "legacy": 1892,
+            "h48c32": 1161,
+            "h32c16": 516
+          },
+          "contact": {
+            "legacy": 1892,
+            "h48c32": 1161,
+            "h32c16": 516
+          },
+          "recovery": {
+            "legacy": 1892,
+            "h48c32": 1161,
+            "h32c16": 516
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1835,
+            "h48c32": 1137,
+            "h32c16": 495
+          },
+          "windup": {
+            "legacy": 1892,
+            "h48c32": 1161,
+            "h32c16": 516
+          },
+          "contact": {
+            "legacy": 1892,
+            "h48c32": 1161,
+            "h32c16": 516
+          },
+          "recovery": {
+            "legacy": 1892,
+            "h48c32": 1161,
+            "h32c16": 516
+          }
+        }
+      }
+    },
+    "sail-shell-crawler": {
+      "node": "aurora-steam-channel",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1765,
+            "h48c32": 1078,
+            "h32c16": 413
+          },
+          "windup": {
+            "legacy": 1804,
+            "h48c32": 1095,
+            "h32c16": 425
+          },
+          "contact": {
+            "legacy": 1804,
+            "h48c32": 1095,
+            "h32c16": 425
+          },
+          "recovery": {
+            "legacy": 1804,
+            "h48c32": 1095,
+            "h32c16": 425
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1765,
+            "h48c32": 1078,
+            "h32c16": 413
+          },
+          "windup": {
+            "legacy": 1804,
+            "h48c32": 1095,
+            "h32c16": 425
+          },
+          "contact": {
+            "legacy": 1804,
+            "h48c32": 1095,
+            "h32c16": 425
+          },
+          "recovery": {
+            "legacy": 1804,
+            "h48c32": 1095,
+            "h32c16": 425
+          }
+        }
+      }
+    },
+    "pebble-courier": {
+      "node": "dawn-glass-ridge",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1258,
+            "h48c32": 797,
+            "h32c16": 349
+          },
+          "windup": {
+            "legacy": 1296,
+            "h48c32": 811,
+            "h32c16": 355
+          },
+          "contact": {
+            "legacy": 1296,
+            "h48c32": 811,
+            "h32c16": 355
+          },
+          "recovery": {
+            "legacy": 1296,
+            "h48c32": 811,
+            "h32c16": 355
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1258,
+            "h48c32": 797,
+            "h32c16": 349
+          },
+          "windup": {
+            "legacy": 1296,
+            "h48c32": 811,
+            "h32c16": 355
+          },
+          "contact": {
+            "legacy": 1296,
+            "h48c32": 811,
+            "h32c16": 355
+          },
+          "recovery": {
+            "legacy": 1296,
+            "h48c32": 811,
+            "h32c16": 355
+          }
+        }
+      }
+    },
+    "frost-pioneer-commander": {
+      "node": "frost-commander-first-wave",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 3355,
+            "h48c32": 2074,
+            "h32c16": 995
+          },
+          "windup": {
+            "legacy": 3466,
+            "h48c32": 2157,
+            "h32c16": 1044
+          },
+          "contact": {
+            "legacy": 3466,
+            "h48c32": 2157,
+            "h32c16": 1044
+          },
+          "recovery": {
+            "legacy": 3466,
+            "h48c32": 2157,
+            "h32c16": 1044
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 3355,
+            "h48c32": 2074,
+            "h32c16": 995
+          },
+          "windup": {
+            "legacy": 3466,
+            "h48c32": 2157,
+            "h32c16": 1044
+          },
+          "contact": {
+            "legacy": 3466,
+            "h48c32": 2157,
+            "h32c16": 1044
+          },
+          "recovery": {
+            "legacy": 3466,
+            "h48c32": 2157,
+            "h32c16": 1044
+          }
+        }
+      }
+    },
+    "fatui-frost-operative": {
+      "node": "sites-hunt-63738-pocket-1",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1618,
+            "h48c32": 971,
+            "h32c16": 540
+          },
+          "windup": {
+            "legacy": 1687,
+            "h48c32": 1065,
+            "h32c16": 646
+          },
+          "contact": {
+            "legacy": 1687,
+            "h48c32": 1065,
+            "h32c16": 646
+          },
+          "recovery": {
+            "legacy": 1687,
+            "h48c32": 1065,
+            "h32c16": 646
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 1618,
+            "h48c32": 971,
+            "h32c16": 540
+          },
+          "windup": {
+            "legacy": 1687,
+            "h48c32": 1065,
+            "h32c16": 646
+          },
+          "contact": {
+            "legacy": 1687,
+            "h48c32": 1065,
+            "h32c16": 646
+          },
+          "recovery": {
+            "legacy": 1687,
+            "h48c32": 1065,
+            "h32c16": 646
+          }
+        }
+      }
+    },
+    "fatui-wind-operative": {
+      "node": "fontaine-field",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 2077,
+            "h48c32": 1552,
+            "h32c16": 811
+          },
+          "windup": {
+            "legacy": 2247,
+            "h48c32": 1673,
+            "h32c16": 929
+          },
+          "contact": {
+            "legacy": 2247,
+            "h48c32": 1673,
+            "h32c16": 929
+          },
+          "recovery": {
+            "legacy": 2247,
+            "h48c32": 1673,
+            "h32c16": 929
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 2077,
+            "h48c32": 1552,
+            "h32c16": 811
+          },
+          "windup": {
+            "legacy": 2247,
+            "h48c32": 1673,
+            "h32c16": 929
+          },
+          "contact": {
+            "legacy": 2247,
+            "h48c32": 1673,
+            "h32c16": 929
+          },
+          "recovery": {
+            "legacy": 2247,
+            "h48c32": 1673,
+            "h32c16": 929
+          }
+        }
+      }
+    },
+    "primordial-bathysmal-vishap": {
+      "node": "enkanomiya-depth",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 5273,
+            "h48c32": 3170,
+            "h32c16": 1497
+          },
+          "windup": {
+            "legacy": 5357,
+            "h48c32": 3246,
+            "h32c16": 1536
+          },
+          "contact": {
+            "legacy": 5357,
+            "h48c32": 3246,
+            "h32c16": 1536
+          },
+          "recovery": {
+            "legacy": 5357,
+            "h48c32": 3246,
+            "h32c16": 1536
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 5273,
+            "h48c32": 3170,
+            "h32c16": 1497
+          },
+          "windup": {
+            "legacy": 5357,
+            "h48c32": 3246,
+            "h32c16": 1536
+          },
+          "contact": {
+            "legacy": 5357,
+            "h48c32": 3246,
+            "h32c16": 1536
+          },
+          "recovery": {
+            "legacy": 5357,
+            "h48c32": 3246,
+            "h32c16": 1536
+          }
+        }
+      }
+    },
+    "oprichniki-fireblade-shock-trooper": {
+      "node": "nod-field",
+      "left": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 2964,
+            "h48c32": 1758,
+            "h32c16": 779
+          },
+          "windup": {
+            "legacy": 3021,
+            "h48c32": 1804,
+            "h32c16": 806
+          },
+          "contact": {
+            "legacy": 3021,
+            "h48c32": 1804,
+            "h32c16": 806
+          },
+          "recovery": {
+            "legacy": 3021,
+            "h48c32": 1804,
+            "h32c16": 806
+          }
+        }
+      },
+      "right": {
+        "impactTick": 41,
+        "phaseRectangles": {
+          "idle": {
+            "legacy": 2964,
+            "h48c32": 1758,
+            "h32c16": 779
+          },
+          "windup": {
+            "legacy": 3021,
+            "h48c32": 1804,
+            "h32c16": 806
+          },
+          "contact": {
+            "legacy": 3021,
+            "h48c32": 1804,
+            "h32c16": 806
+          },
+          "recovery": {
+            "legacy": 3021,
+            "h48c32": 1804,
+            "h32c16": 806
+          }
+        }
+      }
+    }
+  }
+}

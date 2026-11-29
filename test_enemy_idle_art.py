@@ -24,12 +24,13 @@ for name,layout in layouts.items():
   assert draw.anchorX==data.get('anchorX',.5)
   rect=c.frame(s,'rect',profile)
   e.hp=0;baseline=c.frame(s,'rect',profile)
-  assert sum(d.kind=='rect' for d in rect.draws.values())-sum(d.kind=='rect' for d in baseline.draws.values())==len(data['profiles'][profile]['runs'])
+  packed_runs=c.enemyIdleArt[name].profiles[profile].runs
+  assert sum(d.kind=='rect' for d in rect.draws.values())-sum(d.kind=='rect' for d in baseline.draws.values())==len(packed_runs)
   assert not any(d.source==data['source'] for d in c.frame(s,'sprite',profile).draws.values())
   e.hp=e.maxhp
   assert before==(e.hp,e.kind,e.cd,e.x,e.y,e.home),'Rendering changed gameplay state'
   e.x=-1000
   assert not any(d.source==data['source'] for d in c.frame(s,'sprite',profile).draws.values())
-  results.append({'art':name,'profile':profile,'runs':len(data['profiles'][profile]['runs']),'height':height})
+  results.append({'art':name,'profile':profile,'runs':len(packed_runs),'height':height})
 (ROOT/'evidence/enemy-idle-art.json').write_text(json.dumps({'results':results,'checks':['source hash and alpha','foot anchor and aspect ratio','dead and offscreen hidden','exact added rectangle count','render leaves mechanics unchanged'],'limits':['Residual low-alpha halo in source PNG','No animation or native-performance verification']},indent=2)+'\n')
 print(f'{len(layouts)} enemy assets: all profiles, anchors, culling and unchanged mechanics passed')

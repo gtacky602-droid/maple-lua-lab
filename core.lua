@@ -540,8 +540,17 @@ function C.advanceEnemies(s,dt,actors,decoys,owners)
  for _,e in ipairs(s.enemies) do
   e.root=max(0,(e.root or 0)-dt);e.slow=max(0,(e.slow or 0)-dt);e.chill=max(0,(e.chill or 0)-dt);e.armorBreak=max(0,(e.armorBreak or 0)-dt);e.physicalBreak=max(0,(e.physicalBreak or 0)-dt)
   local rate=C.enemyRate(e)
-  if e.hp<=0 then e.respawn=e.respawn-dt;if e.respawn<=0 then e.hp=e.maxhp;e.x=e.home;e.cd=2;e.coopHits=nil end
+  if e.hp<=0 then
+   e.respawn=e.respawn-dt
+   if e.respawn<=0 then
+    e.hp=e.maxhp;e.x=e.home;e.cd=2;e.coopHits=nil
+    e.contactMotionAge=nil;e.contactFacing=nil
+   end
   elseif not e.custom then
+   if e.contactMotionAge then
+    local age=e.contactMotionAge+dt
+    e.contactMotionAge=age<.5 and age or nil
+   end
    if e.flight then C.moveOrdinaryFlier(e,e.root<=0 and dt*rate or 0) end
    e.cd=e.cd-dt*rate
    local near=nil;local attracted=false
@@ -552,10 +561,20 @@ function C.advanceEnemies(s,dt,actors,decoys,owners)
      near=abs(e.x-d.x)<60 and d or nil;break
     end
    end end
-   if near and e.cd<=0 and e.warning<=0 then e.warning=.65 end
+   if near and e.cd<=0 and e.warning<=0 then
+    e.warning=.65
+    if C.hasOrdinaryEnemyMotion and C.hasOrdinaryEnemyMotion(e.art) then
+     e.contactFacing=near.x>=e.x and 1 or -1
+     e.contactMotionAge=nil
+    end
+   end
    if e.warning>0 then
     e.warning=e.warning-dt*rate
     if e.warning<=0 then
+     if e.contactFacing then
+      if near then e.contactFacing=near.x>=e.x and 1 or -1 end
+      e.contactMotionAge=0
+     end
      if near and near.owner then event(owners and owners[near] or s,'decoy_hit',near.owner,e.id,0)
      elseif near then C.damageActor(owners and owners[near] or s,near,e.contactDamage or 14,e,true,true) end
     e.cd=e.contactCooldown or 3.2
