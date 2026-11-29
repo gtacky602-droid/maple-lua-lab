@@ -50,6 +50,8 @@ result=dict(seed='remaining-survey-save.json',storyReports=len(recorded),legacyO
 
 parser=ArgumentParser(description=__doc__)
 parser.add_argument('--current-replays', type=Path, help='Verify a current commission tour and its three separate replays')
+parser.add_argument('--output', type=Path, default=Path('evidence/adventure-roster.json'),
+                    help='Write the reconciliation separately when retaining the commission replay evidence')
 options=parser.parse_args()
 if options.current_replays:
     directory=options.current_replays.resolve()
@@ -133,7 +135,7 @@ if options.current_replays:
                        ('current-narwhal-commission-browser',narwhal),
                        ('earned-original-weeklies-lv40-lua',originals)]:
         write(f'evidence/{name}.json',proof)
-write('evidence/adventure-roster.json',result)
+write(options.output,result)
 print(result['activeEncounters'], result['activeStoryReports'], 'active quest reports')
 if 'currentCommissionReplay' in result:
     print(result['currentCommissionReplay']['coverage'], 'commission replays')
