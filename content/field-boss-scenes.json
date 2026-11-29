@@ -72284,6 +72284,602 @@
       "tick": 55
     }
   },
+  "tepeakak-sappho-bank": {
+    "first-strike": {
+      "camera": 258,
+      "label": "二拍の水柱・1段目の発動",
+      "move": "SP02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5280898876404494,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 174,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -293.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd668",
+              "h": 174,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -293.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -294.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 174,
+              "kind": "rect",
+              "w": 4,
+              "x": -294.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 174,
+              "kind": "rect",
+              "w": 4,
+              "x": -162.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -293.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -293.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 174,
+              "kind": "rect",
+              "w": 2,
+              "x": -293.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd6",
+              "h": 174,
+              "kind": "rect",
+              "w": 2,
+              "x": -161.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -226.0,
+              "y": -181
+            },
+            {
+              "color": "#82dfd620",
+              "h": 174,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -113.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -114.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 174,
+              "kind": "rect",
+              "w": 4,
+              "x": -114.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 174,
+              "kind": "rect",
+              "w": 4,
+              "x": 18.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -113.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 174,
+              "kind": "rect",
+              "w": 2,
+              "x": -113.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd6",
+              "h": 174,
+              "kind": "rect",
+              "w": 2,
+              "x": 19.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -46.0,
+              "y": -181
+            }
+          ],
+          "box": [
+            673,
+            23,
+            89,
+            109
+          ],
+          "file": "field-packed/legend-sappho-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 109,
+          "hover": 0,
+          "id": "legend-natlan_sappho",
+          "name": "波のジャプー",
+          "species": "field-scene-legend-sappho-field-strike",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 68
+    },
+    "performance": {
+      "camera": 339,
+      "label": "演奏中・攻撃で挑戦",
+      "move": "idle",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5151515151515151,
+          "box": [
+            93,
+            23,
+            99,
+            109
+          ],
+          "file": "field-packed/legend-sappho-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 109,
+          "hover": 0,
+          "id": "legend-natlan_sappho",
+          "name": "波のジャプー",
+          "species": "field-scene-legend-sappho-field-idle",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    },
+    "recovery": {
+      "camera": 258,
+      "label": "二拍の水柱・反撃の隙",
+      "move": "SP02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5444444444444444,
+          "box": [
+            383,
+            25,
+            90,
+            107
+          ],
+          "file": "field-packed/legend-sappho-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 107,
+          "hover": 0,
+          "id": "legend-natlan_sappho",
+          "name": "波のジャプー",
+          "species": "field-scene-legend-sappho-field-brace",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 128
+    },
+    "second-strike": {
+      "camera": 258,
+      "label": "二拍の水柱・2段目の発動",
+      "move": "SP02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5280898876404494,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 174,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -113.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd668",
+              "h": 174,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -113.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -114.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 174,
+              "kind": "rect",
+              "w": 4,
+              "x": -114.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 174,
+              "kind": "rect",
+              "w": 4,
+              "x": 18.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -113.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -113.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 174,
+              "kind": "rect",
+              "w": 2,
+              "x": -113.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd6",
+              "h": 174,
+              "kind": "rect",
+              "w": 2,
+              "x": 19.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -46.0,
+              "y": -181
+            }
+          ],
+          "box": [
+            673,
+            23,
+            89,
+            109
+          ],
+          "file": "field-packed/legend-sappho-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 109,
+          "hover": 0,
+          "id": "legend-natlan_sappho",
+          "name": "波のジャプー",
+          "species": "field-scene-legend-sappho-field-strike",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 111
+    },
+    "signature": {
+      "camera": 258,
+      "label": "弦鳴りのさざ波・発動",
+      "move": "SP01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5280898876404494,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 49,
+              "kind": "rect",
+              "w": 420,
+              "x": -372,
+              "y": -49
+            },
+            {
+              "color": "#82dfd668",
+              "h": 49,
+              "kind": "rect",
+              "w": 108.96000000000004,
+              "x": -60.960000000000036,
+              "y": -49
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 422,
+              "x": -373,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 49,
+              "kind": "rect",
+              "w": 4,
+              "x": -373,
+              "y": -49
+            },
+            {
+              "color": "#17344c",
+              "h": 49,
+              "kind": "rect",
+              "w": 4,
+              "x": 45,
+              "y": -49
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 108.96000000000004,
+              "x": -60.960000000000036,
+              "y": -49
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 420,
+              "x": -372,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 49,
+              "kind": "rect",
+              "w": 2,
+              "x": -372,
+              "y": -49
+            },
+            {
+              "color": "#82dfd6",
+              "h": 49,
+              "kind": "rect",
+              "w": 2,
+              "x": 46,
+              "y": -49
+            }
+          ],
+          "box": [
+            673,
+            23,
+            89,
+            109
+          ],
+          "file": "field-packed/legend-sappho-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 109,
+          "hover": 0,
+          "id": "legend-natlan_sappho",
+          "name": "波のジャプー",
+          "species": "field-scene-legend-sappho-field-strike",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 64
+    },
+    "warning": {
+      "camera": 258,
+      "label": "二拍の水柱・予告",
+      "move": "SP02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5444444444444444,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 174,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -293.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -294.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 174,
+              "kind": "rect",
+              "w": 4,
+              "x": -294.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 174,
+              "kind": "rect",
+              "w": 4,
+              "x": -162.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -293.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 174,
+              "kind": "rect",
+              "w": 2,
+              "x": -293.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd6",
+              "h": 174,
+              "kind": "rect",
+              "w": 2,
+              "x": -161.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -226.0,
+              "y": -181
+            },
+            {
+              "color": "#82dfd620",
+              "h": 174,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -113.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -114.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 174,
+              "kind": "rect",
+              "w": 4,
+              "x": -114.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 174,
+              "kind": "rect",
+              "w": 4,
+              "x": 18.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -113.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 174,
+              "kind": "rect",
+              "w": 2,
+              "x": -113.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd6",
+              "h": 174,
+              "kind": "rect",
+              "w": 2,
+              "x": 19.0,
+              "y": -174
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -46.0,
+              "y": -181
+            }
+          ],
+          "box": [
+            383,
+            25,
+            90,
+            107
+          ],
+          "file": "field-packed/legend-sappho-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 107,
+          "hover": 0,
+          "id": "legend-natlan_sappho",
+          "name": "波のジャプー",
+          "species": "field-scene-legend-sappho-field-brace",
+          "x": 800,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
   "thunder-field-crest": {
     "dash-airborne": {
       "camera": 400,
@@ -72632,6 +73228,1445 @@
         }
       ],
       "tick": 48
+    }
+  },
+  "toyac-balachko-inner-cave": {
+    "first-strike": {
+      "camera": 283,
+      "label": "火花の三連斬・1段目の発動",
+      "move": "BK02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.504950495049505,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 75,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -35.833333333333826,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 75,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -35.833333333333826,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -36.833333333333826,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": 91.16666666666617,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -36.833333333333826,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -35.833333333333826,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -35.833333333333826,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": 92.16666666666617,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -35.833333333333826,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 29.166666666666174,
+              "y": -82
+            },
+            {
+              "color": "#ffa15b20",
+              "h": 75,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -180.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -181.83333333333383,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -53.833333333333826,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -181.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -180.83333333333383,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -52.833333333333826,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -180.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -115.83333333333383,
+              "y": -82
+            },
+            {
+              "color": "#ffa15b20",
+              "h": 75,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -325.8333333333338,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -326.8333333333338,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -198.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -326.8333333333338,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -325.8333333333338,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -197.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -325.8333333333338,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -260.8333333333338,
+              "y": -82
+            }
+          ],
+          "box": [
+            669,
+            23,
+            101,
+            109
+          ],
+          "file": "field-packed/legend-balachko-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 109,
+          "hover": 0,
+          "id": "legend-natlan_balachko",
+          "name": "バラチコ",
+          "species": "field-scene-legend-balachko-field-strike",
+          "x": 550.0,
+          "y": 480
+        }
+      ],
+      "tick": 60
+    },
+    "recovery": {
+      "camera": 283,
+      "label": "火花の三連斬・反撃の隙",
+      "move": "BK02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.4857142857142857,
+          "box": [
+            398,
+            26,
+            70,
+            106
+          ],
+          "file": "field-packed/legend-balachko-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 106,
+          "hover": 0,
+          "id": "legend-natlan_balachko",
+          "name": "バラチコ",
+          "species": "field-scene-legend-balachko-field-brace",
+          "x": 550.0,
+          "y": 480
+        }
+      ],
+      "tick": 153
+    },
+    "second-strike": {
+      "camera": 283,
+      "label": "火花の三連斬・2段目の発動",
+      "move": "BK02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.504950495049505,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 75,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -180.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 75,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -180.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -181.83333333333383,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -53.833333333333826,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -181.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -180.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -180.83333333333383,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -52.833333333333826,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -180.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -115.83333333333383,
+              "y": -82
+            },
+            {
+              "color": "#ffa15b20",
+              "h": 75,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -325.8333333333338,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -326.8333333333338,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -198.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -326.8333333333338,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -325.8333333333338,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -197.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -325.8333333333338,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -260.8333333333338,
+              "y": -82
+            }
+          ],
+          "box": [
+            669,
+            23,
+            101,
+            109
+          ],
+          "file": "field-packed/legend-balachko-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 109,
+          "hover": 0,
+          "id": "legend-natlan_balachko",
+          "name": "バラチコ",
+          "species": "field-scene-legend-balachko-field-strike",
+          "x": 550.0,
+          "y": 480
+        }
+      ],
+      "tick": 99
+    },
+    "signature": {
+      "camera": 283,
+      "label": "炎刃の踏み込み・発動",
+      "move": "BK01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.504950495049505,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 78,
+              "kind": "rect",
+              "w": 384.0,
+              "x": -326.25925925925924,
+              "y": -78
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 78,
+              "kind": "rect",
+              "w": 104.74074074074076,
+              "x": -47.0,
+              "y": -78
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 386.0,
+              "x": -327.25925925925924,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 78,
+              "kind": "rect",
+              "w": 4,
+              "x": -327.25925925925924,
+              "y": -78
+            },
+            {
+              "color": "#17344c",
+              "h": 78,
+              "kind": "rect",
+              "w": 4,
+              "x": 54.74074074074076,
+              "y": -78
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 104.74074074074076,
+              "x": -47.0,
+              "y": -78
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 384.0,
+              "x": -326.25925925925924,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 78,
+              "kind": "rect",
+              "w": 2,
+              "x": -326.25925925925924,
+              "y": -78
+            },
+            {
+              "color": "#ffa15b",
+              "h": 78,
+              "kind": "rect",
+              "w": 2,
+              "x": 55.74074074074076,
+              "y": -78
+            }
+          ],
+          "box": [
+            669,
+            23,
+            101,
+            109
+          ],
+          "file": "field-packed/legend-balachko-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 109,
+          "hover": 0,
+          "id": "legend-natlan_balachko",
+          "name": "バラチコ",
+          "species": "field-scene-legend-balachko-field-strike",
+          "x": 829.2592592592592,
+          "y": 480
+        }
+      ],
+      "tick": 57
+    },
+    "third-strike": {
+      "camera": 283,
+      "label": "火花の三連斬・3段目の発動",
+      "move": "BK02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.504950495049505,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 75,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -325.8333333333338,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 75,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -325.8333333333338,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -326.8333333333338,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -198.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -326.8333333333338,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -325.8333333333338,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -325.8333333333338,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -197.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -325.8333333333338,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -260.8333333333338,
+              "y": -82
+            }
+          ],
+          "box": [
+            669,
+            23,
+            101,
+            109
+          ],
+          "file": "field-packed/legend-balachko-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 109,
+          "hover": 0,
+          "id": "legend-natlan_balachko",
+          "name": "バラチコ",
+          "species": "field-scene-legend-balachko-field-strike",
+          "x": 550.0,
+          "y": 480
+        }
+      ],
+      "tick": 138
+    },
+    "warning": {
+      "camera": 283,
+      "label": "火花の三連斬・予告",
+      "move": "BK02",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.4857142857142857,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 75,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -35.833333333333826,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -36.833333333333826,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": 91.16666666666617,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -36.833333333333826,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -35.833333333333826,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": 92.16666666666617,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -35.833333333333826,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 29.166666666666174,
+              "y": -82
+            },
+            {
+              "color": "#ffa15b20",
+              "h": 75,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -180.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -181.83333333333383,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -53.833333333333826,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -181.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -180.83333333333383,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -52.833333333333826,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -180.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -115.83333333333383,
+              "y": -82
+            },
+            {
+              "color": "#ffa15b20",
+              "h": 75,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -325.8333333333338,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -326.8333333333338,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -198.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#17344c",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -326.8333333333338,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -325.8333333333338,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -197.83333333333383,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -325.8333333333338,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -260.8333333333338,
+              "y": -82
+            }
+          ],
+          "box": [
+            398,
+            26,
+            70,
+            106
+          ],
+          "file": "field-packed/legend-balachko-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 106,
+          "hover": 0,
+          "id": "legend-natlan_balachko",
+          "name": "バラチコ",
+          "species": "field-scene-legend-balachko-field-brace",
+          "x": 550.0,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
+  "toyac-cocijo-stone-ring": {
+    "first-strike": {
+      "camera": 283,
+      "label": "落雷と返し輪・1段目の発動",
+      "move": "CJ02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5875706214689266,
+          "behind": [
+            {
+              "color": "#cd9bff20",
+              "h": 174,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -203.0,
+              "y": -174
+            },
+            {
+              "color": "#cd9bff68",
+              "h": 174,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -203.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 178.0,
+              "x": -204.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 174,
+              "kind": "rect",
+              "w": 4,
+              "x": -30.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 174,
+              "kind": "rect",
+              "w": 4,
+              "x": -204.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -203.0,
+              "y": -174
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -203.0,
+              "y": -6
+            },
+            {
+              "color": "#cd9bff",
+              "h": 174,
+              "kind": "rect",
+              "w": 2,
+              "x": -29.0,
+              "y": -174
+            },
+            {
+              "color": "#cd9bff",
+              "h": 174,
+              "kind": "rect",
+              "w": 2,
+              "x": -203.0,
+              "y": -174
+            },
+            {
+              "color": "#cd9bff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -115.0,
+              "y": -181
+            },
+            {
+              "color": "#cd9bff20",
+              "h": 55,
+              "kind": "rect",
+              "w": 332.0,
+              "x": -281.0,
+              "y": -55
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 334.0,
+              "x": -282.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 55,
+              "kind": "rect",
+              "w": 4,
+              "x": 48.0,
+              "y": -55
+            },
+            {
+              "color": "#17344c",
+              "h": 55,
+              "kind": "rect",
+              "w": 4,
+              "x": -282.0,
+              "y": -55
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 332.0,
+              "x": -281.0,
+              "y": -6
+            },
+            {
+              "color": "#cd9bff",
+              "h": 55,
+              "kind": "rect",
+              "w": 2,
+              "x": 49.0,
+              "y": -55
+            },
+            {
+              "color": "#cd9bff",
+              "h": 55,
+              "kind": "rect",
+              "w": 2,
+              "x": -281.0,
+              "y": -55
+            },
+            {
+              "color": "#cd9bff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -115.0,
+              "y": -62
+            }
+          ],
+          "box": [
+            616,
+            178,
+            177,
+            98
+          ],
+          "file": "field-packed/legend-cocijo-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 98,
+          "hover": 0,
+          "id": "legend-natlan_cocijo",
+          "name": "コシーホ",
+          "species": "field-scene-legend-cocijo-field-strike",
+          "x": 507.0,
+          "y": 480
+        }
+      ],
+      "tick": 69
+    },
+    "recovery": {
+      "camera": 283,
+      "label": "落雷と返し輪・反撃の隙",
+      "move": "CJ02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.44936708860759494,
+          "box": [
+            361,
+            185,
+            158,
+            91
+          ],
+          "file": "field-packed/legend-cocijo-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 91,
+          "hover": 0,
+          "id": "legend-natlan_cocijo",
+          "name": "コシーホ",
+          "species": "field-scene-legend-cocijo-field-brace",
+          "x": 507.0,
+          "y": 480
+        }
+      ],
+      "tick": 131
+    },
+    "second-strike": {
+      "camera": 283,
+      "label": "落雷と返し輪・2段目の発動",
+      "move": "CJ02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5875706214689266,
+          "behind": [
+            {
+              "color": "#cd9bff20",
+              "h": 55,
+              "kind": "rect",
+              "w": 332.0,
+              "x": -281.0,
+              "y": -55
+            },
+            {
+              "color": "#cd9bff68",
+              "h": 55,
+              "kind": "rect",
+              "w": 332.0,
+              "x": -281.0,
+              "y": -55
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 334.0,
+              "x": -282.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 55,
+              "kind": "rect",
+              "w": 4,
+              "x": 48.0,
+              "y": -55
+            },
+            {
+              "color": "#17344c",
+              "h": 55,
+              "kind": "rect",
+              "w": 4,
+              "x": -282.0,
+              "y": -55
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 332.0,
+              "x": -281.0,
+              "y": -55
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 332.0,
+              "x": -281.0,
+              "y": -6
+            },
+            {
+              "color": "#cd9bff",
+              "h": 55,
+              "kind": "rect",
+              "w": 2,
+              "x": 49.0,
+              "y": -55
+            },
+            {
+              "color": "#cd9bff",
+              "h": 55,
+              "kind": "rect",
+              "w": 2,
+              "x": -281.0,
+              "y": -55
+            },
+            {
+              "color": "#cd9bff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -115.0,
+              "y": -62
+            }
+          ],
+          "box": [
+            616,
+            178,
+            177,
+            98
+          ],
+          "file": "field-packed/legend-cocijo-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 98,
+          "hover": 0,
+          "id": "legend-natlan_cocijo",
+          "name": "コシーホ",
+          "species": "field-scene-legend-cocijo-field-strike",
+          "x": 507.0,
+          "y": 480
+        }
+      ],
+      "tick": 111
+    },
+    "signature": {
+      "camera": 283,
+      "label": "甲羅のころがり・発動",
+      "move": "CJ01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5875706214689266,
+          "behind": [
+            {
+              "color": "#cd9bff20",
+              "h": 68,
+              "kind": "rect",
+              "w": 465,
+              "x": -391.18421052631584,
+              "y": -68
+            },
+            {
+              "color": "#cd9bff68",
+              "h": 68,
+              "kind": "rect",
+              "w": 138.81578947368416,
+              "x": -65.0,
+              "y": -68
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 467,
+              "x": -392.18421052631584,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 68,
+              "kind": "rect",
+              "w": 4,
+              "x": -392.18421052631584,
+              "y": -68
+            },
+            {
+              "color": "#17344c",
+              "h": 68,
+              "kind": "rect",
+              "w": 4,
+              "x": 70.81578947368416,
+              "y": -68
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 138.81578947368416,
+              "x": -65.0,
+              "y": -68
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 465,
+              "x": -391.18421052631584,
+              "y": -6
+            },
+            {
+              "color": "#cd9bff",
+              "h": 68,
+              "kind": "rect",
+              "w": 2,
+              "x": -391.18421052631584,
+              "y": -68
+            },
+            {
+              "color": "#cd9bff",
+              "h": 68,
+              "kind": "rect",
+              "w": 2,
+              "x": 71.81578947368416,
+              "y": -68
+            }
+          ],
+          "box": [
+            616,
+            178,
+            177,
+            98
+          ],
+          "file": "field-packed/legend-cocijo-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 98,
+          "hover": 0,
+          "id": "legend-natlan_cocijo",
+          "name": "コシーホ",
+          "species": "field-scene-legend-cocijo-field-strike",
+          "x": 833.1842105263158,
+          "y": 480
+        }
+      ],
+      "tick": 70
+    },
+    "warning": {
+      "camera": 283,
+      "label": "落雷と返し輪・予告",
+      "move": "CJ02",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.44936708860759494,
+          "behind": [
+            {
+              "color": "#cd9bff20",
+              "h": 174,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -203.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 178.0,
+              "x": -204.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 174,
+              "kind": "rect",
+              "w": 4,
+              "x": -30.0,
+              "y": -174
+            },
+            {
+              "color": "#17344c",
+              "h": 174,
+              "kind": "rect",
+              "w": 4,
+              "x": -204.0,
+              "y": -174
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -203.0,
+              "y": -6
+            },
+            {
+              "color": "#cd9bff",
+              "h": 174,
+              "kind": "rect",
+              "w": 2,
+              "x": -29.0,
+              "y": -174
+            },
+            {
+              "color": "#cd9bff",
+              "h": 174,
+              "kind": "rect",
+              "w": 2,
+              "x": -203.0,
+              "y": -174
+            },
+            {
+              "color": "#cd9bff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -115.0,
+              "y": -181
+            },
+            {
+              "color": "#cd9bff20",
+              "h": 55,
+              "kind": "rect",
+              "w": 332.0,
+              "x": -281.0,
+              "y": -55
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 334.0,
+              "x": -282.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 55,
+              "kind": "rect",
+              "w": 4,
+              "x": 48.0,
+              "y": -55
+            },
+            {
+              "color": "#17344c",
+              "h": 55,
+              "kind": "rect",
+              "w": 4,
+              "x": -282.0,
+              "y": -55
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 332.0,
+              "x": -281.0,
+              "y": -6
+            },
+            {
+              "color": "#cd9bff",
+              "h": 55,
+              "kind": "rect",
+              "w": 2,
+              "x": 49.0,
+              "y": -55
+            },
+            {
+              "color": "#cd9bff",
+              "h": 55,
+              "kind": "rect",
+              "w": 2,
+              "x": -281.0,
+              "y": -55
+            },
+            {
+              "color": "#cd9bff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -115.0,
+              "y": -62
+            }
+          ],
+          "box": [
+            361,
+            185,
+            158,
+            91
+          ],
+          "file": "field-packed/legend-cocijo-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 91,
+          "hover": 0,
+          "id": "legend-natlan_cocijo",
+          "name": "コシーホ",
+          "species": "field-scene-legend-cocijo-field-brace",
+          "x": 507.0,
+          "y": 480
+        }
+      ],
+      "tick": 0
     }
   },
   "tulpa-field-grotto": {
@@ -79849,6 +81884,2143 @@
         }
       ],
       "tick": 273
+    }
+  },
+  "witztli-tristars-camp": {
+    "cryo-first-strike": {
+      "camera": 252,
+      "label": "氷銃・低い冷気弾・1段目の発動",
+      "move": "GT01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.4778761061946903,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 62,
+              "kind": "rect",
+              "w": 421,
+              "x": -374,
+              "y": -62
+            },
+            {
+              "color": "#a9dcff68",
+              "h": 62,
+              "kind": "rect",
+              "w": 101.43181818181813,
+              "x": -54.43181818181813,
+              "y": -62
+            },
+            {
+              "color": "#41364b",
+              "h": 5,
+              "kind": "rect",
+              "w": 423,
+              "x": -375,
+              "y": -7
+            },
+            {
+              "color": "#41364b",
+              "h": 62,
+              "kind": "rect",
+              "w": 4,
+              "x": -375,
+              "y": -62
+            },
+            {
+              "color": "#41364b",
+              "h": 62,
+              "kind": "rect",
+              "w": 4,
+              "x": 44,
+              "y": -62
+            },
+            {
+              "color": "#41364b",
+              "h": 4,
+              "kind": "rect",
+              "w": 101.43181818181813,
+              "x": -54.43181818181813,
+              "y": -62
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 421,
+              "x": -374,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 62,
+              "kind": "rect",
+              "w": 2,
+              "x": -374,
+              "y": -62
+            },
+            {
+              "color": "#a9dcff",
+              "h": 62,
+              "kind": "rect",
+              "w": 2,
+              "x": 45,
+              "y": -62
+            }
+          ],
+          "box": [
+            666,
+            163,
+            113,
+            113
+          ],
+          "file": "field-packed/legend-tristars-cryo-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 113,
+          "hover": 0,
+          "id": "boss-97074",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -123
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -122
+            }
+          ],
+          "name": "氷銃",
+          "species": "field-scene-legend-tristars-cryo-field-strike",
+          "x": 700,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5833333333333334,
+          "box": [
+            81,
+            304,
+            108,
+            116
+          ],
+          "file": "field-packed/legend-tristars-electro-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "boss-97075",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -126
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -125
+            }
+          ],
+          "name": "雷槌",
+          "species": "field-scene-legend-tristars-electro-field-idle",
+          "x": 875,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6521739130434783,
+          "box": [
+            69,
+            453,
+            115,
+            111
+          ],
+          "file": "field-packed/legend-tristars-pyro-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 111,
+          "hover": 0,
+          "id": "boss-97076",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -121
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -120
+            }
+          ],
+          "name": "炎銃",
+          "species": "field-scene-legend-tristars-pyro-field-idle",
+          "x": 1050,
+          "y": 480
+        }
+      ],
+      "tick": 62
+    },
+    "cryo-recovery": {
+      "camera": 262,
+      "label": "氷銃・低い冷気弾・反撃の隙",
+      "move": "GT01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.4774774774774775,
+          "box": [
+            379,
+            165,
+            111,
+            111
+          ],
+          "file": "field-packed/legend-tristars-cryo-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 111,
+          "hover": 0,
+          "id": "boss-97074",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -121
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -120
+            }
+          ],
+          "name": "氷銃",
+          "species": "field-scene-legend-tristars-cryo-field-brace",
+          "x": 700,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5833333333333334,
+          "box": [
+            81,
+            304,
+            108,
+            116
+          ],
+          "file": "field-packed/legend-tristars-electro-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "boss-97075",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -126
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -125
+            }
+          ],
+          "name": "雷槌",
+          "species": "field-scene-legend-tristars-electro-field-idle",
+          "x": 875,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6521739130434783,
+          "box": [
+            69,
+            453,
+            115,
+            111
+          ],
+          "file": "field-packed/legend-tristars-pyro-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 111,
+          "hover": 0,
+          "id": "boss-97076",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -121
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -120
+            }
+          ],
+          "name": "炎銃",
+          "species": "field-scene-legend-tristars-pyro-field-idle",
+          "x": 1050,
+          "y": 480
+        }
+      ],
+      "tick": 106
+    },
+    "cryo-warning": {
+      "camera": 34,
+      "label": "氷銃・低い冷気弾・予告",
+      "move": "GT01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.4774774774774775,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 62,
+              "kind": "rect",
+              "w": 421,
+              "x": -374,
+              "y": -62
+            },
+            {
+              "color": "#41364b",
+              "h": 5,
+              "kind": "rect",
+              "w": 423,
+              "x": -375,
+              "y": -7
+            },
+            {
+              "color": "#41364b",
+              "h": 62,
+              "kind": "rect",
+              "w": 4,
+              "x": -375,
+              "y": -62
+            },
+            {
+              "color": "#41364b",
+              "h": 62,
+              "kind": "rect",
+              "w": 4,
+              "x": 44,
+              "y": -62
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 421,
+              "x": -374,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 62,
+              "kind": "rect",
+              "w": 2,
+              "x": -374,
+              "y": -62
+            },
+            {
+              "color": "#a9dcff",
+              "h": 62,
+              "kind": "rect",
+              "w": 2,
+              "x": 45,
+              "y": -62
+            }
+          ],
+          "box": [
+            379,
+            165,
+            111,
+            111
+          ],
+          "file": "field-packed/legend-tristars-cryo-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 111,
+          "hover": 0,
+          "id": "boss-97074",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -121
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -120
+            }
+          ],
+          "name": "氷銃",
+          "species": "field-scene-legend-tristars-cryo-field-brace",
+          "x": 700,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5833333333333334,
+          "box": [
+            81,
+            304,
+            108,
+            116
+          ],
+          "file": "field-packed/legend-tristars-electro-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "boss-97075",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -126
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -125
+            }
+          ],
+          "name": "雷槌",
+          "species": "field-scene-legend-tristars-electro-field-idle",
+          "x": 875,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6521739130434783,
+          "box": [
+            69,
+            453,
+            115,
+            111
+          ],
+          "file": "field-packed/legend-tristars-pyro-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 111,
+          "hover": 0,
+          "id": "boss-97076",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -121
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -120
+            }
+          ],
+          "name": "炎銃",
+          "species": "field-scene-legend-tristars-pyro-field-idle",
+          "x": 1050,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    },
+    "first-strike": {
+      "camera": 262,
+      "label": "雷槌・踏み込みと追い打ち・1段目の発動",
+      "move": "GT02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.47058823529411764,
+          "behind": [
+            {
+              "color": "#cd9bff20",
+              "h": 97,
+              "kind": "rect",
+              "w": 361,
+              "x": -129,
+              "y": -97
+            },
+            {
+              "color": "#cd9bff68",
+              "h": 97,
+              "kind": "rect",
+              "w": 121.9677419354839,
+              "x": 110.0322580645161,
+              "y": -97
+            },
+            {
+              "color": "#41364b",
+              "h": 5,
+              "kind": "rect",
+              "w": 363,
+              "x": -130,
+              "y": -7
+            },
+            {
+              "color": "#41364b",
+              "h": 97,
+              "kind": "rect",
+              "w": 4,
+              "x": -130,
+              "y": -97
+            },
+            {
+              "color": "#41364b",
+              "h": 97,
+              "kind": "rect",
+              "w": 4,
+              "x": 229,
+              "y": -97
+            },
+            {
+              "color": "#41364b",
+              "h": 4,
+              "kind": "rect",
+              "w": 121.9677419354839,
+              "x": 110.0322580645161,
+              "y": -97
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 361,
+              "x": -129,
+              "y": -6
+            },
+            {
+              "color": "#cd9bff",
+              "h": 97,
+              "kind": "rect",
+              "w": 2,
+              "x": -129,
+              "y": -97
+            },
+            {
+              "color": "#cd9bff",
+              "h": 97,
+              "kind": "rect",
+              "w": 2,
+              "x": 230,
+              "y": -97
+            },
+            {
+              "color": "#cd9bff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 51.5,
+              "y": -104
+            },
+            {
+              "color": "#cd9bff20",
+              "h": 129,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -59.0,
+              "y": -129
+            },
+            {
+              "color": "#41364b",
+              "h": 5,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -60.0,
+              "y": -7
+            },
+            {
+              "color": "#41364b",
+              "h": 129,
+              "kind": "rect",
+              "w": 4,
+              "x": -60.0,
+              "y": -129
+            },
+            {
+              "color": "#41364b",
+              "h": 129,
+              "kind": "rect",
+              "w": 4,
+              "x": 80.0,
+              "y": -129
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -59.0,
+              "y": -6
+            },
+            {
+              "color": "#cd9bff",
+              "h": 129,
+              "kind": "rect",
+              "w": 2,
+              "x": -59.0,
+              "y": -129
+            },
+            {
+              "color": "#cd9bff",
+              "h": 129,
+              "kind": "rect",
+              "w": 2,
+              "x": 81.0,
+              "y": -129
+            },
+            {
+              "color": "#cd9bff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 12.0,
+              "y": -136
+            }
+          ],
+          "box": [
+            88,
+            163,
+            119,
+            113
+          ],
+          "file": "field-packed/legend-tristars-cryo-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 113,
+          "hover": 0,
+          "id": "boss-97074",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -123
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -122
+            }
+          ],
+          "name": "氷銃",
+          "species": "field-scene-legend-tristars-cryo-field-idle",
+          "x": 700,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6571428571428571,
+          "box": [
+            651,
+            304,
+            105,
+            116
+          ],
+          "file": "field-packed/legend-tristars-electro-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "boss-97075",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -126
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -125
+            }
+          ],
+          "name": "雷槌",
+          "species": "field-scene-legend-tristars-electro-field-strike",
+          "x": 867.0322580645161,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6521739130434783,
+          "box": [
+            69,
+            453,
+            115,
+            111
+          ],
+          "file": "field-packed/legend-tristars-pyro-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 111,
+          "hover": 0,
+          "id": "boss-97076",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -121
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -120
+            }
+          ],
+          "name": "炎銃",
+          "species": "field-scene-legend-tristars-pyro-field-idle",
+          "x": 1050,
+          "y": 480
+        }
+      ],
+      "tick": 65
+    },
+    "pyro-first-strike": {
+      "camera": 262,
+      "label": "炎銃・二つの着弾・1段目の発動",
+      "move": "GT03",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.47058823529411764,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 145,
+              "kind": "rect",
+              "w": 114.0,
+              "x": -200.0,
+              "y": -145
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 145,
+              "kind": "rect",
+              "w": 114.0,
+              "x": -200.0,
+              "y": -145
+            },
+            {
+              "color": "#41364b",
+              "h": 5,
+              "kind": "rect",
+              "w": 116.0,
+              "x": -201.0,
+              "y": -7
+            },
+            {
+              "color": "#41364b",
+              "h": 145,
+              "kind": "rect",
+              "w": 4,
+              "x": -201.0,
+              "y": -145
+            },
+            {
+              "color": "#41364b",
+              "h": 145,
+              "kind": "rect",
+              "w": 4,
+              "x": -89.0,
+              "y": -145
+            },
+            {
+              "color": "#41364b",
+              "h": 4,
+              "kind": "rect",
+              "w": 114.0,
+              "x": -200.0,
+              "y": -145
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 114.0,
+              "x": -200.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 145,
+              "kind": "rect",
+              "w": 2,
+              "x": -200.0,
+              "y": -145
+            },
+            {
+              "color": "#ffa15b",
+              "h": 145,
+              "kind": "rect",
+              "w": 2,
+              "x": -88.0,
+              "y": -145
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -143.0,
+              "y": -152
+            },
+            {
+              "color": "#ffa15b20",
+              "h": 147,
+              "kind": "rect",
+              "w": 130.0,
+              "x": 7.0,
+              "y": -147
+            },
+            {
+              "color": "#41364b",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": 6.0,
+              "y": -7
+            },
+            {
+              "color": "#41364b",
+              "h": 147,
+              "kind": "rect",
+              "w": 4,
+              "x": 6.0,
+              "y": -147
+            },
+            {
+              "color": "#41364b",
+              "h": 147,
+              "kind": "rect",
+              "w": 4,
+              "x": 134.0,
+              "y": -147
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": 7.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 147,
+              "kind": "rect",
+              "w": 2,
+              "x": 7.0,
+              "y": -147
+            },
+            {
+              "color": "#ffa15b",
+              "h": 147,
+              "kind": "rect",
+              "w": 2,
+              "x": 135.0,
+              "y": -147
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 72.0,
+              "y": -154
+            }
+          ],
+          "box": [
+            88,
+            163,
+            119,
+            113
+          ],
+          "file": "field-packed/legend-tristars-cryo-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 113,
+          "hover": 0,
+          "id": "boss-97074",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -123
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -122
+            }
+          ],
+          "name": "氷銃",
+          "species": "field-scene-legend-tristars-cryo-field-idle",
+          "x": 700,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5833333333333334,
+          "box": [
+            81,
+            304,
+            108,
+            116
+          ],
+          "file": "field-packed/legend-tristars-electro-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "boss-97075",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -126
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -125
+            }
+          ],
+          "name": "雷槌",
+          "species": "field-scene-legend-tristars-electro-field-idle",
+          "x": 628.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6339285714285714,
+          "box": [
+            649,
+            453,
+            112,
+            111
+          ],
+          "file": "field-packed/legend-tristars-pyro-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 111,
+          "hover": 0,
+          "id": "boss-97076",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -121
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -120
+            }
+          ],
+          "name": "炎銃",
+          "species": "field-scene-legend-tristars-pyro-field-strike",
+          "x": 1009.0,
+          "y": 480
+        }
+      ],
+      "tick": 64
+    },
+    "pyro-recovery": {
+      "camera": 262,
+      "label": "炎銃・二つの着弾・反撃の隙",
+      "move": "GT03",
+      "order": 10,
+      "parts": [
+        {
+          "anchorX": 0.47058823529411764,
+          "box": [
+            88,
+            163,
+            119,
+            113
+          ],
+          "file": "field-packed/legend-tristars-cryo-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 113,
+          "hover": 0,
+          "id": "boss-97074",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -123
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -122
+            }
+          ],
+          "name": "氷銃",
+          "species": "field-scene-legend-tristars-cryo-field-idle",
+          "x": 700,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5833333333333334,
+          "box": [
+            81,
+            304,
+            108,
+            116
+          ],
+          "file": "field-packed/legend-tristars-electro-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "boss-97075",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -126
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -125
+            }
+          ],
+          "name": "雷槌",
+          "species": "field-scene-legend-tristars-electro-field-idle",
+          "x": 628.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6635514018691588,
+          "box": [
+            361,
+            455,
+            107,
+            109
+          ],
+          "file": "field-packed/legend-tristars-pyro-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 109,
+          "hover": 0,
+          "id": "boss-97076",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -119
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -118
+            }
+          ],
+          "name": "炎銃",
+          "species": "field-scene-legend-tristars-pyro-field-brace",
+          "x": 1009.0,
+          "y": 480
+        }
+      ],
+      "tick": 131
+    },
+    "pyro-second-strike": {
+      "camera": 262,
+      "label": "炎銃・二つの着弾・2段目の発動",
+      "move": "GT03",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.47058823529411764,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 147,
+              "kind": "rect",
+              "w": 130.0,
+              "x": 7.0,
+              "y": -147
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 147,
+              "kind": "rect",
+              "w": 130.0,
+              "x": 7.0,
+              "y": -147
+            },
+            {
+              "color": "#41364b",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": 6.0,
+              "y": -7
+            },
+            {
+              "color": "#41364b",
+              "h": 147,
+              "kind": "rect",
+              "w": 4,
+              "x": 6.0,
+              "y": -147
+            },
+            {
+              "color": "#41364b",
+              "h": 147,
+              "kind": "rect",
+              "w": 4,
+              "x": 134.0,
+              "y": -147
+            },
+            {
+              "color": "#41364b",
+              "h": 4,
+              "kind": "rect",
+              "w": 130.0,
+              "x": 7.0,
+              "y": -147
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": 7.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 147,
+              "kind": "rect",
+              "w": 2,
+              "x": 7.0,
+              "y": -147
+            },
+            {
+              "color": "#ffa15b",
+              "h": 147,
+              "kind": "rect",
+              "w": 2,
+              "x": 135.0,
+              "y": -147
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 72.0,
+              "y": -154
+            }
+          ],
+          "box": [
+            88,
+            163,
+            119,
+            113
+          ],
+          "file": "field-packed/legend-tristars-cryo-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 113,
+          "hover": 0,
+          "id": "boss-97074",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -123
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -122
+            }
+          ],
+          "name": "氷銃",
+          "species": "field-scene-legend-tristars-cryo-field-idle",
+          "x": 700,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5833333333333334,
+          "box": [
+            81,
+            304,
+            108,
+            116
+          ],
+          "file": "field-packed/legend-tristars-electro-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "boss-97075",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -126
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -125
+            }
+          ],
+          "name": "雷槌",
+          "species": "field-scene-legend-tristars-electro-field-idle",
+          "x": 628.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6339285714285714,
+          "box": [
+            649,
+            453,
+            112,
+            111
+          ],
+          "file": "field-packed/legend-tristars-pyro-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 111,
+          "hover": 0,
+          "id": "boss-97076",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -121
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -120
+            }
+          ],
+          "name": "炎銃",
+          "species": "field-scene-legend-tristars-pyro-field-strike",
+          "x": 1009.0,
+          "y": 480
+        }
+      ],
+      "tick": 112
+    },
+    "pyro-warning": {
+      "camera": 262,
+      "label": "炎銃・二つの着弾・予告",
+      "move": "GT03",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.47058823529411764,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 145,
+              "kind": "rect",
+              "w": 114.0,
+              "x": -200.0,
+              "y": -145
+            },
+            {
+              "color": "#41364b",
+              "h": 5,
+              "kind": "rect",
+              "w": 116.0,
+              "x": -201.0,
+              "y": -7
+            },
+            {
+              "color": "#41364b",
+              "h": 145,
+              "kind": "rect",
+              "w": 4,
+              "x": -201.0,
+              "y": -145
+            },
+            {
+              "color": "#41364b",
+              "h": 145,
+              "kind": "rect",
+              "w": 4,
+              "x": -89.0,
+              "y": -145
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 114.0,
+              "x": -200.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 145,
+              "kind": "rect",
+              "w": 2,
+              "x": -200.0,
+              "y": -145
+            },
+            {
+              "color": "#ffa15b",
+              "h": 145,
+              "kind": "rect",
+              "w": 2,
+              "x": -88.0,
+              "y": -145
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -143.0,
+              "y": -152
+            },
+            {
+              "color": "#ffa15b20",
+              "h": 147,
+              "kind": "rect",
+              "w": 130.0,
+              "x": 7.0,
+              "y": -147
+            },
+            {
+              "color": "#41364b",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": 6.0,
+              "y": -7
+            },
+            {
+              "color": "#41364b",
+              "h": 147,
+              "kind": "rect",
+              "w": 4,
+              "x": 6.0,
+              "y": -147
+            },
+            {
+              "color": "#41364b",
+              "h": 147,
+              "kind": "rect",
+              "w": 4,
+              "x": 134.0,
+              "y": -147
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": 7.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 147,
+              "kind": "rect",
+              "w": 2,
+              "x": 7.0,
+              "y": -147
+            },
+            {
+              "color": "#ffa15b",
+              "h": 147,
+              "kind": "rect",
+              "w": 2,
+              "x": 135.0,
+              "y": -147
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 72.0,
+              "y": -154
+            }
+          ],
+          "box": [
+            88,
+            163,
+            119,
+            113
+          ],
+          "file": "field-packed/legend-tristars-cryo-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 113,
+          "hover": 0,
+          "id": "boss-97074",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -123
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -122
+            }
+          ],
+          "name": "氷銃",
+          "species": "field-scene-legend-tristars-cryo-field-idle",
+          "x": 700,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5833333333333334,
+          "box": [
+            81,
+            304,
+            108,
+            116
+          ],
+          "file": "field-packed/legend-tristars-electro-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "boss-97075",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -126
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -125
+            }
+          ],
+          "name": "雷槌",
+          "species": "field-scene-legend-tristars-electro-field-idle",
+          "x": 628.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6635514018691588,
+          "box": [
+            361,
+            455,
+            107,
+            109
+          ],
+          "file": "field-packed/legend-tristars-pyro-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 109,
+          "hover": 0,
+          "id": "boss-97076",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -119
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -118
+            }
+          ],
+          "name": "炎銃",
+          "species": "field-scene-legend-tristars-pyro-field-brace",
+          "x": 1009.0,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    },
+    "recovery": {
+      "camera": 262,
+      "label": "雷槌・踏み込みと追い打ち・反撃の隙",
+      "move": "GT02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.47058823529411764,
+          "box": [
+            88,
+            163,
+            119,
+            113
+          ],
+          "file": "field-packed/legend-tristars-cryo-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 113,
+          "hover": 0,
+          "id": "boss-97074",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -123
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -122
+            }
+          ],
+          "name": "氷銃",
+          "species": "field-scene-legend-tristars-cryo-field-idle",
+          "x": 700,
+          "y": 480
+        },
+        {
+          "anchorX": 0.7191011235955056,
+          "box": [
+            368,
+            306,
+            89,
+            114
+          ],
+          "file": "field-packed/legend-tristars-electro-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 114,
+          "hover": 0,
+          "id": "boss-97075",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -124
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -123
+            }
+          ],
+          "name": "雷槌",
+          "species": "field-scene-legend-tristars-electro-field-brace",
+          "x": 628.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6521739130434783,
+          "box": [
+            69,
+            453,
+            115,
+            111
+          ],
+          "file": "field-packed/legend-tristars-pyro-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 111,
+          "hover": 0,
+          "id": "boss-97076",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -121
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -120
+            }
+          ],
+          "name": "炎銃",
+          "species": "field-scene-legend-tristars-pyro-field-idle",
+          "x": 1050,
+          "y": 480
+        }
+      ],
+      "tick": 142
+    },
+    "second-strike": {
+      "camera": 262,
+      "label": "雷槌・踏み込みと追い打ち・2段目の発動",
+      "move": "GT02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.47058823529411764,
+          "behind": [
+            {
+              "color": "#cd9bff20",
+              "h": 129,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -59.0,
+              "y": -129
+            },
+            {
+              "color": "#cd9bff68",
+              "h": 129,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -59.0,
+              "y": -129
+            },
+            {
+              "color": "#41364b",
+              "h": 5,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -60.0,
+              "y": -7
+            },
+            {
+              "color": "#41364b",
+              "h": 129,
+              "kind": "rect",
+              "w": 4,
+              "x": -60.0,
+              "y": -129
+            },
+            {
+              "color": "#41364b",
+              "h": 129,
+              "kind": "rect",
+              "w": 4,
+              "x": 80.0,
+              "y": -129
+            },
+            {
+              "color": "#41364b",
+              "h": 4,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -59.0,
+              "y": -129
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -59.0,
+              "y": -6
+            },
+            {
+              "color": "#cd9bff",
+              "h": 129,
+              "kind": "rect",
+              "w": 2,
+              "x": -59.0,
+              "y": -129
+            },
+            {
+              "color": "#cd9bff",
+              "h": 129,
+              "kind": "rect",
+              "w": 2,
+              "x": 81.0,
+              "y": -129
+            },
+            {
+              "color": "#cd9bff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 12.0,
+              "y": -136
+            }
+          ],
+          "box": [
+            88,
+            163,
+            119,
+            113
+          ],
+          "file": "field-packed/legend-tristars-cryo-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 113,
+          "hover": 0,
+          "id": "boss-97074",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -123
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -122
+            }
+          ],
+          "name": "氷銃",
+          "species": "field-scene-legend-tristars-cryo-field-idle",
+          "x": 700,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6571428571428571,
+          "box": [
+            651,
+            304,
+            105,
+            116
+          ],
+          "file": "field-packed/legend-tristars-electro-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "boss-97075",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -126
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -125
+            }
+          ],
+          "name": "雷槌",
+          "species": "field-scene-legend-tristars-electro-field-strike",
+          "x": 628.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6521739130434783,
+          "box": [
+            69,
+            453,
+            115,
+            111
+          ],
+          "file": "field-packed/legend-tristars-pyro-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 111,
+          "hover": 0,
+          "id": "boss-97076",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -121
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -120
+            }
+          ],
+          "name": "炎銃",
+          "species": "field-scene-legend-tristars-pyro-field-idle",
+          "x": 1050,
+          "y": 480
+        }
+      ],
+      "tick": 121
+    },
+    "warning": {
+      "camera": 262,
+      "label": "雷槌・踏み込みと追い打ち・予告",
+      "move": "GT02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.47058823529411764,
+          "behind": [
+            {
+              "color": "#cd9bff20",
+              "h": 97,
+              "kind": "rect",
+              "w": 361,
+              "x": -129,
+              "y": -97
+            },
+            {
+              "color": "#41364b",
+              "h": 5,
+              "kind": "rect",
+              "w": 363,
+              "x": -130,
+              "y": -7
+            },
+            {
+              "color": "#41364b",
+              "h": 97,
+              "kind": "rect",
+              "w": 4,
+              "x": -130,
+              "y": -97
+            },
+            {
+              "color": "#41364b",
+              "h": 97,
+              "kind": "rect",
+              "w": 4,
+              "x": 229,
+              "y": -97
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 361,
+              "x": -129,
+              "y": -6
+            },
+            {
+              "color": "#cd9bff",
+              "h": 97,
+              "kind": "rect",
+              "w": 2,
+              "x": -129,
+              "y": -97
+            },
+            {
+              "color": "#cd9bff",
+              "h": 97,
+              "kind": "rect",
+              "w": 2,
+              "x": 230,
+              "y": -97
+            },
+            {
+              "color": "#cd9bff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 51.5,
+              "y": -104
+            },
+            {
+              "color": "#cd9bff20",
+              "h": 129,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -59.0,
+              "y": -129
+            },
+            {
+              "color": "#41364b",
+              "h": 5,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -60.0,
+              "y": -7
+            },
+            {
+              "color": "#41364b",
+              "h": 129,
+              "kind": "rect",
+              "w": 4,
+              "x": -60.0,
+              "y": -129
+            },
+            {
+              "color": "#41364b",
+              "h": 129,
+              "kind": "rect",
+              "w": 4,
+              "x": 80.0,
+              "y": -129
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -59.0,
+              "y": -6
+            },
+            {
+              "color": "#cd9bff",
+              "h": 129,
+              "kind": "rect",
+              "w": 2,
+              "x": -59.0,
+              "y": -129
+            },
+            {
+              "color": "#cd9bff",
+              "h": 129,
+              "kind": "rect",
+              "w": 2,
+              "x": 81.0,
+              "y": -129
+            },
+            {
+              "color": "#cd9bff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 12.0,
+              "y": -136
+            }
+          ],
+          "box": [
+            88,
+            163,
+            119,
+            113
+          ],
+          "file": "field-packed/legend-tristars-cryo-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 113,
+          "hover": 0,
+          "id": "boss-97074",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -123
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -122
+            }
+          ],
+          "name": "氷銃",
+          "species": "field-scene-legend-tristars-cryo-field-idle",
+          "x": 700,
+          "y": 480
+        },
+        {
+          "anchorX": 0.7191011235955056,
+          "box": [
+            368,
+            306,
+            89,
+            114
+          ],
+          "file": "field-packed/legend-tristars-electro-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 114,
+          "hover": 0,
+          "id": "boss-97075",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -124
+            },
+            {
+              "color": "#cd9bff",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -123
+            }
+          ],
+          "name": "雷槌",
+          "species": "field-scene-legend-tristars-electro-field-brace",
+          "x": 875,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6521739130434783,
+          "box": [
+            69,
+            453,
+            115,
+            111
+          ],
+          "file": "field-packed/legend-tristars-pyro-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 111,
+          "hover": 0,
+          "id": "boss-97076",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -121
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -120
+            }
+          ],
+          "name": "炎銃",
+          "species": "field-scene-legend-tristars-pyro-field-idle",
+          "x": 1050,
+          "y": 480
+        }
+      ],
+      "tick": 0
     }
   },
   "wolflord-field-ruins": {
