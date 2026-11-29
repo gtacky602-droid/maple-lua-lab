@@ -34552,6 +34552,514 @@
       "tick": 156
     }
   },
+  "ninianne-legend-bank": {
+    "first-strike": {
+      "camera": 304,
+      "label": "湧水と浅い返し波・1段目の発動",
+      "move": "LN03",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5598086124401914,
+          "behind": [
+            {
+              "color": "#a8efcb20",
+              "h": 136,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -247.61666666666736,
+              "y": -136
+            },
+            {
+              "color": "#a8efcb68",
+              "h": 136,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -247.61666666666736,
+              "y": -136
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -248.61666666666736,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 136,
+              "kind": "rect",
+              "w": 4,
+              "x": -248.61666666666736,
+              "y": -136
+            },
+            {
+              "color": "#17344c",
+              "h": 136,
+              "kind": "rect",
+              "w": 4,
+              "x": -120.61666666666736,
+              "y": -136
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -247.61666666666736,
+              "y": -136
+            },
+            {
+              "color": "#a8efcb",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -247.61666666666736,
+              "y": -6
+            },
+            {
+              "color": "#a8efcb",
+              "h": 136,
+              "kind": "rect",
+              "w": 2,
+              "x": -247.61666666666736,
+              "y": -136
+            },
+            {
+              "color": "#a8efcb",
+              "h": 136,
+              "kind": "rect",
+              "w": 2,
+              "x": -119.61666666666736,
+              "y": -136
+            },
+            {
+              "color": "#17344c",
+              "h": 16,
+              "kind": "rect",
+              "w": 16,
+              "x": -190.61666666666736,
+              "y": -156
+            },
+            {
+              "color": "#a8efcb",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -182.61666666666736,
+              "y": -143
+            },
+            {
+              "color": "#a8efcb20",
+              "h": 51,
+              "kind": "rect",
+              "w": 186.0,
+              "x": -168.61666666666736,
+              "y": -51
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 188.0,
+              "x": -169.61666666666736,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 51,
+              "kind": "rect",
+              "w": 4,
+              "x": -169.61666666666736,
+              "y": -51
+            },
+            {
+              "color": "#17344c",
+              "h": 51,
+              "kind": "rect",
+              "w": 4,
+              "x": 14.383333333332644,
+              "y": -51
+            },
+            {
+              "color": "#a8efcb",
+              "h": 3,
+              "kind": "rect",
+              "w": 186.0,
+              "x": -168.61666666666736,
+              "y": -6
+            },
+            {
+              "color": "#a8efcb",
+              "h": 51,
+              "kind": "rect",
+              "w": 2,
+              "x": -168.61666666666736,
+              "y": -51
+            },
+            {
+              "color": "#a8efcb",
+              "h": 51,
+              "kind": "rect",
+              "w": 2,
+              "x": 15.383333333332644,
+              "y": -51
+            },
+            {
+              "color": "#17344c",
+              "h": 16,
+              "kind": "rect",
+              "w": 16,
+              "x": -83.61666666666736,
+              "y": -71
+            },
+            {
+              "color": "#a8efcb",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -75.61666666666736,
+              "y": -58
+            }
+          ],
+          "box": [
+            603,
+            158,
+            209,
+            118
+          ],
+          "file": "lake-ninianne-field-strike-sprites-v6.json",
+          "flip": false,
+          "h": 118,
+          "hover": 0,
+          "id": "legend-fontaine_ninianne_of_the_lake",
+          "name": "湖辺のニニアン",
+          "species": "field-scene-lake-ninianne-field-strike",
+          "x": 844.6166666666674,
+          "y": 480
+        }
+      ],
+      "tick": 63
+    },
+    "recovery": {
+      "camera": 304,
+      "label": "湧水と浅い返し波・反撃の隙",
+      "move": "LN03",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5023474178403756,
+          "box": [
+            325,
+            166,
+            213,
+            110
+          ],
+          "file": "lake-ninianne-field-brace-sprites-v6.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "legend-fontaine_ninianne_of_the_lake",
+          "name": "湖辺のニニアン",
+          "species": "field-scene-lake-ninianne-field-brace",
+          "x": 844.6166666666674,
+          "y": 480
+        }
+      ],
+      "tick": 119
+    },
+    "second-strike": {
+      "camera": 304,
+      "label": "湧水と浅い返し波・2段目の発動",
+      "move": "LN03",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5598086124401914,
+          "behind": [
+            {
+              "color": "#a8efcb20",
+              "h": 51,
+              "kind": "rect",
+              "w": 186.0,
+              "x": -168.61666666666736,
+              "y": -51
+            },
+            {
+              "color": "#a8efcb68",
+              "h": 51,
+              "kind": "rect",
+              "w": 186.0,
+              "x": -168.61666666666736,
+              "y": -51
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 188.0,
+              "x": -169.61666666666736,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 51,
+              "kind": "rect",
+              "w": 4,
+              "x": -169.61666666666736,
+              "y": -51
+            },
+            {
+              "color": "#17344c",
+              "h": 51,
+              "kind": "rect",
+              "w": 4,
+              "x": 14.383333333332644,
+              "y": -51
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 186.0,
+              "x": -168.61666666666736,
+              "y": -51
+            },
+            {
+              "color": "#a8efcb",
+              "h": 3,
+              "kind": "rect",
+              "w": 186.0,
+              "x": -168.61666666666736,
+              "y": -6
+            },
+            {
+              "color": "#a8efcb",
+              "h": 51,
+              "kind": "rect",
+              "w": 2,
+              "x": -168.61666666666736,
+              "y": -51
+            },
+            {
+              "color": "#a8efcb",
+              "h": 51,
+              "kind": "rect",
+              "w": 2,
+              "x": 15.383333333332644,
+              "y": -51
+            },
+            {
+              "color": "#17344c",
+              "h": 16,
+              "kind": "rect",
+              "w": 16,
+              "x": -83.61666666666736,
+              "y": -71
+            },
+            {
+              "color": "#a8efcb",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -75.61666666666736,
+              "y": -58
+            }
+          ],
+          "box": [
+            603,
+            158,
+            209,
+            118
+          ],
+          "file": "lake-ninianne-field-strike-sprites-v6.json",
+          "flip": false,
+          "h": 118,
+          "hover": 0,
+          "id": "legend-fontaine_ninianne_of_the_lake",
+          "name": "湖辺のニニアン",
+          "species": "field-scene-lake-ninianne-field-strike",
+          "x": 844.6166666666674,
+          "y": 480
+        }
+      ],
+      "tick": 107
+    },
+    "warning": {
+      "camera": 304,
+      "label": "湧水と浅い返し波・二段の予告",
+      "move": "LN03",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5023474178403756,
+          "behind": [
+            {
+              "color": "#a8efcb20",
+              "h": 136,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -247.61666666666736,
+              "y": -136
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -248.61666666666736,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 136,
+              "kind": "rect",
+              "w": 4,
+              "x": -248.61666666666736,
+              "y": -136
+            },
+            {
+              "color": "#17344c",
+              "h": 136,
+              "kind": "rect",
+              "w": 4,
+              "x": -120.61666666666736,
+              "y": -136
+            },
+            {
+              "color": "#a8efcb",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -247.61666666666736,
+              "y": -6
+            },
+            {
+              "color": "#a8efcb",
+              "h": 136,
+              "kind": "rect",
+              "w": 2,
+              "x": -247.61666666666736,
+              "y": -136
+            },
+            {
+              "color": "#a8efcb",
+              "h": 136,
+              "kind": "rect",
+              "w": 2,
+              "x": -119.61666666666736,
+              "y": -136
+            },
+            {
+              "color": "#17344c",
+              "h": 16,
+              "kind": "rect",
+              "w": 16,
+              "x": -190.61666666666736,
+              "y": -156
+            },
+            {
+              "color": "#a8efcb",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -182.61666666666736,
+              "y": -143
+            },
+            {
+              "color": "#a8efcb20",
+              "h": 51,
+              "kind": "rect",
+              "w": 186.0,
+              "x": -168.61666666666736,
+              "y": -51
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 188.0,
+              "x": -169.61666666666736,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 51,
+              "kind": "rect",
+              "w": 4,
+              "x": -169.61666666666736,
+              "y": -51
+            },
+            {
+              "color": "#17344c",
+              "h": 51,
+              "kind": "rect",
+              "w": 4,
+              "x": 14.383333333332644,
+              "y": -51
+            },
+            {
+              "color": "#a8efcb",
+              "h": 3,
+              "kind": "rect",
+              "w": 186.0,
+              "x": -168.61666666666736,
+              "y": -6
+            },
+            {
+              "color": "#a8efcb",
+              "h": 51,
+              "kind": "rect",
+              "w": 2,
+              "x": -168.61666666666736,
+              "y": -51
+            },
+            {
+              "color": "#a8efcb",
+              "h": 51,
+              "kind": "rect",
+              "w": 2,
+              "x": 15.383333333332644,
+              "y": -51
+            },
+            {
+              "color": "#17344c",
+              "h": 16,
+              "kind": "rect",
+              "w": 16,
+              "x": -83.61666666666736,
+              "y": -71
+            },
+            {
+              "color": "#a8efcb",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -75.61666666666736,
+              "y": -58
+            }
+          ],
+          "box": [
+            325,
+            166,
+            213,
+            110
+          ],
+          "file": "lake-ninianne-field-brace-sprites-v6.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "legend-fontaine_ninianne_of_the_lake",
+          "name": "湖辺のニニアン",
+          "species": "field-scene-lake-ninianne-field-brace",
+          "x": 844.6166666666674,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
   "nod-battleship-depot": {
     "cannon-first": {
       "camera": 439,
@@ -63831,6 +64339,514 @@
         }
       ],
       "tick": 174
+    }
+  },
+  "vivianne-legend-bank": {
+    "first-strike": {
+      "camera": 332,
+      "label": "続いてくる二波・1段目の発動",
+      "move": "LV02",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5968992248062015,
+          "behind": [
+            {
+              "color": "#77ccff20",
+              "h": 44,
+              "kind": "rect",
+              "w": 533,
+              "x": -499,
+              "y": -44
+            },
+            {
+              "color": "#77ccff68",
+              "h": 44,
+              "kind": "rect",
+              "w": 78.10869565217388,
+              "x": -44.10869565217388,
+              "y": -44
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 535,
+              "x": -500,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 44,
+              "kind": "rect",
+              "w": 4,
+              "x": -500,
+              "y": -44
+            },
+            {
+              "color": "#17344c",
+              "h": 44,
+              "kind": "rect",
+              "w": 4,
+              "x": 31,
+              "y": -44
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 78.10869565217388,
+              "x": -44.10869565217388,
+              "y": -44
+            },
+            {
+              "color": "#77ccff",
+              "h": 3,
+              "kind": "rect",
+              "w": 533,
+              "x": -499,
+              "y": -6
+            },
+            {
+              "color": "#77ccff",
+              "h": 44,
+              "kind": "rect",
+              "w": 2,
+              "x": -499,
+              "y": -44
+            },
+            {
+              "color": "#77ccff",
+              "h": 44,
+              "kind": "rect",
+              "w": 2,
+              "x": 32,
+              "y": -44
+            },
+            {
+              "color": "#17344c",
+              "h": 16,
+              "kind": "rect",
+              "w": 16,
+              "x": -240.5,
+              "y": -64
+            },
+            {
+              "color": "#77ccff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -232.5,
+              "y": -51
+            },
+            {
+              "color": "#77ccff20",
+              "h": 50,
+              "kind": "rect",
+              "w": 560,
+              "x": -520,
+              "y": -50
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 562,
+              "x": -521,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 50,
+              "kind": "rect",
+              "w": 4,
+              "x": -521,
+              "y": -50
+            },
+            {
+              "color": "#17344c",
+              "h": 50,
+              "kind": "rect",
+              "w": 4,
+              "x": 37,
+              "y": -50
+            },
+            {
+              "color": "#77ccff",
+              "h": 3,
+              "kind": "rect",
+              "w": 560,
+              "x": -520,
+              "y": -6
+            },
+            {
+              "color": "#77ccff",
+              "h": 50,
+              "kind": "rect",
+              "w": 2,
+              "x": -520,
+              "y": -50
+            },
+            {
+              "color": "#77ccff",
+              "h": 50,
+              "kind": "rect",
+              "w": 2,
+              "x": 38,
+              "y": -50
+            },
+            {
+              "color": "#17344c",
+              "h": 16,
+              "kind": "rect",
+              "w": 16,
+              "x": -248.0,
+              "y": -88
+            },
+            {
+              "color": "#77ccff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -240.0,
+              "y": -75
+            }
+          ],
+          "box": [
+            643,
+            18,
+            129,
+            114
+          ],
+          "file": "lake-vivianne-field-strike-sprites-v6.json",
+          "flip": false,
+          "h": 131.1,
+          "hover": 0,
+          "id": "legend-fontaine_vivianne_of_the_lake",
+          "name": "湖辺のヴィヴィアン",
+          "species": "field-scene-lake-vivianne-field-strike",
+          "x": 890,
+          "y": 480
+        }
+      ],
+      "tick": 64
+    },
+    "recovery": {
+      "camera": 332,
+      "label": "続いてくる二波・反撃の隙",
+      "move": "LV02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.49473684210526314,
+          "box": [
+            385,
+            16,
+            95,
+            116
+          ],
+          "file": "lake-vivianne-field-brace-sprites-v6.json",
+          "flip": false,
+          "h": 133.39999999999998,
+          "hover": 0,
+          "id": "legend-fontaine_vivianne_of_the_lake",
+          "name": "湖辺のヴィヴィアン",
+          "species": "field-scene-lake-vivianne-field-brace",
+          "x": 890,
+          "y": 480
+        }
+      ],
+      "tick": 162
+    },
+    "second-strike": {
+      "camera": 332,
+      "label": "続いてくる二波・2段目の発動",
+      "move": "LV02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5968992248062015,
+          "behind": [
+            {
+              "color": "#77ccff20",
+              "h": 50,
+              "kind": "rect",
+              "w": 560,
+              "x": -520,
+              "y": -50
+            },
+            {
+              "color": "#77ccff68",
+              "h": 50,
+              "kind": "rect",
+              "w": 90.21276595744678,
+              "x": -50.21276595744678,
+              "y": -50
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 562,
+              "x": -521,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 50,
+              "kind": "rect",
+              "w": 4,
+              "x": -521,
+              "y": -50
+            },
+            {
+              "color": "#17344c",
+              "h": 50,
+              "kind": "rect",
+              "w": 4,
+              "x": 37,
+              "y": -50
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 90.21276595744678,
+              "x": -50.21276595744678,
+              "y": -50
+            },
+            {
+              "color": "#77ccff",
+              "h": 3,
+              "kind": "rect",
+              "w": 560,
+              "x": -520,
+              "y": -6
+            },
+            {
+              "color": "#77ccff",
+              "h": 50,
+              "kind": "rect",
+              "w": 2,
+              "x": -520,
+              "y": -50
+            },
+            {
+              "color": "#77ccff",
+              "h": 50,
+              "kind": "rect",
+              "w": 2,
+              "x": 38,
+              "y": -50
+            },
+            {
+              "color": "#17344c",
+              "h": 16,
+              "kind": "rect",
+              "w": 16,
+              "x": -248.0,
+              "y": -88
+            },
+            {
+              "color": "#77ccff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -240.0,
+              "y": -75
+            }
+          ],
+          "box": [
+            643,
+            18,
+            129,
+            114
+          ],
+          "file": "lake-vivianne-field-strike-sprites-v6.json",
+          "flip": false,
+          "h": 131.1,
+          "hover": 0,
+          "id": "legend-fontaine_vivianne_of_the_lake",
+          "name": "湖辺のヴィヴィアン",
+          "species": "field-scene-lake-vivianne-field-strike",
+          "x": 890,
+          "y": 480
+        }
+      ],
+      "tick": 115
+    },
+    "warning": {
+      "camera": 332,
+      "label": "続いてくる二波・二段の予告",
+      "move": "LV02",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.49473684210526314,
+          "behind": [
+            {
+              "color": "#77ccff20",
+              "h": 44,
+              "kind": "rect",
+              "w": 533,
+              "x": -499,
+              "y": -44
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 535,
+              "x": -500,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 44,
+              "kind": "rect",
+              "w": 4,
+              "x": -500,
+              "y": -44
+            },
+            {
+              "color": "#17344c",
+              "h": 44,
+              "kind": "rect",
+              "w": 4,
+              "x": 31,
+              "y": -44
+            },
+            {
+              "color": "#77ccff",
+              "h": 3,
+              "kind": "rect",
+              "w": 533,
+              "x": -499,
+              "y": -6
+            },
+            {
+              "color": "#77ccff",
+              "h": 44,
+              "kind": "rect",
+              "w": 2,
+              "x": -499,
+              "y": -44
+            },
+            {
+              "color": "#77ccff",
+              "h": 44,
+              "kind": "rect",
+              "w": 2,
+              "x": 32,
+              "y": -44
+            },
+            {
+              "color": "#17344c",
+              "h": 16,
+              "kind": "rect",
+              "w": 16,
+              "x": -240.5,
+              "y": -64
+            },
+            {
+              "color": "#77ccff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -232.5,
+              "y": -51
+            },
+            {
+              "color": "#77ccff20",
+              "h": 50,
+              "kind": "rect",
+              "w": 560,
+              "x": -520,
+              "y": -50
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 562,
+              "x": -521,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 50,
+              "kind": "rect",
+              "w": 4,
+              "x": -521,
+              "y": -50
+            },
+            {
+              "color": "#17344c",
+              "h": 50,
+              "kind": "rect",
+              "w": 4,
+              "x": 37,
+              "y": -50
+            },
+            {
+              "color": "#77ccff",
+              "h": 3,
+              "kind": "rect",
+              "w": 560,
+              "x": -520,
+              "y": -6
+            },
+            {
+              "color": "#77ccff",
+              "h": 50,
+              "kind": "rect",
+              "w": 2,
+              "x": -520,
+              "y": -50
+            },
+            {
+              "color": "#77ccff",
+              "h": 50,
+              "kind": "rect",
+              "w": 2,
+              "x": 38,
+              "y": -50
+            },
+            {
+              "color": "#17344c",
+              "h": 16,
+              "kind": "rect",
+              "w": 16,
+              "x": -248.0,
+              "y": -88
+            },
+            {
+              "color": "#77ccff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -240.0,
+              "y": -75
+            }
+          ],
+          "box": [
+            385,
+            16,
+            95,
+            116
+          ],
+          "file": "lake-vivianne-field-brace-sprites-v6.json",
+          "flip": false,
+          "h": 133.39999999999998,
+          "hover": 0,
+          "id": "legend-fontaine_vivianne_of_the_lake",
+          "name": "湖辺のヴィヴィアン",
+          "species": "field-scene-lake-vivianne-field-brace",
+          "x": 890,
+          "y": 480
+        }
+      ],
+      "tick": 0
     }
   },
   "wavebinder-tide-cavern": {

@@ -1,0 +1,533 @@
+{
+  "runtime": "standard",
+  "lua": {
+    "vivianne-legend-bank": {
+      "route": [
+        "fontaine-hub",
+        "fon-wp-50056",
+        "vivianne-legend-bank"
+      ],
+      "entryWarp": "fon-wp-50056",
+      "saveKey": "vivianne-legend-bank",
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "level": 100,
+      "equipment": {
+        "maxHp": 384,
+        "attack": 44
+      },
+      "walkedApproach": [
+        "fon-wp-50077",
+        "fon-wp-50058",
+        "fon-wp-50056"
+      ],
+      "attacks": {
+        "LV01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 407,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 314,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 229,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "LV02": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 409,
+              "packedBossCommands": 12
+            },
+            "h48c32": {
+              "bossRectangles": 316,
+              "packedBossCommands": 12
+            },
+            "h32c16": {
+              "bossRectangles": 231,
+              "packedBossCommands": 12
+            }
+          }
+        },
+        "LV03": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 407,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 314,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 229,
+              "packedBossCommands": 10
+            }
+          }
+        }
+      },
+      "defeatXp": 212400,
+      "defeatMora": 300,
+      "restoredClears": 1
+    },
+    "ninianne-legend-bank": {
+      "route": [
+        "fontaine-hub",
+        "fon-wp-50042",
+        "ninianne-legend-bank"
+      ],
+      "entryWarp": "fon-wp-50042",
+      "saveKey": "ninianne-legend-bank",
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "level": 100,
+      "equipment": {
+        "maxHp": 384,
+        "attack": 44
+      },
+      "walkedApproach": [
+        "fon-wp-50053",
+        "fon-wp-50041",
+        "fon-wp-50042"
+      ],
+      "attacks": {
+        "LN01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 467,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 335,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 256,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "LN02": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 467,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 335,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 256,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "LN03": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 469,
+              "packedBossCommands": 12
+            },
+            "h48c32": {
+              "bossRectangles": 337,
+              "packedBossCommands": 12
+            },
+            "h32c16": {
+              "bossRectangles": 258,
+              "packedBossCommands": 12
+            }
+          }
+        }
+      },
+      "defeatXp": 212400,
+      "defeatMora": 300,
+      "restoredClears": 1
+    }
+  },
+  "browser": {
+    "vivianne-legend-bank": {
+      "entryLevel": 100,
+      "route": [
+        "fontaine-hub",
+        "fon-wp-50056",
+        "vivianne-legend-bank"
+      ],
+      "stages": {
+        "warning": {
+          "label": "続いてくる二波・二段の予告",
+          "move": "LV02",
+          "tick": 0,
+          "camera": 332,
+          "comparison": {
+            "legacy": {
+              "rectangles": 416,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.01687998516046,
+              "meanRgbError": 1.80417135006869
+            },
+            "h48c32": {
+              "rectangles": 300,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.64957890882461,
+              "meanRgbError": 2.4180716044705437
+            },
+            "h32c16": {
+              "rectangles": 230,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.31028174167581,
+              "meanRgbError": 3.5049466537342386
+            }
+          }
+        },
+        "first-strike": {
+          "label": "続いてくる二波・1段目の発動",
+          "move": "LV02",
+          "tick": 64,
+          "camera": 332,
+          "comparison": {
+            "legacy": {
+              "rectangles": 416,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.13256955810148,
+              "meanRgbError": 1.7088217489406197
+            },
+            "h48c32": {
+              "rectangles": 323,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.8561324545893,
+              "meanRgbError": 2.483590351917754
+            },
+            "h32c16": {
+              "rectangles": 238,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.56608598369826,
+              "meanRgbError": 3.1776237958424876
+            }
+          }
+        },
+        "second-strike": {
+          "label": "続いてくる二波・2段目の発動",
+          "move": "LV02",
+          "tick": 115,
+          "camera": 332,
+          "comparison": {
+            "legacy": {
+              "rectangles": 408,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.13256955810148,
+              "meanRgbError": 1.7088217489406197
+            },
+            "h48c32": {
+              "rectangles": 315,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.8561324545893,
+              "meanRgbError": 2.483590351917754
+            },
+            "h32c16": {
+              "rectangles": 230,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.56608598369826,
+              "meanRgbError": 3.1776237958424876
+            }
+          }
+        },
+        "recovery": {
+          "label": "続いてくる二波・反撃の隙",
+          "move": "LV02",
+          "tick": 162,
+          "camera": 332,
+          "comparison": {
+            "legacy": {
+              "rectangles": 400,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.01687998516046,
+              "meanRgbError": 1.80417135006869
+            },
+            "h48c32": {
+              "rectangles": 284,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.64957890882461,
+              "meanRgbError": 2.4180716044705437
+            },
+            "h32c16": {
+              "rectangles": 214,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.31028174167581,
+              "meanRgbError": 3.5049466537342386
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "ninianne-legend-bank": {
+      "entryLevel": 100,
+      "route": [
+        "fontaine-hub",
+        "fon-wp-50042",
+        "ninianne-legend-bank"
+      ],
+      "stages": {
+        "warning": {
+          "label": "湧水と浅い返し波・二段の予告",
+          "move": "LN03",
+          "tick": 0,
+          "camera": 304,
+          "comparison": {
+            "legacy": {
+              "rectangles": 476,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 0.7817629179331307
+            },
+            "h48c32": {
+              "rectangles": 337,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.03705558337506,
+              "meanRgbError": 1.6360200224742056
+            },
+            "h32c16": {
+              "rectangles": 277,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.09669110362591,
+              "meanRgbError": 1.7614776632302405
+            }
+          }
+        },
+        "first-strike": {
+          "label": "湧水と浅い返し波・1段目の発動",
+          "move": "LN03",
+          "tick": 63,
+          "camera": 304,
+          "comparison": {
+            "legacy": {
+              "rectangles": 476,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 0.7415726495726496
+            },
+            "h48c32": {
+              "rectangles": 344,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.46464646464646,
+              "meanRgbError": 1.6862887345838946
+            },
+            "h32c16": {
+              "rectangles": 265,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.18933012434817,
+              "meanRgbError": 1.6875868779538505
+            }
+          }
+        },
+        "second-strike": {
+          "label": "湧水と浅い返し波・2段目の発動",
+          "move": "LN03",
+          "tick": 107,
+          "camera": 304,
+          "comparison": {
+            "legacy": {
+              "rectangles": 468,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 0.7415726495726496
+            },
+            "h48c32": {
+              "rectangles": 336,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.46464646464646,
+              "meanRgbError": 1.6862887345838946
+            },
+            "h32c16": {
+              "rectangles": 257,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.18933012434817,
+              "meanRgbError": 1.6875868779538505
+            }
+          }
+        },
+        "recovery": {
+          "label": "湧水と浅い返し波・反撃の隙",
+          "move": "LN03",
+          "tick": 119,
+          "camera": 304,
+          "comparison": {
+            "legacy": {
+              "rectangles": 460,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 0.7817629179331307
+            },
+            "h48c32": {
+              "rectangles": 321,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.03705558337506,
+              "meanRgbError": 1.6360200224742056
+            },
+            "h32c16": {
+              "rectangles": 261,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.09669110362591,
+              "meanRgbError": 1.7614776632302405
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    }
+  },
+  "vivianneWaveNumbers": {
+    "warning": [
+      {
+        "number": 1,
+        "baselineY": 429
+      },
+      {
+        "number": 2,
+        "baselineY": 405
+      }
+    ],
+    "first-strike": [
+      {
+        "number": 1,
+        "baselineY": 429
+      },
+      {
+        "number": 2,
+        "baselineY": 405
+      }
+    ]
+  },
+  "unchangedSceneCatalogArenas": 54,
+  "luaCoop": {
+    "participants": 4,
+    "bothFieldFixturesPassed": true,
+    "contributorXp": 212400
+  }
+}
