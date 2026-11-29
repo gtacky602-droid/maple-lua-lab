@@ -41,3 +41,5 @@ HUDに最後の余波をドームで防いだか、受けたダメージはい�
 同じセーブでLuaの再戦を2回続け、両戦で増殖体13体を倒して防衛を通過した。最初の3波を中央ドームで防ぎ、最後の余波は内側で0ダメージ、外側で54ダメージだった。両戦とも8秒の攻撃機会で本体に一撃を当て、各18,999,684 EXPと1,538,640モラを得た。試走では獲得済みの花を一時装備して羽を外した。装備を戻したセーブで最上級3勝、再出現待ち、依頼報告116件をChromeで読み戻した。 [連続再戦](../../evidence/earned-apep-rematch-lua.json)・[Chromeで再開](../../evidence/earned-apep-rematch-browser.json)
 
 初回討伐と依頼報告を終えたセーブを `test_earned_apep_domes.py --from-save SAVE --output-dir OUTPUT --weapon SW07 --chain` に渡すと2条件を続けて試せる。ラボ配信中に `node test_earned_weekly_frames.mjs OUTPUT OUTPUT/comparison` を実行すると最後の余波の直前を含む24場面を3画質で比較できる。 [描画比較の記録](../../evidence/earned-apep-rematch-frames-browser.json)
+
+M地図のオアシスの再現戦では、暗色の守護者が首と胴を引く場面、心の防衛、4回の余波、脱力からの8秒の反撃を19場面で見られる。最後の余波はドームの内側と外側を収録し、旅人の立ち位置とダメージを表示する。前半の薙ぎは、撮影時に旅人が攻撃を待って最初の動作を最後まで出させた。 [M地図の19場面と検証](../../evidence/weekly-sumeru-recordings-20261129.json)

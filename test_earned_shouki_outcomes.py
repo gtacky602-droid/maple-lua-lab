@@ -10,7 +10,7 @@ from test_earned_weekly_mechanics import (capture_scene, expert_rematch, read,
                                          restore_rematch_equipment, verify_repeat)
 
 
-def replay(source, output, skip, *, weapon='SW06', next_save=None):
+def replay(source, output, skip, *, weapon='SW06', next_save=None, observe=None):
     engine = runtime()
     spec = next(row for row in read('content/weekly-boss-spawns.json')['weeklyBosses']
                 if row['controller'] == 'shouki')
@@ -26,9 +26,16 @@ def replay(source, output, skip, *, weapon='SW06', next_save=None):
 
     def sample(label, tick, stage, move=None, move_tick=None):
         if label not in frames:
-            frames[label] = capture_scene(trip, tick, stage, move or stage, move_tick or slot.stageTick)
+            settled_tick = slot.stageTick if move_tick is None else move_tick
+            frames[label] = capture_scene(trip, tick, stage, move or stage, settled_tick)
+            if observe:
+                scene = frames[label]['view']
+                traveler = None
+                if label == '刹那生滅が命中':
+                    traveler = dict(x=hero.x, y=hero.y, damage=outcome['damage'])
+                observe(trip, label, tick, move or scene.get('move') or stage, settled_tick, traveler)
 
-    def observe(tick, stage, move, move_tick):
+    def sample_tick(tick, stage, move, move_tick):
         nonlocal hp_before, damage_before, seq, counter_damage, resumed_damage, returned
         if not stages or stages[-1]['name'] != stage:
             stages.append(dict(name=stage, tick=tick, bossHp=boss.hp, armor=slot.shield))
@@ -40,6 +47,13 @@ def replay(source, output, skip, *, weapon='SW06', next_save=None):
                 outcome['resumedArmor'] = slot.shield
                 outcome['resumedAttackable'] = not boss.invulnerable
                 sample('装甲0で戦闘に戻る', tick, stage)
+        if observe and not skip:
+            if move == 'WN01' and move_tick in (66, 90, 168):
+                sample(f'巨腕・{move_tick}', tick, stage, move, move_tick)
+            if move == 'WN02' and move_tick in (72, 120, 168):
+                sample(f'双掌・{move_tick}', tick, stage, move, move_tick)
+            if stage == 'rise' and slot.stageTick == 120:
+                sample('装甲起動の途中', tick, stage)
         if stage == 'trial' and slot.stageTick == 60:
             sample('再試練の滅度機4基' if returned else '滅度機4基が出現', tick, stage)
         if stage == 'trial' and slot.aim and not slot.aim.confirmed:
@@ -74,7 +88,7 @@ def replay(source, output, skip, *, weapon='SW06', next_save=None):
 
     driver = engine[0].execute((ROOT/'tools/earned_boss_driver.lua').read_text(encoding='utf8'))
     route = 'trial-timeout' if skip else 'mechanics'
-    battle = native(driver(trip.core, state, slot, 'weekly', 60*420, route, trip.lua.table(sample=observe)))
+    battle = native(driver(trip.core, state, slot, 'weekly', 60*420, route, trip.lua.table(sample=sample_tick)))
     assert battle['status']=='clear' and counter_damage>0, (battle, outcome)
     if skip:
         assert (outcome['kind'],outcome['damage'],outcome['remainingPods'],outcome['resumedArmor'],

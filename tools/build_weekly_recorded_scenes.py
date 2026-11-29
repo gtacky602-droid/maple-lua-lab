@@ -6,10 +6,12 @@ from pathlib import Path
 from runtime import ROOT, native, runtime
 from test_coop_local import expand_rectangles
 from test_earned_andrius_awakened import replay as andrius
+from test_earned_apep_domes import replay as apep
 from test_earned_azhdaha_branches import names as element_names, pairs, replay as azhdaha
 from test_earned_childe_riptide import replay as childe
 from test_earned_dvalin_crystal import replay as dvalin
 from test_earned_raiden_flower import replay as raiden
+from test_earned_shouki_outcomes import replay as shouki
 from test_earned_signora_release import replay as signora
 from test_earned_weekly_mechanics import expert_rematch
 
@@ -117,6 +119,62 @@ RAIDEN_SCENES = {
         '大太刀の判定': ('empty-slash', '未充填・花蕊のそばで被弾'),
     },
 }
+SHOUKI_SCENES = {
+    'core': {
+        'くびれから上の開戦': ('torso', 'くびれから上の開戦'),
+        '巨腕・66': ('arm-before', '炎氷の巨腕・片腕を引く'),
+        '巨腕・90': ('arm-1', '炎氷の巨腕・一段目'),
+        '巨腕・168': ('arm-2', '炎氷の巨腕・二段目'),
+        '双掌・72': ('palm-left', '双掌の雷震・左腕'),
+        '双掌・120': ('palm-right', '双掌の雷震・右腕'),
+        '双掌・168': ('palm-both', '双掌の雷震・両腕'),
+        '装甲起動の途中': ('armor-rise', '装甲起動'),
+        '装甲戦': ('armor', '装甲起動後の上半身'),
+        '端末を発射': ('armor-shot', '新式ヴォイド端末・装甲への射撃'),
+        '滅度機4基が出現': ('pods', '滅度機の試練・4基が出現'),
+        **{f'滅度機を破壊 {i}': (f'pod-{i}', f'滅度機・{i}基目を破壊') for i in range(1, 5)},
+        '試練の胸部を照準': ('core-aim', '胸部の弱点を照準'),
+        '試練で端末弾が飛行中': ('core-flight', '胸部への弾が飛行中'),
+        '胸部に射撃が命中': ('core-hit', '胸部への射撃が命中'),
+        '攻撃機会10秒': ('core-opening', '神機崩落・10秒の攻撃機会'),
+        '本体へ反撃': ('core-counter', '露出した本体へ反撃'),
+    },
+    'timeout': {
+        '試練の時間切れ': ('trial-timeout', '滅度機が2基残り、試練の時間切れ'),
+        '刹那生滅が命中': ('time-strike', '時間切れ・刹那生滅が命中'),
+        '装甲0で戦闘に戻る': ('armor-depleted', '装甲0の状態で戦闘再開'),
+        '本体へ反撃': ('retry-counter', '戦闘再開後に本体へ反撃'),
+        '再試練の滅度機4基': ('retry-pods', '再試練・滅度機4基が出現'),
+        '滅度機を破壊 6': ('retry-pods-clear', '再試練・4基すべてを破壊'),
+        '試練の胸部を照準': ('retry-aim', '再試練・胸部を照準'),
+        '胸部に射撃が命中': ('retry-hit', '再試練・胸部への射撃が命中'),
+    },
+}
+APEP_SCENES = {
+    'covered': {
+        '暗色の守護者': ('dark', '暗色の守護者'),
+        '長躯の薙ぎ・60': ('dark-windup', '長躯の薙ぎ・首と胴で溜める'),
+        '長躯の薙ぎ・84': ('dark-sweep', '長躯の薙ぎ・振り抜く'),
+        '露出した心': ('expose', '心が露出する'),
+        '心の防衛開始': ('defense', '心の防衛が始まる'),
+        '接近する増殖体': ('proliferations', '増殖体が心に接近'),
+        '防衛の進行50%': ('half-defense', '心の防衛・進行50%に到達'),
+        '原初の蘇生': ('rebirth', '原初の蘇生'),
+        '緑の守護者': ('prime', '緑の守護者'),
+        '保護域の準備': ('dome-prepare', '余波に備えてドームが現れる'),
+        'ドームで最初の余波を防ぐ': ('wave-one', 'ドームで一波目を防ぐ'),
+        '余波・2波目': ('wave-two', 'ドームで二波目を防ぐ'),
+        '余波・3波目': ('wave-three', 'ドームで三波目を防ぐ'),
+        '最後の余波の直前': ('inside-before', 'ドームの内側・最後の余波の直前'),
+        '最後の余波': ('inside-pulse', 'ドームの内側・最後の余波を防ぐ'),
+        '余波後の脱力': ('weaken-start', '余波が止み、守護者が体を折り畳む'),
+        '8秒の攻撃機会': ('weak-opening', '余波後の脱力・8秒の攻撃機会'),
+    },
+    'outside': {
+        '最後の余波の直前': ('outside-before', 'ドームの外側・最後の余波の直前'),
+        '最後の余波': ('outside-pulse', 'ドームの外側・最後の余波で被弾'),
+    },
+}
 
 
 def childe_scene(value):
@@ -171,7 +229,7 @@ def replay_azhdaha(source, work, observe):
     return dict(controller='azhdaha',expertClears=[fights[0]['expertClears'][0],fights[-1]['expertClears'][1]],fights=fights)
 
 
-def inazuma_case(name, node, seed, replay, scenes, arguments, weapon):
+def earned_routes_case(name, node, seed, replay, scenes, arguments, weapon):
     def replay_routes(source, work, observe):
         fights = []
         for route, argument in zip(scenes, arguments, strict=True):
@@ -262,10 +320,14 @@ def build(save_root, only):
          replay_childe, childe_scene, sum(len(route) for route in CHILDE_SCENES.values())),
         ('azhdaha','azhdaha-dragon-seal-arena','earned-azhdaha-rematches/first-expert-save.json',
          replay_azhdaha, azhdaha_scene, 4*6+2*4+3),
-        inazuma_case('signora', 'signora-ten-shrine-arena', 'earned-signora-ten-shrine/signora-weekly-save.json',
-                     signora, SIGNORA_SCENES, (True, False), 'SW05'),
-        inazuma_case('raiden', 'raiden-thunder-echo-arena', 'earned-raiden-thunder-echo/raiden-weekly-save.json',
-                     raiden, RAIDEN_SCENES, ('protected', 'outside', 'empty'), 'SW07'),
+        earned_routes_case('signora', 'signora-ten-shrine-arena', 'earned-signora-ten-shrine/signora-weekly-save.json',
+                           signora, SIGNORA_SCENES, (True, False), 'SW05'),
+        earned_routes_case('raiden', 'raiden-thunder-echo-arena', 'earned-raiden-thunder-echo/raiden-weekly-save.json',
+                           raiden, RAIDEN_SCENES, ('protected', 'outside', 'empty'), 'SW07'),
+        earned_routes_case('shouki', 'shouki-godmaking-arena', 'earned-shouki-workshop/shouki-weekly-save.json',
+                           shouki, SHOUKI_SCENES, (False, True), 'SW05'),
+        earned_routes_case('apep', 'apep-oasis-heart-arena', 'earned-apep-oasis/apep-weekly-save.json',
+                           apep, APEP_SCENES, (True, False), 'SW07'),
     )
     for name,node,seed,replay,selector,expected in cases:
         if only and name not in only:
@@ -289,6 +351,6 @@ def build(save_root, only):
 if __name__=='__main__':
     parser=ArgumentParser(description=__doc__)
     parser.add_argument('--save-root',type=Path,default=ROOT/'work')
-    parser.add_argument('--only',nargs='+',choices=('dvalin','andrius','childe','azhdaha','signora','raiden'))
+    parser.add_argument('--only',nargs='+',choices=('dvalin','andrius','childe','azhdaha','signora','raiden','shouki','apep'))
     args=parser.parse_args()
     build(args.save_root,set(args.only or []))
