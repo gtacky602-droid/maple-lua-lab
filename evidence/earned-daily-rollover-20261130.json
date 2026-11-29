@@ -1,0 +1,54 @@
+{
+  "lua": {
+    "sourceSha256": "b5af04cb2e51c9998385c250f8f3ac9e4b4b14217740680b5e43a10c70d0acf7",
+    "startingPermanentReports": 276,
+    "activeSlots": {
+      "daily-mond-safety": 200,
+      "daily-mond-slimes": 60,
+      "daily-liyue-route": 1
+    },
+    "combatSeconds": {
+      "mond-road": 398.5,
+      "liyue-loading-yard": 0.5
+    },
+    "equippedOrLockedItemsPreserved": 4,
+    "permanentReportsAndBossRecordsPreserved": true,
+    "unclaimedExpiryRejectsClaim": true
+  },
+  "clockJst": [
+    "2026-11-30T03:59:59+09:00",
+    "2026-11-30T04:00:00+09:00",
+    "2026-12-01T04:00:00+09:00"
+  ],
+  "chrome": {
+    "mainReward": {
+      "xp": 640,
+      "mora": 480
+    },
+    "carryReward": {
+      "xp": 230,
+      "mora": 195
+    },
+    "globalLimitAcrossRegions": true,
+    "carriesCompletedUnclaimedOnly": true,
+    "newMainAndPreviousRewardCoexist": true,
+    "dashboardShowsDeadlineJst": "2026-12-01T04:00:00+09:00",
+    "returnGuideAtWrongHub": true,
+    "mobileAt390px": true,
+    "browserReloadAndOlderSavePreserveSettledRewards": true,
+    "nextDaySlotsClear": true,
+    "permanentReportsAndBossRecordsPreserved": true,
+    "journeys": [
+      [
+        "mond-town",
+        "mond-road",
+        "walk"
+      ],
+      [
+        "mond-road",
+        "mond-town",
+        "walk"
+      ]
+    ]
+  }
+}
