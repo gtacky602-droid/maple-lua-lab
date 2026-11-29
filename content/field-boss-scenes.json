@@ -22860,6 +22860,834 @@
       "tick": 0
     }
   },
+  "dornman-windworks": {
+    "wdw01-active-1": {
+      "camera": 372,
+      "label": "下段への横風・発動",
+      "move": "WDW01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.4963302752293578,
+          "behind": [
+            {
+              "color": "#cfb67955",
+              "h": 43,
+              "kind": "rect",
+              "w": 444.0,
+              "x": -382.0,
+              "y": -43
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -379.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -363.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -347.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -331.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -315.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -299.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -283.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -267.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -251.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -235.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -219.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -203.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -187.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -171.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -155.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -139.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -123.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -107.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -91.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -75.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -59.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -43.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -27.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -11.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 5.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 21.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 37.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 53.0,
+              "y": -4
+            }
+          ],
+          "box": [
+            89,
+            535,
+            545,
+            453
+          ],
+          "file": "field-boss-packed/windward-tower-field-braced-sprites-v1.json",
+          "flip": false,
+          "h": 146,
+          "hover": 0,
+          "id": "original-windward-tower",
+          "name": "稜風の帆塔機",
+          "species": "field-scene-windward-tower-field-braced",
+          "x": 890.2333333333331,
+          "y": 480
+        }
+      ],
+      "tick": 66
+    },
+    "wdw01-recovery": {
+      "camera": 372,
+      "label": "下段への横風の後・排気口が開く・障壁停止",
+      "move": "WDW01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.4963302752293578,
+          "box": [
+            836,
+            541,
+            545,
+            447
+          ],
+          "file": "field-boss-packed/windward-tower-field-open-sprites-v1.json",
+          "flip": false,
+          "h": 146,
+          "hover": 0,
+          "id": "original-windward-tower",
+          "name": "稜風の帆塔機",
+          "species": "field-scene-windward-tower-field-open",
+          "x": 890.2333333333331,
+          "y": 480
+        }
+      ],
+      "tick": 88
+    },
+    "wdw01-warning": {
+      "camera": 372,
+      "label": "下段への横風・予告",
+      "move": "WDW01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.4963302752293578,
+          "behind": [
+            {
+              "color": "#cfb67915",
+              "h": 43,
+              "kind": "rect",
+              "w": 444.0,
+              "x": -382.0,
+              "y": -43
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -379.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -363.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -347.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -331.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -315.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -299.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -283.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -267.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -251.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -235.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -219.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -203.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -187.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -171.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -155.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -139.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -123.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -107.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -91.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -75.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -59.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -43.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -27.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -11.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 5.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 21.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 37.0,
+              "y": -4
+            },
+            {
+              "color": "#cfb679",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 53.0,
+              "y": -4
+            }
+          ],
+          "box": [
+            89,
+            535,
+            545,
+            453
+          ],
+          "file": "field-boss-packed/windward-tower-field-braced-sprites-v1.json",
+          "flip": false,
+          "h": 146,
+          "hover": 0,
+          "id": "original-windward-tower",
+          "name": "稜風の帆塔機",
+          "species": "field-scene-windward-tower-field-braced",
+          "x": 890.2333333333331,
+          "y": 480
+        }
+      ],
+      "tick": 65
+    },
+    "wdw02-active-1": {
+      "camera": 478,
+      "label": "吹き上げる縦風・発動",
+      "move": "WDW02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.4963302752293578,
+          "behind": [
+            {
+              "color": "#8eebc855",
+              "h": 210,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -202.73333333333312,
+              "y": -210
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -199.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -183.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -167.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -151.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -135.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -119.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -103.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -87.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -71.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -55.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -39.73333333333312,
+              "y": -4
+            }
+          ],
+          "box": [
+            89,
+            535,
+            545,
+            453
+          ],
+          "file": "field-boss-packed/windward-tower-field-braced-sprites-v1.json",
+          "flip": false,
+          "h": 146,
+          "hover": 0,
+          "id": "original-windward-tower",
+          "name": "稜風の帆塔機",
+          "species": "field-scene-windward-tower-field-braced",
+          "x": 890.2333333333331,
+          "y": 480
+        }
+      ],
+      "tick": 78
+    },
+    "wdw02-recovery": {
+      "camera": 478,
+      "label": "吹き上げる縦風の後・排気口が開く・障壁停止",
+      "move": "WDW02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.4963302752293578,
+          "box": [
+            836,
+            541,
+            545,
+            447
+          ],
+          "file": "field-boss-packed/windward-tower-field-open-sprites-v1.json",
+          "flip": false,
+          "h": 146,
+          "hover": 0,
+          "id": "original-windward-tower",
+          "name": "稜風の帆塔機",
+          "species": "field-scene-windward-tower-field-open",
+          "x": 890.2333333333331,
+          "y": 480
+        }
+      ],
+      "tick": 104
+    },
+    "wdw02-warning": {
+      "camera": 478,
+      "label": "吹き上げる縦風・予告",
+      "move": "WDW02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.4963302752293578,
+          "behind": [
+            {
+              "color": "#8eebc815",
+              "h": 210,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -202.73333333333312,
+              "y": -210
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -199.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -183.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -167.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -151.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -135.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -119.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -103.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -87.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -71.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -55.73333333333312,
+              "y": -4
+            },
+            {
+              "color": "#8eebc8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -39.73333333333312,
+              "y": -4
+            }
+          ],
+          "box": [
+            89,
+            535,
+            545,
+            453
+          ],
+          "file": "field-boss-packed/windward-tower-field-braced-sprites-v1.json",
+          "flip": false,
+          "h": 146,
+          "hover": 0,
+          "id": "original-windward-tower",
+          "name": "稜風の帆塔機",
+          "species": "field-scene-windward-tower-field-braced",
+          "x": 890.2333333333331,
+          "y": 480
+        }
+      ],
+      "tick": 77
+    }
+  },
   "drifting-snow-court": {
     "coffin-hits-1": {
       "camera": 453,
@@ -74315,6 +75143,1492 @@
         }
       ],
       "tick": 0
+    }
+  },
+  "ochka-sifting-kiln": {
+    "rk01-active-1": {
+      "camera": 428,
+      "label": "左右の踏み割り・発動",
+      "move": "RK01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5211009174311927,
+          "behind": [
+            {
+              "color": "#ffd79f58",
+              "h": 45,
+              "kind": "rect",
+              "w": 284.0,
+              "x": 78.0,
+              "y": -45
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 81.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 97.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 113.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 129.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 145.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 161.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 177.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 193.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 209.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 225.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 241.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 257.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 273.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 289.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 305.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 321.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 337.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 353.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f58",
+              "h": 45,
+              "kind": "rect",
+              "w": 284.0,
+              "x": -362.0,
+              "y": -45
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -359.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -343.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -327.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -311.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -295.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -279.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -263.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -247.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -231.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -215.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -199.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -183.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -167.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -151.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -135.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -119.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -103.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -87.0,
+              "y": -4
+            }
+          ],
+          "box": [
+            93,
+            569,
+            545,
+            409
+          ],
+          "file": "field-boss-packed/rubble-sifter-field-heating-sprites-v1.json",
+          "flip": false,
+          "h": 142,
+          "hover": 0,
+          "id": "original-rubble-sifter",
+          "name": "礫脈の選鉱炉",
+          "species": "field-scene-rubble-sifter-field-heating",
+          "x": 847.0,
+          "y": 480
+        }
+      ],
+      "tick": 63
+    },
+    "rk01-recovery": {
+      "camera": 439,
+      "label": "左右の踏み割りの後・冷却中・回転輪が露出",
+      "move": "RK01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5220183486238532,
+          "box": [
+            861,
+            564,
+            545,
+            414
+          ],
+          "file": "field-boss-packed/rubble-sifter-field-open-sprites-v1.json",
+          "flip": false,
+          "h": 142,
+          "hover": 0,
+          "id": "original-rubble-sifter",
+          "name": "礫脈の選鉱炉",
+          "species": "field-scene-rubble-sifter-field-open",
+          "x": 847.0,
+          "y": 480
+        }
+      ],
+      "tick": 86
+    },
+    "rk01-warning": {
+      "camera": 425,
+      "label": "左右の踏み割り・予告",
+      "move": "RK01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5211009174311927,
+          "behind": [
+            {
+              "color": "#ffd79f1a",
+              "h": 45,
+              "kind": "rect",
+              "w": 284.0,
+              "x": 78.0,
+              "y": -45
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 81.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 97.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 113.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 129.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 145.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 161.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 177.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 193.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 209.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 225.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 241.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 257.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 273.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 289.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 305.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 321.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 337.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 353.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f1a",
+              "h": 45,
+              "kind": "rect",
+              "w": 284.0,
+              "x": -362.0,
+              "y": -45
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -359.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -343.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -327.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -311.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -295.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -279.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -263.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -247.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -231.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -215.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -199.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -183.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -167.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -151.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -135.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -119.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -103.0,
+              "y": -4
+            },
+            {
+              "color": "#ffd79f",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -87.0,
+              "y": -4
+            }
+          ],
+          "box": [
+            93,
+            569,
+            545,
+            409
+          ],
+          "file": "field-boss-packed/rubble-sifter-field-heating-sprites-v1.json",
+          "flip": false,
+          "h": 142,
+          "hover": 0,
+          "id": "original-rubble-sifter",
+          "name": "礫脈の選鉱炉",
+          "species": "field-scene-rubble-sifter-field-heating",
+          "x": 847.0,
+          "y": 480
+        }
+      ],
+      "tick": 62
+    },
+    "rk02-active-1": {
+      "camera": 344,
+      "label": "三本の排熱流・1本目が発動",
+      "move": "RK02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5211009174311927,
+          "behind": [
+            {
+              "color": "#ffa79158",
+              "h": 210,
+              "kind": "rect",
+              "w": 132.0,
+              "x": 131.0,
+              "y": -210
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 134.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 150.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 166.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 182.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 198.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 214.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 230.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 246.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa7911a",
+              "h": 210,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -74.0,
+              "y": -210
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -71.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -55.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -39.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -23.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -7.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 9.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 25.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 41.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa7911a",
+              "h": 210,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -279.0,
+              "y": -210
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -276.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -260.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -244.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -228.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -212.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -196.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -180.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -164.0,
+              "y": -4
+            }
+          ],
+          "box": [
+            93,
+            569,
+            545,
+            409
+          ],
+          "file": "field-boss-packed/rubble-sifter-field-heating-sprites-v1.json",
+          "flip": false,
+          "h": 142,
+          "hover": 0,
+          "id": "original-rubble-sifter",
+          "name": "礫脈の選鉱炉",
+          "species": "field-scene-rubble-sifter-field-heating",
+          "x": 847.0,
+          "y": 480
+        }
+      ],
+      "tick": 63
+    },
+    "rk02-active-2": {
+      "camera": 344,
+      "label": "三本の排熱流・2本目が発動",
+      "move": "RK02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5211009174311927,
+          "behind": [
+            {
+              "color": "#ffa79158",
+              "h": 210,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -74.0,
+              "y": -210
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -71.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -55.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -39.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -23.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -7.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 9.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 25.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 41.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa7911a",
+              "h": 210,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -279.0,
+              "y": -210
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -276.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -260.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -244.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -228.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -212.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -196.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -180.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -164.0,
+              "y": -4
+            }
+          ],
+          "box": [
+            93,
+            569,
+            545,
+            409
+          ],
+          "file": "field-boss-packed/rubble-sifter-field-heating-sprites-v1.json",
+          "flip": false,
+          "h": 142,
+          "hover": 0,
+          "id": "original-rubble-sifter",
+          "name": "礫脈の選鉱炉",
+          "species": "field-scene-rubble-sifter-field-heating",
+          "x": 847.0,
+          "y": 480
+        }
+      ],
+      "tick": 99
+    },
+    "rk02-active-3": {
+      "camera": 344,
+      "label": "三本の排熱流・3本目が発動",
+      "move": "RK02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.5211009174311927,
+          "behind": [
+            {
+              "color": "#ffa79158",
+              "h": 210,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -279.0,
+              "y": -210
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -276.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -260.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -244.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -228.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -212.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -196.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -180.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -164.0,
+              "y": -4
+            }
+          ],
+          "box": [
+            93,
+            569,
+            545,
+            409
+          ],
+          "file": "field-boss-packed/rubble-sifter-field-heating-sprites-v1.json",
+          "flip": false,
+          "h": 142,
+          "hover": 0,
+          "id": "original-rubble-sifter",
+          "name": "礫脈の選鉱炉",
+          "species": "field-scene-rubble-sifter-field-heating",
+          "x": 847.0,
+          "y": 480
+        }
+      ],
+      "tick": 135
+    },
+    "rk02-recovery": {
+      "camera": 344,
+      "label": "三本の排熱流の後・冷却中・回転輪が露出",
+      "move": "RK02",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.5220183486238532,
+          "box": [
+            861,
+            564,
+            545,
+            414
+          ],
+          "file": "field-boss-packed/rubble-sifter-field-open-sprites-v1.json",
+          "flip": false,
+          "h": 142,
+          "hover": 0,
+          "id": "original-rubble-sifter",
+          "name": "礫脈の選鉱炉",
+          "species": "field-scene-rubble-sifter-field-open",
+          "x": 847.0,
+          "y": 480
+        }
+      ],
+      "tick": 153
+    },
+    "rk02-warning": {
+      "camera": 344,
+      "label": "三本の排熱流・予告",
+      "move": "RK02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5211009174311927,
+          "behind": [
+            {
+              "color": "#ffa7911a",
+              "h": 210,
+              "kind": "rect",
+              "w": 132.0,
+              "x": 131.0,
+              "y": -210
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 134.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 150.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 166.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 182.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 198.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 214.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 230.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 246.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa7911a",
+              "h": 210,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -74.0,
+              "y": -210
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -71.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -55.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -39.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -23.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -7.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 9.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 25.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 41.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa7911a",
+              "h": 210,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -279.0,
+              "y": -210
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -276.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -260.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -244.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -228.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -212.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -196.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -180.0,
+              "y": -4
+            },
+            {
+              "color": "#ffa791",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -164.0,
+              "y": -4
+            }
+          ],
+          "box": [
+            93,
+            569,
+            545,
+            409
+          ],
+          "file": "field-boss-packed/rubble-sifter-field-heating-sprites-v1.json",
+          "flip": false,
+          "h": 142,
+          "hover": 0,
+          "id": "original-rubble-sifter",
+          "name": "礫脈の選鉱炉",
+          "species": "field-scene-rubble-sifter-field-heating",
+          "x": 847.0,
+          "y": 480
+        }
+      ],
+      "tick": 62
     }
   },
   "papilla-field-hollow": {

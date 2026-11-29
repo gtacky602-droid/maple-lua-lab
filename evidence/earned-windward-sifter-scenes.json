@@ -1,0 +1,1326 @@
+{
+  "runtime": "standard",
+  "summary": {
+    "arenas": 2,
+    "scenes": 14,
+    "profilesCompared": 3,
+    "sceneProfilePairs": 42,
+    "moves": 4,
+    "attackWindows": 6,
+    "restoredClears": 2,
+    "restoredQuestReports": 6,
+    "packedPoseFiles": 4,
+    "preservedEarlierArenas": 107,
+    "rectangleReductionPercent": {
+      "min": 74.06904577191622,
+      "max": 76.4143933764993,
+      "median": 74.86127625842252
+    },
+    "lightSilhouetteOverlapPercent": {
+      "min": 96.54827079716918,
+      "max": 97.98032924840898,
+      "median": 97.89855813477861
+    }
+  },
+  "lua": {
+    "dornman-windworks": {
+      "route": [
+        "dornman-camp",
+        "dornman-wind-stairs",
+        "dornman-flag-trestle",
+        "dornman-windworks"
+      ],
+      "saveKey": "dornman-windworks",
+      "directScene": "wdw02-recovery",
+      "playerLevel": 175,
+      "sourceSha256": "3e19b6a0e2b2e7d7560d0e2ca2676aded9ed572e0468461079f1f52cf2ad8e82",
+      "moves": {
+        "WDW01": {
+          "active": [
+            {
+              "tick": 66,
+              "lanes": [
+                {
+                  "right": 952.2333333333331,
+                  "left": 508.2333333333331,
+                  "active": true,
+                  "at": 66,
+                  "top": 437
+                }
+              ],
+              "playerX": 772.5,
+              "playerY": 378.1666666666667,
+              "playerHp": 384
+            }
+          ],
+          "warning": {
+            "tick": 65,
+            "barrier": 30,
+            "playerHp": 384
+          },
+          "recovery": {
+            "tick": 88,
+            "barrier": 0,
+            "playerHp": 384,
+            "durationTicks": 168
+          }
+        },
+        "WDW02": {
+          "active": [
+            {
+              "tick": 78,
+              "lanes": [
+                {
+                  "right": 857.5,
+                  "left": 687.5,
+                  "active": true,
+                  "at": 78,
+                  "top": 270
+                }
+              ],
+              "playerX": 877.5,
+              "playerY": 480,
+              "playerHp": 384
+            }
+          ],
+          "warning": {
+            "tick": 77,
+            "barrier": 30,
+            "playerHp": 384
+          },
+          "recovery": {
+            "tick": 104,
+            "barrier": 0,
+            "playerHp": 384,
+            "durationTicks": 180
+          }
+        }
+      },
+      "bossLevel": 175,
+      "reward": {
+        "killXp": 6514150,
+        "mora": 960
+      },
+      "entryRide": "lift",
+      "lift": [
+        {
+          "hint": "上段の入口・見晴らし道から渡り廊下へ・移動に2秒",
+          "previewY": 399,
+          "id": "dornman-flag-trestle",
+          "level": 168,
+          "from": "dornman-wind-stairs",
+          "approach": "現在地から右へ",
+          "region": "branch-06",
+          "previewX": 1720,
+          "label": "昇降機",
+          "name": "合図旗の渡り廊下",
+          "mode": "lift"
+        }
+      ],
+      "restoredClears": 1,
+      "progress": {
+        "sourceSha256": "3e19b6a0e2b2e7d7560d0e2ca2676aded9ed572e0468461079f1f52cf2ad8e82",
+        "itineraries": [
+          {
+            "start": "mond-town",
+            "destination": "dornman-camp",
+            "stops": [
+              {
+                "level": 1,
+                "approach": "現在地から右へ",
+                "from": "mond-town",
+                "name": "モンド・南の街道",
+                "region": "region-01",
+                "previewX": 1380,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "mond-road"
+              },
+              {
+                "level": 1,
+                "from": "mond-road",
+                "name": "ドーンマンポート・入口拠点",
+                "region": "branch-06",
+                "previewX": 720,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "dornman-camp"
+              }
+            ]
+          },
+          {
+            "start": "dornman-camp",
+            "destination": "dornman-wind-stairs",
+            "stops": [
+              {
+                "level": 160,
+                "approach": "現在地から右へ",
+                "from": "dornman-camp",
+                "name": "潮風の見晴らし道",
+                "region": "branch-06",
+                "previewX": 1168,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "dornman-wind-stairs"
+              }
+            ]
+          },
+          {
+            "start": "dornman-wind-stairs",
+            "destination": "dornman-camp",
+            "stops": [
+              {
+                "hint": "見晴らし道から入口拠点へ",
+                "id": "dornman-camp",
+                "level": 1,
+                "from": "dornman-wind-stairs",
+                "approach": "現在地から左へ",
+                "region": "branch-06",
+                "previewX": 60,
+                "label": "徒歩",
+                "name": "ドーンマンポート・入口拠点",
+                "mode": "walk"
+              }
+            ]
+          },
+          {
+            "start": "dornman-camp",
+            "destination": "dornman-flag-trestle",
+            "stops": [
+              {
+                "level": 160,
+                "approach": "入口のそばにいます",
+                "from": "dornman-camp",
+                "name": "潮風の見晴らし道",
+                "region": "branch-06",
+                "previewX": 1168,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "dornman-wind-stairs"
+              },
+              {
+                "previewY": 399,
+                "level": 168,
+                "hint": "上段の入口・見晴らし道から渡り廊下へ・移動に2秒",
+                "from": "dornman-wind-stairs",
+                "name": "合図旗の渡り廊下",
+                "region": "branch-06",
+                "previewX": 1720,
+                "mode": "lift",
+                "label": "昇降機",
+                "id": "dornman-flag-trestle"
+              }
+            ]
+          },
+          {
+            "start": "dornman-camp",
+            "destination": "dornman-wind-stairs",
+            "stops": [
+              {
+                "level": 160,
+                "approach": "現在地から右へ",
+                "from": "dornman-camp",
+                "name": "潮風の見晴らし道",
+                "region": "branch-06",
+                "previewX": 1168,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "dornman-wind-stairs"
+              }
+            ]
+          },
+          {
+            "start": "dornman-wind-stairs",
+            "destination": "dornman-flag-trestle",
+            "stops": [
+              {
+                "hint": "上段の入口・見晴らし道から渡り廊下へ・移動に2秒",
+                "previewY": 399,
+                "id": "dornman-flag-trestle",
+                "level": 168,
+                "from": "dornman-wind-stairs",
+                "approach": "現在地から右へ",
+                "region": "branch-06",
+                "previewX": 1720,
+                "label": "昇降機",
+                "name": "合図旗の渡り廊下",
+                "mode": "lift"
+              }
+            ]
+          },
+          {
+            "start": "dornman-flag-trestle",
+            "destination": "dornman-camp",
+            "stops": [
+              {
+                "hint": "入口拠点へ戻る地上門",
+                "id": "dornman-camp",
+                "level": 1,
+                "from": "dornman-flag-trestle",
+                "approach": "現在地から左へ",
+                "region": "branch-06",
+                "previewX": 55,
+                "label": "徒歩",
+                "name": "ドーンマンポート・入口拠点",
+                "mode": "walk"
+              }
+            ]
+          },
+          {
+            "start": "dornman-camp",
+            "destination": "dornman-wind-stairs",
+            "stops": [
+              {
+                "level": 160,
+                "approach": "現在地から右へ",
+                "from": "dornman-camp",
+                "name": "潮風の見晴らし道",
+                "region": "branch-06",
+                "previewX": 1168,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "dornman-wind-stairs"
+              }
+            ]
+          },
+          {
+            "start": "dornman-wind-stairs",
+            "destination": "dornman-flag-trestle",
+            "stops": [
+              {
+                "hint": "上段の入口・見晴らし道から渡り廊下へ・移動に2秒",
+                "previewY": 399,
+                "id": "dornman-flag-trestle",
+                "level": 168,
+                "from": "dornman-wind-stairs",
+                "approach": "現在地から右へ",
+                "region": "branch-06",
+                "previewX": 1720,
+                "label": "昇降機",
+                "name": "合図旗の渡り廊下",
+                "mode": "lift"
+              }
+            ]
+          },
+          {
+            "start": "dornman-windworks",
+            "destination": "dornman-camp",
+            "stops": [
+              {
+                "level": 168,
+                "approach": "現在地から左へ",
+                "from": "dornman-windworks",
+                "name": "合図旗の渡り廊下",
+                "region": "branch-06",
+                "previewX": 58,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "dornman-flag-trestle"
+              },
+              {
+                "level": 1,
+                "hint": "入口拠点へ戻る地上門",
+                "from": "dornman-flag-trestle",
+                "name": "ドーンマンポート・入口拠点",
+                "region": "branch-06",
+                "previewX": 55,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "dornman-camp"
+              }
+            ]
+          }
+        ],
+        "reports": [
+          {
+            "quest": "windward-lookouts",
+            "xp": 6500000,
+            "mora": 4600
+          },
+          {
+            "quest": "windward-flags",
+            "xp": 9250000,
+            "mora": 6400
+          },
+          {
+            "quest": "windward-tower-clear",
+            "xp": 5312539,
+            "mora": 741600
+          }
+        ],
+        "battles": [],
+        "locks": [],
+        "returns": 0
+      }
+    },
+    "ochka-sifting-kiln": {
+      "route": [
+        "ochkanatlan-dock",
+        "ochka-tide-stairs",
+        "ochka-patched-court",
+        "ochka-sifting-kiln"
+      ],
+      "saveKey": "ochka-sifting-kiln",
+      "directScene": "rk02-active-2",
+      "playerLevel": 185,
+      "sourceSha256": "638036cf90ce47b583f27dfff1a293467f17750966b900cc91e37c06757729e9",
+      "moves": {
+        "RK01": {
+          "active": [
+            {
+              "tick": 63,
+              "lanes": [
+                {
+                  "right": 1209.0,
+                  "left": 925.0,
+                  "at": 63,
+                  "top": 435
+                },
+                {
+                  "right": 769.0,
+                  "left": 485.0,
+                  "at": 63,
+                  "top": 435
+                }
+              ],
+              "playerX": 828.5,
+              "playerY": 480,
+              "playerHp": 356
+            }
+          ],
+          "warning": {
+            "tick": 62,
+            "barrier": 35,
+            "playerHp": 356
+          },
+          "recovery": {
+            "tick": 86,
+            "barrier": 0,
+            "playerHp": 356,
+            "durationTicks": 187,
+            "rotor": {
+              "y": 415,
+              "x": 847.0,
+              "radius": 37
+            },
+            "rotorFactor": 1.3
+          }
+        },
+        "RK02": {
+          "active": [
+            {
+              "tick": 63,
+              "lanes": [
+                {
+                  "right": 1110.0,
+                  "left": 978.0,
+                  "at": 63,
+                  "top": 270
+                }
+              ],
+              "playerX": 744.5,
+              "playerY": 480,
+              "playerHp": 356
+            },
+            {
+              "tick": 99,
+              "lanes": [
+                {
+                  "right": 905.0,
+                  "left": 773.0,
+                  "at": 99,
+                  "top": 270
+                }
+              ],
+              "playerX": 744.5,
+              "playerY": 480,
+              "playerHp": 356
+            },
+            {
+              "tick": 135,
+              "lanes": [
+                {
+                  "right": 700.0,
+                  "left": 568.0,
+                  "at": 135,
+                  "top": 270
+                }
+              ],
+              "playerX": 744.5,
+              "playerY": 480,
+              "playerHp": 356
+            }
+          ],
+          "warning": {
+            "tick": 62,
+            "barrier": 35,
+            "playerHp": 356
+          },
+          "recovery": {
+            "tick": 153,
+            "barrier": 0,
+            "playerHp": 356,
+            "durationTicks": 211,
+            "rotor": {
+              "y": 415,
+              "x": 847.0,
+              "radius": 37
+            },
+            "rotorFactor": 1.3
+          }
+        }
+      },
+      "bossLevel": 185,
+      "reward": {
+        "killXp": 7484250,
+        "mora": 1020
+      },
+      "restoredClears": 1,
+      "progress": {
+        "sourceSha256": "638036cf90ce47b583f27dfff1a293467f17750966b900cc91e37c06757729e9",
+        "itineraries": [
+          {
+            "start": "natlan-hub",
+            "destination": "natlan-port",
+            "stops": [
+              {
+                "level": 100,
+                "approach": "現在地から右へ",
+                "from": "natlan-hub",
+                "name": "ナタ・赤岩の採掘路",
+                "region": "region-06",
+                "previewX": 1380,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "natlan-quarry-road"
+              },
+              {
+                "level": 100,
+                "from": "natlan-quarry-road",
+                "name": "ナタ・岩場の道",
+                "region": "region-06",
+                "previewX": 64,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "natlan-field"
+              },
+              {
+                "level": 100,
+                "from": "natlan-field",
+                "name": "ナタ・花翼の集付近の港（仮）",
+                "region": "region-06",
+                "previewX": 1380,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "natlan-port"
+              }
+            ]
+          },
+          {
+            "start": "natlan-port",
+            "destination": "natlan-voyage",
+            "stops": [
+              {
+                "hint": "オシカ・ナタ経由のナド・クライ行きに乗る・30〜50秒にオシカ・ナタ・寄港地で途中下船可、出発から90秒でナド・クライ・到着港に到着",
+                "id": "natlan-voyage",
+                "level": 120,
+                "from": "natlan-port",
+                "approach": "現在地から右へ",
+                "region": "region-06",
+                "previewX": 720,
+                "label": "舟・寄港",
+                "name": "北行き航海・甲板",
+                "mode": "boat"
+              }
+            ]
+          },
+          {
+            "start": "natlan-voyage",
+            "destination": "ochkanatlan-dock",
+            "stops": [
+              {
+                "hint": "出発から30〜50秒の間に途中下船",
+                "level": 120,
+                "id": "ochkanatlan-dock",
+                "from": "natlan-voyage",
+                "approach": "現在地から右へ",
+                "region": "branch-07",
+                "previewX": 720,
+                "name": "オシカ・ナタ・寄港地",
+                "label": "舟・寄港",
+                "stopWindow": {
+                  "seconds": 30,
+                  "kind": "ferry",
+                  "phase": "waiting"
+                },
+                "mode": "boat"
+              }
+            ]
+          },
+          {
+            "start": "ochkanatlan-dock",
+            "destination": "ochka-tide-stairs",
+            "stops": [
+              {
+                "level": 180,
+                "approach": "現在地から右へ",
+                "from": "ochkanatlan-dock",
+                "name": "潮待ちの石段",
+                "region": "branch-07",
+                "previewX": 525,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "ochka-tide-stairs"
+              }
+            ]
+          },
+          {
+            "start": "ochka-tide-stairs",
+            "destination": "ochkanatlan-dock",
+            "stops": [
+              {
+                "hint": "石段から寄港地へ",
+                "id": "ochkanatlan-dock",
+                "level": 120,
+                "from": "ochka-tide-stairs",
+                "approach": "現在地から左へ",
+                "region": "branch-07",
+                "previewX": 58,
+                "label": "徒歩",
+                "name": "オシカ・ナタ・寄港地",
+                "mode": "walk"
+              }
+            ]
+          },
+          {
+            "start": "ochkanatlan-dock",
+            "destination": "ochka-patched-court",
+            "stops": [
+              {
+                "level": 180,
+                "approach": "入口のそばにいます",
+                "from": "ochkanatlan-dock",
+                "name": "潮待ちの石段",
+                "region": "branch-07",
+                "previewX": 525,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "ochka-tide-stairs"
+              },
+              {
+                "level": 182,
+                "from": "ochka-tide-stairs",
+                "name": "継ぎ壁の中庭",
+                "region": "branch-07",
+                "previewX": 1700,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "ochka-patched-court"
+              }
+            ]
+          },
+          {
+            "start": "ochkanatlan-dock",
+            "destination": "ochka-patched-court",
+            "stops": [
+              {
+                "level": 180,
+                "approach": "現在地から右へ",
+                "from": "ochkanatlan-dock",
+                "name": "潮待ちの石段",
+                "region": "branch-07",
+                "previewX": 525,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "ochka-tide-stairs"
+              },
+              {
+                "level": 182,
+                "from": "ochka-tide-stairs",
+                "name": "継ぎ壁の中庭",
+                "region": "branch-07",
+                "previewX": 1700,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "ochka-patched-court"
+              }
+            ]
+          },
+          {
+            "start": "ochka-patched-court",
+            "destination": "ochkanatlan-dock",
+            "stops": [
+              {
+                "hint": "中庭から石段へ戻る",
+                "id": "ochka-tide-stairs",
+                "level": 180,
+                "from": "ochka-patched-court",
+                "approach": "現在地から左へ",
+                "region": "branch-07",
+                "previewX": 55,
+                "label": "徒歩",
+                "name": "潮待ちの石段",
+                "mode": "walk"
+              },
+              {
+                "level": 120,
+                "hint": "石段から寄港地へ",
+                "from": "ochka-tide-stairs",
+                "name": "オシカ・ナタ・寄港地",
+                "region": "branch-07",
+                "previewX": 58,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "ochkanatlan-dock"
+              }
+            ]
+          },
+          {
+            "start": "ochkanatlan-dock",
+            "destination": "ochka-patched-court",
+            "stops": [
+              {
+                "level": 180,
+                "approach": "入口のそばにいます",
+                "from": "ochkanatlan-dock",
+                "name": "潮待ちの石段",
+                "region": "branch-07",
+                "previewX": 525,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "ochka-tide-stairs"
+              },
+              {
+                "level": 182,
+                "from": "ochka-tide-stairs",
+                "name": "継ぎ壁の中庭",
+                "region": "branch-07",
+                "previewX": 1700,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "ochka-patched-court"
+              }
+            ]
+          },
+          {
+            "start": "ochka-sifting-kiln",
+            "destination": "ochkanatlan-dock",
+            "stops": [
+              {
+                "level": 182,
+                "approach": "現在地から左へ",
+                "from": "ochka-sifting-kiln",
+                "name": "継ぎ壁の中庭",
+                "region": "branch-07",
+                "previewX": 60,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "ochka-patched-court"
+              },
+              {
+                "level": 180,
+                "hint": "中庭から石段へ戻る",
+                "from": "ochka-patched-court",
+                "name": "潮待ちの石段",
+                "region": "branch-07",
+                "previewX": 55,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "ochka-tide-stairs"
+              },
+              {
+                "level": 120,
+                "hint": "石段から寄港地へ",
+                "from": "ochka-tide-stairs",
+                "name": "オシカ・ナタ・寄港地",
+                "region": "branch-07",
+                "previewX": 58,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "ochkanatlan-dock"
+              }
+            ]
+          },
+          {
+            "start": "ochkanatlan-dock",
+            "destination": "natlan-voyage",
+            "stops": [
+              {
+                "hint": "ナド・クライ行きに再乗船・乗り直してから40秒でナド・クライ・到着港に到着",
+                "id": "natlan-voyage",
+                "level": 120,
+                "from": "ochkanatlan-dock",
+                "approach": "現在地から左へ",
+                "region": "region-06",
+                "previewX": 60,
+                "label": "舟・寄港",
+                "name": "北行き航海・甲板",
+                "mode": "boat"
+              }
+            ]
+          }
+        ],
+        "reports": [
+          {
+            "quest": "ochka-stopover-survey",
+            "xp": 11200000,
+            "mora": 5100
+          },
+          {
+            "quest": "ochka-wall-marks",
+            "xp": 15500000,
+            "mora": 6800
+          },
+          {
+            "quest": "ochka-sifter-clear",
+            "xp": 8653565,
+            "mora": 797220
+          }
+        ],
+        "battles": [
+          {
+            "node": "ochka-patched-court",
+            "targets": [
+              "ochka-court-blocking-carrier"
+            ],
+            "xp": 129304,
+            "kills": 1
+          }
+        ],
+        "locks": [],
+        "returns": 0,
+        "restoredReports": [
+          "ochka-stopover-survey",
+          "ochka-wall-marks",
+          "ochka-sifter-clear"
+        ],
+        "surveyAtLv180": null,
+        "resumedFerryArrivedAt": "nod-port",
+        "remainingVoyageSeconds": 40,
+        "blockingCarrierAbsentAfterRestoreAndReport": true,
+        "ordinaryEnemiesInCourt": 4
+      }
+    }
+  },
+  "browser": {
+    "dornman-windworks": {
+      "entryLevel": 175,
+      "route": [
+        "dornman-camp",
+        "dornman-wind-stairs",
+        "dornman-flag-trestle",
+        "dornman-windworks"
+      ],
+      "stages": {
+        "wdw01-warning": {
+          "label": "下段への横風・予告",
+          "move": "WDW01",
+          "tick": 65,
+          "camera": 372,
+          "comparison": {
+            "legacy": {
+              "rectangles": 9438,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.39016126846457,
+              "meanRgbError": 10.033178801927097
+            },
+            "h48c32": {
+              "rectangles": 5667,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.7073138030435,
+              "meanRgbError": 19.95915380217267
+            },
+            "h32c16": {
+              "rectangles": 2239,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.54827079716918,
+              "meanRgbError": 29.522900675379756
+            }
+          }
+        },
+        "wdw01-active-1": {
+          "label": "下段への横風・発動",
+          "move": "WDW01",
+          "tick": 66,
+          "camera": 372,
+          "comparison": {
+            "legacy": {
+              "rectangles": 9438,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.39016126846457,
+              "meanRgbError": 10.033178801927097
+            },
+            "h48c32": {
+              "rectangles": 5667,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.7073138030435,
+              "meanRgbError": 19.95915380217267
+            },
+            "h32c16": {
+              "rectangles": 2239,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.54827079716918,
+              "meanRgbError": 29.522900675379756
+            }
+          }
+        },
+        "wdw01-recovery": {
+          "label": "下段への横風の後・排気口が開く・障壁停止",
+          "move": "WDW01",
+          "tick": 88,
+          "camera": 372,
+          "comparison": {
+            "legacy": {
+              "rectangles": 9188,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.37366646018309,
+              "meanRgbError": 9.632797709747425
+            },
+            "h48c32": {
+              "rectangles": 5393,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.51203308250288,
+              "meanRgbError": 21.64995828698554
+            },
+            "h32c16": {
+              "rectangles": 2226,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.76893836546294,
+              "meanRgbError": 28.881874298540964
+            }
+          }
+        },
+        "wdw02-warning": {
+          "label": "吹き上げる縦風・予告",
+          "move": "WDW02",
+          "tick": 77,
+          "camera": 478,
+          "comparison": {
+            "legacy": {
+              "rectangles": 9421,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.39016126846457,
+              "meanRgbError": 10.033428779201891
+            },
+            "h48c32": {
+              "rectangles": 5650,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.7073138030435,
+              "meanRgbError": 19.95915380217267
+            },
+            "h32c16": {
+              "rectangles": 2222,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.54827079716918,
+              "meanRgbError": 29.522900675379756
+            }
+          }
+        },
+        "wdw02-active-1": {
+          "label": "吹き上げる縦風・発動",
+          "move": "WDW02",
+          "tick": 78,
+          "camera": 478,
+          "comparison": {
+            "legacy": {
+              "rectangles": 9421,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.39016126846457,
+              "meanRgbError": 10.033428779201891
+            },
+            "h48c32": {
+              "rectangles": 5650,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.7073138030435,
+              "meanRgbError": 19.95915380217267
+            },
+            "h32c16": {
+              "rectangles": 2222,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.54827079716918,
+              "meanRgbError": 29.522900675379756
+            }
+          }
+        },
+        "wdw02-recovery": {
+          "label": "吹き上げる縦風の後・排気口が開く・障壁停止",
+          "move": "WDW02",
+          "tick": 104,
+          "camera": 478,
+          "comparison": {
+            "legacy": {
+              "rectangles": 9188,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.37366646018309,
+              "meanRgbError": 9.632797709747425
+            },
+            "h48c32": {
+              "rectangles": 5393,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.51203308250288,
+              "meanRgbError": 21.649842417500928
+            },
+            "h32c16": {
+              "rectangles": 2226,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.76893836546294,
+              "meanRgbError": 28.882014590347925
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "traversedRide": "lift",
+      "directSceneRestored": true
+    },
+    "ochka-sifting-kiln": {
+      "entryLevel": 185,
+      "route": [
+        "ochkanatlan-dock",
+        "ochka-tide-stairs",
+        "ochka-patched-court",
+        "ochka-sifting-kiln"
+      ],
+      "stages": {
+        "rk01-warning": {
+          "label": "左右の踏み割り・予告",
+          "move": "RK01",
+          "tick": 62,
+          "camera": 425,
+          "comparison": {
+            "legacy": {
+              "rectangles": 10312,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.84496919917865,
+              "meanRgbError": 10.72414091577945
+            },
+            "h48c32": {
+              "rectangles": 6278,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.72700097923001,
+              "meanRgbError": 13.950615994988516
+            },
+            "h32c16": {
+              "rectangles": 2674,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.89855813477861,
+              "meanRgbError": 19.141640988144356
+            }
+          }
+        },
+        "rk01-active-1": {
+          "label": "左右の踏み割り・発動",
+          "move": "RK01",
+          "tick": 63,
+          "camera": 428,
+          "comparison": {
+            "legacy": {
+              "rectangles": 10312,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.84496919917865,
+              "meanRgbError": 10.72414091577945
+            },
+            "h48c32": {
+              "rectangles": 6278,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.72700097923001,
+              "meanRgbError": 13.950615994988516
+            },
+            "h32c16": {
+              "rectangles": 2674,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.89855813477861,
+              "meanRgbError": 19.141640988144356
+            }
+          }
+        },
+        "rk01-recovery": {
+          "label": "左右の踏み割りの後・冷却中・回転輪が露出",
+          "move": "RK01",
+          "tick": 86,
+          "camera": 439,
+          "comparison": {
+            "legacy": {
+              "rectangles": 10092,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.83297248772244,
+              "meanRgbError": 10.571222483436632
+            },
+            "h48c32": {
+              "rectangles": 6179,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.73925199134884,
+              "meanRgbError": 13.19936246750009
+            },
+            "h32c16": {
+              "rectangles": 2537,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.98032924840898,
+              "meanRgbError": 19.139835739975307
+            }
+          }
+        },
+        "rk02-warning": {
+          "label": "三本の排熱流・予告",
+          "move": "RK02",
+          "tick": 62,
+          "camera": 344,
+          "comparison": {
+            "legacy": {
+              "rectangles": 10301,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.84496919917865,
+              "meanRgbError": 10.72414091577945
+            },
+            "h48c32": {
+              "rectangles": 6267,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.72700097923001,
+              "meanRgbError": 13.950511589058259
+            },
+            "h32c16": {
+              "rectangles": 2663,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.89855813477861,
+              "meanRgbError": 19.141640988144356
+            }
+          }
+        },
+        "rk02-active-1": {
+          "label": "三本の排熱流・1本目が発動",
+          "move": "RK02",
+          "tick": 63,
+          "camera": 344,
+          "comparison": {
+            "legacy": {
+              "rectangles": 10301,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.84496919917865,
+              "meanRgbError": 10.72414091577945
+            },
+            "h48c32": {
+              "rectangles": 6267,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.72700097923001,
+              "meanRgbError": 13.950511589058259
+            },
+            "h32c16": {
+              "rectangles": 2663,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.89855813477861,
+              "meanRgbError": 19.141640988144356
+            }
+          }
+        },
+        "rk02-active-2": {
+          "label": "三本の排熱流・2本目が発動",
+          "move": "RK02",
+          "tick": 99,
+          "camera": 344,
+          "comparison": {
+            "legacy": {
+              "rectangles": 10292,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.84496919917865,
+              "meanRgbError": 10.72414091577945
+            },
+            "h48c32": {
+              "rectangles": 6258,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.72700097923001,
+              "meanRgbError": 13.950511589058259
+            },
+            "h32c16": {
+              "rectangles": 2654,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.89855813477861,
+              "meanRgbError": 19.141640988144356
+            }
+          }
+        },
+        "rk02-active-3": {
+          "label": "三本の排熱流・3本目が発動",
+          "move": "RK02",
+          "tick": 135,
+          "camera": 344,
+          "comparison": {
+            "legacy": {
+              "rectangles": 10283,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.84496919917865,
+              "meanRgbError": 10.72414091577945
+            },
+            "h48c32": {
+              "rectangles": 6249,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.72700097923001,
+              "meanRgbError": 13.950511589058259
+            },
+            "h32c16": {
+              "rectangles": 2645,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.89855813477861,
+              "meanRgbError": 19.141640988144356
+            }
+          }
+        },
+        "rk02-recovery": {
+          "label": "三本の排熱流の後・冷却中・回転輪が露出",
+          "move": "RK02",
+          "tick": 153,
+          "camera": 344,
+          "comparison": {
+            "legacy": {
+              "rectangles": 10092,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.83297248772244,
+              "meanRgbError": 10.571258103583387
+            },
+            "h48c32": {
+              "rectangles": 6179,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.73925199134884,
+              "meanRgbError": 13.19936246750009
+            },
+            "h32c16": {
+              "rectangles": 2537,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.98032924840898,
+              "meanRgbError": 19.139603127739903
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    }
+  }
+}
