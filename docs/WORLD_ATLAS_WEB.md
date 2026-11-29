@@ -418,6 +418,10 @@ Lv140で3か所の入場条件を確認。白虹峠の乗車券を報告した�
 
 再生成は、白虹峠の乗車券報告済みの `work/earned-white-pass-ticket/ticket-reported.json` と雪国到着時の `work/earned-nod-snow-border/snow-town-save.json` を用意し、`python -X utf8 tools/build_snez_boss_scenes.py` を実行する。ラボを起動し、`node test_fontaine_field_scenes.mjs --snez-bosses` でM地図を再検査できる。
 
+スネージナヤ周辺の地方伝説6会場は、M地図の「この地点の背景を比較」から13技の予告・発動・反撃の隙を選べる。チュリンの二戦、バンダースナッチの氷扉、フュリオサの尾根、ネズミの救出、水位表と街灯を経由した入場を収録時に再走した。荒くれの異怪の獣衆はスタヴローギン、バルバラ、ヴェルホヴェンスキーを別々に表示できる。 [スネージナヤ周辺の検証](../evidence/earned-snez-legend-scenes.json)
+
+再生成には、白虹峠の雪原・山頂とLv200到達までの獲得済みセーブを使う。リポジトリのルートをPythonの検索パスに含め、`python -X utf8 tools/build_snez_legend_scenes.py` を実行する。標準のセーブ場所はスクリプトの `CASES` に記載。ラボ起動後に `node test_fontaine_field_scenes.mjs --snez-legends` で入口と比較画面を再検査できる。
+
 ナド・クライの地方伝説6会場では、M地図の「この地点の背景を比較」から「戦闘の場面」を選ぶ。シグルド、カニ皇帝、ラスコルニコフの入場には依頼の進行が必要。カニ皇帝は二つ目の鏡を合わせて足場を出し、ラスコルニコフは操作盤を点検して最上層への昇降機に乗る。十六倍マンドラゴラ、ハイジェード、故郷を偲ぶ孤独の狼への道では北部の道しるべを調べられる。44場面に12技の予告・発動・反撃の隙を収録した。 [入場・戦闘・描画の検証](../evidence/earned-nod-legend-scenes.json)
 
 再生成は、獲得済みの `hunt-lv133.json`、`hunt-lv136.json`、`hunt-lv140.json` を `work/earned-nod-snow-border` に置き、リポジトリのルートをPythonの検索パスに含めて `python -X utf8 tools/build_nod_legend_scenes.py` を実行する。セーブを別のフォルダに置いた場合は `--save-dir` で指定する。ラボ起動後に `node test_fontaine_field_scenes.mjs --nod-legends` で入口から再検査できる。

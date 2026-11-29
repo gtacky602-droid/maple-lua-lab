@@ -80161,6 +80161,6842 @@
       "tick": 64
     }
   },
+  "sne-ancient-mouse-den": {
+    "first-strike": {
+      "camera": 272,
+      "label": "二連の棘打ち・1段目の発動",
+      "move": "SLM02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.4954128440366973,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 124,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -22.0,
+              "y": -124
+            },
+            {
+              "color": "#e9dec868",
+              "h": 124,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -22.0,
+              "y": -124
+            },
+            {
+              "color": "#473a2b",
+              "h": 5,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -23.0,
+              "y": -7
+            },
+            {
+              "color": "#473a2b",
+              "h": 124,
+              "kind": "rect",
+              "w": 4,
+              "x": 117.0,
+              "y": -124
+            },
+            {
+              "color": "#473a2b",
+              "h": 124,
+              "kind": "rect",
+              "w": 4,
+              "x": -23.0,
+              "y": -124
+            },
+            {
+              "color": "#473a2b",
+              "h": 4,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -22.0,
+              "y": -124
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -22.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 124,
+              "kind": "rect",
+              "w": 2,
+              "x": 118.0,
+              "y": -124
+            },
+            {
+              "color": "#e9dec8",
+              "h": 124,
+              "kind": "rect",
+              "w": 2,
+              "x": -22.0,
+              "y": -124
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 49.0,
+              "y": -131
+            },
+            {
+              "color": "#e9dec820",
+              "h": 137,
+              "kind": "rect",
+              "w": 164.0,
+              "x": -288.0,
+              "y": -137
+            },
+            {
+              "color": "#473a2b",
+              "h": 5,
+              "kind": "rect",
+              "w": 166.0,
+              "x": -289.0,
+              "y": -7
+            },
+            {
+              "color": "#473a2b",
+              "h": 137,
+              "kind": "rect",
+              "w": 4,
+              "x": -127.0,
+              "y": -137
+            },
+            {
+              "color": "#473a2b",
+              "h": 137,
+              "kind": "rect",
+              "w": 4,
+              "x": -289.0,
+              "y": -137
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 164.0,
+              "x": -288.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 137,
+              "kind": "rect",
+              "w": 2,
+              "x": -126.0,
+              "y": -137
+            },
+            {
+              "color": "#e9dec8",
+              "h": 137,
+              "kind": "rect",
+              "w": 2,
+              "x": -288.0,
+              "y": -137
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -206.0,
+              "y": -144
+            }
+          ],
+          "box": [
+            666,
+            62,
+            109,
+            70
+          ],
+          "file": "field-packed/legend-ancient-mouse-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 70,
+          "hover": 0,
+          "id": "legend-snez_ancient_ironquill",
+          "name": "古代種・カチカチネズミ",
+          "species": "field-scene-legend-ancient-mouse-field-strike",
+          "x": 523.0,
+          "y": 480
+        }
+      ],
+      "tick": 72
+    },
+    "recovery": {
+      "camera": 272,
+      "label": "二連の棘打ち・反撃の隙",
+      "move": "SLM02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.4864864864864865,
+          "box": [
+            396,
+            62,
+            74,
+            70
+          ],
+          "file": "field-packed/legend-ancient-mouse-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 70,
+          "hover": 0,
+          "id": "legend-snez_ancient_ironquill",
+          "name": "古代種・カチカチネズミ",
+          "species": "field-scene-legend-ancient-mouse-field-brace",
+          "x": 523.0,
+          "y": 480
+        }
+      ],
+      "tick": 141
+    },
+    "second-strike": {
+      "camera": 272,
+      "label": "二連の棘打ち・2段目の発動",
+      "move": "SLM02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.4954128440366973,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 137,
+              "kind": "rect",
+              "w": 164.0,
+              "x": -288.0,
+              "y": -137
+            },
+            {
+              "color": "#e9dec868",
+              "h": 137,
+              "kind": "rect",
+              "w": 164.0,
+              "x": -288.0,
+              "y": -137
+            },
+            {
+              "color": "#473a2b",
+              "h": 5,
+              "kind": "rect",
+              "w": 166.0,
+              "x": -289.0,
+              "y": -7
+            },
+            {
+              "color": "#473a2b",
+              "h": 137,
+              "kind": "rect",
+              "w": 4,
+              "x": -127.0,
+              "y": -137
+            },
+            {
+              "color": "#473a2b",
+              "h": 137,
+              "kind": "rect",
+              "w": 4,
+              "x": -289.0,
+              "y": -137
+            },
+            {
+              "color": "#473a2b",
+              "h": 4,
+              "kind": "rect",
+              "w": 164.0,
+              "x": -288.0,
+              "y": -137
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 164.0,
+              "x": -288.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 137,
+              "kind": "rect",
+              "w": 2,
+              "x": -126.0,
+              "y": -137
+            },
+            {
+              "color": "#e9dec8",
+              "h": 137,
+              "kind": "rect",
+              "w": 2,
+              "x": -288.0,
+              "y": -137
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -206.0,
+              "y": -144
+            }
+          ],
+          "box": [
+            666,
+            62,
+            109,
+            70
+          ],
+          "file": "field-packed/legend-ancient-mouse-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 70,
+          "hover": 0,
+          "id": "legend-snez_ancient_ironquill",
+          "name": "古代種・カチカチネズミ",
+          "species": "field-scene-legend-ancient-mouse-field-strike",
+          "x": 523.0,
+          "y": 480
+        }
+      ],
+      "tick": 119
+    },
+    "signature": {
+      "camera": 272,
+      "label": "牙の突進・発動",
+      "move": "SLM01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.4954128440366973,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 75,
+              "kind": "rect",
+              "w": 425,
+              "x": -357.2285714285714,
+              "y": -75
+            },
+            {
+              "color": "#e9dec868",
+              "h": 75,
+              "kind": "rect",
+              "w": 126.7714285714286,
+              "x": -59.0,
+              "y": -75
+            },
+            {
+              "color": "#473a2b",
+              "h": 5,
+              "kind": "rect",
+              "w": 427,
+              "x": -358.2285714285714,
+              "y": -7
+            },
+            {
+              "color": "#473a2b",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -358.2285714285714,
+              "y": -75
+            },
+            {
+              "color": "#473a2b",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": 64.7714285714286,
+              "y": -75
+            },
+            {
+              "color": "#473a2b",
+              "h": 4,
+              "kind": "rect",
+              "w": 126.7714285714286,
+              "x": -59.0,
+              "y": -75
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 425,
+              "x": -357.2285714285714,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -357.2285714285714,
+              "y": -75
+            },
+            {
+              "color": "#e9dec8",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": 65.7714285714286,
+              "y": -75
+            }
+          ],
+          "box": [
+            666,
+            62,
+            109,
+            70
+          ],
+          "file": "field-packed/legend-ancient-mouse-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 70,
+          "hover": 0,
+          "id": "legend-snez_ancient_ironquill",
+          "name": "古代種・カチカチネズミ",
+          "species": "field-scene-legend-ancient-mouse-field-strike",
+          "x": 821.2285714285714,
+          "y": 480
+        }
+      ],
+      "tick": 67
+    },
+    "signature-recovery": {
+      "camera": 272,
+      "label": "牙の突進・反撃の隙",
+      "move": "SLM01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.4864864864864865,
+          "box": [
+            396,
+            62,
+            74,
+            70
+          ],
+          "file": "field-packed/legend-ancient-mouse-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 70,
+          "hover": 0,
+          "id": "legend-snez_ancient_ironquill",
+          "name": "古代種・カチカチネズミ",
+          "species": "field-scene-legend-ancient-mouse-field-brace",
+          "x": 523.0,
+          "y": 480
+        }
+      ],
+      "tick": 102
+    },
+    "signature-warning": {
+      "camera": 272,
+      "label": "牙の突進・予告",
+      "move": "SLM01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.4864864864864865,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 75,
+              "kind": "rect",
+              "w": 425,
+              "x": -366,
+              "y": -75
+            },
+            {
+              "color": "#473a2b",
+              "h": 5,
+              "kind": "rect",
+              "w": 427,
+              "x": -367,
+              "y": -7
+            },
+            {
+              "color": "#473a2b",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -367,
+              "y": -75
+            },
+            {
+              "color": "#473a2b",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": 56,
+              "y": -75
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 425,
+              "x": -366,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -366,
+              "y": -75
+            },
+            {
+              "color": "#e9dec8",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": 57,
+              "y": -75
+            }
+          ],
+          "box": [
+            396,
+            62,
+            74,
+            70
+          ],
+          "file": "field-packed/legend-ancient-mouse-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 70,
+          "hover": 0,
+          "id": "legend-snez_ancient_ironquill",
+          "name": "古代種・カチカチネズミ",
+          "species": "field-scene-legend-ancient-mouse-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 66
+    },
+    "warning": {
+      "camera": 272,
+      "label": "二連の棘打ち・予告",
+      "move": "SLM02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.4864864864864865,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 124,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -22.0,
+              "y": -124
+            },
+            {
+              "color": "#473a2b",
+              "h": 5,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -23.0,
+              "y": -7
+            },
+            {
+              "color": "#473a2b",
+              "h": 124,
+              "kind": "rect",
+              "w": 4,
+              "x": 117.0,
+              "y": -124
+            },
+            {
+              "color": "#473a2b",
+              "h": 124,
+              "kind": "rect",
+              "w": 4,
+              "x": -23.0,
+              "y": -124
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -22.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 124,
+              "kind": "rect",
+              "w": 2,
+              "x": 118.0,
+              "y": -124
+            },
+            {
+              "color": "#e9dec8",
+              "h": 124,
+              "kind": "rect",
+              "w": 2,
+              "x": -22.0,
+              "y": -124
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 49.0,
+              "y": -131
+            },
+            {
+              "color": "#e9dec820",
+              "h": 137,
+              "kind": "rect",
+              "w": 164.0,
+              "x": -288.0,
+              "y": -137
+            },
+            {
+              "color": "#473a2b",
+              "h": 5,
+              "kind": "rect",
+              "w": 166.0,
+              "x": -289.0,
+              "y": -7
+            },
+            {
+              "color": "#473a2b",
+              "h": 137,
+              "kind": "rect",
+              "w": 4,
+              "x": -127.0,
+              "y": -137
+            },
+            {
+              "color": "#473a2b",
+              "h": 137,
+              "kind": "rect",
+              "w": 4,
+              "x": -289.0,
+              "y": -137
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 164.0,
+              "x": -288.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 137,
+              "kind": "rect",
+              "w": 2,
+              "x": -126.0,
+              "y": -137
+            },
+            {
+              "color": "#e9dec8",
+              "h": 137,
+              "kind": "rect",
+              "w": 2,
+              "x": -288.0,
+              "y": -137
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -206.0,
+              "y": -144
+            }
+          ],
+          "box": [
+            396,
+            62,
+            74,
+            70
+          ],
+          "file": "field-packed/legend-ancient-mouse-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 70,
+          "hover": 0,
+          "id": "legend-snez_ancient_ironquill",
+          "name": "古代種・カチカチネズミ",
+          "species": "field-scene-legend-ancient-mouse-field-brace",
+          "x": 523.0,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
+  "sne-bandersnatch-ice-cavern": {
+    "first-strike": {
+      "camera": 272,
+      "label": "前爪の三連撃・1段目の発動",
+      "move": "SB02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5838509316770186,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 131,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -385.0,
+              "y": -131
+            },
+            {
+              "color": "#a9dcff68",
+              "h": 131,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -385.0,
+              "y": -131
+            },
+            {
+              "color": "#202b50",
+              "h": 5,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -386.0,
+              "y": -7
+            },
+            {
+              "color": "#202b50",
+              "h": 131,
+              "kind": "rect",
+              "w": 4,
+              "x": -386.0,
+              "y": -131
+            },
+            {
+              "color": "#202b50",
+              "h": 131,
+              "kind": "rect",
+              "w": 4,
+              "x": -240.0,
+              "y": -131
+            },
+            {
+              "color": "#202b50",
+              "h": 4,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -385.0,
+              "y": -131
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -385.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 131,
+              "kind": "rect",
+              "w": 2,
+              "x": -385.0,
+              "y": -131
+            },
+            {
+              "color": "#a9dcff",
+              "h": 131,
+              "kind": "rect",
+              "w": 2,
+              "x": -239.0,
+              "y": -131
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -311.0,
+              "y": -138
+            },
+            {
+              "color": "#a9dcff20",
+              "h": 150,
+              "kind": "rect",
+              "w": 158.0,
+              "x": -237.0,
+              "y": -150
+            },
+            {
+              "color": "#202b50",
+              "h": 5,
+              "kind": "rect",
+              "w": 160.0,
+              "x": -238.0,
+              "y": -7
+            },
+            {
+              "color": "#202b50",
+              "h": 150,
+              "kind": "rect",
+              "w": 4,
+              "x": -238.0,
+              "y": -150
+            },
+            {
+              "color": "#202b50",
+              "h": 150,
+              "kind": "rect",
+              "w": 4,
+              "x": -82.0,
+              "y": -150
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 158.0,
+              "x": -237.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 150,
+              "kind": "rect",
+              "w": 2,
+              "x": -237.0,
+              "y": -150
+            },
+            {
+              "color": "#a9dcff",
+              "h": 150,
+              "kind": "rect",
+              "w": 2,
+              "x": -81.0,
+              "y": -150
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -158.0,
+              "y": -157
+            },
+            {
+              "color": "#a9dcff20",
+              "h": 145,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -80.0,
+              "y": -145
+            },
+            {
+              "color": "#202b50",
+              "h": 5,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -81.0,
+              "y": -7
+            },
+            {
+              "color": "#202b50",
+              "h": 145,
+              "kind": "rect",
+              "w": 4,
+              "x": -81.0,
+              "y": -145
+            },
+            {
+              "color": "#202b50",
+              "h": 145,
+              "kind": "rect",
+              "w": 4,
+              "x": 67.0,
+              "y": -145
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -80.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 145,
+              "kind": "rect",
+              "w": 2,
+              "x": -80.0,
+              "y": -145
+            },
+            {
+              "color": "#a9dcff",
+              "h": 145,
+              "kind": "rect",
+              "w": 2,
+              "x": 68.0,
+              "y": -145
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -5.0,
+              "y": -152
+            }
+          ],
+          "box": [
+            626,
+            191,
+            161,
+            85
+          ],
+          "file": "field-packed/legend-bandersnatch-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 85,
+          "hover": 0,
+          "id": "legend-snez_bandersnatch",
+          "name": "バンダースナッチ",
+          "species": "field-scene-legend-bandersnatch-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 74
+    },
+    "recovery": {
+      "camera": 272,
+      "label": "前爪の三連撃・反撃の隙",
+      "move": "SB02",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.4015748031496063,
+          "box": [
+            381,
+            193,
+            127,
+            83
+          ],
+          "file": "field-packed/legend-bandersnatch-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 83,
+          "hover": 0,
+          "id": "legend-snez_bandersnatch",
+          "name": "バンダースナッチ",
+          "species": "field-scene-legend-bandersnatch-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 181
+    },
+    "second-strike": {
+      "camera": 272,
+      "label": "前爪の三連撃・2段目の発動",
+      "move": "SB02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5838509316770186,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 150,
+              "kind": "rect",
+              "w": 158.0,
+              "x": -237.0,
+              "y": -150
+            },
+            {
+              "color": "#a9dcff68",
+              "h": 150,
+              "kind": "rect",
+              "w": 158.0,
+              "x": -237.0,
+              "y": -150
+            },
+            {
+              "color": "#202b50",
+              "h": 5,
+              "kind": "rect",
+              "w": 160.0,
+              "x": -238.0,
+              "y": -7
+            },
+            {
+              "color": "#202b50",
+              "h": 150,
+              "kind": "rect",
+              "w": 4,
+              "x": -238.0,
+              "y": -150
+            },
+            {
+              "color": "#202b50",
+              "h": 150,
+              "kind": "rect",
+              "w": 4,
+              "x": -82.0,
+              "y": -150
+            },
+            {
+              "color": "#202b50",
+              "h": 4,
+              "kind": "rect",
+              "w": 158.0,
+              "x": -237.0,
+              "y": -150
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 158.0,
+              "x": -237.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 150,
+              "kind": "rect",
+              "w": 2,
+              "x": -237.0,
+              "y": -150
+            },
+            {
+              "color": "#a9dcff",
+              "h": 150,
+              "kind": "rect",
+              "w": 2,
+              "x": -81.0,
+              "y": -150
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -158.0,
+              "y": -157
+            },
+            {
+              "color": "#a9dcff20",
+              "h": 145,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -80.0,
+              "y": -145
+            },
+            {
+              "color": "#202b50",
+              "h": 5,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -81.0,
+              "y": -7
+            },
+            {
+              "color": "#202b50",
+              "h": 145,
+              "kind": "rect",
+              "w": 4,
+              "x": -81.0,
+              "y": -145
+            },
+            {
+              "color": "#202b50",
+              "h": 145,
+              "kind": "rect",
+              "w": 4,
+              "x": 67.0,
+              "y": -145
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -80.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 145,
+              "kind": "rect",
+              "w": 2,
+              "x": -80.0,
+              "y": -145
+            },
+            {
+              "color": "#a9dcff",
+              "h": 145,
+              "kind": "rect",
+              "w": 2,
+              "x": 68.0,
+              "y": -145
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -5.0,
+              "y": -152
+            }
+          ],
+          "box": [
+            626,
+            191,
+            161,
+            85
+          ],
+          "file": "field-packed/legend-bandersnatch-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 85,
+          "hover": 0,
+          "id": "legend-snez_bandersnatch",
+          "name": "バンダースナッチ",
+          "species": "field-scene-legend-bandersnatch-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 117
+    },
+    "signature": {
+      "camera": 272,
+      "label": "氷床を走る衝撃・発動",
+      "move": "SB01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5838509316770186,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 59,
+              "kind": "rect",
+              "w": 463,
+              "x": -410,
+              "y": -59
+            },
+            {
+              "color": "#a9dcff68",
+              "h": 59,
+              "kind": "rect",
+              "w": 115.15384615384619,
+              "x": -62.15384615384619,
+              "y": -59
+            },
+            {
+              "color": "#202b50",
+              "h": 5,
+              "kind": "rect",
+              "w": 465,
+              "x": -411,
+              "y": -7
+            },
+            {
+              "color": "#202b50",
+              "h": 59,
+              "kind": "rect",
+              "w": 4,
+              "x": -411,
+              "y": -59
+            },
+            {
+              "color": "#202b50",
+              "h": 59,
+              "kind": "rect",
+              "w": 4,
+              "x": 50,
+              "y": -59
+            },
+            {
+              "color": "#202b50",
+              "h": 4,
+              "kind": "rect",
+              "w": 115.15384615384619,
+              "x": -62.15384615384619,
+              "y": -59
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 463,
+              "x": -410,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 59,
+              "kind": "rect",
+              "w": 2,
+              "x": -410,
+              "y": -59
+            },
+            {
+              "color": "#a9dcff",
+              "h": 59,
+              "kind": "rect",
+              "w": 2,
+              "x": 51,
+              "y": -59
+            }
+          ],
+          "box": [
+            626,
+            191,
+            161,
+            85
+          ],
+          "file": "field-packed/legend-bandersnatch-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 85,
+          "hover": 0,
+          "id": "legend-snez_bandersnatch",
+          "name": "バンダースナッチ",
+          "species": "field-scene-legend-bandersnatch-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 67
+    },
+    "signature-recovery": {
+      "camera": 272,
+      "label": "氷床を走る衝撃・反撃の隙",
+      "move": "SB01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.4015748031496063,
+          "box": [
+            381,
+            193,
+            127,
+            83
+          ],
+          "file": "field-packed/legend-bandersnatch-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 83,
+          "hover": 0,
+          "id": "legend-snez_bandersnatch",
+          "name": "バンダースナッチ",
+          "species": "field-scene-legend-bandersnatch-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 106
+    },
+    "signature-warning": {
+      "camera": 272,
+      "label": "氷床を走る衝撃・予告",
+      "move": "SB01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.4015748031496063,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 59,
+              "kind": "rect",
+              "w": 463,
+              "x": -410,
+              "y": -59
+            },
+            {
+              "color": "#202b50",
+              "h": 5,
+              "kind": "rect",
+              "w": 465,
+              "x": -411,
+              "y": -7
+            },
+            {
+              "color": "#202b50",
+              "h": 59,
+              "kind": "rect",
+              "w": 4,
+              "x": -411,
+              "y": -59
+            },
+            {
+              "color": "#202b50",
+              "h": 59,
+              "kind": "rect",
+              "w": 4,
+              "x": 50,
+              "y": -59
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 463,
+              "x": -410,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 59,
+              "kind": "rect",
+              "w": 2,
+              "x": -410,
+              "y": -59
+            },
+            {
+              "color": "#a9dcff",
+              "h": 59,
+              "kind": "rect",
+              "w": 2,
+              "x": 51,
+              "y": -59
+            }
+          ],
+          "box": [
+            381,
+            193,
+            127,
+            83
+          ],
+          "file": "field-packed/legend-bandersnatch-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 83,
+          "hover": 0,
+          "id": "legend-snez_bandersnatch",
+          "name": "バンダースナッチ",
+          "species": "field-scene-legend-bandersnatch-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 66
+    },
+    "third-strike": {
+      "camera": 272,
+      "label": "前爪の三連撃・3段目の発動",
+      "move": "SB02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.5838509316770186,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 145,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -80.0,
+              "y": -145
+            },
+            {
+              "color": "#a9dcff68",
+              "h": 145,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -80.0,
+              "y": -145
+            },
+            {
+              "color": "#202b50",
+              "h": 5,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -81.0,
+              "y": -7
+            },
+            {
+              "color": "#202b50",
+              "h": 145,
+              "kind": "rect",
+              "w": 4,
+              "x": -81.0,
+              "y": -145
+            },
+            {
+              "color": "#202b50",
+              "h": 145,
+              "kind": "rect",
+              "w": 4,
+              "x": 67.0,
+              "y": -145
+            },
+            {
+              "color": "#202b50",
+              "h": 4,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -80.0,
+              "y": -145
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -80.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 145,
+              "kind": "rect",
+              "w": 2,
+              "x": -80.0,
+              "y": -145
+            },
+            {
+              "color": "#a9dcff",
+              "h": 145,
+              "kind": "rect",
+              "w": 2,
+              "x": 68.0,
+              "y": -145
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -5.0,
+              "y": -152
+            }
+          ],
+          "box": [
+            626,
+            191,
+            161,
+            85
+          ],
+          "file": "field-packed/legend-bandersnatch-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 85,
+          "hover": 0,
+          "id": "legend-snez_bandersnatch",
+          "name": "バンダースナッチ",
+          "species": "field-scene-legend-bandersnatch-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 161
+    },
+    "warning": {
+      "camera": 272,
+      "label": "前爪の三連撃・予告",
+      "move": "SB02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.4015748031496063,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 131,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -385.0,
+              "y": -131
+            },
+            {
+              "color": "#202b50",
+              "h": 5,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -386.0,
+              "y": -7
+            },
+            {
+              "color": "#202b50",
+              "h": 131,
+              "kind": "rect",
+              "w": 4,
+              "x": -386.0,
+              "y": -131
+            },
+            {
+              "color": "#202b50",
+              "h": 131,
+              "kind": "rect",
+              "w": 4,
+              "x": -240.0,
+              "y": -131
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -385.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 131,
+              "kind": "rect",
+              "w": 2,
+              "x": -385.0,
+              "y": -131
+            },
+            {
+              "color": "#a9dcff",
+              "h": 131,
+              "kind": "rect",
+              "w": 2,
+              "x": -239.0,
+              "y": -131
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -311.0,
+              "y": -138
+            },
+            {
+              "color": "#a9dcff20",
+              "h": 150,
+              "kind": "rect",
+              "w": 158.0,
+              "x": -237.0,
+              "y": -150
+            },
+            {
+              "color": "#202b50",
+              "h": 5,
+              "kind": "rect",
+              "w": 160.0,
+              "x": -238.0,
+              "y": -7
+            },
+            {
+              "color": "#202b50",
+              "h": 150,
+              "kind": "rect",
+              "w": 4,
+              "x": -238.0,
+              "y": -150
+            },
+            {
+              "color": "#202b50",
+              "h": 150,
+              "kind": "rect",
+              "w": 4,
+              "x": -82.0,
+              "y": -150
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 158.0,
+              "x": -237.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 150,
+              "kind": "rect",
+              "w": 2,
+              "x": -237.0,
+              "y": -150
+            },
+            {
+              "color": "#a9dcff",
+              "h": 150,
+              "kind": "rect",
+              "w": 2,
+              "x": -81.0,
+              "y": -150
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -158.0,
+              "y": -157
+            },
+            {
+              "color": "#a9dcff20",
+              "h": 145,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -80.0,
+              "y": -145
+            },
+            {
+              "color": "#202b50",
+              "h": 5,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -81.0,
+              "y": -7
+            },
+            {
+              "color": "#202b50",
+              "h": 145,
+              "kind": "rect",
+              "w": 4,
+              "x": -81.0,
+              "y": -145
+            },
+            {
+              "color": "#202b50",
+              "h": 145,
+              "kind": "rect",
+              "w": 4,
+              "x": 67.0,
+              "y": -145
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -80.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 145,
+              "kind": "rect",
+              "w": 2,
+              "x": -80.0,
+              "y": -145
+            },
+            {
+              "color": "#a9dcff",
+              "h": 145,
+              "kind": "rect",
+              "w": 2,
+              "x": 68.0,
+              "y": -145
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -5.0,
+              "y": -152
+            }
+          ],
+          "box": [
+            381,
+            193,
+            127,
+            83
+          ],
+          "file": "field-packed/legend-bandersnatch-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 83,
+          "hover": 0,
+          "id": "legend-snez_bandersnatch",
+          "name": "バンダースナッチ",
+          "species": "field-scene-legend-bandersnatch-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
+  "sne-churin-snow-court": {
+    "first-strike": {
+      "camera": 272,
+      "label": "二つの氷彫・1段目の発動",
+      "move": "SC02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.6385542168674698,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 173,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -17.0,
+              "y": -173
+            },
+            {
+              "color": "#a9dcff68",
+              "h": 173,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -17.0,
+              "y": -173
+            },
+            {
+              "color": "#24466a",
+              "h": 5,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -18.0,
+              "y": -7
+            },
+            {
+              "color": "#24466a",
+              "h": 173,
+              "kind": "rect",
+              "w": 4,
+              "x": 128.0,
+              "y": -173
+            },
+            {
+              "color": "#24466a",
+              "h": 173,
+              "kind": "rect",
+              "w": 4,
+              "x": -18.0,
+              "y": -173
+            },
+            {
+              "color": "#24466a",
+              "h": 4,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -17.0,
+              "y": -173
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -17.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 173,
+              "kind": "rect",
+              "w": 2,
+              "x": 129.0,
+              "y": -173
+            },
+            {
+              "color": "#a9dcff",
+              "h": 173,
+              "kind": "rect",
+              "w": 2,
+              "x": -17.0,
+              "y": -173
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 57.0,
+              "y": -180
+            },
+            {
+              "color": "#a9dcff20",
+              "h": 181,
+              "kind": "rect",
+              "w": 160.0,
+              "x": -278.0,
+              "y": -181
+            },
+            {
+              "color": "#24466a",
+              "h": 5,
+              "kind": "rect",
+              "w": 162.0,
+              "x": -279.0,
+              "y": -7
+            },
+            {
+              "color": "#24466a",
+              "h": 181,
+              "kind": "rect",
+              "w": 4,
+              "x": -121.0,
+              "y": -181
+            },
+            {
+              "color": "#24466a",
+              "h": 181,
+              "kind": "rect",
+              "w": 4,
+              "x": -279.0,
+              "y": -181
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 160.0,
+              "x": -278.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 181,
+              "kind": "rect",
+              "w": 2,
+              "x": -120.0,
+              "y": -181
+            },
+            {
+              "color": "#a9dcff",
+              "h": 181,
+              "kind": "rect",
+              "w": 2,
+              "x": -278.0,
+              "y": -181
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -198.0,
+              "y": -188
+            }
+          ],
+          "box": [
+            667,
+            42,
+            83,
+            90
+          ],
+          "file": "field-packed/legend-churin-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 90,
+          "hover": 0,
+          "id": "legend-snez_churin",
+          "name": "チュリン",
+          "species": "field-scene-legend-churin-field-strike",
+          "x": 532.0,
+          "y": 480
+        }
+      ],
+      "tick": 70
+    },
+    "recovery": {
+      "camera": 272,
+      "label": "二つの氷彫・反撃の隙",
+      "move": "SC02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.4888888888888889,
+          "box": [
+            410,
+            45,
+            45,
+            87
+          ],
+          "file": "field-packed/legend-churin-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 87,
+          "hover": 0,
+          "id": "legend-snez_churin",
+          "name": "チュリン",
+          "species": "field-scene-legend-churin-field-brace",
+          "x": 532.0,
+          "y": 480
+        }
+      ],
+      "tick": 143
+    },
+    "second-strike": {
+      "camera": 272,
+      "label": "二つの氷彫・2段目の発動",
+      "move": "SC02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.6385542168674698,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 181,
+              "kind": "rect",
+              "w": 160.0,
+              "x": -278.0,
+              "y": -181
+            },
+            {
+              "color": "#a9dcff68",
+              "h": 181,
+              "kind": "rect",
+              "w": 160.0,
+              "x": -278.0,
+              "y": -181
+            },
+            {
+              "color": "#24466a",
+              "h": 5,
+              "kind": "rect",
+              "w": 162.0,
+              "x": -279.0,
+              "y": -7
+            },
+            {
+              "color": "#24466a",
+              "h": 181,
+              "kind": "rect",
+              "w": 4,
+              "x": -121.0,
+              "y": -181
+            },
+            {
+              "color": "#24466a",
+              "h": 181,
+              "kind": "rect",
+              "w": 4,
+              "x": -279.0,
+              "y": -181
+            },
+            {
+              "color": "#24466a",
+              "h": 4,
+              "kind": "rect",
+              "w": 160.0,
+              "x": -278.0,
+              "y": -181
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 160.0,
+              "x": -278.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 181,
+              "kind": "rect",
+              "w": 2,
+              "x": -120.0,
+              "y": -181
+            },
+            {
+              "color": "#a9dcff",
+              "h": 181,
+              "kind": "rect",
+              "w": 2,
+              "x": -278.0,
+              "y": -181
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -198.0,
+              "y": -188
+            }
+          ],
+          "box": [
+            667,
+            42,
+            83,
+            90
+          ],
+          "file": "field-packed/legend-churin-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 90,
+          "hover": 0,
+          "id": "legend-snez_churin",
+          "name": "チュリン",
+          "species": "field-scene-legend-churin-field-strike",
+          "x": 532.0,
+          "y": 480
+        }
+      ],
+      "tick": 120
+    },
+    "signature": {
+      "camera": 272,
+      "label": "氷細工の踏み込み・発動",
+      "move": "SC01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.6385542168674698,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 75,
+              "kind": "rect",
+              "w": 404,
+              "x": -342.7222222222222,
+              "y": -75
+            },
+            {
+              "color": "#a9dcff68",
+              "h": 75,
+              "kind": "rect",
+              "w": 114.27777777777783,
+              "x": -53.0,
+              "y": -75
+            },
+            {
+              "color": "#24466a",
+              "h": 5,
+              "kind": "rect",
+              "w": 406,
+              "x": -343.7222222222222,
+              "y": -7
+            },
+            {
+              "color": "#24466a",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -343.7222222222222,
+              "y": -75
+            },
+            {
+              "color": "#24466a",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": 58.27777777777783,
+              "y": -75
+            },
+            {
+              "color": "#24466a",
+              "h": 4,
+              "kind": "rect",
+              "w": 114.27777777777783,
+              "x": -53.0,
+              "y": -75
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 404,
+              "x": -342.7222222222222,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -342.7222222222222,
+              "y": -75
+            },
+            {
+              "color": "#a9dcff",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": 59.27777777777783,
+              "y": -75
+            }
+          ],
+          "box": [
+            667,
+            42,
+            83,
+            90
+          ],
+          "file": "field-packed/legend-churin-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 90,
+          "hover": 0,
+          "id": "legend-snez_churin",
+          "name": "チュリン",
+          "species": "field-scene-legend-churin-field-strike",
+          "x": 821.7222222222222,
+          "y": 480
+        }
+      ],
+      "tick": 66
+    },
+    "signature-recovery": {
+      "camera": 272,
+      "label": "氷細工の踏み込み・反撃の隙",
+      "move": "SC01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.4888888888888889,
+          "box": [
+            410,
+            45,
+            45,
+            87
+          ],
+          "file": "field-packed/legend-churin-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 87,
+          "hover": 0,
+          "id": "legend-snez_churin",
+          "name": "チュリン",
+          "species": "field-scene-legend-churin-field-brace",
+          "x": 532.0,
+          "y": 480
+        }
+      ],
+      "tick": 102
+    },
+    "signature-warning": {
+      "camera": 272,
+      "label": "氷細工の踏み込み・予告",
+      "move": "SC01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.4888888888888889,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 75,
+              "kind": "rect",
+              "w": 404,
+              "x": -351,
+              "y": -75
+            },
+            {
+              "color": "#24466a",
+              "h": 5,
+              "kind": "rect",
+              "w": 406,
+              "x": -352,
+              "y": -7
+            },
+            {
+              "color": "#24466a",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": -352,
+              "y": -75
+            },
+            {
+              "color": "#24466a",
+              "h": 75,
+              "kind": "rect",
+              "w": 4,
+              "x": 50,
+              "y": -75
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 404,
+              "x": -351,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": -351,
+              "y": -75
+            },
+            {
+              "color": "#a9dcff",
+              "h": 75,
+              "kind": "rect",
+              "w": 2,
+              "x": 51,
+              "y": -75
+            }
+          ],
+          "box": [
+            410,
+            45,
+            45,
+            87
+          ],
+          "file": "field-packed/legend-churin-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 87,
+          "hover": 0,
+          "id": "legend-snez_churin",
+          "name": "チュリン",
+          "species": "field-scene-legend-churin-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 65
+    },
+    "warning": {
+      "camera": 272,
+      "label": "二つの氷彫・予告",
+      "move": "SC02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.4888888888888889,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 173,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -17.0,
+              "y": -173
+            },
+            {
+              "color": "#24466a",
+              "h": 5,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -18.0,
+              "y": -7
+            },
+            {
+              "color": "#24466a",
+              "h": 173,
+              "kind": "rect",
+              "w": 4,
+              "x": 128.0,
+              "y": -173
+            },
+            {
+              "color": "#24466a",
+              "h": 173,
+              "kind": "rect",
+              "w": 4,
+              "x": -18.0,
+              "y": -173
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -17.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 173,
+              "kind": "rect",
+              "w": 2,
+              "x": 129.0,
+              "y": -173
+            },
+            {
+              "color": "#a9dcff",
+              "h": 173,
+              "kind": "rect",
+              "w": 2,
+              "x": -17.0,
+              "y": -173
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 57.0,
+              "y": -180
+            },
+            {
+              "color": "#a9dcff20",
+              "h": 181,
+              "kind": "rect",
+              "w": 160.0,
+              "x": -278.0,
+              "y": -181
+            },
+            {
+              "color": "#24466a",
+              "h": 5,
+              "kind": "rect",
+              "w": 162.0,
+              "x": -279.0,
+              "y": -7
+            },
+            {
+              "color": "#24466a",
+              "h": 181,
+              "kind": "rect",
+              "w": 4,
+              "x": -121.0,
+              "y": -181
+            },
+            {
+              "color": "#24466a",
+              "h": 181,
+              "kind": "rect",
+              "w": 4,
+              "x": -279.0,
+              "y": -181
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 160.0,
+              "x": -278.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 181,
+              "kind": "rect",
+              "w": 2,
+              "x": -120.0,
+              "y": -181
+            },
+            {
+              "color": "#a9dcff",
+              "h": 181,
+              "kind": "rect",
+              "w": 2,
+              "x": -278.0,
+              "y": -181
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -198.0,
+              "y": -188
+            }
+          ],
+          "box": [
+            410,
+            45,
+            45,
+            87
+          ],
+          "file": "field-packed/legend-churin-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 87,
+          "hover": 0,
+          "id": "legend-snez_churin",
+          "name": "チュリン",
+          "species": "field-scene-legend-churin-field-brace",
+          "x": 532.0,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
+  "sne-crystal-tree-refuge": {
+    "first-strike": {
+      "camera": 272,
+      "label": "三段の結晶柱・1段目の発動",
+      "move": "SLT02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.6545454545454545,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 178,
+              "kind": "rect",
+              "w": 138.0,
+              "x": -394.0,
+              "y": -178
+            },
+            {
+              "color": "#edd98e68",
+              "h": 178,
+              "kind": "rect",
+              "w": 138.0,
+              "x": -394.0,
+              "y": -178
+            },
+            {
+              "color": "#413025",
+              "h": 5,
+              "kind": "rect",
+              "w": 140.0,
+              "x": -395.0,
+              "y": -7
+            },
+            {
+              "color": "#413025",
+              "h": 178,
+              "kind": "rect",
+              "w": 4,
+              "x": -395.0,
+              "y": -178
+            },
+            {
+              "color": "#413025",
+              "h": 178,
+              "kind": "rect",
+              "w": 4,
+              "x": -259.0,
+              "y": -178
+            },
+            {
+              "color": "#413025",
+              "h": 4,
+              "kind": "rect",
+              "w": 138.0,
+              "x": -394.0,
+              "y": -178
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 138.0,
+              "x": -394.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 178,
+              "kind": "rect",
+              "w": 2,
+              "x": -394.0,
+              "y": -178
+            },
+            {
+              "color": "#edd98e",
+              "h": 178,
+              "kind": "rect",
+              "w": 2,
+              "x": -258.0,
+              "y": -178
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -325.0,
+              "y": -185
+            },
+            {
+              "color": "#edd98e20",
+              "h": 194,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -244.0,
+              "y": -194
+            },
+            {
+              "color": "#413025",
+              "h": 5,
+              "kind": "rect",
+              "w": 174.0,
+              "x": -245.0,
+              "y": -7
+            },
+            {
+              "color": "#413025",
+              "h": 194,
+              "kind": "rect",
+              "w": 4,
+              "x": -245.0,
+              "y": -194
+            },
+            {
+              "color": "#413025",
+              "h": 194,
+              "kind": "rect",
+              "w": 4,
+              "x": -75.0,
+              "y": -194
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -244.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 194,
+              "kind": "rect",
+              "w": 2,
+              "x": -244.0,
+              "y": -194
+            },
+            {
+              "color": "#edd98e",
+              "h": 194,
+              "kind": "rect",
+              "w": 2,
+              "x": -74.0,
+              "y": -194
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -158.0,
+              "y": -201
+            },
+            {
+              "color": "#edd98e20",
+              "h": 176,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -63.0,
+              "y": -176
+            },
+            {
+              "color": "#413025",
+              "h": 5,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -64.0,
+              "y": -7
+            },
+            {
+              "color": "#413025",
+              "h": 176,
+              "kind": "rect",
+              "w": 4,
+              "x": -64.0,
+              "y": -176
+            },
+            {
+              "color": "#413025",
+              "h": 176,
+              "kind": "rect",
+              "w": 4,
+              "x": 78.0,
+              "y": -176
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -63.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 176,
+              "kind": "rect",
+              "w": 2,
+              "x": -63.0,
+              "y": -176
+            },
+            {
+              "color": "#edd98e",
+              "h": 176,
+              "kind": "rect",
+              "w": 2,
+              "x": 79.0,
+              "y": -176
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 9.0,
+              "y": -183
+            }
+          ],
+          "box": [
+            648,
+            155,
+            110,
+            121
+          ],
+          "file": "field-packed/legend-calamitous-tree-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 121,
+          "hover": 0,
+          "id": "legend-snez_elder_blighttree",
+          "name": "災禍古樹",
+          "species": "field-scene-legend-calamitous-tree-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 75
+    },
+    "recovery": {
+      "camera": 272,
+      "label": "三段の結晶柱・反撃の隙",
+      "move": "SLT02",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.3956043956043956,
+          "box": [
+            396,
+            156,
+            91,
+            120
+          ],
+          "file": "field-packed/legend-calamitous-tree-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 120,
+          "hover": 0,
+          "id": "legend-snez_elder_blighttree",
+          "name": "災禍古樹",
+          "species": "field-scene-legend-calamitous-tree-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 184
+    },
+    "second-strike": {
+      "camera": 272,
+      "label": "三段の結晶柱・2段目の発動",
+      "move": "SLT02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.6545454545454545,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 194,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -244.0,
+              "y": -194
+            },
+            {
+              "color": "#edd98e68",
+              "h": 194,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -244.0,
+              "y": -194
+            },
+            {
+              "color": "#413025",
+              "h": 5,
+              "kind": "rect",
+              "w": 174.0,
+              "x": -245.0,
+              "y": -7
+            },
+            {
+              "color": "#413025",
+              "h": 194,
+              "kind": "rect",
+              "w": 4,
+              "x": -245.0,
+              "y": -194
+            },
+            {
+              "color": "#413025",
+              "h": 194,
+              "kind": "rect",
+              "w": 4,
+              "x": -75.0,
+              "y": -194
+            },
+            {
+              "color": "#413025",
+              "h": 4,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -244.0,
+              "y": -194
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -244.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 194,
+              "kind": "rect",
+              "w": 2,
+              "x": -244.0,
+              "y": -194
+            },
+            {
+              "color": "#edd98e",
+              "h": 194,
+              "kind": "rect",
+              "w": 2,
+              "x": -74.0,
+              "y": -194
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -158.0,
+              "y": -201
+            },
+            {
+              "color": "#edd98e20",
+              "h": 176,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -63.0,
+              "y": -176
+            },
+            {
+              "color": "#413025",
+              "h": 5,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -64.0,
+              "y": -7
+            },
+            {
+              "color": "#413025",
+              "h": 176,
+              "kind": "rect",
+              "w": 4,
+              "x": -64.0,
+              "y": -176
+            },
+            {
+              "color": "#413025",
+              "h": 176,
+              "kind": "rect",
+              "w": 4,
+              "x": 78.0,
+              "y": -176
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -63.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 176,
+              "kind": "rect",
+              "w": 2,
+              "x": -63.0,
+              "y": -176
+            },
+            {
+              "color": "#edd98e",
+              "h": 176,
+              "kind": "rect",
+              "w": 2,
+              "x": 79.0,
+              "y": -176
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 9.0,
+              "y": -183
+            }
+          ],
+          "box": [
+            648,
+            155,
+            110,
+            121
+          ],
+          "file": "field-packed/legend-calamitous-tree-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 121,
+          "hover": 0,
+          "id": "legend-snez_elder_blighttree",
+          "name": "災禍古樹",
+          "species": "field-scene-legend-calamitous-tree-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 118
+    },
+    "signature": {
+      "camera": 272,
+      "label": "床を走る晶根・発動",
+      "move": "SLT01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.6545454545454545,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 61,
+              "kind": "rect",
+              "w": 490,
+              "x": -432,
+              "y": -61
+            },
+            {
+              "color": "#edd98e68",
+              "h": 61,
+              "kind": "rect",
+              "w": 125.58974358974353,
+              "x": -67.58974358974353,
+              "y": -61
+            },
+            {
+              "color": "#413025",
+              "h": 5,
+              "kind": "rect",
+              "w": 492,
+              "x": -433,
+              "y": -7
+            },
+            {
+              "color": "#413025",
+              "h": 61,
+              "kind": "rect",
+              "w": 4,
+              "x": -433,
+              "y": -61
+            },
+            {
+              "color": "#413025",
+              "h": 61,
+              "kind": "rect",
+              "w": 4,
+              "x": 55,
+              "y": -61
+            },
+            {
+              "color": "#413025",
+              "h": 4,
+              "kind": "rect",
+              "w": 125.58974358974353,
+              "x": -67.58974358974353,
+              "y": -61
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 490,
+              "x": -432,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 61,
+              "kind": "rect",
+              "w": 2,
+              "x": -432,
+              "y": -61
+            },
+            {
+              "color": "#edd98e",
+              "h": 61,
+              "kind": "rect",
+              "w": 2,
+              "x": 56,
+              "y": -61
+            }
+          ],
+          "box": [
+            648,
+            155,
+            110,
+            121
+          ],
+          "file": "field-packed/legend-calamitous-tree-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 121,
+          "hover": 0,
+          "id": "legend-snez_elder_blighttree",
+          "name": "災禍古樹",
+          "species": "field-scene-legend-calamitous-tree-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 69
+    },
+    "signature-recovery": {
+      "camera": 272,
+      "label": "床を走る晶根・反撃の隙",
+      "move": "SLT01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.3956043956043956,
+          "box": [
+            396,
+            156,
+            91,
+            120
+          ],
+          "file": "field-packed/legend-calamitous-tree-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 120,
+          "hover": 0,
+          "id": "legend-snez_elder_blighttree",
+          "name": "災禍古樹",
+          "species": "field-scene-legend-calamitous-tree-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 108
+    },
+    "signature-warning": {
+      "camera": 272,
+      "label": "床を走る晶根・予告",
+      "move": "SLT01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.3956043956043956,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 61,
+              "kind": "rect",
+              "w": 490,
+              "x": -432,
+              "y": -61
+            },
+            {
+              "color": "#413025",
+              "h": 5,
+              "kind": "rect",
+              "w": 492,
+              "x": -433,
+              "y": -7
+            },
+            {
+              "color": "#413025",
+              "h": 61,
+              "kind": "rect",
+              "w": 4,
+              "x": -433,
+              "y": -61
+            },
+            {
+              "color": "#413025",
+              "h": 61,
+              "kind": "rect",
+              "w": 4,
+              "x": 55,
+              "y": -61
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 490,
+              "x": -432,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 61,
+              "kind": "rect",
+              "w": 2,
+              "x": -432,
+              "y": -61
+            },
+            {
+              "color": "#edd98e",
+              "h": 61,
+              "kind": "rect",
+              "w": 2,
+              "x": 56,
+              "y": -61
+            }
+          ],
+          "box": [
+            396,
+            156,
+            91,
+            120
+          ],
+          "file": "field-packed/legend-calamitous-tree-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 120,
+          "hover": 0,
+          "id": "legend-snez_elder_blighttree",
+          "name": "災禍古樹",
+          "species": "field-scene-legend-calamitous-tree-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 68
+    },
+    "third-strike": {
+      "camera": 272,
+      "label": "三段の結晶柱・3段目の発動",
+      "move": "SLT02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.6545454545454545,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 176,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -63.0,
+              "y": -176
+            },
+            {
+              "color": "#edd98e68",
+              "h": 176,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -63.0,
+              "y": -176
+            },
+            {
+              "color": "#413025",
+              "h": 5,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -64.0,
+              "y": -7
+            },
+            {
+              "color": "#413025",
+              "h": 176,
+              "kind": "rect",
+              "w": 4,
+              "x": -64.0,
+              "y": -176
+            },
+            {
+              "color": "#413025",
+              "h": 176,
+              "kind": "rect",
+              "w": 4,
+              "x": 78.0,
+              "y": -176
+            },
+            {
+              "color": "#413025",
+              "h": 4,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -63.0,
+              "y": -176
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -63.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 176,
+              "kind": "rect",
+              "w": 2,
+              "x": -63.0,
+              "y": -176
+            },
+            {
+              "color": "#edd98e",
+              "h": 176,
+              "kind": "rect",
+              "w": 2,
+              "x": 79.0,
+              "y": -176
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 9.0,
+              "y": -183
+            }
+          ],
+          "box": [
+            648,
+            155,
+            110,
+            121
+          ],
+          "file": "field-packed/legend-calamitous-tree-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 121,
+          "hover": 0,
+          "id": "legend-snez_elder_blighttree",
+          "name": "災禍古樹",
+          "species": "field-scene-legend-calamitous-tree-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 163
+    },
+    "warning": {
+      "camera": 272,
+      "label": "三段の結晶柱・予告",
+      "move": "SLT02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.3956043956043956,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 178,
+              "kind": "rect",
+              "w": 138.0,
+              "x": -394.0,
+              "y": -178
+            },
+            {
+              "color": "#413025",
+              "h": 5,
+              "kind": "rect",
+              "w": 140.0,
+              "x": -395.0,
+              "y": -7
+            },
+            {
+              "color": "#413025",
+              "h": 178,
+              "kind": "rect",
+              "w": 4,
+              "x": -395.0,
+              "y": -178
+            },
+            {
+              "color": "#413025",
+              "h": 178,
+              "kind": "rect",
+              "w": 4,
+              "x": -259.0,
+              "y": -178
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 138.0,
+              "x": -394.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 178,
+              "kind": "rect",
+              "w": 2,
+              "x": -394.0,
+              "y": -178
+            },
+            {
+              "color": "#edd98e",
+              "h": 178,
+              "kind": "rect",
+              "w": 2,
+              "x": -258.0,
+              "y": -178
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -325.0,
+              "y": -185
+            },
+            {
+              "color": "#edd98e20",
+              "h": 194,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -244.0,
+              "y": -194
+            },
+            {
+              "color": "#413025",
+              "h": 5,
+              "kind": "rect",
+              "w": 174.0,
+              "x": -245.0,
+              "y": -7
+            },
+            {
+              "color": "#413025",
+              "h": 194,
+              "kind": "rect",
+              "w": 4,
+              "x": -245.0,
+              "y": -194
+            },
+            {
+              "color": "#413025",
+              "h": 194,
+              "kind": "rect",
+              "w": 4,
+              "x": -75.0,
+              "y": -194
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -244.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 194,
+              "kind": "rect",
+              "w": 2,
+              "x": -244.0,
+              "y": -194
+            },
+            {
+              "color": "#edd98e",
+              "h": 194,
+              "kind": "rect",
+              "w": 2,
+              "x": -74.0,
+              "y": -194
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -158.0,
+              "y": -201
+            },
+            {
+              "color": "#edd98e20",
+              "h": 176,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -63.0,
+              "y": -176
+            },
+            {
+              "color": "#413025",
+              "h": 5,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -64.0,
+              "y": -7
+            },
+            {
+              "color": "#413025",
+              "h": 176,
+              "kind": "rect",
+              "w": 4,
+              "x": -64.0,
+              "y": -176
+            },
+            {
+              "color": "#413025",
+              "h": 176,
+              "kind": "rect",
+              "w": 4,
+              "x": 78.0,
+              "y": -176
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -63.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 176,
+              "kind": "rect",
+              "w": 2,
+              "x": -63.0,
+              "y": -176
+            },
+            {
+              "color": "#edd98e",
+              "h": 176,
+              "kind": "rect",
+              "w": 2,
+              "x": 79.0,
+              "y": -176
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 9.0,
+              "y": -183
+            }
+          ],
+          "box": [
+            396,
+            156,
+            91,
+            120
+          ],
+          "file": "field-packed/legend-calamitous-tree-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 120,
+          "hover": 0,
+          "id": "legend-snez_elder_blighttree",
+          "name": "災禍古樹",
+          "species": "field-scene-legend-calamitous-tree-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
+  "sne-furiosa-domain-outlook": {
+    "first-strike": {
+      "camera": 272,
+      "label": "三つの矢の着弾・1段目の発動",
+      "move": "SF02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.4731182795698925,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 172,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -383.0,
+              "y": -172
+            },
+            {
+              "color": "#e9dec868",
+              "h": 172,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -383.0,
+              "y": -172
+            },
+            {
+              "color": "#392738",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -384.0,
+              "y": -7
+            },
+            {
+              "color": "#392738",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": -384.0,
+              "y": -172
+            },
+            {
+              "color": "#392738",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": -256.0,
+              "y": -172
+            },
+            {
+              "color": "#392738",
+              "h": 4,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -383.0,
+              "y": -172
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -383.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": -383.0,
+              "y": -172
+            },
+            {
+              "color": "#e9dec8",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": -255.0,
+              "y": -172
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -318.0,
+              "y": -179
+            },
+            {
+              "color": "#e9dec820",
+              "h": 183,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -226.0,
+              "y": -183
+            },
+            {
+              "color": "#392738",
+              "h": 5,
+              "kind": "rect",
+              "w": 138.0,
+              "x": -227.0,
+              "y": -7
+            },
+            {
+              "color": "#392738",
+              "h": 183,
+              "kind": "rect",
+              "w": 4,
+              "x": -227.0,
+              "y": -183
+            },
+            {
+              "color": "#392738",
+              "h": 183,
+              "kind": "rect",
+              "w": 4,
+              "x": -93.0,
+              "y": -183
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -226.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 183,
+              "kind": "rect",
+              "w": 2,
+              "x": -226.0,
+              "y": -183
+            },
+            {
+              "color": "#e9dec8",
+              "h": 183,
+              "kind": "rect",
+              "w": 2,
+              "x": -92.0,
+              "y": -183
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -158.0,
+              "y": -190
+            },
+            {
+              "color": "#e9dec820",
+              "h": 177,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -65.0,
+              "y": -177
+            },
+            {
+              "color": "#392738",
+              "h": 5,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -66.0,
+              "y": -7
+            },
+            {
+              "color": "#392738",
+              "h": 177,
+              "kind": "rect",
+              "w": 4,
+              "x": -66.0,
+              "y": -177
+            },
+            {
+              "color": "#392738",
+              "h": 177,
+              "kind": "rect",
+              "w": 4,
+              "x": 66.0,
+              "y": -177
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -65.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 177,
+              "kind": "rect",
+              "w": 2,
+              "x": -65.0,
+              "y": -177
+            },
+            {
+              "color": "#e9dec8",
+              "h": 177,
+              "kind": "rect",
+              "w": 2,
+              "x": 67.0,
+              "y": -177
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 2.0,
+              "y": -184
+            }
+          ],
+          "box": [
+            676,
+            297,
+            93,
+            123
+          ],
+          "file": "field-packed/legend-furiosa-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 123,
+          "hover": 0,
+          "id": "legend-snez_furiosa",
+          "name": "フュリオサ",
+          "species": "field-scene-legend-furiosa-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 72
+    },
+    "recovery": {
+      "camera": 272,
+      "label": "三つの矢の着弾・反撃の隙",
+      "move": "SF02",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.4666666666666667,
+          "box": [
+            390,
+            297,
+            90,
+            123
+          ],
+          "file": "field-packed/legend-furiosa-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 123,
+          "hover": 0,
+          "id": "legend-snez_furiosa",
+          "name": "フュリオサ",
+          "species": "field-scene-legend-furiosa-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 178
+    },
+    "second-strike": {
+      "camera": 272,
+      "label": "三つの矢の着弾・2段目の発動",
+      "move": "SF02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.4731182795698925,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 183,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -226.0,
+              "y": -183
+            },
+            {
+              "color": "#e9dec868",
+              "h": 183,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -226.0,
+              "y": -183
+            },
+            {
+              "color": "#392738",
+              "h": 5,
+              "kind": "rect",
+              "w": 138.0,
+              "x": -227.0,
+              "y": -7
+            },
+            {
+              "color": "#392738",
+              "h": 183,
+              "kind": "rect",
+              "w": 4,
+              "x": -227.0,
+              "y": -183
+            },
+            {
+              "color": "#392738",
+              "h": 183,
+              "kind": "rect",
+              "w": 4,
+              "x": -93.0,
+              "y": -183
+            },
+            {
+              "color": "#392738",
+              "h": 4,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -226.0,
+              "y": -183
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -226.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 183,
+              "kind": "rect",
+              "w": 2,
+              "x": -226.0,
+              "y": -183
+            },
+            {
+              "color": "#e9dec8",
+              "h": 183,
+              "kind": "rect",
+              "w": 2,
+              "x": -92.0,
+              "y": -183
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -158.0,
+              "y": -190
+            },
+            {
+              "color": "#e9dec820",
+              "h": 177,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -65.0,
+              "y": -177
+            },
+            {
+              "color": "#392738",
+              "h": 5,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -66.0,
+              "y": -7
+            },
+            {
+              "color": "#392738",
+              "h": 177,
+              "kind": "rect",
+              "w": 4,
+              "x": -66.0,
+              "y": -177
+            },
+            {
+              "color": "#392738",
+              "h": 177,
+              "kind": "rect",
+              "w": 4,
+              "x": 66.0,
+              "y": -177
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -65.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 177,
+              "kind": "rect",
+              "w": 2,
+              "x": -65.0,
+              "y": -177
+            },
+            {
+              "color": "#e9dec8",
+              "h": 177,
+              "kind": "rect",
+              "w": 2,
+              "x": 67.0,
+              "y": -177
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 2.0,
+              "y": -184
+            }
+          ],
+          "box": [
+            676,
+            297,
+            93,
+            123
+          ],
+          "file": "field-packed/legend-furiosa-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 123,
+          "hover": 0,
+          "id": "legend-snez_furiosa",
+          "name": "フュリオサ",
+          "species": "field-scene-legend-furiosa-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 116
+    },
+    "signature": {
+      "camera": 272,
+      "label": "低く走る矢・発動",
+      "move": "SF01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.4731182795698925,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 57,
+              "kind": "rect",
+              "w": 494,
+              "x": -446,
+              "y": -57
+            },
+            {
+              "color": "#e9dec868",
+              "h": 57,
+              "kind": "rect",
+              "w": 105.95000000000005,
+              "x": -57.950000000000045,
+              "y": -57
+            },
+            {
+              "color": "#392738",
+              "h": 5,
+              "kind": "rect",
+              "w": 496,
+              "x": -447,
+              "y": -7
+            },
+            {
+              "color": "#392738",
+              "h": 57,
+              "kind": "rect",
+              "w": 4,
+              "x": -447,
+              "y": -57
+            },
+            {
+              "color": "#392738",
+              "h": 57,
+              "kind": "rect",
+              "w": 4,
+              "x": 45,
+              "y": -57
+            },
+            {
+              "color": "#392738",
+              "h": 4,
+              "kind": "rect",
+              "w": 105.95000000000005,
+              "x": -57.950000000000045,
+              "y": -57
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 494,
+              "x": -446,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 57,
+              "kind": "rect",
+              "w": 2,
+              "x": -446,
+              "y": -57
+            },
+            {
+              "color": "#e9dec8",
+              "h": 57,
+              "kind": "rect",
+              "w": 2,
+              "x": 46,
+              "y": -57
+            }
+          ],
+          "box": [
+            676,
+            297,
+            93,
+            123
+          ],
+          "file": "field-packed/legend-furiosa-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 123,
+          "hover": 0,
+          "id": "legend-snez_furiosa",
+          "name": "フュリオサ",
+          "species": "field-scene-legend-furiosa-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 65
+    },
+    "signature-recovery": {
+      "camera": 272,
+      "label": "低く走る矢・反撃の隙",
+      "move": "SF01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.4666666666666667,
+          "box": [
+            390,
+            297,
+            90,
+            123
+          ],
+          "file": "field-packed/legend-furiosa-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 123,
+          "hover": 0,
+          "id": "legend-snez_furiosa",
+          "name": "フュリオサ",
+          "species": "field-scene-legend-furiosa-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 105
+    },
+    "signature-warning": {
+      "camera": 272,
+      "label": "低く走る矢・予告",
+      "move": "SF01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.4666666666666667,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 57,
+              "kind": "rect",
+              "w": 494,
+              "x": -446,
+              "y": -57
+            },
+            {
+              "color": "#392738",
+              "h": 5,
+              "kind": "rect",
+              "w": 496,
+              "x": -447,
+              "y": -7
+            },
+            {
+              "color": "#392738",
+              "h": 57,
+              "kind": "rect",
+              "w": 4,
+              "x": -447,
+              "y": -57
+            },
+            {
+              "color": "#392738",
+              "h": 57,
+              "kind": "rect",
+              "w": 4,
+              "x": 45,
+              "y": -57
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 494,
+              "x": -446,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 57,
+              "kind": "rect",
+              "w": 2,
+              "x": -446,
+              "y": -57
+            },
+            {
+              "color": "#e9dec8",
+              "h": 57,
+              "kind": "rect",
+              "w": 2,
+              "x": 46,
+              "y": -57
+            }
+          ],
+          "box": [
+            390,
+            297,
+            90,
+            123
+          ],
+          "file": "field-packed/legend-furiosa-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 123,
+          "hover": 0,
+          "id": "legend-snez_furiosa",
+          "name": "フュリオサ",
+          "species": "field-scene-legend-furiosa-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 64
+    },
+    "third-strike": {
+      "camera": 272,
+      "label": "三つの矢の着弾・3段目の発動",
+      "move": "SF02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.4731182795698925,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 177,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -65.0,
+              "y": -177
+            },
+            {
+              "color": "#e9dec868",
+              "h": 177,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -65.0,
+              "y": -177
+            },
+            {
+              "color": "#392738",
+              "h": 5,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -66.0,
+              "y": -7
+            },
+            {
+              "color": "#392738",
+              "h": 177,
+              "kind": "rect",
+              "w": 4,
+              "x": -66.0,
+              "y": -177
+            },
+            {
+              "color": "#392738",
+              "h": 177,
+              "kind": "rect",
+              "w": 4,
+              "x": 66.0,
+              "y": -177
+            },
+            {
+              "color": "#392738",
+              "h": 4,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -65.0,
+              "y": -177
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -65.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 177,
+              "kind": "rect",
+              "w": 2,
+              "x": -65.0,
+              "y": -177
+            },
+            {
+              "color": "#e9dec8",
+              "h": 177,
+              "kind": "rect",
+              "w": 2,
+              "x": 67.0,
+              "y": -177
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 2.0,
+              "y": -184
+            }
+          ],
+          "box": [
+            676,
+            297,
+            93,
+            123
+          ],
+          "file": "field-packed/legend-furiosa-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 123,
+          "hover": 0,
+          "id": "legend-snez_furiosa",
+          "name": "フュリオサ",
+          "species": "field-scene-legend-furiosa-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 158
+    },
+    "warning": {
+      "camera": 272,
+      "label": "三つの矢の着弾・予告",
+      "move": "SF02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.4666666666666667,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 172,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -383.0,
+              "y": -172
+            },
+            {
+              "color": "#392738",
+              "h": 5,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -384.0,
+              "y": -7
+            },
+            {
+              "color": "#392738",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": -384.0,
+              "y": -172
+            },
+            {
+              "color": "#392738",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": -256.0,
+              "y": -172
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 130.0,
+              "x": -383.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": -383.0,
+              "y": -172
+            },
+            {
+              "color": "#e9dec8",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": -255.0,
+              "y": -172
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -318.0,
+              "y": -179
+            },
+            {
+              "color": "#e9dec820",
+              "h": 183,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -226.0,
+              "y": -183
+            },
+            {
+              "color": "#392738",
+              "h": 5,
+              "kind": "rect",
+              "w": 138.0,
+              "x": -227.0,
+              "y": -7
+            },
+            {
+              "color": "#392738",
+              "h": 183,
+              "kind": "rect",
+              "w": 4,
+              "x": -227.0,
+              "y": -183
+            },
+            {
+              "color": "#392738",
+              "h": 183,
+              "kind": "rect",
+              "w": 4,
+              "x": -93.0,
+              "y": -183
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -226.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 183,
+              "kind": "rect",
+              "w": 2,
+              "x": -226.0,
+              "y": -183
+            },
+            {
+              "color": "#e9dec8",
+              "h": 183,
+              "kind": "rect",
+              "w": 2,
+              "x": -92.0,
+              "y": -183
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -158.0,
+              "y": -190
+            },
+            {
+              "color": "#e9dec820",
+              "h": 177,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -65.0,
+              "y": -177
+            },
+            {
+              "color": "#392738",
+              "h": 5,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -66.0,
+              "y": -7
+            },
+            {
+              "color": "#392738",
+              "h": 177,
+              "kind": "rect",
+              "w": 4,
+              "x": -66.0,
+              "y": -177
+            },
+            {
+              "color": "#392738",
+              "h": 177,
+              "kind": "rect",
+              "w": 4,
+              "x": 66.0,
+              "y": -177
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 134.0,
+              "x": -65.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 177,
+              "kind": "rect",
+              "w": 2,
+              "x": -65.0,
+              "y": -177
+            },
+            {
+              "color": "#e9dec8",
+              "h": 177,
+              "kind": "rect",
+              "w": 2,
+              "x": 67.0,
+              "y": -177
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 2.0,
+              "y": -184
+            }
+          ],
+          "box": [
+            390,
+            297,
+            90,
+            123
+          ],
+          "file": "field-packed/legend-furiosa-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 123,
+          "hover": 0,
+          "id": "legend-snez_furiosa",
+          "name": "フュリオサ",
+          "species": "field-scene-legend-furiosa-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
+  "sne-novokichev-ore-yard": {
+    "first-strike": {
+      "camera": 310,
+      "label": "ヴェルホヴェンスキー・採鉱具の三連打・1段目の発動",
+      "move": "GR03",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.5568181818181818,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 132,
+              "kind": "rect",
+              "w": 122.0,
+              "x": -223.5,
+              "y": -132
+            },
+            {
+              "color": "#82dfd668",
+              "h": 132,
+              "kind": "rect",
+              "w": 122.0,
+              "x": -223.5,
+              "y": -132
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 124.0,
+              "x": -224.5,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -224.5,
+              "y": -132
+            },
+            {
+              "color": "#234354",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -104.5,
+              "y": -132
+            },
+            {
+              "color": "#234354",
+              "h": 4,
+              "kind": "rect",
+              "w": 122.0,
+              "x": -223.5,
+              "y": -132
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 122.0,
+              "x": -223.5,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -223.5,
+              "y": -132
+            },
+            {
+              "color": "#82dfd6",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -103.5,
+              "y": -132
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -162.5,
+              "y": -139
+            },
+            {
+              "color": "#82dfd620",
+              "h": 161,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -99.5,
+              "y": -161
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -100.5,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 161,
+              "kind": "rect",
+              "w": 4,
+              "x": -100.5,
+              "y": -161
+            },
+            {
+              "color": "#234354",
+              "h": 161,
+              "kind": "rect",
+              "w": 4,
+              "x": 47.5,
+              "y": -161
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -99.5,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 161,
+              "kind": "rect",
+              "w": 2,
+              "x": -99.5,
+              "y": -161
+            },
+            {
+              "color": "#82dfd6",
+              "h": 161,
+              "kind": "rect",
+              "w": 2,
+              "x": 48.5,
+              "y": -161
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -24.5,
+              "y": -168
+            },
+            {
+              "color": "#82dfd620",
+              "h": 140,
+              "kind": "rect",
+              "w": 126.0,
+              "x": 54.5,
+              "y": -140
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 128.0,
+              "x": 53.5,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": 53.5,
+              "y": -140
+            },
+            {
+              "color": "#234354",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": 177.5,
+              "y": -140
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 126.0,
+              "x": 54.5,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": 54.5,
+              "y": -140
+            },
+            {
+              "color": "#82dfd6",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": 178.5,
+              "y": -140
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 117.5,
+              "y": -147
+            }
+          ],
+          "box": [
+            95,
+            310,
+            88,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-root-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97113",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "スタヴローギン",
+          "species": "field-scene-legend-rowdy-root-field-idle",
+          "x": 735,
+          "y": 480
+        },
+        {
+          "anchorX": 0.29333333333333333,
+          "box": [
+            122,
+            443,
+            75,
+            121
+          ],
+          "file": "field-packed/legend-rowdy-long-ear-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 121,
+          "hover": 0,
+          "id": "boss-97114",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -131
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -130
+            }
+          ],
+          "name": "バルバラ",
+          "species": "field-scene-legend-rowdy-long-ear-field-idle",
+          "x": 649.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6666666666666666,
+          "box": [
+            638,
+            604,
+            123,
+            104
+          ],
+          "file": "field-packed/legend-rowdy-guard-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 104,
+          "hover": 0,
+          "id": "boss-97115",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -114
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -113
+            }
+          ],
+          "name": "ヴェルホヴェンスキー",
+          "species": "field-scene-legend-rowdy-guard-field-strike",
+          "x": 1042.6666666666688,
+          "y": 480
+        }
+      ],
+      "tick": 70
+    },
+    "gr01-first-strike": {
+      "camera": 304,
+      "label": "スタヴローギン・木筒の水弾・1段目の発動",
+      "move": "GR01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.6837606837606838,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 65,
+              "kind": "rect",
+              "w": 458,
+              "x": -409,
+              "y": -65
+            },
+            {
+              "color": "#82dfd668",
+              "h": 65,
+              "kind": "rect",
+              "w": 106.39534883720933,
+              "x": -57.395348837209326,
+              "y": -65
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 460,
+              "x": -410,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 65,
+              "kind": "rect",
+              "w": 4,
+              "x": -410,
+              "y": -65
+            },
+            {
+              "color": "#234354",
+              "h": 65,
+              "kind": "rect",
+              "w": 4,
+              "x": 46,
+              "y": -65
+            },
+            {
+              "color": "#234354",
+              "h": 4,
+              "kind": "rect",
+              "w": 106.39534883720933,
+              "x": -57.395348837209326,
+              "y": -65
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 458,
+              "x": -409,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 65,
+              "kind": "rect",
+              "w": 2,
+              "x": -409,
+              "y": -65
+            },
+            {
+              "color": "#82dfd6",
+              "h": 65,
+              "kind": "rect",
+              "w": 2,
+              "x": 47,
+              "y": -65
+            }
+          ],
+          "box": [
+            640,
+            323,
+            117,
+            97
+          ],
+          "file": "field-packed/legend-rowdy-root-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 97,
+          "hover": 0,
+          "id": "boss-97113",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -107
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -106
+            }
+          ],
+          "name": "スタヴローギン",
+          "species": "field-scene-legend-rowdy-root-field-strike",
+          "x": 735,
+          "y": 480
+        },
+        {
+          "anchorX": 0.29333333333333333,
+          "box": [
+            122,
+            443,
+            75,
+            121
+          ],
+          "file": "field-packed/legend-rowdy-long-ear-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 121,
+          "hover": 0,
+          "id": "boss-97114",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -131
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -130
+            }
+          ],
+          "name": "バルバラ",
+          "species": "field-scene-legend-rowdy-long-ear-field-idle",
+          "x": 925,
+          "y": 480
+        },
+        {
+          "anchorX": 0.48314606741573035,
+          "box": [
+            101,
+            598,
+            89,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-guard-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97115",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "ヴェルホヴェンスキー",
+          "species": "field-scene-legend-rowdy-guard-field-idle",
+          "x": 1115,
+          "y": 480
+        }
+      ],
+      "tick": 63
+    },
+    "gr01-recovery": {
+      "camera": 310,
+      "label": "スタヴローギン・木筒の水弾・反撃の隙",
+      "move": "GR01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.575,
+          "box": [
+            386,
+            314,
+            80,
+            106
+          ],
+          "file": "field-packed/legend-rowdy-root-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 106,
+          "hover": 0,
+          "id": "boss-97113",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -116
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -115
+            }
+          ],
+          "name": "スタヴローギン",
+          "species": "field-scene-legend-rowdy-root-field-brace",
+          "x": 735,
+          "y": 480
+        },
+        {
+          "anchorX": 0.29333333333333333,
+          "box": [
+            122,
+            443,
+            75,
+            121
+          ],
+          "file": "field-packed/legend-rowdy-long-ear-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 121,
+          "hover": 0,
+          "id": "boss-97114",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -131
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -130
+            }
+          ],
+          "name": "バルバラ",
+          "species": "field-scene-legend-rowdy-long-ear-field-idle",
+          "x": 925,
+          "y": 480
+        },
+        {
+          "anchorX": 0.48314606741573035,
+          "box": [
+            101,
+            598,
+            89,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-guard-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97115",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "ヴェルホヴェンスキー",
+          "species": "field-scene-legend-rowdy-guard-field-idle",
+          "x": 1115,
+          "y": 480
+        }
+      ],
+      "tick": 106
+    },
+    "gr01-warning": {
+      "camera": 300,
+      "label": "スタヴローギン・木筒の水弾・予告",
+      "move": "GR01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.575,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 65,
+              "kind": "rect",
+              "w": 458,
+              "x": -409,
+              "y": -65
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 460,
+              "x": -410,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 65,
+              "kind": "rect",
+              "w": 4,
+              "x": -410,
+              "y": -65
+            },
+            {
+              "color": "#234354",
+              "h": 65,
+              "kind": "rect",
+              "w": 4,
+              "x": 46,
+              "y": -65
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 458,
+              "x": -409,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 65,
+              "kind": "rect",
+              "w": 2,
+              "x": -409,
+              "y": -65
+            },
+            {
+              "color": "#82dfd6",
+              "h": 65,
+              "kind": "rect",
+              "w": 2,
+              "x": 47,
+              "y": -65
+            }
+          ],
+          "box": [
+            386,
+            314,
+            80,
+            106
+          ],
+          "file": "field-packed/legend-rowdy-root-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 106,
+          "hover": 0,
+          "id": "boss-97113",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -116
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -115
+            }
+          ],
+          "name": "スタヴローギン",
+          "species": "field-scene-legend-rowdy-root-field-brace",
+          "x": 735,
+          "y": 480
+        },
+        {
+          "anchorX": 0.29333333333333333,
+          "box": [
+            122,
+            443,
+            75,
+            121
+          ],
+          "file": "field-packed/legend-rowdy-long-ear-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 121,
+          "hover": 0,
+          "id": "boss-97114",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -131
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -130
+            }
+          ],
+          "name": "バルバラ",
+          "species": "field-scene-legend-rowdy-long-ear-field-idle",
+          "x": 925,
+          "y": 480
+        },
+        {
+          "anchorX": 0.48314606741573035,
+          "box": [
+            101,
+            598,
+            89,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-guard-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97115",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "ヴェルホヴェンスキー",
+          "species": "field-scene-legend-rowdy-guard-field-idle",
+          "x": 1115,
+          "y": 480
+        }
+      ],
+      "tick": 62
+    },
+    "gr02-first-strike": {
+      "camera": 310,
+      "label": "バルバラ・左右の脚刃・1段目の発動",
+      "move": "GR02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5568181818181818,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 114,
+              "kind": "rect",
+              "w": 388,
+              "x": -142,
+              "y": -114
+            },
+            {
+              "color": "#82dfd668",
+              "h": 114,
+              "kind": "rect",
+              "w": 120.11764705882354,
+              "x": 125.88235294117646,
+              "y": -114
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 390,
+              "x": -143,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 114,
+              "kind": "rect",
+              "w": 4,
+              "x": -143,
+              "y": -114
+            },
+            {
+              "color": "#234354",
+              "h": 114,
+              "kind": "rect",
+              "w": 4,
+              "x": 243,
+              "y": -114
+            },
+            {
+              "color": "#234354",
+              "h": 4,
+              "kind": "rect",
+              "w": 120.11764705882354,
+              "x": 125.88235294117646,
+              "y": -114
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 388,
+              "x": -142,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 114,
+              "kind": "rect",
+              "w": 2,
+              "x": -142,
+              "y": -114
+            },
+            {
+              "color": "#82dfd6",
+              "h": 114,
+              "kind": "rect",
+              "w": 2,
+              "x": 244,
+              "y": -114
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 52.0,
+              "y": -121
+            },
+            {
+              "color": "#82dfd620",
+              "h": 133,
+              "kind": "rect",
+              "w": 156.0,
+              "x": -194.5,
+              "y": -133
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 158.0,
+              "x": -195.5,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 133,
+              "kind": "rect",
+              "w": 4,
+              "x": -195.5,
+              "y": -133
+            },
+            {
+              "color": "#234354",
+              "h": 133,
+              "kind": "rect",
+              "w": 4,
+              "x": -41.5,
+              "y": -133
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 156.0,
+              "x": -194.5,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 133,
+              "kind": "rect",
+              "w": 2,
+              "x": -194.5,
+              "y": -133
+            },
+            {
+              "color": "#82dfd6",
+              "h": 133,
+              "kind": "rect",
+              "w": 2,
+              "x": -40.5,
+              "y": -133
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -116.5,
+              "y": -140
+            }
+          ],
+          "box": [
+            95,
+            310,
+            88,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-root-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97113",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "スタヴローギン",
+          "species": "field-scene-legend-rowdy-root-field-idle",
+          "x": 735,
+          "y": 480
+        },
+        {
+          "anchorX": 0.38317757009345793,
+          "box": [
+            679,
+            451,
+            107,
+            113
+          ],
+          "file": "field-packed/legend-rowdy-long-ear-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 113,
+          "hover": 0,
+          "id": "boss-97114",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -123
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -122
+            }
+          ],
+          "name": "バルバラ",
+          "species": "field-scene-legend-rowdy-long-ear-field-strike",
+          "x": 916.8823529411765,
+          "y": 480
+        },
+        {
+          "anchorX": 0.48314606741573035,
+          "box": [
+            101,
+            598,
+            89,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-guard-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97115",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "ヴェルホヴェンスキー",
+          "species": "field-scene-legend-rowdy-guard-field-idle",
+          "x": 1115,
+          "y": 480
+        }
+      ],
+      "tick": 67
+    },
+    "gr02-recovery": {
+      "camera": 310,
+      "label": "バルバラ・左右の脚刃・反撃の隙",
+      "move": "GR02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.5568181818181818,
+          "box": [
+            95,
+            310,
+            88,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-root-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97113",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "スタヴローギン",
+          "species": "field-scene-legend-rowdy-root-field-idle",
+          "x": 735,
+          "y": 480
+        },
+        {
+          "anchorX": 0.36,
+          "box": [
+            405,
+            450,
+            75,
+            114
+          ],
+          "file": "field-packed/legend-rowdy-long-ear-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 114,
+          "hover": 0,
+          "id": "boss-97114",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -124
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -123
+            }
+          ],
+          "name": "バルバラ",
+          "species": "field-scene-legend-rowdy-long-ear-field-brace",
+          "x": 649.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.48314606741573035,
+          "box": [
+            101,
+            598,
+            89,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-guard-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97115",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "ヴェルホヴェンスキー",
+          "species": "field-scene-legend-rowdy-guard-field-idle",
+          "x": 1115,
+          "y": 480
+        }
+      ],
+      "tick": 146
+    },
+    "gr02-second-strike": {
+      "camera": 310,
+      "label": "バルバラ・左右の脚刃・2段目の発動",
+      "move": "GR02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5568181818181818,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 133,
+              "kind": "rect",
+              "w": 156.0,
+              "x": -194.5,
+              "y": -133
+            },
+            {
+              "color": "#82dfd668",
+              "h": 133,
+              "kind": "rect",
+              "w": 156.0,
+              "x": -194.5,
+              "y": -133
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 158.0,
+              "x": -195.5,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 133,
+              "kind": "rect",
+              "w": 4,
+              "x": -195.5,
+              "y": -133
+            },
+            {
+              "color": "#234354",
+              "h": 133,
+              "kind": "rect",
+              "w": 4,
+              "x": -41.5,
+              "y": -133
+            },
+            {
+              "color": "#234354",
+              "h": 4,
+              "kind": "rect",
+              "w": 156.0,
+              "x": -194.5,
+              "y": -133
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 156.0,
+              "x": -194.5,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 133,
+              "kind": "rect",
+              "w": 2,
+              "x": -194.5,
+              "y": -133
+            },
+            {
+              "color": "#82dfd6",
+              "h": 133,
+              "kind": "rect",
+              "w": 2,
+              "x": -40.5,
+              "y": -133
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -116.5,
+              "y": -140
+            }
+          ],
+          "box": [
+            95,
+            310,
+            88,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-root-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97113",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "スタヴローギン",
+          "species": "field-scene-legend-rowdy-root-field-idle",
+          "x": 735,
+          "y": 480
+        },
+        {
+          "anchorX": 0.38317757009345793,
+          "box": [
+            679,
+            451,
+            107,
+            113
+          ],
+          "file": "field-packed/legend-rowdy-long-ear-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 113,
+          "hover": 0,
+          "id": "boss-97114",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -123
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -122
+            }
+          ],
+          "name": "バルバラ",
+          "species": "field-scene-legend-rowdy-long-ear-field-strike",
+          "x": 649.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.48314606741573035,
+          "box": [
+            101,
+            598,
+            89,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-guard-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97115",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "ヴェルホヴェンスキー",
+          "species": "field-scene-legend-rowdy-guard-field-idle",
+          "x": 1115,
+          "y": 480
+        }
+      ],
+      "tick": 124
+    },
+    "gr02-warning": {
+      "camera": 310,
+      "label": "バルバラ・左右の脚刃・予告",
+      "move": "GR02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5568181818181818,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 114,
+              "kind": "rect",
+              "w": 388,
+              "x": -142,
+              "y": -114
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 390,
+              "x": -143,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 114,
+              "kind": "rect",
+              "w": 4,
+              "x": -143,
+              "y": -114
+            },
+            {
+              "color": "#234354",
+              "h": 114,
+              "kind": "rect",
+              "w": 4,
+              "x": 243,
+              "y": -114
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 388,
+              "x": -142,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 114,
+              "kind": "rect",
+              "w": 2,
+              "x": -142,
+              "y": -114
+            },
+            {
+              "color": "#82dfd6",
+              "h": 114,
+              "kind": "rect",
+              "w": 2,
+              "x": 244,
+              "y": -114
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 52.0,
+              "y": -121
+            },
+            {
+              "color": "#82dfd620",
+              "h": 133,
+              "kind": "rect",
+              "w": 156.0,
+              "x": -194.5,
+              "y": -133
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 158.0,
+              "x": -195.5,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 133,
+              "kind": "rect",
+              "w": 4,
+              "x": -195.5,
+              "y": -133
+            },
+            {
+              "color": "#234354",
+              "h": 133,
+              "kind": "rect",
+              "w": 4,
+              "x": -41.5,
+              "y": -133
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 156.0,
+              "x": -194.5,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 133,
+              "kind": "rect",
+              "w": 2,
+              "x": -194.5,
+              "y": -133
+            },
+            {
+              "color": "#82dfd6",
+              "h": 133,
+              "kind": "rect",
+              "w": 2,
+              "x": -40.5,
+              "y": -133
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -116.5,
+              "y": -140
+            }
+          ],
+          "box": [
+            95,
+            310,
+            88,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-root-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97113",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "スタヴローギン",
+          "species": "field-scene-legend-rowdy-root-field-idle",
+          "x": 735,
+          "y": 480
+        },
+        {
+          "anchorX": 0.36,
+          "box": [
+            405,
+            450,
+            75,
+            114
+          ],
+          "file": "field-packed/legend-rowdy-long-ear-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 114,
+          "hover": 0,
+          "id": "boss-97114",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -124
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -123
+            }
+          ],
+          "name": "バルバラ",
+          "species": "field-scene-legend-rowdy-long-ear-field-brace",
+          "x": 925,
+          "y": 480
+        },
+        {
+          "anchorX": 0.48314606741573035,
+          "box": [
+            101,
+            598,
+            89,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-guard-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97115",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "ヴェルホヴェンスキー",
+          "species": "field-scene-legend-rowdy-guard-field-idle",
+          "x": 1115,
+          "y": 480
+        }
+      ],
+      "tick": 66
+    },
+    "recovery": {
+      "camera": 310,
+      "label": "ヴェルホヴェンスキー・採鉱具の三連打・反撃の隙",
+      "move": "GR03",
+      "order": 11,
+      "parts": [
+        {
+          "anchorX": 0.5568181818181818,
+          "box": [
+            95,
+            310,
+            88,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-root-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97113",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "スタヴローギン",
+          "species": "field-scene-legend-rowdy-root-field-idle",
+          "x": 735,
+          "y": 480
+        },
+        {
+          "anchorX": 0.29333333333333333,
+          "box": [
+            122,
+            443,
+            75,
+            121
+          ],
+          "file": "field-packed/legend-rowdy-long-ear-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 121,
+          "hover": 0,
+          "id": "boss-97114",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -131
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -130
+            }
+          ],
+          "name": "バルバラ",
+          "species": "field-scene-legend-rowdy-long-ear-field-idle",
+          "x": 649.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5111111111111111,
+          "box": [
+            386,
+            604,
+            90,
+            104
+          ],
+          "file": "field-packed/legend-rowdy-guard-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 104,
+          "hover": 0,
+          "id": "boss-97115",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -114
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -113
+            }
+          ],
+          "name": "ヴェルホヴェンスキー",
+          "species": "field-scene-legend-rowdy-guard-field-brace",
+          "x": 1042.6666666666688,
+          "y": 480
+        }
+      ],
+      "tick": 175
+    },
+    "second-strike": {
+      "camera": 310,
+      "label": "ヴェルホヴェンスキー・採鉱具の三連打・2段目の発動",
+      "move": "GR03",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.5568181818181818,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 161,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -99.5,
+              "y": -161
+            },
+            {
+              "color": "#82dfd668",
+              "h": 161,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -99.5,
+              "y": -161
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -100.5,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 161,
+              "kind": "rect",
+              "w": 4,
+              "x": -100.5,
+              "y": -161
+            },
+            {
+              "color": "#234354",
+              "h": 161,
+              "kind": "rect",
+              "w": 4,
+              "x": 47.5,
+              "y": -161
+            },
+            {
+              "color": "#234354",
+              "h": 4,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -99.5,
+              "y": -161
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -99.5,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 161,
+              "kind": "rect",
+              "w": 2,
+              "x": -99.5,
+              "y": -161
+            },
+            {
+              "color": "#82dfd6",
+              "h": 161,
+              "kind": "rect",
+              "w": 2,
+              "x": 48.5,
+              "y": -161
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -24.5,
+              "y": -168
+            },
+            {
+              "color": "#82dfd620",
+              "h": 140,
+              "kind": "rect",
+              "w": 126.0,
+              "x": 54.5,
+              "y": -140
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 128.0,
+              "x": 53.5,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": 53.5,
+              "y": -140
+            },
+            {
+              "color": "#234354",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": 177.5,
+              "y": -140
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 126.0,
+              "x": 54.5,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": 54.5,
+              "y": -140
+            },
+            {
+              "color": "#82dfd6",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": 178.5,
+              "y": -140
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 117.5,
+              "y": -147
+            }
+          ],
+          "box": [
+            95,
+            310,
+            88,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-root-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97113",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "スタヴローギン",
+          "species": "field-scene-legend-rowdy-root-field-idle",
+          "x": 735,
+          "y": 480
+        },
+        {
+          "anchorX": 0.29333333333333333,
+          "box": [
+            122,
+            443,
+            75,
+            121
+          ],
+          "file": "field-packed/legend-rowdy-long-ear-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 121,
+          "hover": 0,
+          "id": "boss-97114",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -131
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -130
+            }
+          ],
+          "name": "バルバラ",
+          "species": "field-scene-legend-rowdy-long-ear-field-idle",
+          "x": 649.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6666666666666666,
+          "box": [
+            638,
+            604,
+            123,
+            104
+          ],
+          "file": "field-packed/legend-rowdy-guard-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 104,
+          "hover": 0,
+          "id": "boss-97115",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -114
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -113
+            }
+          ],
+          "name": "ヴェルホヴェンスキー",
+          "species": "field-scene-legend-rowdy-guard-field-strike",
+          "x": 1042.6666666666688,
+          "y": 480
+        }
+      ],
+      "tick": 113
+    },
+    "third-strike": {
+      "camera": 310,
+      "label": "ヴェルホヴェンスキー・採鉱具の三連打・3段目の発動",
+      "move": "GR03",
+      "order": 10,
+      "parts": [
+        {
+          "anchorX": 0.5568181818181818,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 140,
+              "kind": "rect",
+              "w": 126.0,
+              "x": 54.5,
+              "y": -140
+            },
+            {
+              "color": "#82dfd668",
+              "h": 140,
+              "kind": "rect",
+              "w": 126.0,
+              "x": 54.5,
+              "y": -140
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 128.0,
+              "x": 53.5,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": 53.5,
+              "y": -140
+            },
+            {
+              "color": "#234354",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": 177.5,
+              "y": -140
+            },
+            {
+              "color": "#234354",
+              "h": 4,
+              "kind": "rect",
+              "w": 126.0,
+              "x": 54.5,
+              "y": -140
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 126.0,
+              "x": 54.5,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": 54.5,
+              "y": -140
+            },
+            {
+              "color": "#82dfd6",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": 178.5,
+              "y": -140
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 117.5,
+              "y": -147
+            }
+          ],
+          "box": [
+            95,
+            310,
+            88,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-root-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97113",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "スタヴローギン",
+          "species": "field-scene-legend-rowdy-root-field-idle",
+          "x": 735,
+          "y": 480
+        },
+        {
+          "anchorX": 0.29333333333333333,
+          "box": [
+            122,
+            443,
+            75,
+            121
+          ],
+          "file": "field-packed/legend-rowdy-long-ear-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 121,
+          "hover": 0,
+          "id": "boss-97114",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -131
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -130
+            }
+          ],
+          "name": "バルバラ",
+          "species": "field-scene-legend-rowdy-long-ear-field-idle",
+          "x": 649.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6666666666666666,
+          "box": [
+            638,
+            604,
+            123,
+            104
+          ],
+          "file": "field-packed/legend-rowdy-guard-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 104,
+          "hover": 0,
+          "id": "boss-97115",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -114
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -113
+            }
+          ],
+          "name": "ヴェルホヴェンスキー",
+          "species": "field-scene-legend-rowdy-guard-field-strike",
+          "x": 1042.6666666666688,
+          "y": 480
+        }
+      ],
+      "tick": 155
+    },
+    "warning": {
+      "camera": 310,
+      "label": "ヴェルホヴェンスキー・採鉱具の三連打・予告",
+      "move": "GR03",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.5568181818181818,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 132,
+              "kind": "rect",
+              "w": 122.0,
+              "x": -223.5,
+              "y": -132
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 124.0,
+              "x": -224.5,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -224.5,
+              "y": -132
+            },
+            {
+              "color": "#234354",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -104.5,
+              "y": -132
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 122.0,
+              "x": -223.5,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -223.5,
+              "y": -132
+            },
+            {
+              "color": "#82dfd6",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -103.5,
+              "y": -132
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -162.5,
+              "y": -139
+            },
+            {
+              "color": "#82dfd620",
+              "h": 161,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -99.5,
+              "y": -161
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -100.5,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 161,
+              "kind": "rect",
+              "w": 4,
+              "x": -100.5,
+              "y": -161
+            },
+            {
+              "color": "#234354",
+              "h": 161,
+              "kind": "rect",
+              "w": 4,
+              "x": 47.5,
+              "y": -161
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 150.0,
+              "x": -99.5,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 161,
+              "kind": "rect",
+              "w": 2,
+              "x": -99.5,
+              "y": -161
+            },
+            {
+              "color": "#82dfd6",
+              "h": 161,
+              "kind": "rect",
+              "w": 2,
+              "x": 48.5,
+              "y": -161
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -24.5,
+              "y": -168
+            },
+            {
+              "color": "#82dfd620",
+              "h": 140,
+              "kind": "rect",
+              "w": 126.0,
+              "x": 54.5,
+              "y": -140
+            },
+            {
+              "color": "#234354",
+              "h": 5,
+              "kind": "rect",
+              "w": 128.0,
+              "x": 53.5,
+              "y": -7
+            },
+            {
+              "color": "#234354",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": 53.5,
+              "y": -140
+            },
+            {
+              "color": "#234354",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": 177.5,
+              "y": -140
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 126.0,
+              "x": 54.5,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": 54.5,
+              "y": -140
+            },
+            {
+              "color": "#82dfd6",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": 178.5,
+              "y": -140
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 117.5,
+              "y": -147
+            }
+          ],
+          "box": [
+            95,
+            310,
+            88,
+            110
+          ],
+          "file": "field-packed/legend-rowdy-root-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 110,
+          "hover": 0,
+          "id": "boss-97113",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -120
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -119
+            }
+          ],
+          "name": "スタヴローギン",
+          "species": "field-scene-legend-rowdy-root-field-idle",
+          "x": 735,
+          "y": 480
+        },
+        {
+          "anchorX": 0.29333333333333333,
+          "box": [
+            122,
+            443,
+            75,
+            121
+          ],
+          "file": "field-packed/legend-rowdy-long-ear-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 121,
+          "hover": 0,
+          "id": "boss-97114",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -131
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -130
+            }
+          ],
+          "name": "バルバラ",
+          "species": "field-scene-legend-rowdy-long-ear-field-idle",
+          "x": 649.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5111111111111111,
+          "box": [
+            386,
+            604,
+            90,
+            104
+          ],
+          "file": "field-packed/legend-rowdy-guard-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 104,
+          "hover": 0,
+          "id": "boss-97115",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -114
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -113
+            }
+          ],
+          "name": "ヴェルホヴェンスキー",
+          "species": "field-scene-legend-rowdy-guard-field-brace",
+          "x": 1042.6666666666688,
+          "y": 480
+        }
+      ],
+      "tick": 69
+    }
+  },
   "spiritspeaker-field-grotto": {
     "brush-first": {
       "camera": 450,
