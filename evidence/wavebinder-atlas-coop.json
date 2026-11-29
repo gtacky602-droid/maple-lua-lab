@@ -1,0 +1,58 @@
+{
+  "lua": {
+    "participants": 4,
+    "flightMidpointAt101": true,
+    "returnMidpointAt199": true,
+    "anchorHits": [
+      [
+        [
+          23,
+          "hydro"
+        ],
+        [
+          23,
+          "hydro"
+        ]
+      ],
+      [
+        [
+          23,
+          "hydro"
+        ]
+      ],
+      [
+        [
+          23,
+          "hydro"
+        ]
+      ],
+      []
+    ],
+    "noForcedMotion": true,
+    "acceptedAt60": true,
+    "deadlineAt240BodyDamageStillApplies": true,
+    "naturalHitsAt": [
+      288,
+      354,
+      420
+    ],
+    "baseDamageAcrossForms": 95,
+    "naturalRecoveryTicks": 144,
+    "nextMoveUsesNormalDamage": true,
+    "electroCastsRequired": 2,
+    "physicalCastsRequired": 4,
+    "multihitReactionDoTMissAndEarlierCastExcluded": true,
+    "lastContactAcceptedAt239": true,
+    "interruptedRecoveryTicks": 144,
+    "noExtraMultiplierOrReward": true,
+    "repositionsWhenInitialGroundWarningTooShort": true,
+    "checkpointRetainsHpWithoutTemporarySurge": true,
+    "exitCancelsTemporarySurge": true,
+    "liveHitPreservedOnJoin": true
+  },
+  "http": {
+    "participants": 2,
+    "emptyArenaPreservedLiveMove": true,
+    "individualRewardsAndQuestSaved": true
+  }
+}

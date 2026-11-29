@@ -242,7 +242,7 @@ def fight_snow(trip,observe,*,interrupt):
     return dict(seconds=round(trip.state.t-start,2),hpBefore=hp,hpAfter=actor.hp,interruption=result)
 
 
-def hunt_to(trip,level):
+def hunt_to(trip,level,*,stage=CUT,rest_hub=HUB,start_x=260):
     start = trip.state.progression.level
     prior_kills,prior_xp = trip.state.kills,trip.state.progression.killXp
     known_items = {i['id'] for i in trip.snapshot()['inventory']['items']}
@@ -260,13 +260,13 @@ def hunt_to(trip,level):
     for _ in range(200):
         if trip.state.progression.level>=level:
             break
-        trip.travel(CUT)
-        trip.approach(260,480,CUT)
+        trip.travel(stage)
+        trip.approach(start_x,480,stage)
         trip.act('auto')
         ticks += hunt(trip.core,trip.state,level)
         trip.act('auto')
         sorties += 1
-        trip.warp(HUB)
+        trip.warp(rest_hub)
         bag = trip.state.inventory
         items = bag['items']
         spare = sorted((i for i in items.values() if i.owner==0 and not i.locked),
@@ -280,7 +280,7 @@ def hunt_to(trip,level):
             trip.act('artifact_recover')
             assert not len(bag.ground)
     assert trip.state.progression.level==level and trip.state.returns==0,(start,level,trip.state.progression.level)
-    return dict(start=start,level=level,stage=CUT,kills=trip.state.kills-prior_kills,
+    return dict(start=start,level=level,stage=stage,kills=trip.state.kills-prior_kills,
                 xp=trip.state.progression.killXp-prior_xp,ticks=ticks,sorties=sorties,sold=sold)
 
 

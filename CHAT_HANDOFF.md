@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## 波濤の投錨者と工区の旧線調査を確認
+
+白虹峠の雪合戦報告済みLv150から仮構造のノヴォキッチェヴへ歩き、探索路を調査。白虹峠の樹林の道でLv152まで狩り、潮洞で波濤の投錨者を討伐した。投錨の飛行・着弾・鎖での引き戻し、飲水中断と勇躍の三連錨を計20場面に収録。さらにLv153で貨物口から地下へ入り配線札を調べ、討伐と依頼報告を保存した。 [Luaの進行](evidence/wavebinder-atlas-lua.json) · [M地図](evidence/wavebinder-atlas-browser.json) · [旧線調査のChrome記録](evidence/novokichev-old-line-browser.json)
+
 ## スネージナヤの通常ボス3戦をM地図で比較
 
 白虹峠の乗車券を報告したLv142の獲得セーブから不滅の副産物を攻略。雪線の切通しで通常狩りをし、Lv144のフリューゲルレーヴェとLv148の游雪のブレードガーディアンへ進んだ。花の発光と開花、風球の吸収と破壊、氷の棺の成立・中断・氷剣の返しを収録。別チャプターの獲得セーブを試走の起点に使った。 [Luaの進行](evidence/snez-boss-scenes-lua.json) · [M地図](evidence/snez-boss-scenes-browser.json)

@@ -55396,6 +55396,2422 @@
       "tick": 174
     }
   },
+  "wavebinder-tide-cavern": {
+    "anchor-rest": {
+      "camera": 432,
+      "label": "錨が床に残り、引き戻す線を示す",
+      "move": "WB02",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.5178082191780822,
+          "behind": [
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 124.82000000000005,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 110.82000000000005,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 96.82000000000005,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 82.82000000000005,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 68.82000000000005,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 54.82000000000005,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 40.82000000000005,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 26.82000000000005,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 12.82000000000005,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -1.17999999999995,
+              "y": -5
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 114.5,
+              "y": -66.0
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 102.5,
+              "y": -64.23673469387757
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 90.5,
+              "y": -62.47346938775513
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 78.5,
+              "y": -60.71020408163264
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 66.5,
+              "y": -58.946938775510205
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 54.5,
+              "y": -57.18367346938777
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 42.5,
+              "y": -55.42040816326528
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 30.5,
+              "y": -53.657142857142844
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 18.5,
+              "y": -51.89387755102041
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 6.5,
+              "y": -50.130612244897975
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -5.5,
+              "y": -48.36734693877554
+            }
+          ],
+          "box": [
+            685,
+            1225,
+            365,
+            242
+          ],
+          "file": "field-boss-packed/wavebinder-field-anchor-sprites-v1.json",
+          "flip": true,
+          "h": 101,
+          "hover": 0,
+          "id": "wavebinder-thrown-anchor-1",
+          "name": "投げた錨",
+          "species": "field-scene-wavebinder-field-anchor",
+          "x": 1061.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5103578154425612,
+          "box": [
+            25,
+            625,
+            531,
+            401
+          ],
+          "file": "field-boss-packed/wavebinder-field-throw-sprites-v1.json",
+          "flip": true,
+          "h": 168,
+          "hover": 0,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-throw",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 159
+    },
+    "chain-hit": {
+      "camera": 432,
+      "label": "引き戻す錨・鎖沿いを攻撃",
+      "move": "WB02",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.5178082191780822,
+          "behind": [
+            {
+              "color": "#37d8ff33",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 147.14,
+              "x": -112.25421052631577,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 24.885789473684213,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 10.885789473684213,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -3.1142105263157873,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -17.114210526315787,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -31.114210526315787,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -45.11421052631579,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -59.11421052631579,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -73.11421052631579,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -87.11421052631579,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -101.11421052631579,
+              "y": -5
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 14.565789473684163,
+              "y": -66.0
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 2.5657894736841627,
+              "y": -56.42798833819239
+            }
+          ],
+          "box": [
+            685,
+            1225,
+            365,
+            242
+          ],
+          "file": "field-boss-packed/wavebinder-field-anchor-sprites-v1.json",
+          "flip": true,
+          "h": 101,
+          "hover": 0,
+          "id": "wavebinder-thrown-anchor-1",
+          "name": "投げた錨",
+          "species": "field-scene-wavebinder-field-anchor",
+          "x": 961.5657894736842,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5103578154425612,
+          "box": [
+            25,
+            625,
+            531,
+            401
+          ],
+          "file": "field-boss-packed/wavebinder-field-throw-sprites-v1.json",
+          "flip": true,
+          "h": 168,
+          "hover": 0,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-throw",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 211
+    },
+    "chain-reel": {
+      "camera": 432,
+      "label": "鎖に沿って錨が戻り始める",
+      "move": "WB02",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.5178082191780822,
+          "behind": [
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 99.03052631578942,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 85.03052631578942,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 71.03052631578942,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 57.030526315789416,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 43.030526315789416,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 29.030526315789416,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 15.030526315789416,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 1.030526315789416,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -12.969473684210584,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -26.969473684210584,
+              "y": -5
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 88.71052631578937,
+              "y": -66.0
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 76.71052631578937,
+              "y": -63.76653061224488
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 64.71052631578937,
+              "y": -61.53306122448981
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 52.710526315789366,
+              "y": -59.29959183673469
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 40.710526315789366,
+              "y": -57.06612244897957
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 28.710526315789366,
+              "y": -54.832653061224505
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 16.710526315789366,
+              "y": -52.59918367346938
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 4.710526315789366,
+              "y": -50.36571428571426
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -7.289473684210634,
+              "y": -48.13224489795914
+            }
+          ],
+          "box": [
+            685,
+            1225,
+            365,
+            242
+          ],
+          "file": "field-boss-packed/wavebinder-field-anchor-sprites-v1.json",
+          "flip": true,
+          "h": 101,
+          "hover": 0,
+          "id": "wavebinder-thrown-anchor-1",
+          "name": "投げた錨",
+          "species": "field-scene-wavebinder-field-anchor",
+          "x": 1035.7105263157894,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5103578154425612,
+          "box": [
+            25,
+            625,
+            531,
+            401
+          ],
+          "file": "field-boss-packed/wavebinder-field-throw-sprites-v1.json",
+          "flip": true,
+          "h": 168,
+          "hover": 0,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-throw",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 188
+    },
+    "drink-hits-1": {
+      "camera": 562,
+      "label": "熱い飲み物・中断 1／4",
+      "move": "WB03",
+      "order": 17,
+      "parts": [
+        {
+          "anchorX": 0.49411764705882355,
+          "box": [
+            685,
+            625,
+            425,
+            499
+          ],
+          "file": "field-boss-packed/wavebinder-field-drink-sprites-v1.json",
+          "flip": true,
+          "h": 209,
+          "hover": 0,
+          "id": "boss-25134601",
+          "marks": [
+            {
+              "color": "#20344e",
+              "h": 9,
+              "kind": "rect",
+              "w": 56,
+              "x": -26.0,
+              "y": -225
+            },
+            {
+              "color": "#ffc46d",
+              "h": 5,
+              "kind": "rect",
+              "w": 10,
+              "x": 18.0,
+              "y": -223
+            },
+            {
+              "color": "#8bd4ef",
+              "h": 5,
+              "kind": "rect",
+              "w": 10,
+              "x": 4.0,
+              "y": -223
+            },
+            {
+              "color": "#8bd4ef",
+              "h": 5,
+              "kind": "rect",
+              "w": 10,
+              "x": -10.0,
+              "y": -223
+            },
+            {
+              "color": "#8bd4ef",
+              "h": 5,
+              "kind": "rect",
+              "w": 10,
+              "x": -24.0,
+              "y": -223
+            }
+          ],
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-drink",
+          "x": 881.8,
+          "y": 480
+        }
+      ],
+      "tick": 61
+    },
+    "drink-hits-3": {
+      "camera": 562,
+      "label": "熱い飲み物・中断 3／4",
+      "move": "WB03",
+      "order": 18,
+      "parts": [
+        {
+          "anchorX": 0.49411764705882355,
+          "box": [
+            685,
+            625,
+            425,
+            499
+          ],
+          "file": "field-boss-packed/wavebinder-field-drink-sprites-v1.json",
+          "flip": true,
+          "h": 209,
+          "hover": 0,
+          "id": "boss-25134601",
+          "marks": [
+            {
+              "color": "#20344e",
+              "h": 9,
+              "kind": "rect",
+              "w": 56,
+              "x": -26.0,
+              "y": -225
+            },
+            {
+              "color": "#ffc46d",
+              "h": 5,
+              "kind": "rect",
+              "w": 10,
+              "x": 18.0,
+              "y": -223
+            },
+            {
+              "color": "#ffc46d",
+              "h": 5,
+              "kind": "rect",
+              "w": 10,
+              "x": 4.0,
+              "y": -223
+            },
+            {
+              "color": "#ffc46d",
+              "h": 5,
+              "kind": "rect",
+              "w": 10,
+              "x": -10.0,
+              "y": -223
+            },
+            {
+              "color": "#8bd4ef",
+              "h": 5,
+              "kind": "rect",
+              "w": 10,
+              "x": -24.0,
+              "y": -223
+            }
+          ],
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-drink",
+          "x": 881.8,
+          "y": 480
+        }
+      ],
+      "tick": 84
+    },
+    "drink-interrupted": {
+      "camera": 562,
+      "label": "4打分を当て、三連錨を中断",
+      "move": "WB03",
+      "order": 19,
+      "parts": [
+        {
+          "anchorX": 0.522202486678508,
+          "box": [
+            25,
+            1225,
+            563,
+            398
+          ],
+          "file": "field-boss-packed/wavebinder-field-down-sprites-v1.json",
+          "flip": true,
+          "h": 167,
+          "hover": -12,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-down",
+          "x": 881.8,
+          "y": 480
+        }
+      ],
+      "tick": 109
+    },
+    "drink-open": {
+      "camera": 512,
+      "label": "杯を掲げる・中断0／4",
+      "move": "WB03",
+      "order": 11,
+      "parts": [
+        {
+          "anchorX": 0.49411764705882355,
+          "box": [
+            685,
+            625,
+            425,
+            499
+          ],
+          "file": "field-boss-packed/wavebinder-field-drink-sprites-v1.json",
+          "flip": false,
+          "h": 209,
+          "hover": 0,
+          "id": "boss-25134601",
+          "marks": [
+            {
+              "color": "#20344e",
+              "h": 9,
+              "kind": "rect",
+              "w": 56,
+              "x": -30.0,
+              "y": -225
+            },
+            {
+              "color": "#8bd4ef",
+              "h": 5,
+              "kind": "rect",
+              "w": 10,
+              "x": -28.0,
+              "y": -223
+            },
+            {
+              "color": "#8bd4ef",
+              "h": 5,
+              "kind": "rect",
+              "w": 10,
+              "x": -14.0,
+              "y": -223
+            },
+            {
+              "color": "#8bd4ef",
+              "h": 5,
+              "kind": "rect",
+              "w": 10,
+              "x": 0.0,
+              "y": -223
+            },
+            {
+              "color": "#8bd4ef",
+              "h": 5,
+              "kind": "rect",
+              "w": 10,
+              "x": 14.0,
+              "y": -223
+            }
+          ],
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-drink",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 63
+    },
+    "sweep-first": {
+      "camera": 646,
+      "label": "錨の二連薙ぎ・一撃目",
+      "move": "WB01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5889464594127807,
+          "behind": [
+            {
+              "color": "#37d8ff33",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 193.60000000000002,
+              "x": -202.39999999999998,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -200.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -186.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -172.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -158.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -144.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -130.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -116.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -102.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -88.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -74.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -60.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -46.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -32.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -18.399999999999977,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            25,
+            579,
+            355
+          ],
+          "file": "field-boss-packed/wavebinder-field-sweep-sprites-v1.json",
+          "flip": false,
+          "h": 149,
+          "hover": 0,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-sweep",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 110
+    },
+    "sweep-ready": {
+      "camera": 495,
+      "label": "錨の二連薙ぎ・予告線",
+      "move": "WB01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.4731934731934732,
+          "behind": [
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -200.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -186.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -172.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -158.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -144.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -130.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -116.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -102.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -88.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -74.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -60.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -46.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -32.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -18.399999999999977,
+              "y": -5
+            }
+          ],
+          "box": [
+            25,
+            25,
+            429,
+            478
+          ],
+          "file": "field-boss-packed/wavebinder-field-ready-sprites-v1.json",
+          "flip": false,
+          "h": 200,
+          "hover": 0,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-ready",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 58
+    },
+    "sweep-recover": {
+      "camera": 624,
+      "label": "錨の二連薙ぎが終わる・反撃",
+      "move": "WB01",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.522202486678508,
+          "box": [
+            25,
+            1225,
+            563,
+            398
+          ],
+          "file": "field-boss-packed/wavebinder-field-down-sprites-v1.json",
+          "flip": false,
+          "h": 167,
+          "hover": -12,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-down",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 218
+    },
+    "sweep-second": {
+      "camera": 646,
+      "label": "錨の二連薙ぎ・二撃目",
+      "move": "WB01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5889464594127807,
+          "behind": [
+            {
+              "color": "#37d8ff33",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 193.60000000000002,
+              "x": -202.39999999999998,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -200.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -186.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -172.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -158.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -144.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -130.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -116.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -102.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -88.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -74.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -60.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -46.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -32.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -18.399999999999977,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            25,
+            579,
+            355
+          ],
+          "file": "field-boss-packed/wavebinder-field-sweep-sprites-v1.json",
+          "flip": false,
+          "h": 149,
+          "hover": 0,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-sweep",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 181
+    },
+    "throw-air": {
+      "camera": 572,
+      "label": "投げた錨が弧を描く",
+      "move": "WB02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5178082191780822,
+          "behind": [
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -0.8500000000000227,
+              "y": 65.39999999999998
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -14.850000000000023,
+              "y": 65.39999999999998
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -28.850000000000023,
+              "y": 65.39999999999998
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -42.85000000000002,
+              "y": 65.39999999999998
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -56.85000000000002,
+              "y": 65.39999999999998
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -70.85000000000002,
+              "y": 65.39999999999998
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -84.85000000000002,
+              "y": 65.39999999999998
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -98.85000000000002,
+              "y": 65.39999999999998
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -112.85000000000002,
+              "y": 65.39999999999998
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -126.85000000000002,
+              "y": 65.39999999999998
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 53.25,
+              "y": 4.399999999999977
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 41.25,
+              "y": -5.866122448979581
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 29.25,
+              "y": -16.132244897959197
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 17.25,
+              "y": -26.398367346938812
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 5.25,
+              "y": -36.66448979591837
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -6.75,
+              "y": -46.93061224489793
+            }
+          ],
+          "box": [
+            685,
+            1225,
+            365,
+            242
+          ],
+          "file": "field-boss-packed/wavebinder-field-anchor-sprites-v1.json",
+          "flip": true,
+          "h": 101,
+          "hover": 70.39999999999998,
+          "id": "wavebinder-thrown-anchor-1",
+          "name": "投げた錨",
+          "species": "field-scene-wavebinder-field-anchor",
+          "x": 1000.25,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5103578154425612,
+          "box": [
+            25,
+            625,
+            531,
+            401
+          ],
+          "file": "field-boss-packed/wavebinder-field-throw-sprites-v1.json",
+          "flip": true,
+          "h": 168,
+          "hover": 0,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-throw",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 101
+    },
+    "throw-landing": {
+      "camera": 460,
+      "label": "投錨・着弾",
+      "move": "WB02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.5178082191780822,
+          "behind": [
+            {
+              "color": "#37d8ff33",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 140.80000000000007,
+              "x": -70.40000000000009,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 60.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 46.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 32.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 18.399999999999977,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 4.399999999999977,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -9.600000000000023,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 114.5,
+              "y": -66.0
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 102.5,
+              "y": -64.23673469387757
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 90.5,
+              "y": -62.47346938775513
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 78.5,
+              "y": -60.71020408163264
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 66.5,
+              "y": -58.946938775510205
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 54.5,
+              "y": -57.18367346938777
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 42.5,
+              "y": -55.42040816326528
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 30.5,
+              "y": -53.657142857142844
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 18.5,
+              "y": -51.89387755102041
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 6.5,
+              "y": -50.130612244897975
+            },
+            {
+              "color": "#8296ae",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -5.5,
+              "y": -48.36734693877554
+            }
+          ],
+          "box": [
+            685,
+            1225,
+            365,
+            242
+          ],
+          "file": "field-boss-packed/wavebinder-field-anchor-sprites-v1.json",
+          "flip": true,
+          "h": 101,
+          "hover": 0,
+          "id": "wavebinder-thrown-anchor-1",
+          "name": "投げた錨",
+          "species": "field-scene-wavebinder-field-anchor",
+          "x": 1061.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5103578154425612,
+          "box": [
+            25,
+            625,
+            531,
+            401
+          ],
+          "file": "field-boss-packed/wavebinder-field-throw-sprites-v1.json",
+          "flip": true,
+          "h": 168,
+          "hover": 0,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-throw",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 133
+    },
+    "throw-ready": {
+      "camera": 702,
+      "label": "投錨・着地点の予告",
+      "move": "WB02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5103578154425612,
+          "behind": [
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -62.10000000000002,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -76.10000000000002,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -90.10000000000002,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -104.10000000000002,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -118.10000000000002,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -132.10000000000002,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -146.10000000000002,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -160.10000000000002,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -174.10000000000002,
+              "y": -5
+            },
+            {
+              "color": "#37d8ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -188.10000000000002,
+              "y": -5
+            }
+          ],
+          "box": [
+            25,
+            625,
+            531,
+            401
+          ],
+          "file": "field-boss-packed/wavebinder-field-throw-sprites-v1.json",
+          "flip": true,
+          "h": 168,
+          "hover": 0,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-throw",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 64
+    },
+    "throw-recover": {
+      "camera": 450,
+      "label": "錨が手元に戻る・反撃",
+      "move": "WB02",
+      "order": 10,
+      "parts": [
+        {
+          "anchorX": 0.522202486678508,
+          "box": [
+            25,
+            1225,
+            563,
+            398
+          ],
+          "file": "field-boss-packed/wavebinder-field-down-sprites-v1.json",
+          "flip": true,
+          "h": 167,
+          "hover": -12,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-down",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 251
+    },
+    "triple-first": {
+      "camera": 638,
+      "label": "勇躍の三連錨・一撃目",
+      "move": "WB03",
+      "order": 13,
+      "parts": [
+        {
+          "anchorX": 0.5889464594127807,
+          "behind": [
+            {
+              "color": "#ffc46d33",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 193.60000000000002,
+              "x": -202.39999999999998,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -200.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -186.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -172.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -158.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -144.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -130.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -116.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -102.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -88.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -74.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -60.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -46.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -32.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -18.399999999999977,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            25,
+            579,
+            355
+          ],
+          "file": "field-boss-packed/wavebinder-field-sweep-sprites-v1.json",
+          "flip": false,
+          "h": 149,
+          "hover": 0,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-sweep",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 294
+    },
+    "triple-ready": {
+      "camera": 638,
+      "label": "飲み終え、三連錨の範囲を予告",
+      "move": "WB03",
+      "order": 12,
+      "parts": [
+        {
+          "anchorX": 0.4731934731934732,
+          "behind": [
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -200.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -186.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -172.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -158.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -144.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -130.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -116.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -102.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -88.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -74.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -60.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -46.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -32.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -18.399999999999977,
+              "y": -5
+            }
+          ],
+          "box": [
+            25,
+            25,
+            429,
+            478
+          ],
+          "file": "field-boss-packed/wavebinder-field-ready-sprites-v1.json",
+          "flip": false,
+          "h": 200,
+          "hover": 0,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-ready",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 249
+    },
+    "triple-recover": {
+      "camera": 621,
+      "label": "三連錨が終わる・反撃",
+      "move": "WB03",
+      "order": 16,
+      "parts": [
+        {
+          "anchorX": 0.522202486678508,
+          "box": [
+            25,
+            1225,
+            563,
+            398
+          ],
+          "file": "field-boss-packed/wavebinder-field-down-sprites-v1.json",
+          "flip": false,
+          "h": 167,
+          "hover": -12,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-down",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 463
+    },
+    "triple-second": {
+      "camera": 638,
+      "label": "勇躍の三連錨・二撃目",
+      "move": "WB03",
+      "order": 14,
+      "parts": [
+        {
+          "anchorX": 0.5889464594127807,
+          "behind": [
+            {
+              "color": "#ffc46d33",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 193.60000000000002,
+              "x": -202.39999999999998,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -200.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -186.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -172.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -158.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -144.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -130.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -116.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -102.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -88.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -74.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -60.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -46.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -32.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -18.399999999999977,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            25,
+            579,
+            355
+          ],
+          "file": "field-boss-packed/wavebinder-field-sweep-sprites-v1.json",
+          "flip": false,
+          "h": 149,
+          "hover": 0,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-sweep",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 360
+    },
+    "triple-third": {
+      "camera": 638,
+      "label": "勇躍の三連錨・三撃目",
+      "move": "WB03",
+      "order": 15,
+      "parts": [
+        {
+          "anchorX": 0.5889464594127807,
+          "behind": [
+            {
+              "color": "#ffc46d33",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 193.60000000000002,
+              "x": -202.39999999999998,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -200.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -186.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -172.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -158.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -144.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -130.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -116.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -102.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -88.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -74.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -60.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -46.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -32.39999999999998,
+              "y": -5
+            },
+            {
+              "color": "#ffc46d",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -18.399999999999977,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            25,
+            579,
+            355
+          ],
+          "file": "field-boss-packed/wavebinder-field-sweep-sprites-v1.json",
+          "flip": false,
+          "h": 149,
+          "hover": 0,
+          "id": "boss-25134601",
+          "name": "波濤の投錨者",
+          "species": "field-scene-wavebinder-field-sweep",
+          "x": 939.0,
+          "y": 480
+        }
+      ],
+      "tick": 426
+    }
+  },
   "wenut-field-cavern": {
     "dive": {
       "camera": 383,
