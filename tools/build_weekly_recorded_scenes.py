@@ -11,6 +11,7 @@ from test_earned_azhdaha_branches import names as element_names, pairs, replay a
 from test_earned_childe_riptide import replay as childe
 from test_earned_dvalin_crystal import replay as dvalin
 from test_earned_false_moon import replay as false_moon, replay_rewind
+from test_earned_heretic_chant import replay as heretic
 from test_earned_knave_feast import replay as knave
 from test_earned_narwhal_return import replay as narwhal
 from test_earned_primal_gate import replay as primal_fire
@@ -278,6 +279,34 @@ FALSE_MOON_REWIND = {
     '回復の直前': ('rewind-before', '回帰による回復の直前'),
     'HPが回復': ('rewind-healed', '偽月の回帰・HPが340回復'),
 }
+HERETIC_SCENES = {
+    'stopped': {
+        '座標の折返し・60': ('fold-tell','座標の折返し・転位前の溜め'),
+        '座標の折返し・72': ('fold-step','座標の折返し・転位'),
+        '座標の折返し・88': ('fold-echo','座標の折返し・元の位置に残光'),
+        '光背の構築': ('halo','第二形態・光背を構築'),
+        **{f'三重の低潮・{tick}': (f'tide-{i}',f'三重の低潮・{i}波目') for i,tick in enumerate((108,198,288),1)},
+        '左右の結合点': ('anchors','詠唱開始・左右の結合点'),
+        '最初の押し壁': ('floor-hole','床側に穴がある最初の押し壁'),
+        **{f'結合点・残り{i}回': (f'anchor-{i}',f'結合点・残り{i}回') for i in (2,1)},
+        '結合点が壊れ、押し壁が消える': ('anchor-break','結合点を破壊、押し壁が消える'),
+        **{f'詠唱・残り{i}回': (f'chant-{i}',f'本体への命中・詠唱の残り{i}回') for i in (12,1)},
+        '詠唱中断': ('chant-stop','24回命中して詠唱を中断'),
+        '反撃開始': ('exposure','詠唱崩れ・12秒の反撃が始まる'),
+        '反撃終了': ('recovery','12秒の反撃が終わる'),
+    },
+    'open-expired': {
+        '詠唱の期限切れ': ('open-expired','結合点を壊した状態で時間切れ'),
+        '腐敗の衝撃が命中': ('open-shock','結合点を壊した場合・腐敗の衝撃'),
+    },
+    'closed-expired': {
+        '床側の穴を押されずに通過': ('floor-crossing','床側の穴を旅人が通る'),
+        '穴が上段に移った押し壁': ('upper-hole','上段に穴がある押し壁'),
+        '押し壁で旅人が後退': ('wall-push','穴の外で押し壁に押される'),
+        '詠唱の期限切れ': ('closed-expired','結合点を残した状態で時間切れ'),
+        '腐敗の衝撃が命中': ('closed-shock','結合点を残した場合・腐敗の衝撃'),
+    },
+}
 
 
 def childe_scene(value):
@@ -356,6 +385,11 @@ def earned_routes_case(name, node, seed, replay, scenes, arguments, weapon):
 def replay_false_moon_atlas(source, output, route, *, weapon, next_save, observe):
     take_cover, shadow_goal = route
     return false_moon(source, output, take_cover, shadow_goal, weapon=weapon, next_save=next_save, observe=observe)
+
+
+def replay_heretic_atlas(source, output, route, *, weapon, next_save, observe):
+    break_anchor, interrupt = route
+    return heretic(source, output, break_anchor, interrupt, weapon=weapon, next_save=next_save, observe=observe)
 
 
 def false_moon_case(save_root):
@@ -469,6 +503,8 @@ def build(save_root, only):
         earned_routes_case('primal_fire', 'primal-fire-sundered-forge', 'earned-primal-fire/first/primal-complete.json',
                            primal_fire, PRIMAL_SCENES, (True, False), 'SW07'),
         false_moon_case(save_root),
+        earned_routes_case('heretic','sumeru-heretic-lattice','earned-heretic/first/heretic-complete.json',
+                           replay_heretic_atlas,HERETIC_SCENES,((True,True),(True,False),(False,False)),'SW07'),
     )
     for name,node,seed,replay,selector,expected in cases:
         if only and name not in only:
@@ -513,6 +549,6 @@ if __name__=='__main__':
     parser=ArgumentParser(description=__doc__)
     parser.add_argument('--save-root',type=Path,default=ROOT/'work')
     parser.add_argument('--only',nargs='+',choices=('dvalin','andrius','childe','azhdaha','signora','raiden','shouki','apep',
-                                                   'narwhal','knave','primal_fire','false_moon'))
+                                                   'narwhal','knave','primal_fire','false_moon','heretic'))
     args=parser.parse_args()
     build(args.save_root,set(args.only or []))

@@ -1,0 +1,1012 @@
+{
+  "browser": {
+    "approach": [
+      "sumeru-hub"
+    ],
+    "cameraLockedToRecording": true,
+    "name": "heretic",
+    "narrowViewport": true,
+    "restoredDirectLink": true,
+    "returnedToOpening": true,
+    "stages": {
+      "anchor-1": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1595
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3278
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 5064
+          }
+        },
+        "label": "結合点・残り1回",
+        "move": "WH13",
+        "moveTick": 229
+      },
+      "anchor-2": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1595
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3278
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 5064
+          }
+        },
+        "label": "結合点・残り2回",
+        "move": "WH13",
+        "moveTick": 193
+      },
+      "anchor-break": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1564
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3247
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 5033
+          }
+        },
+        "label": "結合点を破壊、押し壁が消える",
+        "move": "WH13",
+        "moveTick": 265
+      },
+      "anchors": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1586
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3269
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 5055
+          }
+        },
+        "label": "詠唱開始・左右の結合点",
+        "move": "WH13",
+        "moveTick": 60
+      },
+      "chant-1": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1572
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3255
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 5041
+          }
+        },
+        "label": "本体への命中・詠唱の残り1回",
+        "move": "WH13",
+        "moveTick": 1093
+      },
+      "chant-12": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1564
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3247
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 5033
+          }
+        },
+        "label": "本体への命中・詠唱の残り12回",
+        "move": "WH13",
+        "moveTick": 697
+      },
+      "chant-stop": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1465
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3127
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 4881
+          }
+        },
+        "label": "24回命中して詠唱を中断",
+        "move": "WH19",
+        "moveTick": 0
+      },
+      "closed-expired": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1465
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3127
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 4881
+          }
+        },
+        "label": "結合点を残した状態で時間切れ",
+        "move": "WH18",
+        "moveTick": 0
+      },
+      "closed-shock": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1512
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3174
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 4928
+          }
+        },
+        "label": "結合点を残した場合・腐敗の衝撃",
+        "move": "WH18",
+        "moveTick": 180,
+        "traveler": {
+          "damage": 125,
+          "x": 466.9,
+          "y": 480
+        }
+      },
+      "exposure": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1523
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3206
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 4992
+          }
+        },
+        "label": "詠唱崩れ・12秒の反撃が始まる",
+        "move": "WH19",
+        "moveTick": 60
+      },
+      "floor-crossing": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1595
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3278
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 5064
+          }
+        },
+        "label": "床側の穴を旅人が通る",
+        "move": "WH13",
+        "moveTick": 234,
+        "traveler": {
+          "x": 483,
+          "y": 480
+        }
+      },
+      "floor-hole": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1595
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3278
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 5064
+          }
+        },
+        "label": "床側に穴がある最初の押し壁",
+        "move": "WH13",
+        "moveTick": 150
+      },
+      "fold-echo": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1485
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3168
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 4954
+          }
+        },
+        "label": "座標の折返し・元の位置に残光",
+        "move": "WH01",
+        "moveTick": 88
+      },
+      "fold-step": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1485
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3168
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 4954
+          }
+        },
+        "label": "座標の折返し・転位",
+        "move": "WH01",
+        "moveTick": 72
+      },
+      "fold-tell": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1484
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3167
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 4953
+          }
+        },
+        "label": "座標の折返し・転位前の溜め",
+        "move": "WH01",
+        "moveTick": 60
+      },
+      "halo": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1465
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3127
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 4881
+          }
+        },
+        "label": "第二形態・光背を構築",
+        "move": "WH10",
+        "moveTick": 120
+      },
+      "open-expired": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1465
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3127
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 4881
+          }
+        },
+        "label": "結合点を壊した状態で時間切れ",
+        "move": "WH18",
+        "moveTick": 0
+      },
+      "open-shock": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1512
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3174
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 4928
+          }
+        },
+        "label": "結合点を壊した場合・腐敗の衝撃",
+        "move": "WH18",
+        "moveTick": 180,
+        "traveler": {
+          "damage": 125,
+          "x": 661.5,
+          "y": 480
+        }
+      },
+      "recovery": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1523
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3206
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 4992
+          }
+        },
+        "label": "12秒の反撃が終わる",
+        "move": "WH19",
+        "moveTick": 780
+      },
+      "tide-1": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1508
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3170
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 4924
+          }
+        },
+        "label": "三重の低潮・1波目",
+        "move": "WH11",
+        "moveTick": 108
+      },
+      "tide-2": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1508
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3170
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 4924
+          }
+        },
+        "label": "三重の低潮・2波目",
+        "move": "WH11",
+        "moveTick": 198
+      },
+      "tide-3": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1508
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3170
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 4924
+          }
+        },
+        "label": "三重の低潮・3波目",
+        "move": "WH11",
+        "moveTick": 288
+      },
+      "upper-hole": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1596
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3279
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 5065
+          }
+        },
+        "label": "上段に穴がある押し壁",
+        "move": "WH13",
+        "moveTick": 510
+      },
+      "wall-push": {
+        "camera": 0,
+        "comparison": {
+          "h32c16": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 1596
+          },
+          "h48c32": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 3279
+          },
+          "legacy": {
+            "differentPixels": {
+              "png": 0,
+              "rect": 0
+            },
+            "rectangles": 5065
+          }
+        },
+        "label": "穴の外で押し壁に押される",
+        "move": "WH13",
+        "moveTick": 586,
+        "traveler": {
+          "x": 452.2,
+          "y": 480
+        }
+      }
+    },
+    "transfer": {
+      "bytes": 155267,
+      "encoding": "gzip",
+      "loadsDuringComparison": 1
+    }
+  },
+  "lua": {
+    "atlasFrames": 24,
+    "bytes": 1339624,
+    "controller": "heretic",
+    "expertClears": [
+      1,
+      4
+    ],
+    "fights": [
+      {
+        "anchorHits": [
+          2,
+          1,
+          0
+        ],
+        "case": "heretic-stopped",
+        "chantHits": [
+          23,
+          22,
+          21,
+          20,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "checkpointSha256": "faf1f1737d20b199b94b4c2bf8dafa565a59bd62ce781922e6d1f312ed1bc275",
+        "controller": "heretic",
+        "expertClears": [
+          1,
+          2
+        ],
+        "expired": null,
+        "exposureDamage": 336,
+        "exposureTicks": 720,
+        "label": "結合点を壊して詠唱を中断",
+        "opened": {
+          "chant": 24,
+          "remaining": 1535,
+          "tick": 265
+        },
+        "phases": [
+          "p1",
+          "changing",
+          "p2",
+          "trial",
+          "p2"
+        ],
+        "pushes": [],
+        "reward": {
+          "mora": 1538640,
+          "xp": 18999684
+        },
+        "shockHits": [],
+        "sourceSha256": "fa04c7c59814cb78c134db00dffb1f79509e8c8646777c7c7154ce87a4fd72cf",
+        "stopped": {
+          "hp": 2250,
+          "tick": 1129
+        },
+        "survivingHp": [
+          90510,
+          0
+        ],
+        "ticks": 3048,
+        "trialLoadout": {
+          "attack": [
+            259,
+            4
+          ],
+          "flower": 1187,
+          "maxHp": [
+            90779,
+            150
+          ],
+          "removed": [
+            602
+          ],
+          "sold": [],
+          "weapon": "SW07"
+        }
+      },
+      {
+        "anchorHits": [
+          2,
+          1,
+          0
+        ],
+        "case": "heretic-open-expired",
+        "chantHits": [],
+        "checkpointSha256": "e8047c895a3a619947547b58e58657ca2eed41579af6ce0541344598fd4252c3",
+        "controller": "heretic",
+        "expertClears": [
+          2,
+          3
+        ],
+        "expired": {
+          "chant": 24,
+          "hp": 2250,
+          "tick": 1800
+        },
+        "exposureDamage": 0,
+        "exposureTicks": 0,
+        "label": "結合点を壊して時間切れ",
+        "opened": {
+          "chant": 24,
+          "remaining": 1535,
+          "tick": 265
+        },
+        "phases": [
+          "p1",
+          "changing",
+          "p2",
+          "trial",
+          "p2"
+        ],
+        "pushes": [],
+        "reward": {
+          "mora": 1538640,
+          "xp": 18999684
+        },
+        "shockHits": [
+          {
+            "loss": 125,
+            "tick": 180
+          }
+        ],
+        "sourceSha256": "faf1f1737d20b199b94b4c2bf8dafa565a59bd62ce781922e6d1f312ed1bc275",
+        "stopped": null,
+        "survivingHp": [
+          90344,
+          0
+        ],
+        "ticks": 3267,
+        "trialLoadout": {
+          "attack": [
+            259,
+            4
+          ],
+          "flower": 1187,
+          "maxHp": [
+            90779,
+            150
+          ],
+          "removed": [
+            602
+          ],
+          "sold": [],
+          "weapon": "SW07"
+        }
+      },
+      {
+        "anchorHits": [],
+        "case": "heretic-closed-expired",
+        "chantHits": [],
+        "checkpointSha256": "351726990ed5e8aa668c0db8d062d4d0d7bd529a513ef4650757f0db630b55e8",
+        "controller": "heretic",
+        "expertClears": [
+          3,
+          4
+        ],
+        "expired": {
+          "chant": 24,
+          "hp": 2250,
+          "tick": 1800
+        },
+        "exposureDamage": 0,
+        "exposureTicks": 0,
+        "floorWallCrossing": {
+          "damage": 0,
+          "gap": [
+            356.8,
+            480
+          ],
+          "tick": 234,
+          "wallX": 480.00000000000193,
+          "x": 483.0,
+          "y": 480
+        },
+        "label": "結合点を残して時間切れ",
+        "opened": null,
+        "phases": [
+          "p1",
+          "changing",
+          "p2",
+          "trial",
+          "p2"
+        ],
+        "pushes": [
+          {
+            "distance": 30.8,
+            "tick": 586
+          },
+          {
+            "distance": 30.8,
+            "tick": 1310
+          }
+        ],
+        "reward": {
+          "mora": 1538640,
+          "xp": 18999684
+        },
+        "shockHits": [
+          {
+            "loss": 125,
+            "tick": 180
+          }
+        ],
+        "sourceSha256": "e8047c895a3a619947547b58e58657ca2eed41579af6ce0541344598fd4252c3",
+        "stopped": null,
+        "survivingHp": [
+          90467,
+          0
+        ],
+        "ticks": 3322,
+        "trialLoadout": {
+          "attack": [
+            259,
+            4
+          ],
+          "flower": 1187,
+          "maxHp": [
+            90779,
+            150
+          ],
+          "removed": [
+            602
+          ],
+          "sold": [],
+          "weapon": "SW07"
+        }
+      }
+    ],
+    "packedBatches": 90,
+    "source": "earned-heretic/first/heretic-complete.json"
+  },
+  "summary": {
+    "archivedLuaScenes": 257,
+    "checkOpening": true,
+    "existingMechanismViews": {
+      "buried-weaving-room": 2,
+      "mond-gate-chess-court": 2,
+      "tide-calibration-hall": 2
+    },
+    "expertRematches": 3,
+    "floorWallCrossing": {
+      "damage": 0,
+      "gap": [
+        356.8,
+        480
+      ],
+      "tick": 234,
+      "wallX": 480.00000000000193,
+      "x": 483.0,
+      "y": 480
+    },
+    "lightRectangleReductionPercent": {
+      "max": 70.0383605895417,
+      "min": 68.48963474827245
+    },
+    "newScenes": 24,
+    "sceneProfilePairs": 72,
+    "weeklyArenas": 16
+  }
+}

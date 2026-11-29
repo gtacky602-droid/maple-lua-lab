@@ -47,3 +47,5 @@ Luaで押し壁の通路、当たり判定、二重加算、核破壊後の片�
 - 3戦の17場面を元絵・中間・軽量で比較した。結合点が出ている同じフレームで、標準の描画命令7,085件に対して軽量16色は2,097件だった。軽量版はパック前後でCanvasの画素が一致し、gzip転送量は44,862 Bから36,907 Bになった。 [比較の記録](../../evidence/earned-heretic-rematch-frames-browser.json)
 
 最上級初回後のセーブから、`python -X utf8 test_earned_heretic_chant.py --from-save work/earned-heretic/first/heretic-complete.json --output-dir work/earned-heretic/replays --chain --weapon SW07` で3戦を再現できる。ラボを起動して `node test_earned_weekly_frames.mjs work/earned-heretic/replays work/earned-heretic/comparison` を実行すると3画質を比較できる。
+
+M地図では転位前の溜めと転位後の残光、光背、三重の低潮、床側と上段の穴、詠唱を含む24場面を比較できる。押し壁の通過と押し戻し、時間切れの腐敗の衝撃では、旅人の位置を両方の画質に表示する。 [24場面の収録と検証](../../evidence/weekly-heretic-recordings-20261129.json)
