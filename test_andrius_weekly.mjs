@@ -2,9 +2,11 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
 import {driveAndrius} from './tools/browser_andrius_test.mjs';
+import {captureRectTransfer} from './tools/browser_rect_transfer.mjs';
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1160,height:910}}),canvas=page.locator('#game');
-const id='boss-29020101',quest='andrius-weekly-commission',prefix='evidence/andrius-weekly',errors=[];
+const id='boss-29020101',quest='andrius-weekly-commission';
+const prefix=(process.env.LAB_WEEKLY_EVIDENCE||'evidence')+'/andrius-weekly',errors=[];
 const ranked=process.argv.includes('--ranked');
 let selected;
 const frame=()=>page.evaluate(()=>window.lab.frame);page.on('pageerror',e=>errors.push(e.message));page.setDefaultTimeout(45000);
@@ -46,7 +48,7 @@ const progress=setInterval(async()=>{try{await fs.writeFile('work/andrius-browse
 try{
  await page.goto(process.env.LAB_URL||'http://127.0.0.1:8849/');await page.waitForFunction(()=>window.lab?.frame);
  await page.evaluate(raw=>localStorage.setItem('maple-lua-lab.checkpoint.v1',raw),
-  await fs.readFile(ranked?'work/andrius-weekly-ranked-fixture.json':'work/andrius-weekly-fixture.json','utf8'));
+  await fs.readFile(process.env.LAB_ANDRIUS_SAVE||(ranked?'work/andrius-weekly-ranked-fixture.json':'work/andrius-weekly-fixture.json'),'utf8'));
  await page.locator('#loadProgress').click();await page.waitForFunction(()=>window.lab.frame.story.node==='mond-town');
  const row=page.locator(`[data-quest="${quest}"]`);await row.getByRole('button',{name:'受注',exact:true}).click();
  await page.waitForFunction(q=>window.lab.frame.story.quests[q]?.status==='active',quest);
@@ -99,6 +101,16 @@ try{
   console.log('Andrius Chrome: ranked portal, fight, first payout, commission and save passed.');
  }else{
  const normal=await freeze('WA01',38);assert.equal(normal.weeklyBoss.maxhp,900);await canvas.screenshot({path:prefix+'-normal.png'});
+ const wolf=normal.draws.filter(d=>d.source==='andrius-weekly-normal-source-v1.png');
+ assert.ok(wolf.length>1);
+ assert.ok(Math.abs(Math.max(...wolf.map(d=>d.y))-normal.weeklyBoss.y)<.001);
+ await page.locator('#renderMode').selectOption('rect');await page.locator('#packRectArt').uncheck();
+ const rawPose=await captureRectTransfer(page,'h32c16',false,()=>page.locator('#renderMode').selectOption('h32c16'));
+ const packedPose=await captureRectTransfer(page,'h32c16',true,()=>page.locator('#packRectArt').check());
+ assert.deepEqual([rawPose.snapshot.t,packedPose.snapshot.t],[normal.t,normal.t]);
+ assert.equal(rawPose.raster,packedPose.raster);
+ assert.ok(packedPose.gzipBytes<rawPose.gzipBytes);
+ await page.locator('#renderMode').selectOption('sprite');
  await page.evaluate(()=>{window.andriusFight=true});await resume();
  const interlude=await freeze('WA06',120);assert.equal(interlude.weeklyBoss.transitions,1);await canvas.screenshot({path:prefix+'-interlude.png'});await resume();
  const png=await freeze('WA08',80);assert.ok(png.weeklyBoss.awakened&&png.weeklyBoss.stage==='P2');await canvas.screenshot({path:prefix+'-png.png'});
@@ -123,6 +135,7 @@ try{
  const save=await page.evaluate(()=>JSON.parse(localStorage.getItem('maple-lua-lab.checkpoint.v1')));assert.equal(save.weeklyBosses[id].hp,0);
  await page.setViewportSize({width:390,height:844});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));assert.deepEqual(errors,[]);
  await fs.writeFile(prefix+'-browser.json',JSON.stringify({browser:'Chrome',companion:'amber',play,scenery,uiQuestAccepted:true,
+  swipeTransfer:{pieces:wolf.length,pixelMatch:true,rawGzip:rawPose.gzipBytes,packedGzip:packedPose.gzipBytes},
   questReport:{xp:1600,mora:390},savedWeeklyRespawn:true,awakenedActionShots:true,sameSceneCommands:{png:png.commands,standard:standard.commands,light:light.commands},viewport390:true,errors},null,2)+'\n');
  console.log('Andrius Chrome: two phases, interlude upper route, immunity, comparison, report and save passed.');
  }

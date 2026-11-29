@@ -418,9 +418,11 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
   local art=C.surveyorArt[pose]
   draw(f,art,x,y,art.profiles.legacy.height,mode,profile,flip)
  end
- function C.drawAndriusWeeklyArt(f,x,y,pose,height,mode,profile,flip,opacity)
+ function C.drawAndriusWeeklyArt(f,x,y,pose,height,mode,profile,flip,opacity,shape)
   local art=C.andriusWeeklyArt[pose]
-  draw(f,art,x,y,art.profiles.legacy.height*(height/180),mode,profile,flip,nil,nil,opacity)
+  local size=art.profiles.legacy.height*(height/180)
+  if shape then C.drawBossPose(f,art,x,y,size,mode,profile,shape,opacity,5,flip)
+  else draw(f,art,x,y,size,mode,profile,flip,nil,nil,opacity) end
  end
  function C.drawDvalinWeeklyArt(f,x,y,pose,height,mode,profile,flip)
   draw(f,C.dvalinWeeklyArt[pose],x,y,height,mode,profile,flip)

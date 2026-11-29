@@ -1,0 +1,1085 @@
+{
+  "baseline": "c0b28aff09e2c7547f3d2e571e0a4d88ec08599a",
+  "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+  "bosses": {
+    "andrius": {
+      "outcomes": [
+        {
+          "controller": "andrius",
+          "boss": "boss-29020101",
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "loadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "hpLossDuringLateCasts": {
+            "WA09": [
+              {
+                "tick": 168,
+                "hpLost": 18
+              }
+            ],
+            "WA10": [
+              {
+                "tick": 108,
+                "hpLost": 12
+              },
+              {
+                "tick": 168,
+                "hpLost": 12
+              }
+            ],
+            "WA11": [
+              {
+                "tick": 94,
+                "hpLost": 18
+              }
+            ]
+          },
+          "expertClears": [
+            2,
+            3
+          ],
+          "damage": 900,
+          "elapsed": 68.96666666666346,
+          "hits": 63,
+          "status": "clear",
+          "maxHp": 900,
+          "events": {},
+          "ticks": 4138,
+          "partyHp": [
+            103832,
+            103544
+          ],
+          "node": "andrius-wolf-ring",
+          "phases": [
+            {
+              "id": "P1",
+              "tick": 0
+            },
+            {
+              "id": "INTERLUDE",
+              "tick": 1465
+            },
+            {
+              "id": "P2",
+              "tick": 2088
+            },
+            {
+              "id": "finished",
+              "tick": 4138
+            }
+          ],
+          "hpRemaining": 0,
+          "moves": [
+            {
+              "id": "WA01",
+              "tick": 49
+            },
+            {
+              "id": "WA02",
+              "tick": 187
+            },
+            {
+              "id": "WA03",
+              "tick": 343
+            },
+            {
+              "id": "WA04",
+              "tick": 559
+            },
+            {
+              "id": "WA05",
+              "tick": 763
+            },
+            {
+              "id": "WA06",
+              "tick": 1465
+            },
+            {
+              "id": "WA07",
+              "tick": 2089
+            },
+            {
+              "id": "WA08",
+              "tick": 2329
+            },
+            {
+              "id": "WA09",
+              "tick": 2737
+            },
+            {
+              "id": "WA10",
+              "tick": 3073
+            },
+            {
+              "id": "WA11",
+              "tick": 3325
+            }
+          ]
+        }
+      ],
+      "frames": {
+        "WA01 前脚を引く": {
+          "tick": 86,
+          "moveTick": 38,
+          "move": "WA01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 10128,
+              "newRects": 10268,
+              "unpackedBytes": 1262665,
+              "packedBytes": 225649
+            },
+            "h32c16": {
+              "oldRects": 4462,
+              "newRects": 4547,
+              "unpackedBytes": 515328,
+              "packedBytes": 101519
+            }
+          }
+        },
+        "WA01 前脚を薙ぐ": {
+          "tick": 112,
+          "moveTick": 64,
+          "move": "WA01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 10128,
+              "newRects": 10268,
+              "unpackedBytes": 1264423,
+              "packedBytes": 225784
+            },
+            "h32c16": {
+              "oldRects": 4462,
+              "newRects": 4547,
+              "unpackedBytes": 535997,
+              "packedBytes": 101790
+            }
+          }
+        },
+        "WA01 尾が追従": {
+          "tick": 129,
+          "moveTick": 81,
+          "move": "WA01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 10118,
+              "newRects": 10258,
+              "unpackedBytes": 1269123,
+              "packedBytes": 225169
+            },
+            "h32c16": {
+              "oldRects": 4452,
+              "newRects": 4537,
+              "unpackedBytes": 539334,
+              "packedBytes": 101176
+            }
+          }
+        },
+        "WA03 跳躍の溜め": {
+          "tick": 405,
+          "moveTick": 63,
+          "move": "WA03",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 9936,
+              "newRects": 10084,
+              "unpackedBytes": 1249385,
+              "packedBytes": 221580
+            },
+            "h32c16": {
+              "oldRects": 4176,
+              "newRects": 4278,
+              "unpackedBytes": 526536,
+              "packedBytes": 96304
+            }
+          }
+        },
+        "WA03 四足で着地": {
+          "tick": 455,
+          "moveTick": 113,
+          "move": "WA03",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 9936,
+              "newRects": 10084,
+              "unpackedBytes": 1244674,
+              "packedBytes": 221609
+            },
+            "h32c16": {
+              "oldRects": 4176,
+              "newRects": 4278,
+              "unpackedBytes": 524902,
+              "packedBytes": 96328
+            }
+          }
+        },
+        "WA03 立て直し": {
+          "tick": 484,
+          "moveTick": 142,
+          "move": "WA03",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 10297,
+              "newRects": 10412,
+              "unpackedBytes": 1286550,
+              "packedBytes": 228693
+            },
+            "h32c16": {
+              "oldRects": 4528,
+              "newRects": 4623,
+              "unpackedBytes": 563901,
+              "packedBytes": 103728
+            }
+          }
+        },
+        "WA06 跳躍から着地": {
+          "tick": 1926,
+          "moveTick": 462,
+          "move": "WA06",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 9938,
+              "newRects": 10086,
+              "unpackedBytes": 1234193,
+              "packedBytes": 221666
+            },
+            "h32c16": {
+              "oldRects": 4178,
+              "newRects": 4280,
+              "unpackedBytes": 527163,
+              "packedBytes": 96443
+            }
+          }
+        },
+        "WA06 覚醒": {
+          "tick": 1943,
+          "moveTick": 479,
+          "move": "WA06",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 11146,
+              "newRects": 11265,
+              "unpackedBytes": 1393080,
+              "packedBytes": 247239
+            },
+            "h32c16": {
+              "oldRects": 4828,
+              "newRects": 4913,
+              "unpackedBytes": 606785,
+              "packedBytes": 109905
+            }
+          }
+        },
+        "WA06 反撃の好機": {
+          "tick": 1968,
+          "moveTick": 504,
+          "move": "WA06",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 10773,
+              "newRects": 10872,
+              "unpackedBytes": 1337004,
+              "packedBytes": 238330
+            },
+            "h32c16": {
+              "oldRects": 4594,
+              "newRects": 4664,
+              "unpackedBytes": 555323,
+              "packedBytes": 104464
+            }
+          }
+        },
+        "覚醒WA01 前脚を引く": {
+          "tick": 3542,
+          "moveTick": 38,
+          "move": "WA01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 10617,
+              "newRects": 10739,
+              "unpackedBytes": 1320108,
+              "packedBytes": 235330
+            },
+            "h32c16": {
+              "oldRects": 4538,
+              "newRects": 4624,
+              "unpackedBytes": 519976,
+              "packedBytes": 102995
+            }
+          }
+        },
+        "覚醒WA01 前脚を薙ぐ": {
+          "tick": 3568,
+          "moveTick": 64,
+          "move": "WA01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 10617,
+              "newRects": 10739,
+              "unpackedBytes": 1330712,
+              "packedBytes": 235383
+            },
+            "h32c16": {
+              "oldRects": 4538,
+              "newRects": 4624,
+              "unpackedBytes": 547389,
+              "packedBytes": 103275
+            }
+          }
+        }
+      },
+      "summary": {
+        "h32c16FewerRectanglesVsH48c32Percent": [
+          55.6,
+          57.58
+        ],
+        "h32c16MotionRectangleOverheadVsBaselinePercent": [
+          1.52,
+          2.44
+        ],
+        "h32c16PackedByteReductionBeforeGzipPercent": [
+          80.19,
+          81.89
+        ]
+      }
+    },
+    "game_before_gate": {
+      "outcomes": [
+        {
+          "controller": "game_before_gate",
+          "case": "gate-collision",
+          "label": "クイーンへの誘導に成功",
+          "ticks": 8074,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stages": [
+            "king",
+            "queen",
+            "finish",
+            "royal"
+          ],
+          "remainingPawns": [
+            2,
+            1,
+            0
+          ],
+          "freezeCompletions": [
+            {
+              "tick": 91,
+              "meter": 50
+            },
+            {
+              "tick": 302,
+              "meter": 100
+            }
+          ],
+          "locks": [
+            {
+              "tick": 512,
+              "goal": 677.0,
+              "queen": 568
+            }
+          ],
+          "collision": {
+            "tick": 582,
+            "king": 502.88,
+            "queen": 568
+          },
+          "misses": [],
+          "tsunami": [],
+          "exposureTicks": 360,
+          "transfers": [
+            {
+              "tick": 6575,
+              "hpBefore": [
+                0,
+                1000
+              ],
+              "hpAfter": [
+                500,
+                500
+              ],
+              "remaining": 1
+            },
+            {
+              "tick": 7324,
+              "hpBefore": [
+                0,
+                500
+              ],
+              "hpAfter": [
+                250,
+                250
+              ],
+              "remaining": 0
+            }
+          ],
+          "exposureDamage": 32,
+          "expertClears": [
+            2,
+            3
+          ],
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640
+          },
+          "trialLoadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "survivingHp": [
+            103443,
+            103034
+          ],
+          "checkpointSha256": null,
+          "firstReceiver": "king"
+        },
+        {
+          "controller": "game_before_gate",
+          "case": "gate-missed",
+          "label": "クイーンへの誘導に失敗",
+          "ticks": 8186,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stages": [
+            "king",
+            "queen",
+            "finish",
+            "royal"
+          ],
+          "remainingPawns": [
+            2,
+            1,
+            0
+          ],
+          "freezeCompletions": [
+            {
+              "tick": 91,
+              "meter": 50
+            },
+            {
+              "tick": 302,
+              "meter": 100
+            }
+          ],
+          "locks": [
+            {
+              "tick": 512,
+              "goal": 428.5,
+              "queen": 568
+            },
+            {
+              "tick": 806,
+              "goal": 428.5,
+              "queen": 568
+            }
+          ],
+          "collision": null,
+          "misses": [
+            596,
+            890
+          ],
+          "tsunami": [
+            {
+              "tick": 960,
+              "loss": 90
+            }
+          ],
+          "exposureTicks": 0,
+          "transfers": [
+            {
+              "tick": 6687,
+              "hpBefore": [
+                0,
+                1000
+              ],
+              "hpAfter": [
+                500,
+                500
+              ],
+              "remaining": 1
+            },
+            {
+              "tick": 7436,
+              "hpBefore": [
+                0,
+                500
+              ],
+              "hpAfter": [
+                250,
+                250
+              ],
+              "remaining": 0
+            }
+          ],
+          "exposureDamage": 0,
+          "expertClears": [
+            2,
+            3
+          ],
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640
+          },
+          "trialLoadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "survivingHp": [
+            103283,
+            102944
+          ],
+          "checkpointSha256": null,
+          "firstReceiver": "king"
+        },
+        {
+          "controller": "game_before_gate",
+          "case": "gate-collision",
+          "label": "クイーンへの誘導に成功",
+          "ticks": 11266,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stages": [
+            "king",
+            "queen",
+            "finish",
+            "royal"
+          ],
+          "remainingPawns": [
+            2,
+            1,
+            0
+          ],
+          "freezeCompletions": [
+            {
+              "tick": 91,
+              "meter": 50
+            },
+            {
+              "tick": 302,
+              "meter": 100
+            }
+          ],
+          "locks": [
+            {
+              "tick": 512,
+              "goal": 677.0,
+              "queen": 568
+            }
+          ],
+          "collision": {
+            "tick": 582,
+            "king": 502.88,
+            "queen": 568
+          },
+          "misses": [],
+          "tsunami": [],
+          "exposureTicks": 360,
+          "transfers": [
+            {
+              "tick": 9724,
+              "hpBefore": [
+                1068,
+                0
+              ],
+              "hpAfter": [
+                534,
+                534
+              ],
+              "remaining": 1
+            },
+            {
+              "tick": 10481,
+              "hpBefore": [
+                534,
+                0
+              ],
+              "hpAfter": [
+                267,
+                267
+              ],
+              "remaining": 0
+            }
+          ],
+          "exposureDamage": 32,
+          "expertClears": [
+            2,
+            3
+          ],
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640
+          },
+          "trialLoadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "survivingHp": [
+            103108,
+            102792
+          ],
+          "checkpointSha256": null,
+          "firstReceiver": "queen"
+        }
+      ],
+      "frames": {
+        "WT01 一歩目の跳躍": {
+          "tick": 1323,
+          "moveTick": 59,
+          "move": "WT01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2388,
+              "newRects": 2388,
+              "unpackedBytes": 287791,
+              "packedBytes": 53549
+            },
+            "h32c16": {
+              "oldRects": 1014,
+              "newRects": 1014,
+              "unpackedBytes": 114383,
+              "packedBytes": 23385
+            }
+          }
+        },
+        "WT01 一歩目の着地": {
+          "tick": 1340,
+          "moveTick": 76,
+          "move": "WT01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2389,
+              "newRects": 2389,
+              "unpackedBytes": 293070,
+              "packedBytes": 53638
+            },
+            "h32c16": {
+              "oldRects": 1015,
+              "newRects": 1015,
+              "unpackedBytes": 122510,
+              "packedBytes": 23474
+            }
+          }
+        },
+        "WT01 二歩目の跳躍": {
+          "tick": 1383,
+          "moveTick": 119,
+          "move": "WT01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2463,
+              "newRects": 2463,
+              "unpackedBytes": 301973,
+              "packedBytes": 55177
+            },
+            "h32c16": {
+              "oldRects": 1039,
+              "newRects": 1039,
+              "unpackedBytes": 123793,
+              "packedBytes": 23886
+            }
+          }
+        },
+        "WT01 二歩目の着地": {
+          "tick": 1401,
+          "moveTick": 137,
+          "move": "WT01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2228,
+              "newRects": 2228,
+              "unpackedBytes": 273199,
+              "packedBytes": 50117
+            },
+            "h32c16": {
+              "oldRects": 982,
+              "newRects": 982,
+              "unpackedBytes": 107637,
+              "packedBytes": 22717
+            }
+          }
+        },
+        "WT01 三歩目の跳躍": {
+          "tick": 1459,
+          "moveTick": 195,
+          "move": "WT01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2463,
+              "newRects": 2463,
+              "unpackedBytes": 302943,
+              "packedBytes": 55163
+            },
+            "h32c16": {
+              "oldRects": 1039,
+              "newRects": 1039,
+              "unpackedBytes": 126027,
+              "packedBytes": 23872
+            }
+          }
+        },
+        "WT01 三歩目の着地": {
+          "tick": 1475,
+          "moveTick": 211,
+          "move": "WT01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2225,
+              "newRects": 2225,
+              "unpackedBytes": 268866,
+              "packedBytes": 49874
+            },
+            "h32c16": {
+              "oldRects": 979,
+              "newRects": 979,
+              "unpackedBytes": 100406,
+              "packedBytes": 22474
+            }
+          }
+        },
+        "WT18 キングから沈む": {
+          "tick": 4744,
+          "moveTick": 13,
+          "move": "WT18",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 11088,
+              "newRects": 11269,
+              "unpackedBytes": 1499981,
+              "packedBytes": 248240
+            },
+            "h32c16": {
+              "oldRects": 5076,
+              "newRects": 5213,
+              "unpackedBytes": 644048,
+              "packedBytes": 116429
+            }
+          }
+        },
+        "WT18 両者の反撃開始": {
+          "tick": 4779,
+          "moveTick": 48,
+          "move": "WT18",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 11088,
+              "newRects": 11360,
+              "unpackedBytes": 1511345,
+              "packedBytes": 251073
+            },
+            "h32c16": {
+              "oldRects": 5076,
+              "newRects": 5271,
+              "unpackedBytes": 701048,
+              "packedBytes": 120162
+            }
+          }
+        },
+        "WT18 キングとクイーンがダウン": {
+          "tick": 4932,
+          "moveTick": 201,
+          "move": "WT18",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 11096,
+              "newRects": 11368,
+              "unpackedBytes": 1514390,
+              "packedBytes": 251227
+            },
+            "h32c16": {
+              "oldRects": 5075,
+              "newRects": 5270,
+              "unpackedBytes": 701193,
+              "packedBytes": 120180
+            }
+          }
+        },
+        "WT18 起き上がる": {
+          "tick": 5164,
+          "moveTick": 433,
+          "move": "WT18",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 11094,
+              "newRects": 11366,
+              "unpackedBytes": 1514873,
+              "packedBytes": 251151
+            },
+            "h32c16": {
+              "oldRects": 5073,
+              "newRects": 5268,
+              "unpackedBytes": 703209,
+              "packedBytes": 120026
+            }
+          }
+        },
+        "WT19 キングがダウン・18": {
+          "tick": 6413,
+          "moveTick": 18,
+          "move": "WT19",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 11091,
+              "newRects": 11363,
+              "unpackedBytes": 1613681,
+              "packedBytes": 251825
+            },
+            "h32c16": {
+              "oldRects": 5079,
+              "newRects": 5274,
+              "unpackedBytes": 700706,
+              "packedBytes": 120121
+            }
+          }
+        },
+        "WT19 キングがダウン・84": {
+          "tick": 6479,
+          "moveTick": 84,
+          "move": "WT19",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 11089,
+              "newRects": 11361,
+              "unpackedBytes": 1532804,
+              "packedBytes": 251166
+            },
+            "h32c16": {
+              "oldRects": 5077,
+              "newRects": 5272,
+              "unpackedBytes": 665542,
+              "packedBytes": 119537
+            }
+          }
+        },
+        "WT19 クイーンがダウン・18": {
+          "tick": 9562,
+          "moveTick": 18,
+          "move": "WT19",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 11093,
+              "newRects": 11365,
+              "unpackedBytes": 1573946,
+              "packedBytes": 251291
+            },
+            "h32c16": {
+              "oldRects": 5081,
+              "newRects": 5276,
+              "unpackedBytes": 663252,
+              "packedBytes": 120306
+            }
+          }
+        },
+        "WT19 クイーンがダウン・84": {
+          "tick": 9628,
+          "moveTick": 84,
+          "move": "WT19",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 11091,
+              "newRects": 11363,
+              "unpackedBytes": 1520193,
+              "packedBytes": 250692
+            },
+            "h32c16": {
+              "oldRects": 5079,
+              "newRects": 5274,
+              "unpackedBytes": 639768,
+              "packedBytes": 119691
+            }
+          }
+        }
+      },
+      "summary": {
+        "h32c16FewerRectanglesVsH48c32Percent": [
+          53.58,
+          57.82
+        ],
+        "h32c16MotionRectangleOverheadVsBaselinePercent": [
+          0.0,
+          3.84
+        ],
+        "h32c16PackedByteReductionBeforeGzipPercent": [
+          77.62,
+          82.93
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "matchingCombatAndRewards": true,
+    "matchingHudAndPlatforms": 25,
+    "earnedExpertReplays": 4,
+    "packedExpansionsMatchUnpacked": 100,
+    "otherRegressions": [
+      "test_andrius_weekly.py",
+      "test_coop_andrius.py",
+      "test_gate_weekly.py",
+      "test_coop_gate.py"
+    ]
+  }
+}

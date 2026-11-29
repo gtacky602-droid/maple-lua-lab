@@ -240,6 +240,7 @@ async function play(){
  },miss);
  await page.locator('.game').screenshot({path:prefix+'-lure.png'});
  const hint=page.locator('#weeklyGateHint');
+ let downTransfer;
  if(miss){
   await wait(()=>window.lab.frame.weeklyBoss?.gate?.tsunamiDamage>0);
   const hit=await frame();
@@ -249,11 +250,29 @@ async function play(){
   await page.locator('.game').screenshot({path:prefix+'-tsunami.png'});
  }else{
   await wait(()=>window.lab.frame.weeklyBoss?.gate?.exposure>0);
+  await page.evaluate(()=>window.lab.action('pause'));
+  await wait(()=>window.lab.frame.paused);
   const exposed=await frame();
   assert.equal(events(exposed).filter(e=>e.kind==='gate:WT17:collision').length,1);
   assert.ok(exposed.weeklyBoss.gate.bodies.every(e=>e.damageable));
   assert.match(await hint.textContent(),/津波を中断.+反撃できる時間/);
   await page.locator('.game').screenshot({path:prefix+'-exposed.png'});
+  const poseParts=Object.fromEntries(['king','queen'].map(kind=>{
+   const parts=exposed.draws.filter(draw=>draw.source?.startsWith('gate-weekly-'+kind+'-'));
+   assert.ok(parts.length>1);
+   assert.ok(Math.abs(Math.max(...parts.map(draw=>draw.y))-480)<.001);
+   return [kind,parts.length];
+  }));
+  await page.locator('#renderMode').selectOption('rect');await page.locator('#packRectArt').uncheck();
+  const rawDown=await captureRectTransfer(page,'h32c16',false,()=>page.locator('#renderMode').selectOption('h32c16'));
+  const packedDown=await captureRectTransfer(page,'h32c16',true,()=>page.locator('#packRectArt').check());
+  assert.deepEqual([rawDown.snapshot.t,packedDown.snapshot.t],[exposed.t,exposed.t]);
+  assert.equal(rawDown.raster,packedDown.raster);
+  assert.ok(packedDown.gzipBytes<rawDown.gzipBytes);
+  downTransfer={poseParts,pixelMatch:true,rawGzip:rawDown.gzipBytes,packedGzip:packedDown.gzipBytes};
+  await page.locator('#renderMode').selectOption('sprite');
+  await canvas.click();await page.keyboard.press('KeyP');
+  await wait(()=>!window.lab.frame.paused);
  }
  await mode('takeKing');
  await wait(()=>Object.values(window.lab.frame.events).some(e=>e.kind==='gate:WT19:transfer'));
@@ -315,6 +334,7 @@ async function play(){
  await fs.writeFile(prefix+'-browser.json',JSON.stringify({scenery,stages,cues,pawnsPerCharge:[2,1,0],keyboardAndPointerFrost:true,
   actualPositionAndCollision:!miss,tsunamiDamage:miss?90:0,transfer,
   reviveTransfer:events(revived).find(e=>e.kind==='gate:WT19:transfer').value,
+  downTransfer,
   transferCompression:{twoSpriteBatches:true,canvasIdentical:true,plainGzipBytes:expanded.gzipBytes,packedGzipBytes:grouped.gzipBytes},
   clearReportRestore:true,viewport390:true,commands:{png:royal.commands,standard:standard.commands,light:reduced.commands},
   ...(earned&&{sourceSha256:earned.sourceSha256,guide:guide.stops,expertWins:1,firstReward,payout,
