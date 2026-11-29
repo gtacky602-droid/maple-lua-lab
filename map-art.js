@@ -225,7 +225,10 @@ try{
   $('species').append(new Option(shadow.name,shadow.species));
  }
  const [mechanismScenes,legendScenes,fieldScenes,stygianScenes,questPreviews,worksiteArt,fieldBattleViews]=await Promise.all([json('content/weekly-opening-parts.json'),json('content/group-legend-openings.json'),json('content/field-boss-openings.json'),json('content/stygian-openings.json'),json('content/toyac-quest-previews.json'),json('content/worksite-props.json'),liveView?json('content/field-boss-scenes.json'):{}]);
- const recordedIndex=liveView?await json('content/weekly-recorded-scenes.json'):{};
+ const [weeklyRecordings,stygianRecordings]=liveView?await Promise.all([
+  json('content/weekly-recorded-scenes.json'),json('content/stygian-recorded-scenes.json')
+ ]):[{},{}];
+ const recordedIndex={...weeklyRecordings,...stygianRecordings};
  const recordedAtlases=new Map();
  const weeklyScene=$('weeklyScene');
  const travelerMarkers=document.querySelectorAll('.recorded-traveler');
@@ -1223,7 +1226,7 @@ try{
     drawSurveyPoint(ctx,point,camera);
    }
   }
-  duelPanel.hidden=!(liveView&&stygianScenes[n.id]);
+  duelPanel.hidden=!(liveView&&stygianScenes[n.id])||Boolean(recorded);
   if(!duelPanel.hidden&&duelPanel.open){
    for(const [id,quality] of [['duelPng',null],['duel32','h48c32'],['duel16','h32c16']]){
     const ctx=$(id).getContext('2d');
@@ -1256,7 +1259,9 @@ try{
    `配置${items.length}体 ／ ${placementCost} ／ ${valid?'全個体の配置基準点が足場上':'足場外の配置あり'}`;$('undo').disabled=!(histories[n.id]?.length);$('redo').disabled=!(redos[n.id]?.length);
   if(liveView){
    const boss=arenaPreviews.get(n.id);
-   const mechanismLabel=weeklyScene.value?mechanismView(n.id)?.label:null;
+   const difficulty=recorded&&recordedIndex[n.id].difficulty;
+   const sceneLabel=weeklyScene.value?mechanismView(n.id)?.label:null;
+   const mechanismLabel=difficulty&&sceneLabel?difficulty+' ｜ '+sceneLabel:sceneLabel;
    const label=mechanismLabel??(visibleItems.some(previewCandidate)?'通常敵と輪郭を共用する待機絵の候補':stygianScenes[n.id]?'幽境・4難度に共通する開始時の配置':fieldScenes[n.id]?(fieldScenes[n.id].quest?'依頼戦が開いた時の姿':n.id.startsWith('icewind-')?'演目開始時の主役と相方':'本編で最初に見えるボスの配置'):legendScenes[n.id]?'地方伝説が最初に見えたときの配置':boss?.openingParts?'戦闘開始時の本体・機構':boss?.innerNode===n.id?'異界の影の出現位置':boss?.storyWindow?'依頼戦・再戦が開いた時のボス位置':boss?'開戦時のボス位置・待機絵で比較':weeklyArenaNodes.has(n.id)&&!items.length?'週ボス会場の背景比較（ボス配置のプレビューは準備中）':'本編の敵配置 '+items.length+'体');
    const snapshot=n.id===query.get('node')&&absent.size?'地図を開いた時点の入場配置 ｜ ':'';
    const scope=routeSuspended?'本編ルート休止中 ｜ ':'';

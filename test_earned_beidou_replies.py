@@ -8,8 +8,8 @@ from types import SimpleNamespace
 from test_earned_stygian_rematch import StygianRematch
 
 
-def replay(source, output, bait, evade):
-    trip = StygianRematch(source, 'beidou')
+def replay(source, output, bait, evade, *, observe=None):
+    trip = StygianRematch(source, 'beidou', observe=observe)
     state, run, hero = trip.state, trip.run, trip.actor
     boss, spec = run.boss, trip.spec
     arena = spec['arena']
@@ -20,8 +20,8 @@ def replay(source, output, bait, evade):
     first_opening = opening_damage = 0
     completed = False
 
-    def capture(label, tick, key):
-        trip.capture(label, tick, SimpleNamespace(key=key, t=boss.tick))
+    def capture(label, tick, key, traveler=None):
+        trip.capture(label, tick, SimpleNamespace(key=key, t=boss.tick), traveler)
 
     for tick in range(1, 60 * 240 + 1):
         phase, move = boss.phase, boss.move
@@ -85,7 +85,8 @@ def replay(source, output, bait, evade):
             positions[current.key] = dict(tick=tick, x=hero.x, y=hero.y,
                                           left=current.lo, right=current.hi,
                                           top=current.ground-current.height)
-            capture('返し波の着弾' if current.key == 'wake' else '斬撃の着弾', tick, current.key)
+            capture('返し波の着弾' if current.key == 'wake' else '斬撃の着弾', tick, current.key,
+                    dict(x=hero.x,y=hero.y,damage=hero_before-hero.hp))
         for event in state.events.values():
             if event.seq <= last_seq or not event.kind.startswith('stygian:beidou:'):
                 continue

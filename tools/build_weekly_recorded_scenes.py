@@ -422,7 +422,17 @@ def write(path, data):
     path.write_text(json.dumps(data,ensure_ascii=False,separators=(',', ':'),sort_keys=True)+'\n','utf8')
 
 
-def record(work, frames, palette_batches, views, selector):
+def weekly_draws(trip, mode, quality, packed):
+    core, state = trip.core, trip.state
+    frame = core.captureWeeklyScenery(state,mode,quality,packed)
+    draws = native(frame.draws) or []
+    if not packed:
+        live = iter(native(core.frame(state,mode,quality).draws))
+        assert all(any(draw==actual for actual in live) for draw in draws)
+    return draws, native(frame.rectBatches) or []
+
+
+def record(work, frames, palette_batches, views, selector, scenery=weekly_draws):
     batch_ids = {}
 
     def capture(trip, name, tick, move, move_tick, traveler=None):
@@ -431,8 +441,7 @@ def record(work, frames, palette_batches, views, selector):
             return
         key, label = selected
         assert key not in views
-        state,core = trip.state,trip.core
-        camera = state.camera
+        camera = trip.state.camera
         references = {}
         view = dict(label=label,order=len(views),parts=[],move=move,tick=tick,moveTick=move_tick,camera=camera)
         if traveler is not None:
@@ -441,17 +450,13 @@ def record(work, frames, palette_batches, views, selector):
         for profile in ('png', *PROFILES):
             mode = 'sprite' if profile=='png' else 'rect'
             quality = 'legacy' if profile=='png' else profile
-            raw = core.captureWeeklyScenery(state,mode,quality)
-            reference = native(raw.draws) or []
-            live = iter(native(core.frame(state,mode,quality).draws))
-            assert all(any(d==actual for actual in live) for d in reference), (key,profile)
+            reference, _ = scenery(trip,mode,quality,False)
             references[profile] = reference
             if profile=='png':
                 assert all(d['kind'] in ('boss_sprite','rect','text','effect') for d in reference), key
                 item[profile] = reference
                 continue
-            packed = core.captureWeeklyScenery(state,mode,quality,True)
-            draws, batches = native(packed.draws) or [], native(packed.rectBatches) or []
+            draws, batches = scenery(trip,mode,quality,True)
             assert list(expand_rectangles(dict(draws=draws,rectBatches=batches)))==reference, (key,profile)
             for draw in draws:
                 if draw['kind']!='rect_runs':

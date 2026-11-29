@@ -7,17 +7,27 @@ from experience import LEVELS
 from runtime import native
 
 
-def capture(lua, core, state, mode, profile):
+def capture_draws(lua, core, state, mode, profile, packed=False):
     # Mark the host draw list to retain both the rear and foreground ranges.
     marker = {'kind': 'host'}
     layer = lua.table_from({'draws': [marker], 'endgameRun': {}}, recursive=True)
-    core.observeStygianMatch(layer, state, mode, profile)
-    commands = native(layer.draws)
-    at = commands.index(marker)
-    rear, front = commands[:at], commands[at+1:]
-    full = native(core.frame(state, mode, profile).draws)
-    assert full[:len(rear)] == rear and (not front or full[-len(front):] == front)
-    return rear + front
+    previous = state.packRectArt
+    state.packRectArt = packed
+    try:
+        core.observeStygianMatch(layer, state, mode, profile)
+        commands = native(layer.draws)
+        at = commands.index(marker)
+        rear, front = commands[:at], commands[at+1:]
+        if not packed:
+            full = native(core.frame(state, mode, profile).draws)
+            assert full[:len(rear)] == rear and (not front or full[-len(front):] == front)
+        return rear + front, native(layer.rectBatches) or []
+    finally:
+        state.packRectArt = previous
+
+
+def capture(lua, core, state, mode, profile):
+    return capture_draws(lua, core, state, mode, profile)[0]
 
 
 def start_match(core, spec, nodes, match, mode):
