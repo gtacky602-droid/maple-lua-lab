@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import fs from 'node:fs/promises';
+import path from 'node:path';
 import {chromium} from 'playwright';
 import {waypointDriver} from './tools/browser_waypoint_test.mjs';
 
@@ -7,9 +9,15 @@ const graph=JSON.parse(await fs.readFile('content/story-graph.json','utf8'));
 const nodes=Object.fromEntries(graph.nodes.map(node=>[node.id,node]));
 const draft=process.env.DRAFT_BALANCE==='1';
 const suffix=draft?'-draft':'';
-const proof=JSON.parse(await fs.readFile(`evidence/nod-fresh-route${suffix}.json`,'utf8'));
-const path=`work/nod-fresh-route${suffix}/snow-ready-save.json`;
-const saved=JSON.parse(await fs.readFile(path,'utf8'));
+const root=process.env.LAB_NOD_ROUTE_ROOT||'.';
+const output=file=>path.join(root,'evidence',file);
+const proof=JSON.parse(await fs.readFile(output(`nod-fresh-route${suffix}.json`),'utf8'));
+const savePath=path.join(root,'work',`nod-fresh-route${suffix}`,'snow-ready-save.json');
+const saveBytes=await fs.readFile(savePath);
+const saved=JSON.parse(saveBytes);
+const saveSha256=createHash('sha256').update(saveBytes).digest('hex');
+const completed=frame=>Object.entries(frame.story.quests)
+ .filter(([,quest])=>quest.status==='complete').map(([id])=>id).sort();
 const start='nod-town',entry='snezhnaya-entry',town='snezhnaya-hub',road='snezhnaya-field',hunt='white-pass-cut';
 const ticket='white-pass-ticket';
 const browser=await chromium.launch({headless:true,channel:'chrome'});
@@ -23,13 +31,14 @@ page.on('pageerror',error=>errors.push(error.message));
 try {
  await page.goto(process.env.LAB_URL||'http://127.0.0.1:8970/');
  await page.waitForFunction(()=>window.lab?.frame);
- await page.locator('#importSave').setInputFiles(path);
+ await page.locator('#importSave').setInputFiles(savePath);
  await drive.waitNode(start);
  const before=await frame();
  assert.equal(Boolean(before.fieldBalance),draft);
  assert.equal(before.progression.level,140);
  assert.equal(before.progression.total,saved.progression.total);
  for(const id of proof.completedQuests) assert.equal(before.story.quests[id].status,'complete');
+ const importedQuestReports=completed(before);
 
  await page.locator('#game').click();
  await page.keyboard.press('KeyM');
@@ -55,7 +64,7 @@ try {
  const route=guide.stops.map(stop=>[stop.id,stop.mode]);
  assert.equal(guide.status,'ready');
  assert.deepEqual(route,[[entry,'walk'],[town,'walk']]);
- await atlas.screenshot({path:`evidence/nod-fresh-snezhnaya-atlas${suffix}.png`});
+ await atlas.screenshot({path:output(`nod-fresh-snezhnaya-atlas${suffix}.png`)});
  await page.keyboard.press('Escape');
  await atlas.waitFor({state:'hidden'});
 
@@ -67,7 +76,7 @@ try {
  const travelKillXp=after.progression.killXp-before.progression.killXp;
  assert(travelKillXp>=0);
  assert.equal(after.progression.total,before.progression.total+travelKillXp);
- for(const id of proof.completedQuests) assert.equal(after.story.quests[id].status,'complete');
+ assert.deepEqual(completed(after),importedQuestReports);
  const locked=page.locator(`[data-quest="${ticket}"][data-status="locked"]`);
  await locked.waitFor();
  assert.match(await locked.textContent(),/Lv141/);
@@ -77,8 +86,9 @@ try {
  assert.equal((await frame()).total,28);
  assert.deepEqual(errors,[]);
 
- await fs.writeFile(`evidence/nod-fresh-route-browser${suffix}.json`,JSON.stringify({
+ await fs.writeFile(output(`nod-fresh-route-browser${suffix}.json`),JSON.stringify({
   importedLevel:before.progression.level,arrivalLevel:after.progression.level,route,hunts,
+  saveSha256,sourceSha256:proof.sourceSha256,importedQuestReports:importedQuestReports.length,
   completedQuests:proof.completedQuests,nextChapter:{id:ticket,requiredLevel:141,availableHunt:hunt},
   travelKillXp,specialRegionExcluded:true,errors
  },null,2)+'\n');

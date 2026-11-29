@@ -228,11 +228,15 @@ def renew_equipment():
         for owner in (1, 2):
             def equipped(item):
                 return item.owner == owner and (owner == 1 or item.companionId == state.companion)
-            current = next(item for item in items if item.slot == slot and equipped(item))
+            current = next((item for item in items if item.slot == slot and equipped(item)), None)
+            target_set = current.setId if current is not None else state.inventory.targetSet
             candidates = [item for item in items if item.slot == slot and item.owner == 0
-                          and item.setId == current.setId and not item.locked]
+                          and item.setId == target_set and not item.locked]
             best = max(candidates, key=core.artifactStats, default=current)
-            before, after = core.artifactStats(current), core.artifactStats(best)
+            if best is None:
+                continue
+            before = core.artifactStats(current) if current is not None else 0
+            after = core.artifactStats(best)
             if after <= before:
                 continue
             select_actor(owner)

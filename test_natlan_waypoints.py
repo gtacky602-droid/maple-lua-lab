@@ -15,7 +15,9 @@ def read(path):
 
 
 def write(path, data):
-    (ROOT/path).write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n', encoding='utf8')
+    target = args.output_directory / Path(path).name if args.output_directory else ROOT / path
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n', encoding='utf8')
 
 
 graph = read('content/story-graph.json')
@@ -103,6 +105,7 @@ assert set(k for k,dest in edges if dest=='ochkanatlan-dock' and nodes[k]['regio
 parser = ArgumentParser(description=__doc__)
 parser.add_argument('--entry-save', type=Path, help='Earned Lv100 checkpoint at Natlan')
 parser.add_argument('--from-save', type=Path, help='Earned late-game checkpoint with Natlan visited')
+parser.add_argument('--output-directory', type=Path, help='Write the generated saves and report in this directory')
 args = parser.parse_args()
 lua,core = runtime()
 source_saves = {}
