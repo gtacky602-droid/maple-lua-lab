@@ -9,15 +9,24 @@ return function(C, atlas)
   end
  end
 
- local natlanHuntOrder={'sites-hunt-73159','natlan-east-valley-rocks','natlan-terrace-red-clay'}
- local natlanHuntGates={['natlan-east-valley-rocks']=true,['sites-hunt-73159']=true,['natlan-voyage']=true}
+ local levelHunts={
+  ['region-05']={
+   order={'sites-hunt-50034','fontaine-beryl-foothills','fontaine-beryl-bank','fontaine-field'},
+   gates={['fontaine-beryl-bank']=true,['fontaine-beryl-foothills']=true,['sites-hunt-50034']=true,['natlan-entry']=true},
+  },
+  ['region-06']={
+   order={'sites-hunt-73159','natlan-east-valley-rocks','natlan-terrace-red-clay'},
+   gates={['natlan-east-valley-rocks']=true,['sites-hunt-73159']=true,['natlan-voyage']=true},
+  },
+ }
 
- local function showNatlanHunt(guide,nodes,region,level)
-  if not (guide and guide.requiredLevel) or region~=places['natlan-terrace-red-clay'] then return end
+ local function showLevelHunt(guide,nodes,region,level)
+  local localHunts=levelHunts[region]
+  if not (guide and guide.requiredLevel and localHunts) then return end
   for _,stop in ipairs(guide.stops) do
    if stop.reason then
-    if not (natlanHuntGates[stop.id] and stop.levelExpRemaining and not stop.questReason) then return end
-    for _,id in ipairs(natlanHuntOrder) do
+    if not (localHunts.gates[stop.id] and stop.levelExpRemaining and not stop.questReason) then return end
+    for _,id in ipairs(localHunts.order) do
      local node=nodes[id]
      if node and node.level<=level then
       guide.levelHunt={id=id,name=node.name,level=node.level,region=places[id]}
@@ -777,7 +786,7 @@ return function(C, atlas)
     progress=region_progress(nodes,f.storyGraph,s,options,region)}
   if region then
    result.points,result.selected,result.routes,result.guide=local_map(result.draws, region, nodes, s, map)
-   showNatlanHunt(result.guide,nodes,result.currentRegion,s.progression.level)
+   showLevelHunt(result.guide,nodes,result.currentRegion,s.progression.level)
   else
    result.points=overview(result.draws,options,f.story.node,nodes)
    if map.layer=='boss' then
