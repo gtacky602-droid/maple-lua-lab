@@ -3,7 +3,8 @@ export function compareOpeningPixels(page,png,rect,node,camera=0,ids=['png','rec
   const {scenery,loadScenery}=await import('./scenery.js');
   const {drawCombatRect,drawCombatEffect,omitCombatDraw,combatOpacity}=await import('./sprite-images.js');
   const {paintBandedSprite}=await import('./sprite-layers.js');
-  const frame={camera,platforms:node.platforms,storySwim:Boolean(node.swim),campaign:{zone:'story:'+node.id},story:{active:true,node:node.id},storyGraph:{nodes:[node]}};
+  const frame={camera,platforms:node.platforms,storySwim:Boolean(node.swim),storyScenery:node.previewScenery,
+   campaign:{zone:'story:'+node.id},story:{active:true,node:node.id},storyGraph:{nodes:[node]}};
   await loadScenery(frame);
   const render=async(id,draws)=>{
    const canvas=document.createElement('canvas');canvas.width=960;canvas.height=540;

@@ -1167,7 +1167,7 @@ try{
   $('sourceViewLabel').textContent=items.some(e=>openingPart(e)?.starTint)?'元PNG＋戦闘中の元素星':'元PNG';
   const subjects=teaProps.length?'事件帖の絵札・茶屋の道具':course?.length?'競技の道具と走者':watchSteps.length?'隠れ場所とキャラクター':liveView&&wildlife[n.id]?'水中生物':'キャラクター';
   const matchedLabel=teaProps.length?'事件帖の道具は左右とも元PNG':course?.length?'道具と走者は左右とも元PNG':watchSteps.length?'隠れ場所とキャラは左右とも元PNG':liveView&&wildlife[n.id]?'水中生物は左右とも元PNG':'キャラは左右とも元PNG';
-  const costSubject=fieldBattleScene&&!items.length?'地面の予告の':
+  const costSubject=fieldBattleScene&&!items.length?(n.swim?'水中の予告の':'地面の予告の'):
    fieldGates.length?'入口とキャラクターの':surveyProps.length?'小物・キャラクターの':subjects;
   $('viewportCost').textContent=matchedSprites?(surveyProps.length?'小物は左右とも元PNG':matchedLabel):decoded&&!cost.standard?'':viewportSummary(cost,profile,costSubject);
   const placementCost=matchedSprites?'キャラは元PNGで表示':'矩形'+cost.total.toLocaleString('ja-JP')+'個（配置全体の合計）';

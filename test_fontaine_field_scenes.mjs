@@ -16,7 +16,8 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--suanni-vigil':'suanni-vigil-atlas-scenes','--fontaine-land-legends':'fontaine-land-legend-scenes',
  '--fontaine-lake-legends':'fontaine-lake-legend-scenes','--chenyu-cineas':'chenyu-cineas-scenes',
  '--natlan-night-trials':'natlan-night-trial-scenes','--natlan-entry-legends':'natlan-entry-legend-scenes',
- '--natlan-final-legends':'natlan-final-legend-scenes','--nod-legends':'nod-legend-scenes'};
+ '--natlan-final-legends':'natlan-final-legend-scenes','--nod-legends':'nod-legend-scenes',
+ '--water-legends':'water-legend-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -31,15 +32,19 @@ const fontaineEntrances={
  'legatus-field-hall':['legatus','nostoi-castle-approach']
 };
 const cases=routeOutput
- ?Object.entries(await read(output+'/route.json')).map(([id,{route,report,saveKey,entryWarp,entryShelves,atlasSearch,soloEntry,directScene}])=>({
-   id,route,entryWarp,entryShelves,atlasSearch,soloEntry,directScene,
-   source:output+'/'+(saveKey??report.quest.replace('-commission',''))+'-ready.json'
- }))
+ ?Object.entries(await read(output+'/route.json')).flatMap(([id,row])=>[
+   {...row,id,source:output+'/'+(row.saveKey??row.report.quest.replace('-commission',''))+'-ready.json'},
+   ...(row.afterEntry?[{...row.afterEntry,id,afterReport:true,
+    source:output+'/'+row.afterEntry.saveKey+'-ready.json'}]:[])
+ ])
  :Object.entries(fontaineEntrances).map(([id,[seed,entrance]])=>({
    id,route:['fontaine-hub',entrance,id],source:'work/earned-fontaine-'+seed+'/'+seed+'-ready.json'
  }));
 const profiles=['legacy','h48c32','h32c16'];
 const placements=({parts})=>parts.map(({id,species,x,y,flip})=>({id,species,x,y,flip}));
+const requestedCases=new Set(process.argv.slice(3));
+assert.ok([...requestedCases].every(id=>cases.some(test=>test.id===id)),'Unknown arena in case filter');
+const selectedCases=requestedCases.size?cases.filter(test=>requestedCases.has(test.id)):cases;
 const browser=await chromium.launch({channel:'chrome',args:['--disable-accelerated-2d-canvas']});
 const report={};
 const questHints={
@@ -85,8 +90,10 @@ const questHints={
 };
 
 try{
- for(const {id,route,source,entryWarp,entryShelves,atlasSearch,soloEntry,directScene} of cases){
+ for(const {id,route,source,entryWarp,entryShelves,atlasSearch,soloEntry,directScene,afterReport,stageFilter} of selectedCases){
   const views=scenes[id];
+  const sceneryNode=afterReport?{...nodes[id],previewScenery:nodes[id].locationAfterReport.scenery}:nodes[id];
+  const caseKey=afterReport?id+'#after':id;
   const context=await browser.newContext({viewport:{width:1400,height:900}});
   try{
    const page=await context.newPage();
@@ -136,11 +143,15 @@ try{
    const result=()=>view.evaluate(()=>window.mapArt);
    await waitScene('');
    const initial=await result();
+   if(nodes[id].locationAfterReport){
+    assert.equal(await view.locator('#sceneryPhase').inputValue(),afterReport?'after':'before');
+   }
    assert.deepEqual(initial.placements,placements(openings[id]));
    await view.locator('#decodedBackground').setChecked(false);
    await view.locator('#matchSpritePng').setChecked(false);
    const stages={};
    for(const [key,scene] of Object.entries(views).sort(([,a],[,b])=>a.order-b.order)){
+    if(stageFilter&&!stageFilter.includes(key))continue;
     const layer=await read(`${output}/${id}-${key}.json`);
     const offscreenCues=layer.png.filter(({kind,x,y,w,h})=>kind==='rect'
       &&(x+w<=0||x>=960||y+h<=0||y>=540)).length;
@@ -153,7 +164,7 @@ try{
     for(const profile of profiles){
      await view.selectOption('#profile',profile);
      await view.waitForFunction(profile=>window.mapArt?.ready&&window.mapArt.profile===profile,profile);
-     const pixels=await compareOpeningPixels(view,layer.png,layer[profile],nodes[id],scene.camera);
+     const pixels=await compareOpeningPixels(view,layer.png,layer[profile],sceneryNode,scene.camera);
      assert.deepEqual(pixels,{png:0,rect:0},`${id} ${key} ${profile}`);
      const rectangles=layer[profile].filter(d=>d.kind==='rect').length-offscreenCues;
      assert.match(await view.locator('#viewportCost').innerText(),new RegExp('矩形 '+rectangles.toLocaleString('ja-JP')+'個'));
@@ -165,7 +176,7 @@ try{
       Object.assign(comparison[profile],{spriteOverlapPercent:overlapPercent,meanRgbError});
      }else{
       assert.ok(await view.locator('#fidelityControls').isHidden());
-      assert.ok(scene.captions.some(cue=>id==='wenut-field-cavern'
+      assert.ok(scene.captions.some(cue=>nodes[id].swim?cue.kind==='effect':id==='wenut-field-cavern'
        ?cue.color==='#302235'&&cue.w===32:cue.text===(id==='nod-nightmare-shore'?'裂け目':'出現')));
       assert.ok(!layer.png.some(draw=>draw.kind==='boss_sprite'));
      }
@@ -175,7 +186,8 @@ try{
       'qucusaur-field-cavern','yumka-field-ravine','config-device-field-workshop','atocpan-overseer-ruin','spiritspeaker-field-grotto','nod-duckle-workyard',
       'nod-nightmare-shore','nod-gecko-depths','immortal-construct-root-hollow','flugel-tundra-basin',
       'drifting-snow-court','wavebinder-tide-cavern','windrest-vigil-court','chizhang-legend-terrace',
-      'witztli-tristars-camp','atocpan-battlegoat-ironclaw-field'].includes(id);
+      'witztli-tristars-camp','atocpan-battlegoat-ironclaw-field','fairy-knight-twins-legend-court',
+      'swords-of-the-gorge-legend-rift'].includes(id);
      const subjects=selectBoth?scene.parts:scene.parts.slice(-1);
      for(const part of subjects){
       await view.selectOption('#liveSubject',part.id);
@@ -186,7 +198,7 @@ try{
      await waitScene(key,scene.camera);
      assert.equal((await result()).shownCount,scene.parts.length);
     }
-    await view.locator('main').screenshot({path:`${output}/${id}-${key}.png`});
+    await view.locator('main').screenshot({path:`${output}/${id}${afterReport?'-after':''}-${key}.png`});
     stages[key]={label:scene.label,move:scene.move,tick:scene.tick,camera:scene.camera,comparison};
    }
    const direct=directScene||((entryWarp||atlasSearch)&&'second-strike');
@@ -206,14 +218,15 @@ try{
     return png.width===rect.width&&png.bottom<=rect.top&&rect.right<=innerWidth;
    }));
    assert.deepEqual(errors,[]);
-   report[id]={entryLevel,route,stages,openingRestored:true,narrowViewport:true,
+   report[caseKey]={entryLevel,route,stages,openingRestored:true,narrowViewport:true,
+    ...(nodes[id].locationAfterReport&&{background:initial.backgroundFile,afterReport:Boolean(afterReport)}),
     ...(direct&&{directSceneRestored:true}),...(soloEntry&&{soloEntry:true})};
-   console.log(id,Object.keys(stages).length,'scenes matched');
+   console.log(caseKey,Object.keys(stages).length,'scenes matched');
   }finally{
    await context.close();
   }
  }
- await fs.writeFile(`${output}/browser.json`,JSON.stringify(report,null,2)+'\n');
+ await fs.writeFile(`${output}/${requestedCases.size?'browser-selected':'browser'}.json`,JSON.stringify(report,null,2)+'\n');
 }finally{
  await browser.close();
 }
