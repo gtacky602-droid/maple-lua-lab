@@ -7,8 +7,8 @@ from pathlib import Path
 from test_earned_stygian_rematch import StygianRematch
 
 
-def replay(source, output, spend_lamp):
-    trip = StygianRematch(source, 'ronova')
+def replay(source, output, spend_lamp, *, observe=None):
+    trip = StygianRematch(source, 'ronova', observe=observe)
     state, run = trip.state, trip.run
     boss, spec = run.boss, trip.spec
     arena = spec['arena']
@@ -77,6 +77,7 @@ def replay(source, output, spend_lamp):
         last_seq = state.events[len(state.events)].seq if len(state.events) else 0
         boss_before, hero_before = boss.hp, hero.hp
         gate_before = cast.gateX if cast else None
+        shadows_before = cast.found if key == 'RN08' else None
         party_before = [a.hp for a in state.actors.values()]
         trip.tick(1, trip.lua.table(left=goal < hero.x - 6, right=goal > hero.x + 6, jump=jump, attack=attack))
         if run.status == 'clear':
@@ -85,7 +86,13 @@ def replay(source, output, spend_lamp):
         if cast and key == 'RN08' and cast.t == 811 and not first_safe and not run.wipe and not cast.waived:
             if (verdicts[-1]['serial'] if verdicts else None) != cast.serial:
                 label = '安全門の内側' if not unsafe else f'安全門の外側{len(verdicts) + 1}'
-                trip.capture(label, tick, cast)
+                traveler = dict(x=hero.x,y=hero.y) if hero.id==1 else None
+                trip.capture(label, tick, cast, traveler)
+        if observe and not spend_lamp and cast and key == 'RN08' and not first_safe:
+            if cast.found > shadows_before:
+                trip.capture(f'死影{cast.found}つ目を回収', tick, cast)
+            if cast.gateX and not gate_before:
+                trip.capture('終告の安全門が開く', tick, cast)
         for event in state.events.values():
             if event.seq <= last_seq:
                 continue
@@ -94,6 +101,10 @@ def replay(source, output, spend_lamp):
                 if event.value == 2 and '冥路の上段' not in trip.frames:
                     assert hero.y <= 375
                     trip.capture('冥路の上段', tick, cast)
+                if observe and event.value in (1,4):
+                    label = '冥路を進む' if event.value==1 else '冥路の最後の灯'
+                    if label not in trip.frames:
+                        trip.capture(label, tick, cast)
             elif event.kind in ('stygian:ronova:RN08:verdict-safe', 'stygian:ronova:authority_lethal'):
                 assert key == 'RN08', (key, tick, event.tick, stages)
                 safe = event.kind.endswith('verdict-safe')
@@ -107,7 +118,7 @@ def replay(source, output, spend_lamp):
                                      life=run.life, lamps=run.lamps, activeAfter=state.active))
                 if safe and not first_safe:
                     first_safe = cast.serial
-                    trip.capture('終告・裁定を回避', tick, cast)
+                    trip.capture('終告・裁定を回避', tick, cast, dict(x=hero.x,y=hero.y,damage=0))
                 elif not safe and not run.wipe:
                     assert state.active != hero.id and run.lamps == 5
                     trip.capture('終告・相方に交代', tick, cast)

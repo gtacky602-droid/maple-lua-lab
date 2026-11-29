@@ -1,0 +1,1279 @@
+{
+  "browser": {
+    "sne-stygian-last-gate": {
+      "approach": [
+        "world",
+        "boss",
+        "sne-stygian-last-gate"
+      ],
+      "cameraLockedToRecording": true,
+      "name": "ronova",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "companion": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2600
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5848
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9105
+            }
+          },
+          "label": "終告・一人が倒れ、相方に操作が移る",
+          "move": "RN08",
+          "moveTick": 840
+        },
+        "companion-outside": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2533
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5765
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9020
+            }
+          },
+          "label": "次の終告・相方が安全門の外側に立つ",
+          "move": "RN08",
+          "moveTick": 811
+        },
+        "gate-inside": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2532
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5764
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9019
+            }
+          },
+          "label": "終告・安全門の内側で裁定を待つ",
+          "move": "RN08",
+          "moveTick": 811,
+          "traveler": {
+            "x": 230,
+            "y": 480
+          }
+        },
+        "gate-opens": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2532
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5764
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9019
+            }
+          },
+          "label": "終告・安全門が開く",
+          "move": "RN08",
+          "moveTick": 612
+        },
+        "gate-outside": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2532
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5764
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9019
+            }
+          },
+          "label": "終告・旅人が安全門の外側に立つ",
+          "move": "RN08",
+          "moveTick": 811,
+          "traveler": {
+            "x": 856.5,
+            "y": 480
+          }
+        },
+        "gate-recovery": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2514
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5762
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9019
+            }
+          },
+          "label": "終告の後、4.5秒の反撃が始まる",
+          "move": "RN08",
+          "moveTick": 864
+        },
+        "gate-safe": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2595
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5843
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9100
+            }
+          },
+          "label": "終告・安全門で裁定をしのぐ",
+          "move": "RN08",
+          "moveTick": 840,
+          "traveler": {
+            "damage": 0,
+            "x": 230,
+            "y": 480
+          }
+        },
+        "lamp-spent": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2514
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5762
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9019
+            }
+          },
+          "label": "二人とも倒れ、復活の灯を1つ使う",
+          "move": "RN08",
+          "moveTick": 840
+        },
+        "returned": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2606
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5854
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9111
+            }
+          },
+          "label": "2秒後、二人とも安全な床に復帰",
+          "move": "RN08",
+          "moveTick": 840
+        },
+        "road-end": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2675
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5907
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9162
+            }
+          },
+          "label": "冥路・最後の灯に到達",
+          "move": "RN12",
+          "moveTick": 270
+        },
+        "road-entry": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2675
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5907
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9162
+            }
+          },
+          "label": "冥路を進む",
+          "move": "RN12",
+          "moveTick": 98
+        },
+        "road-upper": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2675
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5907
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9162
+            }
+          },
+          "label": "冥路・上段の足場に着地",
+          "move": "RN12",
+          "moveTick": 168
+        },
+        "shadow-one": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2587
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5819
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9074
+            }
+          },
+          "label": "終告・死影を1つ回収",
+          "move": "RN08",
+          "moveTick": 255
+        },
+        "shadow-two": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2535
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5767
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9022
+            }
+          },
+          "label": "終告・死影を2つ回収",
+          "move": "RN08",
+          "moveTick": 411
+        }
+      },
+      "transfer": {
+        "bytes": 240522,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    },
+    "sumeru-stygian-windcourt": {
+      "approach": [
+        "world",
+        "boss",
+        "sumeru-stygian-windcourt"
+      ],
+      "cameraLockedToRecording": true,
+      "name": "wanderer",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "mark-one": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 715
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1386
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2212
+            }
+          },
+          "label": "四風の決着・中段の風標を点灯",
+          "move": "WD06",
+          "moveTick": 331
+        },
+        "mark-two": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 713
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1384
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2210
+            }
+          },
+          "label": "四風の決着・中央上段の風標を点灯",
+          "move": "WD06",
+          "moveTick": 406
+        },
+        "narrow-center-before": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 748
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1419
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2245
+            }
+          },
+          "label": "幅112pxの門・中央で最後の風を待つ",
+          "move": "WD06",
+          "moveTick": 559,
+          "traveler": {
+            "x": 475,
+            "y": 480
+          }
+        },
+        "narrow-center-result": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 671
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1342
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2168
+            }
+          },
+          "label": "幅112pxの門・中央で最後の風を防ぐ",
+          "move": "WD06",
+          "moveTick": 574,
+          "traveler": {
+            "damage": 0,
+            "x": 475,
+            "y": 480
+          }
+        },
+        "narrow-edge-before": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 748
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1419
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2245
+            }
+          },
+          "label": "幅112pxの門・中心より右で最後の風を待つ",
+          "move": "WD06",
+          "moveTick": 559,
+          "traveler": {
+            "x": 538,
+            "y": 480
+          }
+        },
+        "narrow-edge-result": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 671
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1342
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2168
+            }
+          },
+          "label": "幅112pxの門・外側で最後の風を受ける",
+          "move": "WD06",
+          "moveTick": 574,
+          "traveler": {
+            "damage": 50,
+            "x": 538,
+            "y": 480
+          }
+        },
+        "narrow-opening": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 748
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1419
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2245
+            }
+          },
+          "label": "風標1つ・幅112pxの門が開く",
+          "move": "WD06",
+          "moveTick": 438
+        },
+        "narrow-recovery": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 631
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1302
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2128
+            }
+          },
+          "label": "風標1つ・2.5秒の反撃が始まる",
+          "move": "WD06",
+          "moveTick": 600
+        },
+        "platform-recovery": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 630
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1256
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2085
+            }
+          },
+          "label": "風標を踏んで放浪者を中段に降ろす",
+          "move": "WD03",
+          "moveTick": 391
+        },
+        "wide-edge-before": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 746
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1417
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2243
+            }
+          },
+          "label": "幅160pxの門・中心より右で最後の風を待つ",
+          "move": "WD06",
+          "moveTick": 559,
+          "traveler": {
+            "x": 538,
+            "y": 480
+          }
+        },
+        "wide-edge-result": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 671
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1342
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2168
+            }
+          },
+          "label": "幅160pxの門・内側で最後の風を防ぐ",
+          "move": "WD06",
+          "moveTick": 574,
+          "traveler": {
+            "damage": 0,
+            "x": 538,
+            "y": 480
+          }
+        },
+        "wide-opening": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 746
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1417
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2243
+            }
+          },
+          "label": "風標2つ・幅160pxの門が開く",
+          "move": "WD06",
+          "moveTick": 438
+        },
+        "wide-recovery": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 631
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1302
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2128
+            }
+          },
+          "label": "風標2つ・4秒の反撃が始まる",
+          "move": "WD06",
+          "moveTick": 600
+        },
+        "wind-afterimage": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1202
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2443
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4089
+            }
+          },
+          "label": "渡り風の突進と残像",
+          "move": "WD02",
+          "moveTick": 95
+        }
+      },
+      "transfer": {
+        "bytes": 112419,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    }
+  },
+  "lua": {
+    "sne-stygian-last-gate": {
+      "atlasFrames": 14,
+      "bytes": 1936105,
+      "fights": [
+        {
+          "case": "ronova-gate",
+          "controller": "ronova",
+          "counterDamage": 52,
+          "extremeClears": [
+            1,
+            2
+          ],
+          "label": "最初の終告を安全門でしのぐ",
+          "lamp": null,
+          "movesSeen": [
+            "RN01",
+            "RN02",
+            "RN03",
+            "RN04",
+            "RN05",
+            "RN06",
+            "RN10",
+            "RN07",
+            "RN11",
+            "RN12",
+            "RN08"
+          ],
+          "phaseStartHp": [
+            12300,
+            9225,
+            5535,
+            1845
+          ],
+          "recoveryTicks": 270,
+          "returned": null,
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 85100,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 96022584
+          },
+          "roadMarks": 4,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "ticks": 14695,
+          "verdicts": [
+            {
+              "activeAfter": 1,
+              "collected": 2,
+              "gateX": 224,
+              "hpAfter": 103421,
+              "hpBefore": 103421,
+              "lamps": 5,
+              "life": 88,
+              "safe": true,
+              "serial": 35,
+              "tick": 840,
+              "x": 230.0
+            },
+            {
+              "activeAfter": 1,
+              "collected": 2,
+              "gateX": 224,
+              "hpAfter": 103279,
+              "hpBefore": 103279,
+              "lamps": 5,
+              "life": 76,
+              "safe": true,
+              "serial": 39,
+              "tick": 840,
+              "x": 230.0
+            }
+          ]
+        },
+        {
+          "case": "ronova-return",
+          "controller": "ronova",
+          "counterDamage": 52,
+          "extremeClears": [
+            1,
+            2
+          ],
+          "label": "裁定で倒れ、灯で戻ってから安全門へ",
+          "lamp": {
+            "bossHp": 1845,
+            "lamps": 4,
+            "moveTick": 840,
+            "partyBefore": [
+              0,
+              103042
+            ],
+            "stage": 4,
+            "tick": 13939,
+            "waitTicks": 120
+          },
+          "movesSeen": [
+            "RN01",
+            "RN02",
+            "RN03",
+            "RN04",
+            "RN05",
+            "RN06",
+            "RN10",
+            "RN07",
+            "RN11",
+            "RN12",
+            "RN08"
+          ],
+          "phaseStartHp": [
+            12300,
+            9225,
+            5535,
+            1845
+          ],
+          "recoveryTicks": 270,
+          "returned": {
+            "bossHp": 1845,
+            "lamps": 4,
+            "life": 100,
+            "moveTick": 840,
+            "protectionTicks": 120,
+            "stage": 4,
+            "tick": 14059
+          },
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 85100,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 96022584
+          },
+          "roadMarks": 4,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "ticks": 19090,
+          "verdicts": [
+            {
+              "activeAfter": 2,
+              "collected": 2,
+              "gateX": 224,
+              "hpAfter": 0,
+              "hpBefore": 103421,
+              "lamps": 5,
+              "life": 88,
+              "safe": false,
+              "serial": 35,
+              "tick": 840,
+              "x": 856.5
+            },
+            {
+              "activeAfter": 2,
+              "collected": 2,
+              "gateX": 224,
+              "hpAfter": 0,
+              "hpBefore": 103042,
+              "lamps": 4,
+              "life": 76,
+              "safe": false,
+              "serial": 39,
+              "tick": 840,
+              "x": 854.5
+            },
+            {
+              "activeAfter": 1,
+              "collected": 2,
+              "gateX": 480,
+              "hpAfter": 104089,
+              "hpBefore": 104089,
+              "lamps": 4,
+              "life": 88,
+              "safe": true,
+              "serial": 43,
+              "tick": 840,
+              "x": 475.0
+            },
+            {
+              "activeAfter": 1,
+              "collected": 2,
+              "gateX": 224,
+              "hpAfter": 104054,
+              "hpBefore": 104054,
+              "lamps": 4,
+              "life": 88,
+              "safe": true,
+              "serial": 47,
+              "tick": 840,
+              "x": 230.0
+            }
+          ]
+        }
+      ],
+      "match": "ronova",
+      "packedBatches": 83
+    },
+    "sumeru-stygian-windcourt": {
+      "atlasFrames": 14,
+      "bytes": 976427,
+      "fights": [
+        {
+          "burstPosition": {
+            "offset": 58.0,
+            "x": 538.0,
+            "y": 480
+          },
+          "case": "wanderer-wide-edge",
+          "contacts": [],
+          "controller": "wanderer",
+          "counterDamage": 52,
+          "extremeClears": [
+            1,
+            2
+          ],
+          "firstAirDamage": 221,
+          "firstAirRecoveryTicks": 156,
+          "gate": {
+            "width": 160,
+            "x": 480
+          },
+          "label": "風標二つ・門の中心から60px",
+          "marks": [
+            {
+              "n": 1,
+              "tick": 331,
+              "x": 212.5,
+              "y": 372
+            },
+            {
+              "n": 2,
+              "tick": 406,
+              "x": 475.0,
+              "y": 290
+            }
+          ],
+          "recoveryTicks": 240,
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 20500,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 20893464
+          },
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stages": [
+            1,
+            2,
+            3
+          ],
+          "ticks": 8544
+        },
+        {
+          "burstPosition": {
+            "offset": 58.0,
+            "x": 538.0,
+            "y": 480
+          },
+          "case": "wanderer-narrow-edge",
+          "contacts": [
+            {
+              "damage": 50,
+              "tick": 560
+            }
+          ],
+          "controller": "wanderer",
+          "counterDamage": 52,
+          "extremeClears": [
+            1,
+            2
+          ],
+          "firstAirDamage": 221,
+          "firstAirRecoveryTicks": 156,
+          "gate": {
+            "width": 112,
+            "x": 480
+          },
+          "label": "風標一つ・門の中心から60px",
+          "marks": [
+            {
+              "n": 1,
+              "tick": 331,
+              "x": 212.5,
+              "y": 372
+            }
+          ],
+          "recoveryTicks": 150,
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 20500,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 20893464
+          },
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stages": [
+            1,
+            2,
+            3
+          ],
+          "ticks": 8454
+        },
+        {
+          "burstPosition": {
+            "offset": -5.0,
+            "x": 475.0,
+            "y": 480
+          },
+          "case": "wanderer-narrow-center",
+          "contacts": [],
+          "controller": "wanderer",
+          "counterDamage": 52,
+          "extremeClears": [
+            1,
+            2
+          ],
+          "firstAirDamage": 221,
+          "firstAirRecoveryTicks": 156,
+          "gate": {
+            "width": 112,
+            "x": 480
+          },
+          "label": "風標一つ・門の中央",
+          "marks": [
+            {
+              "n": 1,
+              "tick": 331,
+              "x": 212.5,
+              "y": 372
+            }
+          ],
+          "recoveryTicks": 150,
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 20500,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 20893464
+          },
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stages": [
+            1,
+            2,
+            3
+          ],
+          "ticks": 8454
+        }
+      ],
+      "match": "wanderer",
+      "packedBatches": 146
+    }
+  },
+  "summary": {
+    "extremeRematches": 5,
+    "lightweightRectangleReductionPercent": {
+      "sne-stygian-last-gate": {
+        "max": 72.12551280629782,
+        "min": 70.8033180528269,
+        "scenes": 14
+      },
+      "sumeru-stygian-windcourt": {
+        "max": 70.60405967229151,
+        "min": 66.6815144766147,
+        "scenes": 14
+      }
+    },
+    "sceneProfilePairs": 84,
+    "scenes": 28,
+    "stygianArenasWithBattleViews": 4,
+    "stygianOpeningRegression": 7
+  }
+}

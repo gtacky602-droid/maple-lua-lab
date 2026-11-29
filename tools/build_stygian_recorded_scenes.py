@@ -7,6 +7,8 @@ from pathlib import Path
 from runtime import ROOT
 from test_earned_beidou_replies import replay as beidou
 from test_earned_farka_chain import replay as farka
+from test_earned_ronova_verdict import replay as ronova
+from test_earned_wanderer_winds import replay as wanderer
 from tools.build_stygian_openings import capture_draws
 from tools.build_weekly_recorded_scenes import record, write
 
@@ -50,6 +52,50 @@ FARKA = (
            for variant in ('B','A')},
     }),
 )
+WANDERER = (
+    ((2,60), {
+        '渡り風の残像': ('wind-afterimage','渡り風の突進と残像'),
+        '中段の足場で反撃開始': ('platform-recovery','風標を踏んで放浪者を中段に降ろす'),
+        '風標1を点灯': ('mark-one','四風の決着・中段の風標を点灯'),
+        '風標2を点灯': ('mark-two','四風の決着・中央上段の風標を点灯'),
+        '安全門が開く': ('wide-opening','風標2つ・幅160pxの門が開く'),
+        '最後の風の直前': ('wide-edge-before','幅160pxの門・中心より右で最後の風を待つ'),
+        '最後の風の結果': ('wide-edge-result','幅160pxの門・内側で最後の風を防ぐ'),
+        '四風の反撃開始': ('wide-recovery','風標2つ・4秒の反撃が始まる'),
+    }),
+    ((1,60), {
+        '安全門が開く': ('narrow-opening','風標1つ・幅112pxの門が開く'),
+        '最後の風の直前': ('narrow-edge-before','幅112pxの門・中心より右で最後の風を待つ'),
+        '最後の風の結果': ('narrow-edge-result','幅112pxの門・外側で最後の風を受ける'),
+        '四風の反撃開始': ('narrow-recovery','風標1つ・2.5秒の反撃が始まる'),
+    }),
+    ((1,0), {
+        '最後の風の直前': ('narrow-center-before','幅112pxの門・中央で最後の風を待つ'),
+        '最後の風の結果': ('narrow-center-result','幅112pxの門・中央で最後の風を防ぐ'),
+    }),
+)
+RONOVA = (
+    ((False,), {
+        '冥路を進む': ('road-entry','冥路を進む'),
+        '冥路の上段': ('road-upper','冥路・上段の足場に着地'),
+        '冥路の最後の灯': ('road-end','冥路・最後の灯に到達'),
+        '死影1つ目を回収': ('shadow-one','終告・死影を1つ回収'),
+        '死影2つ目を回収': ('shadow-two','終告・死影を2つ回収'),
+        '終告の安全門が開く': ('gate-opens','終告・安全門が開く'),
+        '安全門の内側': ('gate-inside','終告・安全門の内側で裁定を待つ'),
+        '終告・裁定を回避': ('gate-safe','終告・安全門で裁定をしのぐ'),
+        '終告・反撃開始': ('gate-recovery','終告の後、4.5秒の反撃が始まる'),
+    }),
+    ((True,), {
+        '安全門の外側1': ('gate-outside','終告・旅人が安全門の外側に立つ'),
+        '終告・相方に交代': ('companion','終告・一人が倒れ、相方に操作が移る'),
+        '安全門の外側2': ('companion-outside','次の終告・相方が安全門の外側に立つ'),
+        '復活の灯を消費': ('lamp-spent','二人とも倒れ、復活の灯を1つ使う'),
+        '二人が安全な床に復帰': ('returned','2秒後、二人とも安全な床に復帰'),
+    }),
+)
+REPLAYS = (('beidou',beidou,BEIDOU), ('farka',farka,FARKA),
+           ('wanderer',wanderer,WANDERER), ('ronova',ronova,RONOVA))
 
 
 def stygian_draws(trip, mode, quality, packed):
@@ -61,7 +107,7 @@ def build(source, only):
     index = ROOT/'content/stygian-recorded-scenes.json'
     views_by_node = json.loads(index.read_bytes()) if index.is_file() else {}
     results = {}
-    for name, replay, routes in (('beidou',beidou,BEIDOU), ('farka',farka,FARKA)):
+    for name, replay, routes in REPLAYS:
         if only and name not in only:
             continue
         node = matches[name]['node']
@@ -90,6 +136,6 @@ def build(source, only):
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--from-save',type=Path,default=ROOT/'work/current-atlas-recheck/current-atlas-save.json')
-    parser.add_argument('--only',nargs='+',choices=('beidou','farka'))
+    parser.add_argument('--only',nargs='+',choices=tuple(name for name,_,_ in REPLAYS))
     args = parser.parse_args()
     build(args.from_save,set(args.only or []))
