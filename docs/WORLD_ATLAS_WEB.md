@@ -376,6 +376,14 @@ M地図の26場面×3設定は同画質のLua描画と全画素一致。16色の
 
 再生成には `work/natlan-device-papilla-scenes` を用意する。ラボ起動後に `LAB_SUNSET_CHECKPOINT` を `work/natlan-saurian-scenes/yumka-complete.json`、`LAB_SUNSET_OUTPUT` を `work/natlan-device-papilla-scenes/sunset` に設定し、`node test_natlan_sunset_duel.mjs` を実行する。そのセーブを使って `python -X utf8 tools/build_natlan_device_papilla_scenes.py` を実行する。M地図は `node test_fontaine_field_scenes.mjs --natlan-device-papilla` で再検査できる。
 
+陸巡艦の整備庫と霜夜の石壇では、M地図から「この地点の背景を比較」を開き、「戦闘の場面」で選ぶ。バトルシップは歯車刃、冷却砲の二連射、冷却板の残り層と冷却放出を表示する。炎で5層から3層に削り、通常攻撃を3回当てると放出を中断できる。霜夜の空を巡る霊主は翼の二連、飛翔からの着地、薄闇の二連波と反撃時間を見比べられる。二連波は同じ床に来るため、一波目を跳び越え、二波目までに床の印から離れる。
+
+Lv123で整備庫のLv124門と石壇のLv126門が閉じていることを確認。「宝箱には、脚がある！」を報告したLv128の進行から両戦へ順に通常入場し、討伐・依頼報告・再出現待ちを読み戻した。Lv200のChrome実戦でも放出を退避する場合と中断する場合、飛翔着地と二連波を別に確認した。 [Lv123〜128の進行](../evidence/nod-machine-vault-progression-browser.json) · [Luaの戦闘と報告](../evidence/nod-machine-scenes-lua.json) · [バトルシップのChrome実戦](../evidence/nod-machine-ship-live-browser.json) · [霊主のChrome実戦](../evidence/nod-machine-herra-live-browser.json) · [共闘](../evidence/nod-machine-scenes-coop.json)
+
+バトルシップ15場面と霊主12場面は元PNG・標準矩形・軽量矩形の各設定で、M地図と同じ設定のLua戦闘描画が全画素一致した。16色は画角内矩形が71.4〜75.3%減り、元PNGとの輪郭の重なりは94.9〜98.4%。Luaの矩形一括送信54組は展開前後の順序と座標が一致し、Chrome実戦の12組は画素差0でgzip応答が21.1〜42.3%減った。 [M地図の比較](../evidence/nod-machine-scenes-browser.json)
+
+再生成では、まず `work/nod-machines-scenes/vault` を作る。ボコボコダック報告後セーブを `LAB_MOON_VAULT_CHECKPOINT` に、`work/nod-machines-scenes/vault/final-flower` を `LAB_MOON_VAULT_OUTPUT` に指定して、ラボ起動後に `node test_nod_moon_vault.mjs` を実行する。Luaは `python -X utf8 tools/build_nod_machine_scenes.py`、M地図は `node test_fontaine_field_scenes.mjs --nod-machines` で再検査できる。
+
 謎煙の修練窟と工房裏の試運転場では、M地図から「この地点の背景を比較」を開き、「戦闘の場面」で場面を選べる。修験者は攻撃の順番に沿って二つの影の姿勢と透け方が変わる。ボコボコダックは補修メカの出現、走行、到着と放電、1機破壊、2機破壊後の転倒と起き上がりを比較できる。影と補修メカは個別に表示できる。
 
 Luaでは獲得したナタのLv112セーブで修験者のLv114門、ナド・クライのLv121セーブでボコボコダックのLv122門を確認した。別の獲得セーブでLv120とLv123から通常入場し、討伐・依頼報告・再出現待ちの復元を確認した。Lv200のChrome実戦では影2回と放電を回避し、影が出ている間に本体への通常攻撃が通った。補修メカが到着しても本体HPは1,135のまま。次に2機を破壊し、転倒中に通常攻撃が通った。 [Luaの戦闘と報告](../evidence/spirit-duckle-scenes-lua.json) · [修験者のChrome実戦](../evidence/spirit-duckle-spirit-live-browser.json) · [ボコボコダックのChrome実戦](../evidence/spirit-duckle-duckle-live-browser.json) · [共闘](../evidence/spirit-duckle-scenes-coop.json)

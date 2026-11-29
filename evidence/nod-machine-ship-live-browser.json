@@ -1,0 +1,153 @@
+{
+  "inputSha256": "ff99eb0e258433404cd3dd3cf0c42129344a8f42762e7a6bd8dd3989b7fcda82",
+  "level": 200,
+  "journeys": [
+    [
+      "nod-town",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-battleship-depot",
+      "walk"
+    ],
+    [
+      "nod-town",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-battleship-depot",
+      "walk"
+    ],
+    [
+      "nod-battleship-depot",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-town",
+      "walk"
+    ]
+  ],
+  "gear": {
+    "trialAttack": 7,
+    "originalAttack": 74956
+  },
+  "scenery": {
+    "key": "battleshipField",
+    "file": "battleship-field-background-v1.png",
+    "state": "ready"
+  },
+  "natural": {
+    "lane": {
+      "left": 723,
+      "right": 899
+    },
+    "initialLayers": 5,
+    "heroDamage": 0,
+    "recoveryTicks": 144
+  },
+  "interruption": {
+    "afterFireLayers": 3,
+    "afterThreeFireHits": 3,
+    "normalChipTicks": [
+      110,
+      149,
+      187
+    ],
+    "observedDownTick": 187,
+    "hpAfterReload": 1089
+  },
+  "captures": {
+    "cannon": {
+      "label": "冷却砲の二連射",
+      "tick": 76,
+      "form": "attack",
+      "marks": [
+        "1",
+        "2"
+      ],
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 11597,
+          "packedDraws": 21,
+          "plainGzip": 212233,
+          "packedGzip": 126164,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 5109,
+          "packedDraws": 21,
+          "plainGzip": 97196,
+          "packedGzip": 66954,
+          "identicalPixels": true
+        }
+      }
+    },
+    "plate": {
+      "label": "冷却板 5／5・あと3.8秒・炎で2層",
+      "tick": 75,
+      "form": "cooling",
+      "marks": [
+        "放出"
+      ],
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 12297,
+          "packedDraws": 28,
+          "plainGzip": 227344,
+          "packedGzip": 131983,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 5270,
+          "packedDraws": 28,
+          "plainGzip": 97166,
+          "packedGzip": 68574,
+          "identicalPixels": true
+        }
+      }
+    },
+    "release": {
+      "label": "冷却放出・床の印から退避",
+      "tick": 327,
+      "form": "cooling",
+      "marks": [
+        "放出"
+      ],
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 12289,
+          "packedDraws": 20,
+          "plainGzip": 228501,
+          "packedGzip": 131772,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 5262,
+          "packedDraws": 20,
+          "plainGzip": 97115,
+          "packedGzip": 68356,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 17912,
+    "mora": 455
+  },
+  "reportReward": {
+    "xp": 8800,
+    "mora": 590
+  },
+  "fieldClears": 1,
+  "reported": 140,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}

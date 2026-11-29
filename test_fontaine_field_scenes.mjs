@@ -12,7 +12,7 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--mondstadt-hypostasis':'mondstadt-hypostasis-scenes','--cryo-primo':'cryo-primo-field-scenes',
  '--inazuma-array-pair':'inazuma-array-pair-scenes','--fontaine-weakpoints':'fontaine-weakpoint-scenes',
  '--natlan-saurians':'natlan-saurian-scenes','--natlan-device-papilla':'natlan-device-papilla-scenes',
- '--atocpan':'atocpan-boss-scenes','--spirit-duckle':'spirit-duckle-scenes'};
+ '--atocpan':'atocpan-boss-scenes','--spirit-duckle':'spirit-duckle-scenes','--nod-machines':'nod-machines-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -66,7 +66,9 @@ const questHints={
  'atocpan-lava-field':['lava-dragon-commission','炎を別々に2回'],
  'atocpan-overseer-ruin':['overseer-commission','氷の直接攻撃で液流'],
  'spiritspeaker-field-grotto':['spiritspeaker-commission','狙うのは本体'],
- 'nod-duckle-workyard':['knuckle-duckle-commission','2機を壊すと']
+ 'nod-duckle-workyard':['knuckle-duckle-commission','2機を壊すと'],
+ 'nod-battleship-depot':['battleship-commission','炎で2層'],
+ 'nod-herra-terrace':['frostnight-herra-commission','一波目を跳び越え']
 };
 
 try{

@@ -1,0 +1,152 @@
+{
+  "inputSha256": "9495c87e7a17e6de4665e050dc804393ad44b2ab08d6ef2a2199c3ce29b3865b",
+  "level": 200,
+  "journeys": [
+    [
+      "nod-town",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-herra-terrace",
+      "walk"
+    ],
+    [
+      "nod-town",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-herra-terrace",
+      "walk"
+    ],
+    [
+      "nod-herra-terrace",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-town",
+      "walk"
+    ]
+  ],
+  "gear": {
+    "trialAttack": 7,
+    "originalAttack": 74956
+  },
+  "scenery": {
+    "key": "herraField",
+    "file": "frostnight-herra-field-background-v1.png",
+    "state": "ready"
+  },
+  "dive": {
+    "right": 890.18,
+    "center": 814.5,
+    "left": 738.82,
+    "origin": 915.6666666666665,
+    "airTicks": 36,
+    "heroDamage": 0
+  },
+  "waves": {
+    "lane": {
+      "left": 734.1,
+      "right": 940.9
+    },
+    "firstHeroY": 333.02777777777777,
+    "secondHeroX": 982.5,
+    "heroDamage": 0,
+    "recoveryTicks": 144,
+    "counterDamage": 14,
+    "hpAfterReload": 1186
+  },
+  "captures": {
+    "dive": {
+      "label": "飛翔からの着地・床の印から離れる",
+      "tick": 114,
+      "form": "airborne",
+      "marks": [
+        "着地"
+      ],
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 7968,
+          "packedDraws": 16,
+          "plainGzip": 141557,
+          "packedGzip": 97072,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 3482,
+          "packedDraws": 16,
+          "plainGzip": 68647,
+          "packedGzip": 54135,
+          "identicalPixels": true
+        }
+      }
+    },
+    "first": {
+      "label": "薄闇の二連波・一波目",
+      "tick": 186,
+      "form": "shadow",
+      "marks": [
+        "1"
+      ],
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 11029,
+          "packedDraws": 10,
+          "plainGzip": 159113,
+          "packedGzip": 119767,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 4504,
+          "packedDraws": 10,
+          "plainGzip": 83214,
+          "packedGzip": 61760,
+          "identicalPixels": true
+        }
+      }
+    },
+    "second": {
+      "label": "薄闇の二連波・二波目",
+      "tick": 273,
+      "form": "shadow",
+      "marks": [
+        "2"
+      ],
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 11029,
+          "packedDraws": 10,
+          "plainGzip": 160164,
+          "packedGzip": 120046,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 4504,
+          "packedDraws": 10,
+          "plainGzip": 82885,
+          "packedGzip": 61837,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 20315,
+    "mora": 465
+  },
+  "reportReward": {
+    "xp": 9000,
+    "mora": 610
+  },
+  "fieldClears": 1,
+  "reported": 141,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}
