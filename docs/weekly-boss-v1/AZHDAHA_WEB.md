@@ -20,3 +20,5 @@
 共闘では同じ難度・元素の組み合わせを選んだ参加者が、HP・地脈の吸収・尾・安全帯を共有する。刻印と盾は被弾したキャラクターごとに判定する。 [入場ルートと共闘の検証](../COOP_WEB_PREVIEW.md#若陀龍王の週ボス戦)
 
 [Luaの検証](../../evidence/azhdaha-weekly-lua.json)で四組の選択、二度の吸収、全カードの時間割、三つの安全帯の移動、刻印、尾での討伐、報告と保存を確認した。[Chromeの検証](../../evidence/azhdaha-weekly-browser.json)は水＋雷で入場し、二度の吸収・尾への進行、討伐、報告とセーブ再開までを対象とした。[吸収のPNG版](../../evidence/azhdaha-weekly-png.png)と[軽量矩形版](../../evidence/azhdaha-weekly-light.png)は同じ戦闘時点の比較。 [尾戦の画面](../../evidence/azhdaha-weekly-tail.png)
+
+M地図で「戦闘の場面」を選ぶと、最上級の地裂と反撃、炎＋氷、炎＋雷、水＋氷、水＋雷の35場面を比較できる。雷の尾戦は次の安全帯の予告と左・中央・右の各波を収録し、炎＋雷と水＋雷の両方で三波を被弾0で通過した。 [実戦と画質の照合](../../evidence/weekly-childe-azhdaha-recordings-20261129.json)

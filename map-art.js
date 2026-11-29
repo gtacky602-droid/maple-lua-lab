@@ -599,8 +599,13 @@ try{
  function render(){
   const revision=++renderRevision;
   const renderedDraft=placementSignature(drafts),dirty=renderedDraft!==savedSignature;if(renderedDraft!==lastRenderedDraft){lastRenderedDraft=renderedDraft;$('browserStatus').textContent=dirty?'未保存の編集があります。再読み込み前にブラウザ保存またはJSON保存してください。':cleanMessage}
-  const n=node(),camera=Number($('camera').value),profile=$('profile').value,frame=sceneFrame(n,camera,gatePreview.selectedGate(),selectedSurveyPoint);
-  const recordedKey=recordedIndex[n.id]?.views[weeklyScene.value]&&weeklyScene.value;
+  const n=node(),profile=$('profile').value,cameraInput=$('camera');
+  const recordedView=recordedIndex[n.id]?.views[weeklyScene.value];
+  const recordedKey=recordedView&&weeklyScene.value;
+  cameraInput.disabled=Boolean(recordedView);
+  if(recordedView)cameraInput.value=recordedView.camera;
+  const camera=recordedView?.camera??Number(cameraInput.value);
+  const frame=sceneFrame(n,camera,gatePreview.selectedGate(),selectedSurveyPoint);
   const atlas=recordedKey&&recordedAtlases.get(n.id);
   if(recordedKey&&!atlas?.frames){
    $('fidelityControls').hidden=true;
@@ -1285,7 +1290,7 @@ try{
  }
  weeklyScene.onchange=()=>{
   const n=node();
-  if(fieldBattleViews[n.id]){
+  if(fieldBattleViews[n.id]||recordedIndex[n.id]){
    const camera=$('camera'),scene=mechanismView(n.id);
    if(scene){
     openingCamera??=camera.value;
@@ -1433,6 +1438,10 @@ try{
     if(liveItems.length && (openingBoss || !liveItems.some(e=>e.x>=0 && e.x<960))){
      const focusX=openingBoss?(liveItems[0].x+liveItems.at(-1).x)/2:liveItems[0].x;
      camera.value=Math.min(Number(camera.max),Math.max(0,focusX-480));
+    }
+    if(weeklyScene.value&&recordedIndex[n.id]){
+     openingCamera=camera.value;
+     camera.value=mechanismView(n.id).camera;
     }
     if(weeklyScene.value&&fieldBattleViews[n.id]){
      const parts=openings[n.id].parts;

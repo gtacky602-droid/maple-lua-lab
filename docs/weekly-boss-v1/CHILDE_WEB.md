@@ -42,3 +42,5 @@
 同じセーブからLuaで3回続けて再戦した。固定前の解除で落撃中止、固定後の解除と退避で0ダメージ、固定後の解除と予告地点への再進入で26ダメージと雷断流の再付与を確認した。撃破報酬は各18,999,684 EXPと1,538,640モラ。試走用には獲得済みの花へ付け替えて羽を外し、Luaでは水路の配達剣を使って反撃時間を確かめた。元の装備へ戻すと、Chromeで最上級4勝、再出現待ち、報告112件を読み戻せる。 [3回の連続試走](../../evidence/earned-childe-rematch-lua.json)・[Chromeで再開](../../evidence/earned-childe-rematch-browser.json)
 
 再戦は `test_earned_childe_riptide.py --from-save SAVE --output-dir OUTPUT --weapon SW05 --chain` で再現できる。最上級初回と依頼を終えた上記のセーブを使う。ラボの配信中に `node test_earned_weekly_frames.mjs OUTPUT OUTPUT/comparison` を実行すると22場面を3画質で比較できる。 [描画比較の記録](../../evidence/earned-childe-rematch-frames-browser.json)
+
+M地図で「戦闘の場面」を選ぶと、最上級の水弓四連射、邪眼と魔王武装への変身、金灯で解除する時刻が異なる追雷の18場面を比較できる。落下位置が固定された後は、遅れて解除しても落撃が続く。固定位置の外へ出た試走は0ダメージ、範囲内に入った試走は26ダメージで印が戻った。 [実戦と画質の照合](../../evidence/weekly-childe-azhdaha-recordings-20261129.json)

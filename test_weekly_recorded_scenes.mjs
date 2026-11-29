@@ -12,11 +12,14 @@ const nodes=Object.fromEntries(graph.nodes.map(node=>[node.id,node]));
 const openings=await read('evidence/weekly-opening-poses-lua.json');
 const index=await read('content/weekly-recorded-scenes.json');
 const profiles=['legacy','h48c32','h32c16'];
+const available=Object.keys(openings).filter(name=>Object.hasOwn(index,openings[name].node));
+const selection=process.argv.slice(2);
+assert.ok(selection.every(name=>available.includes(name)),'Unknown recorded encounter');
 const browser=await chromium.launch({channel:'chrome',args:['--disable-accelerated-2d-canvas']});
 const report={};
 
 try{
- for(const name of ['dvalin','andrius']){
+ for(const name of selection.length?selection:available){
   const entrance=openings[name],id=entrance.node;
   const page=await browser.newPage({viewport:{width:1420,height:970}});
   const errors=[];
@@ -44,8 +47,9 @@ try{
    return a?.ready&&a.node===id&&a.weeklyScene===key&&a.backgroundState==='ready'&&(key?a.recordedScene===key:!a.recordedScene);
   },[id,key]);
   await waitScene('');
-  const opening=await view.evaluate(()=>window.mapArt.placements);
-  assert.equal(opening.length,1);
+  const opening=await view.evaluate(()=>({placements:window.mapArt.placements,camera:window.mapArt.camera}));
+  assert.equal(opening.placements.length,1);
+  assert.ok(await view.locator('#camera').isEnabled());
   assert.equal(transfers.length,0);
   await view.uncheck('#decodedBackground');
   await view.uncheck('#matchSpritePng');
@@ -55,20 +59,22 @@ try{
    await view.selectOption('#weeklyScene',key);
    await waitScene(key);
    assert.ok(await view.locator('#fidelityControls').isHidden());
+   assert.ok(await view.locator('#camera').isDisabled());
+   assert.equal(await view.evaluate(()=>window.mapArt.camera),entry.camera);
    const frame=await read(work+'/'+id+'/'+key+'.json');
    const stage={...nodes[id],platforms:frame.platforms};
    const comparison={};
    for(const profile of profiles){
     await view.selectOption('#profile',profile);
     await view.waitForFunction(profile=>window.mapArt?.ready&&window.mapArt.profile===profile,profile);
-    const pixels=await compareOpeningPixels(view,frame.png,frame[profile],stage);
+    const pixels=await compareOpeningPixels(view,frame.png,frame[profile],stage,entry.camera);
     assert.deepEqual(pixels,{png:0,rect:0},id+' '+key+' '+profile);
     const rectangles=frame[profile].filter(d=>d.kind==='rect').length;
     assert.ok((await view.locator('#viewportCost').innerText()).includes('矩形 '+rectangles.toLocaleString('ja-JP')+'個'));
     comparison[profile]={rectangles,differentPixels:pixels};
    }
    await view.locator('main').screenshot({path:work+'/'+id+'/'+key+'.png'});
-   stages[key]={label:entry.label,move:entry.move,moveTick:entry.moveTick,comparison};
+   stages[key]={label:entry.label,move:entry.move,moveTick:entry.moveTick,camera:entry.camera,comparison};
   }
   assert.equal(transfers.length,1);
   const transfer=transfers[0];
@@ -79,7 +85,11 @@ try{
    assert.equal(headers['content-encoding'],'gzip');
    assert.ok(transferBytes<(await fs.stat(index[id].file)).size*.25);
   }
-  const key=selections.at(-1)[0];
+  await view.selectOption('#weeklyScene','');
+  await waitScene('');
+  assert.ok(await view.locator('#camera').isEnabled());
+  assert.deepEqual(await view.evaluate(()=>({placements:window.mapArt.placements,camera:window.mapArt.camera})),opening);
+  const key=(selections.find(([,frame])=>frame.camera!==0)??selections.at(-1))[0];
   await view.setViewportSize({width:390,height:844});
   const mobile=await view.evaluate(()=>{
    const [a,b]=['png','rect'].map(id=>document.getElementById(id).getBoundingClientRect());
@@ -88,13 +98,15 @@ try{
   assert.ok(mobile);
   const directUrl=new URL(view.url());
   directUrl.searchParams.set('weeklyScene',key);
+  directUrl.searchParams.set('camera','0');
   await view.goto(directUrl.href);
   await waitScene(key);
+  assert.equal(await view.evaluate(()=>window.mapArt.camera),index[id].views[key].camera);
   await view.selectOption('#weeklyScene','');
   await waitScene('');
-  assert.deepEqual(await view.evaluate(()=>window.mapArt.placements),opening);
+  assert.deepEqual(await view.evaluate(()=>window.mapArt.placements),opening.placements);
   assert.deepEqual(errors,[]);
-  report[id]={name,approach:entrance.approach,stages,narrowViewport:mobile,returnedToOpening:true,restoredDirectLink:true,
+  report[id]={name,cameraLockedToRecording:true,approach:entrance.approach,stages,narrowViewport:mobile,returnedToOpening:true,restoredDirectLink:true,
    transfer:{encoding:headers['content-encoding']??'identity',bytes:transferBytes,loadsDuringComparison:1}};
   console.log(id,Object.keys(stages).length,'recordings matched');
   await view.close();
