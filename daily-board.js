@@ -6,6 +6,7 @@ export function initDailyBoard(dispatch){
  const board=document.getElementById('dailyBoard');
  const title=document.getElementById('dailyBoardTitle');
  const details=document.getElementById('dailyBoardPeriod');
+ const coopCredit=document.getElementById('dailyCoopCredit');
  const status=document.getElementById('dailyBoardNotice');
  const accepted=document.getElementById('dailyActive');
  const previous=document.getElementById('dailyCarry');
@@ -99,13 +100,14 @@ export function initDailyBoard(dispatch){
 
  return {
   request:()=>profile?{dailyProfile:profile}:{},
-  update(view,graph){
+  update(view,graph,sharedHunt){
    if(view?.profile&&view.profile!==profile){
     profile=view.profile;
     try{localStorage.setItem(storageKey,profile)}catch{}
    }
    board.hidden=!view?.period;
    if(board.hidden)return;
+   coopCredit.hidden=!sharedHunt;
    const key=JSON.stringify(view);
    if(key===signature&&lastGraph===graph)return;
    if(lastGraph!==graph){

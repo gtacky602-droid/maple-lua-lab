@@ -399,7 +399,7 @@ function updateProgression(f){
  $('springCourseStatus').closest('.game').classList.toggle('spring-playing',springActive);
  updateSpringCourse(f.storySpringCourse);
  updateIansanTraining(f.storyIansan);
- dailyBoard.update(f.daily,f.storyGraph);
+ dailyBoard.update(f.daily,f.storyGraph,f.coop?.enemies?.length>0);
  const diving=Boolean(f.storyToyDive), swimming=Boolean(f.storySwim);
  const waterCombat=f.storySwimCombat, waterCounter=waterCombat?.counter, waterSonar=waterCombat?.sonar, waterReflect=waterCombat?.reflect;
  $('surfControls').hidden=!boarding&&!rally;

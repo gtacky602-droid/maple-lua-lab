@@ -26,21 +26,35 @@ def write_json(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
 
 
-def hunt(trip, node, done, limit_seconds):
+def hunt(trip, node, done, limit_seconds, *, step_ticks=30):
     trip.travel(node)
     assert trip.core.canAttack(trip.state)
     trip.act('auto')
     ticks = 0
     try:
         while not done() and ticks < limit_seconds * 60:
-            trip.tick(30)
-            ticks += 30
+            trip.tick(step_ticks)
+            ticks += step_ticks
             assert trip.state.story.node == node and trip.core.canAttack(trip.state)
         assert done(), node
     finally:
         if trip.state.auto:
             trip.act('auto')
     return ticks / 60
+
+
+def make_hunt_space(trip):
+    bag = trip.state.inventory
+    spare = sorted((item for item in bag['items'].values() if item.owner == 0 and not item.locked),
+                   key=lambda item: (item.rarity, item.itemLv, item.id))
+    to_sell = max(0, len(bag['items']) + len(bag.ground) - 64)
+    assert len(spare) >= to_sell
+    retained = {item.id for item in bag['items'].values() if item.owner != 0 or item.locked}
+    for item in spare[:to_sell]:
+        trip.act('artifact_sell:'+str(item.id))
+    trip.act('artifact_recover')
+    assert not len(bag.ground)
+    return retained
 
 
 def prepare(source, output, day):
@@ -52,16 +66,7 @@ def prepare(source, output, day):
     profile = uuid4().hex
     trip.core.dailyBind(trip.state, profile, day, None)
     trip.warp('mond-town')
-    bag = trip.state.inventory
-    spare = sorted((item for item in bag['items'].values() if item.owner == 0 and not item.locked),
-                   key=lambda item: (item.rarity, item.itemLv, item.id))
-    to_sell = max(0, len(bag['items']) + len(bag.ground) - 64)
-    assert len(spare) >= to_sell
-    retained = {item.id for item in bag['items'].values() if item.owner != 0 or item.locked}
-    for item in spare[:to_sell]:
-        trip.act('artifact_sell:'+str(item.id))
-    trip.act('artifact_recover')
-    assert not len(bag.ground)
+    retained = make_hunt_space(trip)
 
     ledger = trip.state.daily.ledger
     for quest in (MOND_MAIN, MOND_EXTRA):
@@ -112,7 +117,7 @@ def prepare(source, output, day):
     }
 
 
-def run_browser(output, moments):
+def run_browser(output, moments, script='test_earned_daily_rollover.mjs'):
     with TemporaryDirectory() as directory:
         scratch = Path(directory)
 
@@ -126,7 +131,7 @@ def run_browser(output, moments):
             worker.start()
             try:
                 subprocess.run(
-                    ['node', str(ROOT/'test_earned_daily_rollover.mjs'), str(output), str(scratch)],
+                    ['node', str(ROOT/script), str(output), str(scratch)],
                     env={**os.environ, 'LAB_URL': f'http://127.0.0.1:{server.server_port}/'},
                     cwd=ROOT, check=True, timeout=120,
                 )

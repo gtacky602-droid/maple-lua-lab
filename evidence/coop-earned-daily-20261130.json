@@ -1,0 +1,49 @@
+{
+  "sourceSha256": "b5af04cb2e51c9998385c250f8f3ac9e4b4b14217740680b5e43a10c70d0acf7",
+  "clockJst": [
+    "2026-11-30T03:59:59+09:00",
+    "2026-11-30T04:00:00+09:00"
+  ],
+  "chrome": {
+    "players": 2,
+    "distinctProfiles": true,
+    "sharedField": "mond-road",
+    "initialProgress": [
+      {
+        "main": 78,
+        "slimes": 59
+      },
+      {
+        "main": 0,
+        "slimes": 0
+      }
+    ],
+    "progressAfterBoth": [
+      {
+        "main": 80,
+        "slimes": 60
+      },
+      {
+        "main": 2,
+        "slimes": 2
+      }
+    ],
+    "sameFieldBystanderReceivedNoProgress": true,
+    "guestAttackDidNotAdvanceHost": true,
+    "allyAttackHoldSurvivedJoining": true,
+    "carryBeforePayout": [
+      1,
+      0
+    ],
+    "guestReloadedSameSlot": true,
+    "hostReward": {
+      "xp": 230,
+      "mora": 195
+    },
+    "guestReward": {
+      "xp": 0,
+      "mora": 0
+    },
+    "bothCampaignsPreserved": true
+  }
+}
