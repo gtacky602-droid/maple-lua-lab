@@ -1,0 +1,1627 @@
+{
+  "browser": {
+    "raiden-thunder-echo-arena": {
+      "approach": [
+        "inazuma-town"
+      ],
+      "cameraLockedToRecording": true,
+      "name": "raiden",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "arm-first": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3016
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6329
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10126
+            }
+          },
+          "label": "魔腕の薙ぎ・一段目",
+          "move": "WR10",
+          "moveTick": 96
+        },
+        "arm-second": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3014
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6327
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10124
+            }
+          },
+          "label": "魔腕の薙ぎ・二段目",
+          "move": "WR10",
+          "moveTick": 174
+        },
+        "armor-emerge": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2926
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6214
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9908
+            }
+          },
+          "label": "悪曜の顕現・強化姿",
+          "move": "WR09",
+          "moveTick": 150
+        },
+        "armor-transition": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 682
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1490
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2362
+            }
+          },
+          "label": "悪曜の顕現・変身の途中",
+          "move": "WR09",
+          "moveTick": 60
+        },
+        "collapse": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 700
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1502
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2393
+            }
+          },
+          "label": "装甲崩壊・反撃できる",
+          "move": "WR16",
+          "moveTick": 96
+        },
+        "empty-before": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3054
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6367
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10164
+            }
+          },
+          "label": "未充填・大太刀の直前",
+          "move": "WR15",
+          "moveTick": 59,
+          "traveler": {
+            "x": 198.5,
+            "y": 480
+          }
+        },
+        "empty-slash": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3054
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6367
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10164
+            }
+          },
+          "label": "未充填・花蕊のそばで被弾",
+          "move": "WR15",
+          "moveTick": 60,
+          "traveler": {
+            "damage": 62,
+            "x": 198.5,
+            "y": 480
+          }
+        },
+        "flower-empty": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2934
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6222
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9916
+            }
+          },
+          "label": "追念の花蕊・未充填",
+          "move": "WR14",
+          "moveTick": 360
+        },
+        "flower-filled": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2961
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6249
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9943
+            }
+          },
+          "label": "追念の花蕊・充填済み",
+          "move": "WR14",
+          "moveTick": 360
+        },
+        "flower-open": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2934
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6222
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9916
+            }
+          },
+          "label": "追念の花蕊が開く",
+          "move": "WR14",
+          "moveTick": 75
+        },
+        "inside-before": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3081
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6394
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10191
+            }
+          },
+          "label": "充填済み・保護域内で大太刀を待つ",
+          "move": "WR15",
+          "moveTick": 59,
+          "traveler": {
+            "x": 198.5,
+            "y": 480
+          }
+        },
+        "inside-slash": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3081
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6394
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10191
+            }
+          },
+          "label": "充填済み・保護域内で防御",
+          "move": "WR15",
+          "moveTick": 60,
+          "traveler": {
+            "damage": 0,
+            "x": 198.5,
+            "y": 480
+          }
+        },
+        "naginata-1": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 709
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1511
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2402
+            }
+          },
+          "label": "薙刀の三連・1段目",
+          "move": "WR01",
+          "moveTick": 60
+        },
+        "naginata-2": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 707
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1509
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2400
+            }
+          },
+          "label": "薙刀の三連・2段目",
+          "move": "WR01",
+          "moveTick": 96
+        },
+        "naginata-3": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 705
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1507
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2398
+            }
+          },
+          "label": "薙刀の三連・3段目",
+          "move": "WR01",
+          "moveTick": 138
+        },
+        "normal-return": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 685
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1493
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2365
+            }
+          },
+          "label": "通常姿に復帰",
+          "move": "WR17",
+          "moveTick": 0
+        },
+        "outside-before": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3081
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6394
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10191
+            }
+          },
+          "label": "充填済み・保護域外で大太刀を待つ",
+          "move": "WR15",
+          "moveTick": 59,
+          "traveler": {
+            "x": 314,
+            "y": 480
+          }
+        },
+        "outside-slash": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3081
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6394
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10191
+            }
+          },
+          "label": "充填済み・保護域外で被弾",
+          "move": "WR15",
+          "moveTick": 60,
+          "traveler": {
+            "damage": 62,
+            "x": 314,
+            "y": 480
+          }
+        },
+        "repair": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 685
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1493
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2365
+            }
+          },
+          "label": "装甲修復",
+          "move": "WR17",
+          "moveTick": 120
+        }
+      },
+      "transfer": {
+        "bytes": 247085,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    },
+    "signora-ten-shrine-arena": {
+      "approach": [
+        "inazuma-town"
+      ],
+      "cameraLockedToRecording": true,
+      "name": "signora",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "cocoon": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 624
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1310
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2164
+            }
+          },
+          "label": "氷の繭が閉じる",
+          "move": "WS08",
+          "moveTick": 1
+        },
+        "cocoon-break": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 88
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 88
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 88
+            }
+          },
+          "label": "焔蝶の羽化・繭が割れる",
+          "move": "WS09",
+          "moveTick": 45
+        },
+        "cryo": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 552
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1238
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2092
+            }
+          },
+          "label": "淑女・氷形態",
+          "move": "cryo",
+          "moveTick": 0
+        },
+        "flame-rise": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1344
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3020
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4907
+            }
+          },
+          "label": "焔蝶の羽化・炎形態が立ち上がる",
+          "move": "WS09",
+          "moveTick": 132
+        },
+        "frost-after": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1399
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3110
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5015
+            }
+          },
+          "label": "放出後・火床1か所",
+          "move": "WS12",
+          "moveTick": 295
+        },
+        "frost-hold": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1403
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3114
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5019
+            }
+          },
+          "label": "霜眼・長押し50%",
+          "move": "WS12",
+          "moveTick": 267
+        },
+        "frost-passive": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1401
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3112
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5017
+            }
+          },
+          "label": "そばで冷却・火床2か所",
+          "move": "WS12",
+          "moveTick": 295
+        },
+        "frost-release": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1399
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3110
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5015
+            }
+          },
+          "label": "霜眼の放出・近くの火床を消去",
+          "move": "WS12",
+          "moveTick": 282
+        },
+        "moth-1": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 91
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 91
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 91
+            }
+          },
+          "label": "紅蓮蛾の一撃・1回目",
+          "move": "WS08",
+          "moveTick": 141
+        },
+        "moth-2": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 88
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 88
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 88
+            }
+          },
+          "label": "紅蓮蛾の一撃・2回目",
+          "move": "WS08",
+          "moveTick": 234
+        },
+        "moth-3": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 91
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 91
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 91
+            }
+          },
+          "label": "紅蓮蛾の一撃・3回目",
+          "move": "WS08",
+          "moveTick": 327
+        },
+        "moth-4": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 88
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 88
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 88
+            }
+          },
+          "label": "紅蓮蛾の一撃・4回目",
+          "move": "WS09",
+          "moveTick": 1
+        },
+        "pyro": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1344
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3020
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4907
+            }
+          },
+          "label": "淑女・炎形態",
+          "move": "pyro",
+          "moveTick": 0
+        },
+        "rain": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1403
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3114
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5019
+            }
+          },
+          "label": "焼尽の雨・残る火床",
+          "move": "WS12",
+          "moveTick": 181
+        },
+        "tornado": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 19
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 19
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 19
+            }
+          },
+          "label": "灰燼の竜巻",
+          "move": "WS14",
+          "moveTick": 132
+        },
+        "tornado-counter": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1344
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3020
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4907
+            }
+          },
+          "label": "竜巻が止み、反撃できる",
+          "move": "WS14",
+          "moveTick": 420
+        }
+      },
+      "transfer": {
+        "bytes": 130612,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    }
+  },
+  "lua": {
+    "raiden-thunder-echo-arena": {
+      "atlasFrames": 19,
+      "bytes": 1407941,
+      "controller": "raiden",
+      "expertClears": [
+        1,
+        4
+      ],
+      "fights": [
+        {
+          "case": "raiden-protected",
+          "charges": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "controller": "raiden",
+          "downFrames": 480,
+          "equipmentRestored": true,
+          "expertClears": [
+            1,
+            2
+          ],
+          "label": "雷電・充填済みの保護域内",
+          "loadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [
+              1195
+            ],
+            "weapon": "SW07"
+          },
+          "partyHp": [
+            90341,
+            0
+          ],
+          "returns": 0,
+          "reward": {
+            "first": false,
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "savedSha256": "deedbd87439cb5dd87f90ef91a3278e3277c7b4b4286e184b4a550799ebc251f",
+          "slash": {
+            "charge": 5,
+            "elapsedTicks": 4910,
+            "event": "raiden:WR15:protected",
+            "flowerX": 192,
+            "heroX": 198.5,
+            "hpLoss": 0,
+            "inside": true,
+            "moveTick": 60
+          },
+          "sourceSha256": "935397036eb252e64de492006f25c1a0710b2d80220e572781ca8afd4e611737",
+          "stages": [
+            {
+              "bossHp": 1500,
+              "stage": "normal",
+              "tick": 0
+            },
+            {
+              "bossHp": 1500,
+              "stage": "switch",
+              "tick": 1111
+            },
+            {
+              "bossHp": 1500,
+              "stage": "normal",
+              "tick": 1135
+            },
+            {
+              "bossHp": 1500,
+              "stage": "awaken",
+              "tick": 2282
+            },
+            {
+              "bossHp": 1500,
+              "stage": "armored",
+              "tick": 2462
+            },
+            {
+              "bossHp": 1500,
+              "stage": "collapse",
+              "tick": 7707
+            },
+            {
+              "bossHp": 1500,
+              "stage": "repair",
+              "tick": 8283
+            },
+            {
+              "bossHp": 1500,
+              "stage": "normal",
+              "tick": 8463
+            }
+          ],
+          "ticks": 8608
+        },
+        {
+          "case": "raiden-outside",
+          "charges": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "controller": "raiden",
+          "downFrames": 480,
+          "equipmentRestored": true,
+          "expertClears": [
+            2,
+            3
+          ],
+          "label": "雷電・充填済みの保護域外",
+          "loadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW07"
+          },
+          "partyHp": [
+            90217,
+            0
+          ],
+          "returns": 0,
+          "reward": {
+            "first": false,
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "savedSha256": "90ededcf6856644d7691b06891cdbd42ae8b1ea8fa39e22ad8306c2efb1fcd6b",
+          "slash": {
+            "charge": 5,
+            "elapsedTicks": 4910,
+            "event": "raiden:WR15:hit",
+            "flowerX": 192,
+            "heroX": 314.0,
+            "hpLoss": 62,
+            "inside": false,
+            "moveTick": 60
+          },
+          "sourceSha256": "deedbd87439cb5dd87f90ef91a3278e3277c7b4b4286e184b4a550799ebc251f",
+          "stages": [
+            {
+              "bossHp": 1500,
+              "stage": "normal",
+              "tick": 0
+            },
+            {
+              "bossHp": 1500,
+              "stage": "switch",
+              "tick": 1111
+            },
+            {
+              "bossHp": 1500,
+              "stage": "normal",
+              "tick": 1135
+            },
+            {
+              "bossHp": 1500,
+              "stage": "awaken",
+              "tick": 2282
+            },
+            {
+              "bossHp": 1500,
+              "stage": "armored",
+              "tick": 2462
+            },
+            {
+              "bossHp": 1500,
+              "stage": "collapse",
+              "tick": 7707
+            },
+            {
+              "bossHp": 1500,
+              "stage": "repair",
+              "tick": 8283
+            },
+            {
+              "bossHp": 1500,
+              "stage": "normal",
+              "tick": 8463
+            }
+          ],
+          "ticks": 8608
+        },
+        {
+          "case": "raiden-empty",
+          "charges": [],
+          "controller": "raiden",
+          "downFrames": 480,
+          "equipmentRestored": true,
+          "expertClears": [
+            3,
+            4
+          ],
+          "label": "雷電・未充填",
+          "loadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW07"
+          },
+          "partyHp": [
+            90217,
+            0
+          ],
+          "returns": 0,
+          "reward": {
+            "first": false,
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "savedSha256": "441ebabb090420989c024b157aa3c9d04a8da13e66d2e2d1c5999f3d97699912",
+          "slash": {
+            "charge": 0,
+            "elapsedTicks": 4910,
+            "event": "raiden:WR15:hit",
+            "flowerX": 192,
+            "heroX": 198.5,
+            "hpLoss": 62,
+            "inside": true,
+            "moveTick": 60
+          },
+          "sourceSha256": "90ededcf6856644d7691b06891cdbd42ae8b1ea8fa39e22ad8306c2efb1fcd6b",
+          "stages": [
+            {
+              "bossHp": 1500,
+              "stage": "normal",
+              "tick": 0
+            },
+            {
+              "bossHp": 1500,
+              "stage": "switch",
+              "tick": 1111
+            },
+            {
+              "bossHp": 1500,
+              "stage": "normal",
+              "tick": 1135
+            },
+            {
+              "bossHp": 1500,
+              "stage": "awaken",
+              "tick": 2282
+            },
+            {
+              "bossHp": 1500,
+              "stage": "armored",
+              "tick": 2462
+            },
+            {
+              "bossHp": 1500,
+              "stage": "collapse",
+              "tick": 7707
+            },
+            {
+              "bossHp": 1500,
+              "stage": "repair",
+              "tick": 8283
+            },
+            {
+              "bossHp": 1500,
+              "stage": "normal",
+              "tick": 8463
+            }
+          ],
+          "ticks": 8608
+        }
+      ],
+      "packedBatches": 143,
+      "source": "earned-raiden-thunder-echo/raiden-weekly-save.json"
+    },
+    "signora-ten-shrine-arena": {
+      "atlasFrames": 16,
+      "bytes": 874485,
+      "controller": "signora",
+      "expertClears": [
+        1,
+        3
+      ],
+      "fights": [
+        {
+          "bossHP": 1280,
+          "case": "signora-release",
+          "controller": "signora",
+          "equipmentRestored": true,
+          "expertClears": [
+            1,
+            2
+          ],
+          "heat": {
+            "cooldown": 887,
+            "floors": [
+              [
+                297.5,
+                480
+              ]
+            ],
+            "t": 295,
+            "temperature": 0.4333333333333333
+          },
+          "label": "霜眼を長押しして火床を消す",
+          "loadout": {
+            "attack": [
+              9,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [
+              1199
+            ],
+            "weapon": "SW05"
+          },
+          "moths": [
+            {
+              "damage": 25,
+              "id": 1,
+              "remaining": 75
+            },
+            {
+              "damage": 25,
+              "id": 2,
+              "remaining": 50
+            },
+            {
+              "damage": 25,
+              "id": 3,
+              "remaining": 25
+            },
+            {
+              "damage": 25,
+              "id": 4,
+              "remaining": 0
+            }
+          ],
+          "partyHp": [
+            90377,
+            0
+          ],
+          "phases": [
+            "cryo",
+            "seal",
+            "transform",
+            "pyro"
+          ],
+          "recoveryDamage": 63,
+          "release": {
+            "after": [
+              [
+                297.5,
+                480
+              ]
+            ],
+            "afterTemperature": 0,
+            "before": [
+              [
+                205.5,
+                480
+              ],
+              [
+                297.5,
+                480
+              ]
+            ],
+            "beforeTemperature": 12.666666666666746,
+            "device": 1,
+            "moveTick": 282
+          },
+          "returns": 0,
+          "reward": {
+            "first": false,
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "savedSha256": "1d72f8c53df75e9ba1660c58e2841944b872b11084207afc230d7749f4961eba",
+          "sourceSha256": "e13b123e6eea8aad5eac0ddcbb5022bc47718434fc24dc4c54020cd8f6badb6b",
+          "ticks": 6970,
+          "tornado": {
+            "duration": 120,
+            "moveTick": 420,
+            "tick": 3775
+          }
+        },
+        {
+          "bossHP": 1280,
+          "case": "signora-passive",
+          "controller": "signora",
+          "equipmentRestored": true,
+          "expertClears": [
+            2,
+            3
+          ],
+          "heat": {
+            "cooldown": 0,
+            "floors": [
+              [
+                205.5,
+                480
+              ],
+              [
+                297.5,
+                480
+              ]
+            ],
+            "t": 295,
+            "temperature": 8.000000000000071
+          },
+          "label": "霜眼のそばで冷却する",
+          "loadout": {
+            "attack": [
+              9,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [
+              1200
+            ],
+            "weapon": "SW05"
+          },
+          "moths": [
+            {
+              "damage": 25,
+              "id": 1,
+              "remaining": 75
+            },
+            {
+              "damage": 25,
+              "id": 2,
+              "remaining": 50
+            },
+            {
+              "damage": 25,
+              "id": 3,
+              "remaining": 25
+            },
+            {
+              "damage": 25,
+              "id": 4,
+              "remaining": 0
+            }
+          ],
+          "partyHp": [
+            90407,
+            0
+          ],
+          "phases": [
+            "cryo",
+            "seal",
+            "transform",
+            "pyro"
+          ],
+          "recoveryDamage": 60,
+          "release": null,
+          "returns": 0,
+          "reward": {
+            "first": false,
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "savedSha256": "78a33a63009b4c244761df15223d32811461ca9739232bc0fa0d750c49a3de87",
+          "sourceSha256": "1d72f8c53df75e9ba1660c58e2841944b872b11084207afc230d7749f4961eba",
+          "ticks": 6926,
+          "tornado": {
+            "duration": 120,
+            "moveTick": 420,
+            "tick": 3731
+          }
+        }
+      ],
+      "packedBatches": 97,
+      "source": "earned-signora-ten-shrine/signora-weekly-save.json"
+    }
+  },
+  "summary": {
+    "lightweightRectangleReductionPercent": {
+      "raiden-thunder-echo-arena": {
+        "fixedScenes": 0,
+        "max": 71.12616426756986,
+        "min": 69.76744186046511,
+        "scenes": 19
+      },
+      "signora-ten-shrine-arena": {
+        "fixedScenes": 6,
+        "max": 73.61376673040154,
+        "min": 71.1645101663586,
+        "scenes": 10
+      }
+    },
+    "openingRegression": [
+      "signora",
+      "raiden"
+    ],
+    "profilesCompared": 3,
+    "restoredExpertRematches": 5,
+    "sceneProfilePairs": 105,
+    "scenes": 35,
+    "travelerPositionScenes": 6
+  }
+}

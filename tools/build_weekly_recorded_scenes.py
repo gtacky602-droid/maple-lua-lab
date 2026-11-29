@@ -9,6 +9,8 @@ from test_earned_andrius_awakened import replay as andrius
 from test_earned_azhdaha_branches import names as element_names, pairs, replay as azhdaha
 from test_earned_childe_riptide import replay as childe
 from test_earned_dvalin_crystal import replay as dvalin
+from test_earned_raiden_flower import replay as raiden
+from test_earned_signora_release import replay as signora
 from test_earned_weekly_mechanics import expert_rematch
 
 WORK = ROOT/'work/weekly-recorded-scenes'
@@ -71,6 +73,50 @@ AZHDAHA_SCENES = {
     '安全帯-300': ('lane-second','雷の尾戦・二波目の安全帯'),
     '安全帯-420': ('lane-third','雷の尾戦・三波目の安全帯'),
 }
+SIGNORA_SCENES = {
+    'release': {
+        '氷形態': ('cryo', '淑女・氷形態'),
+        '氷の繭': ('cocoon', '氷の繭が閉じる'),
+        **{f'紅蓮蛾の一撃 {i}': (f'moth-{i}', f'紅蓮蛾の一撃・{i}回目') for i in range(1, 5)},
+        '焔蝶の羽化・45': ('cocoon-break', '焔蝶の羽化・繭が割れる'),
+        '焔蝶の羽化・132': ('flame-rise', '焔蝶の羽化・炎形態が立ち上がる'),
+        '炎形態': ('pyro', '淑女・炎形態'),
+        '焼尽の雨で火床が残る': ('rain', '焼尽の雨・残る火床'),
+        '霜眼の長押し50%': ('frost-hold', '霜眼・長押し50%'),
+        '左の霜眼を長押しして放出': ('frost-release', '霜眼の放出・近くの火床を消去'),
+        '装置前の火床と温度': ('frost-after', '放出後・火床1か所'),
+        '灰燼の竜巻': ('tornado', '灰燼の竜巻'),
+        '竜巻後の反撃開始': ('tornado-counter', '竜巻が止み、反撃できる'),
+    },
+    'passive': {
+        '装置前の火床と温度': ('frost-passive', 'そばで冷却・火床2か所'),
+    },
+}
+RAIDEN_SCENES = {
+    'protected': {
+        **{f'WR01・{i}': (f'naginata-{i}', f'薙刀の三連・{i}段目') for i in range(1, 4)},
+        '悪曜の顕現・60': ('armor-transition', '悪曜の顕現・変身の途中'),
+        '悪曜の顕現・150': ('armor-emerge', '悪曜の顕現・強化姿'),
+        'WR10・1': ('arm-first', '魔腕の薙ぎ・一段目'),
+        'WR10・2': ('arm-second', '魔腕の薙ぎ・二段目'),
+        '追念の花蕊・75': ('flower-open', '追念の花蕊が開く'),
+        '追念の花蕊・360': ('flower-filled', '追念の花蕊・充填済み'),
+        '大太刀の直前': ('inside-before', '充填済み・保護域内で大太刀を待つ'),
+        '大太刀の判定': ('inside-slash', '充填済み・保護域内で防御'),
+        '装甲崩壊・攻撃可能': ('collapse', '装甲崩壊・反撃できる'),
+        '装甲修復': ('repair', '装甲修復'),
+        '復帰': ('normal-return', '通常姿に復帰'),
+    },
+    'outside': {
+        '大太刀の直前': ('outside-before', '充填済み・保護域外で大太刀を待つ'),
+        '大太刀の判定': ('outside-slash', '充填済み・保護域外で被弾'),
+    },
+    'empty': {
+        '追念の花蕊・360': ('flower-empty', '追念の花蕊・未充填'),
+        '大太刀の直前': ('empty-before', '未充填・大太刀の直前'),
+        '大太刀の判定': ('empty-slash', '未充填・花蕊のそばで被弾'),
+    },
+}
 
 
 def childe_scene(value):
@@ -125,6 +171,27 @@ def replay_azhdaha(source, work, observe):
     return dict(controller='azhdaha',expertClears=[fights[0]['expertClears'][0],fights[-1]['expertClears'][1]],fights=fights)
 
 
+def inazuma_case(name, node, seed, replay, scenes, arguments, weapon):
+    def replay_routes(source, work, observe):
+        fights = []
+        for route, argument in zip(scenes, arguments, strict=True):
+            following = work / f'{route}-save.json'
+
+            def sample(trip, label, tick, move, move_tick, traveler=None):
+                observe(trip, f'{route}/{label}', tick, move, move_tick, traveler)
+
+            fights.append(replay(source, work, argument, weapon=weapon, next_save=following, observe=sample))
+            source = following
+        return dict(controller=name, expertClears=[fights[0]['expertClears'][0], fights[-1]['expertClears'][1]],
+                    fights=fights)
+
+    def select(value):
+        route, label = value.split('/', 1)
+        return scenes[route].get(label)
+
+    return name, node, seed, replay_routes, select, sum(len(route) for route in scenes.values())
+
+
 def write(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data,ensure_ascii=False,separators=(',', ':'),sort_keys=True)+'\n','utf8')
@@ -133,7 +200,7 @@ def write(path, data):
 def record(work, frames, palette_batches, views, selector):
     batch_ids = {}
 
-    def capture(trip, name, tick, move, move_tick):
+    def capture(trip, name, tick, move, move_tick, traveler=None):
         selected = selector(name)
         if not selected:
             return
@@ -143,6 +210,8 @@ def record(work, frames, palette_batches, views, selector):
         camera = state.camera
         references = {}
         view = dict(label=label,order=len(views),parts=[],move=move,tick=tick,moveTick=move_tick,camera=camera)
+        if traveler is not None:
+            view['traveler'] = traveler
         item = dict(platforms=native(trip.frame().platforms))
         for profile in ('png', *PROFILES):
             mode = 'sprite' if profile=='png' else 'rect'
@@ -193,6 +262,10 @@ def build(save_root, only):
          replay_childe, childe_scene, sum(len(route) for route in CHILDE_SCENES.values())),
         ('azhdaha','azhdaha-dragon-seal-arena','earned-azhdaha-rematches/first-expert-save.json',
          replay_azhdaha, azhdaha_scene, 4*6+2*4+3),
+        inazuma_case('signora', 'signora-ten-shrine-arena', 'earned-signora-ten-shrine/signora-weekly-save.json',
+                     signora, SIGNORA_SCENES, (True, False), 'SW05'),
+        inazuma_case('raiden', 'raiden-thunder-echo-arena', 'earned-raiden-thunder-echo/raiden-weekly-save.json',
+                     raiden, RAIDEN_SCENES, ('protected', 'outside', 'empty'), 'SW07'),
     )
     for name,node,seed,replay,selector,expected in cases:
         if only and name not in only:
@@ -216,6 +289,6 @@ def build(save_root, only):
 if __name__=='__main__':
     parser=ArgumentParser(description=__doc__)
     parser.add_argument('--save-root',type=Path,default=ROOT/'work')
-    parser.add_argument('--only',nargs='+',choices=('dvalin','andrius','childe','azhdaha'))
+    parser.add_argument('--only',nargs='+',choices=('dvalin','andrius','childe','azhdaha','signora','raiden'))
     args=parser.parse_args()
     build(args.save_root,set(args.only or []))

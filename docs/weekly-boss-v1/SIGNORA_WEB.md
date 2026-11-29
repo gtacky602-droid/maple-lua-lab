@@ -42,3 +42,5 @@ Chromeの通常戦でも検証用の花を装備し、両経路で繭を割り�
 同じセーブで続けてLuaの再戦を2回行った。左の霜眼を放出した戦闘ではその場で灼熱が0%になり、焼尽の雨の295tick時点で約0.4%・火床1か所だった。霜眼のそばに立って冷却した戦闘は同じ時点で8%・火床2か所。両方で灰燼の竜巻の後の反撃と周回報酬を確認した。試走では獲得済みの花を一時装備し、Lua再戦には水路の配達剣を使った。元の装備へ戻したセーブで、最上級3勝、再出現待ち、依頼報告113件をChromeで読み戻した。 [連続再戦](../../evidence/earned-signora-rematch-lua.json)・[Chromeで再開](../../evidence/earned-signora-rematch-browser.json)
 
 初回の討伐と依頼報告を終えたセーブを `test_earned_signora_release.py --from-save SAVE --output-dir OUTPUT --weapon SW05 --chain` に渡すと、放出して冷却する戦闘と霜眼のそばで冷却する戦闘を続けて試せる。ラボの配信中に `node test_earned_weekly_frames.mjs OUTPUT OUTPUT/comparison` を実行すると、長押し50%の場面を含む26場面を3画質で比較できる。 [描画比較の記録](../../evidence/earned-signora-rematch-frames-browser.json)
+
+M地図の天守で「戦闘の場面」を開くと、繭を攻撃した4回と割れた繭、炎形態の立ち上がり、長押し50%と放出、竜巻後の反撃を含む16場面を見られる。放出後とそばで冷却した場合は、焼尽の雨の同じ295tickを並べて確認できる。 [16場面の収録と検証](../../evidence/weekly-inazuma-recordings-20261129.json)

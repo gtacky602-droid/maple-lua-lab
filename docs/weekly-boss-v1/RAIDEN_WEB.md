@@ -34,3 +34,5 @@
 同じセーブからLuaで3回続けて再戦し、充填済みの保護域内では0ダメージ、充填済みの保護域外と未充填の花蕊のそばでは各62ダメージを確認した。装甲崩壊後の攻撃可能時間は480tickで、修復後もボスHPが保たれた。再戦報酬は各18,999,684 EXPと1,538,640モラ。試走では獲得済みの花を一時装備して羽を外し、コピー内の未装備品を1点売却した。元の装備に戻したセーブから最上級4勝、再出現待ち、依頼報告114件をChromeで読み戻した。 [3回の連続再戦](../../evidence/earned-raiden-rematch-lua.json)・[Chromeで再開](../../evidence/earned-raiden-rematch-browser.json)
 
 初回の討伐と依頼報告を終えた上記のセーブを `test_earned_raiden_flower.py --from-save SAVE --output-dir OUTPUT --weapon SW07 --chain` に渡すと、3条件を続けて試せる。ラボの配信中に `node test_earned_weekly_frames.mjs OUTPUT OUTPUT/comparison` を実行すると、着弾直前と判定直後を含む21場面を3画質で比較できる。 [描画比較の記録](../../evidence/earned-raiden-rematch-frames-browser.json)
+
+M地図の悪曜の再現戦では、薙刀の三連、魔腕の二段、花蕊と大太刀、装甲崩壊から復帰までの19場面を見られる。大太刀では位置ラベルで保護域の内外と旅人の立ち位置を追える。ラベルは収録時の座標と判定を参照し、元PNGと軽量版に同じ位置で表示する。 [19場面と3経路の判定](../../evidence/weekly-inazuma-recordings-20261129.json)
