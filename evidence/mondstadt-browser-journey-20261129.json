@@ -1,0 +1,559 @@
+{
+  "testedCommit": "8fd850546cbb10422278ab8baa6ed7a35b87524e",
+  "scope": "Fresh Lv1, headless Chrome, ordinary keyboard and UI actions, built-in auto battle for hunting",
+  "milestones": [
+    {
+      "id": "start",
+      "node": "mond-town",
+      "luaSeconds": 0.43,
+      "level": 1,
+      "totalExp": 0,
+      "questExp": 0,
+      "killExp": 0,
+      "kills": 0,
+      "returns": 0
+    },
+    {
+      "id": "amber-join",
+      "node": "mond-town",
+      "luaSeconds": 26.95,
+      "level": 3,
+      "totalExp": 96,
+      "questExp": 76,
+      "killExp": 20,
+      "kills": 20,
+      "returns": 0
+    },
+    {
+      "id": "mond-old-trail",
+      "node": "mond-town",
+      "luaSeconds": 53.27,
+      "level": 9,
+      "totalExp": 2599,
+      "questExp": 2562,
+      "killExp": 37,
+      "kills": 37,
+      "returns": 0
+    },
+    {
+      "id": "mond-watchtower-clear",
+      "node": "mond-town",
+      "luaSeconds": 75.75,
+      "level": 16,
+      "totalExp": 12533,
+      "questExp": 12485,
+      "killExp": 48,
+      "kills": 43,
+      "returns": 0
+    },
+    {
+      "id": "mond-rest-stop",
+      "node": "mond-town",
+      "luaSeconds": 92.52,
+      "level": 16,
+      "totalExp": 12563,
+      "questExp": 12511,
+      "killExp": 52,
+      "kills": 47,
+      "returns": 0
+    },
+    {
+      "id": "mond-bennett-cave",
+      "node": "mond-town",
+      "luaSeconds": 128.85,
+      "level": 17,
+      "totalExp": 13544,
+      "questExp": 13478,
+      "killExp": 66,
+      "kills": 57,
+      "returns": 0
+    },
+    {
+      "id": "mond-windmill",
+      "node": "mond-town",
+      "luaSeconds": 146.57,
+      "level": 18,
+      "totalExp": 15548,
+      "questExp": 15482,
+      "killExp": 66,
+      "kills": 57,
+      "returns": 0
+    },
+    {
+      "id": "liyue-level-gate",
+      "node": "mond-border",
+      "luaSeconds": 159.6,
+      "level": 18,
+      "totalExp": 15554,
+      "questExp": 15482,
+      "killExp": 72,
+      "kills": 63,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-7137",
+      "luaSeconds": 170.35,
+      "level": 18,
+      "totalExp": 15565,
+      "questExp": 15482,
+      "killExp": 83,
+      "kills": 70,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-7137",
+      "luaSeconds": 215.65,
+      "level": 18,
+      "totalExp": 16203,
+      "questExp": 15482,
+      "killExp": 721,
+      "kills": 128,
+      "returns": 0
+    },
+    {
+      "id": "tea-recovery",
+      "node": "mond-roadside-rest",
+      "luaSeconds": 222.07,
+      "level": 18,
+      "totalExp": 16214,
+      "questExp": 15482,
+      "killExp": 732,
+      "kills": 129,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-7137",
+      "luaSeconds": 239.18,
+      "level": 18,
+      "totalExp": 16218,
+      "questExp": 15482,
+      "killExp": 736,
+      "kills": 133,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-7137",
+      "luaSeconds": 305.75,
+      "level": 18,
+      "totalExp": 17230,
+      "questExp": 15482,
+      "killExp": 1748,
+      "kills": 225,
+      "returns": 0
+    },
+    {
+      "id": "tea-recovery",
+      "node": "mond-roadside-rest",
+      "luaSeconds": 312.37,
+      "level": 18,
+      "totalExp": 17230,
+      "questExp": 15482,
+      "killExp": 1748,
+      "kills": 225,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-7137",
+      "luaSeconds": 329.58,
+      "level": 18,
+      "totalExp": 17234,
+      "questExp": 15482,
+      "killExp": 1752,
+      "kills": 229,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-7137",
+      "luaSeconds": 387.2,
+      "level": 19,
+      "totalExp": 18048,
+      "questExp": 15482,
+      "killExp": 2566,
+      "kills": 303,
+      "returns": 0
+    },
+    {
+      "id": "tea-recovery",
+      "node": "mond-roadside-rest",
+      "luaSeconds": 393.85,
+      "level": 19,
+      "totalExp": 18048,
+      "questExp": 15482,
+      "killExp": 2566,
+      "kills": 303,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-7137",
+      "luaSeconds": 410.98,
+      "level": 19,
+      "totalExp": 18052,
+      "questExp": 15482,
+      "killExp": 2570,
+      "kills": 307,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-7137",
+      "luaSeconds": 481.1,
+      "level": 19,
+      "totalExp": 19163,
+      "questExp": 15482,
+      "killExp": 3681,
+      "kills": 408,
+      "returns": 0
+    },
+    {
+      "id": "tea-recovery",
+      "node": "mond-roadside-rest",
+      "luaSeconds": 487.6,
+      "level": 19,
+      "totalExp": 19163,
+      "questExp": 15482,
+      "killExp": 3681,
+      "kills": 408,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-7137",
+      "luaSeconds": 504.87,
+      "level": 19,
+      "totalExp": 19168,
+      "questExp": 15482,
+      "killExp": 3686,
+      "kills": 413,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-7137",
+      "luaSeconds": 602.6,
+      "level": 20,
+      "totalExp": 20642,
+      "questExp": 15482,
+      "killExp": 5160,
+      "kills": 547,
+      "returns": 0
+    },
+    {
+      "id": "liyue-harbor",
+      "node": "liyue-harbor",
+      "luaSeconds": 622.83,
+      "level": 20,
+      "totalExp": 20692,
+      "questExp": 15482,
+      "killExp": 5210,
+      "kills": 553,
+      "returns": 0
+    }
+  ],
+  "hunt": {
+    "guide": [
+      "mond-wp-19",
+      "sites-hunt-7137"
+    ],
+    "gateToLevel20LuaSeconds": 443.0,
+    "sorties": [
+      {
+        "luaSeconds": 45.3,
+        "kills": 58,
+        "exp": 638
+      },
+      {
+        "luaSeconds": 66.57,
+        "kills": 92,
+        "exp": 1012
+      },
+      {
+        "luaSeconds": 57.62,
+        "kills": 74,
+        "exp": 814
+      },
+      {
+        "luaSeconds": 70.12,
+        "kills": 101,
+        "exp": 1111
+      },
+      {
+        "luaSeconds": 97.73,
+        "kills": 134,
+        "exp": 1474
+      }
+    ]
+  },
+  "totalWallMs": 628989,
+  "activityWallMs": {
+    "travel": 131234,
+    "combat": 491934,
+    "quest": 5596,
+    "gear": 225
+  },
+  "bands": [
+    1,
+    20
+  ],
+  "saveSha256": "ad7b16c1a574d1fbc4f2664df3d9581c22efa2e2953d09941863963c4f863fbf",
+  "restored": true,
+  "errors": [],
+  "reportedQuests": [
+    "amber-join",
+    "mond-old-trail",
+    "mond-watchtower-clear",
+    "mond-rest-stop",
+    "mond-bennett-cave",
+    "mond-windmill"
+  ],
+  "comparisonWithLuaOnlyRoute": {
+    "source": "evidence/mondstadt-fresh-route.json",
+    "units": "Lua simulation seconds for both runs",
+    "sections": [
+      {
+        "section": "Fresh Lv1 to Liyue level gate",
+        "browserRun": 159.17,
+        "luaOnlyRun": 138.93
+      },
+      {
+        "section": "Level gate to Lv20",
+        "browserRun": 443.0,
+        "luaOnlyRun": 422.0
+      },
+      {
+        "section": "Lv20 to Liyue Harbor",
+        "browserRun": 20.23,
+        "luaOnlyRun": 19.02
+      }
+    ],
+    "interpretation": "Separate runs using ordinary inputs. Combat and movement timings differ between runs."
+  },
+  "timingByScene": [
+    {
+      "band": 1,
+      "node": "mond-town",
+      "label": "モンド・城門広場",
+      "milliseconds": {
+        "travel": 13065,
+        "combat": 1112,
+        "quest": 5596,
+        "gear": 225
+      }
+    },
+    {
+      "band": 1,
+      "node": "mond-road",
+      "label": "モンド・南の街道",
+      "milliseconds": {
+        "travel": 7783,
+        "combat": 58553,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 1,
+      "node": "mond-old-road",
+      "label": "モンド・木漏れ日の旧道",
+      "milliseconds": {
+        "travel": 9599,
+        "combat": 2051,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 1,
+      "node": "mond-old-ground",
+      "label": "モンド・旧道の下段",
+      "milliseconds": {
+        "travel": 617,
+        "combat": 11217,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 1,
+      "node": "mond-hill",
+      "label": "モンド・風見の丘",
+      "milliseconds": {
+        "travel": 966,
+        "combat": 13468,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 1,
+      "node": "mond-watchtower",
+      "label": "モンド・丘の見張り台",
+      "milliseconds": {
+        "travel": 3434,
+        "combat": 7634,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 1,
+      "node": "mond-restored-road",
+      "label": "モンド・荷馬車の街道",
+      "milliseconds": {
+        "travel": 5817,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 1,
+      "node": "mond-roadside-rest",
+      "label": "モンド・街道脇の休憩所",
+      "milliseconds": {
+        "travel": 45852,
+        "combat": 9301,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 1,
+      "node": "mond-bennett-ledge",
+      "label": "モンド・風裂き洞窟の上段",
+      "milliseconds": {
+        "travel": 7367,
+        "combat": 1300,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 1,
+      "node": "mond-bennett-depth",
+      "label": "モンド・風裂き洞窟の鉱脈",
+      "milliseconds": {
+        "travel": 2733,
+        "combat": 1400,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 1,
+      "node": "mond-roof-route",
+      "label": "モンド・風車へ続く屋根",
+      "milliseconds": {
+        "travel": 8550,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 1,
+      "node": "mond-windmill-lookout",
+      "label": "モンド・風車の展望台",
+      "milliseconds": {
+        "travel": 5067,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 1,
+      "node": "mond-border",
+      "label": "モンド・国境の道",
+      "milliseconds": {
+        "travel": 1133,
+        "combat": 18703,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 1,
+      "node": "mond-wp-19",
+      "label": "モンド・西の並木と神像",
+      "milliseconds": {
+        "travel": 11017,
+        "combat": 5532,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 1,
+      "node": "sites-hunt-7137",
+      "label": "銘記の谷・周辺",
+      "milliseconds": {
+        "travel": 6234,
+        "combat": 342634,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "sites-hunt-7137",
+      "label": "銘記の谷・周辺",
+      "milliseconds": {
+        "travel": 0,
+        "combat": 6533,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "mond-wp-19",
+      "label": "モンド・西の並木と神像",
+      "milliseconds": {
+        "travel": 1850,
+        "combat": 1434,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "mond-border",
+      "label": "モンド・国境の道",
+      "milliseconds": {
+        "travel": 150,
+        "combat": 4633,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "liyue-entry",
+      "label": "璃月・北の入口",
+      "milliseconds": {
+        "travel": 0,
+        "combat": 5867,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "liyue-harbor",
+      "label": "璃月・港の広場",
+      "milliseconds": {
+        "travel": 0,
+        "combat": 562,
+        "quest": 0,
+        "gear": 0
+      }
+    }
+  ]
+}
