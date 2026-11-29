@@ -17,7 +17,8 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--fontaine-lake-legends':'fontaine-lake-legend-scenes','--chenyu-cineas':'chenyu-cineas-scenes',
  '--natlan-night-trials':'natlan-night-trial-scenes','--natlan-entry-legends':'natlan-entry-legend-scenes',
  '--natlan-final-legends':'natlan-final-legend-scenes','--nod-legends':'nod-legend-scenes',
- '--water-legends':'water-legend-scenes','--snez-legends':'snez-legend-scenes'};
+ '--water-legends':'water-legend-scenes','--snez-legends':'snez-legend-scenes',
+ '--final-legends':'final-legend-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -90,7 +91,7 @@ const questHints={
 };
 
 try{
- for(const {id,route,source,entryWarp,entryShelves,atlasSearch,soloEntry,directScene,afterReport,stageFilter} of selectedCases){
+ for(const {id,route,source,entryWarp,entryShelves,atlasSearch,soloEntry,directScene,afterReport,stageFilter,entryRide} of selectedCases){
   const views=scenes[id];
   const sceneryNode=afterReport?{...nodes[id],previewScenery:nodes[id].locationAfterReport.scenery}:nodes[id];
   const caseKey=afterReport?id+'#after':id;
@@ -123,6 +124,7 @@ try{
     }
     await drive.cross(stop);
    }
+   if(entryRide)assert.ok(drive.journeys.some(([, ,mode])=>mode===entryRide),id+' did not use '+entryRide);
    if(soloEntry)assert.ok(await page.evaluate(()=>window.lab.frame.storyTravelerTrial));
    await page.locator('#game').click();
    await page.keyboard.press('KeyM');
@@ -219,6 +221,7 @@ try{
    }));
    assert.deepEqual(errors,[]);
    report[caseKey]={entryLevel,route,stages,openingRestored:true,narrowViewport:true,
+    ...(entryRide&&{traversedRide:entryRide}),
     ...(nodes[id].locationAfterReport&&{background:initial.backgroundFile,afterReport:Boolean(afterReport)}),
     ...(direct&&{directSceneRestored:true}),...(soloEntry&&{soloEntry:true})};
    console.log(caseKey,Object.keys(stages).length,'scenes matched');
