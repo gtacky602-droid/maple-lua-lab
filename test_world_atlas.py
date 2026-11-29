@@ -286,6 +286,29 @@ result = {'imported_fields':len(fields)+len(drafts),'live_runtime_fields':len(fi
           'hidden_area_visibility':True,'map_state_not_saved':True,'game_clock_pauses':True,
           'rendered_by_lua':True,'water_layer_and_levels':True,'chasm_underground_stages':sorted(chasm),
           'side_arena_underground_layer':True,'quest_cave_hidden_before_reveal':True,'level_detours':detours}
+harbor, wharf = 'liyue-harbor', 'liyue-wp-104'
+arena, hunt = 'childe-golden-house-arena', 'sites-hunt-7218'
+assert (harbor, arena) in edges and (arena, hunt) in edges
+preferred_hunts = []
+for source, level, status, stops in (
+    (harbor, 37, 'blocked', [wharf, hunt]),
+    (harbor, 38, 'ready', [wharf, hunt]),
+    (arena, 38, 'ready', [hunt]),
+):
+    s = core.new(12)
+    core.action(s, 'story_start')
+    core.grantExp(s, sum(core.expNeeded(n) for n in range(1, level)), 'quest')
+    core.enterStoryNode(s, source)
+    act('toggle')
+    act('layer:hunt')
+    guide = act('select:' + hunt).guide
+    assert guide.status == status
+    assert [leg.id for leg in guide.stops.values()] == stops
+    if status == 'blocked':
+        assert guide.reason == '必要Lv38' and guide.requiredLevel == 38
+    preferred_hunts.append(dict(source=source, level=level, stops=stops, status=status))
+result['preferred_hunts'] = preferred_hunts
+
 parser = ArgumentParser(description=__doc__)
 parser.add_argument('--output', type=Path, default=ROOT / 'evidence/active-atlas-entrances-lua.json')
 parser.parse_args().output.write_text(json.dumps(result,indent=2)+'\n',encoding='utf8')
