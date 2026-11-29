@@ -138,7 +138,25 @@ return function(C,G,M)
    oval(rect,b.x,b.y-6,36,10,storm,.86)
    oval(rect,b.x,b.y-4,26,7,mint,.82)
   end
-  C.drawFieldDisplayArt(back,art,b.x-s.camera,b.y,108,mode,profile,false)
+  local wind,hit,settle=C.stygianBeat(c and c.t,c and c.data.windows,c and c.recover)
+  local flying=b.y<spec.arena.floor-10
+  local landing=c and c.key=='WD04' and c.t>=128 and 1-C.stygianEase((c.t-128)/29) or 0
+  local turn=r.phase=='phase' and math.sin(math.pi*C.stygianEase((r.age-r.phaseAt)/spec.timing.shift)) or 0
+  local drift=flying and math.sin(r.age/10)*4 or 0
+  local lean=b.dir*(-11*wind+19*hit+8*settle+12*landing)+drift
+  local dip=6*wind+(flying and 2 or 8)*hit+11*settle+15*landing-10*turn
+  local function airPose(u,v)
+   local top=1-v
+   local edge=(u-.5)*2
+   local cloth=math.sin(math.pi*v)*math.abs(edge)^1.2
+   return lean*top+edge*cloth*(4+10*hit-6*settle+13*turn),
+          dip*math.min(1,top/.58)-cloth*(5*wind+8*hit)+drift*top
+  end
+  if r.age==0 then
+   C.drawFieldDisplayArt(back,art,b.x-s.camera,b.y,108,mode,profile,false)
+  else
+   C.drawBossPose(back,art,b.x-s.camera,b.y-14*turn,108,mode,profile,airPose,nil,3)
+  end
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws)
   f.draws=back.draws
   if c then

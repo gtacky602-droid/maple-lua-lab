@@ -81,7 +81,7 @@ try{
     }
     for(const q of f.draws){
      const name=q.source||'';
-     if(name.startsWith('xbalanque-')&&q.h===84&&!q.motionOnly){
+     if(name.startsWith('xbalanque-')&&!q.motionOnly){
       d.guard||=name.includes('guard');d.punch||=name.includes('punch');
       d.left||=name.includes('left');d.right||=name.includes('right');
      }
@@ -138,7 +138,7 @@ try{
  const original=await frame(),png=await capture('png');
  assert.equal(original.endgameRun.card,'XB08');
  assert.equal(original.endgameRun.beat,2);
- assert.ok(original.draws.some(d=>d.source?.startsWith('xbalanque-')&&d.h===84));
+ assert.ok(original.draws.some(d=>d.source?.startsWith('xbalanque-')&&!d.motionOnly));
  await page.locator('#renderMode').selectOption('rect');
  await page.locator('#packRectArt').uncheck();
  await wait(n=>window.lab.frame.commands>n*5,original.commands);
@@ -151,11 +151,10 @@ try{
  assert.equal(new Set([png,rect,low]).size,3);
  const grouped=await captureRectTransfer(page,'h32c16',true,()=>page.locator('#packRectArt').check());
  const packed=grouped.snapshot;
- const body=original.draws.find(d=>d.source?.startsWith('xbalanque-')&&d.h===84);
- const batch=packed.draws.find(d=>d.kind==='rect_runs'&&d.h===body.h&&
-  Math.abs(d.w-body.w)<1e-6&&Math.abs(d.y+d.h-body.y)<1e-6);
+ const batch=packed.draws.find(d=>d.kind==='rect_runs'&&d.rotation===undefined);
  assert.ok(batch&&packed.rectBatches[batch.batch-1].length);
  assert.equal(packed.t,light.t);
+ assert.ok(packed.draws.length<light.draws.length);
  assert.ok(grouped.gzipBytes<expanded.gzipBytes);
  assert.equal(grouped.raster,expanded.raster);
  assert.equal(await capture('packed'),low);
@@ -205,7 +204,7 @@ try{
  assert.deepEqual(errors,[]);
  await fs.writeFile(prefix+'-browser.json',JSON.stringify({background,normalClear:true,trail,noCountdown:true,standingEnd:true,
   avoidedAllFinaleWindows:!takeHits,finaleDamage,finaleHud,questReportSaveRestore:true,viewport390:true,
-  transferCompression:{profile:'h32c16',canvasIdentical:true,packed:packed.commands,plain:light.commands,
+  transferCompression:{profile:'h32c16',canvasIdentical:true,packed:packed.draws.length,plain:light.draws.length,
    packedGzipBytes:grouped.gzipBytes,plainGzipBytes:expanded.gzipBytes},
   commands:{png:original.commands,standard:standard.commands,light:light.commands},errors},null,2)+'\n');
  console.log('Xbalanque Chrome:',takeHits?'four hits':'central safe lane','three phases, reward and save passed');

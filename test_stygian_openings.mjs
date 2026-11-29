@@ -10,6 +10,7 @@ const graph=await read('content/story-graph.json');
 assert.deepEqual(Object.keys(scenes).sort(),Object.values(matches).map(m=>m.node).sort());
 const browser=await chromium.launch({channel:'chrome',args:['--disable-accelerated-2d-canvas']});
 const base=process.env.LAB_URL||'http://127.0.0.1:9117/';
+const output=process.env.LAB_WEEKLY_EVIDENCE||'evidence';
 try{
  const page=await browser.newPage({viewport:{width:1440,height:940}});
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
@@ -129,7 +130,7 @@ try{
   }
   return c.toDataURL();
  },pictures);
- await fs.writeFile('evidence/stygian-openings-comparison.png',Buffer.from(image.split(',')[1],'base64'));
- await fs.writeFile('evidence/stygian-openings-browser.json',JSON.stringify({differentPixels:0,loading,verified},null,2)+'\n');
+ await fs.writeFile(output+'/stygian-openings-comparison.png',Buffer.from(image.split(',')[1],'base64'));
+ await fs.writeFile(output+'/stygian-openings-browser.json',JSON.stringify({differentPixels:0,loading,verified},null,2)+'\n');
  console.log('7 atlas links, 28 difficulty rows, 21 rectangle profiles and 35 background tiers passed.');
 }finally{await browser.close()}

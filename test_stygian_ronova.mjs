@@ -76,7 +76,7 @@ try{
     }
     priorTick=v.tick;
     d.lifeMin=Math.min(d.lifeMin,v.life);d.lifeMax=Math.max(d.lifeMax,v.life);
-    d.wing||=f.draws.some(p=>p.source==='ronova-wings-source-v1.png'&&p.h>=96);
+    d.wing||=f.draws.some(p=>p.source==='ronova-wings-source-v1.png');
     for(const e of Object.values(f.events||{})){
      if(marked.has(e.seq))continue;
      marked.add(e.seq);
@@ -149,7 +149,8 @@ try{
  const original=await frame(),png=await capture('gate');
  assert.equal(original.endgameRun.card,'RN08');
  assert.equal(original.endgameRun.gate.inside,!spendLamp);
- assert.ok(original.draws.some(d=>d.source?.startsWith('ronova-idle-')&&d.h===144));
+ assert.ok(original.draws.some(d=>d.source?.startsWith('ronova-idle-')));
+ assert.ok(original.draws.filter(d=>d.source==='ronova-wings-source-v1.png').length>1);
  await page.locator('#renderMode').selectOption('rect');
  await page.locator('#packRectArt').uncheck();
  await wait(n=>window.lab.frame.commands>n*5,original.commands);
@@ -162,8 +163,7 @@ try{
  const packed=await captureRectTransfer(page,'h32c16',true,()=>page.locator('#packRectArt').check());
  assert.equal(packed.snapshot.t,light.t);
  assert.equal(packed.raster,plain.raster);
- assert.ok(packed.snapshot.draws.some(d=>d.kind==='rect_runs'&&d.h===144));
- assert.ok(packed.snapshot.draws.some(d=>d.kind==='rect_runs'&&d.h===112));
+ assert.ok(packed.snapshot.draws.filter(d=>d.kind==='rect_runs').length>2);
  assert.ok(packed.snapshot.draws.length<light.draws.length&&packed.gzipBytes<plain.gzipBytes);
  await page.locator('#renderMode').selectOption('sprite');
  await wait(()=>window.lab.frame.draws.some(d=>d.source?.startsWith('ronova-idle-')));

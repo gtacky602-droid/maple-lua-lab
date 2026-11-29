@@ -19,7 +19,7 @@ export async function driveWanderer(page,solve=true,route=null){
      current=v.card;jumpEnd=-1;jumpUse=undefined;dropTick=-20;
     }
     oldTick=v.tick;
-    d.directions=Array.from(new Set([...d.directions,...f.draws.filter(q=>q.source?.startsWith('wanderer-idle-')&&q.h===108&&!q.motionOnly).map(q=>q.source)]));
+    d.directions=Array.from(new Set([...d.directions,...f.draws.filter(q=>q.source?.startsWith('wanderer-idle-')&&!q.motionOnly).map(q=>q.source)]));
     const a=f.actors[f.active-1],dx=b.x-a.x,t=v.tick;
     let goal=a.x,p=solve?v.markers?.[0]:undefined;
     function hop(use){

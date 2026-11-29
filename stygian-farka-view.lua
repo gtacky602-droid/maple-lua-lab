@@ -57,15 +57,26 @@ return function(C,G,M)
   local i=attackWindow(c)
   local front,back,size=stance(c,i)
   local h=152*size
+  local windup,hit,settle=C.stygianBeat(c and c.t,c and c.card.active_windows,c and c.card.recovery[1])
+  local step=C.stygianEase
+  local phase=r.phase=='phase' and math.sin(math.pi*step((r.age-r.phaseAt)/r.spec.timing.shift)) or 0
+  local brace=c and c.key=='FK06' and math.sin(math.pi*step(c.t/c.card.total_ticks)) or 0
+  local plant=c and c.key=='FK03' and step((c.t-92)/12)*(1-step((c.t-115)/29)) or 0
+  local bow=r.status=='clear' and step((r.endAge or 0)/42) or 0
+  local lean=b.dir*(-9*windup+15*hit+8*settle-8*brace+8*plant+8*bow)
+  local dip=7*windup+9*settle+17*brace+17*plant+14*phase+16*bow+math.sin(r.age/12)*1.4
   local powered=r.stage>1 or c and (c.key=='FK02' and c.t>=96 or c.key=='FK06' and r.infused)
   local frontDirection,backDirection=b.dir,b.dir
   if not c or c.t>=c.card.recovery[1] or c.key=='FK06' then
    frontDirection=-b.dir
    if not c then front,back=-.63,-.60 end
   end
+  front,back=front+.58*brace-.38*phase,back-.35*brace+.42*phase
   local rect=painter(f,s.camera)
   local function drawSword(hand,dir,angle,color,w)
    local x,y=b.x+pose[hand][1]*size,b.y+pose[hand][2]*size
+   local dx,dy=C.stygianGrip(lean,dip,h,b.y-y)
+   x,y=x+dx,y+dy
    C.drawSocketArt(f,art.sword,x-s.camera,y,w,dir,angle,mode,profile)
    if powered or i then
     local dx,dy=dir*math.cos(angle),-math.sin(angle)
@@ -78,7 +89,7 @@ return function(C,G,M)
    for j=start,#f.draws do f.draws[j].motionOnly=true end
   end
   drawSword('back',backDirection,back,wind,90)
-  C.drawFieldDisplayArt(f,body,b.x-s.camera,b.y,h,mode,profile,false)
+  C.drawBracedBoss(f,body,b.x-s.camera,b.y,h,mode,profile,lean,dip)
   drawSword('front',frontDirection,front,fire,94)
  end
  local function prompt(s,r,parent,c)

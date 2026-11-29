@@ -203,14 +203,42 @@ return function(C,G,M)
   end
   local rect=painter(back,s.camera)
   local inFinale=c and c.key=='RN08'
-  local open=r.status=='clear' and .08 or v.pose and .10 or inFinale and 1 or .38+r.stage*.10
+  local wind,hit,settle=C.stygianBeat(c and c.t,c and c.data.active_windows,c and c.recover)
+  local _,wingHit,wingSettle=C.stygianBeat(c and math.max(0,c.t-5),c and c.data.active_windows,c and c.recover)
+  local ease=C.stygianEase
+  local down=0
+  if v.pose then
+   local age=c.t-c.recover
+   local span=math.max(65,c.stop-c.recover)
+   local stand=math.min(50,span*.38)
+   down=ease((age+1)/18)*(1-ease((age-span+stand)/stand))
+  elseif r.status=='clear' then
+   down=1
+  end
+  local rate=inFinale and .80 or .38+r.stage*.10
+  local open=math.min(1,rate+.28*hit+.15*wind)*(1-.83*down)
   eye(rect,480,170,inFinale and 228 or 168,open,inFinale and .64 or .41)
-  local hover=v.pose and .05 or .20
-  local y=b.y-spec.arena.unit*hover
+  local hover=.20-.15*down+.06*wind
+  local y=b.y-spec.arena.unit*hover+math.sin(r.age/15)*3*(1-down)
   local art=C.stygianRonovaArt
   local direction=b.dir<0 and 'left' or 'right'
-  C.drawFieldDisplayArt(back,art.wings,b.x-s.camera,y-98,v.pose and 96 or 112,mode,profile,false,nil,nil,v.pose and .63 or nil)
-  C.drawFieldDisplayArt(back,art[direction],b.x-s.camera,y,144,mode,profile,false)
+  if r.age==0 and not c and down==0 then
+   C.drawFieldDisplayArt(back,art.wings,b.x-s.camera,y-98,112,mode,profile,false)
+  else
+   local fold=.66*down+.38*wingSettle
+   local function wingPose(u,v)
+    local side=(u-.5)*2
+    local tip=math.abs(side)^1.3
+    local beat=math.sin(r.age/12+v*1.9)
+    return side*tip*(14*wind+25*wingHit-16*fold+4*beat),
+           tip*(12*wind-13*wingHit+16*fold)+side*tip*(wingHit*5-beat*2)
+   end
+   C.drawBossPose(back,art.wings,b.x-s.camera,y-98+16*down,112-16*down,
+                  mode,profile,wingPose,1-.32*down,3)
+  end
+  local lean=b.dir*(-11*wind+9*hit+11*settle+9*down)
+  local dip=8*wind+7*hit+8*settle+16*down
+  C.drawBracedBoss(back,art[direction],b.x-s.camera,y,144,mode,profile,lean,dip)
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws)
   f.draws=back.draws
   rect=painter(f,s.camera)

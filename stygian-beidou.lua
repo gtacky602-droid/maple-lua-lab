@@ -264,12 +264,20 @@ return function(C,G)
   local facing=b.dir<0 and 'left' or 'right'
   local guarded=n=='guard' or n=='tell' or n=='feint'
   local pose=guarded and C.stygianBeidouArt.guard[facing] or C.stygianBeidouArt.idle[facing]
-  local scale=n=='recover' and .94 or 1
-  C.drawFieldDisplayArt(rear,pose,b.x-s.camera,b.y,112*scale*(pose.heightScale or 1),mode,profile,false)
+  local progress=C.stygianEase(b.tick/math.max(1,b.span))
+  local wind=(n=='guard' and .58 or n=='tell' and progress or n=='feint' and .8*(1-progress) or 0)
+  local cut=n=='strike' and C.stygianEase((b.tick-1)/(spec.timing.impactStart+2)) or 0
+  local rest=n=='recover' and (1-C.stygianEase(b.tick/math.min(58,b.span))) or 0
+  local vertical=b.move and (b.move.key=='overhead' or b.move.key=='baited')
+  local height=112*(pose.heightScale or 1)
+  local lean=b.dir*(-13*wind+22*cut+12*rest)
+  local dip=wind*16+cut*(vertical and 23 or 11)+21*rest+math.sin(b.tick/12)*1.2
+  C.drawBracedBoss(rear,pose,b.x-s.camera,b.y,height,mode,profile,lean,dip)
   if not guarded then
-   local up=n=='strike' and b.tick<spec.timing.impactStart
-   local phaseAngle=up and -5 or n=='strike' and 1 or 4
-   sword(rect,b.x+b.dir*19,b.y-45,b.dir,n=='strike' and 8 or 4,phaseAngle,n=='strike')
+   local dx,dy=C.stygianGrip(lean,dip,height,45)
+   local stepX=n=='strike' and 4+5*cut or 4
+   local stepY=n=='strike' and (vertical and -10+16*cut or -3+4*cut) or 4+rest*2
+   sword(rect,b.x+b.dir*19+dx,b.y-45+dy,b.dir,stepX,stepY,n=='strike')
   elseif n=='guard' then
    outline(rect,b.x-56,b.y-124,112,118,gold)
    rect(b.x-50,b.y-133,100,6,'#4d3954')

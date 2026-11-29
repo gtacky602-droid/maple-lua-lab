@@ -73,7 +73,7 @@ try{
     if(trail.stages.at(-1)!==v.stage){
      trail.stages.push(v.stage);trail.endGauges[v.stage]=b.maxhp;
     }
-    trail.arts=Array.from(new Set([...trail.arts,...f.draws.filter(d=>d.source?.startsWith('rerir-')&&d.h===144).map(d=>d.source)]));
+    trail.arts=Array.from(new Set([...trail.arts,...f.draws.filter(d=>d.source?.startsWith('rerir-')&&!d.motionOnly).map(d=>d.source)]));
     if(v.phase==='interlude')trail.interlude=b.hp===0&&!v.matchReward;
     const a=f.actors[f.active-1],dx=b.x-a.x,t=v.tick;
     let goal=a.x;
@@ -145,7 +145,7 @@ try{
  await wait(()=>window.lab.frame.paused);
  const original=await frame(),png=await capture('upper');
  assert.equal(original.endgameRun.card,'RR13');
- assert.ok(original.draws.some(d=>d.source?.startsWith('rerir-')&&d.h===144));
+ assert.ok(original.draws.some(d=>d.source?.startsWith('rerir-')&&!d.motionOnly));
  await page.locator('#renderMode').selectOption('rect');
  await page.locator('#packRectArt').uncheck();
  await wait(n=>window.lab.frame.commands>n*5,original.commands);
@@ -158,7 +158,7 @@ try{
  const packed=await captureRectTransfer(page,'h32c16',true,()=>page.locator('#packRectArt').check());
  assert.equal(packed.snapshot.t,light.t);
  assert.equal(packed.raster,plain.raster);
- assert.ok(packed.snapshot.draws.some(d=>d.kind==='rect_runs'&&d.h===144));
+ assert.ok(packed.snapshot.draws.filter(d=>d.kind==='rect_runs').length>1);
  assert.ok(packed.snapshot.draws.length<light.draws.length&&packed.gzipBytes<plain.gzipBytes);
  await page.locator('#renderMode').selectOption('sprite');
  await wait(()=>window.lab.frame.draws.some(d=>d.source?.startsWith('rerir-')));

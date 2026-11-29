@@ -254,11 +254,18 @@ return function(C,M)
   local pose=(dash or swing) and 'strike' or 'battle'
   local body=coat and art.coat[side] or art[pose][side]
   local height=152-(isClear and math.min(21,lowered*.40) or pose=='strike' and 7 or 0)
-  C.drawFieldDisplayArt(rear,body,b.x-s.camera,b.y,height,mode,profile,false)
+  local wind,hit,settle=C.stygianBeat(c and c.t,c and c.data.windows,c and c.data.recovery)
+  local bow=isClear and C.stygianEase(lowered/30) or 0
+  local shedding=run.phase=='enter' and run.age>=spec.timing.coatOff and run.age-spec.timing.coatOff or nil
+  local turn=coat and C.stygianEase(run.age/spec.timing.coatOff) or shedding and 1-C.stygianEase(shedding/30) or 0
+  local lean=b.dir*(-16*wind+19*hit+13*settle+16*bow-7*turn)
+  local dip=12*wind+9*hit+12*settle+15*bow+math.sin(run.age/15)*1.5
+  C.drawBracedBoss(rear,body,b.x-s.camera,b.y,height,mode,profile,lean,dip)
   if not coat and lowered<84 then
    local near=art.hands[pose][side]
-   local x=b.x+b.dir*near.x;local y=b.y-height*near.y
-   local rad=math.rad(angle)
+   local dx,dy=C.stygianGrip(lean,dip,height,height*near.y)
+   local x=b.x+b.dir*near.x+dx;local y=b.y-height*near.y+dy
+   local rad=math.rad(angle+wind*17-settle*14+turn*48)
    C.drawSocketArt(rear,art.sword,x-s.camera,y,width,b.dir,rad,mode,profile,
     isClear and 1-math.min(.94,lowered/84) or 1)
    if win and c.t<win[1]+2 then

@@ -122,6 +122,95 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
  function C.drawFieldDisplayArt(f,art,x,y,height,mode,profile,flip,palette,tint,opacity)
   draw(f,art,x,y,height,mode,profile,flip,palette,tint,opacity)
  end
+ local poseGrids=setmetatable({},{__mode='k'})
+ local function poseCells(art,profile,columns)
+  local grids=poseGrids[art] or {};poseGrids[art]=grids
+  local key=profile..':'..columns
+  if grids[key] then return grids[key] end
+  local grid=art.profiles[profile] or art.profiles.legacy
+  local cells={}
+  local bx,by,bw,bh=table.unpack(art.box)
+  local function edge(part,size) return math.floor(part*size+.5) end
+  local rows=8
+  for row=0,rows-1 do
+   local top,bottom=edge(row/rows,grid.height),edge((row+1)/rows,grid.height)
+   for column=0,columns-1 do
+    local left,right=edge(column/columns,grid.width),edge((column+1)/columns,grid.width)
+    local runs={}
+    for _,run in ipairs(grid.runs) do
+     local x1,y1=math.max(left,run[1]),math.max(top,run[2])
+     local x2,y2=math.min(right,run[1]+run[3]),math.min(bottom,run[2]+run[4])
+     if x2>x1 and y2>y1 then runs[#runs+1]={x1-left,y1-top,x2-x1,y2-y1,run[5]} end
+    end
+    if #runs>0 then
+     local u,v,uEnd,vEnd=left/grid.width,top/grid.height,right/grid.width,bottom/grid.height
+     local x1,y1=edge(u,bw),edge(v,bh)
+     local x2,y2=edge(uEnd,bw),edge(vEnd,bh)
+     local tile={source=art.source,box={bx+x1,by+y1,x2-x1,y2-y1},
+                 profiles={[profile]={width=right-left,height=bottom-top,runs=runs}}}
+     cells[#cells+1]={u=u,v=v,uEnd=uEnd,vEnd=vEnd,tile=tile}
+    end
+   end
+  end
+  grids[key]=cells
+  return cells
+ end
+ function C.drawBossPose(f,art,x,y,h,mode,profile,pose,opacity,columns)
+  profile=profile or 'legacy'
+  local width=h*art.box[3]/art.box[4]
+  local left=x-(art.anchorX or .5)*width
+  for _,cell in ipairs(poseCells(art,profile,columns or 1)) do
+   local u,v=(cell.u+cell.uEnd)/2,(cell.v+cell.vEnd)/2
+   local dx1=pose(cell.u,v)
+   local dx2=pose(cell.uEnd,v)
+   local _,dy1=pose(u,cell.v)
+   local _,dy2=pose(u,cell.vEnd)
+   local x1,x2=left+cell.u*width+dx1,left+cell.uEnd*width+dx2
+   local top,bottom=y-h*(1-cell.v)+dy1,y-h*(1-cell.vEnd)+dy2
+   if x2>x1 and bottom>top then
+    draw(f,cell.tile,(x1+x2)/2,bottom,bottom-top,mode,profile,false,nil,nil,opacity,nil,x2-x1)
+   end
+  end
+ end
+ function C.stygianEase(t)
+  local u=math.max(0,math.min(1,t))
+  return u*u*(3-2*u)
+ end
+ local ease=C.stygianEase
+ function C.stygianBeat(t,windows,recovery)
+  if not t then return 0,0,0,0 end
+  local wind,hit,settle,index=0,0,0,0
+  for i,w in ipairs(windows or {}) do
+   local age=t-w[1]
+   if age<0 then
+    local tell=i==1 and math.max(1,math.min(60,w[1])) or 23
+    wind=ease(1+age/tell)
+    break
+   end
+   index=i
+   hit=1-ease(age/14)
+   settle=ease(age/8)*(1-ease((age-8)/25))
+  end
+  if recovery and t>=recovery then
+   local age=t-recovery
+   settle=math.max(settle,ease((age+3)/9)*(1-ease((age-6)/37)))
+   wind=0
+  end
+  return wind,hit,settle,index
+ end
+ function C.stygianGrip(lean,dip,h,above)
+  local proportion=math.max(0,above/h)
+  return lean*math.min(1,proportion/.78),dip*math.min(1,proportion/.46)
+ end
+ function C.drawBracedBoss(f,art,x,y,h,mode,profile,lean,dip,opacity)
+  if math.abs(lean)<.05 and math.abs(dip)<.05 then
+   draw(f,art,x,y,h,mode,profile,false,nil,nil,opacity)
+   return
+  end
+  C.drawBossPose(f,art,x,y,h,mode,profile,function(_,v)
+   return C.stygianGrip(lean,dip,1,1-v)
+  end,opacity)
+ end
  function C.drawTallerHumanArt(f,art,x,y,height,mode,profile,flip,opacity,time)
   -- Move the shoulder boundary slightly, keeping overall height and foot position fixed.
   local band=.25+math.floor(4*math.sin((time or 0)*3)+.5)*.001

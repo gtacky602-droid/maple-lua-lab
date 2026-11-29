@@ -79,7 +79,7 @@ try{
  assert.equal(original.endgameRun.safe.inside,!hit);
  const gateText=await page.locator('#stygianMechanic').textContent();
  assert.ok(gateText.includes(`門幅 ${width}px`)&&gateText.includes(hit?'安全門へ移動':'安全門の内側'));
- assert.ok(original.draws.some(d=>d.source?.startsWith('wanderer-idle-')&&d.h===108));
+ assert.ok(original.draws.some(d=>d.source?.startsWith('wanderer-idle-')&&!d.motionOnly));
  await page.locator('#renderMode').selectOption('rect');
  await page.locator('#packRectArt').uncheck();
  await wait(n=>window.lab.frame.commands>n*5,original.commands);
@@ -92,7 +92,7 @@ try{
  const packed=await captureRectTransfer(page,'h32c16',true,()=>page.locator('#packRectArt').check());
  assert.equal(packed.snapshot.t,light.t);
  assert.equal(packed.raster,plain.raster);
- assert.ok(packed.snapshot.draws.some(d=>d.kind==='rect_runs'&&d.h===108));
+ assert.ok(packed.snapshot.draws.filter(d=>d.kind==='rect_runs').length>1);
  assert.ok(packed.snapshot.draws.length<light.draws.length&&packed.gzipBytes<plain.gzipBytes);
  await page.locator('#renderMode').selectOption('sprite');
  await wait(()=>window.lab.frame.draws.some(d=>d.source?.startsWith('wanderer-idle-')));
