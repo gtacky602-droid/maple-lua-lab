@@ -1,0 +1,52 @@
+{
+  "ship": {
+    "lua": {
+      "participants": 4,
+      "sawAndCannonsHitIndividually": true,
+      "sharedPlateLayers": [
+        5,
+        4,
+        2,
+        0
+      ],
+      "rejoinPreservesPlate": true,
+      "plateHitAloneLeavesHpUnchanged": true,
+      "interruptedOnTick": 300,
+      "interruptionCancelsDischarge": true,
+      "individualRewards": true
+    },
+    "http": {
+      "participants": 2,
+      "emptyArenaPreservedLiveMove": true,
+      "individualRewardsAndQuestSaved": true
+    }
+  },
+  "herra": {
+    "lua": {
+      "participants": 4,
+      "airTicks": 36,
+      "damageByParticipant": [
+        [
+          24
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          24
+        ],
+        []
+      ],
+      "sharedRecoveryTicks": 144,
+      "sharedLaneOnRejoin": true,
+      "noDispel": true,
+      "individualRewards": true
+    },
+    "http": {
+      "participants": 2,
+      "emptyArenaPreservedLiveMove": true,
+      "individualRewardsAndQuestSaved": true
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "sourceSha256": "3be932dd28d254394a96fe98cc7368693db0aac5bcabbc320d8deff7eee9001f",
+  "lockedSourceSha256": "6208828ad5b76cbeb113417a0e4175d6f8c30adafb7ecf9e00c48af41d1023b2",
+  "levelGates": [
+    {
+      "node": "nod-field",
+      "target": "nod-battleship-depot",
+      "reason": "必要レベル 124"
+    },
+    {
+      "node": "nod-field",
+      "target": "nod-herra-terrace",
+      "reason": "必要レベル 126"
+    }
+  ],
+  "ship": {
+    "level": 128,
+    "route": [
+      "nod-town",
+      "nod-field",
+      "nod-battleship-depot"
+    ],
+    "combat": {
+      "seconds": 39.87,
+      "hpBefore": 384,
+      "hpAfter": 270,
+      "natural": {
+        "lane": [
+          751.0,
+          927.0
+        ],
+        "active": [
+          324,
+          342
+        ],
+        "damage": 0
+      },
+      "interrupted": {
+        "tick": 165,
+        "layers": [
+          5,
+          3,
+          2,
+          1,
+          0
+        ],
+        "fireSkill": "SK21"
+      }
+    },
+    "report": {
+      "quest": "battleship-commission",
+      "xp": 8800,
+      "mora": 590
+    },
+    "restoredCooldown": 3306
+  },
+  "herra": {
+    "level": 128,
+    "route": [
+      "nod-town",
+      "nod-field",
+      "nod-herra-terrace"
+    ],
+    "combat": {
+      "seconds": 21.98,
+      "hpBefore": 384,
+      "hpAfter": 327,
+      "landing": 870.8333333333339,
+      "waves": {
+        "lane": [
+          767.433333333334,
+          974.2333333333339
+        ],
+        "damage": 0,
+        "first": "jump",
+        "second": "sidestep"
+      },
+      "firstCounter": {
+        "tick": 325,
+        "damage": 46
+      }
+    },
+    "report": {
+      "quest": "frostnight-herra-commission",
+      "xp": 9000,
+      "mora": 610
+    },
+    "restoredCooldown": 3006
+  },
+  "packedGeometry": {
+    "nod-battleship-depot": {
+      "saw-warning": {
+        "h48c32": 12149,
+        "h32c16": 5415
+      },
+      "saw-hit": {
+        "h48c32": 12240,
+        "h32c16": 5440
+      },
+      "saw-recovery": {
+        "h48c32": 10778,
+        "h32c16": 4671
+      },
+      "cannon-warning": {
+        "h48c32": 13349,
+        "h32c16": 5888
+      },
+      "cannon-first": {
+        "h48c32": 13351,
+        "h32c16": 5890
+      },
+      "cannon-second": {
+        "h48c32": 13341,
+        "h32c16": 5880
+      },
+      "plate-intact": {
+        "h48c32": 14361,
+        "h32c16": 6165
+      },
+      "plate-closed": {
+        "h48c32": 14039,
+        "h32c16": 6039
+      },
+      "release": {
+        "h48c32": 14041,
+        "h32c16": 6041
+      },
+      "release-recovery": {
+        "h48c32": 11102,
+        "h32c16": 4786
+      },
+      "plate-three": {
+        "h48c32": 14458,
+        "h32c16": 6199
+      },
+      "plate-two": {
+        "h48c32": 14463,
+        "h32c16": 6204
+      },
+      "plate-one": {
+        "h48c32": 14464,
+        "h32c16": 6205
+      },
+      "plate-broken": {
+        "h48c32": 11185,
+        "h32c16": 4819
+      },
+      "plate-stand": {
+        "h48c32": 13960,
+        "h32c16": 6403
+      }
+    },
+    "nod-herra-terrace": {
+      "wing-warning": {
+        "h48c32": 10207,
+        "h32c16": 4412
+      },
+      "wing-first": {
+        "h48c32": 10047,
+        "h32c16": 4320
+      },
+      "wing-second": {
+        "h48c32": 10047,
+        "h32c16": 4320
+      },
+      "dive-warning": {
+        "h48c32": 10407,
+        "h32c16": 4513
+      },
+      "dive-air": {
+        "h48c32": 9722,
+        "h32c16": 4263
+      },
+      "dive-land": {
+        "h48c32": 9084,
+        "h32c16": 3980
+      },
+      "dive-recovery": {
+        "h48c32": 9850,
+        "h32c16": 4168
+      },
+      "wave-warning": {
+        "h48c32": 12789,
+        "h32c16": 5282
+      },
+      "wave-first": {
+        "h48c32": 12791,
+        "h32c16": 5284
+      },
+      "wave-second-warning": {
+        "h48c32": 12783,
+        "h32c16": 5285
+      },
+      "wave-second": {
+        "h48c32": 12783,
+        "h32c16": 5285
+      },
+      "wave-recovery": {
+        "h48c32": 9854,
+        "h32c16": 4172
+      }
+    }
+  }
+}

@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## バトルシップと霜夜の空を巡る霊主をM地図で比較
+
+ボコボコダック報告済みのLv123から「宝箱には、脚がある！」をChromeで完走しLv128。獲得セーブで陸巡艦の整備庫と霜夜の石壇を順に攻略して、討伐・報告・再出現待ちの復元まで確認した。冷却板の5→3→2→1→0層、冷却放出と中断、霊主の飛翔着地、薄闇の二連波をM地図から選べる。 [Lv123〜128の進行](evidence/nod-machine-vault-progression-browser.json) · [Lua](evidence/nod-machine-scenes-lua.json) · [M地図](evidence/nod-machine-scenes-browser.json)
+
 ## 迷える霊覚の修験者とボコボコダックをM地図で比較
 
 修験者の二影は戦闘中と同じ透け方になり、影①・影②・本体を個別に見られる。ボコボコダックは補修メカの出現、走行、到着、1機破壊、2機破壊による転倒を収録。ナタLv120とナド・クライLv123の獲得セーブから通常入場・報告・再読込まで通した。計27場面×3画質で戦闘画面と画素が一致し、16色の矩形は71.0〜74.4%減。 [Lua](evidence/spirit-duckle-scenes-lua.json) · [M地図](evidence/spirit-duckle-scenes-browser.json) · [共闘](evidence/spirit-duckle-scenes-coop.json)
