@@ -3,6 +3,7 @@ import {createHash} from 'node:crypto';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
 import {holdPortalFrame,waypointDriver} from './tools/browser_waypoint_test.mjs';
+import {captureRectTransfer} from './tools/browser_rect_transfer.mjs';
 
 const browser=await chromium.launch({headless:true,channel:'chrome',args:['--disable-gpu']});
 const page=await browser.newPage({viewport:{width:1240,height:940}});
@@ -215,7 +216,12 @@ async function fightAndReport(earned){
  assert.equal(await page.locator('#weeklyFlowerText').textContent(),'花蕊で大太刀を防いだ');
  assert.ok(await page.locator('#status').evaluate(el=>!el.classList.contains('error')));
  assert.ok(dome.events.some(e=>e.kind==='raiden:WR15:protected'&&e.actor===1));
- assert.ok(dome.draws.some(draw=>draw.source==='raiden-boss-idle-source-v1.png'&&draw.h===166));
+ const armor=dome.draws.filter(draw=>draw.source==='raiden-boss-idle-source-v1.png');
+ assert.ok(armor.length>1,'The great slash should pose more than one part of the armor');
+ const armorBottom=Math.max(...armor.map(draw=>draw.y));
+ const armorTop=Math.min(...armor.map(draw=>draw.y-draw.h));
+ assert.ok(Math.abs(armorBottom-dome.weeklyBoss.y)<2);
+ assert.ok(armorBottom-armorTop>=150&&armorBottom-armorTop<=190);
  const spritePixels=await canvasImage('png');
  await page.locator('.game').screenshot({path:prefix+'-dome.png'});
  await page.locator('#renderMode').selectOption('rect');
@@ -223,9 +229,12 @@ async function fightAndReport(earned){
  await wait(()=>window.lab.frame.commands>1000);
  const standard=await frame();
  const standardPixels=await canvasImage('standard');
- await page.locator('#renderMode').selectOption('h32c16');
- await wait(count=>window.lab.frame.commands<count*.7,standard.commands);
- const light=await frame();
+ const lightRaw=await captureRectTransfer(page,'h32c16',false,()=>page.locator('#renderMode').selectOption('h32c16'));
+ const lightPacked=await captureRectTransfer(page,'h32c16',true,()=>page.locator('#packRectArt').check());
+ assert.equal(lightRaw.raster,lightPacked.raster);
+ assert.ok(lightPacked.gzipBytes<lightRaw.gzipBytes);
+ assert.ok(lightRaw.snapshot.commands<standard.commands*.7);
+ const light=lightPacked.snapshot;
  assert.deepEqual([standard.t,light.t],[dome.t,dome.t]);
  assert.equal(light.weeklyBoss.hp,dome.weeklyBoss.hp);
  const lightPixels=await canvasImage('light');
@@ -295,6 +304,8 @@ async function fightAndReport(earned){
   protectedAtSlash:true,attackableArmorDown:true,clears:1,reportAndRestore:true,viewport390:true,scene,
   warning:{text:warningText,ticks:warning.weeklyBoss.flower.slashIn},armorHits,
   remainingHp:defeated.actors[0].hp,sameStateCommands:{png:dome.commands,standard:standard.commands,light:light.commands},
+  armorPose:{parts:armor.length,height:armorBottom-armorTop},
+  transfer:{rawGzip:lightRaw.gzipBytes,packedGzip:lightPacked.gzipBytes,pixelMatch:true},
   ...(earned&&{sourceSha256:earned.sourceSha256,guide,firstReward:reward,questReward,expertWins:1,
    trialAttack:opening.actors[0].atk,trialHp:opening.actors[0].maxhp}),errors},null,2)+'\n');
  console.log('Raiden Chrome: portal, two forms, flower, down, clear, report and save passed');

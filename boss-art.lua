@@ -123,17 +123,17 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
   draw(f,art,x,y,height,mode,profile,flip,palette,tint,opacity)
  end
  local poseGrids=setmetatable({},{__mode='k'})
- local function poseCells(art,profile,columns)
+ local function poseCells(art,profile,columns,band)
   local grids=poseGrids[art] or {};poseGrids[art]=grids
-  local key=profile..':'..columns
+  local key=profile..':'..columns..(band and ':human' or '')
   if grids[key] then return grids[key] end
   local grid=art.profiles[profile] or art.profiles.legacy
   local cells={}
   local bx,by,bw,bh=table.unpack(art.box)
   local function edge(part,size) return math.floor(part*size+.5) end
-  local rows=8
-  for row=0,rows-1 do
-   local top,bottom=edge(row/rows,grid.height),edge((row+1)/rows,grid.height)
+  local rows=band and {0,.125,.25,.28,.375,.5,.625,.75,.875,1} or {0,.125,.25,.375,.5,.625,.75,.875,1}
+  for row=1,#rows-1 do
+   local top,bottom=edge(rows[row],grid.height),edge(rows[row+1],grid.height)
    for column=0,columns-1 do
     local left,right=edge(column/columns,grid.width),edge((column+1)/columns,grid.width)
     local runs={}
@@ -155,11 +155,11 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
   grids[key]=cells
   return cells
  end
- function C.drawBossPose(f,art,x,y,h,mode,profile,pose,opacity,columns,flip)
+ function C.drawBossPose(f,art,x,y,h,mode,profile,pose,opacity,columns,flip,band)
   profile=profile or 'legacy'
   local width=h*art.box[3]/art.box[4]
   local left=x-(art.anchorX or .5)*width
-  for _,cell in ipairs(poseCells(art,profile,columns or 1)) do
+  for _,cell in ipairs(poseCells(art,profile,columns or 1,band)) do
    local u,v=(cell.u+cell.uEnd)/2,(cell.v+cell.vEnd)/2
    local dx1=pose(cell.u,v)
    local dx2=pose(cell.uEnd,v)
@@ -167,7 +167,8 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
    local _,dy2=pose(u,cell.vEnd)
    local x1,x2=left+cell.u*width+dx1,left+cell.uEnd*width+dx2
    if flip then x1,x2=2*x-x2,2*x-x1 end
-   local top,bottom=y-h*(1-cell.v)+dy1,y-h*(1-cell.vEnd)+dy2
+   local top=y-h*(1-bodyRow(cell.v,1,band))+dy1
+   local bottom=y-h*(1-bodyRow(cell.vEnd,1,band))+dy2
    if x2>x1 and bottom>top then
     draw(f,cell.tile,(x1+x2)/2,bottom,bottom-top,mode,profile,flip,nil,nil,opacity,nil,x2-x1)
    end
@@ -212,10 +213,14 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
    return C.stygianGrip(lean,dip,1,1-v)
   end,opacity)
  end
- function C.drawTallerHumanArt(f,art,x,y,height,mode,profile,flip,opacity,time)
+ function C.drawTallerHumanArt(f,art,x,y,height,mode,profile,flip,opacity,time,pose)
   -- Move the shoulder boundary slightly, keeping overall height and foot position fixed.
   local band=.25+math.floor(4*math.sin((time or 0)*3)+.5)*.001
-  draw(f,art,x,y,height,mode,profile,flip,nil,nil,opacity,band)
+  if pose then
+   C.drawBossPose(f,art,x,y,height,mode,profile,pose,opacity,nil,flip,band)
+  else
+   draw(f,art,x,y,height,mode,profile,flip,nil,nil,opacity,band)
+  end
  end
  function C.drawPyroRegisvineArt(f,b,mode,profile) draw(f,pyro,b.x,480,b.phase=='down' and 100 or 200,mode,profile) end
  function C.drawFarkaArt(f,b,mode,profile)

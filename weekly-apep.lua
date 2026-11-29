@@ -315,6 +315,41 @@ return function(C,D)
   draw(-3,-50,6,21,'#fff8cc');draw(-8,-44,16,7,'#fff8cc')
   draw(-12,-19,24,6,leaf);draw(-6,-15,12,7,vein)
  end
+ local ease=C.stygianEase
+ local function guardianPose(c,stage,t,spec)
+  local dark=stage=='dark' or stage=='expose'
+  local swing=c and (c.id=='WP01' or c.id=='WP02' or c.id=='WP15')
+  local anchor=dark and .68 or .5
+  local drawDir=dark and -1 or c and c.dir or 1
+  local lean,dip,lag,fold=0,0,0,0
+  if swing then
+   local wind,hit,settle,index=C.stygianBeat(c.t,c.move.windows,c.move.recovery)
+   lean=drawDir*(32*hit-22*wind-8*settle)
+   dip=17*wind-15*hit+7*settle
+   local previous=c.move.windows[index]
+   if previous then
+    local age=c.t-previous[1]
+    lag=ease((age-5)/18)*(1-ease((age-23)/29))
+   end
+  elseif stage=='weak' then
+   local move=spec.moves.WP18
+   fold=ease(t/spec.dome.exposureStart)*(1-ease((t-move.recovery)/(move.total-move.recovery)))
+   lean,dip=13*fold,32*fold
+  elseif stage=='expose' then
+   fold=ease(t/51)
+   dip=18*fold
+  end
+  if math.abs(lean)+math.abs(dip)+lag+fold<.05 then return nil,fold end
+  return function(u,v)
+   local above=1-v
+   local head=math.max(0,1-math.abs(u-anchor)/(dark and .52 or .68))*above^.75
+   local ends=math.min(1,math.abs(u-anchor)/(dark and .68 or .50))*above
+   local side=u<anchor and -1 or 1
+   local tail=dark and (1-u)*ends or ends
+   return lean*head-drawDir*22*lag*tail-side*24*fold*ends,
+    dip*head+18*lag*tail+26*fold*ends
+  end,fold
+ end
  function controller.observe(f,s,w,spec,mode,profile)
   local b,e,c,stage=f.weeklyBoss,w.primary,w.cast,w.stage
   local labels={expose='心の露出',defense='オアシスの心を守る',failed='防衛失敗',rebirth='原初の蘇生',shelter='蘇生の保護',weak='余波後の脱力'}
@@ -364,17 +399,20 @@ return function(C,D)
    for i=0,n do rect(x1+(x2-x1)*i/n,y1+(y2-y1)*i/n,size,size,color) end
   end
   local y=spec.floorY
+  local pose,fold=guardianPose(c,stage,w.stageTick,spec)
   if stage=='dark' or stage=='expose' and w.stageTick<52 then
    if not e.underground or stage=='expose' then
     local h=stage=='expose' and math.max(31,spec.artHeight-w.stageTick*3)
      or spec.artHeight+(not c and math.floor(2*math.sin(w.clock/20)+.5) or 0)
-    C.drawFieldDisplayArt(backdrop,C.apepWeeklyArt.dark,e.x-s.camera,y,h,mode,profile,e.dir>0)
+    if pose then C.drawBossPose(backdrop,C.apepWeeklyArt.dark,e.x-s.camera,y,h,mode,profile,pose,nil,5,e.dir>0)
+    else C.drawFieldDisplayArt(backdrop,C.apepWeeklyArt.dark,e.x-s.camera,y,h,mode,profile,e.dir>0) end
    end
   elseif stage=='prime' or stage=='shelter' or stage=='weak' or stage=='rebirth' and w.stageTick>=60 then
    if not e.underground or stage=='rebirth' then
     local breath=not c and math.floor(2*math.sin(w.clock/20)) or 0
-    local h=stage=='weak' and 168 or stage=='rebirth' and math.min(248,64+w.stageTick) or 248+breath
-    C.drawFieldDisplayArt(backdrop,C.apepWeeklyArt.prime,e.x-s.camera,y,h,mode,profile,false)
+    local h=stage=='weak' and 248-80*fold or stage=='rebirth' and math.min(248,64+w.stageTick) or 248+breath
+    if pose then C.drawBossPose(backdrop,C.apepWeeklyArt.prime,e.x-s.camera,y,h,mode,profile,pose,nil,5)
+    else C.drawFieldDisplayArt(backdrop,C.apepWeeklyArt.prime,e.x-s.camera,y,h,mode,profile,false) end
    end
   end
   if v.defense or stage=='expose' and w.stageTick>=48 or stage=='rebirth' then

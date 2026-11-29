@@ -1,0 +1,525 @@
+{
+  "browser": "Chrome 158.0.8127.38",
+  "raiden": {
+    "questEntry": true,
+    "ordinaryAndArmored": true,
+    "fivePhysicalFlowerHits": true,
+    "protectedAtSlash": true,
+    "attackableArmorDown": true,
+    "clears": 1,
+    "reportAndRestore": true,
+    "viewport390": true,
+    "scene": {
+      "key": "euthymiaDuel",
+      "file": "euthymia-duel-background-v1.png",
+      "state": "ready"
+    },
+    "warning": {
+      "text": "保護域内 ｜ 大太刀を防げる ｜ 大太刀まで1.0秒",
+      "ticks": 59
+    },
+    "armorHits": [
+      0.25,
+      0.25
+    ],
+    "remainingHp": 405,
+    "sameStateCommands": {
+      "png": 116,
+      "standard": 13718,
+      "light": 3962
+    },
+    "armorPose": {
+      "parts": 37,
+      "height": 173.7930029154519
+    },
+    "transfer": {
+      "rawGzip": 68402,
+      "packedGzip": 43577,
+      "pixelMatch": true
+    },
+    "errors": []
+  },
+  "apep": {
+    "entered": true,
+    "phases": [
+      "dark",
+      "expose",
+      "defense",
+      "rebirth",
+      "prime",
+      "shelter",
+      "weak"
+    ],
+    "defenseRetries": 0,
+    "defenseComparison": {
+      "t": 10.250000000000089,
+      "units": [
+        [
+          29080202,
+          95.38,
+          "melee"
+        ],
+        [
+          29080203,
+          864.62,
+          "ranged"
+        ],
+        [
+          29080204,
+          127.38,
+          "ranged"
+        ],
+        [
+          29080205,
+          832.62,
+          "melee"
+        ]
+      ],
+      "progress": 26,
+      "meterWidth": 14,
+      "commands": {
+        "png": 39,
+        "light": 2060
+      }
+    },
+    "finalPulse": {
+      "damage": 0,
+      "protected": true
+    },
+    "pulseText": "ドームで最後の余波を防いだ",
+    "warning": {
+      "needsGround": false,
+      "index": 1,
+      "ticks": 120,
+      "text": "左のドームの内側 ｜ 最後の余波まで2.0秒"
+    },
+    "eightSecondOpening": true,
+    "clearReportRestore": true,
+    "remainingHp": 780,
+    "transfer": {
+      "rawGzip": 77169,
+      "packedGzip": 49956,
+      "pixelMatch": true
+    },
+    "viewport390": true,
+    "scene": {
+      "key": "oasisHeart",
+      "file": "oasis-heart-background-v1.png",
+      "state": "ready"
+    },
+    "commands": {
+      "png": 96,
+      "standard": 16307,
+      "light": 4675
+    },
+    "errors": []
+  },
+  "mMap": {
+    "raiden": {
+      "node": "raiden-thunder-echo-arena",
+      "background": {
+        "key": "euthymiaDuel",
+        "file": "euthymia-duel-background-v1.png",
+        "state": "ready"
+      },
+      "opening": {
+        "source": "raiden-weekly-normal-source-v1.png",
+        "flip": true,
+        "kind": "boss_sprite",
+        "box": [
+          216,
+          94,
+          704,
+          1125
+        ],
+        "bodyBand": 0.25,
+        "h": 126,
+        "x": 480,
+        "y": 480,
+        "anchorX": 0.5667613636363636,
+        "w": 78.848
+      },
+      "profiles": {
+        "legacy": {
+          "sourceRuns": 2355,
+          "drawnRuns": 2355,
+          "heldDraws": 10,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h48c32": {
+          "sourceRuns": 1483,
+          "drawnRuns": 1483,
+          "heldDraws": 10,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h32c16": {
+          "sourceRuns": 675,
+          "drawnRuns": 675,
+          "heldDraws": 10,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        }
+      }
+    },
+    "apep": {
+      "node": "apep-oasis-heart-arena",
+      "background": {
+        "key": "oasisHeart",
+        "file": "oasis-heart-background-v1.png",
+        "state": "ready"
+      },
+      "opening": {
+        "source": "apep-dark-idle-source-v1.png",
+        "kind": "boss_sprite",
+        "flip": false,
+        "y": 480,
+        "x": 480,
+        "w": 537.585692995529,
+        "anchorX": 0.275748502994012,
+        "h": 216,
+        "box": [
+          57,
+          166,
+          1670,
+          671
+        ]
+      },
+      "profiles": {
+        "legacy": {
+          "sourceRuns": 18603,
+          "drawnRuns": 18603,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h48c32": {
+          "sourceRuns": 11910,
+          "drawnRuns": 11910,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h32c16": {
+          "sourceRuns": 5320,
+          "drawnRuns": 5320,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        }
+      }
+    }
+  },
+  "gallery": {
+    "viewportWidth": 390,
+    "pairedViews": 54,
+    "imagesLoaded": 108,
+    "samples": {
+      "raiden": [
+        {
+          "label": "WR01 初段の構え",
+          "profiles": {
+            "PNG": {
+              "changed": 1793
+            },
+            "32色": {
+              "changed": 1768,
+              "rects": 3557
+            },
+            "16色": {
+              "changed": 1763,
+              "rects": 1590
+            }
+          }
+        },
+        {
+          "label": "WR01 初段",
+          "profiles": {
+            "PNG": {
+              "changed": 2071
+            },
+            "32色": {
+              "changed": 2024,
+              "rects": 3557
+            },
+            "16色": {
+              "changed": 1993,
+              "rects": 1590
+            }
+          }
+        },
+        {
+          "label": "WR01 二段目",
+          "profiles": {
+            "PNG": {
+              "changed": 1869
+            },
+            "32色": {
+              "changed": 1827,
+              "rects": 3555
+            },
+            "16色": {
+              "changed": 1840,
+              "rects": 1588
+            }
+          }
+        },
+        {
+          "label": "WR01 三段目",
+          "profiles": {
+            "PNG": {
+              "changed": 2070
+            },
+            "32色": {
+              "changed": 2022,
+              "rects": 3553
+            },
+            "16色": {
+              "changed": 2024,
+              "rects": 1586
+            }
+          }
+        },
+        {
+          "label": "WR01 振り戻し",
+          "profiles": {
+            "PNG": {
+              "changed": 1667
+            },
+            "32色": {
+              "changed": 1514,
+              "rects": 3551
+            },
+            "16色": {
+              "changed": 1437,
+              "rects": 1584
+            }
+          }
+        },
+        {
+          "label": "WR16 装甲が落ちる",
+          "profiles": {
+            "PNG": {
+              "changed": 3313
+            },
+            "32色": {
+              "changed": 3177,
+              "rects": 8570
+            },
+            "16色": {
+              "changed": 3215,
+              "rects": 3993
+            }
+          }
+        },
+        {
+          "label": "WR16 装甲が消え始める",
+          "profiles": {
+            "PNG": {
+              "changed": 2415
+            },
+            "32色": {
+              "changed": 2442,
+              "rects": 10009
+            },
+            "16色": {
+              "changed": 2460,
+              "rects": 4621
+            }
+          }
+        },
+        {
+          "label": "WR16 ダウン",
+          "profiles": {
+            "PNG": {
+              "changed": 1103
+            },
+            "32色": {
+              "changed": 1121,
+              "rects": 3548
+            },
+            "16色": {
+              "changed": 1110,
+              "rects": 1581
+            }
+          }
+        },
+        {
+          "label": "WR17 起き上がり",
+          "profiles": {
+            "PNG": {
+              "changed": 1616
+            },
+            "32色": {
+              "changed": 1637,
+              "rects": 3548
+            },
+            "16色": {
+              "changed": 1582,
+              "rects": 1581
+            }
+          }
+        }
+      ],
+      "apep": [
+        {
+          "label": "WP01 溜め",
+          "profiles": {
+            "PNG": {
+              "changed": 14009
+            },
+            "32色": {
+              "changed": 13243,
+              "rects": 14134
+            },
+            "16色": {
+              "changed": 12378,
+              "rects": 6325
+            }
+          }
+        },
+        {
+          "label": "WP01 薙ぎ払い",
+          "profiles": {
+            "PNG": {
+              "changed": 13944
+            },
+            "32色": {
+              "changed": 13109,
+              "rects": 14133
+            },
+            "16色": {
+              "changed": 12269,
+              "rects": 6324
+            }
+          }
+        },
+        {
+          "label": "WP01 後肢の追従",
+          "profiles": {
+            "PNG": {
+              "changed": 14192
+            },
+            "32色": {
+              "changed": 13588,
+              "rects": 14131
+            },
+            "16色": {
+              "changed": 12618,
+              "rects": 6322
+            }
+          }
+        },
+        {
+          "label": "WP01 立て直し",
+          "profiles": {
+            "PNG": {
+              "changed": 13714
+            },
+            "32色": {
+              "changed": 12773,
+              "rects": 14131
+            },
+            "16色": {
+              "changed": 11884,
+              "rects": 6322
+            }
+          }
+        },
+        {
+          "label": "WP18 胴が沈む",
+          "profiles": {
+            "PNG": {
+              "changed": 7029
+            },
+            "32色": {
+              "changed": 6188,
+              "rects": 10218
+            },
+            "16色": {
+              "changed": 6209,
+              "rects": 4696
+            }
+          }
+        },
+        {
+          "label": "WP18 反撃開始",
+          "profiles": {
+            "PNG": {
+              "changed": 4500
+            },
+            "32色": {
+              "changed": 4022,
+              "rects": 10218
+            },
+            "16色": {
+              "changed": 4039,
+              "rects": 4696
+            }
+          }
+        },
+        {
+          "label": "WP18 ダウン中",
+          "profiles": {
+            "PNG": {
+              "changed": 4389
+            },
+            "32色": {
+              "changed": 3982,
+              "rects": 10214
+            },
+            "16色": {
+              "changed": 3941,
+              "rects": 4701
+            }
+          }
+        },
+        {
+          "label": "WP18 起き上がり",
+          "profiles": {
+            "PNG": {
+              "changed": 6108
+            },
+            "32色": {
+              "changed": 5409,
+              "rects": 10214
+            },
+            "16色": {
+              "changed": 5398,
+              "rects": 4701
+            }
+          }
+        },
+        {
+          "label": "WP01 緑の守護者の薙ぎ",
+          "profiles": {
+            "PNG": {
+              "changed": 9535
+            },
+            "32色": {
+              "changed": 8408,
+              "rects": 10218
+            },
+            "16色": {
+              "changed": 8140,
+              "rects": 4705
+            }
+          }
+        }
+      ]
+    }
+  }
+}
