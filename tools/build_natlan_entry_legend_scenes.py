@@ -77,13 +77,16 @@ def battle_scenes(trip, spec, slot, scenes):
     arena = spec['node']
     group = bool(spec.get('members'))
     moves = spec['moves']
+    primary = max(moves, key=lambda move: len(move['steps']))
     if spec.get('provokeOnly'):
         enemy = slot.enemy
         trip.approach(enemy.x-55, enemy.y, arena)
         trip.tick(150)
         assert slot.phase == 'available' and slot.enemy.hp == spec['hp']
-        assert '演奏中' in trip.frame().fieldBoss.label
-        scenes.capture(trip, 'performance', '演奏中・攻撃で挑戦', 'idle', 0)
+        label = spec.get('provokeLabel', '演奏中・攻撃で挑戦')
+        assert trip.frame().fieldBoss.label == label
+        key = 'performance' if '演奏中' in label else 'waiting'
+        scenes.capture(trip, key, label, 'idle', 0)
         for _ in range(60):
             if enemy.hp < spec['hp']:
                 break
@@ -96,7 +99,7 @@ def battle_scenes(trip, spec, slot, scenes):
             file_id = next(member for member in spec['members'] if member['entity'] == move['member'])
             assert cast.member.id == file_id['entity']
             # Keep direct links to the second strike consistent with other arenas.
-            prefix = '' if file_id['element'] == 'electro' else file_id['element']+'-'
+            prefix = '' if move is primary else file_id['element']+'-'
         else:
             prefix = ''
         title, tick = move['title'], cast.tick
@@ -126,11 +129,26 @@ def battle_scenes(trip, spec, slot, scenes):
     attacks = observe_moves(trip, slot, spec, capture, approach=not group)
     views = scenes.views[arena]
     if group:
-        assert len(views) == 11 and all(len(v['parts']) == 3 for v in views.values())
+        assert len(views) == sum(2+len(move['steps']) for move in moves)
+        assert all(len(v['parts']) == len(spec['members']) for v in views.values())
     else:
-        multi = next(move for move in moves if len(move['steps']) > 1)
-        assert len(views) == 3+len(multi['steps'])+int(bool(spec.get('provokeOnly')))
+        assert len(views) == 3+len(primary['steps'])+int(bool(spec.get('provokeOnly')))
     return attacks
+
+
+def defeat_encounter(trip, spec, slot, before, mora):
+    split_hp = []
+    if spec.get('members'):
+        members = list(slot.enemy.fieldMembers.values())
+        for i, member in enumerate(members, 1):
+            defeat(trip, slot, before[2], target=member)
+            split_hp.append([body.hp for body in members])
+            assert sum(hp == 0 for hp in split_hp[-1]) == i
+            if i < len(members):
+                assert trip.totals() == before and trip.state.mora == mora
+    else:
+        defeat(trip, slot, before[2])
+    return split_hp
 
 
 def replay(engine, spec, source, path, quest, scenes, expected_level):
@@ -158,17 +176,7 @@ def replay(engine, spec, source, path, quest, scenes, expected_level):
     slot = trip.state.fieldSlots[spec['id']]
     before, mora = trip.totals(), trip.state.mora
     attacks = battle_scenes(trip, spec, slot, scenes)
-    split_hp = []
-    if spec.get('members'):
-        members = list(slot.enemy.fieldMembers.values())
-        for i, member in enumerate(members, 1):
-            defeat(trip, slot, before[2], target=member)
-            split_hp.append([body.hp for body in members])
-            assert sum(hp == 0 for hp in split_hp[-1]) == i
-            if i < len(members):
-                assert trip.totals() == before and trip.state.mora == mora
-    else:
-        defeat(trip, slot, before[2])
+    split_hp = defeat_encounter(trip, spec, slot, before, mora)
     xp = int(LEVELS[spec['level']-1]['normal_enemy_base_exp']*RUNTIME_EXP['roles']['field_boss']+.5)
     assert trip.totals() == (before[0]+1,before[1]+xp,before[2]) and trip.state.mora == mora+spec['mora']
     assert slot.phase == 'cleared'

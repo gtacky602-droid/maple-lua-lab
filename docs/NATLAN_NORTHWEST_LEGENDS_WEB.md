@@ -17,3 +17,7 @@
 第5稿A案で好まれた大きな色面を参考に、リライは藤色の外套と太い短砲、晨星の霊は二股の冠と地面に広がる翼、鉄髭は青白い霊体と四角い大槌で描き分けた。各3枚の床位置をそろえた。構えと動作の差分は見た目を確認するための素材。 [全9ポーズと16色比較](../evidence/natlan-northwest-legends-poses.png) · [参照記録](../evidence/natlan-northwest-legends-art-sources.json)
 
 Luaで入口のLv制限、中立からの交戦、報酬と討伐記録の保存、柱からの退出・再入場を確認した。Chromeでは地図から3戦を選び、現地へ移動して、同じフレームの元PNGと軽量16色を比べた。標準の矩形描画から軽量16色に切り替えたとき、画面全体の描画命令数はリライで6,184から1,675、晨星の霊で8,795から2,272、鉄髭で8,293から2,217に減った。 [Luaテスト](../evidence/natlan-northwest-legends-lua.json) · [ブラウザテスト](../evidence/natlan-northwest-legends-browser.json) · [実画面の比較](../evidence/natlan-northwest-legends-comparison.png)
+
+## M地図の戦闘比較
+
+リライの会場を選ぶと、戦闘の場面に待機中と挑戦後の氷砲・氷弾が並ぶ。地上の広場と黒曜石の柱を示す二つの道しるべを確認し、依頼の報告とリライの討伐記録を保存から復元した。 [実戦と比較の記録](../evidence/earned-natlan-final-legend-scenes.json)
