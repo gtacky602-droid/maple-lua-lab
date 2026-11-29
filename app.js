@@ -873,7 +873,8 @@ function hud(f,calls,renderMs){
   const status=automatic?'着岸後に自動で移動':portal.available?'移動できます':[portal.reason,exp,portal.questReason].filter(Boolean).join(' ｜ ');
   const wind=portal.wind?` ｜ ${portal.wind.calm?'風が止んでいます　残り':'風が止むまで'} ${Math.ceil(portal.wind.seconds)}秒`:'';
   const level=portal.available && portal.level>1 ? `（必要Lv${portal.level}）` : '';
-  $('nearbyPortalText').textContent=`行き先：${portal.name}${level} ｜ ${status}${wind}`;
+  const trialParty=portal.travelerTrial?' ｜ 旅人のみで挑戦':'';
+  $('nearbyPortalText').textContent=`行き先：${portal.name}${level} ｜ ${status}${trialParty}${wind}`;
   const cooldown=$('nearbyPortalCooldown');
   cooldown.hidden=!portal.weeklyRespawnSeconds;
   if(!cooldown.hidden){
@@ -884,6 +885,7 @@ function hud(f,calls,renderMs){
   go.disabled=!portal.available;
   go.textContent=portal.ferryStop?'F：途中下船する':portal.ferryReboard?'F：再乗船する':portal.ferryBoard?'F：乗船する':
    portal.trolleyStop?'F：途中下車する':portal.boatSeconds?'F：小舟に乗る':portal.waterwaySeconds?'F：水路を渡る':
+   portal.nightTotem==='return'?'F：黒曜石の柱へ戻る':portal.nightTotem?'F：夜魂の試練へ入る':
    portal.phaseSeconds?'F：位相門をくぐる':portal.floatingStone?'F：浮石に乗る':portal.liftSeconds?'F：昇降台に乗る':
    portal.trolleyBoard?'F：トロッコに乗る':portal.trainBoard?'F：列車に乗る':
    f.weeklyDesk?'F：本編戦へ':'F：この門を通る';

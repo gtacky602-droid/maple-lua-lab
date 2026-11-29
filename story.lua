@@ -474,6 +474,7 @@ return function(C,data,delivery,rail,cooking,book,stone,construction,lantern,for
      best={to=edge.to,name=name,level=n.level,available=not reason,reason=reason,
           automaticArrival=automatic,
           liftSeconds=edge.liftSeconds,waterwaySeconds=edge.waterwaySeconds,boatSeconds=edge.boatSeconds,phaseSeconds=edge.phaseSeconds,
+          nightTotem=edge.nightTotem,travelerTrial=n.travelerTrial or nil,
           floatingStone=edge.floatingStone,
           ferryBoard=n.voyage and n.voyage.kind=='ferry' or nil,
           ferryReboard=n.voyage and n.voyage.kind=='ferry' and edge.resumeSeconds~=nil or nil,
