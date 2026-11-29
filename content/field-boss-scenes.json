@@ -92467,6 +92467,930 @@
       "tick": 64
     }
   },
+  "steam-stabling-depot": {
+    "sr01-active": {
+      "camera": 243,
+      "label": "排雪突進・発動",
+      "move": "SR01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5793269230769231,
+          "behind": [
+            {
+              "color": "#ffb26142",
+              "h": 46,
+              "kind": "rect",
+              "w": 128,
+              "x": -64.0,
+              "y": -46
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -342.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -327.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -312.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -297.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -282.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -267.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -252.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -237.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -222.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -207.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -192.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -162.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -147.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -132.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -117.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -102.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -87.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -72.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -57.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -42.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -27.33333333333337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -12.333333333333371,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 2.6666666666666288,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 17.66666666666663,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 32.66666666666663,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 47.66666666666663,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 62.66666666666663,
+              "y": -4
+            }
+          ],
+          "box": [
+            61,
+            551,
+            624,
+            401
+          ],
+          "file": "field-boss-packed/snow-sweeper-field-plow-sprites-v1.json",
+          "flip": false,
+          "h": 96,
+          "hover": 0,
+          "id": "original-snow-sweeper",
+          "name": "鉱殻除雪機",
+          "species": "field-scene-snow-sweeper-field-plow",
+          "x": 778.3333333333334,
+          "y": 480
+        }
+      ],
+      "tick": 63
+    },
+    "sr01-recovery": {
+      "camera": 243,
+      "label": "排雪突進の後・冷却に入る・反撃",
+      "move": "SR01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5785256410256411,
+          "box": [
+            829,
+            551,
+            624,
+            401
+          ],
+          "file": "field-boss-packed/snow-sweeper-field-vent-sprites-v1.json",
+          "flip": false,
+          "h": 96,
+          "hover": 0,
+          "id": "original-snow-sweeper",
+          "name": "鉱殻除雪機",
+          "species": "field-scene-snow-sweeper-field-vent",
+          "x": 498.0,
+          "y": 480
+        }
+      ],
+      "tick": 93
+    },
+    "sr01-warning": {
+      "camera": 243,
+      "label": "排雪突進・予告",
+      "move": "SR01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5785256410256411,
+          "behind": [
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -352,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -337,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -322,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -307,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -292,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -277,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -262,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -247,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -232,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -217,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -202,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -187,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -172,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -157,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -142,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -127,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -112,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -97,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -82,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -67,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -52,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -22,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -7,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 8,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 23,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 38,
+              "y": -4
+            },
+            {
+              "color": "#ffb261",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 53,
+              "y": -4
+            }
+          ],
+          "box": [
+            829,
+            39,
+            624,
+            401
+          ],
+          "file": "field-boss-packed/snow-sweeper-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 96,
+          "hover": 0,
+          "id": "original-snow-sweeper",
+          "name": "鉱殻除雪機",
+          "species": "field-scene-snow-sweeper-field-idle",
+          "x": 788,
+          "y": 480
+        }
+      ],
+      "tick": 62
+    },
+    "sr02-active": {
+      "camera": 190,
+      "label": "床側面への蒸気噴出・発動",
+      "move": "SR02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5785256410256411,
+          "behind": [
+            {
+              "color": "#affade42",
+              "h": 42,
+              "kind": "rect",
+              "w": 268,
+              "x": -134.0,
+              "y": -42
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 124.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 109.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 94.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 79.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 64.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 49.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 34.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 19.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 4.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -11.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -26.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -41.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -56.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -71.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -86.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -101.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -116.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -131.0,
+              "y": -4
+            }
+          ],
+          "box": [
+            829,
+            551,
+            624,
+            401
+          ],
+          "file": "field-boss-packed/snow-sweeper-field-vent-sprites-v1.json",
+          "flip": true,
+          "h": 96,
+          "hover": 0,
+          "id": "original-snow-sweeper",
+          "name": "鉱殻除雪機",
+          "species": "field-scene-snow-sweeper-field-vent",
+          "x": 498.0,
+          "y": 480
+        }
+      ],
+      "tick": 51
+    },
+    "sr02-recovery": {
+      "camera": 190,
+      "label": "床側面への蒸気噴出の後・冷却に入る・反撃",
+      "move": "SR02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5785256410256411,
+          "box": [
+            829,
+            551,
+            624,
+            401
+          ],
+          "file": "field-boss-packed/snow-sweeper-field-vent-sprites-v1.json",
+          "flip": true,
+          "h": 96,
+          "hover": 0,
+          "id": "original-snow-sweeper",
+          "name": "鉱殻除雪機",
+          "species": "field-scene-snow-sweeper-field-vent",
+          "x": 498.0,
+          "y": 480
+        }
+      ],
+      "tick": 75
+    },
+    "sr02-warning": {
+      "camera": 190,
+      "label": "床側面への蒸気噴出・予告",
+      "move": "SR02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5785256410256411,
+          "behind": [
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 124.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 109.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 94.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 79.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 64.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 49.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 34.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 19.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 4.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -11.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -26.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -41.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -56.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -71.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -86.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -101.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -116.0,
+              "y": -4
+            },
+            {
+              "color": "#affade",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -131.0,
+              "y": -4
+            }
+          ],
+          "box": [
+            829,
+            39,
+            624,
+            401
+          ],
+          "file": "field-boss-packed/snow-sweeper-field-idle-sprites-v1.json",
+          "flip": true,
+          "h": 96,
+          "hover": 0,
+          "id": "original-snow-sweeper",
+          "name": "鉱殻除雪機",
+          "species": "field-scene-snow-sweeper-field-idle",
+          "x": 498.0,
+          "y": 480
+        }
+      ],
+      "tick": 50
+    }
+  },
   "suanni-field-sanctum": {
     "blades-first": {
       "camera": 372,
@@ -105510,6 +106434,1394 @@
       "order": 4,
       "parts": [],
       "tick": 98
+    }
+  },
+  "white-rainbow-basin": {
+    "fr01-active": {
+      "camera": 232,
+      "label": "角薙ぎ・発動",
+      "move": "FR01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5140495867768595,
+          "behind": [
+            {
+              "color": "#ffce8c42",
+              "h": 82,
+              "kind": "rect",
+              "w": 248.0,
+              "x": -191.0,
+              "y": -82
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -190.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -174.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -158.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -142.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -126.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -110.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -94.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -78.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -62.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -46.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -30.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -14.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 2.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 18.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 34.0,
+              "y": -4
+            }
+          ],
+          "box": [
+            76,
+            637,
+            605,
+            300
+          ],
+          "file": "field-boss-packed/frost-antler-field-scrape-sprites-v1.json",
+          "flip": false,
+          "h": 136,
+          "hover": 0,
+          "id": "original-frost-antler",
+          "name": "霜鎧の大角獣",
+          "species": "field-scene-frost-antler-field-scrape",
+          "x": 765.3333333333335,
+          "y": 480
+        }
+      ],
+      "tick": 57
+    },
+    "fr01-recovery": {
+      "camera": 232,
+      "label": "角薙ぎの後・胸の継ぎ目が開く・反撃",
+      "move": "FR01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.7262443438914027,
+          "behind": [
+            {
+              "color": "#263a50",
+              "h": 5,
+              "kind": "rect",
+              "w": 120,
+              "x": -60.0,
+              "y": -163
+            },
+            {
+              "color": "#ffd895",
+              "h": 5,
+              "kind": "rect",
+              "w": 120,
+              "x": -60.0,
+              "y": -163
+            },
+            {
+              "color": "#fff0b9",
+              "kind": "text",
+              "size": 14,
+              "text": "胸の継ぎ目・反撃 1.3秒",
+              "x": 0.0,
+              "y": -172
+            }
+          ],
+          "box": [
+            793,
+            597,
+            663,
+            340
+          ],
+          "file": "field-boss-packed/frost-antler-field-exposed-sprites-v1.json",
+          "flip": false,
+          "h": 136,
+          "hover": 0,
+          "id": "original-frost-antler",
+          "name": "霜鎧の大角獣",
+          "species": "field-scene-frost-antler-field-exposed",
+          "x": 765.3333333333335,
+          "y": 480
+        }
+      ],
+      "tick": 71
+    },
+    "fr01-warning": {
+      "camera": 232,
+      "label": "角薙ぎ・予告",
+      "move": "FR01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5140495867768595,
+          "behind": [
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -190.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -174.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -158.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -142.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -126.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -110.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -94.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -78.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -62.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -46.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -30.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -14.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 2.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 18.0,
+              "y": -4
+            },
+            {
+              "color": "#ffce8c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 34.0,
+              "y": -4
+            }
+          ],
+          "box": [
+            76,
+            637,
+            605,
+            300
+          ],
+          "file": "field-boss-packed/frost-antler-field-scrape-sprites-v1.json",
+          "flip": false,
+          "h": 136,
+          "hover": 0,
+          "id": "original-frost-antler",
+          "name": "霜鎧の大角獣",
+          "species": "field-scene-frost-antler-field-scrape",
+          "x": 765.3333333333335,
+          "y": 480
+        }
+      ],
+      "tick": 56
+    },
+    "fr02-active": {
+      "camera": 232,
+      "label": "前脚叩き・発動",
+      "move": "FR02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.7262443438914027,
+          "behind": [
+            {
+              "color": "#b3eaf842",
+              "h": 62,
+              "kind": "rect",
+              "w": 300.0,
+              "x": -150.0,
+              "y": -62
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -149.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -133.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -117.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -101.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -85.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -69.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -53.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -37.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -21.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -5.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 11.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 27.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 43.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 59.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 75.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 91.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 107.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 123.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 139.0,
+              "y": -4
+            }
+          ],
+          "box": [
+            793,
+            597,
+            663,
+            340
+          ],
+          "file": "field-boss-packed/frost-antler-field-exposed-sprites-v1.json",
+          "flip": false,
+          "h": 136,
+          "hover": 0,
+          "id": "original-frost-antler",
+          "name": "霜鎧の大角獣",
+          "species": "field-scene-frost-antler-field-exposed",
+          "x": 765.3333333333335,
+          "y": 480
+        }
+      ],
+      "tick": 59
+    },
+    "fr02-recovery": {
+      "camera": 232,
+      "label": "前脚叩きの後・胸の継ぎ目が開く・反撃",
+      "move": "FR02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.7262443438914027,
+          "behind": [
+            {
+              "color": "#263a50",
+              "h": 5,
+              "kind": "rect",
+              "w": 120,
+              "x": -60.0,
+              "y": -163
+            },
+            {
+              "color": "#ffd895",
+              "h": 5,
+              "kind": "rect",
+              "w": 120,
+              "x": -60.0,
+              "y": -163
+            },
+            {
+              "color": "#fff0b9",
+              "kind": "text",
+              "size": 14,
+              "text": "胸の継ぎ目・反撃 1.5秒",
+              "x": 0.0,
+              "y": -172
+            }
+          ],
+          "box": [
+            793,
+            597,
+            663,
+            340
+          ],
+          "file": "field-boss-packed/frost-antler-field-exposed-sprites-v1.json",
+          "flip": false,
+          "h": 136,
+          "hover": 0,
+          "id": "original-frost-antler",
+          "name": "霜鎧の大角獣",
+          "species": "field-scene-frost-antler-field-exposed",
+          "x": 765.3333333333335,
+          "y": 480
+        }
+      ],
+      "tick": 72
+    },
+    "fr02-warning": {
+      "camera": 232,
+      "label": "前脚叩き・予告",
+      "move": "FR02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.7262443438914027,
+          "behind": [
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -149.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -133.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -117.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -101.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -85.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -69.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -53.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -37.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -21.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -5.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 11.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 27.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 43.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 59.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 75.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 91.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 107.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 123.0,
+              "y": -4
+            },
+            {
+              "color": "#b3eaf8",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 139.0,
+              "y": -4
+            }
+          ],
+          "box": [
+            793,
+            597,
+            663,
+            340
+          ],
+          "file": "field-boss-packed/frost-antler-field-exposed-sprites-v1.json",
+          "flip": false,
+          "h": 136,
+          "hover": 0,
+          "id": "original-frost-antler",
+          "name": "霜鎧の大角獣",
+          "species": "field-scene-frost-antler-field-exposed",
+          "x": 765.3333333333335,
+          "y": 480
+        }
+      ],
+      "tick": 58
+    },
+    "fr03-active": {
+      "camera": 232,
+      "label": "雪の短突進・発動",
+      "move": "FR03",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.5140495867768595,
+          "behind": [
+            {
+              "color": "#ffb99042",
+              "h": 44,
+              "kind": "rect",
+              "w": 139.4878048780488,
+              "x": -66.0,
+              "y": -44
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -364.5121951219512,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -348.5121951219512,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -332.5121951219512,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -316.5121951219512,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -300.5121951219512,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -284.5121951219512,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -268.5121951219512,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -252.5121951219512,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -236.5121951219512,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -220.5121951219512,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -204.5121951219512,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -188.5121951219512,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -172.5121951219512,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -156.5121951219512,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -140.5121951219512,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -124.51219512195121,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -108.51219512195121,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -92.51219512195121,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -76.51219512195121,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -60.51219512195121,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -44.51219512195121,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -28.51219512195121,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -12.512195121951208,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 3.4878048780487916,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 19.48780487804879,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 35.48780487804879,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 51.48780487804879,
+              "y": -4
+            }
+          ],
+          "box": [
+            76,
+            637,
+            605,
+            300
+          ],
+          "file": "field-boss-packed/frost-antler-field-scrape-sprites-v1.json",
+          "flip": false,
+          "h": 136,
+          "hover": 0,
+          "id": "original-frost-antler",
+          "name": "霜鎧の大角獣",
+          "species": "field-scene-frost-antler-field-scrape",
+          "x": 757.8455284552847,
+          "y": 480
+        }
+      ],
+      "tick": 65
+    },
+    "fr03-late-recovery": {
+      "camera": 208,
+      "label": "雪の短突進の後・残り時間が減る",
+      "move": "FR03",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.7262443438914027,
+          "behind": [
+            {
+              "color": "#263a50",
+              "h": 5,
+              "kind": "rect",
+              "w": 120,
+              "x": -60.0,
+              "y": -163
+            },
+            {
+              "color": "#ffd895",
+              "h": 5,
+              "kind": "rect",
+              "w": 61,
+              "x": -60.0,
+              "y": -163
+            },
+            {
+              "color": "#fff0b9",
+              "kind": "text",
+              "size": 14,
+              "text": "胸の継ぎ目・反撃 1.1秒",
+              "x": 0.0,
+              "y": -172
+            }
+          ],
+          "box": [
+            793,
+            597,
+            663,
+            340
+          ],
+          "file": "field-boss-packed/frost-antler-field-exposed-sprites-v1.json",
+          "flip": false,
+          "h": 136,
+          "hover": 0,
+          "id": "original-frost-antler",
+          "name": "霜鎧の大角獣",
+          "species": "field-scene-frost-antler-field-exposed",
+          "x": 458.3333333333335,
+          "y": 480
+        }
+      ],
+      "tick": 170
+    },
+    "fr03-recovery": {
+      "camera": 218,
+      "label": "雪の短突進の後・胸の継ぎ目が開く・反撃",
+      "move": "FR03",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.7262443438914027,
+          "behind": [
+            {
+              "color": "#263a50",
+              "h": 5,
+              "kind": "rect",
+              "w": 120,
+              "x": -60.0,
+              "y": -163
+            },
+            {
+              "color": "#ffd895",
+              "h": 5,
+              "kind": "rect",
+              "w": 120,
+              "x": -60.0,
+              "y": -163
+            },
+            {
+              "color": "#fff0b9",
+              "kind": "text",
+              "size": 14,
+              "text": "胸の継ぎ目・反撃 2.2秒",
+              "x": 0.0,
+              "y": -172
+            }
+          ],
+          "box": [
+            793,
+            597,
+            663,
+            340
+          ],
+          "file": "field-boss-packed/frost-antler-field-exposed-sprites-v1.json",
+          "flip": false,
+          "h": 136,
+          "hover": 0,
+          "id": "original-frost-antler",
+          "name": "霜鎧の大角獣",
+          "species": "field-scene-frost-antler-field-exposed",
+          "x": 458.3333333333335,
+          "y": 480
+        }
+      ],
+      "tick": 106
+    },
+    "fr03-warning": {
+      "camera": 232,
+      "label": "雪の短突進・予告",
+      "move": "FR03",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.5140495867768595,
+          "behind": [
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -372.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -356.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -340.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -324.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -308.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -292.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -276.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -260.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -244.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -228.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -212.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -196.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -180.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -164.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -148.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -132.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -116.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -100.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -84.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -68.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -52.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -36.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -20.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -4.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 12.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 28.0,
+              "y": -4
+            },
+            {
+              "color": "#ffb990",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": 44.0,
+              "y": -4
+            }
+          ],
+          "box": [
+            76,
+            637,
+            605,
+            300
+          ],
+          "file": "field-boss-packed/frost-antler-field-scrape-sprites-v1.json",
+          "flip": false,
+          "h": 136,
+          "hover": 0,
+          "id": "original-frost-antler",
+          "name": "霜鎧の大角獣",
+          "species": "field-scene-frost-antler-field-scrape",
+          "x": 765.3333333333335,
+          "y": 480
+        }
+      ],
+      "tick": 64
     }
   },
   "windrest-vigil-court": {
