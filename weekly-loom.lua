@@ -159,6 +159,17 @@ return function(C)
  local function label(draws,x,y,text,color,size)
   draws[#draws+1]={kind='text',x=x,y=y,text=text,color=color,size=size or 12}
  end
+ local ease=C.stygianEase
+ local function bodyShape(info,spec,now,drive)
+  local open=info.stage=='open'
+  local rising=open and 1-ease((spec.openTicks-info.openTicks)/18) or 0
+  local working=math.sin(now*(open and 11 or 6))
+  return function(u,v)
+   local top=(1-v)^2
+   return (2*u-1)*top*(working*(open and 2 or 1)+4*drive-5*rising),
+          top*(working*(open and 3 or 1)+8*drive+19*rising)
+  end
+ end
  function loom.observe(frame,state,slot,spec,mode,profile)
   local info=frame.weeklyBoss
   info.cycle=slot.cycle
@@ -176,8 +187,16 @@ return function(C)
   local draws,old={},frame.draws
   local portalPrefix=#(frame.storyPortals or {})*4
   for i=1,portalPrefix do draws[#draws+1]=old[i] end
+  local shuttleDrive={0,0}
+  local bodyDrive=0
   if cast then
    for _,area in ipairs(cast.zones) do
+    if aliveSource(slot,area) then
+     local age=cast.tick-area.at
+     local drive=age<0 and -.65*ease(1+age/28) or 1-ease(age/20)
+     if area.sourceIndex then shuttleDrive[area.sourceIndex]=drive
+     else bodyDrive=drive end
+    end
     if aliveSource(slot,area) and area.at-60<=cast.tick and cast.tick<area.untilTick then
      local active=cast.tick>=area.at
      rect(draws,area.left,area.top,area.right-area.left,area.bottom-area.top,active and '#fa839259' or '#ec8ba728')
@@ -190,10 +209,15 @@ return function(C)
   end
   local layer={draws=draws}
   local body=slot.primary
-  C.drawLoomArt(layer,body.x,body.y,slot.openUntil and 'open' or 'closed',mode,profile)
+  local working=slot.phase=='combat'
+  C.drawLoomArt(layer,body.x,body.y,slot.openUntil and 'open' or 'closed',mode,profile,
+              working and bodyShape(info,spec,now,bodyDrive))
   for i,part in ipairs(slot.shuttles) do
    local broken=part.hp<=0
-   C.drawLoomArt(layer,part.x,part.y,broken and 'broken' or 'shuttle',mode,profile)
+   local drive=working and not broken and shuttleDrive[i] or 0
+   local towardBody=i==1 and 1 or -1
+   C.drawLoomArt(layer,part.x+24*towardBody*drive,part.y-6*math.abs(drive),
+               broken and 'broken' or 'shuttle',mode,profile)
    info.shuttles[i]={id=part.id,name=part.name,broken=broken,hp=part.hp,maxhp=part.maxhp,x=part.x,y=part.y}
    label(draws,part.x,part.y-84,part.name,broken and '#c3b2c4' or gold)
   end

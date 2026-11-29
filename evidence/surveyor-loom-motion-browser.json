@@ -1,0 +1,529 @@
+{
+  "gallery": {
+    "width": 390,
+    "scenes": 16,
+    "loads": 96,
+    "errors": [],
+    "chrome": "158.0.8127.38"
+  },
+  "beforeAfterPixelChanges": {
+    "surveyor": {
+      "起動時": {
+        "PNG": 0,
+        "32色": 0,
+        "16色": 0
+      },
+      "測距パルスの溜め": {
+        "PNG": 1109,
+        "32色": 1253,
+        "16色": 1289
+      },
+      "測距パルス直前": {
+        "PNG": 1558,
+        "32色": 1594,
+        "16色": 1491
+      },
+      "測距パルスの反動": {
+        "PNG": 1600,
+        "32色": 1579,
+        "16色": 1572
+      },
+      "反動が戻る": {
+        "PNG": 1354,
+        "32色": 1342,
+        "16色": 1414
+      },
+      "機構切り替えの途中": {
+        "PNG": 1629,
+        "32色": 1531,
+        "16色": 1138
+      },
+      "振り子機構の打撃": {
+        "PNG": 1617,
+        "32色": 1574,
+        "16色": 1445
+      }
+    },
+    "loom": {
+      "起動時": {
+        "PNG": 0,
+        "32色": 0,
+        "16色": 0
+      },
+      "左の杼を引く": {
+        "PNG": 3995,
+        "32色": 4189,
+        "16色": 4289
+      },
+      "左の杼を送る": {
+        "PNG": 4551,
+        "32色": 4870,
+        "16色": 2670
+      },
+      "右の杼を引く": {
+        "PNG": 4150,
+        "32色": 4394,
+        "16色": 5197
+      },
+      "右の杼を送る": {
+        "PNG": 4491,
+        "32色": 4675,
+        "16色": 5468
+      },
+      "左の杼だけが破損": {
+        "PNG": 4491,
+        "32色": 4675,
+        "16色": 5468
+      },
+      "芯が開く瞬間": {
+        "PNG": 4555,
+        "32色": 4203,
+        "16色": 4086
+      },
+      "露出した芯が上がる": {
+        "PNG": 1067,
+        "32色": 3034,
+        "16色": 1202
+      },
+      "芯が閉じて杼が戻る": {
+        "PNG": 3158,
+        "32色": 3464,
+        "16色": 1444
+      }
+    }
+  },
+  "quality": {
+    "surveyor": {
+      "renderRectReductionPercent32To16": [
+        54.27,
+        56.46
+      ],
+      "rawBytesReductionPercent16UsingPaletteBatches": [
+        22.86,
+        29.13
+      ],
+      "motionIncreasePercent16Rects": [
+        0.0,
+        3.21
+      ]
+    },
+    "loom": {
+      "renderRectReductionPercent32To16": [
+        55.55,
+        57.45
+      ],
+      "rawBytesReductionPercent16UsingPaletteBatches": [
+        9.68,
+        14.89
+      ],
+      "motionIncreasePercent16Rects": [
+        0.0,
+        2.28
+      ]
+    }
+  },
+  "atlasBackdrop": {
+    "tide-calibration-hall": {
+      "node": "tide-calibration-hall",
+      "boss": "original-tide-surveyor",
+      "hp": 650,
+      "maxhp": 650,
+      "phase": "available",
+      "entrance": [
+        [
+          "liyue-harbor",
+          "tide-calibration-hall",
+          "walk"
+        ]
+      ],
+      "source": "tide-calibration-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "tide-calibration-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "tide-calibration-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "tide-calibration-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "tide-calibration-native-preview-v1.png",
+          "crop": null
+        }
+      }
+    },
+    "buried-weaving-room": {
+      "node": "buried-weaving-room",
+      "boss": "original-twin-shuttle-loom",
+      "hp": 250,
+      "maxhp": 250,
+      "phase": "available",
+      "entrance": [
+        [
+          "liyue-harbor",
+          "buried-weaving-room",
+          "walk"
+        ]
+      ],
+      "source": "buried-weaving-background-v1.png",
+      "draws": {
+        "0": {
+          "file": "buried-weaving-background-v1.png",
+          "crop": null
+        },
+        "4096": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "buried-weaving-native-preview-v1.png",
+          "crop": null
+        }
+      },
+      "mapDraws": {
+        "4096": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            0,
+            0,
+            512,
+            288
+          ]
+        },
+        "4608": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            512,
+            0,
+            512,
+            288
+          ]
+        },
+        "5120": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            0,
+            288,
+            512,
+            288
+          ]
+        },
+        "5632": {
+          "file": "buried-weaving-native-tiers-v1.webp",
+          "crop": [
+            512,
+            288,
+            512,
+            288
+          ]
+        },
+        "6144": {
+          "file": "buried-weaving-native-preview-v1.png",
+          "crop": null
+        }
+      }
+    }
+  },
+  "solo": {
+    "tide-surveyor": {
+      "play": {
+        "won": true,
+        "seconds": 29.13,
+        "hp": 106,
+        "returns": 0,
+        "stages": [
+          1,
+          2,
+          3
+        ],
+        "moves": [
+          "TS03",
+          "TS01",
+          "TS02",
+          "TS04",
+          "TS05",
+          "TS06",
+          "TS07",
+          "TS08"
+        ]
+      },
+      "scenery": {
+        "key": "tideCalibration",
+        "file": "tide-calibration-background-v1.png",
+        "state": "ready"
+      },
+      "questReport": {
+        "xp": 1800,
+        "mora": 420
+      },
+      "savedDefeat": true,
+      "commands": {
+        "png": 47,
+        "standard": 7556,
+        "light": 2010
+      },
+      "errors": []
+    },
+    "twin-shuttle-loom": {
+      "play": {
+        "won": true,
+        "seconds": 14.03,
+        "hp": 104,
+        "returns": 0,
+        "exposures": 1,
+        "moves": [
+          "LW03",
+          "LW01"
+        ],
+        "rebuild": false,
+        "firstOpenHP": 250
+      },
+      "scenery": {
+        "key": "buriedWeaving",
+        "file": "buried-weaving-background-v1.png",
+        "state": "ready"
+      },
+      "questReport": {
+        "xp": 2100,
+        "mora": 450
+      },
+      "savedDefeat": true,
+      "commands": {
+        "png": 50,
+        "standard": 14991,
+        "light": 4162
+      },
+      "errors": []
+    }
+  },
+  "cooperative": {
+    "participants": 2,
+    "surveyor": {
+      "scene": {
+        "key": "tideCalibration",
+        "file": "tide-calibration-background-v1.png",
+        "state": "ready"
+      },
+      "results": [
+        {
+          "won": true,
+          "hp": 77,
+          "returns": 0,
+          "stages": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "won": true,
+          "hp": 77,
+          "returns": 0,
+          "stages": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "rewards": [
+        [
+          17700,
+          340
+        ],
+        [
+          17700,
+          340
+        ]
+      ],
+      "report": [
+        [
+          1800,
+          420
+        ],
+        [
+          1800,
+          420
+        ]
+      ],
+      "separateReports": true,
+      "personalMarkLabel": true,
+      "independentCleanse": true
+    },
+    "loom": {
+      "scene": {
+        "key": "buriedWeaving",
+        "file": "buried-weaving-background-v1.png",
+        "state": "ready"
+      },
+      "results": [
+        {
+          "won": true,
+          "hp": 140,
+          "returns": 0,
+          "stages": [
+            "sealed",
+            "open"
+          ],
+          "exposures": 1
+        },
+        {
+          "won": true,
+          "hp": 140,
+          "returns": 0,
+          "stages": [
+            "sealed",
+            "open"
+          ],
+          "exposures": 1
+        }
+      ],
+      "rewards": [
+        [
+          17700,
+          360
+        ],
+        [
+          17700,
+          360
+        ]
+      ],
+      "report": [
+        [
+          2100,
+          450
+        ],
+        [
+          2100,
+          450
+        ]
+      ],
+      "separateReports": true,
+      "shuttleContacts": [
+        [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          1,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "bothTrialsInSameSave": true,
+    "errors": []
+  }
+}

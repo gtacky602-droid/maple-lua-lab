@@ -1,0 +1,440 @@
+{
+  "baseline": "fdc16bfb065f1d7f42e03e835ea2d33af3c8c20d",
+  "identicalEncounterAndReplayOutcomes": true,
+  "identicalStartupCommands": true,
+  "independentShuttleTiming": true,
+  "bosses": {
+    "surveyor": {
+      "起動時": {
+        "spriteCommandsChanged": false,
+        "move": null,
+        "moveTick": null,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 3353,
+            "newRects": 3353,
+            "unpackedBytes": 404803,
+            "packedBytes": 304492
+          },
+          "h32c16": {
+            "oldRects": 1460,
+            "newRects": 1460,
+            "unpackedBytes": 151109,
+            "packedBytes": 107094
+          }
+        }
+      },
+      "測距パルスの溜め": {
+        "spriteCommandsChanged": true,
+        "move": "TS01",
+        "moveTick": 28,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 3219,
+            "newRects": 3268,
+            "unpackedBytes": 403791,
+            "packedBytes": 302860
+          },
+          "h32c16": {
+            "oldRects": 1459,
+            "newRects": 1494,
+            "unpackedBytes": 183801,
+            "packedBytes": 138749
+          }
+        }
+      },
+      "測距パルス直前": {
+        "spriteCommandsChanged": true,
+        "move": "TS01",
+        "moveTick": 51,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 3219,
+            "newRects": 3268,
+            "unpackedBytes": 403887,
+            "packedBytes": 303516
+          },
+          "h32c16": {
+            "oldRects": 1459,
+            "newRects": 1494,
+            "unpackedBytes": 183874,
+            "packedBytes": 138949
+          }
+        }
+      },
+      "測距パルスの反動": {
+        "spriteCommandsChanged": true,
+        "move": "TS01",
+        "moveTick": 54,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 3220,
+            "newRects": 3269,
+            "unpackedBytes": 402741,
+            "packedBytes": 302370
+          },
+          "h32c16": {
+            "oldRects": 1460,
+            "newRects": 1495,
+            "unpackedBytes": 184003,
+            "packedBytes": 139078
+          }
+        }
+      },
+      "反動が戻る": {
+        "spriteCommandsChanged": true,
+        "move": "TS01",
+        "moveTick": 72,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 3354,
+            "newRects": 3413,
+            "unpackedBytes": 421391,
+            "packedBytes": 321161
+          },
+          "h32c16": {
+            "oldRects": 1461,
+            "newRects": 1501,
+            "unpackedBytes": 184886,
+            "packedBytes": 139795
+          }
+        }
+      },
+      "機構切り替えの途中": {
+        "spriteCommandsChanged": true,
+        "move": null,
+        "moveTick": null,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 3180,
+            "newRects": 3251,
+            "unpackedBytes": 399449,
+            "packedBytes": 299078
+          },
+          "h32c16": {
+            "oldRects": 1403,
+            "newRects": 1448,
+            "unpackedBytes": 167951,
+            "packedBytes": 123026
+          }
+        }
+      },
+      "振り子機構の打撃": {
+        "spriteCommandsChanged": true,
+        "move": "TS04",
+        "moveTick": 48,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 3316,
+            "newRects": 3365,
+            "unpackedBytes": 412478,
+            "packedBytes": 313948
+          },
+          "h32c16": {
+            "oldRects": 1486,
+            "newRects": 1524,
+            "unpackedBytes": 181884,
+            "packedBytes": 140309
+          }
+        }
+      }
+    },
+    "loom": {
+      "起動時": {
+        "spriteCommandsChanged": false,
+        "move": null,
+        "moveTick": null,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 7975,
+            "newRects": 7975,
+            "unpackedBytes": 978258,
+            "packedBytes": 877947
+          },
+          "h32c16": {
+            "oldRects": 3424,
+            "newRects": 3424,
+            "unpackedBytes": 295527,
+            "packedBytes": 251512
+          }
+        }
+      },
+      "左の杼を引く": {
+        "spriteCommandsChanged": true,
+        "move": "LW01",
+        "moveTick": 40,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 7978,
+            "newRects": 8106,
+            "unpackedBytes": 999546,
+            "packedBytes": 899280
+          },
+          "h32c16": {
+            "oldRects": 3427,
+            "newRects": 3503,
+            "unpackedBytes": 408651,
+            "packedBytes": 364465
+          }
+        }
+      },
+      "左の杼を送る": {
+        "spriteCommandsChanged": true,
+        "move": "LW01",
+        "moveTick": 64,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 7981,
+            "newRects": 8109,
+            "unpackedBytes": 998843,
+            "packedBytes": 898577
+          },
+          "h32c16": {
+            "oldRects": 3430,
+            "newRects": 3506,
+            "unpackedBytes": 402882,
+            "packedBytes": 358696
+          }
+        }
+      },
+      "右の杼を引く": {
+        "spriteCommandsChanged": true,
+        "move": "LW01",
+        "moveTick": 92,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 7978,
+            "newRects": 8106,
+            "unpackedBytes": 997606,
+            "packedBytes": 899280
+          },
+          "h32c16": {
+            "oldRects": 3427,
+            "newRects": 3503,
+            "unpackedBytes": 403066,
+            "packedBytes": 359180
+          }
+        }
+      },
+      "右の杼を送る": {
+        "spriteCommandsChanged": true,
+        "move": "LW01",
+        "moveTick": 106,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 7978,
+            "newRects": 8106,
+            "unpackedBytes": 999530,
+            "packedBytes": 899022
+          },
+          "h32c16": {
+            "oldRects": 3427,
+            "newRects": 3503,
+            "unpackedBytes": 401775,
+            "packedBytes": 356681
+          }
+        }
+      },
+      "左の杼だけが破損": {
+        "spriteCommandsChanged": true,
+        "move": "LW01",
+        "moveTick": 106,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 7889,
+            "newRects": 8017,
+            "unpackedBytes": 964664,
+            "packedBytes": 864156
+          },
+          "h32c16": {
+            "oldRects": 3335,
+            "newRects": 3411,
+            "unpackedBytes": 403390,
+            "packedBytes": 358296
+          }
+        }
+      },
+      "芯が開く瞬間": {
+        "spriteCommandsChanged": true,
+        "move": null,
+        "moveTick": null,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 7818,
+            "newRects": 7935,
+            "unpackedBytes": 932615,
+            "packedBytes": 832107
+          },
+          "h32c16": {
+            "oldRects": 3458,
+            "newRects": 3527,
+            "unpackedBytes": 432755,
+            "packedBytes": 387661
+          }
+        }
+      },
+      "露出した芯が上がる": {
+        "spriteCommandsChanged": true,
+        "move": null,
+        "moveTick": null,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 7818,
+            "newRects": 7935,
+            "unpackedBytes": 929691,
+            "packedBytes": 831161
+          },
+          "h32c16": {
+            "oldRects": 3458,
+            "newRects": 3527,
+            "unpackedBytes": 429556,
+            "packedBytes": 387981
+          }
+        }
+      },
+      "芯が閉じて杼が戻る": {
+        "spriteCommandsChanged": true,
+        "move": "LW04",
+        "moveTick": 1,
+        "profiles": {
+          "h48c32": {
+            "oldRects": 7975,
+            "newRects": 8103,
+            "unpackedBytes": 998298,
+            "packedBytes": 899972
+          },
+          "h32c16": {
+            "oldRects": 3424,
+            "newRects": 3500,
+            "unpackedBytes": 401661,
+            "packedBytes": 357775
+          }
+        }
+      }
+    }
+  },
+  "solo": {
+    "tide-surveyor": {
+      "soloSeconds": 62.03,
+      "remainingHp": 140,
+      "movesSeen": [
+        "TS01",
+        "TS02",
+        "TS03",
+        "TS04",
+        "TS05",
+        "TS06",
+        "TS07",
+        "TS08",
+        "TS09"
+      ],
+      "replayAfterReport": {
+        "arena": "tide-calibration-hall",
+        "fixedLevel": 30,
+        "savedCooldownTicks": 3499,
+        "portalCooldownPauses": true,
+        "reportXp": 1800,
+        "reportMora": 420,
+        "replayKillXp": 17700,
+        "replayKillMora": 340,
+        "restoredClears": 2,
+        "battle": {
+          "seconds": 61.43,
+          "hp": 140,
+          "moves": [
+            "TS01",
+            "TS02",
+            "TS03",
+            "TS04",
+            "TS05",
+            "TS06",
+            "TS07",
+            "TS08",
+            "TS09"
+          ]
+        }
+      },
+      "fixedTelegraphs": true,
+      "groundedCleanse": true,
+      "feedbackBonus": 12,
+      "invulnerableHitPreservesMark": true,
+      "floorWaveJump": true,
+      "threeStageFlow": true,
+      "reportRewardOnce": true,
+      "defeatedCheckpoint": true
+    },
+    "twin-shuttle-loom": {
+      "closedBodyIgnoresHits": true,
+      "independentShuttles": true,
+      "brokenSourceCancelsOnlyItsLine": true,
+      "noPartRewards": true,
+      "openedTicks": 780,
+      "upperAndLowerPatterns": true,
+      "fixedColumnAndFloorJump": true,
+      "rebuildPreservesBodyHp": true,
+      "defeatAndReportOnce": true,
+      "unfinishedCheckpointRestarts": true,
+      "separateWeeklySlotsInOneSave": true,
+      "replayAfterReport": {
+        "arena": "buried-weaving-room",
+        "fixedLevel": 34,
+        "savedCooldownTicks": 3492,
+        "portalCooldownPauses": true,
+        "reportXp": 2100,
+        "reportMora": 450,
+        "replayKillXp": 17700,
+        "replayKillMora": 360,
+        "restoredClears": 2,
+        "battle": {
+          "seconds": 29.28,
+          "hp": 121,
+          "exposures": 2,
+          "patternIds": [
+            "LW01",
+            "LW02",
+            "LW04"
+          ]
+        }
+      },
+      "respawnGeneration": 2,
+      "solo": {
+        "seconds": 29.28,
+        "hp": 121,
+        "exposures": 2,
+        "patternIds": [
+          "LW01",
+          "LW02",
+          "LW04"
+        ]
+      }
+    }
+  },
+  "cooperative": {
+    "lua": {
+      "participants": 4,
+      "eachActorOwnMark": true,
+      "sameRoomClock": true,
+      "groundedCleanse": true,
+      "personalFeedbackBonus": 12,
+      "threeSharedStages": true,
+      "leaveClearsMarks": true,
+      "shuttlesIndependent": true,
+      "exposureTicks": 780,
+      "noDamageAtClosure": true,
+      "rebuildPreservesHp": true,
+      "contributorOnlyRewards": true,
+      "wipeRestoresBothTrials": true
+    },
+    "http": {
+      "participants": 2,
+      "mechanicsThroughNormalInput": true,
+      "retreatFreezesBoth": true,
+      "separateReports": true,
+      "surveyorXp": 17700,
+      "surveyorMora": 340,
+      "loomXp": 17700,
+      "loomMora": 360
+    }
+  },
+  "packedGeometryComparisons": 64
+}
