@@ -68,6 +68,18 @@ function paintSocketLayer(ctx,art,bounds,profile,x,y,flip,cost){
  });
  cost.visible+=rectangleCount(grid);cost.standard+=rectangleCount(art.profiles.legacy);
 }
+function starPalette(tint){
+ const channel=(hex,offset)=>parseInt(hex.slice(offset,offset+2),16);
+ const base=[1,3,5].map(offset=>channel(tint,offset));
+ const palette=new Map();
+ return color=>{
+  if(!palette.has(color)){
+   const luma=(.22*channel(color,1)+.65*channel(color,3)+.13*channel(color,5))/255;
+   palette.set(color,'#'+base.map(value=>Math.round(value*luma).toString(16).padStart(2,'0')).join(''));
+  }
+  return palette.get(color);
+ };
+}
 function paintPlacementLayer(ctx,art,bounds,profile,x,y,flip,cost){
  if(art.anchorY!=null){
   paintSocketLayer(ctx,art,bounds,profile,x,y,flip,cost);
@@ -76,6 +88,10 @@ function paintPlacementLayer(ctx,art,bounds,profile,x,y,flip,cost){
  const left=x+(flip?-bounds.x-bounds.width:bounds.x),top=y+bounds.y;
  // paintSprite slightly overlaps adjacent rectangle edges. Keep boundary layers until fully clear.
  const visible=left<ctx.canvas.width+1&&left+bounds.width>-1&&top<ctx.canvas.height+1&&top+bounds.height>-1;
+ if(art.starTint&&!profile){
+  if(visible)openingRects(ctx,art.profiles.h32c16,bounds,x,y,flip,false,true,undefined,starPalette(art.starTint));
+  return;
+ }
  if(profile){
   const runs=rectangleCount(art.profiles[profile]);
   cost.total+=runs;
@@ -83,7 +99,8 @@ function paintPlacementLayer(ctx,art,bounds,profile,x,y,flip,cost){
    if(art.openingPose){
     ctx.save();
     ctx.globalAlpha*=combatOpacity(art);
-    const emitted=openingRects(ctx,art.profiles[profile],bounds,x,y,flip,art.clipToViewport,true,art.bodyBand);
+    const mapColor=art.starTint?starPalette(art.starTint):undefined;
+    const emitted=openingRects(ctx,art.profiles[profile],bounds,x,y,flip,art.clipToViewport,true,art.bodyBand,mapColor);
     ctx.restore();
     cost.visible+=emitted;
     let standard=rectangleCount(art.profiles.legacy);
@@ -465,7 +482,7 @@ try{
   const part=openingPart(e),art=placementSource(e,part);
   const boss=arenaPreviews.get(node().id);
   if(part && previewCandidate(e))return {...art,h:part.h,hover:part.hover,openingPose:true,mirrorSource:true};
-  if(part)return {...art,h:part.h,drawWidth:part.w,hover:part.hover??0,anchorX:part.anchorX,marks:part.marks,weaponMarks:part.weaponMarks,behind:part.behind,rotation:part.rotation,anchorY:part.anchorY,bodyBand:part.bodyBand,opacity:part.opacity??art.opacity,openingPose:true,mirrorSource:true,rear:null};
+  if(part)return {...art,h:part.h,drawWidth:part.w,hover:part.hover??0,anchorX:part.anchorX,marks:part.marks,weaponMarks:part.weaponMarks,behind:part.behind,rotation:part.rotation,anchorY:part.anchorY,bodyBand:part.bodyBand,opacity:part.opacity??art.opacity,starTint:part.starTint,openingPose:true,mirrorSource:true,rear:null};
   if(boss?.artHeight && e.id===boss.id && e.species===boss.mapIdleArt){
    if(boss.controller==='branchLegend' && boss.openingPose){
     const h=boss.artScale?art.box[3]*boss.artScale:Math.round(boss.artHeight*(boss.poseHeights?.idle??1));
@@ -1147,6 +1164,7 @@ try{
    $('placements').append(label);
   }
   const chosen=items.find(e=>e.id===selected);$('selectionStatus').textContent=chosen?`選択：${chosen.species} (${chosen.x}, ${chosen.y})`:'選択なし';for(const id of ['focusSelected','replaceSelected','copySelected','flipSelected','deleteSelected','clearSelection'])$(id).disabled=!chosen;
+  $('sourceViewLabel').textContent=items.some(e=>openingPart(e)?.starTint)?'元PNG＋戦闘中の元素星':'元PNG';
   const subjects=teaProps.length?'事件帖の絵札・茶屋の道具':course?.length?'競技の道具と走者':watchSteps.length?'隠れ場所とキャラクター':liveView&&wildlife[n.id]?'水中生物':'キャラクター';
   const matchedLabel=teaProps.length?'事件帖の道具は左右とも元PNG':course?.length?'道具と走者は左右とも元PNG':watchSteps.length?'隠れ場所とキャラは左右とも元PNG':liveView&&wildlife[n.id]?'水中生物は左右とも元PNG':'キャラは左右とも元PNG';
   const costSubject=fieldBattleScene&&!items.length?'地面の予告の':

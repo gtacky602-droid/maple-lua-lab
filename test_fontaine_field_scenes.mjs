@@ -12,7 +12,8 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--mondstadt-hypostasis':'mondstadt-hypostasis-scenes','--cryo-primo':'cryo-primo-field-scenes',
  '--inazuma-array-pair':'inazuma-array-pair-scenes','--fontaine-weakpoints':'fontaine-weakpoint-scenes',
  '--natlan-saurians':'natlan-saurian-scenes','--natlan-device-papilla':'natlan-device-papilla-scenes',
- '--atocpan':'atocpan-boss-scenes','--spirit-duckle':'spirit-duckle-scenes','--nod-machines':'nod-machines-scenes','--nod-light':'nod-light-scenes','--snez-bosses':'snez-boss-scenes','--wavebinder':'wavebinder-atlas-scenes','--sumeru-opening':'sumeru-opening-atlas-scenes'};
+ '--atocpan':'atocpan-boss-scenes','--spirit-duckle':'spirit-duckle-scenes','--nod-machines':'nod-machines-scenes','--nod-light':'nod-light-scenes','--snez-bosses':'snez-boss-scenes','--wavebinder':'wavebinder-atlas-scenes','--sumeru-opening':'sumeru-opening-atlas-scenes',
+ '--suanni-vigil':'suanni-vigil-atlas-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -122,6 +123,8 @@ try{
     await view.selectOption('#weeklyScene',key);
     await waitScene(key,scene.camera);
     assert.deepEqual((await result()).placements,placements(scene));
+    const hasTintedStars=scene.parts.some(part=>part.starTint);
+    assert.equal(await view.locator('#sourceViewLabel').innerText(),hasTintedStars?'元PNG＋戦闘中の元素星':'元PNG');
     const comparison={};
     for(const profile of profiles){
      await view.selectOption('#profile',profile);
@@ -147,7 +150,7 @@ try{
      const selectBoth=['oceanid-field-reservoir','maguu-field-dojo','bathysmal-field-sanctum',
       'qucusaur-field-cavern','yumka-field-ravine','config-device-field-workshop','atocpan-overseer-ruin','spiritspeaker-field-grotto','nod-duckle-workyard',
       'nod-nightmare-shore','nod-gecko-depths','immortal-construct-root-hollow','flugel-tundra-basin',
-      'drifting-snow-court','wavebinder-tide-cavern'].includes(id);
+      'drifting-snow-court','wavebinder-tide-cavern','windrest-vigil-court'].includes(id);
      const subjects=selectBoth?scene.parts:scene.parts.slice(-1);
      for(const part of subjects){
       await view.selectOption('#liveSubject',part.id);

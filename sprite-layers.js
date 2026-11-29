@@ -72,7 +72,7 @@ export function paintRectangleGrid(ctx,grid,{x,y,width,height},overlap=0){
  forEachRectangle(grid,draw);
 }
 
-export function openingRects(ctx,grid,bounds,x,y,flip,clip,paint,band){
+export function openingRects(ctx,grid,bounds,x,y,flip,clip,paint,band,mapColor){
  const left=x+(flip?-bounds.x-bounds.width:bounds.x);
  const top=y+bounds.y;
  let count=0;
@@ -83,7 +83,7 @@ export function openingRects(ctx,grid,bounds,x,y,flip,clip,paint,band){
   const ry=top+start*bounds.height/grid.height;
   const rw=w*bounds.width/grid.width+.05,rh=height*bounds.height/grid.height+.05;
   if(clip && (rx>=ctx.canvas.width+1 || rx+rw<=-1 || ry>=ctx.canvas.height+1 || ry+rh<=-1))return;
-  if(paint){ctx.fillStyle=color;ctx.fillRect(rx,ry,rw,rh)}
+  if(paint){ctx.fillStyle=mapColor?mapColor(color):color;ctx.fillRect(rx,ry,rw,rh)}
   count++;
  });
  return count;

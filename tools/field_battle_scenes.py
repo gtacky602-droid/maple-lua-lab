@@ -1,5 +1,6 @@
 """Extract ordered sprite and cue layers from a live Lua field encounter."""
 
+import base64
 import json
 from collections import defaultdict
 from functools import lru_cache
@@ -23,6 +24,8 @@ PROJECTILES = {
     'wavebinder-tide-cavern': ('wavebinder-thrown-anchor', '投げた錨'),
 }
 SHELL_ARENAS = {'anemo-field-basin': 'anemo', 'electro-field-shelf': 'electro'}
+VIGIL_ARENA = 'windrest-vigil-court'
+VIGIL_STAR = 'fallen-vigil-field-star-sprites-v1.json'
 
 
 def verify_packed_draws(trip):
@@ -69,6 +72,43 @@ def pose_file(filename):
             data = read('assets/' + path)
             return path, (data['source'], data['box'])
     raise FileNotFoundError(filename)
+
+
+@lru_cache(maxsize=1)
+def vigil_star_art():
+    path, _ = pose_file(VIGIL_STAR)
+    art = read('assets/' + path)
+    grid = art['profiles']['h32c16']
+    stride = 7 if grid.get('planarXY16') else 9 if grid.get('wide') else 5
+    count = len(grid['runs']) if 'runs' in grid else len(base64.b64decode(grid['data'])) // stride
+    return art, count
+
+
+def describe_vigil_stars(trip, draws, camera):
+    """Give the recorded stars sprite bounds while retaining the live gauge and text."""
+    vigil = trip.core.frame(trip.state, 'sprite', 'legacy').fieldBoss.vigil
+    if not vigil or not vigil.stars:
+        return draws, ()
+    stars = [(i, star) for i, star in vigil.stars.items() if star.layers > 0]
+    art, count = vigil_star_art()
+    gauges = 4
+    start = len(draws) - len(stars) * (count + gauges)
+    marked, subjects = list(draws[:start]), []
+    assert len([draw for draw in marked if draw['kind'] == 'boss_sprite']) == 1
+    height = art['profiles']['legacy']['height']
+    width = height * art['box'][2] / art['box'][3]
+    for i, star in stars:
+        end = start + count
+        marks = draws[end:end + gauges]
+        assert [mark['kind'] for mark in marks] == ['rect', 'rect', 'rect', 'text']
+        assert isclose(marks[-1]['x'], star.x - camera)
+        marked.append(dict(kind='boss_sprite', x=star.x-camera, y=star.y, h=height,
+                           w=width, flip=False, source=art['source'], box=art['box'],
+                           anchorX=art['anchorX'], starTint=star.color))
+        marked.extend(marks)
+        subjects.append(dict(id=f'vigil-star-{i}', name=f'元素星 {i}'))
+        start = end + gauges
+    return marked, subjects
 
 
 class FieldBattleScenes:
@@ -147,6 +187,8 @@ class FieldBattleScenes:
                         anchorX=draw['anchorX'])
             if 'opacity' in draw:
                 part['opacity'] = draw['opacity']
+            if 'starTint' in draw:
+                part['starTint'] = draw['starTint']
             # Some recovery poses lower the body without narrowing the sprite.
             if not isclose(draw['w'], draw['h'] * draw['box'][2] / draw['box'][3]):
                 part['w'] = draw['w']
@@ -177,7 +219,8 @@ class FieldBattleScenes:
         try:
             trip.state.camera, trip.state.packRectArt = camera, False
             body, overlay = draw_layer(trip, 'sprite', 'legacy', include_cocoons)
-            parts = self.parts(body, node, camera, summon, trailing)
+            part_draws, subjects = describe_vigil_stars(trip, body, camera) if node == VIGIL_ARENA else (body, ())
+            parts = self.parts(part_draws, node, camera, summon, [*trailing, *subjects])
             refs = {profile: sum(draw_layer(trip, 'rect', profile, include_cocoons), []) for profile in PROFILES}
         finally:
             trip.state.camera, trip.state.packRectArt = previous_camera, packed

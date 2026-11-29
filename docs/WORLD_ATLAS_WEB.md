@@ -376,6 +376,18 @@ M地図の26場面×3設定は同画質のLua描画と全画素一致。16色の
 
 再生成には `work/natlan-device-papilla-scenes` を用意する。ラボ起動後に `LAB_SUNSET_CHECKPOINT` を `work/natlan-saurian-scenes/yumka-complete.json`、`LAB_SUNSET_OUTPUT` を `work/natlan-device-papilla-scenes/sunset` に設定し、`node test_natlan_sunset_duel.mjs` を実行する。そのセーブを使って `python -X utf8 tools/build_natlan_device_papilla_scenes.py` を実行する。M地図は `node test_fontaine_field_scenes.mjs --natlan-device-papilla` で再検査できる。
 
+### 山隠れの猊獣と守護者・堕天
+
+懸練山の石庭と風息山の石庭では、M地図の「この地点の背景を比較」から戦闘の場面を選べる。山隠れの猊獣は前爪と後ろの風尾、双水刃、①風環と②飛泉落としの着地点を18場面で表示する。守護者・堕天は金槍二連、槍が先に落ちて本体が後から着地する様子、元素監視、星の放光とダウンを24場面で表示する。星は炎を記録した色と未記録の色を見比べられ、片方ずつ選んで残りの層を確認できる。
+
+山隠れの猊獣は璃月の獲得Lv35、守護者・堕天はモンドの獲得Lv18から通常入場し、依頼報告と再出現待ちを保存復元した。守護者・堕天の収録ではアンバーの炎を記録させ、旅人の通常攻撃で2つの星を壊してダウンを確認した。同じ獲得セーブから討伐用に再走した。 [Luaの進行](../evidence/suanni-vigil-atlas-lua.json) · [猊獣のChrome実戦](../evidence/suanni-vigil-atlas-suanni-live.json) · [守護者のChrome実戦](../evidence/suanni-vigil-atlas-vigil-live.json) · [共闘](../evidence/suanni-vigil-atlas-coop.json)
+
+ラボの通常フィールドボス49戦に、実際のLua戦闘から収録した場面がそろった。計504場面をM地図から開ける。制作一覧の週ボス、幽境、地方伝説、独自ボスはそれぞれの比較・戦闘を使う。 [M地図の検査](../evidence/suanni-vigil-atlas-browser.json)
+
+追加した42場面×3画質のM地図は、同じ画質の戦闘描画と画素単位で一致した。16色版は画角内の矩形が標準から72.5〜73.6%減り、比較元との輪郭の重なりは94.0〜95.9%。元素星は戦闘の描画と同じく、PNG側にも着色した矩形を表示する。実戦の8組では一括送信の前後で画素差がなく、gzip応答は18.2〜31.3%減った。Luaで展開した矩形の順序と座標も84組で一致した。
+
+再生成は、璃月の獲得セーブ `work/liyue-fresh-route/earned-worksite-plan.json` とモンドの獲得セーブ `work/mondstadt-fresh-route/lv18-save.json` を使い、`python -X utf8 tools/build_suanni_vigil_atlas_scenes.py` を実行する。ラボ起動後に `node test_fontaine_field_scenes.mjs --suanni-vigil` で戦闘描画との一致を再検査できる。
+
 ### スメール序盤のフィールドボス2戦
 
 菌傘の谷と砂鏡の遺構では、M地図の「この地点の背景を比較」から「戦闘の場面」を選ぶ。マッシュラプトルは二度のついばみ、跳びかかりの着地点と空中の姿、胞子①②③を見比べられる。半永久統制マトリックスは二機の直線照射、三点の光柱、外装が透けて核が移動する様子を表示する。透影中に核へ通常攻撃が届いた場面も収録した。

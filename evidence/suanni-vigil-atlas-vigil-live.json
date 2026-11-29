@@ -1,0 +1,36 @@
+{
+  "level": 18,
+  "recordedElements": [
+    "pyro",
+    "none"
+  ],
+  "starTick": 219,
+  "interruptedAtTick": 273,
+  "normalAttackInput": true,
+  "ordinaryKillCountersUnchanged": true,
+  "sameFrameCommands": {
+    "standard": 20526,
+    "light": 5452
+  },
+  "deployedTransfer": {
+    "move": "FV03",
+    "tick": 219,
+    "comparison": {
+      "h48c32": {
+        "rawDraws": 10311,
+        "packedDraws": 11,
+        "rawGzip": 154494,
+        "packedGzip": 106205,
+        "identicalPixels": true
+      },
+      "h32c16": {
+        "rawDraws": 4566,
+        "packedDraws": 11,
+        "rawGzip": 71615,
+        "packedGzip": 53328,
+        "identicalPixels": true
+      }
+    }
+  },
+  "errors": []
+}
