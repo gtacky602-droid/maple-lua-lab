@@ -14,7 +14,7 @@ names = {'pyro': '炎', 'hydro': '水', 'cryo': '氷', 'electro': '雷'}
 cue_ticks = {'WZ09': 90, 'WZ10': 134, 'WZ11': 94, 'WZ12': 181}
 
 
-def replay(source, engine, driver, spec, pair, output, *, weapon='SW06', next_save=None, entry=False):
+def replay(source, engine, driver, spec, pair, output, *, weapon='SW06', next_save=None, entry=False, observe=None):
     first, second = pair
     lobby = f'azhdaha_pair:{first}:{second}'
     opener=earned_entry if entry else expert_rematch
@@ -31,6 +31,7 @@ def replay(source, engine, driver, spec, pair, output, *, weapon='SW06', next_sa
     frames = {}
     lead = {}
     safe_waves = {}
+    observed_extras = set()
     dodge_trials = (entry or next_save is not None) and second == 'electro'
 
     def sample(tick, stage, move, move_tick):
@@ -60,6 +61,15 @@ def replay(source, engine, driver, spec, pair, output, *, weapon='SW06', next_sa
                 safe_waves[cue.wave] = {'tick': move_tick, 'lane': cue.lane, 'x': trip.actor.x}
             assert not any(e.kind == 'azhdaha:WZ12:hit:electro' and e.actor == trip.actor.id
                            for e in state.events.values())
+        if observe:
+            label = None
+            if move == 'WZ12' and second == 'electro' and move_tick in (60, 180, 300, 420):
+                label = f'安全帯-{move_tick}'
+            elif move == 'WZ12' and move_tick == cast.move.recovery:
+                label = '露出した尾への反撃'
+            if label and label not in observed_extras:
+                observed_extras.add(label)
+                observe(trip, label, tick, move, move_tick)
         if cue_ticks.get(move) == move_tick:
             identifier = f'{move}-{slot.form}' if move == 'WZ09' else move
             if identifier not in frames:
@@ -67,6 +77,8 @@ def replay(source, engine, driver, spec, pair, output, *, weapon='SW06', next_sa
                 assert scene['view']['elementSlots'] == list(pair)
                 assert scene['view']['moveslot'] == variant
                 frames[identifier] = scene
+                if observe:
+                    observe(trip, identifier, tick, move, move_tick)
 
     def can_attack():
         if slot.form == 1:

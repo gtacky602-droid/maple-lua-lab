@@ -1,0 +1,3510 @@
+{
+  "browser": {
+    "azhdaha-dragon-seal-arena": {
+      "approach": [
+        "liyue-harbor"
+      ],
+      "cameraLockedToRecording": true,
+      "name": "azhdaha",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "hydro-cryo-first-absorb": {
+          "camera": 33,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5001
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10779
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17111
+            }
+          },
+          "label": "水＋氷・最初の地脈吸収",
+          "move": "WZ09",
+          "moveTick": 90
+        },
+        "hydro-cryo-roar": {
+          "camera": 61,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5024
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10795
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17115
+            }
+          },
+          "label": "水＋氷・地脈の咆哮",
+          "move": "WZ10",
+          "moveTick": 134
+        },
+        "hydro-cryo-second-absorb": {
+          "camera": 33,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5040
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10818
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17150
+            }
+          },
+          "label": "水＋氷・二度目の地脈吸収",
+          "move": "WZ09",
+          "moveTick": 90
+        },
+        "hydro-cryo-shards": {
+          "camera": 96,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5040
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10818
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17150
+            }
+          },
+          "label": "水＋氷・元素結晶の射出",
+          "move": "WZ11",
+          "moveTick": 94
+        },
+        "hydro-cryo-tail": {
+          "camera": 61,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 81
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 81
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 81
+            }
+          },
+          "label": "水＋氷・尾だけを露出する戦場",
+          "move": "WZ12",
+          "moveTick": 181
+        },
+        "hydro-cryo-tail-recovery": {
+          "camera": 61,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5030
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10808
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17140
+            }
+          },
+          "label": "水＋氷・露出した尾への反撃",
+          "move": "WZ12",
+          "moveTick": 564
+        },
+        "hydro-electro-first-absorb": {
+          "camera": 33,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5001
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10779
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17111
+            }
+          },
+          "label": "水＋雷・最初の地脈吸収",
+          "move": "WZ09",
+          "moveTick": 90
+        },
+        "hydro-electro-lane-first": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            }
+          },
+          "label": "水＋雷・雷の尾戦・一波目の安全帯",
+          "move": "WZ12",
+          "moveTick": 180
+        },
+        "hydro-electro-lane-second": {
+          "camera": 96,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            }
+          },
+          "label": "水＋雷・雷の尾戦・二波目の安全帯",
+          "move": "WZ12",
+          "moveTick": 300
+        },
+        "hydro-electro-lane-tell": {
+          "camera": 33,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5031
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10809
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17141
+            }
+          },
+          "label": "水＋雷・雷の尾戦・次の安全帯を予告",
+          "move": "WZ12",
+          "moveTick": 60
+        },
+        "hydro-electro-lane-third": {
+          "camera": 96,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            }
+          },
+          "label": "水＋雷・雷の尾戦・三波目の安全帯",
+          "move": "WZ12",
+          "moveTick": 420
+        },
+        "hydro-electro-roar": {
+          "camera": 96,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5035
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10813
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17145
+            }
+          },
+          "label": "水＋雷・地脈の咆哮",
+          "move": "WZ10",
+          "moveTick": 134
+        },
+        "hydro-electro-second-absorb": {
+          "camera": 33,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5040
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10818
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17150
+            }
+          },
+          "label": "水＋雷・二度目の地脈吸収",
+          "move": "WZ09",
+          "moveTick": 90
+        },
+        "hydro-electro-shards": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4775
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10215
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 16209
+            }
+          },
+          "label": "水＋雷・元素結晶の射出",
+          "move": "WZ11",
+          "moveTick": 94
+        },
+        "hydro-electro-tail": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            }
+          },
+          "label": "水＋雷・尾だけを露出する戦場",
+          "move": "WZ12",
+          "moveTick": 181
+        },
+        "hydro-electro-tail-recovery": {
+          "camera": 96,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5030
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10808
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17140
+            }
+          },
+          "label": "水＋雷・露出した尾への反撃",
+          "move": "WZ12",
+          "moveTick": 564
+        },
+        "pyro-cryo-first-absorb": {
+          "camera": 33,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5001
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10779
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17111
+            }
+          },
+          "label": "炎＋氷・最初の地脈吸収",
+          "move": "WZ09",
+          "moveTick": 90
+        },
+        "pyro-cryo-fissure-settle": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4952
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10730
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17062
+            }
+          },
+          "label": "炎＋氷・岩顎の地裂・反撃の隙",
+          "move": "WZ01",
+          "moveTick": 144
+        },
+        "pyro-cryo-fissure-strike": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5090
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10915
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17381
+            }
+          },
+          "label": "炎＋氷・岩顎の地裂・踏み込み",
+          "move": "WZ01",
+          "moveTick": 75
+        },
+        "pyro-cryo-fissure-tell": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5114
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10969
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17462
+            }
+          },
+          "label": "炎＋氷・岩顎の地裂・予告",
+          "move": "WZ01",
+          "moveTick": 59
+        },
+        "pyro-cryo-roar": {
+          "camera": 61,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5027
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10798
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17118
+            }
+          },
+          "label": "炎＋氷・地脈の咆哮",
+          "move": "WZ10",
+          "moveTick": 134
+        },
+        "pyro-cryo-second-absorb": {
+          "camera": 33,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5040
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10818
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17150
+            }
+          },
+          "label": "炎＋氷・二度目の地脈吸収",
+          "move": "WZ09",
+          "moveTick": 90
+        },
+        "pyro-cryo-shards": {
+          "camera": 96,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5040
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10818
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17150
+            }
+          },
+          "label": "炎＋氷・元素結晶の射出",
+          "move": "WZ11",
+          "moveTick": 94
+        },
+        "pyro-cryo-tail": {
+          "camera": 61,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 81
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 81
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 81
+            }
+          },
+          "label": "炎＋氷・尾だけを露出する戦場",
+          "move": "WZ12",
+          "moveTick": 181
+        },
+        "pyro-cryo-tail-recovery": {
+          "camera": 61,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5030
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10808
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17140
+            }
+          },
+          "label": "炎＋氷・露出した尾への反撃",
+          "move": "WZ12",
+          "moveTick": 564
+        },
+        "pyro-electro-first-absorb": {
+          "camera": 33,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5001
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10779
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17111
+            }
+          },
+          "label": "炎＋雷・最初の地脈吸収",
+          "move": "WZ09",
+          "moveTick": 90
+        },
+        "pyro-electro-lane-first": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            }
+          },
+          "label": "炎＋雷・雷の尾戦・一波目の安全帯",
+          "move": "WZ12",
+          "moveTick": 180
+        },
+        "pyro-electro-lane-second": {
+          "camera": 96,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            }
+          },
+          "label": "炎＋雷・雷の尾戦・二波目の安全帯",
+          "move": "WZ12",
+          "moveTick": 300
+        },
+        "pyro-electro-lane-tell": {
+          "camera": 33,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5031
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10809
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17141
+            }
+          },
+          "label": "炎＋雷・雷の尾戦・次の安全帯を予告",
+          "move": "WZ12",
+          "moveTick": 60
+        },
+        "pyro-electro-lane-third": {
+          "camera": 96,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            }
+          },
+          "label": "炎＋雷・雷の尾戦・三波目の安全帯",
+          "move": "WZ12",
+          "moveTick": 420
+        },
+        "pyro-electro-roar": {
+          "camera": 96,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5038
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10816
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17148
+            }
+          },
+          "label": "炎＋雷・地脈の咆哮",
+          "move": "WZ10",
+          "moveTick": 134
+        },
+        "pyro-electro-second-absorb": {
+          "camera": 33,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5040
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10818
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17150
+            }
+          },
+          "label": "炎＋雷・二度目の地脈吸収",
+          "move": "WZ09",
+          "moveTick": 90
+        },
+        "pyro-electro-shards": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4775
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10215
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 16209
+            }
+          },
+          "label": "炎＋雷・元素結晶の射出",
+          "move": "WZ11",
+          "moveTick": 94
+        },
+        "pyro-electro-tail": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 80
+            }
+          },
+          "label": "炎＋雷・尾だけを露出する戦場",
+          "move": "WZ12",
+          "moveTick": 181
+        },
+        "pyro-electro-tail-recovery": {
+          "camera": 96,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5030
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10808
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17140
+            }
+          },
+          "label": "炎＋雷・露出した尾への反撃",
+          "move": "WZ12",
+          "moveTick": 564
+        }
+      },
+      "transfer": {
+        "bytes": 630272,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    },
+    "childe-golden-house-arena": {
+      "approach": [
+        "liyue-harbor"
+      ],
+      "cameraLockedToRecording": true,
+      "name": "childe",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "bow-1": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 518
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1043
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1674
+            }
+          },
+          "label": "水弓の四連射・1射目",
+          "move": "WC01",
+          "moveTick": 60
+        },
+        "bow-2": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 518
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1043
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1674
+            }
+          },
+          "label": "水弓の四連射・2射目",
+          "move": "WC01",
+          "moveTick": 90
+        },
+        "bow-3": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 518
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1043
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1674
+            }
+          },
+          "label": "水弓の四連射・3射目",
+          "move": "WC01",
+          "moveTick": 120
+        },
+        "bow-4": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 518
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1043
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1674
+            }
+          },
+          "label": "水弓の四連射・4射目",
+          "move": "WC01",
+          "moveTick": 150
+        },
+        "bow-tell": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 519
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1044
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1675
+            }
+          },
+          "label": "水弓の四連射・溜め",
+          "move": "WC01",
+          "moveTick": 54
+        },
+        "early-cleanse": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 420
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 931
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1550
+            }
+          },
+          "label": "位置固定前に金灯で解除",
+          "move": "WC10",
+          "moveTick": 27
+        },
+        "early-counter": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 420
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 931
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1550
+            }
+          },
+          "label": "追雷を中止させて反撃",
+          "move": "WC10",
+          "moveTick": 84
+        },
+        "electro-charge": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 417
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 928
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1547
+            }
+          },
+          "label": "邪眼解放・変身の始まり",
+          "move": "form",
+          "moveTick": 0
+        },
+        "electro-form": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 441
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 966
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1597
+            }
+          },
+          "label": "邪眼解放・雷形態",
+          "move": "form",
+          "moveTick": 120
+        },
+        "electro-mark": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 439
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 964
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1595
+            }
+          },
+          "label": "雷断流が付く",
+          "move": "WC07",
+          "moveTick": 48
+        },
+        "foul-charge": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 420
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 931
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1550
+            }
+          },
+          "label": "魔王武装・変身の始まり",
+          "move": "form",
+          "moveTick": 0
+        },
+        "foul-form": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1241
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2972
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4642
+            }
+          },
+          "label": "魔王武装・第三形態",
+          "move": "form",
+          "moveTick": 180
+        },
+        "late-cleanse": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 422
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 933
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1552
+            }
+          },
+          "label": "位置固定後に金灯で解除",
+          "move": "WC10",
+          "moveTick": 111
+        },
+        "late-counter": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 420
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 931
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1550
+            }
+          },
+          "label": "避けた後に反撃",
+          "move": "WC10",
+          "moveTick": 174
+        },
+        "lightning-evaded": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 422
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 933
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1552
+            }
+          },
+          "label": "固定位置への落撃・範囲外へ回避",
+          "move": "WC10",
+          "moveTick": 144
+        },
+        "lightning-hit": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 422
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 933
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1552
+            }
+          },
+          "label": "固定位置への落撃・被弾と印の再付与",
+          "move": "WC10",
+          "moveTick": 144
+        },
+        "lightning-lock": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 422
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 933
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1552
+            }
+          },
+          "label": "追雷の落下位置が固定",
+          "move": "WC10",
+          "moveTick": 84
+        },
+        "lightning-tell": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 422
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 933
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1552
+            }
+          },
+          "label": "追雷落撃・予告",
+          "move": "WC10",
+          "moveTick": 0
+        }
+      },
+      "transfer": {
+        "bytes": 91296,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    }
+  },
+  "lua": {
+    "azhdaha-dragon-seal-arena": {
+      "atlasFrames": 35,
+      "bytes": 3203195,
+      "controller": "azhdaha",
+      "expertClears": [
+        1,
+        5
+      ],
+      "fights": [
+        {
+          "case": "azhdaha-pyro-cryo",
+          "completeVariants": [
+            "WZ02",
+            "WZ03",
+            "WZ04.infused",
+            "WZ05.cryo",
+            "WZ06",
+            "WZ07",
+            "WZ08",
+            "WZ09",
+            "WZ10",
+            "WZ11.cryo",
+            "WZ12.cryo",
+            "WZ14"
+          ],
+          "controller": "azhdaha",
+          "damage": 1500,
+          "elapsed": 94.81666666668113,
+          "equipmentRestored": true,
+          "events": [
+            {
+              "count": 1,
+              "id": "azhdaha:WZ01",
+              "tick": 48,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ01:lock",
+              "tick": 90,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ01:hit:geo",
+              "tick": 121,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ09",
+              "tick": 192,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ09:lock",
+              "tick": 252,
+              "value": 1
+            },
+            {
+              "count": 22,
+              "id": "azhdaha:WZ09:hit:geo",
+              "tick": 282,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ04",
+              "tick": 1297,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ04:lock",
+              "tick": 1339,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ12",
+              "tick": 1609,
+              "value": 3
+            },
+            {
+              "count": 3,
+              "id": "azhdaha:WZ12:lock",
+              "tick": 1753,
+              "value": 1
+            },
+            {
+              "count": 3,
+              "id": "azhdaha:mark:cryo",
+              "tick": 1819,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ12:hit:cryo",
+              "tick": 1819,
+              "value": 1
+            },
+            {
+              "count": 17,
+              "id": "azhdaha:mark-tick:cryo",
+              "tick": 1879,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ03",
+              "tick": 2293,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ03:lock",
+              "tick": 2341,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ03:hit:cryo",
+              "tick": 2401,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ14",
+              "tick": 2521,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ14:lock",
+              "tick": 2563,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ14:impact",
+              "tick": 2699,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ14:secondary",
+              "tick": 2735,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ10",
+              "tick": 2905,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ10:lock",
+              "tick": 2965,
+              "value": 1
+            },
+            {
+              "count": 3,
+              "id": "azhdaha:mark:pyro",
+              "tick": 3109,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ10:hit:pyro",
+              "tick": 3109,
+              "value": 2
+            },
+            {
+              "count": 20,
+              "id": "azhdaha:mark-tick:pyro",
+              "tick": 3169,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ02",
+              "tick": 3421,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ02:lock",
+              "tick": 3469,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ02:hit:pyro",
+              "tick": 3514,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ05",
+              "tick": 3817,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ05:lock",
+              "tick": 3865,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ06",
+              "tick": 4111,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ06:lock",
+              "tick": 4165,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ07",
+              "tick": 4393,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ07:lock",
+              "tick": 4453,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ07:hit:pyro",
+              "tick": 4525,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ08",
+              "tick": 4777,
+              "value": 3
+            },
+            {
+              "count": 4,
+              "id": "azhdaha:WZ08:lock",
+              "tick": 4861,
+              "value": 1
+            },
+            {
+              "count": 4,
+              "id": "azhdaha:WZ08:hit:geo",
+              "tick": 4921,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ11",
+              "tick": 5281,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ11:lock",
+              "tick": 5323,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ11:hit:cryo",
+              "tick": 5455,
+              "value": 3
+            }
+          ],
+          "expertClears": [
+            1,
+            2
+          ],
+          "hits": 9,
+          "hpRemaining": 0,
+          "label": "若陀龍王・炎＋氷",
+          "loadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [
+              1198
+            ],
+            "weapon": "SW07"
+          },
+          "maxHp": 1500,
+          "moves": [
+            {
+              "id": "WZ01",
+              "tick": 48
+            },
+            {
+              "id": "WZ09",
+              "tick": 192
+            },
+            {
+              "id": "WZ04",
+              "tick": 1297
+            },
+            {
+              "id": "WZ12",
+              "tick": 1609
+            },
+            {
+              "id": "WZ03",
+              "tick": 2293
+            },
+            {
+              "id": "WZ14",
+              "tick": 2521
+            },
+            {
+              "id": "WZ10",
+              "tick": 2905
+            },
+            {
+              "id": "WZ02",
+              "tick": 3421
+            },
+            {
+              "id": "WZ05",
+              "tick": 3817
+            },
+            {
+              "id": "WZ06",
+              "tick": 4111
+            },
+            {
+              "id": "WZ07",
+              "tick": 4393
+            },
+            {
+              "id": "WZ08",
+              "tick": 4777
+            },
+            {
+              "id": "WZ11",
+              "tick": 5281
+            }
+          ],
+          "node": "azhdaha-dragon-seal-arena",
+          "pair": [
+            "pyro",
+            "cryo"
+          ],
+          "partyHp": [
+            90387,
+            0
+          ],
+          "phases": [
+            {
+              "id": 1,
+              "tick": 0
+            },
+            {
+              "id": 2,
+              "tick": 588
+            },
+            {
+              "id": 3,
+              "tick": 1129
+            }
+          ],
+          "repeatReward": {
+            "first": false,
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "savedSha256": "2df62749a28926659cc2db4eb4a83e56fef268cd84a7c524faa85bbaaa15c31e",
+          "sourceSha256": "4c6342a2cba0d5f2ec410d992252dafe4f7b9ff07f86b93feb4d88d4df22988d",
+          "status": "clear",
+          "ticks": 5689,
+          "variantStarts": {
+            "1:WZ01:geo": 48,
+            "1:WZ09:pyro": 192,
+            "2:WZ09:cryo": 733,
+            "3:WZ02:pyro": 3421,
+            "3:WZ03:cryo": 2293,
+            "3:WZ04.infused:cryo": 1297,
+            "3:WZ05.cryo:cryo": 3817,
+            "3:WZ06:cryo": 4111,
+            "3:WZ07:pyro": 4393,
+            "3:WZ08:geo": 4777,
+            "3:WZ10:pyro": 2905,
+            "3:WZ11.cryo:cryo": 5281,
+            "3:WZ12.cryo:cryo": 1609,
+            "3:WZ14:cryo": 2521
+          }
+        },
+        {
+          "case": "azhdaha-pyro-electro",
+          "completeVariants": [
+            "WZ02",
+            "WZ03",
+            "WZ04.infused",
+            "WZ05.electro",
+            "WZ06",
+            "WZ07",
+            "WZ08",
+            "WZ09",
+            "WZ10",
+            "WZ11",
+            "WZ12",
+            "WZ14"
+          ],
+          "controller": "azhdaha",
+          "damage": 1500,
+          "elapsed": 94.81666666668414,
+          "equipmentRestored": true,
+          "events": [
+            {
+              "count": 1,
+              "id": "azhdaha:WZ01",
+              "tick": 48,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ01:lock",
+              "tick": 90,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ01:hit:geo",
+              "tick": 121,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ09",
+              "tick": 192,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ09:lock",
+              "tick": 252,
+              "value": 1
+            },
+            {
+              "count": 22,
+              "id": "azhdaha:WZ09:hit:geo",
+              "tick": 282,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ04",
+              "tick": 1297,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ04:lock",
+              "tick": 1339,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ12",
+              "tick": 1609,
+              "value": 3
+            },
+            {
+              "count": 3,
+              "id": "azhdaha:WZ12:lock",
+              "tick": 1753,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ03",
+              "tick": 2293,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ03:lock",
+              "tick": 2341,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:mark:electro",
+              "tick": 2401,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ03:hit:electro",
+              "tick": 2401,
+              "value": 1
+            },
+            {
+              "count": 12,
+              "id": "azhdaha:mark-tick:electro",
+              "tick": 2461,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ14",
+              "tick": 2521,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ14:lock",
+              "tick": 2563,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ14:impact",
+              "tick": 2699,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ14:secondary",
+              "tick": 2735,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ10",
+              "tick": 2905,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ10:lock",
+              "tick": 2965,
+              "value": 1
+            },
+            {
+              "count": 3,
+              "id": "azhdaha:mark:pyro",
+              "tick": 3109,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ10:hit:pyro",
+              "tick": 3109,
+              "value": 2
+            },
+            {
+              "count": 20,
+              "id": "azhdaha:mark-tick:pyro",
+              "tick": 3169,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ02",
+              "tick": 3421,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ02:lock",
+              "tick": 3469,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ02:hit:pyro",
+              "tick": 3514,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ05",
+              "tick": 3817,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ05:lock",
+              "tick": 3865,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ06",
+              "tick": 4111,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ06:lock",
+              "tick": 4165,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ07",
+              "tick": 4393,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ07:lock",
+              "tick": 4453,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ07:hit:pyro",
+              "tick": 4525,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ08",
+              "tick": 4777,
+              "value": 3
+            },
+            {
+              "count": 4,
+              "id": "azhdaha:WZ08:lock",
+              "tick": 4861,
+              "value": 1
+            },
+            {
+              "count": 4,
+              "id": "azhdaha:WZ08:hit:geo",
+              "tick": 4921,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ11",
+              "tick": 5281,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ11:lock",
+              "tick": 5323,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ11:hit:electro",
+              "tick": 5377,
+              "value": 1
+            }
+          ],
+          "expertClears": [
+            2,
+            3
+          ],
+          "hits": 9,
+          "hpRemaining": 0,
+          "label": "若陀龍王・炎＋雷",
+          "loadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW07"
+          },
+          "maxHp": 1500,
+          "moves": [
+            {
+              "id": "WZ01",
+              "tick": 48
+            },
+            {
+              "id": "WZ09",
+              "tick": 192
+            },
+            {
+              "id": "WZ04",
+              "tick": 1297
+            },
+            {
+              "id": "WZ12",
+              "tick": 1609
+            },
+            {
+              "id": "WZ03",
+              "tick": 2293
+            },
+            {
+              "id": "WZ14",
+              "tick": 2521
+            },
+            {
+              "id": "WZ10",
+              "tick": 2905
+            },
+            {
+              "id": "WZ02",
+              "tick": 3421
+            },
+            {
+              "id": "WZ05",
+              "tick": 3817
+            },
+            {
+              "id": "WZ06",
+              "tick": 4111
+            },
+            {
+              "id": "WZ07",
+              "tick": 4393
+            },
+            {
+              "id": "WZ08",
+              "tick": 4777
+            },
+            {
+              "id": "WZ11",
+              "tick": 5281
+            }
+          ],
+          "node": "azhdaha-dragon-seal-arena",
+          "pair": [
+            "pyro",
+            "electro"
+          ],
+          "partyHp": [
+            90412,
+            0
+          ],
+          "phases": [
+            {
+              "id": 1,
+              "tick": 0
+            },
+            {
+              "id": 2,
+              "tick": 588
+            },
+            {
+              "id": 3,
+              "tick": 1129
+            }
+          ],
+          "repeatReward": {
+            "first": false,
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "safeLaneLead": {
+            "1": {
+              "lane": 1,
+              "ticks": 120,
+              "total": 3,
+              "wave": 1
+            },
+            "2": {
+              "lane": 2,
+              "ticks": 108,
+              "total": 3,
+              "wave": 2
+            },
+            "3": {
+              "lane": 3,
+              "ticks": 108,
+              "total": 3,
+              "wave": 3
+            }
+          },
+          "safeWaves": {
+            "1": {
+              "lane": 1,
+              "tick": 180,
+              "x": 181.0
+            },
+            "2": {
+              "lane": 2,
+              "tick": 300,
+              "x": 520.5
+            },
+            "3": {
+              "lane": 3,
+              "tick": 420,
+              "x": 874.0
+            }
+          },
+          "savedSha256": "c2d0d3bf802ebfd04316f2545866ed478dd733e81a6afb1e283d05c10546d4d9",
+          "sourceSha256": "2df62749a28926659cc2db4eb4a83e56fef268cd84a7c524faa85bbaaa15c31e",
+          "status": "clear",
+          "ticks": 5689,
+          "travelerTailFieldHits": 0,
+          "variantStarts": {
+            "1:WZ01:geo": 48,
+            "1:WZ09:pyro": 192,
+            "2:WZ09:electro": 733,
+            "3:WZ02:pyro": 3421,
+            "3:WZ03:electro": 2293,
+            "3:WZ04.infused:electro": 1297,
+            "3:WZ05.electro:electro": 3817,
+            "3:WZ06:electro": 4111,
+            "3:WZ07:pyro": 4393,
+            "3:WZ08:geo": 4777,
+            "3:WZ10:pyro": 2905,
+            "3:WZ11:electro": 5281,
+            "3:WZ12:electro": 1609,
+            "3:WZ14:electro": 2521
+          }
+        },
+        {
+          "case": "azhdaha-hydro-cryo",
+          "completeVariants": [
+            "WZ02",
+            "WZ03",
+            "WZ04.infused",
+            "WZ05.cryo",
+            "WZ06",
+            "WZ07",
+            "WZ08",
+            "WZ09",
+            "WZ10.hydro",
+            "WZ11.cryo",
+            "WZ12.cryo",
+            "WZ14"
+          ],
+          "controller": "azhdaha",
+          "damage": 1500,
+          "elapsed": 94.81666666668414,
+          "equipmentRestored": true,
+          "events": [
+            {
+              "count": 1,
+              "id": "azhdaha:WZ01",
+              "tick": 48,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ01:lock",
+              "tick": 90,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ01:hit:geo",
+              "tick": 121,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ09",
+              "tick": 192,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ09:lock",
+              "tick": 252,
+              "value": 1
+            },
+            {
+              "count": 22,
+              "id": "azhdaha:WZ09:hit:geo",
+              "tick": 282,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ04",
+              "tick": 1297,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ04:lock",
+              "tick": 1339,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ12",
+              "tick": 1609,
+              "value": 3
+            },
+            {
+              "count": 3,
+              "id": "azhdaha:WZ12:lock",
+              "tick": 1753,
+              "value": 1
+            },
+            {
+              "count": 3,
+              "id": "azhdaha:mark:cryo",
+              "tick": 1819,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ12:hit:cryo",
+              "tick": 1819,
+              "value": 1
+            },
+            {
+              "count": 17,
+              "id": "azhdaha:mark-tick:cryo",
+              "tick": 1879,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ03",
+              "tick": 2293,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ03:lock",
+              "tick": 2341,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ03:hit:cryo",
+              "tick": 2401,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ14",
+              "tick": 2521,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ14:lock",
+              "tick": 2563,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ14:impact",
+              "tick": 2699,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ14:secondary",
+              "tick": 2735,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ10",
+              "tick": 2905,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ10:lock",
+              "tick": 2965,
+              "value": 1
+            },
+            {
+              "count": 3,
+              "id": "azhdaha:mark:hydro",
+              "tick": 3107,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ10:hit:hydro",
+              "tick": 3107,
+              "value": 2
+            },
+            {
+              "count": 20,
+              "id": "azhdaha:mark-tick:hydro",
+              "tick": 3167,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ02",
+              "tick": 3421,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ02:lock",
+              "tick": 3469,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ02:hit:hydro",
+              "tick": 3514,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ05",
+              "tick": 3817,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ05:lock",
+              "tick": 3865,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ06",
+              "tick": 4111,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ06:lock",
+              "tick": 4165,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ07",
+              "tick": 4393,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ07:lock",
+              "tick": 4453,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ07:hit:hydro",
+              "tick": 4525,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ08",
+              "tick": 4777,
+              "value": 3
+            },
+            {
+              "count": 4,
+              "id": "azhdaha:WZ08:lock",
+              "tick": 4861,
+              "value": 1
+            },
+            {
+              "count": 4,
+              "id": "azhdaha:WZ08:hit:geo",
+              "tick": 4921,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ11",
+              "tick": 5281,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ11:lock",
+              "tick": 5323,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ11:hit:cryo",
+              "tick": 5455,
+              "value": 3
+            }
+          ],
+          "expertClears": [
+            3,
+            4
+          ],
+          "hits": 9,
+          "hpRemaining": 0,
+          "label": "若陀龍王・水＋氷",
+          "loadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW07"
+          },
+          "maxHp": 1500,
+          "moves": [
+            {
+              "id": "WZ01",
+              "tick": 48
+            },
+            {
+              "id": "WZ09",
+              "tick": 192
+            },
+            {
+              "id": "WZ04",
+              "tick": 1297
+            },
+            {
+              "id": "WZ12",
+              "tick": 1609
+            },
+            {
+              "id": "WZ03",
+              "tick": 2293
+            },
+            {
+              "id": "WZ14",
+              "tick": 2521
+            },
+            {
+              "id": "WZ10",
+              "tick": 2905
+            },
+            {
+              "id": "WZ02",
+              "tick": 3421
+            },
+            {
+              "id": "WZ05",
+              "tick": 3817
+            },
+            {
+              "id": "WZ06",
+              "tick": 4111
+            },
+            {
+              "id": "WZ07",
+              "tick": 4393
+            },
+            {
+              "id": "WZ08",
+              "tick": 4777
+            },
+            {
+              "id": "WZ11",
+              "tick": 5281
+            }
+          ],
+          "node": "azhdaha-dragon-seal-arena",
+          "pair": [
+            "hydro",
+            "cryo"
+          ],
+          "partyHp": [
+            90387,
+            0
+          ],
+          "phases": [
+            {
+              "id": 1,
+              "tick": 0
+            },
+            {
+              "id": 2,
+              "tick": 588
+            },
+            {
+              "id": 3,
+              "tick": 1129
+            }
+          ],
+          "repeatReward": {
+            "first": false,
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "savedSha256": "2cbc321eff70a0957601170d8e75bd6fa604cdbae41aa6b4e2bb1d28bec1ab74",
+          "sourceSha256": "c2d0d3bf802ebfd04316f2545866ed478dd733e81a6afb1e283d05c10546d4d9",
+          "status": "clear",
+          "ticks": 5689,
+          "variantStarts": {
+            "1:WZ01:geo": 48,
+            "1:WZ09:hydro": 192,
+            "2:WZ09:cryo": 733,
+            "3:WZ02:hydro": 3421,
+            "3:WZ03:cryo": 2293,
+            "3:WZ04.infused:cryo": 1297,
+            "3:WZ05.cryo:cryo": 3817,
+            "3:WZ06:cryo": 4111,
+            "3:WZ07:hydro": 4393,
+            "3:WZ08:geo": 4777,
+            "3:WZ10.hydro:hydro": 2905,
+            "3:WZ11.cryo:cryo": 5281,
+            "3:WZ12.cryo:cryo": 1609,
+            "3:WZ14:cryo": 2521
+          }
+        },
+        {
+          "case": "azhdaha-hydro-electro",
+          "completeVariants": [
+            "WZ02",
+            "WZ03",
+            "WZ04.infused",
+            "WZ05.electro",
+            "WZ06",
+            "WZ07",
+            "WZ08",
+            "WZ09",
+            "WZ10.hydro",
+            "WZ11",
+            "WZ12",
+            "WZ14"
+          ],
+          "controller": "azhdaha",
+          "damage": 1500,
+          "elapsed": 94.81666666668414,
+          "equipmentRestored": true,
+          "events": [
+            {
+              "count": 1,
+              "id": "azhdaha:WZ01",
+              "tick": 48,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ01:lock",
+              "tick": 90,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ01:hit:geo",
+              "tick": 121,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ09",
+              "tick": 192,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ09:lock",
+              "tick": 252,
+              "value": 1
+            },
+            {
+              "count": 22,
+              "id": "azhdaha:WZ09:hit:geo",
+              "tick": 282,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ04",
+              "tick": 1297,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ04:lock",
+              "tick": 1339,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ12",
+              "tick": 1609,
+              "value": 3
+            },
+            {
+              "count": 3,
+              "id": "azhdaha:WZ12:lock",
+              "tick": 1753,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ03",
+              "tick": 2293,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ03:lock",
+              "tick": 2341,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:mark:electro",
+              "tick": 2401,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ03:hit:electro",
+              "tick": 2401,
+              "value": 1
+            },
+            {
+              "count": 12,
+              "id": "azhdaha:mark-tick:electro",
+              "tick": 2461,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ14",
+              "tick": 2521,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ14:lock",
+              "tick": 2563,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ14:impact",
+              "tick": 2699,
+              "value": 1
+            },
+            {
+              "count": 2,
+              "id": "azhdaha:WZ14:secondary",
+              "tick": 2735,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ10",
+              "tick": 2905,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ10:lock",
+              "tick": 2965,
+              "value": 1
+            },
+            {
+              "count": 3,
+              "id": "azhdaha:mark:hydro",
+              "tick": 3107,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ10:hit:hydro",
+              "tick": 3107,
+              "value": 2
+            },
+            {
+              "count": 20,
+              "id": "azhdaha:mark-tick:hydro",
+              "tick": 3167,
+              "value": 0
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ02",
+              "tick": 3421,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ02:lock",
+              "tick": 3469,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ02:hit:hydro",
+              "tick": 3514,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ05",
+              "tick": 3817,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ05:lock",
+              "tick": 3865,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ06",
+              "tick": 4111,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ06:lock",
+              "tick": 4165,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ07",
+              "tick": 4393,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ07:lock",
+              "tick": 4453,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ07:hit:hydro",
+              "tick": 4525,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ08",
+              "tick": 4777,
+              "value": 3
+            },
+            {
+              "count": 4,
+              "id": "azhdaha:WZ08:lock",
+              "tick": 4861,
+              "value": 1
+            },
+            {
+              "count": 4,
+              "id": "azhdaha:WZ08:hit:geo",
+              "tick": 4921,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ11",
+              "tick": 5281,
+              "value": 3
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ11:lock",
+              "tick": 5323,
+              "value": 1
+            },
+            {
+              "count": 1,
+              "id": "azhdaha:WZ11:hit:electro",
+              "tick": 5377,
+              "value": 1
+            }
+          ],
+          "expertClears": [
+            4,
+            5
+          ],
+          "hits": 9,
+          "hpRemaining": 0,
+          "label": "若陀龍王・水＋雷",
+          "loadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW07"
+          },
+          "maxHp": 1500,
+          "moves": [
+            {
+              "id": "WZ01",
+              "tick": 48
+            },
+            {
+              "id": "WZ09",
+              "tick": 192
+            },
+            {
+              "id": "WZ04",
+              "tick": 1297
+            },
+            {
+              "id": "WZ12",
+              "tick": 1609
+            },
+            {
+              "id": "WZ03",
+              "tick": 2293
+            },
+            {
+              "id": "WZ14",
+              "tick": 2521
+            },
+            {
+              "id": "WZ10",
+              "tick": 2905
+            },
+            {
+              "id": "WZ02",
+              "tick": 3421
+            },
+            {
+              "id": "WZ05",
+              "tick": 3817
+            },
+            {
+              "id": "WZ06",
+              "tick": 4111
+            },
+            {
+              "id": "WZ07",
+              "tick": 4393
+            },
+            {
+              "id": "WZ08",
+              "tick": 4777
+            },
+            {
+              "id": "WZ11",
+              "tick": 5281
+            }
+          ],
+          "node": "azhdaha-dragon-seal-arena",
+          "pair": [
+            "hydro",
+            "electro"
+          ],
+          "partyHp": [
+            90412,
+            0
+          ],
+          "phases": [
+            {
+              "id": 1,
+              "tick": 0
+            },
+            {
+              "id": 2,
+              "tick": 588
+            },
+            {
+              "id": 3,
+              "tick": 1129
+            }
+          ],
+          "repeatReward": {
+            "first": false,
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "safeLaneLead": {
+            "1": {
+              "lane": 1,
+              "ticks": 120,
+              "total": 3,
+              "wave": 1
+            },
+            "2": {
+              "lane": 2,
+              "ticks": 108,
+              "total": 3,
+              "wave": 2
+            },
+            "3": {
+              "lane": 3,
+              "ticks": 108,
+              "total": 3,
+              "wave": 3
+            }
+          },
+          "safeWaves": {
+            "1": {
+              "lane": 1,
+              "tick": 180,
+              "x": 181.0
+            },
+            "2": {
+              "lane": 2,
+              "tick": 300,
+              "x": 520.5
+            },
+            "3": {
+              "lane": 3,
+              "tick": 420,
+              "x": 874.0
+            }
+          },
+          "savedSha256": "0c8f953acecf43d090704ed67d6743ec3481992c7ce427e6eaced35f583d07be",
+          "sourceSha256": "2cbc321eff70a0957601170d8e75bd6fa604cdbae41aa6b4e2bb1d28bec1ab74",
+          "status": "clear",
+          "ticks": 5689,
+          "travelerTailFieldHits": 0,
+          "variantStarts": {
+            "1:WZ01:geo": 48,
+            "1:WZ09:hydro": 192,
+            "2:WZ09:electro": 733,
+            "3:WZ02:hydro": 3421,
+            "3:WZ03:electro": 2293,
+            "3:WZ04.infused:electro": 1297,
+            "3:WZ05.electro:electro": 3817,
+            "3:WZ06:electro": 4111,
+            "3:WZ07:hydro": 4393,
+            "3:WZ08:geo": 4777,
+            "3:WZ10.hydro:hydro": 2905,
+            "3:WZ11:electro": 5281,
+            "3:WZ12:electro": 1609,
+            "3:WZ14:electro": 2521
+          }
+        }
+      ],
+      "packedBatches": 130,
+      "source": "earned-azhdaha-rematches/first-expert-save.json"
+    },
+    "childe-golden-house-arena": {
+      "atlasFrames": 18,
+      "bytes": 622668,
+      "controller": "childe",
+      "expertClears": [
+        1,
+        4
+      ],
+      "fights": [
+        {
+          "bossHP": 960,
+          "case": "childe-early",
+          "cleanse": {
+            "moveTick": 27,
+            "tick": 2398,
+            "x": 41.0
+          },
+          "controller": "childe",
+          "equipmentRestored": true,
+          "expertClears": [
+            1,
+            2
+          ],
+          "forms": [
+            1,
+            2,
+            3
+          ],
+          "impact": null,
+          "label": "地点固定前に断流解除",
+          "loadout": {
+            "attack": [
+              9,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW05"
+          },
+          "lock": null,
+          "mark": {
+            "actor": 1,
+            "move": "WC07",
+            "tick": 1249
+          },
+          "partyHp": [
+            90380,
+            0
+          ],
+          "recoveryDamage": 10,
+          "recoveryTicks": 60,
+          "returns": 0,
+          "reward": {
+            "first": false,
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "savedSha256": "9f99d068cbf6c78633338613c365e790ed80c4ca9ef5335a5c1e608e154b13c4",
+          "sourceSha256": "229a206824e4ae804bba74c94bed8fa2d89d3d4d5a7476b050b29f93c68dedb8",
+          "ticks": 5258,
+          "transformations": [
+            {
+              "form": 2,
+              "hp": 720
+            },
+            {
+              "form": 3,
+              "hp": 420
+            }
+          ]
+        },
+        {
+          "bossHP": 960,
+          "case": "childe-late-evade",
+          "cleanse": {
+            "moveTick": 111,
+            "tick": 2358,
+            "x": 41.0
+          },
+          "controller": "childe",
+          "equipmentRestored": true,
+          "expertClears": [
+            2,
+            3
+          ],
+          "forms": [
+            1,
+            2,
+            3
+          ],
+          "impact": {
+            "damage": 0,
+            "heroX": 34.0,
+            "moveTick": 144,
+            "reapplied": false,
+            "tick": 2391,
+            "x": 135.5
+          },
+          "label": "固定後に解除して落撃を回避",
+          "loadout": {
+            "attack": [
+              9,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW05"
+          },
+          "lock": {
+            "moveTick": 84,
+            "tick": 2331,
+            "x": 135.5
+          },
+          "mark": {
+            "actor": 1,
+            "move": "WC07",
+            "tick": 1125
+          },
+          "partyHp": [
+            90380,
+            0
+          ],
+          "recoveryDamage": 10,
+          "recoveryTicks": 120,
+          "returns": 0,
+          "reward": {
+            "first": false,
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "savedSha256": "c18578219cae1479a14840e137ac597f6ba377156ae73298c8ffec0e84dd5334",
+          "sourceSha256": "9f99d068cbf6c78633338613c365e790ed80c4ca9ef5335a5c1e608e154b13c4",
+          "ticks": 5277,
+          "transformations": [
+            {
+              "form": 2,
+              "hp": 720
+            },
+            {
+              "form": 3,
+              "hp": 420
+            }
+          ]
+        },
+        {
+          "bossHP": 960,
+          "case": "childe-late-hit",
+          "cleanse": {
+            "moveTick": 111,
+            "tick": 2350,
+            "x": 41.0
+          },
+          "controller": "childe",
+          "equipmentRestored": true,
+          "expertClears": [
+            3,
+            4
+          ],
+          "forms": [
+            1,
+            2,
+            3
+          ],
+          "impact": {
+            "damage": 26,
+            "heroX": 107.5,
+            "moveTick": 144,
+            "reapplied": true,
+            "tick": 2383,
+            "x": 135.5
+          },
+          "label": "固定後に解除して落撃が命中",
+          "loadout": {
+            "attack": [
+              9,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW05"
+          },
+          "lock": {
+            "moveTick": 84,
+            "tick": 2323,
+            "x": 135.5
+          },
+          "mark": {
+            "actor": 1,
+            "move": "WC07",
+            "tick": 1117
+          },
+          "partyHp": [
+            90354,
+            0
+          ],
+          "recoveryDamage": 10,
+          "recoveryTicks": 120,
+          "returns": 0,
+          "reward": {
+            "first": false,
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "savedSha256": "1baeaf4b7bf0cc82b634513af82224436e5f5bb9d1223bd571887d7cac358003",
+          "sourceSha256": "c18578219cae1479a14840e137ac597f6ba377156ae73298c8ffec0e84dd5334",
+          "ticks": 5268,
+          "transformations": [
+            {
+              "form": 2,
+              "hp": 720
+            },
+            {
+              "form": 3,
+              "hp": 420
+            }
+          ]
+        }
+      ],
+      "packedBatches": 120,
+      "source": "earned-childe-golden-house/childe-weekly-save.json"
+    }
+  },
+  "summary": {
+    "arenas": 2,
+    "cameras": {
+      "azhdaha-dragon-seal-arena": [
+        0,
+        33,
+        61,
+        96
+      ],
+      "childe-golden-house-arena": [
+        0
+      ]
+    },
+    "fixedRectangleCounts": {
+      "max": 81,
+      "min": 80
+    },
+    "lightRectangleReductionPercent": {
+      "max": 73.26583369237399,
+      "min": 69.01492537313433
+    },
+    "openingRegression": [
+      "childe",
+      "azhdaha"
+    ],
+    "profilesCompared": 3,
+    "restoredExpertRematches": 7,
+    "sceneProfilePairs": 159,
+    "scenes": 53,
+    "scenesDrawnWithFixedRectangles": 10,
+    "scenesWithBossSprites": 43
+  }
+}

@@ -10,7 +10,7 @@ from test_earned_weekly_mechanics import (capture_scene, expert_rematch, read,
                                          restore_rematch_equipment, verify_repeat)
 
 
-def replay(source, output, route, *, weapon='SW06', next_save=None):
+def replay(source, output, route, *, weapon='SW06', next_save=None, observe=None):
     spec = next(b for b in read('content/weekly-boss-spawns.json')['weeklyBosses']
                 if b['controller'] == 'childe')
     trip, slot, start, loadout, mode, key, prior = expert_rematch(
@@ -22,9 +22,12 @@ def replay(source, output, route, *, weapon='SW06', next_save=None):
     mark = cleanse = lock = impact = None
     first_drop = finished = False
     recovery_ticks = recovery_damage = 0
+    volley_seen = set()
 
     def sample(label, tick, card=None):
         frames[label] = capture_scene(trip, tick, slot.form, card.id if card else 'form', card.tick if card else 0)
+        if observe:
+            observe(trip, label, tick, card.id if card else 'form', card.tick if card else 0)
 
     for tick in range(1, 60 * 420 + 1):
         cast, switch = slot.cast, slot.shift
@@ -40,6 +43,15 @@ def replay(source, output, route, *, weapon='SW06', next_save=None):
         if abs(hero.x - goal) < 7 and dx * hero.dir < 0:
             goal = hero.x + direction * 24
         attack = not boss.invulnerable and abs(dx) < 113 and dx * hero.dir > 0 and abs(hero.y - boss.y) < 70
+        if observe and route == 'early':
+            if cast and cast.id == 'WC01' and cast.tick in (54, 60, 90, 120, 150) and cast.tick not in volley_seen:
+                volley_seen.add(cast.tick)
+                label = '水弓を引く' if cast.tick == 54 else f'水弓・{1+(cast.tick-60)//30}射目'
+                observe(trip, label, tick-1, cast.id, cast.tick)
+            if slot.form == 1 and 150 not in volley_seen:
+                attack = False
+            if switch and switch.tick == switch.timing.swap:
+                observe(trip, f'第{switch.next}形態の姿', tick-1, 'form', switch.tick)
         before_mark = slot.marks[state]
         if switch and switch.next == 2:
             goal, attack = 410, False
@@ -110,6 +122,8 @@ def replay(source, output, route, *, weapon='SW06', next_save=None):
         raise AssertionError((slot.form, slot.phase, boss.hp, mark, cleanse, lock, impact))
 
     assert forms == [1, 2, 3] and len(transformations) == 2 and finished
+    if observe and route == 'early':
+        assert volley_seen == {54, 60, 90, 120, 150}
     assert mark and cleanse and cleanse['x'] <= spec['edge']
     assert recovery_ticks == (60 if route == 'early' else 120) and recovery_damage > 0, (
         route, recovery_ticks, recovery_damage, lock, cleanse, impact, loadout)
