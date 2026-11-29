@@ -183,7 +183,12 @@ return function(C)
      rect(f,x,y-step.height,2,step.height,color)
      rect(f,x+width-2,y-step.height,2,step.height,color)
      if #cast.strikes>1 then
-      f.draws[#f.draws+1]={kind='text',x=x+width*.5,y=y-step.height-7,text=tostring(i),size=14,color=color}
+      local labelX,labelY=x+width*.5,y-step.height-7
+      if spec.warningNumberGap then
+       labelY=labelY-(i-1)*spec.warningNumberGap
+       rect(f,labelX-8,labelY-13,16,16,spec.warningOutline)
+      end
+      f.draws[#f.draws+1]={kind='text',x=labelX,y=labelY,text=tostring(i),size=14,color=color}
      end
     end
    end
