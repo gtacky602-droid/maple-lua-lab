@@ -1,0 +1,149 @@
+{
+  "routeRegressions": {
+    "bennett": {
+      "browser": "Chrome",
+      "actual_controls": true,
+      "cave_platforms_and_collapse": true,
+      "shared_temporary_background": true,
+      "collapse_hp_preserved": true,
+      "two_way_shortcut": true,
+      "save_restore_and_ore_consumption": true,
+      "report": {
+        "xp": 967,
+        "mora": 160
+      },
+      "guideComparison": {
+        "sameTick": 23.48333333333328,
+        "standard": 4640,
+        "light": 1237,
+        "talkingPose": true,
+        "collapseGreeting": true
+      },
+      "viewport_390": true,
+      "errors": []
+    },
+    "noelle": {
+      "browser": "Chrome",
+      "actual_controls": true,
+      "platform_jump_and_guards": true,
+      "quest_and_room_restore": true,
+      "dedicated_temporary_background": true,
+      "standing_and_seated_png": true,
+      "standing_and_seated_gestures": true,
+      "same_scene_commands": {
+        "standard": 5443,
+        "light": 1392
+      },
+      "report": {
+        "xp": 26,
+        "mora": 120
+      },
+      "viewport_390": true,
+      "errors": []
+    },
+    "collei": {
+      "scenes": [
+        {
+          "key": "sumeruColleiTrail",
+          "file": "sum-collei-guide-trail-background-v1.png",
+          "state": "ready"
+        },
+        {
+          "key": "sumeruColleiRain",
+          "file": "sum-collei-guide-rain-background-v1.png",
+          "state": "ready"
+        },
+        {
+          "key": "sumeruColleiWelcome",
+          "file": "sum-collei-guide-welcome-background-v1.png",
+          "state": "ready"
+        }
+      ],
+      "wrongChoicesThenSuccess": true,
+      "rainClosesOriginalRoute": true,
+      "realJumps": true,
+      "movingGuest": true,
+      "guestBowAtStop": true,
+      "reportedBeforeLetter": true,
+      "restAndShortcutAfterReload": true,
+      "optionalLetterAcrossRegionsAndReload": true,
+      "commands": {
+        "png": 21,
+        "standard": 7052,
+        "light": 1836
+      },
+      "reward": [
+        220004,
+        2100
+      ],
+      "errors": []
+    },
+    "emilie": {
+      "quest": "fon-emilie-scent",
+      "atelierBackground": {
+        "key": "fontaineScentAtelier",
+        "file": "fon-emilie-scent-atelier-background-v1.png",
+        "state": "ready"
+      },
+      "shoreBackground": {
+        "key": "fontaineScentShore",
+        "file": "fon-emilie-scent-shore-background-v1.png",
+        "state": "ready"
+      },
+      "normalAttackBattle": true,
+      "assignedCompanion": "emilie",
+      "offeringPose": true,
+      "restoredBottle": "花のやわらかさ",
+      "calls": {
+        "png": 15,
+        "rect": 7348,
+        "light": 1923
+      },
+      "errors": []
+    }
+  },
+  "frames": {
+    "bennett": {
+      "backdrop": {
+        "key": "windsplit",
+        "file": "mond-windsplit-cave-background-v1.png",
+        "state": "ready"
+      },
+      "matchedFrames": 26,
+      "peakChangedPixels": 2098
+    },
+    "noelle": {
+      "backdrop": {
+        "key": "mondrest",
+        "file": "mond-roadside-rest-background-v1.png",
+        "state": "ready"
+      },
+      "matchedFrames": 54,
+      "peakChangedPixels": 3277
+    },
+    "collei-guest": {
+      "backdrop": {
+        "key": "sumeruColleiWelcome",
+        "file": "sum-collei-guide-welcome-background-v1.png",
+        "state": "ready"
+      },
+      "matchedFrames": 53,
+      "peakChangedPixels": 2423
+    },
+    "emilie": {
+      "backdrop": {
+        "key": "fontaineScentAtelier",
+        "file": "fon-emilie-scent-atelier-background-v1.png",
+        "state": "ready"
+      },
+      "matchedFrames": 28,
+      "peakChangedPixels": 2312
+    }
+  },
+  "offlineGallery": {
+    "width": 390,
+    "clips": 4,
+    "assets": 8,
+    "errors": []
+  }
+}

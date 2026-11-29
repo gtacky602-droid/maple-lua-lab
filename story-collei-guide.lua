@@ -51,12 +51,14 @@ return function(C,canInspect)
   return true
  end
 
- local function art(f,s,key,x,y,mode,profile,flip)
+ local function art(f,s,key,x,y,mode,profile,flip,elapsed,duration)
   local h=heights[key]
   local sprite=C.colleiGuideArt[key]
   local w=h*sprite.box[3]/sprite.box[4]
   x=x-s.camera
-  if x+w/2>=0 and x-w/2<=960 then C.drawFieldDisplayArt(f,sprite,x,y,h,mode,profile,flip) end
+  if x+w/2<0 or x-w/2>960 then return end
+  if key=='guest' then C.drawGuideGuestArt(f,sprite,x,y,h,mode,profile,flip,elapsed,duration)
+  else C.drawFieldDisplayArt(f,sprite,x,y,h,mode,profile,flip) end
  end
 
  local function label(f,s,x,y,title,muted)
@@ -109,7 +111,7 @@ return function(C,canInspect)
    local travel=elapsed and math.min(1,elapsed/guest.seconds) or state.count==q.goal and 1 or 0
    local bob=travel>0 and travel<1 and math.abs(math.sin(elapsed*13))*3 or 0
    guestX=guest.x+(guest.stopX-guest.x)*travel
-   art(f,s,'guest',guestX,guest.y-bob,mode,profile,travel>0)
+   art(f,s,'guest',guestX,guest.y-bob,mode,profile,travel>0,elapsed,guest.seconds)
    label(f,s,guestX+26,guest.y-117,'初めて来た旅人',false)
   end
   local atRest=restAt(s,q,state)~=nil
