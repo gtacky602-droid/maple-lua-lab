@@ -459,6 +459,27 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
  end
  function C.drawAmberArt(f,s,a,mode,profile,art) C.drawTallerHumanArt(f,art,a.x-s.camera,a.y,88,mode,profile,a.dir<0,nil,s.t) end
  function C.drawTravelerIdleArt(f,s,a,mode,profile) C.drawTallerHumanArt(f,C.travelerIdleArt[a.dir<0 and 'left' or 'right'],a.x-s.camera,a.y,88,mode,profile,false,nil,s.t) end
+ function C.drawTravelerJumpArt(f,s,a,camera,mode,profile)
+  if not C.travelerAirArt or s.storySwimming or s.toyDive or s.surfRound or s.springRun
+     or a.grapple or (a.glide or 0)>0 or (a.dash or 0)>0 then return false end
+  local shape,settle
+  if a.ground then
+   local age=a.jumpLandAt and s.t-a.jumpLandAt
+   if not age or age<0 or age>=.14 then return false end
+   shape,settle='land',ease((age-.06)/.08)
+  elseif (a.jumpLiftAt and s.t-a.jumpLiftAt<.085) or a.vy<-370 then
+   shape='lift'
+  elseif a.vy<125 and a.drop<=0 then
+   shape='apex'
+  else
+   shape='fall'
+  end
+  local art=C.travelerAirArt[a.dir<0 and 'left' or 'right'][shape]
+  local height=art.height+(settle or 0)*5
+  draw(f,art,a.x-camera,a.y,height,mode,profile)
+  if mode~='rect' and a.light>0 then f.draws[#f.draws].glow=true end
+  return true
+ end
  function C.drawTravelerRunArt(f,s,a,mode,profile)
   local frames=C.travelerRunArt[a.dir<0 and 'left' or 'right']
   local phase=a.ground and math.floor((a.runDistance or 0)/16)%#frames or 0

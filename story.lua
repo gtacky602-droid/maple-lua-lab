@@ -1442,6 +1442,7 @@ return function(C,data,delivery,rail,cooking,book,stone,construction,lantern,for
   for i,a in ipairs(s.actors) do
    if a.hp>0 then
     a.x=spawn-(i-1)*44;a.y=480;a.vy=0;a.drop=0;a.ground=true
+    a.jumpLiftAt=nil;a.jumpLandAt=nil
    end
   end
   return true

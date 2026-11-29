@@ -24,6 +24,7 @@
 - モンスターの既存比率は維持する。人型は旅人とアンバーの待機絵から順に適用し、走行・構えなども見た目を合わせる。
 - 本文の2.8〜3.2頭身は今回のラボ適用値。[旧メイプル風の比較案](DESIGN_MAPLE_CHIBI_STYLE_GUIDE_V01.md)の2.2〜2.8頭身は、頭部の装飾を含む別の計測法で記録された比較資料。
 - [旅人の比較画面](traveler-proportions.html)では、この基準で現行の左右とB・C案を測る。現行の待機絵は右向き約2.8頭身、左向き約2.9頭身。黄の線が頭頂、水色の線があごの目安。 [Chromeでの比較検査](evidence/traveler-proportions-current-browser.json)
+- 旅人のジャンプ試作は、ラボの左右の待機絵と右走行絵から派生した透過素材を使う。左右各4姿勢に同じ縮尺を使い、踏み切りと着地の基準点を靴底に合わせる。 [走行とジャンプの比較](traveler-run-compare.html) · [素材と検証](evidence/traveler-jump-motion-lua.json)
 
 ## 既存素材
 

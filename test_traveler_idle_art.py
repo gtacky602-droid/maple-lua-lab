@@ -67,7 +67,7 @@ step('right',6);assert actor.x==start+21 and current_source()==c.travelerRunArt.
 step('left');assert actor.runDistance==0 and current_source()==c.travelerRunArt.left[1].source
 step('left',5);assert current_source()==c.travelerRunArt.left[2].source
 c.action(s,'jump');step('left',jump=True)
-assert not actor.ground and current_source()==c.travelerRunArt.left[1].source
+assert not actor.ground and current_source()==c.travelerAirArt.left.lift.source
 step('left',35);assert actor.ground
 actor.x=20;phase=current_source();step('left',20);assert actor.x==20 and current_source()==phase
 c.step(s,1/60,lua.table());assert actor.runDistance==0 and current_source()==c.travelerIdleArt.left.source

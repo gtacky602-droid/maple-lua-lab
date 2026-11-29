@@ -340,6 +340,11 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
     for side in ('left','right'):
         frames=motion[side]
         core.travelerRunArt[side]=lua.table_from([single(motion_poses,frames[str(i)]) for i in range(1,len(frames)+1)])
+    jump_art=load_pose_pack(lua,ROOT,'traveler-air-packed-v1.json')
+    core.travelerAirArt=lua.table_from({
+        side:lua.table_from({pose:jump_art[f'{side}-{pose}'] for pose in ('lift','apex','fall','land')})
+        for side in ('left','right')
+    })
     core.amberBowArt=single(motion_poses,motion['amber']['bow'])
     core.oceanidArt=alias(motion_poses,lua.table_from(motion['oceanid']))
     core.enemySpawns=lua.table_from(json.loads((ROOT/'content/enemy-spawns.json').read_text(encoding='utf8'))['nodes'],recursive=True)

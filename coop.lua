@@ -156,7 +156,9 @@ return function(C, config)
      if a.hp>0 and a.x>=s.camera-55 and a.x<=s.camera+1015 then
       local first=#f.draws+1
       if a.id==1 then
-       if a.walk~=0 then C.drawTravelerRunArt(f,camera,a,mode,profile)
+       if C.drawTravelerJumpArt(f,peer,a,s.camera,mode,profile) then
+        -- Use the peer's animation clock and the viewer's camera.
+       elseif a.walk~=0 then C.drawTravelerRunArt(f,camera,a,mode,profile)
        else C.drawTravelerIdleArt(f,camera,a,mode,profile) end
       elseif C.companionArt[peer.companion] then
        C.drawCompanionArt(f,camera,a,mode,profile)

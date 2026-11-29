@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## 旅人のジャンプ
+
+旅人の踏み切り・空中・落下・着地を左右4姿勢ずつラボに接続した。着地姿勢は足元を床に置いて約0.15秒で立て直し、待機か走行に戻る。短押し・長押し・上段からの降下を左右で試して、600ティックの位置・速度・接地が更新前後で一致した。共闘相手は相手の時刻でポーズを選び、見る側のカメラで表示する。 [3画質の比較ページ](traveler-run-compare.html) · [Luaの検証](evidence/traveler-jump-motion-lua.json) · [Chromeの検証](evidence/traveler-jump-motion-browser.json)
+
 ## 測潮機関士と双杼織機の戦闘モーション
 
 測潮機関士は台座を床に据えたまま、測距パルスの前に上体を引き、発生時に反動で戻す。段階の切り替えでは交換中の機構が持ち上がる。双杼織機は左右の杼がそれぞれの送り糸の時刻に合わせて動く。壊れた杼は停止し、両方を壊すと中央の芯がせり上がる。前後16場面のHUD・地形、両戦のソロ報告と再戦、ローカル共闘を確認した。 [Luaの比較](evidence/surveyor-loom-motion-lua.json) · [Chromeの検証](evidence/surveyor-loom-motion-browser.json)
