@@ -9,7 +9,7 @@ from test_earned_weekly_mechanics import (capture_scene, earned_entry, expert_re
                                          restore_rematch_equipment, verify_repeat)
 
 
-def replay(source, output, route, *, weapon='SW06', next_save=None, entry=False):
+def replay(source, output, route, *, weapon='SW06', next_save=None, entry=False, observe=None):
     engine = runtime()
     spec = next(b for b in read('content/weekly-boss-spawns.json')['weeklyBosses'] if b['controller'] == 'raiden')
     opener=earned_entry if entry else expert_rematch
@@ -28,6 +28,13 @@ def replay(source, output, route, *, weapon='SW06', next_save=None, entry=False)
     def capture(label, tick, move, phase_tick):
         if label not in frames:
             frames[label] = capture_scene(trip, tick, slot.stage, move, phase_tick)
+            if observe:
+                traveler = None
+                if move == 'WR15':
+                    traveler = dict(x=hero.x, y=hero.y)
+                    if label == '大太刀の判定':
+                        traveler['damage'] = first_slash['hpLoss']
+                observe(trip, label, tick, move, phase_tick, traveler)
 
     for tick in range(1, 60 * 240 + 1):
         cast = slot.cast
@@ -75,6 +82,13 @@ def replay(source, output, route, *, weapon='SW06', next_save=None, entry=False)
         assert state.returns == 0 and hero.hp > 0, (tick, stage, move, hero.x, hp, charge_flower, first_slash)
 
         cast = slot.cast
+        if observe and route == 'protected':
+            if slot.stage == 'awaken' and slot.stageTick in (60, 150):
+                capture(f'悪曜の顕現・{slot.stageTick}', tick, 'WR09', slot.stageTick)
+            if cast and cast.id in ('WR01', 'WR10'):
+                for number, (impact, _) in enumerate(spec['moves'][cast.id]['windows'], 1):
+                    if cast.t == impact:
+                        capture(f'{cast.id}・{number}', tick, cast.id, cast.t)
         if cast and cast.id == 'WR14':
             if cast.t in (75, 360):
                 capture('追念の花蕊・' + str(cast.t), tick, cast.id, cast.t)

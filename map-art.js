@@ -228,6 +228,7 @@ try{
  const recordedIndex=liveView?await json('content/weekly-recorded-scenes.json'):{};
  const recordedAtlases=new Map();
  const weeklyScene=$('weeklyScene');
+ const travelerMarkers=document.querySelectorAll('.recorded-traveler');
  const battleViews=id=>fieldBattleViews[id]??recordedIndex[id]?.views??mechanismScenes[id]?.views;
  const mechanismView=id=>battleViews(id)?.[weeklyScene.value]??mechanismScenes[id];
  let openingCamera;
@@ -607,6 +608,18 @@ try{
   const camera=recordedView?.camera??Number(cameraInput.value);
   const frame=sceneFrame(n,camera,gatePreview.selectedGate(),selectedSurveyPoint);
   const atlas=recordedKey&&recordedAtlases.get(n.id);
+  const recorded=atlas?.frames?.[recordedKey];
+  const traveler=recorded&&recordedView.traveler;
+  const travelerText=traveler&&(traveler.damage===undefined?'旅人':`旅人・被ダメージ ${traveler.damage}`);
+  $('recordedTravelerSummary').textContent=travelerText?`${travelerText}（収録時の位置を比較図に表示）`:'';
+  $('recordedTravelerSummary').hidden=!traveler;
+  for(const marker of travelerMarkers){
+   marker.hidden=!traveler;
+   if(!traveler)continue;
+   marker.style.left=`${(traveler.x-camera)/960*100}%`;
+   marker.style.top=`${traveler.y/540*100}%`;
+   marker.textContent=travelerText;
+  }
   if(recordedKey&&!atlas?.frames){
    $('fidelityControls').hidden=true;
    window.mapArt={ready:false,node:n.id,backgroundState:'loading'};
@@ -619,7 +632,6 @@ try{
    });
    return;
   }
-  const recorded=atlas?.frames[recordedKey];
   if(recorded)frame.platforms=recorded.platforms;
   const routeSuspended=Object.hasOwn(graph.suspendedRegions??{},n.region);
   showDuel(n,gatePreview.selectedGate(),profile);

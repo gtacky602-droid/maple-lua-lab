@@ -48,6 +48,7 @@ try{
   },[id,key]);
   await waitScene('');
   const opening=await view.evaluate(()=>({placements:window.mapArt.placements,camera:window.mapArt.camera}));
+  const travelerMarkers=view.locator('.recorded-traveler:visible');
   assert.equal(opening.placements.length,1);
   assert.ok(await view.locator('#camera').isEnabled());
   assert.equal(transfers.length,0);
@@ -61,6 +62,17 @@ try{
    assert.ok(await view.locator('#fidelityControls').isHidden());
    assert.ok(await view.locator('#camera').isDisabled());
    assert.equal(await view.evaluate(()=>window.mapArt.camera),entry.camera);
+   const traveler=entry.traveler;
+   const markers=await travelerMarkers.evaluateAll(elements=>elements.map(marker=>({
+    x:Number.parseFloat(marker.style.left)*9.6,y:Number.parseFloat(marker.style.top)*5.4,text:marker.textContent
+   })));
+   assert.equal(markers.length,traveler?2:0);
+   for(const marker of markers){
+    assert.ok(Math.abs(marker.x-(traveler.x-entry.camera))<.01);
+    assert.ok(Math.abs(marker.y-traveler.y)<.01);
+    assert.equal(marker.text,traveler.damage===undefined?'旅人':`旅人・被ダメージ ${traveler.damage}`);
+   }
+   if(traveler)assert.match(await view.locator('#recordedTravelerSummary').innerText(),/^旅人/);
    const frame=await read(work+'/'+id+'/'+key+'.json');
    const stage={...nodes[id],platforms:frame.platforms};
    const comparison={};
@@ -74,7 +86,7 @@ try{
     comparison[profile]={rectangles,differentPixels:pixels};
    }
    await view.locator('main').screenshot({path:work+'/'+id+'/'+key+'.png'});
-   stages[key]={label:entry.label,move:entry.move,moveTick:entry.moveTick,camera:entry.camera,comparison};
+   stages[key]={label:entry.label,move:entry.move,moveTick:entry.moveTick,camera:entry.camera,comparison,...(traveler&&{traveler})};
   }
   assert.equal(transfers.length,1);
   const transfer=transfers[0];
@@ -88,8 +100,10 @@ try{
   await view.selectOption('#weeklyScene','');
   await waitScene('');
   assert.ok(await view.locator('#camera').isEnabled());
+  assert.equal(await travelerMarkers.count(),0);
+  assert.ok(await view.locator('#recordedTravelerSummary').isHidden());
   assert.deepEqual(await view.evaluate(()=>({placements:window.mapArt.placements,camera:window.mapArt.camera})),opening);
-  const key=(selections.find(([,frame])=>frame.camera!==0)??selections.at(-1))[0];
+  const key=(selections.find(([,frame])=>frame.camera!==0||frame.traveler)??selections.at(-1))[0];
   await view.setViewportSize({width:390,height:844});
   const mobile=await view.evaluate(()=>{
    const [a,b]=['png','rect'].map(id=>document.getElementById(id).getBoundingClientRect());
@@ -102,6 +116,7 @@ try{
   await view.goto(directUrl.href);
   await waitScene(key);
   assert.equal(await view.evaluate(()=>window.mapArt.camera),index[id].views[key].camera);
+  if(index[id].views[key].traveler)assert.equal(await travelerMarkers.count(),2);
   await view.selectOption('#weeklyScene','');
   await waitScene('');
   assert.deepEqual(await view.evaluate(()=>window.mapArt.placements),opening.placements);

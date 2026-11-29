@@ -10,7 +10,7 @@ from test_earned_weekly_mechanics import (capture_scene, expert_rematch, read,
                                          restore_rematch_equipment, verify_repeat)
 
 
-def replay(source, output, release, *, weapon='SW06', next_save=None):
+def replay(source, output, release, *, weapon='SW06', next_save=None, observe=None):
     spec = next(row for row in read('content/weekly-boss-spawns.json')['weeklyBosses']
                 if row['controller'] == 'signora')
     trip, slot, start, loadout, mode, key, prior = expert_rematch(
@@ -30,8 +30,12 @@ def replay(source, output, release, *, weapon='SW06', next_save=None):
         if label in frames:
             return
         card = slot.cast
-        frames[label] = capture_scene(trip, tick, slot.stage, card.id if card else slot.stage,
-                                      card.t if card else slot.stageTick)
+        move = card.id if card else slot.stage
+        move_tick = card.t if card else slot.stageTick
+        frames[label] = capture_scene(trip, tick, slot.stage, move, move_tick)
+        if observe:
+            move_id = {'transform': 'WS09', 'seal': 'WS08'}.get(move, move)
+            observe(trip, label, tick, move_id, move_tick)
 
     def floors():
         return [[tile.x, tile.y] for tile in slot.floors.values()]
@@ -41,6 +45,8 @@ def replay(source, output, release, *, weapon='SW06', next_save=None):
         if not phases or phases[-1] != stage:
             phases.append(stage)
             sample({'cryo':'氷形態', 'seal':'氷の繭', 'transform':'焔蝶の羽化', 'pyro':'炎形態'}[stage], tick-1)
+        if observe and stage == 'transform' and slot.stageTick in (45, 132):
+            sample(f'焔蝶の羽化・{slot.stageTick}', tick-1)
         dx = boss.x-hero.x
         direction = 1 if dx>=0 else -1
         goal = boss.x-direction*74
