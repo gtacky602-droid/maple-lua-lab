@@ -3,6 +3,8 @@ import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
 
 export async function checkTerrainScenes(groups,examples,region){
+ const output=process.env.LAB_TEST_OUTPUT||'evidence';
+ await fs.mkdir(output,{recursive:true});
  const browser=await chromium.launch({channel:'chrome'});
  try{
   const page=await browser.newPage({viewport:{width:980,height:1210}});
@@ -49,8 +51,8 @@ export async function checkTerrainScenes(groups,examples,region){
    return results;
   },{groups,examples});
   assert.equal(results.length,Object.values(groups).flat().length);
-  await page.locator('body').screenshot({path:'evidence/'+region+'-terrain-comparison.png'});
-  await fs.writeFile('evidence/'+region+'-terrain-scenes.json',JSON.stringify({tiers:['source',4096,6144],results},null,2)+'\n');
+  await page.locator('body').screenshot({path:`${output}/${region}-terrain-comparison.png`});
+  await fs.writeFile(`${output}/${region}-terrain-scenes.json`,JSON.stringify({tiers:['source',4096,6144],results},null,2)+'\n');
   console.log(results.length+' maps rendered at three settings');
  }finally{await browser.close()}
 }

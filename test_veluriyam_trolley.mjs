@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
 
@@ -9,7 +10,10 @@ const entry='sumeru-entry',yard='veluriyam-bottle-yard',hub='veluriyam-hub';
 const outbound='veluriyam-trolley-out',inbound='veluriyam-trolley-back',stop='veluriyam-petal-stop';
 const terminal='veluriyam-rail-end',lookout='veluriyam-petal-lookout';
 const first='veluriyam-bottle-ticket',second='veluriyam-trolley-lookout';
-const prefix='evidence/veluriyam-trolley';
+const output=process.env.LAB_TEST_OUTPUT||'evidence';
+const source=process.env.LAB_VELURIYAM_SAVE||'work/veluriyam-trolley-fixture.json';
+const prefix=output+'/veluriyam-trolley';
+await fs.mkdir(output,{recursive:true});
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1200,height:960}});
 const canvas=page.locator('#game');
@@ -130,10 +134,10 @@ async function compare(){
 try{
   await page.goto(process.env.LAB_URL||'http://127.0.0.1:8870/');
   await wait(()=>window.lab?.frame);
-  const fixture=await fs.readFile('work/veluriyam-trolley-fixture.json','utf8');
-  await page.evaluate(raw=>localStorage.setItem('maple-lua-lab.checkpoint.v1',raw),fixture);
-  await page.click('#loadProgress');
+  const sourceSha256=createHash('sha256').update(await fs.readFile(source)).digest('hex');
+  await page.locator('#importSave').setInputFiles(source);
   await nodeIs('sumeru-hub');
+  const startLevel=(await frame()).progression.level;
   await gate(60,entry);
   assert.ok(!(await frame()).storyGraph.nodes.some(n=>n.hiddenGroup==='veluriyam'));
   await walk(1050);
@@ -205,7 +209,7 @@ try{
   assert.deepEqual(errors,[]);
   const proof={bottlePersists:true,wrongPatternRejected:true,revisit:true,missedStopReachedTerminal:true,
     reverseMidStop:true,lookoutChest:true,returnedByRail:true,readbackAfterReload:true,track,commands,
-    firstReport:[13400,510,2],secondReport:[18100,680,3],errors};
+    firstReport:[13400,510,2],secondReport:[18100,680,3],sourceSha256,startLevel,errors};
   await fs.writeFile(prefix+'-browser.json',JSON.stringify(proof,null,2)+'\n');
   console.log(proof);
 }catch(error){
