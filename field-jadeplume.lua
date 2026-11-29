@@ -1,5 +1,5 @@
 return function(C)
- local jade={}
+ local jade={packRectArt=true}
  local U=88
  local function clamp(x,lo,hi) return math.max(lo,math.min(hi,x)) end
 

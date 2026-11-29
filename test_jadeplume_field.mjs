@@ -1,12 +1,13 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
+import {compareFieldRectTransfer} from './tools/browser_rect_transfer.mjs';
 import {captureNumberedFieldWarning,verifySumeruBossGuide} from './tools/browser_waypoint_test.mjs';
 
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1200,height:910}});
 const earned=process.argv.includes('--earned');
-const output=earned?'work/earned-sumeru-opening-bosses':'evidence';
+const output=process.env.LAB_OUTPUT_DIR??(earned?'work/earned-sumeru-opening-bosses':'evidence');
 const quest='jadeplume-commission';
 const root=process.env.LAB_URL||'http://127.0.0.1:8769/';
 const canvas=page.locator('#game');
@@ -121,7 +122,8 @@ try{
  await page.waitForFunction(()=>window.lab.frame.paused);
  await canvas.screenshot({path:output+'/jadeplume-field-idle.png'});
  await page.locator('#renderMode').selectOption('rect');
- await page.waitForFunction(file=>!window.lab.frame.draws.some(d=>d.source===file),idle);
+ await page.locator('#packRectArt').uncheck();
+ await page.waitForFunction(file=>!window.lab.frame.draws.some(d=>d.source===file||d.kind==='rect_runs'),idle);
  const frozen=await frame();
  await page.locator('#renderMode').selectOption('h32c16');
  await page.waitForFunction(standard=>window.lab.frame.commands<standard*.65,frozen.commands);
@@ -140,11 +142,22 @@ try{
   return b?.move==='FJ02'&&b.tick>=48&&b.tick<70&&f.draws.some(d=>d.source===source);
  },actions);
  await canvas.screenshot({path:output+'/jadeplume-field-leap.png'});
- await page.waitForFunction(source=>{
+ await page.waitForFunction(({source,hold})=>{
   const f=window.lab.frame,b=f.fieldBoss;
-  return b?.move==='FJ02'&&b.tick>=82&&b.tick<=99&&b.y<444&&f.draws.some(d=>d.source===source&&d.y===b.y);
- },actions);
+  if(b?.move!=='FJ02'||b.tick<82||b.tick>99||b.y>=444||
+   !f.draws.some(d=>d.source===source&&d.y===b.y))return false;
+  if(hold)window.lab.action('pause');
+  return true;
+ },{source:actions,hold:earned});
+ let leapTransfer;
+ if(earned)await page.waitForFunction(()=>window.lab.frame.paused);
  await canvas.screenshot({path:output+'/jadeplume-field-spring.png'});
+ if(earned){
+  leapTransfer=await compareFieldRectTransfer(page,'マッシュラプトル 跳びかかり');
+  await focus();
+  await page.keyboard.press('KeyP');
+  await page.waitForFunction(()=>!window.lab.frame.paused);
+ }
  const numberedCommands=earned?await captureNumberedFieldWarning(page,{
   move:'FJ03',before:92,color:'#fff3c3',output:output+'/jadeplume-numbered'
  }):undefined;
@@ -200,9 +213,9 @@ try{
  await page.setViewportSize({width:390,height:844});
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  assert.deepEqual(errors,[]);
- await fs.writeFile(earned?'evidence/earned-sumeru-jadeplume-browser.json':'evidence/jadeplume-field-browser.json',JSON.stringify({
+ await fs.writeFile(process.env.LAB_EVIDENCE_FILE??(earned?'evidence/earned-sumeru-jadeplume-browser.json':'evidence/jadeplume-field-browser.json'),JSON.stringify({
   browser:'Chrome',physical_normal_with_default_amber:play,
-  ...(earned?{level:60,route,numberedCommands,commissionRestored:true}:{}),
+  ...(earned?{level:60,route,numberedCommands,leapTransfer,commissionRestored:true}:{}),
   airborne_sprite_tracks_boss_y:true,normal_route_and_sumeru_backdrop:true,save_and_game_clock_respawn:!earned,remainingAfterReload:remaining,
   reward:{xp:39950,mora:180},sameSceneCommands:{standard:frozen.commands,light:light.commands},
   accessible_from_playable_catalog:true,viewport_390:true,errors

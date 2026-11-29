@@ -30,6 +30,7 @@ export async function compareFieldRectTransfer(page, label) {
   assert.ok(initial.paused);
   const quality = page.locator('#renderMode');
   const pack = page.locator('#packRectArt');
+  const wasPacked = await pack.isChecked();
   const comparison = {};
   for (const profile of ['h48c32', 'h32c16']) {
     const raw = await captureRectTransfer(page, profile, false, async () => {
@@ -46,6 +47,7 @@ export async function compareFieldRectTransfer(page, label) {
       rawGzip: raw.gzipBytes, packedGzip: packed.gzipBytes, identicalPixels: true
     };
   }
+  if (!wasPacked) await pack.uncheck();
   await quality.selectOption('sprite');
   return {move: initial.fieldBoss.move, tick: initial.fieldBoss.tick, comparison};
 }

@@ -897,7 +897,9 @@ try{
      }
      const art=placementArt(e);
      const x=e.x-camera,y=e.y-art.hover;
-     paintPlacementLayer(ctx,art,spriteBounds(art,art.h),quality,x,y,e.flip,cost);
+     // Measure the sprite mask independently of the encounter's opacity.
+     const measured={...art,opacity:art.opacity===0?0:1};
+     paintPlacementLayer(ctx,measured,spriteBounds(art,art.h),quality,x,y,e.flip,cost);
      if(art.weaponMarks)for(const mark of art.marks)paintMechanismMark(ctx,mark,x,y,e.flip);
     }
     if(!fieldBattleScene)paintMechanismCaptions(ctx,quality,cost);

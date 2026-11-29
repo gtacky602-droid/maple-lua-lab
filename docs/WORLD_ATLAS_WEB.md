@@ -376,6 +376,16 @@ M地図の26場面×3設定は同画質のLua描画と全画素一致。16色の
 
 再生成には `work/natlan-device-papilla-scenes` を用意する。ラボ起動後に `LAB_SUNSET_CHECKPOINT` を `work/natlan-saurian-scenes/yumka-complete.json`、`LAB_SUNSET_OUTPUT` を `work/natlan-device-papilla-scenes/sunset` に設定し、`node test_natlan_sunset_duel.mjs` を実行する。そのセーブを使って `python -X utf8 tools/build_natlan_device_papilla_scenes.py` を実行する。M地図は `node test_fontaine_field_scenes.mjs --natlan-device-papilla` で再検査できる。
 
+### スメール序盤のフィールドボス2戦
+
+菌傘の谷と砂鏡の遺構では、M地図の「この地点の背景を比較」から「戦闘の場面」を選ぶ。マッシュラプトルは二度のついばみ、跳びかかりの着地点と空中の姿、胞子①②③を見比べられる。半永久統制マトリックスは二機の直線照射、三点の光柱、外装が透けて核が移動する様子を表示する。透影中に核へ通常攻撃が届いた場面も収録した。
+
+獲得Lv60セーブで菌傘の谷へ通常入場し、討伐・報告後に葉橋の5目標を終えてLv62の迅電樹まで再走した。別の獲得Lv69セーブで砂鏡の遺構の門を確認し、無相の草とコレイの巡回を経てLv70でマトリックスを攻略した。両戦の依頼報告と再出現待ちを保存復元した。 [Luaの進行](../evidence/sumeru-opening-atlas-lua.json) · [マッシュラプトルのChrome実戦](../evidence/sumeru-opening-atlas-jadeplume-live.json) · [マトリックスのChrome実戦](../evidence/sumeru-opening-atlas-asimon-live.json) · [共闘](../evidence/sumeru-opening-atlas-coop.json)
+
+32場面×3画質で、M地図と同じ画質のLua戦闘描画が全画素一致した。16色版では、画角内の矩形が標準版から68.8〜73.5%減り、元PNGとの輪郭の重なりは89.9〜97.5%だった。輪郭の測定は透影の透明度の影響を除き、画面では元の透明度を保つ。跳びかかり・光柱・透影の実戦6組では、一括送信の前後で画素が一致し、gzip応答が20.6〜34.7%減った。Luaでは展開した矩形の順序と座標が64組で一致した。 [M地図の検査](../evidence/sumeru-opening-atlas-browser.json)
+
+再生成は、獲得セーブの `work/earned-inazuma-sumeru/sumeru-arrival.json` と `work/earned-sumeru-canopy-drake/aeonblight-complete.json` を使い、`python -X utf8 tools/build_sumeru_opening_atlas_scenes.py` を実行する。ラボ起動後に `node test_fontaine_field_scenes.mjs --sumeru-opening` で再検査できる。
+
 西港の潮洞（仮配置）では、M地図から「この地点の背景を比較」を開き、「戦闘の場面」で錨の飛行・着弾・引き戻しを見られる。投げた錨だけを個別に表示できる。飲み切ると同じ範囲に三連錨が来る。飲み始めてから通常攻撃・雷の直接攻撃・通常攻撃を当てると、中断の表示は0→1→3→4と進み、三連錨を止められる。
 
 白虹峠の雪合戦を報告したLv150の獲得セーブから、凍った街道、ノヴォキッチェヴの入口拠点、探索路を歩いた。探索路の訪問を報告し、Lv152の潮洞の門が閉まっていることを確認。樹林の道で通常狩りをしてLv152になってから潮洞へ入り、討伐・依頼報告・再出現待ちを復元した。試走では中断を確認するために武器を一段弱いものへ持ち替え、報告前に白虹峠の剣へ戻した。 [Luaの進行](../evidence/wavebinder-atlas-lua.json) · [Chrome実戦](../evidence/wavebinder-atlas-live-browser.json) · [共闘](../evidence/wavebinder-atlas-coop.json)

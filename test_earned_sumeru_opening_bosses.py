@@ -158,7 +158,7 @@ def fight(trip, boss_id, expected, observe=None):
                 seconds=round(state.t-start,2), xp=state.progression.killXp-initial[1],mora=state.mora-mora)
 
 
-def run(source, *, observe=None, work=WORK):
+def run(source, *, observe=None, observe_jadeplume=None, work=WORK):
     work.mkdir(parents=True, exist_ok=True)
     trip = SurveyJourney(source,runtime())
     assert trip.state.story.node==HUB and trip.state.progression.level==60 and not trip.state.inventory.sampleKit
@@ -181,7 +181,7 @@ def run(source, *, observe=None, work=WORK):
         save(trip,name+'-ready',work)
         stops = trip.travel(arena)
         assert [r['id'] for r in stops]==[FOREST,arena]
-        result = fight(trip,boss,expected,observe if name==second[0] else None)
+        result = fight(trip,boss,expected,observe if name==second[0] else observe_jadeplume)
         assert trip.state.story.quests[quest].count==1
         trip.travel(HUB)
         trip.report(quest)

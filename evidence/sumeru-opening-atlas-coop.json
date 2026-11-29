@@ -1,0 +1,41 @@
+{
+  "jadeplume": {
+    "lua": {
+      "participants": 4,
+      "hp": 800,
+      "samePeckEachOnce": true,
+      "roundedCornerMisses": true,
+      "lockedLeapAndSharedHurtbox": true,
+      "sporesHitThreeSeparateTravelers": true,
+      "soloHitHistorySurvivesAdoption": true,
+      "xpPerContributor": 39950,
+      "moraPerContributor": 180
+    },
+    "http": {
+      "participants": 2,
+      "leftAndRejoinedSameRoom": true,
+      "emptyArenaPreservesLeap": true,
+      "bothSavedRewardsAndRespawn": true
+    }
+  },
+  "asimon": {
+    "lua": {
+      "hp": 1100,
+      "sharedBeamsHitPerParty": true,
+      "lockedDestination": true,
+      "fadeAlpha": 0.45,
+      "hitboxMovesWithArt": true,
+      "twoPartiesCombineBurningDuringCloak": true,
+      "preexistingSoloHitHistory": true,
+      "xp": 61650,
+      "mora": 245
+    },
+    "http": {
+      "participants": 2,
+      "sharedMapAndBoss": true,
+      "emptyArenaPreservesMoveAndPosition": true,
+      "ownSavedRewards": true,
+      "questOnlyForAccepted": true
+    }
+  }
+}
