@@ -1,0 +1,2211 @@
+{
+  "journeyRuntimeCommit": "45131039370fcfb5c7a6c7bc435c860133d8acfd",
+  "scope": "Earned Chrome Lv60 save through ordinary browser controls, including nine Sumeru quests and built-in auto hunting.",
+  "sourceSha256": "b7923314842917da065473f3b0ea6efa871a8befc0552bc21af7bf569bfdd34c",
+  "destinationSha256": "344d6ed7d985c71593ffb4980d2d95da471b6e001561aeb1a46dfb3ff44045e6",
+  "milestones": [
+    {
+      "id": "start",
+      "node": "sumeru-hub",
+      "luaSeconds": 0.47,
+      "level": 60,
+      "totalExp": 2737271,
+      "questXp": 1715691,
+      "killExp": 1021580,
+      "kills": 2472,
+      "returns": 0
+    },
+    {
+      "id": "sumeru-leaf-crossing",
+      "node": "sumeru-hub",
+      "luaSeconds": 24.23,
+      "level": 62,
+      "totalExp": 3176718,
+      "questXp": 2153540,
+      "killExp": 1023178,
+      "kills": 2474,
+      "returns": 0
+    },
+    {
+      "id": "sumeru-forest-levels",
+      "node": "sumeru-hub",
+      "luaSeconds": 63.88,
+      "level": 64,
+      "totalExp": 3702975,
+      "questXp": 2679797,
+      "killExp": 1023178,
+      "kills": 2474,
+      "returns": 0
+    },
+    {
+      "id": "sumeru-observatory-map",
+      "node": "sumeru-hub",
+      "luaSeconds": 114.13,
+      "level": 68,
+      "totalExp": 4738537,
+      "questXp": 3712962,
+      "killExp": 1025575,
+      "kills": 2478,
+      "returns": 0
+    },
+    {
+      "id": "sum-collei-guide",
+      "node": "sumeru-hub",
+      "luaSeconds": 142.38,
+      "level": 69,
+      "totalExp": 4958541,
+      "questXp": 3932966,
+      "killExp": 1025575,
+      "kills": 2478,
+      "returns": 0
+    },
+    {
+      "id": "sum-wanderer-observation",
+      "node": "sumeru-hub",
+      "luaSeconds": 167.65,
+      "level": 69,
+      "totalExp": 5111788,
+      "questXp": 4086213,
+      "killExp": 1025575,
+      "kills": 2478,
+      "returns": 0
+    },
+    {
+      "id": "sum-mapped-north-quay",
+      "node": "sumeru-hub",
+      "luaSeconds": 198.91,
+      "level": 69,
+      "totalExp": 5157988,
+      "questXp": 4132413,
+      "killExp": 1025575,
+      "kills": 2478,
+      "returns": 0
+    },
+    {
+      "id": "sum-fungus-visitors",
+      "node": "sumeru-hub",
+      "luaSeconds": 238.03,
+      "level": 70,
+      "totalExp": 5373068,
+      "questXp": 4297153,
+      "killExp": 1075915,
+      "kills": 2488,
+      "returns": 0
+    },
+    {
+      "id": "sum-kaveh-model",
+      "node": "sumeru-hub",
+      "luaSeconds": 247.45,
+      "level": 71,
+      "totalExp": 5666876,
+      "questXp": 4590961,
+      "killExp": 1075915,
+      "kills": 2488,
+      "returns": 0
+    },
+    {
+      "id": "sum-nahida-map",
+      "node": "sumeru-hub",
+      "luaSeconds": 252.76,
+      "level": 72,
+      "totalExp": 6053796,
+      "questXp": 4977881,
+      "killExp": 1075915,
+      "kills": 2488,
+      "returns": 0
+    },
+    {
+      "id": "fontaine-level-gate",
+      "node": "sumeru-hub",
+      "luaSeconds": 274.48,
+      "level": 72,
+      "totalExp": 6060026,
+      "questXp": 4977881,
+      "killExp": 1082145,
+      "kills": 2494,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 281.53,
+      "level": 72,
+      "totalExp": 6060026,
+      "questXp": 4977881,
+      "killExp": 1082145,
+      "kills": 2494,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 358.26,
+      "level": 72,
+      "totalExp": 6147198,
+      "questXp": 4977881,
+      "killExp": 1169317,
+      "kills": 2570,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-1",
+      "node": "sumeru-hub",
+      "luaSeconds": 366.7,
+      "level": 72,
+      "totalExp": 6148345,
+      "questXp": 4977881,
+      "killExp": 1170464,
+      "kills": 2571,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 370.51,
+      "level": 72,
+      "totalExp": 6148345,
+      "questXp": 4977881,
+      "killExp": 1170464,
+      "kills": 2571,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 441.08,
+      "level": 72,
+      "totalExp": 6241252,
+      "questXp": 4977881,
+      "killExp": 1263371,
+      "kills": 2652,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-2",
+      "node": "sumeru-hub",
+      "luaSeconds": 445.18,
+      "level": 72,
+      "totalExp": 6243546,
+      "questXp": 4977881,
+      "killExp": 1265665,
+      "kills": 2654,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 449.11,
+      "level": 72,
+      "totalExp": 6243546,
+      "questXp": 4977881,
+      "killExp": 1265665,
+      "kills": 2654,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 525.66,
+      "level": 73,
+      "totalExp": 6341041,
+      "questXp": 4977881,
+      "killExp": 1363160,
+      "kills": 2739,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-3",
+      "node": "sumeru-hub",
+      "luaSeconds": 535.25,
+      "level": 73,
+      "totalExp": 6341041,
+      "questXp": 4977881,
+      "killExp": 1363160,
+      "kills": 2739,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 539,
+      "level": 73,
+      "totalExp": 6341041,
+      "questXp": 4977881,
+      "killExp": 1363160,
+      "kills": 2739,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 615.6,
+      "level": 73,
+      "totalExp": 6430507,
+      "questXp": 4977881,
+      "killExp": 1452626,
+      "kills": 2817,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-4",
+      "node": "sumeru-hub",
+      "luaSeconds": 624.8,
+      "level": 73,
+      "totalExp": 6433948,
+      "questXp": 4977881,
+      "killExp": 1456067,
+      "kills": 2820,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 628.63,
+      "level": 73,
+      "totalExp": 6433948,
+      "questXp": 4977881,
+      "killExp": 1456067,
+      "kills": 2820,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 699.28,
+      "level": 73,
+      "totalExp": 6526855,
+      "questXp": 4977881,
+      "killExp": 1548974,
+      "kills": 2901,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-5",
+      "node": "sumeru-hub",
+      "luaSeconds": 703.21,
+      "level": 73,
+      "totalExp": 6529149,
+      "questXp": 4977881,
+      "killExp": 1551268,
+      "kills": 2903,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 707.33,
+      "level": 73,
+      "totalExp": 6529149,
+      "questXp": 4977881,
+      "killExp": 1551268,
+      "kills": 2903,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 783.78,
+      "level": 73,
+      "totalExp": 6626644,
+      "questXp": 4977881,
+      "killExp": 1648763,
+      "kills": 2988,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-6",
+      "node": "sumeru-hub",
+      "luaSeconds": 791.25,
+      "level": 73,
+      "totalExp": 6627791,
+      "questXp": 4977881,
+      "killExp": 1649910,
+      "kills": 2989,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 795.25,
+      "level": 73,
+      "totalExp": 6627791,
+      "questXp": 4977881,
+      "killExp": 1649910,
+      "kills": 2989,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 871.76,
+      "level": 73,
+      "totalExp": 6721845,
+      "questXp": 4977881,
+      "killExp": 1743964,
+      "kills": 3071,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-7",
+      "node": "sumeru-hub",
+      "luaSeconds": 881.61,
+      "level": 73,
+      "totalExp": 6725286,
+      "questXp": 4977881,
+      "killExp": 1747405,
+      "kills": 3074,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 885.2,
+      "level": 73,
+      "totalExp": 6725286,
+      "questXp": 4977881,
+      "killExp": 1747405,
+      "kills": 3074,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-forest-floor",
+      "luaSeconds": 908.9,
+      "level": 74,
+      "totalExp": 6755108,
+      "questXp": 4977881,
+      "killExp": 1777227,
+      "kills": 3100,
+      "returns": 0
+    },
+    {
+      "id": "lv74",
+      "node": "sumeru-hub",
+      "luaSeconds": 916.03,
+      "level": 74,
+      "totalExp": 6756140,
+      "questXp": 4977881,
+      "killExp": 1778259,
+      "kills": 3101,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 932.1,
+      "level": 74,
+      "totalExp": 6756140,
+      "questXp": 4977881,
+      "killExp": 1778259,
+      "kills": 3101,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1008.93,
+      "level": 74,
+      "totalExp": 6902634,
+      "questXp": 4977881,
+      "killExp": 1924753,
+      "kills": 3190,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-9",
+      "node": "sumeru-hub",
+      "luaSeconds": 1015.5,
+      "level": 74,
+      "totalExp": 6904280,
+      "questXp": 4977881,
+      "killExp": 1926399,
+      "kills": 3191,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1019.76,
+      "level": 74,
+      "totalExp": 6904280,
+      "questXp": 4977881,
+      "killExp": 1926399,
+      "kills": 3191,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1096.63,
+      "level": 74,
+      "totalExp": 7050774,
+      "questXp": 4977881,
+      "killExp": 2072893,
+      "kills": 3280,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-10",
+      "node": "sumeru-hub",
+      "luaSeconds": 1104.73,
+      "level": 74,
+      "totalExp": 7050774,
+      "questXp": 4977881,
+      "killExp": 2072893,
+      "kills": 3280,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1108.26,
+      "level": 74,
+      "totalExp": 7050774,
+      "questXp": 4977881,
+      "killExp": 2072893,
+      "kills": 3280,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1184.88,
+      "level": 74,
+      "totalExp": 7193976,
+      "questXp": 4977881,
+      "killExp": 2216095,
+      "kills": 3367,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-11",
+      "node": "sumeru-hub",
+      "luaSeconds": 1190.76,
+      "level": 74,
+      "totalExp": 7193976,
+      "questXp": 4977881,
+      "killExp": 2216095,
+      "kills": 3367,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1194.8,
+      "level": 74,
+      "totalExp": 7193976,
+      "questXp": 4977881,
+      "killExp": 2216095,
+      "kills": 3367,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1271.88,
+      "level": 75,
+      "totalExp": 7342116,
+      "questXp": 4977881,
+      "killExp": 2364235,
+      "kills": 3457,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-12",
+      "node": "sumeru-hub",
+      "luaSeconds": 1279.26,
+      "level": 75,
+      "totalExp": 7342116,
+      "questXp": 4977881,
+      "killExp": 2364235,
+      "kills": 3457,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1282.88,
+      "level": 75,
+      "totalExp": 7342116,
+      "questXp": 4977881,
+      "killExp": 2364235,
+      "kills": 3457,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1359.61,
+      "level": 75,
+      "totalExp": 7485318,
+      "questXp": 4977881,
+      "killExp": 2507437,
+      "kills": 3544,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-13",
+      "node": "sumeru-hub",
+      "luaSeconds": 1364.6,
+      "level": 75,
+      "totalExp": 7485318,
+      "questXp": 4977881,
+      "killExp": 2507437,
+      "kills": 3544,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1368.85,
+      "level": 75,
+      "totalExp": 7485318,
+      "questXp": 4977881,
+      "killExp": 2507437,
+      "kills": 3544,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1445.56,
+      "level": 75,
+      "totalExp": 7631812,
+      "questXp": 4977881,
+      "killExp": 2653931,
+      "kills": 3633,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-14",
+      "node": "sumeru-hub",
+      "luaSeconds": 1451.7,
+      "level": 75,
+      "totalExp": 7633458,
+      "questXp": 4977881,
+      "killExp": 2655577,
+      "kills": 3634,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1455.45,
+      "level": 75,
+      "totalExp": 7633458,
+      "questXp": 4977881,
+      "killExp": 2655577,
+      "kills": 3634,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1532.25,
+      "level": 76,
+      "totalExp": 7791474,
+      "questXp": 4977881,
+      "killExp": 2813593,
+      "kills": 3730,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-15",
+      "node": "sumeru-hub",
+      "luaSeconds": 1535.96,
+      "level": 76,
+      "totalExp": 7794766,
+      "questXp": 4977881,
+      "killExp": 2816885,
+      "kills": 3732,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1539.45,
+      "level": 76,
+      "totalExp": 7794766,
+      "questXp": 4977881,
+      "killExp": 2816885,
+      "kills": 3732,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1612.9,
+      "level": 76,
+      "totalExp": 7933030,
+      "questXp": 4977881,
+      "killExp": 2955149,
+      "kills": 3816,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-16",
+      "node": "sumeru-hub",
+      "luaSeconds": 1620.13,
+      "level": 76,
+      "totalExp": 7933030,
+      "questXp": 4977881,
+      "killExp": 2955149,
+      "kills": 3816,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1623.56,
+      "level": 76,
+      "totalExp": 7933030,
+      "questXp": 4977881,
+      "killExp": 2955149,
+      "kills": 3816,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1700.1,
+      "level": 76,
+      "totalExp": 8072940,
+      "questXp": 4977881,
+      "killExp": 3095059,
+      "kills": 3901,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-17",
+      "node": "sumeru-hub",
+      "luaSeconds": 1706.01,
+      "level": 76,
+      "totalExp": 8076232,
+      "questXp": 4977881,
+      "killExp": 3098351,
+      "kills": 3903,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1709.35,
+      "level": 76,
+      "totalExp": 8076232,
+      "questXp": 4977881,
+      "killExp": 3098351,
+      "kills": 3903,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1785.91,
+      "level": 77,
+      "totalExp": 8226018,
+      "questXp": 4977881,
+      "killExp": 3248137,
+      "kills": 3994,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-18",
+      "node": "sumeru-hub",
+      "luaSeconds": 1796.53,
+      "level": 77,
+      "totalExp": 8237540,
+      "questXp": 4977881,
+      "killExp": 3259659,
+      "kills": 4001,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1800.26,
+      "level": 77,
+      "totalExp": 8237540,
+      "questXp": 4977881,
+      "killExp": 3259659,
+      "kills": 4001,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1876.95,
+      "level": 77,
+      "totalExp": 8388972,
+      "questXp": 4977881,
+      "killExp": 3411091,
+      "kills": 4093,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-19",
+      "node": "sumeru-hub",
+      "luaSeconds": 1884.13,
+      "level": 77,
+      "totalExp": 8390618,
+      "questXp": 4977881,
+      "killExp": 3412737,
+      "kills": 4094,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1888.48,
+      "level": 77,
+      "totalExp": 8390618,
+      "questXp": 4977881,
+      "killExp": 3412737,
+      "kills": 4094,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1965.25,
+      "level": 77,
+      "totalExp": 8532174,
+      "questXp": 4977881,
+      "killExp": 3554293,
+      "kills": 4180,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-20",
+      "node": "sumeru-hub",
+      "luaSeconds": 1970.51,
+      "level": 77,
+      "totalExp": 8532174,
+      "questXp": 4977881,
+      "killExp": 3554293,
+      "kills": 4180,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 1973.66,
+      "level": 77,
+      "totalExp": 8532174,
+      "questXp": 4977881,
+      "killExp": 3554293,
+      "kills": 4180,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 2050.18,
+      "level": 77,
+      "totalExp": 8681960,
+      "questXp": 4977881,
+      "killExp": 3704079,
+      "kills": 4271,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-21",
+      "node": "sumeru-hub",
+      "luaSeconds": 2060.68,
+      "level": 77,
+      "totalExp": 8681960,
+      "questXp": 4977881,
+      "killExp": 3704079,
+      "kills": 4271,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 2064.63,
+      "level": 77,
+      "totalExp": 8681960,
+      "questXp": 4977881,
+      "killExp": 3704079,
+      "kills": 4271,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 2141.48,
+      "level": 78,
+      "totalExp": 8828454,
+      "questXp": 4977881,
+      "killExp": 3850573,
+      "kills": 4360,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-22",
+      "node": "sumeru-hub",
+      "luaSeconds": 2148.03,
+      "level": 78,
+      "totalExp": 8830100,
+      "questXp": 4977881,
+      "killExp": 3852219,
+      "kills": 4361,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 2151.81,
+      "level": 78,
+      "totalExp": 8830100,
+      "questXp": 4977881,
+      "killExp": 3852219,
+      "kills": 4361,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 2228.73,
+      "level": 78,
+      "totalExp": 8991408,
+      "questXp": 4977881,
+      "killExp": 4013527,
+      "kills": 4459,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-23",
+      "node": "sumeru-hub",
+      "luaSeconds": 2239.16,
+      "level": 78,
+      "totalExp": 8993054,
+      "questXp": 4977881,
+      "killExp": 4015173,
+      "kills": 4460,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 2243.55,
+      "level": 78,
+      "totalExp": 8993054,
+      "questXp": 4977881,
+      "killExp": 4015173,
+      "kills": 4460,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 2320.35,
+      "level": 78,
+      "totalExp": 9146132,
+      "questXp": 4977881,
+      "killExp": 4168251,
+      "kills": 4553,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-24",
+      "node": "sumeru-hub",
+      "luaSeconds": 2326.36,
+      "level": 78,
+      "totalExp": 9146132,
+      "questXp": 4977881,
+      "killExp": 4168251,
+      "kills": 4553,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 2330.46,
+      "level": 78,
+      "totalExp": 9146132,
+      "questXp": 4977881,
+      "killExp": 4168251,
+      "kills": 4553,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 2407.13,
+      "level": 78,
+      "totalExp": 9295918,
+      "questXp": 4977881,
+      "killExp": 4318037,
+      "kills": 4644,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-25",
+      "node": "sumeru-hub",
+      "luaSeconds": 2418.23,
+      "level": 78,
+      "totalExp": 9310732,
+      "questXp": 4977881,
+      "killExp": 4332851,
+      "kills": 4653,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 2422.7,
+      "level": 78,
+      "totalExp": 9310732,
+      "questXp": 4977881,
+      "killExp": 4332851,
+      "kills": 4653,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sumeru-north-bank-terraces",
+      "luaSeconds": 2464.66,
+      "level": 79,
+      "totalExp": 9383156,
+      "questXp": 4977881,
+      "killExp": 4405275,
+      "kills": 4697,
+      "returns": 0
+    },
+    {
+      "id": "lv79",
+      "node": "sumeru-hub",
+      "luaSeconds": 2474.53,
+      "level": 79,
+      "totalExp": 9392042,
+      "questXp": 4977881,
+      "killExp": 4414161,
+      "kills": 4703,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-28753",
+      "luaSeconds": 2486.05,
+      "level": 79,
+      "totalExp": 9392042,
+      "questXp": 4977881,
+      "killExp": 4414161,
+      "kills": 4703,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-28753",
+      "luaSeconds": 2563.13,
+      "level": 79,
+      "totalExp": 9555981,
+      "questXp": 4977881,
+      "killExp": 4578100,
+      "kills": 4774,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-27",
+      "node": "sumeru-hub",
+      "luaSeconds": 2568.01,
+      "level": 79,
+      "totalExp": 9558290,
+      "questXp": 4977881,
+      "killExp": 4580409,
+      "kills": 4775,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-28753",
+      "luaSeconds": 2572.71,
+      "level": 79,
+      "totalExp": 9558290,
+      "questXp": 4977881,
+      "killExp": 4580409,
+      "kills": 4775,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-28753",
+      "luaSeconds": 2629.58,
+      "level": 79,
+      "totalExp": 9664504,
+      "questXp": 4977881,
+      "killExp": 4686623,
+      "kills": 4821,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-28",
+      "node": "sumeru-hub",
+      "luaSeconds": 2636.41,
+      "level": 79,
+      "totalExp": 9671431,
+      "questXp": 4977881,
+      "killExp": 4693550,
+      "kills": 4824,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-28753",
+      "luaSeconds": 2641.03,
+      "level": 79,
+      "totalExp": 9671431,
+      "questXp": 4977881,
+      "killExp": 4693550,
+      "kills": 4824,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-28753",
+      "luaSeconds": 2717.71,
+      "level": 79,
+      "totalExp": 9837679,
+      "questXp": 4977881,
+      "killExp": 4859798,
+      "kills": 4896,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-29",
+      "node": "sumeru-hub",
+      "luaSeconds": 2727.7,
+      "level": 79,
+      "totalExp": 9842297,
+      "questXp": 4977881,
+      "killExp": 4864416,
+      "kills": 4898,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-28753",
+      "luaSeconds": 2731.96,
+      "level": 79,
+      "totalExp": 9842297,
+      "questXp": 4977881,
+      "killExp": 4864416,
+      "kills": 4898,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-28753",
+      "luaSeconds": 2799.06,
+      "level": 79,
+      "totalExp": 9976219,
+      "questXp": 4977881,
+      "killExp": 4998338,
+      "kills": 4956,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-30",
+      "node": "sumeru-hub",
+      "luaSeconds": 2804.18,
+      "level": 79,
+      "totalExp": 9980837,
+      "questXp": 4977881,
+      "killExp": 5002956,
+      "kills": 4958,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-28753",
+      "luaSeconds": 2808.55,
+      "level": 79,
+      "totalExp": 9980837,
+      "questXp": 4977881,
+      "killExp": 5002956,
+      "kills": 4958,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-28753",
+      "luaSeconds": 2833.28,
+      "level": 80,
+      "totalExp": 10022399,
+      "questXp": 4977881,
+      "killExp": 5044518,
+      "kills": 4976,
+      "returns": 0
+    },
+    {
+      "id": "lv80",
+      "node": "sumeru-hub",
+      "luaSeconds": 2837.73,
+      "level": 80,
+      "totalExp": 10027017,
+      "questXp": 4977881,
+      "killExp": 5049136,
+      "kills": 4978,
+      "returns": 0
+    },
+    {
+      "id": "fontaine-hub",
+      "node": "fontaine-hub",
+      "luaSeconds": 2857.88,
+      "level": 80,
+      "totalExp": 10036868,
+      "questXp": 4977881,
+      "killExp": 5058987,
+      "kills": 4984,
+      "returns": 0
+    }
+  ],
+  "quests": [
+    "sumeru-leaf-crossing",
+    "sumeru-forest-levels",
+    "sumeru-observatory-map",
+    "sum-collei-guide",
+    "sum-wanderer-observation",
+    "sum-mapped-north-quay",
+    "sum-fungus-visitors",
+    "sum-kaveh-model",
+    "sum-nahida-map"
+  ],
+  "carried": [
+    "liyue-market-opening",
+    "ina-walking-teahouse",
+    "inazuma-torii-maze",
+    "mond-rest-stop",
+    "amber-join",
+    "mond-old-trail",
+    "ina-window-fireworks",
+    "beidou-join",
+    "ina-itto-three-games",
+    "liyue-caravan-search",
+    "liyue-harbor-meal",
+    "ayaka-join",
+    "inazuma-lantern-contest",
+    "mond-watchtower-clear",
+    "inazuma-moving-lantern",
+    "liyue-hauling-shortcut",
+    "mond-bennett-cave",
+    "liyue-book-rescue",
+    "mond-windmill",
+    "liyue-market-delivery",
+    "ina-sayu-quiet-route"
+  ],
+  "level": 80,
+  "wallMs": 2937550,
+  "activityWallMs": {
+    "travel": 505546,
+    "combat": 2412979,
+    "quest": 19025,
+    "gear": 0
+  },
+  "cumulativeWallMs": 5968013,
+  "bands": [
+    1,
+    20,
+    40,
+    60,
+    80
+  ],
+  "resumed": true,
+  "restored": true,
+  "nextQuest": "fontaine-moon-parcel",
+  "hunts": [
+    {
+      "site": "sumeru-north-forest-floor",
+      "kills": 76,
+      "exp": 87172,
+      "luaSeconds": 76.73
+    },
+    {
+      "site": "sumeru-north-forest-floor",
+      "kills": 81,
+      "exp": 92907,
+      "luaSeconds": 70.57
+    },
+    {
+      "site": "sumeru-north-forest-floor",
+      "kills": 85,
+      "exp": 97495,
+      "luaSeconds": 76.55
+    },
+    {
+      "site": "sumeru-north-forest-floor",
+      "kills": 78,
+      "exp": 89466,
+      "luaSeconds": 76.6
+    },
+    {
+      "site": "sumeru-north-forest-floor",
+      "kills": 81,
+      "exp": 92907,
+      "luaSeconds": 70.65
+    },
+    {
+      "site": "sumeru-north-forest-floor",
+      "kills": 85,
+      "exp": 97495,
+      "luaSeconds": 76.45
+    },
+    {
+      "site": "sumeru-north-forest-floor",
+      "kills": 82,
+      "exp": 94054,
+      "luaSeconds": 76.51
+    },
+    {
+      "site": "sumeru-north-forest-floor",
+      "kills": 26,
+      "exp": 29822,
+      "luaSeconds": 23.7
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 89,
+      "exp": 146494,
+      "luaSeconds": 76.83
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 89,
+      "exp": 146494,
+      "luaSeconds": 76.87
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 87,
+      "exp": 143202,
+      "luaSeconds": 76.62
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 90,
+      "exp": 148140,
+      "luaSeconds": 77.08
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 87,
+      "exp": 143202,
+      "luaSeconds": 76.73
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 89,
+      "exp": 146494,
+      "luaSeconds": 76.71
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 96,
+      "exp": 158016,
+      "luaSeconds": 76.8
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 84,
+      "exp": 138264,
+      "luaSeconds": 73.45
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 85,
+      "exp": 139910,
+      "luaSeconds": 76.54
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 91,
+      "exp": 149786,
+      "luaSeconds": 76.56
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 92,
+      "exp": 151432,
+      "luaSeconds": 76.69
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 86,
+      "exp": 141556,
+      "luaSeconds": 76.77
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 91,
+      "exp": 149786,
+      "luaSeconds": 76.52
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 89,
+      "exp": 146494,
+      "luaSeconds": 76.85
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 98,
+      "exp": 161308,
+      "luaSeconds": 76.92
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 93,
+      "exp": 153078,
+      "luaSeconds": 76.8
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 91,
+      "exp": 149786,
+      "luaSeconds": 76.67
+    },
+    {
+      "site": "sumeru-north-bank-terraces",
+      "kills": 44,
+      "exp": 72424,
+      "luaSeconds": 41.96
+    },
+    {
+      "site": "sites-hunt-28753",
+      "kills": 71,
+      "exp": 163939,
+      "luaSeconds": 77.08
+    },
+    {
+      "site": "sites-hunt-28753",
+      "kills": 46,
+      "exp": 106214,
+      "luaSeconds": 56.87
+    },
+    {
+      "site": "sites-hunt-28753",
+      "kills": 72,
+      "exp": 166248,
+      "luaSeconds": 76.68
+    },
+    {
+      "site": "sites-hunt-28753",
+      "kills": 58,
+      "exp": 133922,
+      "luaSeconds": 67.1
+    },
+    {
+      "site": "sites-hunt-28753",
+      "kills": 18,
+      "exp": 41562,
+      "luaSeconds": 24.73
+    }
+  ],
+  "guides": {
+    "sumeru-north-forest-floor-before-hunt": {
+      "status": "ready",
+      "stops": [
+        [
+          "sumeru-north-forest-floor",
+          "walk"
+        ]
+      ]
+    },
+    "sumeru-north-bank-terraces-before-hunt": {
+      "status": "blocked",
+      "reason": "必要Lv74",
+      "stops": [
+        [
+          "sum-wp-28745",
+          "walk"
+        ],
+        [
+          "sumeru-north-bank-terraces",
+          "walk"
+        ]
+      ]
+    },
+    "sites-hunt-28753-before-hunt": {
+      "status": "blocked",
+      "reason": "必要Lv79",
+      "stops": [
+        [
+          "sites-hunt-28753",
+          "walk"
+        ]
+      ]
+    },
+    "fontaine-hub": {
+      "status": "ready",
+      "stops": [
+        [
+          "sumeru-field",
+          "walk"
+        ],
+        [
+          "fontaine-entry",
+          "walk"
+        ],
+        [
+          "fontaine-hub",
+          "walk"
+        ]
+      ]
+    }
+  },
+  "canopyRoutes": true,
+  "colleiFloodDetour": true,
+  "resumeReason": "Recovered the earned Lv64 hub save after the third story quest test moved on before the upper-shelf guard was defeated.",
+  "sumeruOnlyTimingByScene": [
+    {
+      "band": 60,
+      "node": "sumeru-hub",
+      "label": "スメール・樹陰の広場",
+      "milliseconds": {
+        "travel": 113381,
+        "combat": 13218,
+        "quest": 19025,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sumeru-river-roots",
+      "label": "川辺の根元",
+      "milliseconds": {
+        "travel": 9201,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sumeru-river-bank",
+      "label": "葉橋の向こう岸",
+      "milliseconds": {
+        "travel": 5150,
+        "combat": 4650,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sumeru-canopy-junction",
+      "label": "葉と種羽根の分岐",
+      "milliseconds": {
+        "travel": 10301,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sumeru-root-slope",
+      "label": "伸びた根の階段",
+      "milliseconds": {
+        "travel": 7284,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sumeru-observation-stop",
+      "label": "幹の中継所",
+      "milliseconds": {
+        "travel": 16634,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sumeru-branch-run",
+      "label": "幹の上の枝間水路",
+      "milliseconds": {
+        "travel": 7934,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sumeru-observatory-approach",
+      "label": "観測所へ続く大枝",
+      "milliseconds": {
+        "travel": 3834,
+        "combat": 7633,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sumeru-observatory-terrace",
+      "label": "枝傘の止まり台",
+      "milliseconds": {
+        "travel": 7500,
+        "combat": 11601,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sumeru-sky-observatory",
+      "label": "空の観測所",
+      "milliseconds": {
+        "travel": 7784,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sum-collei-trail",
+      "label": "スメール・林巡りの練習道",
+      "milliseconds": {
+        "travel": 9517,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sum-collei-rainfork",
+      "label": "スメール・水音の分かれ道",
+      "milliseconds": {
+        "travel": 7817,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sum-collei-welcome",
+      "label": "スメール・巡林の集合所",
+      "milliseconds": {
+        "travel": 4833,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sum-wanderer-trail",
+      "label": "スメール・大樹の裏道",
+      "milliseconds": {
+        "travel": 8717,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sum-wanderer-hollow",
+      "label": "スメール・枝切れの洞穴",
+      "milliseconds": {
+        "travel": 12534,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sum-wp-28740",
+      "label": "スメールの森林・大樹の対岸",
+      "milliseconds": {
+        "travel": 19867,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sum-wp-28741",
+      "label": "スメールの森林・森林北の分岐",
+      "milliseconds": {
+        "travel": 53083,
+        "combat": 4268,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sum-wp-28701",
+      "label": "スメールの森林・北の森の神像",
+      "milliseconds": {
+        "travel": 6483,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sum-wp-69098",
+      "label": "スメールの森林・バイダ港の船着き場",
+      "milliseconds": {
+        "travel": 6884,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sum-visitors-meadow",
+      "label": "スメール・観測器の草地",
+      "milliseconds": {
+        "travel": 5917,
+        "combat": 1700,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sum-visitors-terrace",
+      "label": "スメール・標本台の段丘",
+      "milliseconds": {
+        "travel": 4001,
+        "combat": 8116,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sum-visitors-store",
+      "label": "スメール・標本の保管所",
+      "milliseconds": {
+        "travel": 8368,
+        "combat": 6350,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sum-kaveh-workshop",
+      "label": "スメール・樹上の模型工房",
+      "milliseconds": {
+        "travel": 5333,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sumeru-field",
+      "label": "スメール・雨林の道",
+      "milliseconds": {
+        "travel": 417,
+        "combat": 13517,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sumeru-north-forest-floor",
+      "label": "スメール・北の森の林床",
+      "milliseconds": {
+        "travel": 18633,
+        "combat": 589280,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sum-wp-28745",
+      "label": "スメールの森林・北岸の見晴らし台",
+      "milliseconds": {
+        "travel": 53040,
+        "combat": 1450,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sumeru-north-bank-terraces",
+      "label": "スメール・北岸の根段丘",
+      "milliseconds": {
+        "travel": 72401,
+        "combat": 1409600,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sites-hunt-28753",
+      "label": "北森の秘境周辺",
+      "milliseconds": {
+        "travel": 6918,
+        "combat": 322147,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "sites-hunt-28753",
+      "label": "北森の秘境周辺",
+      "milliseconds": {
+        "travel": 0,
+        "combat": 4801,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "sum-wp-28741",
+      "label": "スメールの森林・森林北の分岐",
+      "milliseconds": {
+        "travel": 0,
+        "combat": 400,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "sumeru-hub",
+      "label": "スメール・樹陰の広場",
+      "milliseconds": {
+        "travel": 11313,
+        "combat": 883,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "sumeru-field",
+      "label": "スメール・雨林の道",
+      "milliseconds": {
+        "travel": 467,
+        "combat": 6184,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-entry",
+      "label": "フォンテーヌ・地域の入口",
+      "milliseconds": {
+        "travel": 0,
+        "combat": 6150,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-hub",
+      "label": "フォンテーヌ・水辺の広場",
+      "milliseconds": {
+        "travel": 0,
+        "combat": 1031,
+        "quest": 0,
+        "gear": 0
+      }
+    }
+  ],
+  "freshChromeReadback": {
+    "freshChromeContext": true,
+    "saveSha256": "344d6ed7d985c71593ffb4980d2d95da471b6e001561aeb1a46dfb3ff44045e6",
+    "clockSha256": "3f23e9817bbfdd64227b13db1107314503a369635d37d3a9ec07b344ed9ac0ca",
+    "place": "fontaine-hub",
+    "level": 80,
+    "totalExp": 10036868,
+    "reports": 30,
+    "elapsedMs": 5968013,
+    "firstQuestAccepted": "fontaine-moon-parcel",
+    "errors": []
+  },
+  "luaClockComparison": {
+    "browserInputSeconds": 2857.41,
+    "previousSixQuestLuaSeconds": 4249.35,
+    "interpretation": "The browser route adds three quests and uses the earned upgraded sword and a town recovery between sorties."
+  },
+  "independentLeafBridgeComparison": {
+    "sourceSha256": "01e450f1b7926d920ff30570a29fbeca36ab3ff52a3d15cce255ae444514829b",
+    "level": 72,
+    "node": "sumeru-river-roots",
+    "time": 8.666666666666677,
+    "fixedActorsAndBridge": true,
+    "drawCommandsByProfile": {
+      "sprite": 18,
+      "rect": 3451,
+      "h48c32": 2057,
+      "h32c16": 892
+    },
+    "errors": []
+  },
+  "independentTerrainSceneCheck": {
+    "tiers": [
+      "source",
+      4096,
+      6144
+    ],
+    "results": [
+      {
+        "id": "sum-wp-36674",
+        "key": "sumeruDesertTombApproach",
+        "file": "sumeru-desert-tomb-approach-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28940
+      },
+      {
+        "id": "sum-wp-36675",
+        "key": "sumeruDesertTombApproach",
+        "file": "sumeru-desert-tomb-approach-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28940
+      },
+      {
+        "id": "sum-wp-36677",
+        "key": "sumeruDesertTombApproach",
+        "file": "sumeru-desert-tomb-approach-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28940
+      },
+      {
+        "id": "sum-wp-36689",
+        "key": "sumeruDesertTombApproach",
+        "file": "sumeru-desert-tomb-approach-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28940
+      },
+      {
+        "id": "sum-wp-36690",
+        "key": "sumeruDesertTombApproach",
+        "file": "sumeru-desert-tomb-approach-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28940
+      },
+      {
+        "id": "sum-wp-36691",
+        "key": "sumeruDesertTombApproach",
+        "file": "sumeru-desert-tomb-approach-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28940
+      },
+      {
+        "id": "sum-wp-36696",
+        "key": "sumeruDesertTombApproach",
+        "file": "sumeru-desert-tomb-approach-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28940
+      },
+      {
+        "id": "sum-wp-36699",
+        "key": "sumeruDesertTombApproach",
+        "file": "sumeru-desert-tomb-approach-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28940
+      },
+      {
+        "id": "sum-wp-41819",
+        "key": "sumeruDesertTombApproach",
+        "file": "sumeru-desert-tomb-approach-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28940
+      },
+      {
+        "id": "sum-wp-41821",
+        "key": "sumeruDesertTombApproach",
+        "file": "sumeru-desert-tomb-approach-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28940
+      },
+      {
+        "id": "sum-wp-41822",
+        "key": "sumeruDesertTombApproach",
+        "file": "sumeru-desert-tomb-approach-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28940
+      },
+      {
+        "id": "sum-wp-41840",
+        "key": "sumeruDesertTombApproach",
+        "file": "sumeru-desert-tomb-approach-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28940
+      },
+      {
+        "id": "sum-wp-36680",
+        "key": "sumSandMarket",
+        "file": "sum-sands-market-background-v1.png",
+        "bundle": "sum-sands-native-backgrounds.lua",
+        "packedBytes": 28818
+      },
+      {
+        "id": "sum-wp-36684",
+        "key": "sumSandMarket",
+        "file": "sum-sands-market-background-v1.png",
+        "bundle": "sum-sands-native-backgrounds.lua",
+        "packedBytes": 28818
+      },
+      {
+        "id": "sum-wp-36676",
+        "key": "sumSandEastBasin",
+        "file": "sum-sands-basin-background-v1.png",
+        "bundle": "sum-sands-native-backgrounds.lua",
+        "packedBytes": 27956
+      },
+      {
+        "id": "sum-wp-36681",
+        "key": "sumSandEastBasin",
+        "file": "sum-sands-basin-background-v1.png",
+        "bundle": "sum-sands-native-backgrounds.lua",
+        "packedBytes": 27956
+      },
+      {
+        "id": "sum-wp-36685",
+        "key": "sumSandEastBasin",
+        "file": "sum-sands-basin-background-v1.png",
+        "bundle": "sum-sands-native-backgrounds.lua",
+        "packedBytes": 27956
+      },
+      {
+        "id": "sum-wp-36688",
+        "key": "sumSandEastBasin",
+        "file": "sum-sands-basin-background-v1.png",
+        "bundle": "sum-sands-native-backgrounds.lua",
+        "packedBytes": 27956
+      },
+      {
+        "id": "sum-wp-41820",
+        "key": "sumSandEastBasin",
+        "file": "sum-sands-basin-background-v1.png",
+        "bundle": "sum-sands-native-backgrounds.lua",
+        "packedBytes": 27956
+      },
+      {
+        "id": "sum-wp-41827",
+        "key": "sumSandEastBasin",
+        "file": "sum-sands-basin-background-v1.png",
+        "bundle": "sum-sands-native-backgrounds.lua",
+        "packedBytes": 27956
+      },
+      {
+        "id": "sum-wp-41828",
+        "key": "sumSandEastBasin",
+        "file": "sum-sands-basin-background-v1.png",
+        "bundle": "sum-sands-native-backgrounds.lua",
+        "packedBytes": 27956
+      },
+      {
+        "id": "sum-wp-41830",
+        "key": "sumSandEastBasin",
+        "file": "sum-sands-basin-background-v1.png",
+        "bundle": "sum-sands-native-backgrounds.lua",
+        "packedBytes": 27956
+      },
+      {
+        "id": "sum-wp-41832",
+        "key": "sumSandEastBasin",
+        "file": "sum-sands-basin-background-v1.png",
+        "bundle": "sum-sands-native-backgrounds.lua",
+        "packedBytes": 27956
+      },
+      {
+        "id": "sum-wp-41834",
+        "key": "sumSandEastBasin",
+        "file": "sum-sands-basin-background-v1.png",
+        "bundle": "sum-sands-native-backgrounds.lua",
+        "packedBytes": 27956
+      },
+      {
+        "id": "sum-wp-41839",
+        "key": "sumSandEastBasin",
+        "file": "sum-sands-basin-background-v1.png",
+        "bundle": "sum-sands-native-backgrounds.lua",
+        "packedBytes": 27956
+      },
+      {
+        "id": "sum-wp-36692",
+        "key": "sumRoyalDen",
+        "file": "sum-royal-den-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28106
+      },
+      {
+        "id": "sum-wp-36693",
+        "key": "sumRoyalDen",
+        "file": "sum-royal-den-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28106
+      },
+      {
+        "id": "sum-wp-41826",
+        "key": "sumRoyalDen",
+        "file": "sum-royal-den-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28106
+      },
+      {
+        "id": "sum-wp-41835",
+        "key": "sumRoyalDen",
+        "file": "sum-royal-den-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28106
+      },
+      {
+        "id": "sum-wp-41838",
+        "key": "sumRoyalDen",
+        "file": "sum-royal-den-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 28106
+      },
+      {
+        "id": "sum-wp-36679",
+        "key": "tunBlueCut",
+        "file": "tun-blue-cut-background-v1.png",
+        "bundle": "tun-domains-native-backgrounds.lua",
+        "packedBytes": 28242
+      },
+      {
+        "id": "sum-wp-36686",
+        "key": "tunBlueCut",
+        "file": "tun-blue-cut-background-v1.png",
+        "bundle": "tun-domains-native-backgrounds.lua",
+        "packedBytes": 28242
+      },
+      {
+        "id": "sum-wp-36683",
+        "key": "sumRedSandWell",
+        "file": "sum-redsand-well-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 26846
+      },
+      {
+        "id": "sum-wp-36695",
+        "key": "sumRedSandWell",
+        "file": "sum-redsand-well-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 26846
+      },
+      {
+        "id": "sum-wp-36694",
+        "key": "sumDuneVault",
+        "file": "sum-dune-vault-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 26600
+      },
+      {
+        "id": "sum-wp-36697",
+        "key": "sumDuneVault",
+        "file": "sum-dune-vault-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 26600
+      },
+      {
+        "id": "sum-wp-36700",
+        "key": "sumDuneVault",
+        "file": "sum-dune-vault-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 26600
+      },
+      {
+        "id": "sum-wp-36701",
+        "key": "sumDuneVault",
+        "file": "sum-dune-vault-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 26600
+      },
+      {
+        "id": "sum-wp-36702",
+        "key": "sumDuneVault",
+        "file": "sum-dune-vault-background-v1.png",
+        "bundle": "sum-desert-native-backgrounds.lua",
+        "packedBytes": 26600
+      },
+      {
+        "id": "sum-wp-36687",
+        "key": "sumSandWindcut",
+        "file": "sum-sands-windcut-background-v1.png",
+        "bundle": "sum-sands-native-backgrounds.lua",
+        "packedBytes": 26382
+      },
+      {
+        "id": "sum-wp-41836",
+        "key": "sumSandWindcut",
+        "file": "sum-sands-windcut-background-v1.png",
+        "bundle": "sum-sands-native-backgrounds.lua",
+        "packedBytes": 26382
+      },
+      {
+        "id": "asimon-field-ruins",
+        "key": "asimonField",
+        "file": "asimon-field-background-v1.png",
+        "bundle": "field-arenas-sumeru-native-backgrounds.lua",
+        "packedBytes": 27406
+      }
+    ]
+  },
+  "independentVeluriyamDetour": {
+    "bottlePersists": true,
+    "wrongPatternRejected": true,
+    "revisit": true,
+    "missedStopReachedTerminal": true,
+    "reverseMidStop": true,
+    "lookoutChest": true,
+    "returnedByRail": true,
+    "readbackAfterReload": true,
+    "track": {
+      "key": "mirageTrack",
+      "file": "mirage-track-background-v1.png",
+      "state": "ready"
+    },
+    "commands": {
+      "png": 8,
+      "standard": 5924,
+      "light": 1480
+    },
+    "firstReport": [
+      13400,
+      510,
+      2
+    ],
+    "secondReport": [
+      18100,
+      680,
+      3
+    ],
+    "sourceSha256": "3d63eb420f35df73d8d093137b5f0fd77f1a0d9920125a3b06e534a7c1972739",
+    "startLevel": 74,
+    "errors": []
+  },
+  "activeAdventureCatalog": {
+    "storyReports": 276,
+    "encounters": {
+      "field": 63,
+      "legend": 56,
+      "stygian": 7,
+      "weekly": 16
+    }
+  }
+}
