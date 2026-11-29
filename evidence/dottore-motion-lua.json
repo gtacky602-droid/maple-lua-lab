@@ -1,0 +1,1061 @@
+{
+  "baseline": "ed3c2de8b0b5d6fbb57df0fc20bc3c603981f02a",
+  "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+  "bosses": {
+    "false_moon": {
+      "outcomes": [
+        {
+          "controller": "false_moon",
+          "case": "false-moon-full",
+          "label": "擬影を3体倒して帰還",
+          "ticks": 7154,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "ward": {
+            "tick": 1022,
+            "moveTick": 360,
+            "x": 169.0,
+            "hpLoss": 0,
+            "event": "false-moon:WM08:ward"
+          },
+          "scenes": [
+            {
+              "tick": 1467,
+              "node": "nod-false-moon-rift",
+              "epoch": 1
+            },
+            {
+              "tick": 2832,
+              "node": "nod-false-moon-court",
+              "epoch": 2
+            }
+          ],
+          "pulses": [
+            {
+              "moveTick": 180,
+              "loss": 28
+            }
+          ],
+          "settlement": {
+            "tick": 2838,
+            "defeated": 3,
+            "bossHpBefore": 3400,
+            "bossHpAfter": 2992,
+            "loss": 408
+          },
+          "missedRift": null,
+          "exposureTicks": 360,
+          "exposureDamage": 32,
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640
+          },
+          "trialLoadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "survivingHp": [
+            103648,
+            103256
+          ],
+          "checkpointSha256": null,
+          "expertClears": [
+            2,
+            3
+          ]
+        },
+        {
+          "controller": "false_moon",
+          "case": "false-moon-early",
+          "label": "擬影を1体倒して早期帰還",
+          "ticks": 7389,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "ward": {
+            "tick": 1022,
+            "moveTick": 360,
+            "x": 323.0,
+            "hpLoss": 106,
+            "event": "false-moon:WM08:hit"
+          },
+          "scenes": [
+            {
+              "tick": 1467,
+              "node": "nod-false-moon-rift",
+              "epoch": 1
+            },
+            {
+              "tick": 2198,
+              "node": "nod-false-moon-court",
+              "epoch": 2
+            }
+          ],
+          "pulses": [
+            {
+              "moveTick": 180,
+              "loss": 28
+            }
+          ],
+          "settlement": {
+            "tick": 2204,
+            "defeated": 1,
+            "bossHpBefore": 3400,
+            "bossHpAfter": 3264,
+            "loss": 136
+          },
+          "missedRift": null,
+          "exposureTicks": 360,
+          "exposureDamage": 32,
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640
+          },
+          "trialLoadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "survivingHp": [
+            103542,
+            103288
+          ],
+          "checkpointSha256": null,
+          "expertClears": [
+            2,
+            3
+          ]
+        },
+        {
+          "controller": "false_moon",
+          "case": "false-moon-missed",
+          "label": "裂け目を見送る",
+          "ticks": 6988,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "ward": {
+            "tick": 1022,
+            "moveTick": 360,
+            "x": 323.0,
+            "hpLoss": 106,
+            "event": "false-moon:WM08:hit"
+          },
+          "scenes": [],
+          "pulses": [
+            {
+              "moveTick": 180,
+              "loss": 28
+            },
+            {
+              "moveTick": 360,
+              "loss": 28
+            },
+            {
+              "moveTick": 540,
+              "loss": 28
+            },
+            {
+              "moveTick": 720,
+              "loss": 28
+            }
+          ],
+          "settlement": null,
+          "missedRift": {
+            "tick": 2067,
+            "bossHp": 3400,
+            "scene": "nod-false-moon-court"
+          },
+          "exposureTicks": 0,
+          "exposureDamage": 0,
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640
+          },
+          "trialLoadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "survivingHp": [
+            103506,
+            103288
+          ],
+          "checkpointSha256": null,
+          "expertClears": [
+            2,
+            3
+          ]
+        }
+      ],
+      "frames": {
+        "WM08 遺骸の前の溜め": {
+          "tick": 774,
+          "moveTick": 112,
+          "move": "WM08",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 4444,
+              "newRects": 4524,
+              "unpackedBytes": 560205,
+              "packedBytes": 106394
+            },
+            "h32c16": {
+              "oldRects": 2008,
+              "newRects": 2053,
+              "unpackedBytes": 251479,
+              "packedBytes": 52976
+            }
+          }
+        },
+        "WM08 最初の衝撃": {
+          "tick": 786,
+          "moveTick": 124,
+          "move": "WM08",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 4447,
+              "newRects": 4527,
+              "unpackedBytes": 556624,
+              "packedBytes": 106659
+            },
+            "h32c16": {
+              "oldRects": 2011,
+              "newRects": 2056,
+              "unpackedBytes": 244927,
+              "packedBytes": 53234
+            }
+          }
+        },
+        "WM08 偽月の衝撃を溜める": {
+          "tick": 995,
+          "moveTick": 333,
+          "move": "WM08",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 4456,
+              "newRects": 4536,
+              "unpackedBytes": 560593,
+              "packedBytes": 107129
+            },
+            "h32c16": {
+              "oldRects": 2020,
+              "newRects": 2065,
+              "unpackedBytes": 249401,
+              "packedBytes": 53720
+            }
+          }
+        },
+        "WM08 月輪が開く": {
+          "tick": 1024,
+          "moveTick": 362,
+          "move": "WM08",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 4457,
+              "newRects": 4537,
+              "unpackedBytes": 560674,
+              "packedBytes": 107238
+            },
+            "h32c16": {
+              "oldRects": 2021,
+              "newRects": 2066,
+              "unpackedBytes": 252141,
+              "packedBytes": 53833
+            }
+          }
+        },
+        "WM08 衝撃後の立て直し": {
+          "tick": 1046,
+          "moveTick": 384,
+          "move": "WM08",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 4445,
+              "newRects": 4525,
+              "unpackedBytes": 555134,
+              "packedBytes": 106265
+            },
+            "h32c16": {
+              "oldRects": 2009,
+              "newRects": 2054,
+              "unpackedBytes": 248535,
+              "packedBytes": 52850
+            }
+          }
+        },
+        "WM16 外界に帰還": {
+          "tick": 2834,
+          "moveTick": 92,
+          "move": "WM16",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 4420,
+              "newRects": 4500,
+              "unpackedBytes": 555781,
+              "packedBytes": 104686
+            },
+            "h32c16": {
+              "oldRects": 1993,
+              "newRects": 2038,
+              "unpackedBytes": 247019,
+              "packedBytes": 51367
+            }
+          }
+        },
+        "WM16 身を落とす": {
+          "tick": 2848,
+          "moveTick": 106,
+          "move": "WM16",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 4420,
+              "newRects": 4500,
+              "unpackedBytes": 556661,
+              "packedBytes": 104677
+            },
+            "h32c16": {
+              "oldRects": 1993,
+              "newRects": 2038,
+              "unpackedBytes": 249986,
+              "packedBytes": 51379
+            }
+          }
+        },
+        "WM16 反撃の開始": {
+          "tick": 2862,
+          "moveTick": 120,
+          "move": "WM16",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 4422,
+              "newRects": 4502,
+              "unpackedBytes": 555683,
+              "packedBytes": 104674
+            },
+            "h32c16": {
+              "oldRects": 1995,
+              "newRects": 2040,
+              "unpackedBytes": 247140,
+              "packedBytes": 51347
+            }
+          }
+        },
+        "WM16 ダウン中": {
+          "tick": 3042,
+          "moveTick": 300,
+          "move": "WM16",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 4422,
+              "newRects": 4502,
+              "unpackedBytes": 555325,
+              "packedBytes": 104704
+            },
+            "h32c16": {
+              "oldRects": 1995,
+              "newRects": 2040,
+              "unpackedBytes": 249930,
+              "packedBytes": 51415
+            }
+          }
+        },
+        "WM16 復帰する": {
+          "tick": 3253,
+          "moveTick": 511,
+          "move": "WM16",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 4420,
+              "newRects": 4500,
+              "unpackedBytes": 554910,
+              "packedBytes": 104699
+            },
+            "h32c16": {
+              "oldRects": 1993,
+              "newRects": 2038,
+              "unpackedBytes": 247790,
+              "packedBytes": 51421
+            }
+          }
+        }
+      },
+      "summary": {
+        "h32c16FewerRectanglesVsH48c32Percent": [
+          54.46,
+          54.71
+        ],
+        "h32c16MotionRectangleOverheadVsBaselinePercent": [
+          2.23,
+          2.26
+        ],
+        "h32c16PackedByteReductionBeforeGzipPercent": [
+          78.27,
+          79.45
+        ]
+      }
+    },
+    "heretic": {
+      "outcomes": [
+        {
+          "controller": "heretic",
+          "case": "heretic-stopped",
+          "label": "結合点を壊して詠唱を中断",
+          "ticks": 8410,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "phases": [
+            "p1",
+            "changing",
+            "p2",
+            "trial",
+            "p2",
+            "trial",
+            "p2"
+          ],
+          "anchorHits": [
+            2,
+            1,
+            0
+          ],
+          "opened": {
+            "tick": 265,
+            "remaining": 1535,
+            "chant": 24
+          },
+          "chantHits": [
+            23,
+            22,
+            21,
+            20,
+            19,
+            18,
+            17,
+            16,
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "stopped": {
+            "tick": 1129,
+            "hp": 2250
+          },
+          "expired": null,
+          "pushes": [],
+          "shockHits": [],
+          "exposureTicks": 720,
+          "exposureDamage": 40,
+          "expertClears": [
+            2,
+            3
+          ],
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640
+          },
+          "trialLoadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "survivingHp": [
+            103244,
+            102768
+          ],
+          "checkpointSha256": null
+        },
+        {
+          "controller": "heretic",
+          "case": "heretic-open-expired",
+          "label": "結合点を壊して時間切れ",
+          "ticks": 8577,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "phases": [
+            "p1",
+            "changing",
+            "p2",
+            "trial",
+            "p2",
+            "trial",
+            "p2"
+          ],
+          "anchorHits": [
+            2,
+            1,
+            0
+          ],
+          "opened": {
+            "tick": 265,
+            "remaining": 1535,
+            "chant": 24
+          },
+          "chantHits": [],
+          "stopped": null,
+          "expired": {
+            "tick": 1800,
+            "hp": 2250,
+            "chant": 24
+          },
+          "pushes": [],
+          "shockHits": [
+            {
+              "tick": 180,
+              "loss": 125
+            }
+          ],
+          "exposureTicks": 0,
+          "exposureDamage": 0,
+          "expertClears": [
+            2,
+            3
+          ],
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640
+          },
+          "trialLoadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "survivingHp": [
+            103078,
+            102479
+          ],
+          "checkpointSha256": null
+        },
+        {
+          "controller": "heretic",
+          "case": "heretic-closed-expired",
+          "label": "結合点を残して時間切れ",
+          "ticks": 8650,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "phases": [
+            "p1",
+            "changing",
+            "p2",
+            "trial",
+            "p2",
+            "trial",
+            "p2"
+          ],
+          "anchorHits": [],
+          "opened": null,
+          "chantHits": [],
+          "stopped": null,
+          "expired": {
+            "tick": 1800,
+            "hp": 2250,
+            "chant": 24
+          },
+          "pushes": [
+            {
+              "tick": 586,
+              "distance": 30.8
+            },
+            {
+              "tick": 1310,
+              "distance": 30.8
+            }
+          ],
+          "shockHits": [
+            {
+              "tick": 180,
+              "loss": 125
+            }
+          ],
+          "exposureTicks": 0,
+          "exposureDamage": 0,
+          "expertClears": [
+            2,
+            3
+          ],
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640
+          },
+          "trialLoadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "survivingHp": [
+            103201,
+            102602
+          ],
+          "checkpointSha256": null
+        }
+      ],
+      "frames": {
+        "WH01 折り返しの構え": {
+          "tick": 93,
+          "moveTick": 56,
+          "move": "WH01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5134,
+              "newRects": 5213,
+              "unpackedBytes": 735549,
+              "packedBytes": 116768
+            },
+            "h32c16": {
+              "oldRects": 2307,
+              "newRects": 2365,
+              "unpackedBytes": 331387,
+              "packedBytes": 55564
+            }
+          }
+        },
+        "WH01 転位の直前": {
+          "tick": 106,
+          "moveTick": 69,
+          "move": "WH01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5134,
+              "newRects": 5213,
+              "unpackedBytes": 736318,
+              "packedBytes": 116460
+            },
+            "h32c16": {
+              "oldRects": 2307,
+              "newRects": 2365,
+              "unpackedBytes": 329379,
+              "packedBytes": 55500
+            }
+          }
+        },
+        "WH01 転位と残光": {
+          "tick": 112,
+          "moveTick": 75,
+          "move": "WH01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5532,
+              "newRects": 5616,
+              "unpackedBytes": 787692,
+              "packedBytes": 125850
+            },
+            "h32c16": {
+              "oldRects": 2446,
+              "newRects": 2509,
+              "unpackedBytes": 347922,
+              "packedBytes": 58887
+            }
+          }
+        },
+        "WH01 立て直し": {
+          "tick": 128,
+          "moveTick": 91,
+          "move": "WH01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5266,
+              "newRects": 5350,
+              "unpackedBytes": 746637,
+              "packedBytes": 119986
+            },
+            "h32c16": {
+              "oldRects": 2331,
+              "newRects": 2394,
+              "unpackedBytes": 329930,
+              "packedBytes": 56407
+            }
+          }
+        },
+        "WH13 詠唱の立ち上がり": {
+          "tick": 2828,
+          "moveTick": 45,
+          "move": "WH13",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5220,
+              "newRects": 5299,
+              "unpackedBytes": 650015,
+              "packedBytes": 122968
+            },
+            "h32c16": {
+              "oldRects": 2384,
+              "newRects": 2442,
+              "unpackedBytes": 295178,
+              "packedBytes": 61629
+            }
+          }
+        },
+        "WH13 結合点の試練": {
+          "tick": 3084,
+          "moveTick": 301,
+          "move": "WH13",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5219,
+              "newRects": 5298,
+              "unpackedBytes": 649924,
+              "packedBytes": 123451
+            },
+            "h32c16": {
+              "oldRects": 2392,
+              "newRects": 2450,
+              "unpackedBytes": 295730,
+              "packedBytes": 62236
+            }
+          }
+        },
+        "WH13 詠唱が半分まで減る": {
+          "tick": 3480,
+          "moveTick": 697,
+          "move": "WH13",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5219,
+              "newRects": 5298,
+              "unpackedBytes": 649220,
+              "packedBytes": 123394
+            },
+            "h32c16": {
+              "oldRects": 2392,
+              "newRects": 2450,
+              "unpackedBytes": 296997,
+              "packedBytes": 62199
+            }
+          }
+        },
+        "WH19 詠唱が崩れる": {
+          "tick": 3938,
+          "moveTick": 26,
+          "move": "WH19",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5174,
+              "newRects": 5253,
+              "unpackedBytes": 648946,
+              "packedBytes": 120830
+            },
+            "h32c16": {
+              "oldRects": 2347,
+              "newRects": 2405,
+              "unpackedBytes": 294982,
+              "packedBytes": 59647
+            }
+          }
+        },
+        "WH19 反撃の開始": {
+          "tick": 3972,
+          "moveTick": 60,
+          "move": "WH19",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5175,
+              "newRects": 5254,
+              "unpackedBytes": 647405,
+              "packedBytes": 119578
+            },
+            "h32c16": {
+              "oldRects": 2348,
+              "newRects": 2406,
+              "unpackedBytes": 293355,
+              "packedBytes": 58247
+            }
+          }
+        },
+        "WH19 ダウン中": {
+          "tick": 4282,
+          "moveTick": 370,
+          "move": "WH19",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5181,
+              "newRects": 5260,
+              "unpackedBytes": 648327,
+              "packedBytes": 119504
+            },
+            "h32c16": {
+              "oldRects": 2345,
+              "newRects": 2403,
+              "unpackedBytes": 292094,
+              "packedBytes": 58241
+            }
+          }
+        },
+        "WH19 光背を戻す": {
+          "tick": 4722,
+          "moveTick": 810,
+          "move": "WH19",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5179,
+              "newRects": 5258,
+              "unpackedBytes": 647870,
+              "packedBytes": 119602
+            },
+            "h32c16": {
+              "oldRects": 2343,
+              "newRects": 2401,
+              "unpackedBytes": 293715,
+              "packedBytes": 58254
+            }
+          }
+        }
+      },
+      "summary": {
+        "h32c16FewerRectanglesVsH48c32Percent": [
+          53.76,
+          55.32
+        ],
+        "h32c16MotionRectangleOverheadVsBaselinePercent": [
+          2.42,
+          2.7
+        ],
+        "h32c16PackedByteReductionBeforeGzipPercent": [
+          78.96,
+          83.23
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "matchingCombatAndRewards": true,
+    "matchingHudAndPlatforms": 21,
+    "earnedExpertReplays": 6,
+    "packedExpansionsMatchUnpacked": 84,
+    "otherRegressions": [
+      "test_false_moon_weekly.py",
+      "test_coop_false_moon.py",
+      "test_heretic_weekly.py",
+      "test_coop_heretic.py"
+    ]
+  }
+}

@@ -427,15 +427,14 @@ return function(C,M)
    f.draws[#f.draws+1]={kind='rect',x=x-s.camera,y=y,w=width,h=height,color=color,opacity=opacity}
   end
  end
- local function orbits(rect,x,y,age,down)
-  local radius=down and 53 or 68
+ local function orbits(rect,x,y,age,radius,tilt)
   for i=0,31 do
    local a=2*math.pi*i/32
-   rect(x+math.cos(a)*radius-3,y+math.sin(a)*radius*.77-3,6,6,i%4==0 and M.water or M.gold,.81)
+   rect(x+math.cos(a)*radius-3,y+math.sin(a)*radius*.77+math.cos(a)*tilt-3,6,6,i%4==0 and M.water or M.gold,.81)
   end
   for i=1,3 do
    local a=age*.012+i*2*math.pi/3
-   local px,py=x+math.cos(a)*(radius+17),y+math.sin(a)*(radius+4)
+   local px,py=x+math.cos(a)*(radius+17),y+math.sin(a)*(radius+4)+math.cos(a)*tilt
    local co=i==1 and M.water or i==2 and M.violet or M.ice
    rect(px-6,py-4,12,8,co);rect(px-3,py-8,6,16,co)
   end
@@ -447,6 +446,25 @@ return function(C,M)
   if active then rect(z.lo,z.y-z.h,z.hi-z.lo,2,z.color,.9) end
  end
  local labels={outer='外界',entering='異界へ移動中',inner='異界',returning='外界へ帰還'}
+ local ease=C.stygianEase
+ local function moonPose(c)
+  if not c then return 0,0,0,0 end
+  if c.key=='WM16' then
+   local t,m=c.t,c.move
+   local landed=t-m.scene_commit_tick
+   local fall=ease(landed/(m.exposure[1]-m.scene_commit_tick))
+    *(1-ease((t-m.exposure[2])/(m.total-m.exposure[2])))
+   return fall,0,0,0
+  end
+  if c.key=='WM08' then
+   local gather,hit,settle=C.stygianBeat(c.t,c.move.windows,c.move.recovery)
+   local crash=c.move.windows[2][1]
+   local force=c.t<crash-60 and .44 or 1
+   local charge=ease((c.t-crash+60)/60)*(1-ease((c.t-crash)/6))
+   return 0,math.max(gather*force,charge),hit*force,settle*force
+  end
+  return 0,0,0,0
+ end
  function controller.observe(f,s,w,spec,mode,profile)
   local b,e,c=f.weeklyBoss,w.primary,w.cast
   b.label=c and c.move.title or '構え直し';b.formName=labels[w.stage]
@@ -460,9 +478,23 @@ return function(C,M)
   local art=C.falseMoonWeeklyArt.idle;local y=spec.floorY
   local inside=v.scene=='inner'
   if not inside then
-   local down=w.phase=='exposure';local hover=down and 0 or 15+math.sin(w.clock/25)*3
-   orbits(rear,e.x,y-109-hover,w.clock,down)
-   C.drawTallerHumanArt(back,art,e.x-s.camera,e.y-hover,down and 136 or 148,mode,profile,e.dir>0,nil,w.clock/60)
+   local fall,gather,hit,settle=moonPose(c)
+   local down=w.phase=='exposure' and c and c.key~='WM16' and 1 or 0
+   local dip=math.max(fall,down)
+   local hover=(15+math.sin(w.clock/25)*3)*(1-dip)+8*gather
+   local lean=16*gather-29*hit+10*settle+20*fall
+   local radius=68-15*dip-23*gather+34*hit
+   orbits(rear,e.x-(e.dir>0 and lean or -lean)*.4,y-109-hover+23*fall+9*settle,
+    w.clock+hit*38,radius,15*gather-22*hit)
+   local pose
+   if fall+gather+hit+settle>0 then
+    pose=function(u,v)
+     local above=math.min(1,(1-v)*1.5)
+     return lean*above+(u-.5)*(15*gather-18*hit)*above,
+      (9*gather-12*hit+6*settle+13*fall)*above
+    end
+   end
+   C.drawTallerHumanArt(back,art,e.x-s.camera,e.y-hover,148-12*dip,mode,profile,e.dir>0,nil,w.clock/60,pose,4)
   end
   for i,shadow in ipairs(w.shadows) do
    v.shadows[#v.shadows+1]={x=shadow.x,hp=shadow.hp,max=shadow.maxhp,id=shadow.id}

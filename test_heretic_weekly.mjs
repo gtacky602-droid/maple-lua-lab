@@ -239,12 +239,27 @@ async function play(){
  }
  if(route==='interrupt'){
   await wait(()=>window.lab.frame.weeklyBoss?.heretic.exposure>0);
+  await page.evaluate(()=>window.lab.action('pause'));
+  await wait(()=>window.lab.frame.paused);
   const staggered=await frame();
   trial.acceptedChantHits=events(staggered).filter(e=>e.kind==='heretic:WH13:chant').length;
   assert.equal(staggered.weeklyBoss.hp,original.weeklyBoss.hp);
   assert.equal(trial.acceptedChantHits,24);
   assert.match(await hint.textContent(),/詠唱を中断.+反撃できる時間/);
   await page.locator('.game').screenshot({path:prefix+'-exposure.png'});
+  const parts=staggered.draws.filter(draw=>draw.source==='heretic-weekly-idle-source-v1.png');
+  assert.ok(parts.length>1);
+  assert.ok(Math.abs(Math.max(...parts.map(draw=>draw.y))-staggered.weeklyBoss.y)<.001);
+  await page.locator('#renderMode').selectOption('rect');await page.locator('#packRectArt').uncheck();
+  const rawExposure=await captureRectTransfer(page,'h32c16',false,()=>page.locator('#renderMode').selectOption('h32c16'));
+  const packedExposure=await captureRectTransfer(page,'h32c16',true,()=>page.locator('#packRectArt').check());
+  assert.deepEqual([rawExposure.snapshot.t,packedExposure.snapshot.t],[staggered.t,staggered.t]);
+  assert.equal(rawExposure.raster,packedExposure.raster);
+  assert.ok(packedExposure.gzipBytes<rawExposure.gzipBytes);
+  trial.exposureTransfer={parts:parts.length,pixelMatch:true,rawGzip:rawExposure.gzipBytes,packedGzip:packedExposure.gzipBytes};
+  await page.locator('#renderMode').selectOption('sprite');
+  await canvas.click();await page.keyboard.press('KeyP');
+  await wait(()=>!window.lab.frame.paused);
  }else{
   await wait(()=>window.lab.frame.weeklyBoss?.heretic.card==='WH18');
   const expired=await frame();
