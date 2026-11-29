@@ -3,6 +3,7 @@ import argparse
 from contextlib import contextmanager
 from hashlib import sha256
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -11,6 +12,7 @@ from experience import LEVELS
 from runtime import HUNT_PACE_TRIALS, ROOT, native, runtime
 from savegame import validate_save
 from tools.waypoint_test import TrailWalk
+from tools.regional_side_replay import campaign_output_root, SIDE_REPLAY_ENV, all_regional_sides
 
 
 def read(path):
@@ -19,6 +21,7 @@ def read(path):
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--replay', action='store_true', help='Regenerate the upstream Lv160 checkpoint')
+parser.add_argument('--all-regional-sides', action='store_true', help='Replay all 40 regional side quests')
 parser.add_argument('--draft-balance', action='store_true', help='Continue the draft field balance profile')
 parser.add_argument('--checkpoint-165', action='store_true', help='Stop after earning the Lv165 checkpoint')
 parser.add_argument('--after-revisits',action='store_true',help='Continue the adventure with the regional side stories')
@@ -34,6 +37,13 @@ earned.add_argument('--seven-source', type=Path, help='Continue the earned Lv170
 earned.add_argument('--goal-source', type=Path, help='Continue the earned Lv180 gear goal save to Dawn Crystal Ridge')
 earned.add_argument('--cap-source', type=Path, help='Continue the earned Lv190 ridge save through the level cap')
 options = parser.parse_args()
+if options.all_regional_sides:
+    if not options.replay or any((options.after_revisits, options.draft_balance, options.pace_audit,
+                                  options.checkpoint_165, options.light_source, options.echo_source,
+                                  options.seven_source, options.goal_source, options.cap_source)):
+        parser.error('--all-regional-sides requires the full standard --replay')
+    os.environ[SIDE_REPLAY_ENV] = '1'
+run_root = campaign_output_root(ROOT)
 earned_source = options.cap_source or options.goal_source or options.seven_source or options.echo_source or options.light_source
 if options.after_revisits and options.draft_balance:
     parser.error('The revisit route uses standard balance')
@@ -75,9 +85,9 @@ else:
     work_name, start_nodes, start_level, hunts = 'cap-fresh-route' + suffix, (station,), 160, ()
 if options.pace_audit:
     work_name = 'campaign-pace-cadence/' + options.pace_audit
-work = options.audit_dir or ROOT / 'work' / work_name
+work = options.audit_dir or run_root / 'work' / work_name
 work.mkdir(parents=True, exist_ok=True)
-source_file = ROOT/'evidence/snez-revisit-save.json' if options.after_revisits else ROOT / 'work' / ('snez-fresh-route' + suffix) / 'white-pass-save.json'
+source_file = run_root/'evidence/snez-revisit-save.json' if options.after_revisits else run_root / 'work' / ('snez-fresh-route' + suffix) / 'white-pass-save.json'
 source=(options.checkpoint_source or earned_source or source_file).read_bytes()
 initial = validate_save(json.loads(source))
 assert initial['story']['node'] in start_nodes
@@ -577,7 +587,7 @@ if options.after_revisits or options.pace_audit:
             assert roundtrip['story']['quests'][id]==record
 if options.after_revisits:
     progression['sourceSha256']=sha256(source.replace(b'\r\n',b'\n')).hexdigest()
-    (ROOT/'evidence/cap-revisit-save.json').write_bytes((json.dumps(cap,ensure_ascii=False,sort_keys=True)+'\n').encode('utf8'))
+    (run_root/'evidence/cap-revisit-save.json').write_bytes((json.dumps(cap,ensure_ascii=False,sort_keys=True)+'\n').encode('utf8'))
 if options.pace_audit:
     stopover_reports = progression.get('stopover', {}).get('restoredReports', ())
     assert len(stopover_reports) == (3 if options.pace_audit == 'stopover' else 0)
@@ -586,10 +596,13 @@ if options.audit_dir:
     assert roundtrip['endgame'] == cap['endgame']
     progression.update(profile=options.hunt_pace_trial or 'standard',
                        saveSha256=sha256((work/'lv200-save.json').read_bytes()).hexdigest())
-output = work/'pace.json' if options.pace_audit else ROOT/'evidence'/f'cap-fresh-route{suffix}.json'
+output = work/'pace.json' if options.pace_audit else run_root/'evidence'/f'cap-fresh-route{suffix}.json'
 output.write_text(
     json.dumps(progression,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
 
 if options.replay and not draft and not options.after_revisits:
     from tools.standard_replay_report import record_standard_replay
-    record_standard_replay(ROOT)
+    command = 'python test_cap_fresh_route.py --replay'
+    if all_regional_sides():
+        command += ' --all-regional-sides'
+    record_standard_replay(ROOT, command, artifact_root=run_root)

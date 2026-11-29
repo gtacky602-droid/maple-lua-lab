@@ -1,9 +1,10 @@
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
 
 const quest='mond-return-box-quest',town='mond-town',orchard='mond-library-orchard';
-const prefix='evidence/mond-return-box';
+const prefix=process.env.LAB_RETURN_BOX_OUTPUT||'evidence/mond-return-box';
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1280,height:960}});
 const canvas=page.locator('#game'),errors=[];
@@ -98,10 +99,13 @@ async function compare(){
 try{
   await page.goto(process.env.LAB_URL||'http://127.0.0.1:8910/');
   await wait(()=>window.lab?.frame);
-  const seed=await fs.readFile('work/mond-return-box-fixture.json','utf8');
-  await page.evaluate(seed=>localStorage.setItem('maple-lua-lab.checkpoint.v1',seed),seed);
-  await page.locator('#loadProgress').click();
-  await at(town);
+  const seedFile=process.env.LAB_RETURN_BOX_SAVE||'work/mond-return-box-fixture.json';
+  const seed=await fs.readFile(seedFile);
+  const sourceSha256=createHash('sha256').update(seed).digest('hex');
+  await page.locator('#importSave').setInputFiles(seedFile);
+  const fromLevel=JSON.parse(seed).progression.level;
+  await wait(level=>window.lab.frame.story?.node=== 'mond-town'&&window.lab.frame.progression?.level===level,fromLevel);
+  assert.notEqual((await frame()).story.quests[quest]?.status,'complete');
   await questButton('受注','active');
   await collect(340,1);
   await gate(758,orchard);
@@ -136,7 +140,7 @@ try{
   const after=await frame();
   const reward=[after.progression.questXp-before.progression.questXp,after.mora-before.mora,
     after.inventory.upgradeOre-before.inventory.upgradeOre];
-  const expected=JSON.parse(await fs.readFile(prefix+'-lua.json','utf8'));
+  const expected=JSON.parse(await fs.readFile('evidence/mond-return-box-lua.json','utf8'));
   assert.deepEqual(reward,expected.reward);
   await page.locator('#saveProgress').click();
   await wait(()=>document.querySelector('#saveStatus').textContent.includes('冒険を保存しました'));
@@ -149,7 +153,7 @@ try{
   await wait(()=>window.lab.frame.storyNotice?.includes('魔物観察記録'));
   await shot('archive');
   assert.deepEqual(errors,[]);
-  const proof={scene,foundAllClues:true,climbedForMud:true,followedBox:true,foughtWithNormalAttack:true,
+  const proof={scene,sourceSha256,fromLevel,foundAllClues:true,climbedForMud:true,followedBox:true,foughtWithNormalAttack:true,
     returnedBook:true,archiveAfterReload:true,commands,reward,errors};
   await fs.writeFile(prefix+'-browser.json',JSON.stringify(proof,null,2)+'\n');
   console.log(proof);

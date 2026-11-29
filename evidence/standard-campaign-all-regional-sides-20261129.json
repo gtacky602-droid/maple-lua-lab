@@ -1,0 +1,776 @@
+{
+  "gameplayBase": "a9935d845c97425bceeb2b2c1cb9872eabc4368e",
+  "baseline": "evidence/standard-campaign-field-studio-20261129.json",
+  "graphSha256Lf": "ec7f426f5260f630b21cd01e8e9fe8b5b9d527ce7896f406ba77712b5b207ca8",
+  "command": "python test_cap_fresh_route.py --replay --all-regional-sides",
+  "checkpoints": [
+    {
+      "segment": "mondstadt",
+      "arrival": "liyue-harbor",
+      "level": 20,
+      "totalExp": 20735,
+      "completedQuests": 8,
+      "kills": 437,
+      "saveFile": "work/campaign-all-regional-sides/work/mondstadt-fresh-route/liyue-save.json",
+      "saveSha256": "c937c40654a8999a408d8f2a5ae987e5768b9e73e1319f32644541d42f31c1c8"
+    },
+    {
+      "segment": "liyue",
+      "arrival": "inazuma-port",
+      "level": 40,
+      "totalExp": 383605,
+      "completedQuests": 16,
+      "kills": 965,
+      "saveFile": "work/campaign-all-regional-sides/work/liyue-fresh-route/inazuma-save.json",
+      "saveSha256": "46cba288f542e847c7dfb5194a2c62d51e6f17d7f4c1064395fa0376e9edc881",
+      "sourceSha256": "c937c40654a8999a408d8f2a5ae987e5768b9e73e1319f32644541d42f31c1c8"
+    },
+    {
+      "segment": "inazuma",
+      "arrival": "sumeru-hub",
+      "level": 60,
+      "totalExp": 2739252,
+      "completedQuests": 24,
+      "kills": 2238,
+      "saveFile": "work/campaign-all-regional-sides/work/inazuma-fresh-route/sumeru-save.json",
+      "saveSha256": "40415c29093c29a161f3e4aec35af1923dbc4aa78b72a5fcb18936589c601e97",
+      "sourceSha256": "46cba288f542e847c7dfb5194a2c62d51e6f17d7f4c1064395fa0376e9edc881"
+    },
+    {
+      "segment": "sumeru",
+      "arrival": "fontaine-hub",
+      "level": 80,
+      "totalExp": 10031172,
+      "completedQuests": 33,
+      "kills": 4746,
+      "saveFile": "work/campaign-all-regional-sides/work/sumeru-fresh-route/fontaine-save.json",
+      "saveSha256": "8488d9e160dafdb0b9a4ed09982911bc628c6e03ad1fc6717138106609236b8c",
+      "sourceSha256": "40415c29093c29a161f3e4aec35af1923dbc4aa78b72a5fcb18936589c601e97"
+    },
+    {
+      "segment": "fontaine",
+      "arrival": "natlan-hub",
+      "level": 100,
+      "totalExp": 37642534,
+      "completedQuests": 41,
+      "kills": 7754,
+      "saveFile": "work/campaign-all-regional-sides/work/fontaine-fresh-route/natlan-save.json",
+      "saveSha256": "7ba88cde906b8ad0994100cc7527b1538fcb3883c9757dcb7cb35d4020677857",
+      "sourceSha256": "8488d9e160dafdb0b9a4ed09982911bc628c6e03ad1fc6717138106609236b8c"
+    },
+    {
+      "segment": "natlan",
+      "arrival": "nod-town",
+      "level": 120,
+      "totalExp": 110652240,
+      "completedQuests": 49,
+      "kills": 12920,
+      "saveFile": "work/campaign-all-regional-sides/work/natlan-fresh-route/nod-save.json",
+      "saveSha256": "e48f7a1f395b14bcb0f3d81ddbeea631a54721fd694e8b0aed16350e00317455",
+      "sourceSha256": "7ba88cde906b8ad0994100cc7527b1538fcb3883c9757dcb7cb35d4020677857"
+    },
+    {
+      "segment": "nod",
+      "arrival": "snezhnaya-hub",
+      "level": 140,
+      "totalExp": 362235506,
+      "completedQuests": 57,
+      "kills": 19742,
+      "saveFile": "work/campaign-all-regional-sides/work/nod-fresh-route/snezhnaya-save.json",
+      "saveSha256": "6a7b6bab5519d3cdd98e1afb1333bb722d6b015206d49dc96970d7bc116f5802",
+      "sourceSha256": "e48f7a1f395b14bcb0f3d81ddbeea631a54721fd694e8b0aed16350e00317455"
+    },
+    {
+      "segment": "snez",
+      "arrival": "white-pass-station",
+      "level": 160,
+      "totalExp": 1222861986,
+      "completedQuests": 65,
+      "kills": 36234,
+      "saveFile": "work/campaign-all-regional-sides/work/snez-fresh-route/white-pass-save.json",
+      "saveSha256": "084395b63d6e77c37d1d763c1d8c53862d22497410a940e5d3271b4362fef710",
+      "sourceSha256": "6a7b6bab5519d3cdd98e1afb1333bb722d6b015206d49dc96970d7bc116f5802"
+    },
+    {
+      "segment": "cap",
+      "arrival": "white-pass-station",
+      "level": 200,
+      "totalExp": 11499836047,
+      "completedQuests": 70,
+      "kills": 111392,
+      "saveFile": "work/campaign-all-regional-sides/work/cap-fresh-route/lv200-save.json",
+      "saveSha256": "d211d83a75bcb697acee6541aef8e6a4ebc3ea502ee047580789dc8df26985eb",
+      "sourceSha256": "084395b63d6e77c37d1d763c1d8c53862d22497410a940e5d3271b4362fef710"
+    }
+  ],
+  "standard": {
+    "replaySeconds": 100854.32,
+    "huntSeconds": 93046.38,
+    "otherRouteSeconds": 7807.94,
+    "huntKills": 105295
+  },
+  "allRegionalSides": {
+    "replaySeconds": 98516.65,
+    "huntSeconds": 90678.13,
+    "otherRouteSeconds": 7838.52,
+    "huntKills": 101976
+  },
+  "change": {
+    "replaySeconds": -2337.67,
+    "huntSeconds": -2368.25,
+    "otherRouteSeconds": 30.58,
+    "huntKills": -3319
+  },
+  "bands": [
+    {
+      "fromLevel": 1,
+      "toLevel": 20,
+      "replaySeconds": 523.72,
+      "huntSeconds": 254.02,
+      "otherRouteSeconds": 269.7,
+      "huntKills": 346,
+      "standard": {
+        "replaySeconds": 579.95,
+        "huntSeconds": 336.27,
+        "otherRouteSeconds": 243.68,
+        "huntKills": 461
+      },
+      "change": {
+        "replaySeconds": -56.23,
+        "huntSeconds": -82.25,
+        "otherRouteSeconds": 26.02,
+        "huntKills": -115
+      },
+      "regionalSideReplay": {
+        "region": "mondstadt",
+        "quests": [
+          {
+            "quest": "mond-return-box-quest",
+            "xp": 290,
+            "mora": 130,
+            "designId": "Q-MON-S02",
+            "title": "返却箱の小さな逃亡者",
+            "fromLevel": 18,
+            "atReportLevel": 18,
+            "seconds": 23.92,
+            "kills": 3,
+            "newNodesVisited": [
+              "mond-library-orchard"
+            ]
+          },
+          {
+            "quest": "mond-night-banner-quest",
+            "xp": 967,
+            "mora": 170,
+            "designId": "Q-MON-S04",
+            "title": "断罪の皇女と、夜の大怪鳥",
+            "fromLevel": 18,
+            "atReportLevel": 18,
+            "seconds": 21.45,
+            "kills": 3,
+            "newNodesVisited": [
+              "mond-night-hill"
+            ]
+          }
+        ],
+        "routeSeconds": 45.37,
+        "returnSeconds": 0.0,
+        "restoredReports": true,
+        "partyWipes": 0
+      }
+    },
+    {
+      "fromLevel": 20,
+      "toLevel": 40,
+      "replaySeconds": 749.42,
+      "huntSeconds": 354.43,
+      "otherRouteSeconds": 394.99,
+      "huntKills": 447,
+      "standard": {
+        "replaySeconds": 767.62,
+        "huntSeconds": 466.18,
+        "otherRouteSeconds": 301.44,
+        "huntKills": 588
+      },
+      "change": {
+        "replaySeconds": -18.2,
+        "huntSeconds": -111.75,
+        "otherRouteSeconds": 93.55,
+        "huntKills": -141
+      },
+      "regionalSideReplay": {
+        "region": "liyue",
+        "quests": [
+          {
+            "quest": "liyue-stone-marks",
+            "xp": 16443,
+            "mora": 240,
+            "designId": "Q-LIY-S04",
+            "title": "ただの石にも、旅はある",
+            "fromLevel": 36,
+            "atReportLevel": 37,
+            "seconds": 106.88,
+            "kills": 4,
+            "newNodesVisited": [
+              "liyue-cliff-planks",
+              "liyue-craftsmen-overlook"
+            ]
+          }
+        ],
+        "routeSeconds": 106.88,
+        "returnSeconds": 0.0,
+        "restoredReports": true,
+        "partyWipes": 0
+      }
+    },
+    {
+      "fromLevel": 40,
+      "toLevel": 60,
+      "replaySeconds": 1517.65,
+      "huntSeconds": 1057.34,
+      "otherRouteSeconds": 460.31,
+      "huntKills": 1135,
+      "standard": {
+        "replaySeconds": 1749.48,
+        "huntSeconds": 1317.49,
+        "otherRouteSeconds": 431.99,
+        "huntKills": 1402
+      },
+      "change": {
+        "replaySeconds": -231.83,
+        "huntSeconds": -260.15,
+        "otherRouteSeconds": 28.32,
+        "huntKills": -267
+      },
+      "regionalSideReplay": {
+        "region": "inazuma",
+        "quests": [
+          {
+            "quest": "ina-window-fireworks",
+            "xp": 57595,
+            "mora": 850,
+            "designId": "Q-INA-S02",
+            "title": "遠くの人にも、届く一発",
+            "fromLevel": 54,
+            "atReportLevel": 54,
+            "seconds": 45.0,
+            "kills": 0,
+            "newNodesVisited": [
+              "ina-firework-beach",
+              "ina-firework-lookouts"
+            ]
+          },
+          {
+            "quest": "ina-itto-three-games",
+            "xp": 106600,
+            "mora": 1550,
+            "designId": "Q-INA-S04",
+            "title": "荒瀧天下一・本気の三番勝負！",
+            "fromLevel": 54,
+            "atReportLevel": 55,
+            "seconds": 21.65,
+            "kills": 0,
+            "newNodesVisited": [
+              "ina-festival-games"
+            ]
+          }
+        ],
+        "routeSeconds": 66.65,
+        "returnSeconds": 0.0,
+        "restoredReports": true,
+        "partyWipes": 0
+      }
+    },
+    {
+      "fromLevel": 60,
+      "toLevel": 80,
+      "replaySeconds": 3341.0,
+      "huntSeconds": 2717.14,
+      "otherRouteSeconds": 623.86,
+      "huntKills": 2365,
+      "standard": {
+        "replaySeconds": 4249.35,
+        "huntSeconds": 3538.61,
+        "otherRouteSeconds": 710.74,
+        "huntKills": 3122
+      },
+      "change": {
+        "replaySeconds": -908.35,
+        "huntSeconds": -821.47,
+        "otherRouteSeconds": -86.88,
+        "huntKills": -757
+      },
+      "regionalSideReplay": {
+        "region": "sumeru",
+        "quests": [
+          {
+            "quest": "sum-fungus-visitors",
+            "xp": 164740,
+            "mora": 2000,
+            "designId": "Q-SUM-S02",
+            "title": "観測器に、お客さん？",
+            "fromLevel": 69,
+            "atReportLevel": 70,
+            "seconds": 32.75,
+            "kills": 10,
+            "newNodesVisited": [
+              "sum-visitors-meadow",
+              "sum-visitors-store",
+              "sum-visitors-terrace"
+            ]
+          },
+          {
+            "quest": "sum-kaveh-model",
+            "xp": 293808,
+            "mora": 2450,
+            "designId": "Q-SUM-S04",
+            "title": "模型の中では、大冒険",
+            "fromLevel": 70,
+            "atReportLevel": 71,
+            "seconds": 4.75,
+            "kills": 0,
+            "newNodesVisited": [
+              "sum-kaveh-workshop"
+            ]
+          },
+          {
+            "quest": "sum-nahida-map",
+            "xp": 386920,
+            "mora": 2600,
+            "designId": "Q-SUM-S05",
+            "title": "教科書にない、大発見",
+            "fromLevel": 71,
+            "atReportLevel": 72,
+            "seconds": 1.33,
+            "kills": 0,
+            "newNodesVisited": []
+          }
+        ],
+        "routeSeconds": 38.83,
+        "returnSeconds": 0.0,
+        "restoredReports": true,
+        "partyWipes": 0
+      }
+    },
+    {
+      "fromLevel": 80,
+      "toLevel": 100,
+      "replaySeconds": 3846.1,
+      "huntSeconds": 3159.98,
+      "otherRouteSeconds": 686.12,
+      "huntKills": 2882,
+      "standard": {
+        "replaySeconds": 4543.05,
+        "huntSeconds": 3799.74,
+        "otherRouteSeconds": 743.31,
+        "huntKills": 3466
+      },
+      "change": {
+        "replaySeconds": -696.95,
+        "huntSeconds": -639.76,
+        "otherRouteSeconds": -57.19,
+        "huntKills": -584
+      },
+      "regionalSideReplay": {
+        "region": "fontaine",
+        "quests": [
+          {
+            "quest": "fon-lyney-magic",
+            "xp": 1028841,
+            "mora": 4200,
+            "designId": "Q-FON-S04",
+            "title": "秘密を知っても、驚ける？",
+            "fromLevel": 91,
+            "atReportLevel": 92,
+            "seconds": 40.28,
+            "kills": 0,
+            "newNodesVisited": [
+              "fon-magic-seats",
+              "fon-magic-wings"
+            ]
+          },
+          {
+            "quest": "fon-freminet-dive",
+            "xp": 1323568,
+            "mora": 4550,
+            "designId": "Q-FON-S05",
+            "title": "小さな潜航艇の、初めての海",
+            "fromLevel": 92,
+            "atReportLevel": 93,
+            "seconds": 19.08,
+            "kills": 0,
+            "newNodesVisited": [
+              "fon-toy-shallows"
+            ]
+          }
+        ],
+        "routeSeconds": 59.37,
+        "returnSeconds": 0.0,
+        "restoredReports": true,
+        "partyWipes": 0
+      }
+    },
+    {
+      "fromLevel": 100,
+      "toLevel": 120,
+      "replaySeconds": 2493.1,
+      "huntSeconds": 1934.58,
+      "otherRouteSeconds": 558.52,
+      "huntKills": 4875,
+      "standard": {
+        "replaySeconds": 2772.55,
+        "huntSeconds": 2226.15,
+        "otherRouteSeconds": 546.4,
+        "huntKills": 5692
+      },
+      "change": {
+        "replaySeconds": -279.45,
+        "huntSeconds": -291.57,
+        "otherRouteSeconds": 12.12,
+        "huntKills": -817
+      },
+      "regionalSideReplay": {
+        "region": "natlan",
+        "quests": [
+          {
+            "quest": "natlan-xilonen-springs",
+            "xp": 2325046,
+            "mora": 5900,
+            "designId": "Q-NAT-S04",
+            "title": "試作品、思い切り使ってみて",
+            "fromLevel": 110,
+            "atReportLevel": 111,
+            "seconds": 13.42,
+            "kills": 0,
+            "newNodesVisited": [
+              "natlan-xilonen-course",
+              "natlan-xilonen-workshop"
+            ]
+          },
+          {
+            "quest": "natlan-iansan-self-test",
+            "xp": 2991093,
+            "mora": 6300,
+            "designId": "Q-NAT-S05",
+            "title": "昨日の自分に、挑戦状！",
+            "fromLevel": 111,
+            "atReportLevel": 111,
+            "seconds": 19.42,
+            "kills": 0,
+            "newNodesVisited": [
+              "natlan-iansan-training"
+            ]
+          }
+        ],
+        "routeSeconds": 32.83,
+        "returnSeconds": 0.0,
+        "restoredReports": true,
+        "partyWipes": 0
+      }
+    },
+    {
+      "fromLevel": 120,
+      "toLevel": 140,
+      "replaySeconds": 4699.05,
+      "huntSeconds": 4150.77,
+      "otherRouteSeconds": 548.28,
+      "huntKills": 6539,
+      "standard": {
+        "replaySeconds": 4934.03,
+        "huntSeconds": 4417.42,
+        "otherRouteSeconds": 516.61,
+        "huntKills": 7275
+      },
+      "change": {
+        "replaySeconds": -234.98,
+        "huntSeconds": -266.65,
+        "otherRouteSeconds": 31.67,
+        "huntKills": -736
+      },
+      "regionalSideReplay": {
+        "region": "nod",
+        "quests": [
+          {
+            "quest": "nod-moon-rumor",
+            "xp": 5637939,
+            "mora": 5400,
+            "designId": "Q-NOD-S03",
+            "title": "月を盗んだ旅人？",
+            "fromLevel": 130,
+            "atReportLevel": 130,
+            "seconds": 12.45,
+            "kills": 0,
+            "newNodesVisited": [
+              "nod-rumor-ledge",
+              "nod-rumor-quay"
+            ]
+          },
+          {
+            "quest": "nod-moon-bloom",
+            "xp": 7253017,
+            "mora": 6800,
+            "designId": "Q-NOD-S04",
+            "title": "花見の席が、埋まっています",
+            "fromLevel": 130,
+            "atReportLevel": 131,
+            "seconds": 51.18,
+            "kills": 3,
+            "newNodesVisited": [
+              "nod-bloom-gate",
+              "nod-bloom-grove",
+              "nod-bloom-trail"
+            ]
+          }
+        ],
+        "routeSeconds": 66.57,
+        "returnSeconds": 2.93,
+        "restoredReports": true,
+        "partyWipes": 0
+      }
+    },
+    {
+      "fromLevel": 140,
+      "toLevel": 160,
+      "replaySeconds": 14507.63,
+      "huntSeconds": 13619.97,
+      "otherRouteSeconds": 887.66,
+      "huntKills": 15276,
+      "standard": {
+        "replaySeconds": 14482.62,
+        "huntSeconds": 13605.53,
+        "otherRouteSeconds": 877.09,
+        "huntKills": 15264
+      },
+      "change": {
+        "replaySeconds": 25.01,
+        "huntSeconds": 14.44,
+        "otherRouteSeconds": 10.57,
+        "huntKills": 12
+      }
+    },
+    {
+      "fromLevel": 160,
+      "toLevel": 180,
+      "replaySeconds": 27658.8,
+      "huntSeconds": 26472.9,
+      "otherRouteSeconds": 1185.9,
+      "huntKills": 28534,
+      "standard": {
+        "replaySeconds": 27739.0,
+        "huntSeconds": 26526.0,
+        "otherRouteSeconds": 1213.0,
+        "huntKills": 28451
+      },
+      "change": {
+        "replaySeconds": -80.2,
+        "huntSeconds": -53.1,
+        "otherRouteSeconds": -27.1,
+        "huntKills": 83
+      }
+    },
+    {
+      "fromLevel": 180,
+      "toLevel": 200,
+      "replaySeconds": 39180.18,
+      "huntSeconds": 36957.0,
+      "otherRouteSeconds": 2223.18,
+      "huntKills": 39577,
+      "standard": {
+        "replaySeconds": 39036.67,
+        "huntSeconds": 36812.99,
+        "otherRouteSeconds": 2223.68,
+        "huntKills": 39574
+      },
+      "change": {
+        "replaySeconds": 143.51,
+        "huntSeconds": 144.01,
+        "otherRouteSeconds": -0.5,
+        "huntKills": 3
+      }
+    }
+  ],
+  "addedSideQuestSeconds": 416.5,
+  "standardReports": 56,
+  "allSideRouteReports": 70,
+  "regionalMain": 24,
+  "regionalSide": 40,
+  "partyWipes": 0,
+  "capPostVictoryHunt": {
+    "node": "dawn-crystal-field",
+    "kills": 60,
+    "extraExp": 17781960,
+    "seconds": 60.0,
+    "overflow": 37500817,
+    "restored": true
+  },
+  "clock": "Lua simulation time, scripted normal input, built-in automatic combat for hunting. Reading and player decisions are outside the clock.",
+  "chromeCheckpointReloads": {
+    "worldGraphSha256": "020810cda344c423cc9f6f4b4836f2752de9016ba366803445ea241b8f747918",
+    "browser": "158.0.8127.38",
+    "checkpoints": [
+      {
+        "level": 20,
+        "arrival": "liyue-harbor",
+        "saveSha256": "c937c40654a8999a408d8f2a5ae987e5768b9e73e1319f32644541d42f31c1c8",
+        "completedQuests": 8,
+        "equippedArtifacts": 0,
+        "companion": "amber"
+      },
+      {
+        "level": 40,
+        "arrival": "inazuma-port",
+        "saveSha256": "46cba288f542e847c7dfb5194a2c62d51e6f17d7f4c1064395fa0376e9edc881",
+        "completedQuests": 16,
+        "equippedArtifacts": 0,
+        "companion": "amber"
+      },
+      {
+        "level": 60,
+        "arrival": "sumeru-hub",
+        "saveSha256": "40415c29093c29a161f3e4aec35af1923dbc4aa78b72a5fcb18936589c601e97",
+        "completedQuests": 24,
+        "equippedArtifacts": 0,
+        "companion": "amber"
+      },
+      {
+        "level": 80,
+        "arrival": "fontaine-hub",
+        "saveSha256": "8488d9e160dafdb0b9a4ed09982911bc628c6e03ad1fc6717138106609236b8c",
+        "completedQuests": 33,
+        "equippedArtifacts": 0,
+        "companion": "amber"
+      },
+      {
+        "level": 100,
+        "arrival": "natlan-hub",
+        "saveSha256": "7ba88cde906b8ad0994100cc7527b1538fcb3883c9757dcb7cb35d4020677857",
+        "completedQuests": 41,
+        "equippedArtifacts": 0,
+        "companion": "amber"
+      },
+      {
+        "level": 120,
+        "arrival": "nod-town",
+        "saveSha256": "e48f7a1f395b14bcb0f3d81ddbeea631a54721fd694e8b0aed16350e00317455",
+        "completedQuests": 49,
+        "equippedArtifacts": 10,
+        "companion": "amber"
+      },
+      {
+        "level": 140,
+        "arrival": "snezhnaya-hub",
+        "saveSha256": "6a7b6bab5519d3cdd98e1afb1333bb722d6b015206d49dc96970d7bc116f5802",
+        "completedQuests": 57,
+        "equippedArtifacts": 10,
+        "companion": "amber"
+      },
+      {
+        "level": 160,
+        "arrival": "white-pass-station",
+        "saveSha256": "084395b63d6e77c37d1d763c1d8c53862d22497410a940e5d3271b4362fef710",
+        "completedQuests": 65,
+        "equippedArtifacts": 10,
+        "companion": "amber"
+      },
+      {
+        "level": 200,
+        "arrival": "white-pass-station",
+        "saveSha256": "d211d83a75bcb697acee6541aef8e6a4ebc3ea502ee047580789dc8df26985eb",
+        "completedQuests": 70,
+        "equippedArtifacts": 10,
+        "companion": "amber"
+      }
+    ],
+    "errors": [],
+    "checks": [
+      "JSON import",
+      "page reload and Load button",
+      "level and EXP HUD",
+      "progression",
+      "inventory and weapons",
+      "endgame records",
+      "active companion",
+      "all quest states"
+    ]
+  },
+  "chromeCapRoute": {
+    "sourceSha256": "d211d83a75bcb697acee6541aef8e6a4ebc3ea502ee047580789dc8df26985eb",
+    "imported": {
+      "killXp": 11049161594,
+      "curve": "maplesea-reference-v02",
+      "total": 11499836047,
+      "baseXp": 11499836047,
+      "questRewarded": false,
+      "lastKills": 111392,
+      "level": 200,
+      "curveAdjustment": 0,
+      "overflowXp": 37500817,
+      "questXp": 450674453,
+      "xp": 0
+    },
+    "route": [
+      "aurora-ice-cut",
+      "aurora-ice-shelf",
+      "aurora-steam-channel",
+      "aurora-mineral-terraces",
+      "dawn-vein-mine",
+      "dawn-vein-deep",
+      "dawn-glass-ridge",
+      "dawn-glass-divide",
+      "dawn-crystal-field"
+    ],
+    "growthQuests": [
+      "growth-light-release",
+      "growth-branch-visit",
+      "growth-light-echo",
+      "growth-seven-strike",
+      "growth-next-goal"
+    ],
+    "cap": {
+      "killXp": 11064078201,
+      "curve": "maplesea-reference-v02",
+      "total": 11514752654,
+      "baseXp": 11514752654,
+      "questRewarded": false,
+      "lastKills": 111577,
+      "level": 200,
+      "curveAdjustment": 0,
+      "overflowXp": 52417424,
+      "questXp": 450674453,
+      "xp": 0
+    },
+    "chapterReports": 64,
+    "addedExp": 1185464,
+    "gameSaveReload": true,
+    "equippedItems": 10,
+    "completedQuests": 70,
+    "inventoryAndQuestsRestored": true,
+    "errors": []
+  },
+  "chromeReturnBox": {
+    "scene": {
+      "key": "mondOrchard",
+      "file": "mond-return-box-background-v1.png",
+      "state": "ready"
+    },
+    "sourceSha256": "180c9cce02539e9727fb7b610e3e2003c19a478358b77726bd31d96463a35ca8",
+    "fromLevel": 18,
+    "foundAllClues": true,
+    "climbedForMud": true,
+    "followedBox": true,
+    "foughtWithNormalAttack": true,
+    "returnedBook": true,
+    "archiveAfterReload": true,
+    "commands": {
+      "png": 11,
+      "standard": 5331,
+      "light": 1327
+    },
+    "reward": [
+      290,
+      130,
+      2
+    ],
+    "errors": []
+  }
+}

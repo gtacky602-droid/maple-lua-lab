@@ -44,11 +44,12 @@ def fight_wave(trip, qid, index):
     assert trip.state.story.quests[qid].count == index
 
 
-def return_box(trip, qid):
+def return_box(trip, qid, *, reload=True):
     for index in range(1, 5):
         mark(trip, qid, index)
     orchard = trip.state.story.node
-    trip.restore()
+    if reload:
+        trip.restore()
     reach(trip, orchard)
     trip.approach(1060, 480, qid)
     move_until(trip, lambda: trip.state.story.quests[qid].count == 5, trip.inputs['right'])
@@ -79,7 +80,7 @@ def fireworks(trip, qid):
     move_until(trip, lambda: trip.state.story.quests[qid].count == 5)
 
 
-def itto(trip, qid):
+def itto(trip, qid, *, reload=True):
     mark(trip, qid, 1)
     field = quests[qid]['target']
     reach(trip, field)
@@ -89,7 +90,8 @@ def itto(trip, qid):
         trip.approach(flag['x'], flag['y'], qid)
         trip.tick(1)
     assert trip.state.story.quests[qid].count == 2
-    trip.restore()
+    if reload:
+        trip.restore()
     reach(trip, field)
     inspect(trip, 174)
     arm = trip.lua.eval(CHASE)

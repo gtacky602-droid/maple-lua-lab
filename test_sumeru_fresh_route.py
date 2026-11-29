@@ -9,6 +9,9 @@ from experience import LEVELS, RUNTIME_EXP
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 from tools.waypoint_test import TrailWalk
+from tools.regional_side_replay import campaign_output_root, replay_regional_sides
+
+run_root = campaign_output_root(ROOT)
 
 
 def read(path):
@@ -17,12 +20,12 @@ def read(path):
 
 hub = 'sumeru-hub'
 after_revisits = '--after-revisits' in sys.argv
-work = ROOT/'work'/('sumeru-revisits-route' if after_revisits else 'sumeru-fresh-route')
+work = run_root/'work'/('sumeru-revisits-route' if after_revisits else 'sumeru-fresh-route')
 work.mkdir(parents=True, exist_ok=True)
 predecessor = 'test_inazuma_revisits.py' if after_revisits else 'test_inazuma_fresh_route.py'
 subprocess.run([sys.executable, str(ROOT/predecessor)], stdout=subprocess.DEVNULL, check=True)
 source = 'epilogue-sumeru.json' if after_revisits else 'sumeru-save.json'
-source_bytes = (ROOT/'work/inazuma-fresh-route'/source).read_bytes()
+source_bytes = (run_root/'work/inazuma-fresh-route'/source).read_bytes()
 checkpoint = validate_save(json.loads(source_bytes))
 assert checkpoint['story']['node'] == hub and checkpoint['progression']['level'] == 60
 
@@ -200,6 +203,8 @@ collect(775)
 cross(statue, fork, river, hub)
 report(quay_quest)
 
+replay_regional_sides(ROOT, 'sumeru', lua, trail, 80)
+
 rainforest, entry, fontaine = 'sumeru-field', 'fontaine-entry', 'fontaine-hub'
 cross(rainforest)
 near(1380)
@@ -294,4 +299,4 @@ if after_revisits:
             assert saved['story']['quests'][id]==progress
     result.update(source=source,inazumaRecordsPreserved=True)
 filename = 'sumeru-after-revisits.json' if after_revisits else 'sumeru-fresh-route.json'
-(ROOT/'evidence'/filename).write_text(json.dumps(result, indent=2)+'\n', encoding='utf8')
+(run_root/'evidence'/filename).write_text(json.dumps(result, indent=2)+'\n', encoding='utf8')

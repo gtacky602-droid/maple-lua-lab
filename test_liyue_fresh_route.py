@@ -8,6 +8,9 @@ import sys
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 from tools.waypoint_test import TrailWalk
+from tools.regional_side_replay import campaign_output_root, replay_regional_sides
+
+run_root = campaign_output_root(ROOT)
 from tools.quest_guide_test import GuideChecks
 
 guides = GuideChecks('liyue')
@@ -17,11 +20,11 @@ def read(path):
     return json.loads((ROOT / path).read_text(encoding='utf8'))
 
 
-work = ROOT / 'work' / 'liyue-fresh-route'
+work = run_root / 'work' / 'liyue-fresh-route'
 work.mkdir(parents=True, exist_ok=True)
 # Always derive the starting save so a previous test cannot hide a change in the route.
 subprocess.run([sys.executable, str(ROOT / 'test_mondstadt_fresh_route.py')], stdout=subprocess.DEVNULL, check=True)
-source_bytes = (ROOT/'work/mondstadt-fresh-route/liyue-save.json').read_bytes()
+source_bytes = (run_root/'work/mondstadt-fresh-route/liyue-save.json').read_bytes()
 checkpoint = validate_save(json.loads(source_bytes))
 assert checkpoint['story']['node'] == 'liyue-harbor' and checkpoint['progression']['level'] == 20
 
@@ -280,6 +283,8 @@ assert cart and cart.route=='ground' and cart.y==480
 trail.cross(field)
 trail.cross(port)
 
+replay_regional_sides(ROOT, 'liyue', lua, trail, 40)
+
 near(720)
 portal = frame().storyNearbyPortal
 assert portal.to == 'liyue-ferry' and not portal.available and portal.level == 40
@@ -411,5 +416,5 @@ assert len(quests) == 7 and all(restored.story.quests[id].cycles == 1 for id in 
 result = dict(sourceSha256=sha256(source_bytes).hexdigest(), route=milestones, hunting=sorties, mealsBought=meals_bought, mealsEaten=meals_eaten,
               ferrySeconds=travel_seconds, partyWipes=state.returns, savedAndRestored=True,
               scope='Continuation of the new Mondstadt adventure. Scripted Lua inputs and auto-battle for hunting.')
-(ROOT / 'evidence/liyue-fresh-route.json').write_text(json.dumps(result, indent=2) + '\n', encoding='utf8')
+(run_root / 'evidence/liyue-fresh-route.json').write_text(json.dumps(result, indent=2) + '\n', encoding='utf8')
 print(result)

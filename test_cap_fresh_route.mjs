@@ -9,15 +9,17 @@ const nodes=Object.fromEntries(graph.nodes.map(node=>[node.id,node]));
 const draft=process.env.DRAFT_BALANCE==='1';
 const earned=process.argv.includes('--earned');
 const stopover=process.argv.includes('--stopover');
+const allRegionalSides=process.argv.includes('--all-regional-sides');
+const campaignRoot=allRegionalSides?'work/campaign-all-regional-sides/':'';
 const audit=process.env.LAB_CAP_AUDIT_DIR;
-assert.ok(Number(earned)+Number(draft)+Number(stopover)+Number(Boolean(audit))<=1);
+assert.ok(Number(earned)+Number(draft)+Number(stopover)+Number(Boolean(audit))+Number(allRegionalSides)<=1);
 const suffix=draft?'-draft':'';
-const output=audit||(stopover?'work/campaign-pace-cadence/stopover':earned?'work/earned-aurora-cap':'evidence');
-const file=earned||stopover||audit?`${output}/lv200-save.json`:`work/cap-fresh-route${suffix}/lv200-save.json`;
+const output=audit||(stopover?'work/campaign-pace-cadence/stopover':earned?'work/earned-aurora-cap':`${campaignRoot}evidence`);
+const file=earned||stopover||audit?`${output}/lv200-save.json`:`${campaignRoot}work/cap-fresh-route${suffix}/lv200-save.json`;
 const bytes=await fs.readFile(file);
 const saved=JSON.parse(bytes);
 const sourceSha256=createHash('sha256').update(bytes).digest('hex');
-const proofFile=stopover||audit?`${output}/pace.json`:earned?`${output}/lua.json`:`evidence/cap-fresh-route${suffix}.json`;
+const proofFile=stopover||audit?`${output}/pace.json`:earned?`${output}/lua.json`:`${output}/cap-fresh-route${suffix}.json`;
 const proof=JSON.parse(await fs.readFile(proofFile,'utf8'));
 if(audit)assert.equal(proof.saveSha256,sourceSha256);
 const growthQuests=earned?['growth-light-release','growth-branch-visit','growth-light-echo',
@@ -69,6 +71,18 @@ try{
  await page.locator('#progressionMeter').waitFor({state:'hidden'});
  for(const id of growthQuests)assert.equal(start.story.quests[id].status,'complete');
  for(const id of stopoverQuests)assert.equal(start.story.quests[id].status,'complete');
+ let chapterReports;
+ if(allRegionalSides){
+  const chapterIds=graph.quests.filter(q=>/^Q-(MON|LIY|INA|SUM|FON|NAT|NOD|SNE)-[MS]\d{2}$/.test(q.designId||'')).map(q=>q.id);
+  assert.equal(chapterIds.length,64);
+  chapterReports=chapterIds.filter(id=>saved.story.quests[id]?.status==='complete').length;
+  assert.equal(chapterReports,64);
+  const journal=page.locator('#questJournal');
+  await page.locator('#questFilter').selectOption('chapter:pending');
+  await page.waitForFunction(()=>document.querySelector('#chapterProgress')?.textContent.includes('64 / 64件'));
+  assert.equal(await journal.locator('[data-quest]').count(),0);
+  await journal.screenshot({path:`${output}/regional-chapters-journal.png`});
+ }
  if(earned){
   assert.ok(await status.evaluate(el=>el.getBoundingClientRect().right<=390&&el.scrollWidth<=el.clientWidth));
   await page.setViewportSize({width:1240,height:920});
@@ -147,7 +161,7 @@ try{
  assert.deepEqual(errors,[]);
  await fs.writeFile(`${output}/cap-fresh-route-browser${suffix}.json`,JSON.stringify({
   sourceSha256,imported:start.progression,route,growthQuests,cap:restored,
-  addedExp:delta,gameSaveReload:true,equippedItems,completedQuests,inventoryAndQuestsRestored:true,
+  ...(allRegionalSides?{chapterReports}:{}),addedExp:delta,gameSaveReload:true,equippedItems,completedQuests,inventoryAndQuestsRestored:true,
   ...(earned?{mobileLevelMeter:true,travelersAttack:proof.travelerAttack,companion:reloaded.companion}:{}),
   ...(stopover?{stopoverQuests,clears:reloaded.endgame.bosses['original-rubble-sifter'].clears}:{}),
   ...(audit?{profile:proof.profile,importedEquipmentAndQuestRecordsMatch:true}:{}),errors

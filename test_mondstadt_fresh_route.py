@@ -6,6 +6,9 @@ from experience import LEVELS
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 from tools.waypoint_test import TrailWalk
+from tools.regional_side_replay import campaign_output_root, replay_regional_sides
+
+run_root = campaign_output_root(ROOT)
 from tools.quest_guide_test import GuideChecks
 
 guides = GuideChecks('mondstadt')
@@ -22,7 +25,7 @@ trail = TrailWalk(lua, core, state, edges, exits)
 inputs = {direction: lua.table_from(dict(left=direction < 0, right=direction > 0, attack=True))
           for direction in (-1, 0, 1)}
 milestones = []
-work = ROOT / 'work' / 'mondstadt-fresh-route'
+work = run_root / 'work' / 'mondstadt-fresh-route'
 work.mkdir(parents=True, exist_ok=True)
 
 
@@ -196,6 +199,8 @@ trail.cross('mond-town')
 report('mond-windmill')
 checkpoint('lv18-save')
 
+replay_regional_sides(ROOT, 'mondstadt', lua, trail, 20)
+
 trail.cross('mond-road')
 trail.cross('mond-border')
 near(1380)
@@ -264,5 +269,5 @@ assert restored.progression.total == state.progression.total
 assert all(restored.story.quests[row['id']].cycles == 1 for row in milestones[:6])
 result = dict(route=milestones, hunt=hunt, partyWipes=state.returns, savedAndRestored=True,
               scope='New Lv1 save, scripted normal inputs and built-in auto-battle for hunting. Lua clock.')
-(ROOT / 'evidence/mondstadt-fresh-route.json').write_text(json.dumps(result, indent=2) + '\n', encoding='utf8')
+(run_root / 'evidence/mondstadt-fresh-route.json').write_text(json.dumps(result, indent=2) + '\n', encoding='utf8')
 print(result)

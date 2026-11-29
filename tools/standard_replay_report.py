@@ -81,7 +81,8 @@ def _measure_pace(root, segments):
                 totals=totals, bands=rows)
 
 
-def record_standard_replay(root, command='python test_cap_fresh_route.py --replay', through=200):
+def record_standard_replay(root, command='python test_cap_fresh_route.py --replay', through=200, *, artifact_root=None):
+    outputs = artifact_root or root
     if through not in {row[2] for row in CHECKPOINTS}:
         raise ValueError(f'No standard campaign checkpoint at Lv{through}')
     rows = []
@@ -90,14 +91,14 @@ def record_standard_replay(root, command='python test_cap_fresh_route.py --repla
     for region, filename, level, arrival in CHECKPOINTS:
         if level > through:
             break
-        path = root / 'work' / (region + '-fresh-route') / (filename + '.json')
+        path = outputs / 'work' / (region + '-fresh-route') / (filename + '.json')
         raw = path.read_bytes()
         save = json.loads(raw)
         story, progression = save['story'], save['progression']
         assert (story['node'], progression['level']) == (arrival, level)
         reported = {qid for qid, state in story['quests'].items() if state['status'] == 'complete'}
         assert completed <= reported, (region, completed - reported)
-        trace = json.loads((root / 'evidence' / (region + '-fresh-route.json')).read_bytes())
+        trace = json.loads((outputs / 'evidence' / (region + '-fresh-route.json')).read_bytes())
         source = trace.get('sourceSha256')
         if rows:
             assert source == rows[-1]['saveSha256'], (region, source, rows[-1]['saveSha256'])
@@ -115,7 +116,7 @@ def record_standard_replay(root, command='python test_cap_fresh_route.py --repla
                   startLevel=1, verifiedThroughLevel=through, worldGraphSha256=sha256(graph).hexdigest(),
                   checkpoints=rows, pace=_measure_pace(root, elapsed))
     name = 'standard-campaign-checkpoints.json' if through == 200 else f'standard-campaign-through-lv{through}.json'
-    output = root / 'evidence' / name
+    output = outputs / 'evidence' / name
     output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf8')
     return output
 

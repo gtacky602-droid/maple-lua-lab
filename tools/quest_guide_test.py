@@ -3,6 +3,7 @@ import json
 from functools import cache
 from math import floor
 from runtime import ROOT, native
+from tools.regional_side_replay import campaign_output_root
 
 @cache
 def worksite_art():
@@ -65,5 +66,5 @@ class GuideChecks:
         self.samples.append(sample)
 
     def save(self):
-        (ROOT/'evidence'/('quest-field-guide-'+self.region+'.json')).write_text(
+        (campaign_output_root(ROOT)/'evidence'/('quest-field-guide-'+self.region+'.json')).write_text(
             json.dumps(self.samples,ensure_ascii=False,indent=2)+'\n',encoding='utf8')

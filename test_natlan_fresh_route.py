@@ -14,6 +14,9 @@ from savegame import validate_save
 from tools.hunt_pace_checkpoints import write_checkpoint
 from tools.ridge_watch_test import earn_ridge_watch_pair
 from tools.waypoint_test import TrailWalk
+from tools.regional_side_replay import campaign_output_root, replay_regional_sides
+
+run_root = campaign_output_root(ROOT)
 
 
 def read(path):
@@ -42,12 +45,12 @@ empty_start = args.draft_gear in ('empty', 'empty-late-refresh')
 
 hub = 'natlan-hub'
 suffix = '-after-revisits' if args.after_revisits else f'-draft-{args.draft_gear}' if draft else ''
-work = args.hunt_audit or ROOT / 'work' / ('earned-natlan-port' if args.earned_start else 'natlan-fresh-route' + suffix)
+work = args.hunt_audit or run_root / 'work' / ('earned-natlan-port' if args.earned_start else 'natlan-fresh-route' + suffix)
 work.mkdir(parents=True, exist_ok=True)
 if not (draft or args.after_revisits or args.checkpoint or args.earned_start or args.hunt_audit):
     subprocess.run([sys.executable, str(ROOT / 'test_fontaine_fresh_route.py')], stdout=subprocess.DEVNULL, check=True)
 source_file = args.earned_start or ('evidence/fontaine-revisit-save.json' if args.after_revisits else 'work/fontaine-fresh-route/natlan-save.json')
-source = (ROOT/source_file).read_bytes()
+source = (run_root/source_file).read_bytes()
 checkpoint = validate_save(json.loads(source))
 assert checkpoint['story']['node'] == hub and checkpoint['progression']['level'] == (111 if args.earned_start else 100)
 chapter_quests = ('natlan-ridge-flag', 'natlan-two-trials', 'natlan-sunset-duel',
@@ -280,7 +283,7 @@ if not args.earned_start:
     cross(hub)
     if args.after_revisits:
         forge_seed=validate_save(native(core.checkpoint(state)))
-        (ROOT/'evidence/natlan-forge-access-save.json').write_bytes((json.dumps(forge_seed,ensure_ascii=False,sort_keys=True)+'\n').encode())
+        (run_root/'evidence/natlan-forge-access-save.json').write_bytes((json.dumps(forge_seed,ensure_ascii=False,sort_keys=True)+'\n').encode())
     report(third)
 
     kachina, charms = 'natlan-kachina-charms', 'natlan-charm-trail'
@@ -409,6 +412,8 @@ def clear_backlog():
     act('artifact_recover')
     assert len(state.inventory.ground) == 0
 
+
+replay_regional_sides(ROOT, 'natlan', lua, trail, 120)
 
 clear_backlog()
 quarry, rocky_road, port, ship = 'natlan-quarry-road', 'natlan-field', 'natlan-port', 'natlan-voyage'
@@ -600,16 +605,16 @@ if args.after_revisits or args.earned_start:
             assert saved['story']['quests'][key]==record
 if args.after_revisits:
     result['sourceSha256'] = sha256(source.replace(b'\r\n',b'\n')).hexdigest()
-    (ROOT/'evidence/natlan-after-fontaine-save.json').write_bytes((json.dumps(saved,ensure_ascii=False,sort_keys=True)+'\n').encode('utf8'))
+    (run_root/'evidence/natlan-after-fontaine-save.json').write_bytes((json.dumps(saved,ensure_ascii=False,sort_keys=True)+'\n').encode('utf8'))
 if args.earned_start:
     saved_ids = {item['id'] for item in saved['inventory']['items']} | {
         drop['item']['id'] for drop in saved['inventory']['ground']}
     assert carried_ids <= saved_ids
     result.update(startLevel=111, preservedPriorQuests=len(checkpoint['story']['quests']),
                   carriedArtifacts=len(carried_ids), levelGuides=level_guides)
-    result_path = ROOT / 'evidence/earned-natlan-port-lua.json'
+    result_path = run_root / 'evidence/earned-natlan-port-lua.json'
 else:
-    result_path = (work if args.hunt_audit else ROOT/'evidence') / f'natlan-fresh-route{suffix}.json'
+    result_path = (work if args.hunt_audit else run_root/'evidence') / f'natlan-fresh-route{suffix}.json'
 if args.hunt_pace_trial:
     result['huntPaceTrial'] = args.hunt_pace_trial
 result_path.write_text(json.dumps(result, indent=2) + '\n', encoding='utf8')
