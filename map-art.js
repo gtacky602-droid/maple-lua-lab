@@ -1432,6 +1432,9 @@ try{
    $('camera').value=Math.round(centerX-480);
    $('detailX').value=Math.round(centerX-Number($('camera').value)-40);
    $('detailY').value=Math.round(e.y-art.hover+bounds.y+bounds.height/2-22);
+  }else{
+   const view=fieldBattleViews[node().id]?.[weeklyScene.value];
+   if(view)$('camera').value=view.camera;
   }
   render();
  }
