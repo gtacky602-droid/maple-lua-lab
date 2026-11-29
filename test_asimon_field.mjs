@@ -1,10 +1,11 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
+import {compareFieldRectTransfer} from './tools/browser_rect_transfer.mjs';
 import {verifySumeruBossGuide} from './tools/browser_waypoint_test.mjs';
 
 const earned=process.argv.includes('--earned');
-const output=earned?'work/earned-sumeru-dendro-matrix':'evidence';
+const output=process.env.LAB_OUTPUT_DIR??(earned?'work/earned-sumeru-dendro-matrix':'evidence');
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1200,height:910}});
 const canvas=page.locator('#game'), prefix='asimon-field';
@@ -118,7 +119,8 @@ try{
  assert.equal(original.boss,undefined);
  await canvas.screenshot({path:output+'/'+prefix+'-png.png'});
  await page.locator('#renderMode').selectOption('rect');
- await page.waitForFunction(()=>!window.lab.frame.draws.some(d=>d.source==='asimon-field-poses-source-v1.png'));
+ await page.locator('#packRectArt').uncheck();
+ await page.waitForFunction(()=>!window.lab.frame.draws.some(d=>d.source==='asimon-field-poses-source-v1.png'||d.kind==='rect_runs'));
  const standard=await frame();
  await page.locator('#renderMode').selectOption('h32c16');
  await page.waitForFunction(n=>window.lab.frame.commands<n*.64,standard.commands);
@@ -137,6 +139,7 @@ try{
  });
  await page.waitForFunction(()=>window.lab.frame.paused);
  await canvas.screenshot({path:output+'/'+prefix+'-pillar.png'});
+ const pillarTransfer=earned?await compareFieldRectTransfer(page,'半永久統制マトリックス 三点の光柱'):undefined;
  await pause(false);
  await page.waitForFunction(()=>{
   const {fieldBoss:b,draws}=window.lab.frame;
@@ -149,8 +152,10 @@ try{
  assert.ok(faded.draws.some(d=>d.source===prefix+'-poses-source-v1.png'&&d.opacity===.45));
  assert.match(await page.locator('#fieldBossLabel').innerText(),/透影移動・核に攻撃可能/);
  const fadeScreenshot=await canvas.screenshot({path:output+'/'+prefix+'-faded.png'});
- let cloakCommands;
+ let cloakCommands,cloakTransfer;
  if(earned){
+  cloakTransfer=await compareFieldRectTransfer(page,'半永久統制マトリックス 透影移動');
+  await page.waitForFunction(()=>window.lab.frame.draws.some(d=>d.kind==='boss_sprite'&&d.opacity===.45));
   await page.locator('#renderMode').selectOption('rect');
   await page.waitForFunction(()=>!window.lab.frame.draws.some(d=>d.kind==='boss_sprite'));
   const standard=await frame();
@@ -225,8 +230,8 @@ try{
  await page.setViewportSize({width:390,height:844});
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  assert.deepEqual(errors,[]);
- await fs.writeFile(earned?'evidence/earned-sumeru-asimon-browser.json':'evidence/'+prefix+'-browser.json',JSON.stringify({
-  browser:'Chrome',play,...(earned?{levelAtEntry:70,route,cloakCommands,commissionRestored:true}:{}),fieldKill:{xp:killXp,mora:245},commissionReport:{xp:4200,mora:310},
+ await fs.writeFile(process.env.LAB_EVIDENCE_FILE??(earned?'evidence/earned-sumeru-asimon-browser.json':'evidence/'+prefix+'-browser.json'),JSON.stringify({
+  browser:'Chrome',play,...(earned?{levelAtEntry:70,route,cloakCommands,pillarTransfer,cloakTransfer,commissionRestored:true}:{}),fieldKill:{xp:killXp,mora:245},commissionReport:{xp:4200,mora:310},
   persistedCooldown:true,
   sameSceneCommands:{png:original.commands,standard:standard.commands,light:light.commands},sameStateOpacity,fullPillarHeight:true,viewport390:true,errors
  },null,2)+'\n');

@@ -1,5 +1,5 @@
 return function(C)
- local matrix={}
+ local matrix={packRectArt=true}
  local U=88
  local gold,white,dark='#ffd590','#fff5d2','#402d45'
  local function clamp(x,a,b) return math.max(a,math.min(x,b)) end

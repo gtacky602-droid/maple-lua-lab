@@ -12,7 +12,7 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--mondstadt-hypostasis':'mondstadt-hypostasis-scenes','--cryo-primo':'cryo-primo-field-scenes',
  '--inazuma-array-pair':'inazuma-array-pair-scenes','--fontaine-weakpoints':'fontaine-weakpoint-scenes',
  '--natlan-saurians':'natlan-saurian-scenes','--natlan-device-papilla':'natlan-device-papilla-scenes',
- '--atocpan':'atocpan-boss-scenes','--spirit-duckle':'spirit-duckle-scenes','--nod-machines':'nod-machines-scenes','--nod-light':'nod-light-scenes','--snez-bosses':'snez-boss-scenes','--wavebinder':'wavebinder-atlas-scenes'};
+ '--atocpan':'atocpan-boss-scenes','--spirit-duckle':'spirit-duckle-scenes','--nod-machines':'nod-machines-scenes','--nod-light':'nod-light-scenes','--snez-bosses':'snez-boss-scenes','--wavebinder':'wavebinder-atlas-scenes','--sumeru-opening':'sumeru-opening-atlas-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -75,7 +75,8 @@ const questHints={
  'immortal-construct-root-hollow':['immortal-construct-commission','本体に3回'],
  'flugel-tundra-basin':['flugel-commission','攻撃を2回'],
  'drifting-snow-court':['drifting-snow-commission','本体に3回'],
- 'wavebinder-tide-cavern':['wavebinder-commission','雷の直接攻撃は2打分']
+ 'wavebinder-tide-cavern':['wavebinder-commission','雷の直接攻撃は2打分'],
+ 'asimon-field-ruins':['asimon-commission','外装が透けている間も核に攻撃が通る']
 };
 
 try{

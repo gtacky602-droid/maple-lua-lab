@@ -144,7 +144,7 @@ def fight(trip,boss_id,expected,observe=None):
                 xp=state.progression.killXp-before[1],mora=state.mora-mora)
 
 
-def run(source, *, observe=None, work=WORK):
+def run(source, *, observe=None, observe_matrix=None, work=WORK):
     work.mkdir(parents=True,exist_ok=True)
     trip=SurveyJourney(source,runtime())
     history=(*EARLIER,CANOPY,SKY,DRAKE)
@@ -168,7 +168,7 @@ def run(source, *, observe=None, work=WORK):
         assert trip.state.story.quests[quest].status=='active'
         save(trip,name+'-ready',work)
         assert [step['id'] for step in trip.travel(arena)]==[approach,arena]
-        result=fight(trip,boss,expected,observe if index==0 else None)
+        result=fight(trip,boss,expected,observe if index==0 else observe_matrix)
         assert trip.state.story.quests[quest].count==1
         trip.travel(HUB)
         trip.report(quest)

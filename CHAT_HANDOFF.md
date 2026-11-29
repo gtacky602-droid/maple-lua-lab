@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## マッシュラプトルと半永久統制マトリックスをM地図で比較
+
+スメール到着済みLv60の進行でマッシュラプトルを攻略し、葉橋の依頼を報告してLv62の迅電樹まで再走した。別の獲得Lv69セーブは無相の草、コレイの巡回、Lv70の半永久統制マトリックスへつないだ。着地と胞子、直線照射と光柱、透影中の核と反撃を計32場面に収録し、両戦の矩形一括送信を有効化した。 [Luaの進行](evidence/sumeru-opening-atlas-lua.json) · [M地図](evidence/sumeru-opening-atlas-browser.json)
+
 ## 波濤の投錨者と工区の旧線調査を確認
 
 白虹峠の雪合戦報告済みLv150から仮構造のノヴォキッチェヴへ歩き、探索路を調査。白虹峠の樹林の道でLv152まで狩り、潮洞で波濤の投錨者を討伐した。投錨の飛行・着弾・鎖での引き戻し、飲水中断と勇躍の三連錨を計20場面に収録。さらにLv153で貨物口から地下へ入り配線札を調べ、討伐と依頼報告を保存した。 [Luaの進行](evidence/wavebinder-atlas-lua.json) · [M地図](evidence/wavebinder-atlas-browser.json) · [旧線調査のChrome記録](evidence/novokichev-old-line-browser.json)
