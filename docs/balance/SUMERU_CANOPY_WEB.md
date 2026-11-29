@@ -25,3 +25,5 @@
 止まり台で `P` を押し、描画方式をPNG、標準矩形、軽量16色に切り替えると、同じフレームを比較できます。素材単体の矩形数は標準3,393件、軽量16色1,120件です。Chromeで戦闘中のフレームを停止したときの描画命令数はPNG43件、標準矩形7,656件、軽量16色2,206件でした。[PNG](../../evidence/sumeru-canopy-fungus-png.png) · [軽量16色](../../evidence/sumeru-canopy-fungus-light.png)
 
 [Luaでの検証](../../evidence/sumeru-canopy-lua.json) · [Chromeでの検証](../../evidence/sumeru-canopy-browser.json) · [完成した地図](../../evidence/sumeru-canopy-map.png)
+
+展望台の手前で `M` を開き、背景・配置・画質の比較から「戦闘場面」を選びます。胞子は左右に41ティック差で発動し、予告と二拍を順番に比べられます。獲得済みLv65で葉の橋を渡り、観測所の地図の報告と保存復元まで確認しました。 [M地図と実戦の比較](../../evidence/earned-canopy-finale-scenes.json)

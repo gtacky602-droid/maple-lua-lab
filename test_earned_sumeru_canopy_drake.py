@@ -92,14 +92,18 @@ def fight_task(trip, quest, cleared_count, approach):
     raise AssertionError((state.story.node,quest.count,actor.x,actor.y))
 
 
-def observatory(trip):
+def observatory(trip, *, fight_canopy=None):
     start = trip.state.progression.level
     trip.act('story_accept:'+SKY)
     quest = trip.state.story.quests[SKY]
     follow(trip,STOP,APPROACH)
     fight_task(trip,quest,1,(302,480))
-    trip.cross(TERRACE)
-    fight_task(trip,quest,2,(850,480))
+    if fight_canopy:
+        fight_canopy(trip)
+        assert trip.state.story.node==TERRACE and quest.count==2
+    else:
+        trip.cross(TERRACE)
+        fight_task(trip,quest,2,(850,480))
     collect(trip,1525,390)
     trip.cross(OBSERVATORY)
     collect(trip,826,391)

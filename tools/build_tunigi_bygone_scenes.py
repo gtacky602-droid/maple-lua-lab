@@ -17,7 +17,7 @@ def write(file, data):
     (WORK/file).write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n', 'utf8')
 
 
-def fight(trip, spec, scenes):
+def record_guardian(trip, spec, scenes):
     arena = spec['node']
     slot, hero = trip.state.fieldSlots[spec['id']], trip.actor
     boss = slot.enemy
@@ -39,7 +39,13 @@ def fight(trip, spec, scenes):
             first = zones[0]
             key, title = id.lower(), move['title']
             row = seen.setdefault(id, {'active': []})
-            if tick < cast.ends:
+            traveling = bool(move.get('travel'))
+            if traveling and tick<cast.ends:
+                direction = steer(hero.x, (cast.origin+cast.destination)/2)
+                jump = tick>=first.first-10
+                if tick==first.first-10:
+                    trip.act('jump')
+            elif tick < cast.ends:
                 between = len(zones)==2 and tick>=first.first+move['active']
                 if between:
                     direction = steer(hero.x, boss.x)
@@ -53,7 +59,10 @@ def fight(trip, spec, scenes):
                     jump = tick>=first.first-12
                     if tick == first.first-12:
                         trip.act('jump')
-            phase = trip.frame().fieldBoss if tick in (first.first-1,cast.ends) or any(tick==z.first for z in zones) else None
+            sample_tick = first.first+12
+            sample_travel = traveling and tick==sample_tick and 'midpoint' not in row.get('travel', {})
+            active_start = any(tick==z.first for z in zones)
+            phase = trip.frame().fieldBoss if tick in (first.first-1,cast.ends) or active_start or sample_travel else None
             if tick==first.first-1 and 'warning' not in row:
                 assert not phase.recovering and not any(z.active for z in phase.zones.values())
                 row['warning'] = dict(tick=tick, playerHp=hero.hp, zones=[
@@ -65,7 +74,12 @@ def fight(trip, spec, scenes):
                 assert phase.zones[index].active
                 bounds = row['warning']['zones'][index-1]
                 assert (zone.left,zone.right,zone.top)==(bounds['left'],bounds['right'],bounds['top'])
-                if move.get('aimAtTarget'):
+                if traveling:
+                    live = phase.zones[index]
+                    assert live.hitLeft<=boss.x<=live.hitRight and boss.x!=cast.origin
+                    row['travel'] = dict(origin=cast.origin, destination=cast.destination, firstX=boss.x,
+                                         firstLeft=live.hitLeft, firstRight=live.hitRight)
+                elif move.get('aimAtTarget'):
                     assert hero.x>zone.right+12
                 elif index==1:
                     assert zone.left<hero.x<zone.right and hero.y<zone.top
@@ -74,8 +88,18 @@ def fight(trip, spec, scenes):
                 row['active'].append(dict(tick=tick, playerX=hero.x, playerY=hero.y, **bounds))
                 label = f'{index}拍目の発動' if len(zones)>1 else '発動'
                 scenes.capture(trip, f'{key}-active-{index}', title+'・'+label, id, tick)
+            if sample_travel:
+                live = phase.zones[1]
+                assert live.left==first.left and live.right==first.right
+                assert live.hitLeft<hero.x<live.hitRight and hero.y<live.top
+                assert live.hitLeft!=row['travel']['firstLeft']
+                row['travel']['midpoint'] = dict(tick=tick,bossX=boss.x,left=live.hitLeft,right=live.hitRight,
+                                                 playerX=hero.x,playerY=hero.y,top=live.top)
+                scenes.capture(trip, key+'-travel', title+'・荷台と移る攻撃範囲', id, tick)
             if tick==cast.ends and 'recovery' not in row:
                 assert phase.recovering and hero.hp==row['warning']['playerHp']
+                if traveling:
+                    assert boss.x==cast.destination and 'midpoint' in row['travel']
                 factor = trip.core.damageFactor(trip.state, probe, boss, 'physical')
                 assert factor==spec['recoveryFactor']
                 row['recovery'] = dict(tick=tick, durationTicks=move['recovery'],
@@ -118,7 +142,7 @@ def build(save_root):
             trip.act('hold_ally_fire')
         level = trip.state.progression.level
         trip.travel(arena)
-        outcome = fight(trip, spec, scenes)
+        outcome = record_guardian(trip, spec, scenes)
         rows[arena] = dict(route=route, saveKey=arena, directScene=direct, playerLevel=level,
                            sourceSha256=trip.source, **outcome)
         print(spec['name'], len(scenes.views[arena]), 'live scenes', route, flush=True)

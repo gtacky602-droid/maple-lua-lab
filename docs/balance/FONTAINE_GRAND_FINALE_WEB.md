@@ -20,3 +20,5 @@ Lv80で「客席の下は、大忙し！」を報告すると、水辺の広場�
 Chromeの同一フレームでは、描画命令数がPNG48件、標準矩形16,066件、軽量16色4,126件でした。[PNG版](../../evidence/fontaine-finale-boss-png.png) · [軽量16色版](../../evidence/fontaine-finale-boss-light.png)
 
 [Luaでの検証](../../evidence/fontaine-finale-lua.json) · [Chromeでの検証](../../evidence/fontaine-finale-browser.json) · [停止盤の紙吹雪](../../evidence/fontaine-finale-shutdown.png) · [再開した公演](../../evidence/fontaine-finale-show.png)
+
+主舞台で `M` を開き、背景・配置・画質の比較から「戦闘場面」を選びます。「荷台の押し出し」は予告範囲と、228px移動する荷台に追従する攻撃範囲を並べて確認できます。獲得済みLv85で開幕の合図と上演を経て報告し、再開後に舞台の記録を読み返しました。 [M地図と実戦の比較](../../evidence/earned-canopy-finale-scenes.json)

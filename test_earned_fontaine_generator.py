@@ -22,7 +22,7 @@ def save(trip,name):
     (WORK/f'{name}.json').write_text(json.dumps(trip.snapshot(),ensure_ascii=False)+'\n','utf8')
 
 
-def curtain_call(trip):
+def curtain_call(trip, *, fight_finale=None):
     trip.act('story_accept:'+CHAPTER)
     trip.cross(WATCH)
     trip.mark(CHAPTER,1)
@@ -49,11 +49,15 @@ def curtain_call(trip):
     trip.fight(list(trip.state.enemies.values()),trip.totals())
     q=trip.state.story.quests[CHAPTER]
     assert q.count==3
-    trip.cross(STAGE)
-    enemy,=list(trip.state.enemies.values())
-    assert enemy.fieldBoss==STAGE_BOSS
     prior=trip.state.progression.questXp
-    trip.fight([enemy],trip.totals(),rewarded=False)
+    if fight_finale:
+        fight_finale(trip)
+        assert trip.state.story.node==STAGE
+    else:
+        trip.cross(STAGE)
+        enemy,=list(trip.state.enemies.values())
+        assert enemy.fieldBoss==STAGE_BOSS
+        trip.fight([enemy],trip.totals(),rewarded=False)
     first=trip.state.progression.questXp-prior
     assert first==CHAPTER_CLEAR_EXP['Q-FON-M03:BOSS_FIRST'] and q.count==4
     trip.mark(CHAPTER,5)
