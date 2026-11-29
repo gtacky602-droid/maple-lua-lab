@@ -437,6 +437,25 @@ return function(C)
   if avoid then return avoid(s,a) end
  end
 
+ local function strikePose(c)
+  if not c or (c.id~='WZ01' and c.id~='WZ03') then return end
+  local age=c.t-c.move.windows[1][1]
+  local ease=C.stygianEase
+  local crouch=ease((age+45)/25)*(1-ease((age+20)/24))
+  local drive=ease((age+16)/22)*(1-ease((age-6)/27))
+  local trail=ease((age+1)/19)*(1-ease((age-18)/32))
+  local rebound=ease((age-25)/14)*(1-ease((age-39)/24))
+  if crouch+drive+trail+rebound==0 then return end
+  return function(u,v)
+   local above=1-v
+   local neck=math.max(0,1-u/.64)*above^.86
+   local shoulder=math.max(0,1-math.abs(u-.39)/.34)*above
+   local tail=math.max(0,(u-.53)/.47)*above
+   return (34*crouch-48*drive+13*rebound)*neck+(11*crouch-17*drive)*shoulder-24*trail*tail,
+    (32*crouch-20*drive+9*rebound)*neck+(17*crouch-11*drive)*shoulder+(35*trail-15*rebound)*tail
+  end
+ end
+
  function boss.observe(f,s,w,spec,mode,profile)
   local c,e=w.cast,w.primary
   local view=f.weeklyBoss
@@ -560,7 +579,12 @@ return function(C)
    local breath=not c and math.floor(2*math.sin(w.clock/20)+.5) or 0
    local height=e.drawHeight*3.34+breath
    local layer={draws=f.draws,rectBatches=f.rectBatches,clipToViewport=spec.openingPose.clipToViewport}
-   C.drawFieldDisplayArt(layer,art,e.x-s.camera,e.y,height,mode,profile,flip)
+   local pose=strikePose(c)
+   if pose then
+    C.drawBossPose(layer,art,e.x-s.camera,e.y,height,mode,profile,pose,nil,6,flip)
+   else
+    C.drawFieldDisplayArt(layer,art,e.x-s.camera,e.y,height,mode,profile,flip)
+   end
    local width=height*art.box[3]/art.box[4]
    local anchor=art.anchorX or .5
    local left=e.x-width*(flip and (1-anchor) or anchor)
@@ -571,8 +595,10 @@ return function(C)
     if i<w.form or charging then
      local opacity=charging and math.min(1,.35+c.t/85) or 1
      for _,spot in ipairs(spots) do
-      local x=left+(flip and (1-spot[1]) or spot[1])*width
-      seam(x,top+spot[2]*height,spot[3]*height/176,element,opacity)
+      local dx,dy=0,0
+      if pose then dx,dy=pose(spot[1],spot[2]) end
+      local x=left+(flip and (1-spot[1]) or spot[1])*width+(flip and -dx or dx)
+      seam(x,top+spot[2]*height+dy,spot[3]*height/176,element,opacity)
      end
     end
    end

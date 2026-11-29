@@ -524,24 +524,50 @@ return function(C)
  }
  local warmWing={'#321b3f','#b94a38','#ffad56','#ffebaf'}
  local coolWing={'#28234f','#594eb5','#a991ff','#d9ecff'}
- local function wings(rect,art,x,y,h,tick,lift,opacity)
+ local function poseBeat(c,delay)
+  if not c then return 0,0,0 end
+  local t=c.t-delay
+  local move=c.move
+  local pattern=move.projectiles[1]
+  local beats=pattern and pattern.spawn_ticks
+  if not beats or #move.windows>0 then return C.stygianBeat(t,move.windows,move.recovery) end
+  local ease=C.stygianEase
+  local wind,fire,settle=0,0,0
+  for _,at in ipairs(beats) do
+   local age=t-at
+   if age<0 then
+    wind=ease(1+age/34)
+    break
+   end
+   fire=1-ease(age/12)
+   settle=ease(age/6)*(1-ease((age-6)/18))
+  end
+  return wind,fire,settle
+ end
+ local function wings(rect,art,x,y,h,tick,lift,opacity,c,slump)
   local width=h*art.box[3]/art.box[4]
   local anchor=art.anchorX or .5
   local phase=math.floor(tick/6)*6
   for side=-1,1,2 do
    local flap=math.sin(phase/14+side*.31)
-   local sx,sy=h/126,h/117
+   local lead=c and ((c.key=='WG01' or c.key=='WG07' or c.key=='WG12') and 1 or -1) or -1
+   local primary=side==lead
+   local wind,fire,settle=poseBeat(c,primary and 0 or 9)
+   local spread=(primary and 1 or .56)*(13*wind+25*fire-10*settle)
+   local fall=(slump or 0)*(side<0 and 29 or 42)
+   local bank=(primary and 1 or .65)*(18*wind-29*fire+12*settle)-fall
+   local sx,sy=h/126*(1+.07*fire),h/117*(1-.12*(slump or 0))
    -- The tail widens the sprite box at the base. Place the wings beside the
    -- upper body, above the coil, while retaining a silhouette gap.
-   local inner=x+side*(width*(side<0 and anchor*.78 or (1-anchor)*.73)+32+math.floor(6*(1+flap)))
-   local top=y-math.floor(h*(.64+lift*.06)+flap*9+42*sy)
+   local inner=x+side*(width*(side<0 and anchor*.78 or (1-anchor)*.73)+32+math.floor(6*(1+flap)+spread))
+   local top=y-math.floor(h*(.64+lift*.06)+flap*9+42*sy-fall)
    local colors=side<0 and warmWing or coolWing
    for _,band in ipairs(featherBands) do
     local u,v,w,rows,tone=table.unpack(band)
     local dx=math.floor((u+(42-v)*lift*.16)*sx)
     local rw=math.max(1,math.floor(w*sx))
     local px=math.floor((side<0 and inner-dx-rw or inner+dx)+.5)
-    local py=top+math.floor(v*sy)
+    local py=top+math.floor(v*sy-bank*(u+w/2)/57)
     local rh=math.floor((v+rows)*sy)-math.floor(v*sy)
     rect(px,py,rw,rh,colors[tone],opacity)
    end
@@ -574,20 +600,27 @@ return function(C)
     end
    end
   end
-  local slump=c and c.key=='WG17' and math.min(1,c.t/60,(600-c.t)/60) or 0
+  local slump=c and c.key=='WG17' and C.stygianEase(math.min(c.t,c.move.total-c.t)/60) or 0
   local mist=c and ((c.key=='WG04' and c.t>=144 and c.t<210) or (c.key=='WG13' and c.t>=126 and c.t<336))
   local lift=w.phase=='warning' and .58 or w.phase=='active' and -.14 or .20
   local breath=not c and math.floor(3*math.sin(w.clock/16)) or 0
   local height=spec.artHeight-64*slump+breath
   local art=C.primalWeeklyArt.idle
   local opacity=mist and .53 or 1
-  wings(rear,art,e.x,e.y,height,w.clock,lift,opacity)
-  C.drawFieldDisplayArt(back,art,e.x-s.camera,e.y,height,mode,profile,false,nil,nil,opacity)
-  blade(rear,e.x-82,e.y-125+36*slump,-1,lift,ember,'#af4f38',13)
+  local wind,fire,settle=poseBeat(c,0)
+  local dir=c and c.dir or 1
+  local lean=dir*(24*fire-15*wind-7*settle)+18*slump
+  local dip=15*wind-15*fire+11*settle+14*slump
+  wings(rear,art,e.x,e.y,height,w.clock,lift,opacity,c,slump)
+  C.drawBracedBoss(back,art,e.x-s.camera,e.y,height,mode,profile,lean,dip,opacity)
+  local dx,dy=C.stygianGrip(lean,dip,height,125)
+  blade(rear,e.x-82+dx,e.y-125+36*slump+dy,-1,lift+.54*wind-.77*fire+.18*settle,ember,'#af4f38',13)
   local grow=c and c.key=='WG08' and clamp(math.floor((c.t-216)/5),0,13) or 0
   if w.form==2 or grow>0 then
    local length=c and c.key=='WG16' and math.max(1,13-math.floor(c.t/7)) or w.form==2 and 13 or grow
-   blade(rear,e.x+46,e.y-108+32*slump,1,lift,violet,'#7047b2',length)
+   local later,release,returning=poseBeat(c,8)
+   local sx,sy=C.stygianGrip(lean,dip,height,108)
+   blade(rear,e.x+46+sx,e.y-108+32*slump+sy,1,lift+.43*later-.66*release+.17*returning,violet,'#7047b2',length)
   end
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws);f.draws=back.draws
   local rect=painter(f,s)

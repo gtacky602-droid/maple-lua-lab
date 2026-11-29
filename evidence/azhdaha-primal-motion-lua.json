@@ -1,0 +1,988 @@
+{
+  "baseline": "6238334208b4a247db822447b3c866c2a6206069",
+  "save": "work\\current-atlas-recheck\\current-atlas-save.json",
+  "bosses": {
+    "azhdaha": {
+      "results": {
+        "status": "clear",
+        "maxHp": 1500,
+        "events": [
+          {
+            "count": 1,
+            "value": 1,
+            "tick": 48,
+            "id": "azhdaha:WZ01"
+          },
+          {
+            "count": 1,
+            "value": 1,
+            "tick": 90,
+            "id": "azhdaha:WZ01:lock"
+          },
+          {
+            "count": 1,
+            "value": 1,
+            "tick": 121,
+            "id": "azhdaha:WZ01:hit:geo"
+          },
+          {
+            "count": 3,
+            "value": 1,
+            "tick": 288,
+            "id": "azhdaha:WZ02"
+          },
+          {
+            "count": 3,
+            "value": 1,
+            "tick": 336,
+            "id": "azhdaha:WZ02:lock"
+          },
+          {
+            "count": 6,
+            "value": 1,
+            "tick": 372,
+            "id": "azhdaha:WZ02:hit:geo"
+          },
+          {
+            "count": 2,
+            "value": 1,
+            "tick": 684,
+            "id": "azhdaha:WZ06"
+          },
+          {
+            "count": 2,
+            "value": 1,
+            "tick": 738,
+            "id": "azhdaha:WZ06:lock"
+          },
+          {
+            "count": 1,
+            "value": 1,
+            "tick": 786,
+            "id": "azhdaha:WZ06:hit:geo"
+          },
+          {
+            "count": 2,
+            "value": 1,
+            "tick": 834,
+            "id": "azhdaha:WZ09"
+          },
+          {
+            "count": 2,
+            "value": 1,
+            "tick": 894,
+            "id": "azhdaha:WZ09:lock"
+          },
+          {
+            "count": 7,
+            "value": 0,
+            "tick": 1482,
+            "id": "azhdaha:mark:hydro"
+          },
+          {
+            "count": 4,
+            "value": 1,
+            "tick": 1482,
+            "id": "azhdaha:WZ02:hit:hydro"
+          },
+          {
+            "count": 46,
+            "value": 0,
+            "tick": 1542,
+            "id": "azhdaha:mark-tick:hydro"
+          },
+          {
+            "count": 2,
+            "value": 2,
+            "tick": 1794,
+            "id": "azhdaha:WZ05"
+          },
+          {
+            "count": 2,
+            "value": 1,
+            "tick": 1842,
+            "id": "azhdaha:WZ05:lock"
+          },
+          {
+            "count": 1,
+            "value": 3,
+            "tick": 2550,
+            "id": "azhdaha:WZ10"
+          },
+          {
+            "count": 1,
+            "value": 1,
+            "tick": 2610,
+            "id": "azhdaha:WZ10:lock"
+          },
+          {
+            "count": 2,
+            "value": 2,
+            "tick": 2752,
+            "id": "azhdaha:WZ10:hit:hydro"
+          },
+          {
+            "count": 4,
+            "value": 0,
+            "tick": 3858,
+            "id": "azhdaha:mark:electro"
+          },
+          {
+            "count": 1,
+            "value": 1,
+            "tick": 3858,
+            "id": "azhdaha:WZ06:hit:electro"
+          },
+          {
+            "count": 28,
+            "value": 0,
+            "tick": 3918,
+            "id": "azhdaha:mark-tick:electro"
+          },
+          {
+            "count": 1,
+            "value": 3,
+            "tick": 4038,
+            "id": "azhdaha:WZ07"
+          },
+          {
+            "count": 1,
+            "value": 1,
+            "tick": 4098,
+            "id": "azhdaha:WZ07:lock"
+          },
+          {
+            "count": 1,
+            "value": 1,
+            "tick": 4171,
+            "id": "azhdaha:WZ07:hit:hydro"
+          },
+          {
+            "count": 1,
+            "value": 3,
+            "tick": 4422,
+            "id": "azhdaha:WZ08"
+          },
+          {
+            "count": 4,
+            "value": 1,
+            "tick": 4506,
+            "id": "azhdaha:WZ08:lock"
+          },
+          {
+            "count": 4,
+            "value": 1,
+            "tick": 4566,
+            "id": "azhdaha:WZ08:hit:geo"
+          },
+          {
+            "count": 1,
+            "value": 3,
+            "tick": 4926,
+            "id": "azhdaha:WZ11"
+          },
+          {
+            "count": 1,
+            "value": 1,
+            "tick": 4968,
+            "id": "azhdaha:WZ11:lock"
+          },
+          {
+            "count": 2,
+            "value": 1,
+            "tick": 5022,
+            "id": "azhdaha:WZ11:hit:electro"
+          },
+          {
+            "count": 1,
+            "value": 3,
+            "tick": 5358,
+            "id": "azhdaha:WZ04"
+          },
+          {
+            "count": 1,
+            "value": 1,
+            "tick": 5400,
+            "id": "azhdaha:WZ04:lock"
+          },
+          {
+            "count": 1,
+            "value": 3,
+            "tick": 5670,
+            "id": "azhdaha:WZ12"
+          },
+          {
+            "count": 3,
+            "value": 1,
+            "tick": 5814,
+            "id": "azhdaha:WZ12:lock"
+          },
+          {
+            "count": 1,
+            "value": 3,
+            "tick": 6354,
+            "id": "azhdaha:WZ03"
+          },
+          {
+            "count": 1,
+            "value": 1,
+            "tick": 6402,
+            "id": "azhdaha:WZ03:lock"
+          },
+          {
+            "count": 1,
+            "value": 1,
+            "tick": 6462,
+            "id": "azhdaha:WZ03:hit:electro"
+          },
+          {
+            "count": 1,
+            "value": 3,
+            "tick": 6582,
+            "id": "azhdaha:WZ14"
+          },
+          {
+            "count": 1,
+            "value": 1,
+            "tick": 6624,
+            "id": "azhdaha:WZ14:lock"
+          },
+          {
+            "count": 2,
+            "value": 1,
+            "tick": 6760,
+            "id": "azhdaha:WZ14:impact"
+          },
+          {
+            "count": 1,
+            "value": 11,
+            "tick": 6796,
+            "id": "azhdaha:WZ14:hit:electro"
+          },
+          {
+            "count": 2,
+            "value": 1,
+            "tick": 6796,
+            "id": "azhdaha:WZ14:secondary"
+          }
+        ],
+        "moves": [
+          {
+            "tick": 48,
+            "id": "WZ01"
+          },
+          {
+            "tick": 288,
+            "id": "WZ02"
+          },
+          {
+            "tick": 684,
+            "id": "WZ06"
+          },
+          {
+            "tick": 834,
+            "id": "WZ09"
+          },
+          {
+            "tick": 1794,
+            "id": "WZ05"
+          },
+          {
+            "tick": 2550,
+            "id": "WZ10"
+          },
+          {
+            "tick": 4038,
+            "id": "WZ07"
+          },
+          {
+            "tick": 4422,
+            "id": "WZ08"
+          },
+          {
+            "tick": 4926,
+            "id": "WZ11"
+          },
+          {
+            "tick": 5358,
+            "id": "WZ04"
+          },
+          {
+            "tick": 5670,
+            "id": "WZ12"
+          },
+          {
+            "tick": 6354,
+            "id": "WZ03"
+          },
+          {
+            "tick": 6582,
+            "id": "WZ14"
+          }
+        ],
+        "phases": [
+          {
+            "tick": 0,
+            "id": 1
+          },
+          {
+            "tick": 1230,
+            "id": 2
+          },
+          {
+            "tick": 2382,
+            "id": 3
+          }
+        ],
+        "damage": 1500,
+        "node": "azhdaha-dragon-seal-arena",
+        "hpRemaining": 0,
+        "ticks": 6945,
+        "elapsed": 115.74999999999459,
+        "partyHp": [
+          103873,
+          103397
+        ],
+        "hits": 92
+      },
+      "frames": {
+        "WZ01 溜め": {
+          "move": "WZ01",
+          "moveTick": 52,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 12786,
+              "newRects": 13048,
+              "rawBytes": 1609021,
+              "packedBytes": 213831
+            },
+            "h32c16": {
+              "oldRects": 5843,
+              "newRects": 6004,
+              "rawBytes": 731275,
+              "packedBytes": 98817
+            }
+          }
+        },
+        "WZ01 踏み込み": {
+          "move": "WZ01",
+          "moveTick": 78,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 12785,
+              "newRects": 13007,
+              "rawBytes": 1599116,
+              "packedBytes": 213022
+            },
+            "h32c16": {
+              "oldRects": 5842,
+              "newRects": 5985,
+              "rawBytes": 732167,
+              "packedBytes": 98318
+            }
+          }
+        },
+        "WZ01 尾の追従": {
+          "move": "WZ01",
+          "moveTick": 94,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 12785,
+              "newRects": 13129,
+              "rawBytes": 1619441,
+              "packedBytes": 214627
+            },
+            "h32c16": {
+              "oldRects": 5842,
+              "newRects": 6047,
+              "rawBytes": 742684,
+              "packedBytes": 99111
+            }
+          }
+        },
+        "WZ01 姿勢が戻る": {
+          "move": "WZ01",
+          "moveTick": 138,
+          "spriteCommandsChanged": false,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 12785,
+              "newRects": 12785,
+              "rawBytes": 1558539,
+              "packedBytes": 215820
+            },
+            "h32c16": {
+              "oldRects": 5842,
+              "newRects": 5842,
+              "rawBytes": 698032,
+              "packedBytes": 93648
+            }
+          }
+        },
+        "WZ03 溜め": {
+          "move": "WZ03",
+          "moveTick": 88,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 12872,
+              "newRects": 13134,
+              "rawBytes": 1621491,
+              "packedBytes": 223907
+            },
+            "h32c16": {
+              "oldRects": 5920,
+              "newRects": 6081,
+              "rawBytes": 743569,
+              "packedBytes": 108743
+            }
+          }
+        },
+        "WZ03 横打ち": {
+          "move": "WZ03",
+          "moveTick": 114,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 12873,
+              "newRects": 13095,
+              "rawBytes": 1616921,
+              "packedBytes": 223336
+            },
+            "h32c16": {
+              "oldRects": 5921,
+              "newRects": 6064,
+              "rawBytes": 743811,
+              "packedBytes": 108487
+            }
+          }
+        },
+        "WZ03 尾の追従": {
+          "move": "WZ03",
+          "moveTick": 130,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 12871,
+              "newRects": 13215,
+              "rawBytes": 1632386,
+              "packedBytes": 224798
+            },
+            "h32c16": {
+              "oldRects": 5919,
+              "newRects": 6124,
+              "rawBytes": 750877,
+              "packedBytes": 109144
+            }
+          }
+        },
+        "WZ03 反撃の隙": {
+          "move": "WZ03",
+          "moveTick": 158,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 12871,
+              "newRects": 13031,
+              "rawBytes": 1607467,
+              "packedBytes": 222397
+            },
+            "h32c16": {
+              "oldRects": 5919,
+              "newRects": 6030,
+              "rawBytes": 738194,
+              "packedBytes": 107978
+            }
+          }
+        }
+      },
+      "summary": {
+        "h32c16FewerRectanglesVsH48c32Percent": [
+          53.66,
+          54.31
+        ],
+        "h32c16MotionRectangleOverheadVsBaselinePercent": [
+          0.0,
+          3.51
+        ],
+        "h32c16PackedByteReductionBeforeGzipPercent": [
+          85.37,
+          86.66
+        ]
+      }
+    },
+    "primal_fire": {
+      "results": {
+        "True": {
+          "controller": "primal_fire",
+          "case": "primal-barrier-broken",
+          "label": "蝕まれし源焔の主・障壁破壊",
+          "ticks": 9116,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "barrier": {
+            "tick": 861,
+            "moveTick": 457,
+            "event": "primal:WG05:broken",
+            "contacts": [
+              {
+                "moveTick": 61,
+                "units": 11
+              },
+              {
+                "moveTick": 97,
+                "units": 10
+              },
+              {
+                "moveTick": 133,
+                "units": 9
+              },
+              {
+                "moveTick": 169,
+                "units": 8
+              },
+              {
+                "moveTick": 205,
+                "units": 7
+              },
+              {
+                "moveTick": 241,
+                "units": 6
+              },
+              {
+                "moveTick": 277,
+                "units": 5
+              },
+              {
+                "moveTick": 313,
+                "units": 4
+              },
+              {
+                "moveTick": 349,
+                "units": 3
+              },
+              {
+                "moveTick": 385,
+                "units": 2
+              },
+              {
+                "moveTick": 421,
+                "units": 1
+              },
+              {
+                "moveTick": 457,
+                "units": 0
+              }
+            ],
+            "hits": [
+              {
+                "moveTick": 180,
+                "loss": 26
+              },
+              {
+                "moveTick": 360,
+                "loss": 26
+              }
+            ],
+            "bossHp": 2900
+          },
+          "orbHits": [],
+          "exposureTicks": 480,
+          "exposureDamage": 32,
+          "floors": [
+            {
+              "tick": 3573,
+              "hp": 2084,
+              "left": 128,
+              "width": 792
+            },
+            {
+              "tick": 6133,
+              "hp": 1340,
+              "left": 216,
+              "width": 704
+            },
+            {
+              "tick": 8431,
+              "hp": 620,
+              "left": 304,
+              "width": 616
+            }
+          ],
+          "brokenPillars": [
+            29091122,
+            29091123,
+            29091124
+          ],
+          "expertClears": [
+            2,
+            3
+          ],
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640
+          },
+          "trialLoadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "survivingHp": [
+            95642,
+            100176
+          ],
+          "checkpointSha256": null
+        },
+        "False": {
+          "controller": "primal_fire",
+          "case": "primal-barrier-expired",
+          "label": "蝕まれし源焔の主・時間切れ",
+          "ticks": 9079,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "barrier": {
+            "tick": 1184,
+            "moveTick": 780,
+            "event": "primal:WG05:failed",
+            "contacts": [],
+            "hits": [
+              {
+                "moveTick": 180,
+                "loss": 26
+              },
+              {
+                "moveTick": 360,
+                "loss": 26
+              },
+              {
+                "moveTick": 540,
+                "loss": 26
+              }
+            ],
+            "bossHp": 2900
+          },
+          "orbHits": [
+            {
+              "moveTick": 847,
+              "loss": 29
+            }
+          ],
+          "exposureTicks": 0,
+          "exposureDamage": 0,
+          "floors": [
+            {
+              "tick": 3536,
+              "hp": 2084,
+              "left": 128,
+              "width": 792
+            },
+            {
+              "tick": 6096,
+              "hp": 1340,
+              "left": 216,
+              "width": 704
+            },
+            {
+              "tick": 8394,
+              "hp": 620,
+              "left": 304,
+              "width": 616
+            }
+          ],
+          "brokenPillars": [
+            29091122,
+            29091123,
+            29091124
+          ],
+          "expertClears": [
+            2,
+            3
+          ],
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640
+          },
+          "trialLoadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "survivingHp": [
+            95587,
+            100147
+          ],
+          "checkpointSha256": null
+        }
+      },
+      "frames": {
+        "WG17 ダウン": {
+          "move": "WG17",
+          "moveTick": 90,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 9625,
+              "newRects": 9655,
+              "rawBytes": 1271556,
+              "packedBytes": 219012
+            },
+            "h32c16": {
+              "oldRects": 4294,
+              "newRects": 4305,
+              "rawBytes": 556263,
+              "packedBytes": 101097
+            }
+          }
+        },
+        "WG01 紫翼の発射": {
+          "move": "WG01",
+          "moveTick": 73,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 9623,
+              "newRects": 9653,
+              "rawBytes": 1275794,
+              "packedBytes": 219226
+            },
+            "h32c16": {
+              "oldRects": 4292,
+              "newRects": 4303,
+              "rawBytes": 557543,
+              "packedBytes": 101352
+            }
+          }
+        },
+        "WG17 体勢を崩す": {
+          "move": "WG17",
+          "moveTick": 30,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 9621,
+              "newRects": 9651,
+              "rawBytes": 1266602,
+              "packedBytes": 219014
+            },
+            "h32c16": {
+              "oldRects": 4290,
+              "newRects": 4301,
+              "rawBytes": 526136,
+              "packedBytes": 101107
+            }
+          }
+        },
+        "WG17 起き上がり": {
+          "move": "WG17",
+          "moveTick": 565,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 9621,
+              "newRects": 9651,
+              "rawBytes": 1280358,
+              "packedBytes": 219092
+            },
+            "h32c16": {
+              "oldRects": 4290,
+              "newRects": 4301,
+              "rawBytes": 559859,
+              "packedBytes": 101259
+            }
+          }
+        },
+        "WG02 振り戻し": {
+          "move": "WG02",
+          "moveTick": 128,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 9638,
+              "newRects": 9668,
+              "rawBytes": 1278814,
+              "packedBytes": 220278
+            },
+            "h32c16": {
+              "oldRects": 4307,
+              "newRects": 4318,
+              "rawBytes": 560194,
+              "packedBytes": 102389
+            }
+          }
+        },
+        "WG02 構え": {
+          "move": "WG02",
+          "moveTick": 94,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 9632,
+              "newRects": 9662,
+              "rawBytes": 1278234,
+              "packedBytes": 219965
+            },
+            "h32c16": {
+              "oldRects": 4301,
+              "newRects": 4312,
+              "rawBytes": 561732,
+              "packedBytes": 102090
+            }
+          }
+        },
+        "WG01 橙翼の追従": {
+          "move": "WG01",
+          "moveTick": 81,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 9624,
+              "newRects": 9654,
+              "rawBytes": 1280604,
+              "packedBytes": 219312
+            },
+            "h32c16": {
+              "oldRects": 4293,
+              "newRects": 4304,
+              "rawBytes": 564513,
+              "packedBytes": 101438
+            }
+          }
+        },
+        "WG01 紫翼の予備動作": {
+          "move": "WG01",
+          "moveTick": 60,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 9621,
+              "newRects": 9651,
+              "rawBytes": 1280315,
+              "packedBytes": 219074
+            },
+            "h32c16": {
+              "oldRects": 4290,
+              "newRects": 4301,
+              "rawBytes": 565356,
+              "packedBytes": 101186
+            }
+          }
+        },
+        "WG02 炎剣の落断": {
+          "move": "WG02",
+          "moveTick": 110,
+          "spriteCommandsChanged": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 9630,
+              "newRects": 9660,
+              "rawBytes": 1275938,
+              "packedBytes": 219835
+            },
+            "h32c16": {
+              "oldRects": 4299,
+              "newRects": 4310,
+              "rawBytes": 558017,
+              "packedBytes": 101949
+            }
+          }
+        }
+      },
+      "summary": {
+        "h32c16FewerRectanglesVsH48c32Percent": [
+          55.34,
+          55.43
+        ],
+        "h32c16MotionRectangleOverheadVsBaselinePercent": [
+          0.26,
+          0.26
+        ],
+        "h32c16PackedByteReductionBeforeGzipPercent": [
+          80.78,
+          82.1
+        ]
+      }
+    }
+  },
+  "saveSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+  "comparison": {
+    "earnedExpertReplays": 3,
+    "matchingCombatAndRewards": true,
+    "matchingSceneState": 17,
+    "packedExpansionsMatchUnpacked": 68,
+    "unitAndCoopTests": [
+      "test_azhdaha_weekly.py",
+      "test_primal_fire_weekly.py",
+      "test_coop_azhdaha.py",
+      "test_coop_primal_fire.py"
+    ]
+  }
+}
