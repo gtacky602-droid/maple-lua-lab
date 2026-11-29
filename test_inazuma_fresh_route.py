@@ -9,6 +9,9 @@ from experience import LEVELS
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 from tools.waypoint_test import TrailWalk
+from tools.regional_side_replay import campaign_output_root, replay_regional_sides
+
+run_root = campaign_output_root(ROOT)
 from tools.quest_guide_test import GuideChecks
 
 guides = GuideChecks('inazuma')
@@ -18,10 +21,10 @@ def read(path):
     return json.loads((ROOT / path).read_text(encoding='utf8'))
 
 
-work = ROOT / 'work' / 'inazuma-fresh-route'
+work = run_root / 'work' / 'inazuma-fresh-route'
 work.mkdir(parents=True, exist_ok=True)
 subprocess.run([sys.executable, str(ROOT / 'test_liyue_fresh_route.py')], stdout=subprocess.DEVNULL, check=True)
-source_bytes = (ROOT/'work/liyue-fresh-route/inazuma-save.json').read_bytes()
+source_bytes = (run_root/'work/liyue-fresh-route/inazuma-save.json').read_bytes()
 checkpoint = validate_save(json.loads(source_bytes))
 assert checkpoint['story']['node'] == 'inazuma-port' and checkpoint['progression']['level'] == 40
 
@@ -200,7 +203,7 @@ report(maze)
 guides.expect(frame(),maze,absent=True)
 assert q.status=='complete' and q.cycles==1
 verify_torii_names(core.restore(core.checkpoint(state),12), 3)
-(ROOT/'evidence/torii-earned-route.json').write_text(json.dumps(dict(
+(run_root/'evidence/torii-earned-route.json').write_text(json.dumps(dict(
     startLevel=checkpoint['progression']['level'],rooms=forest_clues,coast=shore,report=milestones[-1]),
     ensure_ascii=False,indent=2)+'\n',encoding='utf8')
 guides.save()
@@ -237,7 +240,7 @@ trail.cross(cape)
 collect(675)
 cross_all(cave, shore, town, road, port)
 report(contest)
-(ROOT/'evidence/earned-lantern-contest.json').write_text(json.dumps(dict(
+(run_root/'evidence/earned-lantern-contest.json').write_text(json.dumps(dict(
     receivedAt=port,phases=contest_art,wrongChoices=2,cape=cape,report=milestones[-1]
 ),ensure_ascii=False,indent=2)+'\n',encoding='utf8')
 
@@ -289,6 +292,8 @@ wait(lambda: frame().storyTeaCase.parked)
 collect(600)
 trail.cross(town)
 report(tea)
+
+replay_regional_sides(ROOT, 'inazuma', lua, trail, 60)
 
 near(1380)
 portal = frame().storyNearbyPortal
@@ -393,5 +398,5 @@ return_trip.cross(town)
 result = dict(sourceSha256=sha256(source_bytes).hexdigest(), route=milestones, hunting=sorties, recoveryTrips=recovery_trips, boatSeconds=boat_seconds,
               boatRoundTrip=True, partyWipes=state.returns, savedAndRestored=True,
               scope='Continuation of the new Lv1 adventure. Scripted Lua inputs and auto-battle for hunting.')
-(ROOT / 'evidence/inazuma-fresh-route.json').write_text(json.dumps(result, indent=2) + '\n', encoding='utf8')
+(run_root / 'evidence/inazuma-fresh-route.json').write_text(json.dumps(result, indent=2) + '\n', encoding='utf8')
 print(result)

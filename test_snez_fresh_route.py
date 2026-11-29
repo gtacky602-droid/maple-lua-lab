@@ -9,6 +9,9 @@ import sys
 from runtime import HUNT_PACE_TRIALS, ROOT, native, runtime
 from savegame import validate_save
 from tools.waypoint_test import TrailWalk
+from tools.regional_side_replay import campaign_output_root
+
+run_root = campaign_output_root(ROOT)
 
 
 def read(path):
@@ -54,9 +57,9 @@ if not (options.checkpoint or options.after_revisits or earned_source or options
         command.append('--draft-balance')
     subprocess.run(command, stdout=subprocess.DEVNULL, check=True)
 
-work = options.audit_dir or ROOT / 'work' / work_name
+work = options.audit_dir or run_root / 'work' / work_name
 work.mkdir(parents=True, exist_ok=True)
-source_file = ROOT/'evidence/nod-revisit-save.json' if options.after_revisits else ROOT / 'work' / ('nod-fresh-route' + suffix) / 'snezhnaya-save.json'
+source_file = run_root/'evidence/nod-revisit-save.json' if options.after_revisits else run_root / 'work' / ('nod-fresh-route' + suffix) / 'snezhnaya-save.json'
 source=(options.checkpoint_source or earned_source or source_file).read_bytes()
 start = validate_save(json.loads(source))
 original_items = {item['id'] for item in start['inventory']['items']}
@@ -663,10 +666,10 @@ if options.after_revisits:
         if record['status']=='complete':
             assert finished['story']['quests'][id]==record
     result['sourceSha256']=sha256(source.replace(b'\r\n',b'\n')).hexdigest()
-    (ROOT/'evidence/snez-revisit-save.json').write_bytes((json.dumps(finished,ensure_ascii=False,sort_keys=True)+'\n').encode('utf8'))
+    (run_root/'evidence/snez-revisit-save.json').write_bytes((json.dumps(finished,ensure_ascii=False,sort_keys=True)+'\n').encode('utf8'))
 if options.audit_dir:
     result.update(profile=options.hunt_pace_trial or 'standard',
                   saveSha256=sha256((work/'white-pass-save.json').read_bytes()).hexdigest())
-output = work/'snez-fresh-route.json' if options.audit_dir else ROOT/'evidence'/f'snez-fresh-route{suffix}.json'
+output = work/'snez-fresh-route.json' if options.audit_dir else run_root/'evidence'/f'snez-fresh-route{suffix}.json'
 output.write_text(
     json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf8')

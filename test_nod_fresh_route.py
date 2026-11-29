@@ -12,6 +12,9 @@ from runtime import HUNT_PACE_TRIALS, ROOT, native, runtime
 from savegame import validate_save
 from tools.hunt_pace_checkpoints import write_checkpoint
 from tools.waypoint_test import TrailWalk
+from tools.regional_side_replay import campaign_output_root, replay_regional_sides
+
+run_root = campaign_output_root(ROOT)
 
 
 def read(path):
@@ -38,13 +41,13 @@ if args.hunt_natlan_save and not args.hunt_pace_trial:
     parser.error('--hunt-natlan-save requires a hunt pace trial')
 suffix = '-after-revisits' if args.after_revisits else '-draft' if draft else ''
 hub = 'nod-town'
-work = args.hunt_audit or ROOT / 'work' / ('nod-fresh-route' + suffix)
+work = args.hunt_audit or run_root / 'work' / ('nod-fresh-route' + suffix)
 work.mkdir(parents=True, exist_ok=True)
 if not (draft or args.after_revisits or args.checkpoint or args.hunt_audit):
     subprocess.run([sys.executable, str(ROOT / 'test_natlan_fresh_route.py')], stdout=subprocess.DEVNULL, check=True)
 source_dir = 'natlan-fresh-route-draft-empty' if draft else 'natlan-fresh-route'
 source_file = (args.hunt_natlan_save or
-               (ROOT/'evidence/natlan-revisit-save.json' if args.after_revisits else ROOT/'work'/source_dir/'nod-save.json'))
+               (run_root/'evidence/natlan-revisit-save.json' if args.after_revisits else run_root/'work'/source_dir/'nod-save.json'))
 source=source_file.read_bytes()
 checkpoint = validate_save(json.loads(source))
 assert checkpoint['story']['node'] == hub and checkpoint['progression']['level'] == 120
@@ -347,6 +350,8 @@ if args.after_revisits:
     report(bloom)
     cross(hub)
 
+replay_regional_sides(ROOT, 'nod', lua, trail, 140)
+
 entry, snow_town = 'snezhnaya-entry', 'snezhnaya-hub'
 near(1380)
 closed = frame().storyNearbyPortal
@@ -466,8 +471,8 @@ if args.after_revisits:
         if record['status']=='complete':
             assert saved['story']['quests'][id]==record
     result['sourceSha256']=sha256(source.replace(b'\r\n',b'\n')).hexdigest()
-    (ROOT/'evidence/nod-revisit-save.json').write_bytes((json.dumps(saved,ensure_ascii=False,sort_keys=True)+'\n').encode('utf8'))
-result_path = (work if args.hunt_audit else ROOT/'evidence') / f'nod-fresh-route{suffix}.json'
+    (run_root/'evidence/nod-revisit-save.json').write_bytes((json.dumps(saved,ensure_ascii=False,sort_keys=True)+'\n').encode('utf8'))
+result_path = (work if args.hunt_audit else run_root/'evidence') / f'nod-fresh-route{suffix}.json'
 if args.hunt_pace_trial:
     result['huntPaceTrial'] = args.hunt_pace_trial
 result_path.write_text(json.dumps(result, indent=2) + '\n', encoding='utf8')

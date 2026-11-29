@@ -10,6 +10,9 @@ from experience import LEVELS
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 from tools.waypoint_test import TrailWalk
+from tools.regional_side_replay import campaign_output_root, replay_regional_sides
+
+run_root = campaign_output_root(ROOT)
 from tools.quest_guide_test import GuideChecks
 
 guides = GuideChecks('fontaine')
@@ -25,11 +28,11 @@ parser.add_argument('--after-revisits', action='store_true')
 parser.add_argument('--checkpoint', action='store_true', help='Use the existing earned Lv80 checkpoint')
 args = parser.parse_args()
 after_revisits = args.after_revisits
-work = ROOT / 'work' / ('fontaine-revisits-route' if after_revisits else 'fontaine-fresh-route')
+work = run_root / 'work' / ('fontaine-revisits-route' if after_revisits else 'fontaine-fresh-route')
 work.mkdir(parents=True, exist_ok=True)
 if not (after_revisits or args.checkpoint):
     subprocess.run([sys.executable, str(ROOT / 'test_sumeru_fresh_route.py')], stdout=subprocess.DEVNULL, check=True)
-source = (ROOT / ('evidence/sumeru-revisit-save.json' if after_revisits else 'work/sumeru-fresh-route/fontaine-save.json')).read_bytes()
+source = (run_root / ('evidence/sumeru-revisit-save.json' if after_revisits else 'work/sumeru-fresh-route/fontaine-save.json')).read_bytes()
 checkpoint = validate_save(json.loads(source))
 assert checkpoint['story']['node'] == hub and checkpoint['progression']['level'] == (81 if after_revisits else 80)
 
@@ -208,7 +211,7 @@ cross(hub)
 report(second)
 if after_revisits:
     sea_seed=validate_save(native(core.checkpoint(state)))
-    (ROOT/'evidence/fontaine-narwhal-access-save.json').write_bytes((json.dumps(sea_seed,ensure_ascii=False,sort_keys=True)+'\n').encode())
+    (run_root/'evidence/fontaine-narwhal-access-save.json').write_bytes((json.dumps(sea_seed,ensure_ascii=False,sort_keys=True)+'\n').encode())
 
 furina = 'fon-furina-cues'
 quest = accept(furina)
@@ -338,6 +341,8 @@ if after_revisits:
     assert state.story.node == hub and (state.active,state.companion) == party
     report(freminet)
 
+replay_regional_sides(ROOT, 'fontaine', lua, trail, 100)
+
 field, natlan_entry, natlan = 'fontaine-field', 'natlan-entry', 'natlan-hub'
 cross(field)
 near(1380)
@@ -435,6 +440,6 @@ if after_revisits:
     for key, record in checkpoint['story']['quests'].items():
         if record['status'] == 'complete':
             assert saved['story']['quests'][key] == record
-    (ROOT/'evidence/fontaine-revisit-save.json').write_bytes((json.dumps(saved, ensure_ascii=False, sort_keys=True)+'\n').encode('utf8'))
+    (run_root/'evidence/fontaine-revisit-save.json').write_bytes((json.dumps(saved, ensure_ascii=False, sort_keys=True)+'\n').encode('utf8'))
 filename = 'fontaine-after-revisits.json' if after_revisits else 'fontaine-fresh-route.json'
-(ROOT/'evidence'/filename).write_text(json.dumps(result, indent=2) + '\n', encoding='utf8')
+(run_root/'evidence'/filename).write_text(json.dumps(result, indent=2) + '\n', encoding='utf8')

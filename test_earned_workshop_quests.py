@@ -10,7 +10,7 @@ from test_earned_survey_itineraries import SurveyJourney
 from test_earned_terrain_quests import battle
 
 
-def stonework(trip, quest):
+def stonework(trip, quest, *, reload=True):
     stone = quests[quest]['stone']
     for step in stone['marks']:
         trip.travel(step['node'])
@@ -26,10 +26,12 @@ def stonework(trip, quest):
     assert trip.state.story.quests[quest].stone.sequence == 0
     for tile in stone['order'][:2]:
         trip.act(f'story_stone_tile:{quest}:{tile}')
-    trip.restore()
+    if reload:
+        trip.restore()
     assert trip.state.story.quests[quest].stone.sequence == 2
-    trip.travel(target)
-    trip.approach(mural['x'], mural['y'], quest)
+    if reload:
+        trip.travel(target)
+        trip.approach(mural['x'], mural['y'], quest)
     trip.act(f"story_stone_tile:{quest}:{stone['order'][2]}")
     model = stone['model']
     trip.approach(model['x'], model['y'], quest)

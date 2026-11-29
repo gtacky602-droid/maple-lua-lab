@@ -156,6 +156,21 @@ Webの試験結果は[成長検証](../../evidence/progression-test.json)と[Chr
 
 Luaで標準ルートを作るには `python test_cap_fresh_route.py --replay` を実行する。そのまま標準設定のラボを起動し、`LAB_URL` を指定して `node test_campaign_checkpoints.mjs` を実行すると、出力されたセーブをSHA-256で照合し、Chromeの再読込と「保存から再開」で全節目を復元する。Lv200での追加EXPは `node test_cap_fresh_route.mjs` で実操作を再検査できる。寄港ルートは同じLv160セーブから `python test_cap_fresh_route.py --pace-audit stopover` で作り、`node test_cap_fresh_route.mjs --stopover` で3件の報告と装備をChromeから読み戻す。
 
+### 通常サブ40件を進めるルート
+
+標準ルートに14件を加え、Lv18〜130で受注し、それぞれの地域で報告した。Lv160までには本編24・通常サブ40件がすべてそろい、標準から40分01秒短縮。そのままLv200まで進むと報告70件・全滅0回だった。
+
+| Lv1→200 | 標準ルート | 通常サブ40件 |
+| --- | ---: | ---: |
+| Lua内の時間 | 28時間0分54秒 | 27時間21分57秒 |
+| 狩り | 25時間50分46秒 | 25時間11分18秒 |
+| 移動・依頼・装備整理など | 2時間10分08秒 | 2時間10分39秒 |
+| 報告 | 56件 | 70件 |
+
+追加14件を受けて元の地点に戻るまで6分57秒。合計では標準から38分58秒短縮し、狩りは39分28秒短縮した。全区間の時刻にはスクリプト入力と内蔵の自動戦闘を使った。プレイヤーが読む時間と行動を選ぶ時間は、別途プレイ計測で確かめる。 [14件の報告レベル・報酬、10レベル帯とChromeの記録](../../evidence/standard-campaign-all-regional-sides-20261129.json)
+
+`python test_cap_fresh_route.py --replay --all-regional-sides` は、追加依頼の進行・報告を現行Luaで行い、途中セーブと各帯のログを `work/campaign-all-regional-sides` に出力する。標準設定のラボを起動し、`LAB_URL` を指定して `node test_campaign_checkpoints.mjs work/campaign-all-regional-sides/evidence/standard-campaign-checkpoints.json work/campaign-all-regional-sides/checkpoint-reloads.json` と `node test_cap_fresh_route.mjs --all-regional-sides` を実行すると、9つのセーブ復元と依頼手帳・上限後EXPを確認できる。
+
 ### ナタとナド・クライの狩場6か所
 
 通し試走で最初に入ったときの獲得済み装備を使い、狩場ごとに5分を計測した。通常入力はスクリプトで移動・ジャンプ・通常攻撃を行い、同行者は通常どおりAIで戦う。自動戦闘は現行ラボの設定を使用した。再入場の欄は、通し試走と同様に1回の自動戦闘を75秒で区切った場合。討伐速度の分母には門の往復と荷物整理の時間も含む。 [通常設定のLua計測](../../evidence/regional-hunt-pace-lua.json)
