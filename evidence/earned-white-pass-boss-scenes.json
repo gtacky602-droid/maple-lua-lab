@@ -1,0 +1,884 @@
+{
+  "runtime": "standard",
+  "summary": {
+    "arenas": 2,
+    "scenes": 16,
+    "profilesCompared": 3,
+    "sceneProfilePairs": 48,
+    "moves": 5,
+    "restoredClears": 2,
+    "restoredQuestReports": 3,
+    "preservedEarlierArenas": 105,
+    "packedPoseFiles": 5,
+    "rectangleReductionPercent": {
+      "min": 71.39567398634756,
+      "max": 73.58058608058609,
+      "median": 71.87998019273635
+    },
+    "lightSilhouetteOverlapPercent": {
+      "min": 96.3875386654883,
+      "max": 98.34216373269527,
+      "median": 98.20782427312588
+    }
+  },
+  "lua": {
+    "steam-stabling-depot": {
+      "route": [
+        "snezhnaya-hub",
+        "snezhnaya-field",
+        "snow-rail-transfer",
+        "steam-stabling-depot"
+      ],
+      "saveKey": "steam-stabling-depot",
+      "directScene": "sr01-recovery",
+      "sourceSha256": "18c8664b538c3ee86fdd1f5afe3a9c751b0381b20d384d764c17c787dedf9bf4",
+      "playerLevel": 142,
+      "bossLevel": 142,
+      "moves": {
+        "SR01": {
+          "warning": {
+            "tick": 62,
+            "lane": {
+              "left": 434,
+              "active": false,
+              "right": 852,
+              "top": 434
+            },
+            "playerHp": 384,
+            "damageFactor": 1
+          },
+          "active": {
+            "tick": 63,
+            "lane": {
+              "left": 434,
+              "active": true,
+              "right": 852,
+              "top": 434
+            },
+            "bossX": 778.3333333333334,
+            "playerX": 643.0,
+            "playerY": 378.1666666666667
+          },
+          "recovery": {
+            "tick": 93,
+            "bossX": 498.0,
+            "playerHp": 384,
+            "damageFactor": 1.25,
+            "ticks": 132
+          }
+        },
+        "SR02": {
+          "warning": {
+            "tick": 50,
+            "lane": {
+              "left": 364.0,
+              "active": false,
+              "right": 632.0,
+              "top": 438
+            },
+            "playerHp": 384,
+            "damageFactor": 1
+          },
+          "active": {
+            "tick": 51,
+            "lane": {
+              "left": 364.0,
+              "active": true,
+              "right": 632.0,
+              "top": 438
+            },
+            "bossX": 498.0,
+            "playerX": 590.5,
+            "playerY": 378.1666666666667
+          },
+          "recovery": {
+            "tick": 75,
+            "bossX": 498.0,
+            "playerHp": 384,
+            "damageFactor": 1.25,
+            "ticks": 144
+          }
+        }
+      },
+      "heroHp": 384,
+      "waitSeconds": 60,
+      "reward": {
+        "killXp": 1298650,
+        "questXp": 0,
+        "mora": 425
+      },
+      "cartsStopped": 3,
+      "signalRestored": true,
+      "locks": [
+        {
+          "node": "snow-rail-transfer",
+          "target": "steam-stabling-depot",
+          "reason": "依頼「止まらない除雪機」（開通まで 0/1）　雪線の積替場：積替場の信号箱を操作する"
+        }
+      ],
+      "restoredClears": 1,
+      "restoredRespawn": true,
+      "reports": [
+        {
+          "quest": "snow-rail-clear",
+          "xp": 8400,
+          "mora": 460
+        },
+        {
+          "quest": "snow-rail-pressure",
+          "xp": 11400,
+          "mora": 740
+        }
+      ]
+    },
+    "white-rainbow-basin": {
+      "route": [
+        "white-pass-station",
+        "white-pass-woods",
+        "white-pass-ridge",
+        "white-rainbow-basin"
+      ],
+      "saveKey": "white-rainbow-basin",
+      "directScene": "fr03-recovery",
+      "sourceSha256": "8bdabb3f51d946afc544e1bc3c0537ff4ca6f729981c8516813fd86cf6f600dc",
+      "playerLevel": 156,
+      "bossLevel": 158,
+      "moves": {
+        "FR01": {
+          "warning": {
+            "tick": 56,
+            "lane": {
+              "right": 822.3333333333335,
+              "left": 574.3333333333335,
+              "active": false,
+              "at": 57,
+              "top": 398
+            },
+            "playerHp": 384,
+            "damageFactor": 1
+          },
+          "active": {
+            "tick": 57,
+            "lane": {
+              "right": 822.3333333333335,
+              "hitLeft": 574.3333333333335,
+              "hitRight": 822.3333333333335,
+              "left": 574.3333333333335,
+              "active": true,
+              "at": 57,
+              "top": 398
+            },
+            "bossX": 765.3333333333335,
+            "playerX": 632.5,
+            "playerY": 378.1666666666667
+          },
+          "recovery": {
+            "tick": 71,
+            "bossX": 765.3333333333335,
+            "playerHp": 384,
+            "damageFactor": 1.25,
+            "factor": 1.25,
+            "total": 76,
+            "ticks": 76
+          }
+        },
+        "FR02": {
+          "warning": {
+            "tick": 58,
+            "lane": {
+              "right": 915.3333333333335,
+              "left": 615.3333333333335,
+              "active": false,
+              "at": 59,
+              "top": 418
+            },
+            "playerHp": 384,
+            "damageFactor": 1
+          },
+          "active": {
+            "tick": 59,
+            "lane": {
+              "right": 915.3333333333335,
+              "hitLeft": 615.3333333333335,
+              "hitRight": 915.3333333333335,
+              "left": 615.3333333333335,
+              "active": true,
+              "at": 59,
+              "top": 418
+            },
+            "bossX": 765.3333333333335,
+            "playerX": 632.5,
+            "playerY": 378.1666666666667
+          },
+          "recovery": {
+            "tick": 72,
+            "bossX": 765.3333333333335,
+            "playerHp": 384,
+            "damageFactor": 1.25,
+            "factor": 1.25,
+            "total": 88,
+            "ticks": 88
+          }
+        },
+        "FR03": {
+          "warning": {
+            "tick": 64,
+            "lane": {
+              "right": 831.3333333333335,
+              "left": 392.3333333333335,
+              "active": false,
+              "at": 65,
+              "top": 436
+            },
+            "playerHp": 384,
+            "damageFactor": 1
+          },
+          "active": {
+            "tick": 65,
+            "lane": {
+              "right": 831.3333333333335,
+              "hitLeft": 691.8455284552847,
+              "hitRight": 831.3333333333335,
+              "left": 392.3333333333335,
+              "active": true,
+              "at": 65,
+              "top": 436
+            },
+            "bossX": 757.8455284552847,
+            "playerX": 632.5,
+            "playerY": 378.1666666666667
+          },
+          "recovery": {
+            "tick": 106,
+            "bossX": 458.3333333333335,
+            "playerHp": 384,
+            "damageFactor": 1.25,
+            "factor": 1.25,
+            "total": 129,
+            "ticks": 129
+          },
+          "lateRecovery": {
+            "factor": 1.25,
+            "total": 129,
+            "ticks": 65
+          }
+        }
+      },
+      "heroHp": 384,
+      "waitSeconds": 60,
+      "reward": {
+        "killXp": 4796120,
+        "questXp": 61667202,
+        "mora": 970
+      },
+      "observedRainbow": true,
+      "sketchRestored": true,
+      "locks": [
+        {
+          "node": "white-pass-ridge",
+          "target": "white-rainbow-basin",
+          "reason": "雪原の終着駅で依頼「終着駅の、その先へ！」を受注してください。"
+        }
+      ],
+      "restoredClears": 1,
+      "restoredRespawn": true,
+      "reports": [
+        {
+          "quest": "white-pass-summit",
+          "xp": 72834160,
+          "mora": 1100
+        }
+      ]
+    }
+  },
+  "browser": {
+    "steam-stabling-depot": {
+      "entryLevel": 142,
+      "route": [
+        "snezhnaya-hub",
+        "snezhnaya-field",
+        "snow-rail-transfer",
+        "steam-stabling-depot"
+      ],
+      "stages": {
+        "sr01-warning": {
+          "label": "排雪突進・予告",
+          "move": "SR01",
+          "tick": 62,
+          "camera": 243,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4188,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.2372587541893,
+              "meanRgbError": 6.91133884554171
+            },
+            "h48c32": {
+              "rectangles": 2718,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.1851596600046,
+              "meanRgbError": 11.65216034939947
+            },
+            "h32c16": {
+              "rectangles": 1127,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.84067489525535,
+              "meanRgbError": 17.965310258808856
+            }
+          }
+        },
+        "sr01-active": {
+          "label": "排雪突進・発動",
+          "move": "SR01",
+          "tick": 63,
+          "camera": 243,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4003,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.54798331015299,
+              "meanRgbError": 5.879225365777933
+            },
+            "h48c32": {
+              "rectangles": 2637,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.31383344803854,
+              "meanRgbError": 11.692917979232295
+            },
+            "h32c16": {
+              "rectangles": 1125,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.81008059938699,
+              "meanRgbError": 17.797334271419636
+            }
+          }
+        },
+        "sr01-recovery": {
+          "label": "排雪突進の後・冷却に入る・反撃",
+          "move": "SR01",
+          "tick": 93,
+          "camera": 243,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4368,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.23085623798212,
+              "meanRgbError": 7.111098445989589
+            },
+            "h48c32": {
+              "rectangles": 2763,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.26966292134831,
+              "meanRgbError": 12.177833676347282
+            },
+            "h32c16": {
+              "rectangles": 1154,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.42896627971255,
+              "meanRgbError": 17.83249254758083
+            }
+          }
+        },
+        "sr02-warning": {
+          "label": "床側面への蒸気噴出・予告",
+          "move": "SR02",
+          "tick": 50,
+          "camera": 190,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4178,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.2372587541893,
+              "meanRgbError": 7.209735646908117
+            },
+            "h48c32": {
+              "rectangles": 2708,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.1398553220806,
+              "meanRgbError": 11.726336726336726
+            },
+            "h32c16": {
+              "rectangles": 1117,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.82018784655426,
+              "meanRgbError": 18.026102540127784
+            }
+          }
+        },
+        "sr02-active": {
+          "label": "床側面への蒸気噴出・発動",
+          "move": "SR02",
+          "tick": 51,
+          "camera": 190,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4387,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.23085623798212,
+              "meanRgbError": 7.383753182111782
+            },
+            "h48c32": {
+              "rectangles": 2782,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.23615324120885,
+              "meanRgbError": 12.217063129002744
+            },
+            "h32c16": {
+              "rectangles": 1173,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.3875386654883,
+              "meanRgbError": 17.886074498567336
+            }
+          }
+        },
+        "sr02-recovery": {
+          "label": "床側面への蒸気噴出の後・冷却に入る・反撃",
+          "move": "SR02",
+          "tick": 75,
+          "camera": 190,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4368,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.23085623798212,
+              "meanRgbError": 7.383753182111782
+            },
+            "h48c32": {
+              "rectangles": 2763,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.23615324120885,
+              "meanRgbError": 12.217063129002744
+            },
+            "h32c16": {
+              "rectangles": 1154,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.3875386654883,
+              "meanRgbError": 17.886074498567336
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "white-rainbow-basin": {
+      "entryLevel": 156,
+      "route": [
+        "white-pass-station",
+        "white-pass-woods",
+        "white-pass-ridge",
+        "white-rainbow-basin"
+      ],
+      "stages": {
+        "fr01-warning": {
+          "label": "角薙ぎ・予告",
+          "move": "FR01",
+          "tick": 56,
+          "camera": 232,
+          "comparison": {
+            "legacy": {
+              "rectangles": 12918,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.07106164383562,
+              "meanRgbError": 8.451972518688157
+            },
+            "h48c32": {
+              "rectangles": 8426,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.84682985381747,
+              "meanRgbError": 11.7440946020181
+            },
+            "h32c16": {
+              "rectangles": 3626,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.20782427312588,
+              "meanRgbError": 15.002109521745412
+            }
+          }
+        },
+        "fr01-active": {
+          "label": "角薙ぎ・発動",
+          "move": "FR01",
+          "tick": 57,
+          "camera": 232,
+          "comparison": {
+            "legacy": {
+              "rectangles": 12919,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.07106164383562,
+              "meanRgbError": 8.451972518688157
+            },
+            "h48c32": {
+              "rectangles": 8427,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.84682985381747,
+              "meanRgbError": 11.7440946020181
+            },
+            "h32c16": {
+              "rectangles": 3627,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.20782427312588,
+              "meanRgbError": 15.002109521745412
+            }
+          }
+        },
+        "fr01-recovery": {
+          "label": "角薙ぎの後・胸の継ぎ目が開く・反撃",
+          "move": "FR01",
+          "tick": 71,
+          "camera": 232,
+          "comparison": {
+            "legacy": {
+              "rectangles": 12141,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.73015516078254,
+              "meanRgbError": 6.6245471627207815
+            },
+            "h48c32": {
+              "rectangles": 7772,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.97165340248591,
+              "meanRgbError": 11.215787254547644
+            },
+            "h32c16": {
+              "rectangles": 3460,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.26110219368647,
+              "meanRgbError": 14.982121789636084
+            }
+          }
+        },
+        "fr02-warning": {
+          "label": "前脚叩き・予告",
+          "move": "FR02",
+          "tick": 58,
+          "camera": 232,
+          "comparison": {
+            "legacy": {
+              "rectangles": 12158,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.73015516078254,
+              "meanRgbError": 6.6245471627207815
+            },
+            "h48c32": {
+              "rectangles": 7789,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.97165340248591,
+              "meanRgbError": 11.215787254547644
+            },
+            "h32c16": {
+              "rectangles": 3477,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.26110219368647,
+              "meanRgbError": 14.982121789636084
+            }
+          }
+        },
+        "fr02-active": {
+          "label": "前脚叩き・発動",
+          "move": "FR02",
+          "tick": 59,
+          "camera": 232,
+          "comparison": {
+            "legacy": {
+              "rectangles": 12159,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.73015516078254,
+              "meanRgbError": 6.6245471627207815
+            },
+            "h48c32": {
+              "rectangles": 7790,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.97165340248591,
+              "meanRgbError": 11.215787254547644
+            },
+            "h32c16": {
+              "rectangles": 3478,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.26110219368647,
+              "meanRgbError": 14.982121789636084
+            }
+          }
+        },
+        "fr02-recovery": {
+          "label": "前脚叩きの後・胸の継ぎ目が開く・反撃",
+          "move": "FR02",
+          "tick": 72,
+          "camera": 232,
+          "comparison": {
+            "legacy": {
+              "rectangles": 12141,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.73015516078254,
+              "meanRgbError": 6.6245471627207815
+            },
+            "h48c32": {
+              "rectangles": 7772,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.97165340248591,
+              "meanRgbError": 11.215787254547644
+            },
+            "h32c16": {
+              "rectangles": 3460,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.26110219368647,
+              "meanRgbError": 14.982121789636084
+            }
+          }
+        },
+        "fr03-warning": {
+          "label": "雪の短突進・予告",
+          "move": "FR03",
+          "tick": 64,
+          "camera": 232,
+          "comparison": {
+            "legacy": {
+              "rectangles": 12930,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.07106164383562,
+              "meanRgbError": 8.451972518688157
+            },
+            "h48c32": {
+              "rectangles": 8438,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.84682985381747,
+              "meanRgbError": 11.7440946020181
+            },
+            "h32c16": {
+              "rectangles": 3638,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.20782427312588,
+              "meanRgbError": 15.002109521745412
+            }
+          }
+        },
+        "fr03-active": {
+          "label": "雪の短突進・発動",
+          "move": "FR03",
+          "tick": 65,
+          "camera": 232,
+          "comparison": {
+            "legacy": {
+              "rectangles": 12931,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.87927391885482,
+              "meanRgbError": 5.122167062378589
+            },
+            "h48c32": {
+              "rectangles": 8439,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.9021827694155,
+              "meanRgbError": 11.835306190290364
+            },
+            "h32c16": {
+              "rectangles": 3639,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.34216373269527,
+              "meanRgbError": 15.838967095353956
+            }
+          }
+        },
+        "fr03-recovery": {
+          "label": "雪の短突進の後・胸の継ぎ目が開く・反撃",
+          "move": "FR03",
+          "tick": 106,
+          "camera": 218,
+          "comparison": {
+            "legacy": {
+              "rectangles": 12141,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.73015516078254,
+              "meanRgbError": 6.624832769635475
+            },
+            "h48c32": {
+              "rectangles": 7772,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.97165340248591,
+              "meanRgbError": 11.215787254547644
+            },
+            "h32c16": {
+              "rectangles": 3460,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.26110219368647,
+              "meanRgbError": 14.982106664246604
+            }
+          }
+        },
+        "fr03-late-recovery": {
+          "label": "雪の短突進の後・残り時間が減る",
+          "move": "FR03",
+          "tick": 170,
+          "camera": 208,
+          "comparison": {
+            "legacy": {
+              "rectangles": 12141,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.73015516078254,
+              "meanRgbError": 6.624847801578354
+            },
+            "h48c32": {
+              "rectangles": 7772,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.97165340248591,
+              "meanRgbError": 11.215787254547644
+            },
+            "h32c16": {
+              "rectangles": 3460,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.26110219368647,
+              "meanRgbError": 14.982106664246604
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    }
+  }
+}
