@@ -288,12 +288,11 @@ return function(C,M)
   rect(x,y,width,3,color,a);rect(x,y+height-3,width,3,color,a)
   rect(x,y,3,height,color,a);rect(x+width-3,y,3,height,color,a)
  end
- local function halo(rect,e,c,clock)
+ local function halo(rect,e,c,clock,fall,gather)
   local partial=c and c.key=='WH10' and c.t<120
-  local down=c and c.key=='WH19' and c.t>=60 and c.t<780
-  local alpha=down and .43 or .85
-  local y=e.y-(down and 95 or 121)
-  local r=66+math.sin(clock/22)*2
+  local alpha=.85-.42*fall
+  local y=e.y-121+26*fall-8*gather
+  local r=66+math.sin(clock/22)*2-18*fall+9*gather
   for _,d in ipairs({-1,1}) do
    for i=0,6 do
     local x=e.x+d*(r+21-i*5)
@@ -352,6 +351,28 @@ return function(C,M)
    rect(x-36,spec.board.platformY-4,72,4,M.safe,.8)
   end
  end
+ local ease=C.stygianEase
+ local function ritualMotion(c)
+  if not c then return 0,0,0,0,1 end
+  local t,m=c.t,c.move
+  if c.key=='WH01' and c.arrival then
+   local start=m.locks[1]
+   local inward=ease((t-start)/(72-start))*(1-ease((t-72)/22))
+   local step=t<72 and 0 or ease((t-72)/6)*(1-ease((t-78)/18))
+   return 0,inward,step,0,1-.58*inward
+  elseif c.key=='WH13' then
+   local power=math.sqrt(c.chant/m.chant_count)
+   local pulse=.84+.16*math.sin(t/14)
+   return 0,power*pulse*ease(t/45),0,0,1
+  elseif c.key=='WH19' then
+   local fall=ease(t/m.exposure[1])*(1-ease((t-m.exposure[2])/(m.total-m.exposure[2])))
+   return fall,0,0,0,1
+  elseif c.key=='WH04' or c.key=='WH06' or c.key=='WH12' then
+   local gather,hit,settle=C.stygianBeat(t,m.windows,m.recovery)
+   return 0,gather,hit,settle,1
+  end
+  return 0,0,0,0,1
+ end
  function controller.observe(f,s,w,spec,mode,profile)
   local b,e,c=f.weeklyBoss,w.primary,w.cast
   b.label=c and c.move.title or '構え直し'
@@ -363,9 +384,28 @@ return function(C,M)
   b.heretic=v
   if e.hp<=0 then return end
   local back={draws={},rectIndex=f.rectIndex,rectBatches=f.rectBatches};local rear=painter(back,s)
-  if w.form==2 or c and c.key=='WH10' and c.t>=60 then halo(rear,e,c,w.clock) end
-  local hover=w.form==2 and w.phase~='exposure' and 12+math.sin(w.clock/22)*3 or 0
-  C.drawTallerHumanArt(back,C.hereticWeeklyArt.idle,e.x-s.camera,e.y-hover,spec.artHeight,mode,profile,e.dir>0,nil,w.clock/60)
+  local fall,gather,hit,settle,opacity=ritualMotion(c)
+  if w.form==2 or c and c.key=='WH10' and c.t>=60 then halo(rear,e,c,w.clock,fall,gather) end
+  local hover=w.form==2 and ((12+math.sin(w.clock/22)*3)*(1-fall)+6*gather) or 0
+  local height=spec.artHeight-14*fall
+  local pose
+  if fall+gather+hit+settle>0 then
+   pose=function(u,v)
+    local above=math.min(1,(1-v)*1.52)
+    return (12*gather-18*hit+8*settle+18*fall)*above
+     +(u-.5)*(20*gather-17*hit)*above,
+     (7*gather-12*hit+5*settle+21*fall)*above
+   end
+  end
+  if c and c.key=='WH01' and c.arrival and c.t>=72 and c.t<96 then
+   local fade=1-ease((c.t-72)/24)
+   for i=1,5 do
+    local x=c.origin+(i%2==0 and 8 or -9)-3
+    rear(x,e.y-34-i*17,6+i*3,3,M.ice,.64*fade)
+   end
+  end
+  C.drawTallerHumanArt(back,C.hereticWeeklyArt.idle,e.x-s.camera,e.y-hover,height,
+   mode,profile,e.dir>0,opacity<1 and opacity or nil,w.clock/60,pose,4)
   for _,a in ipairs(w.anchors) do
    local y=spec.floorY-.6*spec.board.unit
    v.anchors[#v.anchors+1]={x=a.x,hp=a.hp,maxhp=a.maxhp}

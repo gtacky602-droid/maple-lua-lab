@@ -194,6 +194,19 @@ async function play(){
  const wardCue=await hint.textContent();
  assert.match(wardCue,/青い枠の内側で待機.*衝撃まで[\d.]+秒/);
  await page.locator('.game').screenshot({path:prefix+'-ward.png'});
+ await wait(()=>{
+  const f=window.lab.frame,v=f.weeklyBoss?.falseMoon;
+  if(f.paused||v?.card!=='WM08'||v.tick<332||v.tick>=360)return false;
+  window.lab.action('pause');
+  return true;
+ });
+ await wait(()=>window.lab.frame.paused);
+ const braced=await frame();
+ const braceParts=braced.draws.filter(draw=>draw.source==='false-moon-weekly-idle-source-v1.png');
+ assert.ok(braceParts.length>1 && braced.weeklyBoss.falseMoon.cover);
+ await page.locator('.game').screenshot({path:prefix+'-shock-brace.png'});
+ await canvas.click();await page.keyboard.press('KeyP');
+ await wait(()=>!window.lab.frame.paused);
  await wait(()=>Object.values(window.lab.frame.events).some(e=>e.kind==='false-moon:WM08:ward'&&e.actor===1));
  const shielded=await frame();
  assert.equal(await page.locator('#weeklyFalseMoonHint').textContent(),'柱で衝撃を防いだ');
@@ -257,6 +270,8 @@ async function play(){
  await mode('shadows');
  await page.keyboard.press('KeyP');
  await wait(n=>window.lab.frame.story.node===n&&window.lab.frame.weeklyBoss?.falseMoon.exposure>0,outer);
+ await page.evaluate(()=>window.lab.action('pause'));
+ await wait(()=>window.lab.frame.paused);
  const returned=await frame();
  assert.equal(returned.weeklyBoss.falseMoon.epoch,2);
  assert.equal(events(returned).filter(e=>e.kind==='false-moon:WM15:shadow').length,3);
@@ -264,7 +279,20 @@ async function play(){
  assert.equal(returned.weeklyBoss.falseMoon.limit,408);
  assert.match(await page.locator('#weeklyFalseMoonHint').textContent(),/博士に408ダメージ.*反撃できる時間/);
  await page.locator('.game').screenshot({path:prefix+'-return.png'});
+ const parts=returned.draws.filter(draw=>draw.source==='false-moon-weekly-idle-source-v1.png');
+ assert.ok(parts.length>1);
+ assert.ok(Math.abs(Math.max(...parts.map(draw=>draw.y))-returned.weeklyBoss.y)<.001);
+ await page.locator('#renderMode').selectOption('rect');await page.locator('#packRectArt').uncheck();
+ const rawReturn=await captureRectTransfer(page,'h32c16',false,()=>page.locator('#renderMode').selectOption('h32c16'));
+ const packedReturn=await captureRectTransfer(page,'h32c16',true,()=>page.locator('#packRectArt').check());
+ assert.deepEqual([rawReturn.snapshot.t,packedReturn.snapshot.t],[returned.t,returned.t]);
+ assert.equal(rawReturn.raster,packedReturn.raster);
+ assert.ok(packedReturn.gzipBytes<rawReturn.gzipBytes);
+ const returnTransfer={parts:parts.length,pixelMatch:true,rawGzip:rawReturn.gzipBytes,packedGzip:packedReturn.gzipBytes};
+ await page.locator('#renderMode').selectOption('sprite');
  await mode('away');
+ await canvas.click();await page.keyboard.press('KeyP');
+ await wait(()=>!window.lab.frame.paused);
  await wait(()=>Object.values(window.lab.frame.events).some(e=>e.kind==='false-moon:WM10:success'));
  assert.equal(events(await frame()).filter(e=>e.kind==='false-moon:WM10:violation:facing').length,0);
  await mode('finish');
@@ -316,6 +344,8 @@ async function play(){
  assert.deepEqual(errors,[]);
  await fs.writeFile(prefix+'-browser.json',JSON.stringify({court,other,stages,atlasEntry,atlasReturn,wardCue,entryCue,walkViolationExactlyOnce:true,coveredShock:true,
   cancelAndConfirm:true,realShadows:3,settlement:408,lookAwaySuccess:true,clearReportRestore:true,viewport390:true,
+  shockBrace:{tick:braced.weeklyBoss.falseMoon.tick,parts:braceParts.length},
+  returnTransfer,
   commands:{png:shadow.commands,standard:standard.commands,light:reduced.commands},
   ...(earned&&{sourceSha256:earned.sourceSha256,expertWins:1,firstReward,payout,transfer,
    trialAttack:opening.actors[0].atk,trialHp:opening.actors[0].maxhp,remainingHp:done.actors[0].hp}),errors},null,2)+'\n');

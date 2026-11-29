@@ -1,0 +1,587 @@
+{
+  "browser": "Chrome 158.0.8127.38",
+  "falseMoon": {
+    "court": {
+      "key": "falseMoonCourt",
+      "file": "false-moon-court-native-tiers-v1.webp",
+      "state": "ready",
+      "tile": [
+        0,
+        0,
+        512,
+        288
+      ]
+    },
+    "other": {
+      "key": "falseMoonRift",
+      "file": "false-moon-rift-native-tiers-v1.webp",
+      "state": "ready",
+      "tile": [
+        0,
+        0,
+        512,
+        288
+      ]
+    },
+    "stages": [
+      "outer",
+      "entering",
+      "inner",
+      "returning",
+      "outer"
+    ],
+    "atlasEntry": [
+      {
+        "previewX": 210,
+        "region": "region-07",
+        "label": "徒歩",
+        "from": "nod-town",
+        "id": "nod-false-moon-court",
+        "name": "偽月の再現戦・外界",
+        "level": 132,
+        "mode": "walk",
+        "approach": "入口のそばにいます"
+      },
+      {
+        "id": "nod-false-moon-rift",
+        "label": "戦闘中に移動",
+        "name": "偽月の再現戦・異界",
+        "hint": "裂け目の予告後、中央でH。共闘は生存組全員の同意で移動",
+        "mode": "battle",
+        "region": "region-07",
+        "from": "nod-false-moon-court"
+      }
+    ],
+    "atlasReturn": [
+      {
+        "id": "nod-false-moon-court",
+        "label": "戦闘中に帰還",
+        "name": "偽月の再現戦・外界",
+        "hint": "擬影3体を倒すか、右端の出口でH。共闘で出口を使うときは全員が同意",
+        "mode": "battle",
+        "region": "region-07",
+        "from": "nod-false-moon-rift"
+      }
+    ],
+    "wardCue": "青い枠の内側で待機 ｜ 衝撃まで3.5秒",
+    "entryCue": "Hで異界への入場を確認 ｜ 受付終了まで11.5秒",
+    "walkViolationExactlyOnce": true,
+    "coveredShock": true,
+    "cancelAndConfirm": true,
+    "realShadows": 3,
+    "settlement": 408,
+    "lookAwaySuccess": true,
+    "clearReportRestore": true,
+    "viewport390": true,
+    "shockBrace": {
+      "tick": 333,
+      "parts": 33
+    },
+    "returnTransfer": {
+      "parts": 33,
+      "pixelMatch": true,
+      "rawGzip": 43925,
+      "packedGzip": 30871
+    },
+    "commands": {
+      "png": 18,
+      "standard": 15711,
+      "light": 4281
+    },
+    "errors": []
+  },
+  "heretic": {
+    "background": {
+      "key": "hereticLattice",
+      "file": "heretic-lattice-background-v1.png",
+      "state": "ready"
+    },
+    "cards": [
+      "WH02",
+      "WH03",
+      "WH04",
+      "WH10",
+      "WH11",
+      "WH13",
+      "WH19"
+    ],
+    "trial": {
+      "route": "interrupt",
+      "deadline": 1800,
+      "acceptedChantHits": 24,
+      "exposureTransfer": {
+        "parts": 29,
+        "pixelMatch": true,
+        "rawGzip": 39925,
+        "packedGzip": 28651
+      }
+    },
+    "acceptedChantHits": 24,
+    "deadline": 1800,
+    "clearReportRestore": true,
+    "viewport390": true,
+    "commands": {
+      "png": 141,
+      "standard": 7053,
+      "light": 2139
+    },
+    "errors": []
+  },
+  "mMap": {
+    "false_moon": {
+      "node": "nod-false-moon-court",
+      "background": {
+        "key": "falseMoonCourt",
+        "file": "false-moon-court-background-v1.png",
+        "state": "ready"
+      },
+      "opening": {
+        "x": 480,
+        "w": 106.49081803005008,
+        "source": "false-moon-weekly-idle-source-v1.png",
+        "bodyBand": 0.25,
+        "box": [
+          215,
+          63,
+          862,
+          1198
+        ],
+        "kind": "boss_sprite",
+        "h": 148,
+        "anchorX": 0.3433874709976798,
+        "flip": false,
+        "y": 465
+      },
+      "profiles": {
+        "legacy": {
+          "sourceRuns": 3825,
+          "drawnRuns": 3825,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h48c32": {
+          "sourceRuns": 2336,
+          "drawnRuns": 2336,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h32c16": {
+          "sourceRuns": 1074,
+          "drawnRuns": 1074,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        }
+      }
+    },
+    "heretic": {
+      "node": "sumeru-heretic-lattice",
+      "background": {
+        "key": "hereticLattice",
+        "file": "heretic-lattice-background-v1.png",
+        "state": "ready"
+      },
+      "opening": {
+        "kind": "boss_sprite",
+        "box": [
+          163,
+          119,
+          930,
+          1139
+        ],
+        "anchorX": 0.4166666666666667,
+        "bodyBand": 0.25,
+        "flip": false,
+        "h": 144,
+        "source": "heretic-weekly-idle-source-v1.png",
+        "w": 117.57682177348552,
+        "x": 480,
+        "y": 480
+      },
+      "profiles": {
+        "legacy": {
+          "sourceRuns": 4838,
+          "drawnRuns": 4838,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h48c32": {
+          "sourceRuns": 3084,
+          "drawnRuns": 3084,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h32c16": {
+          "sourceRuns": 1422,
+          "drawnRuns": 1422,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        }
+      }
+    }
+  },
+  "gallery": {
+    "viewportWidth": 390,
+    "pairedViews": 63,
+    "imagesLoaded": 126,
+    "samples": {
+      "false_moon": [
+        {
+          "label": "WM08 遺骸の前の溜め",
+          "profiles": {
+            "PNG": {
+              "changed": 2686
+            },
+            "32色": {
+              "changed": 2617,
+              "rects": 4524
+            },
+            "16色": {
+              "changed": 2587,
+              "rects": 2053
+            }
+          }
+        },
+        {
+          "label": "WM08 最初の衝撃",
+          "profiles": {
+            "PNG": {
+              "changed": 2808
+            },
+            "32色": {
+              "changed": 2812,
+              "rects": 4527
+            },
+            "16色": {
+              "changed": 2662,
+              "rects": 2056
+            }
+          }
+        },
+        {
+          "label": "WM08 偽月の衝撃を溜める",
+          "profiles": {
+            "PNG": {
+              "changed": 2122
+            },
+            "32色": {
+              "changed": 1996,
+              "rects": 4536
+            },
+            "16色": {
+              "changed": 2107,
+              "rects": 2065
+            }
+          }
+        },
+        {
+          "label": "WM08 月輪が開く",
+          "profiles": {
+            "PNG": {
+              "changed": 2424
+            },
+            "32色": {
+              "changed": 2339,
+              "rects": 4537
+            },
+            "16色": {
+              "changed": 2346,
+              "rects": 2066
+            }
+          }
+        },
+        {
+          "label": "WM08 衝撃後の立て直し",
+          "profiles": {
+            "PNG": {
+              "changed": 1725
+            },
+            "32色": {
+              "changed": 1644,
+              "rects": 4525
+            },
+            "16色": {
+              "changed": 1601,
+              "rects": 2054
+            }
+          }
+        },
+        {
+          "label": "WM16 外界に帰還",
+          "profiles": {
+            "PNG": {
+              "changed": 1870
+            },
+            "32色": {
+              "changed": 1903,
+              "rects": 4500
+            },
+            "16色": {
+              "changed": 1382,
+              "rects": 2038
+            }
+          }
+        },
+        {
+          "label": "WM16 身を落とす",
+          "profiles": {
+            "PNG": {
+              "changed": 2922
+            },
+            "32色": {
+              "changed": 2827,
+              "rects": 4500
+            },
+            "16色": {
+              "changed": 2867,
+              "rects": 2038
+            }
+          }
+        },
+        {
+          "label": "WM16 反撃の開始",
+          "profiles": {
+            "PNG": {
+              "changed": 2546
+            },
+            "32色": {
+              "changed": 2560,
+              "rects": 4502
+            },
+            "16色": {
+              "changed": 2562,
+              "rects": 2040
+            }
+          }
+        },
+        {
+          "label": "WM16 ダウン中",
+          "profiles": {
+            "PNG": {
+              "changed": 2559
+            },
+            "32色": {
+              "changed": 2562,
+              "rects": 4502
+            },
+            "16色": {
+              "changed": 2551,
+              "rects": 2040
+            }
+          }
+        },
+        {
+          "label": "WM16 復帰する",
+          "profiles": {
+            "PNG": {
+              "changed": 2732
+            },
+            "32色": {
+              "changed": 2666,
+              "rects": 4500
+            },
+            "16色": {
+              "changed": 2644,
+              "rects": 2038
+            }
+          }
+        }
+      ],
+      "heretic": [
+        {
+          "label": "WH01 折り返しの構え",
+          "profiles": {
+            "PNG": {
+              "changed": 2531
+            },
+            "32色": {
+              "changed": 2417,
+              "rects": 5213
+            },
+            "16色": {
+              "changed": 2472,
+              "rects": 2365
+            }
+          }
+        },
+        {
+          "label": "WH01 転位の直前",
+          "profiles": {
+            "PNG": {
+              "changed": 2677
+            },
+            "32色": {
+              "changed": 2593,
+              "rects": 5213
+            },
+            "16色": {
+              "changed": 2652,
+              "rects": 2365
+            }
+          }
+        },
+        {
+          "label": "WH01 転位と残光",
+          "profiles": {
+            "PNG": {
+              "changed": 2512
+            },
+            "32色": {
+              "changed": 2404,
+              "rects": 5616
+            },
+            "16色": {
+              "changed": 2452,
+              "rects": 2509
+            }
+          }
+        },
+        {
+          "label": "WH01 立て直し",
+          "profiles": {
+            "PNG": {
+              "changed": 2448
+            },
+            "32色": {
+              "changed": 2348,
+              "rects": 5350
+            },
+            "16色": {
+              "changed": 2395,
+              "rects": 2394
+            }
+          }
+        },
+        {
+          "label": "WH13 詠唱の立ち上がり",
+          "profiles": {
+            "PNG": {
+              "changed": 3687
+            },
+            "32色": {
+              "changed": 3550,
+              "rects": 5299
+            },
+            "16色": {
+              "changed": 3476,
+              "rects": 2442
+            }
+          }
+        },
+        {
+          "label": "WH13 結合点の試練",
+          "profiles": {
+            "PNG": {
+              "changed": 3713
+            },
+            "32色": {
+              "changed": 3548,
+              "rects": 5298
+            },
+            "16色": {
+              "changed": 3491,
+              "rects": 2450
+            }
+          }
+        },
+        {
+          "label": "WH13 詠唱が半分まで減る",
+          "profiles": {
+            "PNG": {
+              "changed": 3474
+            },
+            "32色": {
+              "changed": 3314,
+              "rects": 5298
+            },
+            "16色": {
+              "changed": 3287,
+              "rects": 2450
+            }
+          }
+        },
+        {
+          "label": "WH19 詠唱が崩れる",
+          "profiles": {
+            "PNG": {
+              "changed": 3918
+            },
+            "32色": {
+              "changed": 3709,
+              "rects": 5253
+            },
+            "16色": {
+              "changed": 3805,
+              "rects": 2405
+            }
+          }
+        },
+        {
+          "label": "WH19 反撃の開始",
+          "profiles": {
+            "PNG": {
+              "changed": 3661
+            },
+            "32色": {
+              "changed": 3488,
+              "rects": 5254
+            },
+            "16色": {
+              "changed": 3536,
+              "rects": 2406
+            }
+          }
+        },
+        {
+          "label": "WH19 ダウン中",
+          "profiles": {
+            "PNG": {
+              "changed": 3656
+            },
+            "32色": {
+              "changed": 3476,
+              "rects": 5260
+            },
+            "16色": {
+              "changed": 3569,
+              "rects": 2403
+            }
+          }
+        },
+        {
+          "label": "WH19 光背を戻す",
+          "profiles": {
+            "PNG": {
+              "changed": 3940
+            },
+            "32色": {
+              "changed": 3762,
+              "rects": 5258
+            },
+            "16色": {
+              "changed": 3765,
+              "rects": 2401
+            }
+          }
+        }
+      ]
+    }
+  }
+}

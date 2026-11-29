@@ -23,6 +23,8 @@
 
 本体は約3.15頭身のラボ用スプライト。先行素材の意匠を読み直し、青い腕、赤いレンズ、金の杖で遠目でも識別しやすくした。大きな月輪と三つの月具はLuaで別描画し、擬影は透過と印で区別する。外界と異界の背景は仮画像。本番の背景は3Dで用意する方針。 [生成と圧縮](../../assets/false-moon-weekly-generation-v1.json)・[先行素材の参照記録](../../evidence/doctor-false-moon-reference-audit.json)
 
+偽月の衝撃では本体の構えに合わせて月輪と月具が寄り、衝撃の時刻に外へ開く。異界から帰還すると本体が床まで沈み、月輪も低い位置に移る。反撃時間が終わると双方が元の高さに戻る。
+
 Pで一時停止し、画像・標準矩形・軽量を切り替える。異界で三体を表示する同じ場面は、標準の15,711件から軽量4,281件へ描画コマンドが72.8%減った。軽量では髪と杖の細部が簡略化され、擬影を区別する月具の印が残る。 [画像](../../evidence/false-moon-weekly-png.png)・[標準](../../evidence/false-moon-weekly-standard.png)・[軽量](../../evidence/false-moon-weekly-light.png)
 
 Luaで禁令の境界、同行や旧技との区別、擬影の精算と回帰上限を確認した。Chromeのソロ試走では柱での保護、裂け目の取り消しと入り直し、擬影3体の討伐、帰還時の損傷408、直視の禁令、討伐報告・保存再開まで確認した。全編成の回避経路、連続作画、音、幻境での移植と性能は残る。 [Lua](../../evidence/false-moon-weekly-lua.json)・[Chrome](../../evidence/false-moon-weekly-browser.json)
