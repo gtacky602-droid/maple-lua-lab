@@ -6,7 +6,7 @@ from test_earned_weekly_mechanics import equipment, read, rectangle_frame
 
 
 class StygianRematch(SurveyJourney):
-    def __init__(self, source, match):
+    def __init__(self, source, match, observe=None):
         super().__init__(source.resolve(), runtime(), select_traveler=True)
         self.match = match
         self.spec = read('content/stygian-matches.json')['matches'][match]
@@ -27,8 +27,9 @@ class StygianRematch(SurveyJourney):
         self.act(f'stygian_start:{match}:extreme:troupe')
         self.run = self.state.endgameRun
         self.frames = {}
+        self.observe = observe
 
-    def capture(self, label, tick, cast):
+    def capture(self, label, tick, cast, traveler=None):
         frame = self.frame()
         self.frames[label] = dict(
             tick=tick, node=self.state.story.node, camera=frame.camera, platforms=native(frame.platforms),
@@ -36,6 +37,8 @@ class StygianRematch(SurveyJourney):
             png=native(frame.draws),
             profiles={key: rectangle_frame(self, key) for key in ('h48c32', 'h32c16')},
         )
+        if self.observe:
+            self.observe(self,label,tick,cast.key,cast.t,traveler)
 
     def verify_clear(self):
         reward = native(self.frame().endgameRun.matchReward)

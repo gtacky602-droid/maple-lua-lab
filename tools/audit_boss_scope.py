@@ -39,15 +39,19 @@ def audit():
     field_views=read('content/field-boss-scenes.json')
     weekly_views=read('content/weekly-opening-parts.json')
     records=read('content/weekly-recorded-scenes.json')
+    stygian_records=read('content/stygian-recorded-scenes.json')
     assert set(field_views)=={row['node'] for row in fields if row['node'] not in suspended}
     weekly_nodes={node for row in weekly for node in (row['node'], row.get('innerNode')) if node is not None}
     for node,row in records.items():
         assert row['views'] and set(row['views'])==set(read(row['file'])['frames'])
         assert node in weekly_nodes
+    for node,row in stygian_records.items():
+        assert row['views'] and set(row['views'])==set(read(row['file'])['frames'])
+        assert any(spec['node']==node for spec in stygian.values())
     weekly_ready={row['node'] for row in weekly
                   if weekly_views.get(row['node'],{}).get('views')
                   or (row['node'] in records and (not row.get('innerNode') or row['innerNode'] in records))}
-    stygian_ready={row['node'] for row in stygian.values() if weekly_views.get(row['node'],{}).get('views')}
+    stygian_ready={row['node'] for row in stygian.values() if row['node'] in stygian_records}
 
     seed='evidence/remaining-survey-save.json'
     lua,core=runtime()
@@ -84,6 +88,7 @@ def audit():
         priorCommissionReplays=dict(Counter(row['kind'] for row in reports.values())),
         atlas=dict(activeFieldArenas=len(field_views),weeklyArenasWithBattleViews=sorted(weekly_ready),
                    weeklyArenasWithoutBattleViews=sorted(row['node'] for row in weekly if row['node'] not in weekly_ready),
+                   stygianArenasWithBattleViews=sorted(stygian_ready),
                    stygianArenasWithoutBattleViews=sorted(row['node'] for row in stygian.values() if row['node'] not in stygian_ready)),
         suspendedFieldArenas=[row['node'] for row in fields if row['node'] in suspended],
         scope='台帳、Luaでの既存セーブ復元、過去の個別試走記録、M地図の場面を照合。冒険の証の現行リストと全攻撃の実装は別の検証。',

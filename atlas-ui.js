@@ -468,7 +468,7 @@ export function initAtlas(action, clearKeys) {
   poseLink.hidden=!selected?.boss?.placementPreview;
   if(poseLink.hidden)poseLink.removeAttribute('href');
   else if(selected.boss.kind==='stygian'){
-   poseLink.textContent='開幕の元絵・32色・16色を並べる（別タブ）';
+   poseLink.textContent='幽境の元絵・32色・16色を比べる（別タブ）';
    const params=new URLSearchParams({node:selected.id,placements:'live'});
    const tier=selected.current?playBackgroundTier.value:'0';
    if(tier==='0')params.set('background','original');

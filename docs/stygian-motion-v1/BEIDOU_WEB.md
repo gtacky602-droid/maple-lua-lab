@@ -55,3 +55,5 @@ Luaで4難度の受付と戦闘の分岐、構えの入力判定、通常と初�
 | Lv200 | 8.1秒 | 7.3秒 |
 
 同じ冒険をLv165まで再走して試す場合は `python test_cap_fresh_route.py --draft-balance --checkpoint-165`。試走は `python test_earned_boss_roster.py --level 165 180 200 --only beidou --seconds 240 --route mechanics --expect-clear` を使い、打ち込む場合は `--route bait` を選ぶ。
+
+M地図から開ける戦闘比較に、極限4戦の12場面を追加した。構えを待つと見切りの一閃、打ち込むと誘い返しと返し波になる。見切りの一閃を範囲外へ避ける位置と、返し波をジャンプで越えた位置も表示する。 [M地図の試走と画質の検証](../../evidence/stygian-beidou-farka-recordings-20261129.json)

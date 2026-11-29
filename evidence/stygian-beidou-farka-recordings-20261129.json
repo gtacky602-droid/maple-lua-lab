@@ -1,0 +1,1558 @@
+{
+  "browser": {
+    "liyue-stygian-deck": {
+      "approach": [
+        "world",
+        "boss",
+        "liyue-stygian-deck"
+      ],
+      "cameraLockedToRecording": true,
+      "name": "beidou",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "bait-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 554
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1248
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2098
+            }
+          },
+          "label": "誘い返し・範囲外へ回避",
+          "move": "baited",
+          "moveTick": 7,
+          "traveler": {
+            "damage": 0,
+            "x": 339.5,
+            "y": 355.77777777777777
+          }
+        },
+        "bait-hit": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 554
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1248
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2098
+            }
+          },
+          "label": "誘い返し・被弾",
+          "move": "baited",
+          "moveTick": 7,
+          "traveler": {
+            "damage": 61,
+            "x": 483,
+            "y": 480
+          }
+        },
+        "bait-recovery": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 520
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1214
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2064
+            }
+          },
+          "label": "返し波の後に反撃",
+          "move": "recover",
+          "moveTick": 0
+        },
+        "bait-tell": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1218
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2753
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4395
+            }
+          },
+          "label": "構えに打ち込む・誘い返しの予告",
+          "move": "baited",
+          "moveTick": 0
+        },
+        "guard": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1218
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2760
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4411
+            }
+          },
+          "label": "北斗・構え",
+          "move": "guard",
+          "moveTick": 0
+        },
+        "quiet-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 544
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1238
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2088
+            }
+          },
+          "label": "見切りの一閃・範囲外へ回避",
+          "move": "quiet",
+          "moveTick": 7,
+          "traveler": {
+            "damage": 0,
+            "x": 406,
+            "y": 480
+          }
+        },
+        "quiet-hit": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 544
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1238
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2088
+            }
+          },
+          "label": "見切りの一閃・被弾",
+          "move": "quiet",
+          "moveTick": 7,
+          "traveler": {
+            "damage": 51,
+            "x": 507.5,
+            "y": 480
+          }
+        },
+        "quiet-recovery": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 520
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1214
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2064
+            }
+          },
+          "label": "見切りの一閃の後に反撃",
+          "move": "recover",
+          "moveTick": 0
+        },
+        "quiet-tell": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1213
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2748
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4390
+            }
+          },
+          "label": "構えを待つ・見切りの一閃の予告",
+          "move": "quiet",
+          "moveTick": 0
+        },
+        "wake-hit": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 552
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1246
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2096
+            }
+          },
+          "label": "返し波・床で被弾",
+          "move": "wake",
+          "moveTick": 7,
+          "traveler": {
+            "damage": 36,
+            "x": 483,
+            "y": 480
+          }
+        },
+        "wake-jump": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 552
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1246
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2096
+            }
+          },
+          "label": "返し波・ジャンプで回避",
+          "move": "wake",
+          "moveTick": 7,
+          "traveler": {
+            "damage": 0,
+            "x": 479.5,
+            "y": 360.8333333333333
+          }
+        },
+        "wake-tell": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1217
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2752
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4394
+            }
+          },
+          "label": "誘い返しに続く返し波の予告",
+          "move": "wake",
+          "moveTick": 0
+        }
+      },
+      "transfer": {
+        "bytes": 102392,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    },
+    "mond-stygian-dual-court": {
+      "approach": [
+        "world",
+        "boss",
+        "mond-stygian-dual-court"
+      ],
+      "cameraLockedToRecording": true,
+      "name": "farka",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "a-after-contact": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1613
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4052
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6286
+            }
+          },
+          "label": "連係A・接触後の反撃",
+          "move": "FK07",
+          "moveTick": 288
+        },
+        "a-counter-1": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1444
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3604
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5694
+            }
+          },
+          "label": "連係A・反撃1開始",
+          "move": "FK07",
+          "moveTick": 114
+        },
+        "a-counter-2": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1444
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3604
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5694
+            }
+          },
+          "label": "連係A・反撃2開始",
+          "move": "FK07",
+          "moveTick": 288
+        },
+        "a-first-contact": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1767
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4206
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6440
+            }
+          },
+          "label": "連係A・一撃目に接触",
+          "move": "FK07",
+          "moveTick": 258,
+          "traveler": {
+            "damage": 26,
+            "x": 551,
+            "y": 480
+          }
+        },
+        "a-first-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1598
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3758
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5848
+            }
+          },
+          "label": "連係A・一撃目を回避",
+          "move": "FK07",
+          "moveTick": 258,
+          "traveler": {
+            "damage": 0,
+            "x": 355,
+            "y": 480
+          }
+        },
+        "a-plunge-contact": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1559
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3719
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5809
+            }
+          },
+          "label": "連係A・突き立てに接触",
+          "move": "FK07",
+          "moveTick": 102,
+          "traveler": {
+            "damage": 34,
+            "x": 498.5,
+            "y": 480
+          }
+        },
+        "a-plunge-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1559
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3719
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5809
+            }
+          },
+          "label": "連係A・突き立てを回避",
+          "move": "FK07",
+          "moveTick": 102,
+          "traveler": {
+            "damage": 0,
+            "x": 218.5,
+            "y": 480
+          }
+        },
+        "a-second-contact": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1686
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4125
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6359
+            }
+          },
+          "label": "連係A・二撃目に接触",
+          "move": "FK07",
+          "moveTick": 270,
+          "traveler": {
+            "damage": 0,
+            "x": 551,
+            "y": 414.27777777777777
+          }
+        },
+        "a-second-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1517
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3677
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5767
+            }
+          },
+          "label": "連係A・二撃目を回避",
+          "move": "FK07",
+          "moveTick": 270,
+          "traveler": {
+            "damage": 0,
+            "x": 355,
+            "y": 480
+          }
+        },
+        "b-after-contact": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1613
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4052
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6286
+            }
+          },
+          "label": "連係B・接触後の反撃",
+          "move": "FK07",
+          "moveTick": 384
+        },
+        "b-afterimage": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2780
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6904
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10983
+            }
+          },
+          "label": "連係B・二連撃の残像",
+          "move": "FK07",
+          "moveTick": 296
+        },
+        "b-counter-1": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1613
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4052
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6286
+            }
+          },
+          "label": "連係B・反撃1開始",
+          "move": "FK07",
+          "moveTick": 114
+        },
+        "b-counter-2": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1444
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3604
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5694
+            }
+          },
+          "label": "連係B・反撃2開始",
+          "move": "FK07",
+          "moveTick": 384
+        },
+        "b-first-contact": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1645
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4084
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6318
+            }
+          },
+          "label": "連係B・一撃目に接触",
+          "move": "FK07",
+          "moveTick": 309,
+          "traveler": {
+            "damage": 37,
+            "x": 600,
+            "y": 480
+          }
+        },
+        "b-first-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1477
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3637
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5727
+            }
+          },
+          "label": "連係B・一撃目を回避",
+          "move": "FK07",
+          "moveTick": 309,
+          "traveler": {
+            "damage": 0,
+            "x": 439,
+            "y": 351.0833333333333
+          }
+        },
+        "b-plunge-contact": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1728
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4167
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6401
+            }
+          },
+          "label": "連係B・突き立てに接触",
+          "move": "FK07",
+          "moveTick": 102,
+          "traveler": {
+            "damage": 34,
+            "x": 519.5,
+            "y": 480
+          }
+        },
+        "b-plunge-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1728
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4167
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6401
+            }
+          },
+          "label": "連係B・突き立てを回避",
+          "move": "FK07",
+          "moveTick": 102,
+          "traveler": {
+            "damage": 0,
+            "x": 393.5,
+            "y": 480
+          }
+        },
+        "b-second-contact": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1630
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4069
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6303
+            }
+          },
+          "label": "連係B・二撃目に接触",
+          "move": "FK07",
+          "moveTick": 375,
+          "traveler": {
+            "damage": 37,
+            "x": 600,
+            "y": 339.1666666666667
+          }
+        },
+        "b-second-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1461
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3621
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5711
+            }
+          },
+          "label": "連係B・二撃目を回避",
+          "move": "FK07",
+          "moveTick": 375,
+          "traveler": {
+            "damage": 0,
+            "x": 439,
+            "y": 480
+          }
+        }
+      },
+      "transfer": {
+        "bytes": 181786,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    }
+  },
+  "lua": {
+    "liyue-stygian-deck": {
+      "atlasFrames": 12,
+      "bytes": 628709,
+      "fights": [
+        {
+          "bossHP": 2860,
+          "case": "beidou-wait-hit",
+          "controller": "beidou",
+          "decision": {
+            "actor": 0,
+            "guardedBossHp": 2860,
+            "kind": "waited",
+            "tick": 202
+          },
+          "extremeClears": [
+            1,
+            2
+          ],
+          "hits": [
+            {
+              "damage": 51,
+              "move": "quiet",
+              "tick": 260
+            }
+          ],
+          "label": "待って見切りの一閃・被弾",
+          "phaseStart": {
+            "guard": 119,
+            "quiet": 202
+          },
+          "positions": {
+            "quiet": {
+              "left": 419.5,
+              "right": 595.5,
+              "tick": 260,
+              "top": 410,
+              "x": 507.5,
+              "y": 480
+            }
+          },
+          "recoveryDamage": 52,
+          "recoveryTicks": 139,
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 3900,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 24716016
+          },
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "ticks": 4525
+        },
+        {
+          "bossHP": 2860,
+          "case": "beidou-wait-evade",
+          "controller": "beidou",
+          "decision": {
+            "actor": 0,
+            "guardedBossHp": 2860,
+            "kind": "waited",
+            "tick": 202
+          },
+          "extremeClears": [
+            1,
+            2
+          ],
+          "hits": [],
+          "label": "待って見切りの一閃・回避",
+          "phaseStart": {
+            "guard": 119,
+            "quiet": 202
+          },
+          "positions": {
+            "quiet": {
+              "left": 419.5,
+              "right": 595.5,
+              "tick": 260,
+              "top": 410,
+              "x": 406.0,
+              "y": 480
+            }
+          },
+          "recoveryDamage": 52,
+          "recoveryTicks": 139,
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 3900,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 24716016
+          },
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "ticks": 4525
+        },
+        {
+          "bossHP": 2860,
+          "case": "beidou-bait-hit",
+          "controller": "beidou",
+          "decision": {
+            "actor": 1,
+            "guardedBossHp": 2860,
+            "kind": "baited",
+            "tick": 131
+          },
+          "extremeClears": [
+            1,
+            2
+          ],
+          "hits": [
+            {
+              "damage": 61,
+              "move": "baited",
+              "tick": 175
+            },
+            {
+              "damage": 36,
+              "move": "wake",
+              "tick": 245
+            }
+          ],
+          "label": "打ち込んで誘い返し・被弾",
+          "phaseStart": {
+            "baited": 131,
+            "guard": 119,
+            "wake": 187
+          },
+          "positions": {
+            "baited": {
+              "left": 353.0,
+              "right": 613.0,
+              "tick": 175,
+              "top": 362,
+              "x": 483.0,
+              "y": 480
+            },
+            "wake": {
+              "left": 361.0,
+              "right": 605.0,
+              "tick": 245,
+              "top": 426,
+              "x": 483.0,
+              "y": 480
+            }
+          },
+          "recoveryDamage": 52,
+          "recoveryTicks": 72,
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 3900,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 24716016
+          },
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "ticks": 4443
+        },
+        {
+          "bossHP": 2860,
+          "case": "beidou-bait-evade",
+          "controller": "beidou",
+          "decision": {
+            "actor": 1,
+            "guardedBossHp": 2860,
+            "kind": "baited",
+            "tick": 131
+          },
+          "extremeClears": [
+            1,
+            2
+          ],
+          "hits": [],
+          "label": "打ち込んで誘い返し・回避",
+          "phaseStart": {
+            "baited": 131,
+            "guard": 119,
+            "wake": 187
+          },
+          "positions": {
+            "baited": {
+              "left": 353.0,
+              "right": 613.0,
+              "tick": 175,
+              "top": 362,
+              "x": 339.5,
+              "y": 355.77777777777777
+            },
+            "wake": {
+              "left": 361.0,
+              "right": 605.0,
+              "tick": 245,
+              "top": 426,
+              "x": 479.5,
+              "y": 360.8333333333333
+            }
+          },
+          "recoveryDamage": 52,
+          "recoveryTicks": 72,
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 3900,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 24716016
+          },
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "ticks": 4443
+        }
+      ],
+      "match": "beidou",
+      "packedBatches": 51
+    },
+    "mond-stygian-dual-court": {
+      "atlasFrames": 19,
+      "bytes": 1263287,
+      "fights": [
+        {
+          "case": "farka-evade",
+          "chains": {
+            "A": {
+              "childOrder": [
+                "FK03",
+                "FK04"
+              ],
+              "contacts": [],
+              "counterDamage": [
+                52,
+                52
+              ],
+              "finished": true,
+              "openings": [
+                90,
+                144
+              ],
+              "positions": [
+                {
+                  "bottom": 480,
+                  "left": 243.3,
+                  "right": 445.7,
+                  "tick": 102,
+                  "top": 427.2,
+                  "x": 218.5,
+                  "y": 480
+                },
+                {
+                  "bottom": 482.64,
+                  "left": 179.05999999999997,
+                  "right": 329.53999999999996,
+                  "tick": 258,
+                  "top": 318.96000000000004,
+                  "x": 355.0,
+                  "y": 480
+                },
+                {
+                  "bottom": 478.24,
+                  "left": 170.25999999999996,
+                  "right": 325.14,
+                  "tick": 270,
+                  "top": 327.76,
+                  "x": 355.0,
+                  "y": 480
+                }
+              ],
+              "serial": 22,
+              "windows": [
+                102,
+                258,
+                270
+              ]
+            },
+            "B": {
+              "childOrder": [
+                "FK03",
+                "FK05"
+              ],
+              "contacts": [],
+              "counterDamage": [
+                52,
+                52
+              ],
+              "finished": true,
+              "openings": [
+                90,
+                144
+              ],
+              "positions": [
+                {
+                  "bottom": 480,
+                  "left": 418.3,
+                  "right": 620.7,
+                  "tick": 102,
+                  "top": 427.2,
+                  "x": 393.5,
+                  "y": 480
+                },
+                {
+                  "bottom": 480,
+                  "left": 350.97999999999996,
+                  "right": 518.18,
+                  "tick": 309,
+                  "top": 422.8,
+                  "x": 439.0,
+                  "y": 351.0833333333333
+                },
+                {
+                  "bottom": 374.4,
+                  "left": 333.37999999999994,
+                  "right": 518.18,
+                  "tick": 375,
+                  "top": 304,
+                  "x": 439.0,
+                  "y": 480
+                }
+              ],
+              "serial": 19,
+              "windows": [
+                102,
+                309,
+                375
+              ]
+            }
+          },
+          "controller": "farka",
+          "extremeClears": [
+            1,
+            2
+          ],
+          "label": "突き立てと二本の斬撃を回避",
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 29000,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 15429852
+          },
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stages": [
+            1,
+            2,
+            3
+          ],
+          "ticks": 6813
+        },
+        {
+          "case": "farka-contact",
+          "chains": {
+            "A": {
+              "childOrder": [
+                "FK03",
+                "FK04"
+              ],
+              "contacts": [
+                {
+                  "damage": 34,
+                  "tick": 102
+                },
+                {
+                  "damage": 26,
+                  "tick": 258
+                },
+                {
+                  "damage": 0,
+                  "tick": 270
+                }
+              ],
+              "counterDamage": [
+                52,
+                52
+              ],
+              "finished": true,
+              "openings": [
+                90,
+                144
+              ],
+              "positions": [
+                {
+                  "bottom": 480,
+                  "left": 397.3,
+                  "right": 599.7,
+                  "tick": 102,
+                  "top": 427.2,
+                  "x": 498.5,
+                  "y": 480
+                },
+                {
+                  "bottom": 482.64,
+                  "left": 513.46,
+                  "right": 663.94,
+                  "tick": 258,
+                  "top": 318.96000000000004,
+                  "x": 551.0,
+                  "y": 480
+                },
+                {
+                  "bottom": 478.24,
+                  "left": 517.86,
+                  "right": 672.74,
+                  "tick": 270,
+                  "top": 327.76,
+                  "x": 551.0,
+                  "y": 414.27777777777777
+                }
+              ],
+              "serial": 22,
+              "windows": [
+                102,
+                258,
+                270
+              ]
+            },
+            "B": {
+              "childOrder": [
+                "FK03",
+                "FK05"
+              ],
+              "contacts": [
+                {
+                  "damage": 34,
+                  "tick": 102
+                },
+                {
+                  "damage": 37,
+                  "tick": 309
+                },
+                {
+                  "damage": 37,
+                  "tick": 375
+                }
+              ],
+              "counterDamage": [
+                52,
+                52
+              ],
+              "finished": true,
+              "openings": [
+                90,
+                144
+              ],
+              "positions": [
+                {
+                  "bottom": 480,
+                  "left": 418.3,
+                  "right": 620.7,
+                  "tick": 102,
+                  "top": 427.2,
+                  "x": 519.5,
+                  "y": 480
+                },
+                {
+                  "bottom": 480,
+                  "left": 519.5,
+                  "right": 686.7,
+                  "tick": 309,
+                  "top": 422.8,
+                  "x": 600.0,
+                  "y": 480
+                },
+                {
+                  "bottom": 374.4,
+                  "left": 519.5,
+                  "right": 704.3,
+                  "tick": 375,
+                  "top": 304,
+                  "x": 600.0,
+                  "y": 339.1666666666667
+                }
+              ],
+              "serial": 19,
+              "windows": [
+                102,
+                309,
+                375
+              ]
+            }
+          },
+          "controller": "farka",
+          "extremeClears": [
+            1,
+            2
+          ],
+          "label": "斬撃の高さに体を合わせて被弾",
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 29000,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 15429852
+          },
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stages": [
+            1,
+            2,
+            3
+          ],
+          "ticks": 6813
+        }
+      ],
+      "match": "farka",
+      "packedBatches": 54
+    }
+  },
+  "summary": {
+    "extremeRematches": 6,
+    "lightweightRectangleReductionPercent": {
+      "liyue-stygian-deck": {
+        "max": 74.8062015503876,
+        "min": 72.28668941979521,
+        "scenes": 12
+      },
+      "mond-stygian-dual-court": {
+        "max": 74.688154420468,
+        "min": 72.56211180124224,
+        "scenes": 19
+      }
+    },
+    "sceneProfilePairs": 93,
+    "scenes": 31,
+    "stygianOpeningRegression": 7,
+    "travelerImpactScenes": 18,
+    "weeklyRegression": 24
+  }
+}

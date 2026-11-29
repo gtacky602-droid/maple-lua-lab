@@ -5,19 +5,21 @@ import {compareOpeningPixels} from './tools/browser_opening_pixels.mjs';
 import {waypointDriver,holdPortalFrame} from './tools/browser_waypoint_test.mjs';
 
 const read=async file=>JSON.parse(await fs.readFile(file,'utf8'));
-const work='work/weekly-recorded-scenes';
+const stygianMode=process.argv[2]==='--stygian';
+const work=stygianMode?'work/stygian-recorded-scenes':'work/weekly-recorded-scenes';
 const base=process.env.LAB_URL||'http://127.0.0.1:8769/';
 const graph=await read('content/story-graph.json');
 const nodes=Object.fromEntries(graph.nodes.map(node=>[node.id,node]));
-const openings=await read('evidence/weekly-opening-poses-lua.json');
-const index=await read('content/weekly-recorded-scenes.json');
+const openings=stygianMode?(await read('content/stygian-matches.json')).matches:await read('evidence/weekly-opening-poses-lua.json');
+const stygianOpenings=stygianMode?await read('content/stygian-openings.json'):{};
+const index=await read(stygianMode?'content/stygian-recorded-scenes.json':'content/weekly-recorded-scenes.json');
 const weekly=await read('content/weekly-boss-spawns.json');
 const innerByArena=new Map(weekly.weeklyBosses.filter(boss=>boss.innerNode).map(boss=>[boss.node,boss.innerNode]));
 const innerOpeningCounts=new Map(weekly.weeklyBosses.filter(boss=>boss.rift?.shadowArt)
  .map(boss=>[boss.innerNode,boss.rift.pointsU.length]));
 const profiles=['legacy','h48c32','h32c16'];
 const available=Object.keys(openings).filter(name=>Object.hasOwn(index,openings[name].node));
-const selection=process.argv.slice(2);
+const selection=process.argv.slice(stygianMode?3:2);
 assert.ok(selection.every(name=>available.includes(name)),'Unknown recorded encounter');
 const browser=await chromium.launch({channel:'chrome',args:['--disable-accelerated-2d-canvas']});
 const report={};
@@ -32,14 +34,15 @@ function waitRecordedScene(view,id,key=''){
 async function verifyRecordedArena(view,id,name,approach){
  const transfers=[];
  const collectTransfer=response=>{
-  if(response.url().includes('/assets/weekly-atlas/'))transfers.push(response);
+  if(response.url().endsWith('/'+index[id].file))transfers.push(response);
  };
  view.on('response',collectTransfer);
  const waitScene=key=>waitRecordedScene(view,id,key);
  await waitScene('');
  const opening=await view.evaluate(()=>({placements:window.mapArt.placements,camera:window.mapArt.camera}));
  const travelerMarkers=view.locator('.recorded-traveler:visible');
- assert.equal(opening.placements.length,innerOpeningCounts.get(id)??1);
+ assert.equal(opening.placements.length,stygianOpenings[id]?.parts.length??innerOpeningCounts.get(id)??1);
+ if(stygianMode)assert.ok(await view.locator('#stygianPoses').isVisible());
  assert.ok(await view.locator('#camera').isEnabled());
  assert.equal(transfers.length,0);
  await view.uncheck('#decodedBackground');
@@ -50,6 +53,10 @@ async function verifyRecordedArena(view,id,name,approach){
   await view.selectOption('#weeklyScene',key);
   await waitScene(key);
   assert.ok(await view.locator('#fidelityControls').isHidden());
+  if(stygianMode){
+   assert.ok(await view.locator('#stygianPoses').isHidden());
+   assert.ok((await view.locator('#status').innerText()).includes(index[id].difficulty));
+  }
   assert.ok(await view.locator('#camera').isDisabled());
   assert.equal(await view.evaluate(()=>window.mapArt.camera),entry.camera);
   const traveler=entry.traveler;
@@ -97,6 +104,7 @@ async function verifyRecordedArena(view,id,name,approach){
  await view.selectOption('#weeklyScene','');
  await waitScene('');
  assert.ok(await view.locator('#camera').isEnabled());
+ if(stygianMode)assert.ok(await view.locator('#stygianPoses').isVisible());
  assert.equal(await travelerMarkers.count(),0);
  assert.ok(await view.locator('#recordedTravelerSummary').isHidden());
  assert.deepEqual(await view.evaluate(()=>({placements:window.mapArt.placements,camera:window.mapArt.camera})),opening);
@@ -128,21 +136,34 @@ try{
   const page=await browser.newPage({viewport:{width:1420,height:970}});
   const errors=[];
   page.on('pageerror',error=>errors.push(error.message));
-  const drive=waypointDriver(page,nodes,{walkTimeout:30000});
   await page.goto(base);
-  await page.locator('#importSave').setInputFiles('work/weekly-opening/'+name+'-save.json');
-  await drive.waitNode(entrance.hub);
-  const [waypoint,...trail]=entrance.approach;
-  if(waypoint!==entrance.hub)await drive.warp(waypoint);
-  for(const stop of trail)await drive.cross(stop);
-  await holdPortalFrame(page);
-  await drive.cross(id);
-  await page.locator('#game').click();
-  await page.keyboard.press('KeyM');
-  const link=page.locator('#atlasBackgroundCompare[href*="'+id+'"]');
+  let approach=entrance.approach;
+  if(stygianMode){
+   await page.getByRole('button',{name:'本編ルートへ',exact:true}).click();
+   await page.waitForFunction(()=>window.lab?.frame.story.active);
+   await page.keyboard.press('KeyM');
+   await page.locator('#atlasWorld').evaluate(button=>{if(!button.disabled)button.click()});
+   await page.waitForFunction(()=>window.lab.frame.worldMap?.region==='world');
+   await page.selectOption('#atlasLayer','boss');
+   await page.waitForFunction(()=>window.lab.frame.worldMap?.layer==='boss');
+   await page.selectOption('#atlasField',id);
+   approach=['world','boss',id];
+  }else{
+   const drive=waypointDriver(page,nodes,{walkTimeout:30000});
+   await page.locator('#importSave').setInputFiles('work/weekly-opening/'+name+'-save.json');
+   await drive.waitNode(entrance.hub);
+   const [waypoint,...trail]=approach;
+   if(waypoint!==entrance.hub)await drive.warp(waypoint);
+   for(const stop of trail)await drive.cross(stop);
+   await holdPortalFrame(page);
+   await drive.cross(id);
+   await page.locator('#game').click();
+   await page.keyboard.press('KeyM');
+  }
+  const link=page.locator((stygianMode?'#atlasBossPoses':'#atlasBackgroundCompare')+'[href*="'+id+'"]');
   const [view]=await Promise.all([page.waitForEvent('popup'),link.click()]);
   view.on('pageerror',error=>errors.push(error.message));
-  report[id]=await verifyRecordedArena(view,id,name,entrance.approach);
+  report[id]=await verifyRecordedArena(view,id,name,approach);
   const inner=innerByArena.get(id);
   if(inner&&index[inner]){
    const guide=view.locator('#battleTransferGuide a');
