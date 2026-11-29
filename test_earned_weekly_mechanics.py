@@ -91,7 +91,7 @@ def equipment(trip, weapon='SW06', *, trial_flower=False, keep_pending_loot=Fals
     return result
 
 
-def expert_rematch(source, engine, spec, lobby_action=None, *, weapon='SW06', trial_flower=False,
+def expert_rematch(source, engine, spec, lobby_action=None, *, weapon='SW06', weapon_level=None, trial_flower=False,
                    keep_pending_loot=False):
     trip = SurveyJourney(source, engine, select_traveler=True)
     start = trip.snapshot()
@@ -100,6 +100,11 @@ def expert_rematch(source, engine, spec, lobby_action=None, *, weapon='SW06', tr
     trip.warp(hub)
     if lobby_action:
         trip.act(lobby_action)
+    if weapon_level is not None:
+        current = start.get('weapons', {}).get('upgrades', {}).get(weapon, 0)
+        for _ in range(current, weapon_level):
+            trip.act(f'weapon_upgrade:{weapon}')
+        assert trip.state.weapons.upgrades[weapon] == weapon_level
     loadout = equipment(trip, weapon, trial_flower=trial_flower, keep_pending_loot=keep_pending_loot)
     origin, gate = next((n['id'], g) for n in nodes.values() for g in n['exits'] if g['to'] == node)
     trip.travel(origin)

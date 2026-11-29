@@ -1,0 +1,283 @@
+{
+  "baseCommit": "fd7cd2c21bc9d1be64112fbeab9a6cac03b22ae8",
+  "rewind": {
+    "controller": "false_moon",
+    "case": "false-moon-rewind",
+    "label": "博士・偽月の回帰",
+    "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+    "weapon": "SW07",
+    "weaponLevel": 10,
+    "hits": [
+      651,
+      651,
+      977
+    ],
+    "triggerLoss": 977,
+    "maxHp": 3400,
+    "healTick": 120,
+    "healed": 340,
+    "healCount": 1,
+    "expertClears": [
+      2,
+      3
+    ],
+    "reward": {
+      "xp": 18999684,
+      "mora": 1538640
+    }
+  },
+  "chromeLive": {
+    "prompt": "HP回復まで2.0秒",
+    "resolved": "博士がHPを340回復",
+    "hp": [
+      764,
+      1091
+    ],
+    "healed": 340,
+    "incoming": 13,
+    "clears": [
+      2,
+      3
+    ],
+    "errors": []
+  },
+  "renderedRewind": {
+    "回帰の開始": {
+      "hud": "HP回復まで2.0秒",
+      "rectangles": {
+        "h48c32": 4422,
+        "h32c16": 1995
+      }
+    },
+    "月輪の逆回転": {
+      "hud": "HP回復まで1.1秒",
+      "rectangles": {
+        "h48c32": 4502,
+        "h32c16": 2040
+      }
+    },
+    "回復の直前": {
+      "hud": "HP回復まで0.1秒",
+      "rectangles": {
+        "h48c32": 4422,
+        "h32c16": 1995
+      }
+    },
+    "HPが回復": {
+      "hud": "博士がHPを340回復",
+      "rectangles": {
+        "h48c32": 4422,
+        "h32c16": 1995
+      }
+    }
+  },
+  "expandedRectStreamsMatch": 8,
+  "otherExpertReplays": {
+    "andrius": {
+      "ticks": 2373,
+      "restoredWins": 3,
+      "phases": [
+        {
+          "id": "P1",
+          "tick": 0
+        },
+        {
+          "id": "INTERLUDE",
+          "tick": 1465
+        },
+        {
+          "id": "P2",
+          "tick": 2088
+        },
+        {
+          "id": "finished",
+          "tick": 2373
+        }
+      ],
+      "moves": [
+        "WA01",
+        "WA02",
+        "WA03",
+        "WA04",
+        "WA05",
+        "WA06",
+        "WA07",
+        "WA08"
+      ],
+      "samples": 4
+    },
+    "azhdaha": {
+      "ticks": 6609,
+      "restoredWins": 3,
+      "phases": [
+        {
+          "id": 1,
+          "tick": 0
+        },
+        {
+          "id": 2,
+          "tick": 3540
+        },
+        {
+          "id": 3,
+          "tick": 4332
+        }
+      ],
+      "moves": [
+        "WZ01",
+        "WZ02",
+        "WZ06",
+        "WZ03",
+        "WZ04",
+        "WZ07",
+        "WZ05",
+        "WZ08",
+        "WZ09",
+        "WZ14",
+        "WZ10"
+      ],
+      "samples": 5
+    },
+    "raiden": {
+      "ticks": 6719,
+      "restoredWins": 3,
+      "phases": [
+        {
+          "id": "normal",
+          "tick": 0
+        },
+        {
+          "id": "switch",
+          "tick": 1111
+        },
+        {
+          "id": "awaken",
+          "tick": 2282
+        },
+        {
+          "id": "armored",
+          "tick": 2462
+        }
+      ],
+      "moves": [
+        "WR01",
+        "WR02",
+        "WR05",
+        "WR03",
+        "WR04",
+        "WR06",
+        "WR10",
+        "WR11",
+        "WR12",
+        "WR13",
+        "WR14",
+        "WR15",
+        "WR11.sweep"
+      ],
+      "samples": 4
+    },
+    "narwhal": {
+      "ticks": 3825,
+      "restoredWins": 3,
+      "phases": [
+        {
+          "id": "outer",
+          "tick": 0
+        },
+        {
+          "id": "swallow",
+          "tick": 1102
+        },
+        {
+          "id": "inner",
+          "tick": 1282
+        },
+        {
+          "id": "expel",
+          "tick": 2485
+        },
+        {
+          "id": "weak",
+          "tick": 2664
+        }
+      ],
+      "moves": [
+        "WV01",
+        "WV05",
+        "WV02",
+        "WV11",
+        "WV12",
+        "WV08"
+      ],
+      "samples": 4
+    },
+    "primal_fire": {
+      "ticks": 7130,
+      "restoredWins": 3,
+      "phases": [
+        {
+          "id": 1,
+          "tick": 0
+        },
+        {
+          "id": 2,
+          "tick": 4419
+        }
+      ],
+      "moves": [
+        "WG01",
+        "WG05",
+        "WG02",
+        "WG06",
+        "WG07",
+        "WG03",
+        "WG04",
+        "WG08",
+        "WG09",
+        "WG10",
+        "WG14",
+        "WG17",
+        "WG11"
+      ],
+      "samples": 5
+    },
+    "false_moon": {
+      "ticks": 5701,
+      "restoredWins": 3,
+      "phases": [
+        {
+          "id": "outer",
+          "tick": 0
+        },
+        {
+          "id": "entering",
+          "tick": 1377
+        },
+        {
+          "id": "inner",
+          "tick": 1557
+        },
+        {
+          "id": "returning",
+          "tick": 2770
+        }
+      ],
+      "moves": [
+        "WM09",
+        "WM08",
+        "WM13",
+        "WM14",
+        "WM15",
+        "WM16",
+        "WM10",
+        "WM02",
+        "WM04",
+        "WM06",
+        "WM01",
+        "WM03"
+      ],
+      "samples": 5
+    }
+  },
+  "otherRenderedScenes": 27
+}
