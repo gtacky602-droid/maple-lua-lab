@@ -1,0 +1,590 @@
+{
+  "verifiedAgainst": "9d09dc01029cbd1f06c788aaa37e92a8f73ea51a",
+  "editorRevision": 1,
+  "authoringOperationCount": 306,
+  "authoringExportSha256": "325b06da252da056a8c5409337051e36e4a26e3aa9d7163f63343510c209b6c0",
+  "authoringSnapshotSha256Lf": "822491f54e0d41204a81103949ad520c423ecb6f5b53d6fe67932bc9a23909b0",
+  "comparedAgainst": "6ed1149b48117b6006d6025b308921a50efee607",
+  "gameClock": "Lua simulation time during the scripted campaign",
+  "testInputs": "New save, scripted normal journey and quests, built-in auto battle for the measured hunting sections. Lua tests have no player reading or decision latency.",
+  "checkpoints": [
+    {
+      "segment": "mondstadt",
+      "arrival": "liyue-harbor",
+      "level": 20,
+      "totalExp": 20789,
+      "completedQuests": 6,
+      "kills": 554,
+      "saveFile": "work/mondstadt-fresh-route/liyue-save.json",
+      "saveSha256": "147c8bb34c2d11f09b11269ad40059909219fca98909af09250fd13d1d48aa62"
+    },
+    {
+      "segment": "liyue",
+      "arrival": "inazuma-port",
+      "level": 40,
+      "totalExp": 383578,
+      "completedQuests": 13,
+      "kills": 1221,
+      "saveFile": "work/liyue-fresh-route/inazuma-save.json",
+      "saveSha256": "58b36d3b1dbd40c0a1b64fcc0af4984b095843cbbe43a30e6ac6e97cd31e2050",
+      "sourceSha256": "147c8bb34c2d11f09b11269ad40059909219fca98909af09250fd13d1d48aa62"
+    },
+    {
+      "segment": "inazuma",
+      "arrival": "sumeru-hub",
+      "level": 60,
+      "totalExp": 2738928,
+      "completedQuests": 19,
+      "kills": 2788,
+      "saveFile": "work/inazuma-fresh-route/sumeru-save.json",
+      "saveSha256": "cb13b4ef27ffd3aee9681f12aeb00e994c3cf220f5c57ed92a84a95efa8c8eab",
+      "sourceSha256": "58b36d3b1dbd40c0a1b64fcc0af4984b095843cbbe43a30e6ac6e97cd31e2050"
+    },
+    {
+      "segment": "sumeru",
+      "arrival": "fontaine-hub",
+      "level": 80,
+      "totalExp": 10030874,
+      "completedQuests": 25,
+      "kills": 6063,
+      "saveFile": "work/sumeru-fresh-route/fontaine-save.json",
+      "saveSha256": "d859d5dcdc45ff81c5037ea5da8c40aec7c6f5cb45959a0bf176151c97d5f8be",
+      "sourceSha256": "cb13b4ef27ffd3aee9681f12aeb00e994c3cf220f5c57ed92a84a95efa8c8eab"
+    },
+    {
+      "segment": "fontaine",
+      "arrival": "natlan-hub",
+      "level": 100,
+      "totalExp": 37651298,
+      "completedQuests": 31,
+      "kills": 9725,
+      "saveFile": "work/fontaine-fresh-route/natlan-save.json",
+      "saveSha256": "0696385b379d97a2a302b8db623d7fd22be8b02a47a2c11b8514d4df405ef8eb",
+      "sourceSha256": "d859d5dcdc45ff81c5037ea5da8c40aec7c6f5cb45959a0bf176151c97d5f8be"
+    },
+    {
+      "segment": "natlan",
+      "arrival": "nod-town",
+      "level": 120,
+      "totalExp": 110572354,
+      "completedQuests": 37,
+      "kills": 15731,
+      "saveFile": "work/natlan-fresh-route/nod-save.json",
+      "saveSha256": "ebe9847b3f830a6cd25042383fbe5087ef5a80024a11dcbb06b1a9dafa843e62",
+      "sourceSha256": "0696385b379d97a2a302b8db623d7fd22be8b02a47a2c11b8514d4df405ef8eb"
+    },
+    {
+      "segment": "nod",
+      "arrival": "snezhnaya-hub",
+      "level": 140,
+      "totalExp": 362327053,
+      "completedQuests": 43,
+      "kills": 23302,
+      "saveFile": "work/nod-fresh-route/snezhnaya-save.json",
+      "saveSha256": "55e6d1dd7577281c217a3a3c763e2940be2797b4d566bb9f3cf72bb8bb99640b",
+      "sourceSha256": "ebe9847b3f830a6cd25042383fbe5087ef5a80024a11dcbb06b1a9dafa843e62"
+    },
+    {
+      "segment": "snez",
+      "arrival": "white-pass-station",
+      "level": 160,
+      "totalExp": 1222847410,
+      "completedQuests": 51,
+      "kills": 39788,
+      "saveFile": "work/snez-fresh-route/white-pass-save.json",
+      "saveSha256": "f1b72d1c800bcc414b40baca816c5272cade9b217c7998b13d2c67921bda2b6b",
+      "sourceSha256": "55e6d1dd7577281c217a3a3c763e2940be2797b4d566bb9f3cf72bb8bb99640b"
+    },
+    {
+      "segment": "cap",
+      "arrival": "white-pass-station",
+      "level": 200,
+      "totalExp": 11501375575,
+      "completedQuests": 56,
+      "kills": 114976,
+      "saveFile": "work/cap-fresh-route/lv200-save.json",
+      "saveSha256": "112911cedb7519509577861dcb7d633d190d7a961926fc3a09ce038b139a3e54",
+      "sourceSha256": "f1b72d1c800bcc414b40baca816c5272cade9b217c7998b13d2c67921bda2b6b"
+    }
+  ],
+  "handoffsVerified": 8,
+  "standardPace": {
+    "replaySeconds": 100854.32,
+    "huntSeconds": 93046.38,
+    "otherRouteSeconds": 7807.94,
+    "huntKills": 105295,
+    "designSeconds": 180000.0,
+    "designHuntSeconds": 98136.0,
+    "designOtherRouteSeconds": 81864.0,
+    "atDesignHuntRateSeconds": 116146.28
+  },
+  "previousMeasuredPace": {
+    "replaySeconds": 100854.32,
+    "huntSeconds": 93046.38,
+    "otherRouteSeconds": 7807.94,
+    "huntKills": 105295
+  },
+  "paceDelta": {
+    "replaySeconds": 0.0,
+    "huntSeconds": 0.0,
+    "otherRouteSeconds": 0.0,
+    "huntKills": 0
+  },
+  "bands": [
+    {
+      "fromLevel": 1,
+      "toLevel": 20,
+      "replaySeconds": 579.95,
+      "huntSeconds": 336.27,
+      "otherRouteSeconds": 243.68,
+      "huntKills": 461,
+      "replayKillsPerHuntMinute": 82.26,
+      "designSeconds": 3600,
+      "designHuntSeconds": 720.0,
+      "designOtherRouteSeconds": 2880.0,
+      "designKillsPerHuntMinute": 40,
+      "atDesignHuntRateSeconds": 935.18,
+      "priorSeconds": 579.95,
+      "deltaSeconds": 0.0,
+      "deltaHuntSeconds": 0.0
+    },
+    {
+      "fromLevel": 20,
+      "toLevel": 40,
+      "replaySeconds": 767.62,
+      "huntSeconds": 466.18,
+      "otherRouteSeconds": 301.44,
+      "huntKills": 588,
+      "replayKillsPerHuntMinute": 75.68,
+      "designSeconds": 5400.0,
+      "designHuntSeconds": 1512.0,
+      "designOtherRouteSeconds": 3888.0,
+      "designKillsPerHuntMinute": 45,
+      "atDesignHuntRateSeconds": 1085.44,
+      "priorSeconds": 767.62,
+      "deltaSeconds": 0.0,
+      "deltaHuntSeconds": 0.0
+    },
+    {
+      "fromLevel": 40,
+      "toLevel": 60,
+      "replaySeconds": 1749.48,
+      "huntSeconds": 1317.49,
+      "otherRouteSeconds": 431.99,
+      "huntKills": 1402,
+      "replayKillsPerHuntMinute": 63.85,
+      "designSeconds": 7200,
+      "designHuntSeconds": 2520.0,
+      "designOtherRouteSeconds": 4680.0,
+      "designKillsPerHuntMinute": 50,
+      "atDesignHuntRateSeconds": 2114.39,
+      "priorSeconds": 1749.48,
+      "deltaSeconds": 0.0,
+      "deltaHuntSeconds": 0.0
+    },
+    {
+      "fromLevel": 60,
+      "toLevel": 80,
+      "replaySeconds": 4249.35,
+      "huntSeconds": 3538.61,
+      "otherRouteSeconds": 710.74,
+      "huntKills": 3122,
+      "replayKillsPerHuntMinute": 52.94,
+      "designSeconds": 9000.0,
+      "designHuntSeconds": 3330.0,
+      "designOtherRouteSeconds": 5670.0,
+      "designKillsPerHuntMinute": 50,
+      "atDesignHuntRateSeconds": 4457.14,
+      "priorSeconds": 4249.35,
+      "deltaSeconds": 0.0,
+      "deltaHuntSeconds": 0.0
+    },
+    {
+      "fromLevel": 80,
+      "toLevel": 100,
+      "replaySeconds": 4543.05,
+      "huntSeconds": 3799.74,
+      "otherRouteSeconds": 743.31,
+      "huntKills": 3466,
+      "replayKillsPerHuntMinute": 54.73,
+      "designSeconds": 12600.0,
+      "designHuntSeconds": 5040.0,
+      "designOtherRouteSeconds": 7560.0,
+      "designKillsPerHuntMinute": 52,
+      "atDesignHuntRateSeconds": 4742.54,
+      "priorSeconds": 4543.05,
+      "deltaSeconds": 0.0,
+      "deltaHuntSeconds": 0.0
+    },
+    {
+      "fromLevel": 100,
+      "toLevel": 120,
+      "replaySeconds": 2772.55,
+      "huntSeconds": 2226.15,
+      "otherRouteSeconds": 546.4,
+      "huntKills": 5692,
+      "replayKillsPerHuntMinute": 153.41,
+      "designSeconds": 16200.0,
+      "designHuntSeconds": 7290.0,
+      "designOtherRouteSeconds": 8910.0,
+      "designKillsPerHuntMinute": 55,
+      "atDesignHuntRateSeconds": 6755.85,
+      "priorSeconds": 2772.55,
+      "deltaSeconds": 0.0,
+      "deltaHuntSeconds": 0.0
+    },
+    {
+      "fromLevel": 120,
+      "toLevel": 140,
+      "replaySeconds": 4934.03,
+      "huntSeconds": 4417.42,
+      "otherRouteSeconds": 516.61,
+      "huntKills": 7275,
+      "replayKillsPerHuntMinute": 98.81,
+      "designSeconds": 19800.0,
+      "designHuntSeconds": 9900.0,
+      "designOtherRouteSeconds": 9900.0,
+      "designKillsPerHuntMinute": 55,
+      "atDesignHuntRateSeconds": 8452.97,
+      "priorSeconds": 4934.03,
+      "deltaSeconds": 0.0,
+      "deltaHuntSeconds": 0.0
+    },
+    {
+      "fromLevel": 140,
+      "toLevel": 160,
+      "replaySeconds": 14482.62,
+      "huntSeconds": 13605.53,
+      "otherRouteSeconds": 877.09,
+      "huntKills": 15264,
+      "replayKillsPerHuntMinute": 67.31,
+      "designSeconds": 25200,
+      "designHuntSeconds": 13860.0,
+      "designOtherRouteSeconds": 11340.0,
+      "designKillsPerHuntMinute": 60,
+      "atDesignHuntRateSeconds": 16141.09,
+      "priorSeconds": 14482.62,
+      "deltaSeconds": 0.0,
+      "deltaHuntSeconds": 0.0
+    },
+    {
+      "fromLevel": 160,
+      "toLevel": 180,
+      "replaySeconds": 27739.0,
+      "huntSeconds": 26526.0,
+      "otherRouteSeconds": 1213.0,
+      "huntKills": 28451,
+      "replayKillsPerHuntMinute": 64.35,
+      "designSeconds": 34200.0,
+      "designHuntSeconds": 21204.0,
+      "designOtherRouteSeconds": 12996.0,
+      "designKillsPerHuntMinute": 60,
+      "atDesignHuntRateSeconds": 29664.0,
+      "priorSeconds": 27739.0,
+      "deltaSeconds": 0.0,
+      "deltaHuntSeconds": 0.0
+    },
+    {
+      "fromLevel": 180,
+      "toLevel": 200,
+      "replaySeconds": 39036.67,
+      "huntSeconds": 36812.99,
+      "otherRouteSeconds": 2223.68,
+      "huntKills": 39574,
+      "replayKillsPerHuntMinute": 64.5,
+      "designSeconds": 46800,
+      "designHuntSeconds": 32760.0,
+      "designOtherRouteSeconds": 14040.0,
+      "designKillsPerHuntMinute": 60,
+      "atDesignHuntRateSeconds": 41797.68,
+      "priorSeconds": 39036.67,
+      "deltaSeconds": 0.0,
+      "deltaHuntSeconds": 0.0
+    }
+  ],
+  "questCounts": {
+    "regionalMain": 24,
+    "regionalSide": 26,
+    "growth": 5,
+    "gameSpecific": 1
+  },
+  "normalEndgame": {
+    "extraExpIn60SecondsAfterCap": 21338352,
+    "wipes": 0
+  },
+  "levelOneChrome": {
+    "errors": [],
+    "protectedCargoBeforeCombat": true,
+    "usedJump": true,
+    "cargoRecovery": [
+      "keyboard G",
+      "nearby button"
+    ],
+    "actualCombat": true,
+    "crateDoesNotDiscoverHiddenEntrance": true,
+    "finishedAtTown": true,
+    "amberJoined": true,
+    "reward": {
+      "mora": 100,
+      "xp": 76
+    },
+    "saveRestored": true,
+    "mobileWidth": true
+  },
+  "levelCapChrome": {
+    "sourceSha256": "112911cedb7519509577861dcb7d633d190d7a961926fc3a09ce038b139a3e54",
+    "imported": {
+      "overflowXp": 39040345,
+      "level": 200,
+      "total": 11501375575,
+      "baseXp": 11501375575,
+      "xp": 0,
+      "curve": "maplesea-reference-v02",
+      "killXp": 11072287989,
+      "curveAdjustment": 0,
+      "questRewarded": false,
+      "lastKills": 114976,
+      "questXp": 429087586
+    },
+    "route": [
+      "aurora-ice-cut",
+      "aurora-ice-shelf",
+      "aurora-steam-channel",
+      "aurora-mineral-terraces",
+      "dawn-vein-mine",
+      "dawn-vein-deep",
+      "dawn-glass-ridge",
+      "dawn-glass-divide",
+      "dawn-crystal-field"
+    ],
+    "growthQuests": [
+      "growth-light-release",
+      "growth-branch-visit",
+      "growth-light-echo",
+      "growth-seven-strike",
+      "growth-next-goal"
+    ],
+    "cap": {
+      "overflowXp": 55343382,
+      "level": 200,
+      "total": 11517678612,
+      "baseXp": 11517678612,
+      "xp": 0,
+      "curve": "maplesea-reference-v02",
+      "killXp": 11088591026,
+      "curveAdjustment": 0,
+      "questRewarded": false,
+      "lastKills": 115164,
+      "questXp": 429087586
+    },
+    "addedExp": 1481830,
+    "gameSaveReload": true,
+    "equippedItems": 10,
+    "completedQuests": 56,
+    "inventoryAndQuestsRestored": true,
+    "errors": []
+  },
+  "browserCheckpointReloads": {
+    "worldGraphSha256": "020810cda344c423cc9f6f4b4836f2752de9016ba366803445ea241b8f747918",
+    "browser": "158.0.8127.38",
+    "checkpoints": [
+      {
+        "level": 20,
+        "arrival": "liyue-harbor",
+        "saveSha256": "147c8bb34c2d11f09b11269ad40059909219fca98909af09250fd13d1d48aa62",
+        "completedQuests": 6,
+        "equippedArtifacts": 0,
+        "companion": "amber"
+      },
+      {
+        "level": 40,
+        "arrival": "inazuma-port",
+        "saveSha256": "58b36d3b1dbd40c0a1b64fcc0af4984b095843cbbe43a30e6ac6e97cd31e2050",
+        "completedQuests": 13,
+        "equippedArtifacts": 0,
+        "companion": "amber"
+      },
+      {
+        "level": 60,
+        "arrival": "sumeru-hub",
+        "saveSha256": "cb13b4ef27ffd3aee9681f12aeb00e994c3cf220f5c57ed92a84a95efa8c8eab",
+        "completedQuests": 19,
+        "equippedArtifacts": 0,
+        "companion": "amber"
+      },
+      {
+        "level": 80,
+        "arrival": "fontaine-hub",
+        "saveSha256": "d859d5dcdc45ff81c5037ea5da8c40aec7c6f5cb45959a0bf176151c97d5f8be",
+        "completedQuests": 25,
+        "equippedArtifacts": 0,
+        "companion": "amber"
+      },
+      {
+        "level": 100,
+        "arrival": "natlan-hub",
+        "saveSha256": "0696385b379d97a2a302b8db623d7fd22be8b02a47a2c11b8514d4df405ef8eb",
+        "completedQuests": 31,
+        "equippedArtifacts": 0,
+        "companion": "amber"
+      },
+      {
+        "level": 120,
+        "arrival": "nod-town",
+        "saveSha256": "ebe9847b3f830a6cd25042383fbe5087ef5a80024a11dcbb06b1a9dafa843e62",
+        "completedQuests": 37,
+        "equippedArtifacts": 10,
+        "companion": "amber"
+      },
+      {
+        "level": 140,
+        "arrival": "snezhnaya-hub",
+        "saveSha256": "55e6d1dd7577281c217a3a3c763e2940be2797b4d566bb9f3cf72bb8bb99640b",
+        "completedQuests": 43,
+        "equippedArtifacts": 10,
+        "companion": "amber"
+      },
+      {
+        "level": 160,
+        "arrival": "white-pass-station",
+        "saveSha256": "f1b72d1c800bcc414b40baca816c5272cade9b217c7998b13d2c67921bda2b6b",
+        "completedQuests": 51,
+        "equippedArtifacts": 10,
+        "companion": "amber"
+      },
+      {
+        "level": 200,
+        "arrival": "white-pass-station",
+        "saveSha256": "112911cedb7519509577861dcb7d633d190d7a961926fc3a09ce038b139a3e54",
+        "completedQuests": 56,
+        "equippedArtifacts": 10,
+        "companion": "amber"
+      }
+    ],
+    "errors": [],
+    "checks": [
+      "JSON import",
+      "page reload and Load button",
+      "level and EXP HUD",
+      "progression",
+      "inventory and weapons",
+      "endgame records",
+      "active companion",
+      "all quest states"
+    ]
+  },
+  "stopover": {
+    "startingSaveSha256": "f1b72d1c800bcc414b40baca816c5272cade9b217c7998b13d2c67921bda2b6b",
+    "branchLevel": 185,
+    "fullRouteSeconds": 100686.05,
+    "fullRouteHuntSeconds": 92702.56,
+    "differenceToStandardSeconds": -168.27,
+    "differenceToStandardHuntSeconds": -343.82,
+    "returnedQuests": [
+      "ochka-sifter-clear",
+      "ochka-stopover-survey",
+      "ochka-wall-marks"
+    ],
+    "totalReports": 59,
+    "stopoverSeconds": 182.5,
+    "rejoinedAt": "nod-port",
+    "sailingSecondsAfterReboard": 40,
+    "reportedRewards": [
+      {
+        "quest": "ochka-stopover-survey",
+        "xp": 11200000,
+        "mora": 5100
+      },
+      {
+        "quest": "ochka-wall-marks",
+        "xp": 15500000,
+        "mora": 6800
+      },
+      {
+        "quest": "ochka-sifter-clear",
+        "xp": 8653565,
+        "mora": 797220
+      }
+    ],
+    "battleTrace": [
+      {
+        "node": "ochka-patched-court",
+        "targets": [
+          "ochka-court-blocking-carrier"
+        ],
+        "xp": 129304,
+        "kills": 1
+      },
+      {
+        "node": "ochka-sifting-kiln",
+        "targets": [
+          "original-rubble-sifter"
+        ],
+        "xp": 7484250,
+        "kills": 1
+      }
+    ],
+    "capSaveSha256": "89b7247eb103bb17ae63a2d3942ec6fbfa4321b33320e511ebdce4e3a18db992",
+    "browser": {
+      "sourceSha256": "89b7247eb103bb17ae63a2d3942ec6fbfa4321b33320e511ebdce4e3a18db992",
+      "imported": {
+        "curveAdjustment": 0,
+        "killXp": 11033818301,
+        "curve": "maplesea-reference-v02",
+        "total": 11498259452,
+        "level": 200,
+        "xp": 0,
+        "questXp": 464441151,
+        "lastKills": 114688,
+        "questRewarded": false,
+        "baseXp": 11498259452,
+        "overflowXp": 35924222
+      },
+      "route": [
+        "aurora-ice-cut",
+        "aurora-ice-shelf",
+        "aurora-steam-channel",
+        "aurora-mineral-terraces",
+        "dawn-vein-mine",
+        "dawn-vein-deep",
+        "dawn-glass-ridge",
+        "dawn-glass-divide",
+        "dawn-crystal-field"
+      ],
+      "growthQuests": [
+        "growth-light-release",
+        "growth-branch-visit",
+        "growth-light-echo",
+        "growth-seven-strike",
+        "growth-next-goal"
+      ],
+      "cap": {
+        "curveAdjustment": 0,
+        "killXp": 11049128306,
+        "curve": "maplesea-reference-v02",
+        "total": 11513569457,
+        "level": 200,
+        "xp": 0,
+        "questXp": 464441151,
+        "lastKills": 114867,
+        "questRewarded": false,
+        "baseXp": 11513569457,
+        "overflowXp": 51234227
+      },
+      "addedExp": 1185464,
+      "gameSaveReload": true,
+      "equippedItems": 10,
+      "completedQuests": 59,
+      "inventoryAndQuestsRestored": true,
+      "stopoverQuests": [
+        "ochka-stopover-survey",
+        "ochka-wall-marks",
+        "ochka-sifter-clear"
+      ],
+      "clears": 1,
+      "errors": []
+    }
+  },
+  "worldGraphSha256Checkout": "020810cda344c423cc9f6f4b4836f2752de9016ba366803445ea241b8f747918",
+  "worldGraphSha256Lf": "ec7f426f5260f630b21cd01e8e9fe8b5b9d527ce7896f406ba77712b5b207ca8"
+}

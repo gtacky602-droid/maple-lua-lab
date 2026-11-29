@@ -106,7 +106,8 @@ def record_standard_replay(root, command='python test_cap_fresh_route.py --repla
         elapsed.extend(_route_segments(region, trace, level))
         rows.append(dict(segment=region, arrival=arrival, level=level,
                          totalExp=progression['total'], completedQuests=len(reported),
-                         kills=save['kills'], saveSha256=sha256(raw).hexdigest(),
+                         kills=save['kills'], saveFile=path.relative_to(root).as_posix(),
+                         saveSha256=sha256(raw).hexdigest(),
                          **({'sourceSha256':source} if source else {})))
         completed = reported
     graph = (root / 'content/story-graph.json').read_bytes()
