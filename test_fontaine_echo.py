@@ -144,9 +144,17 @@ for id,host in HOSTS.items():
     core.action(s,'normal')
     assert b.hp==b.maxhp
     align_aim(a,b,-1)
+    wrong_way=core.frame(s).storySwimCombat.sonar
+    assert not wrong_way.ready and wrong_way.hint=='faceRight'
     core.action(s,'skill1')
     assert b.underground and a.cd.swimSonar>0 and not cast.revealedUntil
     align_aim(a,b)
+    a.y=b.y+27+sonar['vertical']+1
+    assert core.frame(s).storySwimCombat.sonar.hint=='up'
+    a.y=b.y+27-sonar['vertical']-1
+    assert core.frame(s).storySwimCombat.sonar.hint=='down'
+    align_aim(a,b)
+    assert core.frame(s).storySwimCombat.sonar.ready
     core.action(s,'skill1')
     assert b.underground and not cast.revealedUntil
     until(s,lambda:(a.cd.swimSonar or 0)<=0)

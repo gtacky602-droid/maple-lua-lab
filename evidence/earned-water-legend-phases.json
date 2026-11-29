@@ -1,0 +1,554 @@
+{
+  "playerLevel": 100,
+  "source": "work/fontaine-fresh-route/natlan-ready-save.json",
+  "authoredMoveStarts": 27,
+  "savedKills": 10,
+  "questReportsRestored": 3,
+  "checkedOrderedRectangleStreams": 30,
+  "encounters": {
+    "legend-fontaine_ocean_circuit_judge": {
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "equipment": {
+        "artifacts": [
+          10,
+          2
+        ],
+        "attack": 44,
+        "maxHp": 384
+      },
+      "reports": [],
+      "rounds": [
+        {
+          "entrance": "fon-wp-50065",
+          "rewardXp": 212400,
+          "rewardMora": 320,
+          "restoredClears": 1,
+          "moves": [
+            "FW11",
+            "FW12",
+            "FW13"
+          ],
+          "mechanics": {
+            "guarded": true
+          },
+          "aimCorrections": [],
+          "firstAttackDraws": {
+            "legacy": {
+              "bossRectangles": 3365,
+              "packedBossCommands": 6
+            },
+            "h48c32": {
+              "bossRectangles": 2095,
+              "packedBossCommands": 6
+            },
+            "h32c16": {
+              "bossRectangles": 924,
+              "packedBossCommands": 6
+            }
+          },
+          "timeSeconds": 9.45,
+          "hp": 363
+        }
+      ]
+    },
+    "legend-fontaine_iron_viscount": {
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "equipment": {
+        "artifacts": [
+          10,
+          2
+        ],
+        "attack": 44,
+        "maxHp": 384
+      },
+      "reports": [
+        {
+          "quest": "fon-beryl-thermal-vents",
+          "xp": 172000,
+          "mora": 13900
+        }
+      ],
+      "rounds": [
+        {
+          "entrance": "iron-viscount-thermal-gallery",
+          "rewardXp": 212400,
+          "rewardMora": 345,
+          "restoredClears": 1,
+          "moves": [
+            "FW21",
+            "FW22",
+            "FW23"
+          ],
+          "mechanics": {
+            "guarded": true,
+            "swim_guard_catch": 1,
+            "swim_counter": 1
+          },
+          "aimCorrections": [],
+          "firstAttackDraws": {
+            "legacy": {
+              "bossRectangles": 3060,
+              "packedBossCommands": 6
+            },
+            "h48c32": {
+              "bossRectangles": 1865,
+              "packedBossCommands": 6
+            },
+            "h32c16": {
+              "bossRectangles": 847,
+              "packedBossCommands": 6
+            }
+          },
+          "timeSeconds": 11.53,
+          "hp": 365
+        }
+      ]
+    },
+    "legend-fontaine_fairy_knight_twins": {
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "equipment": {
+        "artifacts": [
+          10,
+          2
+        ],
+        "attack": 44,
+        "maxHp": 384
+      },
+      "reports": [],
+      "rounds": [
+        {
+          "entrance": "fon-wp-50075",
+          "rewardXp": 212400,
+          "rewardMora": 355,
+          "restoredClears": 1,
+          "moves": [
+            "FW31",
+            "FW32",
+            "FW33"
+          ],
+          "mechanics": {
+            "simultaneous": true
+          },
+          "aimCorrections": [],
+          "firstAttackDraws": {
+            "legacy": {
+              "bossRectangles": 4078,
+              "packedBossCommands": 16
+            },
+            "h48c32": {
+              "bossRectangles": 2530,
+              "packedBossCommands": 16
+            },
+            "h32c16": {
+              "bossRectangles": 1159,
+              "packedBossCommands": 16
+            }
+          },
+          "timeSeconds": 14.63,
+          "hp": 384
+        }
+      ]
+    },
+    "legend-fontaine_swords_of_the_gorge": {
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "equipment": {
+        "artifacts": [
+          10,
+          2
+        ],
+        "attack": 44,
+        "maxHp": 384
+      },
+      "reports": [],
+      "rounds": [
+        {
+          "entrance": "fon-wp-50071",
+          "rewardXp": 212400,
+          "rewardMora": 370,
+          "restoredClears": 1,
+          "moves": [
+            "FW34",
+            "FW35",
+            "FW36"
+          ],
+          "mechanics": {
+            "simultaneous": true
+          },
+          "aimCorrections": [],
+          "firstAttackDraws": {
+            "legacy": {
+              "bossRectangles": 4320,
+              "packedBossCommands": 16
+            },
+            "h48c32": {
+              "bossRectangles": 2662,
+              "packedBossCommands": 16
+            },
+            "h32c16": {
+              "bossRectangles": 1148,
+              "packedBossCommands": 16
+            }
+          },
+          "timeSeconds": 14.35,
+          "hp": 384
+        }
+      ]
+    },
+    "legend-fontaine_fading_veteran": {
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "equipment": {
+        "artifacts": [
+          10,
+          2
+        ],
+        "attack": 44,
+        "maxHp": 384
+      },
+      "reports": [],
+      "rounds": [
+        {
+          "entrance": "fon-wp-50073",
+          "rewardXp": 212400,
+          "rewardMora": 375,
+          "restoredClears": 1,
+          "moves": [
+            "FW41",
+            "FW42",
+            "FW43"
+          ],
+          "mechanics": {
+            "swim_sonar_reveal": 2
+          },
+          "aimCorrections": [],
+          "firstAttackDraws": {
+            "legacy": {
+              "bossRectangles": 3002,
+              "packedBossCommands": 6
+            },
+            "h48c32": {
+              "bossRectangles": 1897,
+              "packedBossCommands": 6
+            },
+            "h32c16": {
+              "bossRectangles": 846,
+              "packedBossCommands": 6
+            }
+          },
+          "timeSeconds": 13.5,
+          "hp": 384
+        }
+      ]
+    },
+    "legend-fontaine_dobharcu_lord_of_the_hidden": {
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "equipment": {
+        "artifacts": [
+          10,
+          2
+        ],
+        "attack": 44,
+        "maxHp": 384
+      },
+      "reports": [],
+      "rounds": [
+        {
+          "entrance": "fon-wp-50062",
+          "rewardXp": 212400,
+          "rewardMora": 390,
+          "restoredClears": 1,
+          "moves": [
+            "FW44",
+            "FW45",
+            "FW46"
+          ],
+          "mechanics": {
+            "swim_sonar_reveal": 3,
+            "simultaneous": true
+          },
+          "aimCorrections": [],
+          "firstAttackDraws": {
+            "legacy": {
+              "bossRectangles": 2608,
+              "packedBossCommands": 13
+            },
+            "h48c32": {
+              "bossRectangles": 1703,
+              "packedBossCommands": 13
+            },
+            "h32c16": {
+              "bossRectangles": 850,
+              "packedBossCommands": 13
+            }
+          },
+          "timeSeconds": 14.05,
+          "hp": 384
+        }
+      ]
+    },
+    "legend-fontaine_luachra_the_brilliant": {
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "equipment": {
+        "artifacts": [
+          10,
+          2
+        ],
+        "attack": 44,
+        "maxHp": 384
+      },
+      "reports": [],
+      "rounds": [
+        {
+          "entrance": "fon-wp-53865",
+          "rewardXp": 212400,
+          "rewardMora": 402,
+          "restoredClears": 1,
+          "moves": [
+            "FW47",
+            "FW48",
+            "FW49"
+          ],
+          "mechanics": {
+            "dash": true,
+            "simultaneous": true
+          },
+          "aimCorrections": [],
+          "firstAttackDraws": {
+            "legacy": {
+              "bossRectangles": 2003,
+              "packedBossCommands": 6
+            },
+            "h48c32": {
+              "bossRectangles": 1240,
+              "packedBossCommands": 6
+            },
+            "h32c16": {
+              "bossRectangles": 590,
+              "packedBossCommands": 6
+            }
+          },
+          "timeSeconds": 13.67,
+          "hp": 384
+        }
+      ]
+    },
+    "legend-fontaine_chassanion": {
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "equipment": {
+        "artifacts": [
+          10,
+          2
+        ],
+        "attack": 44,
+        "maxHp": 384
+      },
+      "reports": [
+        {
+          "quest": "fon-morte-sluice-survey",
+          "xp": 165000,
+          "mora": 12750
+        }
+      ],
+      "rounds": [
+        {
+          "entrance": "fon-wp-55765",
+          "rewardXp": 212400,
+          "rewardMora": 410,
+          "restoredClears": 1,
+          "moves": [
+            "FW51",
+            "FW52",
+            "FW53"
+          ],
+          "mechanics": {
+            "swim_bubble_impact": 4,
+            "simultaneous": true
+          },
+          "aimCorrections": [
+            "down",
+            "faceLeft",
+            "up"
+          ],
+          "firstAttackDraws": {
+            "legacy": {
+              "bossRectangles": 2601,
+              "packedBossCommands": 6
+            },
+            "h48c32": {
+              "bossRectangles": 1635,
+              "packedBossCommands": 6
+            },
+            "h32c16": {
+              "bossRectangles": 746,
+              "packedBossCommands": 6
+            }
+          },
+          "timeSeconds": 11.67,
+          "hp": 352
+        },
+        {
+          "entrance": "morte-tower-sluice",
+          "rewardXp": 212400,
+          "rewardMora": 410,
+          "restoredClears": 2,
+          "moves": [
+            "FW51",
+            "FW52"
+          ],
+          "mechanics": {
+            "swim_bubble_impact": 2
+          },
+          "aimCorrections": [
+            "up"
+          ],
+          "firstAttackDraws": {
+            "legacy": {
+              "bossRectangles": 2601,
+              "packedBossCommands": 6
+            },
+            "h48c32": {
+              "bossRectangles": 1635,
+              "packedBossCommands": 6
+            },
+            "h32c16": {
+              "bossRectangles": 746,
+              "packedBossCommands": 6
+            }
+          },
+          "timeSeconds": 7.62,
+          "hp": 384
+        }
+      ]
+    },
+    "legend-fontaine_mageblade_corrouge": {
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "equipment": {
+        "artifacts": [
+          10,
+          2
+        ],
+        "attack": 44,
+        "maxHp": 384
+      },
+      "reports": [
+        {
+          "quest": "fon-erinnyes-root-water-survey",
+          "xp": 176000,
+          "mora": 14350
+        }
+      ],
+      "rounds": [
+        {
+          "entrance": "erinnyes-root-waterway",
+          "rewardXp": 212400,
+          "rewardMora": 430,
+          "restoredClears": 1,
+          "moves": [
+            "FW54",
+            "FW55",
+            "FW56"
+          ],
+          "mechanics": {
+            "swim_bubble_impact": 5,
+            "simultaneous": true
+          },
+          "aimCorrections": [
+            "closer",
+            "down",
+            "faceLeft",
+            "up"
+          ],
+          "firstAttackDraws": {
+            "legacy": {
+              "bossRectangles": 1583,
+              "packedBossCommands": 13
+            },
+            "h48c32": {
+              "bossRectangles": 981,
+              "packedBossCommands": 13
+            },
+            "h32c16": {
+              "bossRectangles": 380,
+              "packedBossCommands": 13
+            }
+          },
+          "timeSeconds": 12.0,
+          "hp": 384
+        }
+      ]
+    }
+  },
+  "chrome": {
+    "fading_veteran": {
+      "host": "fon-wp-50073",
+      "arena": "fading-veteran-legend-wreck",
+      "level": 100,
+      "active": "WASD・方向キーで泳ぐ ｜ Jで水撃 ｜ Space・Shiftで急回避 ｜ Fで退く ｜ 今Kで探知",
+      "hint": "WASD・方向キーで泳ぐ ｜ Jで水撃 ｜ Space・Shiftで急回避 ｜ Fで退く ｜ 波紋へ 右を向く",
+      "landed": true,
+      "errors": []
+    },
+    "chassanion": {
+      "host": "fon-wp-55765",
+      "arena": "chassanion-legend-bubble-room",
+      "level": 100,
+      "active": "WASD・方向キーで泳ぐ ｜ Jで水撃 ｜ Space・Shiftで急回避 ｜ Fで退く ｜ 今Kで泡返し 残り1.2秒",
+      "hint": "WASD・方向キーで泳ぐ ｜ Jで水撃 ｜ Space・Shiftで急回避 ｜ Fで退く ｜ 泡返しの再使用まで0.8秒",
+      "landed": true,
+      "transfer": {
+        "move": "FW51",
+        "tick": 63,
+        "comparison": {
+          "h48c32": {
+            "rawDraws": 1915,
+            "packedDraws": 3,
+            "rawGzip": 64528,
+            "packedGzip": 44220,
+            "identicalPixels": true
+          },
+          "h32c16": {
+            "rawDraws": 837,
+            "packedDraws": 3,
+            "rawGzip": 36569,
+            "packedGzip": 27793,
+            "identicalPixels": true
+          }
+        }
+      },
+      "errors": []
+    }
+  },
+  "localCoopRegression": {
+    "lua": {
+      "participants": 4,
+      "encounters": {
+        "legend-fontaine_chassanion": {
+          "returnDamage": 156,
+          "lethalRewardXp": 212400,
+          "departedReturnDamage": 156,
+          "resumedReturnDamage": 156
+        },
+        "legend-fontaine_mageblade_corrouge": {
+          "returnDamage": 162,
+          "lethalRewardXp": 212400,
+          "departedReturnDamage": 162,
+          "resumedReturnDamage": 162
+        }
+      },
+      "sameBubbleCannotBeReturnedTwice": true,
+      "ownerGetsImpactAndReward": true,
+      "departedReturnHasNoRemoteCredit": true,
+      "departedLethalReturnSettlesPresentContributor": true,
+      "departureGearChangeKeepsLaunchedDamage": true,
+      "allGoneFreezesPendingReturn": true
+    },
+    "http": {
+      "participants": 2,
+      "chassanionDifferentEntrancesAndBackgrounds": true,
+      "corrougeIndividualReport": true,
+      "individualLevel100": true,
+      "realInputLethalReturn": true,
+      "eachRewardSavedOnce": true,
+      "sharedRematch": true
+    }
+  }
+}

@@ -423,11 +423,22 @@ function updateProgression(f){
   let instructions=waterCombat?'WASD・方向キーで泳ぐ ｜ Jで水撃 ｜ Space・Shiftで急回避 ｜ Fで退く':'WASD・方向キーで泳ぐ ｜ 門の深さを合わせてF ｜ 目印の近くでG';
   const swimGate=f.storySwimGate;
   const instrument=f.storySwimInstrument;
+  const aimText={up:'浮上して深さを合わせる',down:'潜って深さを合わせる',faceLeft:'左を向く',faceRight:'右を向く',closer:'少し近づく'};
+  const swimTime=seconds=>(Math.ceil(seconds*10)/10).toFixed(1)+'秒';
   if(instrument)instructions+=` ｜ ${instrument.objective}には${instrument.direction==='up'?'浮上':'潜水'}`;
   else if(swimGate)instructions+=` ｜ ${swimGate.name}へは${swimGate.direction==='up'?'浮上':'潜水'}`;
   if(waterCounter)instructions+=waterCounter.ready?' ｜ Jで反撃の水撃':' ｜ 薄緑の波はKで受け止める';
-  if(waterSonar)instructions+=waterSonar.exposed>0?' ｜ Jで反撃 残り'+(Math.ceil(waterSonar.exposed*10)/10).toFixed(1)+'秒':' ｜ 潜ったら波紋へKで探知';
-  if(waterReflect)instructions+=waterReflect.ready&&!waterReflect.cooldown?' ｜ 今Kで泡返し':' ｜ K印の泡に向いてKで泡返し';
+  if(waterSonar){
+   if(waterSonar.exposed>0)instructions+=' ｜ Jで反撃 残り'+swimTime(waterSonar.exposed);
+   else if(waterSonar.hidden)instructions+=waterSonar.cooldown?' ｜ 探知の再使用まで'+swimTime(waterSonar.cooldown):
+    waterSonar.ready?' ｜ 今Kで探知':' ｜ 波紋へ '+aimText[waterSonar.hint];
+   else instructions+=' ｜ 潜ったら波紋へKで探知';
+  }
+  if(waterReflect){
+   if(waterReflect.cooldown)instructions+=' ｜ 泡返しの再使用まで'+swimTime(waterReflect.cooldown);
+   else if(waterReflect.remaining)instructions+=` ｜ ${waterReflect.ready?'今Kで泡返し':'K印の泡へ '+aimText[waterReflect.hint]} 残り${swimTime(waterReflect.remaining/60)}`;
+   else instructions+=' ｜ K印の泡に向いてKで泡返し';
+  }
   if(swimHelp.textContent!==instructions)swimHelp.textContent=instructions;
  }
  $('touchSwimBurst').hidden=!waterCombat;
