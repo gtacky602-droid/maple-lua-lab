@@ -122,6 +122,44 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
  function C.drawFieldDisplayArt(f,art,x,y,height,mode,profile,flip,palette,tint,opacity,width)
   draw(f,art,x,y,height,mode,profile,flip,palette,tint,opacity,nil,width)
  end
+ -- Facing is the direction the unmirrored artwork points toward.
+ local swimStyles={
+  ['hunters-ray']={facing=-1,reach=24,turn=.91,stroke=5.4,wide=.035,tall=.075,bob=3},
+  blubberbeast={facing=-1,reach=17,turn=.69,stroke=4.1,wide=.045,tall=.055,bob=4},
+  ['cherubic-sea-hare']={facing=1,reach=19,turn=1.13,stroke=7.1,wide=.04,tall=.07,bob=3},
+  ['hat-jellyfish-blue']={reach=6,turn=.58,stroke=4.3,wide=.065,tall=.085,bob=7},
+  ['hat-jellyfish-gold']={reach=7,turn=.72,stroke=5.1,wide=.075,tall=.09,bob=6},
+ }
+ function C.drawWildlifeArt(f,s,animal,mode,profile)
+  local layout,art=C.enemyArtLayout[animal.art],C.enemyIdleArt[animal.art]
+  local x,y,h=animal.x-s.camera,animal.y,layout.height
+  local width=h*art.box[3]/art.box[4]
+  local flip=animal.flip
+  local style=swimStyles[animal.art]
+  if style then
+   local elapsed=s.t-(s.storyEnteredAt or s.t)
+   local angle=elapsed*style.turn
+   local stroke=math.sin(elapsed*style.stroke)
+   local direction=(style.facing or 1)*(flip and -1 or 1)
+   x=x+direction*style.reach*math.sin(angle)
+   y=y+style.bob*math.sin(angle*1.6)
+   h=h*(1-style.tall*stroke)
+   local turn=0
+   if style.facing then
+    local heading=math.cos(angle)
+    if heading<0 then flip=not flip end
+    turn=.38*(1-math.abs(heading))
+   end
+   width=width*(1+style.wide*stroke-turn)
+  else
+   y=y+3*math.sin(s.t*1.4)
+  end
+  local anchor=art.anchorX or .5
+  local left=x-width*(flip and (1-anchor) or anchor)
+  if left<960 and left+width>0 then
+   draw(f,art,x,y,h,mode,profile,flip,nil,nil,nil,nil,width)
+  end
+ end
  local poseGrids=setmetatable({},{__mode='k'})
  local function poseCells(art,profile,columns,band)
   local grids=poseGrids[art] or {};poseGrids[art]=grids

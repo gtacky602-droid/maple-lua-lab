@@ -746,16 +746,7 @@ function C.frame(s,mode,profile)
  local wildlife=s.storySwimming and s.storyWildlife
  if wildlife then
   for _,animal in ipairs(wildlife) do
-   local layout=C.enemyArtLayout[animal.art]
-   local x=animal.x-s.camera
-   local art=C.enemyIdleArt[animal.art]
-   local width=layout.height*art.box[3]/art.box[4]
-   local anchor=art.anchorX or .5
-   local left=x-width*(animal.flip and (1-anchor) or anchor)
-   if left+width>0 and left<960 then
-    local y=animal.y+3*math.sin(s.t*1.4)
-    C.drawFieldDisplayArt(artFrame,art,x,y,layout.height,mode,profile,animal.flip)
-   end
+   C.drawWildlifeArt(artFrame,s,animal,mode,profile)
   end
  end
  for _,d in ipairs(s.decoys or {}) do

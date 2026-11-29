@@ -1,0 +1,343 @@
+{
+  "live": {
+    "chrome": "158.0.8127.38",
+    "motion": {
+      "fon-wp-50075": {
+        "art": "hunters-ray",
+        "observed": "狩猟刀エイ",
+        "livePoses": [
+          [
+            749.89,
+            311.89,
+            70.77,
+            230.87,
+            true
+          ],
+          [
+            750.22,
+            311.94,
+            71.19,
+            229.69,
+            true
+          ],
+          [
+            750.55,
+            312,
+            71.63,
+            228.45,
+            true
+          ],
+          [
+            750.87,
+            312.05,
+            72.09,
+            227.17,
+            true
+          ]
+        ],
+        "lightObservation": true
+      },
+      "fon-wp-50071": {
+        "art": "hunters-ray",
+        "observed": "狩猟刀エイ",
+        "livePoses": [
+          [
+            606.32,
+            352.48,
+            76.46,
+            214.51,
+            false
+          ],
+          [
+            606.02,
+            352.52,
+            76.89,
+            213.09,
+            false
+          ],
+          [
+            605.43,
+            352.59,
+            77.69,
+            210.3,
+            false
+          ],
+          [
+            605.15,
+            352.63,
+            78.05,
+            208.95,
+            false
+          ]
+        ]
+      },
+      "fon-wp-50073": {
+        "art": "blubberbeast",
+        "observed": "プクプク獣",
+        "livePoses": [
+          [
+            682.72,
+            419.74,
+            80.5,
+            137.27,
+            true
+          ],
+          [
+            682.9,
+            419.79,
+            80.79,
+            136.57,
+            true
+          ],
+          [
+            683.41,
+            419.95,
+            81.7,
+            134.41,
+            true
+          ],
+          [
+            683.58,
+            420,
+            82.01,
+            133.67,
+            true
+          ]
+        ]
+      },
+      "fon-wp-50062": {
+        "art": "blubberbeast",
+        "observed": "プクプク獣",
+        "livePoses": [
+          [
+            549.64,
+            408.47,
+            85.09,
+            125.55,
+            false
+          ],
+          [
+            549.48,
+            408.5,
+            85.3,
+            124.87,
+            false
+          ],
+          [
+            549.33,
+            408.54,
+            85.5,
+            124.2,
+            false
+          ],
+          [
+            549.03,
+            408.6,
+            85.86,
+            122.92,
+            false
+          ]
+        ]
+      },
+      "fon-wp-55765": {
+        "art": "hat-jellyfish-gold",
+        "observed": "黄のボウシクラゲ",
+        "livePoses": [
+          [
+            618.67,
+            298.64,
+            89.25,
+            75.11,
+            false
+          ],
+          [
+            618.81,
+            298.78,
+            90.1,
+            74.45,
+            false
+          ],
+          [
+            618.95,
+            298.92,
+            90.77,
+            73.93,
+            false
+          ],
+          [
+            619.09,
+            299.04,
+            91.24,
+            73.55,
+            false
+          ]
+        ]
+      },
+      "fon-wp-53865": {
+        "art": "cherubic-sea-hare",
+        "observed": "チェルビックアプリシア",
+        "livePoses": [
+          [
+            605.36,
+            367.99,
+            77.91,
+            121.91,
+            false
+          ],
+          [
+            605.77,
+            368,
+            76.69,
+            121.53,
+            false
+          ],
+          [
+            606.16,
+            368,
+            75.43,
+            121.15,
+            false
+          ],
+          [
+            606.52,
+            367.98,
+            74.21,
+            120.7,
+            false
+          ]
+        ]
+      },
+      "erinnyes-root-waterway": {
+        "art": "hat-jellyfish-blue",
+        "observed": "青紫のボウシクラゲ",
+        "livePoses": [
+          [
+            674.01,
+            318.62,
+            87.59,
+            77.16,
+            true
+          ],
+          [
+            674.01,
+            318.52,
+            87.14,
+            77.48,
+            true
+          ],
+          [
+            674.02,
+            318.34,
+            86.19,
+            78.17,
+            true
+          ],
+          [
+            674.03,
+            318.24,
+            85.7,
+            78.53,
+            true
+          ]
+        ]
+      }
+    },
+    "reported": "fon-erinnyes-root-water-survey",
+    "surveySteps": 5,
+    "closedGateChecked": true,
+    "errors": []
+  },
+  "pairedRasters": 763,
+  "siteBackdrops": {
+    "fon-wp-50075": {
+      "backdrop": {
+        "key": "bygone",
+        "file": "bygone-background-v1.png",
+        "state": "ready"
+      },
+      "frames": 109,
+      "rasterDifferenceRange": [
+        3162,
+        6063
+      ]
+    },
+    "fon-wp-50071": {
+      "backdrop": {
+        "key": "fontaineToyShallows",
+        "file": "fon-freminet-dive-shallows-background-v1.png",
+        "state": "ready"
+      },
+      "frames": 109,
+      "rasterDifferenceRange": [
+        2366,
+        6133
+      ]
+    },
+    "fon-wp-50073": {
+      "backdrop": {
+        "key": "fontaineToyShallows",
+        "file": "fon-freminet-dive-shallows-background-v1.png",
+        "state": "ready"
+      },
+      "frames": 109,
+      "rasterDifferenceRange": [
+        1780,
+        4115
+      ]
+    },
+    "fon-wp-50062": {
+      "backdrop": {
+        "key": "fontaineToyShallows",
+        "file": "fon-freminet-dive-shallows-background-v1.png",
+        "state": "ready"
+      },
+      "frames": 109,
+      "rasterDifferenceRange": [
+        1757,
+        4121
+      ]
+    },
+    "fon-wp-55765": {
+      "backdrop": {
+        "key": "thalattaRift",
+        "file": "gorge-swords-background-v1.png",
+        "state": "ready"
+      },
+      "frames": 109,
+      "rasterDifferenceRange": [
+        4656,
+        4836
+      ]
+    },
+    "erinnyes-root-waterway": {
+      "backdrop": {
+        "key": "erinnyesRootCleft",
+        "file": "corrouge-root-cleft-background-v1.png",
+        "state": "ready"
+      },
+      "frames": 109,
+      "rasterDifferenceRange": [
+        4763,
+        5046
+      ]
+    },
+    "fon-wp-53865": {
+      "backdrop": {
+        "key": "fontaineToyShallows",
+        "file": "fon-freminet-dive-shallows-background-v1.png",
+        "state": "ready"
+      },
+      "frames": 109,
+      "rasterDifferenceRange": [
+        4354,
+        7090
+      ]
+    }
+  },
+  "offlineGallery": {
+    "width": 390,
+    "clips": 7,
+    "assets": 14,
+    "errors": []
+  }
+}
