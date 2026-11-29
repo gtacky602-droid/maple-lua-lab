@@ -45,3 +45,5 @@ LuaとChromeで確認した範囲は検査記録に記載した。装備違い�
 - 2戦の17場面を元絵・中間・軽量の3画質で比較した。変身中の同一画面で標準の描画命令8,510件と軽量16色の2,400件を計測した。軽量版をパックすると画素を保ったままgzip転送量が49,458 Bから47,431 Bになった。 [比較の記録](../../evidence/earned-knave-rematch-frames-browser.json)
 
 最上級初回のセーブから、`python -X utf8 test_earned_knave_feast.py --from-save work/earned-knave/first/knave-complete.json --output-dir work/earned-knave/replays --chain --weapon SW07` で2戦を再現できる。ラボを起動し、`node test_earned_weekly_frames.mjs work/earned-knave/replays work/earned-knave/comparison` で3画質を比較する。
+
+M地図の召使の会場では、片鎌の二連、双鎌への変身、命の契約、返済灯と羽印、赤宴を含む16場面を3画質で見られる。羽印で中断した場面と、前方奔流の一段目・二段目を範囲外に移動して避けた場面を収録した。回避したときの旅人の位置は両方の比較図に表示する。 [M地図の16場面と検証](../../evidence/weekly-fontaine-recordings-20261129.json)

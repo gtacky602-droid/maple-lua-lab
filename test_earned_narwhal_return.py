@@ -12,7 +12,7 @@ from test_earned_weekly_mechanics import (capture_scene, expert_rematch, read,
 SWIM_CUES = {102:'水面から浮上', 124:'飛び込み・高い位置', 154:'飛び込み・星海へ戻る'}
 
 
-def replay(source, output, interrupt, *, weapon='SW06', next_save=None):
+def replay(source, output, interrupt, *, weapon='SW06', next_save=None, observe=None):
     engine = runtime()
     spec = next(b for b in read('content/weekly-boss-spawns.json')['weeklyBosses'] if b['controller'] == 'narwhal')
     trip, slot, start, loadout, mode, key, prior = expert_rematch(
@@ -29,11 +29,15 @@ def replay(source, output, interrupt, *, weapon='SW06', next_save=None):
     def capture(label, tick, move, phase_tick):
         if label not in frames:
             frames[label] = capture_scene(trip, tick, slot.stage, move, phase_tick)
+            if observe:
+                observe(trip, label, tick, move, phase_tick)
 
     for tick in range(1, 60 * 300 + 1):
         stage, cast = slot.stage, slot.cast
         if stage != last_stage:
             stages.append({'stage': stage, 'tick': tick - 1, 'whaleHp': slot.primary.hp})
+            if observe and last_stage is None:
+                capture('星海の開幕', tick-1, 'outer', 0)
             if returned and stage == 'outer':
                 released = True
             last_stage = stage
@@ -86,6 +90,8 @@ def replay(source, output, interrupt, *, weapon='SW06', next_save=None):
         if stage == 'inner' and cast and cast.id == 'WV11':
             if cast.t == rules['open']:
                 capture('幻形の核・受付開始', tick, 'WV11', cast.t)
+            if observe and interrupt and slot.special and 0 < slot.special.hp < rules['casts']:
+                capture(f'幻形の核・{rules["casts"]-slot.special.hp}回命中', tick, 'WV11', cast.t)
             if not kernel and (cast.successUntil or cast.t == rules['close']):
                 loss = shadow_max - slot.shadow.hp
                 assert slot.primary.hp == whale_hp

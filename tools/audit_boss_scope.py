@@ -40,11 +40,13 @@ def audit():
     weekly_views=read('content/weekly-opening-parts.json')
     records=read('content/weekly-recorded-scenes.json')
     assert set(field_views)=={row['node'] for row in fields if row['node'] not in suspended}
+    weekly_nodes={node for row in weekly for node in (row['node'], row.get('innerNode')) if node is not None}
     for node,row in records.items():
         assert row['views'] and set(row['views'])==set(read(row['file'])['frames'])
-        assert any(spec['node']==node for spec in weekly)
+        assert node in weekly_nodes
     weekly_ready={row['node'] for row in weekly
-                  if weekly_views.get(row['node'],{}).get('views') or row['node'] in records}
+                  if weekly_views.get(row['node'],{}).get('views')
+                  or (row['node'] in records and (not row.get('innerNode') or row['innerNode'] in records))}
     stygian_ready={row['node'] for row in stygian.values() if weekly_views.get(row['node'],{}).get('views')}
 
     seed='evidence/remaining-survey-save.json'

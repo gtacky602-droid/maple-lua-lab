@@ -9,7 +9,7 @@ from test_earned_weekly_mechanics import (capture_scene, expert_rematch, read,
                                          restore_rematch_equipment, verify_repeat)
 
 
-def replay(source, output, interrupt, *, weapon='SW06', next_save=None):
+def replay(source, output, interrupt, *, weapon='SW06', next_save=None, observe=None):
     spec=next(row for row in read('content/weekly-boss-spawns.json')['weeklyBosses']
               if row['controller']=='knave')
     trip, slot, start, loadout, mode, key, prior=expert_rematch(
@@ -28,9 +28,15 @@ def replay(source, output, interrupt, *, weapon='SW06', next_save=None):
     exposure_ticks=0
     feast_hits=[]
 
-    def sample(label,tick):
+    def sample(label,tick,show_traveler=False):
+        if label in frames:
+            return
         card=slot.cast
-        frames[label]=capture_scene(trip,tick,slot.form,card.key if card else 'idle',card.t if card else 0)
+        move, move_tick = (card.key, card.t) if card else ('idle', 0)
+        frames[label]=capture_scene(trip,tick,slot.form,move,move_tick)
+        if observe:
+            traveler = dict(x=hero.x,y=hero.y) if show_traveler else None
+            observe(trip,label,tick,move,move_tick,traveler)
 
     for tick in range(1,60*480+1):
         card=slot.cast
@@ -40,6 +46,11 @@ def replay(source, output, interrupt, *, weapon='SW06', next_save=None):
         if not forms or forms[-1]!=slot.form:
             forms.append(slot.form)
             sample('片鎌' if slot.form==1 else '凶月・双鎌',tick-1)
+        if observe and interrupt:
+            if move == 'WK01' and move_tick in (46,60,102):
+                sample(f'鎌刃の二連・{move_tick}',tick-1)
+            if move == 'WK11' and move_tick in (60,144):
+                sample(f'凶月の羽化・{move_tick}',tick-1)
         dx=boss.x-hero.x
         facing=1 if dx>=0 else -1
         goal=boss.x-facing*70
@@ -68,7 +79,9 @@ def replay(source, output, interrupt, *, weapon='SW06', next_save=None):
                 elif move_tick>=96:
                     goal=card.origin-card.dir*145
                 if not interrupt and move_tick==180:
-                    sample('前方奔流の判定中',tick-1)
+                    sample('前方奔流の判定中',tick-1,show_traveler=True)
+                if observe and not interrupt and move_tick==240:
+                    sample('前方奔流の二段目',tick-1,show_traveler=True)
             if move=='WK17':
                 attack=slot.phase=='exposure' and attack and exposure_damage==0
                 if slot.phase=='exposure':

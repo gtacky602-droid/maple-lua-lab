@@ -41,3 +41,5 @@ Chromeで呑み込む直前を止めて測定した。16色の矩形は一括送
 - 2戦の16場面を元絵・中間・軽量の3画質で比較した。核の受付開始時の軽量版はパック前後でCanvasのピクセルが一致し、gzip転送量は45,932 Bから38,853 Bになった。 [16場面の比較記録](../../evidence/earned-narwhal-rematch-frames-browser.json)
 
 再現するときは、最上級初回クリア後に出力されるセーブを使い、`python -X utf8 test_earned_narwhal_return.py --from-save work/earned-narwhal/first/narwhal-complete.json --output-dir work/earned-narwhal/replays --chain --weapon SW07` を実行する。ラボを起動し、`node test_earned_weekly_frames.mjs work/earned-narwhal/replays work/earned-narwhal/comparison` で3画質の比較を作る。
+
+M地図では星海11場面と腹中9場面を比較できる。星海の浮上、飛び込み、呑み込みから、比較画面の腹中へのリンクを開くと核の受付開始、通常攻撃の1〜4回目、中断と時間切れの分岐を見られる。星海へ戻るリンクでは、帰還時に入る損傷と10秒の反撃も確認できる。 [両会場の20場面と検証](../../evidence/weekly-fontaine-recordings-20261129.json)

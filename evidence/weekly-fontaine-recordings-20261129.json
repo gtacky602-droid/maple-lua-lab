@@ -1,0 +1,1510 @@
+{
+  "browser": {
+    "knave-crimson-court": {
+      "approach": [
+        "fontaine-hub"
+      ],
+      "cameraLockedToRecording": true,
+      "name": "knave",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "contract": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1579
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3460
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5454
+            }
+          },
+          "label": "旅人に命の契約が付く",
+          "move": "WK07",
+          "moveTick": 120
+        },
+        "double": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1579
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3460
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5454
+            }
+          },
+          "label": "凶月・双鎌",
+          "move": "WK11",
+          "moveTick": 144
+        },
+        "feast-ended": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1667
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3602
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5640
+            }
+          },
+          "label": "前方奔流が収まり、羽印を保持",
+          "move": "WK15",
+          "moveTick": 247
+        },
+        "feast-first": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1674
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3609
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5647
+            }
+          },
+          "label": "羽印を温存・前方奔流を範囲外から回避",
+          "move": "WK15",
+          "moveTick": 180,
+          "traveler": {
+            "x": 510,
+            "y": 480
+          }
+        },
+        "feast-interrupt-window": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1584
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3465
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5459
+            }
+          },
+          "label": "羽印で赤宴を中断できる時間",
+          "move": "WK15",
+          "moveTick": 96
+        },
+        "feast-second": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1671
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3606
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5644
+            }
+          },
+          "label": "羽印を温存・前方奔流の二段目も回避",
+          "move": "WK15",
+          "moveTick": 240,
+          "traveler": {
+            "x": 510,
+            "y": 480
+          }
+        },
+        "feast-stopped": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1664
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3599
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5637
+            }
+          },
+          "label": "羽印で赤宴を中断・3.6秒の反撃",
+          "move": "WK17",
+          "moveTick": 36
+        },
+        "feast-tell": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1582
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3463
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5457
+            }
+          },
+          "label": "赤宴・前方奔流の予兆",
+          "move": "WK15",
+          "moveTick": 0
+        },
+        "feather": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1678
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3613
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5651
+            }
+          },
+          "label": "完済して羽印を取得",
+          "move": "WK14",
+          "moveTick": 123
+        },
+        "repay": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1592
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3473
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5467
+            }
+          },
+          "label": "返済灯・1回目の返済",
+          "move": "WK14",
+          "moveTick": 3
+        },
+        "scythe-first": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 722
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1587
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2523
+            }
+          },
+          "label": "鎌刃の二連・一段目",
+          "move": "WK01",
+          "moveTick": 60
+        },
+        "scythe-second": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 719
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1584
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2520
+            }
+          },
+          "label": "鎌刃の二連・二段目",
+          "move": "WK01",
+          "moveTick": 102
+        },
+        "scythe-tell": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 791
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1705
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2744
+            }
+          },
+          "label": "鎌刃の二連・鎌を引く",
+          "move": "WK01",
+          "moveTick": 46
+        },
+        "single": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 725
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1620
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2614
+            }
+          },
+          "label": "片鎌の構え",
+          "move": "idle",
+          "moveTick": 0
+        },
+        "transform-double": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1579
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3460
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5454
+            }
+          },
+          "label": "凶月の羽化・双鎌が現れる",
+          "move": "WK11",
+          "moveTick": 144
+        },
+        "transform-start": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 725
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1620
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2614
+            }
+          },
+          "label": "凶月の羽化・片鎌から変身",
+          "move": "WK11",
+          "moveTick": 60
+        }
+      },
+      "transfer": {
+        "bytes": 183321,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    },
+    "narwhal-inner-echo": {
+      "approach": [
+        "narwhal-star-sea",
+        "narwhal-inner-echo"
+      ],
+      "cameraLockedToRecording": true,
+      "linkedBackTo": "narwhal-star-sea",
+      "name": "narwhal",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "inner-entry": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1373
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2777
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4474
+            }
+          },
+          "label": "星海から腹中へ移動",
+          "move": "WV07",
+          "moveTick": 96
+        },
+        "kernel-1": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1355
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2759
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4456
+            }
+          },
+          "label": "幻形の核・通常攻撃1回命中",
+          "move": "WV11",
+          "moveTick": 61
+        },
+        "kernel-2": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1354
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2758
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4455
+            }
+          },
+          "label": "幻形の核・通常攻撃2回命中",
+          "move": "WV11",
+          "moveTick": 98
+        },
+        "kernel-3": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1353
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2757
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4454
+            }
+          },
+          "label": "幻形の核・通常攻撃3回命中",
+          "move": "WV11",
+          "moveTick": 134
+        },
+        "kernel-missed": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1349
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2753
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4450
+            }
+          },
+          "label": "幻形の核・受付終了",
+          "move": "WV11",
+          "moveTick": 360
+        },
+        "kernel-open": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1356
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2760
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4457
+            }
+          },
+          "label": "幻形の核・5秒の受付開始",
+          "move": "WV11",
+          "moveTick": 60
+        },
+        "kernel-stop": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1349
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2753
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4450
+            }
+          },
+          "label": "幻形の核・4回命中で中断",
+          "move": "WV11",
+          "moveTick": 170
+        },
+        "phantom-charge": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1351
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2755
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4452
+            }
+          },
+          "label": "核の受付終了後・獣の襲来",
+          "move": "WV12",
+          "moveTick": 86
+        },
+        "phantom-recovery": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1349
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2753
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4450
+            }
+          },
+          "label": "獣の襲来後の隙",
+          "move": "WV12",
+          "moveTick": 384
+        }
+      },
+      "transfer": {
+        "bytes": 41687,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      },
+      "visitedFrom": "narwhal-star-sea"
+    },
+    "narwhal-star-sea": {
+      "approach": [
+        "fontaine-hub"
+      ],
+      "cameraLockedToRecording": true,
+      "name": "narwhal",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "breach": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3201
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6872
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10745
+            }
+          },
+          "label": "巨鯨の飛び込み・高い位置",
+          "move": "WV02",
+          "moveTick": 124
+        },
+        "dive": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3201
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6872
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10745
+            }
+          },
+          "label": "巨鯨の飛び込み・星海へ戻る",
+          "move": "WV02",
+          "moveTick": 154
+        },
+        "exposure": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3198
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6869
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10742
+            }
+          },
+          "label": "巨鯨の衰弱・10秒の反撃",
+          "move": "WV15",
+          "moveTick": 60
+        },
+        "return": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3222
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6893
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10766
+            }
+          },
+          "label": "腹中から星海へ帰還",
+          "move": "WV14",
+          "moveTick": 96
+        },
+        "return-hit": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3222
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6893
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10766
+            }
+          },
+          "label": "帰還時の損傷・鯨に440ダメージ",
+          "move": "WV14",
+          "moveTick": 120
+        },
+        "rise": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3198
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6869
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10742
+            }
+          },
+          "label": "衰弱を終え、尾を振る",
+          "move": "WV15",
+          "moveTick": 684
+        },
+        "star-sea-opening": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3070
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6670
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10430
+            }
+          },
+          "label": "星海の開幕",
+          "move": "outer",
+          "moveTick": 0
+        },
+        "surfacing": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3201
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6872
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10745
+            }
+          },
+          "label": "巨鯨の飛び込み・水面から浮上",
+          "move": "WV02",
+          "moveTick": 102
+        },
+        "swallow": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3222
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6893
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10766
+            }
+          },
+          "label": "下顎を開いて呑み込む",
+          "move": "WV07",
+          "moveTick": 78
+        },
+        "swallow-tell": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3222
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6893
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10766
+            }
+          },
+          "label": "呑み込みの予備動作",
+          "move": "WV07",
+          "moveTick": 20
+        },
+        "vortex-eye": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3209
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6880
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10753
+            }
+          },
+          "label": "渦の眼・攻撃の受付中",
+          "move": "WV05",
+          "moveTick": 60
+        }
+      },
+      "transfer": {
+        "bytes": 230488,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    }
+  },
+  "lua": {
+    "knave-crimson-court": {
+      "atlasFrames": 16,
+      "bytes": 945842,
+      "controller": "knave",
+      "expertClears": [
+        1,
+        3
+      ],
+      "fights": [
+        {
+          "bossHp": 2400,
+          "case": "knave-interrupt",
+          "checkpointSha256": "2ca3fabd72f80a36f37d3d388ea1d3b95cd2bd435b449c5ad384b786986d7894",
+          "contract": {
+            "amount": 22694.75,
+            "maxHp": 90779,
+            "tick": 551
+          },
+          "controller": "knave",
+          "expertClears": [
+            1,
+            2
+          ],
+          "exposureDamage": 336.0,
+          "exposureTicks": 216,
+          "feastHits": [],
+          "firstPayment": {
+            "amount": 4538.95,
+            "tick": 699
+          },
+          "forms": [
+            1,
+            2
+          ],
+          "handoff": {
+            "debt": 45389.5,
+            "feather": true,
+            "hp": 81455,
+            "moveTick": 96,
+            "tick": 2512
+          },
+          "label": "羽印で赤宴を中断",
+          "loadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW07"
+          },
+          "result": {
+            "debt": 45389.5,
+            "feather": false,
+            "hp": 79641,
+            "interrupted": true,
+            "tick": 2764
+          },
+          "reward": {
+            "first": false,
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "sourceSha256": "bbf3e3f66fc6d7d3845452f88859058f7ed965541ec66de606d42cb4dddf3851",
+          "survivingHp": [
+            78734,
+            0
+          ],
+          "ticks": 2809
+        },
+        {
+          "bossHp": 2400,
+          "case": "knave-evade",
+          "checkpointSha256": "d54693b2dde5b1833a60b90dec0bd7818194fc6230fb21183050c3235bcd7271",
+          "contract": {
+            "amount": 22694.75,
+            "maxHp": 90779,
+            "tick": 551
+          },
+          "controller": "knave",
+          "expertClears": [
+            2,
+            3
+          ],
+          "exposureDamage": 0,
+          "exposureTicks": 0,
+          "feastHits": [],
+          "firstPayment": {
+            "amount": 4538.95,
+            "tick": 699
+          },
+          "forms": [
+            1,
+            2
+          ],
+          "handoff": {
+            "debt": 45389.5,
+            "feather": true,
+            "hp": 81455,
+            "moveTick": 96,
+            "tick": 2512
+          },
+          "label": "赤宴の範囲から離れる",
+          "loadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW07"
+          },
+          "result": {
+            "debt": 45389.5,
+            "feather": true,
+            "hp": 79641,
+            "interrupted": false,
+            "tick": 2663
+          },
+          "reward": {
+            "first": false,
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "sourceSha256": "2ca3fabd72f80a36f37d3d388ea1d3b95cd2bd435b449c5ad384b786986d7894",
+          "survivingHp": [
+            78734,
+            0
+          ],
+          "ticks": 2790
+        }
+      ],
+      "packedBatches": 247,
+      "source": "earned-knave/first/knave-complete.json"
+    },
+    "narwhal-star-sea": {
+      "arenaBytes": {
+        "narwhal-inner-echo": 213672,
+        "narwhal-star-sea": 1233773
+      },
+      "atlasFrames": 20,
+      "bytes": 1447445,
+      "controller": "narwhal",
+      "expertClears": [
+        1,
+        3
+      ],
+      "fights": [
+        {
+          "case": "narwhal-interrupted",
+          "checkpointSha256": "ccb375487b07b4b1cb6042c2834f02776068385ee00823fea7a3739502fe87f8",
+          "controller": "narwhal",
+          "crossings": [
+            {
+              "epoch": 2,
+              "scene": "narwhal-inner-echo",
+              "tick": 3701
+            },
+            {
+              "epoch": 4,
+              "scene": "narwhal-star-sea",
+              "tick": 4112
+            }
+          ],
+          "expertClears": [
+            1,
+            2
+          ],
+          "exposureTicks": 600,
+          "kernel": {
+            "event": "narwhal:WV13:kernel-loss",
+            "hitCounts": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "moveTick": 170,
+            "phantomHpAfter": 570,
+            "phantomHpBefore": 760,
+            "tick": 3973
+          },
+          "label": "呑星の鯨・核の中断に成功",
+          "openingDamage": 336,
+          "returned": {
+            "loss": 440,
+            "tick": 4136,
+            "whaleHpAfter": 1088,
+            "whaleHpBefore": 1528
+          },
+          "reward": {
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "sourceSha256": "4054986e4f68c9344402d1ffee50fda260f73370daaa8e7fe0df353c1830931a",
+          "stages": [
+            {
+              "stage": "outer",
+              "tick": 0,
+              "whaleHp": 2200
+            },
+            {
+              "stage": "swallow",
+              "tick": 3605,
+              "whaleHp": 1528
+            },
+            {
+              "stage": "inner",
+              "tick": 3785,
+              "whaleHp": 1528
+            },
+            {
+              "stage": "expel",
+              "tick": 4017,
+              "whaleHp": 1528
+            },
+            {
+              "stage": "weak",
+              "tick": 4196,
+              "whaleHp": 1088
+            },
+            {
+              "stage": "outer",
+              "tick": 4916,
+              "whaleHp": 752
+            }
+          ],
+          "survivingHp": [
+            90566,
+            28
+          ],
+          "ticks": 4989,
+          "trialLoadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW07"
+          }
+        },
+        {
+          "case": "narwhal-missed",
+          "checkpointSha256": "426c0d35d7436bb02fa18a5f0803cdbf04aa89051e310694f975df8364a943de",
+          "controller": "narwhal",
+          "crossings": [
+            {
+              "epoch": 2,
+              "scene": "narwhal-inner-echo",
+              "tick": 3701
+            },
+            {
+              "epoch": 4,
+              "scene": "narwhal-star-sea",
+              "tick": 4775
+            }
+          ],
+          "expertClears": [
+            2,
+            3
+          ],
+          "exposureTicks": 600,
+          "kernel": {
+            "event": "narwhal:WV11:failed",
+            "hitCounts": [],
+            "moveTick": 360,
+            "phantomHpAfter": 760,
+            "phantomHpBefore": 760,
+            "tick": 4163
+          },
+          "label": "呑星の鯨・核の受付終了",
+          "openingDamage": 336,
+          "returned": {
+            "loss": 440,
+            "tick": 4799,
+            "whaleHpAfter": 1088,
+            "whaleHpBefore": 1528
+          },
+          "reward": {
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "sourceSha256": "ccb375487b07b4b1cb6042c2834f02776068385ee00823fea7a3739502fe87f8",
+          "stages": [
+            {
+              "stage": "outer",
+              "tick": 0,
+              "whaleHp": 2200
+            },
+            {
+              "stage": "swallow",
+              "tick": 3605,
+              "whaleHp": 1528
+            },
+            {
+              "stage": "inner",
+              "tick": 3785,
+              "whaleHp": 1528
+            },
+            {
+              "stage": "expel",
+              "tick": 4680,
+              "whaleHp": 1528
+            },
+            {
+              "stage": "weak",
+              "tick": 4859,
+              "whaleHp": 1088
+            },
+            {
+              "stage": "outer",
+              "tick": 5579,
+              "whaleHp": 752
+            }
+          ],
+          "survivingHp": [
+            90538,
+            0
+          ],
+          "ticks": 5652,
+          "trialLoadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW07"
+          }
+        }
+      ],
+      "packedBatches": 128,
+      "source": "earned-narwhal/first/narwhal-complete.json"
+    }
+  },
+  "summary": {
+    "expertRematches": 4,
+    "lightweightRectangleReductionPercent": {
+      "knave-crimson-court": {
+        "fixedScenes": 0,
+        "max": 72.26472838561591,
+        "min": 70.30614050610511,
+        "scenes": 16
+      },
+      "narwhal-inner-echo": {
+        "fixedScenes": 0,
+        "max": 69.68539325842697,
+        "min": 69.31157800625837,
+        "scenes": 9
+      },
+      "narwhal-star-sea": {
+        "fixedScenes": 0,
+        "max": 70.56567593480345,
+        "min": 70.07245030652052,
+        "scenes": 11
+      }
+    },
+    "linkedNarrativeStages": [
+      "narwhal-star-sea",
+      "narwhal-inner-echo"
+    ],
+    "openingRegression": [
+      "narwhal",
+      "knave"
+    ],
+    "profilesCompared": 3,
+    "sceneProfilePairs": 108,
+    "scenes": 36,
+    "travelerPositionScenes": 2
+  }
+}

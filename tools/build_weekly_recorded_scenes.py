@@ -10,6 +10,8 @@ from test_earned_apep_domes import replay as apep
 from test_earned_azhdaha_branches import names as element_names, pairs, replay as azhdaha
 from test_earned_childe_riptide import replay as childe
 from test_earned_dvalin_crystal import replay as dvalin
+from test_earned_knave_feast import replay as knave
+from test_earned_narwhal_return import replay as narwhal
 from test_earned_raiden_flower import replay as raiden
 from test_earned_shouki_outcomes import replay as shouki
 from test_earned_signora_release import replay as signora
@@ -175,6 +177,52 @@ APEP_SCENES = {
         '最後の余波': ('outside-pulse', 'ドームの外側・最後の余波で被弾'),
     },
 }
+NARWHAL_SCENES = {
+    'interrupt': {
+        '星海の開幕': ('star-sea-opening', '星海の開幕'),
+        '水面から浮上': ('surfacing', '巨鯨の飛び込み・水面から浮上'),
+        '飛び込み・高い位置': ('breach', '巨鯨の飛び込み・高い位置'),
+        '飛び込み・星海へ戻る': ('dive', '巨鯨の飛び込み・星海へ戻る'),
+        '渦の眼・受付中': ('vortex-eye', '渦の眼・攻撃の受付中'),
+        '呑み込みの予備動作': ('swallow-tell', '呑み込みの予備動作'),
+        '下顎を開いて呑み込む': ('swallow', '下顎を開いて呑み込む'),
+        '腹中へ移動': ('inner-entry', '星海から腹中へ移動'),
+        '幻形の核・受付開始': ('kernel-open', '幻形の核・5秒の受付開始'),
+        **{f'幻形の核・{i}回命中': (f'kernel-{i}', f'幻形の核・通常攻撃{i}回命中') for i in range(1, 4)},
+        '幻形の核・判定結果': ('kernel-stop', '幻形の核・4回命中で中断'),
+        '星海へ帰還': ('return', '腹中から星海へ帰還'),
+        '帰還時の鯨へのダメージ': ('return-hit', '帰還時の損傷・鯨に440ダメージ'),
+        '反撃開始': ('exposure', '巨鯨の衰弱・10秒の反撃'),
+        '衰弱を終え尾を振り始める': ('rise', '衰弱を終え、尾を振る'),
+    },
+    'missed': {
+        '幻形の核・判定結果': ('kernel-missed', '幻形の核・受付終了'),
+        '受付終了後・獣の襲来': ('phantom-charge', '核の受付終了後・獣の襲来'),
+        '獣の襲来後の隙': ('phantom-recovery', '獣の襲来後の隙'),
+    },
+}
+KNAVE_SCENES = {
+    'interrupt': {
+        '片鎌': ('single', '片鎌の構え'),
+        '鎌刃の二連・46': ('scythe-tell', '鎌刃の二連・鎌を引く'),
+        '鎌刃の二連・60': ('scythe-first', '鎌刃の二連・一段目'),
+        '鎌刃の二連・102': ('scythe-second', '鎌刃の二連・二段目'),
+        '凶月の羽化・60': ('transform-start', '凶月の羽化・片鎌から変身'),
+        '凶月の羽化・144': ('transform-double', '凶月の羽化・双鎌が現れる'),
+        '凶月・双鎌': ('double', '凶月・双鎌'),
+        '旅人に命の契約': ('contract', '旅人に命の契約が付く'),
+        '返済灯で契約を返済': ('repay', '返済灯・1回目の返済'),
+        '完済して羽印を取得': ('feather', '完済して羽印を取得'),
+        '赤宴・前方奔流の予兆': ('feast-tell', '赤宴・前方奔流の予兆'),
+        '羽印で中断できる時間': ('feast-interrupt-window', '羽印で赤宴を中断できる時間'),
+        '断宴・3.6秒の反撃': ('feast-stopped', '羽印で赤宴を中断・3.6秒の反撃'),
+    },
+    'evade': {
+        '前方奔流の判定中': ('feast-first', '羽印を温存・前方奔流を範囲外から回避'),
+        '前方奔流の二段目': ('feast-second', '羽印を温存・前方奔流の二段目も回避'),
+        '前方奔流が収まる': ('feast-ended', '前方奔流が収まり、羽印を保持'),
+    },
+}
 
 
 def childe_scene(value):
@@ -309,6 +357,7 @@ def build(save_root, only):
     index = ROOT/'content/weekly-recorded-scenes.json'
     views_by_node=json.loads(index.read_bytes()) if index.is_file() else {}
     results={}
+    specs = {row['node']:row for row in json.loads((ROOT/'content/weekly-boss-spawns.json').read_bytes())['weeklyBosses']}
     cases=(
         ('dvalin','dvalin-sky-arena','earned-dvalin/first/dvalin-complete.json',
          lambda src, dst, observe: dvalin(src,dst,True,weapon='SW04',observe=observe),
@@ -328,22 +377,46 @@ def build(save_root, only):
                            shouki, SHOUKI_SCENES, (False, True), 'SW05'),
         earned_routes_case('apep', 'apep-oasis-heart-arena', 'earned-apep-oasis/apep-weekly-save.json',
                            apep, APEP_SCENES, (True, False), 'SW07'),
+        earned_routes_case('narwhal', 'narwhal-star-sea', 'earned-narwhal/first/narwhal-complete.json',
+                           narwhal, NARWHAL_SCENES, (True, False), 'SW07'),
+        earned_routes_case('knave', 'knave-crimson-court', 'earned-knave/first/knave-complete.json',
+                           knave, KNAVE_SCENES, (True, False), 'SW07'),
     )
     for name,node,seed,replay,selector,expected in cases:
         if only and name not in only:
             continue
-        frames, batches, views = {}, [], {}
-        work = WORK/node
-        work.mkdir(parents=True,exist_ok=True)
+        arena_nodes = [node]
+        if specs[node].get('innerNode'):
+            arena_nodes.append(specs[node]['innerNode'])
+        recordings = {}
+        recorders = {}
+        for arena in arena_nodes:
+            frames, batches, views = {}, [], {}
+            recordings[arena] = (frames, batches, views)
+            work = WORK/arena
+            work.mkdir(parents=True,exist_ok=True)
+            recorders[arena] = record(work,frames,batches,views,selector)
+
+        def capture(trip, *args):
+            recorders[trip.state.story.node](trip, *args)
+
         source=(save_root/seed).resolve()
-        outcome=replay(source,work,record(work,frames,batches,views,selector))
-        assert len(frames)==len(views)==expected, (node, list(frames), expected)
+        outcome=replay(source,WORK/node,capture)
+        captured = sum(len(frames) for frames, _, _ in recordings.values())
+        assert captured==expected, (node, {arena:list(parts[0]) for arena,parts in recordings.items()}, expected)
         assert outcome['expertClears'][1] == outcome['expertClears'][0]+len(outcome.get('fights',[outcome]))
-        path = f'assets/weekly-atlas/{node}.json'
-        write(ROOT/path,dict(batches=batches,frames=frames))
-        views_by_node[node]=dict(file=path,views=views)
-        results[node]=dict(source=seed,atlasFrames=len(frames),packedBatches=len(batches),
-                           bytes=(ROOT/path).stat().st_size,**outcome)
+        arena_bytes = {}
+        for arena, (frames, batches, views) in recordings.items():
+            assert frames and frames.keys()==views.keys(), arena
+            path = f'assets/weekly-atlas/{arena}.json'
+            write(ROOT/path,dict(batches=batches,frames=frames))
+            views_by_node[arena]=dict(file=path,views=views)
+            arena_bytes[arena] = (ROOT/path).stat().st_size
+        results[node]=dict(source=seed,atlasFrames=captured,
+                           packedBatches=sum(len(batches) for _,batches,_ in recordings.values()),
+                           bytes=sum(arena_bytes.values()),**outcome)
+        if len(arena_nodes)>1:
+            results[node]['arenaBytes'] = arena_bytes
     write(index,views_by_node)
     write(WORK/'lua.json',results)
 
@@ -351,6 +424,6 @@ def build(save_root, only):
 if __name__=='__main__':
     parser=ArgumentParser(description=__doc__)
     parser.add_argument('--save-root',type=Path,default=ROOT/'work')
-    parser.add_argument('--only',nargs='+',choices=('dvalin','andrius','childe','azhdaha','signora','raiden','shouki','apep'))
+    parser.add_argument('--only',nargs='+',choices=('dvalin','andrius','childe','azhdaha','signora','raiden','shouki','apep','narwhal','knave'))
     args=parser.parse_args()
     build(args.save_root,set(args.only or []))
