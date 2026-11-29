@@ -6,6 +6,8 @@ import {waypointDriver} from './tools/browser_waypoint_test.mjs';
 const graph=JSON.parse(await fs.readFile('content/story-graph.json','utf8'));
 const nodes=Object.fromEntries(graph.nodes.map(node=>[node.id,node]));
 const port='inazuma-port';
+const output=process.env.LAB_TEST_OUTPUT||'evidence';
+await fs.mkdir(output,{recursive:true});
 const browser=await chromium.launch({channel:'chrome',headless:true,args:['--disable-gpu']});
 const page=await browser.newPage({viewport:{width:1280,height:940}});
 const drive=waypointDriver(page,nodes);
@@ -47,11 +49,12 @@ async function sail(from,to,seconds){
 try{
  await page.goto(process.env.LAB_URL||'http://127.0.0.1:9068/');
  await page.waitForFunction(()=>window.lab?.frame);
- await page.locator('#importSave').setInputFiles('work/inazuma-island-routes/port.json');
+ await page.locator('#importSave').setInputFiles(process.env.LAB_ISLAND_SAVE||'work/inazuma-island-routes/port.json');
  await drive.waitNode(port);
+ const level=await page.evaluate(()=>window.lab.frame.progression.level);
  const lines=[
   ['watatsumi-landing','hydro-hypostasis-field-cove',4.2],
-  ['tsurumi-coast','wolflord-field-ruins',4.8,'evidence/inazuma-tsurumi-shuttle-atlas.png'],
+  ['tsurumi-coast','wolflord-field-ruins',4.8,output+'/inazuma-tsurumi-shuttle-atlas.png'],
  ];
  const completed=[];
  for(const [shore,arena,seconds,picture] of lines){
@@ -61,8 +64,8 @@ try{
   completed.push({shore,arena,secondsEachWay:seconds});
  }
  assert.deepEqual(errors,[]);
- await fs.writeFile('evidence/inazuma-island-routes-browser.json',JSON.stringify({
-  shuttles:completed,usedFForAllFourCrossings:true,errors
+ await fs.writeFile(output+'/inazuma-island-routes-browser.json',JSON.stringify({
+  level,shuttles:completed,usedFForAllFourCrossings:true,errors
  },null,2)+'\n');
  console.log('Watatsumi and Tsurumi shuttles: both guides and four real sailings passed.');
 }catch(error){
