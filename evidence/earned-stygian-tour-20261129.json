@@ -1,0 +1,783 @@
+{
+  "scope": "Campaign-earned Lv200 checkpoint. Seven normal first clears with commissions and all 21 higher first clears in Lua. Farka full first commission, receipt from an actual full-bag rematch, and the seven approaches and 28 saved records checked independently in Chrome.",
+  "campaignSeedSha256": "461b98ef09a52c125265087f53037c050d0036d9a67cb81d3436d0546065457b",
+  "separateRegression": {
+    "sourceSha256": "e647136feadf62b5d0910bc45ad54405d8e39fe26f04767325819b5b089195fa",
+    "reports": 69
+  },
+  "normalTour": {
+    "reports": [
+      {
+        "approaches": [
+          {
+            "destination": "mond-town",
+            "start": "mond-town",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [
+            "FK01",
+            "FK02",
+            "FK06",
+            "FK03",
+            "FK04",
+            "FK05",
+            "FK07"
+          ],
+          "seconds": 31.63
+        },
+        "clearReward": {
+          "artifactId": 1086,
+          "clears": 1,
+          "first": true,
+          "mora": 2400,
+          "record": "farka:normal",
+          "rewardInBag": true,
+          "xp": 1657
+        },
+        "hub": "mond-town",
+        "kind": "stygian",
+        "mora": 1380,
+        "name": "双剣の鍛錬",
+        "node": "mond-stygian-dual-court",
+        "quest": "stygian-farka-commission",
+        "xp": 3700
+      },
+      {
+        "approaches": [
+          {
+            "destination": "sumeru-hub",
+            "start": "sumeru-hub",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [
+            "WD01",
+            "WD02",
+            "WD03",
+            "WD06"
+          ],
+          "seconds": 33.22
+        },
+        "clearReward": {
+          "artifactId": 1087,
+          "clears": 1,
+          "first": true,
+          "mora": 8400,
+          "record": "wanderer:normal",
+          "rewardInBag": true,
+          "xp": 132288
+        },
+        "hub": "sumeru-hub",
+        "kind": "stygian",
+        "mora": 6100,
+        "name": "風渡りの空中決闘",
+        "node": "sumeru-stygian-windcourt",
+        "quest": "stygian-wanderer-commission",
+        "xp": 96000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "snezhnaya-hub",
+            "start": "snezhnaya-hub",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [
+            "RN01",
+            "RN02",
+            "RN03",
+            "RN04",
+            "RN05",
+            "RN06",
+            "RN07",
+            "RN12",
+            "RN08"
+          ],
+          "seconds": 88.72
+        },
+        "clearReward": {
+          "artifactId": 1088,
+          "clears": 1,
+          "first": true,
+          "mora": 54300,
+          "record": "ronova:normal",
+          "rewardInBag": false,
+          "xp": 14558781
+        },
+        "hub": "snezhnaya-hub",
+        "kind": "stygian",
+        "mora": 38000,
+        "name": "最後の審問・命の影",
+        "node": "sne-stygian-last-gate",
+        "quest": "stygian-ronova-commission",
+        "xp": 3600000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "nod-town",
+            "start": "nod-town",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [
+            "RR05",
+            "RR12"
+          ],
+          "seconds": 13.2
+        },
+        "clearReward": {
+          "artifactId": 1089,
+          "clears": 1,
+          "first": true,
+          "mora": 22300,
+          "record": "rerir:normal",
+          "rewardInBag": false,
+          "xp": 2023305
+        },
+        "hub": "nod-town",
+        "kind": "stygian",
+        "mora": 17300,
+        "name": "霧と月の狩場・ふたつの灯",
+        "node": "nod-stygian-hunt",
+        "quest": "stygian-rerir-commission",
+        "xp": 960000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "natlan-hub",
+            "start": "natlan-hub",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [
+            "XB01",
+            "XB04",
+            "XB06"
+          ],
+          "seconds": 8.12
+        },
+        "clearReward": {
+          "artifactId": 1090,
+          "clears": 1,
+          "first": true,
+          "mora": 2530,
+          "record": "xbalanque:normal",
+          "rewardInBag": false,
+          "xp": 1161407
+        },
+        "hub": "natlan-hub",
+        "kind": "stygian",
+        "mora": 11900,
+        "name": "烈日の手合わせ・拳の拍",
+        "node": "natlan-solar-court",
+        "quest": "stygian-xbalanque-commission",
+        "xp": 472000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "snezhnaya-hub",
+            "start": "snezhnaya-hub",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [
+            "CP01",
+            "CP05",
+            "CP09"
+          ],
+          "seconds": 8.82
+        },
+        "clearReward": {
+          "artifactId": 1091,
+          "clears": 1,
+          "first": true,
+          "mora": 4200,
+          "record": "capitano:normal",
+          "rewardInBag": false,
+          "xp": 5621013
+        },
+        "hub": "snezhnaya-hub",
+        "kind": "stygian",
+        "mora": 24300,
+        "name": "凍天の演武・三つの型",
+        "node": "sne-stygian-frost-court",
+        "quest": "stygian-capitano-commission",
+        "xp": 1160000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "liyue-harbor",
+            "start": "liyue-harbor",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [
+            "quiet"
+          ],
+          "seconds": 3.5
+        },
+        "clearReward": {
+          "artifactId": 1092,
+          "clears": 1,
+          "first": true,
+          "mora": 1210,
+          "record": "beidou:normal",
+          "rewardInBag": false,
+          "xp": 16503
+        },
+        "hub": "liyue-harbor",
+        "kind": "stygian",
+        "mora": 1200,
+        "name": "南十字・一手先を読む",
+        "node": "liyue-stygian-deck",
+        "quest": "stygian-beidou-commission",
+        "xp": 6900
+      }
+    ],
+    "seed": "lv200-save.json",
+    "sourceSha256": "461b98ef09a52c125265087f53037c050d0036d9a67cb81d3436d0546065457b"
+  },
+  "luaRecovery": {
+    "pendingFromWins": [
+      1088,
+      1089,
+      1090,
+      1091,
+      1092
+    ],
+    "recoveredFromWins": [
+      1088,
+      1089,
+      1090,
+      1091,
+      1092
+    ],
+    "reportsAndClearsRestored": true,
+    "sourceSha256": "461b98ef09a52c125265087f53037c050d0036d9a67cb81d3436d0546065457b"
+  },
+  "higherTiers": {
+    "soldBeforeTrials": [
+      1086,
+      1087,
+      1070,
+      1066,
+      1069,
+      1071,
+      1062,
+      1076,
+      1082
+    ],
+    "source": "commission-save.json",
+    "sourceSha256": "5b0defd7ef89d3f7d282b8b7d0effd992aa5ef7e4f196214ec8cd809bece54a9",
+    "wins": [
+      {
+        "match": "beidou",
+        "mode": "hard",
+        "mora": 2270,
+        "node": "liyue-stygian-deck",
+        "ticks": 195,
+        "xp": 166428
+      },
+      {
+        "match": "beidou",
+        "mode": "master",
+        "mora": 3820,
+        "node": "liyue-stygian-deck",
+        "ticks": 183,
+        "xp": 1169660
+      },
+      {
+        "match": "beidou",
+        "mode": "extreme",
+        "mora": 6100,
+        "node": "liyue-stygian-deck",
+        "ticks": 173,
+        "xp": 30937308
+      },
+      {
+        "match": "capitano",
+        "mode": "hard",
+        "mora": 5400,
+        "node": "sne-stygian-frost-court",
+        "ticks": 529,
+        "xp": 18607176
+      },
+      {
+        "match": "capitano",
+        "mode": "master",
+        "mora": 7100,
+        "node": "sne-stygian-frost-court",
+        "ticks": 529,
+        "xp": 46232132
+      },
+      {
+        "match": "capitano",
+        "mode": "extreme",
+        "mora": 9200,
+        "node": "sne-stygian-frost-court",
+        "ticks": 529,
+        "xp": 107189496
+      },
+      {
+        "match": "xbalanque",
+        "mode": "hard",
+        "mora": 3570,
+        "node": "natlan-solar-court",
+        "ticks": 487,
+        "xp": 6514500
+      },
+      {
+        "match": "xbalanque",
+        "mode": "master",
+        "mora": 5640,
+        "node": "natlan-solar-court",
+        "ticks": 469,
+        "xp": 22837398
+      },
+      {
+        "match": "xbalanque",
+        "mode": "extreme",
+        "mora": 7950,
+        "node": "natlan-solar-court",
+        "ticks": 469,
+        "xp": 76177563
+      },
+      {
+        "match": "rerir",
+        "mode": "hard",
+        "mora": 30700,
+        "node": "nod-stygian-hunt",
+        "ticks": 792,
+        "xp": 10782494
+      },
+      {
+        "match": "rerir",
+        "mode": "master",
+        "mora": 45400,
+        "node": "nod-stygian-hunt",
+        "ticks": 791,
+        "xp": 44030641
+      },
+      {
+        "match": "rerir",
+        "mode": "extreme",
+        "mora": 61700,
+        "node": "nod-stygian-hunt",
+        "ticks": 791,
+        "xp": 97224086
+      },
+      {
+        "match": "ronova",
+        "mode": "hard",
+        "mora": 80600,
+        "node": "sne-stygian-last-gate",
+        "ticks": 5817,
+        "xp": 42815658
+      },
+      {
+        "match": "ronova",
+        "mode": "master",
+        "mora": 110600,
+        "node": "sne-stygian-last-gate",
+        "ticks": 5761,
+        "xp": 77161999
+      },
+      {
+        "match": "ronova",
+        "mode": "extreme",
+        "mora": 148300,
+        "node": "sne-stygian-last-gate",
+        "ticks": 5705,
+        "xp": 130289518
+      },
+      {
+        "match": "wanderer",
+        "mode": "hard",
+        "mora": 14700,
+        "node": "sumeru-stygian-windcourt",
+        "ticks": 1956,
+        "xp": 751011
+      },
+      {
+        "match": "wanderer",
+        "mode": "master",
+        "mora": 22600,
+        "node": "sumeru-stygian-windcourt",
+        "ticks": 1938,
+        "xp": 2791566
+      },
+      {
+        "match": "wanderer",
+        "mode": "extreme",
+        "mora": 39200,
+        "node": "sumeru-stygian-windcourt",
+        "ticks": 1914,
+        "xp": 24723908
+      },
+      {
+        "match": "farka",
+        "mode": "hard",
+        "mora": 11300,
+        "node": "mond-stygian-dual-court",
+        "ticks": 1957,
+        "xp": 48656
+      },
+      {
+        "match": "farka",
+        "mode": "master",
+        "mora": 26400,
+        "node": "mond-stygian-dual-court",
+        "ticks": 1849,
+        "xp": 777161
+      },
+      {
+        "match": "farka",
+        "mode": "extreme",
+        "mora": 51300,
+        "node": "mond-stygian-dual-court",
+        "ticks": 1908,
+        "xp": 18258666
+      }
+    ]
+  },
+  "farkaInChrome": {
+    "background": {
+      "key": "dualCourt",
+      "file": "farka-dual-court-background-v1.png",
+      "state": "ready"
+    },
+    "difficulty": "normal",
+    "clear": true,
+    "trail": {
+      "stages": [
+        1,
+        2,
+        3
+      ],
+      "cards": [
+        "FK01",
+        "FK02",
+        "FK06",
+        "FK03",
+        "FK04",
+        "FK05",
+        "FK07"
+      ],
+      "plunges": [
+        "FK03",
+        "FK07"
+      ],
+      "burstLow": true,
+      "burstHigh": true,
+      "burstContacts": [],
+      "firstChain": "A",
+      "chainRecovery": true,
+      "landedAttack": false,
+      "dual": true,
+      "dirs": [
+        "farka-body-left-source-v1.png",
+        "farka-body-right-source-v1.png"
+      ],
+      "allowFinish": true
+    },
+    "questReportSaveRestore": true,
+    "viewport390": true,
+    "chainText": "突き立て 無傷 ｜ クロス一撃目 無傷 ｜ クロス二撃目 無傷",
+    "damage": [
+      0,
+      0,
+      0
+    ],
+    "earnedSave": {
+      "sourceSha256": "461b98ef09a52c125265087f53037c050d0036d9a67cb81d3436d0546065457b",
+      "arrival": "white-pass-station",
+      "priorReports": 67,
+      "atlasTrip": [
+        [
+          "mond-town",
+          "mond-stygian-dual-court",
+          "walk"
+        ]
+      ],
+      "questHubGuide": [
+        {
+          "id": "snezhnaya-hub",
+          "mode": "walk"
+        },
+        {
+          "id": "snezhnaya-entry",
+          "mode": "walk"
+        },
+        {
+          "id": "nod-town",
+          "mode": "walk"
+        },
+        {
+          "id": "nod-field",
+          "mode": "walk"
+        },
+        {
+          "id": "nod-port",
+          "mode": "walk"
+        },
+        {
+          "id": "natlan-voyage-return",
+          "mode": "boat"
+        },
+        {
+          "id": "natlan-port",
+          "mode": "boat"
+        },
+        {
+          "id": "natlan-field",
+          "mode": "walk"
+        },
+        {
+          "id": "natlan-quarry-road",
+          "mode": "walk"
+        },
+        {
+          "id": "natlan-hub",
+          "mode": "walk"
+        },
+        {
+          "id": "natlan-entry",
+          "mode": "walk"
+        },
+        {
+          "id": "fontaine-field",
+          "mode": "walk"
+        },
+        {
+          "id": "fontaine-hub",
+          "mode": "walk"
+        },
+        {
+          "id": "fontaine-entry",
+          "mode": "walk"
+        },
+        {
+          "id": "sumeru-field",
+          "mode": "walk"
+        },
+        {
+          "id": "sumeru-hub",
+          "mode": "walk"
+        },
+        {
+          "id": "sumeru-entry",
+          "mode": "walk"
+        },
+        {
+          "id": "inazuma-town",
+          "mode": "boat"
+        },
+        {
+          "id": "inazuma-road",
+          "mode": "walk"
+        },
+        {
+          "id": "inazuma-port",
+          "mode": "walk"
+        },
+        {
+          "id": "liyue-ferry-return",
+          "mode": "boat"
+        },
+        {
+          "id": "liyue-harbor",
+          "mode": "boat"
+        },
+        {
+          "id": "liyue-entry",
+          "mode": "walk"
+        },
+        {
+          "id": "mond-border",
+          "mode": "walk"
+        },
+        {
+          "id": "mond-road",
+          "mode": "walk"
+        },
+        {
+          "id": "mond-town",
+          "mode": "walk"
+        }
+      ],
+      "restoredReports": 68,
+      "clearReward": {
+        "first": true,
+        "rank": 3,
+        "xp": 1657,
+        "mora": 2400,
+        "bag": true,
+        "set": "黄金の劇団"
+      }
+    },
+    "commands": {
+      "png": 34,
+      "standard": 10147,
+      "light": 2557
+    },
+    "transfer": {
+      "plainDraws": 2557,
+      "packedDraws": 34,
+      "plainGzip": 53931,
+      "packedGzip": 37408,
+      "identicalCanvas": true,
+      "rotatedPaletteCanvasIdentical": true
+    },
+    "errors": []
+  },
+  "tierRecordsInChrome": {
+    "sourceSha256": "328cf7894fb4461daac6a2ea48112dc46cbbe84b42c3857052868a0029a1eb0a",
+    "completedReports": 74,
+    "arenas": [
+      {
+        "match": "beidou",
+        "hub": "liyue-harbor",
+        "node": "liyue-stygian-deck",
+        "modes": {
+          "normal": 1,
+          "hard": 1,
+          "master": 1,
+          "extreme": 1
+        }
+      },
+      {
+        "match": "capitano",
+        "hub": "snezhnaya-hub",
+        "node": "sne-stygian-frost-court",
+        "modes": {
+          "normal": 1,
+          "hard": 1,
+          "master": 1,
+          "extreme": 1
+        }
+      },
+      {
+        "match": "xbalanque",
+        "hub": "natlan-hub",
+        "node": "natlan-solar-court",
+        "modes": {
+          "normal": 1,
+          "hard": 1,
+          "master": 1,
+          "extreme": 1
+        }
+      },
+      {
+        "match": "rerir",
+        "hub": "nod-town",
+        "node": "nod-stygian-hunt",
+        "modes": {
+          "normal": 1,
+          "hard": 1,
+          "master": 1,
+          "extreme": 1
+        }
+      },
+      {
+        "match": "ronova",
+        "hub": "snezhnaya-hub",
+        "node": "sne-stygian-last-gate",
+        "modes": {
+          "normal": 1,
+          "hard": 1,
+          "master": 1,
+          "extreme": 1
+        }
+      },
+      {
+        "match": "wanderer",
+        "hub": "sumeru-hub",
+        "node": "sumeru-stygian-windcourt",
+        "modes": {
+          "normal": 1,
+          "hard": 1,
+          "master": 1,
+          "extreme": 1
+        }
+      },
+      {
+        "match": "farka",
+        "hub": "mond-town",
+        "node": "mond-stygian-dual-court",
+        "modes": {
+          "normal": 1,
+          "hard": 1,
+          "master": 1,
+          "extreme": 1
+        }
+      }
+    ],
+    "walkedRoutes": [
+      [
+        "liyue-harbor",
+        "liyue-stygian-deck",
+        "walk"
+      ],
+      [
+        "snezhnaya-hub",
+        "sne-stygian-frost-court",
+        "walk"
+      ],
+      [
+        "natlan-hub",
+        "natlan-solar-court",
+        "walk"
+      ],
+      [
+        "nod-town",
+        "nod-stygian-hunt",
+        "walk"
+      ],
+      [
+        "snezhnaya-hub",
+        "sne-stygian-last-gate",
+        "walk"
+      ],
+      [
+        "sumeru-hub",
+        "sumeru-stygian-windcourt",
+        "walk"
+      ],
+      [
+        "mond-town",
+        "mond-stygian-dual-court",
+        "walk"
+      ]
+    ],
+    "errors": []
+  },
+  "fullBagRematchInChrome": {
+    "sourceSha256": "5b0defd7ef89d3f7d282b8b7d0effd992aa5ef7e4f196214ec8cd809bece54a9",
+    "reward": {
+      "rank": 3,
+      "bag": false,
+      "set": "黄金の劇団",
+      "mora": 780,
+      "xp": 15930,
+      "first": false
+    },
+    "message": "勝利 ｜ 15,930EXP・780モラ・★3 黄金の劇団（バッグ満杯。町で空きを作り、聖遺物バッグの「未回収品を取り寄せる」で受取）",
+    "artifactId": 1093,
+    "recoveredThroughUI": true,
+    "restored": true,
+    "errors": []
+  }
+}
