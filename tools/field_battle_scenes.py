@@ -117,7 +117,7 @@ class FieldBattleScenes:
         work.mkdir(exist_ok=True, parents=True)
         self.files = sprite_files()
         self.nodes = {n['id']: n for n in read('content/story-graph.json')['nodes']}
-        self.openings = read('content/field-boss-openings.json')
+        self.openings = read('content/group-legend-openings.json') | read('content/field-boss-openings.json')
         self.views = defaultdict(dict)
 
     def parts(self, draws, node, camera, summon, trailing):

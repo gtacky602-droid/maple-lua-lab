@@ -13,11 +13,11 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--inazuma-array-pair':'inazuma-array-pair-scenes','--fontaine-weakpoints':'fontaine-weakpoint-scenes',
  '--natlan-saurians':'natlan-saurian-scenes','--natlan-device-papilla':'natlan-device-papilla-scenes',
  '--atocpan':'atocpan-boss-scenes','--spirit-duckle':'spirit-duckle-scenes','--nod-machines':'nod-machines-scenes','--nod-light':'nod-light-scenes','--snez-bosses':'snez-boss-scenes','--wavebinder':'wavebinder-atlas-scenes','--sumeru-opening':'sumeru-opening-atlas-scenes',
- '--suanni-vigil':'suanni-vigil-atlas-scenes'};
+ '--suanni-vigil':'suanni-vigil-atlas-scenes','--fontaine-land-legends':'fontaine-land-legend-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
-const openings=await read('content/field-boss-openings.json');
+const openings={...await read('content/group-legend-openings.json'),...await read('content/field-boss-openings.json')};
 const graph=await read('content/story-graph.json');
 const nodes=Object.fromEntries(graph.nodes.map(node=>[node.id,node]));
 const fontaineEntrances={
@@ -28,8 +28,8 @@ const fontaineEntrances={
  'legatus-field-hall':['legatus','nostoi-castle-approach']
 };
 const cases=routeOutput
- ?Object.entries(await read(output+'/route.json')).map(([id,{route,report,saveKey}])=>({
-   id,route,source:output+'/'+(saveKey??report.quest.replace('-commission',''))+'-ready.json'
+ ?Object.entries(await read(output+'/route.json')).map(([id,{route,report,saveKey,entryWarp}])=>({
+   id,route,entryWarp,source:output+'/'+(saveKey??report.quest.replace('-commission',''))+'-ready.json'
  }))
  :Object.entries(fontaineEntrances).map(([id,[seed,entrance]])=>({
    id,route:['fontaine-hub',entrance,id],source:'work/earned-fontaine-'+seed+'/'+seed+'-ready.json'
@@ -81,7 +81,7 @@ const questHints={
 };
 
 try{
- for(const {id,route,source} of cases){
+ for(const {id,route,source,entryWarp} of cases){
   const views=scenes[id];
   const context=await browser.newContext({viewport:{width:1400,height:900}});
   try{
@@ -99,7 +99,13 @@ try{
     const [quest,hint]=questHints[id];
     await page.locator(`[data-quest="${quest}"] small`).filter({hasText:hint}).waitFor({state:'attached'});
    }
-   for(const stop of route.slice(1))await drive.cross(stop);
+   let stops=route.slice(1);
+   if(entryWarp){
+    assert.equal(stops[0],entryWarp);
+    await drive.warp(entryWarp);
+    stops=stops.slice(1);
+   }
+   for(const stop of stops)await drive.cross(stop);
    await page.locator('#game').click();
    await page.keyboard.press('KeyM');
    const [view]=await Promise.all([page.waitForEvent('popup'),page.locator('#atlasBackgroundCompare').click()]);
@@ -162,6 +168,13 @@ try{
     await view.locator('main').screenshot({path:`${output}/${id}-${key}.png`});
     stages[key]={label:scene.label,move:scene.move,tick:scene.tick,camera:scene.camera,comparison};
    }
+   if(entryWarp){
+    const url=new URL(view.url());
+    url.searchParams.set('weeklyScene','second-strike');
+    await view.goto(url.href);
+    await waitScene('second-strike',views['second-strike'].camera);
+    assert.deepEqual((await result()).placements,placements(views['second-strike']));
+   }
    await view.selectOption('#weeklyScene','');
    await waitScene('',initial.camera);
    assert.deepEqual((await result()).placements,initial.placements);
@@ -171,7 +184,8 @@ try{
     return png.width===rect.width&&png.bottom<=rect.top&&rect.right<=innerWidth;
    }));
    assert.deepEqual(errors,[]);
-   report[id]={entryLevel,route,stages,openingRestored:true,narrowViewport:true};
+   report[id]={entryLevel,route,stages,openingRestored:true,narrowViewport:true,
+    ...(entryWarp&&{directSceneRestored:true})};
    console.log(id,Object.keys(stages).length,'scenes matched');
   }finally{
    await context.close();

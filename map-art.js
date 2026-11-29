@@ -1371,7 +1371,7 @@ try{
      camera.value=Math.min(Number(camera.max),Math.max(0,focusX-480));
     }
     if(weeklyScene.value&&fieldBattleViews[n.id]){
-     const parts=fieldScenes[n.id].parts;
+     const parts=openings[n.id].parts;
      const focusX=(parts[0].x+parts.at(-1).x)/2;
      openingCamera=Math.min(Number(camera.max),Math.max(0,focusX-480));
      camera.value=mechanismView(n.id).camera;
