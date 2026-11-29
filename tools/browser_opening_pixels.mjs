@@ -1,7 +1,7 @@
 export function compareOpeningPixels(page,png,rect,node,camera=0,ids=['png','rect']){
  return page.evaluate(async({png,rect,node,camera,ids})=>{
   const {scenery,loadScenery}=await import('./scenery.js');
-  const {drawCombatRect,omitCombatDraw,combatOpacity}=await import('./sprite-images.js');
+  const {drawCombatRect,drawCombatEffect,omitCombatDraw,combatOpacity}=await import('./sprite-images.js');
   const {paintBandedSprite}=await import('./sprite-layers.js');
   const frame={camera,platforms:node.platforms,storySwim:Boolean(node.swim),campaign:{zone:'story:'+node.id},story:{active:true,node:node.id},storyGraph:{nodes:[node]}};
   await loadScenery(frame);
@@ -13,6 +13,7 @@ export function compareOpeningPixels(page,png,rect,node,camera=0,ids=['png','rec
     if(omitCombatDraw(d))continue;
     ctx.globalAlpha=combatOpacity(d);
     if(d.kind==='rect'){drawCombatRect(ctx,d)}
+    else if(d.kind==='effect'){drawCombatEffect(ctx,d)}
     else if(d.kind==='text'){
      ctx.font=`bold ${d.size}px 'Yu Gothic UI',sans-serif`;ctx.textAlign='center';ctx.lineWidth=3;
      ctx.strokeStyle='#2a484868';ctx.strokeText(d.text,d.x,d.y);ctx.fillStyle=d.color;ctx.fillText(d.text,d.x,d.y);

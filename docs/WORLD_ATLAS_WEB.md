@@ -376,6 +376,14 @@ M地図の26場面×3設定は同画質のLua描画と全画素一致。16色の
 
 再生成には `work/natlan-device-papilla-scenes` を用意する。ラボ起動後に `LAB_SUNSET_CHECKPOINT` を `work/natlan-saurian-scenes/yumka-complete.json`、`LAB_SUNSET_OUTPUT` を `work/natlan-device-papilla-scenes/sunset` に設定し、`node test_natlan_sunset_duel.mjs` を実行する。そのセーブを使って `python -X utf8 tools/build_natlan_device_papilla_scenes.py` を実行する。M地図は `node test_fontaine_field_scenes.mjs --natlan-device-papilla` で再検査できる。
 
+赤葉の根洞、古獣の氷原の西谷、氷冠の雪庭では、M地図から「この地点の背景を比較」を開き、「戦闘の場面」で選ぶ。不滅の副産物は花の発光、赤葉の種、開花と通常攻撃での中断を表示する。フリューゲルレーヴェは着地と追撃、招雷、風球の吸収と使風、風球を2打で破壊した後を確認できる。游雪のブレードガーディアンは氷の棺の残り打数と、一波目・二波目・最後の氷剣の軌道を表示する。赤葉の種、風球、氷剣は本体から個別に選べる。
+
+Lv140で3か所の入場条件を確認。白虹峠の乗車券を報告した別の獲得Lv142セーブから、雪線の切通しの通常狩りを挟んでLv142・144・148の3戦を順に攻略した。氷の棺はHPが55%以下になってから一戦に一度だけ開く。戦闘前のセーブを読み込み直して、氷剣の返しを回避する場合と3打で中断する場合を試した。両分岐で棺の使用済みフラグを保存できることと、3戦の報告・再出現待ちの復元を確認した。 [Luaの試走と進行](../evidence/snez-boss-scenes-lua.json) · [不滅の副産物のChrome実戦](../evidence/snez-boss-immortal-live-browser.json) · [フリューゲルレーヴェのChrome実戦](../evidence/snez-boss-flugel-live-browser.json) · [ブレードガーディアンのChrome実戦](../evidence/snez-boss-snow-live-browser.json) · [共闘](../evidence/snez-boss-scenes-coop.json)
+
+不滅の副産物16場面・フリューゲルレーヴェ15場面・ブレードガーディアン16場面のM地図は、3画質で同じ画質のLua戦闘描画と画素が一致した。16色版の画角内矩形は標準より70.4〜73.5%減り、元PNGとの輪郭の重なりは95.4〜98.8%。矩形一括送信はLuaで94組の展開前後の順序と座標が一致し、Chrome実戦の24組で画素が一致してgzip応答が17.0〜35.1%減った。 [M地図の比較](../evidence/snez-boss-scenes-browser.json)
+
+再生成は、白虹峠の乗車券報告済みの `work/earned-white-pass-ticket/ticket-reported.json` と雪国到着時の `work/earned-nod-snow-border/snow-town-save.json` を用意し、`python -X utf8 tools/build_snez_boss_scenes.py` を実行する。ラボを起動し、`node test_fontaine_field_scenes.mjs --snez-bosses` でM地図を再検査できる。
+
 昏き浜、幻月蝶の岩窟、波追いの峠の月石洞では、M地図から「この地点の背景を比較」を開いて「戦闘の場面」を選ぶ。昏き魘夢の主は、潜行中の裂け目の印と、闇の漁師を1体・2体倒した場合を比較できる。幻月蝶では草・炎・炎の三波に加え、旅人の位置に集光の繭の印が付き、回復で消える場面を見られる。月ヤモリは錨月の岩の残り層、掃蕩と中断時の転倒を表示する。闇の漁師と錨月の岩は本体から個別に選べる。
 
 獲得Lv128の進行でLv130・Lv132の門を確認し、工房、噂、花見、灯台守の4依頼をChromeで報告した。Lv130で魘夢の主、Lv131で幻月蝶へ通常入場。北の林縁のトウヒ棚で通常狩りをしてLv132になり、月ヤモリを討伐した。3戦の依頼報告と再出現待ちを保存から復元した。 [4依頼の進行](../evidence/nod-light-quest-progression-browser.json) · [Luaの試走](../evidence/nod-light-scenes-lua.json)

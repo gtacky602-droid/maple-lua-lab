@@ -12,7 +12,7 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--mondstadt-hypostasis':'mondstadt-hypostasis-scenes','--cryo-primo':'cryo-primo-field-scenes',
  '--inazuma-array-pair':'inazuma-array-pair-scenes','--fontaine-weakpoints':'fontaine-weakpoint-scenes',
  '--natlan-saurians':'natlan-saurian-scenes','--natlan-device-papilla':'natlan-device-papilla-scenes',
- '--atocpan':'atocpan-boss-scenes','--spirit-duckle':'spirit-duckle-scenes','--nod-machines':'nod-machines-scenes','--nod-light':'nod-light-scenes'};
+ '--atocpan':'atocpan-boss-scenes','--spirit-duckle':'spirit-duckle-scenes','--nod-machines':'nod-machines-scenes','--nod-light':'nod-light-scenes','--snez-bosses':'snez-boss-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -71,7 +71,10 @@ const questHints={
  'nod-herra-terrace':['frostnight-herra-commission','一波目を跳び越え'],
  'nod-nightmare-shore':['whisperer-nightmares-commission','漁師2体を倒す'],
  'nod-moonfly-hollow':['moonfly-commission','少しでも回復'],
- 'nod-gecko-depths':['moongecko-commission','岩元素で2層']
+ 'nod-gecko-depths':['moongecko-commission','岩元素で2層'],
+ 'immortal-construct-root-hollow':['immortal-construct-commission','本体に3回'],
+ 'flugel-tundra-basin':['flugel-commission','攻撃を2回'],
+ 'drifting-snow-court':['drifting-snow-commission','本体に3回']
 };
 
 try{
@@ -141,7 +144,8 @@ try{
     if(scene.parts.length>1){
      const selectBoth=['oceanid-field-reservoir','maguu-field-dojo','bathysmal-field-sanctum',
       'qucusaur-field-cavern','yumka-field-ravine','config-device-field-workshop','atocpan-overseer-ruin','spiritspeaker-field-grotto','nod-duckle-workyard',
-      'nod-nightmare-shore','nod-gecko-depths'].includes(id);
+      'nod-nightmare-shore','nod-gecko-depths','immortal-construct-root-hollow','flugel-tundra-basin',
+      'drifting-snow-court'].includes(id);
      const subjects=selectBoth?scene.parts:scene.parts.slice(-1);
      for(const part of subjects){
       await view.selectOption('#liveSubject',part.id);

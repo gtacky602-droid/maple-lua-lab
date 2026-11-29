@@ -1,0 +1,113 @@
+{
+  "immortal": {
+    "lua": {
+      "participants": 4,
+      "openingAt120AndPreviousCastRejected": true,
+      "baseDamageAcrossForms": 95,
+      "noSelfCostOrHealing": true,
+      "partialProgressKeptBothWaves": true,
+      "deadlineAt300BodyDamageStillApplies": true,
+      "naturalHitsAt": [
+        144,
+        228,
+        324
+      ],
+      "naturalRecoveryTicks": 144,
+      "threeDistinctHitsFromTwoParties": true,
+      "multihitReactionDoTMissAndImmuneExclude": true,
+      "lastContactAcceptedAt299": true,
+      "cancelledFirstWaveAt144": true,
+      "interruptRecoveryTicks": 144,
+      "wallRepositionRecreatesCast": true,
+      "staleBeforeRetryExcluded": true,
+      "checkpointKeepsHpWithoutCounter": true,
+      "hpZeroWins": true,
+      "soloBloomHitPreservedOnJoin": true
+    },
+    "http": {
+      "participants": 2,
+      "emptyArenaPreservedLiveMove": true,
+      "individualRewardsAndQuestSaved": true
+    }
+  },
+  "flugel": {
+    "lua": {
+      "participants": 4,
+      "airTicks": 36,
+      "bodyDamageAcrossForms": 95,
+      "received": [
+        [
+          [
+            25,
+            "electro"
+          ]
+        ],
+        [
+          [
+            34,
+            "anemo"
+          ]
+        ],
+        [],
+        []
+      ],
+      "windOrbClosedAt": 324,
+      "absorptionCausesNoDamage": true,
+      "naturalRecoveryTicks": 144,
+      "restAfterRecovery": 0,
+      "acceptedContactsAt": [
+        192,
+        323
+      ],
+      "rejectedDuplicateEarlierAndIndirect": true,
+      "cancelledWind": true,
+      "interruptRecoveryTicks": 144,
+      "noBacklashOrMultiplier": true,
+      "unsafeOrigin": 1517,
+      "restartedOrigin": 1459.8,
+      "groundEscapeX": 1716.2
+    },
+    "http": {
+      "participants": 2,
+      "emptyArenaPreservedLiveMove": true,
+      "individualRewardsAndQuestSaved": true
+    }
+  },
+  "snow": {
+    "lua": {
+      "participants": 4,
+      "thresholdHp": 660,
+      "waitedForExistingRecovery": true,
+      "preservedNormalOrder": true,
+      "acceptedWindowStartAt60": true,
+      "cryoHitCountsOnce": true,
+      "earlierMultihitReactionsAndDoTExcluded": true,
+      "cancelledFirstWaveAt144": true,
+      "unchangedPhysicalDamage": 9,
+      "interruptedRecoveryTicks": 144,
+      "acceptedAt299": true,
+      "deadlineAt300DamageStillApplies": true,
+      "noHealing": true,
+      "naturalHitsAt": [
+        144,
+        228,
+        330
+      ],
+      "naturalRecoveryTicks": 144,
+      "normalOrderAfterNaturalEnd": true,
+      "safePlacementBeforeConsumption": true,
+      "preLockRetryReplacesParent": true,
+      "saveWithExplicitFlagAndLegacyInference": true,
+      "legacyHpRescales": true,
+      "exitRetainsFlag": true,
+      "newGenerationResetsFlag": true,
+      "bossDefeatPrioritized": true,
+      "soloOneUseFlagPreserved": true
+    },
+    "http": {
+      "participants": 2,
+      "emptyArenaPreservedLiveMove": true,
+      "individualRewardsAndQuestSaved": true
+    }
+  }
+}

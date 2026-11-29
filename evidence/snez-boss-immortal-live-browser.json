@@ -1,0 +1,182 @@
+{
+  "inputSha256": "d67e9387d88b850f778569d0aa4107311ca3199af01c406e4d6171e3d1f4f903",
+  "level": 200,
+  "journeys": [
+    [
+      "snezhnaya-hub",
+      "snezhnaya-field",
+      "walk"
+    ],
+    [
+      "snezhnaya-field",
+      "immortal-construct-root-hollow",
+      "walk"
+    ],
+    [
+      "snezhnaya-hub",
+      "snezhnaya-field",
+      "walk"
+    ],
+    [
+      "snezhnaya-field",
+      "immortal-construct-root-hollow",
+      "walk"
+    ],
+    [
+      "snezhnaya-hub",
+      "snezhnaya-field",
+      "walk"
+    ],
+    [
+      "snezhnaya-field",
+      "immortal-construct-root-hollow",
+      "walk"
+    ],
+    [
+      "immortal-construct-root-hollow",
+      "snezhnaya-field",
+      "walk"
+    ],
+    [
+      "snezhnaya-field",
+      "snezhnaya-hub",
+      "walk"
+    ]
+  ],
+  "gear": {
+    "trialAttack": 259,
+    "companionAttack": 4,
+    "originalAttack": 74956
+  },
+  "scenery": {
+    "key": "immortalConstructField",
+    "file": "immortal-construct-field-background-v1.png",
+    "state": "ready"
+  },
+  "interruption": {
+    "tick": 223,
+    "hitsLeft": [
+      3,
+      2,
+      1
+    ],
+    "parentHpBefore": 1260,
+    "parentHpAfter": 1245,
+    "noIndividualRewards": true
+  },
+  "natural": {
+    "heroDamage": 0,
+    "bossHp": 1260,
+    "finalHp": 1260
+  },
+  "restoredBloom": {
+    "savedDuringCounter": true,
+    "savedHitsLeft": 2,
+    "hp": 1257,
+    "restartedAt": 3,
+    "moves": [
+      "IC01",
+      "IC02",
+      "IC03"
+    ]
+  },
+  "captures": {
+    "opening": {
+      "label": "灼焔の華・本体にあと3打",
+      "tick": 121,
+      "form": "life",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 9260,
+          "packedDraws": 18,
+          "plainGzip": 160608,
+          "packedGzip": 108023,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 4076,
+          "packedDraws": 18,
+          "plainGzip": 75861,
+          "packedGzip": 59202,
+          "identicalPixels": true
+        }
+      }
+    },
+    "first": {
+      "label": "灼焔の華・本体にあと3打",
+      "tick": 147,
+      "form": "life",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 9261,
+          "packedDraws": 19,
+          "plainGzip": 160623,
+          "packedGzip": 108026,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 4077,
+          "packedDraws": 19,
+          "plainGzip": 75973,
+          "packedGzip": 59233,
+          "identicalPixels": true
+        }
+      }
+    },
+    "second": {
+      "label": "灼焔の華・本体にあと3打",
+      "tick": 233,
+      "form": "life",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 9261,
+          "packedDraws": 19,
+          "plainGzip": 160745,
+          "packedGzip": 108062,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 4077,
+          "packedDraws": 19,
+          "plainGzip": 75871,
+          "packedGzip": 59193,
+          "identicalPixels": true
+        }
+      }
+    },
+    "bloom": {
+      "label": "灼焔の華・予告範囲の外へ",
+      "tick": 329,
+      "form": "bloom",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 9261,
+          "packedDraws": 19,
+          "plainGzip": 151342,
+          "packedGzip": 98640,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 4077,
+          "packedDraws": 19,
+          "plainGzip": 71770,
+          "packedGzip": 54962,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 38960,
+    "mora": 550
+  },
+  "reportReward": {
+    "xp": 10600,
+    "mora": 720
+  },
+  "fieldClears": 1,
+  "reported": 148,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}

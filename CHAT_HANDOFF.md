@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## スネージナヤの通常ボス3戦をM地図で比較
+
+白虹峠の乗車券を報告したLv142の獲得セーブから不滅の副産物を攻略。雪線の切通しで通常狩りをし、Lv144のフリューゲルレーヴェとLv148の游雪のブレードガーディアンへ進んだ。花の発光と開花、風球の吸収と破壊、氷の棺の成立・中断・氷剣の返しを収録。別チャプターの獲得セーブを試走の起点に使った。 [Luaの進行](evidence/snez-boss-scenes-lua.json) · [M地図](evidence/snez-boss-scenes-browser.json)
+
 ## 昏き魘夢の主・集光の幻月蝶・集光の月ヤモリをM地図で比較
 
 前回のLv128から工房・噂・花見・灯台守の4依頼を報告し、獲得セーブを使ってLv130、131、132で3戦を順に攻略。魘夢の主の潜行と闇の漁師、幻月蝶の草・炎・炎の波と繭の回復解除、月ヤモリの錨月の岩と掃蕩を計47場面に収録した。討伐・報告・再出現待ちの復元も確認した。 [4依頼の進行](evidence/nod-light-quest-progression-browser.json) · [Lua](evidence/nod-light-scenes-lua.json) · [M地図](evidence/nod-light-scenes-browser.json)

@@ -92,6 +92,16 @@ export function drawPaletteBatch(ctx,draw,runs,cache){
  ctx.restore();
  return buildCalls+copies;
 }
+export function drawCombatEffect(ctx,draw,x=draw.x,y=draw.y){
+ ctx.save();
+ ctx.globalAlpha=draw.alpha*.65;
+ ctx.strokeStyle=draw.color;
+ ctx.lineWidth=6;
+ ctx.beginPath();
+ ctx.ellipse(x,y,draw.w/2,draw.h/2,-.2,0,Math.PI*2);
+ ctx.stroke();
+ ctx.restore();
+}
 export function combatOpacity(draw){
  return reducedTransparency?.matches ? 1 : (draw.opacity??1);
 }
