@@ -1,0 +1,149 @@
+{
+  "cases": [
+    {
+      "level": 80,
+      "sourceSha256": "344d6ed7d985c71593ffb4980d2d95da471b6e001561aeb1a46dfb3ff44045e6",
+      "required": 100,
+      "remainingExp": 27552077,
+      "recommended": "fontaine-field",
+      "trainingRoute": [],
+      "questGateExcludesRecommendation": true
+    },
+    {
+      "level": 93,
+      "sourceSha256": "0dfeb7770226c2f942ce7e7cd60a9c1ab4b54081ca422a53aea2b0cb23f91d2d",
+      "required": 100,
+      "remainingExp": 13471867,
+      "recommended": "fontaine-beryl-bank",
+      "trainingRoute": [
+        [
+          "fontaine-hub",
+          "walk"
+        ],
+        [
+          "fon-wp-50053",
+          "walk"
+        ],
+        [
+          "fon-wp-50041",
+          "boat"
+        ],
+        [
+          "fon-wp-50039",
+          "walk"
+        ],
+        [
+          "fon-wp-50038",
+          "walk"
+        ],
+        [
+          "fon-wp-50037",
+          "walk"
+        ],
+        [
+          "fon-wp-50035",
+          "walk"
+        ],
+        [
+          "fontaine-beryl-bank",
+          "walk"
+        ]
+      ],
+      "questGateExcludesRecommendation": true
+    },
+    {
+      "level": 96,
+      "sourceSha256": "1dbe22ce6f70e5f2cf758834aea5cda61a1af9c6408cfdd591b8061bcfbacc98",
+      "required": 100,
+      "remainingExp": 7134640,
+      "recommended": "fontaine-beryl-foothills",
+      "trainingRoute": [
+        [
+          "fontaine-hub",
+          "walk"
+        ],
+        [
+          "fon-wp-50053",
+          "walk"
+        ],
+        [
+          "fon-wp-50041",
+          "boat"
+        ],
+        [
+          "fon-wp-50042",
+          "walk"
+        ],
+        [
+          "fon-wp-50040",
+          "walk"
+        ],
+        [
+          "fon-wp-50036",
+          "walk"
+        ],
+        [
+          "fontaine-beryl-foothills",
+          "walk"
+        ]
+      ],
+      "questGateExcludesRecommendation": true
+    },
+    {
+      "level": 99,
+      "sourceSha256": "8fb0a1e6a90c1a77dad4ca91023ce2ccc100d201cd4bdf5cff65492a4c280879",
+      "required": 100,
+      "remainingExp": 2355448,
+      "recommended": "sites-hunt-50034",
+      "trainingRoute": [
+        [
+          "fontaine-hub",
+          "walk"
+        ],
+        [
+          "fontaine-entry",
+          "walk"
+        ],
+        [
+          "sites-hunt-50034",
+          "walk"
+        ]
+      ],
+      "questGateExcludesRecommendation": true
+    }
+  ],
+  "level99Origin": {
+    "sourceSha256": "46f816737e560be30ab185991ac9e27c37d7e7f249d4d4d61cd04da263e8fe64",
+    "earnedSha256": "8fb0a1e6a90c1a77dad4ca91023ce2ccc100d201cd4bdf5cff65492a4c280879",
+    "startLevel": 97,
+    "endLevel": 99,
+    "seconds": 647.57,
+    "kills": 644,
+    "exp": 2982364,
+    "method": "normal Lua travel and built-in auto battle"
+  },
+  "natlanRegression": {
+    "startLevel": 111,
+    "gates": [
+      {
+        "gate": "natlan-east-valley-rocks",
+        "level": 115,
+        "remainingExp": 12881102,
+        "hunt": "natlan-terrace-red-clay"
+      },
+      {
+        "gate": "sites-hunt-73159",
+        "level": 119,
+        "remainingExp": 33723474,
+        "hunt": "natlan-terrace-red-clay"
+      },
+      {
+        "gate": "natlan-voyage",
+        "level": 120,
+        "remainingExp": 39766002,
+        "hunt": "natlan-terrace-red-clay"
+      }
+    ],
+    "errors": []
+  }
+}
