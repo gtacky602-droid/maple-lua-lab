@@ -6,7 +6,7 @@ import {waypointDriver,holdPortalFrame} from './tools/browser_waypoint_test.mjs'
 async function canvasLayout(page){
  return page.evaluate(()=>['png','rect'].map(id=>{
   const {x,y,width,height}=document.getElementById(id).getBoundingClientRect();
-  return {x,y,width,height};
+  return {x:x+window.scrollX,y:y+window.scrollY,width,height};
  }));
 }
 
