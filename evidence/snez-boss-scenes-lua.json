@@ -1,0 +1,438 @@
+{
+  "sourceSha256": "18c8664b538c3ee86fdd1f5afe3a9c751b0381b20d384d764c17c787dedf9bf4",
+  "levelGates": [
+    {
+      "node": "snezhnaya-field",
+      "target": "immortal-construct-root-hollow",
+      "reason": "必要レベル 142"
+    },
+    {
+      "node": "snezhnaya-field",
+      "target": "flugel-tundra-basin",
+      "reason": "必要レベル 144"
+    },
+    {
+      "node": "snezhnaya-field",
+      "target": "drifting-snow-court",
+      "reason": "必要レベル 148"
+    }
+  ],
+  "hunts": [
+    {
+      "start": 142,
+      "level": 144,
+      "stage": "white-pass-cut",
+      "kills": 1869,
+      "xp": 46039008,
+      "ticks": 97405,
+      "sorties": 22,
+      "sold": [
+        35,
+        202,
+        203,
+        30,
+        38,
+        204,
+        206,
+        205,
+        207,
+        208,
+        209,
+        211,
+        210,
+        214,
+        215,
+        213,
+        217,
+        212,
+        216,
+        218
+      ]
+    },
+    {
+      "start": 144,
+      "level": 148,
+      "stage": "white-pass-cut",
+      "kills": 5561,
+      "xp": 125984006,
+      "ticks": 292540,
+      "sorties": 66,
+      "sold": [
+        36,
+        39,
+        223,
+        222,
+        225,
+        224,
+        226,
+        228,
+        227,
+        229,
+        230,
+        232,
+        231,
+        233,
+        234,
+        236,
+        237,
+        238,
+        235,
+        240,
+        239,
+        241,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        242,
+        40,
+        253,
+        251,
+        252,
+        254,
+        255,
+        256,
+        259,
+        258,
+        261,
+        257,
+        260,
+        51,
+        264,
+        265,
+        267,
+        262,
+        263,
+        270,
+        271,
+        268,
+        273,
+        272,
+        266,
+        274,
+        277,
+        278,
+        279,
+        280
+      ]
+    }
+  ],
+  "immortal": {
+    "level": 142,
+    "route": [
+      "snezhnaya-hub",
+      "snezhnaya-field",
+      "immortal-construct-root-hollow"
+    ],
+    "combat": {
+      "seconds": 40.63,
+      "hpBefore": 384,
+      "hpAfter": 255,
+      "natural": {
+        "waves": [
+          [
+            144,
+            158
+          ],
+          [
+            228,
+            242
+          ],
+          [
+            324,
+            342
+          ]
+        ],
+        "damage": 0
+      },
+      "interruption": {
+        "tick": 193,
+        "remaining": [
+          3,
+          2,
+          1,
+          0
+        ]
+      }
+    },
+    "report": {
+      "quest": "immortal-construct-commission",
+      "xp": 10600,
+      "mora": 720
+    },
+    "restoredCooldown": 2984
+  },
+  "flugel": {
+    "level": 144,
+    "route": [
+      "snezhnaya-hub",
+      "snezhnaya-field",
+      "flugel-tundra-basin"
+    ],
+    "combat": {
+      "seconds": 44.42,
+      "hpBefore": 384,
+      "hpAfter": 252,
+      "natural": {
+        "damage": 0,
+        "absorbedAt": 324,
+        "elements": [
+          "electro",
+          "anemo"
+        ]
+      },
+      "interruption": {
+        "tick": 306,
+        "layers": [
+          2,
+          1,
+          0
+        ],
+        "hp": 1180
+      },
+      "landing": 984.5
+    },
+    "report": {
+      "quest": "flugel-commission",
+      "xp": 10400,
+      "mora": 710
+    },
+    "restoredCooldown": 3337
+  },
+  "driftingSnow": {
+    "level": 148,
+    "route": [
+      "snezhnaya-hub",
+      "snezhnaya-field",
+      "drifting-snow-court"
+    ],
+    "combat": {
+      "seconds": 16.88,
+      "hpBefore": 384,
+      "hpAfter": 384,
+      "interruption": {
+        "triggerHp": 602,
+        "flagSaved": true,
+        "tick": 133,
+        "remaining": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      "natural": {
+        "triggerHp": 602,
+        "flagSaved": true,
+        "damage": 0,
+        "releaseTick": 330
+      }
+    },
+    "report": {
+      "quest": "drifting-snow-commission",
+      "xp": 10800,
+      "mora": 730
+    },
+    "restoredCooldown": 3031
+  },
+  "packedGeometry": {
+    "immortal-construct-root-hollow": {
+      "rake-warning": {
+        "h48c32": 11537,
+        "h32c16": 5014
+      },
+      "rake-first": {
+        "h48c32": 10360,
+        "h32c16": 4490
+      },
+      "rake-second": {
+        "h48c32": 10360,
+        "h32c16": 4490
+      },
+      "seed-first-ready": {
+        "h48c32": 12457,
+        "h32c16": 5418
+      },
+      "seed-first": {
+        "h48c32": 12458,
+        "h32c16": 5419
+      },
+      "seed-second": {
+        "h48c32": 12458,
+        "h32c16": 5419
+      },
+      "bloom-glow": {
+        "h48c32": 12224,
+        "h32c16": 5362
+      },
+      "bloom-open": {
+        "h48c32": 11838,
+        "h32c16": 5235
+      },
+      "bloom-first": {
+        "h48c32": 11839,
+        "h32c16": 5236
+      },
+      "bloom-second": {
+        "h48c32": 11839,
+        "h32c16": 5236
+      },
+      "bloom-chant": {
+        "h48c32": 11841,
+        "h32c16": 5238
+      },
+      "bloom-burst": {
+        "h48c32": 11839,
+        "h32c16": 5236
+      },
+      "bloom-recover": {
+        "h48c32": 9563,
+        "h32c16": 4276
+      },
+      "bloom-hits-2": {
+        "h48c32": 11846,
+        "h32c16": 5234
+      },
+      "bloom-hits-1": {
+        "h48c32": 11849,
+        "h32c16": 5237
+      },
+      "bloom-interrupted": {
+        "h48c32": 9567,
+        "h32c16": 4280
+      }
+    },
+    "flugel-tundra-basin": {
+      "blade-ready": {
+        "h48c32": 12830,
+        "h32c16": 5626
+      },
+      "blade-first": {
+        "h48c32": 10234,
+        "h32c16": 4468
+      },
+      "blade-second": {
+        "h48c32": 10234,
+        "h32c16": 4468
+      },
+      "dive-ready": {
+        "h48c32": 12862,
+        "h32c16": 5611
+      },
+      "dive-air": {
+        "h48c32": 10477,
+        "h32c16": 4682
+      },
+      "dive-land": {
+        "h48c32": 10239,
+        "h32c16": 4464
+      },
+      "dive-follow": {
+        "h48c32": 10239,
+        "h32c16": 4464
+      },
+      "thunder-ready": {
+        "h48c32": 14045,
+        "h32c16": 6314
+      },
+      "thunder": {
+        "h48c32": 10238,
+        "h32c16": 4472
+      },
+      "orb-open": {
+        "h48c32": 14593,
+        "h32c16": 6538
+      },
+      "orb-absorbed": {
+        "h48c32": 13849,
+        "h32c16": 6217
+      },
+      "wind-sweep": {
+        "h48c32": 13849,
+        "h32c16": 6217
+      },
+      "wind-recover": {
+        "h48c32": 10648,
+        "h32c16": 4682
+      },
+      "orb-one-hit": {
+        "h48c32": 14600,
+        "h32c16": 6536
+      },
+      "orb-interrupted": {
+        "h48c32": 10331,
+        "h32c16": 4565
+      }
+    },
+    "drifting-snow-court": {
+      "slash-ready": {
+        "h48c32": 7389,
+        "h32c16": 3317
+      },
+      "slash-first": {
+        "h48c32": 7342,
+        "h32c16": 3328
+      },
+      "slash-second": {
+        "h48c32": 7342,
+        "h32c16": 3328
+      },
+      "swords-ready": {
+        "h48c32": 7437,
+        "h32c16": 3400
+      },
+      "sword-flight": {
+        "h48c32": 8069,
+        "h32c16": 3686
+      },
+      "sword-first": {
+        "h48c32": 8070,
+        "h32c16": 3687
+      },
+      "sword-second": {
+        "h48c32": 8070,
+        "h32c16": 3687
+      },
+      "coffin-open": {
+        "h48c32": 8644,
+        "h32c16": 3829
+      },
+      "coffin-wave-first": {
+        "h48c32": 8347,
+        "h32c16": 3728
+      },
+      "coffin-wave-second": {
+        "h48c32": 8347,
+        "h32c16": 3728
+      },
+      "coffin-sword-flight": {
+        "h48c32": 8075,
+        "h32c16": 3701
+      },
+      "coffin-sword-hit": {
+        "h48c32": 8076,
+        "h32c16": 3702
+      },
+      "coffin-recover": {
+        "h48c32": 6277,
+        "h32c16": 2805
+      },
+      "coffin-hits-2": {
+        "h48c32": 8334,
+        "h32c16": 3715
+      },
+      "coffin-hits-1": {
+        "h48c32": 8350,
+        "h32c16": 3731
+      },
+      "coffin-interrupted": {
+        "h48c32": 6281,
+        "h32c16": 2809
+      }
+    }
+  }
+}

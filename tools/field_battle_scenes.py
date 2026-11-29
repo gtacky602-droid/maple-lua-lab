@@ -18,6 +18,8 @@ PROJECTILES = {
     'yumka-field-ravine': ('yumka-flame-fruit', '炎の実'),
     'atocpan-overseer-ruin': ('overseer-water', '水の攻撃'),
     'spiritspeaker-field-grotto': ('spiritspeaker-echo', '影'),
+    'immortal-construct-root-hollow': ('immortal-seed', '赤葉の種'),
+    'drifting-snow-court': ('drifting-ice-sword', '氷剣'),
 }
 SHELL_ARENAS = {'anemo-field-basin': 'anemo', 'electro-field-shelf': 'electro'}
 
@@ -154,9 +156,10 @@ class FieldBattleScenes:
             for layer, commands in layers.items():
                 marks = []
                 for mark in commands:
-                    assert mark['kind'] in ('rect', 'text')
+                    assert mark['kind'] in ('rect', 'text', 'effect')
                     dx = mark['x'] - draw['x']
-                    marks.append(dict(mark, x=-dx-mark.get('w', 0) if draw['flip'] else dx,
+                    width = mark['w'] if mark['kind'] == 'rect' else 0
+                    marks.append(dict(mark, x=-dx-width if draw['flip'] else dx,
                                       y=mark['y'] - draw['y']))
                 if marks:
                     part[layer] = marks

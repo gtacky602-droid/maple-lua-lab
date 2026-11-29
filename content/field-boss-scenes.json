@@ -15362,6 +15362,1948 @@
       "tick": 48
     }
   },
+  "drifting-snow-court": {
+    "coffin-hits-1": {
+      "camera": 453,
+      "label": "氷の棺・残り1打",
+      "move": "FDS03",
+      "order": 14,
+      "parts": [
+        {
+          "anchorX": 0.4984520123839009,
+          "behind": [
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -191.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -163.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -149.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -135.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -121.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -107.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -93.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -79.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -16
+            },
+            {
+              "color": "#e1f8ff",
+              "kind": "text",
+              "size": 13,
+              "text": "1",
+              "x": -101.20000000000005,
+              "y": 9
+            }
+          ],
+          "box": [
+            25,
+            585,
+            323,
+            494
+          ],
+          "file": "field-boss-packed/drifting-snow-field-coffin-sprites-v1.json",
+          "flip": false,
+          "h": 190,
+          "hover": -11,
+          "id": "boss-25135202",
+          "marks": [
+            {
+              "color": "#e1f8ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -22.0,
+              "y": -207
+            },
+            {
+              "color": "#525b77",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -7.0,
+              "y": -207
+            },
+            {
+              "color": "#525b77",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": 8.0,
+              "y": -207
+            },
+            {
+              "color": "#302235",
+              "h": 5,
+              "kind": "rect",
+              "w": 32,
+              "x": -16.0,
+              "y": -198
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 25.375,
+              "x": -15.0,
+              "y": -197
+            }
+          ],
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-coffin",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 97
+    },
+    "coffin-hits-2": {
+      "camera": 453,
+      "label": "氷の棺・残り2打",
+      "move": "FDS03",
+      "order": 13,
+      "parts": [
+        {
+          "anchorX": 0.4984520123839009,
+          "box": [
+            25,
+            585,
+            323,
+            494
+          ],
+          "file": "field-boss-packed/drifting-snow-field-coffin-sprites-v1.json",
+          "flip": false,
+          "h": 190,
+          "hover": -11,
+          "id": "boss-25135202",
+          "marks": [
+            {
+              "color": "#e1f8ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -22.0,
+              "y": -207
+            },
+            {
+              "color": "#e1f8ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -7.0,
+              "y": -207
+            },
+            {
+              "color": "#525b77",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": 8.0,
+              "y": -207
+            },
+            {
+              "color": "#302235",
+              "h": 5,
+              "kind": "rect",
+              "w": 32,
+              "x": -16.0,
+              "y": -198
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 29.875,
+              "x": -15.0,
+              "y": -197
+            }
+          ],
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-coffin",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 61
+    },
+    "coffin-interrupted": {
+      "camera": 453,
+      "label": "氷の棺を3打で中断・反撃",
+      "move": "FDS03",
+      "order": 15,
+      "parts": [
+        {
+          "anchorX": 0.6162988115449916,
+          "box": [
+            685,
+            585,
+            589,
+            330
+          ],
+          "file": "field-boss-packed/drifting-snow-field-down-sprites-v1.json",
+          "flip": false,
+          "h": 127,
+          "hover": 0,
+          "id": "boss-25135202",
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-down",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 133
+    },
+    "coffin-open": {
+      "camera": 502,
+      "label": "氷の棺が開く・残り3打",
+      "move": "FDS03",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.4984520123839009,
+          "box": [
+            25,
+            585,
+            323,
+            494
+          ],
+          "file": "field-boss-packed/drifting-snow-field-coffin-sprites-v1.json",
+          "flip": false,
+          "h": 190,
+          "hover": -11,
+          "id": "boss-25135202",
+          "marks": [
+            {
+              "color": "#e1f8ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -22.0,
+              "y": -207
+            },
+            {
+              "color": "#e1f8ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -7.0,
+              "y": -207
+            },
+            {
+              "color": "#e1f8ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": 8.0,
+              "y": -207
+            },
+            {
+              "color": "#302235",
+              "h": 5,
+              "kind": "rect",
+              "w": 32,
+              "x": -16.0,
+              "y": -198
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 29.75,
+              "x": -15.0,
+              "y": -197
+            }
+          ],
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-coffin",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 62
+    },
+    "coffin-recover": {
+      "camera": 635,
+      "label": "氷剣の返しを終える・反撃",
+      "move": "FDS03",
+      "order": 12,
+      "parts": [
+        {
+          "anchorX": 0.6162988115449916,
+          "box": [
+            685,
+            585,
+            589,
+            330
+          ],
+          "file": "field-boss-packed/drifting-snow-field-down-sprites-v1.json",
+          "flip": false,
+          "h": 127,
+          "hover": 0,
+          "id": "boss-25135202",
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-down",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 372
+    },
+    "coffin-sword-flight": {
+      "camera": 635,
+      "label": "棺が閉じたあとに氷剣が飛ぶ",
+      "move": "FDS03",
+      "order": 10,
+      "parts": [
+        {
+          "anchorX": 0.4986449864498645,
+          "behind": [
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -174.86428571428576,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -160.86428571428576,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -146.86428571428576,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -132.86428571428576,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -118.86428571428576,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -104.86428571428576,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -90.86428571428576,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -76.86428571428576,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -62.86428571428576,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -48.86428571428576,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -34.86428571428576,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -20.864285714285757,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -6.8642857142857565,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 7.1357142857142435,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 21.135714285714243,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 35.13571428571424,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 49.13571428571424,
+              "y": 43
+            },
+            {
+              "color": "#e1f8ff",
+              "kind": "text",
+              "size": 13,
+              "text": "氷剣",
+              "x": -60.264285714285734,
+              "y": 68
+            }
+          ],
+          "box": [
+            1345,
+            585,
+            369,
+            110
+          ],
+          "file": "field-boss-packed/drifting-snow-field-spear-sprites-v1.json",
+          "flip": false,
+          "h": 42,
+          "hover": 48,
+          "id": "drifting-ice-sword-1",
+          "name": "氷剣",
+          "species": "field-scene-drifting-snow-field-spear",
+          "x": 866.4642857142858,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5152284263959391,
+          "box": [
+            1345,
+            25,
+            394,
+            456
+          ],
+          "file": "field-boss-packed/drifting-snow-field-cast-sprites-v1.json",
+          "flip": false,
+          "h": 176,
+          "hover": 0,
+          "id": "boss-25135202",
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-cast",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 317
+    },
+    "coffin-sword-hit": {
+      "camera": 635,
+      "label": "棺を破壊できなかった場合の氷剣",
+      "move": "FDS03",
+      "order": 11,
+      "parts": [
+        {
+          "anchorX": 0.4986449864498645,
+          "behind": [
+            {
+              "color": "#60dfff33",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 233.19999999999993,
+              "x": -116.60000000000002,
+              "y": -11.840000000000032
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -114.60000000000002,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -100.60000000000002,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -86.60000000000002,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -72.60000000000002,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -58.60000000000002,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -44.60000000000002,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -30.600000000000023,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -16.600000000000023,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -2.6000000000000227,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 11.399999999999977,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 25.399999999999977,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 39.39999999999998,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 53.39999999999998,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 67.39999999999998,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 81.39999999999998,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 95.39999999999998,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 109.39999999999998,
+              "y": 43
+            },
+            {
+              "color": "#e1f8ff",
+              "kind": "text",
+              "size": 13,
+              "text": "氷剣",
+              "x": 0.0,
+              "y": 68
+            }
+          ],
+          "box": [
+            1345,
+            585,
+            369,
+            110
+          ],
+          "file": "field-boss-packed/drifting-snow-field-spear-sprites-v1.json",
+          "flip": false,
+          "h": 42,
+          "hover": 48,
+          "id": "drifting-ice-sword-1",
+          "name": "氷剣",
+          "species": "field-scene-drifting-snow-field-spear",
+          "x": 806.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5152284263959391,
+          "box": [
+            1345,
+            25,
+            394,
+            456
+          ],
+          "file": "field-boss-packed/drifting-snow-field-cast-sprites-v1.json",
+          "flip": false,
+          "h": 176,
+          "hover": 0,
+          "id": "boss-25135202",
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-cast",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 337
+    },
+    "coffin-wave-first": {
+      "camera": 635,
+      "label": "氷の棺から一波目",
+      "move": "FDS03",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.4984520123839009,
+          "behind": [
+            {
+              "color": "#60dfff33",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 184.80000000000007,
+              "x": -193.60000000000002,
+              "y": -70.84000000000003
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -191.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -163.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -149.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -135.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -121.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -107.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -93.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -79.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -16
+            },
+            {
+              "color": "#e1f8ff",
+              "kind": "text",
+              "size": 13,
+              "text": "1",
+              "x": -101.20000000000005,
+              "y": 9
+            }
+          ],
+          "box": [
+            25,
+            585,
+            323,
+            494
+          ],
+          "file": "field-boss-packed/drifting-snow-field-coffin-sprites-v1.json",
+          "flip": false,
+          "h": 190,
+          "hover": -11,
+          "id": "boss-25135202",
+          "marks": [
+            {
+              "color": "#e1f8ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -22.0,
+              "y": -207
+            },
+            {
+              "color": "#e1f8ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -7.0,
+              "y": -207
+            },
+            {
+              "color": "#e1f8ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": 8.0,
+              "y": -207
+            },
+            {
+              "color": "#302235",
+              "h": 5,
+              "kind": "rect",
+              "w": 32,
+              "x": -16.0,
+              "y": -198
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 18.625,
+              "x": -15.0,
+              "y": -197
+            }
+          ],
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-coffin",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 151
+    },
+    "coffin-wave-second": {
+      "camera": 635,
+      "label": "氷の棺から二波目",
+      "move": "FDS03",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.4984520123839009,
+          "behind": [
+            {
+              "color": "#60dfff33",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 184.80000000000007,
+              "x": -193.60000000000002,
+              "y": -70.84000000000003
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -191.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -163.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -149.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -135.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -121.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -107.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -93.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -79.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -16
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -16
+            },
+            {
+              "color": "#e1f8ff",
+              "kind": "text",
+              "size": 13,
+              "text": "2",
+              "x": -101.20000000000005,
+              "y": 9
+            }
+          ],
+          "box": [
+            25,
+            585,
+            323,
+            494
+          ],
+          "file": "field-boss-packed/drifting-snow-field-coffin-sprites-v1.json",
+          "flip": false,
+          "h": 190,
+          "hover": -11,
+          "id": "boss-25135202",
+          "marks": [
+            {
+              "color": "#e1f8ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -22.0,
+              "y": -207
+            },
+            {
+              "color": "#e1f8ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -7.0,
+              "y": -207
+            },
+            {
+              "color": "#e1f8ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": 8.0,
+              "y": -207
+            },
+            {
+              "color": "#302235",
+              "h": 5,
+              "kind": "rect",
+              "w": 32,
+              "x": -16.0,
+              "y": -198
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8.25,
+              "x": -15.0,
+              "y": -197
+            }
+          ],
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-coffin",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 234
+    },
+    "slash-first": {
+      "camera": 632,
+      "label": "氷剣の二連薙ぎ・一撃目",
+      "move": "FDS01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.7010135135135135,
+          "behind": [
+            {
+              "color": "#60dfff33",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 184.80000000000007,
+              "x": -193.60000000000002,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -191.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -163.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -149.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -135.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -121.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -107.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -93.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -79.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            25,
+            592,
+            426
+          ],
+          "file": "field-boss-packed/drifting-snow-field-slash-sprites-v1.json",
+          "flip": false,
+          "h": 164,
+          "hover": 0,
+          "id": "boss-25135202",
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-slash",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 110
+    },
+    "slash-ready": {
+      "camera": 492,
+      "label": "氷剣の二連薙ぎ・予告",
+      "move": "FDS01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.6477832512315271,
+          "behind": [
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -191.60000000000002,
+              "y": -7
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.60000000000002,
+              "y": -7
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -163.60000000000002,
+              "y": -7
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -149.60000000000002,
+              "y": -7
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -135.60000000000002,
+              "y": -7
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -121.60000000000002,
+              "y": -7
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -107.60000000000002,
+              "y": -7
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -93.60000000000002,
+              "y": -7
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -79.60000000000002,
+              "y": -7
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -7
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -7
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -7
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -7
+            }
+          ],
+          "box": [
+            25,
+            25,
+            406,
+            467
+          ],
+          "file": "field-boss-packed/drifting-snow-field-ready-sprites-v1.json",
+          "flip": false,
+          "h": 180,
+          "hover": -2,
+          "id": "boss-25135202",
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-ready",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 59
+    },
+    "slash-second": {
+      "camera": 632,
+      "label": "氷剣の二連薙ぎ・二撃目",
+      "move": "FDS01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.7010135135135135,
+          "behind": [
+            {
+              "color": "#60dfff33",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 184.80000000000007,
+              "x": -193.60000000000002,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -191.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -163.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -149.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -135.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -121.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -107.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -93.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -79.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            25,
+            592,
+            426
+          ],
+          "file": "field-boss-packed/drifting-snow-field-slash-sprites-v1.json",
+          "flip": false,
+          "h": 164,
+          "hover": 0,
+          "id": "boss-25135202",
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-slash",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 180
+    },
+    "sword-first": {
+      "camera": 439,
+      "label": "一条目の氷剣が着弾",
+      "move": "FDS02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.4986449864498645,
+          "behind": [
+            {
+              "color": "#60dfff33",
+              "h": 52.8,
+              "kind": "rect",
+              "w": 88.0,
+              "x": -44.0,
+              "y": -4.800000000000011
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 34.0,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 20.0,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 6.0,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -8.0,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -22.0,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -36.0,
+              "y": 43
+            }
+          ],
+          "box": [
+            1345,
+            585,
+            369,
+            110
+          ],
+          "file": "field-boss-packed/drifting-snow-field-spear-sprites-v1.json",
+          "flip": true,
+          "h": 42,
+          "hover": 48,
+          "id": "drifting-ice-sword-1",
+          "name": "氷剣",
+          "species": "field-scene-drifting-snow-field-spear",
+          "x": 1010.8,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5152284263959391,
+          "box": [
+            1345,
+            25,
+            394,
+            456
+          ],
+          "file": "field-boss-packed/drifting-snow-field-cast-sprites-v1.json",
+          "flip": true,
+          "h": 176,
+          "hover": 0,
+          "id": "boss-25135202",
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-cast",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 135
+    },
+    "sword-flight": {
+      "camera": 439,
+      "label": "一条目の氷剣が飛ぶ",
+      "move": "FDS02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.4986449864498645,
+          "behind": [
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -6.071428571428555,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -20.071428571428555,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -34.071428571428555,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -48.071428571428555,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -62.071428571428555,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -76.07142857142856,
+              "y": 43
+            }
+          ],
+          "box": [
+            1345,
+            585,
+            369,
+            110
+          ],
+          "file": "field-boss-packed/drifting-snow-field-spear-sprites-v1.json",
+          "flip": true,
+          "h": 42,
+          "hover": 48,
+          "id": "drifting-ice-sword-1",
+          "name": "氷剣",
+          "species": "field-scene-drifting-snow-field-spear",
+          "x": 970.7285714285714,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5152284263959391,
+          "box": [
+            1345,
+            25,
+            394,
+            456
+          ],
+          "file": "field-boss-packed/drifting-snow-field-cast-sprites-v1.json",
+          "flip": true,
+          "h": 176,
+          "hover": 0,
+          "id": "boss-25135202",
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-cast",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 113
+    },
+    "sword-second": {
+      "camera": 439,
+      "label": "二条目の氷剣が着弾",
+      "move": "FDS02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.4986449864498645,
+          "behind": [
+            {
+              "color": "#60dfff33",
+              "h": 52.8,
+              "kind": "rect",
+              "w": 88.0,
+              "x": -44.0,
+              "y": -4.800000000000011
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 34.0,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 20.0,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 6.0,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -8.0,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -22.0,
+              "y": 43
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -36.0,
+              "y": 43
+            }
+          ],
+          "box": [
+            1345,
+            585,
+            369,
+            110
+          ],
+          "file": "field-boss-packed/drifting-snow-field-spear-sprites-v1.json",
+          "flip": true,
+          "h": 42,
+          "hover": 48,
+          "id": "drifting-ice-sword-1",
+          "name": "氷剣",
+          "species": "field-scene-drifting-snow-field-spear",
+          "x": 1125.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5152284263959391,
+          "box": [
+            1345,
+            25,
+            394,
+            456
+          ],
+          "file": "field-boss-packed/drifting-snow-field-cast-sprites-v1.json",
+          "flip": true,
+          "h": 176,
+          "hover": 0,
+          "id": "boss-25135202",
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-cast",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 214
+    },
+    "swords-ready": {
+      "camera": 554,
+      "label": "二条の氷剣・床の予告",
+      "move": "FDS02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5152284263959391,
+          "behind": [
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -40.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -54.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -68.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -82.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -96.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#60dfff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -110.79999999999995,
+              "y": -5
+            }
+          ],
+          "box": [
+            1345,
+            25,
+            394,
+            456
+          ],
+          "file": "field-boss-packed/drifting-snow-field-cast-sprites-v1.json",
+          "flip": true,
+          "h": 176,
+          "hover": 0,
+          "id": "boss-25135202",
+          "name": "游雪のブレードガーディアン",
+          "species": "field-scene-drifting-snow-field-cast",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 66
+    }
+  },
   "electro-field-shelf": {
     "drill-travel": {
       "camera": 400,
@@ -21968,6 +23910,2195 @@
       "tick": 146
     }
   },
+  "flugel-tundra-basin": {
+    "blade-first": {
+      "camera": 635,
+      "label": "結晶刃の二連薙ぎ・一撃目",
+      "move": "FL01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.6409774436090225,
+          "behind": [
+            {
+              "color": "#dc76ff44",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 184.80000000000007,
+              "x": -193.60000000000002,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -191.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -163.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -149.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -135.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -121.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -107.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -93.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -79.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            25,
+            532,
+            297
+          ],
+          "file": "field-boss-packed/flugel-field-slash-sprites-v1.json",
+          "flip": false,
+          "h": 174,
+          "hover": 0,
+          "id": "boss-26310501",
+          "name": "合成獣・フリューゲルレーヴェ",
+          "species": "field-scene-flugel-field-slash",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 110
+    },
+    "blade-ready": {
+      "camera": 492,
+      "label": "結晶刃の二連薙ぎ・予告",
+      "move": "FL01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.569327731092437,
+          "behind": [
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -191.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -163.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -149.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -135.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -121.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -107.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -93.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -79.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -5
+            }
+          ],
+          "box": [
+            25,
+            25,
+            476,
+            376
+          ],
+          "file": "field-boss-packed/flugel-field-ready-sprites-v1.json",
+          "flip": false,
+          "h": 220,
+          "hover": 0,
+          "id": "boss-26310501",
+          "name": "合成獣・フリューゲルレーヴェ",
+          "species": "field-scene-flugel-field-ready",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 59
+    },
+    "blade-second": {
+      "camera": 635,
+      "label": "結晶刃の二連薙ぎ・二撃目",
+      "move": "FL01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.6409774436090225,
+          "behind": [
+            {
+              "color": "#dc76ff44",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 184.80000000000007,
+              "x": -193.60000000000002,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -191.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -163.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -149.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -135.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -121.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -107.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -93.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -79.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            25,
+            532,
+            297
+          ],
+          "file": "field-boss-packed/flugel-field-slash-sprites-v1.json",
+          "flip": false,
+          "h": 174,
+          "hover": 0,
+          "id": "boss-26310501",
+          "name": "合成獣・フリューゲルレーヴェ",
+          "species": "field-scene-flugel-field-slash",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 181
+    },
+    "dive-air": {
+      "camera": 439,
+      "label": "翼刃の跳び込み・空中",
+      "move": "FL02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.6256410256410256,
+          "behind": [
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 57.200000000000045,
+              "y": 83.0
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 43.200000000000045,
+              "y": 83.0
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 29.200000000000045,
+              "y": 83.0
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 15.200000000000045,
+              "y": 83.0
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 1.2000000000000455,
+              "y": 83.0
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -12.799999999999955,
+              "y": 83.0
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -26.799999999999955,
+              "y": 83.0
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -40.799999999999955,
+              "y": 83.0
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -54.799999999999955,
+              "y": 83.0
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -68.79999999999995,
+              "y": 83.0
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -82.79999999999995,
+              "y": 83.0
+            },
+            {
+              "color": "#ebfff9",
+              "kind": "text",
+              "size": 13,
+              "text": "着地・追撃",
+              "x": -12.0,
+              "y": 108.0
+            }
+          ],
+          "box": [
+            25,
+            625,
+            390,
+            435
+          ],
+          "file": "field-boss-packed/flugel-field-dive-sprites-v1.json",
+          "flip": true,
+          "h": 255,
+          "hover": 88.0,
+          "id": "boss-26310501",
+          "name": "合成獣・フリューゲルレーヴェ",
+          "species": "field-scene-flugel-field-dive",
+          "x": 948.0,
+          "y": 480
+        }
+      ],
+      "tick": 106
+    },
+    "dive-follow": {
+      "camera": 439,
+      "label": "同じ場所に追撃",
+      "move": "FL02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.6409774436090225,
+          "behind": [
+            {
+              "color": "#dc76ff44",
+              "h": 66.0,
+              "kind": "rect",
+              "w": 158.4000000000001,
+              "x": -79.20000000000005,
+              "y": -66.0
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 69.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 55.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 41.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 27.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 13.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -0.7999999999999545,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -14.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -28.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -42.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -56.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -70.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ebfff9",
+              "kind": "text",
+              "size": 13,
+              "text": "着地・追撃",
+              "x": -0.0,
+              "y": 20
+            }
+          ],
+          "box": [
+            685,
+            25,
+            532,
+            297
+          ],
+          "file": "field-boss-packed/flugel-field-slash-sprites-v1.json",
+          "flip": true,
+          "h": 174,
+          "hover": 0,
+          "id": "boss-26310501",
+          "name": "合成獣・フリューゲルレーヴェ",
+          "species": "field-scene-flugel-field-slash",
+          "x": 960.0,
+          "y": 480
+        }
+      ],
+      "tick": 203
+    },
+    "dive-land": {
+      "camera": 439,
+      "label": "翼刃の跳び込み・着地",
+      "move": "FL02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.6409774436090225,
+          "behind": [
+            {
+              "color": "#dc76ff44",
+              "h": 66.0,
+              "kind": "rect",
+              "w": 158.4000000000001,
+              "x": -79.20000000000005,
+              "y": -66.0
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 69.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 55.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 41.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 27.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 13.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -0.7999999999999545,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -14.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -28.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -42.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -56.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -70.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ebfff9",
+              "kind": "text",
+              "size": 13,
+              "text": "着地・追撃",
+              "x": -0.0,
+              "y": 20
+            }
+          ],
+          "box": [
+            685,
+            25,
+            532,
+            297
+          ],
+          "file": "field-boss-packed/flugel-field-slash-sprites-v1.json",
+          "flip": true,
+          "h": 174,
+          "hover": 0,
+          "id": "boss-26310501",
+          "name": "合成獣・フリューゲルレーヴェ",
+          "species": "field-scene-flugel-field-slash",
+          "x": 960.0,
+          "y": 480
+        }
+      ],
+      "tick": 131
+    },
+    "dive-ready": {
+      "camera": 576,
+      "label": "翼刃の跳び込み・着地点の予告",
+      "move": "FL02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.569327731092437,
+          "behind": [
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 45.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 31.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 17.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 3.2000000000000455,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -10.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -24.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -38.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -52.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -66.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -80.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -94.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ebfff9",
+              "kind": "text",
+              "size": 13,
+              "text": "着地・追撃",
+              "x": -24.0,
+              "y": 20
+            }
+          ],
+          "box": [
+            25,
+            25,
+            476,
+            376
+          ],
+          "file": "field-boss-packed/flugel-field-ready-sprites-v1.json",
+          "flip": true,
+          "h": 220,
+          "hover": 0,
+          "id": "boss-26310501",
+          "name": "合成獣・フリューゲルレーヴェ",
+          "species": "field-scene-flugel-field-ready",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 66
+    },
+    "orb-absorbed": {
+      "camera": 660,
+      "label": "風球が本体へ吸い込まれる",
+      "move": "FL03",
+      "order": 10,
+      "parts": [
+        {
+          "anchorX": 0.5144628099173554,
+          "behind": [
+            {
+              "color": "#52e3c1",
+              "h": 65.12,
+              "kind": "rect",
+              "w": 2,
+              "x": -237.60000000000002,
+              "y": -65.12
+            },
+            {
+              "color": "#52e3c1",
+              "h": 65.12,
+              "kind": "rect",
+              "w": 2,
+              "x": -10.799999999999955,
+              "y": -65.12
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -235.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -221.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -207.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -193.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -179.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -165.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -151.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -137.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -123.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -109.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -95.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -81.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -67.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -53.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -39.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -25.600000000000023,
+              "y": -5
+            },
+            {
+              "color": "#ebfff9",
+              "kind": "text",
+              "size": 13,
+              "text": "使風",
+              "x": -123.19999999999999,
+              "y": 20
+            }
+          ],
+          "box": [
+            685,
+            625,
+            484,
+            408
+          ],
+          "file": "field-boss-packed/flugel-field-charge-sprites-v1.json",
+          "flip": false,
+          "h": 239,
+          "hover": 0,
+          "id": "boss-26310501",
+          "marks": [
+            {
+              "color": "#52e3c1",
+              "h": 5,
+              "kind": "rect",
+              "motionOnly": true,
+              "opacity": 0.5555555555555556,
+              "w": 12,
+              "x": -67.11111111111109,
+              "y": -55.111111111111086
+            }
+          ],
+          "name": "合成獣・フリューゲルレーヴェ",
+          "species": "field-scene-flugel-field-charge",
+          "x": 960.0,
+          "y": 480
+        }
+      ],
+      "tick": 332
+    },
+    "orb-interrupted": {
+      "camera": 754,
+      "label": "風球に2打を当て、使風を中断",
+      "move": "FL03",
+      "order": 14,
+      "parts": [
+        {
+          "anchorX": 0.5518763796909493,
+          "box": [
+            25,
+            1225,
+            453,
+            242
+          ],
+          "file": "field-boss-packed/flugel-field-down-sprites-v1.json",
+          "flip": true,
+          "h": 142,
+          "hover": 0,
+          "id": "boss-26310501",
+          "name": "合成獣・フリューゲルレーヴェ",
+          "species": "field-scene-flugel-field-down",
+          "x": 984.5,
+          "y": 480
+        }
+      ],
+      "tick": 306
+    },
+    "orb-one-hit": {
+      "camera": 754,
+      "label": "風球・残り1打",
+      "move": "FL03",
+      "order": 13,
+      "parts": [
+        {
+          "anchorX": 0.5144628099173554,
+          "behind": [
+            {
+              "color": "#52e3c1",
+              "h": 65.12,
+              "kind": "rect",
+              "w": 2,
+              "x": -10.799999999999955,
+              "y": -65.12
+            },
+            {
+              "color": "#52e3c1",
+              "h": 65.12,
+              "kind": "rect",
+              "w": 2,
+              "x": -237.5999999999999,
+              "y": -65.12
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -18.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -32.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -46.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -60.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -74.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -88.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -102.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -116.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -130.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -144.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -158.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -172.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -186.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -200.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -214.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -228.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ebfff9",
+              "kind": "text",
+              "size": 13,
+              "text": "使風",
+              "x": -123.19999999999993,
+              "y": 20
+            }
+          ],
+          "box": [
+            685,
+            625,
+            484,
+            408
+          ],
+          "file": "field-boss-packed/flugel-field-charge-sprites-v1.json",
+          "flip": true,
+          "h": 239,
+          "hover": 0,
+          "id": "boss-26310501",
+          "name": "合成獣・フリューゲルレーヴェ",
+          "species": "field-scene-flugel-field-charge",
+          "x": 984.5,
+          "y": 480
+        },
+        {
+          "anchorX": 0.49206349206349204,
+          "box": [
+            685,
+            1225,
+            189,
+            190
+          ],
+          "file": "field-boss-packed/flugel-field-orb-sprites-v1.json",
+          "flip": false,
+          "h": 54,
+          "hover": 0,
+          "id": "flugel-relay-orb",
+          "marks": [
+            {
+              "color": "#25303d",
+              "h": 6,
+              "kind": "rect",
+              "w": 40,
+              "x": -20.0,
+              "y": -81.39999999999998
+            },
+            {
+              "color": "#52e3c1",
+              "h": 2,
+              "kind": "rect",
+              "w": 16,
+              "x": -18.0,
+              "y": -79.39999999999998
+            },
+            {
+              "color": "#525066",
+              "h": 2,
+              "kind": "rect",
+              "w": 16,
+              "x": 0.0,
+              "y": -79.39999999999998
+            },
+            {
+              "color": "#302235",
+              "h": 5,
+              "kind": "rect",
+              "w": 32,
+              "x": -16.0,
+              "y": -69.39999999999998
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 12.272727272727273,
+              "x": -15.0,
+              "y": -68.39999999999998
+            }
+          ],
+          "name": "風球",
+          "species": "field-scene-flugel-field-orb",
+          "x": 1094.5,
+          "y": 480
+        }
+      ],
+      "tick": 270
+    },
+    "orb-open": {
+      "camera": 660,
+      "label": "風球が現れる・残り2打",
+      "move": "FL03",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.5144628099173554,
+          "behind": [
+            {
+              "color": "#52e3c1",
+              "h": 65.12,
+              "kind": "rect",
+              "w": 2,
+              "x": -237.60000000000002,
+              "y": -65.12
+            },
+            {
+              "color": "#52e3c1",
+              "h": 65.12,
+              "kind": "rect",
+              "w": 2,
+              "x": -10.799999999999955,
+              "y": -65.12
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -235.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -221.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -207.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -193.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -179.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -165.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -151.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -137.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -123.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -109.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -95.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -81.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -67.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -53.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -39.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -25.600000000000023,
+              "y": -5
+            },
+            {
+              "color": "#ebfff9",
+              "kind": "text",
+              "size": 13,
+              "text": "使風",
+              "x": -123.19999999999999,
+              "y": 20
+            }
+          ],
+          "box": [
+            685,
+            625,
+            484,
+            408
+          ],
+          "file": "field-boss-packed/flugel-field-charge-sprites-v1.json",
+          "flip": false,
+          "h": 239,
+          "hover": 0,
+          "id": "boss-26310501",
+          "name": "合成獣・フリューゲルレーヴェ",
+          "species": "field-scene-flugel-field-charge",
+          "x": 960.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.49206349206349204,
+          "box": [
+            685,
+            1225,
+            189,
+            190
+          ],
+          "file": "field-boss-packed/flugel-field-orb-sprites-v1.json",
+          "flip": false,
+          "h": 54,
+          "hover": 0,
+          "id": "flugel-relay-orb",
+          "marks": [
+            {
+              "color": "#25303d",
+              "h": 6,
+              "kind": "rect",
+              "w": 40,
+              "x": -20.0,
+              "y": -81.39999999999998
+            },
+            {
+              "color": "#52e3c1",
+              "h": 2,
+              "kind": "rect",
+              "w": 16,
+              "x": -18.0,
+              "y": -79.39999999999998
+            },
+            {
+              "color": "#52e3c1",
+              "h": 2,
+              "kind": "rect",
+              "w": 16,
+              "x": 0.0,
+              "y": -79.39999999999998
+            },
+            {
+              "color": "#302235",
+              "h": 5,
+              "kind": "rect",
+              "w": 32,
+              "x": -16.0,
+              "y": -69.39999999999998
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 28.636363636363637,
+              "x": -15.0,
+              "y": -68.39999999999998
+            }
+          ],
+          "name": "風球",
+          "species": "field-scene-flugel-field-orb",
+          "x": 850.0,
+          "y": 480
+        }
+      ],
+      "tick": 198
+    },
+    "thunder": {
+      "camera": 660,
+      "label": "招雷が落ちる",
+      "move": "FL03",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.6409774436090225,
+          "behind": [
+            {
+              "color": "#dc76ff",
+              "h": 65.12,
+              "kind": "rect",
+              "w": 2,
+              "x": -211.20000000000005,
+              "y": -65.12
+            },
+            {
+              "color": "#dc76ff",
+              "h": 65.12,
+              "kind": "rect",
+              "w": 2,
+              "x": -10.799999999999955,
+              "y": -65.12
+            },
+            {
+              "color": "#dc76ff44",
+              "h": 65.12,
+              "kind": "rect",
+              "w": 202.4000000000001,
+              "x": -211.20000000000005,
+              "y": -65.12
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -209.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -195.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -181.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -167.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -153.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -139.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -125.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -111.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -97.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -83.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -69.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -55.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -41.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -27.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#ebfff9",
+              "kind": "text",
+              "size": 13,
+              "text": "招雷",
+              "x": -110.0,
+              "y": 20
+            }
+          ],
+          "box": [
+            685,
+            25,
+            532,
+            297
+          ],
+          "file": "field-boss-packed/flugel-field-slash-sprites-v1.json",
+          "flip": false,
+          "h": 174,
+          "hover": 0,
+          "id": "boss-26310501",
+          "name": "合成獣・フリューゲルレーヴェ",
+          "species": "field-scene-flugel-field-slash",
+          "x": 960.0,
+          "y": 480
+        }
+      ],
+      "tick": 138
+    },
+    "thunder-ready": {
+      "camera": 512,
+      "label": "招雷・床の予告",
+      "move": "FL03",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.5144628099173554,
+          "behind": [
+            {
+              "color": "#dc76ff",
+              "h": 65.12,
+              "kind": "rect",
+              "w": 2,
+              "x": -211.20000000000005,
+              "y": -65.12
+            },
+            {
+              "color": "#dc76ff",
+              "h": 65.12,
+              "kind": "rect",
+              "w": 2,
+              "x": -10.799999999999955,
+              "y": -65.12
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -209.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -195.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -181.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -167.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -153.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -139.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -125.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -111.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -97.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -83.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -69.20000000000005,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -55.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -41.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#dc76ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -27.200000000000045,
+              "y": -5
+            },
+            {
+              "color": "#ebfff9",
+              "kind": "text",
+              "size": 13,
+              "text": "招雷",
+              "x": -110.0,
+              "y": 20
+            }
+          ],
+          "box": [
+            685,
+            625,
+            484,
+            408
+          ],
+          "file": "field-boss-packed/flugel-field-charge-sprites-v1.json",
+          "flip": false,
+          "h": 239,
+          "hover": 0,
+          "id": "boss-26310501",
+          "name": "合成獣・フリューゲルレーヴェ",
+          "species": "field-scene-flugel-field-charge",
+          "x": 960.0,
+          "y": 480
+        }
+      ],
+      "tick": 70
+    },
+    "wind-recover": {
+      "camera": 642,
+      "label": "使風を終える・反撃",
+      "move": "FL03",
+      "order": 12,
+      "parts": [
+        {
+          "anchorX": 0.5518763796909493,
+          "box": [
+            25,
+            1225,
+            453,
+            242
+          ],
+          "file": "field-boss-packed/flugel-field-down-sprites-v1.json",
+          "flip": false,
+          "h": 142,
+          "hover": 0,
+          "id": "boss-26310501",
+          "name": "合成獣・フリューゲルレーヴェ",
+          "species": "field-scene-flugel-field-down",
+          "x": 960.0,
+          "y": 480
+        }
+      ],
+      "tick": 390
+    },
+    "wind-sweep": {
+      "camera": 660,
+      "label": "使風・床の予告範囲を攻撃",
+      "move": "FL03",
+      "order": 11,
+      "parts": [
+        {
+          "anchorX": 0.5144628099173554,
+          "behind": [
+            {
+              "color": "#52e3c1",
+              "h": 65.12,
+              "kind": "rect",
+              "w": 2,
+              "x": -237.60000000000002,
+              "y": -65.12
+            },
+            {
+              "color": "#52e3c1",
+              "h": 65.12,
+              "kind": "rect",
+              "w": 2,
+              "x": -10.799999999999955,
+              "y": -65.12
+            },
+            {
+              "color": "#52e3c144",
+              "h": 65.12,
+              "kind": "rect",
+              "w": 228.80000000000007,
+              "x": -237.60000000000002,
+              "y": -65.12
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -235.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -221.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -207.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -193.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -179.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -165.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -151.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -137.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -123.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -109.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -95.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -81.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -67.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -53.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -39.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#52e3c1",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -25.600000000000023,
+              "y": -5
+            },
+            {
+              "color": "#ebfff9",
+              "kind": "text",
+              "size": 13,
+              "text": "使風",
+              "x": -123.19999999999999,
+              "y": 20
+            }
+          ],
+          "box": [
+            685,
+            625,
+            484,
+            408
+          ],
+          "file": "field-boss-packed/flugel-field-charge-sprites-v1.json",
+          "flip": false,
+          "h": 239,
+          "hover": 0,
+          "id": "boss-26310501",
+          "name": "合成獣・フリューゲルレーヴェ",
+          "species": "field-scene-flugel-field-charge",
+          "x": 960.0,
+          "y": 480
+        }
+      ],
+      "tick": 356
+    }
+  },
   "geo-field-court": {
     "pillar-broken": {
       "camera": 355,
@@ -24267,6 +28398,2048 @@
         }
       ],
       "tick": 198
+    }
+  },
+  "immortal-construct-root-hollow": {
+    "bloom-burst": {
+      "camera": 632,
+      "label": "灼焔の華・予告範囲に着弾",
+      "move": "IC03",
+      "order": 11,
+      "parts": [
+        {
+          "anchorX": 0.5399159663865546,
+          "behind": [
+            {
+              "color": "#e46a9133",
+              "h": 63.36,
+              "kind": "rect",
+              "w": 220.0,
+              "x": -228.79999999999995,
+              "y": -63.360000000000014
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -226.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -212.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -198.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -184.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -170.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -156.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -142.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -128.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -114.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -100.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -86.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -72.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -58.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -44.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -30.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -16.799999999999955,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            625,
+            476,
+            438
+          ],
+          "file": "field-boss-packed/immortal-construct-field-bloom-sprites-v1.json",
+          "flip": false,
+          "h": 237,
+          "hover": 0,
+          "id": "boss-25140101",
+          "marks": [
+            {
+              "alpha": 0.09803847577293365,
+              "color": "#e46a91",
+              "h": 27,
+              "kind": "effect",
+              "w": 44,
+              "x": 0.0,
+              "y": -106
+            }
+          ],
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-bloom",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 332
+    },
+    "bloom-chant": {
+      "camera": 632,
+      "label": "灼焔の華をためる",
+      "move": "IC03",
+      "order": 10,
+      "parts": [
+        {
+          "anchorX": 0.5399159663865546,
+          "behind": [
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -226.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -212.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -198.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -184.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -170.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -156.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -142.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -128.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -114.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -100.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -86.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -72.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -58.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -44.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -30.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -16.799999999999955,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            625,
+            476,
+            438
+          ],
+          "file": "field-boss-packed/immortal-construct-field-bloom-sprites-v1.json",
+          "flip": false,
+          "h": 237,
+          "hover": 0,
+          "id": "boss-25140101",
+          "marks": [
+            {
+              "alpha": 0.15000000000000005,
+              "color": "#e46a91",
+              "h": 27,
+              "kind": "effect",
+              "w": 44,
+              "x": 0.0,
+              "y": -106
+            },
+            {
+              "color": "#ffce71",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -22.0,
+              "y": -251
+            },
+            {
+              "color": "#ffce71",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -7.0,
+              "y": -251
+            },
+            {
+              "color": "#ffce71",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": 8.0,
+              "y": -251
+            }
+          ],
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-bloom",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 276
+    },
+    "bloom-first": {
+      "camera": 632,
+      "label": "開花前の一波目",
+      "move": "IC03",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.5399159663865546,
+          "behind": [
+            {
+              "color": "#e46a9133",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 184.80000000000007,
+              "x": -193.60000000000002,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -191.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -163.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -149.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -135.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -121.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -107.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -93.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -79.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            625,
+            476,
+            438
+          ],
+          "file": "field-boss-packed/immortal-construct-field-bloom-sprites-v1.json",
+          "flip": false,
+          "h": 237,
+          "hover": 0,
+          "id": "boss-25140101",
+          "marks": [
+            {
+              "alpha": 0.10757359312880715,
+              "color": "#e46a91",
+              "h": 27,
+              "kind": "effect",
+              "w": 44,
+              "x": 0.0,
+              "y": -106
+            },
+            {
+              "color": "#ffce71",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -22.0,
+              "y": -251
+            },
+            {
+              "color": "#ffce71",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -7.0,
+              "y": -251
+            },
+            {
+              "color": "#ffce71",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": 8.0,
+              "y": -251
+            }
+          ],
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-bloom",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 150
+    },
+    "bloom-glow": {
+      "camera": 523,
+      "label": "花が光る・開花の予告",
+      "move": "IC03",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.5399159663865546,
+          "box": [
+            685,
+            625,
+            476,
+            438
+          ],
+          "file": "field-boss-packed/immortal-construct-field-bloom-sprites-v1.json",
+          "flip": false,
+          "h": 237,
+          "hover": 0,
+          "id": "boss-25140101",
+          "marks": [
+            {
+              "alpha": 0.2019615242270663,
+              "color": "#e46a91",
+              "h": 27,
+              "kind": "effect",
+              "w": 44,
+              "x": 0.0,
+              "y": -106
+            }
+          ],
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-bloom",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 68
+    },
+    "bloom-hits-1": {
+      "camera": 618,
+      "label": "開花を中断できる・残り1打",
+      "move": "IC03",
+      "order": 14,
+      "parts": [
+        {
+          "anchorX": 0.5399159663865546,
+          "behind": [
+            {
+              "color": "#e46a9133",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 184.79999999999995,
+              "x": -193.5999999999999,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -18.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -32.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -46.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -60.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -74.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -88.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -102.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -116.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -130.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -144.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -158.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -172.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -186.79999999999995,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            625,
+            476,
+            438
+          ],
+          "file": "field-boss-packed/immortal-construct-field-bloom-sprites-v1.json",
+          "flip": true,
+          "h": 237,
+          "hover": 0,
+          "id": "boss-25140101",
+          "marks": [
+            {
+              "alpha": 0.15783157153320299,
+              "color": "#e46a91",
+              "h": 27,
+              "kind": "effect",
+              "w": 44,
+              "x": -0.0,
+              "y": -106
+            },
+            {
+              "color": "#ffce71",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": 12.0,
+              "y": -251
+            },
+            {
+              "color": "#625154",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -3.0,
+              "y": -251
+            },
+            {
+              "color": "#625154",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -18.0,
+              "y": -251
+            }
+          ],
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-bloom",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 157
+    },
+    "bloom-hits-2": {
+      "camera": 618,
+      "label": "開花を中断できる・残り2打",
+      "move": "IC03",
+      "order": 13,
+      "parts": [
+        {
+          "anchorX": 0.5399159663865546,
+          "behind": [
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -18.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -32.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -46.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -60.799999999999955,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -74.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -88.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -102.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -116.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -130.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -144.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -158.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -172.79999999999995,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -186.79999999999995,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            625,
+            476,
+            438
+          ],
+          "file": "field-boss-packed/immortal-construct-field-bloom-sprites-v1.json",
+          "flip": true,
+          "h": 237,
+          "hover": 0,
+          "id": "boss-25140101",
+          "marks": [
+            {
+              "alpha": 0.20948669168242862,
+              "color": "#e46a91",
+              "h": 27,
+              "kind": "effect",
+              "w": 44,
+              "x": -0.0,
+              "y": -106
+            },
+            {
+              "color": "#ffce71",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": 12.0,
+              "y": -251
+            },
+            {
+              "color": "#ffce71",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -3.0,
+              "y": -251
+            },
+            {
+              "color": "#625154",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -18.0,
+              "y": -251
+            }
+          ],
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-bloom",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 121
+    },
+    "bloom-interrupted": {
+      "camera": 618,
+      "label": "本体へ3打を当て、開花を中断",
+      "move": "IC03",
+      "order": 15,
+      "parts": [
+        {
+          "anchorX": 0.4681724845995893,
+          "box": [
+            25,
+            1225,
+            487,
+            248
+          ],
+          "file": "field-boss-packed/immortal-construct-field-down-sprites-v1.json",
+          "flip": true,
+          "h": 134,
+          "hover": 0,
+          "id": "boss-25140101",
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-down",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 193
+    },
+    "bloom-open": {
+      "camera": 632,
+      "label": "開花を中断できる・残り3打",
+      "move": "IC03",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.5399159663865546,
+          "behind": [
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -191.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -163.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -149.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -135.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -121.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -107.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -93.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -79.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            625,
+            476,
+            438
+          ],
+          "file": "field-boss-packed/immortal-construct-field-bloom-sprites-v1.json",
+          "flip": false,
+          "h": 237,
+          "hover": 0,
+          "id": "boss-25140101",
+          "marks": [
+            {
+              "alpha": 0.19242640687119283,
+              "color": "#e46a91",
+              "h": 27,
+              "kind": "effect",
+              "w": 44,
+              "x": 0.0,
+              "y": -106
+            },
+            {
+              "color": "#ffce71",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -22.0,
+              "y": -251
+            },
+            {
+              "color": "#ffce71",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -7.0,
+              "y": -251
+            },
+            {
+              "color": "#ffce71",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": 8.0,
+              "y": -251
+            }
+          ],
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-bloom",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 126
+    },
+    "bloom-recover": {
+      "camera": 618,
+      "label": "開花を終える・反撃",
+      "move": "IC03",
+      "order": 12,
+      "parts": [
+        {
+          "anchorX": 0.4681724845995893,
+          "box": [
+            25,
+            1225,
+            487,
+            248
+          ],
+          "file": "field-boss-packed/immortal-construct-field-down-sprites-v1.json",
+          "flip": false,
+          "h": 134,
+          "hover": 0,
+          "id": "boss-25140101",
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-down",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 366
+    },
+    "bloom-second": {
+      "camera": 632,
+      "label": "開花前の二波目",
+      "move": "IC03",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.5399159663865546,
+          "behind": [
+            {
+              "color": "#e46a9133",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 184.80000000000007,
+              "x": -193.60000000000002,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -191.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -163.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -149.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -135.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -121.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -107.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -93.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -79.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            625,
+            476,
+            438
+          ],
+          "file": "field-boss-packed/immortal-construct-field-bloom-sprites-v1.json",
+          "flip": false,
+          "h": 237,
+          "hover": 0,
+          "id": "boss-25140101",
+          "marks": [
+            {
+              "alpha": 0.1075735931288073,
+              "color": "#e46a91",
+              "h": 27,
+              "kind": "effect",
+              "w": 44,
+              "x": 0.0,
+              "y": -106
+            },
+            {
+              "color": "#ffce71",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -22.0,
+              "y": -251
+            },
+            {
+              "color": "#ffce71",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": -7.0,
+              "y": -251
+            },
+            {
+              "color": "#ffce71",
+              "h": 6,
+              "kind": "rect",
+              "w": 10,
+              "x": 8.0,
+              "y": -251
+            }
+          ],
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-bloom",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 234
+    },
+    "rake-first": {
+      "camera": 632,
+      "label": "根爪の二連掻き・一撃目",
+      "move": "IC01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5365344467640919,
+          "behind": [
+            {
+              "color": "#e46a9133",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 184.80000000000007,
+              "x": -193.60000000000002,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -191.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -163.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -149.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -135.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -121.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -107.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -93.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -79.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            25,
+            479,
+            324
+          ],
+          "file": "field-boss-packed/immortal-construct-field-rake-sprites-v1.json",
+          "flip": false,
+          "h": 175,
+          "hover": 0,
+          "id": "boss-25140101",
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-rake",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 110
+    },
+    "rake-second": {
+      "camera": 632,
+      "label": "根爪の二連掻き・二撃目",
+      "move": "IC01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5365344467640919,
+          "behind": [
+            {
+              "color": "#e46a9133",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 184.80000000000007,
+              "x": -193.60000000000002,
+              "y": -59.84000000000003
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -191.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -163.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -149.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -135.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -121.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -107.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -93.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -79.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -5
+            }
+          ],
+          "box": [
+            685,
+            25,
+            479,
+            324
+          ],
+          "file": "field-boss-packed/immortal-construct-field-rake-sprites-v1.json",
+          "flip": false,
+          "h": 175,
+          "hover": 0,
+          "id": "boss-25140101",
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-rake",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 181
+    },
+    "rake-warning": {
+      "camera": 498,
+      "label": "根爪の二連掻き・予告",
+      "move": "IC01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.4786150712830957,
+          "behind": [
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -191.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -177.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -163.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -149.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -135.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -121.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -107.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -93.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -79.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -65.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -51.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -37.60000000000002,
+              "y": -5
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -23.600000000000023,
+              "y": -5
+            }
+          ],
+          "box": [
+            25,
+            25,
+            491,
+            370
+          ],
+          "file": "field-boss-packed/immortal-construct-field-ready-sprites-v1.json",
+          "flip": false,
+          "h": 200,
+          "hover": 0,
+          "id": "boss-25140101",
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-ready",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 61
+    },
+    "seed-first": {
+      "camera": 442,
+      "label": "赤葉の種・一粒目が着弾",
+      "move": "IC02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5069444444444444,
+          "behind": [
+            {
+              "color": "#e46a9133",
+              "h": 52.8,
+              "kind": "rect",
+              "w": 88.0,
+              "x": -44.0,
+              "y": -4.800000000000011
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 34.0,
+              "y": 43
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 20.0,
+              "y": 43
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 6.0,
+              "y": 43
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -8.0,
+              "y": 43
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -22.0,
+              "y": 43
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -36.0,
+              "y": 43
+            }
+          ],
+          "box": [
+            685,
+            1225,
+            288,
+            112
+          ],
+          "file": "field-boss-packed/immortal-construct-field-seed-sprites-v1.json",
+          "flip": true,
+          "h": 61,
+          "hover": 48,
+          "id": "immortal-seed-1",
+          "name": "赤葉の種",
+          "species": "field-scene-immortal-construct-field-seed",
+          "x": 1010.8,
+          "y": 480
+        },
+        {
+          "anchorX": 0.521551724137931,
+          "box": [
+            25,
+            625,
+            464,
+            391
+          ],
+          "file": "field-boss-packed/immortal-construct-field-wing-sprites-v1.json",
+          "flip": true,
+          "h": 211,
+          "hover": 0,
+          "id": "boss-25140101",
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-wing",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 135
+    },
+    "seed-first-ready": {
+      "camera": 442,
+      "label": "赤葉の種・一粒目が飛ぶ",
+      "move": "IC02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5069444444444444,
+          "behind": [
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -15.866666666666674,
+              "y": 43
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -29.866666666666674,
+              "y": 43
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -43.866666666666674,
+              "y": 43
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -57.866666666666674,
+              "y": 43
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -71.86666666666667,
+              "y": 43
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -85.86666666666667,
+              "y": 43
+            }
+          ],
+          "box": [
+            685,
+            1225,
+            288,
+            112
+          ],
+          "file": "field-boss-packed/immortal-construct-field-seed-sprites-v1.json",
+          "flip": true,
+          "h": 61,
+          "hover": 48,
+          "id": "immortal-seed-1",
+          "name": "赤葉の種",
+          "species": "field-scene-immortal-construct-field-seed",
+          "x": 960.9333333333333,
+          "y": 480
+        },
+        {
+          "anchorX": 0.521551724137931,
+          "box": [
+            25,
+            625,
+            464,
+            391
+          ],
+          "file": "field-boss-packed/immortal-construct-field-wing-sprites-v1.json",
+          "flip": true,
+          "h": 211,
+          "hover": 0,
+          "id": "boss-25140101",
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-wing",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 112
+    },
+    "seed-second": {
+      "camera": 442,
+      "label": "赤葉の種・二粒目が着弾",
+      "move": "IC02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5069444444444444,
+          "behind": [
+            {
+              "color": "#e46a9133",
+              "h": 52.8,
+              "kind": "rect",
+              "w": 88.0,
+              "x": -44.0,
+              "y": -4.800000000000011
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 34.0,
+              "y": 43
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 20.0,
+              "y": 43
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 6.0,
+              "y": 43
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -8.0,
+              "y": 43
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -22.0,
+              "y": 43
+            },
+            {
+              "color": "#ffce71",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -36.0,
+              "y": 43
+            }
+          ],
+          "box": [
+            685,
+            1225,
+            288,
+            112
+          ],
+          "file": "field-boss-packed/immortal-construct-field-seed-sprites-v1.json",
+          "flip": true,
+          "h": 61,
+          "hover": 48,
+          "id": "immortal-seed-1",
+          "name": "赤葉の種",
+          "species": "field-scene-immortal-construct-field-seed",
+          "x": 1125.2,
+          "y": 480
+        },
+        {
+          "anchorX": 0.521551724137931,
+          "box": [
+            25,
+            625,
+            464,
+            391
+          ],
+          "file": "field-boss-packed/immortal-construct-field-wing-sprites-v1.json",
+          "flip": true,
+          "h": 211,
+          "hover": 0,
+          "id": "boss-25140101",
+          "name": "不滅の副産物",
+          "species": "field-scene-immortal-construct-field-wing",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 214
     }
   },
   "legatus-field-hall": {

@@ -13,7 +13,7 @@ import {backgroundMeasurements} from './scenery-measurements.js';
 import {placementSignature} from './placement-signature.js';
 import {setupPlacementPosition} from './placement-position.js';
 import {setupMapNodePicker} from './map-node-picker.js';
-import {loadImageSet,drawCombatRect,omitCombatDraw,combatOpacity} from './sprite-images.js';
+import {loadImageSet,drawCombatRect,drawCombatEffect,omitCombatDraw,combatOpacity} from './sprite-images.js';
 import {spriteBounds,paintSprite,rectangleCount,forEachRectangle,openingRects,drawShoukiCore} from './sprite-layers.js';
 import {setupPlacementPicker} from './placement-picker.js';
 import {scenery,sceneryDefinitions,sceneryStatus,loadScenery} from './scenery.js';
@@ -26,9 +26,12 @@ async function json(path){const r=await fetch(path);if(!r.ok)throw Error(path);r
 // so fractional edges land on the same pixels as the combat frame.
 
 function paintMechanismMark(ctx,mark,x,y,flip){
- const px=x+(flip?-(mark.x+(mark.w??0)):mark.x),py=y+mark.y;
+ const width=mark.kind==='rect'?mark.w:0;
+ const px=x+(flip?-mark.x-width:mark.x),py=y+mark.y;
  if(mark.kind==='rect'){
   ctx.fillStyle=mark.color;ctx.fillRect(px,py,mark.w,mark.h);
+ }else if(mark.kind==='effect'){
+  drawCombatEffect(ctx,mark,px,py);
  }else{
   ctx.save();ctx.font=`bold ${mark.size}px 'Yu Gothic UI',sans-serif`;ctx.textAlign='center';
   ctx.lineWidth=3;ctx.strokeStyle='#2a484868';ctx.strokeText(mark.text,px,py);
