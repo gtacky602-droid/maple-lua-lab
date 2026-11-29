@@ -1,0 +1,81 @@
+{
+  "byInput": {
+    "left-tap": {
+      "poses": [
+        "lift",
+        "apex",
+        "fall",
+        "land"
+      ],
+      "landingTicks": 9
+    },
+    "left-hold": {
+      "poses": [
+        "lift",
+        "apex",
+        "fall",
+        "land"
+      ],
+      "landingTicks": 9
+    },
+    "left-drop": {
+      "poses": [
+        "fall",
+        "land"
+      ],
+      "landingTicks": 9
+    },
+    "right-tap": {
+      "poses": [
+        "lift",
+        "apex",
+        "fall",
+        "land"
+      ],
+      "landingTicks": 9
+    },
+    "right-hold": {
+      "poses": [
+        "lift",
+        "apex",
+        "fall",
+        "land"
+      ],
+      "landingTicks": 9
+    },
+    "right-drop": {
+      "poses": [
+        "fall",
+        "land"
+      ],
+      "landingTicks": 9
+    }
+  },
+  "packedComparisons": 60,
+  "coOpPeerPoses": 4,
+  "sameActorFootAnchor": true,
+  "baseline": "6177306d8296b1e201cd980ff3803fda4a9d64b2",
+  "matchedMovementTicks": 600,
+  "art": {
+    "atlas": "traveler-air-atlas-v1.png",
+    "pack": "traveler-air-packed-v1.json",
+    "source": "isolated traveler jump prototype derived from the lab idle and run art",
+    "atlasSha256": "dbfc441e2ef7963ae2711b2ee62c6fa8b43a0921fb9d30ef853b96c490fcf65d",
+    "packSha256": "a0c646d4abf631eb3b2d3c7fb84664c1efe858728299b57f7a5cc13e3334b239",
+    "rectangleCountAcrossEightPoses": {
+      "legacy": 17633,
+      "h48c32": 9685,
+      "h32c16": 4257
+    },
+    "lightVs32ColorPercentReduction": 56.05
+  },
+  "regression": {
+    "idleAndRunning": "pass",
+    "travelerUtilityChecks": 16,
+    "earnedTerrain": {
+      "result": "same failure on both revisions",
+      "assertion": "the fourth spawn at sites-hunt-41818 has y=431 and is within 160px to the right",
+      "fixture": "work/cap-fresh-route/lv200-save.json used because the expected draft fixture was absent"
+    }
+  }
+}

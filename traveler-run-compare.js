@@ -10,6 +10,7 @@ try{
  const motion=el('motion');
  const samples=()=>jumps[side.value][motion.value];
  const cache=new Map();
+ let jumpFrames;
  const runLayers=new Map(),faceCandidate=el('faceCandidate');
  faceCandidate.onchange=()=>{if(frames.length)draw()};
  const nativeScale=el('nativeScale');
@@ -30,14 +31,16 @@ try{
   el('jumpNote').hidden=!sample;
   el('runSheet').hidden=motion.value!=='run';
   el('runCacheControl').hidden=Boolean(sample)||palettePixels.checked;
-  const pose=sample?sample.pose-1:phase;
+  const jumpPose=typeof sample?.pose==='string'?sample.pose:null;
+  const pose=sample&&!jumpPose?sample.pose-1:phase;
   el('footRevision').hidden=motion.value!=='run'||side.value!=='left'||pose!==2;
-  const frame=frames[pose],image=frame.image;
-  const refined=faceCandidate.checked&&(pose===2||(side.value==='left'&&pose===3));
+  const frame=jumpPose?jumpFrames[side.value+'-'+jumpPose]:frames[pose],image=frame.image;
+  const refined=!sample&&faceCandidate.checked&&(pose===2||(side.value==='left'&&pose===3));
   if(refined&&!frame.candidate)frame.candidate=travelerFaceCandidate(frame.art,image,side.value,pose+1);
-  const art=refined?frame.candidate:frame.art,height=pose===0?88:88*art.box[3]/100;
+  const art=refined?frame.candidate:frame.art,height=sample?.height??(pose===0?88:88*art.box[3]/100);
   const nativeRun=!sample&&nativeScale.checked;
   el('nativeScaleControl').hidden=Boolean(sample);
+  faceCandidate.closest('label').hidden=Boolean(sample);
   document.querySelector('.art').toggleAttribute('data-native',nativeRun);
   const scale=sample?0.62:nativeRun?1:1.6;
   const bounds=spriteBounds(art,height*scale,-(sample?.lift??0)*scale);
@@ -95,8 +98,11 @@ try{
    ctx.restore();
    if(profile){const g=art.profiles[profile];canvas.closest('figure').querySelector('small').textContent=g.width+' × '+g.height+' px・'+rectangleCount(g)+'矩形・'+cost}
   }
-  el('phase').textContent=(phase+1)+' / '+(samples()?.length??frames.length)+' コマ'+(sample?'・'+(sample.ground?'接地':'地面から '+sample.lift.toFixed(1)+' px'):'');
-  el('phase').dataset.file=files[side.value][pose+1];
+  const poseName={lift:'踏み切り',apex:'空中',fall:'落下',land:'着地'};
+  el('phase').textContent=(phase+1)+' / '+(samples()?.length??frames.length)+' コマ'+
+   (jumpPose?'・'+poseName[jumpPose]:'')+(sample?'・'+(sample.ground?'接地':'地面から '+sample.lift.toFixed(1)+' px'):'');
+  el('phase').dataset.file=jumpPose?art.source:files[side.value][pose+1];
+  el('phase').dataset.pose=jumpPose??'';
   if(quality.open){
    const url=new URL(location.href);
    for(const [key,value] of Object.entries({side:side.value,motion:motion.value,frame:phase+1,region}))url.searchParams.set(key,value);
@@ -119,12 +125,17 @@ try{
    if(!cache.has(value))cache.set(value,Promise.all(Object.values(files[value]).map(async file=>{
     const art=await json('assets/motion-packed/'+file);return {art,image:await sheet(art.source)};
    })).catch(e=>{cache.delete(value);throw e}));
-   const selected=await cache.get(value);
+   const air=samples()&&!jumpFrames?
+    json('assets/traveler-air-packed-v1.json').then(async data=>{
+     const image=await sheet('traveler-air-atlas-v1.png');
+     jumpFrames=Object.fromEntries(Object.entries(data).map(([key,art])=>[key,{art,image}]));
+    }):null;
+   const [selected]=await Promise.all([cache.get(value),air]);
    if(token!==version)return;
    frames=selected;
    if(Number.isInteger(initialFrame)&&initialFrame>=0&&initialFrame<(samples()?.length??frames.length))phase=initialFrame;
    draw();play.disabled=step.disabled=el('runSheet').disabled=el('worstFrame').disabled=false;schedule();
-  }catch{if(token===version)el('error').textContent='走行素材を読み込めませんでした。'}
+  }catch{if(token===version)el('error').textContent='動きの素材を読み込めませんでした。'}
  }
  play.onclick=()=>{playing=!playing;schedule()};
  step.onclick=()=>{playing=false;schedule();advance()};

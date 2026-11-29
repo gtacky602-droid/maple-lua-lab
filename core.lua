@@ -447,7 +447,7 @@ end
 local function physics(s,a,dt,move,held,manual)
  if C.moveActorOverride and C.moveActorOverride(s,a,dt,move,held) then
   if manual and move~=0 and a.walk==move then reportMotion(s,a,'walk',s.t,a.dir) end
-  a.runDistance=nil;return
+  a.runDistance=nil;a.jumpLiftAt=nil;a.jumpLandAt=nil;return
  end
  local oldy=a.y
  local wasGrounded,previousMove=a.ground,a.walk
@@ -480,6 +480,7 @@ local function physics(s,a,dt,move,held,manual)
  a.coyote=a.ground and .08 or max(0,a.coyote-dt)
  if a.buffer>0 and a.coyote>0 then
   a.vy=-650;a.buffer=0;a.ground=false;a.coyote=0
+  if a.id==1 then a.jumpLiftAt=s.t end
   if manual then reportMotion(s,a,'jump',a.jumpInputAt) end
  end
  a.buffer=max(0,a.buffer-dt);a.drop=max(0,a.drop-dt)
@@ -488,12 +489,19 @@ local function physics(s,a,dt,move,held,manual)
  local gravity=C.fieldGravityFactor and C.fieldGravityFactor(s,a) or 1
  a.vy=a.vy+1300*gravity*dt
  if (a.glide or 0)>0 then a.vy=min(a.vy,90);a.glide=max(0,a.glide-dt) end
+ local contactSpeed=a.vy
  a.y=a.y+a.vy*dt;a.ground=false
  if a.vy>=0 then for _,p in ipairs(s.platforms) do
   if (p.y==480 or a.drop<=0) and a.x>=p.x and a.x<=p.x+p.w and oldy<=p.y and a.y>=p.y then a.y=p.y;a.vy=0;a.ground=true;a.glide=0;break end
  end end
  -- The run art advances by actual ground travel, including when slowed by a wall.
  if a.id==1 then
+  if a.ground then
+   a.jumpLiftAt=nil
+   if not wasGrounded and contactSpeed>165 then a.jumpLandAt=s.t end
+  else
+   a.jumpLandAt=nil
+  end
   a.runDistance=wasGrounded and a.ground and move~=0 and move==previousMove and ((a.runDistance or 0)+abs(dx)) or 0
  end
 end
@@ -514,7 +522,10 @@ function C.checkPartyDefeat(s)
  if s.actors[s.active].hp<=0 then
   if s.actors[3-s.active].hp>0 then s.active=3-s.active
   elseif not (C.handlesPartyWipe and C.handlesPartyWipe(s)) then
-   for _,a in ipairs(s.actors) do a.hp=a.maxhp;a.x=140+a.id*60;a.y=480;a.inv=3 end
+   for _,a in ipairs(s.actors) do
+    a.hp=a.maxhp;a.x=140+a.id*60;a.y=480;a.inv=3
+    a.jumpLiftAt=nil;a.jumpLandAt=nil
+   end
    s.returns=s.returns+1;event(s,'return')
   end
  end
@@ -749,7 +760,9 @@ function C.frame(s,mode,profile)
    local asset=a.id==1 and (a.walk~=0 and 2 or 1) or (a.lock>0 and 4 or 3)
    local amberArt=asset==3 and C.amberIdleArt or asset==4 and C.amberBowArt
    local companionArt=a.id==2 and C.companionArt and C.companionArt[s.companion]
-   if asset==1 and C.travelerIdleArt then
+   if a.id==1 and C.drawTravelerJumpArt and C.drawTravelerJumpArt(artFrame,s,a,s.camera,mode,profile) then
+    -- The jump pose uses the same foot position as the ground poses.
+   elseif asset==1 and C.travelerIdleArt then
     C.drawTravelerIdleArt(artFrame,s,a,mode,profile)
    elseif asset==2 and C.travelerRunArt then
     C.drawTravelerRunArt(artFrame,s,a,mode,profile)

@@ -13,7 +13,10 @@ return function(C)
    s.enemies={{id=1,x=650,home=650,y=480,hp=360,maxhp=360,respawn=0,cd=2,warning=0,kind=1,boss=true}}
   end
   s.effects={};s.numbers={};s.pending={};s.decoys={};s.camera=0
-  for i,a in ipairs(s.actors) do a.x=200-(i-1)*50;a.y=480;a.vy=0;a.ground=true;a.inv=2 end
+  for i,a in ipairs(s.actors) do
+   a.x=200-(i-1)*50;a.y=480;a.vy=0;a.ground=true;a.inv=2
+   a.jumpLiftAt=nil;a.jumpLandAt=nil
+  end
   if zone=='town' then for _,a in ipairs(s.actors) do a.hp=a.maxhp end end
  end
  function C.action(s,key)

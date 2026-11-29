@@ -1,0 +1,153 @@
+{
+  "chrome": "158.0.8127.38",
+  "live": {
+    "right": {
+      "right-lift": {
+        "box": [
+          34,
+          13,
+          76,
+          83
+        ],
+        "x": 242,
+        "y": 378.1666666666667,
+        "h": 83
+      },
+      "right-apex": {
+        "box": [
+          122,
+          19,
+          72,
+          77
+        ],
+        "x": 319,
+        "y": 326.52777777777777,
+        "h": 77
+      },
+      "right-fall": {
+        "box": [
+          236,
+          9,
+          68,
+          87
+        ],
+        "x": 336.5,
+        "y": 339.1666666666667,
+        "h": 87
+      },
+      "right-land": {
+        "box": [
+          351,
+          18,
+          67,
+          78
+        ],
+        "x": 343.5,
+        "y": 340,
+        "h": 78
+      }
+    },
+    "left": {
+      "left-lift": {
+        "box": [
+          4,
+          114,
+          75,
+          84
+        ],
+        "x": 305,
+        "y": 244.66666666666666,
+        "h": 84
+      },
+      "left-apex": {
+        "box": [
+          142,
+          121,
+          71,
+          77
+        ],
+        "x": 224.5,
+        "y": 186.5277777777778,
+        "h": 77
+      },
+      "left-fall": {
+        "box": [
+          254,
+          110,
+          72,
+          88
+        ],
+        "x": 140.5,
+        "y": 329.52777777777777,
+        "h": 88
+      },
+      "left-land": {
+        "box": [
+          364,
+          120,
+          71,
+          78
+        ],
+        "x": 133.5,
+        "y": 340,
+        "h": 78
+      }
+    }
+  },
+  "mobileWidth": 390,
+  "gallery": {
+    "left-tap": {
+      "count": 16,
+      "poses": [
+        "lift",
+        "apex",
+        "fall",
+        "land"
+      ],
+      "maxLift": 25.72
+    },
+    "left-hold": {
+      "count": 21,
+      "poses": [
+        "lift",
+        "apex",
+        "fall",
+        "land"
+      ],
+      "maxLift": 156.72
+    },
+    "right-tap": {
+      "count": 16,
+      "poses": [
+        "lift",
+        "apex",
+        "fall",
+        "land"
+      ],
+      "maxLift": 25.72
+    },
+    "right-hold": {
+      "count": 21,
+      "poses": [
+        "lift",
+        "apex",
+        "fall",
+        "land"
+      ],
+      "maxLift": 156.72
+    }
+  },
+  "playAndPause": true,
+  "errors": [],
+  "offline": {
+    "mobileWidth": 390,
+    "synchronizedClips": {
+      "left-tap": 16,
+      "left-hold": 21,
+      "right-tap": 16,
+      "right-hold": 21
+    }
+  },
+  "runningSheetExports": 8,
+  "idleRunningAndMapPlacementRegression": "pass"
+}

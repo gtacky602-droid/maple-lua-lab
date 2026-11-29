@@ -63,9 +63,11 @@ try{
   const r=canvas.getBoundingClientRect();
   canvas.dispatchEvent(new MouseEvent('click',{clientX:r.left+400/960*r.width,clientY:r.top+470/540*r.height}));
  });
+ await map.waitForFunction(()=>window.mapArt?.ready && window.mapArt.visuals?.length);
  const placement=()=>map.evaluate(()=>({pose:window.mapArt.visuals.at(-1),item:window.mapArt.placements.at(-1),grounded:window.mapArt.grounded}));
  const right=await placement();assert.equal(right.pose.source,idle.right);
  await map.locator('#placements button').last().click();await map.locator('#flipSelected').click();
+ await map.waitForFunction(()=>window.mapArt?.ready && window.mapArt.visuals?.length);
  const left=await placement();assert.equal(left.pose.source,idle.left);
  assert.deepEqual(left.item,{...right.item,flip:true});
  assert.deepEqual([left.pose.y,left.pose.height,left.grounded],[480,88,true]);

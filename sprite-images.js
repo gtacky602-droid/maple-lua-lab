@@ -146,8 +146,9 @@ export async function loadImageSet(names,{concurrency=6,onProgress=()=>{},makeIm
  return images;
 }
 export async function loadSpriteImages(status){
+ const sources=[...spriteImageNames.filter(name=>!deferredSprites.has(name)),...atlasNames,'traveler-air-atlas-v1.png'];
  try{
-  const images=await loadImageSet([...spriteImageNames.filter(name=>!deferredSprites.has(name)),...atlasNames],{onProgress:(done,total)=>{if(status)status.textContent=`画像を読み込み中 ${done} / ${total}`}});
+  const images=await loadImageSet(sources,{onProgress:(done,total)=>{if(status)status.textContent=`画像を読み込み中 ${done} / ${total}`}});
   return {bossImages:images,bossAtlas:images[atlasNames[0]],atlas:images[atlasNames[1]]};
  }catch(error){if(status)status.textContent=error.message;throw error}
 }
