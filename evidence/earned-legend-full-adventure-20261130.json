@@ -1,0 +1,1503 @@
+{
+  "scope": "One earned campaign save from 139 to all 276 active story reports. Full active boss records on the same lineage. The quest expedition is scripted in Lua; Chrome verifies the atlas, two Fontaine gates with a representative fight, and the final restore.",
+  "initialSha256": "b1d06b485b6b655f4abbe0025b17da36e33921eb665d685e6c2855624bb82701",
+  "completedSaveSha256": "4a80a83c7339d27842bc206a090f9c0deb46c2ae17e91e0557966da26badb202",
+  "campaign": [
+    {
+      "kind": "legend-first-pass",
+      "inputSha256": "b1d06b485b6b655f4abbe0025b17da36e33921eb665d685e6c2855624bb82701",
+      "outputSha256": "6b144fd7c93841e29f54269ca77c14dc41438f0c5e1d42e7dad682615bab8346",
+      "reports": 139,
+      "node": "dornman-camp",
+      "newReports": [],
+      "newLegendClears": [
+        {
+          "id": "legend-liyue_rulers_of_chizhang_mountains",
+          "node": "chizhang-legend-terrace"
+        },
+        {
+          "id": "legend-fontaine_vivianne_of_the_lake",
+          "node": "vivianne-legend-bank"
+        },
+        {
+          "id": "legend-fontaine_ninianne_of_the_lake",
+          "node": "ninianne-legend-bank"
+        },
+        {
+          "id": "legend-fontaine_yseut",
+          "node": "yseut-legend-court"
+        },
+        {
+          "id": "legend-fontaine_automated_supercomputing_field_generator",
+          "node": "gravity-device-legend-terrace"
+        },
+        {
+          "id": "legend-fontaine_rocky_avildsen",
+          "node": "rocky-legend-ledge"
+        },
+        {
+          "id": "legend-fontaine_liam",
+          "node": "liam-legend-pond"
+        },
+        {
+          "id": "legend-fontaine_ocean_circuit_judge",
+          "node": "ocean-judge-legend-pool"
+        },
+        {
+          "id": "legend-fontaine_fairy_knight_twins",
+          "node": "fairy-knight-twins-legend-court"
+        },
+        {
+          "id": "legend-fontaine_swords_of_the_gorge",
+          "node": "swords-of-the-gorge-legend-rift"
+        },
+        {
+          "id": "legend-fontaine_fading_veteran",
+          "node": "fading-veteran-legend-wreck"
+        },
+        {
+          "id": "legend-fontaine_dobharcu_lord_of_the_hidden",
+          "node": "dobharcu-legend-garden"
+        },
+        {
+          "id": "legend-fontaine_luachra_the_brilliant",
+          "node": "luachra-legend-shelf"
+        },
+        {
+          "id": "legend-fontaine_chassanion",
+          "node": "chassanion-legend-bubble-room"
+        },
+        {
+          "id": "legend-natlan_sappho",
+          "node": "tepeakak-sappho-bank"
+        },
+        {
+          "id": "legend-natlan_polychrome_tristars",
+          "node": "witztli-tristars-camp"
+        },
+        {
+          "id": "legend-natlan_undead",
+          "node": "night-trial-undead"
+        },
+        {
+          "id": "legend-natlan_chimalli",
+          "node": "night-trial-chimalli"
+        },
+        {
+          "id": "legend-natlan_atlatl",
+          "node": "night-trial-atlatl"
+        },
+        {
+          "id": "legend-natlan_cihuacoatl",
+          "node": "night-trial-cihuacoatl"
+        },
+        {
+          "id": "legend-natlan_rilai",
+          "node": "night-wind-rilai-clearing"
+        },
+        {
+          "id": "legend-natlan_fallen_dawnstar",
+          "node": "night-trial-fallen-dawnstar"
+        },
+        {
+          "id": "legend-natlan_ironbeard",
+          "node": "night-trial-ironbeard"
+        },
+        {
+          "id": "legend-natlan_potapo",
+          "node": "night-trial-potapo"
+        },
+        {
+          "id": "legend-natlan_tupayo",
+          "node": "night-trial-tupayo"
+        },
+        {
+          "id": "legend-natlan_reji",
+          "node": "night-trial-reji"
+        },
+        {
+          "id": "legend-natlan_tupu",
+          "node": "night-trial-tupu"
+        },
+        {
+          "id": "legend-natlan_peak",
+          "node": "atocpan-peak-cave"
+        },
+        {
+          "id": "legend-natlan_battlegoat_ironclaw",
+          "node": "atocpan-battlegoat-ironclaw-field"
+        },
+        {
+          "id": "legend-natlan_last_tenochtzitoc",
+          "node": "zapabay-tenochtzitoc-shallows"
+        },
+        {
+          "id": "legend-natlan_infinitesimal",
+          "node": "sacred-mountain-east-isle-dais"
+        },
+        {
+          "id": "legend-nod_hexadecatonic_mandragora",
+          "node": "nod-mandragora-cliff-foot"
+        },
+        {
+          "id": "legend-nod_hiljetta",
+          "node": "nod-hiljetta-peninsula-camp"
+        },
+        {
+          "id": "legend-nod_homesick_lone_wolf",
+          "node": "nod-homesick-wolf-lakeland"
+        },
+        {
+          "id": "legend-snez_furiosa",
+          "node": "sne-furiosa-domain-outlook"
+        },
+        {
+          "id": "legend-mondstadt_churldric",
+          "node": "dorn-churldric-cooking-camp"
+        }
+      ]
+    },
+    {
+      "kind": "highland-branches",
+      "inputSha256": "6b144fd7c93841e29f54269ca77c14dc41438f0c5e1d42e7dad682615bab8346",
+      "outputSha256": "d8e7d62ea000ff5a5a91a8c8f3e8571bc5ee2ede7c5605d8f53e9931b7c4be4c",
+      "reports": 163,
+      "node": "novokichev-camp",
+      "newReports": [
+        "bygone-lit-passage",
+        "bygone-sound-book",
+        "bygone-stone-rubbings",
+        "chenyu-loading-landing",
+        "chenyu-tea-delivery",
+        "chenyu-tea-with-friends",
+        "enkan-coverless-log",
+        "enkan-safety-leaflet",
+        "enkan-shadow-crossing",
+        "novo-equipment-route",
+        "novo-expedition-ready",
+        "novo-return-report",
+        "ochka-sifter-clear",
+        "ochka-stopover-survey",
+        "ochka-wall-marks",
+        "spine-noon-pattern",
+        "spine-ridge-record",
+        "spine-wind-route",
+        "tunigi-fragment-return",
+        "tunigi-return-design",
+        "tunigi-vent-record",
+        "windward-flags",
+        "windward-lookouts",
+        "windward-tower-clear"
+      ]
+    },
+    {
+      "kind": "legend-quest-gates",
+      "inputSha256": "d8e7d62ea000ff5a5a91a8c8f3e8571bc5ee2ede7c5605d8f53e9931b7c4be4c",
+      "outputSha256": "be5ab7fe60a099ae9fd879312987fb10db44eaeff236673e5a7f9832db4b8cdb",
+      "reports": 177,
+      "node": "nod-north-harbor",
+      "newReports": [
+        "fon-beryl-thermal-vents",
+        "fon-erinnyes-root-water-survey",
+        "fon-hidden-lab-access",
+        "fon-mapped-bygone-current",
+        "natlan-rainbow-cave-keys",
+        "nod-bonemos-offerings",
+        "nod-bureau-lift-check",
+        "nod-hiisi-palace-mirrors",
+        "nod-north-landmark-round",
+        "sky-pavilion-notes",
+        "sne-crystal-stream-survey",
+        "sne-rescue-three-mice",
+        "sne-suspicious-lantern",
+        "sne-svetloredovka-cavern-check"
+      ],
+      "newLegendClears": [
+        {
+          "id": "legend-fontaine_cineas",
+          "node": "cineas-legend-chamber"
+        },
+        {
+          "id": "legend-fontaine_deianeira_of_snezhevna",
+          "node": "deianeira-legend-lab"
+        },
+        {
+          "id": "legend-fontaine_iron_viscount",
+          "node": "iron-viscount-legend-pool"
+        },
+        {
+          "id": "legend-fontaine_mageblade_corrouge",
+          "node": "erinnyes-corrouge-cleft"
+        },
+        {
+          "id": "legend-natlan_balachko",
+          "node": "toyac-balachko-inner-cave"
+        },
+        {
+          "id": "legend-mondstadt_maha_vasudevayaputra",
+          "node": "sky-maha-pavilion-court"
+        },
+        {
+          "id": "legend-nod_sigurd",
+          "node": "nod-sigurd-grave-court"
+        },
+        {
+          "id": "legend-nod_crab_tsar",
+          "node": "nod-crab-tsar-palace"
+        },
+        {
+          "id": "legend-nod_raskolnikov",
+          "node": "nod-raskolnikov-upper-ring"
+        },
+        {
+          "id": "legend-snez_elder_blighttree",
+          "node": "sne-crystal-tree-refuge"
+        },
+        {
+          "id": "legend-snez_rowdy_beast_host",
+          "node": "sne-novokichev-ore-yard"
+        },
+        {
+          "id": "legend-snez_bandersnatch",
+          "node": "sne-bandersnatch-ice-cavern"
+        },
+        {
+          "id": "legend-snez_ancient_ironquill",
+          "node": "sne-ancient-mouse-den"
+        }
+      ]
+    },
+    {
+      "kind": "final-legend-gates",
+      "inputSha256": "be5ab7fe60a099ae9fd879312987fb10db44eaeff236673e5a7f9832db4b8cdb",
+      "outputSha256": "49da07779852e4e0fda0bd634704fa383bee91523a20159bd991b9e0d3c3c6ac",
+      "reports": 184,
+      "node": "nod-town",
+      "newReports": [
+        "frost-commander-console-test",
+        "frost-wujian-access-survey",
+        "natlan-sulfurous-resonant-stones",
+        "natlan-toyac-electro-crystals",
+        "natlan-witztli-three-echoes",
+        "ochka-floating-island-spiritway",
+        "sne-snow-sculptor-bouts"
+      ],
+      "newLegendClears": [
+        {
+          "id": "legend-natlan_cocijo",
+          "node": "toyac-cocijo-stone-ring"
+        },
+        {
+          "id": "legend-natlan_tlatzacuilotl",
+          "node": "night-trial-tlatzacuilotl"
+        },
+        {
+          "id": "legend-natlan_ichcahuipilli",
+          "node": "night-trial-ichcahuipilli"
+        },
+        {
+          "id": "legend-natlan_bronzelock",
+          "node": "ochka-bronzelock-island-court"
+        },
+        {
+          "id": "legend-snez_churin",
+          "node": "sne-churin-snow-court"
+        },
+        {
+          "id": "legend-frostmoon_prism_slime",
+          "node": "frost-prism-slime-basin"
+        },
+        {
+          "id": "legend-frostmoon_mushteshir",
+          "node": "frost-mushteshir-inner-chamber"
+        }
+      ]
+    },
+    {
+      "kind": "hidden-worlds",
+      "inputSha256": "49da07779852e4e0fda0bd634704fa383bee91523a20159bd991b9e0d3c3c6ac",
+      "outputSha256": "f89723f76a599f9dcbb127bab02b55fe3f39d9c061ed955cff4923919e93409d",
+      "reports": 190,
+      "node": "fontaine-hub",
+      "newReports": [
+        "golden-little-boat",
+        "golden-trace-shadows",
+        "simulanka-folded-road",
+        "simulanka-open-page",
+        "veluriyam-bottle-ticket",
+        "veluriyam-trolley-lookout"
+      ]
+    },
+    {
+      "kind": "growth-lessons",
+      "inputSha256": "f89723f76a599f9dcbb127bab02b55fe3f39d9c061ed955cff4923919e93409d",
+      "outputSha256": "5b46d84ed7eff46268b74fbd65d51f24f28e7f176c67687405c6d0f772be163e",
+      "reports": 201,
+      "node": "fontaine-hub",
+      "newReports": [
+        "growth-abyss",
+        "growth-first-imprint",
+        "growth-inherit-gear",
+        "growth-lunar-practice",
+        "growth-pair-imprint",
+        "growth-partner-swap",
+        "growth-star-practice",
+        "growth-stygian",
+        "growth-targeted-gear",
+        "growth-upgrade-gear",
+        "growth-weekly"
+      ]
+    },
+    {
+      "kind": "field-notes",
+      "inputSha256": "5b46d84ed7eff46268b74fbd65d51f24f28e7f176c67687405c6d0f772be163e",
+      "outputSha256": "59b0a426ced8bd2485020f3497aff8d63c0b3eaea4a74d799affaa88c7cc0355",
+      "reports": 206,
+      "node": "natlan-hub",
+      "newReports": [
+        "natlan-atocpan-landmarks",
+        "natlan-seaward-signs",
+        "natlan-southern-trail-survey",
+        "natlan-two-pillar-trails",
+        "threadline-survey"
+      ],
+      "physicalOrTransportLegs": 87
+    },
+    {
+      "kind": "waypoint-surveys",
+      "inputSha256": "59b0a426ced8bd2485020f3497aff8d63c0b3eaea4a74d799affaa88c7cc0355",
+      "outputSha256": "6ee8c0cb4444f98d95fdc6f4a5f1ac57e78f4b7192dbe802db2a78ea2a3c07d9",
+      "reports": 259,
+      "node": "simulanka-hub",
+      "newReports": [
+        "bygone-survey",
+        "chasm-stonehall-survey",
+        "chasm-survey",
+        "chasm-west-survey",
+        "chasm-wetland-survey",
+        "chenyu-survey",
+        "dornman-survey",
+        "dragonspine-survey",
+        "enkanomiya-survey",
+        "fon-mapped-depth-samples",
+        "fon-mapped-north-lock",
+        "fon-mapped-nostoi-record",
+        "fon-morte-sluice-survey",
+        "fontaine-entry-check",
+        "golden-explore",
+        "ina-mapped-enkan-beacons",
+        "ina-mapped-seirai-ferry",
+        "ina-mapped-undersea-floor",
+        "inazuma-delivery",
+        "liyue-entry-check",
+        "liyue-mapped-chasm-shaft",
+        "liyue-mapped-east-shore",
+        "liyue-mapped-hidden-cave",
+        "mond-border-check",
+        "mond-mapped-islet",
+        "mond-mapped-lakeside",
+        "mond-mapped-snowline",
+        "nat-mapped-mountain-layers",
+        "nat-mapped-ochka-supplies",
+        "nat-mapped-resort-canal",
+        "nat-mapped-sky-lift",
+        "nat-mapped-valley-trail",
+        "natlan-ancient-excavation-wall",
+        "natlan-entry-check",
+        "nod-mapped-frostmoon-shadow",
+        "nod-mapped-harbor-lamp",
+        "nod-mapped-north-bay",
+        "nod-mapped-paha-shadow",
+        "novokichev-survey",
+        "ochkanatlan-survey",
+        "simulanka-explore",
+        "sne-mapped-east-wall",
+        "sne-mapped-four-tower-floors",
+        "sne-mapped-track-walk",
+        "sne-mapped-works-wire",
+        "snezhnaya-entry-check",
+        "sum-mapped-desert-wind",
+        "sum-mapped-tunigi-water",
+        "sum-mapped-twin-shaft",
+        "sumeru-entry-check",
+        "tunigi-survey",
+        "veluriyam-explore",
+        "wingspan-survey"
+      ],
+      "physicalOrTransportLegs": 433
+    },
+    {
+      "kind": "patrols",
+      "inputSha256": "6ee8c0cb4444f98d95fdc6f4a5f1ac57e78f4b7192dbe802db2a78ea2a3c07d9",
+      "outputSha256": "7c3e48d24c5abe8397863817c47994ceb35634668e8664663a026e7e077014b5",
+      "reports": 271,
+      "node": "snezhnaya-hub",
+      "newReports": [
+        "emilie-join",
+        "fontaine-contract",
+        "inazuma-contract",
+        "liyue-contract",
+        "liyue-supply",
+        "mond-contract",
+        "mond-patrol",
+        "natlan-contract",
+        "nod-contract",
+        "snezhnaya-contract",
+        "snow-rail-clear",
+        "sumeru-contract"
+      ]
+    },
+    {
+      "kind": "workshops",
+      "inputSha256": "7c3e48d24c5abe8397863817c47994ceb35634668e8664663a026e7e077014b5",
+      "outputSha256": "c25ae33c2b7f338497f4ef262c5a88da8d2f8866311cdbbc43a25fede44db2e8",
+      "reports": 274,
+      "node": "snezhnaya-hub",
+      "newReports": [
+        "liyue-stone-marks",
+        "snow-rail-pressure",
+        "threadline-restore"
+      ]
+    },
+    {
+      "kind": "regional-quests",
+      "inputSha256": "c25ae33c2b7f338497f4ef262c5a88da8d2f8866311cdbbc43a25fede44db2e8",
+      "outputSha256": "4a80a83c7339d27842bc206a090f9c0deb46c2ae17e91e0557966da26badb202",
+      "reports": 276,
+      "node": "mond-town",
+      "newReports": [
+        "mond-night-banner-quest",
+        "mond-return-box-quest"
+      ]
+    }
+  ],
+  "quests": 276,
+  "encounters": {
+    "ordinaryFieldAndOriginal": 63,
+    "localLegends": 56,
+    "weekly": 16,
+    "stygian": 7,
+    "total": 142
+  },
+  "mapProgress": {
+    "atlasNodes": 1528,
+    "nodesVisitedInThisSave": 786,
+    "activeNodes": 1516
+  },
+  "atlasTraversedFromCompleteSave": {
+    "startVisited": 786,
+    "mainVisited": 1515,
+    "acrossHaulingChoices": 1516,
+    "active": 1516,
+    "alternate": {
+      "approach": [
+        {
+          "approach": "現在地から右へ",
+          "from": "liyue-harbor",
+          "hint": "移動に1.8秒",
+          "id": "liyue-cart-lift",
+          "label": "昇降機",
+          "level": 20,
+          "mode": "lift",
+          "name": "璃月・港の荷揚げ台",
+          "previewX": 840,
+          "region": "region-02"
+        }
+      ],
+      "level": 36,
+      "mainRestriction": "今回はもう一方の道を整備しました。",
+      "restoredAt": "liyue-harbor",
+      "sourceSha256": "a1a95a812d8428a3b6a4821d22050cac25881fed89bf02422a5123348892ca84",
+      "visited": "liyue-cart-lift"
+    },
+    "scriptedRooms": [
+      {
+        "authority": "weekly fight",
+        "clearTicks": 278,
+        "resumedAt": "fontaine-hub",
+        "room": "narwhal-inner-echo"
+      },
+      {
+        "authority": "weekly fight",
+        "clearTicks": 318,
+        "resumedAt": "nod-town",
+        "room": "nod-false-moon-rift"
+      },
+      {
+        "authority": "M map",
+        "room": "veluriyam-rail-end",
+        "stops": [
+          {
+            "mode": "rail",
+            "origin": "veluriyam-hub",
+            "target": "veluriyam-trolley-out"
+          },
+          {
+            "mode": "rail",
+            "origin": "veluriyam-trolley-out",
+            "target": "veluriyam-rail-end"
+          }
+        ]
+      },
+      {
+        "authority": "M map",
+        "room": "veluriyam-hub",
+        "stops": [
+          {
+            "mode": "rail",
+            "origin": "veluriyam-rail-end",
+            "target": "veluriyam-trolley-back"
+          },
+          {
+            "mode": "rail",
+            "origin": "veluriyam-trolley-back",
+            "target": "veluriyam-hub"
+          }
+        ]
+      },
+      {
+        "authority": "M map",
+        "room": "veluriyam-petal-stop",
+        "stops": [
+          {
+            "mode": "rail",
+            "origin": "veluriyam-hub",
+            "target": "veluriyam-trolley-out"
+          },
+          {
+            "mode": "rail",
+            "origin": "veluriyam-trolley-out",
+            "target": "veluriyam-petal-stop"
+          }
+        ]
+      },
+      {
+        "authority": "M map",
+        "room": "sites-vlm-06",
+        "stops": [
+          {
+            "mode": "rail",
+            "origin": "veluriyam-petal-stop",
+            "target": "sites-mirage-fair-out"
+          },
+          {
+            "mode": "rail",
+            "origin": "sites-mirage-fair-out",
+            "target": "sites-vlm-06"
+          }
+        ]
+      },
+      {
+        "authority": "M map",
+        "room": "sites-vlm-05",
+        "stops": [
+          {
+            "mode": "rail",
+            "origin": "sites-vlm-06",
+            "target": "sites-mirage-fair-in"
+          },
+          {
+            "mode": "rail",
+            "origin": "sites-mirage-fair-in",
+            "target": "veluriyam-petal-stop"
+          },
+          {
+            "mode": "rail",
+            "origin": "veluriyam-petal-stop",
+            "target": "veluriyam-trolley-out"
+          },
+          {
+            "mode": "rail",
+            "origin": "veluriyam-trolley-out",
+            "target": "veluriyam-rail-end"
+          },
+          {
+            "mode": "walk",
+            "origin": "veluriyam-rail-end",
+            "target": "sites-vlm-05"
+          }
+        ]
+      },
+      {
+        "authority": "M map",
+        "room": "sites-vlm-07",
+        "stops": [
+          {
+            "mode": "walk",
+            "origin": "sites-vlm-05",
+            "target": "veluriyam-rail-end"
+          },
+          {
+            "mode": "rail",
+            "origin": "veluriyam-rail-end",
+            "target": "veluriyam-trolley-back"
+          },
+          {
+            "mode": "rail",
+            "origin": "veluriyam-trolley-back",
+            "target": "veluriyam-petal-stop"
+          },
+          {
+            "mode": "rail",
+            "origin": "veluriyam-petal-stop",
+            "target": "sites-mirage-fair-out"
+          },
+          {
+            "mode": "rail",
+            "origin": "sites-mirage-fair-out",
+            "target": "sites-vlm-06"
+          },
+          {
+            "mode": "walk",
+            "origin": "sites-vlm-06",
+            "target": "sites-vlm-07"
+          }
+        ]
+      },
+      {
+        "authority": "M map",
+        "room": "sites-vlm-08",
+        "stops": [
+          {
+            "mode": "walk",
+            "origin": "sites-vlm-07",
+            "target": "sites-vlm-08"
+          }
+        ]
+      },
+      {
+        "authority": "M map",
+        "room": "sites-mirage-fair-in",
+        "stops": [
+          {
+            "mode": "walk",
+            "origin": "sites-vlm-08",
+            "target": "sites-vlm-07"
+          },
+          {
+            "mode": "walk",
+            "origin": "sites-vlm-07",
+            "target": "sites-vlm-06"
+          },
+          {
+            "mode": "rail",
+            "origin": "sites-vlm-06",
+            "target": "sites-mirage-fair-in"
+          }
+        ]
+      },
+      {
+        "authority": "M map",
+        "room": "veluriyam-petal-stop",
+        "stops": [
+          {
+            "mode": "rail",
+            "origin": "sites-mirage-fair-in",
+            "target": "veluriyam-petal-stop"
+          }
+        ]
+      },
+      {
+        "authority": "M map",
+        "room": "sites-sim-05",
+        "stops": [
+          {
+            "mode": "walk",
+            "origin": "simulanka-hub",
+            "target": "sites-sim-02"
+          },
+          {
+            "mode": "walk",
+            "origin": "sites-sim-02",
+            "target": "sites-sim-04"
+          },
+          {
+            "mode": "rail",
+            "origin": "sites-sim-04",
+            "target": "sites-star-rail-out"
+          },
+          {
+            "mode": "rail",
+            "origin": "sites-star-rail-out",
+            "target": "sites-sim-05"
+          }
+        ]
+      },
+      {
+        "authority": "M map",
+        "room": "sites-sim-06-side-arena",
+        "stops": [
+          {
+            "mode": "walk",
+            "origin": "sites-sim-05",
+            "target": "sites-sim-06"
+          },
+          {
+            "mode": "walk",
+            "origin": "sites-sim-06",
+            "target": "sites-sim-06-side-arena"
+          }
+        ]
+      },
+      {
+        "authority": "M map",
+        "room": "sites-sim-07",
+        "stops": [
+          {
+            "mode": "walk",
+            "origin": "sites-sim-06-side-arena",
+            "target": "sites-sim-06"
+          },
+          {
+            "mode": "walk",
+            "origin": "sites-sim-06",
+            "target": "sites-sim-05"
+          },
+          {
+            "mode": "lift",
+            "origin": "sites-sim-05",
+            "target": "sites-sim-07"
+          }
+        ]
+      },
+      {
+        "authority": "M map",
+        "room": "sites-sim-08-side-arena",
+        "stops": [
+          {
+            "mode": "walk",
+            "origin": "sites-sim-07",
+            "target": "sites-sim-08"
+          },
+          {
+            "mode": "walk",
+            "origin": "sites-sim-08",
+            "target": "sites-sim-08-side-arena"
+          }
+        ]
+      },
+      {
+        "authority": "M map",
+        "room": "sites-star-rail-in",
+        "stops": [
+          {
+            "mode": "walk",
+            "origin": "sites-sim-08-side-arena",
+            "target": "sites-sim-08"
+          },
+          {
+            "mode": "walk",
+            "origin": "sites-sim-08",
+            "target": "sites-sim-07"
+          },
+          {
+            "mode": "lift",
+            "origin": "sites-sim-07",
+            "target": "sites-sim-05"
+          },
+          {
+            "mode": "rail",
+            "origin": "sites-sim-05",
+            "target": "sites-star-rail-in"
+          }
+        ]
+      },
+      {
+        "authority": "M map",
+        "room": "sites-sim-04",
+        "stops": [
+          {
+            "mode": "rail",
+            "origin": "sites-star-rail-in",
+            "target": "sites-sim-04"
+          }
+        ]
+      }
+    ],
+    "chrome": {
+      "sourceSha256": "b5af04cb2e51c9998385c250f8f3ac9e4b4b14217740680b5e43a10c70d0acf7",
+      "rockShelves": {
+        "hint": "上段の入口・低い岩棚から二段登る",
+        "entered": "natlan-flag-cleft"
+      },
+      "train": {
+        "boarded": "sites-star-rail-out",
+        "arrived": "sites-sim-05",
+        "automaticArrival": true
+      },
+      "checkedRegionCounts": 23,
+      "suspendedRegionHidden": true,
+      "restoredAt": "sites-sim-05",
+      "errors": []
+    },
+    "saveSha256": "b5af04cb2e51c9998385c250f8f3ac9e4b4b14217740680b5e43a10c70d0acf7"
+  },
+  "atlasInChrome": {
+    "sourceSha256": "f89723f76a599f9dcbb127bab02b55fe3f39d9c061ed955cff4923919e93409d",
+    "search": "地方伝説",
+    "matches": 56,
+    "reports": 190,
+    "hiddenRegions": 3,
+    "tested": [
+      {
+        "id": "legend-liyue_rulers_of_chizhang_mountains",
+        "node": "chizhang-legend-terrace",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "liyue-wp-64830",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_cineas",
+        "node": "cineas-legend-chamber",
+        "clears": 1,
+        "access": [
+          "fon-mapped-bygone-current"
+        ],
+        "finalApproach": "bygone-wp-68610",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_vivianne_of_the_lake",
+        "node": "vivianne-legend-bank",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "fon-wp-50056",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_ninianne_of_the_lake",
+        "node": "ninianne-legend-bank",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "fon-wp-50042",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_yseut",
+        "node": "yseut-legend-court",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "fon-wp-50058",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_automated_supercomputing_field_generator",
+        "node": "gravity-device-legend-terrace",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "fon-wp-53859",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_rocky_avildsen",
+        "node": "rocky-legend-ledge",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "fon-wp-55780",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_liam",
+        "node": "liam-legend-pond",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "fon-wp-55781",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_deianeira_of_snezhevna",
+        "node": "deianeira-legend-lab",
+        "clears": 1,
+        "access": [
+          "fon-hidden-lab-access"
+        ],
+        "finalApproach": "fon-wp-55768",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_ocean_circuit_judge",
+        "node": "ocean-judge-legend-pool",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "fon-wp-50065",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_iron_viscount",
+        "node": "iron-viscount-legend-pool",
+        "clears": 1,
+        "access": [
+          "fon-beryl-thermal-vents"
+        ],
+        "finalApproach": "iron-viscount-thermal-gallery",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_fairy_knight_twins",
+        "node": "fairy-knight-twins-legend-court",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "fon-wp-50075",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_swords_of_the_gorge",
+        "node": "swords-of-the-gorge-legend-rift",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "fon-wp-50071",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_fading_veteran",
+        "node": "fading-veteran-legend-wreck",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "fon-wp-50073",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_dobharcu_lord_of_the_hidden",
+        "node": "dobharcu-legend-garden",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "fon-wp-50062",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_luachra_the_brilliant",
+        "node": "luachra-legend-shelf",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "fon-wp-53865",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_chassanion",
+        "node": "chassanion-legend-bubble-room",
+        "clears": 1,
+        "access": [
+          "fon-morte-sluice-survey"
+        ],
+        "finalApproach": "fon-wp-55765",
+        "entrances": 1
+      },
+      {
+        "id": "legend-fontaine_mageblade_corrouge",
+        "node": "erinnyes-corrouge-cleft",
+        "clears": 1,
+        "access": [
+          "fon-erinnyes-root-water-survey"
+        ],
+        "finalApproach": "erinnyes-root-waterway",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_sappho",
+        "node": "tepeakak-sappho-bank",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "nat-wp-72438",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_polychrome_tristars",
+        "node": "witztli-tristars-camp",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "nat-wp-72432",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_balachko",
+        "node": "toyac-balachko-inner-cave",
+        "clears": 1,
+        "access": [
+          "natlan-rainbow-cave-keys"
+        ],
+        "finalApproach": "toyac-rainbow-key-cave",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_cocijo",
+        "node": "toyac-cocijo-stone-ring",
+        "clears": 1,
+        "access": [
+          "natlan-toyac-electro-crystals"
+        ],
+        "finalApproach": "toyac-electro-crystal-shore",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_undead",
+        "node": "night-trial-undead",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "temple-east-totem-pond",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_chimalli",
+        "node": "night-trial-chimalli",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "temple-northwest-totem-ravine",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_tlatzacuilotl",
+        "node": "night-trial-tlatzacuilotl",
+        "clears": 1,
+        "access": [
+          "natlan-sulfurous-resonant-stones"
+        ],
+        "finalApproach": "sulfurous-totem-cave",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_ichcahuipilli",
+        "node": "night-trial-ichcahuipilli",
+        "clears": 1,
+        "access": [
+          "natlan-witztli-three-echoes"
+        ],
+        "finalApproach": "witztli-sealed-stone-bank",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_atlatl",
+        "node": "night-trial-atlatl",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "ancient-excavation-upper-ledge",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_cihuacoatl",
+        "node": "night-trial-cihuacoatl",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "canopy-square-plateau",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_rilai",
+        "node": "night-wind-rilai-clearing",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "night-wind-seaward-fork",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_fallen_dawnstar",
+        "node": "night-trial-fallen-dawnstar",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "night-wind-seaward-fork",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_ironbeard",
+        "node": "night-trial-ironbeard",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "flower-feather-smiths-ridge",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_potapo",
+        "node": "night-trial-potapo",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "stadium-west-waterfall-foot",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_tupayo",
+        "node": "night-trial-tupayo",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "flower-feather-statue-back-cliff",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_reji",
+        "node": "night-trial-reji",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "tetenanco-seaward-foot",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_tupu",
+        "node": "night-trial-tupu",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "collective-eastern-headland",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_peak",
+        "node": "atocpan-peak-cave",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "atocpan-peak-rock-trail",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_battlegoat_ironclaw",
+        "node": "atocpan-battlegoat-ironclaw-field",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "atocpan-domain-side-clearing",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_last_tenochtzitoc",
+        "node": "zapabay-tenochtzitoc-shallows",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "nat-wp-85972",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_infinitesimal",
+        "node": "sacred-mountain-east-isle-dais",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "nat-wp-84107",
+        "entrances": 1
+      },
+      {
+        "id": "legend-natlan_bronzelock",
+        "node": "ochka-bronzelock-island-court",
+        "clears": 1,
+        "access": [
+          "ochka-floating-island-spiritway"
+        ],
+        "finalApproach": "ochka-bronzelock-floating-landing",
+        "entrances": 1
+      },
+      {
+        "id": "legend-nod_sigurd",
+        "node": "nod-sigurd-grave-court",
+        "clears": 1,
+        "access": [
+          "nod-bonemos-offerings"
+        ],
+        "finalApproach": "nod-bonemos-grave-path",
+        "entrances": 1
+      },
+      {
+        "id": "legend-nod_crab_tsar",
+        "node": "nod-crab-tsar-palace",
+        "clears": 1,
+        "access": [
+          "nod-hiisi-palace-mirrors"
+        ],
+        "finalApproach": "nod-hiisi-mirror-court",
+        "entrances": 1
+      },
+      {
+        "id": "legend-nod_raskolnikov",
+        "node": "nod-raskolnikov-upper-ring",
+        "clears": 1,
+        "access": [
+          "nod-bureau-lift-check"
+        ],
+        "finalApproach": "nod-bureau-upper-lift-station",
+        "entrances": 1
+      },
+      {
+        "id": "legend-nod_hexadecatonic_mandragora",
+        "node": "nod-mandragora-cliff-foot",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "nod-pyramid-seaward-steps",
+        "entrances": 1
+      },
+      {
+        "id": "legend-nod_hiljetta",
+        "node": "nod-hiljetta-peninsula-camp",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "nod-wind-fort-peninsula",
+        "entrances": 1
+      },
+      {
+        "id": "legend-nod_homesick_lone_wolf",
+        "node": "nod-homesick-wolf-lakeland",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "nod-aamsvaltnir-east-ridge",
+        "entrances": 1
+      },
+      {
+        "id": "legend-snez_churin",
+        "node": "sne-churin-snow-court",
+        "clears": 1,
+        "access": [
+          "sne-snow-sculptor-bouts"
+        ],
+        "finalApproach": "sne-churin-bragin-bout",
+        "entrances": 1
+      },
+      {
+        "id": "legend-snez_bandersnatch",
+        "node": "sne-bandersnatch-ice-cavern",
+        "clears": 1,
+        "access": [
+          "sne-svetloredovka-cavern-check"
+        ],
+        "finalApproach": "sne-svetloredovka-ice-passage",
+        "entrances": 1
+      },
+      {
+        "id": "legend-snez_furiosa",
+        "node": "sne-furiosa-domain-outlook",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "sne-obsession-scar-upper-trail",
+        "entrances": 1
+      },
+      {
+        "id": "legend-snez_ancient_ironquill",
+        "node": "sne-ancient-mouse-den",
+        "clears": 1,
+        "access": [
+          "sne-rescue-three-mice"
+        ],
+        "finalApproach": "sne-merciful-fissure",
+        "entrances": 1
+      },
+      {
+        "id": "legend-snez_elder_blighttree",
+        "node": "sne-crystal-tree-refuge",
+        "clears": 1,
+        "access": [
+          "sne-crystal-stream-survey"
+        ],
+        "finalApproach": "sne-crystal-prism-gallery",
+        "entrances": 1
+      },
+      {
+        "id": "legend-snez_rowdy_beast_host",
+        "node": "sne-novokichev-ore-yard",
+        "clears": 1,
+        "access": [
+          "sne-crystal-stream-survey",
+          "sne-suspicious-lantern"
+        ],
+        "finalApproach": "sne-novokichev-lantern-alley",
+        "entrances": 1
+      },
+      {
+        "id": "legend-mondstadt_churldric",
+        "node": "dorn-churldric-cooking-camp",
+        "clears": 1,
+        "access": [],
+        "finalApproach": "dorn-shieldrol-lake-trail",
+        "entrances": 1
+      },
+      {
+        "id": "legend-mondstadt_maha_vasudevayaputra",
+        "node": "sky-maha-pavilion-court",
+        "clears": 1,
+        "access": [
+          "sky-pavilion-notes"
+        ],
+        "finalApproach": "sky-sand-pavilion-walk",
+        "entrances": 1
+      },
+      {
+        "id": "legend-frostmoon_prism_slime",
+        "node": "frost-prism-slime-basin",
+        "clears": 1,
+        "access": [
+          "frost-wujian-access-survey"
+        ],
+        "finalApproach": "frost-wujian-south-trail",
+        "entrances": 1
+      },
+      {
+        "id": "legend-frostmoon_mushteshir",
+        "node": "frost-mushteshir-inner-chamber",
+        "clears": 1,
+        "access": [
+          "frost-commander-console-test",
+          "frost-wujian-access-survey"
+        ],
+        "finalApproach": "frost-ancient-moon-console",
+        "entrances": 1
+      }
+    ],
+    "errors": []
+  },
+  "accessQuestsInChrome": {
+    "cases": {
+      "fon-hidden-lab-access": {
+        "steps": 3,
+        "depths": [
+          {
+            "instrument": "gauge",
+            "direction": "up"
+          }
+        ],
+        "gateBefore": {
+          "from": "fon-wp-55768",
+          "reason": "フォンテーヌ・水辺の広場で依頼「水洞の奥の圧力扉」を報告してください。",
+          "questReason": null,
+          "opened": false
+        },
+        "gateAfter": {
+          "from": "fon-wp-55768",
+          "questReason": null,
+          "opened": true
+        },
+        "restoredReport": true,
+        "victory": {
+          "id": "legend-fontaine_deianeira_of_snezhevna",
+          "xp": 6372,
+          "clears": 1,
+          "restored": true
+        },
+        "payoutXp": 162000,
+        "payoutMora": 13600
+      },
+      "fon-beryl-thermal-vents": {
+        "steps": 6,
+        "depths": [
+          {
+            "instrument": "temperature",
+            "direction": "down"
+          },
+          {
+            "instrument": "current",
+            "direction": "up"
+          }
+        ],
+        "gateBefore": {
+          "from": "iron-viscount-thermal-gallery",
+          "reason": "フォンテーヌ・水辺の広場で依頼「ベリル地下の排熱門」を報告してください。",
+          "questReason": null,
+          "opened": false
+        },
+        "gateAfter": {
+          "from": "iron-viscount-thermal-gallery",
+          "questReason": null,
+          "opened": true
+        },
+        "restoredReport": true,
+        "compression": {
+          "png": 23,
+          "standard": 3456,
+          "light": 897
+        },
+        "payoutXp": 172000,
+        "payoutMora": 13900
+      }
+    },
+    "errors": [],
+    "source": "work/weekly-campaign-tour/lua-field-continuation/commission-save.json",
+    "sourceSha256": "b1d06b485b6b655f4abbe0025b17da36e33921eb665d685e6c2855624bb82701",
+    "level": 200
+  },
+  "finalRestoreInChrome": {
+    "sourceSha256": "4a80a83c7339d27842bc206a090f9c0deb46c2ae17e91e0557966da26badb202",
+    "checkpoint": "mond-town",
+    "level": 200,
+    "reports": 276,
+    "weeklyRecords": 56,
+    "stygianRecords": 28,
+    "guide": [
+      {
+        "from": "mond-town",
+        "id": "mond-road",
+        "label": "徒歩"
+      },
+      {
+        "from": "mond-road",
+        "id": "mond-border",
+        "label": "徒歩"
+      },
+      {
+        "from": "mond-border",
+        "id": "liyue-entry",
+        "label": "徒歩"
+      },
+      {
+        "from": "liyue-entry",
+        "id": "liyue-harbor",
+        "label": "徒歩"
+      },
+      {
+        "from": "liyue-harbor",
+        "id": "liyue-ferry",
+        "label": "舟・寄港"
+      },
+      {
+        "from": "liyue-ferry",
+        "id": "inazuma-port",
+        "label": "舟・寄港"
+      },
+      {
+        "from": "inazuma-port",
+        "id": "inazuma-road",
+        "label": "徒歩"
+      },
+      {
+        "from": "inazuma-road",
+        "id": "inazuma-town",
+        "label": "徒歩"
+      },
+      {
+        "from": "inazuma-town",
+        "id": "sumeru-entry",
+        "label": "舟・寄港"
+      },
+      {
+        "from": "sumeru-entry",
+        "id": "sumeru-hub",
+        "label": "徒歩"
+      },
+      {
+        "from": "sumeru-hub",
+        "id": "sumeru-field",
+        "label": "徒歩"
+      },
+      {
+        "from": "sumeru-field",
+        "id": "fontaine-entry",
+        "label": "徒歩"
+      },
+      {
+        "from": "fontaine-entry",
+        "id": "fontaine-hub",
+        "label": "徒歩"
+      },
+      {
+        "from": "fontaine-hub",
+        "id": "fontaine-field",
+        "label": "徒歩"
+      },
+      {
+        "from": "fontaine-field",
+        "id": "natlan-entry",
+        "label": "徒歩"
+      },
+      {
+        "from": "natlan-entry",
+        "id": "natlan-hub",
+        "label": "徒歩"
+      },
+      {
+        "from": "natlan-hub",
+        "id": "natlan-iansan-training",
+        "label": "徒歩"
+      }
+    ],
+    "restoredFromBrowserSave": true,
+    "errors": []
+  }
+}

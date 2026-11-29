@@ -11,7 +11,8 @@ const cases=[
  ['fon-hidden-lab-access','deianeira-legend-lab'],
  ['fon-beryl-thermal-vents','iron-viscount-legend-pool'],
 ];
-const earned=process.argv.includes('--earned');
+const campaign=process.argv.includes('--campaign');
+const earned=campaign||process.argv.includes('--earned');
 const sourceOverride=process.env.LAB_FONTAINE_SURVEY_SAVE;
 const work=process.env.LAB_TEST_OUTPUT||'work/earned-fontaine-access';
 const source=sourceOverride||'work/earned-fontaine-waterworks/waterworks-complete.json';
@@ -48,15 +49,18 @@ async function travelTo(target){
  for(const stop of route.stops)await drive.cross(stop.id,stop.gateX);
 }
 
-async function saveReload(id,count){
+async function saveReload(id,count,boss){
  await page.locator('#saveProgress').click();
- await page.waitForFunction(({id,count})=>{
-  const progress=JSON.parse(localStorage.getItem('maple-lua-lab.checkpoint.v1'))?.story.quests[id];
-  return count==null?progress?.status==='complete':progress?.count===count;
- },{id,count});
+ await page.waitForFunction(({id,count,boss})=>{
+  const checkpoint=JSON.parse(localStorage.getItem('maple-lua-lab.checkpoint.v1'));
+  const progress=checkpoint?.story.quests[id];
+  const questSaved=count==null?progress?.status==='complete':progress?.count===count;
+  return questSaved&&(!boss||checkpoint.endgame?.bosses?.[boss]?.clears===1);
+ },{id,count,boss});
  await page.locator('#loadProgress').click();
  await page.waitForFunction(()=>document.querySelector('#saveStatus').textContent.includes('町から再開'));
  await drive.waitNode('fontaine-hub');
+ if(boss)await page.waitForFunction(id=>window.lab.frame.endgame?.bosses?.[id]?.clears===1,boss);
 }
 
 async function compareInstruments(){
@@ -82,25 +86,67 @@ async function compareInstruments(){
 async function entrance(quest,arena,reportMissing){
  const route=await routeTo(arena,quest.id+'-'+(reportMissing?'before':'after'));
  const stop=route.stops.at(-1);
- assert.equal(route.status,'blocked');
+ const ready=campaign&&!reportMissing;
+ assert.equal(route.status,ready?'ready':'blocked');
  assert.equal(stop.id,arena);
- assert.equal(stop.reason,'必要Lv100');
- if(reportMissing)assert.match(stop.questReason,/報告/);
- else assert.equal(stop.questReason,undefined);
+ if(campaign){
+  if(reportMissing)assert.match(stop.questReason??stop.reason,/報告/);
+ }else{
+  assert.equal(stop.reason,'必要Lv100');
+  if(reportMissing)assert.match(stop.questReason,/報告/);
+  else assert.equal(stop.questReason,undefined);
+ }
  if(await drive.node()!==stop.from)await travelTo(stop.from);
  const gate=nodes[stop.from].exits.find(edge=>edge.to===arena);
  await drive.walk(gate.x);
  await drive.changeHeight(gate.y??480);
  await page.waitForFunction(arena=>window.lab.frame.storyNearbyPortal?.to===arena,arena);
  const nearby=(await frame()).storyNearbyPortal;
- assert.equal(nearby.reason,'必要レベル 100');
- assert.equal(nearby.questReason,stop.questReason);
- assert.equal(nearby.available,false);
+ if(!campaign){
+  assert.equal(nearby.reason,'必要レベル 100');
+  assert.equal(nearby.questReason,stop.questReason);
+ }
+ assert.equal(nearby.available,ready);
  const text=await page.locator('#nearbyPortalText').textContent();
  assert.equal(text.includes('報告'),reportMissing);
  await page.keyboard.press('KeyF');
- assert.equal(await drive.node(),stop.from);
- return {from:stop.from,reason:stop.reason,questReason:stop.questReason??null};
+ await drive.waitNode(ready?arena:stop.from);
+ return {from:stop.from,reason:stop.reason,questReason:stop.questReason??null,opened:ready};
+}
+
+async function clearDeianeira(){
+ const boss='legend-fontaine_deianeira_of_snezhevna';
+ await drive.walk(700);
+ await page.waitForFunction(id=>window.lab.frame.fieldBoss?.id===id,boss);
+ const before=await frame();
+ await page.locator('#game').click();
+ await page.evaluate(()=>{
+  const held=new Set();
+  function key(code,on){
+   if(held.has(code)===on)return;
+   if(on)held.add(code);else held.delete(code);
+   window.dispatchEvent(new KeyboardEvent(on?'keydown':'keyup',{code,bubbles:true,cancelable:true}));
+  }
+  function loop(){
+   const f=window.lab.frame,b=f.fieldBoss,a=f.actors[f.active-1];
+   if(!b||b.hp<=0){
+    for(const code of held)key(code,false);
+    return;
+   }
+   const dx=b.x-a.x,moving=Math.abs(dx)>74||dx*a.dir<0;
+   key('KeyD',moving&&dx>0);key('KeyA',moving&&dx<0);
+   key('KeyJ',Math.abs(dx)<115&&dx*a.dir>=0);
+   requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+ });
+ await page.waitForFunction(id=>window.lab.frame.endgame?.bosses?.[id]?.clears===1,boss);
+ const after=await frame();
+ assert.equal(after.returns,before.returns);
+ assert.ok(after.progression.total>before.progression.total);
+ await drive.warp('fontaine-hub');
+ await saveReload('fon-hidden-lab-access',null,boss);
+ return {id:boss,xp:after.progression.total-before.progression.total,clears:1,restored:true};
 }
 
 async function earnedPlay(id,arena){
@@ -145,9 +191,10 @@ async function earnedPlay(id,arena){
  assert.deepEqual([after.progression.questXp-before.progression.questXp,after.mora-before.mora],[quest.xp,quest.mora]);
  await saveReload(id);
  const gateAfter=await entrance(quest,arena,false);
- await drive.warp(quest.hub);
+ const victory=campaign&&id==='fon-hidden-lab-access'?await clearDeianeira():undefined;
+ if(await drive.node()!==quest.hub)await drive.warp(quest.hub);
  console.log('Reported and restored '+id);
- return {steps:quest.goal,depths,gateBefore,gateAfter,restoredReport:true,compression,
+ return {steps:quest.goal,depths,gateBefore,gateAfter,restoredReport:true,compression,victory,
   payoutXp:quest.xp,payoutMora:quest.mora};
 }
 
@@ -157,11 +204,19 @@ try{
  const result={};
  let level,sourceSha256;
  if(earned){
-  sourceSha256=createHash('sha256').update(await fs.readFile(source)).digest('hex');
+  const raw=await fs.readFile(source);
+  const checkpoint=JSON.parse(raw);
+  sourceSha256=createHash('sha256').update(raw).digest('hex');
   await page.locator('#importSave').setInputFiles(source);
-  await drive.waitNode('fontaine-hub');
+  await page.waitForFunction(({node,total})=>window.lab.frame.story?.node===node&&window.lab.frame.progression?.total===total,
+   {node:checkpoint.story.node,total:checkpoint.progression.total});
   level=(await frame()).progression.level;
-  if(sourceOverride)assert.ok(level>=94&&level<100);
+  if(campaign){
+   assert.equal(level,200);
+   if(await drive.node()!=='fontaine-hub')await drive.warp('fontaine-hub');
+   if(!(await frame()).holdAllyFire)await page.locator('#allyFire').click();
+   await page.waitForFunction(()=>window.lab.frame.holdAllyFire);
+  }else if(sourceOverride)assert.ok(level>=94&&level<100);
   else assert.equal(level,94);
   for(const [id,arena] of cases)result[id]=await earnedPlay(id,arena);
  }else for(const [id,arena] of cases){

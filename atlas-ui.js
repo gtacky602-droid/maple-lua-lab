@@ -169,7 +169,7 @@ export function initAtlas(action, clearKeys) {
   const visited = points.filter(item => item.visited).length;
   visitsCount.textContent = local ? '表示中の層　訪問済み '+visited+' ／ '+points.length : '';
   const matches = points.filter(item => !local || visits.value === 'all' || Boolean(item.visited) === (visits.value === 'visited')).filter(({name,level,boss,area}) =>
-   !query || [name + (level ? ' Lv' + level : ''),boss?.name,...entries(boss?.aliases),area]
+   !query || [name + (level ? ' Lv' + level : ''),boss?.name,bossKinds[boss?.kind],...entries(boss?.aliases),area]
     .filter(Boolean).some(value => value.normalize('NFKC').toLowerCase().includes(query)));
   const prompt = matches.length ? (byBoss ? 'ボスを選ぶ' : '地点を選ぶ') : '該当する地点なし';
   field.replaceChildren(new Option(prompt, ''), ...matches.map(item => {
