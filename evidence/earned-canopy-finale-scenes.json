@@ -1,0 +1,799 @@
+{
+  "runtime": "standard",
+  "summary": {
+    "arenas": 2,
+    "scenes": 14,
+    "profilesCompared": 3,
+    "sceneProfilePairs": 42,
+    "moves": 4,
+    "attackWindows": 5,
+    "restoredClears": 2,
+    "restoredQuestReports": 3,
+    "packedPoseFiles": 2,
+    "preservedEarlierArenas": 115,
+    "rectangleReductionPercent": {
+      "min": 66.40373940987439,
+      "max": 74.26900584795322,
+      "median": 70.54468480804896
+    },
+    "lightSilhouetteOverlapPercent": {
+      "min": 96.8564337820561,
+      "max": 97.30754463428681,
+      "median": 96.97192958118788
+    }
+  },
+  "lua": {
+    "sumeru-observatory-terrace": {
+      "route": [
+        "sumeru-observation-stop",
+        "sumeru-observatory-approach",
+        "sumeru-observatory-terrace"
+      ],
+      "saveKey": "sumeru-observatory-terrace",
+      "directScene": "cf01-active-2",
+      "playerLevel": 65,
+      "sourceSha256": "4ffbc09d78e80768f1b2d80734231288f30c62f354980e79e92b582cab741a7a",
+      "moves": {
+        "CF01": {
+          "active": [
+            {
+              "tick": 67,
+              "playerX": 741.0,
+              "playerY": 378.1666666666667,
+              "left": 637,
+              "right": 853,
+              "top": 429,
+              "first": 67
+            },
+            {
+              "tick": 108,
+              "playerX": 881.0,
+              "playerY": 422.5833333333333,
+              "left": 1007,
+              "right": 1223,
+              "top": 429,
+              "first": 108
+            }
+          ],
+          "warning": {
+            "tick": 66,
+            "playerHp": 384,
+            "zones": [
+              {
+                "left": 637,
+                "right": 853,
+                "top": 429,
+                "first": 67
+              },
+              {
+                "left": 1007,
+                "right": 1223,
+                "top": 429,
+                "first": 108
+              }
+            ]
+          },
+          "recovery": {
+            "tick": 129,
+            "durationTicks": 141,
+            "playerHp": 384,
+            "damageFactor": 1.35
+          }
+        },
+        "CF02": {
+          "active": [
+            {
+              "tick": 79,
+              "playerX": 944.0,
+              "playerY": 480,
+              "left": 779.0,
+              "right": 917.0,
+              "top": 342,
+              "first": 79
+            }
+          ],
+          "warning": {
+            "tick": 78,
+            "playerHp": 384,
+            "zones": [
+              {
+                "left": 779.0,
+                "right": 917.0,
+                "top": 342,
+                "first": 79
+              }
+            ]
+          },
+          "recovery": {
+            "tick": 99,
+            "durationTicks": 142,
+            "playerHp": 384,
+            "damageFactor": 1.35
+          }
+        }
+      },
+      "bossLevel": 60,
+      "payout": "quest-report",
+      "killReward": {
+        "xp": 0,
+        "mora": 0
+      },
+      "entryShelves": [
+        [
+          1460,
+          391
+        ]
+      ],
+      "restoredClears": 1,
+      "restoredReports": [
+        "sumeru-forest-levels",
+        "sumeru-observatory-map"
+      ],
+      "progress": {
+        "canopy": {
+          "startLevel": 62,
+          "endLevel": 64,
+          "wrongSettingRejected": true,
+          "routes": [
+            "sumeru-root-slope",
+            "sumeru-branch-run"
+          ],
+          "liftSeconds": 1.55,
+          "report": {
+            "quest": "sumeru-forest-levels",
+            "xp": 526257,
+            "mora": 2200
+          }
+        },
+        "observatory": {
+          "startLevel": 64,
+          "endLevel": 68,
+          "reportedQuest": {
+            "quest": "sumeru-observatory-map",
+            "xp": 1033165,
+            "mora": 3800
+          },
+          "canopyBossClears": 1,
+          "readback": true
+        },
+        "itineraries": []
+      }
+    },
+    "fontaine-grand-stage": {
+      "route": [
+        "fontaine-stage-watch",
+        "fontaine-scenery-booth",
+        "fontaine-grand-stage-approach",
+        "fontaine-grand-stage"
+      ],
+      "saveKey": "fontaine-grand-stage",
+      "directScene": "gf02-travel",
+      "playerLevel": 85,
+      "sourceSha256": "7036ab59ea7435d5f7f3dc527170932b2815dfa21a203b42fcd7afc7724a3062",
+      "moves": {
+        "GF01": {
+          "active": [
+            {
+              "tick": 70,
+              "playerX": 797.0,
+              "playerY": 378.1666666666667,
+              "left": 608,
+              "right": 1008,
+              "top": 424,
+              "first": 70
+            }
+          ],
+          "warning": {
+            "tick": 69,
+            "playerHp": 384,
+            "zones": [
+              {
+                "left": 608,
+                "right": 1008,
+                "top": 424,
+                "first": 70
+              }
+            ]
+          },
+          "recovery": {
+            "tick": 90,
+            "durationTicks": 138,
+            "playerHp": 384,
+            "damageFactor": 1.35
+          }
+        },
+        "GF02": {
+          "active": [
+            {
+              "tick": 81,
+              "playerX": 867.0,
+              "playerY": 302.52777777777777,
+              "left": 681,
+              "right": 1043,
+              "top": 431,
+              "first": 81
+            }
+          ],
+          "warning": {
+            "tick": 80,
+            "playerHp": 384,
+            "zones": [
+              {
+                "left": 681,
+                "right": 1043,
+                "top": 431,
+                "first": 81
+              }
+            ]
+          },
+          "travel": {
+            "origin": 976,
+            "destination": 748,
+            "firstX": 967.8571428571429,
+            "firstLeft": 900.8571428571429,
+            "firstRight": 1043,
+            "midpoint": {
+              "tick": 93,
+              "bossX": 870.1428571428571,
+              "left": 803.1428571428571,
+              "right": 945.2857142857143,
+              "playerX": 867.0,
+              "playerY": 244.02777777777777,
+              "top": 431
+            }
+          },
+          "recovery": {
+            "tick": 109,
+            "durationTicks": 139,
+            "playerHp": 384,
+            "damageFactor": 1.35
+          }
+        }
+      },
+      "bossLevel": 80,
+      "payout": "first-clear-and-quest-report",
+      "killReward": {
+        "xp": 0,
+        "mora": 0
+      },
+      "restoredClears": 1,
+      "restoredReports": [
+        "fontaine-grand-finale"
+      ],
+      "progress": {
+        "stagePlan": "deck",
+        "firstClearXp": 3020570,
+        "report": {
+          "quest": "fontaine-grand-finale",
+          "xp": 3550820,
+          "mora": 6100
+        },
+        "rehearsedPhases": [
+          "lights",
+          "wave",
+          "bow"
+        ],
+        "recordAfterReload": true
+      }
+    }
+  },
+  "browser": {
+    "sumeru-observatory-terrace": {
+      "entryLevel": 65,
+      "route": [
+        "sumeru-observation-stop",
+        "sumeru-observatory-approach",
+        "sumeru-observatory-terrace"
+      ],
+      "stages": {
+        "cf01-warning": {
+          "label": "枝下に広がる胞子・予告",
+          "move": "CF01",
+          "tick": 66,
+          "camera": 338,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3423,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.83139178418148,
+              "meanRgbError": 5.565637954859512
+            },
+            "h48c32": {
+              "rectangles": 2395,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.98876745598056,
+              "meanRgbError": 11.345286964603826
+            },
+            "h32c16": {
+              "rectangles": 1150,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.8564337820561,
+              "meanRgbError": 16.69969200507286
+            }
+          }
+        },
+        "cf01-active-1": {
+          "label": "枝下に広がる胞子・1拍目の発動",
+          "move": "CF01",
+          "tick": 67,
+          "camera": 341,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3423,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.83139178418148,
+              "meanRgbError": 5.565637954859512
+            },
+            "h48c32": {
+              "rectangles": 2395,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.98876745598056,
+              "meanRgbError": 11.345286964603826
+            },
+            "h32c16": {
+              "rectangles": 1150,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.8564337820561,
+              "meanRgbError": 16.69969200507286
+            }
+          }
+        },
+        "cf01-active-2": {
+          "label": "枝下に広がる胞子・2拍目の発動",
+          "move": "CF01",
+          "tick": 108,
+          "camera": 481,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3408,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.83139178418148,
+              "meanRgbError": 5.542965351348585
+            },
+            "h48c32": {
+              "rectangles": 2380,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.98876745598056,
+              "meanRgbError": 11.334133684455116
+            },
+            "h32c16": {
+              "rectangles": 1135,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.8564337820561,
+              "meanRgbError": 16.708465978207418
+            }
+          }
+        },
+        "cf01-recovery": {
+          "label": "枝下に広がる胞子の後・反撃",
+          "move": "CF01",
+          "tick": 129,
+          "camera": 523,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3394,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.83139178418148,
+              "meanRgbError": 5.542939761502636
+            },
+            "h48c32": {
+              "rectangles": 2366,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.98876745598056,
+              "meanRgbError": 11.334133684455116
+            },
+            "h32c16": {
+              "rectangles": 1121,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.8564337820561,
+              "meanRgbError": 16.708465978207418
+            }
+          }
+        },
+        "cf02-warning": {
+          "label": "足元から伸びる芽・予告",
+          "move": "CF02",
+          "tick": 78,
+          "camera": 544,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3403,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.83139178418148,
+              "meanRgbError": 5.542939761502636
+            },
+            "h48c32": {
+              "rectangles": 2375,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.98876745598056,
+              "meanRgbError": 11.334133684455116
+            },
+            "h32c16": {
+              "rectangles": 1130,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.8564337820561,
+              "meanRgbError": 16.708465978207418
+            }
+          }
+        },
+        "cf02-active-1": {
+          "label": "足元から伸びる芽・発動",
+          "move": "CF02",
+          "tick": 79,
+          "camera": 544,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3403,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.83139178418148,
+              "meanRgbError": 5.542939761502636
+            },
+            "h48c32": {
+              "rectangles": 2375,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.98876745598056,
+              "meanRgbError": 11.334133684455116
+            },
+            "h32c16": {
+              "rectangles": 1130,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.8564337820561,
+              "meanRgbError": 16.708465978207418
+            }
+          }
+        },
+        "cf02-recovery": {
+          "label": "足元から伸びる芽の後・反撃",
+          "move": "CF02",
+          "tick": 99,
+          "camera": 544,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3394,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.83139178418148,
+              "meanRgbError": 5.542939761502636
+            },
+            "h48c32": {
+              "rectangles": 2366,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.98876745598056,
+              "meanRgbError": 11.334133684455116
+            },
+            "h32c16": {
+              "rectangles": 1121,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.8564337820561,
+              "meanRgbError": 16.708465978207418
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "fontaine-grand-stage": {
+      "entryLevel": 85,
+      "route": [
+        "fontaine-stage-watch",
+        "fontaine-scenery-booth",
+        "fontaine-grand-stage-approach",
+        "fontaine-grand-stage"
+      ],
+      "stages": {
+        "gf01-warning": {
+          "label": "舞台袖へ伸びる腕の横薙ぎ・予告",
+          "move": "GF01",
+          "tick": 69,
+          "camera": 394,
+          "comparison": {
+            "legacy": {
+              "rectangles": 11823,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.6968149769025,
+              "meanRgbError": 17.151385262189816
+            },
+            "h48c32": {
+              "rectangles": 7250,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.98160696999032,
+              "meanRgbError": 22.391114623985246
+            },
+            "h32c16": {
+              "rectangles": 3060,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.15138100279087,
+              "meanRgbError": 29.137114082879314
+            }
+          }
+        },
+        "gf01-active-1": {
+          "label": "舞台袖へ伸びる腕の横薙ぎ・発動",
+          "move": "GF01",
+          "tick": 70,
+          "camera": 397,
+          "comparison": {
+            "legacy": {
+              "rectangles": 11823,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.6968149769025,
+              "meanRgbError": 17.151385262189816
+            },
+            "h48c32": {
+              "rectangles": 7250,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.98160696999032,
+              "meanRgbError": 22.391114623985246
+            },
+            "h32c16": {
+              "rectangles": 3060,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.15138100279087,
+              "meanRgbError": 29.137114082879314
+            }
+          }
+        },
+        "gf01-recovery": {
+          "label": "舞台袖へ伸びる腕の横薙ぎの後・反撃",
+          "move": "GF01",
+          "tick": 90,
+          "camera": 400,
+          "comparison": {
+            "legacy": {
+              "rectangles": 11799,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.6968149769025,
+              "meanRgbError": 17.151385262189816
+            },
+            "h48c32": {
+              "rectangles": 7226,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.98160696999032,
+              "meanRgbError": 22.391114623985246
+            },
+            "h32c16": {
+              "rectangles": 3036,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.15138100279087,
+              "meanRgbError": 29.137114082879314
+            }
+          }
+        },
+        "gf02-warning": {
+          "label": "荷台の押し出し・予告",
+          "move": "GF02",
+          "tick": 80,
+          "camera": 467,
+          "comparison": {
+            "legacy": {
+              "rectangles": 11821,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.6968149769025,
+              "meanRgbError": 17.151352416613292
+            },
+            "h48c32": {
+              "rectangles": 7248,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.98160696999032,
+              "meanRgbError": 22.391114623985246
+            },
+            "h32c16": {
+              "rectangles": 3058,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.15138100279087,
+              "meanRgbError": 29.137130592702658
+            }
+          }
+        },
+        "gf02-active-1": {
+          "label": "荷台の押し出し・発動",
+          "move": "GF02",
+          "tick": 81,
+          "camera": 467,
+          "comparison": {
+            "legacy": {
+              "rectangles": 11822,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.53339787028074,
+              "meanRgbError": 18.415401745509325
+            },
+            "h48c32": {
+              "rectangles": 7249,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.17327260393449,
+              "meanRgbError": 22.433065166247143
+            },
+            "h32c16": {
+              "rectangles": 3059,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.30754463428681,
+              "meanRgbError": 28.692675709001232
+            }
+          }
+        },
+        "gf02-travel": {
+          "label": "荷台の押し出し・荷台と移る攻撃範囲",
+          "move": "GF02",
+          "tick": 93,
+          "camera": 467,
+          "comparison": {
+            "legacy": {
+              "rectangles": 11822,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.18461012645867,
+              "meanRgbError": 13.465491779068623
+            },
+            "h48c32": {
+              "rectangles": 7249,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.06173377913457,
+              "meanRgbError": 22.08897893297755
+            },
+            "h32c16": {
+              "rectangles": 3059,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.08742538031966,
+              "meanRgbError": 29.795358754400755
+            }
+          }
+        },
+        "gf02-recovery": {
+          "label": "荷台の押し出しの後・反撃",
+          "move": "GF02",
+          "tick": 109,
+          "camera": 467,
+          "comparison": {
+            "legacy": {
+              "rectangles": 11799,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.6968149769025,
+              "meanRgbError": 17.151204611518942
+            },
+            "h48c32": {
+              "rectangles": 7226,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.98160696999032,
+              "meanRgbError": 22.3907688254376
+            },
+            "h32c16": {
+              "rectangles": 3036,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.15138100279087,
+              "meanRgbError": 29.13754333828628
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    }
+  }
+}
