@@ -1169,7 +1169,8 @@ try{
   const matchedLabel=teaProps.length?'事件帖の道具は左右とも元PNG':course?.length?'道具と走者は左右とも元PNG':watchSteps.length?'隠れ場所とキャラは左右とも元PNG':liveView&&wildlife[n.id]?'水中生物は左右とも元PNG':'キャラは左右とも元PNG';
   const costSubject=fieldBattleScene&&!items.length?(n.swim?'水中の予告の':'地面の予告の'):
    fieldGates.length?'入口とキャラクターの':surveyProps.length?'小物・キャラクターの':subjects;
-  $('viewportCost').textContent=matchedSprites?(surveyProps.length?'小物は左右とも元PNG':matchedLabel):decoded&&!cost.standard?'':viewportSummary(cost,profile,costSubject);
+  $('viewportCost').textContent=mechanismView(n.id)?.clearedQuest?'決着後の会場・勝負ゲージ 0':
+   matchedSprites?(surveyProps.length?'小物は左右とも元PNG':matchedLabel):decoded&&!cost.standard?'':viewportSummary(cost,profile,costSubject);
   const placementCost=matchedSprites?'キャラは元PNGで表示':'矩形'+cost.total.toLocaleString('ja-JP')+'個（配置全体の合計）';
   $('status').textContent=`配置${items.length}体 ／ ${placementCost} ／ ${valid?'全個体の配置基準点が足場上':'足場外の配置あり'}`;$('undo').disabled=!(histories[n.id]?.length);$('redo').disabled=!(redos[n.id]?.length);
   if(liveView){

@@ -2676,7 +2676,11 @@ return function(C,data,delivery,rail,cooking,book,stone,construction,lantern,for
     if props.rectBatches and #props.rectBatches>0 then f.rectBatches=props.rectBatches end
    end
    flagCourse.signals(s,markers,n.signalFlags)
-   duel.frame(s,f,markers,n.duel)
+   if n.duel then
+    local first=#markers+1
+    duel.frame(s,f,markers,n.duel)
+    for i=first,#markers do markers[i].duelCue=true end
+   end
    if n.snowMatch or n.returnBox or n.returnBoxArchive or n.nightBanner then
     local layer=markerLayer(s,f,markers,mode)
     if n.snowMatch then snowMatch.observe(s,f,layer,n.snowMatch,s.story.quests[n.snowMatch.quest],mode,profile) end
