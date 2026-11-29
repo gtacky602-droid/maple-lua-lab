@@ -205,6 +205,30 @@ return function(C)
  local function text(draws,x,y,label,color,size)
   draws[#draws+1]={kind='text',x=x,y=y,text=label,color=color,size=size or 12}
  end
+ local ease=C.stygianEase
+ local function mechanismShape(slot,spec,now)
+  if slot.phase~='combat' then return end
+  local load,recoil=0,0
+  local cast=slot.cast
+  if cast then
+   for _,area in ipairs(cast.zones) do
+    local age=cast.tick-area.at
+    if age<0 then load=math.max(load,ease(1+age/math.min(34,cast.move.warning)))
+    else recoil=math.max(recoil,1-ease(age/19)) end
+   end
+  end
+  local change=0
+  if slot.transition>0 then
+   local progress=1-slot.transition/spec.transitionTicks
+   change=math.sin(math.pi*progress)
+  end
+  local sway=math.sin(now*7)
+  return function(u,v)
+   local top=(1-v)^2
+   return top*(2*sway-11*load+16*recoil+change*7*sway),
+          top*(5*load+9*recoil-16*change)+(2*u-1)*top*(load-recoil)*4
+  end
+ end
  function surveyor.observe(frame,state,slot,spec,mode,profile)
   local info=frame.weeklyBoss
   info.stage=slot.stage
@@ -250,7 +274,7 @@ return function(C)
   if slot.transition>0 then pose='reset'
   elseif cast and cast.tick<cast.move.recover then pose=cast.move.pose end
   local boss=slot.primary
-  C.drawSurveyorArt({draws=draws},boss.x,boss.y,pose,mode,profile,boss.dir>0)
+  C.drawSurveyorArt({draws=draws},boss.x,boss.y,pose,mode,profile,boss.dir>0,mechanismShape(slot,spec,now))
   for i=portalPrefix+1,#existing do draws[#draws+1]=existing[i] end
   for _,actor in ipairs(state.actors) do
    if slot.marks[actor] then text(draws,actor.x,actor.y-130,'測距印',plum) end

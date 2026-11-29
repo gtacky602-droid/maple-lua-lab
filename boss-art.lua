@@ -410,13 +410,17 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
   local art=C.wavebinderFieldArt[pose]
   draw(f,art,x,y+(pose=='down' and 12 or 0),art.profiles.legacy.height,mode,profile,flip)
  end
- function C.drawLoomArt(f,x,y,pose,mode,profile)
+ function C.drawLoomArt(f,x,y,pose,mode,profile,shape)
   local art=C.loomArt[pose]
-  draw(f,art,x,y,art.profiles.legacy.height,mode,profile,false)
+  local h=art.profiles.legacy.height
+  if shape then C.drawBossPose(f,art,x,y,h,mode,profile,shape,nil,3)
+  else draw(f,art,x,y,h,mode,profile,false) end
  end
- function C.drawSurveyorArt(f,x,y,pose,mode,profile,flip)
+ function C.drawSurveyorArt(f,x,y,pose,mode,profile,flip,shape)
   local art=C.surveyorArt[pose]
-  draw(f,art,x,y,art.profiles.legacy.height,mode,profile,flip)
+  local h=art.profiles.legacy.height
+  if shape then C.drawBossPose(f,art,x,y,h,mode,profile,shape,nil,3,flip)
+  else draw(f,art,x,y,h,mode,profile,flip) end
  end
  function C.drawAndriusWeeklyArt(f,x,y,pose,height,mode,profile,flip,opacity,shape)
   local art=C.andriusWeeklyArt[pose]
