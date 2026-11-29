@@ -1,14 +1,15 @@
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
 
-
-
-
-
 const outer='fontaine-hub',book='simulanka-book-room',hub='simulanka-hub';
 const valley='simulanka-fold-valley',lantern='simulanka-lantern-perch';
-const first='simulanka-open-page',second='simulanka-folded-road',prefix='evidence/simulanka-folds';
+const first='simulanka-open-page',second='simulanka-folded-road';
+const output=process.env.LAB_TEST_OUTPUT||'evidence';
+const source=process.env.LAB_SIMULANKA_SAVE||'work/simulanka-folds-fixture.json';
+const prefix=output+'/simulanka-folds';
+await fs.mkdir(output,{recursive:true});
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1200,height:960}});
 const canvas=page.locator('#game');
@@ -144,10 +145,10 @@ async function fold(choice){
 try{
   await page.goto(process.env.LAB_URL||'http://127.0.0.1:8871/');
   await wait(()=>window.lab?.frame);
-  const fixture=await fs.readFile('work/simulanka-folds-fixture.json','utf8');
-  await page.evaluate(raw=>localStorage.setItem('maple-lua-lab.checkpoint.v1',raw),fixture);
-  await page.click('#loadProgress');
+  const sourceSha256=createHash('sha256').update(await fs.readFile(source)).digest('hex');
+  await page.locator('#importSave').setInputFiles(source);
   await nodeIs(outer);
+  const startLevel=(await frame()).progression.level;
   assert.ok(!(await frame()).storyGraph.nodes.some(n=>n.hiddenGroup==='simulanka'));
   await walk(1050);
   await wait(()=>window.lab.frame.storyNearbyMilestone?.label.startsWith('不思議な絵本'));
@@ -276,7 +277,7 @@ try{
   assert.deepEqual(errors,[]);
   const proof={bookDiscovery:true,frontBack:true,pageAfterReload:true,wrongBridgeFailed:true,safeReturn:true,
     lockedFoldsAfterReload:true,normalJumpAcross:true,guardsAndChest:true,souvenir:'boat',readbackAfterReload:true,
-    twoWayShortcut:true,scene,commands,firstReport:[25500,790,2],secondReport:[33400,1060,3],errors};
+    twoWayShortcut:true,scene,commands,firstReport:[25500,790,2],secondReport:[33400,1060,3],sourceSha256,startLevel,errors};
   await fs.writeFile(prefix+'-browser.json',JSON.stringify(proof,null,2)+'\n');
   console.log(proof);
 }catch(error){

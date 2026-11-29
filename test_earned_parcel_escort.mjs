@@ -1,8 +1,12 @@
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import {chromium} from 'playwright';
 import {waypointDriver} from './tools/browser_waypoint_test.mjs';
 
+const output=process.env.LAB_TEST_OUTPUT||'evidence';
+const sourceFile=process.env.LAB_FONTAINE_SAVE||'work/sumeru-fresh-route/fontaine-save.json';
+await fs.mkdir(output,{recursive:true});
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1240,height:940}});
 const {nodes}=JSON.parse(await fs.readFile('content/story-graph.json','utf8'));
@@ -21,8 +25,11 @@ async function phase(value){
 try{
  await page.goto(process.env.LAB_URL||'http://127.0.0.1:9117/');
  await page.waitForFunction(()=>window.lab?.frame);
- await page.locator('#importSave').setInputFiles('work/sumeru-fresh-route/fontaine-save.json');
+ const sourceSha256=createHash('sha256').update(await fs.readFile(sourceFile)).digest('hex');
+ await page.locator('#importSave').setInputFiles(sourceFile);
  await drive.waitNode('fontaine-hub');
+ const startLevel=await page.evaluate(()=>window.lab.frame.progression.level);
+ assert.equal(startLevel,80);
  await drive.accept(id);
  await page.locator('[data-quest="'+id+'"]').getByRole('button',{name:'この依頼を追跡'}).click();
  await drive.cross('fontaine-parcel-counter');
@@ -61,7 +68,7 @@ try{
   assert.equal(sample.cart,sample.mark);
   assert.deepEqual(sample.pixel,[255,224,129,255]);
   samples.push({mode,...sample});
-  if(mode==='h32c16'||mode==='sprite')await page.locator('#game').screenshot({path:'evidence/parcel-escort-guide-'+mode+'.png'});
+  if(mode!=='h48c32')await page.locator('#game').screenshot({path:output+'/parcel-escort-guide-'+mode+'.png'});
  }
  assert.equal(new Set(samples.map(s=>s.tick)).size,1);
  assert.ok(samples[1].calls>samples[2].calls&&samples[2].calls>samples[3].calls);
@@ -93,6 +100,8 @@ try{
  assert.equal(await split.getAttribute('aria-valuetext'),'1パーセント');
  assert.ok((await wipe.boundingBox()).width<=390);
  assert.deepEqual(errors,[]);
- await fs.writeFile('evidence/parcel-escort-guide-browser.json',JSON.stringify({source:'earned Lv80',samples,errors},null,2)+'\n');
+ await fs.writeFile(output+'/parcel-escort-guide-browser.json',JSON.stringify({
+  source:'earned Lv80',sourceSha256,startLevel,samples,errors
+ },null,2)+'\n');
  console.log('Earned escort: bell, separation, four render profiles, reunion, open shutter and next guards.');
 }finally{await browser.close()}
