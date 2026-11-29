@@ -1,0 +1,289 @@
+{
+  "chrome": "158.0.8127.38",
+  "previewFrames": 638,
+  "offlineGallery": {
+    "width": 390,
+    "clips": 29,
+    "assets": 58,
+    "errors": []
+  },
+  "live": {
+    "node": "mond-road",
+    "travelledUsingKeyboard": true,
+    "wind": {
+      "pieces": 26,
+      "t": 7.9333333333333105
+    },
+    "hit": {
+      "pieces": 26,
+      "hp": 126,
+      "maxhp": 140,
+      "t": 18.38333333333357
+    },
+    "switchedTo16Color": true,
+    "errors": []
+  },
+  "phaseChanges": {
+    "hydro-slime": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 1947,
+        "接触": 2584,
+        "戻り": 1864
+      }
+    },
+    "hilichurl": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 2268,
+        "接触": 2523,
+        "戻り": 2248
+      }
+    },
+    "ruin-guard": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 11161,
+        "接触": 11674,
+        "戻り": 6190
+      }
+    },
+    "nobushi": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 3452,
+        "接触": 4388,
+        "戻り": 2528
+      }
+    },
+    "treasure-scout": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 2739,
+        "接触": 3658,
+        "戻り": 1794
+      }
+    },
+    "armored-crab": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 3051,
+        "接触": 4063,
+        "戻り": 3044
+      }
+    },
+    "sternshield-crab": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 4543,
+        "接触": 5957,
+        "戻り": 4581
+      }
+    },
+    "frostarm-lawachurl": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 11250,
+        "接触": 10862,
+        "戻り": 9561
+      }
+    },
+    "dendro-fungus": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 2332,
+        "接触": 2894,
+        "戻り": 2154
+      }
+    },
+    "grounded-geoshroom": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 1752,
+        "接触": 2191,
+        "戻り": 1366
+      }
+    },
+    "hunter-seeker": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 11655,
+        "接触": 12134,
+        "戻り": 2333
+      }
+    },
+    "fanged-beast": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 11813,
+        "接触": 15606,
+        "戻り": 10761
+      }
+    },
+    "geovishap": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 12958,
+        "接触": 15764,
+        "戻り": 9832
+      }
+    },
+    "fatui-skirmisher-cryogunner": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 7813,
+        "接触": 8881,
+        "戻り": 6729
+      }
+    },
+    "fatui-skirmisher-pyroslinger": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 4740,
+        "接触": 5434,
+        "戻り": 4064
+      }
+    },
+    "tainted-water-spouting-phantasm": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 1386,
+        "接触": 1760,
+        "戻り": 536
+      }
+    },
+    "tainted-water-splitting-phantasm": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 2154,
+        "接触": 3108,
+        "戻り": 635
+      }
+    },
+    "anemo-slime": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 2551,
+        "接触": 4043,
+        "戻り": 2359
+      }
+    },
+    "pyro-slime": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 1935,
+        "接触": 2889,
+        "戻り": 1831
+      }
+    },
+    "cryo-slime": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 1967,
+        "接触": 2518,
+        "戻り": 1919
+      }
+    },
+    "sled-maintenance-cart": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 2707,
+        "接触": 3118,
+        "戻り": 2477
+      }
+    },
+    "snow-mantle-beetle": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 3258,
+        "接触": 3854,
+        "戻り": 3022
+      }
+    },
+    "sail-shell-crawler": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 3217,
+        "接触": 3791,
+        "戻り": 1086
+      }
+    },
+    "pebble-courier": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 2430,
+        "接触": 3017,
+        "戻り": 2073
+      }
+    },
+    "frost-pioneer-commander": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 5566,
+        "接触": 7736,
+        "戻り": 4528
+      }
+    },
+    "fatui-frost-operative": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 4425,
+        "接触": 5765,
+        "戻り": 2027
+      }
+    },
+    "fatui-wind-operative": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 6935,
+        "接触": 7981,
+        "戻り": 3365
+      }
+    },
+    "primordial-bathysmal-vishap": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 13942,
+        "接触": 17266,
+        "戻り": 11928
+      }
+    },
+    "oprichniki-fireblade-shock-trooper": {
+      "frames": 22,
+      "startPixelsChanged": 0,
+      "maxPixelsChangedByPhase": {
+        "予兆": 5601,
+        "接触": 6408,
+        "戻り": 3492
+      }
+    }
+  }
+}

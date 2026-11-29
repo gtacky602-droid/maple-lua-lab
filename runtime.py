@@ -314,6 +314,7 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
         lua.table_from([shared[name] for name in boss_parts.FARKA_ACTIONS]),shared[boss_parts.PYRO],
         *(shared[name] for name in boss_parts.ELECTRO),
         lua.table_from({key:shared[name] for key,name in boss_parts.GEO.items()}))
+    lua.execute((ROOT/'ordinary-enemy-motion.lua').read_text(encoding='utf8'))(core)
     for key,name in boss_parts.CORE.items():
         core[key]=shared[name]
     core.arrayPartArt=lua.table_from([shared[name] for name in boss_parts.ARRAY_PARTS])

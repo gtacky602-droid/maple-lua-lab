@@ -119,8 +119,8 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
  function C.drawPlateTailArt(f,x,y,height,mode,profile,flip)
   draw(f,C.plateTailArt.idle,x,y,height,mode,profile,flip)
  end
- function C.drawFieldDisplayArt(f,art,x,y,height,mode,profile,flip,palette,tint,opacity)
-  draw(f,art,x,y,height,mode,profile,flip,palette,tint,opacity)
+ function C.drawFieldDisplayArt(f,art,x,y,height,mode,profile,flip,palette,tint,opacity,width)
+  draw(f,art,x,y,height,mode,profile,flip,palette,tint,opacity,nil,width)
  end
  local poseGrids=setmetatable({},{__mode='k'})
  local function poseCells(art,profile,columns,band)
@@ -439,7 +439,11 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
   local left=a.dir<0 and art.left
   C.drawTallerHumanArt(f,left or art,a.x-s.camera,a.y,art.height,mode,profile,a.dir<0 and not left,nil,s.t)
  end
- function C.drawEnemyIdleArt(f,s,e,mode,profile) local layout=C.enemyArtLayout[e.art];draw(f,C.enemyIdleArt[e.art],e.x-s.camera,e.y-layout.hover,layout.height,mode,profile,false) end
+ function C.drawEnemyIdleArt(f,s,e,mode,profile)
+  local layout,art=C.enemyArtLayout[e.art],C.enemyIdleArt[e.art]
+  if C.drawOrdinaryEnemyMotion and C.drawOrdinaryEnemyMotion(f,s,e,art,layout,mode,profile) then return end
+  draw(f,art,e.x-s.camera,e.y-layout.hover,layout.height,mode,profile,false)
+ end
  function C.drawDanukiArt(f,x,y,mode,profile) draw(f,C.danukiArt,x,y,56,mode,profile,false) end
  function C.drawFieldRegisvine(f,data,x,y,h,flip,pose,mode,profile)
   local art=data[pose]
