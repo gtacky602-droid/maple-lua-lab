@@ -16368,6 +16368,1139 @@
       "tick": 48
     }
   },
+  "bygone-bell-archive": {
+    "bg01-active-1": {
+      "camera": 352,
+      "label": "左右に響く二つの鐘・1拍目の発動",
+      "move": "BG01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.48542713567839196,
+          "behind": [
+            {
+              "color": "#86e7ff66",
+              "h": 52,
+              "kind": "rect",
+              "w": 276,
+              "x": -362,
+              "y": -52
+            },
+            {
+              "color": "#192332",
+              "h": 52,
+              "kind": "rect",
+              "w": 3,
+              "x": -362,
+              "y": -52
+            },
+            {
+              "color": "#192332",
+              "h": 52,
+              "kind": "rect",
+              "w": 3,
+              "x": -89,
+              "y": -52
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -357,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -339,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -321,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -303,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -285,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -267,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -249,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -231,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -213,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -195,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -177,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -159,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -141,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -123,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -105,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff25",
+              "h": 52,
+              "kind": "rect",
+              "w": 276,
+              "x": 86,
+              "y": -52
+            },
+            {
+              "color": "#192332",
+              "h": 52,
+              "kind": "rect",
+              "w": 3,
+              "x": 86,
+              "y": -52
+            },
+            {
+              "color": "#192332",
+              "h": 52,
+              "kind": "rect",
+              "w": 3,
+              "x": 359,
+              "y": -52
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 91,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 109,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 127,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 145,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 163,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 181,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 199,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 217,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 235,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 253,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 271,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 289,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 307,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 325,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 343,
+              "y": -5
+            }
+          ],
+          "box": [
+            133,
+            107,
+            995,
+            1054
+          ],
+          "file": "field-boss-packed/bellgate-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 152,
+          "hover": 0,
+          "id": "original-bellgate",
+          "name": "潮鐘の門像",
+          "species": "field-scene-bellgate-field-idle",
+          "x": 937,
+          "y": 480
+        }
+      ],
+      "tick": 68
+    },
+    "bg01-active-2": {
+      "camera": 492,
+      "label": "左右に響く二つの鐘・2拍目の発動",
+      "move": "BG01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.48542713567839196,
+          "behind": [
+            {
+              "color": "#86e7ff66",
+              "h": 52,
+              "kind": "rect",
+              "w": 276,
+              "x": 86,
+              "y": -52
+            },
+            {
+              "color": "#192332",
+              "h": 52,
+              "kind": "rect",
+              "w": 3,
+              "x": 86,
+              "y": -52
+            },
+            {
+              "color": "#192332",
+              "h": 52,
+              "kind": "rect",
+              "w": 3,
+              "x": 359,
+              "y": -52
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 91,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 109,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 127,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 145,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 163,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 181,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 199,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 217,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 235,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 253,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 271,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 289,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 307,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 325,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 343,
+              "y": -5
+            }
+          ],
+          "box": [
+            133,
+            107,
+            995,
+            1054
+          ],
+          "file": "field-boss-packed/bellgate-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 152,
+          "hover": 0,
+          "id": "original-bellgate",
+          "name": "潮鐘の門像",
+          "species": "field-scene-bellgate-field-idle",
+          "x": 937,
+          "y": 480
+        }
+      ],
+      "tick": 110
+    },
+    "bg01-recovery": {
+      "camera": 530,
+      "label": "左右に響く二つの鐘の後・反撃",
+      "move": "BG01",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.48542713567839196,
+          "box": [
+            133,
+            107,
+            995,
+            1054
+          ],
+          "file": "field-boss-packed/bellgate-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 152,
+          "hover": 0,
+          "id": "original-bellgate",
+          "marks": [
+            {
+              "color": "#ffe5a5",
+              "h": 4,
+              "kind": "rect",
+              "w": 48,
+              "x": -24,
+              "y": -4
+            }
+          ],
+          "name": "潮鐘の門像",
+          "species": "field-scene-bellgate-field-idle",
+          "x": 937,
+          "y": 480
+        }
+      ],
+      "tick": 128
+    },
+    "bg01-warning": {
+      "camera": 348,
+      "label": "左右に響く二つの鐘・予告",
+      "move": "BG01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.48542713567839196,
+          "behind": [
+            {
+              "color": "#86e7ff25",
+              "h": 52,
+              "kind": "rect",
+              "w": 276,
+              "x": -362,
+              "y": -52
+            },
+            {
+              "color": "#192332",
+              "h": 52,
+              "kind": "rect",
+              "w": 3,
+              "x": -362,
+              "y": -52
+            },
+            {
+              "color": "#192332",
+              "h": 52,
+              "kind": "rect",
+              "w": 3,
+              "x": -89,
+              "y": -52
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -357,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -339,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -321,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -303,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -285,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -267,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -249,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -231,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -213,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -195,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -177,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -159,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -141,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -123,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -105,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff25",
+              "h": 52,
+              "kind": "rect",
+              "w": 276,
+              "x": 86,
+              "y": -52
+            },
+            {
+              "color": "#192332",
+              "h": 52,
+              "kind": "rect",
+              "w": 3,
+              "x": 86,
+              "y": -52
+            },
+            {
+              "color": "#192332",
+              "h": 52,
+              "kind": "rect",
+              "w": 3,
+              "x": 359,
+              "y": -52
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 91,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 109,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 127,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 145,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 163,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 181,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 199,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 217,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 235,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 253,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 271,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 289,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 307,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 325,
+              "y": -5
+            },
+            {
+              "color": "#86e7ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 343,
+              "y": -5
+            }
+          ],
+          "box": [
+            133,
+            107,
+            995,
+            1054
+          ],
+          "file": "field-boss-packed/bellgate-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 152,
+          "hover": 0,
+          "id": "original-bellgate",
+          "name": "潮鐘の門像",
+          "species": "field-scene-bellgate-field-idle",
+          "x": 937,
+          "y": 480
+        }
+      ],
+      "tick": 67
+    },
+    "bg02-active-1": {
+      "camera": 565,
+      "label": "鐘の真下へ落ちる響き・発動",
+      "move": "BG02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.48542713567839196,
+          "behind": [
+            {
+              "color": "#ecc1ff66",
+              "h": 174,
+              "kind": "rect",
+              "w": 166.0,
+              "x": -165.0,
+              "y": -174
+            },
+            {
+              "color": "#192332",
+              "h": 174,
+              "kind": "rect",
+              "w": 3,
+              "x": -165.0,
+              "y": -174
+            },
+            {
+              "color": "#192332",
+              "h": 174,
+              "kind": "rect",
+              "w": 3,
+              "x": -2.0,
+              "y": -174
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -160.0,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -142.0,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -124.0,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -106.0,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -88.0,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -70.0,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -52.0,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -34.0,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -16.0,
+              "y": -5
+            }
+          ],
+          "box": [
+            133,
+            107,
+            995,
+            1054
+          ],
+          "file": "field-boss-packed/bellgate-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 152,
+          "hover": 0,
+          "id": "original-bellgate",
+          "name": "潮鐘の門像",
+          "species": "field-scene-bellgate-field-idle",
+          "x": 937,
+          "y": 480
+        }
+      ],
+      "tick": 85
+    },
+    "bg02-recovery": {
+      "camera": 565,
+      "label": "鐘の真下へ落ちる響きの後・反撃",
+      "move": "BG02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.48542713567839196,
+          "box": [
+            133,
+            107,
+            995,
+            1054
+          ],
+          "file": "field-boss-packed/bellgate-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 152,
+          "hover": 0,
+          "id": "original-bellgate",
+          "marks": [
+            {
+              "color": "#ffe5a5",
+              "h": 4,
+              "kind": "rect",
+              "w": 48,
+              "x": -24,
+              "y": -4
+            }
+          ],
+          "name": "潮鐘の門像",
+          "species": "field-scene-bellgate-field-idle",
+          "x": 937,
+          "y": 480
+        }
+      ],
+      "tick": 105
+    },
+    "bg02-warning": {
+      "camera": 565,
+      "label": "鐘の真下へ落ちる響き・予告",
+      "move": "BG02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.48542713567839196,
+          "behind": [
+            {
+              "color": "#ecc1ff25",
+              "h": 174,
+              "kind": "rect",
+              "w": 166.0,
+              "x": -165.0,
+              "y": -174
+            },
+            {
+              "color": "#192332",
+              "h": 174,
+              "kind": "rect",
+              "w": 3,
+              "x": -165.0,
+              "y": -174
+            },
+            {
+              "color": "#192332",
+              "h": 174,
+              "kind": "rect",
+              "w": 3,
+              "x": -2.0,
+              "y": -174
+            },
+            {
+              "color": "#ecc1ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -160.0,
+              "y": -5
+            },
+            {
+              "color": "#ecc1ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -142.0,
+              "y": -5
+            },
+            {
+              "color": "#ecc1ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -124.0,
+              "y": -5
+            },
+            {
+              "color": "#ecc1ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -106.0,
+              "y": -5
+            },
+            {
+              "color": "#ecc1ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -88.0,
+              "y": -5
+            },
+            {
+              "color": "#ecc1ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -70.0,
+              "y": -5
+            },
+            {
+              "color": "#ecc1ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -52.0,
+              "y": -5
+            },
+            {
+              "color": "#ecc1ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -34.0,
+              "y": -5
+            },
+            {
+              "color": "#ecc1ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -16.0,
+              "y": -5
+            }
+          ],
+          "box": [
+            133,
+            107,
+            995,
+            1054
+          ],
+          "file": "field-boss-packed/bellgate-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 152,
+          "hover": 0,
+          "id": "original-bellgate",
+          "name": "潮鐘の門像",
+          "species": "field-scene-bellgate-field-idle",
+          "x": 937,
+          "y": 480
+        }
+      ],
+      "tick": 84
+    }
+  },
   "chassanion-legend-bubble-room": {
     "bubble-impact": {
       "camera": 296,
@@ -107922,6 +109055,742 @@
         }
       ],
       "tick": 174
+    }
+  },
+  "tunigi-fragment-vault": {
+    "wr01-active-1": {
+      "camera": 306,
+      "label": "溝を走る砂風・発動",
+      "move": "WR01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.4886934673366834,
+          "behind": [
+            {
+              "color": "#ffd78466",
+              "h": 44,
+              "kind": "rect",
+              "w": 384,
+              "x": -402,
+              "y": -44
+            },
+            {
+              "color": "#192332",
+              "h": 44,
+              "kind": "rect",
+              "w": 3,
+              "x": -402,
+              "y": -44
+            },
+            {
+              "color": "#192332",
+              "h": 44,
+              "kind": "rect",
+              "w": 3,
+              "x": -21,
+              "y": -44
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -397,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -379,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -361,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -343,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -325,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -307,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -289,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -271,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -253,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -235,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -217,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -199,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -181,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -163,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -145,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -127,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -109,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -91,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -73,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -55,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -37,
+              "y": -5
+            }
+          ],
+          "box": [
+            242,
+            104,
+            796,
+            970
+          ],
+          "file": "field-boss-packed/wind-ring-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 139,
+          "hover": 0,
+          "id": "original-wind-ring",
+          "name": "風礫の割輪機",
+          "species": "field-scene-wind-ring-field-idle",
+          "x": 924,
+          "y": 480
+        }
+      ],
+      "tick": 65
+    },
+    "wr01-recovery": {
+      "camera": 306,
+      "label": "溝を走る砂風の後・反撃",
+      "move": "WR01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.4886934673366834,
+          "box": [
+            242,
+            104,
+            796,
+            970
+          ],
+          "file": "field-boss-packed/wind-ring-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 139,
+          "hover": 0,
+          "id": "original-wind-ring",
+          "marks": [
+            {
+              "color": "#ffe5a5",
+              "h": 4,
+              "kind": "rect",
+              "w": 48,
+              "x": -24,
+              "y": -4
+            }
+          ],
+          "name": "風礫の割輪機",
+          "species": "field-scene-wind-ring-field-idle",
+          "x": 924,
+          "y": 480
+        }
+      ],
+      "tick": 84
+    },
+    "wr01-warning": {
+      "camera": 306,
+      "label": "溝を走る砂風・予告",
+      "move": "WR01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.4886934673366834,
+          "behind": [
+            {
+              "color": "#ffd78425",
+              "h": 44,
+              "kind": "rect",
+              "w": 384,
+              "x": -402,
+              "y": -44
+            },
+            {
+              "color": "#192332",
+              "h": 44,
+              "kind": "rect",
+              "w": 3,
+              "x": -402,
+              "y": -44
+            },
+            {
+              "color": "#192332",
+              "h": 44,
+              "kind": "rect",
+              "w": 3,
+              "x": -21,
+              "y": -44
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -397,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -379,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -361,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -343,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -325,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -307,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -289,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -271,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -253,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -235,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -217,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -199,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -181,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -163,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -145,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -127,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -109,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -91,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -73,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -55,
+              "y": -5
+            },
+            {
+              "color": "#ffd784",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -37,
+              "y": -5
+            }
+          ],
+          "box": [
+            242,
+            104,
+            796,
+            970
+          ],
+          "file": "field-boss-packed/wind-ring-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 139,
+          "hover": 0,
+          "id": "original-wind-ring",
+          "name": "風礫の割輪機",
+          "species": "field-scene-wind-ring-field-idle",
+          "x": 924,
+          "y": 480
+        }
+      ],
+      "tick": 64
+    },
+    "wr02-active-1": {
+      "camera": 512,
+      "label": "記録床の噴き上げ・発動",
+      "move": "WR02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.4886934673366834,
+          "behind": [
+            {
+              "color": "#8ce8c366",
+              "h": 175,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -168.5,
+              "y": -175
+            },
+            {
+              "color": "#192332",
+              "h": 175,
+              "kind": "rect",
+              "w": 3,
+              "x": -168.5,
+              "y": -175
+            },
+            {
+              "color": "#192332",
+              "h": 175,
+              "kind": "rect",
+              "w": 3,
+              "x": -39.5,
+              "y": -175
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -163.5,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -145.5,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -127.5,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -109.5,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -91.5,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -73.5,
+              "y": -5
+            },
+            {
+              "color": "#fff8db",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -55.5,
+              "y": -5
+            }
+          ],
+          "box": [
+            242,
+            104,
+            796,
+            970
+          ],
+          "file": "field-boss-packed/wind-ring-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 139,
+          "hover": 0,
+          "id": "original-wind-ring",
+          "name": "風礫の割輪機",
+          "species": "field-scene-wind-ring-field-idle",
+          "x": 924,
+          "y": 480
+        }
+      ],
+      "tick": 77
+    },
+    "wr02-recovery": {
+      "camera": 512,
+      "label": "記録床の噴き上げの後・反撃",
+      "move": "WR02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.4886934673366834,
+          "box": [
+            242,
+            104,
+            796,
+            970
+          ],
+          "file": "field-boss-packed/wind-ring-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 139,
+          "hover": 0,
+          "id": "original-wind-ring",
+          "marks": [
+            {
+              "color": "#ffe5a5",
+              "h": 4,
+              "kind": "rect",
+              "w": 48,
+              "x": -24,
+              "y": -4
+            }
+          ],
+          "name": "風礫の割輪機",
+          "species": "field-scene-wind-ring-field-idle",
+          "x": 924,
+          "y": 480
+        }
+      ],
+      "tick": 101
+    },
+    "wr02-warning": {
+      "camera": 512,
+      "label": "記録床の噴き上げ・予告",
+      "move": "WR02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.4886934673366834,
+          "behind": [
+            {
+              "color": "#8ce8c325",
+              "h": 175,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -168.5,
+              "y": -175
+            },
+            {
+              "color": "#192332",
+              "h": 175,
+              "kind": "rect",
+              "w": 3,
+              "x": -168.5,
+              "y": -175
+            },
+            {
+              "color": "#192332",
+              "h": 175,
+              "kind": "rect",
+              "w": 3,
+              "x": -39.5,
+              "y": -175
+            },
+            {
+              "color": "#8ce8c3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -163.5,
+              "y": -5
+            },
+            {
+              "color": "#8ce8c3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -145.5,
+              "y": -5
+            },
+            {
+              "color": "#8ce8c3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -127.5,
+              "y": -5
+            },
+            {
+              "color": "#8ce8c3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -109.5,
+              "y": -5
+            },
+            {
+              "color": "#8ce8c3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -91.5,
+              "y": -5
+            },
+            {
+              "color": "#8ce8c3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -73.5,
+              "y": -5
+            },
+            {
+              "color": "#8ce8c3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -55.5,
+              "y": -5
+            }
+          ],
+          "box": [
+            242,
+            104,
+            796,
+            970
+          ],
+          "file": "field-boss-packed/wind-ring-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 139,
+          "hover": 0,
+          "id": "original-wind-ring",
+          "name": "風礫の割輪機",
+          "species": "field-scene-wind-ring-field-idle",
+          "x": 924,
+          "y": 480
+        }
+      ],
+      "tick": 76
     }
   },
   "vivianne-legend-bank": {

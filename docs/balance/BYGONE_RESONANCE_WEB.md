@@ -25,3 +25,5 @@
 Luaで左右の攻撃の時間差、狙った位置に残る攻撃範囲、反撃時間を確認した。Chromeでは共鳴石の順序を解いて橋を渡り、2種類の攻撃と反撃時間を試した。討伐後は上段から最後の記録を持ち帰り、報告後のセーブから絵本の3頁を開いて音を再生した。 [Luaの結果](../../evidence/bygone-resonance-lua.json) · [Chromeの結果](../../evidence/bygone-resonance-browser.json)
 
 門像単体の矩形は標準4,665件から軽量16色で1,094件になった。攻撃を予告した同じフレームでは、記録室全体のLua描画指示が標準8,918件から2,170件になった。 [PNG](../../evidence/bygone-resonance-boss-png.png) · [軽量16色](../../evidence/bygone-resonance-boss-light.png) · [3D参照と素材の内訳](../../evidence/bellgate-art.json)
+
+記録室で `M` を開き、背景・配置・画質の比較から「戦闘場面」を選びます。左右の鐘は42ティック（0.7秒）差で発動し、二拍目が終わってから反撃の時間に入ります。獲得済みLv160で水路、共鳴橋、上段の記録を経て報告し、勝利を保存から復元しました。 [M地図と実戦の比較](../../evidence/earned-tunigi-bygone-scenes.json)
