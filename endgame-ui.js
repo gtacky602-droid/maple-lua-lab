@@ -231,6 +231,10 @@ export function falseMoonEncounterText(v){
    v.exposureEnded?'反撃終了':v.scene==='outer'?'外界へ帰還':'外界へ帰還中';
   return [loss,phase].filter(Boolean).join(' ｜ ');
  }
+ if(v.rewind){
+  if(v.rewind.remaining>0)return `HP回復まで${seconds(v.rewind.remaining)}秒`;
+  return v.rewind.healed>0?`博士がHPを${v.rewind.healed}回復`:'博士はHPを回復しなかった';
+ }
  return '';
 }
 

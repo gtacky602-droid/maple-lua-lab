@@ -351,6 +351,7 @@ return function(C,M)
   elseif c.key=='WM17' and c.t==c.move.heal_tick then
    local e=w.primary
    local n=math.min(math.floor(c.rewindLoss*c.move.loss_refund_fraction),math.floor(e.maxhp*c.move.max_heal_fraction),e.maxhp-e.hp)
+   c.healedHp=n
    if e.hp>0 and n>0 then e.hp=e.hp+n;log(s,w,'WM17:heal',0,n) end
   end
   if w.cast==c and c.t>=c.move.total then
@@ -427,9 +428,9 @@ return function(C,M)
    f.draws[#f.draws+1]={kind='rect',x=x-s.camera,y=y,w=width,h=height,color=color,opacity=opacity}
   end
  end
- local function orbits(rect,x,y,age,radius,tilt)
+ local function orbits(rect,x,y,age,radius,tilt,spin)
   for i=0,31 do
-   local a=2*math.pi*i/32
+   local a=2*math.pi*i/32+(spin or 0)
    rect(x+math.cos(a)*radius-3,y+math.sin(a)*radius*.77+math.cos(a)*tilt-3,6,6,i%4==0 and M.water or M.gold,.81)
   end
   for i=1,3 do
@@ -479,18 +480,27 @@ return function(C,M)
   local inside=v.scene=='inner'
   if not inside then
    local fall,gather,hit,settle=moonPose(c)
+   local rewind,orbitAge,ringSpin=0,w.clock,nil
+   if c and c.key=='WM17' then
+    local reverseTicks=math.min(c.t,72)
+    local recover=1-ease((c.t-c.move.heal_tick)/(c.move.total-c.move.heal_tick))
+    rewind=ease(c.t/16)*(1-ease((c.t-54)/18))
+    orbitAge=w.clock-2*reverseTicks*recover
+    ringSpin=-reverseTicks*.016*recover
+   end
    local down=w.phase=='exposure' and c and c.key~='WM16' and 1 or 0
    local dip=math.max(fall,down)
    local hover=(15+math.sin(w.clock/25)*3)*(1-dip)+8*gather
-   local lean=16*gather-29*hit+10*settle+20*fall
+   local lean=16*gather-29*hit+10*settle+20*fall-22*rewind
    local radius=68-15*dip-23*gather+34*hit
    orbits(rear,e.x-(e.dir>0 and lean or -lean)*.4,y-109-hover+23*fall+9*settle,
-    w.clock+hit*38,radius,15*gather-22*hit)
+    orbitAge+hit*38,radius,15*gather-22*hit-12*rewind,ringSpin)
    local pose
-   if fall+gather+hit+settle>0 then
+   if fall+gather+hit+settle+rewind>0 then
     pose=function(u,v)
      local above=math.min(1,(1-v)*1.5)
-     return lean*above+(u-.5)*(15*gather-18*hit)*above,
+     local cloth=rewind*math.sin(orbitAge/9)*20*v*(1-v)
+     return lean*above+(u-.5)*(15*gather-18*hit)*above+cloth,
       (9*gather-12*hit+6*settle+13*fall)*above
     end
    end
@@ -593,6 +603,8 @@ return function(C,M)
    v.returnLoss=c.settlement
    v.exposureEnded=c.t>=c.move.exposure[2]
    if w.phase=='exposure' then v.exposure=c.move.exposure[2]-c.t end
+  elseif c.key=='WM17' then
+   v.rewind={remaining=math.max(0,c.move.heal_tick-c.t),healed=c.healedHp}
   end
  end
  return controller

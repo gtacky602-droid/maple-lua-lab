@@ -5,7 +5,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
-from runtime import runtime
+from runtime import ROOT, native, runtime
 from test_earned_weekly_mechanics import (capture_scene, earned_entry, expert_rematch, read, report_entry,
                                          restore_rematch_equipment, verify_repeat)
 
@@ -168,20 +168,85 @@ def replay(source, output, take_cover, shadow_goal, *, weapon='SW06', next_save=
                 survivingHp=hp_at_clear, checkpointSha256=checkpoint, **record)
 
 
+def replay_rewind(source, output):
+    engine = runtime()
+    spec = next(b for b in read('content/weekly-boss-spawns.json')['weeklyBosses']
+                if b['controller'] == 'false_moon')
+    trip, slot, start, loadout, mode, key, prior = expert_rematch(
+        source.resolve(), engine, spec, weapon='SW07', weapon_level=10)
+    state, hero, boss = trip.state, trip.actor, slot.primary
+    before = state.progression.total, state.mora
+    rule = spec['moves']['WM17']
+
+    right = trip.lua.table(right=True)
+    for _ in range(180):
+        if hero.x >= boss.x - 68:
+            break
+        trip.tick(1, right)
+    assert 0 < boss.x - hero.x <= 68 and hero.dir > 0
+    first_seq = state.seq
+    trip.act('skill1')
+    trip.tick(60)
+    hits = [e.value for e in state.events.values() if e.seq > first_seq and e.kind == 'hit']
+    threshold = boss.maxhp * rule['trigger_loss_fraction']
+    assert len(hits) > 1 and [hit for hit in hits if hit >= threshold] == [slot.rewindLoss]
+    assert boss.hp == boss.maxhp - sum(hits) and boss.hp > 0
+    loss = slot.rewindLoss
+
+    elapsed = 0
+    while elapsed < 1800 and (not slot.cast or slot.cast.key != 'WM17'):
+        trip.tick(1)
+        elapsed += 1
+    assert slot.cast and slot.cast.key == 'WM17' and slot.cast.t == 0
+    hp = boss.hp
+    heal = min(int(loss * rule['loss_refund_fraction']), int(boss.maxhp * rule['max_heal_fraction']), boss.maxhp - hp)
+    frames = {}
+    for label, tick in (('回帰の開始', 0), ('月輪の逆回転', 54), ('回復の直前', rule['heal_tick'] - 1),
+                        ('HPが回復', rule['heal_tick'])):
+        trip.tick(tick - slot.cast.t)
+        rewind = native(trip.frame().weeklyBoss.falseMoon.rewind)
+        if tick < rule['heal_tick']:
+            assert rewind == {'remaining': rule['heal_tick'] - tick} and boss.hp == hp
+        else:
+            assert rewind == {'remaining': 0, 'healed': heal} and boss.hp == hp + heal
+        frames[label] = capture_scene(trip, slot.clock, slot.stage, 'WM17', tick)
+    first, reversed_pose = (frames[label]['png'] for label in ('回帰の開始', '月輪の逆回転'))
+    assert first[:38] != reversed_pose[:38]
+    assert next(d for d in first if d['kind'] == 'boss_sprite')['box'] != next(
+        d for d in reversed_pose if d['kind'] == 'boss_sprite')['box']
+
+    driver = engine[0].execute((ROOT/'tools/earned_boss_driver.lua').read_text('utf8'))
+    result = native(driver(trip.core, state, slot, 'weekly', 60 * 120, 'mechanics'))
+    assert result['status'] == 'clear' and state.returns == 0
+    assert [e.value for e in state.events.values() if e.kind == 'false-moon:WM17:heal'] == [heal]
+    verify_repeat(trip, before, start, mode, key, prior)
+    (output/'false-moon-rewind-frames.json').write_text(
+        json.dumps(frames, ensure_ascii=False, separators=(',', ':'))+'\n', 'utf8')
+    print(f'One hit of {loss} reserved a heal of {heal}; expert clear {prior} → {prior+1}.')
+    return dict(controller='false_moon', case='false-moon-rewind', label='博士・偽月の回帰',
+                sourceSha256=trip.source, weapon=loadout['weapon'], weaponLevel=10, hits=hits,
+                triggerLoss=loss, maxHp=mode.hp, healTick=rule['heal_tick'], healed=heal,
+                healCount=1, expertClears=[prior, prior+1], reward=dict(xp=mode.xp, mora=mode.mora))
+
+
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--from-save', type=Path, required=True)
     parser.add_argument('--output-dir', type=Path, required=True)
     parser.add_argument('--chain', action='store_true', help='Save each rematch as the source for the next')
+    parser.add_argument('--rewind', action='store_true', help='Replay the single-hit rewind on an earned expert save')
     parser.add_argument('--weapon', default='SW06')
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
     results = []
     source = args.from_save
-    for covered, count, name in ((True, 3, 'full-save.json'), (False, 1, 'early-save.json'),
-                                  (False, None, 'complete.json')):
-        checkpoint = args.output_dir/name if args.chain else None
-        results.append(replay(source, args.output_dir, covered, count, weapon=args.weapon, next_save=checkpoint))
-        source = checkpoint or source
+    if args.rewind:
+        results.append(replay_rewind(source, args.output_dir))
+    else:
+        for covered, count, name in ((True, 3, 'full-save.json'), (False, 1, 'early-save.json'),
+                                      (False, None, 'complete.json')):
+            checkpoint = args.output_dir/name if args.chain else None
+            results.append(replay(source, args.output_dir, covered, count, weapon=args.weapon, next_save=checkpoint))
+            source = checkpoint or source
     (args.output_dir / 'weekly-mechanics.json').write_text(
         json.dumps(results, ensure_ascii=False, indent=2) + '\n', 'utf8')
