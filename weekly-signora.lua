@@ -489,6 +489,41 @@ return function(C)
   if avoid then return avoid(s,a) end
  end
 
+ local ease=C.stygianEase
+ local function signoraPose(c)
+  if not c or c.id~='WS01' and c.id~='WS03' and c.id~='WS06'
+   and c.id~='WS10' and c.id~='WS12' then return end
+  local gather,cast,returning=C.stygianBeat(c.t,c.move.windows,c.move.recovery)
+  if gather+cast+returning==0 then return end
+  local lean=12*gather-21*cast+7*returning
+  local dip=12*gather-8*cast+5*returning
+  return function(u,v)
+   local raised=math.min(1,(1-v)*1.45)
+   local hem=(u-.5)*math.sin(math.pi*v)
+   return lean*raised+hem*(18*gather-22*cast),dip*raised
+  end
+ end
+ local function iceShell(rect,x,y,height,damage,separating,tick)
+  local step=height/12
+  for i=0,11 do
+   local v=(i+.5)/12
+   local lift=math.sin(math.pi*v)^.77
+   local width=12+40*lift
+   local gap=separating*(5+26*(1-v))
+   local shake=math.floor(math.sin(tick*.21+i*.6)*damage*2.5)
+   local split=gap+shake
+   local row=y-height+i*step
+   rect(x-width-split,row,width,step+.25,'#597b9d')
+   rect(x+gap-shake,row,width,step+.25,'#597b9d')
+   rect(x-width*.81-split,row,width*.81,step+.15,'#91c7dd')
+   rect(x+gap-shake,row,width*.70,step+.15,'#91c7dd')
+   rect(x-width*.38-split,row,width*.38,step+.15,'#c0eff3')
+   rect(x+gap-shake,row,width*.30,step+.15,'#c0eff3')
+   if damage>.10 and i%3~=1 then
+    rect(x-5-split,row+math.min(1,step*.2),5+math.floor(damage*7),math.max(1,step*.22),'#ffb676')
+   end
+  end
+ end
  function controller.observe(f,s,w,spec,mode,profile)
   local e,c,seal=w.primary,w.cast,w.seal
   local v=f.weeklyBoss
@@ -577,11 +612,22 @@ return function(C)
    end
   end
   if w.stage=='seal' or w.stage=='transform' then
-   local h=w.stage=='seal' and math.min(115,24+w.stageTick) or math.max(12,115-w.stageTick*.7)
-   rect(e.x-48,e.y-h*.72,96,h*.72,'#597b9d');rect(e.x-36,e.y-h,72,h,'#91c7dd')
-   rect(e.x-20,e.y-h+10,40,h-10,'#c0eff3')
-   local cracks=seal and math.floor((spec.seal.strength-seal.hp)/25) or 4
-   for i=1,cracks do rect(e.x-39+i*14,e.y-20-i*11,27,3,'#ffb676') end
+   local t=w.stageTick
+   local forming=seal and ease(t/62) or 1
+   local opening=not seal and ease(t/105) or 0
+   if seal and forming<1 then
+    C.drawTallerHumanArt(f,C.signoraWeeklyArt.cryo,e.x-s.camera,e.y,
+     spec.artHeight-32*forming,mode,profile,e.dir>0,1-forming,w.clock/60)
+   elseif not seal and t>=72 then
+    local rising=ease((t-72)/73)
+    C.drawTallerHumanArt(f,C.signoraWeeklyArt.pyro,e.x-s.camera,e.y,
+     94+50*rising,mode,profile,e.dir>0,rising,w.clock/60)
+   end
+   if seal or opening<1 then
+    local damage=seal and 1-seal.hp/spec.seal.strength or 1
+    local height=seal and 24+91*forming or 115-105*opening
+    iceShell(rect,e.x,e.y,height,damage,opening,t)
+   end
    if seal then
     for _,m in pairs(seal.moths) do
      local y=spec.floorY-38+math.sin(w.clock/10)*3
@@ -589,11 +635,10 @@ return function(C)
      rect(m.x-3,y-4,6,8,'#fff5cb')
     end
     if seal.pressure then rect(seal.pressure.x-31,spec.floorY-6,62,6,'#ffe8ae') end
-   elseif w.stageTick>=96 then
-    C.drawTallerHumanArt(f,C.signoraWeeklyArt.pyro,e.x-s.camera,e.y,144,mode,profile,e.dir>0,nil,w.clock/60)
    end
   elseif not e.underground then
-   C.drawTallerHumanArt(f,C.signoraWeeklyArt[element],e.x-s.camera,e.y,e.drawHeight,mode,profile,e.dir>0,nil,w.clock/60)
+   C.drawTallerHumanArt(f,C.signoraWeeklyArt[element],e.x-s.camera,e.y,e.drawHeight,
+    mode,profile,e.dir>0,nil,w.clock/60,signoraPose(c),4)
   end
   if seal then
    local function drawMoth(party,offset)

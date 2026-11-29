@@ -227,6 +227,12 @@ async function fightAndReport(earned){
   await page.locator('.game').screenshot({path:prefix+'-seal-finish.png'});
   await resume();
  }
+ const emerging=await freeze('transform','WS09',88);
+ const flame=emerging.draws.find(draw=>draw.source==='signora-flame-idle-source-v1.png');
+ assert.ok(flame&&flame.opacity>0&&flame.opacity<1);
+ assert.ok(emerging.draws.some(draw=>draw.kind==='rect'&&draw.color==='#c0eff3'));
+ await canvas.screenshot({path:prefix+'-emerging.png'});
+ await resume();
  const pyro=await freeze('pyro');
  assert.equal(pyro.weeklyBoss.temperatureLabel,'灼熱');
  assert.ok(pyro.draws.some(draw=>draw.source==='signora-flame-idle-source-v1.png'));
@@ -334,7 +340,8 @@ async function fightAndReport(earned){
  assert.deepEqual(errors,[]);
  await fs.writeFile(prefix+'-browser.json',JSON.stringify({entry:true,deviceKeyboardHold:route==='release',deviceButtonHold:!route,cocoonAndPyro:true,
   normalKeyBattleAndReport:true,savedRespawn:true,remainingHp:defeated.actors[0].hp,viewport390:true,scene,
-  sealResult,fireResult,transfer:{rawGzip:unpacked.gzipBytes,packedGzip:packed.gzipBytes,pixelMatch:true},
+  sealResult,fireResult,emerging:{tick:emerging.weeklyBoss.moveTick,opacity:flame.opacity},
+  transfer:{rawGzip:unpacked.gzipBytes,packedGzip:packed.gzipBytes,pixelMatch:true},
   sameStateCommands:{png:pyro.commands,standard:standard.commands,light:light.commands},
   ...(earned&&{sourceSha256:earned.sourceSha256,guide,firstReward:reward,questReward,expertWins:1,
    trialAttack:first.actors[0].atk,trialHp:first.actors[0].maxhp}),errors},null,2)+'\n');

@@ -1,0 +1,1029 @@
+{
+  "baseline": "d8048a8c8f0d8b5f1b41813de4f5b3b4483a48b9",
+  "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+  "bosses": {
+    "childe": {
+      "outcomes": [
+        {
+          "controller": "childe",
+          "case": "childe-early",
+          "label": "地点固定前に断流解除",
+          "ticks": 2959,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "bossHP": 960,
+          "loadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "forms": [
+            1,
+            2,
+            3
+          ],
+          "transformations": [
+            {
+              "form": 2,
+              "hp": 720
+            },
+            {
+              "form": 3,
+              "hp": 420
+            }
+          ],
+          "mark": {
+            "tick": 724,
+            "move": "WC07",
+            "actor": 1
+          },
+          "lock": null,
+          "cleanse": {
+            "tick": 1873,
+            "moveTick": 27,
+            "x": 41.0
+          },
+          "impact": null,
+          "recoveryTicks": 60,
+          "recoveryDamage": 32,
+          "partyHp": [
+            103916,
+            103443
+          ],
+          "returns": 0,
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640,
+            "first": false
+          },
+          "expertClears": [
+            2,
+            3
+          ]
+        },
+        {
+          "controller": "childe",
+          "case": "childe-late-evade",
+          "label": "固定後に解除して落撃を回避",
+          "ticks": 3110,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "bossHP": 960,
+          "loadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "forms": [
+            1,
+            2,
+            3
+          ],
+          "transformations": [
+            {
+              "form": 2,
+              "hp": 720
+            },
+            {
+              "form": 3,
+              "hp": 420
+            }
+          ],
+          "mark": {
+            "tick": 724,
+            "move": "WC07",
+            "actor": 1
+          },
+          "lock": {
+            "tick": 1930,
+            "moveTick": 84,
+            "x": 135.5
+          },
+          "cleanse": {
+            "tick": 1957,
+            "moveTick": 111,
+            "x": 41.0
+          },
+          "impact": {
+            "tick": 1990,
+            "moveTick": 144,
+            "x": 135.5,
+            "heroX": 34.0,
+            "damage": 0,
+            "reapplied": false
+          },
+          "recoveryTicks": 120,
+          "recoveryDamage": 32,
+          "partyHp": [
+            103916,
+            103443
+          ],
+          "returns": 0,
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640,
+            "first": false
+          },
+          "expertClears": [
+            2,
+            3
+          ]
+        },
+        {
+          "controller": "childe",
+          "case": "childe-late-hit",
+          "label": "固定後に解除して落撃が命中",
+          "ticks": 3109,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "bossHP": 960,
+          "loadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "forms": [
+            1,
+            2,
+            3
+          ],
+          "transformations": [
+            {
+              "form": 2,
+              "hp": 720
+            },
+            {
+              "form": 3,
+              "hp": 420
+            }
+          ],
+          "mark": {
+            "tick": 724,
+            "move": "WC07",
+            "actor": 1
+          },
+          "lock": {
+            "tick": 1930,
+            "moveTick": 84,
+            "x": 135.5
+          },
+          "cleanse": {
+            "tick": 1957,
+            "moveTick": 111,
+            "x": 41.0
+          },
+          "impact": {
+            "tick": 1990,
+            "moveTick": 144,
+            "x": 135.5,
+            "heroX": 107.5,
+            "damage": 26,
+            "reapplied": true
+          },
+          "recoveryTicks": 120,
+          "recoveryDamage": 32,
+          "partyHp": [
+            103890,
+            103443
+          ],
+          "returns": 0,
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640,
+            "first": false
+          },
+          "expertClears": [
+            2,
+            3
+          ]
+        }
+      ],
+      "frames": {
+        "WC01 水弓を引く": {
+          "tick": 88,
+          "moveTick": 46,
+          "move": "WC01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2987,
+              "newRects": 3100,
+              "unpackedBytes": 378464,
+              "packedBytes": 77033
+            },
+            "h32c16": {
+              "oldRects": 1311,
+              "newRects": 1410,
+              "unpackedBytes": 168546,
+              "packedBytes": 40684
+            }
+          }
+        },
+        "WC01 一射目": {
+          "tick": 103,
+          "moveTick": 61,
+          "move": "WC01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2988,
+              "newRects": 3099,
+              "unpackedBytes": 378442,
+              "packedBytes": 76856
+            },
+            "h32c16": {
+              "oldRects": 1312,
+              "newRects": 1409,
+              "unpackedBytes": 168505,
+              "packedBytes": 40517
+            }
+          }
+        },
+        "WC01 二射目": {
+          "tick": 133,
+          "moveTick": 91,
+          "move": "WC01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2988,
+              "newRects": 3099,
+              "unpackedBytes": 379649,
+              "packedBytes": 76848
+            },
+            "h32c16": {
+              "oldRects": 1312,
+              "newRects": 1409,
+              "unpackedBytes": 168922,
+              "packedBytes": 40528
+            }
+          }
+        },
+        "WC01 三射目": {
+          "tick": 163,
+          "moveTick": 121,
+          "move": "WC01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2989,
+              "newRects": 3100,
+              "unpackedBytes": 379068,
+              "packedBytes": 76953
+            },
+            "h32c16": {
+              "oldRects": 1313,
+              "newRects": 1410,
+              "unpackedBytes": 168596,
+              "packedBytes": 40606
+            }
+          }
+        },
+        "WC01 四射目": {
+          "tick": 193,
+          "moveTick": 151,
+          "move": "WC01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2989,
+              "newRects": 3100,
+              "unpackedBytes": 377747,
+              "packedBytes": 76942
+            },
+            "h32c16": {
+              "oldRects": 1313,
+              "newRects": 1410,
+              "unpackedBytes": 166317,
+              "packedBytes": 40615
+            }
+          }
+        },
+        "WC01 射撃後の姿勢": {
+          "tick": 243,
+          "moveTick": 201,
+          "move": "WC01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2987,
+              "newRects": 3069,
+              "unpackedBytes": 373838,
+              "packedBytes": 71984
+            },
+            "h32c16": {
+              "oldRects": 1311,
+              "newRects": 1393,
+              "unpackedBytes": 163314,
+              "packedBytes": 35214
+            }
+          }
+        },
+        "WC14 雷を溜める": {
+          "tick": 563,
+          "moveTick": 68,
+          "move": "WC14",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2987,
+              "newRects": 3022,
+              "unpackedBytes": 371387,
+              "packedBytes": 69567
+            },
+            "h32c16": {
+              "oldRects": 1311,
+              "newRects": 1332,
+              "unpackedBytes": 158744,
+              "packedBytes": 33146
+            }
+          }
+        },
+        "WC14 水から雷へ": {
+          "tick": 615,
+          "moveTick": 120,
+          "move": "WC14",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2990,
+              "newRects": 3025,
+              "unpackedBytes": 371321,
+              "packedBytes": 69958
+            },
+            "h32c16": {
+              "oldRects": 1314,
+              "newRects": 1335,
+              "unpackedBytes": 160263,
+              "packedBytes": 33628
+            }
+          }
+        },
+        "WC14 雷形態に移行": {
+          "tick": 641,
+          "moveTick": 146,
+          "move": "WC14",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2990,
+              "newRects": 3025,
+              "unpackedBytes": 365478,
+              "packedBytes": 70043
+            },
+            "h32c16": {
+              "oldRects": 1314,
+              "newRects": 1335,
+              "unpackedBytes": 159761,
+              "packedBytes": 33722
+            }
+          }
+        },
+        "WC14 魔王武装": {
+          "tick": 2462,
+          "moveTick": 184,
+          "move": "WC14",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 4980,
+              "newRects": 5031,
+              "unpackedBytes": 621454,
+              "packedBytes": 112131
+            },
+            "h32c16": {
+              "oldRects": 2099,
+              "newRects": 2135,
+              "unpackedBytes": 261673,
+              "packedBytes": 49460
+            }
+          }
+        }
+      },
+      "summary": {
+        "h32c16FewerRectanglesVsH48c32Percent": [
+          54.52,
+          57.56
+        ],
+        "h32c16MotionRectangleOverheadVsBaselinePercent": [
+          1.6,
+          7.55
+        ],
+        "h32c16PackedByteReductionBeforeGzipPercent": [
+          75.58,
+          81.1
+        ]
+      }
+    },
+    "signora": {
+      "outcomes": [
+        {
+          "controller": "signora",
+          "case": "signora-release",
+          "label": "霜眼を長押しして火床を消す",
+          "ticks": 3736,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "bossHP": 1280,
+          "loadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "phases": [
+            "cryo",
+            "seal",
+            "transform",
+            "pyro"
+          ],
+          "moths": [
+            {
+              "id": 1,
+              "damage": 25,
+              "remaining": 75
+            },
+            {
+              "id": 2,
+              "damage": 25,
+              "remaining": 50
+            },
+            {
+              "id": 3,
+              "damage": 25,
+              "remaining": 25
+            },
+            {
+              "id": 4,
+              "damage": 25,
+              "remaining": 0
+            }
+          ],
+          "heat": {
+            "t": 295,
+            "temperature": 0.4333333333333333,
+            "cooldown": 887,
+            "floors": [
+              [
+                297.5,
+                480
+              ]
+            ]
+          },
+          "release": {
+            "device": 1,
+            "moveTick": 282,
+            "before": [
+              [
+                205.5,
+                480
+              ],
+              [
+                297.5,
+                480
+              ]
+            ],
+            "after": [
+              [
+                297.5,
+                480
+              ]
+            ],
+            "beforeTemperature": 12.666666666666746,
+            "afterTemperature": 0
+          },
+          "tornado": {
+            "tick": 2769,
+            "moveTick": 420,
+            "duration": 120
+          },
+          "recoveryDamage": 64,
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640,
+            "first": false
+          },
+          "expertClears": [
+            2,
+            3
+          ],
+          "partyHp": [
+            104029,
+            103442
+          ],
+          "returns": 0
+        },
+        {
+          "controller": "signora",
+          "case": "signora-passive",
+          "label": "霜眼のそばで冷却する",
+          "ticks": 3736,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "bossHP": 1280,
+          "loadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "phases": [
+            "cryo",
+            "seal",
+            "transform",
+            "pyro"
+          ],
+          "moths": [
+            {
+              "id": 1,
+              "damage": 25,
+              "remaining": 75
+            },
+            {
+              "id": 2,
+              "damage": 25,
+              "remaining": 50
+            },
+            {
+              "id": 3,
+              "damage": 25,
+              "remaining": 25
+            },
+            {
+              "id": 4,
+              "damage": 25,
+              "remaining": 0
+            }
+          ],
+          "heat": {
+            "t": 295,
+            "temperature": 8.000000000000071,
+            "cooldown": 0,
+            "floors": [
+              [
+                205.5,
+                480
+              ],
+              [
+                297.5,
+                480
+              ]
+            ]
+          },
+          "release": null,
+          "tornado": {
+            "tick": 2769,
+            "moveTick": 420,
+            "duration": 120
+          },
+          "recoveryDamage": 64,
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640,
+            "first": false
+          },
+          "expertClears": [
+            2,
+            3
+          ],
+          "partyHp": [
+            104029,
+            103432
+          ],
+          "returns": 0
+        }
+      ],
+      "frames": {
+        "WS01 氷を溜める": {
+          "tick": 110,
+          "moveTick": 68,
+          "move": "WS01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3292,
+              "newRects": 3341,
+              "unpackedBytes": 411543,
+              "packedBytes": 76946
+            },
+            "h32c16": {
+              "oldRects": 1441,
+              "newRects": 1478,
+              "unpackedBytes": 179396,
+              "packedBytes": 37143
+            }
+          }
+        },
+        "WS01 初段・氷の落片": {
+          "tick": 135,
+          "moveTick": 93,
+          "move": "WS01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3292,
+              "newRects": 3341,
+              "unpackedBytes": 410336,
+              "packedBytes": 76950
+            },
+            "h32c16": {
+              "oldRects": 1441,
+              "newRects": 1478,
+              "unpackedBytes": 180154,
+              "packedBytes": 37096
+            }
+          }
+        },
+        "WS01 二段目": {
+          "tick": 178,
+          "moveTick": 136,
+          "move": "WS01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3290,
+              "newRects": 3339,
+              "unpackedBytes": 411084,
+              "packedBytes": 76819
+            },
+            "h32c16": {
+              "oldRects": 1439,
+              "newRects": 1476,
+              "unpackedBytes": 180085,
+              "packedBytes": 36936
+            }
+          }
+        },
+        "WS01 三段目": {
+          "tick": 224,
+          "moveTick": 182,
+          "move": "WS01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3288,
+              "newRects": 3337,
+              "unpackedBytes": 410940,
+              "packedBytes": 76671
+            },
+            "h32c16": {
+              "oldRects": 1437,
+              "newRects": 1474,
+              "unpackedBytes": 177937,
+              "packedBytes": 36882
+            }
+          }
+        },
+        "WS08 氷の繭が育つ": {
+          "tick": 756,
+          "moveTick": 20,
+          "move": "seal",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2069,
+              "newRects": 3368,
+              "unpackedBytes": 452541,
+              "packedBytes": 81678
+            },
+            "h32c16": {
+              "oldRects": 895,
+              "newRects": 1508,
+              "unpackedBytes": 199389,
+              "packedBytes": 40820
+            }
+          }
+        },
+        "WS08 氷の繭が閉じる": {
+          "tick": 799,
+          "moveTick": 63,
+          "move": "seal",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2067,
+              "newRects": 2136,
+              "unpackedBytes": 262733,
+              "packedBytes": 54003
+            },
+            "h32c16": {
+              "oldRects": 893,
+              "newRects": 962,
+              "unpackedBytes": 115662,
+              "packedBytes": 28289
+            }
+          }
+        },
+        "WS08 紅蓮蛾が出現": {
+          "tick": 860,
+          "moveTick": 124,
+          "move": "seal",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2391,
+              "newRects": 2460,
+              "unpackedBytes": 301974,
+              "packedBytes": 61560
+            },
+            "h32c16": {
+              "oldRects": 1017,
+              "newRects": 1086,
+              "unpackedBytes": 130493,
+              "packedBytes": 31396
+            }
+          }
+        },
+        "WS09 氷の繭が割れる": {
+          "tick": 1169,
+          "moveTick": 14,
+          "move": "transform",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2073,
+              "newRects": 2146,
+              "unpackedBytes": 263463,
+              "packedBytes": 55794
+            },
+            "h32c16": {
+              "oldRects": 899,
+              "newRects": 972,
+              "unpackedBytes": 117094,
+              "packedBytes": 30080
+            }
+          }
+        },
+        "WS09 氷が開く": {
+          "tick": 1209,
+          "moveTick": 54,
+          "move": "transform",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 2071,
+              "newRects": 2144,
+              "unpackedBytes": 262846,
+              "packedBytes": 55567
+            },
+            "h32c16": {
+              "oldRects": 897,
+              "newRects": 970,
+              "unpackedBytes": 114814,
+              "packedBytes": 29853
+            }
+          }
+        },
+        "WS09 炎の中から出る": {
+          "tick": 1251,
+          "moveTick": 96,
+          "move": "transform",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5083,
+              "newRects": 5156,
+              "unpackedBytes": 726557,
+              "packedBytes": 122956
+            },
+            "h32c16": {
+              "oldRects": 2233,
+              "newRects": 2306,
+              "unpackedBytes": 320921,
+              "packedBytes": 59272
+            }
+          }
+        },
+        "WS09 炎形態が起き上がる": {
+          "tick": 1282,
+          "moveTick": 127,
+          "move": "transform",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5083,
+              "newRects": 5076,
+              "unpackedBytes": 707546,
+              "packedBytes": 113311
+            },
+            "h32c16": {
+              "oldRects": 2233,
+              "newRects": 2226,
+              "unpackedBytes": 309371,
+              "packedBytes": 49627
+            }
+          }
+        },
+        "WS10 紅蓮の鞭": {
+          "tick": 1438,
+          "moveTick": 73,
+          "move": "WS10",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5080,
+              "newRects": 5168,
+              "unpackedBytes": 639678,
+              "packedBytes": 115920
+            },
+            "h32c16": {
+              "oldRects": 2230,
+              "newRects": 2283,
+              "unpackedBytes": 280206,
+              "packedBytes": 53888
+            }
+          }
+        }
+      },
+      "summary": {
+        "h32c16FewerRectanglesVsH48c32Percent": [
+          54.71,
+          56.15
+        ],
+        "h32c16MotionRectangleOverheadVsBaselinePercent": [
+          -0.31,
+          68.49
+        ],
+        "h32c16PackedByteReductionBeforeGzipPercent": [
+          74.0,
+          83.96
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "matchingCombatAndRewards": true,
+    "matchingHudAndPlatforms": 22,
+    "earnedExpertReplays": 5,
+    "packedExpansionsMatchUnpacked": 88,
+    "otherRegressions": [
+      "test_childe_weekly.py",
+      "test_coop_childe.py",
+      "test_signora_weekly.py",
+      "test_coop_signora.py"
+    ]
+  }
+}

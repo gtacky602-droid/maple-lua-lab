@@ -87,6 +87,7 @@ try{
      const width=shot.height*art.box[2]/art.box[3];
      function layer(rows){for(const [x,y,w,h,color,a] of rows??[]){ctx.globalAlpha=a;ctx.fillStyle=color;ctx.fillRect(x,y,w,h)}ctx.globalAlpha=1}
      layer(shot.behind);ctx.save();ctx.translate(shot.x,shot.y);if(shot.flip)ctx.scale(-1,1);
+     ctx.globalAlpha=shot.opacity??1;
      ctx.drawImage(image,...art.box,-width*(art.anchorX??.5),-shot.height,width,shot.height);
      ctx.restore();layer(shot.front);
      return c.toDataURL()===canvas.toDataURL();
