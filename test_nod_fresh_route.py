@@ -14,9 +14,6 @@ from tools.hunt_pace_checkpoints import write_checkpoint
 from tools.waypoint_test import TrailWalk
 from tools.regional_side_replay import campaign_output_root, replay_regional_sides
 
-run_root = campaign_output_root(ROOT)
-
-
 def read(path):
     return json.loads((ROOT / path).read_text(encoding='utf8'))
 
@@ -25,11 +22,18 @@ parser = ArgumentParser(description=__doc__)
 parser.add_argument('--draft-balance', action='store_true',
                     help='Continue the existing Lv120 checkpoint earned in the draft Natlan recovery route')
 parser.add_argument('--checkpoint', action='store_true', help='Use the existing earned Lv120 checkpoint')
+parser.add_argument('--entry-save', type=Path, help='Continue from an earned Lv120 Nod-Krai arrival file')
+parser.add_argument('--output-root', type=Path, help='Write route artifacts under this directory')
 parser.add_argument('--after-revisits',action='store_true',help='Continue the earned eight-quest Natlan adventure')
 parser.add_argument('--hunt-audit', type=Path, help='Write earned hunt entry checkpoints using the saved standard Lv120 route')
 parser.add_argument('--hunt-pace-trial', choices=HUNT_PACE_TRIALS, help='Replay with the selected hunting trial into the audit folder')
 parser.add_argument('--hunt-natlan-save',type=Path,help='Continue the Lv120 save from the matching Natlan trial')
 args=parser.parse_args()
+source_root=campaign_output_root(ROOT)
+run_root=args.output_root.resolve() if args.output_root else source_root
+(run_root/'evidence').mkdir(parents=True,exist_ok=True)
+if args.entry_save and args.hunt_natlan_save:
+    parser.error('--entry-save and --hunt-natlan-save select different checkpoint sources')
 draft=args.draft_balance
 if draft and args.after_revisits:
     parser.error('The revisit route uses standard balance')
@@ -43,11 +47,11 @@ suffix = '-after-revisits' if args.after_revisits else '-draft' if draft else ''
 hub = 'nod-town'
 work = args.hunt_audit or run_root / 'work' / ('nod-fresh-route' + suffix)
 work.mkdir(parents=True, exist_ok=True)
-if not (draft or args.after_revisits or args.checkpoint or args.hunt_audit):
+if not (draft or args.after_revisits or args.checkpoint or args.hunt_audit or args.entry_save):
     subprocess.run([sys.executable, str(ROOT / 'test_natlan_fresh_route.py')], stdout=subprocess.DEVNULL, check=True)
 source_dir = 'natlan-fresh-route-draft-empty' if draft else 'natlan-fresh-route'
-source_file = (args.hunt_natlan_save or
-               (run_root/'evidence/natlan-revisit-save.json' if args.after_revisits else run_root/'work'/source_dir/'nod-save.json'))
+source_file = (args.entry_save or args.hunt_natlan_save or
+               (source_root/'evidence/natlan-revisit-save.json' if args.after_revisits else source_root/'work'/source_dir/'nod-save.json'))
 source=source_file.read_bytes()
 checkpoint = validate_save(json.loads(source))
 assert checkpoint['story']['node'] == hub and checkpoint['progression']['level'] == 120
@@ -350,7 +354,7 @@ if args.after_revisits:
     report(bloom)
     cross(hub)
 
-replay_regional_sides(ROOT, 'nod', lua, trail, 140)
+replay_regional_sides(ROOT, 'nod', lua, trail, 140, output_root=run_root)
 
 entry, snow_town = 'snezhnaya-entry', 'snezhnaya-hub'
 near(1380)

@@ -16,9 +16,6 @@ from tools.ridge_watch_test import earn_ridge_watch_pair
 from tools.waypoint_test import TrailWalk
 from tools.regional_side_replay import campaign_output_root, replay_regional_sides
 
-run_root = campaign_output_root(ROOT)
-
-
 def read(path):
     return json.loads((ROOT / path).read_text(encoding='utf8'))
 
@@ -29,9 +26,13 @@ parser.add_argument('--draft-gear', choices=('carried', 'empty', 'empty-late-ref
 parser.add_argument('--checkpoint', action='store_true', help='Use the existing earned Lv100 checkpoint')
 parser.add_argument('--after-revisits', action='store_true', help='Continue the earned eight-quest Fontaine adventure')
 parser.add_argument('--earned-start', type=Path, help='Continue the Lv111 save after the Natlan festival quests')
+parser.add_argument('--output-root', type=Path, help='Write route artifacts under this directory')
 parser.add_argument('--hunt-audit', type=Path, help='Write earned hunt entry checkpoints using the saved standard Lv100 route')
 parser.add_argument('--hunt-pace-trial', choices=HUNT_PACE_TRIALS, help='Replay with the selected hunting trial into the audit folder')
 args = parser.parse_args()
+source_root = campaign_output_root(ROOT)
+run_root = args.output_root.resolve() if args.output_root else source_root
+(run_root / 'evidence').mkdir(parents=True, exist_ok=True)
 if args.earned_start and (args.checkpoint or args.after_revisits or args.draft_gear or args.hunt_audit):
     parser.error('--earned-start selects its own standard-balance checkpoint')
 if args.after_revisits and args.draft_gear:
@@ -49,8 +50,9 @@ work = args.hunt_audit or run_root / 'work' / ('earned-natlan-port' if args.earn
 work.mkdir(parents=True, exist_ok=True)
 if not (draft or args.after_revisits or args.checkpoint or args.earned_start or args.hunt_audit):
     subprocess.run([sys.executable, str(ROOT / 'test_fontaine_fresh_route.py')], stdout=subprocess.DEVNULL, check=True)
-source_file = args.earned_start or ('evidence/fontaine-revisit-save.json' if args.after_revisits else 'work/fontaine-fresh-route/natlan-save.json')
-source = (run_root/source_file).read_bytes()
+source_file = args.earned_start or source_root / (
+    'evidence/fontaine-revisit-save.json' if args.after_revisits else 'work/fontaine-fresh-route/natlan-save.json')
+source = source_file.read_bytes()
 checkpoint = validate_save(json.loads(source))
 assert checkpoint['story']['node'] == hub and checkpoint['progression']['level'] == (111 if args.earned_start else 100)
 chapter_quests = ('natlan-ridge-flag', 'natlan-two-trials', 'natlan-sunset-duel',
@@ -70,6 +72,7 @@ exits = {id: node['exits'] for id, node in nodes.items()}
 edges = {(id, edge['to']): edge for id, gates in exits.items() for edge in gates}
 lua, core = runtime(draft_balance=draft,hunt_pace_trial=args.hunt_pace_trial)
 state = core.restore(lua.table_from(checkpoint, recursive=True), 12)
+started_at = state.t
 trail = TrailWalk(lua, core, state, edges, exits)
 attack = {dx: lua.table_from(dict(left=dx < 0, right=dx > 0, attack=True)) for dx in (-1, 0, 1)}
 jump_attack = lua.table_from(dict(attack=True, jump=True))
@@ -413,7 +416,8 @@ def clear_backlog():
     assert len(state.inventory.ground) == 0
 
 
-replay_regional_sides(ROOT, 'natlan', lua, trail, 120)
+if not args.earned_start:
+    replay_regional_sides(ROOT, 'natlan', lua, trail, 120, output_root=run_root)
 
 clear_backlog()
 quarry, rocky_road, port, ship = 'natlan-quarry-road', 'natlan-field', 'natlan-port', 'natlan-voyage'
@@ -544,7 +548,11 @@ assert guide.stops[5].hint == '出航から90秒で着岸'
 act('world_map_close')
 cross(quarry, rocky_road, port)
 ready = validate_save(native(core.checkpoint(state)))
-(work / 'nod-ready-save.json').write_text(json.dumps(ready, ensure_ascii=False) + '\n', encoding='utf8')
+ready_path = work / 'nod-ready-save.json'
+ready_bytes = (json.dumps(ready, ensure_ascii=False) + '\n').encode('utf8')
+ready_path.write_bytes(ready_bytes)
+port_ready = dict(sha256=sha256(ready_bytes).hexdigest(), elapsedSeconds=round(state.t - started_at, 2),
+                  kills=state.kills, totalExp=state.progression.total)
 cross(ship)
 voyage = state.voyage
 assert voyage.destination == destination and voyage.total == 90
@@ -610,7 +618,7 @@ if args.earned_start:
     saved_ids = {item['id'] for item in saved['inventory']['items']} | {
         drop['item']['id'] for drop in saved['inventory']['ground']}
     assert carried_ids <= saved_ids
-    result.update(startLevel=111, preservedPriorQuests=len(checkpoint['story']['quests']),
+    result.update(startLevel=111, portReady=port_ready, preservedPriorQuests=len(checkpoint['story']['quests']),
                   carriedArtifacts=len(carried_ids), levelGuides=level_guides)
     result_path = run_root / 'evidence/earned-natlan-port-lua.json'
 else:

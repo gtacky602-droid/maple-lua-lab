@@ -1,0 +1,1188 @@
+{
+  "sourceSha256": "faffcc3342d239905bba2db25876182da9919fb0f9c67400f089217f49239f4c",
+  "destinationSha256": "963640d0b3bee3e07b79bffae9a4d4e3041a3421d20d1658e96e4050050f5d73",
+  "milestones": [
+    {
+      "id": "start",
+      "node": "natlan-hub",
+      "luaSeconds": 0.5,
+      "level": 100,
+      "totalExp": 37679374,
+      "questXp": 19028835,
+      "killExp": 18650539,
+      "kills": 7997,
+      "returns": 0
+    },
+    {
+      "id": "natlan-ridge-flag",
+      "node": "natlan-hub",
+      "luaSeconds": 34.77,
+      "level": 101,
+      "totalExp": 41452548,
+      "questXp": 22797761,
+      "killExp": 18654787,
+      "kills": 7998,
+      "returns": 0
+    },
+    {
+      "id": "natlan-two-trials",
+      "node": "natlan-hub",
+      "luaSeconds": 107.82,
+      "level": 103,
+      "totalExp": 45850266,
+      "questXp": 27161495,
+      "killExp": 18688771,
+      "kills": 8006,
+      "returns": 0
+    },
+    {
+      "id": "natlan-sunset-duel",
+      "node": "natlan-hub",
+      "luaSeconds": 142.65,
+      "level": 109,
+      "totalExp": 60700760,
+      "questXp": 42011989,
+      "killExp": 18688771,
+      "kills": 8007,
+      "returns": 0
+    },
+    {
+      "id": "natlan-kachina-charms",
+      "node": "natlan-hub",
+      "luaSeconds": 165.38,
+      "level": 109,
+      "totalExp": 62027530,
+      "questXp": 43331113,
+      "killExp": 18696417,
+      "kills": 8009,
+      "returns": 0
+    },
+    {
+      "id": "natlan-mualani-surf",
+      "node": "natlan-hub",
+      "luaSeconds": 182.18,
+      "level": 109,
+      "totalExp": 63432397,
+      "questXp": 44735980,
+      "killExp": 18696417,
+      "kills": 8009,
+      "returns": 0
+    },
+    {
+      "id": "natlan-kinich-ambush",
+      "node": "natlan-hub",
+      "luaSeconds": 223.13,
+      "level": 110,
+      "totalExp": 65266472,
+      "questXp": 46543293,
+      "killExp": 18723179,
+      "kills": 8010,
+      "returns": 0
+    },
+    {
+      "id": "natlan-xilonen-springs",
+      "node": "natlan-hub",
+      "luaSeconds": 242.03,
+      "level": 111,
+      "totalExp": 67591518,
+      "questXp": 48868339,
+      "killExp": 18723179,
+      "kills": 8010,
+      "returns": 0
+    },
+    {
+      "id": "natlan-iansan-self-test",
+      "node": "natlan-hub",
+      "luaSeconds": 267.97,
+      "level": 111,
+      "totalExp": 70582611,
+      "questXp": 51859432,
+      "killExp": 18723179,
+      "kills": 8010,
+      "returns": 0
+    },
+    {
+      "id": "natlan-voyage-locked",
+      "node": "natlan-hub",
+      "luaSeconds": 306.72,
+      "level": 111,
+      "totalExp": 70599177,
+      "questXp": 51859432,
+      "killExp": 18739745,
+      "kills": 8016,
+      "returns": 0
+    },
+    {
+      "id": "lua-port-ready",
+      "node": "natlan-port",
+      "luaSeconds": 5560.52,
+      "level": 120,
+      "totalExp": 110427781,
+      "questXp": 51859432,
+      "killExp": 58568349,
+      "kills": 13114,
+      "returns": 0
+    },
+    {
+      "id": "nod-town",
+      "node": "nod-town",
+      "luaSeconds": 5673.19,
+      "level": 120,
+      "totalExp": 110455627,
+      "questXp": 51859432,
+      "killExp": 58596195,
+      "kills": 13117,
+      "returns": 0
+    }
+  ],
+  "quests": [
+    "natlan-ridge-flag",
+    "natlan-two-trials",
+    "natlan-sunset-duel",
+    "natlan-kachina-charms",
+    "natlan-mualani-surf",
+    "natlan-kinich-ambush",
+    "natlan-xilonen-springs",
+    "natlan-iansan-self-test"
+  ],
+  "carried": [
+    "sum-mapped-north-quay",
+    "liyue-caravan-search",
+    "fon-emilie-scent",
+    "sum-collei-guide",
+    "sumeru-observatory-map",
+    "amber-join",
+    "fon-lyney-magic",
+    "fon-navia-photo",
+    "liyue-harbor-meal",
+    "sum-fungus-visitors",
+    "fontaine-moon-parcel",
+    "ina-walking-teahouse",
+    "ina-sayu-quiet-route",
+    "fontaine-grand-finale",
+    "sum-nahida-map",
+    "sumeru-leaf-crossing",
+    "fon-freminet-dive",
+    "inazuma-moving-lantern",
+    "liyue-market-delivery",
+    "sum-wanderer-observation",
+    "fon-furina-cues",
+    "liyue-hauling-shortcut",
+    "mond-bennett-cave",
+    "mond-old-trail",
+    "sum-kaveh-model",
+    "liyue-book-rescue",
+    "ina-itto-three-games",
+    "beidou-join",
+    "inazuma-lantern-contest",
+    "ina-window-fireworks",
+    "sumeru-forest-levels",
+    "fontaine-understage-crew",
+    "ayaka-join",
+    "mond-rest-stop",
+    "mond-windmill",
+    "inazuma-torii-maze",
+    "mond-watchtower-clear",
+    "liyue-market-opening"
+  ],
+  "level": 120,
+  "wallMs": 457932,
+  "activityWallMs": {
+    "travel": 353344,
+    "combat": 85749,
+    "quest": 18839,
+    "gear": 0
+  },
+  "cumulativeWallMs": 10110126,
+  "bands": [
+    1,
+    20,
+    40,
+    60,
+    80,
+    100,
+    120
+  ],
+  "resumed": true,
+  "restored": true,
+  "nextQuest": "nod-first-treasure",
+  "natlanTrialPaths": {
+    "water": 4,
+    "high": 4
+  },
+  "iansanRounds": {
+    "baseline": {
+      "ticks": 570,
+      "hits": 1,
+      "stopped": [
+        32,
+        97,
+        40
+      ]
+    },
+    "retest": {
+      "ticks": 496,
+      "hits": 0,
+      "stopped": [
+        24,
+        71,
+        0
+      ]
+    }
+  },
+  "huntGates": {
+    "natlan-terrace-red-clay": {
+      "required": 110,
+      "initialStatus": "ready"
+    },
+    "natlan-east-valley-rocks": {
+      "required": 115,
+      "initialStatus": "blocked"
+    },
+    "sites-hunt-73159": {
+      "required": 119,
+      "initialStatus": "blocked"
+    }
+  },
+  "luaHuntHandoff": {
+    "sourceSha256": "f8f01347f3878ec9c65604b1c5cf236eb243680c047d8f88d9f2795f3049f4df",
+    "portReady": {
+      "sha256": "29e937d241c65c40fb4f801f6a3c9027f4f0eff4ab174584361f869f28b1ad7f",
+      "elapsedSeconds": 5253.8,
+      "kills": 13114,
+      "totalExp": 110427781
+    },
+    "route": [
+      {
+        "id": "lv115",
+        "seconds": 2083.37,
+        "level": 115,
+        "total": 83443011,
+        "questXp": 51859432,
+        "killXp": 31583579,
+        "kills": 10094
+      },
+      {
+        "id": "lv119",
+        "seconds": 4558.98,
+        "level": 119,
+        "total": 104273887,
+        "questXp": 51859432,
+        "killXp": 52414455,
+        "kills": 12547
+      },
+      {
+        "id": "lv120",
+        "seconds": 5224.08,
+        "level": 120,
+        "total": 110391887,
+        "questXp": 51859432,
+        "killXp": 58532455,
+        "kills": 13107
+      },
+      {
+        "id": "nod-town",
+        "seconds": 5357.97,
+        "level": 120,
+        "total": 110455627,
+        "questXp": 51859432,
+        "killXp": 58596195,
+        "kills": 13117
+      }
+    ],
+    "hunts": [
+      {
+        "stage": "natlan-terrace-red-clay",
+        "sorties": 26,
+        "kills": 2020,
+        "xp": 12519960,
+        "seconds": 1846.57
+      },
+      {
+        "stage": "natlan-east-valley-rocks",
+        "sorties": 34,
+        "kills": 2315,
+        "xp": 19658980,
+        "seconds": 2184.5
+      },
+      {
+        "stage": "sites-hunt-73159",
+        "sorties": 9,
+        "kills": 539,
+        "xp": 5888575,
+        "seconds": 597.92
+      }
+    ],
+    "ferrySeconds": 90,
+    "stopoverResumeSeconds": 40,
+    "browserClockMs": 9987531,
+    "countsInBrowserClock": false
+  },
+  "hunts": [],
+  "ferry": {
+    "seconds": 90,
+    "mapPausedVoyage": true
+  },
+  "scope": "Earned Fontaine Chrome save, Natlan chapters and ferry in Chrome, late Natlan hunting and Nod-Krai chapter automated with normal Lua inputs. Lua hunt time is excluded from the cumulative browser clock.",
+  "restoredInFreshChrome": {
+    "freshChromeContext": true,
+    "saveSha256": "963640d0b3bee3e07b79bffae9a4d4e3041a3421d20d1658e96e4050050f5d73",
+    "clockSha256": "a2ba221de0eccf2ee39f0d75d5b19c4f97ba626e4af5f77fe5149d2bdcf21a5a",
+    "place": "nod-town",
+    "level": 120,
+    "totalExp": 110455627,
+    "reports": 46,
+    "elapsedMs": 10110126,
+    "firstQuestAccepted": "nod-first-treasure",
+    "errors": []
+  },
+  "natlanWaypoints": {
+    "markers": 174,
+    "directed_crossings": 444,
+    "directed_marker_crossings": 440,
+    "reviewed_studio_pairs": 32,
+    "editor_deletions_confirmed_absent": 15,
+    "timed_ship_stop_and_reboarding": true,
+    "reported_quests": [
+      "nat-mapped-valley-trail",
+      "nat-mapped-ochka-supplies",
+      "nat-mapped-resort-canal",
+      "nat-mapped-mountain-layers",
+      "nat-mapped-sky-lift"
+    ],
+    "restored_visits_and_warp": true,
+    "source_saves": {
+      "late": {
+        "path": "snow-ready-save.json",
+        "level": 140,
+        "sha256": "4b9c7dcb11e0116574bb0287ac5a7d146274fc585cbc2ffd4626de77c38d3000"
+      },
+      "entry": {
+        "path": "natlan-save.json",
+        "level": 100,
+        "sha256": "faffcc3342d239905bba2db25876182da9919fb0f9c67400f089217f49239f4c"
+      }
+    },
+    "party_wipes": 0
+  },
+  "nodContinuation": {
+    "lua": {
+      "sourceSha256": "963640d0b3bee3e07b79bffae9a4d4e3041a3421d20d1658e96e4050050f5d73",
+      "route": [
+        {
+          "id": "columbina-coast-detour",
+          "seconds": 27.95,
+          "level": 120,
+          "total": 113890093,
+          "questXp": 55266052,
+          "killXp": 58624041,
+          "kills": 13120
+        },
+        {
+          "id": "nod-first-treasure",
+          "seconds": 46.42,
+          "level": 121,
+          "total": 123651138,
+          "questXp": 64999251,
+          "killXp": 58651887,
+          "kills": 13123
+        },
+        {
+          "id": "nod-moon-crossroads",
+          "seconds": 78.73,
+          "level": 123,
+          "total": 137300996,
+          "questXp": 78611981,
+          "killXp": 58689015,
+          "kills": 13127
+        },
+        {
+          "id": "nod-moon-vault-quest",
+          "seconds": 108.97,
+          "level": 128,
+          "total": 184045041,
+          "questXp": 124938336,
+          "killXp": 59106705,
+          "kills": 13128
+        },
+        {
+          "id": "nod-treasure-appraisal",
+          "seconds": 142.93,
+          "level": 129,
+          "total": 188435896,
+          "questXp": 129320837,
+          "killXp": 59115059,
+          "kills": 13129
+        },
+        {
+          "id": "nod-lantern-patrol",
+          "seconds": 177.75,
+          "level": 130,
+          "total": 197850196,
+          "questXp": 138651598,
+          "killXp": 59198598,
+          "kills": 13133
+        },
+        {
+          "id": "lv133",
+          "seconds": 2057.08,
+          "level": 133,
+          "total": 236761330,
+          "questXp": 151542554,
+          "killXp": 85218776,
+          "kills": 14628
+        },
+        {
+          "id": "lv136",
+          "seconds": 4463.65,
+          "level": 136,
+          "total": 283757048,
+          "questXp": 151542554,
+          "killXp": 132214494,
+          "kills": 16861
+        },
+        {
+          "id": "lv140",
+          "seconds": 7700.23,
+          "level": 140,
+          "total": 361983619,
+          "questXp": 151542554,
+          "killXp": 210441065,
+          "kills": 19938
+        },
+        {
+          "id": "snezhnaya-hub",
+          "seconds": 7706.43,
+          "level": 140,
+          "total": 362029635,
+          "questXp": 151542554,
+          "killXp": 210487081,
+          "kills": 19940
+        }
+      ],
+      "completedQuests": [
+        "nod-first-treasure",
+        "nod-moon-crossroads",
+        "nod-moon-vault-quest",
+        "columbina-coast-detour",
+        "nod-treasure-appraisal",
+        "nod-lantern-patrol"
+      ],
+      "hunts": [
+        {
+          "stage": "nod-north-spruce-shelves",
+          "sorties": 26,
+          "kills": 1453,
+          "xp": 25315619,
+          "seconds": 1624.77
+        },
+        {
+          "stage": "nod-west-frost-slope",
+          "sorties": 33,
+          "kills": 2195,
+          "xp": 46195970,
+          "seconds": 2098.13
+        },
+        {
+          "stage": "winter-frontier-switchback",
+          "sorties": 42,
+          "kills": 3032,
+          "xp": 77082536,
+          "seconds": 3037.48
+        }
+      ],
+      "pathBackFromWestHighland": [
+        "nod-wp-88145",
+        "nod-wp-88128",
+        "nod-town"
+      ],
+      "recoveryTrips": 50,
+      "inventoryTrips": 2,
+      "partyWipes": 0,
+      "savedAndRestored": true,
+      "nextChapter": {
+        "id": "white-pass-ticket",
+        "requiredLevel": 141,
+        "availableHunt": "white-pass-cut"
+      },
+      "scope": "Continuation of the new Lv1 adventure. Scripted Lua inputs and auto-battle for hunting."
+    },
+    "snowGateInChrome": {
+      "importedLevel": 140,
+      "arrivalLevel": 140,
+      "route": [
+        [
+          "snezhnaya-entry",
+          "walk"
+        ],
+        [
+          "snezhnaya-hub",
+          "walk"
+        ]
+      ],
+      "hunts": [
+        "nod-field",
+        "nod-tide-scrapyard",
+        "nod-forest-outer",
+        "nod-north-spruce-shelves",
+        "nod-west-frost-slope",
+        "winter-frontier-switchback"
+      ],
+      "saveSha256": "4b9c7dcb11e0116574bb0287ac5a7d146274fc585cbc2ffd4626de77c38d3000",
+      "sourceSha256": "963640d0b3bee3e07b79bffae9a4d4e3041a3421d20d1658e96e4050050f5d73",
+      "importedQuestReports": 54,
+      "completedQuests": [
+        "nod-first-treasure",
+        "nod-moon-crossroads",
+        "nod-moon-vault-quest",
+        "columbina-coast-detour",
+        "nod-treasure-appraisal",
+        "nod-lantern-patrol"
+      ],
+      "nextChapter": {
+        "id": "white-pass-ticket",
+        "requiredLevel": 141,
+        "availableHunt": "white-pass-cut"
+      },
+      "travelKillXp": 46016,
+      "specialRegionExcluded": true,
+      "errors": []
+    },
+    "arrivalInLua": {
+      "saveSha256": "5edd46d8493d3ee9e8c27b4fea61740c327c464706bb763e955ca3c01e88a6e9",
+      "level": 140,
+      "place": "snezhnaya-hub",
+      "totalExp": 362029635,
+      "reports": 54
+    },
+    "additionalRegionalSides": {
+      "region": "nod",
+      "quests": [
+        {
+          "quest": "nod-moon-rumor",
+          "xp": 5637939,
+          "mora": 5400,
+          "designId": "Q-NOD-S03",
+          "title": "月を盗んだ旅人？",
+          "fromLevel": 130,
+          "atReportLevel": 130,
+          "seconds": 11.8,
+          "kills": 0,
+          "newNodesVisited": [
+            "nod-rumor-ledge",
+            "nod-rumor-quay"
+          ]
+        },
+        {
+          "quest": "nod-moon-bloom",
+          "xp": 7253017,
+          "mora": 6800,
+          "designId": "Q-NOD-S04",
+          "title": "花見の席が、埋まっています",
+          "fromLevel": 130,
+          "atReportLevel": 131,
+          "seconds": 52.55,
+          "kills": 3,
+          "newNodesVisited": [
+            "nod-bloom-gate",
+            "nod-bloom-grove",
+            "nod-bloom-trail"
+          ]
+        }
+      ],
+      "routeSeconds": 67.47,
+      "returnSeconds": 3.12,
+      "restoredReports": true,
+      "partyWipes": 0
+    }
+  },
+  "snezhnayaContinuation": {
+    "lua": {
+      "sourceSha256": "5edd46d8493d3ee9e8c27b4fea61740c327c464706bb763e955ca3c01e88a6e9",
+      "route": [
+        {
+          "id": "sne-mitya-observation",
+          "node": "sne-survey-shed",
+          "seconds": 22.98,
+          "level": 140,
+          "total": 372343256,
+          "killXp": 210533097,
+          "questXp": 161810159
+        },
+        {
+          "id": "lv141",
+          "node": "white-pass-cut",
+          "seconds": 353.83,
+          "level": 141,
+          "total": 384698552,
+          "killXp": 222888393,
+          "questXp": 161810159
+        },
+        {
+          "id": "white-pass-ticket",
+          "node": "snezhnaya-hub",
+          "seconds": 375.42,
+          "level": 142,
+          "total": 414517734,
+          "killXp": 223371561,
+          "questXp": 191146173
+        },
+        {
+          "id": "lv145",
+          "node": "white-pass-cut",
+          "seconds": 2658.22,
+          "level": 145,
+          "total": 490994025,
+          "killXp": 299847852,
+          "questXp": 191146173
+        },
+        {
+          "id": "white-pass-footprints",
+          "node": "snezhnaya-hub",
+          "seconds": 2677.97,
+          "level": 145,
+          "total": 504307138,
+          "killXp": 300075629,
+          "questXp": 204231509
+        },
+        {
+          "id": "train-arrived",
+          "node": "white-pass-station",
+          "seconds": 2689.22,
+          "level": 145,
+          "total": 504307138,
+          "killXp": 300075629,
+          "questXp": 204231509
+        },
+        {
+          "id": "lv148",
+          "node": "white-pass-cut",
+          "seconds": 5684.28,
+          "level": 148,
+          "total": 589412946,
+          "killXp": 385181437,
+          "questXp": 204231509
+        },
+        {
+          "id": "white-pass-trail",
+          "node": "white-pass-station",
+          "seconds": 5704.45,
+          "level": 149,
+          "total": 630220896,
+          "killXp": 385629853,
+          "questXp": 244591043
+        },
+        {
+          "id": "sne-snow-match-quest",
+          "node": "white-pass-station",
+          "seconds": 5731.38,
+          "level": 149,
+          "total": 657306099,
+          "killXp": 385629853,
+          "questXp": 271676246
+        },
+        {
+          "id": "white-pass-footwork",
+          "node": "white-pass-station",
+          "seconds": 5733.93,
+          "level": 150,
+          "total": 673982434,
+          "killXp": 385629853,
+          "questXp": 288352581
+        },
+        {
+          "id": "lv153",
+          "node": "white-pass-woods",
+          "seconds": 8600.15,
+          "level": 153,
+          "total": 798978394,
+          "killXp": 510625813,
+          "questXp": 288352581
+        },
+        {
+          "id": "white-pass-rest",
+          "node": "white-pass-station",
+          "seconds": 8602.55,
+          "level": 153,
+          "total": 820231204,
+          "killXp": 510625813,
+          "questXp": 309605391
+        },
+        {
+          "id": "lv155",
+          "node": "white-pass-woods",
+          "seconds": 10676.8,
+          "level": 155,
+          "total": 902324475,
+          "killXp": 592719084,
+          "questXp": 309605391
+        },
+        {
+          "id": "lv156",
+          "node": "white-pass-ridge",
+          "seconds": 11779.5,
+          "level": 156,
+          "total": 958882691,
+          "killXp": 649277300,
+          "questXp": 309605391
+        },
+        {
+          "id": "white-pass-summit",
+          "node": "white-pass-station",
+          "seconds": 11844.25,
+          "level": 158,
+          "total": 1099780096,
+          "killXp": 655673343,
+          "questXp": 444106753
+        },
+        {
+          "id": "lv160",
+          "node": "white-pass-ridge",
+          "seconds": 14278.42,
+          "level": 160,
+          "total": 1222685796,
+          "killXp": 778579043,
+          "questXp": 444106753
+        },
+        {
+          "id": "aurora-ice-cut",
+          "node": "aurora-ice-cut",
+          "seconds": 14281.72,
+          "level": 160,
+          "total": 1222685796,
+          "killXp": 778579043,
+          "questXp": 444106753
+        },
+        {
+          "id": "white-pass-station",
+          "node": "white-pass-station",
+          "seconds": 14282.18,
+          "level": 160,
+          "total": 1222685796,
+          "killXp": 778579043,
+          "questXp": 444106753
+        }
+      ],
+      "hunts": [
+        {
+          "node": "white-pass-cut",
+          "target": 141,
+          "kills": 464,
+          "xp": 11227904,
+          "huntSeconds": 294.52,
+          "routeKills": 493,
+          "routeXp": 12309280,
+          "routeSeconds": 319.65
+        },
+        {
+          "node": "white-pass-cut",
+          "target": 145,
+          "kills": 2909,
+          "xp": 70655267,
+          "huntSeconds": 2074.57,
+          "routeKills": 3100,
+          "routeXp": 76430275,
+          "routeSeconds": 2279.05
+        },
+        {
+          "node": "white-pass-cut",
+          "target": 148,
+          "kills": 3697,
+          "xp": 80653798,
+          "huntSeconds": 2729.0,
+          "routeKills": 3880,
+          "routeXp": 85064394,
+          "routeSeconds": 2985.98
+        },
+        {
+          "node": "white-pass-woods",
+          "target": 153,
+          "kills": 3277,
+          "xp": 122454936,
+          "huntSeconds": 2766.82,
+          "routeKills": 3345,
+          "routeXp": 124995960,
+          "routeSeconds": 2863.97
+        },
+        {
+          "node": "white-pass-woods",
+          "target": 155,
+          "kills": 2400,
+          "xp": 80714400,
+          "huntSeconds": 2003.0,
+          "routeKills": 2441,
+          "routeXp": 82093271,
+          "routeSeconds": 2073.78
+        },
+        {
+          "node": "white-pass-ridge",
+          "target": 156,
+          "kills": 964,
+          "xp": 55065608,
+          "huntSeconds": 1037.22,
+          "routeKills": 994,
+          "routeXp": 56356430,
+          "routeSeconds": 1094.58
+        },
+        {
+          "node": "white-pass-ridge",
+          "target": 160,
+          "kills": 2114,
+          "xp": 120755908,
+          "huntSeconds": 2320.78,
+          "routeKills": 2155,
+          "routeXp": 122703914,
+          "routeSeconds": 2424.42
+        }
+      ],
+      "completedQuests": [
+        "sne-mitya-observation",
+        "white-pass-ticket",
+        "white-pass-footprints",
+        "white-pass-trail",
+        "sne-snow-match-quest",
+        "white-pass-footwork",
+        "white-pass-rest",
+        "white-pass-summit"
+      ],
+      "trainSeconds": 9.0,
+      "snowMatch": {
+        "wins": 1,
+        "best": 5,
+        "draws": 0,
+        "losses": 0,
+        "player": 5,
+        "opponent": 3
+      },
+      "recoveryTrips": 9,
+      "inventoryTrips": 6,
+      "partyWipes": 0,
+      "savedAndRestored": true,
+      "unlockedHunt": "aurora-ice-cut",
+      "lightReleaseAt160": true,
+      "scope": "Earned Lv140 checkpoint from a new Lv1 adventure. Lua movement and built-in auto battle.",
+      "profile": "standard",
+      "saveSha256": "eeef72c8e51c8527824e510adfea2816cdcb2f8c5a028797b330ca5ca2b8fa55"
+    },
+    "arrival": {
+      "place": "white-pass-station",
+      "level": 160,
+      "reports": 62
+    }
+  },
+  "fieldStudioRecheck": {
+    "exportSha256": "325b06da252da056a8c5409337051e36e4a26e3aa9d7163f63343510c209b6c0",
+    "adoptedOperations": 306,
+    "lua": {
+      "revision": 1,
+      "counts": {
+        "removed_pairs": 90,
+        "directions_linked": 434,
+        "directions_walked": 258,
+        "ferry_directions_ridden": 2,
+        "visited_shortcuts_checked": 1
+      },
+      "conditional": [
+        {
+          "from": "nod-wp-88162",
+          "to": "nod-wp-88170",
+          "first_visit_via": "nod-wp-88169"
+        }
+      ],
+      "ferry_trips": [
+        {
+          "from": "natlan-port",
+          "deck": "natlan-voyage",
+          "to": "nod-port",
+          "seconds": 90
+        },
+        {
+          "from": "nod-port",
+          "deck": "natlan-voyage-return",
+          "to": "natlan-port",
+          "seconds": 90
+        }
+      ],
+      "quests_reported": [
+        {
+          "quest": "mond-mapped-snowline",
+          "level": 60,
+          "steps": 4
+        },
+        {
+          "quest": "nat-mapped-valley-trail",
+          "level": 105,
+          "steps": 4
+        }
+      ],
+      "setup": "Lv200 restored save for gates, fresh level-specific fixtures for quests. Movement and portal actions with enemy damage suppressed."
+    },
+    "chrome": {
+      "opened_with": "M",
+      "label": "特別な道",
+      "path": [
+        "sne-wp-106182",
+        "sne-wp-106204"
+      ],
+      "suspended_region_absent": true,
+      "round_trip": [
+        [
+          "sne-wp-106182",
+          "sne-wp-106204",
+          "walk"
+        ],
+        [
+          "sne-wp-106204",
+          "sne-wp-106182",
+          "walk"
+        ]
+      ]
+    }
+  },
+  "campaignCheckpointsInChrome": {
+    "worldGraphSha256": "020810cda344c423cc9f6f4b4836f2752de9016ba366803445ea241b8f747918",
+    "browser": "158.0.8127.38",
+    "checkpoints": [
+      {
+        "level": 140,
+        "arrival": "snezhnaya-hub",
+        "saveSha256": "5edd46d8493d3ee9e8c27b4fea61740c327c464706bb763e955ca3c01e88a6e9",
+        "completedQuests": 54,
+        "equippedArtifacts": 0,
+        "companion": "amber"
+      },
+      {
+        "level": 160,
+        "arrival": "white-pass-station",
+        "saveSha256": "eeef72c8e51c8527824e510adfea2816cdcb2f8c5a028797b330ca5ca2b8fa55",
+        "completedQuests": 62,
+        "equippedArtifacts": 0,
+        "companion": "amber"
+      },
+      {
+        "level": 200,
+        "arrival": "white-pass-station",
+        "saveSha256": "461b98ef09a52c125265087f53037c050d0036d9a67cb81d3436d0546065457b",
+        "completedQuests": 67,
+        "equippedArtifacts": 4,
+        "companion": "amber"
+      }
+    ],
+    "errors": [],
+    "checks": [
+      "JSON import",
+      "page reload and Load button",
+      "level and EXP HUD",
+      "progression",
+      "inventory and weapons",
+      "endgame records",
+      "active companion",
+      "all quest states"
+    ]
+  },
+  "capContinuation": {
+    "sourceSha256": "eeef72c8e51c8527824e510adfea2816cdcb2f8c5a028797b330ca5ca2b8fa55",
+    "saveSha256": "461b98ef09a52c125265087f53037c050d0036d9a67cb81d3436d0546065457b",
+    "level": 200,
+    "place": "white-pass-station",
+    "totalExp": 11499500804,
+    "newReports": [
+      "growth-light-release",
+      "growth-branch-visit",
+      "growth-light-echo",
+      "growth-seven-strike",
+      "growth-next-goal"
+    ],
+    "totalReports": 67,
+    "partyWipes": 0,
+    "field": {
+      "node": "dawn-crystal-field",
+      "kills": 68,
+      "extraExp": 20152888,
+      "seconds": 60.0,
+      "overflow": 37165574,
+      "restored": true
+    },
+    "luaSeconds": 66878.03,
+    "milestones": [
+      {
+        "id": "release-and-exploration",
+        "node": "white-pass-station",
+        "level": 160,
+        "exp": 1225868201,
+        "seconds": 30.88
+      },
+      {
+        "id": "lv165",
+        "node": "aurora-ice-cut",
+        "level": 165,
+        "exp": 1656609635,
+        "seconds": 7066.65
+      },
+      {
+        "id": "lv170",
+        "node": "aurora-ice-shelf",
+        "level": 170,
+        "exp": 2243954330,
+        "seconds": 14036.68
+      },
+      {
+        "id": "live-light-echo",
+        "node": "white-pass-station",
+        "level": 170,
+        "exp": 2250206085,
+        "seconds": 14064.97
+      },
+      {
+        "id": "lv175",
+        "node": "aurora-steam-channel",
+        "level": 175,
+        "exp": 3010640799,
+        "seconds": 20874.73
+      },
+      {
+        "id": "lv180",
+        "node": "aurora-mineral-terraces",
+        "level": 180,
+        "exp": 3989448969,
+        "seconds": 27705.63
+      },
+      {
+        "id": "live-seven-strike",
+        "node": "white-pass-station",
+        "level": 180,
+        "exp": 4002285893,
+        "seconds": 27751.53
+      },
+      {
+        "id": "lv185",
+        "node": "dawn-vein-mine",
+        "level": 185,
+        "exp": 5238000419,
+        "seconds": 37347.75
+      },
+      {
+        "id": "lv190",
+        "node": "dawn-vein-deep",
+        "level": 190,
+        "exp": 6831924188,
+        "seconds": 47078.03
+      },
+      {
+        "id": "lv195",
+        "node": "dawn-glass-ridge",
+        "level": 195,
+        "exp": 8866300349,
+        "seconds": 56898.0
+      },
+      {
+        "id": "lv200",
+        "node": "dawn-glass-divide",
+        "level": 200,
+        "exp": 11462378912,
+        "seconds": 66748.87
+      },
+      {
+        "id": "lv200-post-cap",
+        "node": "white-pass-station",
+        "level": 200,
+        "exp": 11499500804,
+        "seconds": 66878.03
+      }
+    ],
+    "emptyGearOnImport": true,
+    "filledGearSlots": [
+      {
+        "level": 160,
+        "slot": 1,
+        "actor": 1,
+        "oldMain": 0,
+        "newMain": 30994,
+        "itemLv": 179,
+        "item": 332
+      },
+      {
+        "level": 160,
+        "slot": 1,
+        "actor": 2,
+        "oldMain": 0,
+        "newMain": 24795,
+        "itemLv": 179,
+        "item": 348
+      },
+      {
+        "level": 160,
+        "slot": 2,
+        "actor": 1,
+        "oldMain": 0,
+        "newMain": 20000,
+        "itemLv": 170,
+        "item": 278
+      },
+      {
+        "level": 160,
+        "slot": 2,
+        "actor": 2,
+        "oldMain": 0,
+        "newMain": 20000,
+        "itemLv": 170,
+        "item": 320
+      }
+    ],
+    "chrome": {
+      "sourceSha256": "461b98ef09a52c125265087f53037c050d0036d9a67cb81d3436d0546065457b",
+      "imported": {
+        "overflowXp": 37165574,
+        "total": 11499500804,
+        "questRewarded": false,
+        "killXp": 11048844051,
+        "baseXp": 11499500804,
+        "curveAdjustment": 0,
+        "lastKills": 111614,
+        "questXp": 450656753,
+        "xp": 0,
+        "level": 200,
+        "curve": "maplesea-reference-v02"
+      },
+      "route": [
+        "aurora-ice-cut",
+        "aurora-ice-shelf",
+        "aurora-steam-channel",
+        "aurora-mineral-terraces",
+        "dawn-vein-mine",
+        "dawn-vein-deep",
+        "dawn-glass-ridge",
+        "dawn-glass-divide",
+        "dawn-crystal-field"
+      ],
+      "growthQuests": [
+        "growth-light-release",
+        "growth-branch-visit",
+        "growth-light-echo",
+        "growth-seven-strike",
+        "growth-next-goal"
+      ],
+      "cap": {
+        "overflowXp": 52228171,
+        "total": 11514563401,
+        "questRewarded": false,
+        "killXp": 11063906648,
+        "baseXp": 11514563401,
+        "curveAdjustment": 0,
+        "lastKills": 111789,
+        "questXp": 450656753,
+        "xp": 0,
+        "level": 200,
+        "curve": "maplesea-reference-v02"
+      },
+      "addedExp": 1185464,
+      "gameSaveReload": true,
+      "equippedItems": 4,
+      "completedQuests": 67,
+      "inventoryAndQuestsRestored": true,
+      "profile": "standard",
+      "importedEquipmentAndQuestRecordsMatch": true,
+      "errors": []
+    }
+  }
+}

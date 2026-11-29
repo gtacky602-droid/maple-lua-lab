@@ -27,7 +27,7 @@ def campaign_output_root(root):
     return output
 
 
-def replay_regional_sides(root, region, lua, trail, next_region_level):
+def replay_regional_sides(root, region, lua, trail, next_region_level, *, output_root=None):
     if not all_regional_sides():
         return
 
@@ -101,5 +101,5 @@ def replay_regional_sides(root, region, lua, trail, next_region_level):
                and resumed.story.quests[row['quest']].cycles == 1 for row in records)
     result = dict(region=region, quests=records, routeSeconds=round(state.t - started, 2),
                   returnSeconds=round(state.t-returned, 2), restoredReports=True, partyWipes=state.returns)
-    output = campaign_output_root(root) / 'evidence' / f'{region}-regional-sides.json'
+    output = (output_root or campaign_output_root(root)) / 'evidence' / f'{region}-regional-sides.json'
     output.write_text(json.dumps(result, ensure_ascii=False, indent=2)+'\n', encoding='utf8')
