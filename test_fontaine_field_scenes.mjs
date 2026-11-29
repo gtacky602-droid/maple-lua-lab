@@ -15,7 +15,7 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--atocpan':'atocpan-boss-scenes','--spirit-duckle':'spirit-duckle-scenes','--nod-machines':'nod-machines-scenes','--nod-light':'nod-light-scenes','--snez-bosses':'snez-boss-scenes','--wavebinder':'wavebinder-atlas-scenes','--sumeru-opening':'sumeru-opening-atlas-scenes',
  '--suanni-vigil':'suanni-vigil-atlas-scenes','--fontaine-land-legends':'fontaine-land-legend-scenes',
  '--fontaine-lake-legends':'fontaine-lake-legend-scenes','--chenyu-cineas':'chenyu-cineas-scenes',
- '--natlan-night-trials':'natlan-night-trial-scenes'};
+ '--natlan-night-trials':'natlan-night-trial-scenes','--natlan-entry-legends':'natlan-entry-legend-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -166,7 +166,8 @@ try{
      const selectBoth=['oceanid-field-reservoir','maguu-field-dojo','bathysmal-field-sanctum',
       'qucusaur-field-cavern','yumka-field-ravine','config-device-field-workshop','atocpan-overseer-ruin','spiritspeaker-field-grotto','nod-duckle-workyard',
       'nod-nightmare-shore','nod-gecko-depths','immortal-construct-root-hollow','flugel-tundra-basin',
-      'drifting-snow-court','wavebinder-tide-cavern','windrest-vigil-court','chizhang-legend-terrace'].includes(id);
+      'drifting-snow-court','wavebinder-tide-cavern','windrest-vigil-court','chizhang-legend-terrace',
+      'witztli-tristars-camp'].includes(id);
      const subjects=selectBoth?scene.parts:scene.parts.slice(-1);
      for(const part of subjects){
       await view.selectOption('#liveSubject',part.id);

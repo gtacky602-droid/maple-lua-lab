@@ -33,13 +33,14 @@ def packed_scene(trip):
     return counts
 
 
-def observe_moves(trip, slot, spec, capture=None):
+def observe_moves(trip, slot, spec, capture=None, *, approach=True):
     target = slot.enemy
     hero = trip.actor
     returns = trip.state.returns
     seen = {}
     sampled = set()
-    trip.approach(target.x - 150, target.y, spec['node'])
+    if approach:
+        trip.approach(target.x - 150, target.y, spec['node'])
 
     for _ in range(60 * 80):
         cast = slot.cast

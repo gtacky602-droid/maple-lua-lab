@@ -24,3 +24,9 @@
 - LuaでLv不足時の入口、地図からの経路、通常攻撃による中立解除、退却と再挑戦を確認した。
 - 三連星の各個体を通常攻撃で倒し、最初の2人で報酬が発生せず、最後の1人で一度だけ報酬・討伐記録が付くことを確認した。セーブ後の討伐記録と、途中HPが再入場で初期化されることを確認した。 [Luaテスト](../evidence/natlan-first-legends-lua.json) · [セーブの共通テスト](../evidence/field-save-contract.json)
 - ChromeでMの地図、Fの往復、元PNGと軽量16色、ジャプーへの通常攻撃を確認した。 [ブラウザテスト](../evidence/natlan-first-legends-browser.json)
+
+## M地図の戦闘比較
+
+会場を選び、「この地点の背景を比較」から「戦闘の場面」を開く。ジャプーは演奏中の姿、さざ波、二拍の水柱の予告と各段、反撃の隙を選べる。三連星は氷銃・雷槌・炎銃それぞれの予告、各段の発動、反撃の隙を見る。比較対象を切り替えると個々の武器と姿勢を拡大できる。「全員を表示」で収録時の画角に戻る。 [4会場の実戦と描画の記録](../evidence/earned-natlan-entry-legend-scenes.json)
+
+4会場の収録は `python -X utf8 tools/build_natlan_entry_legend_scenes.py`。Chromeで再生を照合する場合は起動中のラボを `LAB_URL` に指定し、`node test_fontaine_field_scenes.mjs --natlan-entry-legends` を実行する。獲得済みセーブのパスは収録スクリプトを参照する。

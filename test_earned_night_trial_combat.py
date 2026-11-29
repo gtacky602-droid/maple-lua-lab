@@ -56,10 +56,10 @@ def unlock(trip, quest):
             assert trip.state.story.quests[quest].count==number
 
 
-def defeat(trip, slot, returns):
-    hero, boss = trip.actor, slot.enemy
+def defeat(trip, slot, returns, *, target=None):
+    hero, boss = trip.actor, target if target is not None else slot.enemy
     for _ in range(60 * 180):
-        if slot.phase == 'cleared':
+        if slot.phase == 'cleared' or (target is not None and target.hp <= 0):
             return
         dx = boss.x - hero.x
         turn = dx*hero.dir < 0
