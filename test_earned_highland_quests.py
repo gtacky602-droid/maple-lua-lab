@@ -86,7 +86,7 @@ def chenyu(trip=None):
     return verify_reports(trip, first, second, third)
 
 
-def ochkanatlan(trip=None):
+def ochkanatlan(trip=None, *, fight_sifter=None):
     port, ferry, dock, nod_port = 'natlan-port', 'natlan-voyage', 'ochkanatlan-dock', 'nod-port'
     steps, court, kiln = 'ochka-tide-stairs', 'ochka-patched-court', 'ochka-sifting-kiln'
     first, second, third = 'ochka-stopover-survey', 'ochka-wall-marks', 'ochka-sifter-clear'
@@ -140,8 +140,12 @@ def ochkanatlan(trip=None):
     trip.travel(court)
     assert len(trip.state.enemies) == 4
     assert not any(e.spawnId == 'ochka-court-blocking-carrier' for e in trip.state.enemies.values())
-    trip.travel(kiln)
-    battle(trip, third, 1)
+    if fight_sifter:
+        fight_sifter(trip)
+        assert trip.state.story.node == kiln and trip.state.story.quests[third].count == 1
+    else:
+        trip.travel(kiln)
+        battle(trip, third, 1)
     trip.mark(third, 2)
     finish(trip, third)
     proof = verify_reports(trip, first, second, third)

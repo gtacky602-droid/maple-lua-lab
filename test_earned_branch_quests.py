@@ -162,7 +162,7 @@ class Journey(TrailWalk):
                     battles=self.battles, locks=self.locks, returns=self.state.returns)
 
 
-def windward(trip=None):
+def windward(trip=None, *, fight_tower=None):
     if trip is None:
         trip = Journey('lv180-save.json')
         assert trip.state.progression.level == 180
@@ -206,10 +206,14 @@ def windward(trip=None):
     trip.report(second)
 
     trip.act('story_accept:' + third)
-    trip.travel(WORKS)
+    if fight_tower:
+        fight_tower(trip)
+    else:
+        trip.travel(WORKS)
+        slot = trip.state.fieldSlots['original-windward-tower']
+        before = trip.totals()
+        trip.fight([slot.enemy], before)
     slot = trip.state.fieldSlots['original-windward-tower']
-    before = trip.totals()
-    trip.fight([slot.enemy], before)
     assert slot.phase == 'respawn' and trip.state.story.quests[third].count == 1
     trip.mark(third, 2)
     trip.travel(DORN)
