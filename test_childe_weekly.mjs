@@ -128,6 +128,31 @@ async function fightAndReport(earned){
   await wait(node=>window.lab.frame.story.node===node,arena);
  }
  const encounterStart=await frame();
+ let bow;
+ if(!route){
+  await wait(()=>{
+   const f=window.lab.frame,b=f.weeklyBoss;
+   if(f.paused||b?.move!=='WC01'||b.moveTick<29||b.moveTick>=82)return false;
+   window.lab.action('pause');
+   return true;
+  });
+  await wait(()=>window.lab.frame.paused);
+  const drawn=await frame();
+  assert.ok(drawn.draws.some(d=>d.kind==='rect'&&d.color==='#dbf7ff'));
+  const pack=page.locator('#packRectArt');
+  const wasPacked=await pack.isChecked();
+  await page.locator('#renderMode').selectOption('rect');
+  await pack.uncheck();
+  const raw=await captureRectTransfer(page,'h32c16',false,()=>page.locator('#renderMode').selectOption('h32c16'));
+  const packed=await captureRectTransfer(page,'h32c16',true,()=>pack.check());
+  assert.deepEqual([raw.snapshot.t,packed.snapshot.t],[drawn.t,drawn.t]);
+  assert.equal(raw.raster,packed.raster);
+  assert.ok(packed.gzipBytes<raw.gzipBytes);
+  bow={tick:drawn.weeklyBoss.moveTick,pixelMatch:true,rawGzip:raw.gzipBytes,packedGzip:packed.gzipBytes};
+  if(!wasPacked)await pack.uncheck();
+  await page.locator('#renderMode').selectOption('sprite');
+  await resume();
+ }
  const backdrop=await page.evaluate(async()=>{
   const {backgroundReady,sceneryStatus}=await import('./scenery.js');await backgroundReady;
   return sceneryStatus(window.lab.frame);
@@ -327,7 +352,7 @@ async function fightAndReport(earned){
  assert.deepEqual(errors,[]);
  await fs.writeFile(prefix+'-browser.json',JSON.stringify({entry:true,threeForms:true,...(!route&&{markLeftAfterSwapAndCleanse:true}),
   actualBattleAndReport:true,endedHp:defeated.actors[0].hp,storedBestAndRespawn:true,viewport390:true,
-  sameStateCommands:{png:third.commands,standard:standard.commands,light:light.commands},riptide,transfer,backdrop,
+  sameStateCommands:{png:third.commands,standard:standard.commands,light:light.commands},bow,riptide,transfer,backdrop,
   ...(earned&&{sourceSha256:earned.sourceSha256,firstReward:reward,questReward,lampGuide,
    expertWins:1,trialAttack:encounterStart.actors[0].atk,trialHp:encounterStart.actors[0].maxhp}),errors},null,2)+'\n');
  console.log('Childe Chrome: entrance, mark and boundary, three forms, same-frame sprite comparison, report and reload passed');

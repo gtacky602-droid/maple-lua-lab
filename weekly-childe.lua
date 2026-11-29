@@ -370,6 +370,44 @@ return function(C)
   if avoid then return avoid(s,a) end
  end
 
+ local ease=C.stygianEase
+ local function childePose(w,c)
+  if w.shift then
+   local shift=w.shift
+   local gather=ease(shift.tick/49)*(1-ease((shift.tick-shift.timing.swap)/37))
+   local burst=ease((shift.tick-shift.timing.swap+6)/18)
+    *(1-ease((shift.tick-shift.timing.swap-12)/(shift.timing.total-shift.timing.swap-12)))
+   return -11*gather+8*burst,19*gather-13*burst,gather,burst
+  end
+  if not c or c.cancelled or c.id~='WC01' and c.id~='WC04' and c.id~='WC07'
+   and c.id~='WC09' and c.id~='WC11' then return 0,0,0,0 end
+  local pull,release,reset=C.stygianBeat(c.tick,c.move.windows,c.recovery)
+  return -13*pull+15*release-6*reset,7*pull-6*release+4*reset,pull,release
+ end
+ local function drawWaterBow(rect,e,lean,dip,pull,release)
+  local x,y=e.x+e.dir*(32+lean*.63),e.y-79+dip*.7
+  local dir=e.dir
+  local tips={{-7,-26},{1,-22},{8,-14},{11,-5},{11,5},{8,14},{1,22},{-7,26}}
+  local function line(x1,y1,x2,y2,color,size)
+   local steps=math.max(1,math.ceil(math.max(math.abs(x2-x1),math.abs(y2-y1))/(size-1)))
+   for i=0,steps do
+    rect(x+dir*(x1+(x2-x1)*i/steps)-size/2,y+y1+(y2-y1)*i/steps-size/2,size,size,color)
+   end
+  end
+  local nock=-7-21*pull+8*release
+  line(-7,-26,nock,0,'#dbf7ff',2)
+  line(nock,0,-7,26,'#dbf7ff',2)
+  for i=2,#tips do
+   local a,b=tips[i-1],tips[i]
+   line(a[1],a[2],b[1],b[2],i%2==0 and '#399bd4' or '#82e0ff',4)
+  end
+  rect(x+dir*11-3,y-5,6,10,'#174b8b')
+  if pull>.12 then
+   local left=math.min(x+dir*nock,x+dir*22)
+   rect(left,y-1,22-nock,3,'#a3e7ff')
+   rect(x+dir*22-2,y-2,4,5,'#e9fbff')
+  end
+ end
  function controller.observe(f,s,w,spec,mode,profile)
   local e,c=w.primary,w.cast
   local bed=f.weeklyBoss
@@ -444,16 +482,38 @@ return function(C)
     rect(c.ring-37,e.y-61,74,9,'#b595f2');rect(c.ring-20,e.y-78,40,11,'#e4dbff')
    end
   end
-  C.drawTallerHumanArt(f,C.childeWeeklyArt[w.form==3 and 'foul' or 'human'],e.x-s.camera,e.y,e.drawHeight,mode,profile,e.dir>0,nil,w.visualTime)
+  local lean,dip,pull,release=childePose(w,c)
+  local bodyArt=C.childeWeeklyArt[w.form==3 and 'foul' or 'human']
+  local pose
+  if math.abs(lean)+math.abs(dip)>.05 then
+   pose=function(u,v)
+    local x,y=C.stygianGrip(-lean,dip,1,1-v)
+    return x-(.5-u)*pull*10*(1-v),y
+   end
+  end
+  C.drawTallerHumanArt(f,bodyArt,e.x-s.camera,e.y,e.drawHeight,mode,profile,e.dir>0,nil,w.visualTime,pose,3)
   if w.form==2 then
    rect(e.x-34,e.y-82,68,2,'#6b4b99')
    rect(e.x+e.dir*35-11,e.y-57,22,5,'#d9bdff')
    rect(e.x-e.dir*26-10,e.y-51,20,4,'#a889e7')
-  elseif c and (c.id=='WC01' or c.id=='WC02' or c.id=='WC03' or c.id=='WC05') then
+  elseif c and c.id=='WC01' then
+   drawWaterBow(rect,e,lean,dip,pull,release)
+  elseif c and (c.id=='WC02' or c.id=='WC03' or c.id=='WC05') then
    local x=e.x+e.dir*32
    rect(x-3,e.y-93,6,48,'#3a9fcf');rect(x+e.dir*6-4,e.y-84,8,29,'#b9ebff')
   elseif w.form==3 then rect(e.x+e.dir*51-18,e.y-77,36,5,ink) end
-  if w.shift then text(e.x,e.y-151,w.shift.timing.title,'#eee2ff') end
+  if w.shift then
+   local direction=w.shift.next==2 and 1 or -1
+   for i=1,6 do
+    local offset=16+i*7+release*18
+    local y=e.y-25-i*15+pull*8
+    if pull+release>.12 then
+     rect(e.x+direction*(i%2==0 and -offset or offset)-3,y,6+math.floor(12*release),3,
+      i%2==0 and '#b78bff' or '#e5d5ff')
+    end
+   end
+   text(e.x,e.y-151,w.shift.timing.title,'#eee2ff')
+  end
   local function drawMark(party)
    local mark=w.marks[party];local a=party.actors[party.active]
    if mark and a.hp>0 then

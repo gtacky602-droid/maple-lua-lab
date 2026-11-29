@@ -191,6 +191,7 @@ try{
      const ctx=c.getContext('2d');ctx.imageSmoothingEnabled=false;
      if(shot){
       sceneryRenderer(ctx,frame);paintRects(ctx,shot.behind);ctx.save();ctx.translate(shot.x,shot.y);
+      ctx.globalAlpha=shot.opacity??1;
       if(shot.flip)ctx.scale(-1,1);
      }else ctx.translate((480-bounds.width)/2-bounds.x,300);
      paintSprite(ctx,data,image,bounds,[null,'h48c32','h32c16'][i],pixels.checked);

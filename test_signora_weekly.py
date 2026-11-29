@@ -73,14 +73,18 @@ def capture_view(key, s, pose):
     index = next(i for i,d in enumerate(draws) if d.kind=='boss_sprite' and d.source==source)
     body = draws[index]
     colors = {'#4b4b61','#ff964c','#8be5f3','#fff3bd'}
-    if key=='emerging':
-        colors.update(('#597b9d','#91c7dd','#c0eff3','#ffb676'))
     behind = [[d.x,d.y,d.w,d.h,d.color,d.opacity or 1] for d in draws[:index]
               if d.kind=='rect' and d.color in colors]
-    assert len(behind)==(15 if key=='emerging' else 8)
+    assert len(behind)==8
     views[key] = dict(pose=pose,node=node,tick=round(s.t*60),camera=frame.camera,
                       platforms=native(frame.platforms),x=body.x,y=body.y,height=body.h,
                       flip=body.flip,behind=behind,device=frame.weeklyBoss.deviceLabel)
+    if key=='emerging':
+        shards={'#597b9d','#91c7dd','#c0eff3','#ffb676'}
+        front=[[d.x,d.y,d.w,d.h,d.color,d.opacity or 1] for d in draws[index+1:]
+               if d.kind=='rect' and d.color in shards]
+        assert front and 0<body.opacity<1
+        views[key].update(opacity=body.opacity,front=front)
 
 
 s, w, spec = arena()
@@ -193,9 +197,10 @@ for remaining in (74,49,24,0):
         assert w.seal.hp == remaining and w.seal.tokens[s] is None
 assert w.stage == 'transform' and w.primary.hp == spec.pyroHp
 assert not list(w.floors.values()) and list(w.devices.values()) == [0,0]
-ticks(core,s,spec.moves.WS09.total-1)
-assert w.primary.invulnerable
+ticks(core,s,96)
 capture_view('emerging',s,'pyro')
+ticks(core,s,spec.moves.WS09.total-97)
+assert w.primary.invulnerable
 ticks(core,s,1)
 assert not w.primary.invulnerable and w.stage == 'pyro' and core.frame(s).weeklyBoss.temperature == 0 and has_art(s,'flame-idle-')
 assert len(events(s,'moth-used')) == 4
