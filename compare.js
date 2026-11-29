@@ -4,11 +4,13 @@ import {loadSpriteImages,spriteImageFor,elementTintedSprite,combatOpacity,drawCo
 import {scenery} from './scenery.js';
 import {paintBandedSprite,paintRectangleGrid,rectangleCount} from './sprite-layers.js';
 const $=id=>document.getElementById(id);
-const split=$('escortSplit');
-split.oninput=()=>{
- document.querySelector('.escort-wipe').style.setProperty('--split',split.value+'%');
- split.setAttribute('aria-valuetext',split.value+'パーセント');
-};
+for(const split of document.querySelectorAll('[data-frame-split]')){
+ const frames=$(split.getAttribute('aria-controls'));
+ split.oninput=()=>{
+  frames.style.setProperty('--split',split.value+'%');
+  split.setAttribute('aria-valuetext',split.value+'パーセント');
+ };
+}
 const data=await(await fetch('assets/variants.json')).json(),variants=data.variants;
 const packedLegacy=await (await fetch('assets/base-packed/legacy.json')).json();
 variants.packedLegacy={...packedLegacy,label:'標準画質・パレット圧縮（同じ絵）'};

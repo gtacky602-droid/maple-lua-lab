@@ -22,6 +22,29 @@ async function collect(x,count){
 async function phase(value){
  await page.waitForFunction(v=>window.lab.frame.storyTheaterCart?.phase===v,value);
 }
+async function compareFrames(control,frames){
+ await page.setViewportSize({width:1240,height:940});
+ const split=page.locator('#'+control),wipe=page.locator('#'+frames);
+ await wipe.scrollIntoViewIfNeeded();
+ await page.waitForFunction(frames=>[...document.querySelectorAll('#'+frames+' img')]
+  .every(img=>img.complete&&img.naturalWidth>0),frames);
+ await page.waitForFunction(control=>typeof document.getElementById(control).oninput==='function',control);
+ const moved=percent=>page.waitForFunction(({frames,percent})=>
+  document.getElementById(frames).style.getPropertyValue('--split')===percent+'%',{frames,percent});
+ await split.focus();
+ await split.press('Home');
+ await moved(0);
+ const light=await wipe.screenshot();
+ await split.press('End');
+ await moved(100);
+ assert.ok(!light.equals(await wipe.screenshot()));
+ await page.setViewportSize({width:390,height:844});
+ await split.press('Home');
+ await split.press('ArrowRight');
+ await moved(1);
+ assert.equal(await split.getAttribute('aria-valuetext'),'1パーセント');
+ assert.ok((await wipe.boundingBox()).width<=390);
+}
 try{
  await page.goto(process.env.LAB_URL||'http://127.0.0.1:9117/');
  await page.waitForFunction(()=>window.lab?.frame);
@@ -82,26 +105,13 @@ try{
  await drive.cross('fontaine-old-scenery-door');
  await page.waitForFunction(()=>document.querySelector('#trackedHuntHint').textContent.includes('討伐対象'));
  await page.goto(new URL('compare.html#escort-comparison',page.url()).href);
- const split=page.locator('#escortSplit'), wipe=page.locator('.escort-wipe');
- await wipe.scrollIntoViewIfNeeded();
- await page.waitForFunction(()=>[...document.querySelectorAll('.escort-wipe img')].every(img=>img.complete&&img.naturalWidth>0));
- await page.waitForFunction(()=>typeof document.querySelector('#escortSplit').oninput==='function');
- await split.focus();
- await split.press('Home');
- await page.waitForFunction(()=>document.querySelector('.escort-wipe').style.getPropertyValue('--split')==='0%');
- const light=await wipe.screenshot();
- await split.press('End');
- await page.waitForFunction(()=>document.querySelector('.escort-wipe').style.getPropertyValue('--split')==='100%');
- const source=await wipe.screenshot();
- assert.ok(!light.equals(source));
- await page.setViewportSize({width:390,height:844});
- await split.press('Home');
- await split.press('ArrowRight');
- assert.equal(await split.getAttribute('aria-valuetext'),'1パーセント');
- assert.ok((await wipe.boundingBox()).width<=390);
+ await compareFrames('escortSplit','escortFrames');
+ assert.equal(await page.locator('#finaleSplit').inputValue(),'50');
+ await compareFrames('finaleSplit','finaleFrames');
+ assert.equal(await page.locator('#escortSplit').inputValue(),'1');
  assert.deepEqual(errors,[]);
  await fs.writeFile(output+'/parcel-escort-guide-browser.json',JSON.stringify({
-  source:'earned Lv80',sourceSha256,startLevel,samples,errors
+  source:'earned Lv80',sourceSha256,startLevel,samples,comparisonSections:['escort','finale'],errors
  },null,2)+'\n');
  console.log('Earned escort: bell, separation, four render profiles, reunion, open shutter and next guards.');
 }finally{await browser.close()}
