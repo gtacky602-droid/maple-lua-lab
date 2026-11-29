@@ -13,6 +13,8 @@ const openings=await read('evidence/weekly-opening-poses-lua.json');
 const index=await read('content/weekly-recorded-scenes.json');
 const weekly=await read('content/weekly-boss-spawns.json');
 const innerByArena=new Map(weekly.weeklyBosses.filter(boss=>boss.innerNode).map(boss=>[boss.node,boss.innerNode]));
+const innerOpeningCounts=new Map(weekly.weeklyBosses.filter(boss=>boss.rift?.shadowArt)
+ .map(boss=>[boss.innerNode,boss.rift.pointsU.length]));
 const profiles=['legacy','h48c32','h32c16'];
 const available=Object.keys(openings).filter(name=>Object.hasOwn(index,openings[name].node));
 const selection=process.argv.slice(2);
@@ -37,7 +39,7 @@ async function verifyRecordedArena(view,id,name,approach){
  await waitScene('');
  const opening=await view.evaluate(()=>({placements:window.mapArt.placements,camera:window.mapArt.camera}));
  const travelerMarkers=view.locator('.recorded-traveler:visible');
- assert.equal(opening.placements.length,1);
+ assert.equal(opening.placements.length,innerOpeningCounts.get(id)??1);
  assert.ok(await view.locator('#camera').isEnabled());
  assert.equal(transfers.length,0);
  await view.uncheck('#decodedBackground');
@@ -70,7 +72,13 @@ async function verifyRecordedArena(view,id,name,approach){
    const pixels=await compareOpeningPixels(view,frame.png,frame[profile],stage,entry.camera);
    assert.deepEqual(pixels,{png:0,rect:0},id+' '+key+' '+profile);
    const rectangles=frame[profile].filter(d=>d.kind==='rect').length;
-   assert.ok((await view.locator('#viewportCost').innerText()).includes('矩形 '+rectangles.toLocaleString('ja-JP')+'個'));
+   const cost=await view.locator('#viewportCost').innerText();
+   if(frame.legacy.some(draw=>draw.kind==='rect')){
+    assert.ok(cost.includes('矩形 '+rectangles.toLocaleString('ja-JP')+'個'));
+   }else{
+    assert.equal(rectangles,0);
+    assert.equal(cost,'この画角に表示する素材はありません');
+   }
    comparison[profile]={rectangles,differentPixels:pixels};
   }
   await view.locator('main').screenshot({path:work+'/'+id+'/'+key+'.png'});

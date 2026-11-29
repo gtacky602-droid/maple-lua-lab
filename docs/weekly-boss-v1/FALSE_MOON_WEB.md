@@ -39,3 +39,5 @@ Luaで禁令の境界、同行や旧技との区別、擬影の精算と回帰�
 - 3戦の23場面を元絵・中間・軽量で比較した。三擬影の同一フレームで標準の描画命令は14,536件、軽量16色は4,048件。軽量版はパック前後でCanvasの画素が一致し、gzip転送量が71,032 Bから36,283 Bになった。 [比較の記録](../../evidence/earned-false-moon-rematch-frames-browser.json)
 
 最上級初回後のセーブから、`python -X utf8 test_earned_false_moon.py --from-save work/earned-false-moon/first/false-moon-complete.json --output-dir work/earned-false-moon/replays --chain --weapon SW07` で3戦を再現できる。ラボを起動し、`node test_earned_weekly_frames.mjs work/earned-false-moon/replays work/earned-false-moon/comparison` で3画質を比較する。
+
+M地図の比較画面で外界17場面と異界3場面を行き来できる。擬影が現れる前の異界への到着、早期帰還の出口、帰還後の損傷と反撃を収録した。外界の回帰4場面は、別の獲得済みセーブのコピーで白虹峠の剣を+10にして、発動を確認してから収録した。 [M地図の20場面と検証](../../evidence/weekly-primal-false-moon-recordings-20261129.json)

@@ -10,8 +10,10 @@ from test_earned_apep_domes import replay as apep
 from test_earned_azhdaha_branches import names as element_names, pairs, replay as azhdaha
 from test_earned_childe_riptide import replay as childe
 from test_earned_dvalin_crystal import replay as dvalin
+from test_earned_false_moon import replay as false_moon, replay_rewind
 from test_earned_knave_feast import replay as knave
 from test_earned_narwhal_return import replay as narwhal
+from test_earned_primal_gate import replay as primal_fire
 from test_earned_raiden_flower import replay as raiden
 from test_earned_shouki_outcomes import replay as shouki
 from test_earned_signora_release import replay as signora
@@ -223,6 +225,59 @@ KNAVE_SCENES = {
         '前方奔流が収まる': ('feast-ended', '前方奔流が収まり、羽印を保持'),
     },
 }
+PRIMAL_SCENES = {
+    'broken': {
+        '炎剣の開幕': ('opening', '炎剣の開幕・橙と紫の翼'),
+        '紫焔の四珠・50': ('purple-windup', '紫焔の四珠・紫の翼を引く'),
+        '紫焔の四珠・90': ('purple-fire', '紫焔の四珠・紫の翼を開く'),
+        '紫焔の四珠・132': ('purple-follow', '紫焔の四珠・翼が追従する'),
+        '焔剣の落断・84': ('sword-windup', '焔剣の落断・橙の翼を引く'),
+        '焔剣の落断・108': ('sword-strike', '焔剣の落断・振り下ろす'),
+        '障壁・受付開始': ('barrier-open', '刺剣の障壁・12秒の受付開始'),
+        '障壁・地を這う衝撃波': ('barrier-wave', '障壁・地を這う衝撃波'),
+        '障壁破壊': ('barrier-broken', '刺剣の障壁を破壊'),
+        '最初の反撃・開始': ('opening-counter', '翼が下がり、8秒の反撃が始まる'),
+        '最初の反撃・終了': ('opening-end', '反撃の終了・体勢を戻す'),
+        '双剣に切り替わる': ('double', '焔雨のあと双剣に切り替わる'),
+        '左・中央・右の三柱': ('three-pillars', '左・中央・右に三柱が出現'),
+        **{f'白線の予告 {i}回目': (f'cut-{i}-before', f'床切断・{i}回目の予告') for i in range(1,4)},
+        **{f'足場切断 {i}回目': (f'cut-{i}-after', f'床切断・{i}回目の足場') for i in range(1,4)},
+    },
+    'expired': {
+        '障壁・時間切れ': ('barrier-expired', '刺剣の障壁が時間切れ'),
+        '障壁・時間切れの大玉': ('barrier-orb', '時間切れの大玉が旅人に命中'),
+    },
+}
+FALSE_MOON_SCENES = {
+    'full': {
+        '柱と衝撃の予告': ('ward-tell', '偽月の衝撃・柱の保護を予告'),
+        '青い枠で衝撃を防ぐ': ('ward-protected', '柱の青い枠の内側で衝撃を防ぐ'),
+        '中央に裂け目が開く': ('rift-opens', '中央に裂け目が開く'),
+        '裂け目・入場確認': ('rift-enter', '裂け目に入り、異界へ移る'),
+        '異界へ移動': ('inner-entry', '異界に到着'),
+        '異界の三擬影': ('three-shadows', '異界に現れる三擬影'),
+        '外界へ帰還': ('return', '擬影3体を倒して外界へ帰還'),
+        '帰還時に本体へ損傷': ('return-three', '帰還時の損傷・本体に408ダメージ'),
+        '帰還後の反撃・開始': ('exposure', '異界崩落・6秒の反撃が始まる'),
+        '帰還後の反撃・終了': ('recovery', '6秒の反撃が終わる'),
+    },
+    'early': {
+        '保護の外で衝撃が命中': ('ward-hit', '柱の保護範囲外で衝撃を受ける'),
+        '右端の出口から帰還': ('inner-exit', '擬影1体を倒し、右端の出口へ'),
+        '外界へ帰還': ('return-early', '擬影1体で早期帰還'),
+        '帰還時に本体へ損傷': ('return-one', '早期帰還の損傷・本体に136ダメージ'),
+        '帰還後の反撃・開始': ('early-exposure', '早期帰還後も6秒間反撃できる'),
+    },
+    'missed': {
+        '裂け目・受付終了': ('rift-missed', '外界にとどまり、裂け目の受付が終了'),
+    },
+}
+FALSE_MOON_REWIND = {
+    '回帰の開始': ('rewind-start', '偽月の回帰が始まる'),
+    '月輪の逆回転': ('moon-reverse', '月輪が逆方向へ回る'),
+    '回復の直前': ('rewind-before', '回帰による回復の直前'),
+    'HPが回復': ('rewind-healed', '偽月の回帰・HPが340回復'),
+}
 
 
 def childe_scene(value):
@@ -298,6 +353,36 @@ def earned_routes_case(name, node, seed, replay, scenes, arguments, weapon):
     return name, node, seed, replay_routes, select, sum(len(route) for route in scenes.values())
 
 
+def replay_false_moon_atlas(source, output, route, *, weapon, next_save, observe):
+    take_cover, shadow_goal = route
+    return false_moon(source, output, take_cover, shadow_goal, weapon=weapon, next_save=next_save, observe=observe)
+
+
+def false_moon_case(save_root):
+    name, node, seed, replay, selector, expected = earned_routes_case(
+        'false_moon', 'nod-false-moon-court', 'earned-false-moon/first/false-moon-complete.json',
+        replay_false_moon_atlas, FALSE_MOON_SCENES, ((True, 3), (False, 1), (False, None)), 'SW07')
+
+    def replay_with_rewind(source, work, observe):
+        outcome = replay(source, work, observe)
+        # This earned save supplies the critical hit that crosses the single-hit threshold.
+        rewind_seed = 'current-atlas-recheck/current-atlas-save.json'
+
+        def sample(trip, label, tick, move, move_tick):
+            observe(trip, f'rewind/{label}', tick, move, move_tick)
+
+        rewind = replay_rewind(save_root/rewind_seed, work, observe=sample)
+        outcome['separateRewind'] = dict(source=rewind_seed, **rewind)
+        return outcome
+
+    def select(value):
+        if value.startswith('rewind/'):
+            return FALSE_MOON_REWIND.get(value.removeprefix('rewind/'))
+        return selector(value)
+
+    return name, node, seed, replay_with_rewind, select, expected + len(FALSE_MOON_REWIND)
+
+
 def write(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data,ensure_ascii=False,separators=(',', ':'),sort_keys=True)+'\n','utf8')
@@ -323,16 +408,16 @@ def record(work, frames, palette_batches, views, selector):
             mode = 'sprite' if profile=='png' else 'rect'
             quality = 'legacy' if profile=='png' else profile
             raw = core.captureWeeklyScenery(state,mode,quality)
-            reference = native(raw.draws)
+            reference = native(raw.draws) or []
             live = iter(native(core.frame(state,mode,quality).draws))
             assert all(any(d==actual for actual in live) for d in reference), (key,profile)
             references[profile] = reference
             if profile=='png':
-                assert reference and all(d['kind'] in ('boss_sprite','rect','text','effect') for d in reference)
+                assert all(d['kind'] in ('boss_sprite','rect','text','effect') for d in reference), key
                 item[profile] = reference
                 continue
             packed = core.captureWeeklyScenery(state,mode,quality,True)
-            draws, batches = native(packed.draws), native(packed.rectBatches) or []
+            draws, batches = native(packed.draws) or [], native(packed.rectBatches) or []
             assert list(expand_rectangles(dict(draws=draws,rectBatches=batches)))==reference, (key,profile)
             for draw in draws:
                 if draw['kind']!='rect_runs':
@@ -381,6 +466,9 @@ def build(save_root, only):
                            narwhal, NARWHAL_SCENES, (True, False), 'SW07'),
         earned_routes_case('knave', 'knave-crimson-court', 'earned-knave/first/knave-complete.json',
                            knave, KNAVE_SCENES, (True, False), 'SW07'),
+        earned_routes_case('primal_fire', 'primal-fire-sundered-forge', 'earned-primal-fire/first/primal-complete.json',
+                           primal_fire, PRIMAL_SCENES, (True, False), 'SW07'),
+        false_moon_case(save_root),
     )
     for name,node,seed,replay,selector,expected in cases:
         if only and name not in only:
@@ -424,6 +512,7 @@ def build(save_root, only):
 if __name__=='__main__':
     parser=ArgumentParser(description=__doc__)
     parser.add_argument('--save-root',type=Path,default=ROOT/'work')
-    parser.add_argument('--only',nargs='+',choices=('dvalin','andrius','childe','azhdaha','signora','raiden','shouki','apep','narwhal','knave'))
+    parser.add_argument('--only',nargs='+',choices=('dvalin','andrius','childe','azhdaha','signora','raiden','shouki','apep',
+                                                   'narwhal','knave','primal_fire','false_moon'))
     args=parser.parse_args()
     build(args.save_root,set(args.only or []))

@@ -10,7 +10,7 @@ from test_earned_weekly_mechanics import (capture_scene, expert_rematch, read,
                                          restore_rematch_equipment, verify_repeat)
 
 
-def replay(source, output, break_barrier, *, weapon='SW06', next_save=None):
+def replay(source, output, break_barrier, *, weapon='SW06', next_save=None, observe=None):
     spec = next(b for b in read('content/weekly-boss-spawns.json')['weeklyBosses']
                 if b['controller'] == 'primal_fire')
     trip, slot, start, loadout, mode, key, prior = expert_rematch(
@@ -27,12 +27,26 @@ def replay(source, output, break_barrier, *, weapon='SW06', next_save=None):
     exposure = exposure_damage = 0
     first_hp = slot.primary.hp
 
-    def sample(label, tick, move):
-        frames[label] = capture_scene(trip, tick, slot.form, move.key, move.t)
+    def sample(label, tick, move, traveler=None):
+        if label in frames:
+            return
+        card, move_tick = (move.key, move.t) if move else ('idle', 0)
+        frames[label] = capture_scene(trip, tick, slot.form, card, move_tick)
+        if observe:
+            observe(trip, label, tick, card, move_tick, traveler)
 
     for tick in range(1, 60 * 420 + 1):
         cast = slot.cast
         card = cast.key if cast else None
+        if observe and break_barrier:
+            if tick == 1:
+                sample('炎剣の開幕', tick-1, cast)
+            if card == 'WG01' and cast.t in (50, 90, 132):
+                sample(f'紫焔の四珠・{cast.t}', tick-1, cast)
+            if card == 'WG02' and cast.t in (84, 108):
+                sample(f'焔剣の落断・{cast.t}', tick-1, cast)
+            if card == 'WG08' and cast.t == 300:
+                sample('双剣に切り替わる', tick-1, cast)
         first_gate = card == 'WG05' and not result
         objects = [o for o in slot.objects.values() if o.hp > 0]
         target = objects[0] if objects else slot.primary
@@ -67,13 +81,14 @@ def replay(source, output, break_barrier, *, weapon='SW06', next_save=None):
             elif (not break_barrier and result and event.kind == 'primal:WG05:hit'
                   and event.actor == hero.id and event.value == spec['damage']['orb']):
                 orb_hits.append({'moveTick': move.t, 'loss': event.value})
-                sample('障壁・時間切れの大玉', tick, move)
+                sample('障壁・時間切れの大玉', tick, move,
+                       dict(x=hero.x, y=hero.y, damage=event.value))
         if not held and exposure and card == 'WG17':
             exposure_damage += max(0, boss_hp-slot.primary.hp)
         if move and move.key == 'WG14' and move.t == gate['opens'] and '左・中央・右の三柱' not in frames:
             sample('左・中央・右の三柱', tick, move)
         if move and move.key == 'WG09' and move.t == arena['cutTick']-60:
-            sample(f'白線の予告 {slot.cuts+1}回目', tick, move)
+            sample(f'白線の予告 {slot.cuts+1}回目', tick, move, dict(x=hero.x, y=hero.y))
         if first_gate:
             assert slot.primary.hp == first_hp
             gate_tick = cast.t if move.key == 'WG05' else cast.t + 1
@@ -112,7 +127,7 @@ def replay(source, output, break_barrier, *, weapon='SW06', next_save=None):
             assert move.key == 'WG09' and move.t == arena['cutTick'] and slot.form == 2
             assert (slot.left, floor.x, floor.w) == (left, left, arena['right'] - left)
             cuts.append(dict(tick=tick, hp=slot.primary.hp, left=left, width=floor.w))
-            sample(f'足場切断 {slot.cuts}回目', tick, move)
+            sample(f'足場切断 {slot.cuts}回目', tick, move, dict(x=hero.x, y=hero.y))
     else:
         raise AssertionError(('time budget', slot.cast and slot.cast.key, slot.primary.hp, slot.cuts, hero.hp))
 

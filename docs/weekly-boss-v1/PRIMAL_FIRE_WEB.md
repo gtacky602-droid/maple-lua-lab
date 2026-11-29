@@ -31,3 +31,5 @@ Chromeで通常攻撃による障壁ダウン、三回の床切断、討伐、�
 - 2戦の23場面を元絵・中間・軽量の3画質で比較した。障壁が開いている同じフレームで標準の描画命令15,272件が軽量16色で4,264件になった。軽量版はパック前後でCanvasの全画素が一致し、gzip転送量は70,015 Bから53,769 Bに減った。 [3画質の記録](../../evidence/earned-primal-rematch-frames-browser.json)
 
 最上級初回後のセーブから、`python -X utf8 test_earned_primal_gate.py --from-save work/earned-primal-fire/first/primal-complete.json --output-dir work/earned-primal-fire/replays --chain --weapon SW07` で2戦を再現する。ラボを起動し、`node test_earned_weekly_frames.mjs work/earned-primal-fire/replays work/earned-primal-fire/comparison` で3画質を比較する。
+
+M地図の源焔の再現戦には、紫焔の四珠・焔剣の落断で変わる左右の翼、障壁の破壊と時間切れ、双剣、三柱、床切断前後を21場面で収録した。白線と切断後の床上に、試走時の旅人の位置を表示する。 [M地図の21場面と検証](../../evidence/weekly-primal-false-moon-recordings-20261129.json)
