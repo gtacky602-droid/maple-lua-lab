@@ -22,3 +22,5 @@ Lv100で高台と水辺の試練（Q-NAT-M02）を報告すると、夕映え会
 Luaで突進中の当たり判定、上段からの回避、水柱の位置固定・時間差・命中、両方の反撃時間、全滅と保存からの再開を確認しました。ChromeではQ-NAT-M01・M02を完了したLv100の検証データで、受付から対戦、報告、再訪、報酬なしの再戦まで確認しました。初回の勝利記録は保存後も残ります。 [Luaの結果](../../evidence/natlan-sunset-duel-lua.json) · [Chromeの結果](../../evidence/natlan-sunset-duel-browser.json) · [会場の記録台](../../evidence/natlan-sunset-duel-record.png) · [ナド・クライ到着までのLua試走](../../evidence/natlan-fresh-route.json)
 
 高台と水辺の試練を実際に終えたLv103のセーブからも、受注、初勝利、Lv109での報告、再読み込み、記録の読み返し、練習戦までChromeで通しました。練習に勝利してもEXP・モラ・強化鉱は増えず、保存後の初勝利記録は維持されています。 [Lv103からの通し検証](../../evidence/earned-natlan-sunset-duel-browser.json)
+
+模擬戦の会場で `M` を開き、背景・配置・画質の比較から「戦闘場面」を選びます。往路、折り返し、復路と、足元に固定された二本の水柱を順に見られます。獲得済みLv104の試走では、勝負ゲージ124、最初に攻撃が通った後の78、決着の0を収録しました。 [実戦と画質の比較](../../evidence/earned-sunset-moon-crab-scenes.json)

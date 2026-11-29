@@ -27,3 +27,5 @@ HP半分で殻が割れ、水晶を露出した姿に変わります。床のひ
 林と海岸から第2話を終えた二つのLv123セーブで、落下する箱を避け、殻が割れたHP42で保存・再開しました。「同行者の攻撃を控える」を使い、反射光を確認してから攻撃を再開しました。両方のバッグが満杯だったので試走のコピーで未装備品を1点ずつ売り、林経由では劇団の花、海岸経由では剣闘士の羽を受け取りました。報告後のLv128セーブには、以前の報告済み87件とカチーナの同行が残っています。反射光予告の同じフレームでは元PNG63件、標準矩形7,366件、軽量16色1,988件で、軽量16色は標準から73.0%減です。 [林経由で花を受領](../../evidence/earned-nod-moon-vault-flower-browser.json) · [海岸経由で羽を受領](../../evidence/earned-nod-moon-vault-feather-browser.json)
 
 `python -X utf8 test_nod_moon_vault.py` でLua側の当たり判定、殻とHPの保存・再開、所持上限からの再受領、育成品の両選択、報酬と再出現を検査できます。ローカルサーバーを8901で起動して `node test_nod_moon_vault.mjs` を実行すると、Chromeで第2話報告済みのLv120データから遊べます。続きのセーブで検査する場合は `LAB_MOON_VAULT_CHECKPOINT` と `LAB_MOON_VAULT_OUTPUT` を指定します。羽を選ぶ場合は `LAB_MOON_VAULT_CHOICE=feather` を付けます。 [Luaの検査](../../evidence/nod-moon-vault-lua.json) · [Chromeの検査](../../evidence/nod-moon-vault-browser.json)
+
+月殻の広間で `M` を開き、背景・配置・画質の比較から「戦闘場面」を選びます。殻付きのハサミと落下箱、水晶が露出してからの反射光三拍を見比べられます。獲得済みLv123で、殻が割れたまま残りHP44の戦闘を保存から復元し、討伐と羽の受け取り、報告まで進めました。 [実戦と画質の比較](../../evidence/earned-sunset-moon-crab-scenes.json)

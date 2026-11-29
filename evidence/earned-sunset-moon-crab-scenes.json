@@ -1,0 +1,1204 @@
+{
+  "runtime": "standard",
+  "summary": {
+    "arenas": 2,
+    "scenes": 23,
+    "profilesCompared": 3,
+    "sceneProfilePairs": 69,
+    "moves": 5,
+    "attackWindows": 9,
+    "activeArenasWithBattleScenes": 119,
+    "definedFieldArenas": 120,
+    "suspendedArenas": [
+      "nod-quiet-rim"
+    ],
+    "restoredClears": 2,
+    "restoredQuestReports": 2,
+    "packedPoseFiles": 3,
+    "preservedEarlierArenas": 117,
+    "rectangleReductionPercent": {
+      "min": 69.25989021389363,
+      "max": 75.47058823529412,
+      "median": 73.70574225681318
+    },
+    "lightSilhouetteOverlapPercent": {
+      "min": 95.26506570004531,
+      "max": 97.53970504821328,
+      "median": 97.33712512926577
+    }
+  },
+  "lua": {
+    "natlan-sunset-arena": {
+      "route": [
+        "natlan-duel-entry",
+        "natlan-sunset-review",
+        "natlan-sunset-arena"
+      ],
+      "saveKey": "natlan-sunset-arena",
+      "directScene": "jets-active-2",
+      "playerLevel": 104,
+      "sourceSha256": "773f06da8185d1451523cf329eb7c96285f4dc2ad1ba4f9c116fbaec0aa608aa",
+      "entryShelves": [
+        [
+          1310,
+          390
+        ]
+      ],
+      "combat": {
+        "phases": {
+          "charge-warning": {
+            "tick": 76,
+            "move": "SR01",
+            "phase": "warning",
+            "bossX": 975,
+            "playerX": 426.0,
+            "playerY": 480,
+            "playerHp": 384,
+            "gauge": 124
+          },
+          "charge-out": {
+            "tick": 116,
+            "move": "SR01",
+            "phase": "out",
+            "bossX": 685.701754386035,
+            "playerX": 566.0,
+            "playerY": 370.27777777777777,
+            "playerHp": 384,
+            "gauge": 124
+          },
+          "charge-turn": {
+            "tick": 135,
+            "move": "SR01",
+            "phase": "turn",
+            "bossX": 490,
+            "playerX": 615.0,
+            "playerY": 390,
+            "playerHp": 384,
+            "gauge": 124
+          },
+          "charge-back": {
+            "tick": 170,
+            "move": "SR01",
+            "phase": "back",
+            "bossX": 600.6140350876166,
+            "playerX": 615.0,
+            "playerY": 390,
+            "playerHp": 384,
+            "gauge": 124
+          },
+          "charge-opening": {
+            "tick": 206,
+            "move": "SR01",
+            "phase": "opening",
+            "bossX": 975,
+            "playerX": 615.0,
+            "playerY": 390,
+            "playerHp": 384,
+            "gauge": 124
+          },
+          "jets-warning": {
+            "tick": 333,
+            "move": "SR02",
+            "phase": "splashWarning",
+            "bossX": 975,
+            "playerX": 615.0,
+            "playerY": 390,
+            "playerHp": 384,
+            "gauge": 124,
+            "marks": [
+              {
+                "state": "warning",
+                "x": 615.0
+              },
+              {
+                "state": "warning",
+                "x": 741.0
+              }
+            ]
+          },
+          "jets-active-1": {
+            "tick": 410,
+            "move": "SR02",
+            "phase": "splash",
+            "bossX": 975,
+            "playerX": 559.0,
+            "playerY": 390,
+            "playerHp": 384,
+            "gauge": 124,
+            "marks": [
+              {
+                "state": "active",
+                "x": 615.0
+              },
+              {
+                "state": "warning",
+                "x": 741.0
+              }
+            ]
+          },
+          "jets-active-2": {
+            "tick": 447,
+            "move": "SR02",
+            "phase": "splash",
+            "bossX": 975,
+            "playerX": 559.0,
+            "playerY": 390,
+            "playerHp": 384,
+            "gauge": 124,
+            "marks": [
+              {
+                "state": "spent",
+                "x": 615.0
+              },
+              {
+                "state": "active",
+                "x": 741.0
+              }
+            ]
+          },
+          "jets-opening": {
+            "tick": 461,
+            "move": "SR02",
+            "phase": "splashOpening",
+            "bossX": 975,
+            "playerX": 559.0,
+            "playerY": 390,
+            "playerHp": 384,
+            "gauge": 124
+          },
+          "gauge-lowered": {
+            "tick": 553,
+            "move": "SR02",
+            "phase": "splashOpening",
+            "bossX": 975,
+            "playerX": 881.0,
+            "playerY": 480,
+            "playerHp": 384,
+            "gauge": 78
+          }
+        },
+        "clearTick": 589,
+        "firstClearXp": 6826100,
+        "lockedMarks": [
+          615.0,
+          741.0
+        ]
+      },
+      "restoredClears": 1,
+      "restoredReports": [
+        "natlan-sunset-duel"
+      ],
+      "report": {
+        "quest": "natlan-sunset-duel",
+        "xp": 8024394,
+        "mora": 10800
+      }
+    },
+    "nod-moon-crab-arena": {
+      "route": [
+        "nod-town",
+        "nod-moon-cave-mouth",
+        "nod-moon-crab-arena"
+      ],
+      "saveKey": "nod-moon-crab-arena",
+      "directScene": "reflection-active-3",
+      "playerLevel": 123,
+      "sourceSha256": "470ef49f8736107ba4bc45afc12bd5cf3a014ab7839c9e66f378f130f6bf1924",
+      "combat": {
+        "phases": {
+          "claw-warning": {
+            "tick": 50,
+            "move": "claw",
+            "bossX": 912.0000000000005,
+            "hp": 228,
+            "cracked": false,
+            "playerX": 828.5,
+            "playerY": 378.1666666666667,
+            "playerHp": 384,
+            "bounds": [
+              754.0000000000005,
+              912.0000000000005,
+              406
+            ]
+          },
+          "claw-active-1": {
+            "tick": 51,
+            "move": "claw",
+            "bossX": 912.0000000000005,
+            "hp": 228,
+            "cracked": false,
+            "playerX": 828.5,
+            "playerY": 372.02777777777777,
+            "playerHp": 384
+          },
+          "claw-recovery": {
+            "tick": 57,
+            "move": "claw",
+            "bossX": 912.0000000000005,
+            "hp": 228,
+            "cracked": false,
+            "playerX": 828.5,
+            "playerY": 342.77777777777777,
+            "playerHp": 384
+          },
+          "box-warning": {
+            "tick": 63,
+            "move": "box",
+            "bossX": 912.0000000000005,
+            "hp": 228,
+            "cracked": false,
+            "playerX": 916.0,
+            "playerY": 480,
+            "playerHp": 384,
+            "bounds": [
+              762.5,
+              894.5,
+              260
+            ]
+          },
+          "box-active-1": {
+            "tick": 64,
+            "move": "box",
+            "bossX": 912.0000000000005,
+            "hp": 228,
+            "cracked": false,
+            "playerX": 916.0,
+            "playerY": 480,
+            "playerHp": 384
+          },
+          "box-recovery": {
+            "tick": 72,
+            "move": "box",
+            "bossX": 912.0000000000005,
+            "hp": 228,
+            "cracked": false,
+            "playerX": 916.0,
+            "playerY": 480,
+            "playerHp": 384
+          },
+          "shell-break": {
+            "tick": 0,
+            "move": "shell-break",
+            "bossX": 912.0000000000005,
+            "hp": 90,
+            "cracked": true,
+            "playerX": 912.5,
+            "playerY": 480,
+            "playerHp": 384
+          },
+          "reflection-warning": {
+            "tick": 61,
+            "move": "reflection",
+            "bossX": 912.0000000000005,
+            "hp": 44,
+            "cracked": true,
+            "playerX": 625.5,
+            "playerY": 384,
+            "playerHp": 384,
+            "bounds": [
+              582.0000000000005,
+              912.0000000000005,
+              432
+            ]
+          },
+          "reflection-active-1": {
+            "tick": 62,
+            "move": "reflection",
+            "bossX": 912.0000000000005,
+            "hp": 44,
+            "cracked": true,
+            "playerX": 625.5,
+            "playerY": 384,
+            "playerHp": 384,
+            "bounds": [
+              802.0000000000005,
+              912.0000000000005,
+              432
+            ]
+          },
+          "reflection-active-2": {
+            "tick": 79,
+            "move": "reflection",
+            "bossX": 912.0000000000005,
+            "hp": 44,
+            "cracked": true,
+            "playerX": 625.5,
+            "playerY": 384,
+            "playerHp": 384,
+            "bounds": [
+              692.0000000000005,
+              802.0000000000005,
+              432
+            ]
+          },
+          "reflection-active-3": {
+            "tick": 96,
+            "move": "reflection",
+            "bossX": 912.0000000000005,
+            "hp": 44,
+            "cracked": true,
+            "playerX": 625.5,
+            "playerY": 384,
+            "playerHp": 384,
+            "bounds": [
+              582.0000000000005,
+              692.0000000000005,
+              432
+            ]
+          },
+          "reflection-recovery": {
+            "tick": 104,
+            "move": "reflection",
+            "bossX": 912.0000000000005,
+            "hp": 44,
+            "cracked": true,
+            "playerX": 625.5,
+            "playerY": 384,
+            "playerHp": 384
+          }
+        },
+        "restoredCrackedHp": 44,
+        "firstClearXp": 21294130,
+        "playerHpAtStart": 384
+      },
+      "restoredClears": 1,
+      "restoredReports": [
+        "nod-moon-vault-quest"
+      ],
+      "report": {
+        "quest": "nod-moon-vault-quest",
+        "xp": 25032225,
+        "mora": 0
+      },
+      "rewardChoice": "feather",
+      "soldTestArtifact": 1
+    }
+  },
+  "browser": {
+    "natlan-sunset-arena": {
+      "entryLevel": 104,
+      "route": [
+        "natlan-duel-entry",
+        "natlan-sunset-review",
+        "natlan-sunset-arena"
+      ],
+      "stages": {
+        "charge-warning": {
+          "label": "往復突進の予告・勝負ゲージ 124/124",
+          "move": "SR01",
+          "tick": 76,
+          "camera": 390,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1754,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.94038245219348,
+              "meanRgbError": 8.631391660864857
+            },
+            "h48c32": {
+              "rectangles": 1090,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.9752103707073,
+              "meanRgbError": 12.621560350218887
+            },
+            "h32c16": {
+              "rectangles": 471,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.54411106135244,
+              "meanRgbError": 17.957737676744003
+            }
+          }
+        },
+        "charge-out": {
+          "label": "水路を走る往路・勝負ゲージ 124/124",
+          "move": "SR01",
+          "tick": 116,
+          "camera": 390,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1702,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.73067159012231,
+              "meanRgbError": 6.027193392551037
+            },
+            "h48c32": {
+              "rectangles": 1038,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.75,
+              "meanRgbError": 12.715840576305693
+            },
+            "h32c16": {
+              "rectangles": 419,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.39369185386884,
+              "meanRgbError": 18.40477323184269
+            }
+          }
+        },
+        "charge-turn": {
+          "label": "端で折り返す・勝負ゲージ 124/124",
+          "move": "SR01",
+          "tick": 135,
+          "camera": 390,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1702,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.30963096309631,
+              "meanRgbError": 8.54291277258567
+            },
+            "h48c32": {
+              "rectangles": 1038,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.86577333636157,
+              "meanRgbError": 12.627198124267291
+            },
+            "h32c16": {
+              "rectangles": 419,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.40152534768954,
+              "meanRgbError": 18.022650677952818
+            }
+          }
+        },
+        "charge-back": {
+          "label": "岩棚の下を通る戻りの突進・勝負ゲージ 124/124",
+          "move": "SR01",
+          "tick": 170,
+          "camera": 390,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1702,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.13750287422396,
+              "meanRgbError": 8.088487972508592
+            },
+            "h48c32": {
+              "rectangles": 1038,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.42694583522986,
+              "meanRgbError": 13.257336165525922
+            },
+            "h32c16": {
+              "rectangles": 419,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.26506570004531,
+              "meanRgbError": 18.3059849385652
+            }
+          }
+        },
+        "charge-opening": {
+          "label": "往復の後・反撃・勝負ゲージ 124/124",
+          "move": "SR01",
+          "tick": 206,
+          "camera": 390,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1700,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.94038245219348,
+              "meanRgbError": 8.631391660864857
+            },
+            "h48c32": {
+              "rectangles": 1036,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.9752103707073,
+              "meanRgbError": 12.621560350218887
+            },
+            "h32c16": {
+              "rectangles": 417,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.54411106135244,
+              "meanRgbError": 17.957737676744003
+            }
+          }
+        },
+        "jets-warning": {
+          "label": "時間差の水柱を予告・勝負ゲージ 124/124",
+          "move": "SR02",
+          "tick": 333,
+          "camera": 390,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1708,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.94038245219348,
+              "meanRgbError": 8.631391660864857
+            },
+            "h48c32": {
+              "rectangles": 1044,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.9752103707073,
+              "meanRgbError": 12.621560350218887
+            },
+            "h32c16": {
+              "rectangles": 425,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.54411106135244,
+              "meanRgbError": 17.957737676744003
+            }
+          }
+        },
+        "jets-active-1": {
+          "label": "水柱・1本目・勝負ゲージ 124/124",
+          "move": "SR02",
+          "tick": 410,
+          "camera": 390,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1707,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.94038245219348,
+              "meanRgbError": 8.631391660864857
+            },
+            "h48c32": {
+              "rectangles": 1043,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.9752103707073,
+              "meanRgbError": 12.621560350218887
+            },
+            "h32c16": {
+              "rectangles": 424,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.54411106135244,
+              "meanRgbError": 17.957737676744003
+            }
+          }
+        },
+        "jets-active-2": {
+          "label": "水柱・2本目・勝負ゲージ 124/124",
+          "move": "SR02",
+          "tick": 447,
+          "camera": 390,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1703,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.94038245219348,
+              "meanRgbError": 8.631391660864857
+            },
+            "h48c32": {
+              "rectangles": 1039,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.9752103707073,
+              "meanRgbError": 12.621560350218887
+            },
+            "h32c16": {
+              "rectangles": 420,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.54411106135244,
+              "meanRgbError": 17.957737676744003
+            }
+          }
+        },
+        "jets-opening": {
+          "label": "二本の水柱の後・反撃・勝負ゲージ 124/124",
+          "move": "SR02",
+          "tick": 461,
+          "camera": 390,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1700,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.94038245219348,
+              "meanRgbError": 8.631391660864857
+            },
+            "h48c32": {
+              "rectangles": 1036,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.9752103707073,
+              "meanRgbError": 12.621560350218887
+            },
+            "h32c16": {
+              "rectangles": 417,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.54411106135244,
+              "meanRgbError": 17.957737676744003
+            }
+          }
+        },
+        "gauge-lowered": {
+          "label": "攻撃が通った後・勝負ゲージ 78/124",
+          "move": "SR02",
+          "tick": 553,
+          "camera": 390,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1700,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.94038245219348,
+              "meanRgbError": 8.631391660864857
+            },
+            "h48c32": {
+              "rectangles": 1036,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.9752103707073,
+              "meanRgbError": 12.621560350218887
+            },
+            "h32c16": {
+              "rectangles": 417,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.54411106135244,
+              "meanRgbError": 17.957737676744003
+            }
+          }
+        },
+        "gauge-cleared": {
+          "label": "勝負ゲージ 0/124・決着",
+          "move": "clear",
+          "tick": 589,
+          "camera": 390,
+          "comparison": {
+            "legacy": {
+              "rectangles": 0,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              }
+            },
+            "h48c32": {
+              "rectangles": 0,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              }
+            },
+            "h32c16": {
+              "rectangles": 0,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              }
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "nod-moon-crab-arena": {
+      "entryLevel": 123,
+      "route": [
+        "nod-town",
+        "nod-moon-cave-mouth",
+        "nod-moon-crab-arena"
+      ],
+      "stages": {
+        "claw-warning": {
+          "label": "正面のハサミ・予告",
+          "move": "claw",
+          "tick": 50,
+          "camera": 428,
+          "comparison": {
+            "legacy": {
+              "rectangles": 5282,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.85196805476326,
+              "meanRgbError": 8.42003895260766
+            },
+            "h48c32": {
+              "rectangles": 3552,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.40965566205183,
+              "meanRgbError": 12.835726138085276
+            },
+            "h32c16": {
+              "rectangles": 1623,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.53970504821328,
+              "meanRgbError": 17.564997213539773
+            }
+          }
+        },
+        "claw-active-1": {
+          "label": "正面のハサミ・発動",
+          "move": "claw",
+          "tick": 51,
+          "camera": 428,
+          "comparison": {
+            "legacy": {
+              "rectangles": 5282,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.85196805476326,
+              "meanRgbError": 8.42003895260766
+            },
+            "h48c32": {
+              "rectangles": 3552,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.40965566205183,
+              "meanRgbError": 12.835726138085276
+            },
+            "h32c16": {
+              "rectangles": 1623,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.53970504821328,
+              "meanRgbError": 17.564997213539773
+            }
+          }
+        },
+        "claw-recovery": {
+          "label": "正面のハサミの後・反撃",
+          "move": "claw",
+          "tick": 57,
+          "camera": 428,
+          "comparison": {
+            "legacy": {
+              "rectangles": 5271,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.85196805476326,
+              "meanRgbError": 8.42003895260766
+            },
+            "h48c32": {
+              "rectangles": 3541,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.40965566205183,
+              "meanRgbError": 12.835726138085276
+            },
+            "h32c16": {
+              "rectangles": 1612,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.53970504821328,
+              "meanRgbError": 17.564997213539773
+            }
+          }
+        },
+        "box-warning": {
+          "label": "箱の落下・予告",
+          "move": "box",
+          "tick": 63,
+          "camera": 516,
+          "comparison": {
+            "legacy": {
+              "rectangles": 5283,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.85196805476326,
+              "meanRgbError": 8.42003895260766
+            },
+            "h48c32": {
+              "rectangles": 3553,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.40965566205183,
+              "meanRgbError": 12.835726138085276
+            },
+            "h32c16": {
+              "rectangles": 1624,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.53970504821328,
+              "meanRgbError": 17.56519105425117
+            }
+          }
+        },
+        "box-active-1": {
+          "label": "箱の落下・発動",
+          "move": "box",
+          "tick": 64,
+          "camera": 516,
+          "comparison": {
+            "legacy": {
+              "rectangles": 5283,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.85196805476326,
+              "meanRgbError": 8.42003895260766
+            },
+            "h48c32": {
+              "rectangles": 3553,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.40965566205183,
+              "meanRgbError": 12.835726138085276
+            },
+            "h32c16": {
+              "rectangles": 1624,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.53970504821328,
+              "meanRgbError": 17.56519105425117
+            }
+          }
+        },
+        "box-recovery": {
+          "label": "箱の落下の後・反撃",
+          "move": "box",
+          "tick": 72,
+          "camera": 516,
+          "comparison": {
+            "legacy": {
+              "rectangles": 5271,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.85196805476326,
+              "meanRgbError": 8.42003895260766
+            },
+            "h48c32": {
+              "rectangles": 3541,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.40965566205183,
+              "meanRgbError": 12.835726138085276
+            },
+            "h32c16": {
+              "rectangles": 1612,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.53970504821328,
+              "meanRgbError": 17.56519105425117
+            }
+          }
+        },
+        "shell-break": {
+          "label": "殻が割れ、水晶が露出",
+          "move": "shell-break",
+          "tick": 0,
+          "camera": 512,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4426,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.33229275060701,
+              "meanRgbError": 5.286657936854358
+            },
+            "h48c32": {
+              "rectangles": 2715,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.97396327269593,
+              "meanRgbError": 9.757127771911298
+            },
+            "h32c16": {
+              "rectangles": 1159,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.33712512926577,
+              "meanRgbError": 15.787959274015051
+            }
+          }
+        },
+        "reflection-warning": {
+          "label": "床を走る反射光・予告",
+          "move": "reflection",
+          "tick": 61,
+          "camera": 226,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4472,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.33229275060701,
+              "meanRgbError": 5.286745234977448
+            },
+            "h48c32": {
+              "rectangles": 2761,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.97396327269593,
+              "meanRgbError": 9.757098439516602
+            },
+            "h32c16": {
+              "rectangles": 1205,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.33712512926577,
+              "meanRgbError": 15.788106831931533
+            }
+          }
+        },
+        "reflection-active-1": {
+          "label": "床を走る反射光・1拍目の発動",
+          "move": "reflection",
+          "tick": 62,
+          "camera": 226,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4473,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.33229275060701,
+              "meanRgbError": 5.286745234977448
+            },
+            "h48c32": {
+              "rectangles": 2762,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.97396327269593,
+              "meanRgbError": 9.757098439516602
+            },
+            "h32c16": {
+              "rectangles": 1206,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.33712512926577,
+              "meanRgbError": 15.788106831931533
+            }
+          }
+        },
+        "reflection-active-2": {
+          "label": "床を走る反射光・2拍目の発動",
+          "move": "reflection",
+          "tick": 79,
+          "camera": 226,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4456,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.33229275060701,
+              "meanRgbError": 5.286745234977448
+            },
+            "h48c32": {
+              "rectangles": 2745,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.97396327269593,
+              "meanRgbError": 9.757098439516602
+            },
+            "h32c16": {
+              "rectangles": 1189,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.33712512926577,
+              "meanRgbError": 15.788106831931533
+            }
+          }
+        },
+        "reflection-active-3": {
+          "label": "床を走る反射光・3拍目の発動",
+          "move": "reflection",
+          "tick": 96,
+          "camera": 226,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4439,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.33229275060701,
+              "meanRgbError": 5.286745234977448
+            },
+            "h48c32": {
+              "rectangles": 2728,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.97396327269593,
+              "meanRgbError": 9.757098439516602
+            },
+            "h32c16": {
+              "rectangles": 1172,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.33712512926577,
+              "meanRgbError": 15.788106831931533
+            }
+          }
+        },
+        "reflection-recovery": {
+          "label": "床を走る反射光の後・反撃",
+          "move": "reflection",
+          "tick": 104,
+          "camera": 226,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4421,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.33229275060701,
+              "meanRgbError": 5.286745234977448
+            },
+            "h48c32": {
+              "rectangles": 2710,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.97396327269593,
+              "meanRgbError": 9.757098439516602
+            },
+            "h32c16": {
+              "rectangles": 1154,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.33712512926577,
+              "meanRgbError": 15.788106831931533
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    }
+  }
+}

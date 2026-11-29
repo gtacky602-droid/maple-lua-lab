@@ -47,13 +47,22 @@ def verify_packed_draws(trip):
     return counts
 
 
-def draw_layer(trip, mode, profile, include_cocoons):
+def draw_layer(trip, mode, profile, include_cocoons, cleared_quest=None):
     frame = trip.core.frame(trip.state, mode, profile)
+    if cleared_quest:
+        assert not frame.fieldBoss and frame.storyFirstClear.quest == cleared_quest
+        return [], []
     assert frame.fieldBoss and frame.fieldBoss.drawCount
     count = frame.fieldBoss.overlayDrawCount or 0
     body = [native(frame.draws[i]) for i in range(1, frame.fieldBoss.drawCount - count + 1)]
     end = frame.commands - count
     overlay = [native(frame.draws[i]) for i in range(end + 1, frame.commands + 1)]
+    if frame.storyDuel:
+        # The story controller layers these floor markers after the field boss.
+        last_body = frame.fieldBoss.drawCount - count
+        cues = [(i, draw) for i, draw in frame.draws.items() if draw.duelCue]
+        assert not cues or all(last_body < i <= end for i, _ in cues)
+        overlay = [native(draw) for _, draw in cues] + overlay
     if include_cocoons and frame.radiantCocoons:
         effects = trip.lua.table(draws=trip.lua.table())
         trip.core.drawRadiantCocoons(trip.state,effects,trip.state.camera,True)
@@ -126,7 +135,7 @@ class FieldBattleScenes:
     def parts(self, draws, node, camera, summon, trailing):
         indices = [i for i, draw in enumerate(draws) if draw['kind'] == 'boss_sprite']
         if not indices:
-            assert draws and all(draw['kind'] in ('rect', 'text', 'effect') for draw in draws), node
+            assert all(draw['kind'] in ('rect', 'text', 'effect') for draw in draws), node
             return []
         subjects = self.openings[node]['parts']
         geo = node == 'geo-field-court'
@@ -212,24 +221,29 @@ class FieldBattleScenes:
             parts.append(part)
         return parts
 
-    def capture(self, trip, key, label, move, tick, *, summon=None, trailing=(), include_cocoons=False):
+    def capture(self, trip, key, label, move, tick, *, summon=None, trailing=(),
+                include_cocoons=False, cleared_quest=None, camera=None):
         node = trip.state.story.node
         views = self.views[node]
         if key in views:
             return
         previous_camera, packed = trip.state.camera, trip.state.packRectArt
-        camera = round(previous_camera)
+        if camera is None:
+            camera = round(previous_camera)
         try:
             trip.state.camera, trip.state.packRectArt = camera, False
-            body, overlay = draw_layer(trip, 'sprite', 'legacy', include_cocoons)
+            body, overlay = draw_layer(trip, 'sprite', 'legacy', include_cocoons, cleared_quest)
+            assert body or cleared_quest
             part_draws, subjects = describe_vigil_stars(trip, body, camera) if node == VIGIL_ARENA else (body, ())
             parts = self.parts(part_draws, node, camera, summon, [*trailing, *subjects])
-            refs = {profile: sum(draw_layer(trip, 'rect', profile, include_cocoons), []) for profile in PROFILES}
+            refs = {profile: sum(draw_layer(trip, 'rect', profile, include_cocoons, cleared_quest), []) for profile in PROFILES}
         finally:
             trip.state.camera, trip.state.packRectArt = previous_camera, packed
         (self.work / f'{node}-{key}.json').write_text(
             json.dumps(dict(png=body + overlay, **refs), ensure_ascii=False, separators=(',', ':')), 'utf8')
         view = dict(label=label, order=len(views), camera=camera, parts=parts, move=move, tick=tick)
+        if cleared_quest:
+            view['clearedQuest'] = cleared_quest
         captions = overlay if parts else body + overlay
         if captions:
             assert all(mark['kind'] in ('rect', 'text', 'effect') for mark in captions)

@@ -49683,6 +49683,1077 @@
       "tick": 156
     }
   },
+  "natlan-sunset-arena": {
+    "charge-back": {
+      "camera": 390,
+      "captions": [
+        {
+          "color": "#6ac6dc",
+          "duelCue": true,
+          "h": 10,
+          "kind": "rect",
+          "w": 108,
+          "x": 546.6140350876166,
+          "y": 468
+        },
+        {
+          "color": "#b2eee6",
+          "duelCue": true,
+          "h": 5,
+          "kind": "rect",
+          "w": 92,
+          "x": 554.6140350876166,
+          "y": 460
+        },
+        {
+          "color": "#fff3c5",
+          "duelCue": true,
+          "kind": "text",
+          "size": 14,
+          "text": "戻りの突進",
+          "x": 600.6140350876166,
+          "y": 418
+        }
+      ],
+      "label": "岩棚の下を通る戻りの突進・勝負ゲージ 124/124",
+      "move": "SR01",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5091863517060368,
+          "box": [
+            209,
+            73,
+            762,
+            1217
+          ],
+          "file": "field-boss-packed/river-racer-field-idle-sprites-v1.json",
+          "flip": true,
+          "h": 103,
+          "hover": 0,
+          "id": "original-river-racer",
+          "name": "夕映えの水走者（模擬役）",
+          "species": "field-scene-river-racer-field-idle",
+          "x": 600.6140350876166,
+          "y": 480
+        }
+      ],
+      "tick": 170
+    },
+    "charge-opening": {
+      "camera": 390,
+      "captions": [
+        {
+          "color": "#fff3c5",
+          "duelCue": true,
+          "kind": "text",
+          "size": 14,
+          "text": "反撃の間",
+          "x": 975,
+          "y": 418
+        }
+      ],
+      "label": "往復の後・反撃・勝負ゲージ 124/124",
+      "move": "SR01",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5091863517060368,
+          "box": [
+            209,
+            73,
+            762,
+            1217
+          ],
+          "file": "field-boss-packed/river-racer-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 103,
+          "hover": 0,
+          "id": "original-river-racer",
+          "name": "夕映えの水走者（模擬役）",
+          "species": "field-scene-river-racer-field-idle",
+          "x": 975,
+          "y": 480
+        }
+      ],
+      "tick": 206
+    },
+    "charge-out": {
+      "camera": 390,
+      "captions": [
+        {
+          "color": "#6ac6dc",
+          "duelCue": true,
+          "h": 10,
+          "kind": "rect",
+          "w": 108,
+          "x": 631.701754386035,
+          "y": 468
+        },
+        {
+          "color": "#b2eee6",
+          "duelCue": true,
+          "h": 5,
+          "kind": "rect",
+          "w": 92,
+          "x": 639.701754386035,
+          "y": 460
+        },
+        {
+          "color": "#fff3c5",
+          "duelCue": true,
+          "kind": "text",
+          "size": 14,
+          "text": "往復突進",
+          "x": 685.701754386035,
+          "y": 418
+        }
+      ],
+      "label": "水路を走る往路・勝負ゲージ 124/124",
+      "move": "SR01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5091863517060368,
+          "box": [
+            209,
+            73,
+            762,
+            1217
+          ],
+          "file": "field-boss-packed/river-racer-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 103,
+          "hover": 0,
+          "id": "original-river-racer",
+          "name": "夕映えの水走者（模擬役）",
+          "species": "field-scene-river-racer-field-idle",
+          "x": 685.701754386035,
+          "y": 480
+        }
+      ],
+      "tick": 116
+    },
+    "charge-turn": {
+      "camera": 390,
+      "captions": [
+        {
+          "color": "#6ac6dc",
+          "duelCue": true,
+          "h": 10,
+          "kind": "rect",
+          "w": 108,
+          "x": 436,
+          "y": 468
+        },
+        {
+          "color": "#b2eee6",
+          "duelCue": true,
+          "h": 5,
+          "kind": "rect",
+          "w": 92,
+          "x": 444,
+          "y": 460
+        },
+        {
+          "color": "#fff3c5",
+          "duelCue": true,
+          "kind": "text",
+          "size": 14,
+          "text": "折り返し",
+          "x": 490,
+          "y": 418
+        }
+      ],
+      "label": "端で折り返す・勝負ゲージ 124/124",
+      "move": "SR01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5091863517060368,
+          "box": [
+            209,
+            73,
+            762,
+            1217
+          ],
+          "file": "field-boss-packed/river-racer-field-idle-sprites-v1.json",
+          "flip": true,
+          "h": 103,
+          "hover": 0,
+          "id": "original-river-racer",
+          "name": "夕映えの水走者（模擬役）",
+          "species": "field-scene-river-racer-field-idle",
+          "x": 490,
+          "y": 480
+        }
+      ],
+      "tick": 135
+    },
+    "charge-warning": {
+      "camera": 390,
+      "captions": [
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 490,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 491,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 508,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 509,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 526,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 527,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 544,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 545,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 562,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 563,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 580,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 581,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 598,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 599,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 616,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 617,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 634,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 635,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 652,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 653,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 670,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 671,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 688,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 689,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 706,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 707,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 724,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 725,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 742,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 743,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 760,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 761,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 778,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 779,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 796,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 797,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 814,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 815,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 832,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 833,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 850,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 851,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 868,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 869,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 886,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 887,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 904,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 905,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 922,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 923,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 940,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 941,
+          "y": 473
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 12,
+          "x": 958,
+          "y": 471
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 2,
+          "kind": "rect",
+          "w": 10,
+          "x": 959,
+          "y": 473
+        },
+        {
+          "color": "#fff3c5",
+          "duelCue": true,
+          "kind": "text",
+          "size": 14,
+          "text": "往復突進の予告",
+          "x": 975,
+          "y": 418
+        }
+      ],
+      "label": "往復突進の予告・勝負ゲージ 124/124",
+      "move": "SR01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5091863517060368,
+          "box": [
+            209,
+            73,
+            762,
+            1217
+          ],
+          "file": "field-boss-packed/river-racer-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 103,
+          "hover": 0,
+          "id": "original-river-racer",
+          "name": "夕映えの水走者（模擬役）",
+          "species": "field-scene-river-racer-field-idle",
+          "x": 975,
+          "y": 480
+        }
+      ],
+      "tick": 76
+    },
+    "gauge-cleared": {
+      "camera": 390,
+      "clearedQuest": "natlan-sunset-duel",
+      "label": "勝負ゲージ 0/124・決着",
+      "move": "clear",
+      "order": 10,
+      "parts": [],
+      "tick": 589
+    },
+    "gauge-lowered": {
+      "camera": 390,
+      "label": "攻撃が通った後・勝負ゲージ 78/124",
+      "move": "SR02",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.5091863517060368,
+          "box": [
+            209,
+            73,
+            762,
+            1217
+          ],
+          "file": "field-boss-packed/river-racer-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 103,
+          "hover": 0,
+          "id": "original-river-racer",
+          "name": "夕映えの水走者（模擬役）",
+          "species": "field-scene-river-racer-field-idle",
+          "x": 975,
+          "y": 480
+        }
+      ],
+      "tick": 553
+    },
+    "jets-active-1": {
+      "camera": 390,
+      "captions": [
+        {
+          "color": "#3788a5",
+          "duelCue": true,
+          "h": 128,
+          "kind": "rect",
+          "w": 84,
+          "x": 573.0,
+          "y": 352
+        },
+        {
+          "color": "#8fe5df",
+          "duelCue": true,
+          "h": 124,
+          "kind": "rect",
+          "w": 18,
+          "x": 606.0,
+          "y": 356
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 76,
+          "x": 577.0,
+          "y": 472
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 7,
+          "kind": "rect",
+          "w": 84,
+          "x": 699.0,
+          "y": 470
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 3,
+          "kind": "rect",
+          "w": 78,
+          "x": 702.0,
+          "y": 471
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 24,
+          "kind": "rect",
+          "w": 24,
+          "x": 729.0,
+          "y": 324
+        },
+        {
+          "color": "#173748",
+          "duelCue": true,
+          "h": 20,
+          "kind": "rect",
+          "w": 20,
+          "x": 731.0,
+          "y": 326
+        },
+        {
+          "color": "#effff8",
+          "duelCue": true,
+          "kind": "text",
+          "size": 15,
+          "text": "2",
+          "x": 741.0,
+          "y": 331
+        }
+      ],
+      "label": "水柱・1本目・勝負ゲージ 124/124",
+      "move": "SR02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.5091863517060368,
+          "box": [
+            209,
+            73,
+            762,
+            1217
+          ],
+          "file": "field-boss-packed/river-racer-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 103,
+          "hover": 0,
+          "id": "original-river-racer",
+          "name": "夕映えの水走者（模擬役）",
+          "species": "field-scene-river-racer-field-idle",
+          "x": 975,
+          "y": 480
+        }
+      ],
+      "tick": 410
+    },
+    "jets-active-2": {
+      "camera": 390,
+      "captions": [
+        {
+          "color": "#3788a5",
+          "duelCue": true,
+          "h": 128,
+          "kind": "rect",
+          "w": 84,
+          "x": 699.0,
+          "y": 352
+        },
+        {
+          "color": "#8fe5df",
+          "duelCue": true,
+          "h": 124,
+          "kind": "rect",
+          "w": 18,
+          "x": 732.0,
+          "y": 356
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 6,
+          "kind": "rect",
+          "w": 76,
+          "x": 703.0,
+          "y": 472
+        }
+      ],
+      "label": "水柱・2本目・勝負ゲージ 124/124",
+      "move": "SR02",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.5091863517060368,
+          "box": [
+            209,
+            73,
+            762,
+            1217
+          ],
+          "file": "field-boss-packed/river-racer-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 103,
+          "hover": 0,
+          "id": "original-river-racer",
+          "name": "夕映えの水走者（模擬役）",
+          "species": "field-scene-river-racer-field-idle",
+          "x": 975,
+          "y": 480
+        }
+      ],
+      "tick": 447
+    },
+    "jets-opening": {
+      "camera": 390,
+      "label": "二本の水柱の後・反撃・勝負ゲージ 124/124",
+      "move": "SR02",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.5091863517060368,
+          "box": [
+            209,
+            73,
+            762,
+            1217
+          ],
+          "file": "field-boss-packed/river-racer-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 103,
+          "hover": 0,
+          "id": "original-river-racer",
+          "name": "夕映えの水走者（模擬役）",
+          "species": "field-scene-river-racer-field-idle",
+          "x": 975,
+          "y": 480
+        }
+      ],
+      "tick": 461
+    },
+    "jets-warning": {
+      "camera": 390,
+      "captions": [
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 7,
+          "kind": "rect",
+          "w": 84,
+          "x": 573.0,
+          "y": 470
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 3,
+          "kind": "rect",
+          "w": 78,
+          "x": 576.0,
+          "y": 471
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 24,
+          "kind": "rect",
+          "w": 24,
+          "x": 603.0,
+          "y": 324
+        },
+        {
+          "color": "#173748",
+          "duelCue": true,
+          "h": 20,
+          "kind": "rect",
+          "w": 20,
+          "x": 605.0,
+          "y": 326
+        },
+        {
+          "color": "#effff8",
+          "duelCue": true,
+          "kind": "text",
+          "size": 15,
+          "text": "1",
+          "x": 615.0,
+          "y": 331
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 7,
+          "kind": "rect",
+          "w": 84,
+          "x": 699.0,
+          "y": 470
+        },
+        {
+          "color": "#c8fbf4",
+          "duelCue": true,
+          "h": 3,
+          "kind": "rect",
+          "w": 78,
+          "x": 702.0,
+          "y": 471
+        },
+        {
+          "color": "#235c75",
+          "duelCue": true,
+          "h": 24,
+          "kind": "rect",
+          "w": 24,
+          "x": 729.0,
+          "y": 324
+        },
+        {
+          "color": "#173748",
+          "duelCue": true,
+          "h": 20,
+          "kind": "rect",
+          "w": 20,
+          "x": 731.0,
+          "y": 326
+        },
+        {
+          "color": "#effff8",
+          "duelCue": true,
+          "kind": "text",
+          "size": 15,
+          "text": "2",
+          "x": 741.0,
+          "y": 331
+        }
+      ],
+      "label": "時間差の水柱を予告・勝負ゲージ 124/124",
+      "move": "SR02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5091863517060368,
+          "box": [
+            209,
+            73,
+            762,
+            1217
+          ],
+          "file": "field-boss-packed/river-racer-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 103,
+          "hover": 0,
+          "id": "original-river-racer",
+          "name": "夕映えの水走者（模擬役）",
+          "species": "field-scene-river-racer-field-idle",
+          "x": 975,
+          "y": 480
+        }
+      ],
+      "tick": 333
+    }
+  },
   "night-trial-atlatl": {
     "first-strike": {
       "camera": 286,
@@ -70044,6 +71115,2006 @@
         }
       ],
       "tick": 71
+    }
+  },
+  "nod-moon-crab-arena": {
+    "box-active-1": {
+      "camera": 516,
+      "label": "箱の落下・発動",
+      "move": "box",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.57,
+          "behind": [
+            {
+              "color": "#f6bb7661",
+              "h": 220,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -149.50000000000045,
+              "y": -220
+            },
+            {
+              "color": "#ffd79b",
+              "h": 3,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -149.50000000000045,
+              "y": -3
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -144.50000000000045,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -126.50000000000045,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -108.50000000000045,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -90.50000000000045,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -72.50000000000045,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -54.500000000000455,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -36.500000000000455,
+              "y": -9
+            },
+            {
+              "color": "#958da5",
+              "h": 22,
+              "kind": "rect",
+              "w": 38,
+              "x": -102.50000000000045,
+              "y": -26.0
+            },
+            {
+              "color": "#d3d2db",
+              "h": 4,
+              "kind": "rect",
+              "w": 38,
+              "x": -102.50000000000045,
+              "y": -23.0
+            },
+            {
+              "color": "#edc98c",
+              "h": 8,
+              "kind": "rect",
+              "w": 6,
+              "x": -86.50000000000045,
+              "y": -18.0
+            }
+          ],
+          "box": [
+            79,
+            110,
+            1352,
+            822
+          ],
+          "file": "field-boss-packed/moon-crab-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 122,
+          "hover": 0,
+          "id": "original-moon-crab",
+          "name": "月殻の大ヤドカニ",
+          "species": "field-scene-moon-crab-field-idle",
+          "x": 912.0000000000005,
+          "y": 480
+        }
+      ],
+      "tick": 64
+    },
+    "box-recovery": {
+      "camera": 516,
+      "label": "箱の落下の後・反撃",
+      "move": "box",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.57,
+          "box": [
+            79,
+            110,
+            1352,
+            822
+          ],
+          "file": "field-boss-packed/moon-crab-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 122,
+          "hover": 0,
+          "id": "original-moon-crab",
+          "name": "月殻の大ヤドカニ",
+          "species": "field-scene-moon-crab-field-idle",
+          "x": 912.0000000000005,
+          "y": 480
+        }
+      ],
+      "tick": 72
+    },
+    "box-warning": {
+      "camera": 516,
+      "label": "箱の落下・予告",
+      "move": "box",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.57,
+          "behind": [
+            {
+              "color": "#eab17e28",
+              "h": 220,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -149.50000000000045,
+              "y": -220
+            },
+            {
+              "color": "#ffd79b",
+              "h": 3,
+              "kind": "rect",
+              "w": 132.0,
+              "x": -149.50000000000045,
+              "y": -3
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -144.50000000000045,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -126.50000000000045,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -108.50000000000045,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -90.50000000000045,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -72.50000000000045,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -54.500000000000455,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -36.500000000000455,
+              "y": -9
+            },
+            {
+              "color": "#958da5",
+              "h": 22,
+              "kind": "rect",
+              "w": 38,
+              "x": -102.50000000000045,
+              "y": -35.111111111111086
+            },
+            {
+              "color": "#d3d2db",
+              "h": 4,
+              "kind": "rect",
+              "w": 38,
+              "x": -102.50000000000045,
+              "y": -32.111111111111086
+            },
+            {
+              "color": "#edc98c",
+              "h": 8,
+              "kind": "rect",
+              "w": 6,
+              "x": -86.50000000000045,
+              "y": -27.111111111111086
+            }
+          ],
+          "box": [
+            79,
+            110,
+            1352,
+            822
+          ],
+          "file": "field-boss-packed/moon-crab-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 122,
+          "hover": 0,
+          "id": "original-moon-crab",
+          "name": "月殻の大ヤドカニ",
+          "species": "field-scene-moon-crab-field-idle",
+          "x": 912.0000000000005,
+          "y": 480
+        }
+      ],
+      "tick": 63
+    },
+    "claw-active-1": {
+      "camera": 428,
+      "label": "正面のハサミ・発動",
+      "move": "claw",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.57,
+          "behind": [
+            {
+              "color": "#f6bb7661",
+              "h": 74,
+              "kind": "rect",
+              "w": 158.0,
+              "x": -158.0,
+              "y": -74
+            },
+            {
+              "color": "#ffd79b",
+              "h": 3,
+              "kind": "rect",
+              "w": 158.0,
+              "x": -158.0,
+              "y": -3
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -153.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -135.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -117.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -99.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -81.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -63.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -45.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -27.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -9.0,
+              "y": -9
+            }
+          ],
+          "box": [
+            79,
+            110,
+            1352,
+            822
+          ],
+          "file": "field-boss-packed/moon-crab-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 122,
+          "hover": 0,
+          "id": "original-moon-crab",
+          "name": "月殻の大ヤドカニ",
+          "species": "field-scene-moon-crab-field-idle",
+          "x": 912.0000000000005,
+          "y": 480
+        }
+      ],
+      "tick": 51
+    },
+    "claw-recovery": {
+      "camera": 428,
+      "label": "正面のハサミの後・反撃",
+      "move": "claw",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.57,
+          "box": [
+            79,
+            110,
+            1352,
+            822
+          ],
+          "file": "field-boss-packed/moon-crab-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 122,
+          "hover": 0,
+          "id": "original-moon-crab",
+          "name": "月殻の大ヤドカニ",
+          "species": "field-scene-moon-crab-field-idle",
+          "x": 912.0000000000005,
+          "y": 480
+        }
+      ],
+      "tick": 57
+    },
+    "claw-warning": {
+      "camera": 428,
+      "label": "正面のハサミ・予告",
+      "move": "claw",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.57,
+          "behind": [
+            {
+              "color": "#eab17e28",
+              "h": 74,
+              "kind": "rect",
+              "w": 158.0,
+              "x": -158.0,
+              "y": -74
+            },
+            {
+              "color": "#ffd79b",
+              "h": 3,
+              "kind": "rect",
+              "w": 158.0,
+              "x": -158.0,
+              "y": -3
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -153.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -135.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -117.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -99.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -81.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -63.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -45.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -27.0,
+              "y": -9
+            },
+            {
+              "color": "#ffdf9c",
+              "h": 3,
+              "kind": "rect",
+              "w": 9,
+              "x": -9.0,
+              "y": -9
+            }
+          ],
+          "box": [
+            79,
+            110,
+            1352,
+            822
+          ],
+          "file": "field-boss-packed/moon-crab-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 122,
+          "hover": 0,
+          "id": "original-moon-crab",
+          "name": "月殻の大ヤドカニ",
+          "species": "field-scene-moon-crab-field-idle",
+          "x": 912.0000000000005,
+          "y": 480
+        }
+      ],
+      "tick": 50
+    },
+    "reflection-active-1": {
+      "camera": 226,
+      "label": "床を走る反射光・1拍目の発動",
+      "move": "reflection",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.6,
+          "behind": [
+            {
+              "color": "#d4fff1",
+              "h": 5,
+              "kind": "rect",
+              "w": 110.0,
+              "x": -110.0,
+              "y": -5
+            },
+            {
+              "color": "#9cfff27d",
+              "h": 48,
+              "kind": "rect",
+              "w": 110.0,
+              "x": -110.0,
+              "y": -48
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -100.0,
+              "y": -12
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -104.0,
+              "y": -9
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -107.0,
+              "y": -6
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -104.0,
+              "y": -3
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -75.0,
+              "y": -12
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -79.0,
+              "y": -9
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -82.0,
+              "y": -6
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -79.0,
+              "y": -3
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -50.0,
+              "y": -12
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -54.0,
+              "y": -9
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -57.0,
+              "y": -6
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -54.0,
+              "y": -3
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -25.0,
+              "y": -12
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -29.0,
+              "y": -9
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -32.0,
+              "y": -6
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -29.0,
+              "y": -3
+            },
+            {
+              "color": "#679dbd",
+              "h": 5,
+              "kind": "rect",
+              "w": 110.0,
+              "x": -220.0,
+              "y": -5
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -210.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -214.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -217.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -214.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -185.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -189.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -192.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -189.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -160.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -164.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -167.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -164.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -135.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -139.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -142.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -139.0,
+              "y": -3
+            },
+            {
+              "color": "#679dbd",
+              "h": 5,
+              "kind": "rect",
+              "w": 110.0,
+              "x": -330.0,
+              "y": -5
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -320.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -324.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -327.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -324.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -295.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -299.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -302.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -299.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -270.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -274.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -277.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -274.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -245.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -249.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -252.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -249.0,
+              "y": -3
+            }
+          ],
+          "box": [
+            130,
+            258,
+            1190,
+            584
+          ],
+          "file": "field-boss-packed/moon-crab-field-cracked-sprites-v1.json",
+          "flip": false,
+          "h": 99,
+          "hover": 0,
+          "id": "original-moon-crab",
+          "name": "月殻の大ヤドカニ",
+          "species": "field-scene-moon-crab-field-cracked",
+          "x": 912.0000000000005,
+          "y": 480
+        }
+      ],
+      "tick": 62
+    },
+    "reflection-active-2": {
+      "camera": 226,
+      "label": "床を走る反射光・2拍目の発動",
+      "move": "reflection",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.6,
+          "behind": [
+            {
+              "color": "#d4fff1",
+              "h": 5,
+              "kind": "rect",
+              "w": 110.0,
+              "x": -220.0,
+              "y": -5
+            },
+            {
+              "color": "#9cfff27d",
+              "h": 48,
+              "kind": "rect",
+              "w": 110.0,
+              "x": -220.0,
+              "y": -48
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -210.0,
+              "y": -12
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -214.0,
+              "y": -9
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -217.0,
+              "y": -6
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -214.0,
+              "y": -3
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -185.0,
+              "y": -12
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -189.0,
+              "y": -9
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -192.0,
+              "y": -6
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -189.0,
+              "y": -3
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -160.0,
+              "y": -12
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -164.0,
+              "y": -9
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -167.0,
+              "y": -6
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -164.0,
+              "y": -3
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -135.0,
+              "y": -12
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -139.0,
+              "y": -9
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -142.0,
+              "y": -6
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -139.0,
+              "y": -3
+            },
+            {
+              "color": "#679dbd",
+              "h": 5,
+              "kind": "rect",
+              "w": 110.0,
+              "x": -330.0,
+              "y": -5
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -320.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -324.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -327.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -324.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -295.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -299.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -302.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -299.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -270.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -274.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -277.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -274.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -245.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -249.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -252.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -249.0,
+              "y": -3
+            }
+          ],
+          "box": [
+            130,
+            258,
+            1190,
+            584
+          ],
+          "file": "field-boss-packed/moon-crab-field-cracked-sprites-v1.json",
+          "flip": false,
+          "h": 99,
+          "hover": 0,
+          "id": "original-moon-crab",
+          "name": "月殻の大ヤドカニ",
+          "species": "field-scene-moon-crab-field-cracked",
+          "x": 912.0000000000005,
+          "y": 480
+        }
+      ],
+      "tick": 79
+    },
+    "reflection-active-3": {
+      "camera": 226,
+      "label": "床を走る反射光・3拍目の発動",
+      "move": "reflection",
+      "order": 10,
+      "parts": [
+        {
+          "anchorX": 0.6,
+          "behind": [
+            {
+              "color": "#d4fff1",
+              "h": 5,
+              "kind": "rect",
+              "w": 110.0,
+              "x": -330.0,
+              "y": -5
+            },
+            {
+              "color": "#9cfff27d",
+              "h": 48,
+              "kind": "rect",
+              "w": 110.0,
+              "x": -330.0,
+              "y": -48
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -320.0,
+              "y": -12
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -324.0,
+              "y": -9
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -327.0,
+              "y": -6
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -324.0,
+              "y": -3
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -295.0,
+              "y": -12
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -299.0,
+              "y": -9
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -302.0,
+              "y": -6
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -299.0,
+              "y": -3
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -270.0,
+              "y": -12
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -274.0,
+              "y": -9
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -277.0,
+              "y": -6
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -274.0,
+              "y": -3
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -245.0,
+              "y": -12
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -249.0,
+              "y": -9
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -252.0,
+              "y": -6
+            },
+            {
+              "color": "#ecfff9",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -249.0,
+              "y": -3
+            }
+          ],
+          "box": [
+            130,
+            258,
+            1190,
+            584
+          ],
+          "file": "field-boss-packed/moon-crab-field-cracked-sprites-v1.json",
+          "flip": false,
+          "h": 99,
+          "hover": 0,
+          "id": "original-moon-crab",
+          "name": "月殻の大ヤドカニ",
+          "species": "field-scene-moon-crab-field-cracked",
+          "x": 912.0000000000005,
+          "y": 480
+        }
+      ],
+      "tick": 96
+    },
+    "reflection-recovery": {
+      "camera": 226,
+      "label": "床を走る反射光の後・反撃",
+      "move": "reflection",
+      "order": 11,
+      "parts": [
+        {
+          "anchorX": 0.6,
+          "box": [
+            130,
+            258,
+            1190,
+            584
+          ],
+          "file": "field-boss-packed/moon-crab-field-cracked-sprites-v1.json",
+          "flip": false,
+          "h": 99,
+          "hover": 0,
+          "id": "original-moon-crab",
+          "name": "月殻の大ヤドカニ",
+          "species": "field-scene-moon-crab-field-cracked",
+          "x": 912.0000000000005,
+          "y": 480
+        }
+      ],
+      "tick": 104
+    },
+    "reflection-warning": {
+      "camera": 226,
+      "label": "床を走る反射光・予告",
+      "move": "reflection",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.6,
+          "behind": [
+            {
+              "color": "#679dbd",
+              "h": 5,
+              "kind": "rect",
+              "w": 110.0,
+              "x": -110.0,
+              "y": -5
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -100.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -104.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -107.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -104.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -75.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -79.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -82.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -79.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -50.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -54.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -57.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -54.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -25.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -29.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -32.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -29.0,
+              "y": -3
+            },
+            {
+              "color": "#679dbd",
+              "h": 5,
+              "kind": "rect",
+              "w": 110.0,
+              "x": -220.0,
+              "y": -5
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -210.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -214.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -217.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -214.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -185.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -189.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -192.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -189.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -160.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -164.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -167.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -164.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -135.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -139.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -142.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -139.0,
+              "y": -3
+            },
+            {
+              "color": "#679dbd",
+              "h": 5,
+              "kind": "rect",
+              "w": 110.0,
+              "x": -330.0,
+              "y": -5
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -320.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -324.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -327.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -324.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -295.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -299.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -302.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -299.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -270.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -274.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -277.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -274.0,
+              "y": -3
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 6,
+              "x": -245.0,
+              "y": -12
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -249.0,
+              "y": -9
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 20,
+              "x": -252.0,
+              "y": -6
+            },
+            {
+              "color": "#aff2e5",
+              "h": 3,
+              "kind": "rect",
+              "w": 14,
+              "x": -249.0,
+              "y": -3
+            }
+          ],
+          "box": [
+            130,
+            258,
+            1190,
+            584
+          ],
+          "file": "field-boss-packed/moon-crab-field-cracked-sprites-v1.json",
+          "flip": false,
+          "h": 99,
+          "hover": 0,
+          "id": "original-moon-crab",
+          "name": "月殻の大ヤドカニ",
+          "species": "field-scene-moon-crab-field-cracked",
+          "x": 912.0000000000005,
+          "y": 480
+        }
+      ],
+      "tick": 61
+    },
+    "shell-break": {
+      "camera": 512,
+      "label": "殻が割れ、水晶が露出",
+      "move": "shell-break",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.6,
+          "behind": [
+            {
+              "color": "#b6d3dd",
+              "h": 9,
+              "kind": "rect",
+              "w": 7,
+              "x": -34.0,
+              "y": -75.0
+            },
+            {
+              "color": "#b6d3dd",
+              "h": 9,
+              "kind": "rect",
+              "w": 7,
+              "x": -17.0,
+              "y": -84.0
+            },
+            {
+              "color": "#b6d3dd",
+              "h": 9,
+              "kind": "rect",
+              "w": 7,
+              "x": 0.0,
+              "y": -93.0
+            },
+            {
+              "color": "#b6d3dd",
+              "h": 9,
+              "kind": "rect",
+              "w": 7,
+              "x": 17.0,
+              "y": -84.0
+            },
+            {
+              "color": "#b6d3dd",
+              "h": 9,
+              "kind": "rect",
+              "w": 7,
+              "x": 34.0,
+              "y": -75.0
+            }
+          ],
+          "box": [
+            130,
+            258,
+            1190,
+            584
+          ],
+          "file": "field-boss-packed/moon-crab-field-cracked-sprites-v1.json",
+          "flip": false,
+          "h": 99,
+          "hover": 0,
+          "id": "original-moon-crab",
+          "name": "月殻の大ヤドカニ",
+          "species": "field-scene-moon-crab-field-cracked",
+          "x": 912.0000000000005,
+          "y": 480
+        }
+      ],
+      "tick": 0
     }
   },
   "nod-moonfly-hollow": {

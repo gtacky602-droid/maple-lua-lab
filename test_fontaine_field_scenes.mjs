@@ -22,7 +22,8 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--windward-sifter':'windward-sifter-scenes','--crawler-hare':'crawler-hare-scenes',
  '--boulder-plate':'boulder-plate-scenes',
  '--tunigi-bygone':'tunigi-bygone-scenes',
- '--canopy-finale':'canopy-finale-scenes'};
+ '--canopy-finale':'canopy-finale-scenes',
+ '--sunset-moon-crab':'sunset-moon-crab-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -173,7 +174,13 @@ try{
      const pixels=await compareOpeningPixels(view,layer.png,layer[profile],sceneryNode,scene.camera);
      assert.deepEqual(pixels,{png:0,rect:0},`${id} ${key} ${profile}`);
      const rectangles=layer[profile].filter(d=>d.kind==='rect').length-offscreenCues;
-     assert.match(await view.locator('#viewportCost').innerText(),new RegExp('矩形 '+rectangles.toLocaleString('ja-JP')+'個'));
+     const cost=await view.locator('#viewportCost').innerText();
+     if(scene.clearedQuest){
+      assert.equal(rectangles,0);
+      assert.equal(cost,'決着後の会場・勝負ゲージ 0');
+     }else{
+      assert.match(cost,new RegExp('矩形 '+rectangles.toLocaleString('ja-JP')+'個'));
+     }
      comparison[profile]={rectangles,differentPixels:pixels};
      if(scene.parts.length){
       await view.locator('#measureSprite').click();
@@ -182,8 +189,12 @@ try{
       Object.assign(comparison[profile],{spriteOverlapPercent:overlapPercent,meanRgbError});
      }else{
       assert.ok(await view.locator('#fidelityControls').isHidden());
-      assert.ok(scene.captions.some(cue=>nodes[id].swim?cue.kind==='effect':id==='wenut-field-cavern'
-       ?cue.color==='#302235'&&cue.w===32:cue.text===(id==='nod-nightmare-shore'?'裂け目':'出現')));
+      if(scene.clearedQuest){
+       assert.ok(!scene.captions && Object.values(layer).every(draws=>draws.length===0));
+      }else{
+       assert.ok(scene.captions.some(cue=>nodes[id].swim?cue.kind==='effect':id==='wenut-field-cavern'
+        ?cue.color==='#302235'&&cue.w===32:cue.text===(id==='nod-nightmare-shore'?'裂け目':'出現')));
+      }
       assert.ok(!layer.png.some(draw=>draw.kind==='boss_sprite'));
      }
     }
