@@ -1,0 +1,378 @@
+{
+  "levelGates": [
+    {
+      "node": "nod-field",
+      "target": "nod-moonfly-hollow",
+      "reason": "必要レベル 130"
+    },
+    {
+      "node": "nod-field",
+      "target": "nod-gecko-depths",
+      "reason": "必要レベル 132"
+    }
+  ],
+  "originSha256": "5e06885d0df46510690711d24d29ec086e318a9ee58b4809fd505223e4562e39",
+  "questChain": [
+    {
+      "quest": "appraisal",
+      "sourceSha256": "5e06885d0df46510690711d24d29ec086e318a9ee58b4809fd505223e4562e39",
+      "outputSha256": "2bfbd17c85cc4edd5e57745c2d063242e34a35c733f4c933d609716347e694d3",
+      "level": 129
+    },
+    {
+      "quest": "rumor",
+      "sourceSha256": "2bfbd17c85cc4edd5e57745c2d063242e34a35c733f4c933d609716347e694d3",
+      "outputSha256": "2450603e0b18659d497a128612fa5137cdc5fb573925db02f444221476bf51c1",
+      "level": 129
+    },
+    {
+      "quest": "bloom",
+      "sourceSha256": "2450603e0b18659d497a128612fa5137cdc5fb573925db02f444221476bf51c1",
+      "outputSha256": "4ff1a6a024b580b46b0b52e9eef88e8d5737154f5535a3504e6aae044a45ab6f",
+      "level": 130
+    },
+    {
+      "quest": "patrol",
+      "sourceSha256": "4ff1a6a024b580b46b0b52e9eef88e8d5737154f5535a3504e6aae044a45ab6f",
+      "outputSha256": "4714f1753cf49b978d10af89b399c51291697fffaa65abaa8789c8f053cc5174",
+      "level": 130
+    }
+  ],
+  "farm": {
+    "stage": "nod-north-spruce-shelves",
+    "route": [
+      "nod-wp-88128",
+      "nod-wp-88145",
+      "nod-north-spruce-shelves"
+    ],
+    "fromLevel": 131,
+    "toLevel": 132,
+    "kills": 691,
+    "killXp": 12039293,
+    "ticks": 20434,
+    "sorties": 5,
+    "sold": [
+      4,
+      3,
+      7,
+      8,
+      6,
+      129,
+      132,
+      136
+    ]
+  },
+  "nightmare": {
+    "level": 130,
+    "route": [
+      "nod-town",
+      "nod-field",
+      "nod-nightmare-shore"
+    ],
+    "combat": {
+      "seconds": 44.33,
+      "hpBefore": 384,
+      "hpAfter": 384,
+      "rift": 954.5,
+      "natural": {
+        "lane": [
+          687.1,
+          898.3
+        ],
+        "damage": 0,
+        "defeated": 0
+      },
+      "interrupted": {
+        "tick": 153,
+        "defeated": 2
+      }
+    },
+    "report": {
+      "quest": "whisperer-nightmares-commission",
+      "xp": 9200,
+      "mora": 630
+    },
+    "restoredCooldown": 3025
+  },
+  "moonfly": {
+    "level": 131,
+    "route": [
+      "nod-town",
+      "nod-field",
+      "nod-moonfly-hollow"
+    ],
+    "combat": {
+      "seconds": 42.58,
+      "hpBefore": 384,
+      "hpAfter": 233.60000000000002,
+      "avoided": [
+        {
+          "element": "dendro",
+          "left": 715.8000000000002,
+          "right": 891.8000000000002
+        },
+        {
+          "element": "pyro",
+          "left": 715.8000000000002,
+          "right": 891.8000000000002
+        },
+        {
+          "element": "pyro",
+          "left": 676.2000000000002,
+          "right": 905.0000000000002
+        }
+      ],
+      "bound": {
+        "tick": 132,
+        "hp": 239,
+        "remaining": 3.0
+      },
+      "healed": {
+        "tick": 192,
+        "hp": 248.6,
+        "full": false,
+        "skill": "SK18"
+      }
+    },
+    "report": {
+      "quest": "moonfly-commission",
+      "xp": 9400,
+      "mora": 650
+    },
+    "restoredCooldown": 3035
+  },
+  "moongecko": {
+    "level": 132,
+    "route": [
+      "nod-town",
+      "nod-field",
+      "nod-gecko-depths"
+    ],
+    "combat": {
+      "seconds": 47.83,
+      "hpBefore": 384,
+      "hpAfter": 384,
+      "natural": {
+        "lane": [
+          708.4,
+          937.2
+        ],
+        "damage": 0
+      },
+      "interrupted": {
+        "tick": 219,
+        "layers": [
+          5,
+          3,
+          2,
+          1,
+          0
+        ],
+        "bossHp": 1160,
+        "geoSkill": "SK05"
+      }
+    },
+    "report": {
+      "quest": "moongecko-commission",
+      "xp": 9600,
+      "mora": 670
+    },
+    "restoredCooldown": 3309
+  },
+  "packedGeometry": {
+    "nod-nightmare-shore": {
+      "horn-warning": {
+        "h48c32": 7541,
+        "h32c16": 3366
+      },
+      "horn-dash": {
+        "h48c32": 7329,
+        "h32c16": 3367
+      },
+      "horn-recover": {
+        "h48c32": 6729,
+        "h32c16": 2970
+      },
+      "rift-warning": {
+        "h48c32": 7392,
+        "h32c16": 3332
+      },
+      "rift-hidden": {
+        "h48c32": 2111,
+        "h32c16": 895
+      },
+      "rift-emerge": {
+        "h48c32": 6424,
+        "h32c16": 2894
+      },
+      "rift-hit": {
+        "h48c32": 6425,
+        "h32c16": 2895
+      },
+      "fishers-deploy": {
+        "h48c32": 9400,
+        "h32c16": 4118
+      },
+      "fisher-first": {
+        "h48c32": 9089,
+        "h32c16": 4003
+      },
+      "fisher-second": {
+        "h48c32": 9080,
+        "h32c16": 3994
+      },
+      "fishers-expire": {
+        "h48c32": 7720,
+        "h32c16": 3428
+      },
+      "discharge": {
+        "h48c32": 7721,
+        "h32c16": 3429
+      },
+      "discharge-recover": {
+        "h48c32": 6729,
+        "h32c16": 2970
+      },
+      "one-fisher": {
+        "h48c32": 8406,
+        "h32c16": 3717
+      },
+      "fisher-interrupted": {
+        "h48c32": 6410,
+        "h32c16": 2860
+      },
+      "fisher-stand": {
+        "h48c32": 7215,
+        "h32c16": 3236
+      }
+    },
+    "nod-moonfly-hollow": {
+      "kick-warning": {
+        "h48c32": 4479,
+        "h32c16": 1994
+      },
+      "kick-first": {
+        "h48c32": 4357,
+        "h32c16": 1938
+      },
+      "kick-second": {
+        "h48c32": 4357,
+        "h32c16": 1938
+      },
+      "bolts-warning": {
+        "h48c32": 6249,
+        "h32c16": 2789
+      },
+      "bolts-first": {
+        "h48c32": 6250,
+        "h32c16": 2790
+      },
+      "bolts-second": {
+        "h48c32": 6250,
+        "h32c16": 2790
+      },
+      "grass-warning": {
+        "h48c32": 6569,
+        "h32c16": 2913
+      },
+      "grass-wave": {
+        "h48c32": 6258,
+        "h32c16": 2798
+      },
+      "fire-warning": {
+        "h48c32": 6089,
+        "h32c16": 2680
+      },
+      "fire-wave": {
+        "h48c32": 6090,
+        "h32c16": 2681
+      },
+      "charge-warning": {
+        "h48c32": 3865,
+        "h32c16": 1741
+      },
+      "charge-release": {
+        "h48c32": 3866,
+        "h32c16": 1742
+      },
+      "wing-recover": {
+        "h48c32": 4836,
+        "h32c16": 2071
+      },
+      "cocoon-bound": {
+        "h48c32": 5512,
+        "h32c16": 2475
+      },
+      "cocoon-healed": {
+        "h48c32": 5341,
+        "h32c16": 2355
+      }
+    },
+    "nod-gecko-depths": {
+      "tail-warning": {
+        "h48c32": 8479,
+        "h32c16": 3672
+      },
+      "tail-first": {
+        "h48c32": 9426,
+        "h32c16": 4014
+      },
+      "tail-second": {
+        "h48c32": 9426,
+        "h32c16": 4014
+      },
+      "leap-warning": {
+        "h48c32": 8510,
+        "h32c16": 3656
+      },
+      "leap-air": {
+        "h48c32": 7217,
+        "h32c16": 3176
+      },
+      "leap-land": {
+        "h48c32": 9430,
+        "h32c16": 4009
+      },
+      "sweep-warning": {
+        "h48c32": 7523,
+        "h32c16": 3265
+      },
+      "anchor-open": {
+        "h48c32": 8784,
+        "h32c16": 3825
+      },
+      "anchor-expired": {
+        "h48c32": 7211,
+        "h32c16": 3149
+      },
+      "sweep": {
+        "h48c32": 7212,
+        "h32c16": 3150
+      },
+      "sweep-recover": {
+        "h48c32": 5697,
+        "h32c16": 2484
+      },
+      "anchor-layer-3": {
+        "h48c32": 8479,
+        "h32c16": 3707
+      },
+      "anchor-layer-2": {
+        "h48c32": 8479,
+        "h32c16": 3707
+      },
+      "anchor-layer-1": {
+        "h48c32": 8479,
+        "h32c16": 3707
+      },
+      "anchor-broken": {
+        "h48c32": 5380,
+        "h32c16": 2367
+      },
+      "anchor-stand": {
+        "h48c32": 8159,
+        "h32c16": 3539
+      }
+    }
+  }
+}

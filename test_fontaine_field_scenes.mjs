@@ -12,7 +12,7 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--mondstadt-hypostasis':'mondstadt-hypostasis-scenes','--cryo-primo':'cryo-primo-field-scenes',
  '--inazuma-array-pair':'inazuma-array-pair-scenes','--fontaine-weakpoints':'fontaine-weakpoint-scenes',
  '--natlan-saurians':'natlan-saurian-scenes','--natlan-device-papilla':'natlan-device-papilla-scenes',
- '--atocpan':'atocpan-boss-scenes','--spirit-duckle':'spirit-duckle-scenes','--nod-machines':'nod-machines-scenes'};
+ '--atocpan':'atocpan-boss-scenes','--spirit-duckle':'spirit-duckle-scenes','--nod-machines':'nod-machines-scenes','--nod-light':'nod-light-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -68,7 +68,10 @@ const questHints={
  'spiritspeaker-field-grotto':['spiritspeaker-commission','狙うのは本体'],
  'nod-duckle-workyard':['knuckle-duckle-commission','2機を壊すと'],
  'nod-battleship-depot':['battleship-commission','炎で2層'],
- 'nod-herra-terrace':['frostnight-herra-commission','一波目を跳び越え']
+ 'nod-herra-terrace':['frostnight-herra-commission','一波目を跳び越え'],
+ 'nod-nightmare-shore':['whisperer-nightmares-commission','漁師2体を倒す'],
+ 'nod-moonfly-hollow':['moonfly-commission','少しでも回復'],
+ 'nod-gecko-depths':['moongecko-commission','岩元素で2層']
 };
 
 try{
@@ -131,13 +134,14 @@ try{
      }else{
       assert.ok(await view.locator('#fidelityControls').isHidden());
       assert.ok(scene.captions.some(cue=>id==='wenut-field-cavern'
-       ?cue.color==='#302235'&&cue.w===32:cue.text==='出現'));
+       ?cue.color==='#302235'&&cue.w===32:cue.text===(id==='nod-nightmare-shore'?'裂け目':'出現')));
       assert.ok(!layer.png.some(draw=>draw.kind==='boss_sprite'));
      }
     }
     if(scene.parts.length>1){
      const selectBoth=['oceanid-field-reservoir','maguu-field-dojo','bathysmal-field-sanctum',
-      'qucusaur-field-cavern','yumka-field-ravine','config-device-field-workshop','atocpan-overseer-ruin','spiritspeaker-field-grotto','nod-duckle-workyard'].includes(id);
+      'qucusaur-field-cavern','yumka-field-ravine','config-device-field-workshop','atocpan-overseer-ruin','spiritspeaker-field-grotto','nod-duckle-workyard',
+      'nod-nightmare-shore','nod-gecko-depths'].includes(id);
      const subjects=selectBoth?scene.parts:scene.parts.slice(-1);
      for(const part of subjects){
       await view.selectOption('#liveSubject',part.id);

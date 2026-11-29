@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## 昏き魘夢の主・集光の幻月蝶・集光の月ヤモリをM地図で比較
+
+前回のLv128から工房・噂・花見・灯台守の4依頼を報告し、獲得セーブを使ってLv130、131、132で3戦を順に攻略。魘夢の主の潜行と闇の漁師、幻月蝶の草・炎・炎の波と繭の回復解除、月ヤモリの錨月の岩と掃蕩を計47場面に収録した。討伐・報告・再出現待ちの復元も確認した。 [4依頼の進行](evidence/nod-light-quest-progression-browser.json) · [Lua](evidence/nod-light-scenes-lua.json) · [M地図](evidence/nod-light-scenes-browser.json)
+
 ## バトルシップと霜夜の空を巡る霊主をM地図で比較
 
 ボコボコダック報告済みのLv123から「宝箱には、脚がある！」をChromeで完走しLv128。獲得セーブで陸巡艦の整備庫と霜夜の石壇を順に攻略して、討伐・報告・再出現待ちの復元まで確認した。冷却板の5→3→2→1→0層、冷却放出と中断、霊主の飛翔着地、薄闇の二連波をM地図から選べる。 [Lv123〜128の進行](evidence/nod-machine-vault-progression-browser.json) · [Lua](evidence/nod-machine-scenes-lua.json) · [M地図](evidence/nod-machine-scenes-browser.json)

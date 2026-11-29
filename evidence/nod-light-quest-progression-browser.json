@@ -1,0 +1,155 @@
+{
+  "appraisal": {
+    "scenery": {
+      "key": "nodAppraisal",
+      "file": "nod-appraisal-workshop-background-v1.png",
+      "state": "ready"
+    },
+    "upperPartJump": true,
+    "partialMeasurementReload": true,
+    "wrongTrayRetry": true,
+    "readingsAfterReload": {
+      "measured": 3,
+      "sorted": 1,
+      "mobileWidth": 390
+    },
+    "lampDirection": true,
+    "displayAfterReload": true,
+    "yardRevisit": true,
+    "commands": {
+      "png": 14,
+      "standard": 5924,
+      "light": 1449
+    },
+    "reward": [
+      4382501,
+      4100,
+      6
+    ],
+    "sourceSha256": "5e06885d0df46510690711d24d29ec086e318a9ee58b4809fd505223e4562e39",
+    "startLevel": 128,
+    "reportedLevel": 129,
+    "priorCompleted": 91,
+    "inventoryKept": 80,
+    "errors": []
+  },
+  "rumor": {
+    "quayScene": {
+      "key": "nodNightStalls",
+      "file": "nod-night-stalls-background-v1.png",
+      "state": "ready"
+    },
+    "ledgeScene": {
+      "key": "nodMoonShallows",
+      "file": "nod-moon-shallows-background-v1.png",
+      "state": "ready"
+    },
+    "witnessesReloaded": true,
+    "rejectedBeforeComparison": true,
+    "comparisonReplay": true,
+    "orientationAfterReload": true,
+    "repeatedComparisonAfterReload": true,
+    "published": "小石が旅した話",
+    "harborTitle": "小石が旅した話",
+    "commands": {
+      "png": 23,
+      "standard": 16517,
+      "light": 4031
+    },
+    "reward": [
+      5637939,
+      5400
+    ],
+    "sourceSha256": "2bfbd17c85cc4edd5e57745c2d063242e34a35c733f4c933d609716347e694d3",
+    "startLevel": 129,
+    "reportedLevel": 129,
+    "priorCompleted": 92,
+    "inventoryKept": 80,
+    "errors": []
+  },
+  "bloom": {
+    "trailScene": {
+      "key": "nodMoonWood",
+      "file": "nod-moon-wood-background-v1.png",
+      "state": "ready"
+    },
+    "groveScene": {
+      "key": "nodBloomGrove",
+      "file": "nod-moon-bloom-background-v1.png",
+      "state": "ready"
+    },
+    "closedUntilCleared": true,
+    "peacefulGrove": true,
+    "lowerAndUpperJump": true,
+    "companionClimbed": true,
+    "openedFromUpperSeat": true,
+    "openingPaused": true,
+    "openingSettledOnRevisit": true,
+    "permanentDecoration": true,
+    "restAfterReload": true,
+    "commands": {
+      "png": 31,
+      "standard": 8241,
+      "light": 2158
+    },
+    "reward": [
+      7253017,
+      6800
+    ],
+    "sourceSha256": "2450603e0b18659d497a128612fa5137cdc5fb573925db02f444221476bf51c1",
+    "levelBefore": 129,
+    "levelAfter": 130,
+    "priorCompleted": 93,
+    "inventoryKept": 80,
+    "errors": []
+  },
+  "patrol": {
+    "cabinScene": {
+      "key": "nodPatrolCabin",
+      "file": "nod-lantern-patrol-cabin-background-v1.png",
+      "state": "ready"
+    },
+    "coastScene": {
+      "key": "nodPatrolCoast",
+      "file": "nod-lantern-patrol-coast-background-v1.png",
+      "state": "ready"
+    },
+    "bothSignposts": true,
+    "warningShown": true,
+    "highBeforeGround": true,
+    "partialReload": {
+      "stage": "nod-patrol-bend",
+      "remaining": 3,
+      "shooterRestored": false
+    },
+    "shortcutAfterReload": true,
+    "restAfterReload": true,
+    "remainingAfterShooter": [
+      "nod-patrol-bend-slime-1",
+      "nod-patrol-bend-slime-2",
+      "nod-patrol-bend-slime-3"
+    ],
+    "steamMatchesAndPauses": true,
+    "commands": {
+      "png": 25,
+      "standard": 4772,
+      "light": 1260
+    },
+    "warningCommands": {
+      "png": 36,
+      "standard": 6605,
+      "light": 1700
+    },
+    "reward": [
+      9330761,
+      8400
+    ],
+    "sourceSha256": "4ff1a6a024b580b46b0b52e9eef88e8d5737154f5535a3504e6aae044a45ab6f",
+    "levelBefore": 130,
+    "levelAfter": 130,
+    "priorCompleted": 94,
+    "inventoryKept": 80,
+    "companion": "kachina",
+    "errors": []
+  }
+}

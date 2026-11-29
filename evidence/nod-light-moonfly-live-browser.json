@@ -1,0 +1,191 @@
+{
+  "inputSha256": "40a785a793997ae5763e794571e0edc20add9ff621ba63cffdade15f609db7cc",
+  "level": 200,
+  "journeys": [
+    [
+      "nod-town",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-moonfly-hollow",
+      "walk"
+    ],
+    [
+      "nod-moonfly-hollow",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-town",
+      "walk"
+    ],
+    [
+      "nod-town",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-moonfly-hollow",
+      "walk"
+    ],
+    [
+      "nod-moonfly-hollow",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-town",
+      "walk"
+    ]
+  ],
+  "gear": {
+    "trialAttack": 7,
+    "finishAttack": 259,
+    "originalAttack": 74956
+  },
+  "scenery": {
+    "key": "moonflyField",
+    "file": "moonfly-field-background-v1.png",
+    "state": "ready"
+  },
+  "evasion": {
+    "heroDamage": 0,
+    "waves": [
+      {
+        "right": 891.8000000000002,
+        "element": "dendro",
+        "left": 715.8000000000002,
+        "index": 1,
+        "active": true
+      },
+      {
+        "right": 891.8000000000002,
+        "element": "pyro",
+        "left": 715.8000000000002,
+        "index": 2,
+        "active": true
+      },
+      {
+        "right": 905.0000000000002,
+        "element": "pyro",
+        "left": 676.2000000000002,
+        "index": 3,
+        "active": true
+      }
+    ],
+    "counterDamage": 14,
+    "hpAfterReload": 1036
+  },
+  "cocoon": {
+    "boundTick": 133,
+    "clearedTick": 208,
+    "before": 331,
+    "after": 339.9,
+    "maxHp": 356,
+    "clearedByPartialHeal": true
+  },
+  "captures": {
+    "grass": {
+      "label": "草の羽・集光の繭・三拍の羽解放",
+      "tick": 132,
+      "form": "winged",
+      "wave": {
+        "right": 891.8000000000002,
+        "element": "dendro",
+        "left": 715.8000000000002,
+        "index": 1,
+        "active": true
+      },
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 4506,
+          "packedDraws": 17,
+          "plainGzip": 96474,
+          "packedGzip": 72015,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2019,
+          "packedDraws": 17,
+          "plainGzip": 53460,
+          "packedGzip": 44095,
+          "identicalPixels": true
+        }
+      }
+    },
+    "flame": {
+      "label": "炎の羽・集光の繭・三拍の羽解放",
+      "tick": 217,
+      "form": "winged",
+      "wave": {
+        "right": 891.8000000000002,
+        "element": "pyro",
+        "left": 715.8000000000002,
+        "index": 2,
+        "active": true
+      },
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 4338,
+          "packedDraws": 17,
+          "plainGzip": 88526,
+          "packedGzip": 70377,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 1902,
+          "packedDraws": 17,
+          "plainGzip": 51106,
+          "packedGzip": 43202,
+          "identicalPixels": true
+        }
+      }
+    },
+    "release": {
+      "label": "繭に集光・爆発範囲から退避",
+      "tick": 300,
+      "form": "charging",
+      "wave": {
+        "right": 905.0000000000002,
+        "element": "pyro",
+        "left": 676.2000000000002,
+        "index": 3,
+        "active": true
+      },
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 2114,
+          "packedDraws": 21,
+          "plainGzip": 56171,
+          "packedGzip": 44232,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 963,
+          "packedDraws": 21,
+          "plainGzip": 36532,
+          "packedGzip": 31696,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 26135,
+    "mora": 485
+  },
+  "reportReward": {
+    "xp": 9400,
+    "mora": 650
+  },
+  "fieldClears": 1,
+  "reported": 143,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}

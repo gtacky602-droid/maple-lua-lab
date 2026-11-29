@@ -376,6 +376,16 @@ M地図の26場面×3設定は同画質のLua描画と全画素一致。16色の
 
 再生成には `work/natlan-device-papilla-scenes` を用意する。ラボ起動後に `LAB_SUNSET_CHECKPOINT` を `work/natlan-saurian-scenes/yumka-complete.json`、`LAB_SUNSET_OUTPUT` を `work/natlan-device-papilla-scenes/sunset` に設定し、`node test_natlan_sunset_duel.mjs` を実行する。そのセーブを使って `python -X utf8 tools/build_natlan_device_papilla_scenes.py` を実行する。M地図は `node test_fontaine_field_scenes.mjs --natlan-device-papilla` で再検査できる。
 
+昏き浜、幻月蝶の岩窟、波追いの峠の月石洞では、M地図から「この地点の背景を比較」を開いて「戦闘の場面」を選ぶ。昏き魘夢の主は、潜行中の裂け目の印と、闇の漁師を1体・2体倒した場合を比較できる。幻月蝶では草・炎・炎の三波に加え、旅人の位置に集光の繭の印が付き、回復で消える場面を見られる。月ヤモリは錨月の岩の残り層、掃蕩と中断時の転倒を表示する。闇の漁師と錨月の岩は本体から個別に選べる。
+
+獲得Lv128の進行でLv130・Lv132の門を確認し、工房、噂、花見、灯台守の4依頼をChromeで報告した。Lv130で魘夢の主、Lv131で幻月蝶へ通常入場。北の林縁のトウヒ棚で通常狩りをしてLv132になり、月ヤモリを討伐した。3戦の依頼報告と再出現待ちを保存から復元した。 [4依頼の進行](../evidence/nod-light-quest-progression-browser.json) · [Luaの試走](../evidence/nod-light-scenes-lua.json)
+
+別のLv200のChrome実戦では、魘夢の主の裂け目・漁師の攻撃・深淵放出の回避と中断、幻月蝶の三波の回避と繭の回復解除、月ヤモリの錨月の岩を破壊して本体HPを保ったまま掃蕩を中断する手順を確認した。 [魘夢の主](../evidence/nod-light-nightmare-live-browser.json) · [幻月蝶](../evidence/nod-light-moonfly-live-browser.json) · [月ヤモリ](../evidence/nod-light-moongecko-live-browser.json) · [共闘](../evidence/nod-light-scenes-coop.json)
+
+魘夢の主16場面・幻月蝶15場面・月ヤモリ16場面のM地図は、同じ画質のLua戦闘描画と各設定で画素が一致した。本体や召喚が映る46場面では16色版の矩形が標準より71.1〜73.4%減り、元PNGとの輪郭の重なりは91.3〜97.5%。裂け目の印だけが見える潜行場面は両矩形版で13個。Luaの矩形一括送信94組は展開前後の順序と座標が一致し、Lv200のChrome実戦18組で画素が一致してgzip応答が13.2〜29.8%減った。 [M地図の比較](../evidence/nod-light-scenes-browser.json)
+
+再生成は `work/nod-light-scenes/quests` を作り、`test_nod_appraisal.mjs`、`test_nod_moon_rumor.mjs`、`test_nod_moon_bloom.mjs`、`test_nod_lantern_patrol.mjs` を順に実行する。最初は霜夜の空を巡る霊主の報告済みセーブを使い、以降は直前の完了セーブを引き継ぐ。保存先の接頭辞は順に `appraisal`、`rumor`、`bloom`、`patrol`。次に `python -X utf8 tools/build_nod_light_scenes.py` を実行する。M地図はラボ起動後に `node test_fontaine_field_scenes.mjs --nod-light` で再検査できる。
+
 陸巡艦の整備庫と霜夜の石壇では、M地図から「この地点の背景を比較」を開き、「戦闘の場面」で選ぶ。バトルシップは歯車刃、冷却砲の二連射、冷却板の残り層と冷却放出を表示する。炎で5層から3層に削り、通常攻撃を3回当てると放出を中断できる。霜夜の空を巡る霊主は翼の二連、飛翔からの着地、薄闇の二連波と反撃時間を見比べられる。二連波は同じ床に来るため、一波目を跳び越え、二波目までに床の印から離れる。
 
 Lv123で整備庫のLv124門と石壇のLv126門が閉じていることを確認。「宝箱には、脚がある！」を報告したLv128の進行から両戦へ順に通常入場し、討伐・依頼報告・再出現待ちを読み戻した。Lv200のChrome実戦でも放出を退避する場合と中断する場合、飛翔着地と二連波を別に確認した。 [Lv123〜128の進行](../evidence/nod-machine-vault-progression-browser.json) · [Luaの戦闘と報告](../evidence/nod-machine-scenes-lua.json) · [バトルシップのChrome実戦](../evidence/nod-machine-ship-live-browser.json) · [霊主のChrome実戦](../evidence/nod-machine-herra-live-browser.json) · [共闘](../evidence/nod-machine-scenes-coop.json)

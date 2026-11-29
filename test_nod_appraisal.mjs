@@ -104,7 +104,7 @@ try{
   const lua=JSON.parse(await fs.readFile('evidence/nod-appraisal-lua.json','utf8'));
   await page.evaluate(seed=>localStorage.setItem('maple-lua-lab.checkpoint.v1',seed),seed);
   await page.locator('#loadProgress').click();
-  if(checkpoint){
+  if(checkpoint && input.story.node==='nod-port'){
     await at('nod-port');
     await gate(1380,'nod-field');
     await gate(1380,town);

@@ -1,0 +1,93 @@
+{
+  "nightmare": {
+    "lua": {
+      "participants": 4,
+      "visibleReappearanceTellTicks": 24,
+      "sharedSummons": true,
+      "individualFisherHits": true,
+      "lateJoinPreservesDefeatedCount": true,
+      "interruptedOnTick": 300,
+      "interruptionCancelsRelease": true,
+      "individualRewards": true,
+      "soloFisherHitPreservedOnJoin": true
+    },
+    "http": {
+      "participants": 2,
+      "emptyArenaPreservedLiveMove": true,
+      "individualRewardsAndQuestSaved": true
+    }
+  },
+  "fly": {
+    "lua": {
+      "waveElements": [
+        "dendro",
+        "pyro",
+        "pyro"
+      ],
+      "hitTicks": [
+        132,
+        216,
+        300
+      ],
+      "hpLossEach": 25,
+      "partialHealing": 4,
+      "naturalClearTick": 312,
+      "damageBeforeDuringAfter": [
+        95,
+        85,
+        95
+      ],
+      "naturalRecoveryTicks": 144,
+      "lethalAndOutsideFirstWaveUnmarked": true,
+      "invulnerableAndShieldedUnmarked": true,
+      "clearedOnDefeatAndExit": true,
+      "unrelatedParentPreserved": true
+    },
+    "http": {
+      "participants": 2,
+      "emptyArenaPreservedLiveMove": true,
+      "individualRewardsAndQuestSaved": true
+    }
+  },
+  "gecko": {
+    "lua": {
+      "participants": 4,
+      "airTicks": 36,
+      "apexY": 392,
+      "acceptedAt": [
+        84,
+        299
+      ],
+      "closedAt": 300,
+      "rejectedPriorAndIndirectCasts": true,
+      "sweepDamageByParticipant": [
+        [
+          [
+            34,
+            "geo"
+          ]
+        ],
+        [],
+        [],
+        []
+      ],
+      "naturalRecoveryTicks": 144,
+      "layersAfterCasts": [
+        3,
+        1,
+        0
+      ],
+      "sameCastCountedOnce": true,
+      "noBacklashOrModifier": true,
+      "normalGeoDamage": 57,
+      "downTicks": 180,
+      "standTicks": 24,
+      "bossDefeatPrioritized": true
+    },
+    "http": {
+      "participants": 2,
+      "emptyArenaPreservedLiveMove": true,
+      "individualRewardsAndQuestSaved": true
+    }
+  }
+}
