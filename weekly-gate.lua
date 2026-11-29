@@ -486,9 +486,9 @@ return function(C,M)
    f.draws[#f.draws+1]={kind='rect',x=x-s.camera,y=y,w=width,h=height,color=color,opacity=opacity}
   end
  end
- local function piece(rect,x,y,kind,land)
+ local function piece(rect,x,y,kind,land,compression)
   local pawn=kind=='pawn'
-  local h=pawn and 41 or kind=='king' and 127 or 141
+  local h=(pawn and 41 or kind=='king' and 127 or 141)-(compression or 0)
   local r=pawn and 19 or kind=='king' and 44 or 31
   local dark='#542438';local red='#a23b50';local gold=M.gold
   rect(x-r,y-9,r*2,9,dark);rect(x-r+3,y-12,r*2-6,4,gold)
@@ -503,6 +503,52 @@ return function(C,M)
    rect(x-5,y-h+20,10,8,M.ice)
   end
   if land then rect(x-r-5,y-3,2*r+10,3,'#fff0cd') end
+ end
+ local ease=C.stygianEase
+ local function pieceStep(c,e)
+  if not c or c.key~='WT01' or c.body~=e then return e.x,e.y,0 end
+  for i,window in ipairs(c.move.windows) do
+   local at=c.t-window[1]
+   local destination=c.points[i]
+   if destination and at>=-25 and at<0 then
+    local u=(at+25)/25
+    return e.x+(destination-e.x)*ease(u),e.y-4*u*(1-u)*(i==3 and 32 or 22),0
+   elseif at>=0 and at<23 then
+    return e.x,e.y,(i==3 and 20 or 13)*(1-ease(at/23))
+   end
+  end
+  return e.x,e.y,0
+ end
+ local function royalStance(w,c,e,kind,eSplit)
+  local king=kind=='king'
+  local dead=e.hp<=0 and not eSplit
+  local sink,lean,stretch=0,0,0
+  if dead then
+   sink=c and c.key=='WT19' and c.receiver==e and ease(c.t/(king and 29 or 43)) or 1
+  elseif c and c.key=='WT18' then
+   local delay=king and 0 or 13
+   local exposure=c.move.exposure
+   sink=ease((c.t-delay)/(king and 35 or 33))
+    *(1-ease((c.t-exposure[2]-delay)/(c.move.total-exposure[2]-delay)))
+  elseif w.transferResult and w.transferResult.to==kind then
+   sink=1-ease((w.clock-(w.transferResult.untilTick-120))/38)
+  end
+  if c and c.key=='WT19' and c.donor==e then
+   lean=14*ease(c.t/33)
+  elseif c and c.body==e and (c.key=='WT10' or c.key=='WT11' or c.key=='WT12' or c.key=='WT13') then
+   local wind,hit,settle=C.stygianBeat(c.t,c.move.windows,c.move.recovery)
+   lean=11*wind-22*hit+7*settle
+   stretch=9*wind-13*hit
+  end
+  local alpha=dead and 1-.64*sink or 1
+  if math.abs(lean)+math.abs(stretch)+sink<.001 then return nil,sink,alpha end
+  return function(u,v)
+   local above=math.min(1,(1-v)*1.3)
+   local edge=math.abs(u-.5)
+   local fall=king and 14 or -26
+   return (lean+fall*sink)*above+(u-.5)*12*stretch*above/13,
+    (stretch+(king and 11 or 16)*sink)*above+(king and -8 or 13)*edge*sink*above
+  end,sink,alpha
  end
  local titles={king='駒王',queen='女王駒',finish='駒王・終手',royal='王族二体'}
  function controller.observe(f,s,w,spec,mode,profile)
@@ -524,12 +570,17 @@ return function(C,M)
    if visible then
     local x=eSplit and fromU(spec,e==k and 2.9 or 6.8) or e.x
     local drawnRoyal=w.stage=='royal' or eSplit
-    local down=w.phase=='exposure' or e.hp<=0 and not eSplit
     if drawnRoyal then
-     local height=(e==k and 150 or 158)-(down and 18 or 0)
-     C.drawFieldDisplayArt(back,C.gateWeeklyArt[kind],x-s.camera,e.y,height,mode,profile,
-      (e==k and (e.dir or 1)<0) or (e==q and (e.dir or -1)>0),nil,nil,down and e.hp<=0 and .36 or 1)
-    else piece(backRect,x,e.y,kind,w.phase=='active') end
+     local pose,sink,opacity=royalStance(w,c,e,kind,eSplit)
+     local height=(e==k and 150 or 158)-18*sink
+     local flip=e==k and (e.dir or 1)<0 or e==q and (e.dir or -1)>0
+     local art=C.gateWeeklyArt[kind]
+     if pose then C.drawBossPose(back,art,x-s.camera,e.y,height,mode,profile,pose,opacity,4,flip)
+     else C.drawFieldDisplayArt(back,art,x-s.camera,e.y,height,mode,profile,flip,nil,nil,opacity) end
+    else
+     local px,py,compression=pieceStep(c,e)
+     piece(backRect,px,py,kind,w.phase=='active',compression)
+    end
     v.bodies[#v.bodies+1]={kind=kind,x=x,hp=e.hp,max=e.maxhp,damageable=e.hp>0 and not e.invulnerable and not eSplit}
    end
   end

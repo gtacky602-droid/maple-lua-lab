@@ -1,0 +1,676 @@
+{
+  "browser": "Chrome 158.0.8127.38",
+  "wolf": {
+    "browser": "Chrome",
+    "companion": "amber",
+    "play": {
+      "won": true,
+      "seconds": 82.37,
+      "hp": 122,
+      "returns": 0,
+      "moves": [
+        "WA02",
+        "WA03",
+        "WA04",
+        "WA05",
+        "WA01",
+        "WA06",
+        "WA07",
+        "WA08",
+        "WA09",
+        "WA10",
+        "WA11"
+      ],
+      "transitions": 1,
+      "falls": 0,
+      "aiUpper": true,
+      "manualUpper": true,
+      "immuneEvent": true,
+      "manualDamage": 237
+    },
+    "scenery": {
+      "key": "andriusWeekly",
+      "file": "andrius-weekly-background-v1.png",
+      "state": "ready"
+    },
+    "uiQuestAccepted": true,
+    "swipeTransfer": {
+      "pieces": 34,
+      "pixelMatch": true,
+      "rawGzip": 74439,
+      "packedGzip": 47011
+    },
+    "questReport": {
+      "xp": 1600,
+      "mora": 390
+    },
+    "savedWeeklyRespawn": true,
+    "awakenedActionShots": true,
+    "sameSceneCommands": {
+      "png": 142,
+      "standard": 18026,
+      "light": 4610
+    },
+    "viewport390": true,
+    "errors": []
+  },
+  "gate": {
+    "scenery": {
+      "key": "gateCourt",
+      "file": "gate-court-background-v1.png",
+      "state": "ready"
+    },
+    "stages": [
+      "king",
+      "queen",
+      "finish",
+      "royal"
+    ],
+    "cues": {
+      "release": "凍結 50 / 100 ｜ いったんG・ボタンを離す ｜ 残り 8.1秒",
+      "cooldown": "凍結 50 / 100 ｜ 再使用まで2.0秒 ｜ 残り 8.1秒",
+      "move": "凍結完了 ｜ 青い線の右へ ｜ 走路固定まで3.5秒",
+      "position": "凍結完了 ｜ この位置を維持 ｜ 走路固定まで0.6秒"
+    },
+    "pawnsPerCharge": [
+      2,
+      1,
+      0
+    ],
+    "keyboardAndPointerFrost": true,
+    "actualPositionAndCollision": true,
+    "tsunamiDamage": 0,
+    "transfer": "クイーンからキングへ 446 HP ｜ 残り 1回",
+    "reviveTransfer": 446,
+    "downTransfer": {
+      "poseParts": {
+        "king": 30,
+        "queen": 29
+      },
+      "pixelMatch": true,
+      "rawGzip": 95214,
+      "packedGzip": 53617
+    },
+    "transferCompression": {
+      "twoSpriteBatches": true,
+      "canvasIdentical": true,
+      "plainGzipBytes": 155503,
+      "packedGzipBytes": 100391
+    },
+    "clearReportRestore": true,
+    "viewport390": true,
+    "commands": {
+      "png": 33,
+      "standard": 19180,
+      "light": 5263
+    },
+    "errors": []
+  },
+  "wolfMapOpening": {
+    "node": "andrius-wolf-ring",
+    "background": {
+      "key": "andriusWeekly",
+      "file": "andrius-weekly-background-v1.png",
+      "state": "ready"
+    },
+    "opening": {
+      "box": [
+        25,
+        25,
+        492,
+        323
+      ],
+      "x": 480,
+      "anchorX": 0.5121951219512195,
+      "w": 274.1795665634675,
+      "h": 180,
+      "kind": "boss_sprite",
+      "y": 480,
+      "flip": false,
+      "source": "andrius-weekly-normal-source-v1.png"
+    },
+    "profiles": {
+      "legacy": {
+        "sourceRuns": 13306,
+        "drawnRuns": 13306,
+        "heldDraws": 0,
+        "differentPixels": {
+          "png": 0,
+          "rect": 0
+        }
+      },
+      "h48c32": {
+        "sourceRuns": 8248,
+        "drawnRuns": 8248,
+        "heldDraws": 0,
+        "differentPixels": {
+          "png": 0,
+          "rect": 0
+        }
+      },
+      "h32c16": {
+        "sourceRuns": 3644,
+        "drawnRuns": 3644,
+        "heldDraws": 0,
+        "differentPixels": {
+          "png": 0,
+          "rect": 0
+        }
+      }
+    }
+  },
+  "gateMapBackground": {
+    "node": "mond-gate-chess-court",
+    "boss": "boss-29122000",
+    "hp": 3620,
+    "maxhp": 3620,
+    "phase": "available",
+    "entrance": [
+      [
+        "mond-town",
+        "mond-gate-chess-court",
+        "walk"
+      ]
+    ],
+    "source": "gate-court-background-v1.png",
+    "draws": {
+      "0": {
+        "file": "gate-court-background-v1.png",
+        "crop": null
+      },
+      "4096": {
+        "file": "gate-court-native-tiers-v1.webp",
+        "crop": [
+          0,
+          0,
+          512,
+          288
+        ]
+      },
+      "4608": {
+        "file": "gate-court-native-tiers-v1.webp",
+        "crop": [
+          512,
+          0,
+          512,
+          288
+        ]
+      },
+      "5120": {
+        "file": "gate-court-native-tiers-v1.webp",
+        "crop": [
+          0,
+          288,
+          512,
+          288
+        ]
+      },
+      "5632": {
+        "file": "gate-court-native-tiers-v1.webp",
+        "crop": [
+          512,
+          288,
+          512,
+          288
+        ]
+      },
+      "6144": {
+        "file": "gate-court-native-preview-v1.png",
+        "crop": null
+      }
+    },
+    "mapDraws": {
+      "4096": {
+        "file": "gate-court-native-tiers-v1.webp",
+        "crop": [
+          0,
+          0,
+          512,
+          288
+        ]
+      },
+      "4608": {
+        "file": "gate-court-native-tiers-v1.webp",
+        "crop": [
+          512,
+          0,
+          512,
+          288
+        ]
+      },
+      "5120": {
+        "file": "gate-court-native-tiers-v1.webp",
+        "crop": [
+          0,
+          288,
+          512,
+          288
+        ]
+      },
+      "5632": {
+        "file": "gate-court-native-tiers-v1.webp",
+        "crop": [
+          512,
+          288,
+          512,
+          288
+        ]
+      },
+      "6144": {
+        "file": "gate-court-native-preview-v1.png",
+        "crop": null
+      }
+    }
+  },
+  "gallery": {
+    "viewportWidth": 390,
+    "pairedViews": 75,
+    "imagesLoaded": 150,
+    "samples": {
+      "andrius": [
+        {
+          "label": "WA01 前脚を引く",
+          "profiles": {
+            "PNG": {
+              "changed": 4478
+            },
+            "32色": {
+              "changed": 4632,
+              "rects": 10268
+            },
+            "16色": {
+              "changed": 4487,
+              "rects": 4547
+            }
+          }
+        },
+        {
+          "label": "WA01 前脚を薙ぐ",
+          "profiles": {
+            "PNG": {
+              "changed": 5993
+            },
+            "32色": {
+              "changed": 6380,
+              "rects": 10268
+            },
+            "16色": {
+              "changed": 5913,
+              "rects": 4547
+            }
+          }
+        },
+        {
+          "label": "WA01 尾が追従",
+          "profiles": {
+            "PNG": {
+              "changed": 3631
+            },
+            "32色": {
+              "changed": 5702,
+              "rects": 10258
+            },
+            "16色": {
+              "changed": 5663,
+              "rects": 4537
+            }
+          }
+        },
+        {
+          "label": "WA03 跳躍の溜め",
+          "profiles": {
+            "PNG": {
+              "changed": 5653
+            },
+            "32色": {
+              "changed": 5809,
+              "rects": 10084
+            },
+            "16色": {
+              "changed": 5172,
+              "rects": 4278
+            }
+          }
+        },
+        {
+          "label": "WA03 四足で着地",
+          "profiles": {
+            "PNG": {
+              "changed": 5985
+            },
+            "32色": {
+              "changed": 6160,
+              "rects": 10084
+            },
+            "16色": {
+              "changed": 5645,
+              "rects": 4278
+            }
+          }
+        },
+        {
+          "label": "WA03 立て直し",
+          "profiles": {
+            "PNG": {
+              "changed": 5385
+            },
+            "32色": {
+              "changed": 5921,
+              "rects": 10412
+            },
+            "16色": {
+              "changed": 4461,
+              "rects": 4623
+            }
+          }
+        },
+        {
+          "label": "WA06 跳躍から着地",
+          "profiles": {
+            "PNG": {
+              "changed": 6110
+            },
+            "32色": {
+              "changed": 6189,
+              "rects": 10086
+            },
+            "16色": {
+              "changed": 5704,
+              "rects": 4280
+            }
+          }
+        },
+        {
+          "label": "WA06 覚醒",
+          "profiles": {
+            "PNG": {
+              "changed": 6208
+            },
+            "32色": {
+              "changed": 6370,
+              "rects": 11265
+            },
+            "16色": {
+              "changed": 5944,
+              "rects": 4913
+            }
+          }
+        },
+        {
+          "label": "WA06 反撃の好機",
+          "profiles": {
+            "PNG": {
+              "changed": 4914
+            },
+            "32色": {
+              "changed": 4677,
+              "rects": 10872
+            },
+            "16色": {
+              "changed": 3909,
+              "rects": 4664
+            }
+          }
+        },
+        {
+          "label": "覚醒WA01 前脚を引く",
+          "profiles": {
+            "PNG": {
+              "changed": 4277
+            },
+            "32色": {
+              "changed": 3878,
+              "rects": 10739
+            },
+            "16色": {
+              "changed": 3916,
+              "rects": 4624
+            }
+          }
+        },
+        {
+          "label": "覚醒WA01 前脚を薙ぐ",
+          "profiles": {
+            "PNG": {
+              "changed": 5310
+            },
+            "32色": {
+              "changed": 5749,
+              "rects": 10739
+            },
+            "16色": {
+              "changed": 5339,
+              "rects": 4624
+            }
+          }
+        }
+      ],
+      "game_before_gate": [
+        {
+          "label": "WT01 一歩目の跳躍",
+          "profiles": {
+            "PNG": {
+              "changed": 2244
+            },
+            "32色": {
+              "changed": 2500,
+              "rects": 2388
+            },
+            "16色": {
+              "changed": 2317,
+              "rects": 1014
+            }
+          }
+        },
+        {
+          "label": "WT01 一歩目の着地",
+          "profiles": {
+            "PNG": {
+              "changed": 399
+            },
+            "32色": {
+              "changed": 399,
+              "rects": 2389
+            },
+            "16色": {
+              "changed": 399,
+              "rects": 1015
+            }
+          }
+        },
+        {
+          "label": "WT01 二歩目の跳躍",
+          "profiles": {
+            "PNG": {
+              "changed": 2222
+            },
+            "32色": {
+              "changed": 2516,
+              "rects": 2463
+            },
+            "16色": {
+              "changed": 2088,
+              "rects": 1039
+            }
+          }
+        },
+        {
+          "label": "WT01 二歩目の着地",
+          "profiles": {
+            "PNG": {
+              "changed": 403
+            },
+            "32色": {
+              "changed": 396,
+              "rects": 2228
+            },
+            "16色": {
+              "changed": 403,
+              "rects": 982
+            }
+          }
+        },
+        {
+          "label": "WT01 三歩目の跳躍",
+          "profiles": {
+            "PNG": {
+              "changed": 2857
+            },
+            "32色": {
+              "changed": 2910,
+              "rects": 2463
+            },
+            "16色": {
+              "changed": 2990,
+              "rects": 1039
+            }
+          }
+        },
+        {
+          "label": "WT01 三歩目の着地",
+          "profiles": {
+            "PNG": {
+              "changed": 451
+            },
+            "32色": {
+              "changed": 462,
+              "rects": 2225
+            },
+            "16色": {
+              "changed": 448,
+              "rects": 979
+            }
+          }
+        },
+        {
+          "label": "WT18 キングから沈む",
+          "profiles": {
+            "PNG": {
+              "changed": 4471
+            },
+            "32色": {
+              "changed": 4555,
+              "rects": 11269
+            },
+            "16色": {
+              "changed": 3858,
+              "rects": 5213
+            }
+          }
+        },
+        {
+          "label": "WT18 両者の反撃開始",
+          "profiles": {
+            "PNG": {
+              "changed": 5027
+            },
+            "32色": {
+              "changed": 4961,
+              "rects": 11360
+            },
+            "16色": {
+              "changed": 4938,
+              "rects": 5271
+            }
+          }
+        },
+        {
+          "label": "WT18 キングとクイーンがダウン",
+          "profiles": {
+            "PNG": {
+              "changed": 4771
+            },
+            "32色": {
+              "changed": 4829,
+              "rects": 11368
+            },
+            "16色": {
+              "changed": 4494,
+              "rects": 5270
+            }
+          }
+        },
+        {
+          "label": "WT18 起き上がる",
+          "profiles": {
+            "PNG": {
+              "changed": 5948
+            },
+            "32色": {
+              "changed": 5937,
+              "rects": 11366
+            },
+            "16色": {
+              "changed": 5571,
+              "rects": 5268
+            }
+          }
+        },
+        {
+          "label": "WT19 キングがダウン・18",
+          "profiles": {
+            "PNG": {
+              "changed": 5751
+            },
+            "32色": {
+              "changed": 5649,
+              "rects": 11363
+            },
+            "16色": {
+              "changed": 5550,
+              "rects": 5274
+            }
+          }
+        },
+        {
+          "label": "WT19 キングがダウン・84",
+          "profiles": {
+            "PNG": {
+              "changed": 5765
+            },
+            "32色": {
+              "changed": 5679,
+              "rects": 11361
+            },
+            "16色": {
+              "changed": 5607,
+              "rects": 5272
+            }
+          }
+        },
+        {
+          "label": "WT19 クイーンがダウン・18",
+          "profiles": {
+            "PNG": {
+              "changed": 7097
+            },
+            "32色": {
+              "changed": 6784,
+              "rects": 11365
+            },
+            "16色": {
+              "changed": 5886,
+              "rects": 5276
+            }
+          }
+        },
+        {
+          "label": "WT19 クイーンがダウン・84",
+          "profiles": {
+            "PNG": {
+              "changed": 7163
+            },
+            "32色": {
+              "changed": 7099,
+              "rects": 11363
+            },
+            "16色": {
+              "changed": 6521,
+              "rects": 5274
+            }
+          }
+        }
+      ]
+    }
+  }
+}

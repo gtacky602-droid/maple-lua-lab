@@ -219,3 +219,12 @@ result=dict(normalAttackWithoutHealing=solo(),ordinaryWindBladeJumpsAndLandings=
  lethalDamagePrecedesTransition=True,unfinishedSaveExitWipeAndVictoryReportRespawn=True,
  sameSceneCommands=dict(zip(['png','standard','light'],[f.commands for f in frames])))
 (ROOT/'evidence/andrius-weekly-lua.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf8');print(result)
+
+browser_start=C.new(12)
+C.action(browser_start,'story_start')
+C.grantExp(browser_start,LEVELS[23]['maple_reference_total_exp_to_reach'],'quest')
+C.enterStoryNode(browser_start,'mond-town')
+browser_fixture=validate_save(native(C.checkpoint(browser_start)))
+browser_work=ROOT/'work'
+browser_work.mkdir(exist_ok=True)
+(browser_work/'andrius-weekly-fixture.json').write_text(json.dumps(browser_fixture,ensure_ascii=False)+'\n',encoding='utf8')

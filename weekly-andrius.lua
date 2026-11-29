@@ -290,6 +290,36 @@ return function(C)
  local function line(f,left,right,y,color)
   for x=left,right,16 do rect(f,x,y,9,3,color)end
  end
+ local ease=C.stygianEase
+ local function wolfPose(c)
+  if not c then return end
+  local t,kind=c.tick,c.move.kind
+  if kind=='swipe' then
+   local age=t-60
+   local wind=ease((age+48)/27)*(1-ease((age+19)/18))
+   local strike=ease((age+13)/16)*(1-ease((age-3)/19))
+   local follow=ease((age-1)/13)*(1-ease((age-14)/18))
+   if wind+strike+follow==0 then return end
+   return function(u,v)
+    local raised=math.min(1,(1-v)*2)
+    local paw=(1-ease((u-.13)/.48))*raised
+    local tail=ease((u-.57)/.34)*raised
+    return (18*wind-30*strike)*paw-12*follow*tail,(16*wind+12*strike)*paw-10*follow*tail
+   end
+  end
+  local land=kind=='leap' and 108 or kind=='interlude' and 456
+  if not land then return end
+  local age=t-land
+  local crouch=kind=='leap' and ease((t-41)/24)*(1-ease((t-64)/18)) or 0
+  local brace=ease((age+10)/16)*(1-ease((age-6)/30))
+  local rise=ease((age-18)/17)*(1-ease((age-35)/25))
+  if crouch+brace+rise==0 then return end
+  return function(u,v)
+   local above=1-v
+   local chest=(1-ease((u-.22)/.56))*above
+   return (u-.52)*(29*brace+12*crouch)*above,(28*crouch+44*brace-19*rise)*chest+12*brace*above
+  end
+ end
  function wolf.observe(f,s,w,spec,mode,profile)
   local c=w.cast;local e=w.primary;local b=f.weeklyBoss
   b.stage=w.stage;b.awakened=not not w.awakened;b.transitions=w.transitions;b.transitionPending=w.transitionPending
@@ -311,7 +341,7 @@ return function(C)
   if variant=='normal' and (pose=='rise' or pose=='howl')then pose='ready' end
   local height=spec.artHeight
   if c and c.move.kind=='interlude' and e.y==320 then height=110 end
-  C.drawAndriusWeeklyArt(layer,e.x-s.camera,e.y,variant..'-'..pose,height,mode,profile,e.dir>0)
+  C.drawAndriusWeeklyArt(layer,e.x-s.camera,e.y,variant..'-'..pose,height,mode,profile,e.dir>0,nil,wolfPose(c))
   if c then
    local m,t=c.move.kind,c.tick
    local tellEnd=({swipe=72,tail=84,spin=108,leap=120,dash=108})[m]
