@@ -32,7 +32,11 @@
 
 ## 検証
 
-Luaで4戦の入場条件、報告、上下の足場からの往復、装置で起動する2体ずつの試験、途中保存、討伐と報酬の記録を確認した。今回の4戦は固有技を設定する前の試作。台帳56組すべてにラボで到達できる戦闘地点がある。 [Lua試走](../evidence/final-field-legends-lua.json) · [台帳と対応するステージ](../content/coverage.json)
+現行のLuaラボでは、M地図から「この地点の背景を比較」を開いて「戦闘の場面」を選ぶと、4戦の8技について予告、各段の発動、反撃の隙を見られる。4会場の30場面を追加し、台帳にある地方伝説56組の実戦比較がそろった。獲得済みのLv175・185・190で再走し、小舟と昇降機の往復、試験二回、保存からの再開、4勝と3件の依頼報告を確認した。 [現行の実戦と描画の検証](../evidence/earned-final-legend-scenes.json) · [台帳と対応するステージ](../content/coverage.json)
+
+再生成には、各Lvの獲得済みセーブを `tools/build_final_legend_scenes.py` の `SOURCES` に記載した場所に置く。リポジトリのルートをPythonの検索パスに含めて `python -X utf8 tools/build_final_legend_scenes.py` を実行し、ラボ起動後に `node test_fontaine_field_scenes.mjs --final-legends` を実行する。
+
+最初の試作では、入場条件、報告、上下の足場からの往復、装置で起動する2体ずつの試験、途中保存、討伐と報酬の記録を確認した。 [初回のLua試走](../evidence/final-field-legends-lua.json)
 
 Chromeで地図から4戦を案内し、装置で前哨戦を2回起動してから本戦へ進み、依頼を報告した。元PNGと軽量16色は、同じ画面を止めて比較した。 [Chrome試走](../evidence/final-field-legends-browser.json) · [実際の描画比較](../evidence/final-field-legends-comparison.png) · [前哨戦の通常機](../evidence/final-legend-normal-commanders.png)
 

@@ -228,11 +228,18 @@ def choose_test_exit(trip, right):
     return leg
 
 
-def frostmoon(trip=None):
-    standalone = trip is None
-    if standalone:
+def frostmoon(trip=None, *, level=200, fight_legend=None, first_trial_checkpoint=None):
+    if trip is None:
         trip = Journey('lv200-save.json')
-    assert trip.state.progression.level == 200
+        first_trial_checkpoint = first_trial_checkpoint or ROOT/'work/earned-frostmoon-first-checkpoint.json'
+    assert trip.state.progression.level == level
+
+    def encounter(node, id):
+        if fight_legend:
+            fight_legend(trip, node, id)
+            return
+        trip.travel(node)
+        trip.fight([trip.state.fieldSlots[id].enemy], trip.totals())
     trip.warp('nod-town')
     trip.travel(FROST)
     if not trip.state.story.quests[SURVEY]:
@@ -247,16 +254,15 @@ def frostmoon(trip=None):
         trip.report(SURVEY)
     assert trip.state.story.quests[SURVEY].status == 'complete'
     trip.act('story_accept:' + TRIAL)
-    trip.travel(PRISM)
-    trip.fight([trip.state.fieldSlots['legend-frostmoon_prism_slime'].enemy], trip.totals())
+    encounter(PRISM, 'legend-frostmoon_prism_slime')
     trip.travel(HALL)
     trip.confirm_lock(FIRST, '第一試験')
     trip.mark(TRIAL, 1)
     exits_seen = []
     for stage, index in ((FIRST, 2), (SECOND, 4)):
         trip.travel(stage)
-        if stage == FIRST and standalone:
-            (ROOT/'work/earned-frostmoon-first-checkpoint.json').write_text(
+        if stage == FIRST and first_trial_checkpoint:
+            first_trial_checkpoint.write_text(
                 json.dumps(trip.snapshot(), ensure_ascii=False)+'\n', encoding='utf8')
         exits_seen.append(choose_test_exit(trip, right=False))
         before = trip.totals()
@@ -280,8 +286,7 @@ def frostmoon(trip=None):
         else:
             trip.confirm_lock(INNER, '奥の扉')
         trip.mark(TRIAL, index+1)
-    trip.travel(INNER)
-    trip.fight([trip.state.fieldSlots['legend-frostmoon_mushteshir'].enemy], trip.totals())
+    encounter(INNER, 'legend-frostmoon_mushteshir')
     trip.travel(FROST)
     trip.report(TRIAL)
     trip.restore()

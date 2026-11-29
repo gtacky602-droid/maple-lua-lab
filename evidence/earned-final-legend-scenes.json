@@ -1,0 +1,3118 @@
+{
+  "runtime": "standard",
+  "summary": {
+    "arenas": 4,
+    "scenes": 30,
+    "profilesCompared": 3,
+    "sceneProfilePairs": 90,
+    "moves": 8,
+    "attackWindows": 14,
+    "restoredClears": 4,
+    "restoredQuestReports": 3,
+    "legendArenasWithBattleScenes": 56,
+    "preservedEarlierArenas": 101,
+    "packedPoseFiles": 8,
+    "rectangleReductionPercent": {
+      "min": 68.98355754857997,
+      "max": 73.4310581768209,
+      "median": 71.30272290443139
+    },
+    "lightSilhouetteOverlapPercent": {
+      "min": 94.95597671989255,
+      "max": 100,
+      "median": 96.51355838406198
+    }
+  },
+  "lua": {
+    "dorn-churldric-cooking-camp": {
+      "sourceSha256": "3e19b6a0e2b2e7d7560d0e2ca2676aded9ed572e0468461079f1f52cf2ad8e82",
+      "playerLevel": 175,
+      "bossLevel": 175,
+      "stats": {
+        "attack": 327,
+        "maxHp": 384
+      },
+      "moves": {
+        "DC01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 3684,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 2178,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 1007,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "DC02": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 3685,
+              "packedBossCommands": 11
+            },
+            "h48c32": {
+              "bossRectangles": 2179,
+              "packedBossCommands": 11
+            },
+            "h32c16": {
+              "bossRectangles": 1008,
+              "packedBossCommands": 11
+            }
+          }
+        }
+      },
+      "entry": [
+        {
+          "label": "徒歩",
+          "hint": "上段の入口・集落の炊事場へ",
+          "level": 175,
+          "previewX": 1450,
+          "from": "dorn-shieldrol-lake-trail",
+          "name": "シールドル湖北・ヒルチャールの炊事場",
+          "approach": "現在地から右へ",
+          "id": "dorn-churldric-cooking-camp",
+          "mode": "walk",
+          "previewY": 406,
+          "region": "branch-06"
+        }
+      ],
+      "route": [
+        "dornman-camp",
+        "dornman-camp",
+        "mond-wp-95782",
+        "mond-wp-95795",
+        "mond-wp-95794",
+        "mond-wp-95793",
+        "mond-wp-95792",
+        "dorn-shieldrol-lake-trail",
+        "dorn-churldric-cooking-camp"
+      ],
+      "entryWarp": "dornman-camp",
+      "saveKey": "dorn-churldric-cooking-camp",
+      "reward": {
+        "xp": 6514150,
+        "mora": 950
+      },
+      "entryRide": "boat",
+      "approachingPort": [
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "level": 140,
+          "from": "white-pass-station",
+          "name": "スネージナヤ・雪の町",
+          "approach": "現在地から左へ",
+          "id": "snezhnaya-hub",
+          "previewX": 52,
+          "region": "region-08"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-08",
+          "level": 140,
+          "previewX": 60,
+          "name": "スネージナヤ・雪原の入口",
+          "from": "snezhnaya-hub",
+          "id": "snezhnaya-entry"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-07",
+          "level": 120,
+          "previewX": 60,
+          "name": "ナド・クライ・町の広場",
+          "from": "snezhnaya-entry",
+          "id": "nod-town"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-07",
+          "level": 120,
+          "previewX": 60,
+          "name": "ナド・クライ・月明かりの道",
+          "from": "nod-town",
+          "id": "nod-field"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-07",
+          "level": 120,
+          "previewX": 60,
+          "name": "ナド・クライ・到着港",
+          "from": "nod-field",
+          "id": "nod-port"
+        },
+        {
+          "region": "region-07",
+          "label": "舟・寄港",
+          "mode": "boat",
+          "previewX": 60,
+          "level": 120,
+          "hint": "オシカ・ナタ経由のナタ行きに乗る・30〜50秒にオシカ・ナタ・寄港地で途中下船可、出発から90秒でナタ・花翼の集付近の港（仮）に到着",
+          "name": "ナタ行き・南行き航海の甲板",
+          "from": "nod-port",
+          "id": "natlan-voyage-return"
+        },
+        {
+          "label": "舟・寄港",
+          "mode": "boat",
+          "automaticArrival": true,
+          "level": 100,
+          "hint": "出航から90秒で着岸",
+          "name": "ナタ・花翼の集付近の港（仮）",
+          "from": "natlan-voyage-return",
+          "region": "region-06",
+          "id": "natlan-port"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-06",
+          "level": 100,
+          "previewX": 60,
+          "name": "ナタ・岩場の道",
+          "from": "natlan-port",
+          "id": "natlan-field"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-06",
+          "level": 100,
+          "previewX": 552,
+          "name": "ナタ・赤岩の採掘路",
+          "from": "natlan-field",
+          "id": "natlan-quarry-road"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-06",
+          "level": 100,
+          "previewX": 1610,
+          "name": "ナタ・谷の集落",
+          "from": "natlan-quarry-road",
+          "id": "natlan-hub"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-06",
+          "level": 100,
+          "previewX": 60,
+          "name": "ナタ・地域の入口",
+          "from": "natlan-hub",
+          "id": "natlan-entry"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-05",
+          "level": 80,
+          "previewX": 60,
+          "name": "フォンテーヌ・水路沿い",
+          "from": "natlan-entry",
+          "id": "fontaine-field"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-05",
+          "level": 80,
+          "previewX": 60,
+          "name": "フォンテーヌ・水辺の広場",
+          "from": "fontaine-field",
+          "id": "fontaine-hub"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-05",
+          "level": 80,
+          "previewX": 60,
+          "name": "フォンテーヌ・地域の入口",
+          "from": "fontaine-hub",
+          "id": "fontaine-entry"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-04",
+          "level": 60,
+          "previewX": 60,
+          "name": "スメール・雨林の道",
+          "from": "fontaine-entry",
+          "id": "sumeru-field"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-04",
+          "level": 60,
+          "previewX": 60,
+          "name": "スメール・樹陰の広場",
+          "from": "sumeru-field",
+          "id": "sumeru-hub"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-04",
+          "level": 60,
+          "previewX": 60,
+          "name": "スメール・地域の入口",
+          "from": "sumeru-hub",
+          "id": "sumeru-entry"
+        },
+        {
+          "region": "region-03",
+          "label": "舟・寄港",
+          "mode": "boat",
+          "previewX": 60,
+          "level": 40,
+          "hint": "スメールから稲妻行きの渡し舟・移動に4.8秒",
+          "name": "稲妻・城下の広場",
+          "from": "sumeru-entry",
+          "id": "inazuma-town"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-03",
+          "level": 40,
+          "previewX": 60,
+          "name": "稲妻・海辺の街道",
+          "from": "inazuma-town",
+          "id": "inazuma-road"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-03",
+          "level": 40,
+          "previewX": 60,
+          "name": "稲妻・離島の波止場",
+          "from": "inazuma-road",
+          "id": "inazuma-port"
+        },
+        {
+          "region": "region-03",
+          "label": "舟・寄港",
+          "mode": "boat",
+          "previewX": 60,
+          "level": 40,
+          "hint": "璃月港行きに乗る・出発から30秒で璃月・港の広場に到着",
+          "name": "璃月行き・帰りの船の甲板",
+          "from": "inazuma-port",
+          "id": "liyue-ferry-return"
+        },
+        {
+          "label": "舟・寄港",
+          "mode": "boat",
+          "automaticArrival": true,
+          "level": 20,
+          "hint": "出航から30秒で着岸",
+          "name": "璃月・港の広場",
+          "from": "liyue-ferry-return",
+          "region": "region-02",
+          "id": "liyue-harbor"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-02",
+          "level": 20,
+          "previewX": 60,
+          "name": "璃月・北の入口",
+          "from": "liyue-harbor",
+          "id": "liyue-entry"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-01",
+          "level": 1,
+          "previewX": 60,
+          "name": "モンド・国境の道",
+          "from": "liyue-entry",
+          "id": "mond-border"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "region-01",
+          "level": 1,
+          "previewX": 60,
+          "name": "モンド・南の街道",
+          "from": "mond-border",
+          "id": "mond-road"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "branch-06",
+          "level": 1,
+          "previewX": 720,
+          "name": "ドーンマンポート・入口拠点",
+          "from": "mond-road",
+          "id": "dornman-camp"
+        }
+      ],
+      "bayCrossing": [
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "level": 160,
+          "from": "dornman-camp",
+          "name": "ドーンマンポート・半島の神像と風の道",
+          "approach": "現在地から右へ",
+          "id": "mond-wp-95782",
+          "previewX": 250,
+          "region": "branch-06"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "level": 158,
+          "from": "mond-wp-95782",
+          "name": "ドーンマンポート・崖沿いの南坂",
+          "approach": "現在地から左へ",
+          "id": "mond-wp-95795",
+          "previewX": 76,
+          "region": "branch-06"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "level": 155,
+          "from": "mond-wp-95795",
+          "name": "ドーンマンポート・湾の西の船着き場",
+          "approach": "現在地から右へ",
+          "id": "mond-wp-95794",
+          "previewX": 1162,
+          "region": "branch-06"
+        },
+        {
+          "label": "舟・寄港",
+          "hint": "湾を渡る小舟・移動に2.6秒",
+          "level": 158,
+          "previewX": 1292,
+          "from": "mond-wp-95794",
+          "name": "ドーンマンポート・湾の東の船着き場",
+          "approach": "現在地から右へ",
+          "id": "mond-wp-95793",
+          "mode": "boat",
+          "region": "branch-06"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "level": 160,
+          "from": "mond-wp-95793",
+          "name": "ドーンマンポート・北の丘の東路",
+          "approach": "現在地から右へ",
+          "id": "mond-wp-95792",
+          "previewX": 1292,
+          "region": "branch-06"
+        },
+        {
+          "label": "徒歩",
+          "hint": "上段の入口・シールドル湖畔の集落へ",
+          "level": 170,
+          "previewX": 462,
+          "from": "mond-wp-95792",
+          "name": "シールドル湖北・集落の見張り道",
+          "approach": "現在地から右へ",
+          "id": "dorn-shieldrol-lake-trail",
+          "mode": "walk",
+          "previewY": 388,
+          "region": "branch-06"
+        }
+      ],
+      "bayReturn": [
+        {
+          "label": "舟・寄港",
+          "hint": "湾を渡る小舟・移動に2.6秒",
+          "level": 155,
+          "previewX": 76,
+          "from": "mond-wp-95793",
+          "name": "ドーンマンポート・湾の西の船着き場",
+          "approach": "現在地から左へ",
+          "id": "mond-wp-95794",
+          "mode": "boat",
+          "region": "branch-06"
+        }
+      ],
+      "restoredClears": 1,
+      "reports": []
+    },
+    "sky-maha-pavilion-court": {
+      "sourceSha256": "638036cf90ce47b583f27dfff1a293467f17750966b900cc91e37c06757729e9",
+      "playerLevel": 185,
+      "bossLevel": 185,
+      "stats": {
+        "attack": 74956,
+        "maxHp": 356
+      },
+      "moves": {
+        "SM01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 2346,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 1455,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 679,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "SM02": {
+          "starts": [
+            1,
+            2,
+            3
+          ],
+          "warnings": [
+            1,
+            2,
+            3
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 2347,
+              "packedBossCommands": 11
+            },
+            "h48c32": {
+              "bossRectangles": 1456,
+              "packedBossCommands": 11
+            },
+            "h32c16": {
+              "bossRectangles": 680,
+              "packedBossCommands": 11
+            }
+          }
+        }
+      },
+      "entry": [
+        {
+          "label": "徒歩",
+          "hint": "上段の入口・マーダヴァの案内で中庭へ",
+          "level": 185,
+          "previewX": 1470,
+          "from": "sky-sand-pavilion-walk",
+          "name": "砂上の楼閣・北西の中庭",
+          "approach": "現在地から右へ",
+          "id": "sky-maha-pavilion-court",
+          "mode": "walk",
+          "previewY": 409,
+          "region": "official-area-14"
+        }
+      ],
+      "route": [
+        "nat-sky-camp",
+        "nat-wp-96377",
+        "sky-sand-pavilion-walk",
+        "sky-maha-pavilion-court"
+      ],
+      "entryWarp": "nat-wp-96377",
+      "saveKey": "sky-maha-pavilion-court",
+      "reward": {
+        "xp": 7484250,
+        "mora": 1050
+      },
+      "entryRide": "lift",
+      "routeToLookout": [
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "level": 132,
+          "from": "nat-sky-camp",
+          "name": "空の神殿・西の浮き庭",
+          "approach": "現在地から左へ",
+          "id": "nat-wp-96366",
+          "previewX": 754,
+          "region": "official-area-14"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "official-area-14",
+          "level": 133,
+          "previewX": 1432,
+          "name": "空の神殿・南の渡り台",
+          "from": "nat-wp-96366",
+          "id": "nat-wp-96367"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "official-area-14",
+          "level": 131,
+          "previewX": 754,
+          "name": "空の神殿・神殿西の連絡段",
+          "from": "nat-wp-96367",
+          "id": "nat-wp-96373"
+        },
+        {
+          "region": "official-area-14",
+          "label": "徒歩",
+          "mode": "walk",
+          "previewX": 76,
+          "level": 132,
+          "hint": "上段の入口",
+          "name": "空の神殿・中央の昇降台",
+          "from": "nat-wp-96373",
+          "previewY": 365,
+          "id": "nat-wp-96375"
+        },
+        {
+          "region": "official-area-14",
+          "label": "昇降機",
+          "mode": "lift",
+          "previewX": 760,
+          "level": 134,
+          "hint": "雲上の上段通路へ動く昇降機・移動に2.3秒",
+          "name": "空の神殿・雲上の上段通路",
+          "from": "nat-wp-96375",
+          "id": "nat-wp-96376"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "official-area-14",
+          "level": 134,
+          "previewX": 1432,
+          "name": "空の神殿・北の広場",
+          "from": "nat-wp-96376",
+          "id": "nat-wp-96378"
+        },
+        {
+          "label": "徒歩",
+          "mode": "walk",
+          "region": "official-area-14",
+          "level": 135,
+          "previewX": 754,
+          "name": "空の神殿・北端の展望棚",
+          "from": "nat-wp-96378",
+          "id": "nat-wp-96377"
+        }
+      ],
+      "descent": [
+        {
+          "label": "昇降機",
+          "hint": "上段の入口・砂上の楼閣の下へ降りる・移動に2.2秒",
+          "level": 179,
+          "previewX": 978,
+          "from": "nat-wp-96377",
+          "name": "砂上の楼閣・下の回廊",
+          "approach": "現在地から右へ",
+          "id": "sky-sand-pavilion-walk",
+          "mode": "lift",
+          "previewY": 365,
+          "region": "official-area-14"
+        }
+      ],
+      "ascent": [
+        {
+          "label": "昇降機",
+          "hint": "北の展望棚へ上がる・移動に2.2秒",
+          "level": 135,
+          "previewX": 94,
+          "from": "sky-sand-pavilion-walk",
+          "name": "空の神殿・北端の展望棚",
+          "approach": "現在地から左へ",
+          "id": "nat-wp-96377",
+          "mode": "lift",
+          "region": "official-area-14"
+        }
+      ],
+      "surveyRestoredAt": 2,
+      "locks": [
+        {
+          "node": "sky-sand-pavilion-walk",
+          "target": "sky-maha-pavilion-court",
+          "reason": "記録を取り、楼閣の案内役マーダヴァに話してください。"
+        }
+      ],
+      "restoredClears": 1,
+      "reports": [
+        {
+          "quest": "sky-pavilion-notes",
+          "xp": 2840000,
+          "mora": 54000
+        }
+      ]
+    },
+    "frost-prism-slime-basin": {
+      "sourceSha256": "22075c5b0fa77a19971a5cb13e2fc691287761a682a98be0ce3fc2f1e6e98193",
+      "playerLevel": 190,
+      "bossLevel": 188,
+      "stats": {
+        "attack": 74956,
+        "maxHp": 356
+      },
+      "moves": {
+        "FP01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 1889,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 1221,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 531,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "FP02": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 1890,
+              "packedBossCommands": 11
+            },
+            "h48c32": {
+              "bossRectangles": 1222,
+              "packedBossCommands": 11
+            },
+            "h32c16": {
+              "bossRectangles": 532,
+              "packedBossCommands": 11
+            }
+          }
+        }
+      },
+      "entry": [
+        {
+          "label": "徒歩",
+          "hint": "生態圏の南の水たまりへ",
+          "level": 188,
+          "previewX": 1440,
+          "from": "frost-wujian-south-trail",
+          "name": "ウージエン生態圏南・プリズムスライムの水たまり",
+          "approach": "現在地から右へ",
+          "id": "frost-prism-slime-basin",
+          "mode": "walk",
+          "region": "official-area-15"
+        }
+      ],
+      "route": [
+        "frostmoon-camp",
+        "frost-wp-99287",
+        "frost-wujian-south-trail",
+        "frost-prism-slime-basin"
+      ],
+      "entryWarp": "frost-wp-99287",
+      "saveKey": "frost-prism-slime-basin",
+      "reward": {
+        "xp": 8663950,
+        "mora": 1130
+      },
+      "restoredClears": 1,
+      "reports": [
+        {
+          "quest": "frost-wujian-access-survey",
+          "xp": 2890000,
+          "mora": 55200
+        }
+      ]
+    },
+    "frost-mushteshir-inner-chamber": {
+      "sourceSha256": "22075c5b0fa77a19971a5cb13e2fc691287761a682a98be0ce3fc2f1e6e98193",
+      "playerLevel": 190,
+      "bossLevel": 190,
+      "stats": {
+        "attack": 74956,
+        "maxHp": 356
+      },
+      "moves": {
+        "FM01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 3746,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 2267,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 1075,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "FM02": {
+          "starts": [
+            1,
+            2,
+            3
+          ],
+          "warnings": [
+            1,
+            2,
+            3
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 3747,
+              "packedBossCommands": 11
+            },
+            "h48c32": {
+              "bossRectangles": 2268,
+              "packedBossCommands": 11
+            },
+            "h32c16": {
+              "bossRectangles": 1076,
+              "packedBossCommands": 11
+            }
+          }
+        }
+      },
+      "entry": [
+        {
+          "label": "徒歩",
+          "hint": "装置の奥の扉から最深室へ",
+          "level": 190,
+          "previewX": 1480,
+          "from": "frost-ancient-moon-console",
+          "name": "ウージエン生態圏北西・ムーシュ＝テヒルの最深室",
+          "approach": "現在地から右へ",
+          "id": "frost-mushteshir-inner-chamber",
+          "mode": "walk",
+          "region": "official-area-15"
+        }
+      ],
+      "route": [
+        "frostmoon-camp",
+        "frost-wp-99306",
+        "frost-ancient-moon-console",
+        "frost-mushteshir-inner-chamber"
+      ],
+      "entryWarp": "frost-wp-99306",
+      "saveKey": "frost-mushteshir-inner-chamber",
+      "reward": {
+        "xp": 9552000,
+        "mora": 1210
+      },
+      "restoredClears": 1,
+      "reports": [
+        {
+          "quest": "frost-commander-console-test",
+          "xp": 3600000,
+          "mora": 63400
+        }
+      ]
+    }
+  },
+  "browser": {
+    "dorn-churldric-cooking-camp": {
+      "entryLevel": 175,
+      "route": [
+        "dornman-camp",
+        "dornman-camp",
+        "mond-wp-95782",
+        "mond-wp-95795",
+        "mond-wp-95794",
+        "mond-wp-95793",
+        "mond-wp-95792",
+        "dorn-shieldrol-lake-trail",
+        "dorn-churldric-cooking-camp"
+      ],
+      "stages": {
+        "signature-warning": {
+          "label": "石杖の地走り・予告",
+          "move": "DC01",
+          "tick": 64,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3574,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.561533118646208
+            },
+            "h48c32": {
+              "rectangles": 2114,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.65940155153307,
+              "meanRgbError": 20.750595353028256
+            },
+            "h32c16": {
+              "rectangles": 958,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 30.05228262928585
+            }
+          }
+        },
+        "signature": {
+          "label": "石杖の地走り・発動",
+          "move": "DC01",
+          "tick": 65,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3684,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.497158747430782
+            },
+            "h48c32": {
+              "rectangles": 2178,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.52608311229001,
+              "meanRgbError": 18.52776749352092
+            },
+            "h32c16": {
+              "rectangles": 1007,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.09682080924856,
+              "meanRgbError": 26.87070117875805
+            }
+          }
+        },
+        "signature-recovery": {
+          "label": "石杖の地走り・反撃の隙",
+          "move": "DC01",
+          "tick": 106,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3567,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.561533118646208
+            },
+            "h48c32": {
+              "rectangles": 2107,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.65940155153307,
+              "meanRgbError": 20.750595353028256
+            },
+            "h32c16": {
+              "rectangles": 951,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 30.05228262928585
+            }
+          }
+        },
+        "warning": {
+          "label": "二度の岩打ち・予告",
+          "move": "DC02",
+          "tick": 0,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3581,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.561533118646208
+            },
+            "h48c32": {
+              "rectangles": 2121,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.65940155153307,
+              "meanRgbError": 20.750595353028256
+            },
+            "h32c16": {
+              "rectangles": 965,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 30.05228262928585
+            }
+          }
+        },
+        "first-strike": {
+          "label": "二度の岩打ち・1段目の発動",
+          "move": "DC02",
+          "tick": 72,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3691,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.497158747430782
+            },
+            "h48c32": {
+              "rectangles": 2185,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.52608311229001,
+              "meanRgbError": 18.52776749352092
+            },
+            "h32c16": {
+              "rectangles": 1014,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.09682080924856,
+              "meanRgbError": 26.87070117875805
+            }
+          }
+        },
+        "second-strike": {
+          "label": "二度の岩打ち・2段目の発動",
+          "move": "DC02",
+          "tick": 120,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3684,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.497158747430782
+            },
+            "h48c32": {
+              "rectangles": 2178,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.52608311229001,
+              "meanRgbError": 18.52776749352092
+            },
+            "h32c16": {
+              "rectangles": 1007,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.09682080924856,
+              "meanRgbError": 26.87070117875805
+            }
+          }
+        },
+        "recovery": {
+          "label": "二度の岩打ち・反撃の隙",
+          "move": "DC02",
+          "tick": 141,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3567,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.561533118646208
+            },
+            "h48c32": {
+              "rectangles": 2107,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.65940155153307,
+              "meanRgbError": 20.750595353028256
+            },
+            "h32c16": {
+              "rectangles": 951,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 30.05228262928585
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "traversedRide": "boat",
+      "directSceneRestored": true
+    },
+    "sky-maha-pavilion-court": {
+      "entryLevel": 185,
+      "route": [
+        "nat-sky-camp",
+        "nat-wp-96377",
+        "sky-sand-pavilion-walk",
+        "sky-maha-pavilion-court"
+      ],
+      "stages": {
+        "signature-warning": {
+          "label": "砂礫を伴う踏み込み・予告",
+          "move": "SM01",
+          "tick": 66,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2190,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.063684978123481
+            },
+            "h48c32": {
+              "rectangles": 1334,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.85254115962778,
+              "meanRgbError": 11.031374461513453
+            },
+            "h32c16": {
+              "rectangles": 587,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.09780815460759,
+              "meanRgbError": 16.844031391986782
+            }
+          }
+        },
+        "signature": {
+          "label": "砂礫を伴う踏み込み・発動",
+          "move": "SM01",
+          "tick": 67,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2346,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.465958952583156
+            },
+            "h48c32": {
+              "rectangles": 1455,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.85353535353535,
+              "meanRgbError": 10.69089605734767
+            },
+            "h32c16": {
+              "rectangles": 679,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.10443431413178,
+              "meanRgbError": 15.921374155526808
+            }
+          }
+        },
+        "signature-recovery": {
+          "label": "砂礫を伴う踏み込み・反撃の隙",
+          "move": "SM01",
+          "tick": 107,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2183,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.063684978123481
+            },
+            "h48c32": {
+              "rectangles": 1327,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.85254115962778,
+              "meanRgbError": 11.031537023490205
+            },
+            "h32c16": {
+              "rectangles": 580,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.09780815460759,
+              "meanRgbError": 16.844031391986782
+            }
+          }
+        },
+        "warning": {
+          "label": "楼閣の三連砂柱・予告",
+          "move": "SM02",
+          "tick": 0,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2204,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.262437206287474
+            },
+            "h48c32": {
+              "rectangles": 1348,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.01862019575077,
+              "meanRgbError": 11.162688748173405
+            },
+            "h32c16": {
+              "rectangles": 601,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.09780815460759,
+              "meanRgbError": 16.951342420487403
+            }
+          }
+        },
+        "first-strike": {
+          "label": "楼閣の三連砂柱・1段目の発動",
+          "move": "SM02",
+          "tick": 74,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2360,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.346284501061571
+            },
+            "h48c32": {
+              "rectangles": 1469,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.91403286978509,
+              "meanRgbError": 11.377878200989885
+            },
+            "h32c16": {
+              "rectangles": 693,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.0248447204969,
+              "meanRgbError": 16.253701308035073
+            }
+          }
+        },
+        "second-strike": {
+          "label": "楼閣の三連砂柱・2段目の発動",
+          "move": "SM02",
+          "tick": 118,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2353,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.346284501061571
+            },
+            "h48c32": {
+              "rectangles": 1462,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.91403286978509,
+              "meanRgbError": 11.377878200989885
+            },
+            "h32c16": {
+              "rectangles": 686,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.0248447204969,
+              "meanRgbError": 16.253701308035073
+            }
+          }
+        },
+        "third-strike": {
+          "label": "楼閣の三連砂柱・3段目の発動",
+          "move": "SM02",
+          "tick": 165,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2346,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.346284501061571
+            },
+            "h48c32": {
+              "rectangles": 1455,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.91403286978509,
+              "meanRgbError": 11.377878200989885
+            },
+            "h32c16": {
+              "rectangles": 679,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.0248447204969,
+              "meanRgbError": 16.253701308035073
+            }
+          }
+        },
+        "recovery": {
+          "label": "楼閣の三連砂柱・反撃の隙",
+          "move": "SM02",
+          "tick": 187,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2183,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.262437206287474
+            },
+            "h48c32": {
+              "rectangles": 1327,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.01862019575077,
+              "meanRgbError": 11.162688748173405
+            },
+            "h32c16": {
+              "rectangles": 580,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.09780815460759,
+              "meanRgbError": 16.951342420487403
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "traversedRide": "lift",
+      "directSceneRestored": true
+    },
+    "frost-prism-slime-basin": {
+      "entryLevel": 190,
+      "route": [
+        "frostmoon-camp",
+        "frost-wp-99287",
+        "frost-wujian-south-trail",
+        "frost-prism-slime-basin"
+      ],
+      "stages": {
+        "signature-warning": {
+          "label": "結晶を引く跳ね突き・予告",
+          "move": "FP01",
+          "tick": 65,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1331,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 6.778600588626222
+            },
+            "h48c32": {
+              "rectangles": 841,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.87234042553192,
+              "meanRgbError": 17.91768115942029
+            },
+            "h32c16": {
+              "rectangles": 408,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.45919778699862,
+              "meanRgbError": 30.261734059841316
+            }
+          }
+        },
+        "signature": {
+          "label": "結晶を引く跳ね突き・発動",
+          "move": "FP01",
+          "tick": 66,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1889,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 13.535117056856187
+            },
+            "h48c32": {
+              "rectangles": 1221,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.94231122542715,
+              "meanRgbError": 19.919652347902208
+            },
+            "h32c16": {
+              "rectangles": 531,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.64417289804851,
+              "meanRgbError": 28.405170786940932
+            }
+          }
+        },
+        "signature-recovery": {
+          "label": "結晶を引く跳ね突き・反撃の隙",
+          "move": "FP01",
+          "tick": 100,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1324,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 6.778600588626222
+            },
+            "h48c32": {
+              "rectangles": 834,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.87234042553192,
+              "meanRgbError": 17.917487922705313
+            },
+            "h32c16": {
+              "rectangles": 401,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.45919778699862,
+              "meanRgbError": 30.261734059841316
+            }
+          }
+        },
+        "warning": {
+          "label": "左右へはじける結晶・予告",
+          "move": "FP02",
+          "tick": 0,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1338,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 6.969714231463021
+            },
+            "h48c32": {
+              "rectangles": 848,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.87234042553192,
+              "meanRgbError": 18.10782608695652
+            },
+            "h32c16": {
+              "rectangles": 415,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.51355838406198,
+              "meanRgbError": 30.340883027522935
+            }
+          }
+        },
+        "first-strike": {
+          "label": "左右へはじける結晶・1段目の発動",
+          "move": "FP02",
+          "tick": 73,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1896,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 6.951628886411495
+            },
+            "h48c32": {
+              "rectangles": 1228,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.63795324866557,
+              "meanRgbError": 17.45630403682279
+            },
+            "h32c16": {
+              "rectangles": 538,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.64417289804851,
+              "meanRgbError": 24.954016481097064
+            }
+          }
+        },
+        "second-strike": {
+          "label": "左右へはじける結晶・2段目の発動",
+          "move": "FP02",
+          "tick": 121,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1889,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 6.951628886411495
+            },
+            "h48c32": {
+              "rectangles": 1221,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.63795324866557,
+              "meanRgbError": 17.45630403682279
+            },
+            "h32c16": {
+              "rectangles": 531,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.64417289804851,
+              "meanRgbError": 24.954016481097064
+            }
+          }
+        },
+        "recovery": {
+          "label": "左右へはじける結晶・反撃の隙",
+          "move": "FP02",
+          "tick": 143,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1324,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 6.969714231463021
+            },
+            "h48c32": {
+              "rectangles": 834,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.87234042553192,
+              "meanRgbError": 18.10782608695652
+            },
+            "h32c16": {
+              "rectangles": 401,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.51355838406198,
+              "meanRgbError": 30.340883027522935
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "frost-mushteshir-inner-chamber": {
+      "entryLevel": 190,
+      "route": [
+        "frostmoon-camp",
+        "frost-wp-99306",
+        "frost-ancient-moon-console",
+        "frost-mushteshir-inner-chamber"
+      ],
+      "stages": {
+        "signature-warning": {
+          "label": "水甲から走る潮波・予告",
+          "move": "FM01",
+          "tick": 67,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3637,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.541666666666667
+            },
+            "h48c32": {
+              "rectangles": 2160,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.54361490111911,
+              "meanRgbError": 17.16314042729724
+            },
+            "h32c16": {
+              "rectangles": 1057,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.59781287970839,
+              "meanRgbError": 24.13632075471698
+            }
+          }
+        },
+        "signature": {
+          "label": "水甲から走る潮波・発動",
+          "move": "FM01",
+          "tick": 68,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3746,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.482739018087855
+            },
+            "h48c32": {
+              "rectangles": 2267,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.03300030275507,
+              "meanRgbError": 15.82678107124285
+            },
+            "h32c16": {
+              "rectangles": 1075,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.95597671989255,
+              "meanRgbError": 22.90858609670491
+            }
+          }
+        },
+        "signature-recovery": {
+          "label": "水甲から走る潮波・反撃の隙",
+          "move": "FM01",
+          "tick": 106,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3630,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.541666666666667
+            },
+            "h48c32": {
+              "rectangles": 2153,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.54361490111911,
+              "meanRgbError": 17.16314042729724
+            },
+            "h32c16": {
+              "rectangles": 1050,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.59781287970839,
+              "meanRgbError": 24.13632075471698
+            }
+          }
+        },
+        "warning": {
+          "label": "奥の広間の三連水柱・予告",
+          "move": "FM02",
+          "tick": 0,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3651,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.541666666666667
+            },
+            "h48c32": {
+              "rectangles": 2174,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.54361490111911,
+              "meanRgbError": 17.16314042729724
+            },
+            "h32c16": {
+              "rectangles": 1071,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.59781287970839,
+              "meanRgbError": 24.13632075471698
+            }
+          }
+        },
+        "first-strike": {
+          "label": "奥の広間の三連水柱・1段目の発動",
+          "move": "FM02",
+          "tick": 74,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3760,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.482739018087855
+            },
+            "h48c32": {
+              "rectangles": 2281,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.03300030275507,
+              "meanRgbError": 15.82678107124285
+            },
+            "h32c16": {
+              "rectangles": 1089,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.95597671989255,
+              "meanRgbError": 22.90858609670491
+            }
+          }
+        },
+        "second-strike": {
+          "label": "奥の広間の三連水柱・2段目の発動",
+          "move": "FM02",
+          "tick": 119,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3753,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.482739018087855
+            },
+            "h48c32": {
+              "rectangles": 2274,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.03300030275507,
+              "meanRgbError": 15.82678107124285
+            },
+            "h32c16": {
+              "rectangles": 1082,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.95597671989255,
+              "meanRgbError": 22.90858609670491
+            }
+          }
+        },
+        "third-strike": {
+          "label": "奥の広間の三連水柱・3段目の発動",
+          "move": "FM02",
+          "tick": 164,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3746,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.482739018087855
+            },
+            "h48c32": {
+              "rectangles": 2267,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.03300030275507,
+              "meanRgbError": 15.82678107124285
+            },
+            "h32c16": {
+              "rectangles": 1075,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.95597671989255,
+              "meanRgbError": 22.90858609670491
+            }
+          }
+        },
+        "recovery": {
+          "label": "奥の広間の三連水柱・反撃の隙",
+          "move": "FM02",
+          "tick": 186,
+          "camera": 271,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3630,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.541666666666667
+            },
+            "h48c32": {
+              "rectangles": 2153,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.54361490111911,
+              "meanRgbError": 17.16314042729724
+            },
+            "h32c16": {
+              "rectangles": 1050,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.59781287970839,
+              "meanRgbError": 24.13632075471698
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    }
+  },
+  "frostmoonTrialLua": {
+    "sourceSha256": "22075c5b0fa77a19971a5cb13e2fc691287761a682a98be0ce3fc2f1e6e98193",
+    "itineraries": [
+      {
+        "start": "nod-town",
+        "destination": "frostmoon-camp",
+        "stops": [
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "level": 140,
+            "from": "nod-town",
+            "name": "スネージナヤ・雪原の入口",
+            "approach": "現在地から右へ",
+            "id": "snezhnaya-entry",
+            "previewX": 1380,
+            "region": "region-08"
+          },
+          {
+            "label": "特別な道",
+            "mode": "special",
+            "region": "region-07",
+            "level": 135,
+            "previewX": 430,
+            "name": "北部高地・北東の見張り棚",
+            "from": "snezhnaya-entry",
+            "id": "nod-wp-92887"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "region-07",
+            "level": 134,
+            "previewX": 1422,
+            "name": "北部高地・北の池の岸",
+            "from": "nod-wp-92887",
+            "id": "nod-wp-92894"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "region-07",
+            "level": 129,
+            "previewX": 1422,
+            "name": "北部沿岸・北東の岸",
+            "from": "nod-wp-92894",
+            "id": "nod-wp-92880"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "region-07",
+            "level": 132,
+            "previewX": 1362,
+            "name": "北部沿岸・東岸の小桟橋",
+            "from": "nod-wp-92880",
+            "id": "nod-wp-92879"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "region-07",
+            "level": 130,
+            "previewX": 76,
+            "name": "北部沿岸・東の林間道",
+            "from": "nod-wp-92879",
+            "id": "nod-wp-92877"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "region-07",
+            "level": 132,
+            "previewX": 1372,
+            "name": "北部沿岸・湾を見下ろす棚",
+            "from": "nod-wp-92877",
+            "id": "nod-wp-92873"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "region-07",
+            "level": 129,
+            "previewX": 1372,
+            "name": "北部沿岸・東突端の波止場",
+            "from": "nod-wp-92873",
+            "id": "nod-wp-92872"
+          },
+          {
+            "region": "region-07",
+            "label": "舟・寄港",
+            "mode": "boat",
+            "previewX": 1362,
+            "level": 136,
+            "hint": "円環島へ向かう連絡船・移動に4.1秒",
+            "name": "北東の円環島・島南西の小桟橋",
+            "from": "nod-wp-92872",
+            "id": "nod-wp-99218"
+          },
+          {
+            "region": "region-07",
+            "label": "舟・寄港",
+            "mode": "boat",
+            "previewX": 1362,
+            "level": 137,
+            "hint": "沖の神像への小舟・移動に2.6秒",
+            "name": "北東の円環島・沖の神像",
+            "from": "nod-wp-99218",
+            "id": "nod-wp-99223"
+          },
+          {
+            "region": "region-07",
+            "label": "舟・寄港",
+            "mode": "boat",
+            "previewX": 1362,
+            "level": 135,
+            "hint": "円環へ渡る小舟・移動に2.8秒",
+            "name": "北東の円環島・円環の東の段丘",
+            "from": "nod-wp-99223",
+            "id": "nod-wp-99219"
+          },
+          {
+            "region": "official-area-15",
+            "label": "昇降機",
+            "mode": "lift",
+            "previewX": 1422,
+            "level": 135,
+            "hint": "上段の入口・円環島から霜月の入口へ向かう昇降機・移動に3.2秒",
+            "name": "霜月・南東の入口拠点",
+            "from": "nod-wp-99219",
+            "previewY": 371,
+            "id": "frostmoon-camp"
+          }
+        ]
+      },
+      {
+        "start": "frostmoon-camp",
+        "destination": "frost-wp-99285",
+        "stops": [
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "level": 135,
+            "from": "frostmoon-camp",
+            "name": "霜月・南東の台地",
+            "approach": "現在地から右へ",
+            "id": "frost-wp-99282",
+            "previewX": 1422,
+            "region": "official-area-15"
+          },
+          {
+            "region": "official-area-15",
+            "label": "昇降機",
+            "mode": "lift",
+            "previewX": 76,
+            "level": 135,
+            "hint": "赤い丘へ渡る昇降機・移動に2.3秒",
+            "name": "霜月・潮色の道の南端",
+            "from": "frost-wp-99282",
+            "id": "frost-wp-99284"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 136,
+            "previewX": 749,
+            "name": "霜月・赤い丘の南棚",
+            "from": "frost-wp-99284",
+            "id": "frost-wp-99285"
+          }
+        ]
+      },
+      {
+        "start": "frost-wp-99285",
+        "destination": "frost-wujian-south-trail",
+        "stops": [
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "level": 138,
+            "from": "frost-wp-99285",
+            "name": "霜月・南の渡り台",
+            "approach": "現在地から左へ",
+            "id": "frost-wp-99287",
+            "previewX": 76,
+            "region": "official-area-15"
+          },
+          {
+            "region": "official-area-15",
+            "label": "徒歩",
+            "mode": "walk",
+            "previewX": 1250,
+            "level": 184,
+            "hint": "上段の入口・ウージエン生態圏の南へ",
+            "name": "ウージエン生態圏・南の斜道",
+            "from": "frost-wp-99287",
+            "previewY": 408,
+            "id": "frost-wujian-south-trail"
+          }
+        ]
+      },
+      {
+        "start": "frost-wujian-south-trail",
+        "destination": "frostmoon-camp",
+        "stops": [
+          {
+            "label": "徒歩",
+            "hint": "南の渡り台へ戻る",
+            "level": 138,
+            "previewX": 94,
+            "from": "frost-wujian-south-trail",
+            "name": "霜月・南の渡り台",
+            "approach": "現在地から左へ",
+            "id": "frost-wp-99287",
+            "mode": "walk",
+            "region": "official-area-15"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 135,
+            "previewX": 1422,
+            "name": "霜月・潮色の道の南端",
+            "from": "frost-wp-99287",
+            "id": "frost-wp-99284"
+          },
+          {
+            "region": "official-area-15",
+            "label": "昇降機",
+            "mode": "lift",
+            "previewX": 1422,
+            "level": 135,
+            "hint": "赤い丘へ渡る昇降機・移動に2.3秒",
+            "name": "霜月・南東の台地",
+            "from": "frost-wp-99284",
+            "id": "frost-wp-99282"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 135,
+            "previewX": 1362,
+            "name": "霜月・南東の入口拠点",
+            "from": "frost-wp-99282",
+            "id": "frostmoon-camp"
+          }
+        ]
+      },
+      {
+        "start": "frostmoon-camp",
+        "destination": "frost-wp-99287",
+        "stops": [
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "level": 135,
+            "from": "frostmoon-camp",
+            "name": "霜月・南東の台地",
+            "approach": "入口のそばにいます",
+            "id": "frost-wp-99282",
+            "previewX": 1422,
+            "region": "official-area-15"
+          },
+          {
+            "region": "official-area-15",
+            "label": "昇降機",
+            "mode": "lift",
+            "previewX": 76,
+            "level": 135,
+            "hint": "赤い丘へ渡る昇降機・移動に2.3秒",
+            "name": "霜月・潮色の道の南端",
+            "from": "frost-wp-99282",
+            "id": "frost-wp-99284"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 138,
+            "previewX": 76,
+            "name": "霜月・南の渡り台",
+            "from": "frost-wp-99284",
+            "id": "frost-wp-99287"
+          }
+        ]
+      },
+      {
+        "start": "frost-wp-99287",
+        "destination": "frost-wujian-south-trail",
+        "stops": [
+          {
+            "label": "徒歩",
+            "hint": "上段の入口・ウージエン生態圏の南へ",
+            "level": 184,
+            "previewX": 1250,
+            "from": "frost-wp-99287",
+            "name": "ウージエン生態圏・南の斜道",
+            "approach": "現在地から左へ",
+            "id": "frost-wujian-south-trail",
+            "mode": "walk",
+            "previewY": 408,
+            "region": "official-area-15"
+          }
+        ]
+      },
+      {
+        "start": "frost-wujian-south-trail",
+        "destination": "frost-prism-slime-basin",
+        "stops": [
+          {
+            "label": "徒歩",
+            "hint": "生態圏の南の水たまりへ",
+            "level": 188,
+            "previewX": 1440,
+            "from": "frost-wujian-south-trail",
+            "name": "ウージエン生態圏南・プリズムスライムの水たまり",
+            "approach": "現在地から右へ",
+            "id": "frost-prism-slime-basin",
+            "mode": "walk",
+            "region": "official-area-15"
+          }
+        ]
+      },
+      {
+        "start": "frost-prism-slime-basin",
+        "destination": "frost-ancient-moon-console",
+        "stops": [
+          {
+            "label": "徒歩",
+            "hint": "生態圏の南の斜道へ戻る",
+            "level": 184,
+            "previewX": 96,
+            "from": "frost-prism-slime-basin",
+            "name": "ウージエン生態圏・南の斜道",
+            "approach": "現在地から左へ",
+            "id": "frost-wujian-south-trail",
+            "mode": "walk",
+            "region": "official-area-15"
+          },
+          {
+            "region": "official-area-15",
+            "label": "徒歩",
+            "mode": "walk",
+            "previewX": 94,
+            "level": 138,
+            "hint": "南の渡り台へ戻る",
+            "name": "霜月・南の渡り台",
+            "from": "frost-wujian-south-trail",
+            "id": "frost-wp-99287"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 136,
+            "previewX": 749,
+            "name": "霜月・赤い丘の南棚",
+            "from": "frost-wp-99287",
+            "id": "frost-wp-99285"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 136,
+            "previewX": 1422,
+            "name": "霜月・赤い丘の東棚",
+            "from": "frost-wp-99285",
+            "id": "frost-wp-99289"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 137,
+            "previewX": 973,
+            "name": "霜月・赤い丘の北東縁",
+            "from": "frost-wp-99289",
+            "id": "frost-wp-99290"
+          },
+          {
+            "region": "official-area-15",
+            "label": "昇降機",
+            "mode": "lift",
+            "previewX": 525,
+            "level": 138,
+            "hint": "北の下層に降りる昇降機・移動に2.5秒",
+            "name": "霜月・赤い丘の北の下層",
+            "from": "frost-wp-99290",
+            "id": "frost-wp-99305"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 139,
+            "previewX": 76,
+            "name": "霜月・赤い丘の北端の下層",
+            "from": "frost-wp-99305",
+            "id": "frost-wp-99306"
+          },
+          {
+            "region": "official-area-15",
+            "label": "徒歩",
+            "mode": "walk",
+            "previewX": 995,
+            "level": 186,
+            "hint": "上段の入口・岩の間から古月の地下広間へ",
+            "name": "ウージエン生態圏北西・装置の広間",
+            "from": "frost-wp-99306",
+            "previewY": 390,
+            "id": "frost-ancient-moon-console"
+          }
+        ]
+      },
+      {
+        "start": "frost-ancient-moon-console",
+        "destination": "frost-commander-first-wave",
+        "stops": [
+          {
+            "label": "徒歩",
+            "hint": "上段の入口・装置の第一試験へ",
+            "level": 186,
+            "previewX": 438,
+            "from": "frost-ancient-moon-console",
+            "name": "古月の広間・第一試験",
+            "approach": "現在地から左へ",
+            "id": "frost-commander-first-wave",
+            "mode": "walk",
+            "previewY": 409,
+            "region": "official-area-15"
+          }
+        ]
+      },
+      {
+        "start": "frost-commander-first-wave",
+        "destination": "frost-ancient-moon-console",
+        "stops": [
+          {
+            "label": "徒歩",
+            "hint": "右側の門・第一試験を終えて装置へ",
+            "mode": "walk",
+            "level": 186,
+            "from": "frost-commander-first-wave",
+            "previewX": 1460,
+            "gateX": 1460,
+            "approach": "現在地から右へ",
+            "id": "frost-ancient-moon-console",
+            "name": "ウージエン生態圏北西・装置の広間",
+            "region": "official-area-15"
+          }
+        ]
+      },
+      {
+        "start": "frostmoon-camp",
+        "destination": "frost-ancient-moon-console",
+        "stops": [
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "level": 135,
+            "from": "frostmoon-camp",
+            "name": "霜月・南東の台地",
+            "approach": "現在地から右へ",
+            "id": "frost-wp-99282",
+            "previewX": 1422,
+            "region": "official-area-15"
+          },
+          {
+            "region": "official-area-15",
+            "label": "昇降機",
+            "mode": "lift",
+            "previewX": 76,
+            "level": 135,
+            "hint": "赤い丘へ渡る昇降機・移動に2.3秒",
+            "name": "霜月・潮色の道の南端",
+            "from": "frost-wp-99282",
+            "id": "frost-wp-99284"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 136,
+            "previewX": 749,
+            "name": "霜月・赤い丘の南棚",
+            "from": "frost-wp-99284",
+            "id": "frost-wp-99285"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 136,
+            "previewX": 1422,
+            "name": "霜月・赤い丘の東棚",
+            "from": "frost-wp-99285",
+            "id": "frost-wp-99289"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 137,
+            "previewX": 973,
+            "name": "霜月・赤い丘の北東縁",
+            "from": "frost-wp-99289",
+            "id": "frost-wp-99290"
+          },
+          {
+            "region": "official-area-15",
+            "label": "昇降機",
+            "mode": "lift",
+            "previewX": 525,
+            "level": 138,
+            "hint": "北の下層に降りる昇降機・移動に2.5秒",
+            "name": "霜月・赤い丘の北の下層",
+            "from": "frost-wp-99290",
+            "id": "frost-wp-99305"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 139,
+            "previewX": 76,
+            "name": "霜月・赤い丘の北端の下層",
+            "from": "frost-wp-99305",
+            "id": "frost-wp-99306"
+          },
+          {
+            "region": "official-area-15",
+            "label": "徒歩",
+            "mode": "walk",
+            "previewX": 995,
+            "level": 186,
+            "hint": "上段の入口・岩の間から古月の地下広間へ",
+            "name": "ウージエン生態圏北西・装置の広間",
+            "from": "frost-wp-99306",
+            "previewY": 390,
+            "id": "frost-ancient-moon-console"
+          }
+        ]
+      },
+      {
+        "start": "frost-ancient-moon-console",
+        "destination": "frost-commander-first-wave",
+        "stops": [
+          {
+            "label": "徒歩",
+            "hint": "上段の入口・装置の第一試験へ",
+            "level": 186,
+            "previewX": 438,
+            "from": "frost-ancient-moon-console",
+            "name": "古月の広間・第一試験",
+            "approach": "現在地から左へ",
+            "id": "frost-commander-first-wave",
+            "mode": "walk",
+            "previewY": 409,
+            "region": "official-area-15"
+          }
+        ]
+      },
+      {
+        "start": "frost-commander-first-wave",
+        "destination": "frost-ancient-moon-console",
+        "stops": [
+          {
+            "label": "徒歩",
+            "hint": "左側の門・装置の広間へ戻る",
+            "mode": "walk",
+            "level": 186,
+            "from": "frost-commander-first-wave",
+            "previewX": 94,
+            "gateX": 94,
+            "approach": "入口のそばにいます",
+            "id": "frost-ancient-moon-console",
+            "name": "ウージエン生態圏北西・装置の広間",
+            "region": "official-area-15"
+          }
+        ]
+      },
+      {
+        "start": "frost-ancient-moon-console",
+        "destination": "frost-commander-second-wave",
+        "stops": [
+          {
+            "label": "徒歩",
+            "hint": "上段の入口・装置の第二試験へ",
+            "level": 188,
+            "previewX": 1017,
+            "from": "frost-ancient-moon-console",
+            "name": "古月の広間・第二試験",
+            "approach": "現在地から右へ",
+            "id": "frost-commander-second-wave",
+            "mode": "walk",
+            "previewY": 399,
+            "region": "official-area-15"
+          }
+        ]
+      },
+      {
+        "start": "frost-commander-second-wave",
+        "destination": "frost-ancient-moon-console",
+        "stops": [
+          {
+            "label": "徒歩",
+            "hint": "右側の門・第二試験を終えて装置へ",
+            "mode": "walk",
+            "level": 186,
+            "from": "frost-commander-second-wave",
+            "previewX": 1460,
+            "gateX": 1460,
+            "approach": "現在地から右へ",
+            "id": "frost-ancient-moon-console",
+            "name": "ウージエン生態圏北西・装置の広間",
+            "region": "official-area-15"
+          }
+        ]
+      },
+      {
+        "start": "frost-ancient-moon-console",
+        "destination": "frost-mushteshir-inner-chamber",
+        "stops": [
+          {
+            "label": "徒歩",
+            "hint": "装置の奥の扉から最深室へ",
+            "level": 190,
+            "previewX": 1480,
+            "from": "frost-ancient-moon-console",
+            "name": "ウージエン生態圏北西・ムーシュ＝テヒルの最深室",
+            "approach": "現在地から右へ",
+            "id": "frost-mushteshir-inner-chamber",
+            "mode": "walk",
+            "region": "official-area-15"
+          }
+        ]
+      },
+      {
+        "start": "frost-mushteshir-inner-chamber",
+        "destination": "frostmoon-camp",
+        "stops": [
+          {
+            "label": "徒歩",
+            "hint": "装置の広間へ戻る",
+            "level": 186,
+            "previewX": 96,
+            "from": "frost-mushteshir-inner-chamber",
+            "name": "ウージエン生態圏北西・装置の広間",
+            "approach": "現在地から左へ",
+            "id": "frost-ancient-moon-console",
+            "mode": "walk",
+            "region": "official-area-15"
+          },
+          {
+            "region": "official-area-15",
+            "label": "徒歩",
+            "mode": "walk",
+            "previewX": 94,
+            "level": 139,
+            "hint": "赤い丘の北端の下層へ戻る",
+            "name": "霜月・赤い丘の北端の下層",
+            "from": "frost-ancient-moon-console",
+            "id": "frost-wp-99306"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 138,
+            "previewX": 76,
+            "name": "霜月・赤い丘の北の下層",
+            "from": "frost-wp-99306",
+            "id": "frost-wp-99305"
+          },
+          {
+            "region": "official-area-15",
+            "label": "昇降機",
+            "mode": "lift",
+            "previewX": 1372,
+            "level": 137,
+            "hint": "北の下層に降りる昇降機・移動に2.5秒",
+            "name": "霜月・赤い丘の北東縁",
+            "from": "frost-wp-99305",
+            "id": "frost-wp-99290"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 136,
+            "previewX": 973,
+            "name": "霜月・赤い丘の東棚",
+            "from": "frost-wp-99290",
+            "id": "frost-wp-99289"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 136,
+            "previewX": 525,
+            "name": "霜月・赤い丘の南棚",
+            "from": "frost-wp-99289",
+            "id": "frost-wp-99285"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 135,
+            "previewX": 1086,
+            "name": "霜月・潮色の道の南端",
+            "from": "frost-wp-99285",
+            "id": "frost-wp-99284"
+          },
+          {
+            "region": "official-area-15",
+            "label": "昇降機",
+            "mode": "lift",
+            "previewX": 1422,
+            "level": 135,
+            "hint": "赤い丘へ渡る昇降機・移動に2.3秒",
+            "name": "霜月・南東の台地",
+            "from": "frost-wp-99284",
+            "id": "frost-wp-99282"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "official-area-15",
+            "level": 135,
+            "previewX": 1362,
+            "name": "霜月・南東の入口拠点",
+            "from": "frost-wp-99282",
+            "id": "frostmoon-camp"
+          }
+        ]
+      },
+      {
+        "start": "frostmoon-camp",
+        "destination": "nod-town",
+        "stops": [
+          {
+            "label": "昇降機",
+            "hint": "円環島へ戻る昇降機・移動に3.2秒",
+            "level": 135,
+            "previewX": 76,
+            "from": "frostmoon-camp",
+            "name": "北東の円環島・円環の東の段丘",
+            "approach": "入口のそばにいます",
+            "id": "nod-wp-99219",
+            "mode": "lift",
+            "region": "region-07"
+          },
+          {
+            "region": "region-07",
+            "label": "舟・寄港",
+            "mode": "boat",
+            "previewX": 76,
+            "level": 137,
+            "hint": "円環へ渡る小舟・移動に2.8秒",
+            "name": "北東の円環島・沖の神像",
+            "from": "nod-wp-99219",
+            "id": "nod-wp-99223"
+          },
+          {
+            "region": "region-07",
+            "label": "舟・寄港",
+            "mode": "boat",
+            "previewX": 76,
+            "level": 136,
+            "hint": "沖の神像への小舟・移動に2.6秒",
+            "name": "北東の円環島・島南西の小桟橋",
+            "from": "nod-wp-99223",
+            "id": "nod-wp-99218"
+          },
+          {
+            "region": "region-07",
+            "label": "舟・寄港",
+            "mode": "boat",
+            "previewX": 76,
+            "level": 129,
+            "hint": "円環島へ向かう連絡船・移動に4.1秒",
+            "name": "北部沿岸・東突端の波止場",
+            "from": "nod-wp-99218",
+            "id": "nod-wp-92872"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "region-07",
+            "level": 132,
+            "previewX": 719,
+            "name": "北部沿岸・湾を見下ろす棚",
+            "from": "nod-wp-92872",
+            "id": "nod-wp-92873"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "region-07",
+            "level": 130,
+            "previewX": 76,
+            "name": "北部沿岸・東の林間道",
+            "from": "nod-wp-92873",
+            "id": "nod-wp-92877"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "region-07",
+            "level": 132,
+            "previewX": 940,
+            "name": "北部沿岸・東岸の小桟橋",
+            "from": "nod-wp-92877",
+            "id": "nod-wp-92879"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "region-07",
+            "level": 129,
+            "previewX": 1362,
+            "name": "北部沿岸・北東の岸",
+            "from": "nod-wp-92879",
+            "id": "nod-wp-92880"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "region-07",
+            "level": 134,
+            "previewX": 76,
+            "name": "北部高地・北の池の岸",
+            "from": "nod-wp-92880",
+            "id": "nod-wp-92894"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "region-07",
+            "level": 135,
+            "previewX": 749,
+            "name": "北部高地・北東の見張り棚",
+            "from": "nod-wp-92894",
+            "id": "nod-wp-92887"
+          },
+          {
+            "label": "特別な道",
+            "mode": "special",
+            "region": "region-08",
+            "level": 140,
+            "previewX": 1242,
+            "name": "スネージナヤ・雪原の入口",
+            "from": "nod-wp-92887",
+            "id": "snezhnaya-entry"
+          },
+          {
+            "label": "徒歩",
+            "mode": "walk",
+            "region": "region-07",
+            "level": 120,
+            "previewX": 60,
+            "name": "ナド・クライ・町の広場",
+            "from": "snezhnaya-entry",
+            "id": "nod-town"
+          }
+        ]
+      }
+    ],
+    "reports": [
+      {
+        "quest": "frost-wujian-access-survey",
+        "xp": 2890000,
+        "mora": 55200
+      },
+      {
+        "quest": "frost-commander-console-test",
+        "xp": 3600000,
+        "mora": 63400
+      }
+    ],
+    "battles": [
+      {
+        "node": "frost-commander-first-wave",
+        "targets": [
+          "frost-console-first-commander-west",
+          "frost-console-first-commander-east"
+        ],
+        "xp": 314338,
+        "kills": 2
+      },
+      {
+        "node": "frost-commander-second-wave",
+        "targets": [
+          "frost-console-second-commander-west",
+          "frost-console-second-commander-east"
+        ],
+        "xp": 346558,
+        "kills": 2
+      }
+    ],
+    "locks": [
+      {
+        "node": "frost-wujian-south-trail",
+        "target": "frost-prism-slime-basin",
+        "reason": "ウージエン生態圏の通路を開き、拠点で報告してください。"
+      },
+      {
+        "node": "frost-ancient-moon-console",
+        "target": "frost-commander-first-wave",
+        "reason": "中央の装置を調べると、第一試験を始められます。"
+      },
+      {
+        "node": "frost-ancient-moon-console",
+        "target": "frost-commander-second-wave",
+        "reason": "第一試験の後、中央の装置をもう一度調べてください。"
+      },
+      {
+        "node": "frost-ancient-moon-console",
+        "target": "frost-mushteshir-inner-chamber",
+        "reason": "二つの試験を終え、中央の装置で奥の扉を開いてください。"
+      }
+    ],
+    "returns": 0,
+    "testedExitChoices": [
+      {
+        "label": "徒歩",
+        "hint": "左側の門・装置の広間へ戻る",
+        "mode": "walk",
+        "level": 186,
+        "from": "frost-commander-first-wave",
+        "previewX": 94,
+        "gateX": 94,
+        "approach": "入口のそばにいます",
+        "id": "frost-ancient-moon-console",
+        "name": "ウージエン生態圏北西・装置の広間",
+        "region": "official-area-15"
+      },
+      {
+        "label": "徒歩",
+        "hint": "右側の門・第一試験を終えて装置へ",
+        "mode": "walk",
+        "level": 186,
+        "from": "frost-commander-first-wave",
+        "previewX": 1460,
+        "gateX": 1460,
+        "approach": "現在地から右へ",
+        "id": "frost-ancient-moon-console",
+        "name": "ウージエン生態圏北西・装置の広間",
+        "region": "official-area-15"
+      },
+      {
+        "label": "徒歩",
+        "hint": "左側の門・装置の広間へ戻る",
+        "mode": "walk",
+        "level": 186,
+        "from": "frost-commander-second-wave",
+        "previewX": 94,
+        "gateX": 94,
+        "approach": "入口のそばにいます",
+        "id": "frost-ancient-moon-console",
+        "name": "ウージエン生態圏北西・装置の広間",
+        "region": "official-area-15"
+      },
+      {
+        "label": "徒歩",
+        "hint": "右側の門・第二試験を終えて装置へ",
+        "mode": "walk",
+        "level": 186,
+        "from": "frost-commander-second-wave",
+        "previewX": 1460,
+        "gateX": 1460,
+        "approach": "現在地から右へ",
+        "id": "frost-ancient-moon-console",
+        "name": "ウージエン生態圏北西・装置の広間",
+        "region": "official-area-15"
+      }
+    ]
+  },
+  "frostmoonFirstTrialBrowser": {
+    "approach": {
+      "afterTransfer": false,
+      "status": "ready",
+      "stops": [
+        {
+          "region": "official-area-15",
+          "level": 135,
+          "mode": "walk",
+          "approach": "現在地から右へ",
+          "name": "霜月・南東の台地",
+          "previewX": 1422,
+          "id": "frost-wp-99282",
+          "from": "frostmoon-camp",
+          "label": "徒歩"
+        },
+        {
+          "previewX": 76,
+          "region": "official-area-15",
+          "level": 135,
+          "label": "昇降機",
+          "mode": "lift",
+          "name": "霜月・潮色の道の南端",
+          "hint": "赤い丘へ渡る昇降機・移動に2.3秒",
+          "id": "frost-wp-99284",
+          "from": "frost-wp-99282"
+        },
+        {
+          "previewX": 749,
+          "region": "official-area-15",
+          "level": 136,
+          "label": "徒歩",
+          "mode": "walk",
+          "name": "霜月・赤い丘の南棚",
+          "id": "frost-wp-99285",
+          "from": "frost-wp-99284"
+        },
+        {
+          "previewX": 1422,
+          "region": "official-area-15",
+          "level": 136,
+          "label": "徒歩",
+          "mode": "walk",
+          "name": "霜月・赤い丘の東棚",
+          "id": "frost-wp-99289",
+          "from": "frost-wp-99285"
+        },
+        {
+          "previewX": 973,
+          "region": "official-area-15",
+          "level": 137,
+          "label": "徒歩",
+          "mode": "walk",
+          "name": "霜月・赤い丘の北東縁",
+          "id": "frost-wp-99290",
+          "from": "frost-wp-99289"
+        },
+        {
+          "previewX": 525,
+          "region": "official-area-15",
+          "level": 138,
+          "label": "昇降機",
+          "mode": "lift",
+          "name": "霜月・赤い丘の北の下層",
+          "hint": "北の下層に降りる昇降機・移動に2.5秒",
+          "id": "frost-wp-99305",
+          "from": "frost-wp-99290"
+        },
+        {
+          "previewX": 76,
+          "region": "official-area-15",
+          "level": 139,
+          "label": "徒歩",
+          "mode": "walk",
+          "name": "霜月・赤い丘の北端の下層",
+          "id": "frost-wp-99306",
+          "from": "frost-wp-99305"
+        },
+        {
+          "previewY": 390,
+          "previewX": 995,
+          "region": "official-area-15",
+          "level": 186,
+          "label": "徒歩",
+          "mode": "walk",
+          "name": "ウージエン生態圏北西・装置の広間",
+          "hint": "上段の入口・岩の間から古月の地下広間へ",
+          "id": "frost-ancient-moon-console",
+          "from": "frost-wp-99306"
+        },
+        {
+          "previewY": 409,
+          "previewX": 438,
+          "region": "official-area-15",
+          "level": 186,
+          "label": "徒歩",
+          "mode": "walk",
+          "name": "古月の広間・第一試験",
+          "hint": "上段の入口・装置の第一試験へ",
+          "id": "frost-commander-first-wave",
+          "from": "frost-ancient-moon-console"
+        }
+      ]
+    },
+    "retreat": {
+      "afterTransfer": false,
+      "status": "ready",
+      "stops": [
+        {
+          "hint": "左側の門・装置の広間へ戻る",
+          "level": 186,
+          "mode": "walk",
+          "approach": "入口のそばにいます",
+          "previewX": 94,
+          "region": "official-area-15",
+          "name": "ウージエン生態圏北西・装置の広間",
+          "label": "徒歩",
+          "id": "frost-ancient-moon-console",
+          "from": "frost-commander-first-wave",
+          "gateX": 94
+        }
+      ]
+    },
+    "exit": {
+      "afterTransfer": false,
+      "status": "ready",
+      "stops": [
+        {
+          "hint": "右側の門・第一試験を終えて装置へ",
+          "level": 186,
+          "mode": "walk",
+          "approach": "入口のそばにいます",
+          "previewX": 1460,
+          "region": "official-area-15",
+          "name": "ウージエン生態圏北西・装置の広間",
+          "label": "徒歩",
+          "id": "frost-ancient-moon-console",
+          "from": "frost-commander-first-wave",
+          "gateX": 1460
+        }
+      ]
+    },
+    "twoCommandersDefeated": true,
+    "trialProgressRestored": true,
+    "errors": []
+  }
+}

@@ -22179,6 +22179,687 @@
       "tick": 1
     }
   },
+  "dorn-churldric-cooking-camp": {
+    "first-strike": {
+      "camera": 271,
+      "label": "二度の岩打ち・1段目の発動",
+      "move": "DC02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.6282051282051282,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 143,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -375.0,
+              "y": -143
+            },
+            {
+              "color": "#edd98e68",
+              "h": 143,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -375.0,
+              "y": -143
+            },
+            {
+              "color": "#392d27",
+              "h": 5,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -376.0,
+              "y": -7
+            },
+            {
+              "color": "#392d27",
+              "h": 143,
+              "kind": "rect",
+              "w": 4,
+              "x": -376.0,
+              "y": -143
+            },
+            {
+              "color": "#392d27",
+              "h": 143,
+              "kind": "rect",
+              "w": 4,
+              "x": -208.0,
+              "y": -143
+            },
+            {
+              "color": "#392d27",
+              "h": 4,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -375.0,
+              "y": -143
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -375.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 143,
+              "kind": "rect",
+              "w": 2,
+              "x": -375.0,
+              "y": -143
+            },
+            {
+              "color": "#edd98e",
+              "h": 143,
+              "kind": "rect",
+              "w": 2,
+              "x": -207.0,
+              "y": -143
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -290.0,
+              "y": -150
+            },
+            {
+              "color": "#edd98e20",
+              "h": 170,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -112.0,
+              "y": -170
+            },
+            {
+              "color": "#392d27",
+              "h": 5,
+              "kind": "rect",
+              "w": 178.0,
+              "x": -113.0,
+              "y": -7
+            },
+            {
+              "color": "#392d27",
+              "h": 170,
+              "kind": "rect",
+              "w": 4,
+              "x": -113.0,
+              "y": -170
+            },
+            {
+              "color": "#392d27",
+              "h": 170,
+              "kind": "rect",
+              "w": 4,
+              "x": 61.0,
+              "y": -170
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -112.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 170,
+              "kind": "rect",
+              "w": 2,
+              "x": -112.0,
+              "y": -170
+            },
+            {
+              "color": "#edd98e",
+              "h": 170,
+              "kind": "rect",
+              "w": 2,
+              "x": 62.0,
+              "y": -170
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -24.0,
+              "y": -177
+            }
+          ],
+          "box": [
+            622,
+            17,
+            156,
+            115
+          ],
+          "file": "field-packed/legend-churldric-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 115,
+          "hover": 0,
+          "id": "legend-mondstadt_churldric",
+          "name": "チャルデリック",
+          "species": "field-scene-legend-churldric-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 72
+    },
+    "recovery": {
+      "camera": 271,
+      "label": "二度の岩打ち・反撃の隙",
+      "move": "DC02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.6145833333333334,
+          "box": [
+            373,
+            16,
+            96,
+            116
+          ],
+          "file": "field-packed/legend-churldric-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "legend-mondstadt_churldric",
+          "name": "チャルデリック",
+          "species": "field-scene-legend-churldric-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 141
+    },
+    "second-strike": {
+      "camera": 271,
+      "label": "二度の岩打ち・2段目の発動",
+      "move": "DC02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.6282051282051282,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 170,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -112.0,
+              "y": -170
+            },
+            {
+              "color": "#edd98e68",
+              "h": 170,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -112.0,
+              "y": -170
+            },
+            {
+              "color": "#392d27",
+              "h": 5,
+              "kind": "rect",
+              "w": 178.0,
+              "x": -113.0,
+              "y": -7
+            },
+            {
+              "color": "#392d27",
+              "h": 170,
+              "kind": "rect",
+              "w": 4,
+              "x": -113.0,
+              "y": -170
+            },
+            {
+              "color": "#392d27",
+              "h": 170,
+              "kind": "rect",
+              "w": 4,
+              "x": 61.0,
+              "y": -170
+            },
+            {
+              "color": "#392d27",
+              "h": 4,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -112.0,
+              "y": -170
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -112.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 170,
+              "kind": "rect",
+              "w": 2,
+              "x": -112.0,
+              "y": -170
+            },
+            {
+              "color": "#edd98e",
+              "h": 170,
+              "kind": "rect",
+              "w": 2,
+              "x": 62.0,
+              "y": -170
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -24.0,
+              "y": -177
+            }
+          ],
+          "box": [
+            622,
+            17,
+            156,
+            115
+          ],
+          "file": "field-packed/legend-churldric-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 115,
+          "hover": 0,
+          "id": "legend-mondstadt_churldric",
+          "name": "チャルデリック",
+          "species": "field-scene-legend-churldric-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 120
+    },
+    "signature": {
+      "camera": 271,
+      "label": "石杖の地走り・発動",
+      "move": "DC01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.6282051282051282,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 64,
+              "kind": "rect",
+              "w": 434,
+              "x": -378,
+              "y": -64
+            },
+            {
+              "color": "#edd98e68",
+              "h": 64,
+              "kind": "rect",
+              "w": 119.85365853658539,
+              "x": -63.853658536585385,
+              "y": -64
+            },
+            {
+              "color": "#392d27",
+              "h": 5,
+              "kind": "rect",
+              "w": 436,
+              "x": -379,
+              "y": -7
+            },
+            {
+              "color": "#392d27",
+              "h": 64,
+              "kind": "rect",
+              "w": 4,
+              "x": -379,
+              "y": -64
+            },
+            {
+              "color": "#392d27",
+              "h": 64,
+              "kind": "rect",
+              "w": 4,
+              "x": 53,
+              "y": -64
+            },
+            {
+              "color": "#392d27",
+              "h": 4,
+              "kind": "rect",
+              "w": 119.85365853658539,
+              "x": -63.853658536585385,
+              "y": -64
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 434,
+              "x": -378,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 64,
+              "kind": "rect",
+              "w": 2,
+              "x": -378,
+              "y": -64
+            },
+            {
+              "color": "#edd98e",
+              "h": 64,
+              "kind": "rect",
+              "w": 2,
+              "x": 54,
+              "y": -64
+            }
+          ],
+          "box": [
+            622,
+            17,
+            156,
+            115
+          ],
+          "file": "field-packed/legend-churldric-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 115,
+          "hover": 0,
+          "id": "legend-mondstadt_churldric",
+          "name": "チャルデリック",
+          "species": "field-scene-legend-churldric-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 65
+    },
+    "signature-recovery": {
+      "camera": 271,
+      "label": "石杖の地走り・反撃の隙",
+      "move": "DC01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.6145833333333334,
+          "box": [
+            373,
+            16,
+            96,
+            116
+          ],
+          "file": "field-packed/legend-churldric-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "legend-mondstadt_churldric",
+          "name": "チャルデリック",
+          "species": "field-scene-legend-churldric-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 106
+    },
+    "signature-warning": {
+      "camera": 271,
+      "label": "石杖の地走り・予告",
+      "move": "DC01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.6145833333333334,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 64,
+              "kind": "rect",
+              "w": 434,
+              "x": -378,
+              "y": -64
+            },
+            {
+              "color": "#392d27",
+              "h": 5,
+              "kind": "rect",
+              "w": 436,
+              "x": -379,
+              "y": -7
+            },
+            {
+              "color": "#392d27",
+              "h": 64,
+              "kind": "rect",
+              "w": 4,
+              "x": -379,
+              "y": -64
+            },
+            {
+              "color": "#392d27",
+              "h": 64,
+              "kind": "rect",
+              "w": 4,
+              "x": 53,
+              "y": -64
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 434,
+              "x": -378,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 64,
+              "kind": "rect",
+              "w": 2,
+              "x": -378,
+              "y": -64
+            },
+            {
+              "color": "#edd98e",
+              "h": 64,
+              "kind": "rect",
+              "w": 2,
+              "x": 54,
+              "y": -64
+            }
+          ],
+          "box": [
+            373,
+            16,
+            96,
+            116
+          ],
+          "file": "field-packed/legend-churldric-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "legend-mondstadt_churldric",
+          "name": "チャルデリック",
+          "species": "field-scene-legend-churldric-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 64
+    },
+    "warning": {
+      "camera": 271,
+      "label": "二度の岩打ち・予告",
+      "move": "DC02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.6145833333333334,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 143,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -375.0,
+              "y": -143
+            },
+            {
+              "color": "#392d27",
+              "h": 5,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -376.0,
+              "y": -7
+            },
+            {
+              "color": "#392d27",
+              "h": 143,
+              "kind": "rect",
+              "w": 4,
+              "x": -376.0,
+              "y": -143
+            },
+            {
+              "color": "#392d27",
+              "h": 143,
+              "kind": "rect",
+              "w": 4,
+              "x": -208.0,
+              "y": -143
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -375.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 143,
+              "kind": "rect",
+              "w": 2,
+              "x": -375.0,
+              "y": -143
+            },
+            {
+              "color": "#edd98e",
+              "h": 143,
+              "kind": "rect",
+              "w": 2,
+              "x": -207.0,
+              "y": -143
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -290.0,
+              "y": -150
+            },
+            {
+              "color": "#edd98e20",
+              "h": 170,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -112.0,
+              "y": -170
+            },
+            {
+              "color": "#392d27",
+              "h": 5,
+              "kind": "rect",
+              "w": 178.0,
+              "x": -113.0,
+              "y": -7
+            },
+            {
+              "color": "#392d27",
+              "h": 170,
+              "kind": "rect",
+              "w": 4,
+              "x": -113.0,
+              "y": -170
+            },
+            {
+              "color": "#392d27",
+              "h": 170,
+              "kind": "rect",
+              "w": 4,
+              "x": 61.0,
+              "y": -170
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -112.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 170,
+              "kind": "rect",
+              "w": 2,
+              "x": -112.0,
+              "y": -170
+            },
+            {
+              "color": "#edd98e",
+              "h": 170,
+              "kind": "rect",
+              "w": 2,
+              "x": 62.0,
+              "y": -170
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -24.0,
+              "y": -177
+            }
+          ],
+          "box": [
+            373,
+            16,
+            96,
+            116
+          ],
+          "file": "field-packed/legend-churldric-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "legend-mondstadt_churldric",
+          "name": "チャルデリック",
+          "species": "field-scene-legend-churldric-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
   "drifting-snow-court": {
     "coffin-hits-1": {
       "camera": 453,
@@ -35480,6 +36161,1669 @@
         }
       ],
       "tick": 356
+    }
+  },
+  "frost-mushteshir-inner-chamber": {
+    "first-strike": {
+      "camera": 271,
+      "label": "奥の広間の三連水柱・1段目の発動",
+      "move": "FM02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.38461538461538464,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 164,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -394.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd668",
+              "h": 164,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -394.0,
+              "y": -164
+            },
+            {
+              "color": "#19394b",
+              "h": 5,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -395.0,
+              "y": -7
+            },
+            {
+              "color": "#19394b",
+              "h": 164,
+              "kind": "rect",
+              "w": 4,
+              "x": -395.0,
+              "y": -164
+            },
+            {
+              "color": "#19394b",
+              "h": 164,
+              "kind": "rect",
+              "w": 4,
+              "x": -255.0,
+              "y": -164
+            },
+            {
+              "color": "#19394b",
+              "h": 4,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -394.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -394.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 164,
+              "kind": "rect",
+              "w": 2,
+              "x": -394.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "h": 164,
+              "kind": "rect",
+              "w": 2,
+              "x": -254.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -323.0,
+              "y": -171
+            },
+            {
+              "color": "#82dfd620",
+              "h": 189,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -244.0,
+              "y": -189
+            },
+            {
+              "color": "#19394b",
+              "h": 5,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -245.0,
+              "y": -7
+            },
+            {
+              "color": "#19394b",
+              "h": 189,
+              "kind": "rect",
+              "w": 4,
+              "x": -245.0,
+              "y": -189
+            },
+            {
+              "color": "#19394b",
+              "h": 189,
+              "kind": "rect",
+              "w": 4,
+              "x": -77.0,
+              "y": -189
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -244.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 189,
+              "kind": "rect",
+              "w": 2,
+              "x": -244.0,
+              "y": -189
+            },
+            {
+              "color": "#82dfd6",
+              "h": 189,
+              "kind": "rect",
+              "w": 2,
+              "x": -76.0,
+              "y": -189
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -159.0,
+              "y": -196
+            },
+            {
+              "color": "#82dfd620",
+              "h": 164,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -62.0,
+              "y": -164
+            },
+            {
+              "color": "#19394b",
+              "h": 5,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -63.0,
+              "y": -7
+            },
+            {
+              "color": "#19394b",
+              "h": 164,
+              "kind": "rect",
+              "w": 4,
+              "x": -63.0,
+              "y": -164
+            },
+            {
+              "color": "#19394b",
+              "h": 164,
+              "kind": "rect",
+              "w": 4,
+              "x": 81.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -62.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 164,
+              "kind": "rect",
+              "w": 2,
+              "x": -62.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "h": 164,
+              "kind": "rect",
+              "w": 2,
+              "x": 82.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 11.0,
+              "y": -171
+            }
+          ],
+          "box": [
+            685,
+            461,
+            91,
+            103
+          ],
+          "file": "field-packed/legend-mushteshir-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 103,
+          "hover": 0,
+          "id": "legend-frostmoon_mushteshir",
+          "name": "ムーシュ＝テヒル",
+          "species": "field-scene-legend-mushteshir-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 74
+    },
+    "recovery": {
+      "camera": 271,
+      "label": "奥の広間の三連水柱・反撃の隙",
+      "move": "FM02",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.5520833333333334,
+          "box": [
+            379,
+            468,
+            96,
+            96
+          ],
+          "file": "field-packed/legend-mushteshir-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 96,
+          "hover": 0,
+          "id": "legend-frostmoon_mushteshir",
+          "name": "ムーシュ＝テヒル",
+          "species": "field-scene-legend-mushteshir-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 186
+    },
+    "second-strike": {
+      "camera": 271,
+      "label": "奥の広間の三連水柱・2段目の発動",
+      "move": "FM02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.38461538461538464,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 189,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -244.0,
+              "y": -189
+            },
+            {
+              "color": "#82dfd668",
+              "h": 189,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -244.0,
+              "y": -189
+            },
+            {
+              "color": "#19394b",
+              "h": 5,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -245.0,
+              "y": -7
+            },
+            {
+              "color": "#19394b",
+              "h": 189,
+              "kind": "rect",
+              "w": 4,
+              "x": -245.0,
+              "y": -189
+            },
+            {
+              "color": "#19394b",
+              "h": 189,
+              "kind": "rect",
+              "w": 4,
+              "x": -77.0,
+              "y": -189
+            },
+            {
+              "color": "#19394b",
+              "h": 4,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -244.0,
+              "y": -189
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -244.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 189,
+              "kind": "rect",
+              "w": 2,
+              "x": -244.0,
+              "y": -189
+            },
+            {
+              "color": "#82dfd6",
+              "h": 189,
+              "kind": "rect",
+              "w": 2,
+              "x": -76.0,
+              "y": -189
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -159.0,
+              "y": -196
+            },
+            {
+              "color": "#82dfd620",
+              "h": 164,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -62.0,
+              "y": -164
+            },
+            {
+              "color": "#19394b",
+              "h": 5,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -63.0,
+              "y": -7
+            },
+            {
+              "color": "#19394b",
+              "h": 164,
+              "kind": "rect",
+              "w": 4,
+              "x": -63.0,
+              "y": -164
+            },
+            {
+              "color": "#19394b",
+              "h": 164,
+              "kind": "rect",
+              "w": 4,
+              "x": 81.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -62.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 164,
+              "kind": "rect",
+              "w": 2,
+              "x": -62.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "h": 164,
+              "kind": "rect",
+              "w": 2,
+              "x": 82.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 11.0,
+              "y": -171
+            }
+          ],
+          "box": [
+            685,
+            461,
+            91,
+            103
+          ],
+          "file": "field-packed/legend-mushteshir-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 103,
+          "hover": 0,
+          "id": "legend-frostmoon_mushteshir",
+          "name": "ムーシュ＝テヒル",
+          "species": "field-scene-legend-mushteshir-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 119
+    },
+    "signature": {
+      "camera": 271,
+      "label": "水甲から走る潮波・発動",
+      "move": "FM01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.38461538461538464,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 64,
+              "kind": "rect",
+              "w": 479,
+              "x": -422,
+              "y": -64
+            },
+            {
+              "color": "#82dfd668",
+              "h": 64,
+              "kind": "rect",
+              "w": 123.60526315789468,
+              "x": -66.60526315789468,
+              "y": -64
+            },
+            {
+              "color": "#19394b",
+              "h": 5,
+              "kind": "rect",
+              "w": 481,
+              "x": -423,
+              "y": -7
+            },
+            {
+              "color": "#19394b",
+              "h": 64,
+              "kind": "rect",
+              "w": 4,
+              "x": -423,
+              "y": -64
+            },
+            {
+              "color": "#19394b",
+              "h": 64,
+              "kind": "rect",
+              "w": 4,
+              "x": 54,
+              "y": -64
+            },
+            {
+              "color": "#19394b",
+              "h": 4,
+              "kind": "rect",
+              "w": 123.60526315789468,
+              "x": -66.60526315789468,
+              "y": -64
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 479,
+              "x": -422,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 64,
+              "kind": "rect",
+              "w": 2,
+              "x": -422,
+              "y": -64
+            },
+            {
+              "color": "#82dfd6",
+              "h": 64,
+              "kind": "rect",
+              "w": 2,
+              "x": 55,
+              "y": -64
+            }
+          ],
+          "box": [
+            685,
+            461,
+            91,
+            103
+          ],
+          "file": "field-packed/legend-mushteshir-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 103,
+          "hover": 0,
+          "id": "legend-frostmoon_mushteshir",
+          "name": "ムーシュ＝テヒル",
+          "species": "field-scene-legend-mushteshir-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 68
+    },
+    "signature-recovery": {
+      "camera": 271,
+      "label": "水甲から走る潮波・反撃の隙",
+      "move": "FM01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5520833333333334,
+          "box": [
+            379,
+            468,
+            96,
+            96
+          ],
+          "file": "field-packed/legend-mushteshir-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 96,
+          "hover": 0,
+          "id": "legend-frostmoon_mushteshir",
+          "name": "ムーシュ＝テヒル",
+          "species": "field-scene-legend-mushteshir-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 106
+    },
+    "signature-warning": {
+      "camera": 271,
+      "label": "水甲から走る潮波・予告",
+      "move": "FM01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5520833333333334,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 64,
+              "kind": "rect",
+              "w": 479,
+              "x": -422,
+              "y": -64
+            },
+            {
+              "color": "#19394b",
+              "h": 5,
+              "kind": "rect",
+              "w": 481,
+              "x": -423,
+              "y": -7
+            },
+            {
+              "color": "#19394b",
+              "h": 64,
+              "kind": "rect",
+              "w": 4,
+              "x": -423,
+              "y": -64
+            },
+            {
+              "color": "#19394b",
+              "h": 64,
+              "kind": "rect",
+              "w": 4,
+              "x": 54,
+              "y": -64
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 479,
+              "x": -422,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 64,
+              "kind": "rect",
+              "w": 2,
+              "x": -422,
+              "y": -64
+            },
+            {
+              "color": "#82dfd6",
+              "h": 64,
+              "kind": "rect",
+              "w": 2,
+              "x": 55,
+              "y": -64
+            }
+          ],
+          "box": [
+            379,
+            468,
+            96,
+            96
+          ],
+          "file": "field-packed/legend-mushteshir-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 96,
+          "hover": 0,
+          "id": "legend-frostmoon_mushteshir",
+          "name": "ムーシュ＝テヒル",
+          "species": "field-scene-legend-mushteshir-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 67
+    },
+    "third-strike": {
+      "camera": 271,
+      "label": "奥の広間の三連水柱・3段目の発動",
+      "move": "FM02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.38461538461538464,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 164,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -62.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd668",
+              "h": 164,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -62.0,
+              "y": -164
+            },
+            {
+              "color": "#19394b",
+              "h": 5,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -63.0,
+              "y": -7
+            },
+            {
+              "color": "#19394b",
+              "h": 164,
+              "kind": "rect",
+              "w": 4,
+              "x": -63.0,
+              "y": -164
+            },
+            {
+              "color": "#19394b",
+              "h": 164,
+              "kind": "rect",
+              "w": 4,
+              "x": 81.0,
+              "y": -164
+            },
+            {
+              "color": "#19394b",
+              "h": 4,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -62.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -62.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 164,
+              "kind": "rect",
+              "w": 2,
+              "x": -62.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "h": 164,
+              "kind": "rect",
+              "w": 2,
+              "x": 82.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 11.0,
+              "y": -171
+            }
+          ],
+          "box": [
+            685,
+            461,
+            91,
+            103
+          ],
+          "file": "field-packed/legend-mushteshir-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 103,
+          "hover": 0,
+          "id": "legend-frostmoon_mushteshir",
+          "name": "ムーシュ＝テヒル",
+          "species": "field-scene-legend-mushteshir-field-strike",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 164
+    },
+    "warning": {
+      "camera": 271,
+      "label": "奥の広間の三連水柱・予告",
+      "move": "FM02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5520833333333334,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 164,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -394.0,
+              "y": -164
+            },
+            {
+              "color": "#19394b",
+              "h": 5,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -395.0,
+              "y": -7
+            },
+            {
+              "color": "#19394b",
+              "h": 164,
+              "kind": "rect",
+              "w": 4,
+              "x": -395.0,
+              "y": -164
+            },
+            {
+              "color": "#19394b",
+              "h": 164,
+              "kind": "rect",
+              "w": 4,
+              "x": -255.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -394.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 164,
+              "kind": "rect",
+              "w": 2,
+              "x": -394.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "h": 164,
+              "kind": "rect",
+              "w": 2,
+              "x": -254.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -323.0,
+              "y": -171
+            },
+            {
+              "color": "#82dfd620",
+              "h": 189,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -244.0,
+              "y": -189
+            },
+            {
+              "color": "#19394b",
+              "h": 5,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -245.0,
+              "y": -7
+            },
+            {
+              "color": "#19394b",
+              "h": 189,
+              "kind": "rect",
+              "w": 4,
+              "x": -245.0,
+              "y": -189
+            },
+            {
+              "color": "#19394b",
+              "h": 189,
+              "kind": "rect",
+              "w": 4,
+              "x": -77.0,
+              "y": -189
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -244.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 189,
+              "kind": "rect",
+              "w": 2,
+              "x": -244.0,
+              "y": -189
+            },
+            {
+              "color": "#82dfd6",
+              "h": 189,
+              "kind": "rect",
+              "w": 2,
+              "x": -76.0,
+              "y": -189
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -159.0,
+              "y": -196
+            },
+            {
+              "color": "#82dfd620",
+              "h": 164,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -62.0,
+              "y": -164
+            },
+            {
+              "color": "#19394b",
+              "h": 5,
+              "kind": "rect",
+              "w": 148.0,
+              "x": -63.0,
+              "y": -7
+            },
+            {
+              "color": "#19394b",
+              "h": 164,
+              "kind": "rect",
+              "w": 4,
+              "x": -63.0,
+              "y": -164
+            },
+            {
+              "color": "#19394b",
+              "h": 164,
+              "kind": "rect",
+              "w": 4,
+              "x": 81.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -62.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 164,
+              "kind": "rect",
+              "w": 2,
+              "x": -62.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "h": 164,
+              "kind": "rect",
+              "w": 2,
+              "x": 82.0,
+              "y": -164
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 11.0,
+              "y": -171
+            }
+          ],
+          "box": [
+            379,
+            468,
+            96,
+            96
+          ],
+          "file": "field-packed/legend-mushteshir-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 96,
+          "hover": 0,
+          "id": "legend-frostmoon_mushteshir",
+          "name": "ムーシュ＝テヒル",
+          "species": "field-scene-legend-mushteshir-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
+  "frost-prism-slime-basin": {
+    "first-strike": {
+      "camera": 271,
+      "label": "左右へはじける結晶・1段目の発動",
+      "move": "FP02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5212765957446809,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 140,
+              "kind": "rect",
+              "w": 148.0,
+              "x": 20.0,
+              "y": -140
+            },
+            {
+              "color": "#e9dec868",
+              "h": 140,
+              "kind": "rect",
+              "w": 148.0,
+              "x": 20.0,
+              "y": -140
+            },
+            {
+              "color": "#44344a",
+              "h": 5,
+              "kind": "rect",
+              "w": 150.0,
+              "x": 19.0,
+              "y": -7
+            },
+            {
+              "color": "#44344a",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": 165.0,
+              "y": -140
+            },
+            {
+              "color": "#44344a",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": 19.0,
+              "y": -140
+            },
+            {
+              "color": "#44344a",
+              "h": 4,
+              "kind": "rect",
+              "w": 148.0,
+              "x": 20.0,
+              "y": -140
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 148.0,
+              "x": 20.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": 166.0,
+              "y": -140
+            },
+            {
+              "color": "#e9dec8",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": 20.0,
+              "y": -140
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 94.0,
+              "y": -147
+            },
+            {
+              "color": "#e9dec820",
+              "h": 149,
+              "kind": "rect",
+              "w": 166.0,
+              "x": -277.0,
+              "y": -149
+            },
+            {
+              "color": "#44344a",
+              "h": 5,
+              "kind": "rect",
+              "w": 168.0,
+              "x": -278.0,
+              "y": -7
+            },
+            {
+              "color": "#44344a",
+              "h": 149,
+              "kind": "rect",
+              "w": 4,
+              "x": -114.0,
+              "y": -149
+            },
+            {
+              "color": "#44344a",
+              "h": 149,
+              "kind": "rect",
+              "w": 4,
+              "x": -278.0,
+              "y": -149
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 166.0,
+              "x": -277.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 149,
+              "kind": "rect",
+              "w": 2,
+              "x": -113.0,
+              "y": -149
+            },
+            {
+              "color": "#e9dec8",
+              "h": 149,
+              "kind": "rect",
+              "w": 2,
+              "x": -277.0,
+              "y": -149
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -194.0,
+              "y": -156
+            }
+          ],
+          "box": [
+            671,
+            336,
+            94,
+            84
+          ],
+          "file": "field-packed/legend-prism-slime-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 84,
+          "hover": 0,
+          "id": "legend-frostmoon_prism_slime",
+          "name": "プリズムスライム",
+          "species": "field-scene-legend-prism-slime-field-strike",
+          "x": 544.0,
+          "y": 480
+        }
+      ],
+      "tick": 73
+    },
+    "recovery": {
+      "camera": 271,
+      "label": "左右へはじける結晶・反撃の隙",
+      "move": "FP02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            389,
+            359,
+            86,
+            61
+          ],
+          "file": "field-packed/legend-prism-slime-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 61,
+          "hover": 0,
+          "id": "legend-frostmoon_prism_slime",
+          "name": "プリズムスライム",
+          "species": "field-scene-legend-prism-slime-field-brace",
+          "x": 544.0,
+          "y": 480
+        }
+      ],
+      "tick": 143
+    },
+    "second-strike": {
+      "camera": 271,
+      "label": "左右へはじける結晶・2段目の発動",
+      "move": "FP02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5212765957446809,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 149,
+              "kind": "rect",
+              "w": 166.0,
+              "x": -277.0,
+              "y": -149
+            },
+            {
+              "color": "#e9dec868",
+              "h": 149,
+              "kind": "rect",
+              "w": 166.0,
+              "x": -277.0,
+              "y": -149
+            },
+            {
+              "color": "#44344a",
+              "h": 5,
+              "kind": "rect",
+              "w": 168.0,
+              "x": -278.0,
+              "y": -7
+            },
+            {
+              "color": "#44344a",
+              "h": 149,
+              "kind": "rect",
+              "w": 4,
+              "x": -114.0,
+              "y": -149
+            },
+            {
+              "color": "#44344a",
+              "h": 149,
+              "kind": "rect",
+              "w": 4,
+              "x": -278.0,
+              "y": -149
+            },
+            {
+              "color": "#44344a",
+              "h": 4,
+              "kind": "rect",
+              "w": 166.0,
+              "x": -277.0,
+              "y": -149
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 166.0,
+              "x": -277.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 149,
+              "kind": "rect",
+              "w": 2,
+              "x": -113.0,
+              "y": -149
+            },
+            {
+              "color": "#e9dec8",
+              "h": 149,
+              "kind": "rect",
+              "w": 2,
+              "x": -277.0,
+              "y": -149
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -194.0,
+              "y": -156
+            }
+          ],
+          "box": [
+            671,
+            336,
+            94,
+            84
+          ],
+          "file": "field-packed/legend-prism-slime-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 84,
+          "hover": 0,
+          "id": "legend-frostmoon_prism_slime",
+          "name": "プリズムスライム",
+          "species": "field-scene-legend-prism-slime-field-strike",
+          "x": 544.0,
+          "y": 480
+        }
+      ],
+      "tick": 121
+    },
+    "signature": {
+      "camera": 271,
+      "label": "結晶を引く跳ね突き・発動",
+      "move": "FP01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5212765957446809,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 95,
+              "kind": "rect",
+              "w": 410,
+              "x": -339.5882352941177,
+              "y": -95
+            },
+            {
+              "color": "#e9dec868",
+              "h": 95,
+              "kind": "rect",
+              "w": 132.41176470588232,
+              "x": -62.0,
+              "y": -95
+            },
+            {
+              "color": "#44344a",
+              "h": 5,
+              "kind": "rect",
+              "w": 412,
+              "x": -340.5882352941177,
+              "y": -7
+            },
+            {
+              "color": "#44344a",
+              "h": 95,
+              "kind": "rect",
+              "w": 4,
+              "x": -340.5882352941177,
+              "y": -95
+            },
+            {
+              "color": "#44344a",
+              "h": 95,
+              "kind": "rect",
+              "w": 4,
+              "x": 67.41176470588232,
+              "y": -95
+            },
+            {
+              "color": "#44344a",
+              "h": 4,
+              "kind": "rect",
+              "w": 132.41176470588232,
+              "x": -62.0,
+              "y": -95
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 410,
+              "x": -339.5882352941177,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 95,
+              "kind": "rect",
+              "w": 2,
+              "x": -339.5882352941177,
+              "y": -95
+            },
+            {
+              "color": "#e9dec8",
+              "h": 95,
+              "kind": "rect",
+              "w": 2,
+              "x": 68.41176470588232,
+              "y": -95
+            }
+          ],
+          "box": [
+            671,
+            336,
+            94,
+            84
+          ],
+          "file": "field-packed/legend-prism-slime-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 84,
+          "hover": 0,
+          "id": "legend-frostmoon_prism_slime",
+          "name": "プリズムスライム",
+          "species": "field-scene-legend-prism-slime-field-strike",
+          "x": 821.5882352941177,
+          "y": 480
+        }
+      ],
+      "tick": 66
+    },
+    "signature-recovery": {
+      "camera": 271,
+      "label": "結晶を引く跳ね突き・反撃の隙",
+      "move": "FP01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            389,
+            359,
+            86,
+            61
+          ],
+          "file": "field-packed/legend-prism-slime-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 61,
+          "hover": 0,
+          "id": "legend-frostmoon_prism_slime",
+          "name": "プリズムスライム",
+          "species": "field-scene-legend-prism-slime-field-brace",
+          "x": 544.0,
+          "y": 480
+        }
+      ],
+      "tick": 100
+    },
+    "signature-warning": {
+      "camera": 271,
+      "label": "結晶を引く跳ね突き・予告",
+      "move": "FP01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 95,
+              "kind": "rect",
+              "w": 410,
+              "x": -348,
+              "y": -95
+            },
+            {
+              "color": "#44344a",
+              "h": 5,
+              "kind": "rect",
+              "w": 412,
+              "x": -349,
+              "y": -7
+            },
+            {
+              "color": "#44344a",
+              "h": 95,
+              "kind": "rect",
+              "w": 4,
+              "x": -349,
+              "y": -95
+            },
+            {
+              "color": "#44344a",
+              "h": 95,
+              "kind": "rect",
+              "w": 4,
+              "x": 59,
+              "y": -95
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 410,
+              "x": -348,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 95,
+              "kind": "rect",
+              "w": 2,
+              "x": -348,
+              "y": -95
+            },
+            {
+              "color": "#e9dec8",
+              "h": 95,
+              "kind": "rect",
+              "w": 2,
+              "x": 60,
+              "y": -95
+            }
+          ],
+          "box": [
+            389,
+            359,
+            86,
+            61
+          ],
+          "file": "field-packed/legend-prism-slime-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 61,
+          "hover": 0,
+          "id": "legend-frostmoon_prism_slime",
+          "name": "プリズムスライム",
+          "species": "field-scene-legend-prism-slime-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 65
+    },
+    "warning": {
+      "camera": 271,
+      "label": "左右へはじける結晶・予告",
+      "move": "FP02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 140,
+              "kind": "rect",
+              "w": 148.0,
+              "x": 20.0,
+              "y": -140
+            },
+            {
+              "color": "#44344a",
+              "h": 5,
+              "kind": "rect",
+              "w": 150.0,
+              "x": 19.0,
+              "y": -7
+            },
+            {
+              "color": "#44344a",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": 165.0,
+              "y": -140
+            },
+            {
+              "color": "#44344a",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": 19.0,
+              "y": -140
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 148.0,
+              "x": 20.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": 166.0,
+              "y": -140
+            },
+            {
+              "color": "#e9dec8",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": 20.0,
+              "y": -140
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 94.0,
+              "y": -147
+            },
+            {
+              "color": "#e9dec820",
+              "h": 149,
+              "kind": "rect",
+              "w": 166.0,
+              "x": -277.0,
+              "y": -149
+            },
+            {
+              "color": "#44344a",
+              "h": 5,
+              "kind": "rect",
+              "w": 168.0,
+              "x": -278.0,
+              "y": -7
+            },
+            {
+              "color": "#44344a",
+              "h": 149,
+              "kind": "rect",
+              "w": 4,
+              "x": -114.0,
+              "y": -149
+            },
+            {
+              "color": "#44344a",
+              "h": 149,
+              "kind": "rect",
+              "w": 4,
+              "x": -278.0,
+              "y": -149
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 166.0,
+              "x": -277.0,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 149,
+              "kind": "rect",
+              "w": 2,
+              "x": -113.0,
+              "y": -149
+            },
+            {
+              "color": "#e9dec8",
+              "h": 149,
+              "kind": "rect",
+              "w": 2,
+              "x": -277.0,
+              "y": -149
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -194.0,
+              "y": -156
+            }
+          ],
+          "box": [
+            389,
+            359,
+            86,
+            61
+          ],
+          "file": "field-packed/legend-prism-slime-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 61,
+          "hover": 0,
+          "id": "legend-frostmoon_prism_slime",
+          "name": "プリズムスライム",
+          "species": "field-scene-legend-prism-slime-field-brace",
+          "x": 544.0,
+          "y": 480
+        }
+      ],
+      "tick": 0
     }
   },
   "geo-field-court": {
@@ -80159,6 +82503,988 @@
         }
       ],
       "tick": 64
+    }
+  },
+  "sky-maha-pavilion-court": {
+    "first-strike": {
+      "camera": 271,
+      "label": "楼閣の三連砂柱・1段目の発動",
+      "move": "SM02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5227272727272727,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 156,
+              "kind": "rect",
+              "w": 144.0,
+              "x": 18.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e68",
+              "h": 156,
+              "kind": "rect",
+              "w": 144.0,
+              "x": 18.0,
+              "y": -156
+            },
+            {
+              "color": "#49372a",
+              "h": 5,
+              "kind": "rect",
+              "w": 146.0,
+              "x": 17.0,
+              "y": -7
+            },
+            {
+              "color": "#49372a",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": 159.0,
+              "y": -156
+            },
+            {
+              "color": "#49372a",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": 17.0,
+              "y": -156
+            },
+            {
+              "color": "#49372a",
+              "h": 4,
+              "kind": "rect",
+              "w": 144.0,
+              "x": 18.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 144.0,
+              "x": 18.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": 160.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": 18.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 90.0,
+              "y": -163
+            },
+            {
+              "color": "#edd98e20",
+              "h": 185,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -166.0,
+              "y": -185
+            },
+            {
+              "color": "#49372a",
+              "h": 5,
+              "kind": "rect",
+              "w": 174.0,
+              "x": -167.0,
+              "y": -7
+            },
+            {
+              "color": "#49372a",
+              "h": 185,
+              "kind": "rect",
+              "w": 4,
+              "x": 3.0,
+              "y": -185
+            },
+            {
+              "color": "#49372a",
+              "h": 185,
+              "kind": "rect",
+              "w": 4,
+              "x": -167.0,
+              "y": -185
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -166.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 185,
+              "kind": "rect",
+              "w": 2,
+              "x": 4.0,
+              "y": -185
+            },
+            {
+              "color": "#edd98e",
+              "h": 185,
+              "kind": "rect",
+              "w": 2,
+              "x": -166.0,
+              "y": -185
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -80.0,
+              "y": -192
+            },
+            {
+              "color": "#edd98e20",
+              "h": 156,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -322.0,
+              "y": -156
+            },
+            {
+              "color": "#49372a",
+              "h": 5,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -323.0,
+              "y": -7
+            },
+            {
+              "color": "#49372a",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": -181.0,
+              "y": -156
+            },
+            {
+              "color": "#49372a",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": -323.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -322.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": -180.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": -322.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -250.0,
+              "y": -163
+            }
+          ],
+          "box": [
+            674,
+            187,
+            88,
+            89
+          ],
+          "file": "field-packed/legend-maha-vasudevayaputra-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 89,
+          "hover": 0,
+          "id": "legend-mondstadt_maha_vasudevayaputra",
+          "name": "マハーヴァスデーヴァヤプトラ太子",
+          "species": "field-scene-legend-maha-vasudevayaputra-field-strike",
+          "x": 516.0,
+          "y": 480
+        }
+      ],
+      "tick": 74
+    },
+    "recovery": {
+      "camera": 271,
+      "label": "楼閣の三連砂柱・反撃の隙",
+      "move": "SM02",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.5769230769230769,
+          "box": [
+            387,
+            193,
+            78,
+            83
+          ],
+          "file": "field-packed/legend-maha-vasudevayaputra-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 83,
+          "hover": 0,
+          "id": "legend-mondstadt_maha_vasudevayaputra",
+          "name": "マハーヴァスデーヴァヤプトラ太子",
+          "species": "field-scene-legend-maha-vasudevayaputra-field-brace",
+          "x": 516.0,
+          "y": 480
+        }
+      ],
+      "tick": 187
+    },
+    "second-strike": {
+      "camera": 271,
+      "label": "楼閣の三連砂柱・2段目の発動",
+      "move": "SM02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5227272727272727,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 185,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -166.0,
+              "y": -185
+            },
+            {
+              "color": "#edd98e68",
+              "h": 185,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -166.0,
+              "y": -185
+            },
+            {
+              "color": "#49372a",
+              "h": 5,
+              "kind": "rect",
+              "w": 174.0,
+              "x": -167.0,
+              "y": -7
+            },
+            {
+              "color": "#49372a",
+              "h": 185,
+              "kind": "rect",
+              "w": 4,
+              "x": 3.0,
+              "y": -185
+            },
+            {
+              "color": "#49372a",
+              "h": 185,
+              "kind": "rect",
+              "w": 4,
+              "x": -167.0,
+              "y": -185
+            },
+            {
+              "color": "#49372a",
+              "h": 4,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -166.0,
+              "y": -185
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -166.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 185,
+              "kind": "rect",
+              "w": 2,
+              "x": 4.0,
+              "y": -185
+            },
+            {
+              "color": "#edd98e",
+              "h": 185,
+              "kind": "rect",
+              "w": 2,
+              "x": -166.0,
+              "y": -185
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -80.0,
+              "y": -192
+            },
+            {
+              "color": "#edd98e20",
+              "h": 156,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -322.0,
+              "y": -156
+            },
+            {
+              "color": "#49372a",
+              "h": 5,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -323.0,
+              "y": -7
+            },
+            {
+              "color": "#49372a",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": -181.0,
+              "y": -156
+            },
+            {
+              "color": "#49372a",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": -323.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -322.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": -180.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": -322.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -250.0,
+              "y": -163
+            }
+          ],
+          "box": [
+            674,
+            187,
+            88,
+            89
+          ],
+          "file": "field-packed/legend-maha-vasudevayaputra-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 89,
+          "hover": 0,
+          "id": "legend-mondstadt_maha_vasudevayaputra",
+          "name": "マハーヴァスデーヴァヤプトラ太子",
+          "species": "field-scene-legend-maha-vasudevayaputra-field-strike",
+          "x": 516.0,
+          "y": 480
+        }
+      ],
+      "tick": 118
+    },
+    "signature": {
+      "camera": 271,
+      "label": "砂礫を伴う踏み込み・発動",
+      "move": "SM01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5227272727272727,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 86,
+              "kind": "rect",
+              "w": 430,
+              "x": -364.15,
+              "y": -86
+            },
+            {
+              "color": "#edd98e68",
+              "h": 86,
+              "kind": "rect",
+              "w": 123.85000000000002,
+              "x": -58.0,
+              "y": -86
+            },
+            {
+              "color": "#49372a",
+              "h": 5,
+              "kind": "rect",
+              "w": 432,
+              "x": -365.15,
+              "y": -7
+            },
+            {
+              "color": "#49372a",
+              "h": 86,
+              "kind": "rect",
+              "w": 4,
+              "x": -365.15,
+              "y": -86
+            },
+            {
+              "color": "#49372a",
+              "h": 86,
+              "kind": "rect",
+              "w": 4,
+              "x": 62.85000000000002,
+              "y": -86
+            },
+            {
+              "color": "#49372a",
+              "h": 4,
+              "kind": "rect",
+              "w": 123.85000000000002,
+              "x": -58.0,
+              "y": -86
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 430,
+              "x": -364.15,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 86,
+              "kind": "rect",
+              "w": 2,
+              "x": -364.15,
+              "y": -86
+            },
+            {
+              "color": "#edd98e",
+              "h": 86,
+              "kind": "rect",
+              "w": 2,
+              "x": 63.85000000000002,
+              "y": -86
+            }
+          ],
+          "box": [
+            674,
+            187,
+            88,
+            89
+          ],
+          "file": "field-packed/legend-maha-vasudevayaputra-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 89,
+          "hover": 0,
+          "id": "legend-mondstadt_maha_vasudevayaputra",
+          "name": "マハーヴァスデーヴァヤプトラ太子",
+          "species": "field-scene-legend-maha-vasudevayaputra-field-strike",
+          "x": 822.15,
+          "y": 480
+        }
+      ],
+      "tick": 67
+    },
+    "signature-recovery": {
+      "camera": 271,
+      "label": "砂礫を伴う踏み込み・反撃の隙",
+      "move": "SM01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5769230769230769,
+          "box": [
+            387,
+            193,
+            78,
+            83
+          ],
+          "file": "field-packed/legend-maha-vasudevayaputra-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 83,
+          "hover": 0,
+          "id": "legend-mondstadt_maha_vasudevayaputra",
+          "name": "マハーヴァスデーヴァヤプトラ太子",
+          "species": "field-scene-legend-maha-vasudevayaputra-field-brace",
+          "x": 516.0,
+          "y": 480
+        }
+      ],
+      "tick": 107
+    },
+    "signature-warning": {
+      "camera": 271,
+      "label": "砂礫を伴う踏み込み・予告",
+      "move": "SM01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5769230769230769,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 86,
+              "kind": "rect",
+              "w": 430,
+              "x": -372,
+              "y": -86
+            },
+            {
+              "color": "#49372a",
+              "h": 5,
+              "kind": "rect",
+              "w": 432,
+              "x": -373,
+              "y": -7
+            },
+            {
+              "color": "#49372a",
+              "h": 86,
+              "kind": "rect",
+              "w": 4,
+              "x": -373,
+              "y": -86
+            },
+            {
+              "color": "#49372a",
+              "h": 86,
+              "kind": "rect",
+              "w": 4,
+              "x": 55,
+              "y": -86
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 430,
+              "x": -372,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 86,
+              "kind": "rect",
+              "w": 2,
+              "x": -372,
+              "y": -86
+            },
+            {
+              "color": "#edd98e",
+              "h": 86,
+              "kind": "rect",
+              "w": 2,
+              "x": 56,
+              "y": -86
+            }
+          ],
+          "box": [
+            387,
+            193,
+            78,
+            83
+          ],
+          "file": "field-packed/legend-maha-vasudevayaputra-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 83,
+          "hover": 0,
+          "id": "legend-mondstadt_maha_vasudevayaputra",
+          "name": "マハーヴァスデーヴァヤプトラ太子",
+          "species": "field-scene-legend-maha-vasudevayaputra-field-brace",
+          "x": 830,
+          "y": 480
+        }
+      ],
+      "tick": 66
+    },
+    "third-strike": {
+      "camera": 271,
+      "label": "楼閣の三連砂柱・3段目の発動",
+      "move": "SM02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.5227272727272727,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 156,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -322.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e68",
+              "h": 156,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -322.0,
+              "y": -156
+            },
+            {
+              "color": "#49372a",
+              "h": 5,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -323.0,
+              "y": -7
+            },
+            {
+              "color": "#49372a",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": -181.0,
+              "y": -156
+            },
+            {
+              "color": "#49372a",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": -323.0,
+              "y": -156
+            },
+            {
+              "color": "#49372a",
+              "h": 4,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -322.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -322.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": -180.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": -322.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -250.0,
+              "y": -163
+            }
+          ],
+          "box": [
+            674,
+            187,
+            88,
+            89
+          ],
+          "file": "field-packed/legend-maha-vasudevayaputra-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 89,
+          "hover": 0,
+          "id": "legend-mondstadt_maha_vasudevayaputra",
+          "name": "マハーヴァスデーヴァヤプトラ太子",
+          "species": "field-scene-legend-maha-vasudevayaputra-field-strike",
+          "x": 516.0,
+          "y": 480
+        }
+      ],
+      "tick": 165
+    },
+    "warning": {
+      "camera": 271,
+      "label": "楼閣の三連砂柱・予告",
+      "move": "SM02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5769230769230769,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 156,
+              "kind": "rect",
+              "w": 144.0,
+              "x": 18.0,
+              "y": -156
+            },
+            {
+              "color": "#49372a",
+              "h": 5,
+              "kind": "rect",
+              "w": 146.0,
+              "x": 17.0,
+              "y": -7
+            },
+            {
+              "color": "#49372a",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": 159.0,
+              "y": -156
+            },
+            {
+              "color": "#49372a",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": 17.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 144.0,
+              "x": 18.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": 160.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": 18.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 90.0,
+              "y": -163
+            },
+            {
+              "color": "#edd98e20",
+              "h": 185,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -166.0,
+              "y": -185
+            },
+            {
+              "color": "#49372a",
+              "h": 5,
+              "kind": "rect",
+              "w": 174.0,
+              "x": -167.0,
+              "y": -7
+            },
+            {
+              "color": "#49372a",
+              "h": 185,
+              "kind": "rect",
+              "w": 4,
+              "x": 3.0,
+              "y": -185
+            },
+            {
+              "color": "#49372a",
+              "h": 185,
+              "kind": "rect",
+              "w": 4,
+              "x": -167.0,
+              "y": -185
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -166.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 185,
+              "kind": "rect",
+              "w": 2,
+              "x": 4.0,
+              "y": -185
+            },
+            {
+              "color": "#edd98e",
+              "h": 185,
+              "kind": "rect",
+              "w": 2,
+              "x": -166.0,
+              "y": -185
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -80.0,
+              "y": -192
+            },
+            {
+              "color": "#edd98e20",
+              "h": 156,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -322.0,
+              "y": -156
+            },
+            {
+              "color": "#49372a",
+              "h": 5,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -323.0,
+              "y": -7
+            },
+            {
+              "color": "#49372a",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": -181.0,
+              "y": -156
+            },
+            {
+              "color": "#49372a",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": -323.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -322.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": -180.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": -322.0,
+              "y": -156
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -250.0,
+              "y": -163
+            }
+          ],
+          "box": [
+            387,
+            193,
+            78,
+            83
+          ],
+          "file": "field-packed/legend-maha-vasudevayaputra-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 83,
+          "hover": 0,
+          "id": "legend-mondstadt_maha_vasudevayaputra",
+          "name": "マハーヴァスデーヴァヤプトラ太子",
+          "species": "field-scene-legend-maha-vasudevayaputra-field-brace",
+          "x": 516.0,
+          "y": 480
+        }
+      ],
+      "tick": 0
     }
   },
   "sne-ancient-mouse-den": {
