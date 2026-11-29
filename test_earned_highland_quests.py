@@ -8,7 +8,7 @@ from test_earned_branch_quests import Journey, quests
 from test_earned_terrain_quests import battle, finish, start, verify_reports
 
 
-def dragonspine(trip=None, *, on_shelter=None):
+def dragonspine(trip=None, *, on_shelter=None, fight_hare=None):
     camp = 'dragonspine-camp'
     shelf, notch, lee, shelter = 'spine-observation-shelf', 'spine-wind-notch', 'spine-lee-walk', 'spine-shelter'
     first, second, third = 'spine-noon-pattern', 'spine-wind-route', 'spine-ridge-record'
@@ -35,8 +35,12 @@ def dragonspine(trip=None, *, on_shelter=None):
     trip.travel(lee)
     trip.travel(shelter)
     trip.act('story_accept:' + third)
-    trip.travel('spine-trace-ridge')
-    battle(trip, third, 1)
+    if fight_hare:
+        fight_hare(trip)
+        assert trip.state.story.node == 'spine-trace-ridge' and trip.state.story.quests[third].count == 1
+    else:
+        trip.travel('spine-trace-ridge')
+        battle(trip, third, 1)
     trip.mark(third, 2)
     trip.travel(shelter)
     trip.mark(third, 3)

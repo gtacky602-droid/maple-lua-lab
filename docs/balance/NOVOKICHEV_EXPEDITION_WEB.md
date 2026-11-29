@@ -36,3 +36,5 @@ node test_ice_expedition.mjs
 ブラウザの検査にはポート8860のラボと、Lua検査で書き出すローカルの検証用セーブを使います。Chromeでは刻印0で、設備の上段・下段、連絡坑のセーブ再開、67.3秒でのボス討伐、拠点への帰還と報告を確認しました。 [Lua検査](../../evidence/ice-expedition-lua.json) · [Chrome検査](../../evidence/ice-expedition-browser.json)
 
 甲殻が開いた同じフレームで、画面全体の描画命令は標準矩形8,813件、軽量16色2,333件でした。軽量化後も持ち上がった甲殻と橙色の核を見分けられます。 [PNG表示](../../evidence/ice-expedition-boss-png.png) · [軽量16色](../../evidence/ice-expedition-boss-light.png) · [生成記録](../../evidence/ice-crawler-art.json)
+
+氷殻の最深室のM地図から「この地点の背景を比較」を開くと、氷圧と氷柱の予告、発動、甲殻が開く場面を選べます。獲得済みLv200で連絡坑の見張り3体を倒して入場し、氷圧はジャンプ、氷柱は横移動で回避したことを確認しました。 [進行と実戦の検証](../../evidence/earned-crawler-hare-scenes.json)

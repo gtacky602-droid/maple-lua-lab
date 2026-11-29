@@ -72664,6 +72664,562 @@
       "tick": 69
     }
   },
+  "novo-ice-vault": {
+    "ic01-active-1": {
+      "camera": 400,
+      "label": "足元の氷圧・発動",
+      "move": "IC01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.4742138364779874,
+          "behind": [
+            {
+              "color": "#baf0ff78",
+              "h": 64,
+              "kind": "rect",
+              "w": 447.9999999999999,
+              "x": -224.0,
+              "y": -64
+            },
+            {
+              "color": "#e2f7ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 447.9999999999999,
+              "x": -224.0,
+              "y": -6
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -218.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -186.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -154.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -122.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -90.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -58.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -26.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": 6.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": 38.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": 70.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": 102.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": 134.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": 166.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": 198.0,
+              "y": -64
+            }
+          ],
+          "box": [
+            145,
+            198,
+            795,
+            440
+          ],
+          "file": "field-boss-packed/ice-crawler-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "original-ice-crawler",
+          "name": "氷継ぎの岩這い",
+          "species": "field-scene-ice-crawler-field-idle",
+          "x": 928.7999999999998,
+          "y": 480
+        }
+      ],
+      "tick": 75
+    },
+    "ic01-recovery": {
+      "camera": 400,
+      "label": "足元の氷圧の後・甲殻が開く・反撃",
+      "move": "IC01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.4758961681087763,
+          "box": [
+            1211,
+            63,
+            809,
+            574
+          ],
+          "file": "field-boss-packed/ice-crawler-field-open-sprites-v1.json",
+          "flip": false,
+          "h": 151,
+          "hover": 0,
+          "id": "original-ice-crawler",
+          "name": "氷継ぎの岩這い",
+          "species": "field-scene-ice-crawler-field-open",
+          "x": 928.7999999999998,
+          "y": 480
+        }
+      ],
+      "tick": 98
+    },
+    "ic01-warning": {
+      "camera": 400,
+      "label": "足元の氷圧・予告",
+      "move": "IC01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.4742138364779874,
+          "behind": [
+            {
+              "color": "#9fe2ff24",
+              "h": 64,
+              "kind": "rect",
+              "w": 447.9999999999999,
+              "x": -224.0,
+              "y": -64
+            },
+            {
+              "color": "#8fe3ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 447.9999999999999,
+              "x": -224.0,
+              "y": -6
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -218.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -186.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -154.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -122.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -90.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -58.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -26.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": 6.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": 38.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": 70.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": 102.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": 134.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": 166.0,
+              "y": -64
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": 198.0,
+              "y": -64
+            }
+          ],
+          "box": [
+            145,
+            198,
+            795,
+            440
+          ],
+          "file": "field-boss-packed/ice-crawler-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "original-ice-crawler",
+          "name": "氷継ぎの岩這い",
+          "species": "field-scene-ice-crawler-field-idle",
+          "x": 928.7999999999998,
+          "y": 480
+        }
+      ],
+      "tick": 74
+    },
+    "ic02-active-1": {
+      "camera": 523,
+      "label": "氷柱の断面・発動",
+      "move": "IC02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.4742138364779874,
+          "behind": [
+            {
+              "color": "#baf0ff78",
+              "h": 240,
+              "kind": "rect",
+              "w": 192.0,
+              "x": -220.79999999999984,
+              "y": -240
+            },
+            {
+              "color": "#e2f7ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 192.0,
+              "x": -220.79999999999984,
+              "y": -6
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -214.79999999999984,
+              "y": -240
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -182.79999999999984,
+              "y": -240
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -150.79999999999984,
+              "y": -240
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -118.79999999999984,
+              "y": -240
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -86.79999999999984,
+              "y": -240
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -54.79999999999984,
+              "y": -240
+            }
+          ],
+          "box": [
+            145,
+            198,
+            795,
+            440
+          ],
+          "file": "field-boss-packed/ice-crawler-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "original-ice-crawler",
+          "name": "氷継ぎの岩這い",
+          "species": "field-scene-ice-crawler-field-idle",
+          "x": 928.7999999999998,
+          "y": 480
+        }
+      ],
+      "tick": 69
+    },
+    "ic02-recovery": {
+      "camera": 523,
+      "label": "氷柱の断面の後・甲殻が開く・反撃",
+      "move": "IC02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.4758961681087763,
+          "box": [
+            1211,
+            63,
+            809,
+            574
+          ],
+          "file": "field-boss-packed/ice-crawler-field-open-sprites-v1.json",
+          "flip": false,
+          "h": 151,
+          "hover": 0,
+          "id": "original-ice-crawler",
+          "name": "氷継ぎの岩這い",
+          "species": "field-scene-ice-crawler-field-open",
+          "x": 928.7999999999998,
+          "y": 480
+        }
+      ],
+      "tick": 90
+    },
+    "ic02-warning": {
+      "camera": 523,
+      "label": "氷柱の断面・予告",
+      "move": "IC02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.4742138364779874,
+          "behind": [
+            {
+              "color": "#9fe2ff24",
+              "h": 240,
+              "kind": "rect",
+              "w": 192.0,
+              "x": -220.79999999999984,
+              "y": -240
+            },
+            {
+              "color": "#8fe3ff",
+              "h": 6,
+              "kind": "rect",
+              "w": 192.0,
+              "x": -220.79999999999984,
+              "y": -6
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -214.79999999999984,
+              "y": -240
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -182.79999999999984,
+              "y": -240
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -150.79999999999984,
+              "y": -240
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -118.79999999999984,
+              "y": -240
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -86.79999999999984,
+              "y": -240
+            },
+            {
+              "color": "#b7e7fc",
+              "h": 2,
+              "kind": "rect",
+              "w": 10,
+              "x": -54.79999999999984,
+              "y": -240
+            }
+          ],
+          "box": [
+            145,
+            198,
+            795,
+            440
+          ],
+          "file": "field-boss-packed/ice-crawler-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "original-ice-crawler",
+          "name": "氷継ぎの岩這い",
+          "species": "field-scene-ice-crawler-field-idle",
+          "x": 928.7999999999998,
+          "y": 480
+        }
+      ],
+      "tick": 68
+    }
+  },
   "ocean-judge-legend-pool": {
     "fw11-active-1": {
       "camera": 293,
@@ -92635,6 +93191,1035 @@
         }
       ],
       "tick": 69
+    }
+  },
+  "spine-trace-ridge": {
+    "rh01-active-1": {
+      "camera": 506,
+      "label": "片側の岩薙ぎ・発動",
+      "move": "RH01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.48881789137380194,
+          "behind": [
+            {
+              "color": "#c8f5ff74",
+              "h": 66,
+              "kind": "rect",
+              "w": 292.0,
+              "x": -283.0,
+              "y": -66
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -279.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -262.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -245.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -228.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -211.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -194.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -177.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -160.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -143.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -126.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -109.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -92.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -75.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -58.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -41.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -24.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -7.0,
+              "y": -5
+            }
+          ],
+          "box": [
+            297,
+            40,
+            939,
+            923
+          ],
+          "file": "field-boss-packed/rime-hare-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "original-rime-hare",
+          "name": "霜紋の岩兎",
+          "species": "field-scene-rime-hare-field-idle",
+          "x": 910.3333333333339,
+          "y": 480
+        }
+      ],
+      "tick": 62
+    },
+    "rh01-recovery": {
+      "camera": 562,
+      "label": "片側の岩薙ぎの後・足が止まる・反撃",
+      "move": "RH01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.48881789137380194,
+          "box": [
+            297,
+            40,
+            939,
+            923
+          ],
+          "file": "field-boss-packed/rime-hare-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "original-rime-hare",
+          "marks": [
+            {
+              "color": "#f9d389",
+              "h": 3,
+              "kind": "rect",
+              "w": 34,
+              "x": -17.0,
+              "y": -4
+            }
+          ],
+          "name": "霜紋の岩兎",
+          "species": "field-scene-rime-hare-field-idle",
+          "x": 910.3333333333339,
+          "y": 480
+        }
+      ],
+      "tick": 83
+    },
+    "rh01-warning": {
+      "camera": 502,
+      "label": "片側の岩薙ぎ・予告",
+      "move": "RH01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.48881789137380194,
+          "behind": [
+            {
+              "color": "#acdfff20",
+              "h": 66,
+              "kind": "rect",
+              "w": 292.0,
+              "x": -283.0,
+              "y": -66
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -279.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -262.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -245.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -228.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -211.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -194.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -177.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -160.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -143.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -126.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -109.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -92.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -75.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -58.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -41.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -24.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -7.0,
+              "y": -5
+            }
+          ],
+          "box": [
+            297,
+            40,
+            939,
+            923
+          ],
+          "file": "field-boss-packed/rime-hare-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "original-rime-hare",
+          "name": "霜紋の岩兎",
+          "species": "field-scene-rime-hare-field-idle",
+          "x": 910.3333333333339,
+          "y": 480
+        }
+      ],
+      "tick": 61
+    },
+    "rh02-active-1": {
+      "camera": 516,
+      "label": "霜棚の二拍・1拍目の発動",
+      "move": "RH02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.48881789137380194,
+          "behind": [
+            {
+              "color": "#c8f5ff74",
+              "h": 97,
+              "kind": "rect",
+              "w": 214.0,
+              "x": 122.0,
+              "y": -97
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 126.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 143.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 160.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 177.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 194.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 211.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 228.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 245.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 262.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 279.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 296.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 313.0,
+              "y": -5
+            },
+            {
+              "color": "#acdfff20",
+              "h": 97,
+              "kind": "rect",
+              "w": 214.0,
+              "x": -336.0,
+              "y": -97
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -332.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -315.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -298.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -281.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -264.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -247.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -230.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -213.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -196.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -179.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -162.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -145.0,
+              "y": -5
+            }
+          ],
+          "box": [
+            297,
+            40,
+            939,
+            923
+          ],
+          "file": "field-boss-packed/rime-hare-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "original-rime-hare",
+          "name": "霜紋の岩兎",
+          "species": "field-scene-rime-hare-field-idle",
+          "x": 910.3333333333339,
+          "y": 480
+        }
+      ],
+      "tick": 57
+    },
+    "rh02-active-2": {
+      "camera": 516,
+      "label": "霜棚の二拍・2拍目の発動",
+      "move": "RH02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.48881789137380194,
+          "behind": [
+            {
+              "color": "#c8f5ff74",
+              "h": 97,
+              "kind": "rect",
+              "w": 214.0,
+              "x": -336.0,
+              "y": -97
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -332.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -315.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -298.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -281.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -264.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -247.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -230.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -213.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -196.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -179.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -162.0,
+              "y": -5
+            },
+            {
+              "color": "#f0fdff",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -145.0,
+              "y": -5
+            }
+          ],
+          "box": [
+            297,
+            40,
+            939,
+            923
+          ],
+          "file": "field-boss-packed/rime-hare-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "original-rime-hare",
+          "name": "霜紋の岩兎",
+          "species": "field-scene-rime-hare-field-idle",
+          "x": 910.3333333333339,
+          "y": 480
+        }
+      ],
+      "tick": 92
+    },
+    "rh02-recovery": {
+      "camera": 516,
+      "label": "霜棚の二拍の後・足が止まる・反撃",
+      "move": "RH02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.48881789137380194,
+          "box": [
+            297,
+            40,
+            939,
+            923
+          ],
+          "file": "field-boss-packed/rime-hare-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "original-rime-hare",
+          "marks": [
+            {
+              "color": "#f9d389",
+              "h": 3,
+              "kind": "rect",
+              "w": 34,
+              "x": -17.0,
+              "y": -4
+            }
+          ],
+          "name": "霜紋の岩兎",
+          "species": "field-scene-rime-hare-field-idle",
+          "x": 910.3333333333339,
+          "y": 480
+        }
+      ],
+      "tick": 111
+    },
+    "rh02-warning": {
+      "camera": 516,
+      "label": "霜棚の二拍・予告",
+      "move": "RH02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.48881789137380194,
+          "behind": [
+            {
+              "color": "#acdfff20",
+              "h": 97,
+              "kind": "rect",
+              "w": 214.0,
+              "x": 122.0,
+              "y": -97
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 126.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 143.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 160.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 177.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 194.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 211.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 228.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 245.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 262.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 279.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 296.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": 313.0,
+              "y": -5
+            },
+            {
+              "color": "#acdfff20",
+              "h": 97,
+              "kind": "rect",
+              "w": 214.0,
+              "x": -336.0,
+              "y": -97
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -332.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -315.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -298.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -281.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -264.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -247.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -230.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -213.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -196.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -179.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -162.0,
+              "y": -5
+            },
+            {
+              "color": "#aadceb",
+              "h": 4,
+              "kind": "rect",
+              "w": 9,
+              "x": -145.0,
+              "y": -5
+            }
+          ],
+          "box": [
+            297,
+            40,
+            939,
+            923
+          ],
+          "file": "field-boss-packed/rime-hare-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "original-rime-hare",
+          "name": "霜紋の岩兎",
+          "species": "field-scene-rime-hare-field-idle",
+          "x": 910.3333333333339,
+          "y": 480
+        }
+      ],
+      "tick": 56
     }
   },
   "spiritspeaker-field-grotto": {

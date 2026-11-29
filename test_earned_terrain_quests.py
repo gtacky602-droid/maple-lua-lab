@@ -188,7 +188,7 @@ def bygone(trip=None):
     return verify_reports(trip, first, second, third)
 
 
-def novo(trip=None):
+def novo(trip=None, *, fight_crawler=None):
     camp, works, passage, vault = 'novokichev-camp', 'novo-frozen-works', 'novo-drift-passage', 'novo-ice-vault'
     first, second, third = 'novo-expedition-ready', 'novo-equipment-route', 'novo-return-report'
     trip = start(first, 'snezhnaya-hub', 'lv200-save.json', trip=trip)
@@ -217,9 +217,16 @@ def novo(trip=None):
     assert finish(trip, second)[0]['gateX'] == 1435
     trip.act('story_accept:' + third)
     trip.travel(passage)
+    if fight_crawler:
+        assert trip.guide(vault)['status'] == 'blocked'
     battle(trip, third, 1)
-    trip.travel(vault)
-    battle(trip, third, 2)
+    if fight_crawler:
+        assert trip.guide(vault)['status'] == 'ready'
+        fight_crawler(trip)
+        assert trip.state.story.node == vault and trip.state.story.quests[third].count == 2
+    else:
+        trip.travel(vault)
+        battle(trip, third, 2)
     trip.mark(third, 3)
     assert len(trip.travel(camp)) == 1
     finish(trip, third)

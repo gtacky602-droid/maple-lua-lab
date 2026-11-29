@@ -1,0 +1,1130 @@
+{
+  "runtime": "standard",
+  "summary": {
+    "arenas": 2,
+    "scenes": 13,
+    "profilesCompared": 3,
+    "sceneProfilePairs": 39,
+    "moves": 4,
+    "attackWindows": 5,
+    "restoredClears": 2,
+    "restoredQuestReports": 6,
+    "packedPoseFiles": 3,
+    "preservedEarlierArenas": 109,
+    "rectangleReductionPercent": {
+      "min": 71.10122358175751,
+      "max": 72.26006191950465,
+      "median": 71.88173698798892
+    },
+    "lightSilhouetteOverlapPercent": {
+      "min": 96.3809772667886,
+      "max": 98.43907916900618,
+      "median": 96.3809772667886
+    }
+  },
+  "lua": {
+    "novo-ice-vault": {
+      "route": [
+        "novokichev-camp",
+        "novo-frozen-works",
+        "novo-drift-passage",
+        "novo-ice-vault"
+      ],
+      "saveKey": "novo-ice-vault",
+      "directScene": "ic02-recovery",
+      "playerLevel": 200,
+      "sourceSha256": "16cc550c90ed3f265150b7073aa6f36154515b650e86e23a3a67f8504cd6c490",
+      "moves": {
+        "IC01": {
+          "active": [
+            {
+              "tick": 75,
+              "lanes": [
+                {
+                  "left": 704.7999999999998,
+                  "right": 1152.7999999999997,
+                  "top": 416
+                }
+              ],
+              "playerX": 800.5,
+              "playerY": 378.1666666666667
+            }
+          ],
+          "warning": {
+            "tick": 74,
+            "barrier": 50,
+            "playerHp": 356,
+            "damageFactor": 0.1
+          },
+          "recovery": {
+            "tick": 98,
+            "barrier": 0,
+            "durationTicks": 155,
+            "playerHp": 356,
+            "damageFactor": 1.28
+          }
+        },
+        "IC02": {
+          "active": [
+            {
+              "tick": 69,
+              "lanes": [
+                {
+                  "left": 708.0,
+                  "right": 900.0,
+                  "top": 240
+                }
+              ],
+              "playerX": 923.0,
+              "playerY": 480
+            }
+          ],
+          "warning": {
+            "tick": 68,
+            "barrier": 50,
+            "playerHp": 356,
+            "damageFactor": 0.1
+          },
+          "recovery": {
+            "tick": 90,
+            "barrier": 0,
+            "durationTicks": 174,
+            "playerHp": 356,
+            "damageFactor": 1.28
+          }
+        }
+      },
+      "bossLevel": 200,
+      "reward": {
+        "killXp": 14818300,
+        "mora": 1230
+      },
+      "restoredClears": 1,
+      "progress": {
+        "sourceSha256": "16cc550c90ed3f265150b7073aa6f36154515b650e86e23a3a67f8504cd6c490",
+        "itineraries": [
+          {
+            "start": "snezhnaya-hub",
+            "destination": "novokichev-camp",
+            "stops": [
+              {
+                "mode": "walk",
+                "level": 140,
+                "region": "region-08",
+                "approach": "現在地から右へ",
+                "id": "snezhnaya-field",
+                "from": "snezhnaya-hub",
+                "name": "スネージナヤ・凍った街道",
+                "label": "徒歩",
+                "previewX": 1380
+              },
+              {
+                "level": 140,
+                "name": "ノヴォキッチェヴ（仮構造）・入口拠点",
+                "from": "snezhnaya-field",
+                "region": "branch-09",
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "novokichev-camp",
+                "previewX": 720
+              }
+            ]
+          },
+          {
+            "start": "novokichev-camp",
+            "destination": "novokichev-camp",
+            "stops": []
+          },
+          {
+            "start": "novokichev-camp",
+            "destination": "novo-frozen-works",
+            "stops": [
+              {
+                "mode": "walk",
+                "level": 198,
+                "region": "branch-09",
+                "approach": "現在地から右へ",
+                "id": "novo-frozen-works",
+                "from": "novokichev-camp",
+                "name": "凍止設備の通路",
+                "label": "徒歩",
+                "previewX": 1050
+              }
+            ]
+          },
+          {
+            "start": "novokichev-camp",
+            "destination": "novo-frozen-works",
+            "stops": [
+              {
+                "mode": "walk",
+                "level": 198,
+                "region": "branch-09",
+                "approach": "現在地から右へ",
+                "id": "novo-frozen-works",
+                "from": "novokichev-camp",
+                "name": "凍止設備の通路",
+                "label": "徒歩",
+                "previewX": 1050
+              }
+            ]
+          },
+          {
+            "start": "novo-frozen-works",
+            "destination": "novokichev-camp",
+            "stops": [
+              {
+                "level": 140,
+                "mode": "walk",
+                "approach": "現在地から左へ",
+                "hint": "右側の門",
+                "from": "novo-frozen-works",
+                "name": "ノヴォキッチェヴ（仮構造）・入口拠点",
+                "id": "novokichev-camp",
+                "region": "branch-09",
+                "gateX": 1435,
+                "label": "徒歩",
+                "previewX": 1435
+              }
+            ]
+          },
+          {
+            "start": "novokichev-camp",
+            "destination": "novo-drift-passage",
+            "stops": [
+              {
+                "mode": "walk",
+                "level": 198,
+                "region": "branch-09",
+                "approach": "現在地から左へ",
+                "id": "novo-frozen-works",
+                "from": "novokichev-camp",
+                "name": "凍止設備の通路",
+                "label": "徒歩",
+                "previewX": 1050
+              },
+              {
+                "level": 200,
+                "previewY": 385,
+                "name": "吹き溜まりの連絡坑",
+                "from": "novo-frozen-works",
+                "region": "branch-09",
+                "mode": "walk",
+                "hint": "上段の入口",
+                "label": "徒歩",
+                "id": "novo-drift-passage",
+                "previewX": 1595
+              }
+            ]
+          },
+          {
+            "start": "novo-ice-vault",
+            "destination": "novokichev-camp",
+            "stops": [
+              {
+                "mode": "walk",
+                "level": 140,
+                "region": "branch-09",
+                "approach": "現在地から右へ",
+                "id": "novokichev-camp",
+                "from": "novo-ice-vault",
+                "name": "ノヴォキッチェヴ（仮構造）・入口拠点",
+                "label": "徒歩",
+                "previewX": 1660
+              }
+            ]
+          },
+          {
+            "start": "novokichev-camp",
+            "destination": "novokichev-camp",
+            "stops": []
+          }
+        ],
+        "reports": [
+          {
+            "quest": "novo-expedition-ready",
+            "xp": 19500000,
+            "mora": 9200
+          },
+          {
+            "quest": "novo-equipment-route",
+            "xp": 26800000,
+            "mora": 10800
+          },
+          {
+            "quest": "novo-return-report",
+            "xp": 17133467,
+            "mora": 882270
+          }
+        ],
+        "battles": [
+          {
+            "node": "novo-frozen-works",
+            "targets": [
+              "novo-works-hoist-guard"
+            ],
+            "xp": 1975778,
+            "kills": 1
+          },
+          {
+            "node": "novo-frozen-works",
+            "targets": [
+              "novo-works-wheel-guard"
+            ],
+            "xp": 1975778,
+            "kills": 1
+          },
+          {
+            "node": "novo-drift-passage",
+            "targets": [
+              "novo-drift-west-guard",
+              "novo-drift-upper-guard",
+              "novo-drift-east-guard"
+            ],
+            "xp": 6223686,
+            "kills": 3
+          }
+        ],
+        "locks": [
+          {
+            "node": "novokichev-camp",
+            "target": "novo-frozen-works",
+            "reason": "依頼「最深部へ、急がずに」（報告まで 0/1）　ノヴォキッチェヴ（仮構造）・入口拠点：拠点の装備台で旅人と同行者の装備を確かめる"
+          },
+          {
+            "node": "novo-frozen-works",
+            "target": "novo-drift-passage",
+            "reason": "ノヴォキッチェヴ（仮構造）・入口拠点で依頼「凍った設備に、通り道」を報告してください。"
+          }
+        ],
+        "returns": 0,
+        "restoredReports": [
+          "novo-expedition-ready",
+          "novo-equipment-route",
+          "novo-return-report"
+        ]
+      }
+    },
+    "spine-trace-ridge": {
+      "route": [
+        "spine-shelter",
+        "spine-trace-ridge"
+      ],
+      "saveKey": "spine-trace-ridge",
+      "directScene": "rh02-active-2",
+      "playerLevel": 60,
+      "sourceSha256": "ea146053c9e7e0f9681f45987e6ba7ac6b9ef68c1ab26c9969b715c46dbfbd80",
+      "moves": {
+        "RH01": {
+          "active": [
+            {
+              "tick": 62,
+              "lanes": [
+                {
+                  "left": 627.3333333333339,
+                  "right": 919.3333333333339,
+                  "top": 414
+                }
+              ],
+              "playerX": 905.5,
+              "playerY": 378.1666666666667
+            }
+          ],
+          "warning": {
+            "tick": 61,
+            "barrier": 3,
+            "playerHp": 384,
+            "damageFactor": 0.1
+          },
+          "recovery": {
+            "tick": 83,
+            "barrier": 0,
+            "durationTicks": 192,
+            "playerHp": 384,
+            "damageFactor": 1.22
+          }
+        },
+        "RH02": {
+          "active": [
+            {
+              "tick": 57,
+              "lanes": [
+                {
+                  "left": 1032.333333333334,
+                  "right": 1246.333333333334,
+                  "top": 383
+                }
+              ],
+              "playerX": 916.0,
+              "playerY": 480
+            },
+            {
+              "tick": 92,
+              "lanes": [
+                {
+                  "left": 574.3333333333339,
+                  "right": 788.3333333333339,
+                  "top": 383
+                }
+              ],
+              "playerX": 916.0,
+              "playerY": 480
+            }
+          ],
+          "warning": {
+            "tick": 56,
+            "barrier": 3,
+            "playerHp": 384,
+            "damageFactor": 0.1
+          },
+          "recovery": {
+            "tick": 111,
+            "barrier": 0,
+            "durationTicks": 175,
+            "playerHp": 384,
+            "damageFactor": 1.22
+          }
+        }
+      },
+      "bossLevel": 60,
+      "reward": {
+        "killXp": 39950,
+        "mora": 380
+      },
+      "restoredClears": 1,
+      "progress": {
+        "sourceSha256": "ea146053c9e7e0f9681f45987e6ba7ac6b9ef68c1ab26c9969b715c46dbfbd80",
+        "itineraries": [
+          {
+            "start": "mond-town",
+            "destination": "dragonspine-camp",
+            "stops": [
+              {
+                "mode": "walk",
+                "level": 1,
+                "region": "region-01",
+                "approach": "現在地から右へ",
+                "id": "mond-road",
+                "from": "mond-town",
+                "name": "モンド・南の街道",
+                "label": "徒歩",
+                "previewX": 1380
+              },
+              {
+                "level": 1,
+                "name": "モンド・国境の道",
+                "from": "mond-road",
+                "region": "region-01",
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "mond-border",
+                "previewX": 1380
+              },
+              {
+                "level": 1,
+                "name": "ドラゴンスパイン・入口拠点",
+                "from": "mond-border",
+                "region": "branch-01",
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "dragonspine-camp",
+                "previewX": 720
+              }
+            ]
+          },
+          {
+            "start": "dragonspine-camp",
+            "destination": "spine-observation-shelf",
+            "stops": [
+              {
+                "mode": "walk",
+                "level": 42,
+                "region": "branch-01",
+                "approach": "現在地から右へ",
+                "id": "spine-observation-shelf",
+                "from": "dragonspine-camp",
+                "name": "霜筋の観測棚",
+                "label": "徒歩",
+                "previewX": 1020
+              }
+            ]
+          },
+          {
+            "start": "dragonspine-camp",
+            "destination": "dragonspine-camp",
+            "stops": []
+          },
+          {
+            "start": "dragonspine-camp",
+            "destination": "spine-wind-notch",
+            "stops": [
+              {
+                "mode": "walk",
+                "level": 42,
+                "region": "branch-01",
+                "approach": "現在地から右へ",
+                "id": "spine-observation-shelf",
+                "from": "dragonspine-camp",
+                "name": "霜筋の観測棚",
+                "label": "徒歩",
+                "previewX": 1020
+              },
+              {
+                "level": 52,
+                "name": "風待ちの岩棚",
+                "from": "spine-observation-shelf",
+                "region": "branch-01",
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "spine-wind-notch",
+                "previewX": 1560
+              }
+            ]
+          },
+          {
+            "start": "spine-wind-notch",
+            "destination": "spine-shelter",
+            "stops": [
+              {
+                "level": 52,
+                "mode": "lift",
+                "approach": "現在地から右へ",
+                "previewY": 387,
+                "hint": "上段の入口・風が弱い間に通る・移動に0.8秒",
+                "from": "spine-wind-notch",
+                "name": "峰下の観測小屋",
+                "id": "spine-shelter",
+                "wind": {
+                  "calm": false,
+                  "seconds": 4
+                },
+                "region": "branch-01",
+                "label": "昇降機",
+                "previewX": 614
+              }
+            ]
+          },
+          {
+            "start": "spine-shelter",
+            "destination": "dragonspine-camp",
+            "stops": [
+              {
+                "mode": "walk",
+                "level": 1,
+                "region": "branch-01",
+                "approach": "現在地から左へ",
+                "id": "dragonspine-camp",
+                "from": "spine-shelter",
+                "name": "ドラゴンスパイン・入口拠点",
+                "label": "徒歩",
+                "previewX": 56
+              }
+            ]
+          },
+          {
+            "start": "dragonspine-camp",
+            "destination": "spine-wind-notch",
+            "stops": [
+              {
+                "mode": "walk",
+                "level": 42,
+                "region": "branch-01",
+                "approach": "現在地から右へ",
+                "id": "spine-observation-shelf",
+                "from": "dragonspine-camp",
+                "name": "霜筋の観測棚",
+                "label": "徒歩",
+                "previewX": 1020
+              },
+              {
+                "level": 52,
+                "name": "風待ちの岩棚",
+                "from": "spine-observation-shelf",
+                "region": "branch-01",
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "spine-wind-notch",
+                "previewX": 1560
+              }
+            ]
+          },
+          {
+            "start": "spine-wind-notch",
+            "destination": "spine-lee-walk",
+            "stops": [
+              {
+                "mode": "walk",
+                "level": 52,
+                "region": "branch-01",
+                "approach": "現在地から右へ",
+                "id": "spine-lee-walk",
+                "from": "spine-wind-notch",
+                "name": "雪壁の風よけ道",
+                "label": "徒歩",
+                "previewX": 1440
+              }
+            ]
+          },
+          {
+            "start": "spine-lee-walk",
+            "destination": "spine-shelter",
+            "stops": [
+              {
+                "mode": "walk",
+                "level": 52,
+                "region": "branch-01",
+                "approach": "現在地から右へ",
+                "id": "spine-shelter",
+                "from": "spine-lee-walk",
+                "name": "峰下の観測小屋",
+                "label": "徒歩",
+                "previewX": 1560
+              }
+            ]
+          },
+          {
+            "start": "spine-trace-ridge",
+            "destination": "spine-shelter",
+            "stops": [
+              {
+                "mode": "walk",
+                "level": 52,
+                "region": "branch-01",
+                "approach": "現在地から左へ",
+                "id": "spine-shelter",
+                "from": "spine-trace-ridge",
+                "name": "峰下の観測小屋",
+                "label": "徒歩",
+                "previewX": 57
+              }
+            ]
+          },
+          {
+            "start": "spine-shelter",
+            "destination": "spine-shelter",
+            "stops": []
+          }
+        ],
+        "reports": [
+          {
+            "quest": "spine-noon-pattern",
+            "xp": 12100,
+            "mora": 540
+          },
+          {
+            "quest": "spine-wind-route",
+            "xp": 20400,
+            "mora": 920
+          },
+          {
+            "quest": "spine-ridge-record",
+            "xp": 6649,
+            "mora": 153675
+          }
+        ],
+        "battles": [
+          {
+            "node": "spine-observation-shelf",
+            "targets": [
+              "spine-shelf-near-beetle",
+              "spine-shelf-upper-beetle",
+              "spine-shelf-far-beetle"
+            ],
+            "xp": 501,
+            "kills": 3
+          }
+        ],
+        "locks": [],
+        "returns": 0,
+        "restoredReports": [
+          "spine-noon-pattern",
+          "spine-wind-route",
+          "spine-ridge-record"
+        ]
+      }
+    }
+  },
+  "browser": {
+    "novo-ice-vault": {
+      "entryLevel": 200,
+      "route": [
+        "novokichev-camp",
+        "novo-frozen-works",
+        "novo-drift-passage",
+        "novo-ice-vault"
+      ],
+      "stages": {
+        "ic01-warning": {
+          "label": "足元の氷圧・予告",
+          "move": "IC01",
+          "tick": 74,
+          "camera": 400,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4495,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.77384519703737,
+              "meanRgbError": 3.678642262140874
+            },
+            "h48c32": {
+              "rectangles": 2968,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.95057549085985,
+              "meanRgbError": 5.822784810126582
+            },
+            "h32c16": {
+              "rectangles": 1299,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.43907916900618,
+              "meanRgbError": 9.72838238649327
+            }
+          }
+        },
+        "ic01-active-1": {
+          "label": "足元の氷圧・発動",
+          "move": "IC01",
+          "tick": 75,
+          "camera": 400,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4495,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.77384519703737,
+              "meanRgbError": 3.678642262140874
+            },
+            "h48c32": {
+              "rectangles": 2968,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.95057549085985,
+              "meanRgbError": 5.822784810126582
+            },
+            "h32c16": {
+              "rectangles": 1299,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.43907916900618,
+              "meanRgbError": 9.72838238649327
+            }
+          }
+        },
+        "ic01-recovery": {
+          "label": "足元の氷圧の後・甲殻が開く・反撃",
+          "move": "IC01",
+          "tick": 98,
+          "camera": 400,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4572,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.18150488225157,
+              "meanRgbError": 6.813055997940897
+            },
+            "h48c32": {
+              "rectangles": 3073,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.97202964379632,
+              "meanRgbError": 8.412930756843801
+            },
+            "h32c16": {
+              "rectangles": 1269,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.31728477452569,
+              "meanRgbError": 12.222787878787878
+            }
+          }
+        },
+        "ic02-warning": {
+          "label": "氷柱の断面・予告",
+          "move": "IC02",
+          "tick": 68,
+          "camera": 523,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4487,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.77384519703737,
+              "meanRgbError": 3.678680040044578
+            },
+            "h48c32": {
+              "rectangles": 2960,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.95057549085985,
+              "meanRgbError": 5.822955867259664
+            },
+            "h32c16": {
+              "rectangles": 1291,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.43907916900618,
+              "meanRgbError": 9.72838238649327
+            }
+          }
+        },
+        "ic02-active-1": {
+          "label": "氷柱の断面・発動",
+          "move": "IC02",
+          "tick": 69,
+          "camera": 523,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4487,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.77384519703737,
+              "meanRgbError": 3.678680040044578
+            },
+            "h48c32": {
+              "rectangles": 2960,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.95057549085985,
+              "meanRgbError": 5.822955867259664
+            },
+            "h32c16": {
+              "rectangles": 1291,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.43907916900618,
+              "meanRgbError": 9.72838238649327
+            }
+          }
+        },
+        "ic02-recovery": {
+          "label": "氷柱の断面の後・甲殻が開く・反撃",
+          "move": "IC02",
+          "tick": 90,
+          "camera": 523,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4572,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.18150488225157,
+              "meanRgbError": 6.813055997940897
+            },
+            "h48c32": {
+              "rectangles": 3073,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.97202964379632,
+              "meanRgbError": 8.412898550724638
+            },
+            "h32c16": {
+              "rectangles": 1269,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.31728477452569,
+              "meanRgbError": 12.222787878787878
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "spine-trace-ridge": {
+      "entryLevel": 60,
+      "route": [
+        "spine-shelter",
+        "spine-trace-ridge"
+      ],
+      "stages": {
+        "rh01-warning": {
+          "label": "片側の岩薙ぎ・予告",
+          "move": "RH01",
+          "tick": 61,
+          "camera": 502,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3247,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.96907216494846,
+              "meanRgbError": 8.186253561253562
+            },
+            "h48c32": {
+              "rectangles": 1991,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.81406373452725,
+              "meanRgbError": 10.118380901094955
+            },
+            "h32c16": {
+              "rectangles": 913,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.3809772667886,
+              "meanRgbError": 14.080972391667796
+            }
+          }
+        },
+        "rh01-active-1": {
+          "label": "片側の岩薙ぎ・発動",
+          "move": "RH01",
+          "tick": 62,
+          "camera": 506,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3247,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.96907216494846,
+              "meanRgbError": 8.186253561253562
+            },
+            "h48c32": {
+              "rectangles": 1991,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.81406373452725,
+              "meanRgbError": 10.118380901094955
+            },
+            "h32c16": {
+              "rectangles": 913,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.3809772667886,
+              "meanRgbError": 14.080972391667796
+            }
+          }
+        },
+        "rh01-recovery": {
+          "label": "片側の岩薙ぎの後・足が止まる・反撃",
+          "move": "RH01",
+          "tick": 83,
+          "camera": 562,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3230,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.96907216494846,
+              "meanRgbError": 8.186253561253562
+            },
+            "h48c32": {
+              "rectangles": 1974,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.81406373452725,
+              "meanRgbError": 10.118380901094955
+            },
+            "h32c16": {
+              "rectangles": 896,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.3809772667886,
+              "meanRgbError": 14.080972391667796
+            }
+          }
+        },
+        "rh02-warning": {
+          "label": "霜棚の二拍・予告",
+          "move": "RH02",
+          "tick": 56,
+          "camera": 516,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3255,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.96907216494846,
+              "meanRgbError": 8.186253561253562
+            },
+            "h48c32": {
+              "rectangles": 1999,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.81406373452725,
+              "meanRgbError": 10.118380901094955
+            },
+            "h32c16": {
+              "rectangles": 921,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.3809772667886,
+              "meanRgbError": 14.080972391667796
+            }
+          }
+        },
+        "rh02-active-1": {
+          "label": "霜棚の二拍・1拍目の発動",
+          "move": "RH02",
+          "tick": 57,
+          "camera": 516,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3255,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.96907216494846,
+              "meanRgbError": 8.186253561253562
+            },
+            "h48c32": {
+              "rectangles": 1999,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.81406373452725,
+              "meanRgbError": 10.118380901094955
+            },
+            "h32c16": {
+              "rectangles": 921,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.3809772667886,
+              "meanRgbError": 14.080972391667796
+            }
+          }
+        },
+        "rh02-active-2": {
+          "label": "霜棚の二拍・2拍目の発動",
+          "move": "RH02",
+          "tick": 92,
+          "camera": 516,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3242,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.96907216494846,
+              "meanRgbError": 8.186253561253562
+            },
+            "h48c32": {
+              "rectangles": 1986,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.81406373452725,
+              "meanRgbError": 10.118380901094955
+            },
+            "h32c16": {
+              "rectangles": 908,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.3809772667886,
+              "meanRgbError": 14.080972391667796
+            }
+          }
+        },
+        "rh02-recovery": {
+          "label": "霜棚の二拍の後・足が止まる・反撃",
+          "move": "RH02",
+          "tick": 111,
+          "camera": 516,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3230,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.96907216494846,
+              "meanRgbError": 8.186253561253562
+            },
+            "h48c32": {
+              "rectangles": 1974,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.81406373452725,
+              "meanRgbError": 10.118380901094955
+            },
+            "h32c16": {
+              "rectangles": 896,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.3809772667886,
+              "meanRgbError": 14.080972391667796
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    }
+  }
+}
