@@ -1,5 +1,6 @@
 """Follow earned routes into four Natlan surface encounters and capture live frames."""
 import json
+from collections import Counter
 
 from field_battle_scenes import ROOT, FieldBattleScenes, read
 from experience import LEVELS, RUNTIME_EXP
@@ -73,9 +74,10 @@ def unlock_crystals(trip, arena, shore):
                 elementalAttacker=trip.state.companion, locked=trip.locks)
 
 
-def battle_scenes(trip, spec, slot, scenes):
+def battle_scenes(trip, spec, slot, scenes, *, full_phase_cues=False):
     arena = spec['node']
     group = bool(spec.get('members'))
+    elements = Counter(member['element'] for member in spec.get('members', ()))
     moves = spec['moves']
     primary = max(moves, key=lambda move: len(move['steps']))
     if spec.get('provokeOnly'):
@@ -99,16 +101,24 @@ def battle_scenes(trip, spec, slot, scenes):
             file_id = next(member for member in spec['members'] if member['entity'] == move['member'])
             assert cast.member.id == file_id['entity']
             # Keep direct links to the second strike consistent with other arenas.
-            prefix = '' if move is primary else file_id['element']+'-'
+            element = file_id['element']
+            member_key = element if elements[element] == 1 else move['id'].lower()
+            prefix = '' if move is primary else member_key+'-'
         else:
-            prefix = ''
+            prefix = 'signature-' if full_phase_cues and len(move['steps']) == 1 else ''
         title, tick = move['title'], cast.tick
         windows = move['steps']
+        first = windows[0]['first']
+        warning_due = tick == first-1 if group and full_phase_cues else tick < first
         key = label = None
         if len(windows) == 1 and not group:
-            if tick == windows[0]['first']:
+            if tick == first:
                 key, label = 'signature', title+'・発動'
-        elif tick < windows[0]['first']:
+            elif full_phase_cues and tick == first-1:
+                key, label = prefix+'warning', title+'・予告'
+            elif full_phase_cues and tick == windows[0]['after']:
+                key, label = prefix+'recovery', title+'・反撃の隙'
+        elif warning_due:
             key, label = prefix+'warning', title+'・予告'
         elif tick == windows[-1]['after']:
             key, label = prefix+'recovery', title+'・反撃の隙'
@@ -132,7 +142,8 @@ def battle_scenes(trip, spec, slot, scenes):
         assert len(views) == sum(2+len(move['steps']) for move in moves)
         assert all(len(v['parts']) == len(spec['members']) for v in views.values())
     else:
-        assert len(views) == 3+len(primary['steps'])+int(bool(spec.get('provokeOnly')))
+        expected = sum(2+len(move['steps']) for move in moves) if full_phase_cues else 3+len(primary['steps'])
+        assert len(views) == expected+int(bool(spec.get('provokeOnly')))
     return attacks
 
 

@@ -17,7 +17,7 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--fontaine-lake-legends':'fontaine-lake-legend-scenes','--chenyu-cineas':'chenyu-cineas-scenes',
  '--natlan-night-trials':'natlan-night-trial-scenes','--natlan-entry-legends':'natlan-entry-legend-scenes',
  '--natlan-final-legends':'natlan-final-legend-scenes','--nod-legends':'nod-legend-scenes',
- '--water-legends':'water-legend-scenes'};
+ '--water-legends':'water-legend-scenes','--snez-legends':'snez-legend-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -187,7 +187,7 @@ try{
       'nod-nightmare-shore','nod-gecko-depths','immortal-construct-root-hollow','flugel-tundra-basin',
       'drifting-snow-court','wavebinder-tide-cavern','windrest-vigil-court','chizhang-legend-terrace',
       'witztli-tristars-camp','atocpan-battlegoat-ironclaw-field','fairy-knight-twins-legend-court',
-      'swords-of-the-gorge-legend-rift'].includes(id);
+      'swords-of-the-gorge-legend-rift','sne-novokichev-ore-yard'].includes(id);
      const subjects=selectBoth?scene.parts:scene.parts.slice(-1);
      for(const part of subjects){
       await view.selectOption('#liveSubject',part.id);
