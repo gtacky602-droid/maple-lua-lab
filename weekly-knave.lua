@@ -404,6 +404,32 @@ return function(C)
  end
  local labels={available='構え直し',approach='接近中',warning='予兆',active='攻撃中',recover='後隙',
   transform='凶月の羽化',interrupted='赤宴を中断',exposure='反撃の好機'}
+ local ease=C.stygianEase
+ local function scythePose(c,double,anchor)
+  if not c then return nil,0 end
+  local id=c.key
+  local t=c.t
+  local wind,swing,settle,index=0,0,0,0
+  local stagger=0
+  if id=='WK17' then
+   stagger=ease(t/34)*(1-ease((t-c.move.recovery)/(c.move.total-c.move.recovery)))
+  elseif id=='WK01' or id=='WK02' or id=='WK05' or id=='WK12'
+   or id=='WK10' or id=='WK14' or id=='WK15' then
+   wind,swing,settle,index=C.stygianBeat(t,c.move.windows,c.move.recovery)
+  end
+  if wind+swing+settle+stagger<.001 then return nil,0 end
+  local lead=double and (index%2==0 and -1 or 1) or -1
+  return function(u,v)
+   local above=math.min(1,(1-v)*1.35)
+   local side=u<anchor and -1 or 1
+   local reaches=ease((math.abs(u-anchor)-.12)/.36)*above
+   local leverage=side==lead and 1 or .32
+   local lean=(-8*wind+14*swing-5*settle+10*stagger)*above
+   local rise=8*wind-6*swing+5*settle+8*stagger
+   return lean+side*(15*wind-33*swing+12*settle-17*stagger)*reaches*leverage,
+    rise*above+(-13*wind+19*swing-7*settle+18*stagger)*reaches*leverage
+  end,stagger
+ end
  function controller.observe(f,s,w,spec,mode,profile)
   local v,e,c=f.weeklyBoss,w.primary,w.cast
   v.label=labels[w.phase];v.phaseHp={{name='片鎌',hp=math.max(0,e.hp-spec.secondHp),max=spec.hp-spec.secondHp},
@@ -438,10 +464,11 @@ return function(C)
    b.feastResult={kind='ended'}
   end
   v.knave=b
-  local back={draws={}}
+  local back={draws={},rectIndex=f.rectIndex,rectBatches=f.rectBatches}
   local double=w.form==2 or c and c.key=='WK11' and c.t>=96
-  local height=double and 136 or spec.artHeight
-  if w.phase=='exposure' then height=height-13 end
+  local art=C.knaveWeeklyArt[double and 'double' or 'single']
+  local pose,stagger=scythePose(c,double,art.anchorX or .5)
+  local height=(double and 136 or spec.artHeight)-13*stagger
   if c and c.key=='WK18' and c.t<420 then
    local radius=math.min(61,8+c.t*.59)
    for dy=-60,60,6 do
@@ -451,7 +478,7 @@ return function(C)
     end
    end
   end
-  C.drawTallerHumanArt(back,C.knaveWeeklyArt[double and 'double' or 'single'],e.x-s.camera,e.y,height,mode,profile,e.dir<0,nil,w.clock/60)
+  C.drawTallerHumanArt(back,art,e.x-s.camera,e.y,height,mode,profile,e.dir<0,nil,w.clock/60,pose,5)
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws);f.draws=back.draws
   local function rect(x,y,width,height,color,opacity)
    f.draws[#f.draws+1]={kind='rect',x=x-s.camera,y=y,w=width,h=height,color=color,opacity=opacity}

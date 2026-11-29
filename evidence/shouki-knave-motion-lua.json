@@ -1,0 +1,1216 @@
+{
+  "baseline": "d0169745dce33f8dba4011aa62f817b91d3d9065",
+  "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+  "bosses": {
+    "shouki": {
+      "outcomes": [
+        {
+          "controller": "shouki",
+          "case": "shouki-core-hit",
+          "label": "滅度機4基を壊して胸部に命中",
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "bossHP": 1630,
+          "ticks": 4169,
+          "loadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "stages": [
+            {
+              "name": "p1",
+              "tick": 0,
+              "bossHp": 1630,
+              "armor": 0
+            },
+            {
+              "name": "rise",
+              "tick": 709,
+              "bossHp": 1040,
+              "armor": 0
+            },
+            {
+              "name": "p2",
+              "tick": 948,
+              "bossHp": 1040,
+              "armor": 100
+            },
+            {
+              "name": "trial",
+              "tick": 2159,
+              "bossHp": 1040,
+              "armor": 0
+            },
+            {
+              "name": "collapse",
+              "tick": 2900,
+              "bossHp": 1040,
+              "armor": 0
+            },
+            {
+              "name": "p2",
+              "tick": 3620,
+              "bossHp": 528,
+              "armor": 0
+            }
+          ],
+          "pods": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "outcome": {
+            "kind": "core-hit",
+            "tick": 2960,
+            "exposure": 600,
+            "remainingPods": 0
+          },
+          "counterDamage": 512,
+          "resumedDamage": 0,
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640,
+            "first": false
+          },
+          "expertClears": [
+            2,
+            3
+          ],
+          "partyHp": [
+            104012,
+            103517
+          ],
+          "returns": 0,
+          "trialAimTicks": 774,
+          "trialFlightTicks": 714
+        },
+        {
+          "controller": "shouki",
+          "case": "shouki-timeout",
+          "label": "試練の時間切れから戦闘に復帰",
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "bossHP": 1630,
+          "ticks": 6032,
+          "loadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "stages": [
+            {
+              "name": "p1",
+              "tick": 0,
+              "bossHp": 1630,
+              "armor": 0
+            },
+            {
+              "name": "rise",
+              "tick": 709,
+              "bossHp": 1040,
+              "armor": 0
+            },
+            {
+              "name": "p2",
+              "tick": 948,
+              "bossHp": 1040,
+              "armor": 100
+            },
+            {
+              "name": "trial",
+              "tick": 2159,
+              "bossHp": 1040,
+              "armor": 0
+            },
+            {
+              "name": "failure",
+              "tick": 3599,
+              "bossHp": 1040,
+              "armor": 0
+            },
+            {
+              "name": "p2",
+              "tick": 3959,
+              "bossHp": 1040,
+              "armor": 0
+            },
+            {
+              "name": "trial",
+              "tick": 4859,
+              "bossHp": 232,
+              "armor": 0
+            },
+            {
+              "name": "collapse",
+              "tick": 5691,
+              "bossHp": 232,
+              "armor": 0
+            }
+          ],
+          "pods": [
+            1,
+            2,
+            2,
+            3,
+            4,
+            1
+          ],
+          "outcome": {
+            "kind": "timeout",
+            "tick": 3779,
+            "damage": 72,
+            "remainingPods": 2,
+            "resumedArmor": 0,
+            "resumedAttackable": true,
+            "retry": {
+              "kind": "core-hit",
+              "tick": 5751,
+              "exposure": 600,
+              "remainingPods": 0
+            }
+          },
+          "counterDamage": 232,
+          "resumedDamage": 808,
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640,
+            "first": false
+          },
+          "expertClears": [
+            2,
+            3
+          ],
+          "partyHp": [
+            103922,
+            103445
+          ],
+          "returns": 0,
+          "trialAimTicks": 683,
+          "trialFlightTicks": 623
+        },
+        {
+          "switches": [
+            {
+              "side": "left",
+              "tick": 602,
+              "x": 384.0
+            },
+            {
+              "side": "right",
+              "tick": 796,
+              "x": 874.0
+            }
+          ],
+          "warmupTicks": 1247,
+          "combat": {
+            "elapsed": 70.33333333332935,
+            "partyHp": [
+              103971,
+              103497
+            ],
+            "node": "shouki-godmaking-arena",
+            "ticks": 4220,
+            "hpRemaining": 0,
+            "phases": [
+              {
+                "id": "overload",
+                "tick": 0
+              },
+              {
+                "id": "p1",
+                "tick": 29
+              },
+              {
+                "id": "rise",
+                "tick": 760
+              },
+              {
+                "id": "p2",
+                "tick": 999
+              },
+              {
+                "id": "trial",
+                "tick": 2210
+              },
+              {
+                "id": "collapse",
+                "tick": 2951
+              }
+            ],
+            "events": [
+              {
+                "id": "shouki:WN04",
+                "count": 1,
+                "tick": 53,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN04:lock",
+                "count": 1,
+                "tick": 101,
+                "value": 1
+              },
+              {
+                "id": "shouki:WN04:hit",
+                "count": 2,
+                "tick": 161,
+                "value": 1
+              },
+              {
+                "id": "shouki:WN18:supply",
+                "count": 10,
+                "tick": 389,
+                "value": 50
+              },
+              {
+                "id": "shouki:WN05",
+                "count": 1,
+                "tick": 437,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN05:lock",
+                "count": 1,
+                "tick": 497,
+                "value": 1
+              },
+              {
+                "id": "shouki:WN05:hit",
+                "count": 2,
+                "tick": 587,
+                "value": 1
+              },
+              {
+                "id": "shouki:WN08",
+                "count": 1,
+                "tick": 760,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN18:collected",
+                "count": 5,
+                "tick": 1006,
+                "value": 7
+              },
+              {
+                "id": "shouki:WN14:reserve",
+                "count": 4,
+                "tick": 1007,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN14",
+                "count": 4,
+                "tick": 1008,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN09",
+                "count": 2,
+                "tick": 1023,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN14:lock",
+                "count": 4,
+                "tick": 1043,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN09:lock",
+                "count": 2,
+                "tick": 1065,
+                "value": 1
+              },
+              {
+                "id": "shouki:WN14:fire",
+                "count": 4,
+                "tick": 1067,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN14:guard-hit",
+                "count": 3,
+                "tick": 1073,
+                "value": 75
+              },
+              {
+                "id": "shouki:WN18:auto",
+                "count": 10,
+                "tick": 1119,
+                "value": 74
+              },
+              {
+                "id": "shouki:WN09:hit",
+                "count": 3,
+                "tick": 1125,
+                "value": 1
+              },
+              {
+                "id": "shouki:WN18:guard-hit",
+                "count": 18,
+                "tick": 1189,
+                "value": 73
+              },
+              {
+                "id": "shouki:WN10",
+                "count": 1,
+                "tick": 1347,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN10:lock",
+                "count": 1,
+                "tick": 1395,
+                "value": 1
+              },
+              {
+                "id": "shouki:WN10:launch",
+                "count": 5,
+                "tick": 1431,
+                "value": 1
+              },
+              {
+                "id": "shouki:WN11",
+                "count": 1,
+                "tick": 1701,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN11:lock",
+                "count": 1,
+                "tick": 1761,
+                "value": 1
+              },
+              {
+                "id": "shouki:WN11:hit",
+                "count": 1,
+                "tick": 1881,
+                "value": 2
+              },
+              {
+                "id": "shouki:WN18:floor-hit",
+                "count": 4,
+                "tick": 1972,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN12",
+                "count": 1,
+                "tick": 2145,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN12:lock",
+                "count": 1,
+                "tick": 2193,
+                "value": 1
+              },
+              {
+                "id": "shouki:WN15",
+                "count": 1,
+                "tick": 2210,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN15:hit",
+                "count": 16,
+                "tick": 2271,
+                "value": 4
+              },
+              {
+                "id": "shouki:WN15:destroyed",
+                "count": 4,
+                "tick": 2379,
+                "value": 4
+              },
+              {
+                "id": "shouki:WN17",
+                "count": 1,
+                "tick": 2951,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN14:core-hit",
+                "count": 1,
+                "tick": 2951,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN13",
+                "count": 1,
+                "tick": 3695,
+                "value": 0
+              },
+              {
+                "id": "shouki:WN13:lock",
+                "count": 1,
+                "tick": 3755,
+                "value": 1
+              },
+              {
+                "id": "shouki:WN13:hit",
+                "count": 2,
+                "tick": 3911,
+                "value": 2
+              }
+            ],
+            "damage": 1630,
+            "hits": 100,
+            "status": "clear",
+            "moves": [
+              {
+                "id": "WN04",
+                "tick": 53
+              },
+              {
+                "id": "WN05",
+                "tick": 437
+              },
+              {
+                "id": "WN09",
+                "tick": 1023
+              },
+              {
+                "id": "WN10",
+                "tick": 1347
+              },
+              {
+                "id": "WN11",
+                "tick": 1701
+              },
+              {
+                "id": "WN12",
+                "tick": 2145
+              },
+              {
+                "id": "WN13",
+                "tick": 3695
+              }
+            ],
+            "maxHp": 1630
+          }
+        }
+      ],
+      "frames": {
+        "WN17 崩落の始まり": {
+          "tick": 2920,
+          "moveTick": 20,
+          "move": "WN17",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3899,
+              "newRects": 4086,
+              "unpackedBytes": 504098,
+              "packedBytes": 81837
+            },
+            "h32c16": {
+              "oldRects": 2341,
+              "newRects": 2667,
+              "unpackedBytes": 324242,
+              "packedBytes": 51389
+            }
+          }
+        },
+        "WN17 反撃開始": {
+          "tick": 2960,
+          "moveTick": 60,
+          "move": "WN17",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3899,
+              "newRects": 4368,
+              "unpackedBytes": 531650,
+              "packedBytes": 86841
+            },
+            "h32c16": {
+              "oldRects": 2341,
+              "newRects": 2800,
+              "unpackedBytes": 335799,
+              "packedBytes": 54310
+            }
+          }
+        },
+        "WN17 停止中": {
+          "tick": 3130,
+          "moveTick": 230,
+          "move": "WN17",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3909,
+              "newRects": 4378,
+              "unpackedBytes": 537483,
+              "packedBytes": 87183
+            },
+            "h32c16": {
+              "oldRects": 2342,
+              "newRects": 2801,
+              "unpackedBytes": 342294,
+              "packedBytes": 54516
+            }
+          }
+        },
+        "WN01 巨腕の溜め": {
+          "tick": 117,
+          "moveTick": 75,
+          "move": "WN01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3935,
+              "newRects": 3957,
+              "unpackedBytes": 486013,
+              "packedBytes": 81327
+            },
+            "h32c16": {
+              "oldRects": 2377,
+              "newRects": 2590,
+              "unpackedBytes": 314685,
+              "packedBytes": 51542
+            }
+          }
+        },
+        "WN01 巨腕を振り下ろす": {
+          "tick": 136,
+          "moveTick": 94,
+          "move": "WN01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3935,
+              "newRects": 4179,
+              "unpackedBytes": 512560,
+              "packedBytes": 86594
+            },
+            "h32c16": {
+              "oldRects": 2377,
+              "newRects": 2723,
+              "unpackedBytes": 329938,
+              "packedBytes": 55188
+            }
+          }
+        },
+        "WN01 二段目": {
+          "tick": 214,
+          "moveTick": 172,
+          "move": "WN01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3931,
+              "newRects": 4175,
+              "unpackedBytes": 512254,
+              "packedBytes": 86281
+            },
+            "h32c16": {
+              "oldRects": 2373,
+              "newRects": 2719,
+              "unpackedBytes": 329252,
+              "packedBytes": 54875
+            }
+          }
+        },
+        "WN02 左の掌": {
+          "tick": 441,
+          "moveTick": 75,
+          "move": "WN02",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3957,
+              "newRects": 4201,
+              "unpackedBytes": 516185,
+              "packedBytes": 87743
+            },
+            "h32c16": {
+              "oldRects": 2390,
+              "newRects": 2736,
+              "unpackedBytes": 332604,
+              "packedBytes": 56140
+            }
+          }
+        },
+        "WN02 右の掌": {
+          "tick": 490,
+          "moveTick": 124,
+          "move": "WN02",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3953,
+              "newRects": 4180,
+              "unpackedBytes": 514029,
+              "packedBytes": 87037
+            },
+            "h32c16": {
+              "oldRects": 2386,
+              "newRects": 2732,
+              "unpackedBytes": 331614,
+              "packedBytes": 55809
+            }
+          }
+        },
+        "WN02 双掌": {
+          "tick": 536,
+          "moveTick": 170,
+          "move": "WN02",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3949,
+              "newRects": 4365,
+              "unpackedBytes": 537770,
+              "packedBytes": 91440
+            },
+            "h32c16": {
+              "oldRects": 2382,
+              "newRects": 2859,
+              "unpackedBytes": 348454,
+              "packedBytes": 58904
+            }
+          }
+        },
+        "WN07 過負荷で装甲が沈む": {
+          "tick": 816,
+          "moveTick": 20,
+          "move": "overload",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3921,
+              "newRects": 4070,
+              "unpackedBytes": 500742,
+              "packedBytes": 82788
+            },
+            "h32c16": {
+              "oldRects": 2363,
+              "newRects": 2671,
+              "unpackedBytes": 325822,
+              "packedBytes": 52582
+            }
+          }
+        },
+        "WN07 過負荷停止": {
+          "tick": 856,
+          "moveTick": 60,
+          "move": "overload",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3927,
+              "newRects": 4301,
+              "unpackedBytes": 525548,
+              "packedBytes": 86794
+            },
+            "h32c16": {
+              "oldRects": 2369,
+              "newRects": 2781,
+              "unpackedBytes": 338552,
+              "packedBytes": 55007
+            }
+          }
+        },
+        "WN07 再始動": {
+          "tick": 1247,
+          "moveTick": 451,
+          "move": "overload",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3921,
+              "newRects": 4080,
+              "unpackedBytes": 501254,
+              "packedBytes": 82905
+            },
+            "h32c16": {
+              "oldRects": 2363,
+              "newRects": 2698,
+              "unpackedBytes": 329091,
+              "packedBytes": 52984
+            }
+          }
+        }
+      },
+      "summary": {
+        "h32c16FewerRectanglesVsH48c32Percent": [
+          33.87,
+          36.02
+        ],
+        "h32c16MotionRectangleOverheadVsBaselinePercent": [
+          8.96,
+          20.03
+        ],
+        "h32c16PackedByteReductionBeforeGzipPercent": [
+          83.1,
+          84.15
+        ]
+      }
+    },
+    "knave": {
+      "outcomes": [
+        {
+          "controller": "knave",
+          "case": "knave-interrupt",
+          "label": "羽印で赤宴を中断",
+          "ticks": 5835,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "bossHp": 2400,
+          "loadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "forms": [
+            1,
+            2
+          ],
+          "contract": {
+            "tick": 703,
+            "amount": 26035.0,
+            "maxHp": 104140
+          },
+          "firstPayment": {
+            "tick": 851,
+            "amount": 5207.0
+          },
+          "handoff": {
+            "tick": 3902,
+            "moveTick": 96,
+            "hp": 88286,
+            "debt": 52070.0,
+            "feather": true
+          },
+          "result": {
+            "tick": 4154,
+            "interrupted": true,
+            "hp": 86204,
+            "debt": 52070.0,
+            "feather": false
+          },
+          "feastHits": [],
+          "exposureTicks": 216,
+          "exposureDamage": 32.0,
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640,
+            "first": false
+          },
+          "expertClears": [
+            2,
+            3
+          ],
+          "survivingHp": [
+            73642,
+            70106
+          ],
+          "checkpointSha256": null
+        },
+        {
+          "controller": "knave",
+          "case": "knave-evade",
+          "label": "赤宴の範囲から離れる",
+          "ticks": 5826,
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "bossHp": 2400,
+          "loadout": {
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "weapon": "SW06",
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ]
+          },
+          "forms": [
+            1,
+            2
+          ],
+          "contract": {
+            "tick": 703,
+            "amount": 26035.0,
+            "maxHp": 104140
+          },
+          "firstPayment": {
+            "tick": 851,
+            "amount": 5207.0
+          },
+          "handoff": {
+            "tick": 3902,
+            "moveTick": 96,
+            "hp": 88286,
+            "debt": 52070.0,
+            "feather": true
+          },
+          "result": {
+            "tick": 4053,
+            "interrupted": false,
+            "hp": 87245,
+            "debt": 52070.0,
+            "feather": true
+          },
+          "feastHits": [],
+          "exposureTicks": 0,
+          "exposureDamage": 0,
+          "reward": {
+            "xp": 18999684,
+            "mora": 1538640,
+            "first": false
+          },
+          "expertClears": [
+            2,
+            3
+          ],
+          "survivingHp": [
+            71591,
+            71133
+          ],
+          "checkpointSha256": null
+        }
+      ],
+      "frames": {
+        "WK01 片鎌の溜め": {
+          "tick": 97,
+          "moveTick": 44,
+          "move": "WK01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3672,
+              "newRects": 3751,
+              "unpackedBytes": 462761,
+              "packedBytes": 86783
+            },
+            "h32c16": {
+              "oldRects": 1612,
+              "newRects": 1672,
+              "unpackedBytes": 204322,
+              "packedBytes": 42401
+            }
+          }
+        },
+        "WK01 一段目": {
+          "tick": 116,
+          "moveTick": 63,
+          "move": "WK01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3673,
+              "newRects": 3752,
+              "unpackedBytes": 462960,
+              "packedBytes": 86869
+            },
+            "h32c16": {
+              "oldRects": 1613,
+              "newRects": 1673,
+              "unpackedBytes": 205249,
+              "packedBytes": 42491
+            }
+          }
+        },
+        "WK01 二段目": {
+          "tick": 159,
+          "moveTick": 106,
+          "move": "WK01",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 3670,
+              "newRects": 3749,
+              "unpackedBytes": 463361,
+              "packedBytes": 86573
+            },
+            "h32c16": {
+              "oldRects": 1610,
+              "newRects": 1670,
+              "unpackedBytes": 204591,
+              "packedBytes": 42179
+            }
+          }
+        },
+        "WK12 双鎌・片側": {
+          "tick": 2679,
+          "moveTick": 88,
+          "move": "WK12",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5515,
+              "newRects": 5654,
+              "unpackedBytes": 694906,
+              "packedBytes": 127728
+            },
+            "h32c16": {
+              "oldRects": 2469,
+              "newRects": 2554,
+              "unpackedBytes": 306559,
+              "packedBytes": 60927
+            }
+          }
+        },
+        "WK12 双鎌・切り返し": {
+          "tick": 2715,
+          "moveTick": 124,
+          "move": "WK12",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5515,
+              "newRects": 5654,
+              "unpackedBytes": 698821,
+              "packedBytes": 127728
+            },
+            "h32c16": {
+              "oldRects": 2469,
+              "newRects": 2554,
+              "unpackedBytes": 312666,
+              "packedBytes": 60932
+            }
+          }
+        },
+        "WK17 中断で体勢を崩す": {
+          "tick": 3917,
+          "moveTick": 15,
+          "move": "WK17",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5842,
+              "newRects": 5981,
+              "unpackedBytes": 739937,
+              "packedBytes": 134947
+            },
+            "h32c16": {
+              "oldRects": 2587,
+              "newRects": 2672,
+              "unpackedBytes": 328661,
+              "packedBytes": 63553
+            }
+          }
+        },
+        "WK17 反撃中": {
+          "tick": 3957,
+          "moveTick": 55,
+          "move": "WK17",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5834,
+              "newRects": 5973,
+              "unpackedBytes": 739482,
+              "packedBytes": 134414
+            },
+            "h32c16": {
+              "oldRects": 2579,
+              "newRects": 2664,
+              "unpackedBytes": 328094,
+              "packedBytes": 63024
+            }
+          }
+        },
+        "WK17 鎌を起こす": {
+          "tick": 4174,
+          "moveTick": 272,
+          "move": "WK17",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5912,
+              "newRects": 6051,
+              "unpackedBytes": 749818,
+              "packedBytes": 136263
+            },
+            "h32c16": {
+              "oldRects": 2607,
+              "newRects": 2692,
+              "unpackedBytes": 332017,
+              "packedBytes": 63772
+            }
+          }
+        },
+        "WK15 赤宴・前方奔流": {
+          "tick": 3990,
+          "moveTick": 184,
+          "move": "WK15",
+          "changed": true,
+          "profiles": {
+            "h48c32": {
+              "oldRects": 5518,
+              "newRects": 5657,
+              "unpackedBytes": 699415,
+              "packedBytes": 127904
+            },
+            "h32c16": {
+              "oldRects": 2472,
+              "newRects": 2557,
+              "unpackedBytes": 313427,
+              "packedBytes": 61116
+            }
+          }
+        }
+      },
+      "summary": {
+        "h32c16FewerRectanglesVsH48c32Percent": [
+          54.8,
+          55.51
+        ],
+        "h32c16MotionRectangleOverheadVsBaselinePercent": [
+          3.26,
+          3.73
+        ],
+        "h32c16PackedByteReductionBeforeGzipPercent": [
+          79.25,
+          80.79
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "matchingCombatAndRewards": true,
+    "matchingHudAndPlatforms": 21,
+    "earnedExpertReplays": 5,
+    "packedExpansionsMatchUnpacked": 84,
+    "otherRegressions": [
+      "test_shouki_weekly.py",
+      "test_coop_shouki.py",
+      "test_shouki_visible_batch.py",
+      "test_knave_weekly.py",
+      "test_coop_knave.py"
+    ]
+  }
+}

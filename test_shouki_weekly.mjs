@@ -280,7 +280,10 @@ async function fightAndReport(earned){
  await wait(()=>window.lab.frame.paused);
  const down=await frame();
  assert.ok(down.weeklyBoss.damageable&&down.weeklyBoss.shouki.exposure>=590);
- assert.ok(down.draws.some(d=>d.source==='shouki-idle-source-v1.png'&&d.h===1160&&d.y===480));
+ const torsoParts=down.draws.filter(d=>d.source==='shouki-idle-source-v1.png');
+ const downBounds={parts:torsoParts.length,top:Math.min(...torsoParts.map(d=>d.y-d.h)),
+  bottom:Math.max(...torsoParts.map(d=>d.y))};
+ assert.ok(downBounds.parts>1&&downBounds.top<0&&Math.abs(downBounds.bottom-480)<.001);
  assert.ok(down.events.some(e=>e.kind==='shouki:WN14:core-hit'));
  assert.equal(down.events.filter(e=>e.kind==='shouki:WN15:destroyed').length,timeoutRoute?6:4);
  const trialNotices=await page.evaluate(()=>window.shoukiTrialNotices);
@@ -292,11 +295,14 @@ async function fightAndReport(earned){
  await page.locator('.game').screenshot({path:regressionPrefix+'-exposure.png'});
  const png=await capture('png');
  await page.locator('#renderMode').selectOption('rect');
+ await page.locator('#packRectArt').uncheck();
  await wait(()=>window.lab.frame.commands>1000);
  const standard=await frame(),normal=await capture('standard');
- await page.locator('#renderMode').selectOption('h32c16');
- await wait(n=>window.lab.frame.commands<n*.7,standard.commands);
- const light=await frame(),reduced=await capture('light');
+ const downRaw=await captureRectTransfer(page,'h32c16',false,()=>page.locator('#renderMode').selectOption('h32c16'));
+ const downPacked=await captureRectTransfer(page,'h32c16',true,()=>page.locator('#packRectArt').check());
+ assert.equal(downRaw.raster,downPacked.raster);
+ assert.ok(downPacked.gzipBytes<downRaw.gzipBytes&&downRaw.snapshot.commands<standard.commands*.7);
+ const light=downPacked.snapshot,reduced=await capture('light');
  assert.equal(new Set([png,normal,reduced]).size,3);
  assert.deepEqual([light.t,standard.t,light.weeklyBoss.hp],[down.t,down.t,down.weeklyBoss.hp]);
  await page.locator('#renderMode').selectOption('sprite');
@@ -359,10 +365,11 @@ async function fightAndReport(earned){
   terminalHitCore:true,exposureTicks:down.weeklyBoss.shouki.exposure,timeoutResult,trialNotices,
   art:{upper:upper.h,upperWidth:upper.w,torsoSourceEnd:737,torsoBottom:upper.y,floor:480,waistClearance:480-upper.y,armored:torso.h,trial:1160,collapse:1160,
    upperLeft:upper.x-upper.w/2,upperTop:upper.y-upper.h,armoredTop:torso.y-torso.h,
-   machineBehindParty:true,shieldCore:armored.weeklyBoss.shouki.core,trialCore:trial.weeklyBoss.shouki.core},
+   machineBehindParty:true,shieldCore:armored.weeklyBoss.shouki.core,trialCore:trial.weeklyBoss.shouki.core,downBounds},
   clearReportRestore:true,remainingHp:finished.actors[0].hp,viewport390:true,scene,
   upperCommands:{png:opening.commands,standard:upperStandard.commands,light:upperLight.commands},
   upperTransfer:{rawGzip:upperRaw.gzipBytes,packedGzip:upperIndexed.gzipBytes,pixelMatch:true},
+  downTransfer:{rawGzip:downRaw.gzipBytes,packedGzip:downPacked.gzipBytes,pixelMatch:true},
   commands:{png:down.commands,standard:standard.commands,light:light.commands},
   ...(earned&&{sourceSha256:earned.sourceSha256,guide,firstReward:reward,questReward,expertWins:1,
    trialAttack:opening.actors[0].atk,trialHp:opening.actors[0].maxhp}),errors},null,2)+'\n');

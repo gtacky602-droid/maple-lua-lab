@@ -51,6 +51,12 @@ def machine_art(s):
 def art(s):
     return machine_art(s)[0]
 
+def assert_floor_pose(s, floor):
+    parts=machine_art(s)
+    assert len(parts)>1
+    assert abs(max(d.y for d in parts)-floor)<.001
+    assert min(d.y-d.h for d in parts)<0
+
 
 def attack(s,x,damage=12):
     a=s.actors[1]
@@ -174,7 +180,7 @@ act(s,'encounter_interact')
 assert w.stage=='overload' and w.primary.invulnerable and not w.cast
 ticks(core,s,60)
 assert not w.primary.invulnerable and core.frame(s).weeklyBoss.shouki.exposure==360
-assert (art(s).h,art(s).y)==(spec.artHeight,spec.floorY)
+assert_floor_pose(s,spec.floorY)
 ticks(core,s,360)
 assert w.primary.invulnerable
 ticks(core,s,60)
@@ -284,7 +290,8 @@ ticks(core,s,120)
 assert w.stage=='collapse' and len(events(s,'WN14:core-hit'))==1
 ticks(core,s,60-w.stageTick)
 assert not w.primary.invulnerable and core.frame(s).weeklyBoss.shouki.exposure==600
-assert art(s).h==1160 and core.frame(s).weeklyBoss.shouki.core is None
+assert_floor_pose(s,spec.floorY)
+assert core.frame(s).weeklyBoss.shouki.core is None
 n=w.primary.hp
 attack(s,w.primary.x)
 assert w.primary.hp<n

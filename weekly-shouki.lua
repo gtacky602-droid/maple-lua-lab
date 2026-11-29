@@ -551,6 +551,41 @@ return function(C)
   end
   if avoid then return avoid(s,a) end
  end
+ local ease=C.stygianEase
+ local function machinePose(w,c,spec)
+  local name,t=w.stage,w.stageTick
+  local stopped=name=='overload' and spec.moves.WN07 or name=='collapse' and spec.moves.WN17
+  if stopped then
+   local depth=name=='collapse' and 132 or 94
+   local sink=ease(t/47)*(1-ease((t-stopped.recovery)/(stopped.total-stopped.recovery)))
+   if sink==0 then return end
+   return function(u,v)
+    local above=math.min(1,(1-v)*2.1)
+    local shoulder=math.abs(u-.5)
+    return -88*(u-.5)*above*sink,(depth+56*shoulder)*above*sink
+   end
+  end
+  if not c or c.id~='WN01' and c.id~='WN02' then return end
+  local left,right={0,0},{0,0}
+  local function pulse(side,age)
+   local wind=ease((age+40)/26)*(1-ease((age+14)/17))
+   local impact=ease((age+13)/17)*(1-ease((age-4)/24))
+   side[1]=side[1]+35*wind+92*impact
+   side[2]=side[2]-118*wind+154*impact
+  end
+  for i,window in ipairs(c.move.windows) do
+   local age=c.t-window[1]
+   if c.id=='WN01' then pulse(c.dir<0 and left or right,age)
+   elseif i==3 then pulse(left,age);pulse(right,age)
+   elseif not armSuppressed(w,i) then pulse(i==1 and left or right,age) end
+  end
+  if left[1]+right[1]==0 then return end
+  return function(u,v)
+   local side=u<.5 and left or right
+   local arm=ease((math.abs(u-.5)-.11)/.26)*math.min(1,(1-v)*3.2)
+   return (u<.5 and 1 or -1)*side[1]*arm,side[2]*arm
+  end
+ end
  function controller.observe(f,s,w,spec,mode,profile)
   local b,e,c,name=f.weeklyBoss,w.primary,w.cast,w.stage
   local label={rise='装甲起動',overload='過負荷停止',trial='滅度機と胸部弱点',failure='刹那生滅',collapse='神機崩落'}
@@ -602,7 +637,13 @@ return function(C)
   local y=spec.floorY
   -- Put the oversized machine behind the party and its combat cues.
   local bodyFrame={draws={},clipToViewport=spec.openingPose.clipToViewport,rectBatches=f.rectBatches}
-  C.drawFieldDisplayArt(bodyFrame,C.shoukiWeeklyArt.upper,e.x-s.camera,spec.floorY,spec.artHeight,mode,profile,false)
+  local art=C.shoukiWeeklyArt.upper
+  local pose=machinePose(w,c,spec)
+  if pose then
+   C.drawBossPose(bodyFrame,art,e.x-s.camera,y,spec.artHeight,mode,profile,pose,nil,8)
+  else
+   C.drawFieldDisplayArt(bodyFrame,art,e.x-s.camera,y,spec.artHeight,mode,profile,false)
+  end
   table.move(f.draws,1,#f.draws,#bodyFrame.draws+1,bodyFrame.draws)
   f.draws=bodyFrame.draws
   for _,p in ipairs(w.floors) do
