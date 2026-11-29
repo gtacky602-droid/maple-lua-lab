@@ -7,11 +7,12 @@ async function initEncounters(){
  try{
   const response=await fetch('content/encounters.json');if(!response.ok)throw Error(response.status);
   const data=await response.json(),note=document.createElement('p');note.className='note';
+  const entries=[...data.encounters,...(data.legend_routes??[])];
   const stageFor=row=>row.weeklyNode||row.fieldNode||row.stygianNode;
-  const active=data.encounters.filter(row=>!row.suspendedRegion);
+  const active=entries.filter(row=>!row.suspendedRegion);
   const adventures=active.filter(row=>stageFor(row)).length;
   const trials=active.filter(row=>row.action).length;
-  note.textContent=`冒険で遭遇 ${adventures}戦 ／ 個別の模擬戦 ${trials}件 ｜ 全候補 ${data.counts.encounter_candidates}戦・完成 ${data.counts.complete}戦。${data.warning}`;
+  note.textContent=`本編の挑戦先 ${adventures}戦 ／ 個別の模擬戦 ${trials}件 ｜ 台帳 ${entries.length}戦。${data.warning}`;
   panel.append(note);
   if(data.roster_review){
    const review=data.roster_review,scope=document.createElement('p');scope.className='note';
@@ -26,7 +27,7 @@ async function initEncounters(){
   const controls=document.createElement('div');controls.className='controls';
   const search=document.createElement('input');search.placeholder='ボス名で検索';search.setAttribute('aria-label','ボス名で検索');
   const kind=document.createElement('select');kind.setAttribute('aria-label','ボスの分類');
-  for(const [value,label] of [['all','全分類'],['normal','通常'],['weekly','週ボス'],['stygian','幽境専用']]){const option=document.createElement('option');option.value=value;option.textContent=label;kind.append(option)}
+  for(const [value,label] of [['all','全分類'],['normal','通常'],['weekly','週ボス'],['stygian','幽境専用'],['legend','地方伝説']]){const option=document.createElement('option');option.value=value;option.textContent=label;kind.append(option)}
   const playable=document.createElement('input');playable.type='checkbox';playable.id='playableBosses';
   const label=document.createElement('label');label.htmlFor=playable.id;label.append(playable,' 挑戦可能のみ');controls.append(search,kind,label);panel.append(controls);
   const count=document.createElement('p'),list=document.createElement('div');list.style.maxHeight='440px';list.style.overflow='auto';panel.append(count,list);
@@ -78,7 +79,7 @@ async function initEncounters(){
   }
   function render(){
    const query=search.value.trim().normalize('NFKC');
-   const rows=data.encounters.filter(r=>(kind.value==='all'||r.kind===kind.value)&&(!playable.checked||
+   const rows=entries.filter(r=>(kind.value==='all'||r.kind===kind.value)&&(!playable.checked||
     !r.suspendedRegion&&(r.action||stageFor(r)))
     &&[r.name,...(r.aliases??[])].some(name=>name.normalize('NFKC').includes(query)));
    count.textContent=`表示 ${rows.length}戦`;list.replaceChildren();artRows.clear();
@@ -86,16 +87,19 @@ async function initEncounters(){
     const available=!r.suspendedRegion;
     const bossStage=stageFor(r);
     const row=document.createElement('div');row.className='controls';row.dataset.encounter=r.id;
-    const text=document.createElement('span');text.textContent=`${r.name} — ${!available?'現行の冒険では休止中':r.weeklyNode?'週ボス挑戦へ接続済み':r.fieldNode?'フィールドで遭遇可能':r.stygianNode?'幽境の受付で挑戦可能':r.status==='partial'?'部分実装':'未実装'}`;
+    const text=document.createElement('span');text.textContent=`${r.name} — ${!available?'現行の冒険では休止中':r.weeklyNode?'週ボス挑戦へ接続済み':r.kind==='legend'?'地方伝説':r.fieldNode?'フィールドで遭遇可能':r.stygianNode?'幽境の受付で挑戦可能':r.status==='partial'?'部分実装':'未実装'}`;
     const button=document.createElement('button');button.textContent=r.action?'試作に挑戦':'制作中';button.disabled=!r.action;if(r.action)button.dataset.runtimeAction=r.action;if(r.fieldNode)button.dataset.fieldAlso='1';
     let variant=null;
     if(r.variants){variant=document.createElement('select');variant.setAttribute('aria-label',r.name+'の'+(r.variantLabel||'元素'));for(const item of r.variants){const option=document.createElement('option');option.value=item.action;option.textContent=item.label;variant.append(option)}}
     button.onclick=()=>{if(!r.action||!runtimeReady())return;window.lab.action(variant?variant.value:r.action);button.blur()};
-    const detail=document.createElement('small');detail.textContent='残り：'+r.remaining.join('／')+(r.review_note?' ｜ '+r.review_note:'');
     row.append(text);if(variant&&available)row.append(variant);
     if(bossStage&&available){
      const route=document.createElement('a');route.textContent=r.weeklyEntrance||r.fieldEntrance||r.stygianEntrance;
-     route.href='map-art.html?'+new URLSearchParams({node:bossStage});
+     const mapParams={node:bossStage};
+     if(r.kind==='legend'){
+      mapParams.placements='live';route.target='_blank';route.rel='noopener';
+     }
+     route.href='map-art.html?'+new URLSearchParams(mapParams);
      row.append(route);
      const locate=document.createElement('button');locate.type='button';locate.dataset.bossRoute=bossStage;
      locate.textContent='ゲーム内の地図で案内';
@@ -111,10 +115,16 @@ async function initEncounters(){
      row.append(locate);
     }
     if(available&&(r.action||!bossStage))row.append(button);
-    row.append(detail);
-    const art=document.createElement('div');art.className='encounter-art';art.style.cssText='flex-basis:100%;display:flex;flex-wrap:wrap;gap:8px 16px;overflow-wrap:anywhere;line-height:1.6';
-    artRows.set(r,art);paintArt(art,r);
-    row.append(art);list.append(row);
+    if(r.remaining?.length){
+     const detail=document.createElement('small');detail.textContent='残り：'+r.remaining.join('／')+(r.review_note?' ｜ '+r.review_note:'');
+     row.append(detail);
+    }
+    if(r.kind!=='legend'){
+     const art=document.createElement('div');art.className='encounter-art';art.style.cssText='flex-basis:100%;display:flex;flex-wrap:wrap;gap:8px 16px;overflow-wrap:anywhere;line-height:1.6';
+     artRows.set(r,art);paintArt(art,r);
+     row.append(art);
+    }
+    list.append(row);
    }
    updateReadiness();
   }

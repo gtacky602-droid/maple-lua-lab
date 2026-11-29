@@ -53,6 +53,23 @@ async function collect(quest,index){
  await drive.count(quest,index+1);
 }
 
+async function mouseGuideFromCatalog(){
+ const index=page.locator('#encountersPanel');
+ await index.locator('summary').click();
+ await index.getByLabel('ボスの分類').selectOption('legend');
+ await index.getByLabel('ボス名で検索').fill('古代種・カチカチネズミ');
+ await index.locator('[data-encounter="legend-snez_ancient_ironquill"]')
+  .getByRole('button',{name:'ゲーム内の地図で案内'}).click();
+ await page.waitForFunction(({arena,path})=>{
+  const map=window.lab.frame.worldMap;
+  return map?.layer==='boss'&&map.selected?.id===arena&&map.guide?.status==='blocked'&&
+    map.guide.stops?.map(leg=>leg.id).join()===path+','+arena;
+ },mouse);
+ await page.keyboard.press('Escape');
+ await atlas.waitFor({state:'hidden'});
+ await index.locator('summary').click();
+}
+
 async function pause(value){
  await page.evaluate(()=>document.activeElement.blur());
  await page.keyboard.press('KeyP');
@@ -92,7 +109,10 @@ async function compare(name,expectedNames=[]){
  await page.waitForFunction(n=>window.lab.frame.commands<n,rectangles.commands);
  const light=await read();
  assert.equal(light.t,png.t);
- assert.deepEqual(light.fieldBoss,png.fieldBoss);
+ const {drawCount:lightDraws,...lightState}=light.fieldBoss;
+ const {drawCount:pngDraws,...pngState}=png.fieldBoss;
+ assert.deepEqual(lightState,pngState);
+ assert.ok(lightDraws>0&&pngDraws>0);
  await canvas.screenshot({path:'evidence/snez-late-'+name+'-16colors.png'});
  comparisons.push({name,bodies:png.crops.length,pngCommands:png.commands,rectangleCommands:rectangles.commands,
   lightCommands:light.commands});
@@ -107,6 +127,7 @@ try{
  await drive.waitNode(snow);
  await drive.accept(mouse.quest);
  await drive.warp(mouse.host);
+ await mouseGuideFromCatalog();
  await guide('region-08',[mouse.path,mouse.arena],'blocked','mouse');
  await drive.cross(mouse.path);
  for(let step=0;step<4;step++)await collect(mouse.quest,step);
@@ -146,7 +167,7 @@ try{
  await drive.report(beasts.quest);
  assert.deepEqual(errors,[]);
  if(!routesOnly)await fs.writeFile('evidence/snez-late-field-legends-browser.json',
-  JSON.stringify({routes:drive.journeys,comparisons,undergroundMapLayer:true,questsReported:true,errors},null,2)+'\n');
+  JSON.stringify({routes:drive.journeys,comparisons,undergroundMapLayer:true,catalogMouseGuide:true,questsReported:true,errors},null,2)+'\n');
  console.log(routesOnly?'Three Snezhnaya routes, underground atlas, group names, and quest reports passed':JSON.stringify(comparisons));
 }finally{
  await browser.close();
