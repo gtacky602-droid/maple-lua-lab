@@ -1,0 +1,1919 @@
+{
+  "baseCommit": "83e50b3683859875eeeed6df39708ec274bb33c8",
+  "worldGraphSha256Lf": "ec7f426f5260f630b21cd01e8e9fe8b5b9d527ce7896f406ba77712b5b207ca8",
+  "durationSeconds": 300,
+  "samples": 36,
+  "scope": "Provisional late hunt comparison. Lua time includes inventory and return travel within the sample window. Normal controls are scripted with companion AI.",
+  "configuration": {
+    "aurora-ice-cut": {
+      "respawnSeconds": 24,
+      "patrol": [
+        175,
+        1530
+      ]
+    },
+    "dawn-vein-mine": {
+      "respawnSeconds": 24,
+      "patrol": [
+        175,
+        1560
+      ]
+    },
+    "dawn-glass-divide": {
+      "respawnSeconds": 24,
+      "patrol": [
+        175,
+        1560
+      ]
+    }
+  },
+  "fields": [
+    {
+      "stage": "aurora-ice-cut",
+      "name": "極光谷・氷の切通し",
+      "level": 160,
+      "seedSha256": "084395b63d6e77c37d1d763c1d8c53862d22497410a940e5d3271b4362fef710",
+      "entryRoute": [
+        "aurora-ice-cut"
+      ],
+      "start": {
+        "sourceNode": "white-pass-station",
+        "parent": "white-pass-station",
+        "level": 160,
+        "startExp": 1223030997,
+        "actors": [
+          {
+            "id": 1,
+            "atk": 1145,
+            "hp": 4260,
+            "maxhp": 4260,
+            "x": 160.0,
+            "y": 335.9166666666667
+          },
+          {
+            "id": 2,
+            "atk": 1484,
+            "hp": 5492,
+            "maxhp": 5492,
+            "x": 256.5,
+            "y": 480
+          }
+        ],
+        "equippedArtifacts": [
+          30,
+          42,
+          43,
+          44,
+          47,
+          55,
+          58,
+          61,
+          66,
+          68
+        ],
+        "weapon": "SW01",
+        "companion": "amber",
+        "activeActor": 2,
+        "placed": 28,
+        "enemyHpRange": [
+          11,
+          11
+        ],
+        "inventoryItems": 71,
+        "pendingLoot": 0
+      },
+      "profiles": {
+        "standard": {
+          "normal": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 764,
+            "killsPerMinute": 152.8,
+            "killExp": 43041468,
+            "finalLevel": 160,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 202,
+              "companion": 562,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              228.5,
+              1527.0
+            ],
+            "killExpPerMinute": 8608294
+          },
+          "auto": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 294,
+            "killsPerMinute": 58.8,
+            "killExp": 16563078,
+            "finalLevel": 160,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 118,
+              "companion": 176,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 11,
+            "playerXRange": [
+              256.5,
+              435.0
+            ],
+            "killExpPerMinute": 3312616
+          },
+          "auto_reentry": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 290.98,
+            "kills": 302,
+            "killsPerMinute": 60.4,
+            "killExp": 17013774,
+            "finalLevel": 160,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 3,
+            "killsByActor": {
+              "traveler": 109,
+              "companion": 193,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 11,
+            "playerXRange": [
+              256.5,
+              438.5
+            ],
+            "killExpPerMinute": 3402755
+          }
+        },
+        "late-respawn": {
+          "normal": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 317,
+            "killsPerMinute": 63.4,
+            "killExp": 17858829,
+            "finalLevel": 160,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 29,
+              "companion": 288,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              232.0,
+              1481.5
+            ],
+            "killExpPerMinute": 3571766
+          },
+          "auto": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 82,
+            "killsPerMinute": 16.4,
+            "killExp": 4619634,
+            "finalLevel": 160,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 28,
+              "companion": 54,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 11,
+            "playerXRange": [
+              256.5,
+              435.0
+            ],
+            "killExpPerMinute": 923927
+          },
+          "auto_reentry": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 290.83,
+            "kills": 101,
+            "killsPerMinute": 20.2,
+            "killExp": 5690037,
+            "finalLevel": 160,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 3,
+            "killsByActor": {
+              "traveler": 43,
+              "companion": 58,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 13,
+            "playerXRange": [
+              256.5,
+              452.5
+            ],
+            "killExpPerMinute": 1138007
+          }
+        },
+        "late-patrol": {
+          "normal": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 764,
+            "killsPerMinute": 152.8,
+            "killExp": 43041468,
+            "finalLevel": 160,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 202,
+              "companion": 562,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              228.5,
+              1527.0
+            ],
+            "killExpPerMinute": 8608294
+          },
+          "auto": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 629,
+            "killsPerMinute": 125.8,
+            "killExp": 35435973,
+            "finalLevel": 160,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 132,
+              "companion": 497,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              186.5,
+              1523.5
+            ],
+            "killExpPerMinute": 7087195
+          },
+          "auto_reentry": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 290.6,
+            "kills": 635,
+            "killsPerMinute": 127.0,
+            "killExp": 35773995,
+            "finalLevel": 160,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 3,
+            "killsByActor": {
+              "traveler": 137,
+              "companion": 498,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              186.5,
+              1523.5
+            ],
+            "killExpPerMinute": 7154799
+          }
+        },
+        "late-combined": {
+          "normal": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 317,
+            "killsPerMinute": 63.4,
+            "killExp": 17858829,
+            "finalLevel": 160,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 29,
+              "companion": 288,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              232.0,
+              1481.5
+            ],
+            "killExpPerMinute": 3571766
+          },
+          "auto": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 333,
+            "killsPerMinute": 66.6,
+            "killExp": 18760221,
+            "finalLevel": 160,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 26,
+              "companion": 307,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              186.5,
+              1523.5
+            ],
+            "killExpPerMinute": 3752044
+          },
+          "auto_reentry": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 290.6,
+            "kills": 322,
+            "killsPerMinute": 64.4,
+            "killExp": 18140514,
+            "finalLevel": 160,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 3,
+            "killsByActor": {
+              "traveler": 22,
+              "companion": 300,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              186.5,
+              1523.5
+            ],
+            "killExpPerMinute": 3628103
+          }
+        }
+      }
+    },
+    {
+      "stage": "dawn-vein-mine",
+      "name": "星脈坑・凍てた坑口",
+      "level": 180,
+      "seedSha256": "1e60db8046740d9d6ae4556125136b15e24b6857b0de652e68fc32f77fd7a611",
+      "entryRoute": [
+        "aurora-ice-cut",
+        "aurora-ice-shelf",
+        "aurora-steam-channel",
+        "aurora-mineral-terraces",
+        "dawn-vein-mine"
+      ],
+      "start": {
+        "sourceNode": "white-pass-station",
+        "parent": "aurora-mineral-terraces",
+        "level": 180,
+        "startExp": 4008168070,
+        "actors": [
+          {
+            "id": 1,
+            "atk": 86902,
+            "hp": 62946,
+            "maxhp": 62946,
+            "x": 258.0,
+            "y": 480
+          },
+          {
+            "id": 2,
+            "atk": 77048,
+            "hp": 62904,
+            "maxhp": 62946,
+            "x": 120.0,
+            "y": 351.0833333333333
+          }
+        ],
+        "equippedArtifacts": [
+          30,
+          44,
+          47,
+          55,
+          66,
+          68,
+          594,
+          589,
+          603,
+          611
+        ],
+        "weapon": "SW01",
+        "companion": "amber",
+        "activeActor": 1,
+        "placed": 28,
+        "enemyHpRange": [
+          13,
+          13
+        ],
+        "inventoryItems": 80,
+        "pendingLoot": 5
+      },
+      "profiles": {
+        "standard": {
+          "normal": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 774,
+            "killsPerMinute": 154.8,
+            "killExp": 90776268,
+            "finalLevel": 180,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 406,
+              "companion": 368,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              223.0,
+              1553.0
+            ],
+            "killExpPerMinute": 18155254
+          },
+          "auto": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 290,
+            "killsPerMinute": 58.0,
+            "killExp": 34011780,
+            "finalLevel": 180,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 104,
+              "companion": 186,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 6,
+            "playerXRange": [
+              258.0,
+              615.0
+            ],
+            "killExpPerMinute": 6802356
+          },
+          "auto_reentry": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 290.02,
+            "kills": 292,
+            "killsPerMinute": 58.4,
+            "killExp": 34246344,
+            "finalLevel": 180,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 3,
+            "killsByActor": {
+              "traveler": 111,
+              "companion": 181,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 12,
+            "playerXRange": [
+              258.0,
+              615.0
+            ],
+            "killExpPerMinute": 6849269
+          }
+        },
+        "late-respawn": {
+          "normal": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 322,
+            "killsPerMinute": 64.4,
+            "killExp": 37764804,
+            "finalLevel": 180,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 167,
+              "companion": 155,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              198.5,
+              1556.5
+            ],
+            "killExpPerMinute": 7552961
+          },
+          "auto": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 78,
+            "killsPerMinute": 15.6,
+            "killExp": 9147996,
+            "finalLevel": 180,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 26,
+              "companion": 52,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 6,
+            "playerXRange": [
+              258.0,
+              608.0
+            ],
+            "killExpPerMinute": 1829599
+          },
+          "auto_reentry": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 290.77,
+            "kills": 89,
+            "killsPerMinute": 17.8,
+            "killExp": 10438098,
+            "finalLevel": 180,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 3,
+            "killsByActor": {
+              "traveler": 26,
+              "companion": 63,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 10,
+            "playerXRange": [
+              258.0,
+              583.5
+            ],
+            "killExpPerMinute": 2087620
+          }
+        },
+        "late-patrol": {
+          "normal": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 774,
+            "killsPerMinute": 154.8,
+            "killExp": 90776268,
+            "finalLevel": 180,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 406,
+              "companion": 368,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              223.0,
+              1553.0
+            ],
+            "killExpPerMinute": 18155254
+          },
+          "auto": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 711,
+            "killsPerMinute": 142.2,
+            "killExp": 83387502,
+            "finalLevel": 180,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 307,
+              "companion": 404,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              188.0,
+              1546.0
+            ],
+            "killExpPerMinute": 16677500
+          },
+          "auto_reentry": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 286.62,
+            "kills": 681,
+            "killsPerMinute": 136.2,
+            "killExp": 79869042,
+            "finalLevel": 180,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 3,
+            "killsByActor": {
+              "traveler": 308,
+              "companion": 373,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              188.0,
+              1546.0
+            ],
+            "killExpPerMinute": 15973808
+          }
+        },
+        "late-combined": {
+          "normal": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 322,
+            "killsPerMinute": 64.4,
+            "killExp": 37764804,
+            "finalLevel": 180,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 167,
+              "companion": 155,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              198.5,
+              1556.5
+            ],
+            "killExpPerMinute": 7552961
+          },
+          "auto": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 327,
+            "killsPerMinute": 65.4,
+            "killExp": 38351214,
+            "finalLevel": 180,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 134,
+              "companion": 193,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              188.0,
+              1546.0
+            ],
+            "killExpPerMinute": 7670243
+          },
+          "auto_reentry": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 286.62,
+            "kills": 298,
+            "killsPerMinute": 59.6,
+            "killExp": 34950036,
+            "finalLevel": 180,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 3,
+            "killsByActor": {
+              "traveler": 113,
+              "companion": 185,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              188.0,
+              1546.0
+            ],
+            "killExpPerMinute": 6990007
+          }
+        }
+      }
+    },
+    {
+      "stage": "dawn-glass-divide",
+      "name": "暁晶尾根・稜線の段丘",
+      "level": 195,
+      "seedSha256": "0b90cd73e96acbdc6da58991530918d690ed6047e0dff617942f401a59c7b8de",
+      "entryRoute": [
+        "aurora-ice-cut",
+        "aurora-ice-shelf",
+        "aurora-steam-channel",
+        "aurora-mineral-terraces",
+        "dawn-vein-mine",
+        "dawn-vein-deep",
+        "dawn-glass-ridge",
+        "dawn-glass-divide"
+      ],
+      "start": {
+        "sourceNode": "white-pass-station",
+        "parent": "dawn-glass-ridge",
+        "level": 195,
+        "startExp": 8879601610,
+        "actors": [
+          {
+            "id": 1,
+            "atk": 124339,
+            "hp": 102451,
+            "maxhp": 102451,
+            "x": 258.0,
+            "y": 480
+          },
+          {
+            "id": 2,
+            "atk": 123456,
+            "hp": 96878,
+            "maxhp": 96976,
+            "x": 120.0,
+            "y": 480
+          }
+        ],
+        "equippedArtifacts": [
+          30,
+          44,
+          47,
+          55,
+          66,
+          68,
+          886,
+          900,
+          926,
+          937
+        ],
+        "weapon": "SW01",
+        "companion": "amber",
+        "activeActor": 1,
+        "placed": 28,
+        "enemyHpRange": [
+          16,
+          16
+        ],
+        "inventoryItems": 80,
+        "pendingLoot": 0
+      },
+      "profiles": {
+        "standard": {
+          "normal": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 251.63,
+            "kills": 680,
+            "killsPerMinute": 136.0,
+            "killExp": 165798280,
+            "finalLevel": 195,
+            "wipes": 0,
+            "inventoryReturns": 1,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 343,
+              "companion": 337,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              223.0,
+              1553.0
+            ],
+            "secondsFinishingTripAfterWindow": 9.42,
+            "killExpPerMinute": 33159656
+          },
+          "auto": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 312,
+            "killsPerMinute": 62.4,
+            "killExp": 76072152,
+            "finalLevel": 195,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 117,
+              "companion": 195,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 27,
+            "playerXRange": [
+              258.0,
+              1441.0
+            ],
+            "killExpPerMinute": 15214430
+          },
+          "auto_reentry": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 279.05,
+            "kills": 337,
+            "killsPerMinute": 67.4,
+            "killExp": 82167677,
+            "finalLevel": 195,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 3,
+            "killsByActor": {
+              "traveler": 132,
+              "companion": 205,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 27,
+            "playerXRange": [
+              258.0,
+              1465.5
+            ],
+            "killExpPerMinute": 16433535
+          }
+        },
+        "late-respawn": {
+          "normal": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 324,
+            "killsPerMinute": 64.8,
+            "killExp": 78998004,
+            "finalLevel": 195,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 163,
+              "companion": 161,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              223.0,
+              1556.5
+            ],
+            "killExpPerMinute": 15799601
+          },
+          "auto": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 95,
+            "killsPerMinute": 19.0,
+            "killExp": 23162995,
+            "finalLevel": 195,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 31,
+              "companion": 64,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 26,
+            "playerXRange": [
+              258.0,
+              1458.5
+            ],
+            "killExpPerMinute": 4632599
+          },
+          "auto_reentry": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 286.3,
+            "kills": 99,
+            "killsPerMinute": 19.8,
+            "killExp": 24138279,
+            "finalLevel": 195,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 3,
+            "killsByActor": {
+              "traveler": 31,
+              "companion": 68,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 26,
+            "playerXRange": [
+              258.0,
+              1441.0
+            ],
+            "killExpPerMinute": 4827656
+          }
+        },
+        "late-patrol": {
+          "normal": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 251.63,
+            "kills": 680,
+            "killsPerMinute": 136.0,
+            "killExp": 165798280,
+            "finalLevel": 195,
+            "wipes": 0,
+            "inventoryReturns": 1,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 343,
+              "companion": 337,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              223.0,
+              1553.0
+            ],
+            "secondsFinishingTripAfterWindow": 9.42,
+            "killExpPerMinute": 33159656
+          },
+          "auto": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 268.2,
+            "kills": 680,
+            "killsPerMinute": 136.0,
+            "killExp": 165798280,
+            "finalLevel": 195,
+            "wipes": 0,
+            "inventoryReturns": 1,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 345,
+              "companion": 335,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              188.0,
+              1546.0
+            ],
+            "secondsFinishingTripAfterWindow": 25.98,
+            "killExpPerMinute": 33159656
+          },
+          "auto_reentry": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 244.8,
+            "kills": 639,
+            "killsPerMinute": 127.8,
+            "killExp": 155801619,
+            "finalLevel": 195,
+            "wipes": 0,
+            "inventoryReturns": 1,
+            "recoveryReturns": 0,
+            "reentries": 3,
+            "killsByActor": {
+              "traveler": 309,
+              "companion": 330,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              188.0,
+              1546.0
+            ],
+            "secondsFinishingTripAfterWindow": 15.98,
+            "killExpPerMinute": 31160324
+          }
+        },
+        "late-combined": {
+          "normal": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 324,
+            "killsPerMinute": 64.8,
+            "killExp": 78998004,
+            "finalLevel": 195,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 163,
+              "companion": 161,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              223.0,
+              1556.5
+            ],
+            "killExpPerMinute": 15799601
+          },
+          "auto": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 300.0,
+            "kills": 331,
+            "killsPerMinute": 66.2,
+            "killExp": 80704751,
+            "finalLevel": 195,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 0,
+            "killsByActor": {
+              "traveler": 148,
+              "companion": 183,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              188.0,
+              1546.0
+            ],
+            "killExpPerMinute": 16140950
+          },
+          "auto_reentry": {
+            "elapsedSeconds": 300.0,
+            "combatSeconds": 286.6,
+            "kills": 301,
+            "killsPerMinute": 60.2,
+            "killExp": 73390121,
+            "finalLevel": 195,
+            "wipes": 0,
+            "inventoryReturns": 0,
+            "recoveryReturns": 0,
+            "reentries": 3,
+            "killsByActor": {
+              "traveler": 131,
+              "companion": 170,
+              "other": 0
+            },
+            "distinctDefeatedSpawns": 28,
+            "playerXRange": [
+              188.0,
+              1546.0
+            ],
+            "killExpPerMinute": 14678024
+          }
+        }
+      }
+    }
+  ],
+  "modeIsolationAndPortal": {
+    "seedSha256": "084395b63d6e77c37d1d763c1d8c53862d22497410a940e5d3271b4362fef710",
+    "scope": {
+      "standard": {
+        "natlan-terrace-red-clay": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "natlan-east-valley-rocks": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "winter-frontier-switchback": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "aurora-ice-cut": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "dawn-vein-mine": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "dawn-glass-divide": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "aurora-steam-channel": {
+          "respawnOverride": null,
+          "patrol": null
+        }
+      },
+      "combined": {
+        "natlan-terrace-red-clay": {
+          "respawnOverride": 24,
+          "patrol": [
+            160,
+            2230
+          ]
+        },
+        "natlan-east-valley-rocks": {
+          "respawnOverride": 24,
+          "patrol": [
+            160,
+            2400
+          ]
+        },
+        "winter-frontier-switchback": {
+          "respawnOverride": 24,
+          "patrol": [
+            180,
+            1510
+          ]
+        },
+        "aurora-ice-cut": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "dawn-vein-mine": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "dawn-glass-divide": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "aurora-steam-channel": {
+          "respawnOverride": null,
+          "patrol": null
+        }
+      },
+      "late-respawn": {
+        "natlan-terrace-red-clay": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "natlan-east-valley-rocks": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "winter-frontier-switchback": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "aurora-ice-cut": {
+          "respawnOverride": 24,
+          "patrol": null
+        },
+        "dawn-vein-mine": {
+          "respawnOverride": 24,
+          "patrol": null
+        },
+        "dawn-glass-divide": {
+          "respawnOverride": 24,
+          "patrol": null
+        },
+        "aurora-steam-channel": {
+          "respawnOverride": null,
+          "patrol": null
+        }
+      },
+      "late-patrol": {
+        "natlan-terrace-red-clay": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "natlan-east-valley-rocks": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "winter-frontier-switchback": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "aurora-ice-cut": {
+          "respawnOverride": null,
+          "patrol": [
+            175,
+            1530
+          ]
+        },
+        "dawn-vein-mine": {
+          "respawnOverride": null,
+          "patrol": [
+            175,
+            1560
+          ]
+        },
+        "dawn-glass-divide": {
+          "respawnOverride": null,
+          "patrol": [
+            175,
+            1560
+          ]
+        },
+        "aurora-steam-channel": {
+          "respawnOverride": null,
+          "patrol": null
+        }
+      },
+      "late-combined": {
+        "natlan-terrace-red-clay": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "natlan-east-valley-rocks": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "winter-frontier-switchback": {
+          "respawnOverride": null,
+          "patrol": null
+        },
+        "aurora-ice-cut": {
+          "respawnOverride": 24,
+          "patrol": [
+            175,
+            1530
+          ]
+        },
+        "dawn-vein-mine": {
+          "respawnOverride": 24,
+          "patrol": [
+            175,
+            1560
+          ]
+        },
+        "dawn-glass-divide": {
+          "respawnOverride": 24,
+          "patrol": [
+            175,
+            1560
+          ]
+        },
+        "aurora-steam-channel": {
+          "respawnOverride": null,
+          "patrol": null
+        }
+      }
+    },
+    "portalRoundTrips": {
+      "standard": {
+        "respawnSeconds": 6,
+        "waitOnReentry": 0,
+        "killExp": 112674
+      },
+      "late-combined": {
+        "respawnSeconds": 24,
+        "waitOnReentry": 23.02,
+        "killExp": 112674
+      }
+    }
+  },
+  "chrome": {
+    "seconds": 20,
+    "fields": [
+      {
+        "stage": "aurora-ice-cut",
+        "seedSha256": "084395b63d6e77c37d1d763c1d8c53862d22497410a940e5d3271b4362fef710",
+        "normal": {
+          "start": {
+            "t": 4.716666666666655,
+            "level": 160,
+            "kills": 36239,
+            "exp": 779019218,
+            "atk": [
+              1145,
+              1484
+            ],
+            "x": 263.5,
+            "active": 2,
+            "auto": false,
+            "node": "aurora-ice-cut",
+            "placed": 28,
+            "returns": 0
+          },
+          "end": {
+            "t": 24.899999999999867,
+            "level": 160,
+            "kills": 36293,
+            "exp": 782061416,
+            "atk": [
+              1145,
+              1484
+            ],
+            "x": 1089.5,
+            "active": 2,
+            "auto": false,
+            "node": "aurora-ice-cut",
+            "placed": 28,
+            "returns": 0
+          },
+          "kills": 54,
+          "exp": 3042198
+        },
+        "auto": {
+          "start": {
+            "t": 4.683333333333322,
+            "level": 160,
+            "kills": 36239,
+            "exp": 779019218,
+            "atk": [
+              1145,
+              1484
+            ],
+            "x": 256.5,
+            "active": 2,
+            "auto": true,
+            "node": "aurora-ice-cut",
+            "placed": 28,
+            "returns": 0
+          },
+          "end": {
+            "t": 24.716666666666544,
+            "level": 160,
+            "kills": 36266,
+            "exp": 780540317,
+            "atk": [
+              1145,
+              1484
+            ],
+            "x": 400,
+            "active": 2,
+            "auto": true,
+            "node": "aurora-ice-cut",
+            "placed": 28,
+            "returns": 0
+          },
+          "kills": 27,
+          "exp": 1521099
+        },
+        "combined": {
+          "start": {
+            "t": 4.816666666666655,
+            "level": 160,
+            "kills": 36239,
+            "exp": 779019218,
+            "atk": [
+              1145,
+              1484
+            ],
+            "x": 263.5,
+            "active": 2,
+            "auto": true,
+            "node": "aurora-ice-cut",
+            "placed": 28,
+            "returns": 0
+          },
+          "end": {
+            "t": 24.833333333333204,
+            "level": 160,
+            "kills": 36262,
+            "exp": 780314969,
+            "atk": [
+              1145,
+              1484
+            ],
+            "x": 1261,
+            "active": 2,
+            "auto": true,
+            "node": "aurora-ice-cut",
+            "placed": 28,
+            "returns": 0
+          },
+          "east": {
+            "t": 10.783333333333449,
+            "level": 160,
+            "kills": 36260,
+            "exp": 780202295,
+            "atk": [
+              1145,
+              1484
+            ],
+            "x": 1516.5,
+            "active": 2,
+            "auto": true,
+            "node": "aurora-ice-cut",
+            "placed": 28,
+            "returns": 0
+          },
+          "returned": {
+            "t": 17.150000000000308,
+            "level": 160,
+            "kills": 36260,
+            "exp": 780202295,
+            "atk": [
+              1145,
+              1484
+            ],
+            "x": 193.5,
+            "active": 2,
+            "auto": true,
+            "node": "aurora-ice-cut",
+            "placed": 28,
+            "returns": 0
+          },
+          "kills": 23,
+          "exp": 1295751
+        }
+      },
+      {
+        "stage": "dawn-vein-mine",
+        "seedSha256": "1e60db8046740d9d6ae4556125136b15e24b6857b0de652e68fc32f77fd7a611",
+        "normal": {
+          "start": {
+            "t": 35.633333333332594,
+            "level": 180,
+            "kills": 67107,
+            "exp": 3557710015,
+            "atk": [
+              86902,
+              77048
+            ],
+            "x": 251,
+            "active": 1,
+            "auto": false,
+            "node": "dawn-vein-mine",
+            "placed": 28,
+            "returns": 0
+          },
+          "end": {
+            "t": 55.64999999999812,
+            "level": 180,
+            "kills": 67161,
+            "exp": 3564043243,
+            "atk": [
+              86902,
+              77048
+            ],
+            "x": 1073.5,
+            "active": 1,
+            "auto": false,
+            "node": "dawn-vein-mine",
+            "placed": 28,
+            "returns": 0
+          },
+          "kills": 54,
+          "exp": 6333228
+        },
+        "auto": {
+          "start": {
+            "t": 35.71666666666592,
+            "level": 180,
+            "kills": 67108,
+            "exp": 3557759600,
+            "atk": [
+              86902,
+              77048
+            ],
+            "x": 254.5,
+            "active": 1,
+            "auto": true,
+            "node": "dawn-vein-mine",
+            "placed": 28,
+            "returns": 0
+          },
+          "end": {
+            "t": 55.73333333333145,
+            "level": 180,
+            "kills": 67131,
+            "exp": 3560457086,
+            "atk": [
+              86902,
+              77048
+            ],
+            "x": 524,
+            "active": 1,
+            "auto": true,
+            "node": "dawn-vein-mine",
+            "placed": 28,
+            "returns": 0
+          },
+          "kills": 23,
+          "exp": 2697486
+        },
+        "combined": {
+          "start": {
+            "t": 35.83333333333258,
+            "level": 180,
+            "kills": 67107,
+            "exp": 3557710015,
+            "atk": [
+              86902,
+              77048
+            ],
+            "x": 265,
+            "active": 1,
+            "auto": true,
+            "node": "dawn-vein-mine",
+            "placed": 28,
+            "returns": 0
+          },
+          "end": {
+            "t": 55.86666666666478,
+            "level": 180,
+            "kills": 67131,
+            "exp": 3560524783,
+            "atk": [
+              86902,
+              77048
+            ],
+            "x": 1378,
+            "active": 1,
+            "auto": true,
+            "node": "dawn-vein-mine",
+            "placed": 28,
+            "returns": 0
+          },
+          "east": {
+            "t": 41.9499999999989,
+            "level": 180,
+            "kills": 67124,
+            "exp": 3559703809,
+            "atk": [
+              86902,
+              77048
+            ],
+            "x": 1549.5,
+            "active": 1,
+            "auto": true,
+            "node": "dawn-vein-mine",
+            "placed": 28,
+            "returns": 0
+          },
+          "returned": {
+            "t": 48.44999999999853,
+            "level": 180,
+            "kills": 67128,
+            "exp": 3560172937,
+            "atk": [
+              86902,
+              77048
+            ],
+            "x": 191.5,
+            "active": 1,
+            "auto": true,
+            "node": "dawn-vein-mine",
+            "placed": 28,
+            "returns": 0
+          },
+          "kills": 24,
+          "exp": 2814768
+        }
+      },
+      {
+        "stage": "dawn-glass-divide",
+        "seedSha256": "0b90cd73e96acbdc6da58991530918d690ed6047e0dff617942f401a59c7b8de",
+        "normal": {
+          "start": {
+            "t": 58.98333333333127,
+            "level": 195,
+            "kills": 100085,
+            "exp": 8429802352,
+            "atk": [
+              124339,
+              123456
+            ],
+            "x": 258,
+            "active": 1,
+            "auto": false,
+            "node": "dawn-glass-divide",
+            "placed": 28,
+            "returns": 0
+          },
+          "end": {
+            "t": 79.16666666666346,
+            "level": 195,
+            "kills": 100143,
+            "exp": 8443943970,
+            "atk": [
+              124339,
+              123456
+            ],
+            "x": 1175,
+            "active": 1,
+            "auto": false,
+            "node": "dawn-glass-divide",
+            "placed": 28,
+            "returns": 0
+          },
+          "kills": 58,
+          "exp": 14141618
+        },
+        "auto": {
+          "start": {
+            "t": 59.28333333333125,
+            "level": 195,
+            "kills": 100084,
+            "exp": 8429558531,
+            "atk": [
+              124339,
+              123456
+            ],
+            "x": 254.5,
+            "active": 1,
+            "auto": true,
+            "node": "dawn-glass-divide",
+            "placed": 28,
+            "returns": 0
+          },
+          "end": {
+            "t": 79.31666666666345,
+            "level": 195,
+            "kills": 100114,
+            "exp": 8436873161,
+            "atk": [
+              124339,
+              123456
+            ],
+            "x": 1441,
+            "active": 1,
+            "auto": true,
+            "node": "dawn-glass-divide",
+            "placed": 28,
+            "returns": 0
+          },
+          "kills": 30,
+          "exp": 7314630
+        },
+        "combined": {
+          "start": {
+            "t": 59.71666666666456,
+            "level": 195,
+            "kills": 100094,
+            "exp": 8431121151,
+            "atk": [
+              124339,
+              123456
+            ],
+            "x": 268.5,
+            "active": 1,
+            "auto": true,
+            "node": "dawn-glass-divide",
+            "placed": 28,
+            "returns": 0
+          },
+          "end": {
+            "t": 79.7333333333301,
+            "level": 195,
+            "kills": 100118,
+            "exp": 8436972855,
+            "atk": [
+              124339,
+              123456
+            ],
+            "x": 1378,
+            "active": 1,
+            "auto": true,
+            "node": "dawn-glass-divide",
+            "placed": 28,
+            "returns": 0
+          },
+          "east": {
+            "t": 65.79999999999755,
+            "level": 195,
+            "kills": 100115,
+            "exp": 8436241392,
+            "atk": [
+              124339,
+              123456
+            ],
+            "x": 1546,
+            "active": 1,
+            "auto": true,
+            "node": "dawn-glass-divide",
+            "placed": 28,
+            "returns": 0
+          },
+          "returned": {
+            "t": 72.29999999999718,
+            "level": 195,
+            "kills": 100118,
+            "exp": 8436972855,
+            "atk": [
+              124339,
+              123456
+            ],
+            "x": 195,
+            "active": 1,
+            "auto": true,
+            "node": "dawn-glass-divide",
+            "placed": 28,
+            "returns": 0
+          },
+          "kills": 24,
+          "exp": 5851704
+        }
+      }
+    ]
+  },
+  "lvl160To200": {
+    "sourceSha256": "084395b63d6e77c37d1d763c1d8c53862d22497410a940e5d3271b4362fef710",
+    "standard": {
+      "seconds": 66838.98,
+      "huntSeconds": 63429.9,
+      "hunts": [
+        {
+          "node": "aurora-ice-cut",
+          "toLevel": 165,
+          "kills": 7627,
+          "exp": 429682299,
+          "autoKills": 7288,
+          "autoSeconds": 6773.92,
+          "seconds": 6994.85
+        },
+        {
+          "node": "aurora-ice-shelf",
+          "toLevel": 170,
+          "kills": 7677,
+          "exp": 583928666,
+          "autoKills": 7256,
+          "autoSeconds": 6760.78,
+          "seconds": 7013.47
+        },
+        {
+          "node": "aurora-steam-channel",
+          "toLevel": 175,
+          "kills": 7450,
+          "exp": 754099621,
+          "autoKills": 6969,
+          "autoSeconds": 6472.2,
+          "seconds": 6733.62
+        },
+        {
+          "node": "aurora-mineral-terraces",
+          "toLevel": 180,
+          "kills": 7547,
+          "exp": 969735080,
+          "autoKills": 7021,
+          "autoSeconds": 6466.0,
+          "seconds": 6752.2
+        },
+        {
+          "node": "dawn-vein-mine",
+          "toLevel": 185,
+          "kills": 10629,
+          "exp": 1227654468,
+          "autoKills": 9875,
+          "autoSeconds": 9266.25,
+          "seconds": 9677.95
+        },
+        {
+          "node": "dawn-vein-deep",
+          "toLevel": 190,
+          "kills": 10825,
+          "exp": 1581375168,
+          "autoKills": 9883,
+          "autoSeconds": 9245.32,
+          "seconds": 9713.7
+        },
+        {
+          "node": "dawn-glass-ridge",
+          "toLevel": 195,
+          "kills": 11021,
+          "exp": 2018919919,
+          "autoKills": 9899,
+          "autoSeconds": 9172.63,
+          "seconds": 9703.65
+        },
+        {
+          "node": "dawn-glass-divide",
+          "toLevel": 200,
+          "kills": 11025,
+          "exp": 2577342707,
+          "autoKills": 9920,
+          "autoSeconds": 9272.8,
+          "seconds": 9806.93
+        }
+      ]
+    },
+    "lateCombined": {
+      "seconds": 66916.63,
+      "huntSeconds": 64065.54,
+      "hunts": [
+        {
+          "node": "aurora-ice-cut",
+          "toLevel": 165,
+          "kills": 7627,
+          "exp": 429682299,
+          "autoKills": 7613,
+          "autoSeconds": 6997.27,
+          "seconds": 7058.48
+        },
+        {
+          "node": "aurora-ice-shelf",
+          "toLevel": 170,
+          "kills": 7688,
+          "exp": 584731884,
+          "autoKills": 7289,
+          "autoSeconds": 6793.57,
+          "seconds": 7033.47
+        },
+        {
+          "node": "aurora-steam-channel",
+          "toLevel": 175,
+          "kills": 7460,
+          "exp": 754844196,
+          "autoKills": 6963,
+          "autoSeconds": 6456.4,
+          "seconds": 6730.1
+        },
+        {
+          "node": "aurora-mineral-terraces",
+          "toLevel": 180,
+          "kills": 7550,
+          "exp": 970202751,
+          "autoKills": 7035,
+          "autoSeconds": 6481.35,
+          "seconds": 6762.33
+        },
+        {
+          "node": "dawn-vein-mine",
+          "toLevel": 185,
+          "kills": 10624,
+          "exp": 1227682422,
+          "autoKills": 10125,
+          "autoSeconds": 9421.52,
+          "seconds": 9654.83
+        },
+        {
+          "node": "dawn-vein-deep",
+          "toLevel": 190,
+          "kills": 10832,
+          "exp": 1582422497,
+          "autoKills": 9882,
+          "autoSeconds": 9187.27,
+          "seconds": 9662.5
+        },
+        {
+          "node": "dawn-glass-ridge",
+          "toLevel": 195,
+          "kills": 11049,
+          "exp": 2021946135,
+          "autoKills": 9929,
+          "autoSeconds": 9188.03,
+          "seconds": 9713.73
+        },
+        {
+          "node": "dawn-glass-divide",
+          "toLevel": 200,
+          "kills": 11021,
+          "exp": 2578062170,
+          "autoKills": 10300,
+          "autoSeconds": 9540.13,
+          "seconds": 9866.77
+        }
+      ]
+    },
+    "timeDifferenceSeconds": 77.65,
+    "huntDifferenceSeconds": 635.64,
+    "reports": 70,
+    "partyWipes": 0,
+    "browser": {
+      "sourceSha256": "2974e3c4f93521a432a637b11dced123fb3db61ed981f116462aec9b3e91b9e8",
+      "imported": {
+        "level": 200,
+        "questXp": 450674453,
+        "overflowXp": 35315747,
+        "killXp": 11046976524,
+        "curve": "maplesea-reference-v02",
+        "lastKills": 111355,
+        "baseXp": 11497650977,
+        "questRewarded": false,
+        "xp": 0,
+        "curveAdjustment": 0,
+        "total": 11497650977
+      },
+      "route": [
+        "aurora-ice-cut",
+        "aurora-ice-shelf",
+        "aurora-steam-channel",
+        "aurora-mineral-terraces",
+        "dawn-vein-mine",
+        "dawn-vein-deep",
+        "dawn-glass-ridge",
+        "dawn-glass-divide",
+        "dawn-crystal-field"
+      ],
+      "growthQuests": [
+        "growth-light-release",
+        "growth-branch-visit",
+        "growth-light-echo",
+        "growth-seven-strike",
+        "growth-next-goal"
+      ],
+      "cap": {
+        "level": 200,
+        "questXp": 450674453,
+        "overflowXp": 50440226,
+        "killXp": 11062101003,
+        "curve": "maplesea-reference-v02",
+        "lastKills": 111537,
+        "baseXp": 11512775456,
+        "questRewarded": false,
+        "xp": 0,
+        "curveAdjustment": 0,
+        "total": 11512775456
+      },
+      "addedExp": 1185464,
+      "gameSaveReload": true,
+      "equippedItems": 10,
+      "completedQuests": 70,
+      "inventoryAndQuestsRestored": true,
+      "profile": "late-combined",
+      "importedEquipmentAndQuestRecordsMatch": true,
+      "errors": []
+    }
+  }
+}

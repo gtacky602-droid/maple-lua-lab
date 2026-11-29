@@ -8,7 +8,7 @@ from packed_poses import deferred_grid, load_pose_pack, read_packed_pose, shared
 from experience import LEVELS, RUNTIME_EXP, resolve_story_exp, resolve_stygian_exp, resolve_weekly_rewards
 from story_scope import suspended_stage_returns
 ROOT = Path(__file__).resolve().parent
-HUNT_PACE_TRIALS = ('respawn', 'patrol', 'combined')
+HUNT_PACE_TRIALS = ('respawn', 'patrol', 'combined', 'late-respawn', 'late-patrol', 'late-combined')
 sys.path.insert(0, str(ROOT.parent / 'lua-limit-break-20261026-r1/work/python'))
 from lupa.lua53 import LuaRuntime
 
@@ -566,7 +566,8 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
     if hunt_pace_trial is not None:
         if hunt_pace_trial not in HUNT_PACE_TRIALS:
             raise ValueError('Invalid hunt pace trial')
-        trial = json.loads((ROOT/'content/hunt-pace-trial.json').read_bytes())['fields']
+        trial_groups = json.loads((ROOT/'content/hunt-pace-trial.json').read_bytes())
+        trial = trial_groups['lateFields' if hunt_pace_trial.startswith('late-') else 'fields']
         if set(trial) & coop['nodes'].keys():
             raise ValueError('The hunt pace trial requires solo fields')
         lua.execute((ROOT/'hunt-pace-trial.lua').read_text(encoding='utf8'))(

@@ -171,6 +171,24 @@ Luaで標準ルートを作るには `python test_cap_fresh_route.py --replay` �
 
 `python test_cap_fresh_route.py --replay --all-regional-sides` は、追加依頼の進行・報告を現行Luaで行い、途中セーブと各帯のログを `work/campaign-all-regional-sides` に出力する。標準設定のラボを起動し、`LAB_URL` を指定して `node test_campaign_checkpoints.mjs work/campaign-all-regional-sides/evidence/standard-campaign-checkpoints.json work/campaign-all-regional-sides/checkpoint-reloads.json` と `node test_cap_fresh_route.mjs --all-regional-sides` を実行すると、9つのセーブ復元と依頼手帳・上限後EXPを確認できる。
 
+### 極光谷・星脈坑・暁晶尾根の狩り
+
+獲得済みLv160・180・195のセーブから、それぞれ同じ編成・装備で入場して5分計測した。通常入力はスクリプトで移動・ジャンプ・通常攻撃を行い、同行者も戦う。討伐とEXPは対象狩場での戦闘から集計し、帰還・荷物整理・再入場は5分の範囲に含めた。
+
+| 狩場 | 標準の通常入力 | 標準の自動 | 24秒のみの自動 | 巡回のみの自動 | 24秒＋巡回の通常入力 | 24秒＋巡回の自動 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Lv160 極光谷・氷の切通し | 152.8 | 58.8 | 16.4 | 125.8 | 63.4 | 66.6 |
+| Lv180 星脈坑・凍てた坑口 | 154.8 | 58.0 | 15.6 | 142.2 | 64.4 | 65.4 |
+| Lv195 暁晶尾根・稜線の段丘 | 136.0 | 62.4 | 19.0 | 136.0 | 64.8 | 66.2 |
+
+表の単位は体／分。全36本では75秒ごとに再入場する自動戦闘も比較した。標準の自動は氷の切通しで11枠、凍てた坑口で6枠を討伐。24秒と巡回を組み合わせると、3狩場すべてで28枠を討伐した。氷の切通しでは再入場時に残り約23秒の待ち時間が続き、同じ個体の1体分のEXPは両設定で112,674だった。
+
+同じLv160のセーブからLv200までは、標準18時間33分59秒、24秒＋巡回の試作18時間35分17秒。70件の依頼報告、装備、Lv200到達後のEXPをChromeで保存から復元した。5分間の比較と通し試走はいずれも自動入力を含むLuaの時計で、約50時間のプレイ目標には、プレイヤーの会話・装備選択・探索を含む計測が必要。 [3狩場・36本・Lv160〜200の全区間](../../evidence/late-hunt-pace-20261129.json)
+
+試作は `python server.py --port 51615 --hunt-pace-trial late-combined` で起動できる。再出現間隔だけを試す場合は `late-respawn`、往復だけは `late-patrol`。既存の `combined` はナタとナド・クライ向け。終盤試作の対象は表の3狩場で、試作セッションはランキングに参加できない。
+
+5分比較は `python measure_late_hunt_pace.py --seeds <セーブの一覧JSON> --output work/late-hunt-pace/standard.json` で再現する。試作は `--trial late-combined` を付けて出力先を変える。Lv160の白峠駅とLv180・195の獲得セーブを一覧に指定し、各行に `file`、`level`、`node`、`sha256` を入れる。門の往復と試作の適用範囲は `python test_late_hunt_pace_scope.py --seeds <セーブの一覧JSON>` で検査する。
+
 ### ナタとナド・クライの狩場6か所
 
 通し試走で最初に入ったときの獲得済み装備を使い、狩場ごとに5分を計測した。通常入力はスクリプトで移動・ジャンプ・通常攻撃を行い、同行者は通常どおりAIで戦う。自動戦闘は現行ラボの設定を使用した。再入場の欄は、通し試走と同様に1回の自動戦闘を75秒で区切った場合。討伐速度の分母には門の往復と荷物整理の時間も含む。 [通常設定のLua計測](../../evidence/regional-hunt-pace-lua.json)
