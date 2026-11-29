@@ -10,7 +10,7 @@ from test_earned_weekly_mechanics import (capture_scene, expert_rematch, read,
                                          restore_rematch_equipment, verify_repeat)
 
 
-def replay(source, output, covered, *, weapon='SW06', next_save=None):
+def replay(source, output, covered, *, weapon='SW06', next_save=None, observe=None):
     spec = next(row for row in read('content/weekly-boss-spawns.json')['weeklyBosses']
                 if row['controller'] == 'apep')
     trip, slot, start, loadout, mode, key, prior = expert_rematch(
@@ -36,6 +36,14 @@ def replay(source, output, covered, *, weapon='SW06', next_save=None):
             name = move.id if move else slot.stage
             move_tick = move.t if move else slot.stageTick
         frames[label] = capture_scene(trip, tick, slot.stage, name, move_tick)
+        if observe:
+            scene = frames[label]['view']
+            traveler = None
+            if label in ('最後の余波の直前', '最後の余波'):
+                traveler = dict(x=hero.x, y=hero.y)
+                if label == '最後の余波':
+                    traveler['damage'] = pulses[-1]['damage']
+            observe(trip, label, tick, scene.get('move') or name, move_tick, traveler)
 
     for tick in range(1, 60 * 600 + 1):
         stage, wave, heart = slot.stage, slot.wave, slot.defense
@@ -44,6 +52,8 @@ def replay(source, output, covered, *, weapon='SW06', next_save=None):
             sample({'dark': '暗色の守護者', 'expose': '露出した心', 'defense': '心の防衛開始',
                     'rebirth': '原初の蘇生', 'prime': '緑の守護者', 'shelter': '保護域の準備',
                     'weak': '余波後の脱力'}[stage], tick-1)
+        if observe and covered and stage == 'dark' and slot.cast and slot.cast.id == 'WP01' and slot.cast.t in (60, 84):
+            sample(f'長躯の薙ぎ・{slot.cast.t}', tick-1)
         goal, target = hero.x, None
         finish = opening_ticks and (next_save is None or opening_ticks >= 480 or opening_damage == 0)
         if stage == 'dark' and not boss.invulnerable or stage in ('weak', 'prime') and finish:
@@ -54,6 +64,8 @@ def replay(source, output, covered, *, weapon='SW06', next_save=None):
                      and not (unit.guard and unit.guard.hp > 0)]
             if len(units) >= 3 and '接近する増殖体' not in frames:
                 sample('接近する増殖体', tick-1)
+            if observe and covered and heart.progress >= 50 and '防衛の進行50%' not in frames:
+                sample('防衛の進行50%', tick-1)
             if units:
                 unit = min(units, key=lambda e: (
                     abs(hero.x - e.x) + (135 if e.role == 'breeder' and e.shell > 0 else 0)
@@ -86,6 +98,9 @@ def replay(source, output, covered, *, weapon='SW06', next_save=None):
             if abs(hero.x-goal) < 8 and dx*hero.dir < 0:
                 goal = hero.x + direction*18
             attack = abs(dx) < 107 and dx*hero.dir >= 0
+        if observe and covered and stage == 'dark' and '長躯の薙ぎ・84' not in frames:
+            # Leave the first dark-form sweep time to play before pushing past its HP threshold.
+            attack = False
         hp_before, boss_before = hero.hp, boss.hp
         window = bool(stage == 'weak' and spec['dome']['exposureStart'] <= slot.stageTick <
                       spec['moves']['WP18']['recovery'])
@@ -108,6 +123,8 @@ def replay(source, output, covered, *, weapon='SW06', next_save=None):
                                damage=hp_before-hero.hp, protected=event.kind.endswith(':protected')))
             if wave.t == last_wave or group == 1:
                 sample('ドームで最初の余波を防ぐ' if group == 1 else '最後の余波', tick)
+            elif observe and covered:
+                sample(f'余波・{group}波目', tick)
     else:
         raise AssertionError((stages[-3:], boss.hp, defense, opening_damage))
 

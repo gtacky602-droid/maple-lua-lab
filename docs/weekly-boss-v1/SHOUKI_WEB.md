@@ -50,3 +50,5 @@ HUDには胸部への命中、攻撃機会の残り時間、刹那生滅によ�
 同じセーブからLuaで2回続けて再戦した。最初の試練で胸部に命中させると600tickの攻撃機会が開いた。2基残して時間切れにした戦闘では、刹那生滅で72ダメージを受け、装甲0で復帰した。次の試練で4基を壊して胸部に命中し、同じ600tickの攻撃機会を得た。再戦報酬は各18,999,684 EXPと1,538,640モラ。試走では獲得済みの花に付け替えて羽を外し、Lua再戦では水路の配達剣を使った。元の装備に戻したセーブで最上級3勝、再出現待ち、依頼報告115件をChromeで読み戻した。 [2回の連続再戦](../../evidence/earned-shouki-rematch-lua.json)・[Chromeで再開](../../evidence/earned-shouki-rematch-browser.json)
 
 最上級初回と依頼報告後のセーブを `test_earned_shouki_outcomes.py --from-save SAVE --output-dir OUTPUT --weapon SW05 --chain` に渡すと2経路を続けて試せる。ラボ配信中に `node test_earned_weekly_frames.mjs OUTPUT OUTPUT/comparison` を実行すると、試練の照準と弾が飛ぶ場面を含む36場面を3画質で比較できる。 [描画比較の記録](../../evidence/earned-shouki-rematch-frames-browser.json)
+
+M地図の造神工房では、くびれから上だけが見える開幕から胸部への反撃まで、最上級の実戦28場面を比較できる。双掌の雷震は左腕・右腕・両腕を見比べられる。時間切れ側では、刹那生滅を受けた旅人の位置、装甲0での復帰、再試練で胸部に命中する場面を順に確認できる。 [M地図の28場面と検証](../../evidence/weekly-sumeru-recordings-20261129.json)
