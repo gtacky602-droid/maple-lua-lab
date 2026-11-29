@@ -1,0 +1,39 @@
+{
+  "spirit": {
+    "lua": {
+      "participants": 4,
+      "sharedHp": 1060,
+      "sharedLanes": true,
+      "bodyDamageDuringEchoes": 19,
+      "perPlayerHitGroups": true,
+      "preservesLanesOnRejoin": true,
+      "individualRewards": true,
+      "adoptionPreservesBodyAndEchoHits": true
+    },
+    "http": {
+      "participants": 2,
+      "emptyArenaPreservedLiveMove": true,
+      "individualRewardsAndQuestSaved": true
+    }
+  },
+  "duckle": {
+    "lua": {
+      "participants": 4,
+      "punchesAndStompHitIndividually": true,
+      "sameAirPosition": true,
+      "sharedDestroyedCounts": [
+        0,
+        1,
+        2
+      ],
+      "interruptedOnTick": 300,
+      "noRewardsForRepairUnits": true,
+      "individualRewards": true
+    },
+    "http": {
+      "participants": 2,
+      "emptyArenaPreservedLiveMove": true,
+      "individualRewardsAndQuestSaved": true
+    }
+  }
+}

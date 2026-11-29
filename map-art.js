@@ -78,7 +78,10 @@ function paintPlacementLayer(ctx,art,bounds,profile,x,y,flip,cost){
   cost.total+=runs;
   if(visible){
    if(art.openingPose){
+    ctx.save();
+    ctx.globalAlpha*=combatOpacity(art);
     const emitted=openingRects(ctx,art.profiles[profile],bounds,x,y,flip,art.clipToViewport,true,art.bodyBand);
+    ctx.restore();
     cost.visible+=emitted;
     let standard=rectangleCount(art.profiles.legacy);
     if(art.clipToViewport)standard=profile==='legacy'?emitted:openingRects(ctx,art.profiles.legacy,bounds,x,y,flip,true,false,art.bodyBand);
@@ -91,7 +94,7 @@ function paintPlacementLayer(ctx,art,bounds,profile,x,y,flip,cost){
  }
  if(!visible)return;
  ctx.save();
- ctx.globalAlpha*=art.opacity??1;
+ ctx.globalAlpha*=art.openingPose?combatOpacity(art):art.opacity??1;
  ctx.translate(x,y);
  if(flip)ctx.scale(-1,1);
  paintSprite(ctx,art,art.image,bounds,profile);
@@ -459,7 +462,7 @@ try{
   const part=openingPart(e),art=placementSource(e,part);
   const boss=arenaPreviews.get(node().id);
   if(part && previewCandidate(e))return {...art,h:part.h,hover:part.hover,openingPose:true,mirrorSource:true};
-  if(part)return {...art,h:part.h,drawWidth:part.w,hover:part.hover??0,anchorX:part.anchorX,marks:part.marks,weaponMarks:part.weaponMarks,behind:part.behind,rotation:part.rotation,anchorY:part.anchorY,bodyBand:part.bodyBand,openingPose:true,mirrorSource:true,rear:null};
+  if(part)return {...art,h:part.h,drawWidth:part.w,hover:part.hover??0,anchorX:part.anchorX,marks:part.marks,weaponMarks:part.weaponMarks,behind:part.behind,rotation:part.rotation,anchorY:part.anchorY,bodyBand:part.bodyBand,opacity:part.opacity??art.opacity,openingPose:true,mirrorSource:true,rear:null};
   if(boss?.artHeight && e.id===boss.id && e.species===boss.mapIdleArt){
    if(boss.controller==='branchLegend' && boss.openingPose){
     const h=boss.artScale?art.box[3]*boss.artScale:Math.round(boss.artHeight*(boss.poseHeights?.idle??1));

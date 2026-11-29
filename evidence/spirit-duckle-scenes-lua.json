@@ -1,0 +1,192 @@
+{
+  "levelGates": [
+    {
+      "node": "natlan-field",
+      "target": "spiritspeaker-field-grotto",
+      "reason": "必要レベル 114"
+    },
+    {
+      "node": "nod-field",
+      "target": "nod-duckle-workyard",
+      "reason": "必要レベル 122"
+    }
+  ],
+  "spiritspeaker": {
+    "level": 120,
+    "route": [
+      "natlan-hub",
+      "natlan-quarry-road",
+      "natlan-field",
+      "spiritspeaker-field-grotto"
+    ],
+    "sourceSha256": "f297200c7a0507b41002586cde263e7d439a88425a6644f52d5a2f290a94d417",
+    "combat": {
+      "seconds": 21.7,
+      "hpBefore": 384,
+      "hpAfter": 325,
+      "lockedEchoLanes": [
+        [
+          782.0,
+          861.2
+        ],
+        [
+          694.0,
+          773.2
+        ]
+      ]
+    },
+    "report": {
+      "quest": "spiritspeaker-commission",
+      "xp": 8600,
+      "mora": 560
+    },
+    "restoredCooldown": 2708
+  },
+  "duckle": {
+    "level": 123,
+    "route": [
+      "nod-town",
+      "nod-field",
+      "nod-duckle-workyard"
+    ],
+    "sourceSha256": "b6f24f77a23685e5d4ed969dd42f5f30c2df9addd28be2b2cbdab03d21ea3391",
+    "combat": {
+      "seconds": 44.35,
+      "hpBefore": 384,
+      "hpAfter": 192,
+      "arrival": {
+        "tick": 300,
+        "bossHpBefore": 1135,
+        "bossHpAfter": 1135,
+        "lane": [
+          743.16,
+          906.84
+        ]
+      },
+      "interruption": {
+        "tick": 180,
+        "defeated": 2
+      }
+    },
+    "report": {
+      "quest": "knuckle-duckle-commission",
+      "xp": 8500,
+      "mora": 570
+    },
+    "restoredCooldown": 3405
+  },
+  "packedGeometry": {
+    "spiritspeaker-field-grotto": {
+      "brush-warning": {
+        "h48c32": 5099,
+        "h32c16": 2323
+      },
+      "brush-first": {
+        "h48c32": 4878,
+        "h32c16": 2232
+      },
+      "brush-second": {
+        "h48c32": 4878,
+        "h32c16": 2232
+      },
+      "ice-warning": {
+        "h48c32": 5153,
+        "h32c16": 2375
+      },
+      "ice-first": {
+        "h48c32": 5154,
+        "h32c16": 2376
+      },
+      "ice-second": {
+        "h48c32": 5145,
+        "h32c16": 2367
+      },
+      "echo-deploy": {
+        "h48c32": 13038,
+        "h32c16": 5741
+      },
+      "echo-first-tell": {
+        "h48c32": 12631,
+        "h32c16": 5676
+      },
+      "echo-first-swing": {
+        "h48c32": 12358,
+        "h32c16": 5535
+      },
+      "echo-second-tell": {
+        "h48c32": 12622,
+        "h32c16": 5667
+      },
+      "echo-second-swing": {
+        "h48c32": 12349,
+        "h32c16": 5526
+      },
+      "echo-recovery": {
+        "h48c32": 4601,
+        "h32c16": 2088
+      }
+    },
+    "nod-duckle-workyard": {
+      "punch-warning": {
+        "h48c32": 6199,
+        "h32c16": 2736
+      },
+      "punch-first": {
+        "h48c32": 6524,
+        "h32c16": 2944
+      },
+      "punch-second": {
+        "h48c32": 6524,
+        "h32c16": 2944
+      },
+      "stomp-warning": {
+        "h48c32": 6198,
+        "h32c16": 2735
+      },
+      "stomp-air": {
+        "h48c32": 6198,
+        "h32c16": 2735
+      },
+      "stomp-hit": {
+        "h48c32": 6297,
+        "h32c16": 2664
+      },
+      "repair-warning": {
+        "h48c32": 6935,
+        "h32c16": 3108
+      },
+      "repair-appear": {
+        "h48c32": 7535,
+        "h32c16": 3354
+      },
+      "repair-roll": {
+        "h48c32": 7541,
+        "h32c16": 3351
+      },
+      "repair-arrive": {
+        "h48c32": 6931,
+        "h32c16": 3095
+      },
+      "discharge": {
+        "h48c32": 6524,
+        "h32c16": 2935
+      },
+      "discharge-recovery": {
+        "h48c32": 5337,
+        "h32c16": 2270
+      },
+      "one-repair": {
+        "h48c32": 6812,
+        "h32c16": 3022
+      },
+      "repair-interrupted": {
+        "h48c32": 4587,
+        "h32c16": 1952
+      },
+      "repair-stand": {
+        "h48c32": 5438,
+        "h32c16": 2398
+      }
+    }
+  }
+}

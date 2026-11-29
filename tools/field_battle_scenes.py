@@ -17,6 +17,7 @@ PROJECTILES = {
     'wenut-field-cavern': ('wind-orb', '風弾'),
     'yumka-field-ravine': ('yumka-flame-fruit', '炎の実'),
     'atocpan-overseer-ruin': ('overseer-water', '水の攻撃'),
+    'spiritspeaker-field-grotto': ('spiritspeaker-echo', '影'),
 }
 SHELL_ARENAS = {'anemo-field-basin': 'anemo', 'electro-field-shelf': 'electro'}
 
@@ -68,7 +69,7 @@ class FieldBattleScenes:
         self.openings = read('content/field-boss-openings.json')
         self.views = defaultdict(dict)
 
-    def parts(self, draws, node, camera, summon):
+    def parts(self, draws, node, camera, summon, trailing):
         indices = [i for i, draw in enumerate(draws) if draw['kind'] == 'boss_sprite']
         if not indices:
             assert draws and all(draw['kind'] in ('rect', 'text') for draw in draws), node
@@ -88,6 +89,7 @@ class FieldBattleScenes:
             subjects = [*subjects, dict(id='config-device-collector', name='集積器')]
         if node == 'maguu-field-dojo' and draws[indices[0]]['source'] == 'maguu-mask-source-v1.png':
             subjects = [dict(id='maguu-mask', name='押し出す仮面'), *subjects]
+        subjects = [*subjects, *trailing]
         if node in PROJECTILES:
             key, label = PROJECTILES[node]
             count = len(indices) - len(subjects)
@@ -132,6 +134,8 @@ class FieldBattleScenes:
                         file=path, box=draw['box'], x=draw['x'] + camera, y=floor,
                         hover=floor - draw['y'], h=draw['h'], flip=draw['flip'],
                         anchorX=draw['anchorX'])
+            if 'opacity' in draw:
+                part['opacity'] = draw['opacity']
             # Some recovery poses lower the body without narrowing the sprite.
             if not isclose(draw['w'], draw['h'] * draw['box'][2] / draw['box'][3]):
                 part['w'] = draw['w']
@@ -151,7 +155,7 @@ class FieldBattleScenes:
             parts.append(part)
         return parts
 
-    def capture(self, trip, key, label, move, tick, *, summon=None):
+    def capture(self, trip, key, label, move, tick, *, summon=None, trailing=()):
         node = trip.state.story.node
         views = self.views[node]
         if key in views:
@@ -161,7 +165,7 @@ class FieldBattleScenes:
         try:
             trip.state.camera, trip.state.packRectArt = camera, False
             body, overlay = draw_layer(trip, 'sprite', 'legacy')
-            parts = self.parts(body, node, camera, summon)
+            parts = self.parts(body, node, camera, summon, trailing)
             refs = {profile: sum(draw_layer(trip, 'rect', profile), []) for profile in PROFILES}
         finally:
             trip.state.camera, trip.state.packRectArt = previous_camera, packed

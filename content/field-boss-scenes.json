@@ -24925,6 +24925,1871 @@
       "tick": 156
     }
   },
+  "nod-duckle-workyard": {
+    "discharge": {
+      "camera": 334,
+      "captions": [
+        {
+          "color": "#2b2635",
+          "h": 18,
+          "kind": "rect",
+          "w": 38,
+          "x": 806.0,
+          "y": 486
+        },
+        {
+          "color": "#e77add",
+          "h": 2,
+          "kind": "rect",
+          "w": 38,
+          "x": 806.0,
+          "y": 486
+        },
+        {
+          "color": "#fff2b5",
+          "kind": "text",
+          "size": 12,
+          "text": "放電",
+          "x": 825.0,
+          "y": 500
+        }
+      ],
+      "label": "放電・床の印から退避",
+      "move": "FDK03",
+      "order": 10,
+      "parts": [
+        {
+          "anchorX": 0.32967032967032966,
+          "behind": [
+            {
+              "color": "#e77add55",
+              "h": 84.48000000000002,
+              "kind": "rect",
+              "w": 163.68000000000006,
+              "x": -81.84000000000003,
+              "y": -84.48000000000002
+            },
+            {
+              "color": "#fff2b5",
+              "h": 3,
+              "kind": "rect",
+              "w": 163.68000000000006,
+              "x": -81.84000000000003,
+              "y": -84.48000000000002
+            },
+            {
+              "color": "#e77add",
+              "h": 4,
+              "kind": "rect",
+              "w": 163.68000000000006,
+              "x": -81.84000000000003,
+              "y": -6
+            },
+            {
+              "color": "#fff2b5",
+              "h": 23,
+              "kind": "rect",
+              "w": 3,
+              "x": -81.84000000000003,
+              "y": -24
+            },
+            {
+              "color": "#fff2b5",
+              "h": 23,
+              "kind": "rect",
+              "w": 3,
+              "x": 78.84000000000003,
+              "y": -24
+            }
+          ],
+          "box": [
+            645,
+            25,
+            546,
+            377
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-punch-sprites-v1.json",
+          "flip": false,
+          "h": 152,
+          "hover": 0,
+          "id": "boss-24100101",
+          "name": "ボコボコダック",
+          "species": "field-scene-knuckle-duckle-field-punch",
+          "x": 825.0,
+          "y": 480
+        }
+      ],
+      "tick": 348
+    },
+    "discharge-recovery": {
+      "camera": 334,
+      "label": "放電を終える・反撃",
+      "move": "FDK03",
+      "order": 11,
+      "parts": [
+        {
+          "anchorX": 0.43562610229276894,
+          "box": [
+            645,
+            541,
+            567,
+            369
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-down-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "boss-24100101",
+          "name": "ボコボコダック",
+          "species": "field-scene-knuckle-duckle-field-down",
+          "x": 825.0,
+          "y": 480
+        }
+      ],
+      "tick": 384
+    },
+    "one-repair": {
+      "camera": 92,
+      "captions": [
+        {
+          "color": "#2b2635",
+          "h": 18,
+          "kind": "rect",
+          "w": 38,
+          "x": 722.0,
+          "y": 486
+        },
+        {
+          "color": "#e77add",
+          "h": 2,
+          "kind": "rect",
+          "w": 38,
+          "x": 722.0,
+          "y": 486
+        },
+        {
+          "color": "#fff2b5",
+          "kind": "text",
+          "size": 12,
+          "text": "放電",
+          "x": 741.0,
+          "y": 500
+        }
+      ],
+      "label": "補修メカを一機破壊・残り一機",
+      "move": "FDK03",
+      "order": 12,
+      "parts": [
+        {
+          "anchorX": 0.4105263157894737,
+          "behind": [
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 83.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 70.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 57.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 44.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 31.840000000000032,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 18.840000000000032,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 5.840000000000032,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -7.159999999999968,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -20.159999999999968,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -33.15999999999997,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -46.15999999999997,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -59.15999999999997,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -72.15999999999997,
+              "y": -4
+            }
+          ],
+          "box": [
+            25,
+            541,
+            380,
+            369
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-guard-sprites-v1.json",
+          "flip": true,
+          "h": 161,
+          "hover": 0,
+          "id": "boss-24100101",
+          "name": "ボコボコダック",
+          "species": "field-scene-knuckle-duckle-field-guard",
+          "x": 750.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5136612021857924,
+          "box": [
+            1265,
+            541,
+            183,
+            300
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-mecha-sprites-v1.json",
+          "flip": false,
+          "h": 42,
+          "hover": 0,
+          "id": "duckle-repair-1",
+          "marks": [
+            {
+              "color": "#2b2635",
+              "h": 5,
+              "kind": "rect",
+              "w": 36,
+              "x": -18.0,
+              "y": -49
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 34.0,
+              "x": -17.0,
+              "y": -48
+            }
+          ],
+          "name": "補修メカ 1",
+          "species": "field-scene-knuckle-duckle-field-mecha",
+          "x": 649.4834951456311,
+          "y": 480
+        }
+      ],
+      "tick": 144
+    },
+    "punch-first": {
+      "camera": 425,
+      "label": "ミットの二連打・一撃目",
+      "move": "FDK01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.32967032967032966,
+          "behind": [
+            {
+              "color": "#ffd44b55",
+              "h": 65.12000000000006,
+              "kind": "rect",
+              "w": 141.67999999999995,
+              "x": 21.120000000000005,
+              "y": -80.96000000000004
+            },
+            {
+              "color": "#fff2b5",
+              "h": 3,
+              "kind": "rect",
+              "w": 141.67999999999995,
+              "x": 21.120000000000005,
+              "y": -80.96000000000004
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 155.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 142.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 129.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 116.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 103.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 90.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 77.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 64.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 51.799999999999955,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 38.799999999999955,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 25.799999999999955,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#fff2b5",
+              "kind": "text",
+              "size": 13,
+              "text": "1 / 2",
+              "x": 91.95999999999998,
+              "y": -86.96000000000004
+            }
+          ],
+          "box": [
+            645,
+            25,
+            546,
+            377
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-punch-sprites-v1.json",
+          "flip": true,
+          "h": 152,
+          "hover": 0,
+          "id": "boss-24100101",
+          "name": "ボコボコダック",
+          "species": "field-scene-knuckle-duckle-field-punch",
+          "x": 911.6000000000004,
+          "y": 480
+        }
+      ],
+      "tick": 108
+    },
+    "punch-second": {
+      "camera": 425,
+      "label": "ミットの二連打・二撃目",
+      "move": "FDK01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.32967032967032966,
+          "behind": [
+            {
+              "color": "#ffd44b55",
+              "h": 65.12000000000006,
+              "kind": "rect",
+              "w": 141.67999999999995,
+              "x": 21.120000000000005,
+              "y": -80.96000000000004
+            },
+            {
+              "color": "#fff2b5",
+              "h": 3,
+              "kind": "rect",
+              "w": 141.67999999999995,
+              "x": 21.120000000000005,
+              "y": -80.96000000000004
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 155.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 142.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 129.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 116.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 103.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 90.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 77.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 64.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 51.799999999999955,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 38.799999999999955,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 25.799999999999955,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#fff2b5",
+              "kind": "text",
+              "size": 13,
+              "text": "2 / 2",
+              "x": 91.95999999999998,
+              "y": -86.96000000000004
+            }
+          ],
+          "box": [
+            645,
+            25,
+            546,
+            377
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-punch-sprites-v1.json",
+          "flip": true,
+          "h": 152,
+          "hover": 0,
+          "id": "boss-24100101",
+          "name": "ボコボコダック",
+          "species": "field-scene-knuckle-duckle-field-punch",
+          "x": 911.6000000000004,
+          "y": 480
+        }
+      ],
+      "tick": 178
+    },
+    "punch-warning": {
+      "camera": 425,
+      "label": "ミットの二連打・予告",
+      "move": "FDK01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.48130841121495327,
+          "behind": [
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 155.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 142.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 129.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 116.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 103.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 90.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 77.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 64.79999999999995,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 51.799999999999955,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 38.799999999999955,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 25.799999999999955,
+              "y": -19.839999999999975
+            },
+            {
+              "color": "#fff2b5",
+              "kind": "text",
+              "size": 13,
+              "text": "1 / 2",
+              "x": 91.95999999999998,
+              "y": -86.96000000000004
+            }
+          ],
+          "box": [
+            25,
+            25,
+            428,
+            416
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-windup-sprites-v1.json",
+          "flip": true,
+          "h": 154,
+          "hover": 0,
+          "id": "boss-24100101",
+          "name": "ボコボコダック",
+          "species": "field-scene-knuckle-duckle-field-windup",
+          "x": 911.6000000000004,
+          "y": 480
+        }
+      ],
+      "tick": 61
+    },
+    "repair-appear": {
+      "camera": 425,
+      "captions": [
+        {
+          "color": "#2b2635",
+          "h": 18,
+          "kind": "rect",
+          "w": 38,
+          "x": 806.0,
+          "y": 486
+        },
+        {
+          "color": "#e77add",
+          "h": 2,
+          "kind": "rect",
+          "w": 38,
+          "x": 806.0,
+          "y": 486
+        },
+        {
+          "color": "#fff2b5",
+          "kind": "text",
+          "size": 12,
+          "text": "放電",
+          "x": 825.0,
+          "y": 500
+        }
+      ],
+      "label": "補修メカが二機出現",
+      "move": "FDK03",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.4105263157894737,
+          "behind": [
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -81.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -68.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -55.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -42.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -29.840000000000032,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -16.840000000000032,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -3.840000000000032,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 9.159999999999968,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 22.159999999999968,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 35.15999999999997,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 48.15999999999997,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 61.15999999999997,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 74.15999999999997,
+              "y": -4
+            }
+          ],
+          "box": [
+            25,
+            541,
+            380,
+            369
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-guard-sprites-v1.json",
+          "flip": false,
+          "h": 161,
+          "hover": 0,
+          "id": "boss-24100101",
+          "name": "ボコボコダック",
+          "species": "field-scene-knuckle-duckle-field-guard",
+          "x": 825.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5136612021857924,
+          "box": [
+            1265,
+            541,
+            183,
+            300
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-mecha-sprites-v1.json",
+          "flip": true,
+          "h": 42,
+          "hover": 0,
+          "id": "duckle-repair-1",
+          "marks": [
+            {
+              "color": "#2b2635",
+              "h": 5,
+              "kind": "rect",
+              "w": 36,
+              "x": -18.0,
+              "y": -49
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 34.0,
+              "x": -17.0,
+              "y": -48
+            }
+          ],
+          "name": "補修メカ 1",
+          "species": "field-scene-knuckle-duckle-field-mecha",
+          "x": 939.4,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5136612021857924,
+          "box": [
+            1265,
+            541,
+            183,
+            300
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-mecha-sprites-v1.json",
+          "flip": true,
+          "h": 42,
+          "hover": 0,
+          "id": "duckle-repair-2",
+          "marks": [
+            {
+              "color": "#2b2635",
+              "h": 5,
+              "kind": "rect",
+              "w": 36,
+              "x": -18.0,
+              "y": -49
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 34.0,
+              "x": -17.0,
+              "y": -48
+            }
+          ],
+          "name": "補修メカ 2",
+          "species": "field-scene-knuckle-duckle-field-mecha",
+          "x": 1045.0,
+          "y": 480
+        }
+      ],
+      "tick": 76
+    },
+    "repair-arrive": {
+      "camera": 334,
+      "captions": [
+        {
+          "color": "#2b2635",
+          "h": 18,
+          "kind": "rect",
+          "w": 38,
+          "x": 806.0,
+          "y": 486
+        },
+        {
+          "color": "#e77add",
+          "h": 2,
+          "kind": "rect",
+          "w": 38,
+          "x": 806.0,
+          "y": 486
+        },
+        {
+          "color": "#fff2b5",
+          "kind": "text",
+          "size": 12,
+          "text": "放電",
+          "x": 825.0,
+          "y": 500
+        }
+      ],
+      "label": "補修メカが到着・本体のHPは回復しない",
+      "move": "FDK03",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.4105263157894737,
+          "behind": [
+            {
+              "color": "#e77add",
+              "h": 4,
+              "kind": "rect",
+              "w": 163.68000000000006,
+              "x": -81.84000000000003,
+              "y": -6
+            },
+            {
+              "color": "#fff2b5",
+              "h": 23,
+              "kind": "rect",
+              "w": 3,
+              "x": -81.84000000000003,
+              "y": -24
+            },
+            {
+              "color": "#fff2b5",
+              "h": 23,
+              "kind": "rect",
+              "w": 3,
+              "x": 78.84000000000003,
+              "y": -24
+            }
+          ],
+          "box": [
+            25,
+            541,
+            380,
+            369
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-guard-sprites-v1.json",
+          "flip": false,
+          "h": 161,
+          "hover": 0,
+          "id": "boss-24100101",
+          "name": "ボコボコダック",
+          "species": "field-scene-knuckle-duckle-field-guard",
+          "x": 825.0,
+          "y": 480
+        }
+      ],
+      "tick": 305
+    },
+    "repair-interrupted": {
+      "camera": 162,
+      "label": "二機を破壊・放電を中断して転倒",
+      "move": "FDK03",
+      "order": 13,
+      "parts": [
+        {
+          "anchorX": 0.43562610229276894,
+          "box": [
+            645,
+            541,
+            567,
+            369
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-down-sprites-v1.json",
+          "flip": true,
+          "h": 116,
+          "hover": 0,
+          "id": "boss-24100101",
+          "marks": [
+            {
+              "color": "#ffd44b",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 85.79805825242715,
+              "y": -27.0
+            },
+            {
+              "color": "#ffd44b",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 176.27572815533983,
+              "y": -27.0
+            }
+          ],
+          "name": "ボコボコダック",
+          "species": "field-scene-knuckle-duckle-field-down",
+          "x": 750.0,
+          "y": 480
+        }
+      ],
+      "tick": 180
+    },
+    "repair-roll": {
+      "camera": 334,
+      "captions": [
+        {
+          "color": "#2b2635",
+          "h": 18,
+          "kind": "rect",
+          "w": 38,
+          "x": 806.0,
+          "y": 486
+        },
+        {
+          "color": "#e77add",
+          "h": 2,
+          "kind": "rect",
+          "w": 38,
+          "x": 806.0,
+          "y": 486
+        },
+        {
+          "color": "#fff2b5",
+          "kind": "text",
+          "size": 12,
+          "text": "放電",
+          "x": 825.0,
+          "y": 500
+        }
+      ],
+      "label": "補修メカが本体に向かう",
+      "move": "FDK03",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.4105263157894737,
+          "behind": [
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -81.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -68.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -55.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -42.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -29.840000000000032,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -16.840000000000032,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -3.840000000000032,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 9.159999999999968,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 22.159999999999968,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 35.15999999999997,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 48.15999999999997,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 61.15999999999997,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 74.15999999999997,
+              "y": -4
+            }
+          ],
+          "box": [
+            25,
+            541,
+            380,
+            369
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-guard-sprites-v1.json",
+          "flip": false,
+          "h": 161,
+          "hover": 0,
+          "id": "boss-24100101",
+          "name": "ボコボコダック",
+          "species": "field-scene-knuckle-duckle-field-guard",
+          "x": 825.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5136612021857924,
+          "box": [
+            1265,
+            541,
+            183,
+            300
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-mecha-sprites-v1.json",
+          "flip": true,
+          "h": 42,
+          "hover": 0,
+          "id": "duckle-repair-1",
+          "marks": [
+            {
+              "color": "#2b2635",
+              "h": 5,
+              "kind": "rect",
+              "w": 36,
+              "x": -18.0,
+              "y": -49
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 34.0,
+              "x": -17.0,
+              "y": -48
+            }
+          ],
+          "name": "補修メカ 1",
+          "species": "field-scene-knuckle-duckle-field-mecha",
+          "x": 928.0155339805825,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5136612021857924,
+          "box": [
+            1265,
+            541,
+            183,
+            300
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-mecha-sprites-v1.json",
+          "flip": true,
+          "h": 42,
+          "hover": 0,
+          "id": "duckle-repair-2",
+          "marks": [
+            {
+              "color": "#2b2635",
+              "h": 5,
+              "kind": "rect",
+              "w": 36,
+              "x": -18.0,
+              "y": -49
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 34.0,
+              "x": -17.0,
+              "y": -48
+            }
+          ],
+          "name": "補修メカ 2",
+          "species": "field-scene-knuckle-duckle-field-mecha",
+          "x": 1012.5980582524272,
+          "y": 480
+        }
+      ],
+      "tick": 135
+    },
+    "repair-stand": {
+      "camera": 264,
+      "label": "転倒から立ち上がる",
+      "move": "FDK03",
+      "order": 14,
+      "parts": [
+        {
+          "anchorX": 0.48130841121495327,
+          "box": [
+            25,
+            25,
+            428,
+            416
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-windup-sprites-v1.json",
+          "flip": true,
+          "h": 154,
+          "hover": 0,
+          "id": "boss-24100101",
+          "name": "ボコボコダック",
+          "species": "field-scene-knuckle-duckle-field-windup",
+          "x": 750.0,
+          "y": 480
+        }
+      ],
+      "tick": 324
+    },
+    "repair-warning": {
+      "camera": 425,
+      "captions": [
+        {
+          "color": "#2b2635",
+          "h": 18,
+          "kind": "rect",
+          "w": 38,
+          "x": 806.0,
+          "y": 486
+        },
+        {
+          "color": "#e77add",
+          "h": 2,
+          "kind": "rect",
+          "w": 38,
+          "x": 806.0,
+          "y": 486
+        },
+        {
+          "color": "#fff2b5",
+          "kind": "text",
+          "size": 12,
+          "text": "放電",
+          "x": 825.0,
+          "y": 500
+        }
+      ],
+      "label": "補修メカが出る側と放電の位置",
+      "move": "FDK03",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.4105263157894737,
+          "behind": [
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -81.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -68.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -55.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -42.84000000000003,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -29.840000000000032,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -16.840000000000032,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -3.840000000000032,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 9.159999999999968,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 22.159999999999968,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 35.15999999999997,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 48.15999999999997,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 61.15999999999997,
+              "y": -4
+            },
+            {
+              "color": "#e77add",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 74.15999999999997,
+              "y": -4
+            }
+          ],
+          "box": [
+            25,
+            541,
+            380,
+            369
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-guard-sprites-v1.json",
+          "flip": false,
+          "h": 161,
+          "hover": 0,
+          "id": "boss-24100101",
+          "name": "ボコボコダック",
+          "species": "field-scene-knuckle-duckle-field-guard",
+          "x": 825.0,
+          "y": 480
+        }
+      ],
+      "tick": 68
+    },
+    "stomp-air": {
+      "camera": 425,
+      "label": "跳び込みハンマー・空中",
+      "move": "FDK02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.48130841121495327,
+          "behind": [
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 108.9000000000002,
+              "y": 69.03999999999996
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 95.9000000000002,
+              "y": 69.03999999999996
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 82.9000000000002,
+              "y": 69.03999999999996
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 69.9000000000002,
+              "y": 69.03999999999996
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 56.900000000000205,
+              "y": 69.03999999999996
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 43.900000000000205,
+              "y": 69.03999999999996
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 30.900000000000205,
+              "y": 69.03999999999996
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 17.900000000000205,
+              "y": 69.03999999999996
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 4.900000000000205,
+              "y": 69.03999999999996
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -8.099999999999795,
+              "y": 69.03999999999996
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -21.099999999999795,
+              "y": 69.03999999999996
+            }
+          ],
+          "box": [
+            25,
+            25,
+            428,
+            416
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-windup-sprites-v1.json",
+          "flip": true,
+          "h": 154,
+          "hover": 73.03999999999996,
+          "id": "boss-24100101",
+          "name": "ボコボコダック",
+          "species": "field-scene-knuckle-duckle-field-windup",
+          "x": 868.3000000000002,
+          "y": 480
+        }
+      ],
+      "tick": 110
+    },
+    "stomp-hit": {
+      "camera": 425,
+      "label": "跳び込みハンマー・着地",
+      "move": "FDK02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.31524008350730687,
+          "behind": [
+            {
+              "color": "#ffd44b55",
+              "h": 67.75999999999999,
+              "kind": "rect",
+              "w": 145.20000000000005,
+              "x": -72.60000000000002,
+              "y": -67.75999999999999
+            },
+            {
+              "color": "#fff2b5",
+              "h": 3,
+              "kind": "rect",
+              "w": 145.20000000000005,
+              "x": -72.60000000000002,
+              "y": -67.75999999999999
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 65.60000000000002,
+              "y": -4.0
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 52.60000000000002,
+              "y": -4.0
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 39.60000000000002,
+              "y": -4.0
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 26.600000000000023,
+              "y": -4.0
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 13.600000000000023,
+              "y": -4.0
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 0.6000000000000227,
+              "y": -4.0
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -12.399999999999977,
+              "y": -4.0
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -25.399999999999977,
+              "y": -4.0
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -38.39999999999998,
+              "y": -4.0
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -51.39999999999998,
+              "y": -4.0
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": -64.39999999999998,
+              "y": -4.0
+            }
+          ],
+          "box": [
+            1265,
+            25,
+            479,
+            373
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-stomp-sprites-v1.json",
+          "flip": true,
+          "h": 137,
+          "hover": 0.0,
+          "id": "boss-24100101",
+          "name": "ボコボコダック",
+          "species": "field-scene-knuckle-duckle-field-stomp",
+          "x": 825.0,
+          "y": 480
+        }
+      ],
+      "tick": 135
+    },
+    "stomp-warning": {
+      "camera": 425,
+      "label": "跳び込みハンマー・着地点の予告",
+      "move": "FDK02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.48130841121495327,
+          "behind": [
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 152.2000000000004,
+              "y": -4
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 139.2000000000004,
+              "y": -4
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 126.20000000000039,
+              "y": -4
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 113.20000000000039,
+              "y": -4
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 100.20000000000039,
+              "y": -4
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 87.20000000000039,
+              "y": -4
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 74.20000000000039,
+              "y": -4
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 61.20000000000039,
+              "y": -4
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 48.20000000000039,
+              "y": -4
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 35.20000000000039,
+              "y": -4
+            },
+            {
+              "color": "#ffd44b",
+              "h": 3,
+              "kind": "rect",
+              "w": 7,
+              "x": 22.200000000000387,
+              "y": -4
+            }
+          ],
+          "box": [
+            25,
+            25,
+            428,
+            416
+          ],
+          "file": "field-boss-packed/knuckle-duckle-field-windup-sprites-v1.json",
+          "flip": true,
+          "h": 154,
+          "hover": 0,
+          "id": "boss-24100101",
+          "name": "ボコボコダック",
+          "species": "field-scene-knuckle-duckle-field-windup",
+          "x": 911.6000000000004,
+          "y": 480
+        }
+      ],
+      "tick": 65
+    }
+  },
   "oceanid-field-reservoir": {
     "boar-rush": {
       "camera": 362,
@@ -33136,6 +35001,2150 @@
           "name": "千年真珠の海駿",
           "species": "field-scene-seahorse-field-sweep",
           "x": 850,
+          "y": 480
+        }
+      ],
+      "tick": 64
+    }
+  },
+  "spiritspeaker-field-grotto": {
+    "brush-first": {
+      "camera": 450,
+      "captions": [
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 827.0,
+          "y": 486
+        },
+        {
+          "color": "#60dbed",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 827.0,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "1",
+          "x": 837.0,
+          "y": 501
+        }
+      ],
+      "label": "霊筆の二連薙ぎ・一撃目",
+      "move": "FSP01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.36007827788649704,
+          "behind": [
+            {
+              "color": "#60dbed44",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 171.5999999999999,
+              "x": 13.200000000000045,
+              "y": -35.84000000000003
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 174.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 160.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 146.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 132.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 118.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 104.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 90.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 76.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 62.799999999999955,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 48.799999999999955,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 34.799999999999955,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 20.799999999999955,
+              "y": 19
+            }
+          ],
+          "box": [
+            645,
+            25,
+            511,
+            358
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-sweep-sprites-v1.json",
+          "flip": true,
+          "h": 128,
+          "hover": 24,
+          "id": "boss-25520101",
+          "marks": [
+            {
+              "color": "#25283b",
+              "h": 7,
+              "kind": "rect",
+              "w": 72,
+              "x": -36.0,
+              "y": -140
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 68.0,
+              "x": -34.0,
+              "y": -138
+            }
+          ],
+          "name": "迷える霊覚の修験者",
+          "species": "field-scene-spiritspeaker-field-sweep",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 110
+    },
+    "brush-second": {
+      "camera": 450,
+      "captions": [
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 827.0,
+          "y": 486
+        },
+        {
+          "color": "#60dbed",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 827.0,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "2",
+          "x": 837.0,
+          "y": 501
+        }
+      ],
+      "label": "霊筆の二連薙ぎ・二撃目",
+      "move": "FSP01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.36007827788649704,
+          "behind": [
+            {
+              "color": "#60dbed44",
+              "h": 59.84,
+              "kind": "rect",
+              "w": 171.5999999999999,
+              "x": 13.200000000000045,
+              "y": -35.84000000000003
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 174.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 160.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 146.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 132.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 118.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 104.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 90.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 76.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 62.799999999999955,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 48.799999999999955,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 34.799999999999955,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 20.799999999999955,
+              "y": 19
+            }
+          ],
+          "box": [
+            645,
+            25,
+            511,
+            358
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-sweep-sprites-v1.json",
+          "flip": true,
+          "h": 128,
+          "hover": 24,
+          "id": "boss-25520101",
+          "marks": [
+            {
+              "color": "#25283b",
+              "h": 7,
+              "kind": "rect",
+              "w": 72,
+              "x": -36.0,
+              "y": -140
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 68.0,
+              "x": -34.0,
+              "y": -138
+            }
+          ],
+          "name": "迷える霊覚の修験者",
+          "species": "field-scene-spiritspeaker-field-sweep",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 179
+    },
+    "brush-warning": {
+      "camera": 450,
+      "captions": [
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 827.0,
+          "y": 486
+        },
+        {
+          "color": "#60dbed",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 827.0,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "1",
+          "x": 837.0,
+          "y": 501
+        }
+      ],
+      "label": "霊筆の二連薙ぎ・予告",
+      "move": "FSP01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.46064814814814814,
+          "behind": [
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 174.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 160.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 146.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 132.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 118.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 104.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 90.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 76.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 62.799999999999955,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 48.799999999999955,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 34.799999999999955,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 20.799999999999955,
+              "y": 19
+            }
+          ],
+          "box": [
+            25,
+            25,
+            432,
+            446
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-ready-sprites-v1.json",
+          "flip": true,
+          "h": 160,
+          "hover": 24,
+          "id": "boss-25520101",
+          "marks": [
+            {
+              "color": "#25283b",
+              "h": 7,
+              "kind": "rect",
+              "w": 72,
+              "x": -36.0,
+              "y": -172
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 68.0,
+              "x": -34.0,
+              "y": -170
+            }
+          ],
+          "name": "迷える霊覚の修験者",
+          "species": "field-scene-spiritspeaker-field-ready",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 60
+    },
+    "echo-deploy": {
+      "camera": 450,
+      "captions": [
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 811.6,
+          "y": 486
+        },
+        {
+          "color": "#60dbed",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 811.6,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "1",
+          "x": 821.6,
+          "y": 501
+        },
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 723.6,
+          "y": 486
+        },
+        {
+          "color": "#c3a4ff",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 723.6,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "2",
+          "x": 733.6,
+          "y": 501
+        }
+      ],
+      "label": "本体の横に影が二つ現れる",
+      "move": "FSP03",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.454320987654321,
+          "behind": [
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 29.600000000000023,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 15.600000000000023,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 1.6000000000000227,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -12.399999999999977,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -26.399999999999977,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -40.39999999999998,
+              "y": 19
+            }
+          ],
+          "box": [
+            645,
+            575,
+            405,
+            449
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-reflection-sprites-v1.json",
+          "flip": true,
+          "h": 161,
+          "hover": 24,
+          "id": "spiritspeaker-echo-1",
+          "marks": [
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 117.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 103.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 89.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 75.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 61.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 47.60000000000002,
+              "y": 19
+            }
+          ],
+          "name": "影 1",
+          "opacity": 0.32,
+          "species": "field-scene-spiritspeaker-field-reflection",
+          "x": 821.6,
+          "y": 480
+        },
+        {
+          "anchorX": 0.454320987654321,
+          "box": [
+            645,
+            575,
+            405,
+            449
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-reflection-sprites-v1.json",
+          "flip": true,
+          "h": 161,
+          "hover": 24,
+          "id": "spiritspeaker-echo-2",
+          "name": "影 2",
+          "opacity": 0.32,
+          "species": "field-scene-spiritspeaker-field-reflection",
+          "x": 733.6,
+          "y": 480
+        },
+        {
+          "anchorX": 0.4261501210653753,
+          "box": [
+            25,
+            575,
+            413,
+            458
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-ritual-sprites-v1.json",
+          "flip": true,
+          "h": 164,
+          "hover": 24,
+          "id": "boss-25520101",
+          "marks": [
+            {
+              "color": "#25283b",
+              "h": 7,
+              "kind": "rect",
+              "w": 72,
+              "x": -36.0,
+              "y": -176
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 68.0,
+              "x": -34.0,
+              "y": -174
+            }
+          ],
+          "name": "迷える霊覚の修験者",
+          "species": "field-scene-spiritspeaker-field-ritual",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 64
+    },
+    "echo-first-swing": {
+      "camera": 600,
+      "captions": [
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 811.6,
+          "y": 486
+        },
+        {
+          "color": "#60dbed",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 811.6,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "1",
+          "x": 821.6,
+          "y": 501
+        },
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 723.6,
+          "y": 486
+        },
+        {
+          "color": "#c3a4ff",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 723.6,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "2",
+          "x": 733.6,
+          "y": 501
+        }
+      ],
+      "label": "①の影が攻撃",
+      "move": "FSP03",
+      "order": 8,
+      "parts": [
+        {
+          "anchorX": 0.36007827788649704,
+          "behind": [
+            {
+              "color": "#60dbed44",
+              "h": 61.599999999999994,
+              "kind": "rect",
+              "w": 79.20000000000005,
+              "x": -39.60000000000002,
+              "y": -37.60000000000002
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 29.600000000000023,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 15.600000000000023,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 1.6000000000000227,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -12.399999999999977,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -26.399999999999977,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -40.39999999999998,
+              "y": 19
+            }
+          ],
+          "box": [
+            645,
+            25,
+            511,
+            358
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-sweep-sprites-v1.json",
+          "flip": true,
+          "h": 128,
+          "hover": 24,
+          "id": "spiritspeaker-echo-1",
+          "marks": [
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 117.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 103.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 89.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 75.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 61.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 47.60000000000002,
+              "y": 19
+            }
+          ],
+          "name": "影 1",
+          "opacity": 0.57,
+          "species": "field-scene-spiritspeaker-field-sweep",
+          "x": 821.6,
+          "y": 480
+        },
+        {
+          "anchorX": 0.454320987654321,
+          "box": [
+            645,
+            575,
+            405,
+            449
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-reflection-sprites-v1.json",
+          "flip": true,
+          "h": 161,
+          "hover": 24,
+          "id": "spiritspeaker-echo-2",
+          "name": "影 2",
+          "opacity": 0.32,
+          "species": "field-scene-spiritspeaker-field-reflection",
+          "x": 733.6,
+          "y": 480
+        },
+        {
+          "anchorX": 0.4261501210653753,
+          "box": [
+            25,
+            575,
+            413,
+            458
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-ritual-sprites-v1.json",
+          "flip": true,
+          "h": 164,
+          "hover": 24,
+          "id": "boss-25520101",
+          "marks": [
+            {
+              "color": "#25283b",
+              "h": 7,
+              "kind": "rect",
+              "w": 72,
+              "x": -36.0,
+              "y": -176
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 68.0,
+              "x": -34.0,
+              "y": -174
+            }
+          ],
+          "name": "迷える霊覚の修験者",
+          "species": "field-scene-spiritspeaker-field-ritual",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 149
+    },
+    "echo-first-tell": {
+      "camera": 600,
+      "captions": [
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 811.6,
+          "y": 486
+        },
+        {
+          "color": "#60dbed",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 811.6,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "1",
+          "x": 821.6,
+          "y": 501
+        },
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 723.6,
+          "y": 486
+        },
+        {
+          "color": "#c3a4ff",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 723.6,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "2",
+          "x": 733.6,
+          "y": 501
+        }
+      ],
+      "label": "①の影が筆を上げる",
+      "move": "FSP03",
+      "order": 7,
+      "parts": [
+        {
+          "anchorX": 0.35365853658536583,
+          "behind": [
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 29.600000000000023,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 15.600000000000023,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 1.6000000000000227,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -12.399999999999977,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -26.399999999999977,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": -40.39999999999998,
+              "y": 19
+            }
+          ],
+          "box": [
+            1265,
+            25,
+            410,
+            439
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-cast-sprites-v1.json",
+          "flip": true,
+          "h": 157,
+          "hover": 24,
+          "id": "spiritspeaker-echo-1",
+          "marks": [
+            {
+              "color": "#60dbed",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 69.24419134396356,
+              "y": -107.19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 117.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 103.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 89.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 75.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 61.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 47.60000000000002,
+              "y": 19
+            }
+          ],
+          "name": "影 1",
+          "opacity": 0.44,
+          "species": "field-scene-spiritspeaker-field-cast",
+          "x": 821.6,
+          "y": 480
+        },
+        {
+          "anchorX": 0.454320987654321,
+          "box": [
+            645,
+            575,
+            405,
+            449
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-reflection-sprites-v1.json",
+          "flip": true,
+          "h": 161,
+          "hover": 24,
+          "id": "spiritspeaker-echo-2",
+          "name": "影 2",
+          "opacity": 0.32,
+          "species": "field-scene-spiritspeaker-field-reflection",
+          "x": 733.6,
+          "y": 480
+        },
+        {
+          "anchorX": 0.4261501210653753,
+          "box": [
+            25,
+            575,
+            413,
+            458
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-ritual-sprites-v1.json",
+          "flip": true,
+          "h": 164,
+          "hover": 24,
+          "id": "boss-25520101",
+          "marks": [
+            {
+              "color": "#25283b",
+              "h": 7,
+              "kind": "rect",
+              "w": 72,
+              "x": -36.0,
+              "y": -176
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 68.0,
+              "x": -34.0,
+              "y": -174
+            }
+          ],
+          "name": "迷える霊覚の修験者",
+          "species": "field-scene-spiritspeaker-field-ritual",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 132
+    },
+    "echo-recovery": {
+      "camera": 600,
+      "label": "影が消える・本体へ反撃",
+      "move": "FSP03",
+      "order": 11,
+      "parts": [
+        {
+          "anchorX": 0.5095137420718816,
+          "box": [
+            1265,
+            575,
+            473,
+            328
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-down-sprites-v1.json",
+          "flip": true,
+          "h": 118,
+          "hover": 0,
+          "id": "boss-25520101",
+          "marks": [
+            {
+              "color": "#25283b",
+              "h": 7,
+              "kind": "rect",
+              "w": 72,
+              "x": -36.0,
+              "y": -130
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 68.0,
+              "x": -34.0,
+              "y": -128
+            }
+          ],
+          "name": "迷える霊覚の修験者",
+          "species": "field-scene-spiritspeaker-field-down",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 240
+    },
+    "echo-second-swing": {
+      "camera": 600,
+      "captions": [
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 723.6,
+          "y": 486
+        },
+        {
+          "color": "#c3a4ff",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 723.6,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "2",
+          "x": 733.6,
+          "y": 501
+        }
+      ],
+      "label": "②の影が攻撃",
+      "move": "FSP03",
+      "order": 10,
+      "parts": [
+        {
+          "anchorX": 0.454320987654321,
+          "box": [
+            645,
+            575,
+            405,
+            449
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-reflection-sprites-v1.json",
+          "flip": true,
+          "h": 161,
+          "hover": 24,
+          "id": "spiritspeaker-echo-1",
+          "marks": [
+            {
+              "color": "#c3a4ff44",
+              "h": 61.599999999999994,
+              "kind": "rect",
+              "w": 79.20000000000005,
+              "x": 48.39999999999998,
+              "y": -37.60000000000002
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 117.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 103.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 89.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 75.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 61.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 47.60000000000002,
+              "y": 19
+            }
+          ],
+          "name": "影 1",
+          "opacity": 0.2,
+          "species": "field-scene-spiritspeaker-field-reflection",
+          "x": 821.6,
+          "y": 480
+        },
+        {
+          "anchorX": 0.36007827788649704,
+          "box": [
+            645,
+            25,
+            511,
+            358
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-sweep-sprites-v1.json",
+          "flip": true,
+          "h": 128,
+          "hover": 24,
+          "id": "spiritspeaker-echo-2",
+          "name": "影 2",
+          "opacity": 0.57,
+          "species": "field-scene-spiritspeaker-field-sweep",
+          "x": 733.6,
+          "y": 480
+        },
+        {
+          "anchorX": 0.4261501210653753,
+          "box": [
+            25,
+            575,
+            413,
+            458
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-ritual-sprites-v1.json",
+          "flip": true,
+          "h": 164,
+          "hover": 24,
+          "id": "boss-25520101",
+          "marks": [
+            {
+              "color": "#25283b",
+              "h": 7,
+              "kind": "rect",
+              "w": 72,
+              "x": -36.0,
+              "y": -176
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 68.0,
+              "x": -34.0,
+              "y": -174
+            }
+          ],
+          "name": "迷える霊覚の修験者",
+          "species": "field-scene-spiritspeaker-field-ritual",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 221
+    },
+    "echo-second-tell": {
+      "camera": 600,
+      "captions": [
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 723.6,
+          "y": 486
+        },
+        {
+          "color": "#c3a4ff",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 723.6,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "2",
+          "x": 733.6,
+          "y": 501
+        }
+      ],
+      "label": "②の影が筆を上げる",
+      "move": "FSP03",
+      "order": 9,
+      "parts": [
+        {
+          "anchorX": 0.454320987654321,
+          "box": [
+            645,
+            575,
+            405,
+            449
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-reflection-sprites-v1.json",
+          "flip": true,
+          "h": 161,
+          "hover": 24,
+          "id": "spiritspeaker-echo-1",
+          "marks": [
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 117.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 103.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 89.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 75.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 61.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#c3a4ff",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 47.60000000000002,
+              "y": 19
+            }
+          ],
+          "name": "影 1",
+          "opacity": 0.2,
+          "species": "field-scene-spiritspeaker-field-reflection",
+          "x": 821.6,
+          "y": 480
+        },
+        {
+          "anchorX": 0.35365853658536583,
+          "box": [
+            1265,
+            25,
+            410,
+            439
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-cast-sprites-v1.json",
+          "flip": true,
+          "h": 157,
+          "hover": 24,
+          "id": "spiritspeaker-echo-2",
+          "marks": [
+            {
+              "color": "#c3a4ff",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 69.24419134396355,
+              "y": -107.19
+            }
+          ],
+          "name": "影 2",
+          "opacity": 0.44,
+          "species": "field-scene-spiritspeaker-field-cast",
+          "x": 733.6,
+          "y": 480
+        },
+        {
+          "anchorX": 0.4261501210653753,
+          "box": [
+            25,
+            575,
+            413,
+            458
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-ritual-sprites-v1.json",
+          "flip": true,
+          "h": 164,
+          "hover": 24,
+          "id": "boss-25520101",
+          "marks": [
+            {
+              "color": "#25283b",
+              "h": 7,
+              "kind": "rect",
+              "w": 72,
+              "x": -36.0,
+              "y": -176
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 68.0,
+              "x": -34.0,
+              "y": -174
+            }
+          ],
+          "name": "迷える霊覚の修験者",
+          "species": "field-scene-spiritspeaker-field-ritual",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 205
+    },
+    "ice-first": {
+      "camera": 450,
+      "captions": [
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 851.2,
+          "y": 486
+        },
+        {
+          "color": "#60dbed",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 851.2,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "1",
+          "x": 861.2,
+          "y": 501
+        },
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 732.4,
+          "y": 486
+        },
+        {
+          "color": "#60dbed",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 732.4,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "2",
+          "x": 742.4,
+          "y": 501
+        }
+      ],
+      "label": "氷色の筆跡・①が着弾",
+      "move": "FSP02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.35365853658536583,
+          "behind": [
+            {
+              "color": "#60dbed44",
+              "h": 61.599999999999994,
+              "kind": "rect",
+              "w": 88.0,
+              "x": 30.799999999999955,
+              "y": -37.60000000000002
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 108.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 94.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 80.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 66.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 52.799999999999955,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 38.799999999999955,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 227.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 213.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 199.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 185.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 171.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 157.60000000000002,
+              "y": 19
+            }
+          ],
+          "box": [
+            1265,
+            25,
+            410,
+            439
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-cast-sprites-v1.json",
+          "flip": true,
+          "h": 157,
+          "hover": 24,
+          "id": "boss-25520101",
+          "marks": [
+            {
+              "color": "#25283b",
+              "h": 7,
+              "kind": "rect",
+              "w": 72,
+              "x": -36.0,
+              "y": -169
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 68.0,
+              "x": -34.0,
+              "y": -167
+            }
+          ],
+          "name": "迷える霊覚の修験者",
+          "species": "field-scene-spiritspeaker-field-cast",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 119
+    },
+    "ice-second": {
+      "camera": 450,
+      "captions": [
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 732.4,
+          "y": 486
+        },
+        {
+          "color": "#60dbed",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 732.4,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "2",
+          "x": 742.4,
+          "y": 501
+        }
+      ],
+      "label": "氷色の筆跡・②が着弾",
+      "move": "FSP02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.35365853658536583,
+          "behind": [
+            {
+              "color": "#60dbed44",
+              "h": 61.599999999999994,
+              "kind": "rect",
+              "w": 88.0,
+              "x": 149.60000000000002,
+              "y": -37.60000000000002
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 227.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 213.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 199.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 185.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 171.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 157.60000000000002,
+              "y": 19
+            }
+          ],
+          "box": [
+            1265,
+            25,
+            410,
+            439
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-cast-sprites-v1.json",
+          "flip": true,
+          "h": 157,
+          "hover": 24,
+          "id": "boss-25520101",
+          "marks": [
+            {
+              "color": "#25283b",
+              "h": 7,
+              "kind": "rect",
+              "w": 72,
+              "x": -36.0,
+              "y": -169
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 68.0,
+              "x": -34.0,
+              "y": -167
+            }
+          ],
+          "name": "迷える霊覚の修験者",
+          "species": "field-scene-spiritspeaker-field-cast",
+          "x": 936.0,
+          "y": 480
+        }
+      ],
+      "tick": 191
+    },
+    "ice-warning": {
+      "camera": 450,
+      "captions": [
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 851.2,
+          "y": 486
+        },
+        {
+          "color": "#60dbed",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 851.2,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "1",
+          "x": 861.2,
+          "y": 501
+        },
+        {
+          "color": "#25283b",
+          "h": 19,
+          "kind": "rect",
+          "w": 20,
+          "x": 732.4,
+          "y": 486
+        },
+        {
+          "color": "#60dbed",
+          "h": 2,
+          "kind": "rect",
+          "w": 20,
+          "x": 732.4,
+          "y": 486
+        },
+        {
+          "color": "#dfe8ff",
+          "kind": "text",
+          "size": 13,
+          "text": "2",
+          "x": 742.4,
+          "y": 501
+        }
+      ],
+      "label": "二つの氷色の筆跡・①と②",
+      "move": "FSP02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.35365853658536583,
+          "behind": [
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 108.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 94.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 80.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 66.79999999999995,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 52.799999999999955,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 38.799999999999955,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 227.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 213.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 199.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 185.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 171.60000000000002,
+              "y": 19
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 8,
+              "x": 157.60000000000002,
+              "y": 19
+            }
+          ],
+          "box": [
+            1265,
+            25,
+            410,
+            439
+          ],
+          "file": "field-boss-packed/spiritspeaker-field-cast-sprites-v1.json",
+          "flip": true,
+          "h": 157,
+          "hover": 24,
+          "id": "boss-25520101",
+          "marks": [
+            {
+              "color": "#25283b",
+              "h": 7,
+              "kind": "rect",
+              "w": 72,
+              "x": -36.0,
+              "y": -169
+            },
+            {
+              "color": "#60dbed",
+              "h": 3,
+              "kind": "rect",
+              "w": 68.0,
+              "x": -34.0,
+              "y": -167
+            }
+          ],
+          "name": "迷える霊覚の修験者",
+          "species": "field-scene-spiritspeaker-field-cast",
+          "x": 936.0,
           "y": 480
         }
       ],
