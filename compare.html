@@ -17,13 +17,22 @@
 </section>
 <section id="escort-comparison" class="inspect">
  <h2>フォンテーヌの搬送メカを見比べる</h2>
- <a href="theater-preview.html">大劇場の記念品を元絵・標準・32色・16色で見比べる</a>
+ <a href="theater-preview.html">大劇場の記念品を見比べる</a> · <a href="#finale-comparison">主舞台のボス戦を見比べる</a>
  <p>メカが旅人を待つ場面。背景は両側とも4,096矩形から復号した同じ絵です。境界を動かすと、車輪の縁や旅人の衣装を同じ位置で比べられます。</p>
- <div class="escort-wipe">
+ <div id="escortFrames" class="comparison-wipe">
   <img src="evidence/parcel-escort-guide-h32c16.png" loading="lazy" width="1178" height="663" alt="16色にした旅人と搬送メカ">
-  <img class="escort-source" src="evidence/parcel-escort-guide-sprite.png" loading="lazy" width="1178" height="663" alt="同じ時刻と画角のPNGスプライト">
+  <img class="comparison-source" src="evidence/parcel-escort-guide-sprite.png" loading="lazy" width="1178" height="663" alt="同じ時刻と画角のPNGスプライト">
  </div>
- <label class="escort-slider">左：元PNG<input id="escortSplit" type="range" min="0" max="100" value="50" aria-label="元PNGの表示割合" aria-valuetext="50パーセント"><span>右：16色</span></label>
+ <label class="comparison-slider">元PNG<input id="escortSplit" data-frame-split type="range" min="0" max="100" value="50" aria-controls="escortFrames" aria-label="搬送メカの元PNG表示割合" aria-valuetext="50パーセント"><span>16色</span></label>
+</section>
+<section id="finale-comparison" class="inspect">
+ <h2>グラン・フィナーレの主舞台</h2>
+ <p>荷台の押し出しを予告する場面です。床の線と、ボスの車輪や屋根の輪郭を同じ位置で見比べられます。描画指示は標準矩形で16,057件、16色で4,117件でした。</p>
+ <div id="finaleFrames" class="comparison-wipe playfield-crop">
+  <img src="evidence/finale-comparison-earned-light.png" loading="lazy" width="1220" height="988" alt="16色のボスと床の攻撃予兆">
+  <img class="comparison-source" src="evidence/finale-comparison-earned-png.png" loading="lazy" width="1220" height="988" alt="同じ時刻と画角の主舞台の元PNG">
+ </div>
+ <label class="comparison-slider">元PNG<input id="finaleSplit" data-frame-split type="range" min="0" max="100" value="50" aria-controls="finaleFrames" aria-label="主舞台の元PNG表示割合" aria-valuetext="50パーセント"><span>16色</span></label>
 </section>
 <section class="catalog"><h2>初期場面での比較結果</h2><p>旅人＋アンバー＋敵20体。行を押すとB側へ反映します。pxはキャラの高さ、敵はその半分です。16／32色はキャラごとの総色数で、同じキャラの2ポーズは共通パレットです。</p><div class="tablewrap"><table><thead><tr><th>設定</th><th>場面の描画指示</th><th>従来比</th><th>Lua中央値</th><th>Lua p95</th><th>素材8セルのJSON</th></tr></thead><tbody id="table"></tbody></table></div></section>
 <p class="note">色の細部を減らす処理にディザリングは使っていません。低解像度化では顔や髪の輪郭も変わります。原画像と従来版は保持しています。元画像自体の輪郭の色残りや、連続アニメーションの品質は別の課題です。幻境実機のUI部品数・FPSは未検証です。</p></main><script type="module" src="compare.js"></script></html>

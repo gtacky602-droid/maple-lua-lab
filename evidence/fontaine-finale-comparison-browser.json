@@ -1,0 +1,45 @@
+{
+  "source": "evidence/fontaine-earned-theater-access-20261129.json",
+  "commands": {
+    "png": 39,
+    "standard": 16057,
+    "light": 4117
+  },
+  "tested": [
+    {
+      "width": 1240,
+      "id": "escort",
+      "keyboard": true,
+      "independent": true
+    },
+    {
+      "width": 1240,
+      "id": "finale",
+      "keyboard": true,
+      "independent": true
+    },
+    {
+      "width": 390,
+      "id": "escort",
+      "keyboard": true,
+      "independent": true
+    },
+    {
+      "width": 390,
+      "id": "finale",
+      "keyboard": true,
+      "independent": true
+    }
+  ],
+  "images": [
+    {
+      "file": "evidence/finale-comparison-earned-png.png",
+      "sha256": "9c9c087638e0ca440d9cb356e7d7de7cb4990bccde393794dec869c932370ed4"
+    },
+    {
+      "file": "evidence/finale-comparison-earned-light.png",
+      "sha256": "f0f4be3f220e7f850f3f7260f9fc51548e74ac65313be31dfed3e4871b8727e4"
+    }
+  ],
+  "errors": []
+}
