@@ -23,6 +23,22 @@ FRAME_COMPRESSION_BYTES = 4 * 1024
 MAX_REQUEST_BYTES = 64 * 1024
 # Restore requests carry the 256 KiB save along with the frame metadata.
 MAX_RESTORE_REQUEST_BYTES = 272 * 1024
+MAX_RECT_CACHE_IDS = 64
+
+
+def reuse_rect_batches(env, batches, offered):
+    lua = env['lua']
+    cached = env.get('rect_batch_scope')
+    if cached is None or cached[0] is not lua:
+        cached = env['rect_batch_scope'] = (lua, uuid.uuid4().hex)
+    scope = cached[1]
+    advertised = offered.get('known')
+    known = set()
+    if offered.get('scope') == scope and isinstance(advertised, list):
+        known = {id for id in advertised[:MAX_RECT_CACHE_IDS] if type(id) is int and id > 0}
+    ids = native(env['core'].rectBatchIds(batches))
+    rows = [None if id in known else native(batches[i]) for i, id in enumerate(ids, 1)]
+    return rows, {'scope': scope, 'ids': ids}
 
 
 def accepts_gzip(header):
@@ -348,9 +364,18 @@ class Handler(SimpleHTTPRequestHandler):
                 if accepts_revision and req['storyGraphRevision'] == graph_revision:
                     # Drop it before conversion, while the graph itself stays cached in Lua.
                     frame.storyGraph = None
+                batches = frame.rectBatches
+                offered_cache = req.get('rectBatchCache')
+                if batches and len(batches) and isinstance(offered_cache, dict):
+                    cached_batches, cache_view = reuse_rect_batches(env, batches, offered_cache)
+                    frame.rectBatches = None
+                else:
+                    cached_batches = None
                 out=native(frame);out['session']=sid;out['lua_ms']=elapsed;out['lua_kb']=lua.eval("collectgarbage('count')")
-                if batches := out.get('rectBatches'):
-                    out['commands'] += sum(len(batches[draw['batch']-1]) - 1
+                if cached_batches is not None:
+                    out['rectBatches'], out['rectBatchCache'] = cached_batches, cache_view
+                if batches and len(batches):
+                    out['commands'] += sum(len(batches[draw['batch']]) - 1
                                            for draw in out['draws'] if draw['kind'] == 'rect_runs')
                 if req.get('packFireworks') is True and (frame.storyFireworkStatus or frame.storyFireworkDesign):
                     out['commands'] += sum(2 * (len(d['points']) // 3) - 1 for d in out['draws']

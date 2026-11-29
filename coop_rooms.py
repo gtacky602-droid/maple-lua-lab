@@ -171,6 +171,7 @@ class CoopRooms:
                 actor.cd = room.lua.table_from(native(original.cd))
                 actor.lock, actor.light = original.lock, original.light
             env.update(lua=room.lua, core=room.core, state=state)
+            env.pop('rect_batch_scope', None)
         else:
             code = secrets.token_hex(4).upper()
             while code in self.rooms:

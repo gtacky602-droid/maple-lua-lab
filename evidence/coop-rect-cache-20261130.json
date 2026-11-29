@@ -1,0 +1,253 @@
+{
+  "field": "mond-road",
+  "players": 4,
+  "characters": 8,
+  "sharedEnemies": 16,
+  "browser": "158.0.8127.38",
+  "workload": "four foreground local pages, simultaneous alternating left/right input, companions hold attacks",
+  "packRectArt": true,
+  "profilesOrder": [
+    "sprite",
+    "rect",
+    "rectReuse",
+    "light",
+    "lightReuse",
+    "palette",
+    "palette",
+    "lightReuse",
+    "light",
+    "rectReuse",
+    "rect",
+    "sprite"
+  ],
+  "sameSimulationTick": 4811,
+  "reusedPixelsIdentical": true,
+  "profiles": {
+    "sprite": {
+      "inputToCanvasMs": {
+        "p50": 115.2,
+        "p95": 578.7,
+        "samples": 48
+      },
+      "responseBodyBytes": {
+        "p50": 38004,
+        "p95": 39377,
+        "samples": 277
+      },
+      "canvasJsMs": {
+        "p50": 0.7,
+        "p95": 12.3,
+        "samples": 278
+      },
+      "canvasCalls": {
+        "p50": 104,
+        "p95": 129,
+        "samples": 278
+      },
+      "luaAndFrameMs": {
+        "p50": 5.3,
+        "p95": 25.3,
+        "samples": 278
+      },
+      "visibleEnemies": {
+        "p50": 13,
+        "p95": 15,
+        "samples": 278
+      },
+      "gzipResponses": 277,
+      "runInputMedians": [
+        99.4,
+        299.7
+      ]
+    },
+    "rect": {
+      "inputToCanvasMs": {
+        "p50": 1849.8,
+        "p95": 2697.7,
+        "samples": 48
+      },
+      "responseBodyBytes": {
+        "p50": 162483,
+        "p95": 176604,
+        "samples": 174
+      },
+      "canvasJsMs": {
+        "p50": 12.8,
+        "p95": 15.4,
+        "samples": 175
+      },
+      "canvasCalls": {
+        "p50": 27201,
+        "p95": 29104,
+        "samples": 175
+      },
+      "luaAndFrameMs": {
+        "p50": 14,
+        "p95": 19.2,
+        "samples": 175
+      },
+      "visibleEnemies": {
+        "p50": 13,
+        "p95": 15,
+        "samples": 175
+      },
+      "gzipResponses": 174,
+      "runInputMedians": [
+        2007.7,
+        1282.8
+      ]
+    },
+    "rectReuse": {
+      "inputToCanvasMs": {
+        "p50": 362.4,
+        "p95": 589.9,
+        "samples": 48
+      },
+      "responseBodyBytes": {
+        "p50": 61147,
+        "p95": 89805,
+        "samples": 221
+      },
+      "canvasJsMs": {
+        "p50": 11.2,
+        "p95": 12.9,
+        "samples": 222
+      },
+      "canvasCalls": {
+        "p50": 27573,
+        "p95": 28252,
+        "samples": 222
+      },
+      "luaAndFrameMs": {
+        "p50": 8.9,
+        "p95": 12.7,
+        "samples": 222
+      },
+      "visibleEnemies": {
+        "p50": 13,
+        "p95": 13,
+        "samples": 222
+      },
+      "gzipResponses": 221,
+      "runInputMedians": [
+        351.3,
+        377.6
+      ]
+    },
+    "light": {
+      "inputToCanvasMs": {
+        "p50": 539.9,
+        "p95": 688.2,
+        "samples": 48
+      },
+      "responseBodyBytes": {
+        "p50": 70173,
+        "p95": 75555,
+        "samples": 208
+      },
+      "canvasJsMs": {
+        "p50": 3,
+        "p95": 4,
+        "samples": 208
+      },
+      "canvasCalls": {
+        "p50": 6900,
+        "p95": 7073,
+        "samples": 208
+      },
+      "luaAndFrameMs": {
+        "p50": 7.5,
+        "p95": 10.8,
+        "samples": 208
+      },
+      "visibleEnemies": {
+        "p50": 13,
+        "p95": 13,
+        "samples": 208
+      },
+      "gzipResponses": 208,
+      "runInputMedians": [
+        571.5,
+        520
+      ]
+    },
+    "lightReuse": {
+      "inputToCanvasMs": {
+        "p50": 161.4,
+        "p95": 319.6,
+        "samples": 48
+      },
+      "responseBodyBytes": {
+        "p50": 43650,
+        "p95": 47913,
+        "samples": 260
+      },
+      "canvasJsMs": {
+        "p50": 2.5,
+        "p95": 3.3,
+        "samples": 262
+      },
+      "canvasCalls": {
+        "p50": 6841,
+        "p95": 7015,
+        "samples": 262
+      },
+      "luaAndFrameMs": {
+        "p50": 5.6,
+        "p95": 19.8,
+        "samples": 262
+      },
+      "visibleEnemies": {
+        "p50": 13,
+        "p95": 13,
+        "samples": 262
+      },
+      "gzipResponses": 260,
+      "runInputMedians": [
+        186.1,
+        159.2
+      ]
+    },
+    "palette": {
+      "inputToCanvasMs": {
+        "p50": 486.3,
+        "p95": 662.4,
+        "samples": 48
+      },
+      "responseBodyBytes": {
+        "p50": 69776,
+        "p95": 74494,
+        "samples": 202
+      },
+      "canvasJsMs": {
+        "p50": 1,
+        "p95": 2.2,
+        "samples": 202
+      },
+      "canvasCalls": {
+        "p50": 590,
+        "p95": 1526,
+        "samples": 202
+      },
+      "luaAndFrameMs": {
+        "p50": 7.1,
+        "p95": 9.7,
+        "samples": 202
+      },
+      "visibleEnemies": {
+        "p50": 13,
+        "p95": 13,
+        "samples": 202
+      },
+      "gzipResponses": 202,
+      "runInputMedians": [
+        520.6,
+        444
+      ]
+    }
+  },
+  "sourceSha256": "b5af04cb2e51c9998385c250f8f3ac9e4b4b14217740680b5e43a10c70d0acf7",
+  "system": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "logicalCores": 16
+}
