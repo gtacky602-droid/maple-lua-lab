@@ -41,12 +41,20 @@ def verify_packed_draws(trip):
     return counts
 
 
-def draw_layer(trip, mode, profile):
+def draw_layer(trip, mode, profile, include_cocoons):
     frame = trip.core.frame(trip.state, mode, profile)
     assert frame.fieldBoss and frame.fieldBoss.drawCount
     count = frame.fieldBoss.overlayDrawCount or 0
     body = [native(frame.draws[i]) for i in range(1, frame.fieldBoss.drawCount - count + 1)]
-    overlay = [native(frame.draws[i]) for i in range(frame.commands - count + 1, frame.commands + 1)]
+    end = frame.commands - count
+    overlay = [native(frame.draws[i]) for i in range(end + 1, frame.commands + 1)]
+    if include_cocoons and frame.radiantCocoons:
+        effects = trip.lua.table(draws=trip.lua.table())
+        trip.core.drawRadiantCocoons(trip.state,effects,trip.state.camera,True)
+        marks = native(effects.draws)
+        # The status marks are drawn after the player and before the boss's floor cues.
+        assert marks == [native(frame.draws[i]) for i in range(end-len(marks)+1, end+1)]
+        overlay = marks + overlay
     return body, overlay
 
 
@@ -155,7 +163,7 @@ class FieldBattleScenes:
             parts.append(part)
         return parts
 
-    def capture(self, trip, key, label, move, tick, *, summon=None, trailing=()):
+    def capture(self, trip, key, label, move, tick, *, summon=None, trailing=(), include_cocoons=False):
         node = trip.state.story.node
         views = self.views[node]
         if key in views:
@@ -164,9 +172,9 @@ class FieldBattleScenes:
         camera = round(previous_camera)
         try:
             trip.state.camera, trip.state.packRectArt = camera, False
-            body, overlay = draw_layer(trip, 'sprite', 'legacy')
+            body, overlay = draw_layer(trip, 'sprite', 'legacy', include_cocoons)
             parts = self.parts(body, node, camera, summon, trailing)
-            refs = {profile: sum(draw_layer(trip, 'rect', profile), []) for profile in PROFILES}
+            refs = {profile: sum(draw_layer(trip, 'rect', profile, include_cocoons), []) for profile in PROFILES}
         finally:
             trip.state.camera, trip.state.packRectArt = previous_camera, packed
         (self.work / f'{node}-{key}.json').write_text(
