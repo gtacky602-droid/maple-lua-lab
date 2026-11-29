@@ -452,6 +452,7 @@ export function initAtlas(action, clearKeys) {
     selected.layer === 'below' && '地下・別階層',
     selected.layer === 'water' && '水中',
     selected.battleScene && '戦闘中に入る区画',
+    selected.travelerTrial && '旅人のみで挑戦',
     selected.boss && bossKinds[selected.boss.kind],
     selected.boss && selected.boss.name !== selected.name && selected.name,
     selected.boss?.kind === 'stygian' && '受付で難度を選ぶ',

@@ -1,0 +1,646 @@
+{
+  "playerLevels": [
+    112,
+    115,
+    119,
+    120
+  ],
+  "savedWins": 12,
+  "questReportsRestored": 3,
+  "observedMoveCount": 24,
+  "attackWindows": 40,
+  "checkedOrderedRectangleStreams": 72,
+  "encounters": {
+    "legend-natlan_undead": {
+      "name": "アンデッド",
+      "source": "work/earned-natlan-port/lv119.json",
+      "sourceSha256": "3bd2444cf9c2242f0826f23e5bc7a32261fb3ef74c406e88776218da6f5c0d45",
+      "playerLevel": 119,
+      "bossLevel": 118,
+      "equipment": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "entrance": "temple-east-totem-pond",
+      "solo": null,
+      "moves": {
+        "NU01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "NU02": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true
+        }
+      },
+      "xp": 512900,
+      "mora": 525,
+      "savedClears": 1,
+      "reports": []
+    },
+    "legend-natlan_chimalli": {
+      "name": "シェマリの陰",
+      "source": "work/earned-natlan-port/lv119.json",
+      "sourceSha256": "3bd2444cf9c2242f0826f23e5bc7a32261fb3ef74c406e88776218da6f5c0d45",
+      "playerLevel": 119,
+      "bossLevel": 116,
+      "equipment": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "entrance": "temple-northwest-totem-ravine",
+      "solo": null,
+      "moves": {
+        "NC01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "NC02": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true
+        }
+      },
+      "xp": 452200,
+      "mora": 515,
+      "savedClears": 1,
+      "reports": []
+    },
+    "legend-natlan_tlatzacuilotl": {
+      "name": "トゥラカルワスクアウィトゥル",
+      "source": "work/atocpan-boss-scenes/iansan-complete.json",
+      "sourceSha256": "1f18024f94d6b4e4da4959551630fafbb1e892c910e2c0fc62ceb2da86f19640",
+      "playerLevel": 112,
+      "bossLevel": 112,
+      "equipment": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "entrance": "sulfurous-totem-cave",
+      "solo": null,
+      "moves": {
+        "NT01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "NT02": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true
+        }
+      },
+      "xp": 351500,
+      "mora": 460,
+      "savedClears": 1,
+      "reports": [
+        {
+          "quest": "natlan-sulfurous-resonant-stones",
+          "xp": 325000,
+          "mora": 15300
+        }
+      ]
+    },
+    "legend-natlan_ichcahuipilli": {
+      "name": "イチカウイピリの庇護",
+      "source": "work/earned-natlan-port/lv119.json",
+      "sourceSha256": "3bd2444cf9c2242f0826f23e5bc7a32261fb3ef74c406e88776218da6f5c0d45",
+      "playerLevel": 119,
+      "bossLevel": 118,
+      "equipment": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "entrance": "witztli-sealed-stone-bank",
+      "solo": null,
+      "moves": {
+        "NI01": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true
+        },
+        "NI02": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        }
+      },
+      "xp": 512900,
+      "mora": 525,
+      "savedClears": 1,
+      "reports": [
+        {
+          "quest": "natlan-witztli-three-echoes",
+          "xp": 278000,
+          "mora": 13700
+        }
+      ]
+    },
+    "legend-natlan_atlatl": {
+      "name": "アトラトの祝福",
+      "source": "work/earned-natlan-port/lv115.json",
+      "sourceSha256": "615eea1c0d50bca9166b4c0e2b227b582b3afeeb98e519586498361bcd39e17a",
+      "playerLevel": 115,
+      "bossLevel": 114,
+      "equipment": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "entrance": "ancient-excavation-upper-ledge",
+      "solo": {
+        "allyHp": 136,
+        "activeOnReturn": 2,
+        "hpLossEvents": 21,
+        "wipeSeconds": 61.2,
+        "returnedY": 272,
+        "retryFullHp": true
+      },
+      "moves": {
+        "NA01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "NA02": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true
+        }
+      },
+      "xp": 398700,
+      "mora": 470,
+      "savedClears": 1,
+      "reports": [
+        {
+          "quest": "natlan-ancient-excavation-wall",
+          "xp": 312000,
+          "mora": 14200
+        }
+      ]
+    },
+    "legend-natlan_cihuacoatl": {
+      "name": "神骨の蛇姫",
+      "source": "work/earned-natlan-port/lv119.json",
+      "sourceSha256": "3bd2444cf9c2242f0826f23e5bc7a32261fb3ef74c406e88776218da6f5c0d45",
+      "playerLevel": 119,
+      "bossLevel": 118,
+      "equipment": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "entrance": "canopy-square-plateau",
+      "solo": null,
+      "moves": {
+        "NS01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "NS02": {
+          "starts": [
+            1,
+            2,
+            3
+          ],
+          "warnings": [
+            1,
+            2,
+            3
+          ],
+          "recovery": true
+        }
+      },
+      "xp": 512900,
+      "mora": 525,
+      "savedClears": 1,
+      "reports": []
+    },
+    "legend-natlan_fallen_dawnstar": {
+      "name": "墜落せし晨星の霊",
+      "source": "work/earned-natlan-port/lv120.json",
+      "sourceSha256": "39358ed82fb5290a9c30f0d86aab2fa56161990cee69915c2788466b97a322bb",
+      "playerLevel": 120,
+      "bossLevel": 120,
+      "equipment": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "entrance": "night-wind-seaward-fork",
+      "solo": null,
+      "moves": {
+        "NW03": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "NW04": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true
+        }
+      },
+      "xp": 464100,
+      "mora": 550,
+      "savedClears": 1,
+      "reports": []
+    },
+    "legend-natlan_ironbeard": {
+      "name": "鉄髭",
+      "source": "work/earned-natlan-port/lv120.json",
+      "sourceSha256": "39358ed82fb5290a9c30f0d86aab2fa56161990cee69915c2788466b97a322bb",
+      "playerLevel": 120,
+      "bossLevel": 120,
+      "equipment": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "entrance": "flower-feather-smiths-ridge",
+      "solo": null,
+      "moves": {
+        "NW05": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "NW06": {
+          "starts": [
+            1,
+            2,
+            3
+          ],
+          "warnings": [
+            1,
+            2,
+            3
+          ],
+          "recovery": true
+        }
+      },
+      "xp": 464100,
+      "mora": 565,
+      "savedClears": 1,
+      "reports": []
+    },
+    "legend-natlan_potapo": {
+      "name": "ポタポの応援",
+      "source": "work/earned-natlan-port/lv119.json",
+      "sourceSha256": "3bd2444cf9c2242f0826f23e5bc7a32261fb3ef74c406e88776218da6f5c0d45",
+      "playerLevel": 119,
+      "bossLevel": 118,
+      "equipment": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "entrance": "stadium-west-waterfall-foot",
+      "solo": null,
+      "moves": {
+        "NP01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "NP02": {
+          "starts": [
+            1,
+            2,
+            3
+          ],
+          "warnings": [
+            1,
+            2,
+            3
+          ],
+          "recovery": true
+        }
+      },
+      "xp": 512900,
+      "mora": 550,
+      "savedClears": 1,
+      "reports": []
+    },
+    "legend-natlan_tupayo": {
+      "name": "トゥパヨの協力",
+      "source": "work/earned-natlan-port/lv120.json",
+      "sourceSha256": "39358ed82fb5290a9c30f0d86aab2fa56161990cee69915c2788466b97a322bb",
+      "playerLevel": 120,
+      "bossLevel": 120,
+      "equipment": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "entrance": "flower-feather-statue-back-cliff",
+      "solo": null,
+      "moves": {
+        "NY01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "NY02": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true
+        }
+      },
+      "xp": 464100,
+      "mora": 575,
+      "savedClears": 1,
+      "reports": []
+    },
+    "legend-natlan_reji": {
+      "name": "レジ",
+      "source": "work/earned-natlan-port/lv120.json",
+      "sourceSha256": "39358ed82fb5290a9c30f0d86aab2fa56161990cee69915c2788466b97a322bb",
+      "playerLevel": 120,
+      "bossLevel": 120,
+      "equipment": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "entrance": "tetenanco-seaward-foot",
+      "solo": null,
+      "moves": {
+        "AR01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "AR02": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true
+        }
+      },
+      "xp": 464100,
+      "mora": 580,
+      "savedClears": 1,
+      "reports": []
+    },
+    "legend-natlan_tupu": {
+      "name": "トゥプの繁栄",
+      "source": "work/earned-natlan-port/lv120.json",
+      "sourceSha256": "39358ed82fb5290a9c30f0d86aab2fa56161990cee69915c2788466b97a322bb",
+      "playerLevel": 120,
+      "bossLevel": 120,
+      "equipment": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "entrance": "collective-eastern-headland",
+      "solo": null,
+      "moves": {
+        "AT01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "AT02": {
+          "starts": [
+            1,
+            2,
+            3
+          ],
+          "warnings": [
+            1,
+            2,
+            3
+          ],
+          "recovery": true
+        }
+      },
+      "xp": 464100,
+      "mora": 590,
+      "savedClears": 1,
+      "reports": []
+    }
+  },
+  "chrome": {
+    "level": 115,
+    "atlas": "未訪問 ｜ 通行Lv114 ｜ 地下・別階層 ｜ 旅人のみで挑戦 ｜ 地方伝説 ｜ 夜魂の試練・アトラトの祝福 ｜ 任意戦 ｜ 試作区画",
+    "entry": "行き先：柱に触れる・アトラトの祝福（必要Lv114） ｜ 移動できます ｜ 旅人のみで挑戦",
+    "exit": "F：黒曜石の柱へ戻る",
+    "allyHp": 136,
+    "activeRestored": 2,
+    "returnHeight": 272,
+    "clearsRestored": 1,
+    "questRestored": true,
+    "transfer": {
+      "move": "NA02",
+      "tick": 72,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 1904,
+          "packedDraws": 19,
+          "rawGzip": 51373,
+          "packedGzip": 40125,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 854,
+          "packedDraws": 19,
+          "rawGzip": 32430,
+          "packedGzip": 28076,
+          "identicalPixels": true
+        }
+      }
+    },
+    "errors": []
+  },
+  "soloRegression": {
+    "atlatlAccessibleAtLv114WithoutLv119Hunt": true,
+    "higherHuntSideAlsoConnectedBothWays": true,
+    "wallMovesActorsAndPauses": true,
+    "wallSurveyCompletedAndReported": true,
+    "soloTrialRejectsDownedTraveler": true,
+    "soloRestoresCompanionAndSelectedActorOnExitAndDefeat": true,
+    "cihuacoatlGateRequiresTopShelf": true,
+    "cihuacoatlReturnPlacesPartyOnShelf": true,
+    "bothClearsAndRewardsPersist": true,
+    "fixedWeaponReward": "SW06"
+  },
+  "coopRegression": {
+    "legend-natlan_atlatl": {
+      "lua": {
+        "players": 4,
+        "sharedHP": 1180,
+        "moves": [
+          {
+            "id": "NA01",
+            "warningTicks": [
+              65
+            ]
+          },
+          {
+            "id": "NA02",
+            "warningTicks": [
+              72,
+              121
+            ]
+          }
+        ],
+        "sharedSweptMotion": true,
+        "heightAndDistanceAvoidDamage": true,
+        "singleContactPerStrike": true,
+        "onlyContributorsRewarded": true,
+        "killExp": 398700,
+        "mora": 470,
+        "departingPartyReceivesNoLateKillCredit": true
+      },
+      "http": {
+        "players": 2,
+        "individualPhaseTransfers": true,
+        "independentLevelGate": true,
+        "pausedOnRetreat": true,
+        "onePartyWipeKeepsFight": true,
+        "fullRoomWipeResets": true,
+        "rematchAfterEveryoneLeaves": true,
+        "personalRewardsRestored": true,
+        "wallCrossingAndMarksArePersonal": true,
+        "bothQuestReportsRestored": true,
+        "downedTravelerGate": true,
+        "bothTravelersOnly": true,
+        "previousActorSurvivesJoin": true,
+        "allyHPPreservedOnExitAndDefeat": true
+      }
+    },
+    "legend-natlan_cihuacoatl": {
+      "lua": {
+        "players": 4,
+        "sharedHP": 1240,
+        "moves": [
+          {
+            "id": "NS01",
+            "warningTicks": [
+              63
+            ]
+          },
+          {
+            "id": "NS02",
+            "warningTicks": [
+              66,
+              104,
+              142
+            ]
+          }
+        ],
+        "sharedSweptMotion": true,
+        "heightAndDistanceAvoidDamage": true,
+        "singleContactPerStrike": true,
+        "onlyContributorsRewarded": true,
+        "killExp": 512900,
+        "mora": 525,
+        "departingPartyReceivesNoLateKillCredit": true
+      },
+      "http": {
+        "players": 2,
+        "individualPhaseTransfers": true,
+        "independentLevelGate": true,
+        "pausedOnRetreat": true,
+        "onePartyWipeKeepsFight": true,
+        "fullRoomWipeResets": true,
+        "rematchAfterEveryoneLeaves": true,
+        "personalRewardsRestored": true,
+        "groundCannotUseHighGate": true
+      }
+    }
+  }
+}

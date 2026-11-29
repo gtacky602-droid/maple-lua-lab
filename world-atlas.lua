@@ -770,8 +770,10 @@ return function(C, atlas)
     end
    end
   end
+  local selectedNode=result.selected and nodes[result.selected.id]
+  if selectedNode and selectedNode.travelerTrial then result.selected.travelerTrial=true end
   if result.selected and result.selected.boss then
-   local arena=nodes[result.selected.id]
+   local arena=selectedNode
    local entrances={}
    for _,source in ipairs(f.storyGraph.nodes) do
     for _,edge in ipairs(source.exits) do

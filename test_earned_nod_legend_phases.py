@@ -36,6 +36,7 @@ def packed_scene(trip):
 def observe_moves(trip, slot, spec):
     target = slot.enemy
     hero = trip.actor
+    returns = trip.state.returns
     seen = {}
     sampled = set()
     trip.approach(target.x - 150, target.y, spec['node'])
@@ -77,7 +78,7 @@ def observe_moves(trip, slot, spec):
             jump = any(strike.step.height <= 85 and cast.tick == strike.step.first - 10
                        for strike in cast.strikes.values())
         trip.tick(1, trip.lua.table(left=dx < -215, right=dx > 215, jump=jump))
-        assert hero.hp > 0 and not trip.state.returns
+        assert hero.hp > 0 and trip.state.returns == returns
 
     assert set(seen) == {move['id'] for move in spec['moves']}
     for move in spec['moves']:
