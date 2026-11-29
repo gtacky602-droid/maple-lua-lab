@@ -14,7 +14,8 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--natlan-saurians':'natlan-saurian-scenes','--natlan-device-papilla':'natlan-device-papilla-scenes',
  '--atocpan':'atocpan-boss-scenes','--spirit-duckle':'spirit-duckle-scenes','--nod-machines':'nod-machines-scenes','--nod-light':'nod-light-scenes','--snez-bosses':'snez-boss-scenes','--wavebinder':'wavebinder-atlas-scenes','--sumeru-opening':'sumeru-opening-atlas-scenes',
  '--suanni-vigil':'suanni-vigil-atlas-scenes','--fontaine-land-legends':'fontaine-land-legend-scenes',
- '--fontaine-lake-legends':'fontaine-lake-legend-scenes','--chenyu-cineas':'chenyu-cineas-scenes'};
+ '--fontaine-lake-legends':'fontaine-lake-legend-scenes','--chenyu-cineas':'chenyu-cineas-scenes',
+ '--natlan-night-trials':'natlan-night-trial-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -29,8 +30,8 @@ const fontaineEntrances={
  'legatus-field-hall':['legatus','nostoi-castle-approach']
 };
 const cases=routeOutput
- ?Object.entries(await read(output+'/route.json')).map(([id,{route,report,saveKey,entryWarp}])=>({
-   id,route,entryWarp,source:output+'/'+(saveKey??report.quest.replace('-commission',''))+'-ready.json'
+ ?Object.entries(await read(output+'/route.json')).map(([id,{route,report,saveKey,entryWarp,atlasSearch,soloEntry}])=>({
+   id,route,entryWarp,atlasSearch,soloEntry,source:output+'/'+(saveKey??report.quest.replace('-commission',''))+'-ready.json'
  }))
  :Object.entries(fontaineEntrances).map(([id,[seed,entrance]])=>({
    id,route:['fontaine-hub',entrance,id],source:'work/earned-fontaine-'+seed+'/'+seed+'-ready.json'
@@ -82,7 +83,7 @@ const questHints={
 };
 
 try{
- for(const {id,route,source,entryWarp} of cases){
+ for(const {id,route,source,entryWarp,atlasSearch,soloEntry} of cases){
   const views=scenes[id];
   const context=await browser.newContext({viewport:{width:1400,height:900}});
   try{
@@ -106,10 +107,18 @@ try{
     if(route[0]!==entryWarp)await drive.warp(entryWarp);
     stops=stops.slice(1);
    }
-   for(const stop of stops)await drive.cross(stop);
+   if(!atlasSearch)for(const stop of stops)await drive.cross(stop);
+   if(soloEntry)assert.ok(await page.evaluate(()=>window.lab.frame.storyTravelerTrial));
    await page.locator('#game').click();
    await page.keyboard.press('KeyM');
-   const [view]=await Promise.all([page.waitForEvent('popup'),page.locator('#atlasBackgroundCompare').click()]);
+   if(atlasSearch){
+    await page.locator('#atlasWorld').click();
+    await page.locator('#atlasLayer').selectOption('boss');
+    await page.locator('#atlasSearch').fill(atlasSearch);
+    await page.locator('#atlasField').selectOption(id);
+   }
+   const compareLink=page.locator('#atlasBackgroundCompare[href*="'+id+'"]');
+   const [view]=await Promise.all([page.waitForEvent('popup'),compareLink.click()]);
    view.on('pageerror',error=>errors.push(error.message));
    const waitScene=(key,camera)=>view.waitForFunction(([id,key,camera])=>{
     const a=window.mapArt;
@@ -171,7 +180,7 @@ try{
     await view.locator('main').screenshot({path:`${output}/${id}-${key}.png`});
     stages[key]={label:scene.label,move:scene.move,tick:scene.tick,camera:scene.camera,comparison};
    }
-   if(entryWarp){
+   if(entryWarp||atlasSearch){
     const url=new URL(view.url());
     url.searchParams.set('weeklyScene','second-strike');
     await view.goto(url.href);
@@ -188,7 +197,7 @@ try{
    }));
    assert.deepEqual(errors,[]);
    report[id]={entryLevel,route,stages,openingRestored:true,narrowViewport:true,
-    ...(entryWarp&&{directSceneRestored:true})};
+    ...((entryWarp||atlasSearch)&&{directSceneRestored:true}),...(soloEntry&&{soloEntry:true})};
    console.log(id,Object.keys(stages).length,'scenes matched');
   }finally{
    await context.close();
