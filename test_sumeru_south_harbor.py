@@ -1,5 +1,7 @@
 """Verify the Lv60 southern harbor connection from the earned Sumeru arrival."""
+from argparse import ArgumentParser
 import json
+from pathlib import Path
 from runtime import ROOT, runtime
 from savegame import validate_save
 from tools.waypoint_test import TrailWalk
@@ -7,7 +9,9 @@ from tools.waypoint_test import TrailWalk
 graph=json.loads((ROOT/'content/story-graph.json').read_bytes())
 exits={n['id']:n['exits'] for n in graph['nodes']}
 edges={(source,e['to']):e for source,gates in exits.items() for e in gates}
-checkpoint=validate_save(json.loads((ROOT/'work/inazuma-fresh-route/sumeru-save.json').read_bytes()))
+parser = ArgumentParser(description=__doc__)
+parser.add_argument('checkpoint', type=Path, nargs='?', default=ROOT/'work/inazuma-fresh-route/sumeru-save.json')
+checkpoint = validate_save(json.loads(parser.parse_args().checkpoint.read_bytes()))
 lua,core=runtime()
 s=core.restore(lua.table_from(checkpoint,recursive=True),12)
 trail=TrailWalk(lua,core,s,edges,exits)

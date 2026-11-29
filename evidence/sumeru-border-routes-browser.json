@@ -4,8 +4,73 @@
     "sites-corridor-chasm-border",
     "sum-wp-28704"
   ],
+  "atlasDirectPath": [
+    "sum-wp-28704"
+  ],
   "savedBeforeVisitingSumeruHub": true,
   "savedAt": "sum-wp-28704",
   "restoredAt": "chasm-camp",
+  "terrace": {
+    "sourceSha256": "d7d5fafc4725103e14b6e84b56c281402705f6b15c2799eee19bb6d49542bfbd",
+    "level": 68,
+    "approach": [
+      "sumeru-field",
+      "sum-wp-28729",
+      "sum-wp-28711",
+      "sum-wp-28712",
+      "sum-wp-28716"
+    ],
+    "atlasReturn": [
+      "sum-wp-28712",
+      "sum-wp-28716"
+    ],
+    "journeys": [
+      [
+        "sumeru-hub",
+        "sumeru-field",
+        "walk"
+      ],
+      [
+        "sumeru-field",
+        "sum-wp-28729",
+        "walk"
+      ],
+      [
+        "sum-wp-28729",
+        "sum-wp-28711",
+        "walk"
+      ],
+      [
+        "sum-wp-28711",
+        "sum-wp-28712",
+        "walk"
+      ],
+      [
+        "sum-wp-28712",
+        "sum-wp-28716",
+        "walk"
+      ],
+      [
+        "sum-wp-28716",
+        "sites-sumeru-terrace-road",
+        "walk"
+      ],
+      [
+        "sites-sumeru-terrace-road",
+        "sum-wp-28715",
+        "walk"
+      ],
+      [
+        "sum-wp-28715",
+        "sum-wp-28712",
+        "walk"
+      ],
+      [
+        "sum-wp-28712",
+        "sum-wp-28716",
+        "walk"
+      ]
+    ]
+  },
   "errors": []
 }
