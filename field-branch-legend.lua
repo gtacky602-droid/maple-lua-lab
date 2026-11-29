@@ -1,6 +1,6 @@
 -- Optional encounters use fixed warning zones and the shared field-boss lifecycle.
 return function(C)
- local legend={}
+ local legend={packRectArt=true}
  local colors={hydro='#82dfd6',pyro='#ffa15b',cryo='#a9dcff',geo='#edd98e',electro='#cd9bff',dendro='#aecb70',physical='#e9dec8'}
  local poses={idle=1,brace=.83,strike=.89}
  local function clamp(x,lo,hi) return math.max(lo,math.min(x,hi)) end
@@ -133,13 +133,23 @@ return function(C)
   if not cast then return end
   if cast.member then f.moveOwner=cast.member.id end
   f.warnings={}
+  local nextStrike,activeStrike
   for i,strike in ipairs(cast.strikes) do
    local step=strike.step
    if cast.tick<step.after then
+    local remaining=step.first-cast.tick
+    if remaining<=0 then
+     activeStrike=activeStrike or i
+    elseif not nextStrike or remaining<nextStrike.remaining then
+     nextStrike={number=i,remaining=remaining}
+    end
     f.warnings[#f.warnings+1]={left=strike.left,right=strike.right,first=step.first,after=step.after,
      number=i,height=step.height,element=strike.owner.element,active=cast.tick>=step.first,
      activeLeft=strike.activeLeft,activeRight=strike.activeRight}
    end
+  end
+  if nextStrike or activeStrike then
+   f.legendCue={active=activeStrike,next=nextStrike,total=#cast.strikes}
   end
  end
 

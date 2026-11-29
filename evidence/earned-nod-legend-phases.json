@@ -1,0 +1,324 @@
+{
+  "entryLevelReplays": {
+    "legend-nod_sigurd": {
+      "sourceSha256": "926ae362229a02d2833f743463ac539fd1017a41363f72ec0d1f6a2eb903e12b",
+      "level": 133,
+      "bossLevel": 132,
+      "name": "シグルド",
+      "approachLegs": 4,
+      "entryMode": "walk",
+      "moves": {
+        "NSG01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 2685,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 1634,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 773,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "NSG02": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 2686,
+              "packedBossCommands": 11
+            },
+            "h48c32": {
+              "bossRectangles": 1635,
+              "packedBossCommands": 11
+            },
+            "h32c16": {
+              "bossRectangles": 774,
+              "packedBossCommands": 11
+            }
+          }
+        }
+      },
+      "reward": {
+        "xp": 988100,
+        "mora": 680
+      },
+      "report": {
+        "quest": "nod-bonemos-offerings",
+        "xp": 823000,
+        "mora": 25100
+      },
+      "restoredClears": 1
+    },
+    "legend-nod_crab_tsar": {
+      "sourceSha256": "0ed8cd7a46933ac6398637d72fff4c54f8846a9684181a700f71ca4aafad477c",
+      "level": 136,
+      "bossLevel": 136,
+      "name": "カニ皇帝",
+      "approachLegs": 8,
+      "entryMode": "walk",
+      "moves": {
+        "NCT01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 3770,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 2357,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 1004,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "NCT02": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 3771,
+              "packedBossCommands": 11
+            },
+            "h48c32": {
+              "bossRectangles": 2358,
+              "packedBossCommands": 11
+            },
+            "h32c16": {
+              "bossRectangles": 1005,
+              "packedBossCommands": 11
+            }
+          }
+        }
+      },
+      "reward": {
+        "xp": 1271150,
+        "mora": 715
+      },
+      "report": {
+        "quest": "nod-hiisi-palace-mirrors",
+        "xp": 871000,
+        "mora": 26500
+      },
+      "restoredClears": 1
+    },
+    "legend-nod_raskolnikov": {
+      "sourceSha256": "a327a361dd80ba7afab5abffd67844e3a1c70a57cad1abe17c0bdd2450f8960f",
+      "level": 140,
+      "bossLevel": 140,
+      "name": "ラスコルニコフ",
+      "approachLegs": 11,
+      "entryMode": "lift",
+      "moves": {
+        "NRK01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 3069,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 1822,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 806,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "NRK02": {
+          "starts": [
+            1,
+            2,
+            3
+          ],
+          "warnings": [
+            1,
+            2,
+            3
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 3070,
+              "packedBossCommands": 11
+            },
+            "h48c32": {
+              "bossRectangles": 1823,
+              "packedBossCommands": 11
+            },
+            "h32c16": {
+              "bossRectangles": 807,
+              "packedBossCommands": 11
+            }
+          }
+        }
+      },
+      "reward": {
+        "xp": 1150400,
+        "mora": 750
+      },
+      "report": {
+        "quest": "nod-bureau-lift-check",
+        "xp": 907000,
+        "mora": 27600
+      },
+      "restoredClears": 1
+    }
+  },
+  "packing": {
+    "arenas": 47,
+    "scope": "Ordered rectangles and cue overlays at opening. Lua stages placed directly for this rendering test; live quest routes were used in the separate entry-level replays.",
+    "openingStreams": 141,
+    "battleStreams": 18,
+    "profiles": {
+      "legacy": {
+        "unpacked": 155793,
+        "packed": 69
+      },
+      "h48c32": {
+        "unpacked": 94859,
+        "packed": 69
+      },
+      "h32c16": {
+        "unpacked": 42577,
+        "packed": 69
+      }
+    }
+  },
+  "multiEnemyRegression": {
+    "lua": [
+      {
+        "id": "legend-natlan_polychrome_tristars",
+        "testedMoves": [
+          "GT01",
+          "GT02",
+          "GT03"
+        ],
+        "participants": 4,
+        "defeatedBeforeHit": 97074,
+        "nextOwner": 97075,
+        "sharedWarningsAndElementPerMember": true,
+        "distanceAndHeightAvoidDamage": true
+      },
+      {
+        "id": "legend-natlan_battlegoat_ironclaw",
+        "testedMoves": [
+          "GB01",
+          "GB02"
+        ],
+        "participants": 4,
+        "defeatedBeforeHit": 97094,
+        "nextOwner": 97095,
+        "sharedWarningsAndElementPerMember": true,
+        "distanceAndHeightAvoidDamage": true
+      },
+      {
+        "id": "legend-snez_rowdy_beast_host",
+        "testedMoves": [
+          "GR01",
+          "GR02",
+          "GR03"
+        ],
+        "participants": 4,
+        "defeatedBeforeHit": 97113,
+        "nextOwner": 97114,
+        "sharedWarningsAndElementPerMember": true,
+        "distanceAndHeightAvoidDamage": true
+      }
+    ],
+    "http": {
+      "participants": 2,
+      "sameRoomCode": true,
+      "partialHpKeptAfterBothExited": true,
+      "oneRemainingPlayerKeepsClearedRound": true,
+      "newRoundAfterBothExited": true
+    }
+  },
+  "chrome": {
+    "level": 140,
+    "restoredNode": "nod-town",
+    "transfer": {
+      "move": "NRK02",
+      "tick": 112,
+      "comparison": {
+        "h48c32": {
+          "rawDraws": 1831,
+          "packedDraws": 19,
+          "rawGzip": 72472,
+          "packedGzip": 58973,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "rawDraws": 815,
+          "packedDraws": 19,
+          "rawGzip": 42110,
+          "packedGzip": 37399,
+          "identicalPixels": true
+        }
+      }
+    },
+    "warning": "ラスコルニコフ（Lv140） ｜ HP 1530 / 1640 ｜ 三段の噴射 ｜ 2段目攻撃中 ｜ 3段目攻撃まで0.7秒",
+    "clears": 1,
+    "reportRestored": true,
+    "travel": [
+      [
+        "nod-wp-88171",
+        "nod-bureau-upper-lift-station",
+        "raised"
+      ],
+      [
+        "nod-bureau-upper-lift-station",
+        "nod-raskolnikov-upper-ring",
+        "lift"
+      ],
+      [
+        "nod-raskolnikov-upper-ring",
+        "nod-bureau-upper-lift-station",
+        "lift"
+      ]
+    ],
+    "errors": []
+  }
+}

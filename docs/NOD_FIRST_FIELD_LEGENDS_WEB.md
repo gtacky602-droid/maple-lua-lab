@@ -24,6 +24,6 @@
 
 ## ドット絵とソロ検証
 
-地図の戦闘地点は、固有名を照合した公式マーカーをもとに配置した。依頼の手順と足場はラボ用の試作。背景は仮画像で、今回の固有技は仕様待ち。待機に加え、各体の構えと動作を確認できる素材を用意した。 [全9ポーズの比較](../evidence/nod-first-field-legends-poses.png) · [画像の参照記録](../evidence/nod-first-field-legends-art-sources.json)
+地図の戦闘地点は、固有名を照合した公式マーカーをもとに配置した。依頼の手順と足場、各2種類の攻撃はラボ用の試作。背景には仮画像を使う。各体に待機・構え・攻撃ポーズがあり、複数段の攻撃では床の番号に対応した残り時間を戦闘欄に表示する。 [全9ポーズの比較](../evidence/nod-first-field-legends-poses.png) · [画像の参照記録](../evidence/nod-first-field-legends-art-sources.json) · [近いレベルでの進行・戦闘と描画の検証](../evidence/earned-nod-legend-phases.json)
 
 LuaでLvと依頼の制限、鏡と足場のセーブ復元、入退場、再挑戦、討伐記録と報酬を確認した。Chromeで地図、三つの依頼、入退場、元PNGと軽量16色の表示を確認した。標準の矩形描画から軽量16色へ切り替えると、画面全体の描画命令数はシグルドで5,709から1,528、カニ皇帝で7,768から1,932、ラスコルニコフで6,719から1,766に減った。 [Luaテスト](../evidence/nod-first-field-legends-lua.json) · [ブラウザテスト](../evidence/nod-first-field-legends-browser.json) · [実画面での比較](../evidence/nod-first-field-legends-comparison.png) · [鏡の足場](../evidence/nod-crab-tsar-open-bridge.png) · [最上層への昇降機](../evidence/nod-raskolnikov-lift.png)
