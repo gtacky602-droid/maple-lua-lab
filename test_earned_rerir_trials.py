@@ -7,8 +7,8 @@ from pathlib import Path
 from test_earned_stygian_rematch import StygianRematch
 
 
-def replay(source, output, collect_count):
-    trip = StygianRematch(source, 'rerir')
+def replay(source, output, collect_count, *, observe=None):
+    trip = StygianRematch(source, 'rerir', observe=observe)
     state, hero, run = trip.state, trip.actor, trip.run
     boss = run.boss
     fog, trials, stages = {}, {}, []
@@ -85,7 +85,8 @@ def replay(source, output, collect_count):
                 damage = hp_before - hero.hp
                 assert damage == (0 if suffix == 'protected' else event.value)
                 result.update(collected=cast.collected, burstTick=event.tick, damage=damage)
-                trip.capture(f'試練{cast.path}・最終衝撃', tick, cast)
+                trip.capture(f'試練{cast.path}・最終衝撃', tick, cast,
+                             dict(x=hero.x,y=hero.y,damage=damage))
         if same_cast and not boss.invulnerable:
             result['recoveryTicks'] += 1
             result['damageDealt'] += boss_before - boss.hp

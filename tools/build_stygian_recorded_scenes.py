@@ -6,9 +6,12 @@ from pathlib import Path
 
 from runtime import ROOT
 from test_earned_beidou_replies import replay as beidou
+from test_earned_capitano_finale import replay as capitano
 from test_earned_farka_chain import replay as farka
+from test_earned_rerir_trials import replay as rerir
 from test_earned_ronova_verdict import replay as ronova
 from test_earned_wanderer_winds import replay as wanderer
+from test_earned_xbalanque_clash import replay as xbalanque
 from tools.build_stygian_openings import capture_draws
 from tools.build_weekly_recorded_scenes import record, write
 
@@ -94,8 +97,58 @@ RONOVA = (
         '二人が安全な床に復帰': ('returned','2秒後、二人とも安全な床に復帰'),
     }),
 )
-REPLAYS = (('beidou',beidou,BEIDOU), ('farka',farka,FARKA),
-           ('wanderer',wanderer,WANDERER), ('ronova',ronova,RONOVA))
+RERIR = (
+    ((3,), {
+        '霧1・灯を掲げる': ('lamp-early','霧・早く灯を掲げると結界が残る'),
+        '霧2・灯を掲げる': ('lamp-first','霧・赤い輪郭に合わせて灯を掲げる'),
+        '霧2・攻撃可能': ('fog-expose-first','結界が弱まり、1.5秒間反撃できる'),
+        '霧3・灯を掲げる': ('lamp-second','霧・もう一度、赤い輪郭に合わせて灯を掲げる'),
+        '霧3・攻撃可能': ('fog-expose-second','結界が消え、3秒間反撃できる'),
+        '霧明け・三重地殴': ('fog-end','霧明け・三重地殴'),
+        **{f'試練{i}・中央の足場': (f'trial-{i}-platform',f'第{i}試練・中央の足場で光を回収') for i in (1,2)},
+        **{f'試練{i}・最終衝撃': (f'trial-{i}-protected',f'第{i}試練・光3つで最終衝撃を防ぐ') for i in (1,2)},
+        **{f'試練{i}・反撃開始': (f'trial-{i}-counter',f'第{i}試練・防いだ後の反撃') for i in (1,2)},
+    }),
+    ((2,), {
+        **{f'試練{i}・最終衝撃': (f'trial-{i}-short',f'第{i}試練・光2つで最終衝撃を受ける') for i in (1,2)},
+        **{f'試練{i}・反撃開始': (f'trial-{i}-short-counter',f'第{i}試練・被弾後の反撃') for i in (1,2)},
+    }),
+)
+CAPITANO_STEPS = {'終点の一閃':'slash','低い氷線':'low','高い氷線':'high','最後の扇':'fan'}
+CAPITANO = (
+    ((True,), {
+        '走路固定': ('finale-lock','凍天の終式・走路が固定'),
+        '疾走・終点の手前': ('dash','凍天の終式・氷剣を持って疾走'),
+        '終点の一閃': ('slash-evade','終点の一閃・範囲外で回避'),
+        '低い氷線': ('low-evade','低い氷線・ジャンプで回避'),
+        '高い氷線': ('high-evade','高い氷線・床で回避'),
+        '最後の扇': ('fan-evade','最後の扇・範囲外で回避'),
+        '反撃開始': ('recovery','凍天の終式を終え、4秒の反撃'),
+    }),
+    ((False,), {
+        **{label: (f'{key}-hit',f'{label}・被弾') for label,key in CAPITANO_STEPS.items()},
+    }),
+)
+XBALANQUE_STEPS = {'終点の拳':'punch','左の火帯':'left','右の火帯':'right','締めの太陽拳':'sun'}
+XBALANQUE = (
+    ((True,), {
+        '疾走の走路固定': ('clash-lock','烈日激突・走路が固定'),
+        '疾走中の残像': ('dash-afterimage','烈日激突・疾走中の残像'),
+        '終点の拳': ('punch-evade','終点の拳・範囲外で回避'),
+        '左の火帯': ('left-evade','左の火帯・中央の安全路で回避'),
+        '右の火帯': ('right-evade','右の火帯・中央の安全路で回避'),
+        '締めの太陽拳': ('sun-evade','締めの太陽拳・範囲外で回避'),
+        '反撃開始': ('recovery','烈日激突を終え、3秒の反撃'),
+        **{f'烈日連携 {variant}・{i}段目': (f'chain-{variant.lower()}-{i}',f'烈日連携{variant}・{i}段目')
+           for variant in ('C','B','A') for i in (1,2)},
+    }),
+    ((False,), {
+        **{label: (f'{key}-hit',f'{label}・被弾') for label,key in XBALANQUE_STEPS.items()},
+    }),
+)
+REPLAYS = (('beidou',beidou,BEIDOU), ('farka',farka,FARKA), ('wanderer',wanderer,WANDERER),
+           ('ronova',ronova,RONOVA), ('rerir',rerir,RERIR), ('capitano',capitano,CAPITANO),
+           ('xbalanque',xbalanque,XBALANQUE))
 
 
 def stygian_draws(trip, mode, quality, packed):

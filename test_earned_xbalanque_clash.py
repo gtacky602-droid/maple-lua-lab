@@ -7,8 +7,8 @@ from pathlib import Path
 from test_earned_stygian_rematch import StygianRematch
 
 
-def replay(source, output, evade):
-    trip = StygianRematch(source, 'xbalanque')
+def replay(source, output, evade, *, observe=None):
+    trip = StygianRematch(source, 'xbalanque', observe=observe)
     state, hero = trip.state, trip.actor
     run, spec = trip.run, trip.spec
     boss, arena = run.boss, spec['arena']
@@ -79,7 +79,8 @@ def replay(source, output, evade):
                     windows.append(event.tick)
                     area = cast.child.areas[i]
                     samples.append(dict(group=i, x=hero.x, y=hero.y, left=area.left, right=area.right))
-                    trip.capture(('終点の拳', '左の火帯', '右の火帯', '締めの太陽拳')[i-1], tick, cast)
+                    trip.capture(('終点の拳', '左の火帯', '右の火帯', '締めの太陽拳')[i-1], tick, cast,
+                                 dict(x=hero.x,y=hero.y,damage=before_player-hero.hp))
                 elif event.kind == 'stygian:xbalanque:XB08:contact' and event.actor == hero.id:
                     assert event.value == before_player - hero.hp
                     hits.append(dict(group=event.group, tick=event.tick, damage=event.value))

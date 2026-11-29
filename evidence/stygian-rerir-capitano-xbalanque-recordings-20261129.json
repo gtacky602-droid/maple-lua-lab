@@ -1,0 +1,2267 @@
+{
+  "browser": {
+    "natlan-solar-court": {
+      "approach": [
+        "world",
+        "boss",
+        "natlan-solar-court"
+      ],
+      "cameraLockedToRecording": true,
+      "name": "xbalanque",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "chain-a-1": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 496
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1013
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1615
+            }
+          },
+          "label": "烈日連携A・1段目",
+          "move": "XB07",
+          "moveTick": 0
+        },
+        "chain-a-2": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 572
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1089
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1691
+            }
+          },
+          "label": "烈日連携A・2段目",
+          "move": "XB07",
+          "moveTick": 108
+        },
+        "chain-b-1": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 572
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1089
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1691
+            }
+          },
+          "label": "烈日連携B・1段目",
+          "move": "XB07",
+          "moveTick": 0
+        },
+        "chain-b-2": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 488
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1005
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1607
+            }
+          },
+          "label": "烈日連携B・2段目",
+          "move": "XB07",
+          "moveTick": 156
+        },
+        "chain-c-1": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 493
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1010
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1612
+            }
+          },
+          "label": "烈日連携C・1段目",
+          "move": "XB07",
+          "moveTick": 0
+        },
+        "chain-c-2": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 491
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1008
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1610
+            }
+          },
+          "label": "烈日連携C・2段目",
+          "move": "XB07",
+          "moveTick": 180
+        },
+        "clash-lock": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 495
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1012
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1614
+            }
+          },
+          "label": "烈日激突・走路が固定",
+          "move": "XB08",
+          "moveTick": 60
+        },
+        "dash-afterimage": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1474
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3080
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4863
+            }
+          },
+          "label": "烈日激突・疾走中の残像",
+          "move": "XB08",
+          "moveTick": 127
+        },
+        "left-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 554
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1092
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1689
+            }
+          },
+          "label": "左の火帯・中央の安全路で回避",
+          "move": "XB08",
+          "moveTick": 228,
+          "traveler": {
+            "damage": 0,
+            "x": 473,
+            "y": 480
+          }
+        },
+        "left-hit": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 557
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1095
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1692
+            }
+          },
+          "label": "左の火帯・被弾",
+          "move": "XB08",
+          "moveTick": 228,
+          "traveler": {
+            "damage": 68,
+            "x": 375,
+            "y": 480
+          }
+        },
+        "punch-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 510
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1048
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1645
+            }
+          },
+          "label": "終点の拳・範囲外で回避",
+          "move": "XB08",
+          "moveTick": 144,
+          "traveler": {
+            "damage": 0,
+            "x": 336.5,
+            "y": 480
+          }
+        },
+        "punch-hit": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 513
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1051
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1648
+            }
+          },
+          "label": "終点の拳・被弾",
+          "move": "XB08",
+          "moveTick": 144,
+          "traveler": {
+            "damage": 68,
+            "x": 301.5,
+            "y": 480
+          }
+        },
+        "recovery": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 544
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1128
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1778
+            }
+          },
+          "label": "烈日激突を終え、3秒の反撃",
+          "move": "XB08",
+          "moveTick": 420
+        },
+        "right-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 528
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1066
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1663
+            }
+          },
+          "label": "右の火帯・中央の安全路で回避",
+          "move": "XB08",
+          "moveTick": 300,
+          "traveler": {
+            "damage": 0,
+            "x": 473,
+            "y": 480
+          }
+        },
+        "right-hit": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 531
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1069
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1666
+            }
+          },
+          "label": "右の火帯・被弾",
+          "move": "XB08",
+          "moveTick": 300,
+          "traveler": {
+            "damage": 68,
+            "x": 571,
+            "y": 480
+          }
+        },
+        "sun-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 559
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1109
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1751
+            }
+          },
+          "label": "締めの太陽拳・範囲外で回避",
+          "move": "XB08",
+          "moveTick": 390,
+          "traveler": {
+            "damage": 0,
+            "x": 301.5,
+            "y": 480
+          }
+        },
+        "sun-hit": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 565
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1115
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1757
+            }
+          },
+          "label": "締めの太陽拳・被弾",
+          "move": "XB08",
+          "moveTick": 390,
+          "traveler": {
+            "damage": 68,
+            "x": 571,
+            "y": 480
+          }
+        }
+      },
+      "transfer": {
+        "bytes": 90707,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    },
+    "nod-stygian-hunt": {
+      "approach": [
+        "world",
+        "boss",
+        "nod-stygian-hunt"
+      ],
+      "cameraLockedToRecording": true,
+      "name": "rerir",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "fog-end": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1310
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3119
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4972
+            }
+          },
+          "label": "霧明け・三重地殴",
+          "move": "RR11",
+          "moveTick": 0
+        },
+        "fog-expose-first": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1348
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3104
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4952
+            }
+          },
+          "label": "結界が弱まり、1.5秒間反撃できる",
+          "move": "RR05",
+          "moveTick": 96
+        },
+        "fog-expose-second": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1334
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3143
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4996
+            }
+          },
+          "label": "結界が消え、3秒間反撃できる",
+          "move": "RR05",
+          "moveTick": 96
+        },
+        "lamp-early": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1305
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3114
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4967
+            }
+          },
+          "label": "霧・早く灯を掲げると結界が残る",
+          "move": "RR05",
+          "moveTick": 43
+        },
+        "lamp-first": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1348
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3104
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4952
+            }
+          },
+          "label": "霧・赤い輪郭に合わせて灯を掲げる",
+          "move": "RR05",
+          "moveTick": 84
+        },
+        "lamp-second": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1334
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3143
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4996
+            }
+          },
+          "label": "霧・もう一度、赤い輪郭に合わせて灯を掲げる",
+          "move": "RR05",
+          "moveTick": 84
+        },
+        "trial-1-counter": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1308
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3064
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4912
+            }
+          },
+          "label": "第1試練・防いだ後の反撃",
+          "move": "RR09",
+          "moveTick": 1080
+        },
+        "trial-1-platform": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1394
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3150
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4998
+            }
+          },
+          "label": "第1試練・中央の足場で光を回収",
+          "move": "RR09",
+          "moveTick": 290
+        },
+        "trial-1-protected": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1440
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3196
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5044
+            }
+          },
+          "label": "第1試練・光3つで最終衝撃を防ぐ",
+          "move": "RR09",
+          "moveTick": 1008,
+          "traveler": {
+            "damage": 0,
+            "x": 721.5,
+            "y": 480
+          }
+        },
+        "trial-1-short": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1400
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3156
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5004
+            }
+          },
+          "label": "第1試練・光2つで最終衝撃を受ける",
+          "move": "RR09",
+          "moveTick": 1008,
+          "traveler": {
+            "damage": 82,
+            "x": 312,
+            "y": 463.3611111111111
+          }
+        },
+        "trial-1-short-counter": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1308
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3064
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4912
+            }
+          },
+          "label": "第1試練・被弾後の反撃",
+          "move": "RR09",
+          "moveTick": 1080
+        },
+        "trial-2-counter": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1294
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3103
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4956
+            }
+          },
+          "label": "第2試練・防いだ後の反撃",
+          "move": "RR13",
+          "moveTick": 1080
+        },
+        "trial-2-platform": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1388
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3197
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5050
+            }
+          },
+          "label": "第2試練・中央の足場で光を回収",
+          "move": "RR13",
+          "moveTick": 200
+        },
+        "trial-2-protected": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1428
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3237
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5090
+            }
+          },
+          "label": "第2試練・光3つで最終衝撃を防ぐ",
+          "move": "RR13",
+          "moveTick": 1008,
+          "traveler": {
+            "damage": 0,
+            "x": 238.5,
+            "y": 480
+          }
+        },
+        "trial-2-short": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1400
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3156
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5004
+            }
+          },
+          "label": "第2試練・光2つで最終衝撃を受ける",
+          "move": "RR13",
+          "moveTick": 1008,
+          "traveler": {
+            "damage": 82,
+            "x": 648,
+            "y": 463.3611111111111
+          }
+        },
+        "trial-2-short-counter": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1308
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3064
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4912
+            }
+          },
+          "label": "第2試練・被弾後の反撃",
+          "move": "RR13",
+          "moveTick": 1080
+        }
+      },
+      "transfer": {
+        "bytes": 146899,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    },
+    "sne-stygian-frost-court": {
+      "approach": [
+        "world",
+        "boss",
+        "sne-stygian-frost-court"
+      ],
+      "cameraLockedToRecording": true,
+      "name": "capitano",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "dash": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4426
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10020
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 16191
+            }
+          },
+          "label": "凍天の終式・氷剣を持って疾走",
+          "move": "CP09",
+          "moveTick": 127
+        },
+        "fan-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1644
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3644
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5843
+            }
+          },
+          "label": "最後の扇・範囲外で回避",
+          "move": "CP09",
+          "moveTick": 348,
+          "traveler": {
+            "damage": 0,
+            "x": 706,
+            "y": 480
+          }
+        },
+        "fan-hit": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1647
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3647
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5846
+            }
+          },
+          "label": "最後の扇・被弾",
+          "move": "CP09",
+          "moveTick": 348,
+          "traveler": {
+            "damage": 75,
+            "x": 569.5,
+            "y": 480
+          }
+        },
+        "finale-lock": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1588
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3624
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5913
+            }
+          },
+          "label": "凍天の終式・走路が固定",
+          "move": "CP09",
+          "moveTick": 48
+        },
+        "high-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1568
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3568
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5767
+            }
+          },
+          "label": "高い氷線・床で回避",
+          "move": "CP09",
+          "moveTick": 282,
+          "traveler": {
+            "damage": 0,
+            "x": 622,
+            "y": 480
+          }
+        },
+        "high-hit": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1571
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3571
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5770
+            }
+          },
+          "label": "高い氷線・被弾",
+          "move": "CP09",
+          "moveTick": 282,
+          "traveler": {
+            "damage": 75,
+            "x": 608,
+            "y": 360.8333333333333
+          }
+        },
+        "low-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1566
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3566
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5765
+            }
+          },
+          "label": "低い氷線・ジャンプで回避",
+          "move": "CP09",
+          "moveTick": 210,
+          "traveler": {
+            "damage": 0,
+            "x": 622,
+            "y": 360.8333333333333
+          }
+        },
+        "low-hit": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1569
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3569
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5768
+            }
+          },
+          "label": "低い氷線・被弾",
+          "move": "CP09",
+          "moveTick": 210,
+          "traveler": {
+            "damage": 75,
+            "x": 608,
+            "y": 480
+          }
+        },
+        "recovery": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1571
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3607
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5896
+            }
+          },
+          "label": "凍天の終式を終え、4秒の反撃",
+          "move": "CP09",
+          "moveTick": 360
+        },
+        "slash-evade": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1558
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3558
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5757
+            }
+          },
+          "label": "終点の一閃・範囲外で回避",
+          "move": "CP09",
+          "moveTick": 138,
+          "traveler": {
+            "damage": 0,
+            "x": 706,
+            "y": 480
+          }
+        },
+        "slash-hit": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1561
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3561
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 5760
+            }
+          },
+          "label": "終点の一閃・被弾",
+          "move": "CP09",
+          "moveTick": 138,
+          "traveler": {
+            "damage": 75,
+            "x": 552,
+            "y": 480
+          }
+        }
+      },
+      "transfer": {
+        "bytes": 155287,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    }
+  },
+  "lua": {
+    "natlan-solar-court": {
+      "atlasFrames": 17,
+      "bytes": 765000,
+      "fights": [
+        {
+          "case": "xbalanque-center",
+          "chainOrder": [
+            "C",
+            "B",
+            "A"
+          ],
+          "chains": {
+            "A": [
+              {
+                "key": "XB01",
+                "start": 0
+              },
+              {
+                "key": "XB02",
+                "start": 108
+              }
+            ],
+            "B": [
+              {
+                "key": "XB02",
+                "start": 0
+              },
+              {
+                "key": "XB03",
+                "start": 156
+              }
+            ],
+            "C": [
+              {
+                "key": "XB05",
+                "start": 0
+              },
+              {
+                "key": "XB06",
+                "start": 180
+              }
+            ]
+          },
+          "controller": "xbalanque",
+          "extremeClears": [
+            1,
+            2
+          ],
+          "hits": [],
+          "label": "烈日激突・中央の安全路で回避",
+          "loadout": {
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "weapon": "SW06"
+          },
+          "path": {
+            "direction": -1,
+            "landing": 319.0,
+            "origin": 384.44
+          },
+          "positions": [
+            {
+              "group": 1,
+              "left": 204.6,
+              "right": 319.0,
+              "x": 336.5,
+              "y": 480
+            },
+            {
+              "group": 2,
+              "left": 40,
+              "right": 409.6,
+              "x": 473.0,
+              "y": 480
+            },
+            {
+              "group": 3,
+              "left": 550.4,
+              "right": 920,
+              "x": 473.0,
+              "y": 480
+            },
+            {
+              "group": 4,
+              "left": 319.0,
+              "right": 671.0,
+              "x": 301.5,
+              "y": 480
+            }
+          ],
+          "recoveryDamageDealt": 52,
+          "recoveryTicks": 180,
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 5180,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 56142396
+          },
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stageOrder": [
+            1,
+            2,
+            3
+          ],
+          "ticks": 6962,
+          "windows": [
+            144,
+            228,
+            300,
+            390
+          ]
+        },
+        {
+          "case": "xbalanque-firebands",
+          "chainOrder": [],
+          "chains": {},
+          "controller": "xbalanque",
+          "extremeClears": [
+            1,
+            2
+          ],
+          "hits": [
+            {
+              "damage": 68,
+              "group": 1,
+              "tick": 144
+            },
+            {
+              "damage": 68,
+              "group": 2,
+              "tick": 228
+            },
+            {
+              "damage": 68,
+              "group": 3,
+              "tick": 300
+            },
+            {
+              "damage": 68,
+              "group": 4,
+              "tick": 390
+            }
+          ],
+          "label": "烈日激突・火帯と拳が命中",
+          "loadout": {
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "weapon": "SW06"
+          },
+          "path": {
+            "direction": -1,
+            "landing": 319.0,
+            "origin": 384.44
+          },
+          "positions": [
+            {
+              "group": 1,
+              "left": 204.6,
+              "right": 319.0,
+              "x": 301.5,
+              "y": 480
+            },
+            {
+              "group": 2,
+              "left": 40,
+              "right": 409.6,
+              "x": 375.0,
+              "y": 480
+            },
+            {
+              "group": 3,
+              "left": 550.4,
+              "right": 920,
+              "x": 571.0,
+              "y": 480
+            },
+            {
+              "group": 4,
+              "left": 319.0,
+              "right": 671.0,
+              "x": 571.0,
+              "y": 480
+            }
+          ],
+          "recoveryDamageDealt": 52,
+          "recoveryTicks": 180,
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 5180,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 56142396
+          },
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stageOrder": [
+            1,
+            2,
+            3
+          ],
+          "ticks": 4350,
+          "windows": [
+            144,
+            228,
+            300,
+            390
+          ]
+        }
+      ],
+      "match": "xbalanque",
+      "packedBatches": 99
+    },
+    "nod-stygian-hunt": {
+      "atlasFrames": 16,
+      "bytes": 1031610,
+      "fights": [
+        {
+          "case": "rerir-protected",
+          "controller": "rerir",
+          "extremeClears": [
+            1,
+            2
+          ],
+          "fog": {
+            "1": {
+              "accepted": false,
+              "exposedTicks": 0,
+              "inputTick": 43,
+              "wardAfter": 2,
+              "wardBefore": 2
+            },
+            "2": {
+              "accepted": true,
+              "exposedTicks": 90,
+              "inputTick": 84,
+              "wardAfter": 1,
+              "wardBefore": 2
+            },
+            "3": {
+              "accepted": true,
+              "exposedTicks": 180,
+              "inputTick": 84,
+              "wardAfter": 0,
+              "wardBefore": 1
+            }
+          },
+          "label": "淡金の光を3つ回収",
+          "loadout": {
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "weapon": "SW06"
+          },
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 34800,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 71653572
+          },
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stageOrder": [
+            1,
+            2
+          ],
+          "ticks": 12177,
+          "trials": {
+            "1": {
+              "burstTick": 1008,
+              "collected": 3,
+              "damage": 0,
+              "damageDealt": 52,
+              "pickups": [
+                {
+                  "id": 1,
+                  "tick": 213,
+                  "x": 238.5,
+                  "y": 480
+                },
+                {
+                  "id": 2,
+                  "tick": 290,
+                  "x": 473.0,
+                  "y": 351.0833333333333
+                },
+                {
+                  "id": 3,
+                  "tick": 361,
+                  "x": 721.5,
+                  "y": 480
+                }
+              ],
+              "recoveryTicks": 180
+            },
+            "2": {
+              "burstTick": 1008,
+              "collected": 3,
+              "damage": 0,
+              "damageDealt": 52,
+              "pickups": [
+                {
+                  "id": 1,
+                  "tick": 120,
+                  "x": 732.0,
+                  "y": 480
+                },
+                {
+                  "id": 2,
+                  "tick": 200,
+                  "x": 487.0,
+                  "y": 351.0833333333333
+                },
+                {
+                  "id": 3,
+                  "tick": 271,
+                  "x": 238.5,
+                  "y": 480
+                }
+              ],
+              "recoveryTicks": 240
+            }
+          }
+        },
+        {
+          "case": "rerir-short",
+          "controller": "rerir",
+          "extremeClears": [
+            1,
+            2
+          ],
+          "fog": {
+            "1": {
+              "accepted": false,
+              "exposedTicks": 0,
+              "inputTick": 43,
+              "wardAfter": 2,
+              "wardBefore": 2
+            },
+            "2": {
+              "accepted": true,
+              "exposedTicks": 90,
+              "inputTick": 84,
+              "wardAfter": 1,
+              "wardBefore": 2
+            },
+            "3": {
+              "accepted": true,
+              "exposedTicks": 180,
+              "inputTick": 84,
+              "wardAfter": 0,
+              "wardBefore": 1
+            }
+          },
+          "label": "淡金の光を2つ回収",
+          "loadout": {
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "weapon": "SW06"
+          },
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 34800,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 71653572
+          },
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stageOrder": [
+            1,
+            2
+          ],
+          "ticks": 12033,
+          "trials": {
+            "1": {
+              "burstTick": 1008,
+              "collected": 2,
+              "damage": 82,
+              "damageDealt": 52,
+              "pickups": [
+                {
+                  "id": 1,
+                  "tick": 213,
+                  "x": 238.5,
+                  "y": 480
+                },
+                {
+                  "id": 2,
+                  "tick": 290,
+                  "x": 473.0,
+                  "y": 351.0833333333333
+                }
+              ],
+              "recoveryTicks": 180
+            },
+            "2": {
+              "burstTick": 1008,
+              "collected": 2,
+              "damage": 82,
+              "damageDealt": 52,
+              "pickups": [
+                {
+                  "id": 1,
+                  "tick": 178,
+                  "x": 721.5,
+                  "y": 480
+                },
+                {
+                  "id": 2,
+                  "tick": 255,
+                  "x": 487.0,
+                  "y": 351.0833333333333
+                }
+              ],
+              "recoveryTicks": 96
+            }
+          }
+        }
+      ],
+      "match": "rerir",
+      "packedBatches": 144
+    },
+    "sne-stygian-frost-court": {
+      "atlasFrames": 11,
+      "bytes": 945992,
+      "fights": [
+        {
+          "case": "capitano-evade",
+          "controller": "capitano",
+          "extremeClears": [
+            1,
+            2
+          ],
+          "hits": [],
+          "label": "隊長の終式・四段を回避",
+          "loadout": {
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "weapon": "SW06"
+          },
+          "path": {
+            "direction": 1,
+            "landing": 496.0,
+            "origin": 426.59999999999997
+          },
+          "positions": [
+            {
+              "group": 1,
+              "left": 496.0,
+              "right": 654.4,
+              "x": 706.0,
+              "y": 480
+            },
+            {
+              "group": 2,
+              "left": 496.0,
+              "right": 760.0,
+              "x": 622.0,
+              "y": 360.8333333333333
+            },
+            {
+              "group": 3,
+              "left": 496.0,
+              "right": 760.0,
+              "x": 622.0,
+              "y": 480
+            },
+            {
+              "group": 4,
+              "left": 496.0,
+              "right": 689.6,
+              "x": 706.0,
+              "y": 480
+            }
+          ],
+          "recoveryDamageDealt": 52,
+          "recoveryTicks": 240,
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 6100,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 78998004
+          },
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stageOrder": [
+            1,
+            2,
+            3
+          ],
+          "ticks": 4579,
+          "windows": [
+            138,
+            210,
+            282,
+            348
+          ]
+        },
+        {
+          "case": "capitano-hit",
+          "controller": "capitano",
+          "extremeClears": [
+            1,
+            2
+          ],
+          "hits": [
+            {
+              "damage": 75,
+              "group": 1,
+              "tick": 138
+            },
+            {
+              "damage": 75,
+              "group": 2,
+              "tick": 210
+            },
+            {
+              "damage": 75,
+              "group": 3,
+              "tick": 282
+            },
+            {
+              "damage": 75,
+              "group": 4,
+              "tick": 348
+            }
+          ],
+          "label": "隊長の終式・四段が命中",
+          "loadout": {
+            "attack": [
+              25,
+              3
+            ],
+            "maxHp": [
+              104140,
+              103576
+            ],
+            "removed": [
+              30,
+              55,
+              70,
+              71,
+              73,
+              78,
+              1068,
+              1086
+            ],
+            "sold": [
+              1203,
+              1204,
+              1167,
+              1168,
+              1156,
+              1170,
+              1102,
+              1134,
+              1166,
+              1155,
+              1169,
+              1114,
+              1123,
+              1191,
+              1144,
+              1153
+            ],
+            "weapon": "SW06"
+          },
+          "path": {
+            "direction": 1,
+            "landing": 496.0,
+            "origin": 426.59999999999997
+          },
+          "positions": [
+            {
+              "group": 1,
+              "left": 496.0,
+              "right": 654.4,
+              "x": 552.0,
+              "y": 480
+            },
+            {
+              "group": 2,
+              "left": 496.0,
+              "right": 760.0,
+              "x": 608.0,
+              "y": 480
+            },
+            {
+              "group": 3,
+              "left": 496.0,
+              "right": 760.0,
+              "x": 608.0,
+              "y": 360.8333333333333
+            },
+            {
+              "group": 4,
+              "left": 496.0,
+              "right": 689.6,
+              "x": 569.5,
+              "y": 480
+            }
+          ],
+          "recoveryDamageDealt": 52,
+          "recoveryTicks": 240,
+          "reward": {
+            "bag": true,
+            "first": false,
+            "mora": 6100,
+            "rank": 5,
+            "set": "黄金の劇団",
+            "xp": 78998004
+          },
+          "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+          "stageOrder": [
+            1,
+            2,
+            3
+          ],
+          "ticks": 4579,
+          "windows": [
+            138,
+            210,
+            282,
+            348
+          ]
+        }
+      ],
+      "match": "capitano",
+      "packedBatches": 54
+    }
+  },
+  "summary": {
+    "extremeRematches": 6,
+    "lightweightRectangleReductionPercent": {
+      "natlan-solar-court": {
+        "max": 69.68949208307629,
+        "min": 66.173861620343,
+        "scenes": 17
+      },
+      "nod-stygian-hunt": {
+        "max": 73.89023405972559,
+        "min": 71.45122918318795,
+        "scenes": 16
+      },
+      "sne-stygian-frost-court": {
+        "max": 73.35481682496608,
+        "min": 71.82689018132055,
+        "scenes": 11
+      }
+    },
+    "sceneProfilePairs": 132,
+    "scenes": 44,
+    "stygianArenasWithBattleViews": 7,
+    "stygianOpeningRegression": 7,
+    "stygianRecordedScenes": 103
+  }
+}
