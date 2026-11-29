@@ -34,11 +34,14 @@ for i,q in enumerate(lessons,1):
         companion,skill,node=('columbina','SK54','nod-field') if i==7 else ('beidou','SK57','snezhnaya-field')
         act('companion:'+companion)
         assert trip.core.configure(s,trip.lua.table_from([[skill]]+[[] for _ in range(7)],recursive=True))[0]
+        hold_ally_fire=bool(s.holdAllyFire)
+        if not hold_ally_fire:act('hold_ally_fire')
         trip.travel(node)
         enemy=next(e for e in s.enemies.values() if e.hp>0)
         trip.approach(enemy.x-45,enemy.y,key)
         act('slot1')
         trip.tick(90)
+        if not hold_ally_fire:act('hold_ally_fire')
         trip.warp(q['hub'])
     if i==13:
         act('abyss_start:entry:troupe')
