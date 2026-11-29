@@ -123,8 +123,21 @@ def main():
         walk = new(hub, path[0], max(level, *(nodes[id]['level'] for id in path)))
         follow(walk, path[1:])
         check_restore(walk.state, hub)
-        follow(walk, tuple(reversed(path[:-1])))
-        routes.append(dict(stages=path, directions=sorted(walk.crossings), restoredAt=hub))
+        expected_return = tuple(reversed(path[:-1]))
+        if path[0] == 'sum-wp-28716':
+            # The adopted water crossing has the same number of gates as the terrace road.
+            route = map_to(walk.state, path[0])
+            atlas_return = tuple(leg['id'] for leg in route['stops'])
+            assert route['status'] == 'ready'
+            assert atlas_return in (expected_return, ('sum-wp-28712', path[0]))
+            follow(walk, atlas_return)
+            if atlas_return != expected_return:
+                follow(walk, path[1:])
+                follow_and_restore(walk, expected_return, hub)
+        else:
+            atlas_return = expected_return
+            follow(walk, atlas_return)
+        routes.append(dict(stages=path, atlasReturn=atlas_return, directions=sorted(walk.crossings), restoredAt=hub))
 
     write('evidence/sumeru-border-routes-lua.json', dict(
         checkpoints=cases, chasmDefeatReturnsTo=chasm, chasmGateRejectsLevel63=True, legacyCorridorSaveRestoresTo=ferry,

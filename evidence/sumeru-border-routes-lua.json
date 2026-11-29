@@ -43,6 +43,10 @@
         "sites-sumeru-north-bridge",
         "sum-wp-28745"
       ],
+      "atlasReturn": [
+        "sites-sumeru-north-bridge",
+        "sumeru-hub"
+      ],
       "directions": [
         [
           "sites-sumeru-north-bridge",
@@ -69,6 +73,10 @@
         "sites-sumeru-terrace-road",
         "sum-wp-28715"
       ],
+      "atlasReturn": [
+        "sum-wp-28712",
+        "sum-wp-28716"
+      ],
       "directions": [
         [
           "sites-sumeru-terrace-road",
@@ -79,8 +87,16 @@
           "sum-wp-28716"
         ],
         [
+          "sum-wp-28712",
+          "sum-wp-28716"
+        ],
+        [
           "sum-wp-28715",
           "sites-sumeru-terrace-road"
+        ],
+        [
+          "sum-wp-28715",
+          "sum-wp-28712"
         ],
         [
           "sum-wp-28716",
@@ -93,6 +109,9 @@
       "stages": [
         "sum-wp-36696",
         "sum-wp-36702"
+      ],
+      "atlasReturn": [
+        "sum-wp-36696"
       ],
       "directions": [
         [
@@ -110,6 +129,9 @@
       "stages": [
         "sum-wp-36696",
         "sum-wp-36695"
+      ],
+      "atlasReturn": [
+        "sum-wp-36696"
       ],
       "directions": [
         [
