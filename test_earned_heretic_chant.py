@@ -10,7 +10,7 @@ from test_earned_weekly_mechanics import (capture_scene, expert_rematch, read,
                                          restore_rematch_equipment, verify_repeat)
 
 
-def replay(source, output, break_anchor, interrupt, *, weapon='SW06', next_save=None):
+def replay(source, output, break_anchor, interrupt, *, weapon='SW06', next_save=None, observe=None):
     spec = next(b for b in read('content/weekly-boss-spawns.json')['weeklyBosses']
                 if b['controller'] == 'heretic')
     trip, slot, start, loadout, mode, key, prior = expert_rematch(
@@ -24,15 +24,27 @@ def replay(source, output, break_anchor, interrupt, *, weapon='SW06', next_save=
     opened, stopped, expired = None, None, None
     exposure = exposure_damage = 0
     released = False
+    floor_crossing = None
 
-    def sample(label, tick, cast):
+    def sample(label, tick, cast, traveler=None):
+        if label in frames:
+            return
         frames[label] = capture_scene(trip, tick, slot.stage, cast.key, cast.t)
+        if observe:
+            observe(trip, label, tick, cast.key, cast.t, traveler)
 
     for tick in range(1, 60 * 360 + 1):
         cast = slot.cast
         card = cast.key if cast else None
         if not phases or phases[-1] != slot.stage:
             phases.append(slot.stage)
+        if observe and interrupt and cast:
+            if card == 'WH01' and cast.t in (60, 72, 88):
+                sample(f'座標の折返し・{cast.t}', tick-1, cast)
+            if card == 'WH10' and cast.t == 120:
+                sample('光背の構築', tick-1, cast)
+            if card == 'WH11' and cast.t in (108, 198, 288):
+                sample(f'三重の低潮・{cast.t}', tick-1, cast)
         first_trial = slot.trialId == 1 and card == 'WH13'
         goal, target = hero.x, None
         if card == 'WH13':
@@ -60,6 +72,10 @@ def replay(source, output, break_anchor, interrupt, *, weapon='SW06', next_save=
         controls = trip.lua.table(left=goal < hero.x - 9, right=goal > hero.x + 9,
                                   attack=bool(target) and abs(dx) < 117 and dx * hero.dir > 0 and hero.y > 399)
         hp_before, boss_before = hero.hp, slot.primary.hp
+        child = cast.child if observe and not break_anchor and first_trial else None
+        wall = child.wall if child and child.key == 'WH14' else None
+        wall_before = wall.x if wall else None
+        traveler_before = hero.x
         seq_before = state.events[len(state.events)].seq if len(state.events) else 0
         trip.tick(1, controls)
         if slot.waitUntil:
@@ -79,6 +95,12 @@ def replay(source, output, break_anchor, interrupt, *, weapon='SW06', next_save=
                     sample('最初の押し壁', tick, move)
                 if cast.child.gap.upper and '穴が上段に移った押し壁' not in frames:
                     sample('穴が上段に移った押し壁', tick, move)
+            if wall and not floor_crossing and not child.gap.upper and wall_before > traveler_before and wall.x <= hero.x:
+                assert hero.y-78 >= child.gap.top and hero.y <= child.gap.bottom+1
+                assert hero.hp == hp_before and not wall.touched[hero]
+                floor_crossing = dict(tick=cast.t, x=hero.x, y=hero.y, wallX=wall.x,
+                                      gap=[child.gap.top,child.gap.bottom], damage=0)
+                sample('床側の穴を押されずに通過', tick, move, dict(x=hero.x, y=hero.y))
             for event in state.events.values():
                 if event.seq <= seq_before:
                     continue
@@ -86,15 +108,19 @@ def replay(source, output, break_anchor, interrupt, *, weapon='SW06', next_save=
                     assert hero.hp == hp_before
                     pushes.append(dict(tick=cast.t, distance=event.value))
                     if len(pushes) == 1:
-                        sample('押し壁で旅人が後退', tick, move)
+                        sample('押し壁で旅人が後退', tick, move, dict(x=hero.x,y=hero.y))
                 elif event.kind == 'heretic:WH13:anchor':
                     anchors.append(event.value)
+                    if observe and interrupt and event.value in (1,2):
+                        sample(f'結合点・残り{event.value}回', tick, move)
                 elif event.kind == 'heretic:WH13:open':
                     assert not len(slot.anchors) and not cast.child
                     opened = dict(tick=cast.t, remaining=trial['total'] - cast.t, chant=cast.chant)
                     sample('結合点が壊れ、押し壁が消える', tick, move)
                 elif event.kind == 'heretic:WH13:chant':
                     chant.append(event.value)
+                    if observe and interrupt and event.value in (1,12):
+                        sample(f'詠唱・残り{event.value}回', tick, move)
             if move.key == 'WH19':
                 assert interrupt and cast.chant == 0 and not cast.child and not len(slot.anchors)
                 stopped = dict(tick=cast.t, hp=slot.primary.hp)
@@ -117,7 +143,7 @@ def replay(source, output, break_anchor, interrupt, *, weapon='SW06', next_save=
                 assert any(e.seq > seq_before and e.kind == 'heretic:WH18:hit' and e.actor == hero.id
                            for e in state.events.values())
                 failure_hits.append(dict(tick=cast.t, loss=hp_before - hero.hp))
-                sample('腐敗の衝撃が命中', tick, move)
+                sample('腐敗の衝撃が命中', tick, move, dict(x=hero.x,y=hero.y,damage=hp_before-hero.hp))
             released = move is None
     else:
         raise AssertionError(('time budget', slot.stage, slot.cast and slot.cast.key, slot.primary.hp, slot.trialId))
@@ -128,6 +154,8 @@ def replay(source, output, break_anchor, interrupt, *, weapon='SW06', next_save=
         assert opened['chant'] == trial['chant_count'] and opened['remaining'] > 0
     else:
         assert not opened and not anchors and pushes, pushes
+        if observe:
+            assert floor_crossing
     if interrupt:
         opens, closes = moves['WH19']['exposure']
         assert stopped and not expired and not failure_hits and exposure == closes - opens
@@ -164,12 +192,15 @@ def replay(source, output, break_anchor, interrupt, *, weapon='SW06', next_save=
     (output / f'{case}-frames.json').write_text(
         json.dumps(frames, ensure_ascii=False, separators=(',', ':')) + '\n', 'utf8')
     print(case, tick, opened, stopped, expired, 'pushes', pushes, 'shock', failure_hits, 'exposure', exposure, flush=True)
-    return dict(controller='heretic', case=case, label=label, ticks=tick, sourceSha256=trip.source,
+    proof = dict(controller='heretic', case=case, label=label, ticks=tick, sourceSha256=trip.source,
                 phases=phases, anchorHits=anchors, opened=opened, chantHits=chant, stopped=stopped,
                 expired=expired, pushes=pushes, shockHits=failure_hits, exposureTicks=exposure,
                 exposureDamage=exposure_damage, expertClears=[prior, prior + 1],
                 reward=dict(xp=mode.xp,mora=mode.mora), trialLoadout=loadout,
                 survivingHp=hp_at_clear, checkpointSha256=checkpoint)
+    if floor_crossing:
+        proof['floorWallCrossing'] = floor_crossing
+    return proof
 
 
 if __name__ == '__main__':
