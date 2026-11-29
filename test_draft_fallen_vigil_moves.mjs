@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
+import {compareFieldRectTransfer} from './tools/browser_rect_transfer.mjs';
 import {waypointDriver} from './tools/browser_waypoint_test.mjs';
 
 const graph=JSON.parse(await fs.readFile('content/story-graph.json','utf8'));
@@ -8,6 +9,10 @@ const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1200,height:940}});
 const drive=waypointDriver(page,Object.fromEntries(graph.nodes.map(node => [node.id,node])));
 const url=process.env.LAB_URL||'http://127.0.0.1:9101/';
+const standardMoves=process.argv.includes('--standard');
+const source=process.env.VIGIL_EARNED_SAVE||'work/earned-fallen-vigil-ready.json';
+const output=process.env.VIGIL_OUTPUT||'evidence';
+await fs.mkdir(output,{recursive:true});
 const errors=[];
 page.on('pageerror',error => errors.push(error.message));
 
@@ -18,9 +23,9 @@ const scene=() => page.evaluate(() => {
 
 try {
  await page.goto(url);
- assert.ok((await (await page.request.get(new URL('/api/lab-info',url).href)).json()).draftFieldMoves);
+ assert.equal(Boolean((await (await page.request.get(new URL('/api/lab-info',url).href)).json()).draftFieldMoves),!standardMoves);
  await page.waitForFunction(() => window.lab?.frame,undefined,{timeout:90000});
- await page.locator('#importSave').setInputFiles('work/earned-fallen-vigil-ready.json');
+ await page.locator('#importSave').setInputFiles(source);
  await drive.waitNode('dornman-camp');
  await page.waitForFunction(() => window.lab.frame.progression?.level===18);
  await drive.accept('fallen-vigil-commission');
@@ -48,7 +53,8 @@ try {
  const opened=await scene();
  const [near,far]=opened.boss.vigil.stars;
  assert.equal(opened.boss.maxhp,700);
- assert.ok(opened.boss.draftMoves&&near.layers===2&&far.layers===2&&!opened.boss.summons);
+ assert.equal(Boolean(opened.boss.draftMoves),!standardMoves);
+ assert.ok(near.layers===2&&far.layers===2&&!opened.boss.summons);
  assert.deepEqual([near.element,far.element],opened.boss.vigil.records);
  assert.deepEqual(opened.boss.vigil.records,['pyro','none']);
  const side=Math.sign(far.x-near.x);
@@ -61,12 +67,13 @@ try {
   return f.commands>5000 && !f.draws.some(draw => draw.kind==='boss_sprite');
  });
  const standard=await scene();
- await canvas.screenshot({path:'evidence/short-fallen-vigil-stars.png'});
+ await canvas.screenshot({path:output+'/short-fallen-vigil-stars.png'});
  await page.locator('#renderMode').selectOption('h32c16');
  await page.waitForFunction(n => window.lab.frame.commands<n*.65,standard.commands);
  const light=await scene();
  assert.deepEqual([standard.t,light.t,light.boss.tick],[opened.t,opened.t,opened.boss.tick]);
- await canvas.screenshot({path:'evidence/short-fallen-vigil-stars-light.png'});
+ await canvas.screenshot({path:output+'/short-fallen-vigil-stars-light.png'});
+ const deployedTransfer=standardMoves?await compareFieldRectTransfer(page,'two colored stars'):undefined;
 
  await page.locator('#renderMode').selectOption('sprite');
  await page.evaluate(() => document.activeElement.blur());
@@ -93,14 +100,15 @@ try {
  assert.ok(down.boss.hp>0&&down.boss.tick<=396&&!down.boss.vigil.stars);
  assert.equal(down.kills,opened.kills);
  assert.equal(down.mora,opened.mora);
- await canvas.screenshot({path:'evidence/short-fallen-vigil-interrupted.png'});
+ await canvas.screenshot({path:output+'/short-fallen-vigil-interrupted.png'});
  assert.deepEqual(errors,[]);
- await fs.writeFile('evidence/draft-fallen-vigil-moves-browser.json',JSON.stringify({
+ const evidence=standardMoves?'vigil-standard-browser.json':'draft-fallen-vigil-moves-browser.json';
+ await fs.writeFile(output+'/'+evidence,JSON.stringify({
   level:18,recordedElements:opened.boss.vigil.records,starTick:opened.boss.tick,interruptedAtTick:down.boss.tick,
   normalAttackInput:true,ordinaryKillCountersUnchanged:true,
-  sameFrameCommands:{standard:standard.commands,light:light.commands},errors,
+  sameFrameCommands:{standard:standard.commands,light:light.commands},deployedTransfer,errors,
  },null,2)+'\n');
- console.log('Chrome: two short-profile stars broke from normal attack input.');
+ console.log('Chrome: both Fallen Vigil stars broke from normal attack input.');
 } catch(error) {
  console.error(await page.locator('#status').textContent(),errors,await scene().catch(() => null));
  throw error;

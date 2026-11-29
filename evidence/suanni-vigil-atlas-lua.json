@@ -1,0 +1,278 @@
+{
+  "battles": {
+    "suanni": {
+      "level": 35,
+      "sourceSha256": "675276818b40f2c21fe0db034c9bf3120a7765a310f91c7a7e1967c844205eb0",
+      "approach": [
+        "liyue-entry",
+        "chenyu-camp"
+      ],
+      "capturedMoves": [
+        "FSU01",
+        "FSU02",
+        "FSU03"
+      ],
+      "boss": "boss-26190101",
+      "arena": "suanni-field-sanctum",
+      "entryRoute": [
+        "chenyu-depth",
+        "suanni-field-sanctum"
+      ],
+      "maxHp": 738,
+      "partyAttack": [
+        4,
+        3
+      ],
+      "elapsedSeconds": 49.117,
+      "damagingHits": 225,
+      "moves": [
+        "FSU01",
+        "FSU02",
+        "FSU03"
+      ],
+      "skillCasts": {
+        "SK01": 0,
+        "SK02": 0
+      },
+      "killXpAndMora": [
+        5900,
+        196
+      ],
+      "commission": {
+        "quest": "suanni-commission",
+        "xp": 2900,
+        "mora": 240
+      },
+      "savedClear": true,
+      "waitTicks": 3053
+    },
+    "vigil": {
+      "level": 18,
+      "sourceSha256": "1ec18b185fee0463b84525a5e0cbb748b5719dbdefa6202174ccc9b7123e43b5",
+      "approach": [
+        "mond-road",
+        "dornman-camp"
+      ],
+      "capturedMoves": [
+        "FV01",
+        "FV02",
+        "FV03"
+      ],
+      "interruption": {
+        "recordedElements": [
+          "pyro",
+          "none"
+        ],
+        "downAt": 325,
+        "hpBefore": 684,
+        "hpAfter": 668
+      },
+      "boss": "boss-24111101",
+      "arena": "windrest-vigil-court",
+      "entryRoute": [
+        "windrest-vigil-court"
+      ],
+      "maxHp": 700,
+      "partyAttack": [
+        4,
+        3
+      ],
+      "elapsedSeconds": 33.3,
+      "damagingHits": 214,
+      "moves": [
+        "FV01",
+        "FV02",
+        "FV03"
+      ],
+      "skillCasts": {
+        "SK01": 0,
+        "SK02": 0
+      },
+      "killXpAndMora": [
+        1250,
+        155
+      ],
+      "commission": {
+        "quest": "fallen-vigil-commission",
+        "xp": 1400,
+        "mora": 220
+      },
+      "savedClear": true,
+      "waitTicks": 3376
+    }
+  },
+  "packedGeometry": {
+    "suanni-field-sanctum": {
+      "claw-warning": {
+        "h48c32": 6844,
+        "h32c16": 2936
+      },
+      "claw": {
+        "h48c32": 6848,
+        "h32c16": 2940
+      },
+      "tail-warning": {
+        "h48c32": 7060,
+        "h32c16": 3115
+      },
+      "tail": {
+        "h48c32": 7064,
+        "h32c16": 3119
+      },
+      "claw-recover": {
+        "h48c32": 7681,
+        "h32c16": 3259
+      },
+      "blades-warning": {
+        "h48c32": 7307,
+        "h32c16": 3154
+      },
+      "blades-first": {
+        "h48c32": 7310,
+        "h32c16": 3157
+      },
+      "blades-next": {
+        "h48c32": 7307,
+        "h32c16": 3154
+      },
+      "blades-second": {
+        "h48c32": 7294,
+        "h32c16": 3141
+      },
+      "blades-recover": {
+        "h48c32": 7681,
+        "h32c16": 3259
+      },
+      "fall-warning": {
+        "h48c32": 7451,
+        "h32c16": 3241
+      },
+      "fall-wind": {
+        "h48c32": 7087,
+        "h32c16": 3142
+      },
+      "fall-destination": {
+        "h48c32": 7436,
+        "h32c16": 3226
+      },
+      "fall-lift": {
+        "h48c32": 7808,
+        "h32c16": 3386
+      },
+      "fall-air": {
+        "h48c32": 8210,
+        "h32c16": 3529
+      },
+      "fall-land": {
+        "h48c32": 7249,
+        "h32c16": 3082
+      },
+      "fall-wave": {
+        "h48c32": 7151,
+        "h32c16": 3034
+      },
+      "fall-recover": {
+        "h48c32": 8005,
+        "h32c16": 3374
+      }
+    },
+    "windrest-vigil-court": {
+      "lunge-warning": {
+        "h48c32": 9372,
+        "h32c16": 4253
+      },
+      "lunge-first": {
+        "h48c32": 8501,
+        "h32c16": 3728
+      },
+      "lunge-next": {
+        "h48c32": 9372,
+        "h32c16": 4253
+      },
+      "lunge-second": {
+        "h48c32": 8501,
+        "h32c16": 3728
+      },
+      "lunge-recover": {
+        "h48c32": 8312,
+        "h32c16": 3667
+      },
+      "spear-warning": {
+        "h48c32": 8975,
+        "h32c16": 3889
+      },
+      "spear-drop": {
+        "h48c32": 8978,
+        "h32c16": 3892
+      },
+      "spear-impact": {
+        "h48c32": 8979,
+        "h32c16": 3893
+      },
+      "spear-flight": {
+        "h48c32": 9299,
+        "h32c16": 4004
+      },
+      "spear-landing": {
+        "h48c32": 8824,
+        "h32c16": 3842
+      },
+      "spear-recover": {
+        "h48c32": 8636,
+        "h32c16": 3782
+      },
+      "stars-monitor-first": {
+        "h48c32": 11837,
+        "h32c16": 5146
+      },
+      "stars-monitor-second": {
+        "h48c32": 11837,
+        "h32c16": 5146
+      },
+      "stars-placed": {
+        "h48c32": 12759,
+        "h32c16": 5590
+      },
+      "stars-warning": {
+        "h48c32": 12768,
+        "h32c16": 5599
+      },
+      "stars-first": {
+        "h48c32": 12769,
+        "h32c16": 5600
+      },
+      "stars-next": {
+        "h48c32": 12768,
+        "h32c16": 5599
+      },
+      "stars-second": {
+        "h48c32": 12769,
+        "h32c16": 5600
+      },
+      "stars-recover": {
+        "h48c32": 8636,
+        "h32c16": 3782
+      },
+      "stars-recorded": {
+        "h48c32": 11895,
+        "h32c16": 5176
+      },
+      "stars-colored": {
+        "h48c32": 12358,
+        "h32c16": 5448
+      },
+      "star-strike": {
+        "h48c32": 12360,
+        "h32c16": 5450
+      },
+      "stars-down": {
+        "h48c32": 8314,
+        "h32c16": 3669
+      },
+      "stars-rise": {
+        "h48c32": 9365,
+        "h32c16": 4237
+      }
+    }
+  }
+}

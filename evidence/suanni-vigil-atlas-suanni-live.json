@@ -1,0 +1,142 @@
+{
+  "inputSha256": "30b29a57a0b53f0cdf0be77488bf398d28e48f191108077ff21142c95417a87d",
+  "level": 200,
+  "journeys": [
+    [
+      "liyue-harbor",
+      "liyue-entry",
+      "walk"
+    ],
+    [
+      "liyue-entry",
+      "chenyu-camp",
+      "walk"
+    ],
+    [
+      "chenyu-camp",
+      "chenyu-depth",
+      "walk"
+    ],
+    [
+      "chenyu-depth",
+      "suanni-field-sanctum",
+      "walk"
+    ],
+    [
+      "suanni-field-sanctum",
+      "chenyu-depth",
+      "walk"
+    ],
+    [
+      "chenyu-depth",
+      "chenyu-camp",
+      "walk"
+    ]
+  ],
+  "fall": {
+    "origin": 857.9166666666667,
+    "locked": 734.7166666666667,
+    "landed": 734.7166666666667,
+    "airborneY": 411.55555555555554,
+    "heroDuringWind": 734,
+    "heroAtLanding": 821.5,
+    "windDamage": 0,
+    "landingAndWaveDamage": 0
+  },
+  "captures": {
+    "warning": {
+      "label": "① 風の輪から離れる → ② 水の着地点",
+      "tick": 60,
+      "y": 480,
+      "markers": [
+        [
+          "1",
+          857.9166666666667,
+          501
+        ],
+        [
+          "2",
+          734.7166666666667,
+          522
+        ]
+      ],
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 5405,
+          "packedDraws": 35,
+          "legacyGzip": 103880,
+          "packedGzip": 78597,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 2360,
+          "packedDraws": 35,
+          "legacyGzip": 57215,
+          "packedGzip": 46797,
+          "identicalPixels": true
+        }
+      }
+    },
+    "airborne": {
+      "label": "② 水の着地点と波から離れる",
+      "tick": 171,
+      "y": 411.55555555555554,
+      "markers": [
+        [
+          "2",
+          734.7166666666667,
+          522
+        ]
+      ],
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 5762,
+          "packedDraws": 20,
+          "legacyGzip": 116167,
+          "packedGzip": 81162,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 2505,
+          "packedDraws": 20,
+          "legacyGzip": 59071,
+          "packedGzip": 47575,
+          "identicalPixels": true
+        }
+      }
+    },
+    "recovery": {
+      "label": "頭が下がる・反撃",
+      "tick": 229,
+      "y": 480,
+      "recoveryTicks": 143,
+      "markers": [],
+      "profiles": {
+        "h48c32": {
+          "legacyDraws": 5635,
+          "packedDraws": 1,
+          "legacyGzip": 115852,
+          "packedGzip": 80478,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "legacyDraws": 2378,
+          "packedDraws": 1,
+          "legacyGzip": 57920,
+          "packedGzip": 46770,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 177,
+    "mora": 196
+  },
+  "fieldClears": 1,
+  "commission": "complete",
+  "reported": 130,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}
