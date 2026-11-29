@@ -436,6 +436,23 @@ return function(C)
   end
   if previousAvoid then return previousAvoid(s,a) end
  end
+ local ease=C.stygianEase
+ local function weaponPose(c)
+  if not c or c.downUntil then return 0,0,0,0 end
+  local id=c.id
+  if id=='WR01' or id=='WR02' or id=='WR03' or id=='WR04'
+   or id=='WR10' or id=='WR11' or id=='WR13' or id=='WR15' then
+   return C.stygianBeat(c.t,c.move.windows,c.move.recovery)
+  end
+  return 0,0,0,0
+ end
+ local function stance(lean,dip,turn)
+  if math.abs(lean)+math.abs(dip)+math.abs(turn)<.05 then return end
+  return function(u,v)
+   local raised=math.min(1,(1-v)*1.36)
+   return lean*raised+turn*(u-.5)*raised,dip*math.min(1,(1-v)*1.62)
+  end
+ end
  function controller.observe(f,s,w,spec,mode,profile)
   local b,e,c,stage=f.weeklyBoss,w.primary,w.cast,w.stage
   local gestures={switch='持ち替え',awaken='悪曜の顕現',collapse='悪曜装甲の崩壊',repair='修復と再始動'}
@@ -464,8 +481,8 @@ return function(C)
    end
   end
   if e.hp<=0 then return end
-  local function rect(x,y,wid,h,color)
-   f.draws[#f.draws+1]={kind='rect',x=x-s.camera,y=y,w=wid,h=h,color=color}
+  local function rect(x,y,wid,h,color,opacity)
+   f.draws[#f.draws+1]={kind='rect',x=x-s.camera,y=y,w=wid,h=h,color=color,opacity=opacity}
   end
   local function label(x,y,value,color)
    f.draws[#f.draws+1]={kind='text',x=x-s.camera,y=y,text=value,color=color,size=15}
@@ -496,20 +513,38 @@ return function(C)
    end
   end
   if not e.underground then
-   local h=armor and (166+(not c and math.floor(2*math.sin(w.clock/20)+.5) or 0))
-    or (stage=='collapse' and w.stageTick>=48 or c and c.downUntil) and 96 or spec.artHeight
-   local art=armor and C.raidenWeeklyArt.armored or C.raidenWeeklyArt.normal
-   if armor then C.drawFieldDisplayArt(f,art,e.x-s.camera,e.y,h,mode,profile,e.dir>0)
-   else C.drawTallerHumanArt(f,art,e.x-s.camera,e.y,h,mode,profile,e.dir<0,nil,w.clock/60) end
-   if not armor then
+   local wind,hit,settle,beat=weaponPose(c)
+   local t=w.stageTick
+   local falling=stage=='collapse' and ease(t/48) or 0
+   local fading=stage=='collapse' and ease((t-18)/30) or 1
+   if armor or fading<1 then
+    local h=166+(not c and math.floor(2*math.sin(w.clock/20)+.5) or 0)
+    local pose=stance(14*wind-31*hit+11*settle,12*wind-11*hit+62*falling,10*hit-21*falling)
+    local alpha=not armor and 1-fading or nil
+    local art=C.raidenWeeklyArt.armored
+    if pose then C.drawBossPose(f,art,e.x-s.camera,e.y,h,mode,profile,pose,alpha,5,e.dir>0)
+    else C.drawFieldDisplayArt(f,art,e.x-s.camera,e.y,h,mode,profile,e.dir>0,nil,nil,alpha) end
+   end
+   if not armor and fading>0 then
+    local kneeling=stage=='collapse' and falling or stage=='repair' and (1-ease(t/96)) or 0
+    if c and c.downUntil then kneeling=ease((c.downUntil-c.t)/22) end
+    local h=spec.artHeight-(spec.artHeight-96)*kneeling
+    local reverse=beat==2 and -1 or 1
+    local pose=stance(-10*wind+19*hit-5*settle+7*kneeling,8*wind-5*hit+9*kneeling,8*hit*reverse)
+    local alpha=fading<1 and fading or nil
+    C.drawTallerHumanArt(f,C.raidenWeeklyArt.normal,e.x-s.camera,e.y,h,mode,profile,e.dir<0,alpha,w.clock/60,pose)
     local polearm=spec.openingPose.heldArt
-    local handX,handY=e.x+e.dir*h*polearm.gripX,e.y-h*polearm.gripY
+    local dx,dy=0,0
+    if pose then dx,dy=pose(.78,1-polearm.gripY) end
+    local handX,handY=e.x+e.dir*(h*polearm.gripX+dx),e.y-h*polearm.gripY+dy
+    local pitch=.56*hit*reverse-.36*wind+.24*settle+.54*kneeling
+    local lowering=1-.42*hit-.38*kneeling
     if w.weapon==1 then
      for _,r in ipairs(polearm.rects) do
-      rect(handX-r[3]/2+e.dir*r[1],handY+r[2],r[3],r[4],r[5])
+      rect(handX-r[3]/2+e.dir*(r[1]-r[2]*pitch),handY+r[2]*lowering,r[3],r[4],r[5],alpha)
      end
     else
-     for i=0,6 do rect(handX-4+e.dir*i*3,handY-i*4,8,8,i>4 and pale or dark) end
+     for i=0,6 do rect(handX-4+e.dir*i*(3+4*pitch),handY-i*4*lowering,8,8,i>4 and pale or dark,alpha) end
     end
    end
   end
