@@ -1,0 +1,675 @@
+{
+  "browser": "Chrome 158.0.8127.38",
+  "shouki": {
+    "entry": true,
+    "manualMatrix": true,
+    "twoPhases": true,
+    "reservedAndCancelled": true,
+    "keyboardTerminal": true,
+    "terminalHitArmor": true,
+    "manualTrialParts": 4,
+    "terminalHitCore": true,
+    "exposureTicks": 598,
+    "trialNotices": {
+      "aim": {
+        "ticks": 659,
+        "hint": "胸部へ射撃を確定（H） ｜ 残り11.0秒"
+      },
+      "flight": {
+        "ticks": 585,
+        "hint": "端末弾が飛行中 ｜ 残り9.8秒"
+      }
+    },
+    "art": {
+      "upper": 1160,
+      "upperWidth": 1392.6417704011064,
+      "torsoSourceEnd": 737,
+      "torsoBottom": 480,
+      "floor": 480,
+      "waistClearance": 0,
+      "armored": 1160,
+      "trial": 1160,
+      "collapse": 1160,
+      "upperLeft": -216.32088520055322,
+      "upperTop": -680,
+      "armoredTop": -680,
+      "machineBehindParty": true,
+      "shieldCore": {
+        "x": 480,
+        "y": 298.69986168741355,
+        "exposed": true
+      },
+      "trialCore": {
+        "x": 480,
+        "y": 298.69986168741355,
+        "exposed": false
+      },
+      "downBounds": {
+        "parts": 29,
+        "top": -110.6898720544522,
+        "bottom": 480
+      }
+    },
+    "clearReportRestore": true,
+    "remainingHp": 976,
+    "viewport390": true,
+    "scene": {
+      "key": "godmakingHall",
+      "file": "godmaking-hall-background-v1.png",
+      "state": "ready"
+    },
+    "upperCommands": {
+      "png": 39,
+      "standard": 7320,
+      "light": 2540
+    },
+    "upperTransfer": {
+      "rawGzip": 45527,
+      "packedGzip": 30413,
+      "pixelMatch": true
+    },
+    "downTransfer": {
+      "rawGzip": 61779,
+      "packedGzip": 40030,
+      "pixelMatch": true
+    },
+    "commands": {
+      "png": 43,
+      "standard": 8079,
+      "light": 2975
+    },
+    "errors": []
+  },
+  "knave": {
+    "source": "work/knave-weekly-gear.json",
+    "sourceSha256": "f2e45904979faf73a5b4c1cab009963ae3bfb950e8ae4d93f456eadfcb785bfd",
+    "priorReport": false,
+    "route": [
+      {
+        "name": "凶月の再現戦",
+        "approach": "入口のそばにいます",
+        "from": "fontaine-hub",
+        "previewX": 186,
+        "label": "徒歩",
+        "id": "knave-crimson-court",
+        "mode": "walk",
+        "region": "region-05",
+        "level": 88
+      }
+    ],
+    "scenery": {
+      "key": "crimsonMoonCourt",
+      "file": "crimson-moon-court-background-v1.png",
+      "state": "ready"
+    },
+    "declared": true,
+    "levels": [
+      88,
+      88,
+      88
+    ],
+    "payout": {
+      "xp": 280000,
+      "mora": 9600
+    },
+    "interruptCue": {
+      "t": 20.433333333333454,
+      "ticks": 234,
+      "card": "WK10",
+      "form": 1,
+      "text": "赤宴・地紋・円 ｜ 償還の一撃（H）で中断・残り3.9秒"
+    },
+    "transformCue": "凶月の羽化 ｜ 戦闘再開まで1.6秒",
+    "lampCue": "血償の宣告 ｜ 左の返済灯 ｜ 完済まであと5回",
+    "keyboardAndPointerRepayment": true,
+    "repayments": 5,
+    "partialBeforeRelease": 343,
+    "manualHitInterrupted": true,
+    "forms": 2,
+    "clearReportRestore": true,
+    "viewport390": true,
+    "remainingHp": 1625,
+    "commands": {
+      "first": {
+        "png": 13,
+        "standard": 6843,
+        "light": 1777
+      },
+      "second": {
+        "png": 15,
+        "standard": 8897,
+        "light": 2463
+      }
+    },
+    "errors": []
+  },
+  "knaveEarnedExpert": {
+    "source": "work/earned-narwhal/replays/complete.json",
+    "sourceSha256": "a1590b38c7d7106a73ad1a15e3867a657834257b57afdf1a2ff92113c1fe8158",
+    "priorReport": true,
+    "route": [
+      {
+        "mode": "walk",
+        "name": "凶月の再現戦",
+        "previewX": 186,
+        "approach": "入口のそばにいます",
+        "id": "knave-crimson-court",
+        "level": 88,
+        "region": "region-05",
+        "from": "fontaine-hub",
+        "label": "徒歩"
+      }
+    ],
+    "scenery": {
+      "key": "crimsonMoonCourt",
+      "file": "crimson-moon-court-background-v1.png",
+      "state": "ready"
+    },
+    "declared": true,
+    "levels": [
+      200,
+      200,
+      200
+    ],
+    "interruptCue": {
+      "t": 52.99999999999827,
+      "ticks": 204,
+      "card": "WK15",
+      "form": 2,
+      "text": "赤宴・前方奔流 ｜ 償還の一撃（H）で中断・残り3.4秒"
+    },
+    "transformCue": "凶月の羽化 ｜ 戦闘再開まで1.6秒",
+    "lampCue": "血償の宣告 ｜ 左の返済灯 ｜ 完済まであと5回",
+    "keyboardAndPointerRepayment": true,
+    "repayments": 5,
+    "partialBeforeRelease": 18156,
+    "manualHitInterrupted": true,
+    "forms": 2,
+    "clearReportRestore": true,
+    "viewport390": true,
+    "remainingHp": 77765,
+    "commands": {
+      "first": {
+        "png": 12,
+        "standard": 5668,
+        "light": 1544
+      },
+      "second": {
+        "png": 14,
+        "standard": 8510,
+        "light": 2400,
+        "transfer": {
+          "rawGzip": 48033,
+          "packedGzip": 40060,
+          "pixelMatch": true
+        }
+      }
+    },
+    "expertWins": 1,
+    "firstReward": {
+      "xp": 32560274,
+      "mora": 3590160,
+      "first": true
+    },
+    "trialAttack": 259,
+    "trialHp": 90779,
+    "errors": []
+  },
+  "mMap": {
+    "shouki": {
+      "node": "shouki-godmaking-arena",
+      "background": {
+        "key": "godmakingHall",
+        "file": "godmaking-hall-background-v1.png",
+        "state": "ready"
+      },
+      "opening": {
+        "w": 1392.6417704011064,
+        "x": 480,
+        "y": 480,
+        "flip": false,
+        "box": [
+          87,
+          14,
+          868,
+          723
+        ],
+        "source": "shouki-idle-source-v1.png",
+        "h": 1160,
+        "anchorX": 0.5,
+        "kind": "boss_sprite"
+      },
+      "profiles": {
+        "legacy": {
+          "sourceRuns": 6224,
+          "drawnRuns": 3061,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h48c32": {
+          "sourceRuns": 3741,
+          "drawnRuns": 1851,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h32c16": {
+          "sourceRuns": 2287,
+          "drawnRuns": 1458,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        }
+      }
+    },
+    "knave": {
+      "node": "knave-crimson-court",
+      "background": {
+        "key": "crimsonMoonCourt",
+        "file": "crimson-moon-court-background-v1.png",
+        "state": "ready"
+      },
+      "opening": {
+        "anchorX": 0.6800422386483632,
+        "y": 480,
+        "x": 480,
+        "kind": "boss_sprite",
+        "bodyBand": 0.25,
+        "box": [
+          50,
+          49,
+          947,
+          1205
+        ],
+        "w": 88.01991701244813,
+        "source": "knave-weekly-single-source-v1.png",
+        "h": 112,
+        "flip": true
+      },
+      "profiles": {
+        "legacy": {
+          "sourceRuns": 2610,
+          "drawnRuns": 2610,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h48c32": {
+          "sourceRuns": 1616,
+          "drawnRuns": 1616,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h32c16": {
+          "sourceRuns": 721,
+          "drawnRuns": 721,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        }
+      }
+    }
+  },
+  "shoukiCoreComparison": "Core colors and waist match on both canvases for all three profiles.",
+  "gallery": {
+    "viewportWidth": 390,
+    "pairedViews": 63,
+    "imagesLoaded": 126,
+    "samples": {
+      "shouki": [
+        {
+          "label": "WN01 巨腕の溜め",
+          "profiles": {
+            "PNG": {
+              "changed": 50312
+            },
+            "32色": {
+              "changed": 20337,
+              "rects": 3957
+            },
+            "16色": {
+              "changed": 18802,
+              "rects": 2590
+            }
+          }
+        },
+        {
+          "label": "WN01 巨腕を振り下ろす",
+          "profiles": {
+            "PNG": {
+              "changed": 50703
+            },
+            "32色": {
+              "changed": 22716,
+              "rects": 4179
+            },
+            "16色": {
+              "changed": 20817,
+              "rects": 2723
+            }
+          }
+        },
+        {
+          "label": "WN01 二段目",
+          "profiles": {
+            "PNG": {
+              "changed": 50745
+            },
+            "32色": {
+              "changed": 22745,
+              "rects": 4175
+            },
+            "16色": {
+              "changed": 20875,
+              "rects": 2719
+            }
+          }
+        },
+        {
+          "label": "WN02 左の掌",
+          "profiles": {
+            "PNG": {
+              "changed": 50729
+            },
+            "32色": {
+              "changed": 22684,
+              "rects": 4201
+            },
+            "16色": {
+              "changed": 20941,
+              "rects": 2736
+            }
+          }
+        },
+        {
+          "label": "WN02 右の掌",
+          "profiles": {
+            "PNG": {
+              "changed": 52420
+            },
+            "32色": {
+              "changed": 23602,
+              "rects": 4180
+            },
+            "16色": {
+              "changed": 22141,
+              "rects": 2732
+            }
+          }
+        },
+        {
+          "label": "WN02 双掌",
+          "profiles": {
+            "PNG": {
+              "changed": 67787
+            },
+            "32色": {
+              "changed": 45625,
+              "rects": 4365
+            },
+            "16色": {
+              "changed": 41815,
+              "rects": 2859
+            }
+          }
+        },
+        {
+          "label": "WN07 過負荷で装甲が沈む",
+          "profiles": {
+            "PNG": {
+              "changed": 78736
+            },
+            "32色": {
+              "changed": 58937,
+              "rects": 4070
+            },
+            "16色": {
+              "changed": 51677,
+              "rects": 2671
+            }
+          }
+        },
+        {
+          "label": "WN07 過負荷停止",
+          "profiles": {
+            "PNG": {
+              "changed": 83521
+            },
+            "32色": {
+              "changed": 71022,
+              "rects": 4301
+            },
+            "16色": {
+              "changed": 65757,
+              "rects": 2781
+            }
+          }
+        },
+        {
+          "label": "WN07 再始動",
+          "profiles": {
+            "PNG": {
+              "changed": 79583
+            },
+            "32色": {
+              "changed": 61808,
+              "rects": 4080
+            },
+            "16色": {
+              "changed": 54648,
+              "rects": 2698
+            }
+          }
+        },
+        {
+          "label": "WN17 崩落の始まり",
+          "profiles": {
+            "PNG": {
+              "changed": 80328
+            },
+            "32色": {
+              "changed": 63836,
+              "rects": 4086
+            },
+            "16色": {
+              "changed": 56374,
+              "rects": 2667
+            }
+          }
+        },
+        {
+          "label": "WN17 反撃開始",
+          "profiles": {
+            "PNG": {
+              "changed": 86046
+            },
+            "32色": {
+              "changed": 74717,
+              "rects": 4368
+            },
+            "16色": {
+              "changed": 70315,
+              "rects": 2800
+            }
+          }
+        },
+        {
+          "label": "WN17 停止中",
+          "profiles": {
+            "PNG": {
+              "changed": 86155
+            },
+            "32色": {
+              "changed": 74748,
+              "rects": 4378
+            },
+            "16色": {
+              "changed": 70315,
+              "rects": 2801
+            }
+          }
+        }
+      ],
+      "knave": [
+        {
+          "label": "WK01 片鎌の溜め",
+          "profiles": {
+            "PNG": {
+              "changed": 1458
+            },
+            "32色": {
+              "changed": 1521,
+              "rects": 3751
+            },
+            "16色": {
+              "changed": 1476,
+              "rects": 1672
+            }
+          }
+        },
+        {
+          "label": "WK01 一段目",
+          "profiles": {
+            "PNG": {
+              "changed": 1271
+            },
+            "32色": {
+              "changed": 1321,
+              "rects": 3752
+            },
+            "16色": {
+              "changed": 1258,
+              "rects": 1673
+            }
+          }
+        },
+        {
+          "label": "WK01 二段目",
+          "profiles": {
+            "PNG": {
+              "changed": 1267
+            },
+            "32色": {
+              "changed": 1325,
+              "rects": 3749
+            },
+            "16色": {
+              "changed": 1245,
+              "rects": 1670
+            }
+          }
+        },
+        {
+          "label": "WK12 双鎌・片側",
+          "profiles": {
+            "PNG": {
+              "changed": 2774
+            },
+            "32色": {
+              "changed": 2745,
+              "rects": 5654
+            },
+            "16色": {
+              "changed": 2794,
+              "rects": 2554
+            }
+          }
+        },
+        {
+          "label": "WK12 双鎌・切り返し",
+          "profiles": {
+            "PNG": {
+              "changed": 2833
+            },
+            "32色": {
+              "changed": 2856,
+              "rects": 5654
+            },
+            "16色": {
+              "changed": 2877,
+              "rects": 2554
+            }
+          }
+        },
+        {
+          "label": "WK17 中断で体勢を崩す",
+          "profiles": {
+            "PNG": {
+              "changed": 2545
+            },
+            "32色": {
+              "changed": 2733,
+              "rects": 5981
+            },
+            "16色": {
+              "changed": 2776,
+              "rects": 2672
+            }
+          }
+        },
+        {
+          "label": "WK17 反撃中",
+          "profiles": {
+            "PNG": {
+              "changed": 2173
+            },
+            "32色": {
+              "changed": 2408,
+              "rects": 5973
+            },
+            "16色": {
+              "changed": 2373,
+              "rects": 2664
+            }
+          }
+        },
+        {
+          "label": "WK15 赤宴・前方奔流",
+          "profiles": {
+            "PNG": {
+              "changed": 2732
+            },
+            "32色": {
+              "changed": 2774,
+              "rects": 5657
+            },
+            "16色": {
+              "changed": 2608,
+              "rects": 2557
+            }
+          }
+        },
+        {
+          "label": "WK17 鎌を起こす",
+          "profiles": {
+            "PNG": {
+              "changed": 2545
+            },
+            "32色": {
+              "changed": 2778,
+              "rects": 6051
+            },
+            "16色": {
+              "changed": 2739,
+              "rects": 2692
+            }
+          }
+        }
+      ]
+    }
+  }
+}

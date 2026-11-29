@@ -169,7 +169,8 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
    if flip then x1,x2=2*x-x2,2*x-x1 end
    local top=y-h*(1-bodyRow(cell.v,1,band))+dy1
    local bottom=y-h*(1-bodyRow(cell.vEnd,1,band))+dy2
-   if x2>x1 and bottom>top then
+   local visible=not f.clipToViewport or x1<961 and x2>-1 and top<541 and bottom>-1
+   if visible and x2>x1 and bottom>top then
     draw(f,cell.tile,(x1+x2)/2,bottom,bottom-top,mode,profile,flip,nil,nil,opacity,nil,x2-x1)
    end
   end
@@ -213,11 +214,11 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
    return C.stygianGrip(lean,dip,1,1-v)
   end,opacity)
  end
- function C.drawTallerHumanArt(f,art,x,y,height,mode,profile,flip,opacity,time,pose)
+ function C.drawTallerHumanArt(f,art,x,y,height,mode,profile,flip,opacity,time,pose,columns)
   -- Move the shoulder boundary slightly, keeping overall height and foot position fixed.
   local band=.25+math.floor(4*math.sin((time or 0)*3)+.5)*.001
   if pose then
-   C.drawBossPose(f,art,x,y,height,mode,profile,pose,opacity,nil,flip,band)
+   C.drawBossPose(f,art,x,y,height,mode,profile,pose,opacity,columns,flip,band)
   else
    draw(f,art,x,y,height,mode,profile,flip,nil,nil,opacity,band)
   end
