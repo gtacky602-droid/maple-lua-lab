@@ -9,6 +9,7 @@ export function initDailyBoard(dispatch){
  const status=document.getElementById('dailyBoardNotice');
  const accepted=document.getElementById('dailyActive');
  const previous=document.getElementById('dailyCarry');
+ const carryTitle=previous.querySelector('h2');
  const choices=document.getElementById('dailyChoices');
  let profile,signature='',lastGraph;
  let mapNodes=new Map();
@@ -116,7 +117,11 @@ export function initDailyBoard(dispatch){
    title.textContent=`日次依頼　主 ${used.main}/${limits.main} ｜ 追加 ${used.extra}/${limits.extra}`;
    const day=calendar.format(new Date(view.period*86400000));
    const reset=String(view.resetHour).padStart(2,'0')+':00';
-   details.textContent=`${day}分 ｜ 毎日 ${reset}（日本時間）に更新。進行中の依頼は更新まで、達成済みの未受取分は翌日まで有効です。`;
+   details.textContent=`${day}分 ｜ 毎日 ${reset}（日本時間）に更新。達成済みの報酬は更新後も次の更新まで受け取れます。`;
+   if(view.carrySlots.length){
+    const deadline=calendar.format(new Date((view.period+1)*86400000));
+    carryTitle.textContent=`前日からの未受取（${deadline} ${reset}まで）`;
+   }
    status.textContent=view.notice??'';
    const groups=[
     [accepted,view.activeSlots,'active'],

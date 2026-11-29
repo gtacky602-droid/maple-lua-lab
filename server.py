@@ -155,8 +155,12 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_header('Cache-Control', 'no-store')
         if ranking_cookie:
             self.send_header('Set-Cookie', f'{COOKIE}={ranking_cookie}; Path=/; Max-Age=31536000; HttpOnly; SameSite=Strict')
-        self.end_headers()
-        self.wfile.write(data)
+        try:
+            self.end_headers()
+            self.wfile.write(data)
+        except ConnectionError:
+            # Browser navigation can close the connection before an in-flight frame arrives.
+            self.close_connection = True
 
     def ranking_account(self):
         try:
