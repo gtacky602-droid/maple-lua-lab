@@ -1,0 +1,1162 @@
+{
+  "journeyRuntimeCommit": "7494bf3ccc34d5e71a34343f2d9d77d786ff7823",
+  "scope": "Earned Chrome Lv40 save through ordinary browser controls. Basic attacks, with built-in auto battle for hunting.",
+  "sourceSha256": "8962caa964ab1705c9e119a749dd9e80966833e8a96281cde3847423b2642ce7",
+  "destinationSha256": "b7923314842917da065473f3b0ea6efa871a8befc0552bc21af7bf569bfdd34c",
+  "milestones": [
+    {
+      "id": "start",
+      "node": "inazuma-port",
+      "luaSeconds": 0.35,
+      "level": 40,
+      "totalExp": 383527,
+      "questXp": 258960,
+      "killExp": 124567,
+      "kills": 1215,
+      "returns": 0
+    },
+    {
+      "id": "inazuma-moving-lantern",
+      "node": "inazuma-port",
+      "luaSeconds": 42.43,
+      "level": 42,
+      "totalExp": 508883,
+      "questXp": 379916,
+      "killExp": 128967,
+      "kills": 1229,
+      "returns": 0
+    },
+    {
+      "id": "inazuma-torii-maze",
+      "node": "inazuma-port",
+      "luaSeconds": 106.93,
+      "level": 45,
+      "totalExp": 699404,
+      "questXp": 566477,
+      "killExp": 132927,
+      "kills": 1241,
+      "returns": 0
+    },
+    {
+      "id": "inazuma-lantern-contest",
+      "node": "inazuma-port",
+      "luaSeconds": 156.23,
+      "level": 52,
+      "totalExp": 1421478,
+      "questXp": 1285779,
+      "killExp": 135699,
+      "kills": 1249,
+      "returns": 0
+    },
+    {
+      "id": "ayaka-join",
+      "node": "inazuma-port",
+      "luaSeconds": 182.65,
+      "level": 52,
+      "totalExp": 1465958,
+      "questXp": 1328114,
+      "killExp": 137844,
+      "kills": 1258,
+      "returns": 0
+    },
+    {
+      "id": "ina-sayu-quiet-route",
+      "node": "inazuma-town",
+      "luaSeconds": 200.57,
+      "level": 53,
+      "totalExp": 1544313,
+      "questXp": 1406469,
+      "killExp": 137844,
+      "kills": 1258,
+      "returns": 0
+    },
+    {
+      "id": "ina-walking-teahouse",
+      "node": "inazuma-town",
+      "luaSeconds": 223.25,
+      "level": 54,
+      "totalExp": 1689340,
+      "questXp": 1551496,
+      "killExp": 137844,
+      "kills": 1258,
+      "returns": 0
+    },
+    {
+      "id": "ina-window-fireworks",
+      "node": "inazuma-town",
+      "luaSeconds": 249.55,
+      "level": 54,
+      "totalExp": 1746935,
+      "questXp": 1609091,
+      "killExp": 137844,
+      "kills": 1258,
+      "returns": 0
+    },
+    {
+      "id": "ina-itto-three-games",
+      "node": "inazuma-town",
+      "luaSeconds": 275.02,
+      "level": 55,
+      "totalExp": 1853535,
+      "questXp": 1715691,
+      "killExp": 137844,
+      "kills": 1258,
+      "returns": 0
+    },
+    {
+      "id": "sumeru-level-gate",
+      "node": "inazuma-town",
+      "luaSeconds": 279.55,
+      "level": 55,
+      "totalExp": 1853535,
+      "questXp": 1715691,
+      "killExp": 137844,
+      "kills": 1258,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "inazuma-outer-shore",
+      "luaSeconds": 287.18,
+      "level": 55,
+      "totalExp": 1853535,
+      "questXp": 1715691,
+      "killExp": 137844,
+      "kills": 1258,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "inazuma-outer-shore",
+      "luaSeconds": 346.75,
+      "level": 55,
+      "totalExp": 1899517,
+      "questXp": 1715691,
+      "killExp": 183826,
+      "kills": 1341,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-1",
+      "node": "inazuma-port",
+      "luaSeconds": 349.97,
+      "level": 55,
+      "totalExp": 1900071,
+      "questXp": 1715691,
+      "killExp": 184380,
+      "kills": 1342,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "inazuma-outer-shore",
+      "luaSeconds": 354.22,
+      "level": 55,
+      "totalExp": 1900071,
+      "questXp": 1715691,
+      "killExp": 184380,
+      "kills": 1342,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "inazuma-outer-shore",
+      "luaSeconds": 406.55,
+      "level": 55,
+      "totalExp": 1938297,
+      "questXp": 1715691,
+      "killExp": 222606,
+      "kills": 1411,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-2",
+      "node": "inazuma-port",
+      "luaSeconds": 412.52,
+      "level": 56,
+      "totalExp": 1941621,
+      "questXp": 1715691,
+      "killExp": 225930,
+      "kills": 1417,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 418.63,
+      "level": 56,
+      "totalExp": 1941621,
+      "questXp": 1715691,
+      "killExp": 225930,
+      "kills": 1417,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 486.72,
+      "level": 56,
+      "totalExp": 2009481,
+      "questXp": 1715691,
+      "killExp": 293790,
+      "kills": 1507,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-3",
+      "node": "inazuma-port",
+      "luaSeconds": 498.18,
+      "level": 56,
+      "totalExp": 2012497,
+      "questXp": 1715691,
+      "killExp": 296806,
+      "kills": 1511,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 502.05,
+      "level": 56,
+      "totalExp": 2012497,
+      "questXp": 1715691,
+      "killExp": 296806,
+      "kills": 1511,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 559.15,
+      "level": 56,
+      "totalExp": 2066031,
+      "questXp": 1715691,
+      "killExp": 350340,
+      "kills": 1582,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-4",
+      "node": "inazuma-port",
+      "luaSeconds": 569.53,
+      "level": 56,
+      "totalExp": 2069801,
+      "questXp": 1715691,
+      "killExp": 354110,
+      "kills": 1587,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 573.33,
+      "level": 56,
+      "totalExp": 2069801,
+      "questXp": 1715691,
+      "killExp": 354110,
+      "kills": 1587,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 638.65,
+      "level": 57,
+      "totalExp": 2137661,
+      "questXp": 1715691,
+      "killExp": 421970,
+      "kills": 1677,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-5",
+      "node": "inazuma-port",
+      "luaSeconds": 649.57,
+      "level": 57,
+      "totalExp": 2142939,
+      "questXp": 1715691,
+      "killExp": 427248,
+      "kills": 1684,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 653.58,
+      "level": 57,
+      "totalExp": 2142939,
+      "questXp": 1715691,
+      "killExp": 427248,
+      "kills": 1684,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 729.15,
+      "level": 57,
+      "totalExp": 2222109,
+      "questXp": 1715691,
+      "killExp": 506418,
+      "kills": 1789,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-6",
+      "node": "inazuma-port",
+      "luaSeconds": 740.47,
+      "level": 57,
+      "totalExp": 2225125,
+      "questXp": 1715691,
+      "killExp": 509434,
+      "kills": 1793,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 744.6,
+      "level": 57,
+      "totalExp": 2225125,
+      "questXp": 1715691,
+      "killExp": 509434,
+      "kills": 1793,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 815.42,
+      "level": 57,
+      "totalExp": 2289969,
+      "questXp": 1715691,
+      "killExp": 574278,
+      "kills": 1879,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-7",
+      "node": "inazuma-port",
+      "luaSeconds": 826.3,
+      "level": 57,
+      "totalExp": 2298263,
+      "questXp": 1715691,
+      "killExp": 582572,
+      "kills": 1890,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 830.52,
+      "level": 57,
+      "totalExp": 2298263,
+      "questXp": 1715691,
+      "killExp": 582572,
+      "kills": 1890,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 900.88,
+      "level": 58,
+      "totalExp": 2369139,
+      "questXp": 1715691,
+      "killExp": 653448,
+      "kills": 1984,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-8",
+      "node": "inazuma-port",
+      "luaSeconds": 912.5,
+      "level": 58,
+      "totalExp": 2370647,
+      "questXp": 1715691,
+      "killExp": 654956,
+      "kills": 1986,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 916.82,
+      "level": 58,
+      "totalExp": 2370647,
+      "questXp": 1715691,
+      "killExp": 654956,
+      "kills": 1986,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 982.7,
+      "level": 58,
+      "totalExp": 2430213,
+      "questXp": 1715691,
+      "killExp": 714522,
+      "kills": 2065,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-9",
+      "node": "inazuma-port",
+      "luaSeconds": 991.3,
+      "level": 58,
+      "totalExp": 2432475,
+      "questXp": 1715691,
+      "killExp": 716784,
+      "kills": 2068,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 995.48,
+      "level": 58,
+      "totalExp": 2432475,
+      "questXp": 1715691,
+      "killExp": 716784,
+      "kills": 2068,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 1065.37,
+      "level": 58,
+      "totalExp": 2498827,
+      "questXp": 1715691,
+      "killExp": 783136,
+      "kills": 2156,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-10",
+      "node": "inazuma-port",
+      "luaSeconds": 1070.97,
+      "level": 58,
+      "totalExp": 2502597,
+      "questXp": 1715691,
+      "killExp": 786906,
+      "kills": 2161,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 1075.22,
+      "level": 58,
+      "totalExp": 2502597,
+      "questXp": 1715691,
+      "killExp": 786906,
+      "kills": 2161,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 1129.13,
+      "level": 59,
+      "totalExp": 2556131,
+      "questXp": 1715691,
+      "killExp": 840440,
+      "kills": 2232,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-11",
+      "node": "inazuma-port",
+      "luaSeconds": 1137.18,
+      "level": 59,
+      "totalExp": 2559147,
+      "questXp": 1715691,
+      "killExp": 843456,
+      "kills": 2236,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 1141.42,
+      "level": 59,
+      "totalExp": 2559147,
+      "questXp": 1715691,
+      "killExp": 843456,
+      "kills": 2236,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 1201,
+      "level": 59,
+      "totalExp": 2618713,
+      "questXp": 1715691,
+      "killExp": 903022,
+      "kills": 2315,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-12",
+      "node": "inazuma-port",
+      "luaSeconds": 1210.3,
+      "level": 59,
+      "totalExp": 2621729,
+      "questXp": 1715691,
+      "killExp": 906038,
+      "kills": 2319,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 1215.03,
+      "level": 59,
+      "totalExp": 2621729,
+      "questXp": 1715691,
+      "killExp": 906038,
+      "kills": 2319,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 1268.37,
+      "level": 59,
+      "totalExp": 2674509,
+      "questXp": 1715691,
+      "killExp": 958818,
+      "kills": 2389,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-13",
+      "node": "inazuma-port",
+      "luaSeconds": 1279.73,
+      "level": 59,
+      "totalExp": 2679033,
+      "questXp": 1715691,
+      "killExp": 963342,
+      "kills": 2395,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 1284.17,
+      "level": 59,
+      "totalExp": 2679033,
+      "questXp": 1715691,
+      "killExp": 963342,
+      "kills": 2395,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-18667",
+      "luaSeconds": 1337.45,
+      "level": 59,
+      "totalExp": 2730305,
+      "questXp": 1715691,
+      "killExp": 1014614,
+      "kills": 2463,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-14",
+      "node": "inazuma-port",
+      "luaSeconds": 1348.82,
+      "level": 60,
+      "totalExp": 2734075,
+      "questXp": 1715691,
+      "killExp": 1018384,
+      "kills": 2468,
+      "returns": 0
+    },
+    {
+      "id": "sumeru-hub",
+      "node": "sumeru-hub",
+      "luaSeconds": 1363.08,
+      "level": 60,
+      "totalExp": 2737271,
+      "questXp": 1715691,
+      "killExp": 1021580,
+      "kills": 2472,
+      "returns": 0
+    }
+  ],
+  "quests": [
+    "inazuma-moving-lantern",
+    "inazuma-torii-maze",
+    "inazuma-lantern-contest",
+    "ayaka-join",
+    "ina-sayu-quiet-route",
+    "ina-walking-teahouse",
+    "ina-window-fireworks",
+    "ina-itto-three-games"
+  ],
+  "carried": [
+    "liyue-market-delivery",
+    "liyue-caravan-search",
+    "mond-bennett-cave",
+    "mond-rest-stop",
+    "liyue-market-opening",
+    "liyue-harbor-meal",
+    "liyue-hauling-shortcut",
+    "mond-windmill",
+    "amber-join",
+    "liyue-book-rescue",
+    "mond-watchtower-clear",
+    "beidou-join",
+    "mond-old-trail"
+  ],
+  "level": 60,
+  "wallMs": 1607268,
+  "cumulativeWallMs": 3030463,
+  "activityWallMs": {
+    "travel": 472246,
+    "combat": 1117487,
+    "quest": 17535,
+    "gear": 0
+  },
+  "bands": [
+    1,
+    20,
+    40,
+    60
+  ],
+  "resumed": false,
+  "restored": true,
+  "nextQuest": "sumeru-leaf-crossing",
+  "arrivalProof": {
+    "method": "Reimported both exports from the continuous run and verified a fresh browser reload.",
+    "testCorrection": "The harness initially looked up a different sessionStorage key. The app storage key was used in the repeat verification.",
+    "record": {
+      "saveSha256": "b7923314842917da065473f3b0ea6efa871a8befc0552bc21af7bf569bfdd34c",
+      "level": 60,
+      "totalExp": 2737271,
+      "completed": [
+        "liyue-market-opening",
+        "ina-walking-teahouse",
+        "inazuma-torii-maze",
+        "mond-rest-stop",
+        "amber-join",
+        "mond-old-trail",
+        "ina-window-fireworks",
+        "beidou-join",
+        "ina-itto-three-games",
+        "liyue-caravan-search",
+        "liyue-harbor-meal",
+        "ayaka-join",
+        "inazuma-lantern-contest",
+        "mond-watchtower-clear",
+        "inazuma-moving-lantern",
+        "liyue-hauling-shortcut",
+        "mond-bennett-cave",
+        "liyue-book-rescue",
+        "mond-windmill",
+        "liyue-market-delivery",
+        "ina-sayu-quiet-route"
+      ],
+      "elapsedMs": 3030463,
+      "clockReloaded": true,
+      "nextQuest": "sumeru-leaf-crossing",
+      "errors": []
+    }
+  },
+  "hunting": [
+    {
+      "site": "inazuma-outer-shore",
+      "kills": 83,
+      "exp": 45982,
+      "luaSeconds": 59.57
+    },
+    {
+      "site": "inazuma-outer-shore",
+      "kills": 69,
+      "exp": 38226,
+      "luaSeconds": 52.33
+    },
+    {
+      "site": "sites-hunt-18667",
+      "kills": 90,
+      "exp": 67860,
+      "luaSeconds": 68.09
+    },
+    {
+      "site": "sites-hunt-18667",
+      "kills": 71,
+      "exp": 53534,
+      "luaSeconds": 57.1
+    },
+    {
+      "site": "sites-hunt-18667",
+      "kills": 90,
+      "exp": 67860,
+      "luaSeconds": 65.32
+    },
+    {
+      "site": "sites-hunt-18667",
+      "kills": 105,
+      "exp": 79170,
+      "luaSeconds": 75.57
+    },
+    {
+      "site": "sites-hunt-18667",
+      "kills": 86,
+      "exp": 64844,
+      "luaSeconds": 70.82
+    },
+    {
+      "site": "sites-hunt-18667",
+      "kills": 94,
+      "exp": 70876,
+      "luaSeconds": 70.36
+    },
+    {
+      "site": "sites-hunt-18667",
+      "kills": 79,
+      "exp": 59566,
+      "luaSeconds": 65.88
+    },
+    {
+      "site": "sites-hunt-18667",
+      "kills": 88,
+      "exp": 66352,
+      "luaSeconds": 69.89
+    },
+    {
+      "site": "sites-hunt-18667",
+      "kills": 71,
+      "exp": 53534,
+      "luaSeconds": 53.91
+    },
+    {
+      "site": "sites-hunt-18667",
+      "kills": 79,
+      "exp": 59566,
+      "luaSeconds": 59.58
+    },
+    {
+      "site": "sites-hunt-18667",
+      "kills": 70,
+      "exp": 52780,
+      "luaSeconds": 53.34
+    },
+    {
+      "site": "sites-hunt-18667",
+      "kills": 68,
+      "exp": 51272,
+      "luaSeconds": 53.28
+    }
+  ],
+  "guides": {
+    "outer-at-lv40": {
+      "status": "blocked",
+      "reason": "必要Lv52",
+      "stops": [
+        [
+          "inazuma-outer-shore",
+          "walk"
+        ]
+      ]
+    },
+    "island-before-lv56": {
+      "status": "blocked",
+      "reason": "必要Lv56",
+      "stops": [
+        [
+          "tsurumi-coast",
+          "boat"
+        ],
+        [
+          "sites-hunt-18667",
+          "boat"
+        ]
+      ]
+    },
+    "inazuma-outer-shore": {
+      "status": "ready",
+      "stops": [
+        [
+          "inazuma-outer-shore",
+          "walk"
+        ]
+      ]
+    },
+    "sumeru-hub": {
+      "status": "ready",
+      "stops": [
+        [
+          "sumeru-entry",
+          "boat"
+        ],
+        [
+          "sumeru-hub",
+          "walk"
+        ]
+      ]
+    }
+  },
+  "forestLoopAndClues": true,
+  "chapterBattleExp": 335632,
+  "fireworkDesign": {
+    "shape": "fan",
+    "color": "wisteria"
+  },
+  "ittoTitle": "荒瀧三番勝負・全勝",
+  "sumeruBoatSeconds": 4.8,
+  "inazumaOnlyTimingByScene": [
+    {
+      "band": 40,
+      "node": "inazuma-port",
+      "label": "稲妻・離島の波止場",
+      "milliseconds": {
+        "travel": 98225,
+        "combat": 2516,
+        "quest": 8921,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "inazuma-road",
+      "label": "稲妻・海辺の街道",
+      "milliseconds": {
+        "travel": 2767,
+        "combat": 46088,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "inazuma-town",
+      "label": "稲妻・城下の広場",
+      "milliseconds": {
+        "travel": 58341,
+        "combat": 4466,
+        "quest": 8614,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "inazuma-lantern-trail",
+      "label": "稲妻・灯隠れの小径",
+      "milliseconds": {
+        "travel": 150,
+        "combat": 8034,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "inazuma-lantern-clearing",
+      "label": "稲妻・三つ灯籠の広場",
+      "milliseconds": {
+        "travel": 5316,
+        "combat": 950,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "inazuma-torii-footprints",
+      "label": "稲妻・迷い鳥居の広場",
+      "milliseconds": {
+        "travel": 14968,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "inazuma-torii-statues",
+      "label": "稲妻・迷い鳥居の広場",
+      "milliseconds": {
+        "travel": 5467,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "inazuma-torii-reflections",
+      "label": "稲妻・迷い鳥居の広場",
+      "milliseconds": {
+        "travel": 5467,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "inazuma-torii-thicket",
+      "label": "稲妻・鳥居の森の奥",
+      "milliseconds": {
+        "travel": 666,
+        "combat": 7067,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "inazuma-forest-shore",
+      "label": "稲妻・森を抜けた海岸",
+      "milliseconds": {
+        "travel": 7201,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "inazuma-sea-cave",
+      "label": "稲妻・海へ抜ける洞穴",
+      "milliseconds": {
+        "travel": 9316,
+        "combat": 7701,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "inazuma-shiomi-cape",
+      "label": "稲妻・潮見の岬",
+      "milliseconds": {
+        "travel": 5900,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "ina-sayu-watchpath",
+      "label": "稲妻・木陰の見回り道",
+      "milliseconds": {
+        "travel": 12801,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "ina-tea-crossroads",
+      "label": "稲妻・昼陰の分かれ道",
+      "milliseconds": {
+        "travel": 6833,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "ina-tea-landing",
+      "label": "稲妻・夕灯りの船着き場",
+      "milliseconds": {
+        "travel": 7501,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "ina-firework-lookouts",
+      "label": "稲妻・潮の見晴らし道",
+      "milliseconds": {
+        "travel": 12384,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "ina-firework-beach",
+      "label": "稲妻・窓灯りの花火浜",
+      "milliseconds": {
+        "travel": 9167,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "ina-festival-games",
+      "label": "稲妻・荒瀧の競技広場",
+      "milliseconds": {
+        "travel": 16384,
+        "combat": 4150,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "inazuma-outer-shore",
+      "label": "稲妻・離島の外浜",
+      "milliseconds": {
+        "travel": 4501,
+        "combat": 121839,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "tsurumi-coast",
+      "label": "稲妻・鶴観の浜",
+      "milliseconds": {
+        "travel": 117940,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "sites-hunt-18667",
+      "label": "離れ小島の秘境周辺",
+      "milliseconds": {
+        "travel": 47183,
+        "combat": 906677,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sites-hunt-18667",
+      "label": "離れ小島の秘境周辺",
+      "milliseconds": {
+        "travel": 2900,
+        "combat": 1501,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "tsurumi-coast",
+      "label": "稲妻・鶴観の浜",
+      "milliseconds": {
+        "travel": 5533,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "inazuma-port",
+      "label": "稲妻・離島の波止場",
+      "milliseconds": {
+        "travel": 1800,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "inazuma-town",
+      "label": "稲妻・城下の広場",
+      "milliseconds": {
+        "travel": 12801,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sumeru-entry",
+      "label": "スメール・地域の入口",
+      "milliseconds": {
+        "travel": 734,
+        "combat": 5766,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 60,
+      "node": "sumeru-hub",
+      "label": "スメール・樹陰の広場",
+      "milliseconds": {
+        "travel": 0,
+        "combat": 732,
+        "quest": 0,
+        "gear": 0
+      }
+    }
+  ],
+  "luaClockComparison": {
+    "browserInputSeconds": 1362.73,
+    "previousSixQuestLuaSeconds": 1749.48,
+    "interpretation": "The browser route adds two ordinary side quests and carries the equipped sword from Liyue."
+  },
+  "independentEarnedShuttleRoundTrips": {
+    "level": 56,
+    "shuttles": [
+      {
+        "shore": "watatsumi-landing",
+        "arena": "hydro-hypostasis-field-cove",
+        "secondsEachWay": 4.2
+      },
+      {
+        "shore": "tsurumi-coast",
+        "arena": "wolflord-field-ruins",
+        "secondsEachWay": 4.8
+      }
+    ],
+    "usedFForAllFourCrossings": true,
+    "errors": [],
+    "sourceCheckpointSha256": "a090398b9d33f3553dab66cb3172f4ec3e88074142a2ff1e87ca36d018be04e5"
+  },
+  "independentFireworkComparison": {
+    "source": "checkpoint-ina-itto-three-games.json",
+    "node": "ina-firework-beach",
+    "sameLuaTime": 5.499999999999986,
+    "design": {
+      "color": "wisteria",
+      "shape": "fan"
+    },
+    "expBeforeAndAfter": 1853535,
+    "errors": [],
+    "drawCommandsByProfile": {
+      "sprite": 176,
+      "rect": 4824,
+      "h48c32": 2881,
+      "h32c16": 1338
+    },
+    "sourceCheckpointSha256": "9a70eeb4432c8e54d733153fa1df21f15ebfd005f7b3e27cfe559dd463f25e56"
+  },
+  "recordedCheckpointReplay": {
+    "resumedFrom": "checkpoint-hunt-return-14",
+    "resumeSaveSha256": "c57b3a1d1df557d4328ff6c624cb23c42d8da01253d830aa744f602b4c0dae8a",
+    "destinationSha256": "b0802312bef4cf2fdba117f0bbf98abb55c8ae2d421b70958ae152919f1a5b01",
+    "arrivalExp": 2736472,
+    "nextQuest": "sumeru-leaf-crossing",
+    "clockRestored": true,
+    "gameRestored": true,
+    "sumeruBoatSeconds": 4.8
+  }
+}
