@@ -7,8 +7,8 @@ from pathlib import Path
 from test_earned_stygian_rematch import StygianRematch
 
 
-def replay(source, output, target_marks, offset):
-    trip = StygianRematch(source, 'wanderer')
+def replay(source, output, target_marks, offset, *, observe=None):
+    trip = StygianRematch(source, 'wanderer', observe=observe)
     state, run = trip.state, trip.run
     hero, boss = trip.actor, run.boss
     arena = trip.spec['arena']
@@ -97,7 +97,7 @@ def replay(source, output, target_marks, offset):
         if first_finale and t == 559:
             before_burst = hero.hp
             burst_position = {'x': hero.x, 'y': hero.y, 'offset': hero.x - cast.gate.x}
-            trip.capture('最後の風の直前', tick - 1, cast)
+            trip.capture('最後の風の直前', tick - 1, cast, dict(x=hero.x,y=hero.y))
         trip.tick(1, trip.lua.table(left=goal < hero.x - 5, right=goal > hero.x + 5,
                                    jump=t < jump_until, attack=attack))
         if run.status == 'clear':
@@ -125,7 +125,7 @@ def replay(source, output, target_marks, offset):
                 trip.capture('安全門が開く', tick, cast)
             if cast.t == 574 and '最後の風の結果' not in trip.frames:
                 assert before_burst - hero.hp == sum(row['damage'] for row in contacts)
-                trip.capture('最後の風の結果', tick, cast)
+                trip.capture('最後の風の結果', tick, cast, dict(x=hero.x,y=hero.y,damage=before_burst-hero.hp))
             if same_cast and cast.t >= cast.recover:
                 counter_ticks += 1
                 counter_damage += boss_before - boss.hp
