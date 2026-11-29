@@ -1,0 +1,158 @@
+{
+  "inputSha256": "32a356d777aad5b104d493c61a9c4fa54b99c6cbe64cb1257b39653e175010b0",
+  "level": 200,
+  "journeys": [
+    [
+      "nod-town",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-duckle-workyard",
+      "walk"
+    ],
+    [
+      "nod-town",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-duckle-workyard",
+      "walk"
+    ],
+    [
+      "nod-duckle-workyard",
+      "nod-field",
+      "walk"
+    ],
+    [
+      "nod-field",
+      "nod-town",
+      "walk"
+    ]
+  ],
+  "gear": {
+    "trialAttack": 7,
+    "originalAttack": 74956
+  },
+  "scenery": {
+    "key": "duckleField",
+    "file": "knuckle-duckle-field-background-v1.png",
+    "state": "ready"
+  },
+  "arrival": {
+    "starts": [
+      661.2000000000007,
+      555.6000000000007
+    ],
+    "lane": {
+      "right": 812.34,
+      "left": 648.66
+    },
+    "hpBefore": 1135,
+    "hpAfter": 1135,
+    "heroDamage": 0
+  },
+  "interruption": {
+    "defeated": 2,
+    "tick": 253,
+    "counterDamage": 14,
+    "hpAfterReload": 1121
+  },
+  "captures": {
+    "jump": {
+      "label": "跳び込みハンマー",
+      "tick": 109,
+      "form": "airborne",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 4446,
+          "packedDraws": 12,
+          "plainGzip": 91501,
+          "packedGzip": 71141,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 1956,
+          "packedDraws": 12,
+          "plainGzip": 50953,
+          "packedGzip": 43134,
+          "identicalPixels": true
+        }
+      }
+    },
+    "repairs": {
+      "label": "補修メカ 0／2・あと3.0秒・2機で放電中断",
+      "tick": 125,
+      "form": "charging",
+      "summons": [
+        {
+          "maxhp": 16,
+          "hp": 16,
+          "id": -24100101000003,
+          "y": 480,
+          "x": 669.807766990292
+        },
+        {
+          "maxhp": 16,
+          "hp": 16,
+          "id": -24100101000004,
+          "y": 480,
+          "x": 580.0990291262143
+        }
+      ],
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 5783,
+          "packedDraws": 23,
+          "plainGzip": 106718,
+          "packedGzip": 79749,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2575,
+          "packedDraws": 23,
+          "plainGzip": 58117,
+          "packedGzip": 47422,
+          "identicalPixels": true
+        }
+      }
+    },
+    "release": {
+      "label": "放電・床の印から退避",
+      "tick": 342,
+      "form": "charging",
+      "profiles": {
+        "h48c32": {
+          "plainDraws": 4766,
+          "packedDraws": 9,
+          "plainGzip": 101657,
+          "packedGzip": 74064,
+          "identicalPixels": true
+        },
+        "h32c16": {
+          "plainDraws": 2159,
+          "packedDraws": 9,
+          "plainGzip": 55818,
+          "packedGzip": 45143,
+          "identicalPixels": true
+        }
+      }
+    }
+  },
+  "reward": {
+    "xp": 15792,
+    "mora": 445
+  },
+  "reportReward": {
+    "xp": 8500,
+    "mora": 570
+  },
+  "fieldClears": 1,
+  "reported": 139,
+  "priorWeeklyRecordsPreserved": true,
+  "returns": 0,
+  "errors": []
+}

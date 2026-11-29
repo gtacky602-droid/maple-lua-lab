@@ -1,5 +1,9 @@
 # ChatGPTへの引き継ぎ
 
+## 迷える霊覚の修験者とボコボコダックをM地図で比較
+
+修験者の二影は戦闘中と同じ透け方になり、影①・影②・本体を個別に見られる。ボコボコダックは補修メカの出現、走行、到着、1機破壊、2機破壊による転倒を収録。ナタLv120とナド・クライLv123の獲得セーブから通常入場・報告・再読込まで通した。計27場面×3画質で戦闘画面と画素が一致し、16色の矩形は71.0〜74.4%減。 [Lua](evidence/spirit-duckle-scenes-lua.json) · [M地図](evidence/spirit-duckle-scenes-browser.json) · [共闘](evidence/spirit-duckle-scenes-coop.json)
+
 ## アトクパンの溶岩の龍像と統御デバイスをM地図で比較
 
 パピラ報告済みLv109の進行から4件の依頼を報告し、Lv112で両戦へ通常入場した。岩と熔焰の龍、過燃焼、水冷後の姿、統御デバイスの滑走水刃・三連噴流と綾華の氷刃斬による冷却を計31場面に収録した。M地図は3設定でLuaと画素が一致。16色版の矩形は69.4〜74.2%減。別のLv200のChrome実戦の一括送信は12組で画素が一致し、gzip応答が20.1〜33.4%減った。 [依頼の進行](evidence/atocpan-boss-progression-browser.json) · [Lua](evidence/atocpan-boss-scenes-lua.json) · [M地図](evidence/atocpan-boss-scenes-browser.json)

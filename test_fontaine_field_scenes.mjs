@@ -12,7 +12,7 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--mondstadt-hypostasis':'mondstadt-hypostasis-scenes','--cryo-primo':'cryo-primo-field-scenes',
  '--inazuma-array-pair':'inazuma-array-pair-scenes','--fontaine-weakpoints':'fontaine-weakpoint-scenes',
  '--natlan-saurians':'natlan-saurian-scenes','--natlan-device-papilla':'natlan-device-papilla-scenes',
- '--atocpan':'atocpan-boss-scenes'};
+ '--atocpan':'atocpan-boss-scenes','--spirit-duckle':'spirit-duckle-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -64,7 +64,9 @@ const questHints={
  'config-device-field-workshop':['config-device-commission','別々の直接攻撃を3回'],
  'papilla-field-hollow':['papilla-commission','菌獣影は着地印から離れる'],
  'atocpan-lava-field':['lava-dragon-commission','炎を別々に2回'],
- 'atocpan-overseer-ruin':['overseer-commission','氷の直接攻撃で液流']
+ 'atocpan-overseer-ruin':['overseer-commission','氷の直接攻撃で液流'],
+ 'spiritspeaker-field-grotto':['spiritspeaker-commission','狙うのは本体'],
+ 'nod-duckle-workyard':['knuckle-duckle-commission','2機を壊すと']
 };
 
 try{
@@ -133,7 +135,7 @@ try{
     }
     if(scene.parts.length>1){
      const selectBoth=['oceanid-field-reservoir','maguu-field-dojo','bathysmal-field-sanctum',
-      'qucusaur-field-cavern','yumka-field-ravine','config-device-field-workshop','atocpan-overseer-ruin'].includes(id);
+      'qucusaur-field-cavern','yumka-field-ravine','config-device-field-workshop','atocpan-overseer-ruin','spiritspeaker-field-grotto','nod-duckle-workyard'].includes(id);
      const subjects=selectBoth?scene.parts:scene.parts.slice(-1);
      for(const part of subjects){
       await view.selectOption('#liveSubject',part.id);

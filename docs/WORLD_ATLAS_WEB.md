@@ -376,6 +376,14 @@ M地図の26場面×3設定は同画質のLua描画と全画素一致。16色の
 
 再生成には `work/natlan-device-papilla-scenes` を用意する。ラボ起動後に `LAB_SUNSET_CHECKPOINT` を `work/natlan-saurian-scenes/yumka-complete.json`、`LAB_SUNSET_OUTPUT` を `work/natlan-device-papilla-scenes/sunset` に設定し、`node test_natlan_sunset_duel.mjs` を実行する。そのセーブを使って `python -X utf8 tools/build_natlan_device_papilla_scenes.py` を実行する。M地図は `node test_fontaine_field_scenes.mjs --natlan-device-papilla` で再検査できる。
 
+謎煙の修練窟と工房裏の試運転場では、M地図から「この地点の背景を比較」を開き、「戦闘の場面」で場面を選べる。修験者は攻撃の順番に沿って二つの影の姿勢と透け方が変わる。ボコボコダックは補修メカの出現、走行、到着と放電、1機破壊、2機破壊後の転倒と起き上がりを比較できる。影と補修メカは個別に表示できる。
+
+Luaでは獲得したナタのLv112セーブで修験者のLv114門、ナド・クライのLv121セーブでボコボコダックのLv122門を確認した。別の獲得セーブでLv120とLv123から通常入場し、討伐・依頼報告・再出現待ちの復元を確認した。Lv200のChrome実戦では影2回と放電を回避し、影が出ている間に本体への通常攻撃が通った。補修メカが到着しても本体HPは1,135のまま。次に2機を破壊し、転倒中に通常攻撃が通った。 [Luaの戦闘と報告](../evidence/spirit-duckle-scenes-lua.json) · [修験者のChrome実戦](../evidence/spirit-duckle-spirit-live-browser.json) · [ボコボコダックのChrome実戦](../evidence/spirit-duckle-duckle-live-browser.json) · [共闘](../evidence/spirit-duckle-scenes-coop.json)
+
+修験者12場面とボコボコダック15場面のM地図は3画質で同じ画質のLua戦闘描画と全画素一致。16色の画角内矩形は71.0〜74.4%減り、元PNGとの輪郭の重なりは94.6〜98.0%だった。Luaで54組の一括送信を展開して矩形の順序と座標を照合。Chrome実戦の12組は展開後の画素が一致し、gzip応答が15.3〜37.2%減った。 [M地図](../evidence/spirit-duckle-scenes-browser.json)
+
+再生成は、Lua回帰で取得したナタ港・月の道・統御デバイス・初回宝探しの獲得セーブを使って `python -X utf8 tools/build_spirit_duckle_scenes.py` を実行する。ラボ起動後に `node test_fontaine_field_scenes.mjs --spirit-duckle` でM地図を再検査できる。
+
 アトクパンの溶岩棚と統御の遺構では、岩腕と地割れ、熔焰の突進と二連噴出、過燃焼と水冷後の姿を見比べられる。統御デバイスは水刃の三連、滑走する水刃、三連噴流の①②③と氷で液流が減る場面を収録した。滑走水刃と噴流は本体から個別に選べる。
 
 パピラを報告したLv109で溶岩棚の門を、ムアラニの依頼を報告したLv110で統御の遺構の門を確認した。さらにキィニチ、シロネン、イアンサの依頼を報告し、Lv112で両戦へ入場した。龍像の試走は羽の聖遺物を外して炎と水を当て、報告後に羽を戻した。統御デバイスは最初の掃討で液流が上がるのを待ち、次の掃討で綾華の氷刃斬を当てた。液流は1から0に下がり、減少後の蓄積停止を確認した。旅人は両戦で開始時のHPを保った。統御戦では綾華が戦闘不能になった。両戦の報告と再出現待ちを保存から読み戻した。 [Luaの戦闘と報告](../evidence/atocpan-boss-scenes-lua.json) · [Lv109〜112の依頼](../evidence/atocpan-boss-progression-browser.json)
