@@ -155,7 +155,7 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
   grids[key]=cells
   return cells
  end
- function C.drawBossPose(f,art,x,y,h,mode,profile,pose,opacity,columns)
+ function C.drawBossPose(f,art,x,y,h,mode,profile,pose,opacity,columns,flip)
   profile=profile or 'legacy'
   local width=h*art.box[3]/art.box[4]
   local left=x-(art.anchorX or .5)*width
@@ -166,9 +166,10 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
    local _,dy1=pose(u,cell.v)
    local _,dy2=pose(u,cell.vEnd)
    local x1,x2=left+cell.u*width+dx1,left+cell.uEnd*width+dx2
+   if flip then x1,x2=2*x-x2,2*x-x1 end
    local top,bottom=y-h*(1-cell.v)+dy1,y-h*(1-cell.vEnd)+dy2
    if x2>x1 and bottom>top then
-    draw(f,cell.tile,(x1+x2)/2,bottom,bottom-top,mode,profile,false,nil,nil,opacity,nil,x2-x1)
+    draw(f,cell.tile,(x1+x2)/2,bottom,bottom-top,mode,profile,flip,nil,nil,opacity,nil,x2-x1)
    end
   end
  end

@@ -11,6 +11,13 @@ from test_earned_weekly_mechanics import (capture_scene, expert_rematch, read,
 from tools.dvalin_test_driver import drive_dvalin
 
 
+MOTION_CUES = {
+    'WD01': {52:'急降下へ向けて傾く', 84:'翼をしならせて突進', 113:'突進から上昇'},
+    'WD02': {71:'前脚を残して首を引く', 95:'噛みつき'},
+    'WD08': {20:'首を落としてダウン', 439:'首と翼を起こす'},
+}
+
+
 def replay(source, output, use_first_window, *, weapon='SW06', next_save=None):
     spec=next(boss for boss in read('content/weekly-boss-spawns.json')['weeklyBosses']
               if boss['controller']=='dvalin')
@@ -42,6 +49,9 @@ def replay(source, output, use_first_window, *, weapon='SW06', next_save=None):
         move_tick=card.tick if card else 0
         if move:
             moves.add(move)
+        pose = MOTION_CUES.get(move, {}).get(move_tick)
+        if pose and pose not in frames:
+            sample(pose,tick-1)
         if slot.stage=='perch' and '前脚・体勢への攻撃' not in frames:
             sample('前脚・体勢への攻撃',tick-1)
         if slot.hazard:

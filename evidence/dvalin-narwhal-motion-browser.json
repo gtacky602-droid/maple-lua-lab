@@ -1,0 +1,278 @@
+{
+  "dvalin": {
+    "browser": "Chrome",
+    "companion": "amber",
+    "play": {
+      "won": true,
+      "seconds": 84.88,
+      "hp": 140,
+      "returns": 0,
+      "moves": [
+        "WD01",
+        "WD04",
+        "WD02",
+        "WD08",
+        "WD05",
+        "WD06",
+        "WD07",
+        "WD03"
+      ],
+      "breaks": 4,
+      "falls": 0,
+      "aiLanded": true,
+      "manualLanded": true,
+      "manualCrystalDamage": 372
+    },
+    "scenery": {
+      "key": "dvalinWeekly",
+      "file": "dvalin-weekly-background-v1.png",
+      "state": "ready"
+    },
+    "mapRoute": [
+      "mond-road",
+      "dvalin-sky-arena"
+    ],
+    "crystalCue": "空を裂く魔龍・トワリン（Lv20） ｜ HP 556 / 600 ｜ 首の結晶を攻撃（J） ｜ 残り4.9秒",
+    "diveTransfer": {
+      "tick": 84,
+      "rawGzip": 62172,
+      "packedGzip": 38227,
+      "pixelMatch": true
+    },
+    "firstCrystalDamage": 148,
+    "uiQuestAccepted": true,
+    "questReport": {
+      "xp": 1400,
+      "mora": 360
+    },
+    "savedWeeklyRespawn": true,
+    "sameSceneCommands": {
+      "png": 65,
+      "standard": 15472,
+      "light": 4150
+    },
+    "viewport390": true,
+    "errors": []
+  },
+  "narwhal": {
+    "stages": [
+      "outer",
+      "swallow",
+      "inner",
+      "expel",
+      "weak"
+    ],
+    "outer": {
+      "key": "starSea",
+      "file": "narwhal-star-sea-background-v1.png",
+      "state": "ready"
+    },
+    "inner": {
+      "key": "narwhalInner",
+      "file": "narwhal-inner-background-v1.png",
+      "state": "ready"
+    },
+    "atlasEntry": [
+      {
+        "level": 84,
+        "approach": "現在地から右へ",
+        "from": "fontaine-hub",
+        "previewX": 700,
+        "name": "星海の再現戦",
+        "id": "narwhal-star-sea",
+        "mode": "walk",
+        "label": "徒歩",
+        "region": "region-05"
+      },
+      {
+        "label": "戦闘中に移動",
+        "name": "呑星の鯨・腹中",
+        "from": "narwhal-star-sea",
+        "mode": "battle",
+        "region": "region-05",
+        "hint": "鯨のHPが20％を超えた状態で敵意100に達すると、捕食で移動",
+        "id": "narwhal-inner-echo"
+      }
+    ],
+    "atlasReturn": [
+      {
+        "label": "戦闘中に帰還",
+        "name": "星海の再現戦",
+        "from": "narwhal-inner-echo",
+        "mode": "battle",
+        "region": "region-05",
+        "hint": "腹中の幻影を倒すと星海へ帰還",
+        "id": "narwhal-star-sea"
+      }
+    ],
+    "eyeEightHits": true,
+    "kernelFourCastPhysical": true,
+    "kernelLoss": 190,
+    "returnLoss": 440,
+    "kernelText": "幻形の核 ｜ 通常攻撃をあと4回 ｜ 残り5.0秒",
+    "exposure": 599,
+    "swallowTransfer": {
+      "tick": 59,
+      "rawGzip": 78092,
+      "packedGzip": 48900,
+      "pixelMatch": true
+    },
+    "source": "work/earned-fontaine-access/access-complete.json",
+    "sourceSha256": "227711ba676e113cc47c28e86dcc5ab7cd52b2db66af0debf4600c4ec104b279",
+    "level": 94,
+    "cues": {
+      "swallow-outer": {
+        "hint": "腹中に入るまで2秒",
+        "remaining": 96,
+        "t": 24.14999999999991
+      },
+      "swallow-inner": {
+        "hint": "腹中で動けるまで2秒",
+        "remaining": 83,
+        "t": 25.766666666666485
+      },
+      "expel-inner": {
+        "hint": "星海に戻るまで2秒",
+        "remaining": 95,
+        "t": 34.78333333333264
+      },
+      "exposure-before-damage": {
+        "hint": "星海に到着 ｜ 反撃まで3秒",
+        "remaining": 144,
+        "t": 36.366666666665886
+      },
+      "exposure-after-damage": {
+        "hint": "鯨に440ダメージ ｜ 反撃まで2秒",
+        "remaining": 119,
+        "t": 36.78333333333253
+      }
+    },
+    "priorReport": false,
+    "payout": {
+      "xp": 230000,
+      "mora": 8500
+    },
+    "clearReportRestore": true,
+    "viewport390": true,
+    "remainingHp": 342,
+    "commands": {
+      "png": 15,
+      "standard": 7392,
+      "light": 2106
+    },
+    "errors": []
+  },
+  "atlasOpening": {
+    "dvalin": {
+      "node": "dvalin-sky-arena",
+      "background": {
+        "key": "dvalinWeekly",
+        "file": "dvalin-weekly-background-v1.png",
+        "state": "ready"
+      },
+      "opening": {
+        "y": 330,
+        "w": 268.7088607594937,
+        "kind": "boss_sprite",
+        "flip": false,
+        "box": [
+          25,
+          25,
+          435,
+          395
+        ],
+        "anchorX": 0.5,
+        "h": 244,
+        "x": 480,
+        "source": "dvalin-weekly-body-source-v1.png"
+      },
+      "profiles": {
+        "legacy": {
+          "sourceRuns": 12636,
+          "drawnRuns": 12636,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h48c32": {
+          "sourceRuns": 7915,
+          "drawnRuns": 7915,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h32c16": {
+          "sourceRuns": 3472,
+          "drawnRuns": 3472,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        }
+      }
+    },
+    "narwhal": {
+      "node": "narwhal-star-sea",
+      "background": {
+        "key": "starSea",
+        "file": "narwhal-star-sea-background-v1.png",
+        "state": "ready"
+      },
+      "opening": {
+        "flip": false,
+        "source": "narwhal-idle-source-v1.png",
+        "y": 468,
+        "anchorX": 0.5,
+        "x": 480,
+        "h": 244,
+        "box": [
+          9,
+          15,
+          1757,
+          850
+        ],
+        "w": 504.3623529411765,
+        "kind": "boss_sprite"
+      },
+      "profiles": {
+        "legacy": {
+          "sourceRuns": 10430,
+          "drawnRuns": 10430,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h48c32": {
+          "sourceRuns": 6670,
+          "drawnRuns": 6670,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        },
+        "h32c16": {
+          "sourceRuns": 3070,
+          "drawnRuns": 3070,
+          "heldDraws": 0,
+          "differentPixels": {
+            "png": 0,
+            "rect": 0
+          }
+        }
+      }
+    }
+  },
+  "frameComparison": {
+    "dvalin-hit-first": 8,
+    "narwhal-interrupted": 8
+  },
+  "frameComparisonProfiles": 3
+}

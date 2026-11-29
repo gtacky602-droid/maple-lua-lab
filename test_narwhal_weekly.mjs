@@ -207,6 +207,29 @@ async function play(){
   return b?.narwhal.object?.kind==='eye'&&b.narwhal.object.hp>0;
  });
  await page.locator('.game').screenshot({path:prefix+'-eye.png'});
+ await wait(()=>{
+  const f=window.lab.frame,b=f.weeklyBoss;
+  if(f.paused||b?.narwhalStage!=='swallow'||b.narwhal.scene!=='outer'||b.moveTick<56)return false;
+  window.lab.action('pause');return true;
+ });
+ await wait(()=>window.lab.frame.paused);
+ const swallow=await frame();
+ assert.ok(swallow.weeklyBoss.moveTick<96);
+ assert.ok(swallow.draws.filter(d=>d.source==='narwhal-idle-source-v1.png').length>1);
+ await canvas.screenshot({path:prefix+'-swallow.png'});
+ const swallowRaw=await captureRectTransfer(page,'h32c16',false,async()=>{
+  await page.locator('#renderMode').selectOption('h32c16');
+  await page.locator('#packRectArt').uncheck();
+ });
+ const swallowPacked=await captureRectTransfer(page,'h32c16',true,()=>page.locator('#packRectArt').check());
+ assert.ok(swallowRaw.raster===swallowPacked.raster&&swallowPacked.gzipBytes<swallowRaw.gzipBytes);
+ assert.equal(swallowPacked.snapshot.t,swallow.t);
+ const swallowTransfer={tick:swallow.weeklyBoss.moveTick,rawGzip:swallowRaw.gzipBytes,packedGzip:swallowPacked.gzipBytes,pixelMatch:true};
+ await canvas.screenshot({path:prefix+'-swallow-light.png'});
+ await page.locator('#renderMode').selectOption('sprite');
+ await canvas.click();
+ await page.keyboard.press('KeyP');
+ await wait(()=>!window.lab.frame.paused);
  await wait(inner=>window.lab.frame.story.node===inner,inner);
  const atlasReturn=await checkWeeklyAtlas(page,outer,[outer],'戦闘中に帰還');
  const belly=await scene();
@@ -329,7 +352,7 @@ async function play(){
  if(earned||drive)await fs.writeFile(output+'/narwhal-complete.json',JSON.stringify(saved,null,2)+'\n');
  assert.deepEqual(errors,[]);
  await fs.writeFile(prefix+'-browser.json',JSON.stringify({stages,outer:open,inner:belly,atlasEntry,atlasReturn,eyeEightHits:true,
-  kernelFourCastPhysical:true,kernelLoss:expectedKernelLoss,returnLoss:expectedReturnLoss,kernelText,exposure:returned.weeklyBoss.narwhal.exposure,
+  kernelFourCastPhysical:true,kernelLoss:expectedKernelLoss,returnLoss:expectedReturnLoss,kernelText,exposure:returned.weeklyBoss.narwhal.exposure,swallowTransfer,
   source,sourceSha256,level:checkpoint.progression.level,cues,priorReport,payout,clearReportRestore:true,viewport390:true,remainingHp:finished.actors[0].hp,
   commands:{png:kernel.commands,standard:standard.commands,light:light.commands},
   ...(drive&&{expertWins:1,firstReward,transfer,trialAttack:opening.actors[0].atk,trialHp:opening.actors[0].maxhp}),errors},null,2)+'\n');

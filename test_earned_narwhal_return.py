@@ -9,6 +9,9 @@ from test_earned_weekly_mechanics import (capture_scene, expert_rematch, read,
                                          restore_rematch_equipment, verify_repeat)
 
 
+SWIM_CUES = {102:'水面から浮上', 124:'飛び込み・高い位置', 154:'飛び込み・星海へ戻る'}
+
+
 def replay(source, output, interrupt, *, weapon='SW06', next_save=None):
     engine = runtime()
     spec = next(b for b in read('content/weekly-boss-spawns.json')['weeklyBosses'] if b['controller'] == 'narwhal')
@@ -52,7 +55,8 @@ def replay(source, output, interrupt, *, weapon='SW06', next_save=None):
             elif kernel and not target.invulnerable and (interrupt or '獣の襲来後の隙' in frames):
                 attack = True
         elif stage == 'weak' and not slot.primary.invulnerable:
-            attack = opening_damage == 0
+            # Keep the full exposure visible and soften the whale before the next outer cycle.
+            attack = slot.primary.hp > slot.primary.maxhp * .35
 
         dx = target.x - hero.x
         delta = dx + (64 if dx < 0 else -64)
@@ -66,6 +70,11 @@ def replay(source, output, interrupt, *, weapon='SW06', next_save=None):
         assert state.returns == 0 and hero.hp > 0
 
         stage, cast = slot.stage, slot.cast
+        if stage == 'outer' and cast and cast.id == 'WV02' and cast.t in SWIM_CUES:
+            capture(SWIM_CUES[cast.t],tick,'WV02',cast.t)
+        if stage == 'swallow' and slot.stageTick in (20,78):
+            label = '呑み込みの予備動作' if slot.stageTick==20 else '下顎を開いて呑み込む'
+            capture(label,tick,'WV07',slot.stageTick)
         if state.story.node != last_scene:
             assert hero.hp == player_hp
             crossings.append({'scene': state.story.node, 'tick': tick, 'epoch': slot.epoch})
@@ -103,6 +112,8 @@ def replay(source, output, interrupt, *, weapon='SW06', next_save=None):
             exposure += 1
             capture('反撃開始', tick, 'WV15', slot.stageTick)
             opening_damage += max(0, whale_hp - slot.primary.hp)
+        if stage == 'weak' and slot.stageTick==trans['weakClose']+24:
+            capture('衰弱を終え尾を振り始める',tick,'WV15',slot.stageTick)
     else:
         raise AssertionError(('time budget', slot.stage, slot.primary.hp))
 
