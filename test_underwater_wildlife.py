@@ -4,9 +4,48 @@ import sys
 from experience import LEVELS
 from runtime import ROOT, native, runtime
 from savegame import validate_save
+from test_coop_local import expand_rectangles
 
 def read(path):
     return json.loads((ROOT/path).read_bytes())
+
+
+def rendered_animal(s, art):
+    frame = core.frame(s, 'sprite', 'legacy')
+    draw, = [d for d in frame.draws.values() if d.source == art['source']
+             and tuple(d.box.values()) == tuple(art['box'])]
+    return (draw.x+s.camera, draw.y, draw.w, draw.h, bool(draw.flip))
+
+
+def check_swim_motion(s, node, animal):
+    art = read('assets/'+layouts[animal['art']]['file'])
+    player = s.actors[s.active]
+    player.x, player.y = animal['x'], animal['y']
+    facing, poses = set(), set()
+    turning = not animal['art'].startswith('hat-jellyfish')
+    for tick in range(301):
+        if tick % 10 == 0:
+            x, y, width, height, flip = rendered_animal(s, art)
+            assert abs(x-animal['x']) <= 24 and abs(y-animal['y']) <= 7
+            assert node['swim']['top'] <= y-height < y <= node['swim']['bottom']
+            assert width > 0 and height > 0
+            poses.add((round(x, 3), round(y, 3), round(width, 3), round(height, 3)))
+            facing.add(flip)
+            sighting = core.frame(s,'sprite','legacy').wildlifeSighting
+            assert sighting.art == animal['art'] and len(s.enemies) == 0
+        core.step(s,1/60,lua.table())
+    assert len(poses) > 25 and len(facing) == (2 if turning else 1)
+    for profile in ('legacy','h48c32','h32c16'):
+        plain = core.frame(s,'rect',profile)
+        s.packRectArt = True
+        packed = core.frame(s,'rect',profile)
+        s.packRectArt = None
+        assert list(expand_rectangles(native(packed))) == native(plain.draws)
+    pose = rendered_animal(s, art)
+    core.action(s, 'pause')
+    core.step(s, 1/30, lua.table())
+    assert rendered_animal(s, art) == pose
+    core.action(s, 'pause')
 
 lua, core = runtime()
 layouts = read('content/enemy-art-layout.json')
@@ -51,9 +90,11 @@ for node_id, animals in routes.items():
         expected = sum(len(read('assets/'+layouts[a['art']]['file'])['profiles'][quality]['runs'])
                        for a in animals)
         assert full-empty == expected,(node_id,quality,full,empty,expected)
+    for animal in animals:
+        check_swim_motion(s, node, animal)
 assert species.isdisjoint({row['art'] for node in routes
                            for row in read('content/enemy-spawns.json')['nodes'].get(node,[])})
-print(len(routes),'peaceful routes,',len(species),'wildlife poses, three rectangle profiles matched.')
+print(len(routes),'peaceful routes,',len(species),'swim cycles, three rectangle profiles matched.')
 
 if '--write-demo' in sys.argv:
     demo = core.new(12)

@@ -11,6 +11,8 @@ for(const [art,layout] of Object.entries(layouts)){
 }
 const nodes=Object.fromEntries((await read('content/story-graph.json')).nodes.map(n=>[n.id,n]));
 const base=process.env.LAB_URL??'http://127.0.0.1:9118/';
+const output=process.env.LAB_WILDLIFE_OUTPUT??'evidence';
+await fs.mkdir(output,{recursive:true});
 const browser=await chromium.launch({channel:'chrome',headless:true});
 try{
  const page=await browser.newPage({viewport:{width:1280,height:900}});
@@ -21,7 +23,7 @@ try{
   await page.selectOption('#node',node);
   await page.waitForFunction(id=>window.mapArt?.ready&&window.mapArt.node===id&&window.mapArt.backgroundState==='ready',node);
   assert.equal(new URL(await page.locator('#wildlifeNote a').evaluate(a=>a.href)).searchParams.get('q'),animals[0].art);
-  if(node==='fon-wp-50075')await page.locator('#rect').screenshot({path:'evidence/fontaine-ray-placement.png'});
+  if(node==='fon-wp-50075')await page.locator('#rect').screenshot({path:output+'/fontaine-ray-placement.png'});
  }
  await page.addInitScript(()=>{
   window.paintedSpriteSheets=new Set();
@@ -39,13 +41,45 @@ try{
  await page.locator('#importSave').setInputFiles('evidence/fontaine-wildlife-save.json');
  const drive=waypointDriver(page,nodes,{walkTimeout:23000});
  await drive.waitNode('fontaine-hub');
+ const motion={};
+ async function observeAnimal(node,animal){
+  const art=await read('assets/'+layouts[animal.art].file);
+  const name=layouts[animal.art].observationName??layouts[animal.art].name.split('（')[0];
+  await page.evaluate(()=>{
+   window.paintedSpriteSheets.clear();
+   window.wildlifePoses=new Map();
+  });
+  const clip=await page.waitForFunction(({node,art})=>{
+   const frame=window.lab.frame;
+   if(frame.story.node!==node)return false;
+   const draw=frame.draws.find(d=>d.source===art.source&&String(d.box)===String(art.box));
+   if(!draw)return false;
+   const pose=[+(draw.x+frame.camera).toFixed(2),+draw.y.toFixed(2),
+               +draw.h.toFixed(2),+draw.w.toFixed(2),draw.flip];
+   window.wildlifePoses.set(String(pose),pose);
+   return window.wildlifePoses.size>=4&&[...window.wildlifePoses.values()];
+  },{node,art});
+  await page.waitForFunction(key=>window.paintedSpriteSheets.has(key),'/assets/'+art.source+'#'+art.box.join(','));
+  await page.getByRole('link',{name,exact:true}).waitFor();
+  motion[node]={art:animal.art,observed:name,livePoses:await clip.jsonValue()};
+ }
  for(const [node,animals] of Object.entries(routes)){
   if(!nodes[node].waypoint)continue;
   await drive.warp(node);
-  const art=await read('assets/'+layouts[animals[0].art].file);
-  await page.waitForFunction(source=>window.lab.frame.draws.some(d=>d.kind==='boss_sprite'&&d.source===source),art.source);
-  await page.waitForFunction(key=>window.paintedSpriteSheets.has(key),'/assets/'+art.source+'#'+art.box.join(','));
-  if(node==='fon-wp-50075')await page.locator('#game').screenshot({path:'evidence/fontaine-ray-game.png'});
+  const animal=animals[0];
+  await drive.walk(animal.x);
+  await drive.changeHeight(animal.y);
+  await observeAnimal(node,animal);
+  if(node==='fon-wp-50075'){
+   await page.locator('#game').screenshot({path:output+'/fontaine-ray-game.png'});
+   await page.selectOption('#renderMode','h32c16');
+   await page.waitForFunction(()=>window.lab.frame.draws.some(d=>d.kind==='rect_runs'||d.kind==='rect')&&
+      !window.lab.frame.draws.some(d=>d.source?.includes('hunters-ray')));
+   await page.getByRole('link',{name:motion[node].observed,exact:true}).waitFor();
+   motion[node].lightObservation=true;
+   await page.locator('#game').screenshot({path:output+'/fontaine-ray-light.png'});
+   await page.selectOption('#renderMode','sprite');
+  }
  }
  await drive.warp('fontaine-field');
  await drive.walk(850);
@@ -79,7 +113,8 @@ try{
     await gallery.waitForFunction(()=>window.charactersGallery?.ready);
     assert.deepEqual(await gallery.locator('#cards article:not([hidden])').evaluateAll(cards=>cards.map(c=>c.dataset.id)),['hat-jellyfish-blue']);
     await gallery.close();
-    await page.locator('#game').screenshot({path:'evidence/erinnyes-jelly-survey.png'});
+    await observeAnimal(water,routes[water][0]);
+    await page.locator('#game').screenshot({path:output+'/erinnyes-jelly-survey.png'});
    }
    await page.keyboard.press('KeyG');
   }
@@ -88,6 +123,11 @@ try{
  await drive.warp(hub);
  await drive.report(quest.id);
  assert(await page.locator('#wildlifeSighting').isHidden());
+ assert.equal(Object.keys(motion).length,7);
  assert.deepEqual(errors,[]);
+ if(process.env.LAB_WILDLIFE_OUTPUT){
+  await fs.writeFile(output+'/live.json',JSON.stringify({chrome:browser.version(),motion,reported:quest.id,
+    surveySteps:quest.itinerary.length,closedGateChecked:true,errors},null,2));
+ }
  console.log('Seven wildlife habitats seen in play; locked passage, five survey steps and report passed');
 }finally{await browser.close()}

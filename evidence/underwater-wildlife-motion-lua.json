@@ -1,0 +1,110 @@
+{
+  "baseline": "468b0293d39ccb6c9f042ae21c6d71cb8bd9ea4d",
+  "sites": {
+    "fon-wp-50075": {
+      "species": "hunters-ray",
+      "name": "狩猟刀エイ",
+      "place": "フォンテーヌ湖・南の沈水層の入口",
+      "traceTicks": 360,
+      "frames": 109,
+      "headings": 2,
+      "rectangles": {
+        "h48c32": 1011,
+        "h32c16": 610,
+        "legacy": 1520
+      }
+    },
+    "fon-wp-50071": {
+      "species": "hunters-ray",
+      "name": "狩猟刀エイ",
+      "place": "フォンテーヌ湖・北の水底の坂",
+      "traceTicks": 360,
+      "frames": 109,
+      "headings": 2,
+      "rectangles": {
+        "h48c32": 1011,
+        "h32c16": 610,
+        "legacy": 1520
+      }
+    },
+    "fon-wp-50073": {
+      "species": "blubberbeast",
+      "name": "プクプク獣",
+      "place": "フォンテーヌ湖・南の水底のトンネル",
+      "traceTicks": 360,
+      "frames": 109,
+      "headings": 2,
+      "rectangles": {
+        "h48c32": 656,
+        "h32c16": 381,
+        "legacy": 937
+      }
+    },
+    "fon-wp-50062": {
+      "species": "blubberbeast",
+      "name": "プクプク獣",
+      "place": "フォンテーヌ湖・市街西の水底",
+      "traceTicks": 360,
+      "frames": 109,
+      "headings": 2,
+      "rectangles": {
+        "h48c32": 656,
+        "h32c16": 381,
+        "legacy": 937
+      }
+    },
+    "fon-wp-55765": {
+      "species": "hat-jellyfish-gold",
+      "name": "黄のボウシクラゲ",
+      "place": "フォンテーヌ湖・湾の南の沈水溝",
+      "traceTicks": 360,
+      "frames": 109,
+      "headings": 1,
+      "rectangles": {
+        "h48c32": 1020,
+        "h32c16": 407,
+        "legacy": 1600
+      }
+    },
+    "erinnyes-root-waterway": {
+      "species": "hat-jellyfish-blue",
+      "name": "青紫のボウシクラゲ",
+      "place": "エリニュスの根・地下水脈",
+      "traceTicks": 360,
+      "frames": 109,
+      "headings": 1,
+      "rectangles": {
+        "h48c32": 1109,
+        "h32c16": 494,
+        "legacy": 1693
+      }
+    },
+    "fon-wp-53865": {
+      "species": "cherubic-sea-hare",
+      "name": "チェルビックアプリシア",
+      "place": "フォンテーヌ湖・水門西の深い棚",
+      "traceTicks": 360,
+      "frames": 109,
+      "headings": 2,
+      "rectangles": {
+        "h48c32": 1443,
+        "h32c16": 627,
+        "legacy": 2210
+      }
+    }
+  },
+  "matchedTicks": 2520,
+  "packedFrameChecks": 21,
+  "uniqueSpeciesRectangles": {
+    "legacy": 7960,
+    "h48c32": 5239,
+    "h32c16": 2519
+  },
+  "rectangleReduction32To16Percent": 51.92,
+  "regression": [
+    "seven peaceful habitats with visibility and pause",
+    "both Fontaine underwater access surveys",
+    "16 legend routes and 3 land routes",
+    "Freminet dive and rewards"
+  ]
+}
