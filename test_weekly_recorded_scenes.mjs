@@ -1,0 +1,104 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import {chromium} from 'playwright';
+import {compareOpeningPixels} from './tools/browser_opening_pixels.mjs';
+import {waypointDriver,holdPortalFrame} from './tools/browser_waypoint_test.mjs';
+
+const read=async file=>JSON.parse(await fs.readFile(file,'utf8'));
+const work='work/weekly-recorded-scenes';
+const base=process.env.LAB_URL||'http://127.0.0.1:8769/';
+const graph=await read('content/story-graph.json');
+const nodes=Object.fromEntries(graph.nodes.map(node=>[node.id,node]));
+const openings=await read('evidence/weekly-opening-poses-lua.json');
+const index=await read('content/weekly-recorded-scenes.json');
+const profiles=['legacy','h48c32','h32c16'];
+const browser=await chromium.launch({channel:'chrome',args:['--disable-accelerated-2d-canvas']});
+const report={};
+
+try{
+ for(const name of ['dvalin','andrius']){
+  const entrance=openings[name],id=entrance.node;
+  const page=await browser.newPage({viewport:{width:1420,height:970}});
+  const errors=[];
+  page.on('pageerror',error=>errors.push(error.message));
+  const drive=waypointDriver(page,nodes,{walkTimeout:30000});
+  await page.goto(base);
+  await page.locator('#importSave').setInputFiles('work/weekly-opening/'+name+'-save.json');
+  await drive.waitNode(entrance.hub);
+  const [waypoint,...trail]=entrance.approach;
+  if(waypoint!==entrance.hub)await drive.warp(waypoint);
+  for(const stop of trail)await drive.cross(stop);
+  await holdPortalFrame(page);
+  await drive.cross(id);
+  await page.locator('#game').click();
+  await page.keyboard.press('KeyM');
+  const link=page.locator('#atlasBackgroundCompare[href*="'+id+'"]');
+  const [view]=await Promise.all([page.waitForEvent('popup'),link.click()]);
+  view.on('pageerror',error=>errors.push(error.message));
+  const transfers=[];
+  view.on('response',response=>{
+   if(response.url().includes('/assets/weekly-atlas/'))transfers.push(response);
+  });
+  const waitScene=key=>view.waitForFunction(([id,key])=>{
+   const a=window.mapArt;
+   return a?.ready&&a.node===id&&a.weeklyScene===key&&a.backgroundState==='ready'&&(key?a.recordedScene===key:!a.recordedScene);
+  },[id,key]);
+  await waitScene('');
+  const opening=await view.evaluate(()=>window.mapArt.placements);
+  assert.equal(opening.length,1);
+  assert.equal(transfers.length,0);
+  await view.uncheck('#decodedBackground');
+  await view.uncheck('#matchSpritePng');
+  const stages={};
+  const selections=Object.entries(index[id].views).sort(([,a],[,b])=>a.order-b.order);
+  for(const [key,entry] of selections){
+   await view.selectOption('#weeklyScene',key);
+   await waitScene(key);
+   assert.ok(await view.locator('#fidelityControls').isHidden());
+   const frame=await read(work+'/'+id+'/'+key+'.json');
+   const stage={...nodes[id],platforms:frame.platforms};
+   const comparison={};
+   for(const profile of profiles){
+    await view.selectOption('#profile',profile);
+    await view.waitForFunction(profile=>window.mapArt?.ready&&window.mapArt.profile===profile,profile);
+    const pixels=await compareOpeningPixels(view,frame.png,frame[profile],stage);
+    assert.deepEqual(pixels,{png:0,rect:0},id+' '+key+' '+profile);
+    const rectangles=frame[profile].filter(d=>d.kind==='rect').length;
+    assert.ok((await view.locator('#viewportCost').innerText()).includes('矩形 '+rectangles.toLocaleString('ja-JP')+'個'));
+    comparison[profile]={rectangles,differentPixels:pixels};
+   }
+   await view.locator('main').screenshot({path:work+'/'+id+'/'+key+'.png'});
+   stages[key]={label:entry.label,move:entry.move,moveTick:entry.moveTick,comparison};
+  }
+  assert.equal(transfers.length,1);
+  const transfer=transfers[0];
+  assert.ok(transfer.url().endsWith(index[id].file));
+  const headers=transfer.headers();
+  const transferBytes=Number(headers['content-length']);
+  if(process.env.LAB_RECORDING_EXPECT_GZIP){
+   assert.equal(headers['content-encoding'],'gzip');
+   assert.ok(transferBytes<(await fs.stat(index[id].file)).size*.25);
+  }
+  const key=selections.at(-1)[0];
+  await view.setViewportSize({width:390,height:844});
+  const mobile=await view.evaluate(()=>{
+   const [a,b]=['png','rect'].map(id=>document.getElementById(id).getBoundingClientRect());
+   return a.width===b.width&&a.x===b.x&&b.y>=a.bottom&&b.right<=innerWidth;
+  });
+  assert.ok(mobile);
+  const directUrl=new URL(view.url());
+  directUrl.searchParams.set('weeklyScene',key);
+  await view.goto(directUrl.href);
+  await waitScene(key);
+  await view.selectOption('#weeklyScene','');
+  await waitScene('');
+  assert.deepEqual(await view.evaluate(()=>window.mapArt.placements),opening);
+  assert.deepEqual(errors,[]);
+  report[id]={name,approach:entrance.approach,stages,narrowViewport:mobile,returnedToOpening:true,restoredDirectLink:true,
+   transfer:{encoding:headers['content-encoding']??'identity',bytes:transferBytes,loadsDuringComparison:1}};
+  console.log(id,Object.keys(stages).length,'recordings matched');
+  await view.close();
+  await page.close();
+ }
+ await fs.writeFile(work+'/browser.json',JSON.stringify(report,null,2)+'\n');
+}finally{await browser.close()}

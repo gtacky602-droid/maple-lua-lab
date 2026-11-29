@@ -13,8 +13,8 @@ import {backgroundMeasurements} from './scenery-measurements.js';
 import {placementSignature} from './placement-signature.js';
 import {setupPlacementPosition} from './placement-position.js';
 import {setupMapNodePicker} from './map-node-picker.js';
-import {loadImageSet,drawCombatRect,drawCombatEffect,omitCombatDraw,combatOpacity} from './sprite-images.js';
-import {spriteBounds,paintSprite,rectangleCount,forEachRectangle,openingRects,drawShoukiCore} from './sprite-layers.js';
+import {loadImageSet,drawCombatRect,drawCombatRuns,drawCombatEffect,omitCombatDraw,combatOpacity} from './sprite-images.js';
+import {spriteBounds,paintSprite,paintBandedSprite,rectangleCount,forEachRectangle,openingRects,drawShoukiCore} from './sprite-layers.js';
 import {setupPlacementPicker} from './placement-picker.js';
 import {scenery,sceneryDefinitions,sceneryStatus,loadScenery} from './scenery.js';
 import {comparePlacements,liveNodeDraft,validatePlacementDraft,MAX_DRAFT_BYTES,MAX_NODE_PLACEMENTS,MAX_TOTAL_PLACEMENTS} from './placement-drafts.js';
@@ -225,10 +225,25 @@ try{
   $('species').append(new Option(shadow.name,shadow.species));
  }
  const [mechanismScenes,legendScenes,fieldScenes,stygianScenes,questPreviews,worksiteArt,fieldBattleViews]=await Promise.all([json('content/weekly-opening-parts.json'),json('content/group-legend-openings.json'),json('content/field-boss-openings.json'),json('content/stygian-openings.json'),json('content/toyac-quest-previews.json'),json('content/worksite-props.json'),liveView?json('content/field-boss-scenes.json'):{}]);
+ const recordedIndex=liveView?await json('content/weekly-recorded-scenes.json'):{};
+ const recordedAtlases=new Map();
  const weeklyScene=$('weeklyScene');
- const battleViews=id=>fieldBattleViews[id]??mechanismScenes[id]?.views;
+ const battleViews=id=>fieldBattleViews[id]??recordedIndex[id]?.views??mechanismScenes[id]?.views;
  const mechanismView=id=>battleViews(id)?.[weeklyScene.value]??mechanismScenes[id];
  let openingCamera;
+ async function loadRecording(id){
+  if(!recordedAtlases.has(id)){
+   const pending=json(recordedIndex[id].file).then(async record=>{
+    const sources=Object.values(record.frames).flatMap(frame=>frame.png.flatMap(draw=>draw.source?[draw.source]:[]));
+    return {...record,images:await loadImageSet(sources)};
+   }).then(result=>{recordedAtlases.set(id,result);return result;}).catch(error=>{
+    recordedAtlases.delete(id);
+    throw error;
+   });
+   recordedAtlases.set(id,pending);
+  }
+  return recordedAtlases.get(id);
+ }
  const festival=worksiteArt.festival;
  questPreviews[festival.node]={stages:festival.stages.map(stage=>({...stage,visible:[],focusX:480}))};
  const courseArt=new Map(),teaArt=new Map();
@@ -585,6 +600,22 @@ try{
   const revision=++renderRevision;
   const renderedDraft=placementSignature(drafts),dirty=renderedDraft!==savedSignature;if(renderedDraft!==lastRenderedDraft){lastRenderedDraft=renderedDraft;$('browserStatus').textContent=dirty?'未保存の編集があります。再読み込み前にブラウザ保存またはJSON保存してください。':cleanMessage}
   const n=node(),camera=Number($('camera').value),profile=$('profile').value,frame=sceneFrame(n,camera,gatePreview.selectedGate(),selectedSurveyPoint);
+  const recordedKey=recordedIndex[n.id]?.views[weeklyScene.value]&&weeklyScene.value;
+  const atlas=recordedKey&&recordedAtlases.get(n.id);
+  if(recordedKey&&!atlas?.frames){
+   $('fidelityControls').hidden=true;
+   window.mapArt={ready:false,node:n.id,backgroundState:'loading'};
+   $('status').textContent='戦闘の場面を読み込み中';
+   loadRecording(n.id).then(()=>{if(revision===renderRevision)render();}).catch(error=>{
+    if(revision!==renderRevision)return;
+    const retry=document.createElement('button');
+    retry.textContent='もう一度読み込む';retry.onclick=render;
+    $('status').replaceChildren('戦闘の場面を読み込めません：'+error.message+' ',retry);
+   });
+   return;
+  }
+  const recorded=atlas?.frames[recordedKey];
+  if(recorded)frame.platforms=recorded.platforms;
   const routeSuspended=Object.hasOwn(graph.suspendedRegions??{},n.region);
   showDuel(n,gatePreview.selectedGate(),profile);
   let items=liveView?liveItems:placements();
@@ -884,6 +915,29 @@ try{
     if(quality){cost.total++;if(x+dx+w>0&&x+dx<960){cost.visible++;cost.standard++}}
    }
   }
+  function paintRecorded(ctx,quality){
+   let rectangles=0;
+   for(const draw of recorded[quality]){
+    if(omitCombatDraw(draw))continue;
+    ctx.globalAlpha=combatOpacity(draw);
+    if(draw.kind==='rect_runs'){
+     rectangles+=drawCombatRuns(ctx,draw,atlas.batches[draw.batch-1]);
+    }else if(draw.kind==='rect'){
+     drawCombatRect(ctx,draw);rectangles++;
+    }else if(draw.kind==='boss_sprite'){
+     ctx.save();ctx.translate(draw.x,draw.y);
+     if(draw.rotation)ctx.rotate(draw.rotation);
+     if(draw.flip)ctx.scale(-1,1);
+     paintBandedSprite(ctx,atlas.images[draw.source],draw.box,-draw.w*(draw.anchorX??.5),
+       -draw.h*(draw.anchorY??1),draw.w,draw.h,draw.bodyBand);
+     ctx.restore();
+    }else{
+     paintMechanismMark(ctx,draw,0,0,false);
+    }
+   }
+   ctx.globalAlpha=1;
+   return rectangles;
+  }
   function paintMechanismCaptions(ctx,quality,cost){
    if(!liveView||subject.value)return;
    for(const mark of mechanismView(n.id)?.captions??[]){
@@ -977,6 +1031,14 @@ try{
   const memberRows=memberPanel.querySelector('tbody');
   memberRows.replaceChildren();
   for(const mode of ['png','rect']){const ctx=$(mode).getContext('2d');ctx.clearRect(0,0,960,540);scenery(ctx,frame,mode==='rect'?decoded:undefined,mode==='rect'&&decoded?tierTile:undefined);ctx.imageSmoothingEnabled=false;
+   if(recorded){
+    const rectangles=paintRecorded(ctx,mode==='png'||matchedSprites?'png':profile);
+    if(mode==='rect'&&!matchedSprites){
+     cost.total=cost.visible=rectangles;
+     cost.standard=recorded.standardRectangles;
+    }
+    continue;
+   }
    for(const edge of fieldGates)paintFieldGate(ctx,edge,mode==='png'||matchedSprites?null:profile,cost);
    for(const animal of liveView?wildlife[n.id]??[]:[]){
     const art=assets[animal.art];
@@ -1166,13 +1228,14 @@ try{
   const chosen=items.find(e=>e.id===selected);$('selectionStatus').textContent=chosen?`選択：${chosen.species} (${chosen.x}, ${chosen.y})`:'選択なし';for(const id of ['focusSelected','replaceSelected','copySelected','flipSelected','deleteSelected','clearSelection'])$(id).disabled=!chosen;
   $('sourceViewLabel').textContent=items.some(e=>openingPart(e)?.starTint)?'元PNG＋戦闘中の元素星':'元PNG';
   const subjects=teaProps.length?'事件帖の絵札・茶屋の道具':course?.length?'競技の道具と走者':watchSteps.length?'隠れ場所とキャラクター':liveView&&wildlife[n.id]?'水中生物':'キャラクター';
-  const matchedLabel=teaProps.length?'事件帖の道具は左右とも元PNG':course?.length?'道具と走者は左右とも元PNG':watchSteps.length?'隠れ場所とキャラは左右とも元PNG':liveView&&wildlife[n.id]?'水中生物は左右とも元PNG':'キャラは左右とも元PNG';
+  const matchedLabel=recorded?'左右とも戦闘場面の元PNG':teaProps.length?'事件帖の道具は左右とも元PNG':course?.length?'道具と走者は左右とも元PNG':watchSteps.length?'隠れ場所とキャラは左右とも元PNG':liveView&&wildlife[n.id]?'水中生物は左右とも元PNG':'キャラは左右とも元PNG';
   const costSubject=fieldBattleScene&&!items.length?(n.swim?'水中の予告の':'地面の予告の'):
    fieldGates.length?'入口とキャラクターの':surveyProps.length?'小物・キャラクターの':subjects;
   $('viewportCost').textContent=mechanismView(n.id)?.clearedQuest?'決着後の会場・勝負ゲージ 0':
-   matchedSprites?(surveyProps.length?'小物は左右とも元PNG':matchedLabel):decoded&&!cost.standard?'':viewportSummary(cost,profile,costSubject);
+   matchedSprites?(surveyProps.length?'小物は左右とも元PNG':matchedLabel):decoded&&!cost.standard?'':viewportSummary(cost,profile,recorded?'戦闘場面の':costSubject);
   const placementCost=matchedSprites?'キャラは元PNGで表示':'矩形'+cost.total.toLocaleString('ja-JP')+'個（配置全体の合計）';
-  $('status').textContent=`配置${items.length}体 ／ ${placementCost} ／ ${valid?'全個体の配置基準点が足場上':'足場外の配置あり'}`;$('undo').disabled=!(histories[n.id]?.length);$('redo').disabled=!(redos[n.id]?.length);
+  $('status').textContent=recorded?mechanismView(n.id).label:
+   `配置${items.length}体 ／ ${placementCost} ／ ${valid?'全個体の配置基準点が足場上':'足場外の配置あり'}`;$('undo').disabled=!(histories[n.id]?.length);$('redo').disabled=!(redos[n.id]?.length);
   if(liveView){
    const boss=arenaPreviews.get(n.id);
    const mechanismLabel=weeklyScene.value?mechanismView(n.id)?.label:null;
@@ -1193,7 +1256,7 @@ try{
    const rear=a.rear&&{source:a.rear.source,top:y+a.rear.bottom-a.rear.height,bottom:y+a.rear.bottom};
    return {id:e.id,source:a.source,y,hover:a.hover,height:a.h,...(a.opacity!==undefined && {opacity:a.opacity}),...(rear&&{rear})};
   });
-  window.mapArt={diff,dirty,liveView,ready:true,node:n.id,routeSuspended,nodeCount:nodes.size,camera,profile,weeklyScene:weeklyScene.value,count:items.length,shownCount:visibleItems.length,selected,editMode:$('editMode').value,placements:structuredClone(items),visuals,grounded:valid,background:background.key,backgroundFallback:!mapped,backgroundState:background.state,backgroundFile:background.file,requestedDecodedBackground:preview?.file,decodedBackgroundFile:decoded,decodedBackgroundRectangles:decoded?tier:undefined};
+  window.mapArt={diff,dirty,liveView,ready:true,node:n.id,routeSuspended,recordedScene:recordedKey||undefined,nodeCount:nodes.size,camera,profile,weeklyScene:weeklyScene.value,count:items.length,shownCount:visibleItems.length,selected,editMode:$('editMode').value,placements:structuredClone(items),visuals,grounded:valid,background:background.key,backgroundFallback:!mapped,backgroundState:background.state,backgroundFile:background.file,requestedDecodedBackground:preview?.file,decodedBackgroundFile:decoded,decodedBackgroundRectangles:decoded?tier:undefined};
  }
  function remember(id){const history=histories[id]??=[];history.push(structuredClone(drafts.nodes[id]??[]));if(history.length>100)history.shift();delete redos[id]}
  function restoreHistory(from,to){

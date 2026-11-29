@@ -1,0 +1,904 @@
+{
+  "browser": {
+    "andrius-wolf-ring": {
+      "approach": [
+        "mond-road"
+      ],
+      "name": "andrius",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "ice-floor": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3731
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 8745
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 14397
+            }
+          },
+          "label": "覚醒・氷柱と冷気床",
+          "move": "WA09",
+          "moveTick": 133
+        },
+        "ice-tell": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3729
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 8743
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 14395
+            }
+          },
+          "label": "覚醒・氷柱落下の予告",
+          "move": "WA09",
+          "moveTick": 104
+        },
+        "phantom-hit": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7505
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17292
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 28291
+            }
+          },
+          "label": "氷影の疾走・接触",
+          "move": "WA11",
+          "moveTick": 94
+        },
+        "phantom-run": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7505
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 17292
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 28291
+            }
+          },
+          "label": "氷影の疾走",
+          "move": "WA11",
+          "moveTick": 81
+        },
+        "phantom-tell": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4003
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9147
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 14941
+            }
+          },
+          "label": "氷影の疾走・予告",
+          "move": "WA11",
+          "moveTick": 55
+        },
+        "roar-first": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4055
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9199
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 14993
+            }
+          },
+          "label": "北風の咆哮・一波目",
+          "move": "WA10",
+          "moveTick": 109
+        },
+        "roar-second": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4055
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9199
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 14993
+            }
+          },
+          "label": "北風の咆哮・二波目",
+          "move": "WA10",
+          "moveTick": 139
+        },
+        "roar-tell": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4055
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9199
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 14993
+            }
+          },
+          "label": "北風の咆哮・予告",
+          "move": "WA10",
+          "moveTick": 45
+        },
+        "roar-third": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4047
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 9191
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 14985
+            }
+          },
+          "label": "北風の咆哮・三波目",
+          "move": "WA10",
+          "moveTick": 169
+        }
+      },
+      "transfer": {
+        "bytes": 378933,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    },
+    "dvalin-sky-arena": {
+      "approach": [
+        "mond-wp-24",
+        "sites-hunt-7111"
+      ],
+      "name": "dvalin",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "bite-strike": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4477
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10320
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 16289
+            }
+          },
+          "label": "噛みつき",
+          "move": "WD02",
+          "moveTick": 95
+        },
+        "bite-tell": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4477
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10320
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 16289
+            }
+          },
+          "label": "前脚を残して首を引く",
+          "move": "WD02",
+          "moveTick": 71
+        },
+        "crystal-fall": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2971
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6944
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10833
+            }
+          },
+          "label": "首を落としてダウン",
+          "move": "WD08",
+          "moveTick": 20
+        },
+        "crystal-hit": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3082
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7207
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 11227
+            }
+          },
+          "label": "首の結晶に命中",
+          "move": "WD08",
+          "moveTick": 43
+        },
+        "crystal-open": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3082
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7207
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 11227
+            }
+          },
+          "label": "結晶の露出・1回目",
+          "move": "WD08",
+          "moveTick": 42
+        },
+        "crystal-rise": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3082
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7207
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 11227
+            }
+          },
+          "label": "首と翼を起こす",
+          "move": "WD08",
+          "moveTick": 439
+        },
+        "crystal-step": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2971
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6944
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10833
+            }
+          },
+          "label": "最初の踏み場に着地",
+          "move": "WD08",
+          "moveTick": 14
+        },
+        "dive-rise": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2699
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6207
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10042
+            }
+          },
+          "label": "突進から上昇",
+          "move": "WD01",
+          "moveTick": 113
+        },
+        "dive-strike": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2713
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6221
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10056
+            }
+          },
+          "label": "翼をしならせて突進",
+          "move": "WD01",
+          "moveTick": 84
+        },
+        "dive-tell": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2713
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6221
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10056
+            }
+          },
+          "label": "急降下へ向けて傾く",
+          "move": "WD01",
+          "moveTick": 52
+        },
+        "floor": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3589
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 8080
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12878
+            }
+          },
+          "label": "危険床と安全な足場",
+          "move": "idle",
+          "moveTick": 0
+        },
+        "step-lower": {
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2971
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 6944
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 10833
+            }
+          },
+          "label": "足元の床まで降下中",
+          "move": "WD08",
+          "moveTick": 500
+        }
+      },
+      "transfer": {
+        "bytes": 445420,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    }
+  },
+  "lua": {
+    "andrius-wolf-ring": {
+      "atlasFrames": 9,
+      "boss": "boss-29020101",
+      "bytes": 1972951,
+      "controller": "andrius",
+      "damage": 900,
+      "elapsed": 50.033333333330496,
+      "events": {},
+      "expertClears": [
+        1,
+        2
+      ],
+      "hits": 6,
+      "hpLossDuringLateCasts": {
+        "WA09": [
+          {
+            "hpLost": 18,
+            "tick": 168
+          }
+        ],
+        "WA10": [
+          {
+            "hpLost": 12,
+            "tick": 108
+          },
+          {
+            "hpLost": 12,
+            "tick": 168
+          }
+        ],
+        "WA11": [
+          {
+            "hpLost": 18,
+            "tick": 94
+          }
+        ]
+      },
+      "hpRemaining": 0,
+      "loadout": {
+        "attack": [
+          259,
+          4
+        ],
+        "maxHp": [
+          356,
+          150
+        ],
+        "removed": [
+          602
+        ],
+        "sold": [
+          506,
+          508,
+          509,
+          500,
+          665,
+          667,
+          911,
+          913
+        ],
+        "weapon": "SW07"
+      },
+      "maxHp": 900,
+      "moves": [
+        {
+          "id": "WA01",
+          "tick": 49
+        },
+        {
+          "id": "WA02",
+          "tick": 187
+        },
+        {
+          "id": "WA03",
+          "tick": 343
+        },
+        {
+          "id": "WA04",
+          "tick": 559
+        },
+        {
+          "id": "WA05",
+          "tick": 763
+        },
+        {
+          "id": "WA06",
+          "tick": 955
+        },
+        {
+          "id": "WA07",
+          "tick": 1579
+        },
+        {
+          "id": "WA08",
+          "tick": 1819
+        },
+        {
+          "id": "WA09",
+          "tick": 2227
+        },
+        {
+          "id": "WA10",
+          "tick": 2563
+        },
+        {
+          "id": "WA11",
+          "tick": 2815
+        }
+      ],
+      "node": "andrius-wolf-ring",
+      "packedBatches": 9,
+      "partyHp": [
+        107,
+        0
+      ],
+      "phases": [
+        {
+          "id": "P1",
+          "tick": 0
+        },
+        {
+          "id": "INTERLUDE",
+          "tick": 955
+        },
+        {
+          "id": "P2",
+          "tick": 1578
+        },
+        {
+          "id": "finished",
+          "tick": 3002
+        }
+      ],
+      "source": "earned-andrius-rematch/first-expert-save.json",
+      "sourceSha256": "598f2e7d3a954d7c158bd5c972388556f9318ba33caee15575d55aa55e839228",
+      "status": "clear",
+      "ticks": 3002
+    },
+    "dvalin-sky-arena": {
+      "atlasFrames": 12,
+      "bossHp": 600,
+      "breaks": 7,
+      "bytes": 2283467,
+      "case": "dvalin-hit-first",
+      "checkpointSha256": null,
+      "completedWindows": [
+        {
+          "damage": 96,
+          "landed": true,
+          "number": 1
+        },
+        {
+          "damage": 96,
+          "landed": true,
+          "number": 2
+        },
+        {
+          "damage": 102,
+          "landed": true,
+          "number": 3
+        },
+        {
+          "damage": 100,
+          "landed": true,
+          "number": 4
+        },
+        {
+          "damage": 96,
+          "landed": true,
+          "number": 5
+        },
+        {
+          "damage": 98,
+          "landed": true,
+          "number": 6
+        }
+      ],
+      "controller": "dvalin",
+      "expertClears": [
+        1,
+        2
+      ],
+      "floorRewarningTick": null,
+      "hazardZones": [
+        1,
+        2
+      ],
+      "label": "最初の露出で結晶を攻撃",
+      "loadout": {
+        "attack": [
+          7,
+          4
+        ],
+        "maxHp": [
+          356,
+          150
+        ],
+        "removed": [
+          602
+        ],
+        "sold": [
+          1204,
+          1196
+        ],
+        "weapon": "SW04"
+      },
+      "moves": [
+        "WD01",
+        "WD02",
+        "WD03",
+        "WD04",
+        "WD05",
+        "WD06",
+        "WD07",
+        "WD08"
+      ],
+      "packedBatches": 366,
+      "padLandings": [
+        {
+          "moveTick": 14,
+          "window": 1
+        },
+        {
+          "moveTick": 26,
+          "window": 2
+        },
+        {
+          "moveTick": 27,
+          "window": 3
+        },
+        {
+          "moveTick": 26,
+          "window": 4
+        },
+        {
+          "moveTick": 27,
+          "window": 5
+        },
+        {
+          "moveTick": 26,
+          "window": 6
+        },
+        {
+          "moveTick": 27,
+          "window": 7
+        }
+      ],
+      "reward": {
+        "first": false,
+        "mora": 1538640,
+        "xp": 18999684
+      },
+      "source": "earned-dvalin/first/dvalin-complete.json",
+      "sourceSha256": "acf51fcb979fcb4cee0a1535481f09ac043cd077913ca4597f1b8751f613eab8",
+      "survivingHp": [
+        344,
+        0
+      ],
+      "ticks": 11188
+    }
+  },
+  "summary": {
+    "arenas": 2,
+    "lightRectangleReductionPercent": {
+      "max": 74.09517193469955,
+      "median": 72.95404522110319,
+      "min": 72.13076564683958
+    },
+    "openingRegressionArenas": [
+      "dvalin",
+      "andrius",
+      "shouki"
+    ],
+    "profilesCompared": 3,
+    "returnedExpertClears": 2,
+    "sceneProfilePairs": 63,
+    "scenes": 21
+  }
+}

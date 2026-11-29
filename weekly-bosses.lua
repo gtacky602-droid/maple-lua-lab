@@ -323,9 +323,10 @@ return function(C,configs,controllers)
   end
   return s
  end
- function C.captureWeeklyScenery(s,mode,profile)
+ function C.captureWeeklyScenery(s,mode,profile,packed)
   local slot,spec=C.currentWeeklyBoss(s)
   local f={draws={},weeklyBoss={}}
+  if packed and mode=='rect' then f.rectIndex,f.rectBatches={},{} end
   if slot then controllers[spec.controller].observe(f,s,slot,spec,mode,profile) end
   return f
  end
