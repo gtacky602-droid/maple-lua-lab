@@ -1,7 +1,8 @@
 return function(C,mode,fields)
  local action,frame,credit=C.action,C.frame,C.creditDefeat
- local respawn=mode=='respawn' or mode=='combined'
- local patrol=mode=='patrol' or mode=='combined'
+ local behavior=mode:gsub('^late%-','')
+ local respawn=behavior=='respawn' or behavior=='combined'
+ local patrol=behavior=='patrol' or behavior=='combined'
 
  function C.applyHuntPaceTrial(s,e,n,placement)
   local rule=respawn and fields[n.id]

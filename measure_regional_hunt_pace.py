@@ -4,7 +4,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
-from runtime import HUNT_PACE_TRIALS, ROOT, native, runtime
+from runtime import ROOT, native, runtime
 from savegame import validate_save
 from test_earned_hunts import CHASE
 from tools.waypoint_test import TrailWalk
@@ -45,8 +45,14 @@ def measure(lua, core, graph, fixture, mode, duration, begin_kill_count, end_kil
         assert state.story.node == destination, (state.story.node, destination, state.storyNotice)
 
     def enter():
-        warp(parent)
-        trail.cross(node)
+        if fixture.get('entryRoute') and state.story.node != parent:
+            warp(hub)
+            for stage in fixture['entryRoute']:
+                trail.cross(stage)
+        else:
+            warp(parent)
+            trail.cross(node)
+        assert state.story.node == node
         if start_x is not None:
             trail.approach(start_x, 480, 'hunt starting point')
 
@@ -137,7 +143,10 @@ def measure(lua, core, graph, fixture, mode, duration, begin_kill_count, end_kil
         runs.append(row)
         assert len(runs) < 80, 'Repeated zero-length outings'
 
-    elapsed = state.t-start
+    # No bout runs past the sample window. An inventory trip can finish after it.
+    # Its out-of-window tail never contributes to the rate denominator.
+    elapsed = min(state.t, limit)-start
+    last_trip_tail = round(max(0, state.t-limit), 2)
     kills = sum(row['kills'] for row in runs)
     assert state.returns>=defeats
     assert sum(actor_kills) == kills, (node,mode,actor_kills,kills)
@@ -152,6 +161,8 @@ def measure(lua, core, graph, fixture, mode, duration, begin_kill_count, end_kil
         distinctDefeatedSpawns=len(defeated_spawns), playerXRange=[round(min_x,1),round(max_x,1)],
         runs=runs,
     )
+    if last_trip_tail:
+        result['secondsFinishingTripAfterWindow'] = last_trip_tail
     if daily:
         status = state.daily.ledger.activeSlots[1]
         count = status.count
@@ -172,12 +183,8 @@ def measure(lua, core, graph, fixture, mode, duration, begin_kill_count, end_kil
     return proof, result
 
 
-def main(directory, output, duration, draft_hp, trial):
-    lua, core = runtime(hunt_pace_trial=trial if trial!='standard' else None)
-    if draft_hp:
-        apply_hp = lua.execute((ROOT/'field-balance.lua').read_text(encoding='utf8'))
-        apply_hp(core, lua.table_from(read(ROOT/'content/field-balance-draft.json'), recursive=True))
-    begin_kill_count, end_kill_count = lua.execute("""
+def kill_counter(lua, core):
+    return lua.execute("""
         return function(C)
             local tracked, counts
             local credit = C.creditDefeat
@@ -198,6 +205,14 @@ def main(directory, output, duration, draft_hp, trial):
             end
         end
     """)(core)
+
+
+def main(directory, output, duration, draft_hp, trial):
+    lua, core = runtime(hunt_pace_trial=trial if trial!='standard' else None)
+    if draft_hp:
+        apply_hp = lua.execute((ROOT/'field-balance.lua').read_text(encoding='utf8'))
+        apply_hp(core, lua.table_from(read(ROOT/'content/field-balance-draft.json'), recursive=True))
+    begin_kill_count, end_kill_count = kill_counter(lua, core)
     graph_path = ROOT/'content/story-graph.json'
     graph = {node['id']:node for node in read(graph_path)['nodes']}
     trial_fields = read(ROOT/'content/hunt-pace-trial.json')['fields'] if trial else None
@@ -256,7 +271,7 @@ if __name__ == '__main__':
     parser.add_argument('--checkpoints', type=Path, default=ROOT/'work/regional-hunt-pace')
     parser.add_argument('--output', type=Path)
     parser.add_argument('--draft-hp', action='store_true', help='Apply only the ordinary enemy HP preset')
-    parser.add_argument('--hunt-trial',choices=('standard', *HUNT_PACE_TRIALS),help='Measure the three pace trial fields and their daily contracts')
+    parser.add_argument('--hunt-trial',choices=('standard', 'respawn', 'patrol', 'combined'),help='Measure the three pace trial fields and their daily contracts')
     parser.add_argument('--seconds', type=int, default=300)
     args = parser.parse_args()
     if args.seconds <= 0:
