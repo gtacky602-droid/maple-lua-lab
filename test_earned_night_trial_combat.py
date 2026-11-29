@@ -125,7 +125,7 @@ def solo_boundaries(trip, spec, entrance, pillar, output):
                 wipeSeconds=round(state.t-elapsed,2), returnedY=pillar.get('y',480), retryFullHp=True)
 
 
-def replay(engine, spec, output):
+def replay(engine, spec, output, *, before_entry=None, capture=None):
     source = LEVEL_SAVES[spec['level']]
     trip = SurveyJourney(source,engine,select_traveler=True)
     state = trip.state
@@ -144,6 +144,8 @@ def replay(engine, spec, output):
     guide = trip.guide(arena)
     assert guide['status']=='ready' and guide['stops'][-1]['mode']=='night'
     pillar = next(e for e in nodes[entrance]['exits'] if e['to']==arena)
+    if before_entry:
+        before_entry(trip, entrance)
     if nodes[arena].get('travelerTrial'):
         solo = solo_boundaries(trip, spec, entrance, pillar, output)
     else:
@@ -153,7 +155,7 @@ def replay(engine, spec, output):
     returns = state.returns
     before = trip.totals() + (state.mora,)
     slot = state.fieldSlots[spec['id']]
-    attacks = observe_moves(trip, slot, spec)
+    attacks = observe_moves(trip, slot, spec, capture)
     defeat(trip, slot, returns)
     xp = int(LEVELS[spec['level']-1]['normal_enemy_base_exp']*RUNTIME_EXP['roles']['field_boss']+.5)
     assert trip.totals() == (before[0]+1,before[1]+xp,returns) and state.mora == before[3]+spec['mora']
