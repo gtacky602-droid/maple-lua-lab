@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
 import {captureRectTransfer} from './tools/browser_rect_transfer.mjs';
+import {waypointDriver} from './tools/browser_waypoint_test.mjs';
 
 const browser=await chromium.launch({headless:true,channel:'chrome',args:['--disable-gpu']});
 const page=await browser.newPage({viewport:{width:1240,height:940}});
@@ -12,6 +14,7 @@ const recordKey='farka:'+difficulty;
 const {matches}=JSON.parse(await fs.readFile('content/stygian-matches.json','utf8'));
 const mode=matches.farka.modes.find(row=>row.id===difficulty);
 const prefix=(process.env.LAB_WEEKLY_EVIDENCE||'evidence')+'/stygian-farka'+(hitChain?'-hard':'');
+const earned=process.env.LAB_FARKA_EARNED_SAVE;
 const canvas=page.locator('#game'),errors=[];
 const wait=(fn,arg,timeout=95000)=>page.waitForFunction(fn,arg,{timeout});
 const frame=()=>page.evaluate(()=>window.lab.frame);
@@ -33,17 +36,77 @@ async function portal(node,x){
  await wait(node=>window.lab.frame.story.node===node,node);
 }
 
+async function startFromEarnedSave(){
+ const raw=await fs.readFile(earned);
+ const save=JSON.parse(raw);
+ const graph=JSON.parse(await fs.readFile('content/story-graph.json','utf8'));
+ const drive=waypointDriver(page,Object.fromEntries(graph.nodes.map(node=>[node.id,node])));
+ const atlas=page.locator('#worldAtlas');
+ const panel=page.locator('#atlasBossCommissions');
+ const reports=Object.values(save.story.quests).filter(q=>q.status==='complete').length;
+ assert.equal(save.progression.level,200);
+ assert.equal(save.story.quests[quest],undefined);
+ assert.equal(save.endgame.stygian?.[recordKey],undefined);
+ await page.locator('#importSave').setInputFiles(earned);
+ await drive.waitNode(save.story.node);
+ assert.deepEqual((await frame()).progression,save.progression);
+
+ const open=async()=>{
+  await canvas.click();
+  await page.keyboard.press('KeyM');
+  await atlas.waitFor();
+  await page.locator('#atlasRegion').selectOption('region-01');
+  await wait(()=>window.lab.frame.worldMap?.region==='region-01');
+  await page.locator('#atlasLayer').selectOption('boss');
+  await page.locator('#atlasField').selectOption(arena);
+  await wait(id=>window.lab.frame.worldMap?.selected?.id===id,arena);
+ };
+ const close=async()=>{
+  await page.keyboard.press('Escape');
+  await atlas.waitFor({state:'hidden'});
+ };
+ await open();
+ assert.match(await panel.textContent(),/双剣の鍛錬.*未受注/s);
+ await panel.getByRole('button',{name:'モンド・城門広場までの道順'}).click();
+ await wait(id=>window.lab.frame.worldMap?.selected?.id===id,hub);
+ const questHubGuide=(await frame()).worldMap.guide;
+ assert.equal(questHubGuide.stops.at(-1)?.id,hub);
+ await atlas.screenshot({path:prefix+'-quest-route.png'});
+ await close();
+ await drive.warp(hub);
+ await drive.accept(quest);
+ await open();
+ assert.match(await panel.textContent(),/双剣の鍛錬.*進行中/s);
+ const guide=(await frame()).worldMap.guide;
+ assert.equal(guide.status,'ready');
+ assert.deepEqual(guide.stops.map(stop=>[stop.id,stop.mode]),[[arena,'walk']]);
+ await close();
+ await drive.cross(arena);
+ return {
+  sourceSha256:createHash('sha256').update(raw).digest('hex'),
+  arrival:save.story.node,
+  priorReports:reports,
+  atlasTrip:drive.journeys,
+  questHubGuide:questHubGuide.stops.map(({id,mode})=>({id,mode})),
+ };
+}
+
+let earnedProof;
 try{
  await page.goto(process.env.LAB_URL||'http://127.0.0.1:8961/');
  await wait(()=>window.lab?.frame);
- await page.evaluate(raw=>localStorage.setItem('maple-lua-lab.checkpoint.v1',raw),
-  await fs.readFile(hitChain?'work/stygian-farka-hard-gear.json':'work/stygian-farka-gear.json','utf8'));
- await page.locator('#loadProgress').click();
- await wait(node=>window.lab.frame.story?.node===node,hub);
  const row=page.locator('[data-quest="'+quest+'"]');
- await row.getByRole('button',{name:'受注',exact:true}).click();
- await wait(q=>window.lab.frame.story.quests[q]?.status==='active',quest);
- await portal(arena,295);
+ if(earned){
+  earnedProof=await startFromEarnedSave();
+ }else{
+  await page.evaluate(raw=>localStorage.setItem('maple-lua-lab.checkpoint.v1',raw),
+  await fs.readFile(hitChain?'work/stygian-farka-hard-gear.json':'work/stygian-farka-gear.json','utf8'));
+  await page.locator('#loadProgress').click();
+  await wait(node=>window.lab.frame.story?.node===node,hub);
+  await row.getByRole('button',{name:'受注',exact:true}).click();
+  await wait(q=>window.lab.frame.story.quests[q]?.status==='active',quest);
+  await portal(arena,295);
+ }
  const background=await page.evaluate(async()=>{
   const {backgroundReady,sceneryStatus}=await import('./scenery.js');await backgroundReady;
   return sceneryStatus(window.lab.frame);
@@ -51,7 +114,7 @@ try{
  assert.deepEqual([background.key,background.state],['dualCourt','ready']);
  await wait(()=>document.getElementById('stygianMode').options.length===4);
  await page.locator('#stygianMode').selectOption('extreme');
- assert.ok(await page.locator('#stygianStart').isDisabled());
+ assert.equal(await page.locator('#stygianStart').isDisabled(),!earned);
  await page.locator('#stygianMode').selectOption(difficulty);
  await page.locator('#stygianSet').selectOption('troupe');
  await page.locator('#stygianStart').click();
@@ -220,12 +283,13 @@ try{
  assert.ok(chainText.includes(hitChain?'高い風 29ダメージ':'クロス二撃目 無傷'));
  await page.locator('#stygianBattle').screenshot({path:prefix+'-chain-result.png'});
  await page.evaluate(()=>{window.fkTrail.allowFinish=true;});
- await allyFire.click();
+ if(!earned)await allyFire.click();
  await canvas.click();
  await wait(()=>window.lab.frame.endgameRun?.status==='clear');
  const victory=await frame(),trail=await page.evaluate(()=>window.fkTrail);
  assert.deepEqual(trail.stages,[1,2,3]);
- assert.ok(trail.dual&&trail.landedAttack&&trail.burstLow&&trail.burstHigh&&trail.chainRecovery);
+ assert.ok(trail.dual&&trail.burstLow&&trail.burstHigh&&trail.chainRecovery);
+ if(!earned)assert.ok(trail.landedAttack);
  assert.equal(trail.dirs.length,2);
  assert.equal(trail.firstChain,hitChain?'B':'A');
  assert.deepEqual(trail.burstContacts,[]);
@@ -248,9 +312,15 @@ try{
  await page.locator('#loadProgress').click();
  await wait(q=>window.lab.frame.story?.quests[q]?.status==='complete',quest);
  assert.deepEqual((await frame()).endgame.stygian[recordKey],victory.endgame.stygian[recordKey]);
+ if(earnedProof){
+  const restored=await frame();
+  earnedProof.restoredReports=Object.values(restored.story.quests).filter(q=>q.status==='complete').length;
+  assert.equal(earnedProof.restoredReports,earnedProof.priorReports+1);
+  earnedProof.clearReward=victory.endgameRun.matchReward;
+ }
  assert.deepEqual(errors,[]);
  await fs.writeFile(prefix+'-browser.json',JSON.stringify({background,difficulty,clear:true,trail,questReportSaveRestore:true,
-  viewport390:true,chainText,damage,commands:{png:original.commands,standard:standard.commands,light:light.commands},
+  viewport390:true,chainText,damage,earnedSave:earnedProof,commands:{png:original.commands,standard:standard.commands,light:light.commands},
   transfer:{plainDraws:light.draws.length,packedDraws:packed.snapshot.draws.length,plainGzip:plain.gzipBytes,
    packedGzip:packed.gzipBytes,identicalCanvas:true,rotatedPaletteCanvasIdentical},errors},null,2)+'\n');
  console.log(`Farka Chrome: chain ${chain.variant}, damage ${damage.join('/')}, two swords, reward and save passed`);
