@@ -123,9 +123,8 @@ def build():
             'entity_ids': [], 'status': 'not_implemented', 'action': None, 'grouping': 'original_design',
             'evidence': [entry.get('source', original['source'])], 'remaining': ['完成ドット絵・台詞', '4難度・報酬', 'マルチ・記録'],
         })
-    # Optional legends use the atlas and the coverage ledger's own registry.
-    optional = {entry['encounter_id'] for entry in read_json('design/world/encounters.json')['legends']}
-    worklist_fields = fields.keys() - optional
+    legends = {entry['encounter_id']: entry for entry in read_json('design/world/encounters.json')['legends']}
+    worklist_fields = fields.keys() - legends.keys()
     unknown = (details.keys() | worklist_fields | weeklies.keys() | stygian.keys()) - {row['id'] for row in rows}
     if unknown:
         raise ValueError(f'Encounter details refer to unknown IDs: {sorted(unknown)}')
@@ -174,6 +173,23 @@ def build():
             row[key] = value
 
     roster_review = apply_roster_review(rows, review)
+    legend_routes = []
+    for id, spec in fields.items():
+        if id not in legends:
+            continue
+        node = nodes[spec['node']]
+        design = legends[id]
+        aliases = list(dict.fromkeys(alias for alias in (design.get('name'), design.get('source_enemy_base'))
+                                     if alias and alias != spec['name']))
+        route = {
+            'id': id, 'name': spec['name'], 'kind': 'legend',
+            'fieldNode': node['id'], 'fieldEntrance': f"{node['name']}（Lv{node['level']}）",
+        }
+        if aliases:
+            route['aliases'] = aliases
+        if node['id'] in suspended_nodes:
+            route['suspendedRegion'] = node['region']
+        legend_routes.append(route)
     return {
         'version': 1, 'snapshot_commit': source['snapshot_commit'], 'complete_roster_verified': False,
         'warning': '未実装の戦闘は制作中。ゲーム内の冒険の証との照合は未実施。',
@@ -183,6 +199,7 @@ def build():
             'partial': sum(row['status'] == 'partial' for row in rows), 'complete': 0,
         },
         'encounters': rows,
+        'legend_routes': legend_routes,
     }
 
 

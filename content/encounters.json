@@ -2784,5 +2784,565 @@
       },
       "review_note": "四段階の一ゲージ戦。個別HPと共有Life、ペア全滅時の有限復活、回収と安全門、四難度の報酬と個人記録を試す。"
     }
+  ],
+  "legend_routes": [
+    {
+      "id": "legend-liyue_rulers_of_chizhang_mountains",
+      "name": "赤璋巡岳府君・移即と天虞",
+      "kind": "legend",
+      "fieldNode": "chizhang-legend-terrace",
+      "fieldEntrance": "赤璋の丘・移即と天虞の挑戦場（Lv95）",
+      "aliases": [
+        "赤璋巡岳府君",
+        "ヴィシャップ・岩（炎覚醒・氷覚醒の2体）"
+      ]
+    },
+    {
+      "id": "legend-fontaine_cineas",
+      "name": "シネアス",
+      "kind": "legend",
+      "fieldNode": "cineas-legend-chamber",
+      "fieldEntrance": "往日の海・シネアスの石床（Lv160）",
+      "aliases": [
+        "アビサルヴィシャップ・原種"
+      ]
+    },
+    {
+      "id": "legend-fontaine_vivianne_of_the_lake",
+      "name": "湖辺のヴィヴィアン",
+      "kind": "legend",
+      "fieldNode": "vivianne-legend-bank",
+      "fieldEntrance": "フォンテーヌ廷北・ヴィヴィアンの湖岸（Lv100）",
+      "aliases": [
+        "濁水噴出の幻霊"
+      ]
+    },
+    {
+      "id": "legend-fontaine_ninianne_of_the_lake",
+      "name": "湖辺のニニアン",
+      "kind": "legend",
+      "fieldNode": "ninianne-legend-bank",
+      "fieldEntrance": "西岬・ニニアンの湧水棚（Lv100）",
+      "aliases": [
+        "濁水粉砕の幻霊"
+      ]
+    },
+    {
+      "id": "legend-fontaine_yseut",
+      "name": "イゾルト",
+      "kind": "legend",
+      "fieldNode": "yseut-legend-court",
+      "fieldEntrance": "西の丘・巡視の訓練場（Lv100）",
+      "aliases": [
+        "ファデュイ・氷霜の従者"
+      ]
+    },
+    {
+      "id": "legend-fontaine_automated_supercomputing_field_generator",
+      "name": "自律スーパー・コンピューティング型力場生成装置",
+      "kind": "legend",
+      "fieldNode": "gravity-device-legend-terrace",
+      "fieldEntrance": "北の岩道・力場試験の台地（Lv100）",
+      "aliases": [
+        "マシナリー・演算力増幅器"
+      ]
+    },
+    {
+      "id": "legend-fontaine_rocky_avildsen",
+      "name": "ロッキー・アヴィルドセン",
+      "kind": "legend",
+      "fieldNode": "rocky-legend-ledge",
+      "fieldEntrance": "東の滝・岩棚の練武場（Lv100）",
+      "aliases": [
+        "宝盗団（格闘の特殊個体）"
+      ]
+    },
+    {
+      "id": "legend-fontaine_liam",
+      "name": "リアム",
+      "kind": "legend",
+      "fieldNode": "liam-legend-pond",
+      "fieldEntrance": "東端の崖・薬瓶の池畔（Lv100）",
+      "aliases": [
+        "宝盗団（薬剤を投擲する特殊個体）"
+      ]
+    },
+    {
+      "id": "legend-fontaine_deianeira_of_snezhevna",
+      "name": "スネージヴナのディアンナラ",
+      "kind": "legend",
+      "fieldNode": "deianeira-legend-lab",
+      "fieldEntrance": "東の島・水中研究室の乾いた床（Lv100）",
+      "aliases": [
+        "ファデュイ・烈風の従者"
+      ]
+    },
+    {
+      "id": "legend-fontaine_ocean_circuit_judge",
+      "name": "オーシャン巡回法官",
+      "kind": "legend",
+      "fieldNode": "ocean-judge-legend-pool",
+      "fieldEntrance": "中央湖・巡回法官の水底（Lv100）",
+      "aliases": [
+        "重甲ヤドカニ"
+      ]
+    },
+    {
+      "id": "legend-fontaine_iron_viscount",
+      "name": "鉄皮の子爵",
+      "kind": "legend",
+      "fieldNode": "iron-viscount-legend-pool",
+      "fieldEntrance": "ベリル地下・鉄皮の子爵の水洞（Lv100）",
+      "aliases": [
+        "重甲ヤドカニ"
+      ]
+    },
+    {
+      "id": "legend-fontaine_fairy_knight_twins",
+      "name": "双生妖精の騎士",
+      "kind": "legend",
+      "fieldNode": "fairy-knight-twins-legend-court",
+      "fieldEntrance": "サラシア海原・妖精の騎士の水路（Lv100）",
+      "aliases": [
+        "狩猟刀エイ（2体）"
+      ]
+    },
+    {
+      "id": "legend-fontaine_swords_of_the_gorge",
+      "name": "深谷の剣",
+      "kind": "legend",
+      "fieldNode": "swords-of-the-gorge-legend-rift",
+      "fieldEntrance": "タラッタ海底谷・深谷の剣の割れ目（Lv100）",
+      "aliases": [
+        "狩猟刀エイ（2体）"
+      ]
+    },
+    {
+      "id": "legend-fontaine_fading_veteran",
+      "name": "消えゆく老兵",
+      "kind": "legend",
+      "fieldNode": "fading-veteran-legend-wreck",
+      "fieldEntrance": "エルトン海溝・老兵の沈船跡（Lv100）",
+      "aliases": [
+        "プクプク獣"
+      ]
+    },
+    {
+      "id": "legend-fontaine_dobharcu_lord_of_the_hidden",
+      "name": "隠者の王・ドアーチュ",
+      "kind": "legend",
+      "fieldNode": "dobharcu-legend-garden",
+      "fieldEntrance": "希望の道・隠者の水庭（Lv100）",
+      "aliases": [
+        "プクプク獣"
+      ]
+    },
+    {
+      "id": "legend-fontaine_luachra_the_brilliant",
+      "name": "極彩色のルケア",
+      "kind": "legend",
+      "fieldNode": "luachra-legend-shelf",
+      "fieldEntrance": "リフィー・ルケアの彩り棚（Lv100）",
+      "aliases": [
+        "チェルビックアプリシア"
+      ]
+    },
+    {
+      "id": "legend-fontaine_chassanion",
+      "name": "シャサニョン",
+      "kind": "legend",
+      "fieldNode": "chassanion-legend-bubble-room",
+      "fieldEntrance": "モルテ・シャサニョンの泡室（Lv100）",
+      "aliases": [
+        "ボウシクラゲ"
+      ]
+    },
+    {
+      "id": "legend-fontaine_mageblade_corrouge",
+      "name": "魔剣クルージュ",
+      "kind": "legend",
+      "fieldNode": "erinnyes-corrouge-cleft",
+      "fieldEntrance": "エリニュスの根・クルージュの割れ目（Lv100）",
+      "aliases": [
+        "ボウシクラゲ"
+      ]
+    },
+    {
+      "id": "legend-natlan_sappho",
+      "name": "波のジャプー",
+      "kind": "legend",
+      "fieldNode": "tepeakak-sappho-bank",
+      "fieldEntrance": "テペアカク坂・ジャプーの演奏場（Lv112）",
+      "aliases": [
+        "コホラ竜戦士・裂波のスロワー"
+      ]
+    },
+    {
+      "id": "legend-natlan_polychrome_tristars",
+      "name": "異色三連星",
+      "kind": "legend",
+      "fieldNode": "witztli-tristars-camp",
+      "fieldEntrance": "ウィッツトリの丘・三連星の野営場（Lv120）",
+      "aliases": [
+        "ファデュイ先遣隊・氷銃重衛士／雷ハンマー前鋒軍／炎銃遊撃兵"
+      ]
+    },
+    {
+      "id": "legend-natlan_balachko",
+      "name": "バラチコ",
+      "kind": "legend",
+      "fieldNode": "toyac-balachko-inner-cave",
+      "fieldEntrance": "アメヤルコの水域・格子奥の岩室（Lv120）",
+      "aliases": [
+        "ファデュイ・デットエージェント・炎"
+      ]
+    },
+    {
+      "id": "legend-natlan_cocijo",
+      "name": "コシーホ",
+      "kind": "legend",
+      "fieldNode": "toyac-cocijo-stone-ring",
+      "fieldEntrance": "アメヤルコの水域・コシーホの石広場（Lv116）",
+      "aliases": [
+        "テントガメ"
+      ]
+    },
+    {
+      "id": "legend-natlan_undead",
+      "name": "アンデッド",
+      "kind": "legend",
+      "fieldNode": "night-trial-undead",
+      "fieldEntrance": "夜魂の試練・アンデッド（Lv118）",
+      "aliases": [
+        "カピバラ"
+      ]
+    },
+    {
+      "id": "legend-natlan_chimalli",
+      "name": "シェマリの陰",
+      "kind": "legend",
+      "fieldNode": "night-trial-chimalli",
+      "fieldEntrance": "夜魂の試練・シェマリの陰（Lv116）",
+      "aliases": [
+        "噴流・大霊の化身"
+      ]
+    },
+    {
+      "id": "legend-natlan_tlatzacuilotl",
+      "name": "トゥラカルワスクアウィトゥル",
+      "kind": "legend",
+      "fieldNode": "night-trial-tlatzacuilotl",
+      "fieldEntrance": "夜魂の試練・トゥラカルワスクアウィトゥル（Lv112）",
+      "aliases": [
+        "テペトル竜戦士・砕岩のブレード"
+      ]
+    },
+    {
+      "id": "legend-natlan_ichcahuipilli",
+      "name": "イチカウイピリの庇護",
+      "kind": "legend",
+      "fieldNode": "night-trial-ichcahuipilli",
+      "fieldEntrance": "夜魂の試練・イチカウイピリの庇護（Lv118）",
+      "aliases": [
+        "疾葉・大霊の化身"
+      ]
+    },
+    {
+      "id": "legend-natlan_atlatl",
+      "name": "アトラトの祝福",
+      "kind": "legend",
+      "fieldNode": "night-trial-atlatl",
+      "fieldEntrance": "夜魂の試練・アトラトの祝福（Lv114）",
+      "aliases": [
+        "岩窟・大霊の化身"
+      ]
+    },
+    {
+      "id": "legend-natlan_cihuacoatl",
+      "name": "神骨の蛇姫",
+      "kind": "legend",
+      "fieldNode": "night-trial-cihuacoatl",
+      "fieldEntrance": "夜魂の試練・神骨の蛇姫（Lv118）",
+      "aliases": [
+        "ユムカ竜戦士・鳴空の大砲"
+      ]
+    },
+    {
+      "id": "legend-natlan_rilai",
+      "name": "リライ",
+      "kind": "legend",
+      "fieldNode": "night-wind-rilai-clearing",
+      "fieldEntrance": "謎煙の主の南西・リライの広場（Lv120）",
+      "aliases": [
+        "イクトミ竜戦士・氷晶の砲手"
+      ]
+    },
+    {
+      "id": "legend-natlan_fallen_dawnstar",
+      "name": "墜落せし晨星の霊",
+      "kind": "legend",
+      "fieldNode": "night-trial-fallen-dawnstar",
+      "fieldEntrance": "夜魂の試練・墜落せし晨星の霊（Lv120）",
+      "aliases": [
+        "イクトミ竜"
+      ]
+    },
+    {
+      "id": "legend-natlan_ironbeard",
+      "name": "鉄髭",
+      "kind": "legend",
+      "fieldNode": "night-trial-ironbeard",
+      "fieldEntrance": "夜魂の試練・鉄髭（Lv120）",
+      "aliases": [
+        "クク竜戦士・鍛冶の槌"
+      ]
+    },
+    {
+      "id": "legend-natlan_potapo",
+      "name": "ポタポの応援",
+      "kind": "legend",
+      "fieldNode": "night-trial-potapo",
+      "fieldEntrance": "夜魂の試練・ポタポの応援（Lv118）",
+      "aliases": [
+        "凛烈・大霊の化身"
+      ]
+    },
+    {
+      "id": "legend-natlan_tupayo",
+      "name": "トゥパヨの協力",
+      "kind": "legend",
+      "fieldNode": "night-trial-tupayo",
+      "fieldEntrance": "夜魂の試練・トゥパヨの協力（Lv120）",
+      "aliases": [
+        "焚焼・大霊の化身"
+      ]
+    },
+    {
+      "id": "legend-natlan_reji",
+      "name": "レジ",
+      "kind": "legend",
+      "fieldNode": "night-trial-reji",
+      "fieldEntrance": "夜魂の試練・レジ（Lv120）",
+      "aliases": [
+        "ライノ竜戦士・霊明の追縛"
+      ]
+    },
+    {
+      "id": "legend-natlan_tupu",
+      "name": "トゥプの繁栄",
+      "kind": "legend",
+      "fieldNode": "night-trial-tupu",
+      "fieldEntrance": "夜魂の試練・トゥプの繁栄（Lv120）",
+      "aliases": [
+        "震雷・大霊の化身"
+      ]
+    },
+    {
+      "id": "legend-natlan_peak",
+      "name": "ピーク",
+      "kind": "legend",
+      "fieldNode": "atocpan-peak-cave",
+      "fieldEntrance": "アトクパンの大地・ピークの岩洞（Lv120）",
+      "aliases": [
+        "ライノ竜"
+      ]
+    },
+    {
+      "id": "legend-natlan_battlegoat_ironclaw",
+      "name": "「戦羊」と「鉄爪」",
+      "kind": "legend",
+      "fieldNode": "atocpan-battlegoat-ironclaw-field",
+      "fieldEntrance": "火山南・戦羊と鉄爪の広場（Lv120）",
+      "aliases": [
+        "ショコアトルヤギ／浮燃ペンギン"
+      ]
+    },
+    {
+      "id": "legend-natlan_last_tenochtzitoc",
+      "name": "最後のテノチズトク人",
+      "kind": "legend",
+      "fieldNode": "zapabay-tenochtzitoc-shallows",
+      "fieldEntrance": "ざぶざぶ湾・最後のテノチズトク人の浅瀬（Lv120）",
+      "aliases": [
+        "ピピルパンアイドル"
+      ]
+    },
+    {
+      "id": "legend-natlan_infinitesimal",
+      "name": "微末",
+      "kind": "legend",
+      "fieldNode": "sacred-mountain-east-isle-dais",
+      "fieldEntrance": "古の聖山・東島西の石広場（Lv130）",
+      "aliases": [
+        "溶岩の像・土蝕者"
+      ]
+    },
+    {
+      "id": "legend-natlan_bronzelock",
+      "name": "銅の錠",
+      "kind": "legend",
+      "fieldNode": "ochka-bronzelock-island-court",
+      "fieldEntrance": "オシカ・ナタ・北東の浮遊島の遺構（Lv180）",
+      "aliases": [
+        "遺跡ドレイク・陸行"
+      ]
+    },
+    {
+      "id": "legend-nod_sigurd",
+      "name": "シグルド",
+      "kind": "legend",
+      "fieldNode": "nod-sigurd-grave-court",
+      "fieldEntrance": "ボーンモス荒原の東・シグルドの墓前（Lv132）",
+      "aliases": [
+        "荒地のワイルドハント"
+      ]
+    },
+    {
+      "id": "legend-nod_crab_tsar",
+      "name": "カニ皇帝",
+      "kind": "legend",
+      "fieldNode": "nod-crab-tsar-palace",
+      "fieldEntrance": "ヒーシ島地下・カニ皇帝の宮殿（Lv136）",
+      "aliases": [
+        "岩ヤドカニ"
+      ]
+    },
+    {
+      "id": "legend-nod_raskolnikov",
+      "name": "ラスコルニコフ",
+      "kind": "legend",
+      "fieldNode": "nod-raskolnikov-upper-ring",
+      "fieldEntrance": "実験設計局・ラスコルニコフの最上層（Lv140）",
+      "aliases": [
+        "ファデュイ特務隊・突撃兵・ファイアーブレイド"
+      ]
+    },
+    {
+      "id": "legend-nod_hexadecatonic_mandragora",
+      "name": "十六倍マンドラゴラ",
+      "kind": "legend",
+      "fieldNode": "nod-mandragora-cliff-foot",
+      "fieldEntrance": "ピラミダの西・十六倍マンドラゴラの海岸（Lv138）"
+    },
+    {
+      "id": "legend-nod_hiljetta",
+      "name": "ハイジェード",
+      "kind": "legend",
+      "fieldNode": "nod-hiljetta-peninsula-camp",
+      "fieldEntrance": "西風の砦の南東・ハイジェードのキャンプ（Lv138）",
+      "aliases": [
+        "宝盗団（ハイジェード固有個体）"
+      ]
+    },
+    {
+      "id": "legend-nod_homesick_lone_wolf",
+      "name": "故郷を偲ぶ孤独の狼",
+      "kind": "legend",
+      "fieldNode": "nod-homesick-wolf-lakeland",
+      "fieldEntrance": "アームスヴァルトニル湖の東・孤独の狼の広間（Lv140）",
+      "aliases": [
+        "集光の凛狼"
+      ]
+    },
+    {
+      "id": "legend-snez_churin",
+      "name": "チュリン",
+      "kind": "legend",
+      "fieldNode": "sne-churin-snow-court",
+      "fieldEntrance": "スヴェトロレドフカ東・チュリンの彫刻広場（Lv152）",
+      "aliases": [
+        "フェイ・小さき者"
+      ]
+    },
+    {
+      "id": "legend-snez_bandersnatch",
+      "name": "バンダースナッチ",
+      "kind": "legend",
+      "fieldNode": "sne-bandersnatch-ice-cavern",
+      "fieldEntrance": "スヴェトロレドフカ地下・バンダースナッチの洞窟（Lv156）",
+      "aliases": [
+        "合成獣・バロウビースト"
+      ]
+    },
+    {
+      "id": "legend-snez_furiosa",
+      "name": "フュリオサ",
+      "kind": "legend",
+      "fieldNode": "sne-furiosa-domain-outlook",
+      "fieldEntrance": "妄執の傷跡の北西・フュリオサの雪原（Lv158）",
+      "aliases": [
+        "無法の異怪の獣・蒼狼の追跡者"
+      ]
+    },
+    {
+      "id": "legend-snez_ancient_ironquill",
+      "name": "古代種・カチカチネズミ",
+      "kind": "legend",
+      "fieldNode": "sne-ancient-mouse-den",
+      "fieldEntrance": "慈悲深き聖原・古代種の巣穴（Lv160）",
+      "aliases": [
+        "モコモコネズミ"
+      ]
+    },
+    {
+      "id": "legend-snez_elder_blighttree",
+      "name": "災禍古樹",
+      "kind": "legend",
+      "fieldNode": "sne-crystal-tree-refuge",
+      "fieldEntrance": "晶鉱樹洞・支流の隠れ家（Lv198）",
+      "aliases": [
+        "荒地の木の精・宿老の樹霊"
+      ]
+    },
+    {
+      "id": "legend-snez_rowdy_beast_host",
+      "name": "荒くれの異怪の獣衆",
+      "kind": "legend",
+      "fieldNode": "sne-novokichev-ore-yard",
+      "fieldEntrance": "ノヴォキッチェヴ市街地・鉱荷の集積場（Lv200）",
+      "aliases": [
+        "無法の異怪の獣・ルートコネクター／長耳のストライカー／レオマスティフ・ガード"
+      ]
+    },
+    {
+      "id": "legend-mondstadt_churldric",
+      "name": "チャルデリック",
+      "kind": "legend",
+      "fieldNode": "dorn-churldric-cooking-camp",
+      "fieldEntrance": "シールドル湖北・ヒルチャールの炊事場（Lv175）",
+      "aliases": [
+        "ヒルチャールシャーマン（料理人の特殊個体）"
+      ]
+    },
+    {
+      "id": "legend-mondstadt_maha_vasudevayaputra",
+      "name": "マハーヴァスデーヴァヤプトラ太子",
+      "kind": "legend",
+      "fieldNode": "sky-maha-pavilion-court",
+      "fieldEntrance": "砂上の楼閣・北西の中庭（Lv185）",
+      "aliases": [
+        "トコトコ岩マッシュロン（特殊個体）"
+      ]
+    },
+    {
+      "id": "legend-frostmoon_prism_slime",
+      "name": "プリズムスライム",
+      "kind": "legend",
+      "fieldNode": "frost-prism-slime-basin",
+      "fieldEntrance": "ウージエン生態圏南・プリズムスライムの水たまり（Lv188）",
+      "aliases": [
+        "スライム（プリズムスライム固有個体）"
+      ]
+    },
+    {
+      "id": "legend-frostmoon_mushteshir",
+      "name": "ムーシュ＝テヒル",
+      "kind": "legend",
+      "fieldNode": "frost-mushteshir-inner-chamber",
+      "fieldEntrance": "ウージエン生態圏北西・ムーシュ＝テヒルの最深室（Lv190）",
+      "aliases": [
+        "先駆秘源コマンダー陣形"
+      ]
+    }
   ]
 }

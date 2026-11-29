@@ -3,6 +3,7 @@ from unittest.mock import patch
 import build_encounters
 from build_encounters import build,ROOT
 from runtime import runtime
+from savegame import validate_save
 d=build();rows=d['encounters'];checks=[]
 def check(name,ok):
  assert ok,name
@@ -21,6 +22,18 @@ check('not implemented rows cannot launch',all(r['action'] is None for r in rows
 check('evidence on every row',all(r['evidence'] for r in rows))
 check('generated file matches builder',d==json.loads((ROOT/'content/encounters.json').read_text(encoding='utf8')))
 check('counts retained',d['counts']=={'source_entities':63,'encounter_candidates':87,'partial':87,'complete':0})
+fields={row['id']:row['node'] for row in build_encounters.read_json('content/field-boss-spawns.json')['fieldBosses']}
+local_legends={row['encounter_id'] for row in build_encounters.read_json('design/world/encounters.json')['legends']}
+legend_routes={row['id']:row for row in d['legend_routes']}
+check('live local legends use their real field arenas',
+      set(legend_routes)==local_legends==fields.keys()-{row['id'] for row in rows if 'fieldNode' in row}
+      and all(row['kind']=='legend' and row['fieldNode']==fields[id] and not row.get('action')
+              for id,row in legend_routes.items()))
+graph=build_encounters.read_json('content/story-graph.json')
+arrivals={gate['to'] for node in graph['nodes'] for gate in node['exits']}
+check('all catalogued arenas have an authored entrance',
+      all(next(row[k] for k in ('fieldNode','weeklyNode','stygianNode') if k in row) in arrivals
+          for row in rows+d['legend_routes']))
 check('suspension is derived from the story region',
       {r['id']:r['suspendedRegion'] for r in rows if 'suspendedRegion' in r}
       == {'original-prism-walker':'ナド・クライ特別地域（仮）'})
@@ -295,6 +308,21 @@ else:
  raise AssertionError('accepted overlapping roster entries')
 
 lua,c=runtime()
+data=validate_save(read_json('evidence/remaining-survey-save.json'))
+saved=c.restore(lua.table_from(data,recursive=True),12)
+atlas_routes={}
+for row in rows+d['legend_routes']:
+ stage=next(row[k] for k in ('fieldNode','weeklyNode','stygianNode') if k in row)
+ c.action(saved,'world_map_close')
+ c.action(saved,'world_map_boss:'+stage)
+ atlas=c.frame(saved,'sprite','legacy').worldMap
+ if row.get('suspendedRegion'):
+  assert atlas is None, row['id']
+  continue
+ assert atlas and atlas.layer=='boss' and atlas.selected.id==stage, row['id']
+ assert atlas.guide and atlas.guide.status=='ready', row['id']
+ atlas_routes[row['id']]=stage
+check('all active boss entries route on the earned adventure save',len(atlas_routes)==142)
 launches=[]
 elements={'水':'hydro','炎':'pyro','氷':'cryo','雷':'electro'}
 for row in rows:
@@ -312,5 +340,6 @@ for row in rows:
     check('variant '+launch['action'],actual==expected)
     proof['variant']=actual
    launches.append(proof)
-(ROOT/'evidence/encounters-test.json').write_text(json.dumps({'count':len(checks),'checks':checks,'launches':launches},ensure_ascii=False,indent=2),encoding='utf8')
+(ROOT/'evidence/encounters-test.json').write_text(json.dumps({'count':len(checks),'checks':checks,'launches':launches,
+ 'catalogRoutesFromEarnedSave':atlas_routes},ensure_ascii=False,indent=2),encoding='utf8')
 print(len(checks),'encounter checks passed')

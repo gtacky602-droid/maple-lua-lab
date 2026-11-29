@@ -3,8 +3,24 @@ const evidenceDir=process.env.LAB_EVIDENCE_DIR||'evidence';
 const browser=await chromium.launch({headless:true,channel:'chrome'}),page=await browser.newPage({viewport:{width:1440,height:1080}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
 try{
  await page.goto(process.env.LAB_URL||'http://127.0.0.1:8769');await page.waitForFunction(()=>window.lab?.frame);
- const panel=page.locator('#encountersPanel');await panel.locator('summary').click();await page.waitForFunction(()=>document.querySelectorAll('[data-encounter]').length===87);
+ const panel=page.locator('#encountersPanel');await panel.locator('summary').click();await page.waitForFunction(()=>document.querySelectorAll('[data-encounter]').length===143);
  if(!await panel.getByText(/Ver\.7\.2.*通常48系統・週ボス14戦/).isVisible())throw Error('roster review missing');
+ const classification=panel.getByLabel('ボスの分類');
+ await classification.selectOption('legend');
+ if(await panel.locator('[data-encounter]').count()!==56)throw Error('local legends missing');
+ await panel.getByLabel('ボス名で検索').fill('古代種・カチカチネズミ');
+ const ancient=panel.locator('[data-encounter="legend-snez_ancient_ironquill"]');
+ const previewLink=ancient.getByRole('link',{name:/Lv160/});
+ if(await previewLink.getAttribute('href')!=='map-art.html?node=sne-ancient-mouse-den&placements=live'
+    ||await previewLink.getAttribute('target')!=='_blank')throw Error('mouse arena preview missing');
+ if(await ancient.getByRole('button',{name:'模擬戦に挑戦'}).count())throw Error('invented an independent challenge');
+ const preview=await browser.newPage();
+ await preview.goto(new URL(await previewLink.getAttribute('href'),page.url()).href);
+ await preview.waitForFunction(()=>window.mapArt?.ready&&window.mapArt.node==='sne-ancient-mouse-den'&&window.mapArt.backgroundState==='ready');
+ if(!await preview.evaluate(()=>window.mapArt.placements.some(item=>item.species==='boss-legend-ancient-mouse')))
+  throw Error('mouse opening pose missing');
+ await preview.close();
+ await classification.selectOption('all');
  for(const query of ['博士','ドットーレ']){
   await panel.getByLabel('ボス名で検索').fill(query);
   const ids=await panel.locator('[data-encounter]').evaluateAll(rows=>rows.map(row=>row.dataset.encounter).sort());
@@ -152,5 +168,5 @@ try{
  if(await dualCourt.getAttribute('href')!=='map-art.html?node=mond-stygian-dual-court')throw Error('Farka arena route missing');
  await panel.getByRole('button',{name:'試作に挑戦'}).click();await page.waitForFunction(()=>window.lab.frame.boss?.name==='ファルカ模擬戦');
  await panel.screenshot({path:evidenceDir+'/encounters-browser.png'});if(errors.length)throw Error(errors.join('/'));
- await fs.writeFile(evidenceDir+'/encounters-browser.json',JSON.stringify({errors,allCandidates:87,bellgateRoute:true,windRingFieldRoute:true,plateTailFieldRoute:true,teaBoulderFieldRoute:true,rimeHareFieldRoute:true,iceCrawlerFieldRoute:true,prismWalkerSuspended:true,rubbleSifterFieldRoute:true,originalFieldRoute:true,originalWeeklyRoute:true,fieldBossFamilies:48,weeklyChallenges:14,dottoreAliasMatches:2,suiteVariants:2,configDeviceFieldRoute:true,papillaFieldRoute:true,lavaDragonFieldRoute:true,overseerFieldRoute:true,knuckleDuckleFieldRoute:true,battleshipFieldRoute:true,frostnightHerraFieldRoute:true,whispererNightmaresFieldRoute:true,moonflyFieldRoute:true,moongeckoFieldRoute:true,spiritspeakerFieldRoute:true,fallenVigilFieldRoute:true,flugelFieldRoute:true,driftingSnowFieldRoute:true,immortalConstructFieldRoute:true,wavebinderFieldRoute:true,canopyFungusFieldRoute:true,grandFinaleFieldRoute:true,riverRacerFieldRoute:true,moonCrabFieldRoute:true,stygianCandidates:7,beidouStygianRoute:true,capitanoStygianRoute:true,xbalanqueStygianRoute:true,rerirStygianRoute:true,ronovaStygianRoute:true,wandererStygianRoute:true,farkaDualCourtRoute:true,launchesVerified:['boss_array_3','boss_primo_electro','boss_farka']},null,2));console.log('Encounter roster, alias search, variants and launch verified');
+ await fs.writeFile(evidenceDir+'/encounters-browser.json',JSON.stringify({errors,allCandidates:143,localLegendRoutes:56,ancientMousePreview:true,bellgateRoute:true,windRingFieldRoute:true,plateTailFieldRoute:true,teaBoulderFieldRoute:true,rimeHareFieldRoute:true,iceCrawlerFieldRoute:true,prismWalkerSuspended:true,rubbleSifterFieldRoute:true,originalFieldRoute:true,originalWeeklyRoute:true,fieldBossFamilies:48,weeklyChallenges:14,dottoreAliasMatches:2,suiteVariants:2,configDeviceFieldRoute:true,papillaFieldRoute:true,lavaDragonFieldRoute:true,overseerFieldRoute:true,knuckleDuckleFieldRoute:true,battleshipFieldRoute:true,frostnightHerraFieldRoute:true,whispererNightmaresFieldRoute:true,moonflyFieldRoute:true,moongeckoFieldRoute:true,spiritspeakerFieldRoute:true,fallenVigilFieldRoute:true,flugelFieldRoute:true,driftingSnowFieldRoute:true,immortalConstructFieldRoute:true,wavebinderFieldRoute:true,canopyFungusFieldRoute:true,grandFinaleFieldRoute:true,riverRacerFieldRoute:true,moonCrabFieldRoute:true,stygianCandidates:7,beidouStygianRoute:true,capitanoStygianRoute:true,xbalanqueStygianRoute:true,rerirStygianRoute:true,ronovaStygianRoute:true,wandererStygianRoute:true,farkaDualCourtRoute:true,launchesVerified:['boss_array_3','boss_primo_electro','boss_farka']},null,2));console.log('Encounter roster, alias search, variants and launch verified');
 }finally{await browser.close()}
