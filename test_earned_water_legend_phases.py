@@ -36,7 +36,7 @@ def report_route(trip, quest):
     trip.report(quest)
 
 
-def swim_fight(trip, slot, spec, *, observe_rotation):
+def swim_fight(trip, slot, spec, *, observe_rotation, observe=None):
     state, hero, boss = trip.state, trip.actor, slot.enemy
     start = state.t
     seen, events, hint_kinds = set(), {}, set()
@@ -46,6 +46,7 @@ def swim_fight(trip, slot, spec, *, observe_rotation):
                'swim_guard_catch' if 'counter' in skill else
                'simultaneous' if spec.get('partner') else 'dash' if spec.get('dashArena') else None)
     first_scene = None
+    rotation_finished = False
     controls = {(x,y,attack):trip.lua.table(left=x<0,right=x>0,up=y<0,down=y>0,attack=attack)
                 for x in (-1,0,1) for y in (-1,0,1) for attack in (False,True)}
     bounds = state.storySwimming.top, state.storySwimming.bottom
@@ -54,6 +55,10 @@ def swim_fight(trip, slot, spec, *, observe_rotation):
             break
         tick_seq = state.seq
         cast = slot.cast
+        if cast and observe:
+            observe(trip, slot, cast)
+        if not cast and len(seen) == len(spec['moves']):
+            rotation_finished = True
         dx = boss.x - hero.x
         goal_y = boss.y + 28
         mx = (1 if dx>0 else -1) if abs(dx)>156 or abs(dx)>20 and dx*hero.dir<0 else 0
@@ -108,7 +113,8 @@ def swim_fight(trip, slot, spec, *, observe_rotation):
                 events['dash'] = True
             if cast.simultaneous and cast.tick == cast.strikes[1].first:
                 events['simultaneous'] = True
-        can_attack = (not observe_rotation or len(seen)==len(spec['moves'])) and (
+        full_rotation = rotation_finished if observe else len(seen)==len(spec['moves'])
+        can_attack = (not observe_rotation or full_rotation) and (
             require is None or require in events)
         if 'counter' in skill and (hero.swimCounterUntil or 0)>state.t and not events.get('swim_counter'):
             can_attack = True
@@ -140,7 +146,7 @@ def swim_fight(trip, slot, spec, *, observe_rotation):
                 firstAttackDraws=first_scene, timeSeconds=round(state.t-start,2), hp=hero.hp)
 
 
-def replay(source, engine, spec, output):
+def replay(source, engine, spec, output, *, entrance_observer=None, combat_observer=None):
     trip = SurveyJourney(source.resolve(),engine,select_traveler=True)
     assert trip.state.progression.level == 100 and trip.state.endgame.bosses[spec['id']] is None
     trip.warp(HUB)
@@ -164,7 +170,9 @@ def replay(source, engine, spec, output):
             report_route(trip,TOWER_QUEST)
         guide = trip.guide(spec['node'])
         assert guide['status']=='ready'
-        trip.travel(guide['stops'][-1]['from'])
+        approach = trip.travel(guide['stops'][-1]['from'])
+        if entrance_observer:
+            entrance_observer(trip, guide, approach, round_index)
         if spec['id'] in (TOWER_BOSS,'legend-fontaine_fading_veteran'):
             (output/f"{spec['id']}-entrance-{round_index+1}.json").write_text(
                 json.dumps(trip.snapshot(),ensure_ascii=False)+'\n','utf8')
@@ -173,7 +181,8 @@ def replay(source, engine, spec, output):
         state = trip.state
         slot = state.fieldSlots[spec['id']]
         before = trip.totals() + (state.mora,)
-        record = swim_fight(trip,slot,spec,observe_rotation=round_index==0)
+        record = swim_fight(trip, slot, spec, observe_rotation=round_index==0,
+                            observe=combat_observer if round_index == 0 else None)
         experience = int(LEVELS[spec['level']-1]['normal_enemy_base_exp'] * RUNTIME_EXP['roles']['field_boss']+.5)
         assert trip.totals() == (before[0]+1,before[1]+experience,before[2])
         assert state.mora == before[3]+spec['mora']

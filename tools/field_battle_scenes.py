@@ -126,7 +126,7 @@ class FieldBattleScenes:
     def parts(self, draws, node, camera, summon, trailing):
         indices = [i for i, draw in enumerate(draws) if draw['kind'] == 'boss_sprite']
         if not indices:
-            assert draws and all(draw['kind'] in ('rect', 'text') for draw in draws), node
+            assert draws and all(draw['kind'] in ('rect', 'text', 'effect') for draw in draws), node
             return []
         subjects = self.openings[node]['parts']
         geo = node == 'geo-field-court'
@@ -232,7 +232,7 @@ class FieldBattleScenes:
         view = dict(label=label, order=len(views), camera=camera, parts=parts, move=move, tick=tick)
         captions = overlay if parts else body + overlay
         if captions:
-            assert all(mark['kind'] in ('rect', 'text') for mark in captions)
+            assert all(mark['kind'] in ('rect', 'text', 'effect') for mark in captions)
             view['captions'] = [dict(mark, x=mark['x'] + camera) for mark in captions]
         views[key] = view
 
