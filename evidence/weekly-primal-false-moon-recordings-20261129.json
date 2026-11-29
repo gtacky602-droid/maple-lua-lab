@@ -1,0 +1,1887 @@
+{
+  "browser": {
+    "nod-false-moon-court": {
+      "approach": [
+        "nod-town"
+      ],
+      "cameraLockedToRecording": true,
+      "name": "false_moon",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "early-exposure": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1157
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2454
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3968
+            }
+          },
+          "label": "早期帰還後も6秒間反撃できる",
+          "move": "WM16",
+          "moveTick": 120
+        },
+        "exposure": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1157
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2454
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3968
+            }
+          },
+          "label": "異界崩落・6秒の反撃が始まる",
+          "move": "WM16",
+          "moveTick": 120
+        },
+        "moon-reverse": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1157
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2454
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3968
+            }
+          },
+          "label": "月輪が逆方向へ回る",
+          "move": "WM17",
+          "moveTick": 54
+        },
+        "recovery": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1157
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2454
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3968
+            }
+          },
+          "label": "6秒の反撃が終わる",
+          "move": "WM16",
+          "moveTick": 480
+        },
+        "return": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1112
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2374
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3863
+            }
+          },
+          "label": "擬影3体を倒して外界へ帰還",
+          "move": "WM16",
+          "moveTick": 90
+        },
+        "return-early": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1112
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2374
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3863
+            }
+          },
+          "label": "擬影1体で早期帰還",
+          "move": "WM16",
+          "moveTick": 90
+        },
+        "return-one": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1157
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2454
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3968
+            }
+          },
+          "label": "早期帰還の損傷・本体に136ダメージ",
+          "move": "WM16",
+          "moveTick": 96
+        },
+        "return-three": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1157
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2454
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3968
+            }
+          },
+          "label": "帰還時の損傷・本体に408ダメージ",
+          "move": "WM16",
+          "moveTick": 96
+        },
+        "rewind-before": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1112
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2374
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3863
+            }
+          },
+          "label": "回帰による回復の直前",
+          "move": "WM17",
+          "moveTick": 119
+        },
+        "rewind-healed": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1112
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2374
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3863
+            }
+          },
+          "label": "偽月の回帰・HPが340回復",
+          "move": "WM17",
+          "moveTick": 120
+        },
+        "rewind-start": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1112
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2374
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3863
+            }
+          },
+          "label": "偽月の回帰が始まる",
+          "move": "WM17",
+          "moveTick": 0
+        },
+        "rift-enter": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1117
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2379
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3868
+            }
+          },
+          "label": "裂け目に入り、異界へ移る",
+          "move": "WM13",
+          "moveTick": 120
+        },
+        "rift-missed": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1117
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2379
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3868
+            }
+          },
+          "label": "外界にとどまり、裂け目の受付が終了",
+          "move": "WM13",
+          "moveTick": 810
+        },
+        "rift-opens": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1117
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2379
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3868
+            }
+          },
+          "label": "中央に裂け目が開く",
+          "move": "WM13",
+          "moveTick": 120
+        },
+        "ward-hit": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1187
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2484
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3998
+            }
+          },
+          "label": "柱の保護範囲外で衝撃を受ける",
+          "move": "WM08",
+          "moveTick": 360,
+          "traveler": {
+            "damage": 106,
+            "x": 323,
+            "y": 480
+          }
+        },
+        "ward-protected": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1188
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2485
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3999
+            }
+          },
+          "label": "柱の青い枠の内側で衝撃を防ぐ",
+          "move": "WM08",
+          "moveTick": 360,
+          "traveler": {
+            "damage": 0,
+            "x": 169,
+            "y": 480
+          }
+        },
+        "ward-tell": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 1142
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2404
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3893
+            }
+          },
+          "label": "偽月の衝撃・柱の保護を予告",
+          "move": "WM08",
+          "moveTick": 300
+        }
+      },
+      "transfer": {
+        "bytes": 105074,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    },
+    "nod-false-moon-rift": {
+      "approach": [
+        "nod-false-moon-court",
+        "nod-false-moon-rift"
+      ],
+      "cameraLockedToRecording": true,
+      "linkedBackTo": "nod-false-moon-court",
+      "name": "false_moon",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "inner-entry": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 0
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 0
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 0
+            }
+          },
+          "label": "異界に到着",
+          "move": "WM14",
+          "moveTick": 90
+        },
+        "inner-exit": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 2159
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 4683
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7661
+            }
+          },
+          "label": "擬影1体を倒し、右端の出口へ",
+          "move": "WM15",
+          "moveTick": 199
+        },
+        "three-shadows": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3233
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7019
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 11486
+            }
+          },
+          "label": "異界に現れる三擬影",
+          "move": "WM15",
+          "moveTick": 1
+        }
+      },
+      "transfer": {
+        "bytes": 34134,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      },
+      "visitedFrom": "nod-false-moon-court"
+    },
+    "primal-fire-sundered-forge": {
+      "approach": [
+        "natlan-hub"
+      ],
+      "cameraLockedToRecording": true,
+      "name": "primal_fire",
+      "narrowViewport": true,
+      "restoredDirectLink": true,
+      "returnedToOpening": true,
+      "stages": {
+        "barrier-broken": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3409
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7575
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12182
+            }
+          },
+          "label": "刺剣の障壁を破壊",
+          "move": "WG17",
+          "moveTick": 0
+        },
+        "barrier-expired": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3410
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7576
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12183
+            }
+          },
+          "label": "刺剣の障壁が時間切れ",
+          "move": "WG05",
+          "moveTick": 780
+        },
+        "barrier-open": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3446
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7612
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12219
+            }
+          },
+          "label": "刺剣の障壁・12秒の受付開始",
+          "move": "WG05",
+          "moveTick": 60
+        },
+        "barrier-orb": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3411
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7577
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12184
+            }
+          },
+          "label": "時間切れの大玉が旅人に命中",
+          "move": "WG05",
+          "moveTick": 847,
+          "traveler": {
+            "damage": 29,
+            "x": 462,
+            "y": 480
+          }
+        },
+        "barrier-wave": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3436
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7621
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12253
+            }
+          },
+          "label": "障壁・地を這う衝撃波",
+          "move": "WG05",
+          "moveTick": 180
+        },
+        "cut-1-after": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3437
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7603
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12210
+            }
+          },
+          "label": "床切断・1回目の足場",
+          "move": "WG09",
+          "moveTick": 216,
+          "traveler": {
+            "x": 462,
+            "y": 480
+          }
+        },
+        "cut-1-before": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3460
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7645
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12277
+            }
+          },
+          "label": "床切断・1回目の予告",
+          "move": "WG09",
+          "moveTick": 156,
+          "traveler": {
+            "x": 462,
+            "y": 480
+          }
+        },
+        "cut-2-after": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3437
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7603
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12210
+            }
+          },
+          "label": "床切断・2回目の足場",
+          "move": "WG09",
+          "moveTick": 216,
+          "traveler": {
+            "x": 476,
+            "y": 480
+          }
+        },
+        "cut-2-before": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3460
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7645
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12277
+            }
+          },
+          "label": "床切断・2回目の予告",
+          "move": "WG09",
+          "moveTick": 156,
+          "traveler": {
+            "x": 476,
+            "y": 480
+          }
+        },
+        "cut-3-after": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3437
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7603
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12210
+            }
+          },
+          "label": "床切断・3回目の足場",
+          "move": "WG09",
+          "moveTick": 216,
+          "traveler": {
+            "x": 521.5,
+            "y": 480
+          }
+        },
+        "cut-3-before": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3460
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7645
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12277
+            }
+          },
+          "label": "床切断・3回目の予告",
+          "move": "WG09",
+          "moveTick": 156,
+          "traveler": {
+            "x": 521.5,
+            "y": 480
+          }
+        },
+        "double": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3448
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7633
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12265
+            }
+          },
+          "label": "焔雨のあと双剣に切り替わる",
+          "move": "WG08",
+          "moveTick": 300
+        },
+        "opening": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3409
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7575
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12182
+            }
+          },
+          "label": "炎剣の開幕・橙と紫の翼",
+          "move": "idle",
+          "moveTick": 0
+        },
+        "opening-counter": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3420
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7605
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12237
+            }
+          },
+          "label": "翼が下がり、8秒の反撃が始まる",
+          "move": "WG17",
+          "moveTick": 60
+        },
+        "opening-end": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3420
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7605
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12237
+            }
+          },
+          "label": "反撃の終了・体勢を戻す",
+          "move": "WG17",
+          "moveTick": 540
+        },
+        "purple-fire": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3423
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7608
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12240
+            }
+          },
+          "label": "紫焔の四珠・紫の翼を開く",
+          "move": "WG01",
+          "moveTick": 90
+        },
+        "purple-follow": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3429
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7614
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12246
+            }
+          },
+          "label": "紫焔の四珠・翼が追従する",
+          "move": "WG01",
+          "moveTick": 132
+        },
+        "purple-windup": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3420
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7605
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12237
+            }
+          },
+          "label": "紫焔の四珠・紫の翼を引く",
+          "move": "WG01",
+          "moveTick": 50
+        },
+        "sword-strike": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3425
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7610
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12242
+            }
+          },
+          "label": "焔剣の落断・振り下ろす",
+          "move": "WG02",
+          "moveTick": 108
+        },
+        "sword-windup": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3424
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7609
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12241
+            }
+          },
+          "label": "焔剣の落断・橙の翼を引く",
+          "move": "WG02",
+          "moveTick": 84
+        },
+        "three-pillars": {
+          "camera": 0,
+          "comparison": {
+            "h32c16": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 3464
+            },
+            "h48c32": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 7630
+            },
+            "legacy": {
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "rectangles": 12237
+            }
+          },
+          "label": "左・中央・右に三柱が出現",
+          "move": "WG14",
+          "moveTick": 60
+        }
+      },
+      "transfer": {
+        "bytes": 271922,
+        "encoding": "gzip",
+        "loadsDuringComparison": 1
+      }
+    }
+  },
+  "lua": {
+    "nod-false-moon-court": {
+      "arenaBytes": {
+        "nod-false-moon-court": 808619,
+        "nod-false-moon-rift": 169580
+      },
+      "atlasFrames": 20,
+      "bytes": 978199,
+      "controller": "false_moon",
+      "expertClears": [
+        1,
+        4
+      ],
+      "fights": [
+        {
+          "case": "false-moon-full",
+          "checkpointSha256": "ea16ab71e1f1ca8d58e8efc1f0b7d38b1d28b2b26203a35c24d2c4c9d2b3ceca",
+          "controller": "false_moon",
+          "expertClears": [
+            1,
+            2
+          ],
+          "exposureDamage": 336,
+          "exposureTicks": 360,
+          "label": "擬影を3体倒して帰還",
+          "missedRift": null,
+          "pulses": [
+            {
+              "loss": 28,
+              "moveTick": 180
+            }
+          ],
+          "reward": {
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "scenes": [
+            {
+              "epoch": 1,
+              "node": "nod-false-moon-rift",
+              "tick": 1467
+            },
+            {
+              "epoch": 2,
+              "node": "nod-false-moon-court",
+              "tick": 1807
+            }
+          ],
+          "settlement": {
+            "bossHpAfter": 2992,
+            "bossHpBefore": 3400,
+            "defeated": 3,
+            "loss": 408,
+            "tick": 1813
+          },
+          "sourceSha256": "e44ebb7f11aec1c4d07b7126dadcf6bcc7e045c7c710460b87275902498127f9",
+          "survivingHp": [
+            90683,
+            54
+          ],
+          "ticks": 3127,
+          "trialLoadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW07"
+          },
+          "ward": {
+            "event": "false-moon:WM08:ward",
+            "hpLoss": 0,
+            "moveTick": 360,
+            "tick": 1022,
+            "x": 169.0
+          }
+        },
+        {
+          "case": "false-moon-early",
+          "checkpointSha256": "e50a9164c17c1e4f09eecdba580ed8fd958db88830facd011d09eca48a9d5b42",
+          "controller": "false_moon",
+          "expertClears": [
+            2,
+            3
+          ],
+          "exposureDamage": 336,
+          "exposureTicks": 360,
+          "label": "擬影を1体倒して早期帰還",
+          "missedRift": null,
+          "pulses": [
+            {
+              "loss": 28,
+              "moveTick": 180
+            }
+          ],
+          "reward": {
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "scenes": [
+            {
+              "epoch": 1,
+              "node": "nod-false-moon-rift",
+              "tick": 1467
+            },
+            {
+              "epoch": 2,
+              "node": "nod-false-moon-court",
+              "tick": 1847
+            }
+          ],
+          "settlement": {
+            "bossHpAfter": 3264,
+            "bossHpBefore": 3400,
+            "defeated": 1,
+            "loss": 136,
+            "tick": 1853
+          },
+          "sourceSha256": "ea16ab71e1f1ca8d58e8efc1f0b7d38b1d28b2b26203a35c24d2c4c9d2b3ceca",
+          "survivingHp": [
+            90577,
+            86
+          ],
+          "ticks": 3195,
+          "trialLoadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW07"
+          },
+          "ward": {
+            "event": "false-moon:WM08:hit",
+            "hpLoss": 106,
+            "moveTick": 360,
+            "tick": 1022,
+            "x": 323.0
+          }
+        },
+        {
+          "case": "false-moon-missed",
+          "checkpointSha256": "1016c2d0ec0eae94b640fafe3185459e8c7429c9d5e4e59d32002cd93cb5e89e",
+          "controller": "false_moon",
+          "expertClears": [
+            3,
+            4
+          ],
+          "exposureDamage": 0,
+          "exposureTicks": 0,
+          "label": "裂け目を見送る",
+          "missedRift": {
+            "bossHp": 3400,
+            "scene": "nod-false-moon-court",
+            "tick": 2067
+          },
+          "pulses": [
+            {
+              "loss": 28,
+              "moveTick": 180
+            },
+            {
+              "loss": 28,
+              "moveTick": 360
+            },
+            {
+              "loss": 28,
+              "moveTick": 540
+            },
+            {
+              "loss": 28,
+              "moveTick": 720
+            }
+          ],
+          "reward": {
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "scenes": [],
+          "settlement": null,
+          "sourceSha256": "e50a9164c17c1e4f09eecdba580ed8fd958db88830facd011d09eca48a9d5b42",
+          "survivingHp": [
+            90465,
+            86
+          ],
+          "ticks": 3037,
+          "trialLoadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW07"
+          },
+          "ward": {
+            "event": "false-moon:WM08:hit",
+            "hpLoss": 106,
+            "moveTick": 360,
+            "tick": 1022,
+            "x": 323.0
+          }
+        }
+      ],
+      "packedBatches": 104,
+      "separateRewind": {
+        "case": "false-moon-rewind",
+        "controller": "false_moon",
+        "expertClears": [
+          2,
+          3
+        ],
+        "healCount": 1,
+        "healTick": 120,
+        "healed": 340,
+        "hits": [
+          651,
+          651,
+          977
+        ],
+        "label": "博士・偽月の回帰",
+        "maxHp": 3400,
+        "reward": {
+          "mora": 1538640,
+          "xp": 18999684
+        },
+        "source": "current-atlas-recheck/current-atlas-save.json",
+        "sourceSha256": "0c6bceee2f597fa4955d15f5aa3a299eef944a5d5fc7d8dc5edb238093bf6add",
+        "triggerLoss": 977,
+        "weapon": "SW07",
+        "weaponLevel": 10
+      },
+      "source": "earned-false-moon/first/false-moon-complete.json"
+    },
+    "primal-fire-sundered-forge": {
+      "atlasFrames": 21,
+      "bytes": 2029355,
+      "controller": "primal_fire",
+      "expertClears": [
+        1,
+        3
+      ],
+      "fights": [
+        {
+          "barrier": {
+            "bossHp": 2900,
+            "contacts": [
+              {
+                "moveTick": 61,
+                "units": 11
+              },
+              {
+                "moveTick": 97,
+                "units": 10
+              },
+              {
+                "moveTick": 133,
+                "units": 9
+              },
+              {
+                "moveTick": 169,
+                "units": 8
+              },
+              {
+                "moveTick": 205,
+                "units": 7
+              },
+              {
+                "moveTick": 241,
+                "units": 6
+              },
+              {
+                "moveTick": 277,
+                "units": 5
+              },
+              {
+                "moveTick": 313,
+                "units": 4
+              },
+              {
+                "moveTick": 349,
+                "units": 3
+              },
+              {
+                "moveTick": 385,
+                "units": 2
+              },
+              {
+                "moveTick": 421,
+                "units": 1
+              },
+              {
+                "moveTick": 457,
+                "units": 0
+              }
+            ],
+            "event": "primal:WG05:broken",
+            "hits": [
+              {
+                "loss": 26,
+                "moveTick": 180
+              },
+              {
+                "loss": 26,
+                "moveTick": 360
+              }
+            ],
+            "moveTick": 457,
+            "tick": 861
+          },
+          "brokenPillars": [
+            29091122,
+            29091123,
+            29091124
+          ],
+          "case": "primal-barrier-broken",
+          "checkpointSha256": "a49878de77f38dbc75e71d680ecf39dcef363d05bc88b07e67fca603a84a4569",
+          "controller": "primal_fire",
+          "expertClears": [
+            1,
+            2
+          ],
+          "exposureDamage": 336,
+          "exposureTicks": 480,
+          "floors": [
+            {
+              "hp": 1892,
+              "left": 128,
+              "tick": 2382,
+              "width": 792
+            },
+            {
+              "hp": 1136,
+              "left": 216,
+              "tick": 4938,
+              "width": 704
+            },
+            {
+              "hp": 464,
+              "left": 304,
+              "tick": 7236,
+              "width": 616
+            }
+          ],
+          "label": "蝕まれし源焔の主・障壁破壊",
+          "orbHits": [],
+          "reward": {
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "sourceSha256": "646e892d20b6a73871b973a3c6965b1214b9e5fe8d5ef7d0fb506de268821740",
+          "survivingHp": [
+            86186,
+            0
+          ],
+          "ticks": 7273,
+          "trialLoadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW07"
+          }
+        },
+        {
+          "barrier": {
+            "bossHp": 2900,
+            "contacts": [],
+            "event": "primal:WG05:failed",
+            "hits": [
+              {
+                "loss": 26,
+                "moveTick": 180
+              },
+              {
+                "loss": 26,
+                "moveTick": 360
+              },
+              {
+                "loss": 26,
+                "moveTick": 540
+              }
+            ],
+            "moveTick": 780,
+            "tick": 1184
+          },
+          "brokenPillars": [
+            29091122,
+            29091123,
+            29091124
+          ],
+          "case": "primal-barrier-expired",
+          "checkpointSha256": "054daf665a64d27da3b1c574a0544f1f03dda7405c6376fc4c71b89dc4ba7349",
+          "controller": "primal_fire",
+          "expertClears": [
+            2,
+            3
+          ],
+          "exposureDamage": 0,
+          "exposureTicks": 0,
+          "floors": [
+            {
+              "hp": 1892,
+              "left": 128,
+              "tick": 2345,
+              "width": 792
+            },
+            {
+              "hp": 1220,
+              "left": 216,
+              "tick": 4901,
+              "width": 704
+            },
+            {
+              "hp": 548,
+              "left": 304,
+              "tick": 7199,
+              "width": 616
+            }
+          ],
+          "label": "蝕まれし源焔の主・時間切れ",
+          "orbHits": [
+            {
+              "loss": 29,
+              "moveTick": 847
+            }
+          ],
+          "reward": {
+            "mora": 1538640,
+            "xp": 18999684
+          },
+          "sourceSha256": "a49878de77f38dbc75e71d680ecf39dcef363d05bc88b07e67fca603a84a4569",
+          "survivingHp": [
+            86131,
+            0
+          ],
+          "ticks": 7236,
+          "trialLoadout": {
+            "attack": [
+              259,
+              4
+            ],
+            "flower": 1187,
+            "maxHp": [
+              90779,
+              150
+            ],
+            "removed": [
+              602
+            ],
+            "sold": [],
+            "weapon": "SW07"
+          }
+        }
+      ],
+      "packedBatches": 27,
+      "source": "earned-primal-fire/first/primal-complete.json"
+    }
+  },
+  "summary": {
+    "expertRematches": 6,
+    "lightweightRectangleReductionPercent": {
+      "nod-false-moon-court": {
+        "max": 71.21408231944085,
+        "min": 70.29257314328582,
+        "scenes": 17,
+        "withoutBossSprites": []
+      },
+      "nod-false-moon-rift": {
+        "max": 71.85269023158628,
+        "min": 71.81830048296567,
+        "scenes": 2,
+        "withoutBossSprites": [
+          "inner-entry"
+        ]
+      },
+      "primal-fire-sundered-forge": {
+        "max": 72.05197352292228,
+        "min": 71.69240827000081,
+        "scenes": 21,
+        "withoutBossSprites": []
+      }
+    },
+    "linkedRiftStages": [
+      "nod-false-moon-court",
+      "nod-false-moon-rift"
+    ],
+    "openingRegression": [
+      "primal_fire",
+      "false_moon"
+    ],
+    "primalFloorWidths": [
+      880,
+      792,
+      704,
+      616
+    ],
+    "profilesCompared": 3,
+    "rectanglesPerWing": 50,
+    "restoredStandardLoadouts": 5,
+    "sceneProfilePairs": 123,
+    "scenes": 41,
+    "wingPositionOrder": [
+      "orange",
+      "purple"
+    ],
+    "wingPositions": {
+      "opening": [
+        [
+          242,
+          166
+        ],
+        [
+          691,
+          160
+        ]
+      ],
+      "purple-fire": [
+        [
+          236,
+          152
+        ],
+        [
+          694,
+          153
+        ]
+      ],
+      "purple-follow": [
+        [
+          231,
+          150
+        ],
+        [
+          720,
+          166
+        ]
+      ],
+      "purple-windup": [
+        [
+          235,
+          153
+        ],
+        [
+          700,
+          146
+        ]
+      ],
+      "sword-strike": [
+        [
+          208,
+          184
+        ],
+        [
+          700,
+          156
+        ]
+      ],
+      "sword-windup": [
+        [
+          234,
+          158
+        ],
+        [
+          690,
+          160
+        ]
+      ]
+    }
+  }
+}

@@ -10,7 +10,7 @@ from test_earned_weekly_mechanics import (capture_scene, earned_entry, expert_re
                                          restore_rematch_equipment, verify_repeat)
 
 
-def replay(source, output, take_cover, shadow_goal, *, weapon='SW06', next_save=None, entry=False):
+def replay(source, output, take_cover, shadow_goal, *, weapon='SW06', next_save=None, entry=False, observe=None):
     spec = next(b for b in read('content/weekly-boss-spawns.json')['weeklyBosses']
                 if b['controller'] == 'false_moon')
     opener=earned_entry if entry else expert_rematch
@@ -28,8 +28,12 @@ def replay(source, output, take_cover, shadow_goal, *, weapon='SW06', next_save=
     initial_hp = slot.primary.hp
     last_scene = state.story.node
 
-    def sample(label, tick, cast):
+    def sample(label, tick, cast, traveler=None):
+        if label in frames:
+            return
         frames[label] = capture_scene(trip, tick, slot.stage, cast.key, cast.t)
+        if observe:
+            observe(trip, label, tick, cast.key, cast.t, traveler)
 
     for tick in range(1, 60 * 360 + 1):
         cast = slot.cast
@@ -78,7 +82,8 @@ def replay(source, output, take_cover, shadow_goal, *, weapon='SW06', next_save=
                            if e.seq > seq_before and e.actor == hero.id and e.kind == event)
             assert hp_before - hero.hp == (0 if take_cover else current.value)
             ward = dict(tick=tick, moveTick=move.t, x=hero.x, hpLoss=hp_before - hero.hp, event=event)
-            sample('青い枠で衝撃を防ぐ' if take_cover else '保護の外で衝撃が命中', tick, move)
+            sample('青い枠で衝撃を防ぐ' if take_cover else '保護の外で衝撃が命中', tick, move,
+                   dict(x=hero.x, y=hero.y, damage=ward['hpLoss']))
         if move and move.key == 'WM13' and not released:
             if move.t == rift['enterTick']:
                 sample('中央に裂け目が開く', tick, move)
@@ -108,6 +113,8 @@ def replay(source, output, take_cover, shadow_goal, *, weapon='SW06', next_save=
                 settlement = dict(tick=tick, defeated=slot.innerCount, bossHpBefore=boss_before,
                                   bossHpAfter=slot.primary.hp, loss=expected)
                 cycle = slot.cycle
+                if observe:
+                    sample('帰還時に本体へ損傷', tick, move)
             if not released and not slot.primary.invulnerable:
                 exposure += 1
                 if exposure == 1:
@@ -150,9 +157,9 @@ def replay(source, output, take_cover, shadow_goal, *, weapon='SW06', next_save=
         saved = restore_rematch_equipment(trip, start, loadout, 'nod-town')
         assert saved['story']['quests']['false-moon-weekly-commission']['status'] == 'complete'
         assert len([q for q in saved['story']['quests'].values() if q['status']=='complete']) == 119
-        for boss, record in start['endgame']['weekly'].items():
+        for boss, other_record in start['endgame']['weekly'].items():
             if boss != key:
-                assert saved['endgame']['weekly'][boss] == record
+                assert saved['endgame']['weekly'][boss] == other_record
         before_ids = {entry['item']['id'] for entry in start['inventory']['ground']}
         assert before_ids <= {entry['item']['id'] for entry in saved['inventory']['ground']}
         data = (json.dumps(saved, ensure_ascii=False, separators=(',', ':')) + '\n').encode('utf-8')
@@ -168,7 +175,7 @@ def replay(source, output, take_cover, shadow_goal, *, weapon='SW06', next_save=
                 survivingHp=hp_at_clear, checkpointSha256=checkpoint, **record)
 
 
-def replay_rewind(source, output):
+def replay_rewind(source, output, *, observe=None):
     engine = runtime()
     spec = next(b for b in read('content/weekly-boss-spawns.json')['weeklyBosses']
                 if b['controller'] == 'false_moon')
@@ -210,6 +217,8 @@ def replay_rewind(source, output):
         else:
             assert rewind == {'remaining': 0, 'healed': heal} and boss.hp == hp + heal
         frames[label] = capture_scene(trip, slot.clock, slot.stage, 'WM17', tick)
+        if observe:
+            observe(trip, label, slot.clock, 'WM17', tick)
     first, reversed_pose = (frames[label]['png'] for label in ('回帰の開始', '月輪の逆回転'))
     assert first[:38] != reversed_pose[:38]
     assert next(d for d in first if d['kind'] == 'boss_sprite')['box'] != next(
