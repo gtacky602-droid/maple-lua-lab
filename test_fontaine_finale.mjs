@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
 import {observeRuinAttacks} from './tools/browser_ruin_guardian_test.mjs';
@@ -6,7 +7,10 @@ import {observeRuinAttacks} from './tools/browser_ruin_guardian_test.mjs';
 const hub='fontaine-hub',watch='fontaine-stage-watch',wing='fontaine-scenery-booth';
 const runway='fontaine-grand-stage-approach',arena='fontaine-grand-stage',quest='fontaine-grand-finale';
 const earned=process.argv.includes('--earned');
-const prefix=earned?'work/earned-fontaine-generator/fontaine-finale':'evidence/fontaine-finale';
+const output=process.env.LAB_TEST_OUTPUT;
+const sourceOverride=process.env.LAB_FONTAINE_FINALE_SAVE;
+const prefix=output?output+'/fontaine-finale':earned?'work/earned-fontaine-generator/fontaine-finale':'evidence/fontaine-finale';
+if(output)await fs.mkdir(output,{recursive:true});
 const browser=await chromium.launch({headless:true,channel:'chrome'});
 const page=await browser.newPage({viewport:{width:1280,height:960}});
 const canvas=page.locator('#game');
@@ -123,16 +127,15 @@ async function auto(on){
 try{
   await page.goto(process.env.LAB_URL||'http://127.0.0.1:8875/');
   await wait(()=>window.lab?.frame);
-  const source=earned?'work/earned-fontaine-seahorse/seahorse-complete.json':'work/fontaine-finale-fixture.json';
-  const raw=await fs.readFile(source,'utf8');
+  const source=sourceOverride||(earned?'work/earned-fontaine-seahorse/seahorse-complete.json':'work/fontaine-finale-fixture.json');
+  const sourceSha256=createHash('sha256').update(await fs.readFile(source)).digest('hex');
   const luaProof=JSON.parse(await fs.readFile('evidence/fontaine-finale-lua.json','utf8'));
-  await page.evaluate(raw=>localStorage.setItem('maple-lua-lab.checkpoint.v1',raw),raw);
-  await page.locator('#loadProgress').click();
+  await page.locator('#importSave').setInputFiles(source);
   await nodeIs(hub);
+  const startLevel=(await frame()).progression.level;
   if(earned){
-    const before=await frame();
-    assert.equal(before.progression.level,85);
-    assert.equal(before.story.quests['fon-furina-cues'].status,'complete');
+    if(!sourceOverride)assert.equal(startLevel,85);
+    assert.equal((await frame()).story.quests['fon-furina-cues'].status,'complete');
   }
   await questButton('受注','active');
   await gate(1171,watch);
@@ -203,7 +206,9 @@ try{
     after.mora-before.mora,after.inventory.upgradeOre-before.inventory.upgradeOre];
   assert.deepEqual(reward,luaProof.reward);
   await saveReload(hub);
-  if(earned)assert.equal((await frame()).progression.level,90);
+  const restoredLevel=(await frame()).progression.level;
+  assert.equal(restoredLevel,after.progression.level);
+  if(earned&&!sourceOverride)assert.equal(restoredLevel,90);
   assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('maple-lua-lab.checkpoint.v1'))
     .endgame.bosses['original-grand-finale'].clears),1);
   await gate(1320,arena);
@@ -217,8 +222,8 @@ try{
   const proof={evacuation:true,deckAfterReload:true,twoGuardLevels:true,scene:stageScene,commands,battle,bossClearSaved:true,
     firstClearExp:luaProof.firstClearExp,shutdownConfetti:true,earlyCueRejected:true,performance:true,
     performanceAfterReload:true,noBossAfterShow:true,reward,errors,
-    ...(earned?{source,startLevel:85,restoredLevel:90,rehearsal}:{})};
-  const report=earned?'evidence/earned-fontaine-finale-browser.json':prefix+'-browser.json';
+    ...(earned?{source,sourceSha256,startLevel,restoredLevel,rehearsal}:{})};
+  const report=earned&&!output?'evidence/earned-fontaine-finale-browser.json':prefix+'-browser.json';
   await fs.writeFile(report,JSON.stringify(proof,null,2)+'\n');
   console.log(proof);
 }catch(error){

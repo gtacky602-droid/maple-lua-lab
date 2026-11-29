@@ -1,0 +1,132 @@
+{
+  "runtimeCommit": "51f36e61972cb0701bda4f1706374aa4f93ef3bb",
+  "independentEarnedSaveReplays": {
+    "grandFinale": {
+      "evacuation": true,
+      "deckAfterReload": true,
+      "twoGuardLevels": true,
+      "scene": {
+        "key": "fontaineGrandStage",
+        "file": "fontaine-grand-stage-background-v1.png",
+        "state": "ready"
+      },
+      "commands": {
+        "png": 39,
+        "standard": 16057,
+        "light": 4117
+      },
+      "battle": {
+        "moves": [
+          "GF02",
+          "GF01"
+        ],
+        "recovered": [
+          "GF02",
+          "GF01"
+        ],
+        "alive": true,
+        "returns": 0
+      },
+      "bossClearSaved": true,
+      "firstClearExp": 3020570,
+      "shutdownConfetti": true,
+      "earlyCueRejected": true,
+      "performance": true,
+      "performanceAfterReload": true,
+      "noBossAfterShow": true,
+      "reward": [
+        3550820,
+        6100,
+        5
+      ],
+      "errors": [],
+      "source": "work/fontaine-browser-journey/checkpoint-fon-furina-cues.json",
+      "sourceSha256": "5ae470d590af3726b715043aff8b1b9caedc66583d1a77e56d21443f8c10989e",
+      "startLevel": 84,
+      "restoredLevel": 90,
+      "rehearsal": [
+        "lights",
+        "wave",
+        "bow"
+      ]
+    },
+    "fontaineAccessSurveys": {
+      "cases": {
+        "fon-hidden-lab-access": {
+          "steps": 3,
+          "depths": [
+            {
+              "instrument": "gauge",
+              "direction": "up"
+            }
+          ],
+          "gateBefore": {
+            "from": "fon-wp-55768",
+            "reason": "必要Lv100",
+            "questReason": "フォンテーヌ・水辺の広場で依頼「水洞の奥の圧力扉」を報告してください。"
+          },
+          "gateAfter": {
+            "from": "fon-wp-55768",
+            "reason": "必要Lv100",
+            "questReason": null
+          },
+          "restoredReport": true,
+          "payoutXp": 162000,
+          "payoutMora": 13600
+        },
+        "fon-beryl-thermal-vents": {
+          "steps": 6,
+          "depths": [
+            {
+              "instrument": "temperature",
+              "direction": "down"
+            },
+            {
+              "instrument": "current",
+              "direction": "up"
+            }
+          ],
+          "gateBefore": {
+            "from": "iron-viscount-thermal-gallery",
+            "reason": "必要Lv100",
+            "questReason": "フォンテーヌ・水辺の広場で依頼「ベリル地下の排熱門」を報告してください。"
+          },
+          "gateAfter": {
+            "from": "iron-viscount-thermal-gallery",
+            "reason": "必要Lv100",
+            "questReason": null
+          },
+          "restoredReport": true,
+          "compression": {
+            "png": 23,
+            "standard": 3456,
+            "light": 897
+          },
+          "payoutXp": 172000,
+          "payoutMora": 13900
+        }
+      },
+      "errors": [],
+      "source": "work/fontaine-browser-journey/checkpoint-hunt-return-5.json",
+      "sourceSha256": "a48648f1786ace76cf5eb37ef47b6aafd185e8383dc424d57ec788444170e93a",
+      "level": 94
+    }
+  },
+  "independentArchivedLv100LuaSweep": {
+    "source": {
+      "path": "fontaine-wildlife-save.json",
+      "sha256": "a15e333618583844982c575ee2f7cdfc174bb9c82f135ce4f4236b85bcd6de66",
+      "level": 100
+    },
+    "sameRoutesAs": "evidence/fontaine-waypoint-test.json",
+    "directedGates": 340,
+    "markers": 117,
+    "reports": [
+      "fon-mapped-depth-samples",
+      "fon-mapped-north-lock",
+      "fon-mapped-bygone-current",
+      "fon-mapped-nostoi-record"
+    ],
+    "restored": true
+  }
+}

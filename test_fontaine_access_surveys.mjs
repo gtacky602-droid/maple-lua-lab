@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
 import {waypointDriver} from './tools/browser_waypoint_test.mjs';
@@ -11,8 +12,9 @@ const cases=[
  ['fon-beryl-thermal-vents','iron-viscount-legend-pool'],
 ];
 const earned=process.argv.includes('--earned');
-const work='work/earned-fontaine-access';
-const source='work/earned-fontaine-waterworks/waterworks-complete.json';
+const sourceOverride=process.env.LAB_FONTAINE_SURVEY_SAVE;
+const work=process.env.LAB_TEST_OUTPUT||'work/earned-fontaine-access';
+const source=sourceOverride||'work/earned-fontaine-waterworks/waterworks-complete.json';
 if(earned)await fs.mkdir(work,{recursive:true});
 const browser=await chromium.launch({channel:'chrome',headless:true,args:['--disable-gpu']});
 const page=await browser.newPage({viewport:{width:1280,height:940}});
@@ -153,10 +155,14 @@ try{
  await page.goto(process.env.LAB_URL||'http://127.0.0.1:9069/');
  await page.waitForFunction(()=>window.lab?.frame);
  const result={};
+ let level,sourceSha256;
  if(earned){
+  sourceSha256=createHash('sha256').update(await fs.readFile(source)).digest('hex');
   await page.locator('#importSave').setInputFiles(source);
   await drive.waitNode('fontaine-hub');
-  assert.equal((await frame()).progression.level,94);
+  level=(await frame()).progression.level;
+  if(sourceOverride)assert.ok(level>=94&&level<100);
+  else assert.equal(level,94);
   for(const [id,arena] of cases)result[id]=await earnedPlay(id,arena);
  }else for(const [id,arena] of cases){
   const quest=graph.quests.find(q=>q.id===id);
@@ -199,8 +205,10 @@ try{
   result[id]={steps:quest.goal,arena,requiredReport:true,openedAfterReload:true,payoutXp:quest.xp,payoutMora:quest.mora};
  }
  assert.deepEqual(errors,[]);
- const proof=earned?'evidence/earned-fontaine-access-surveys-browser.json':'evidence/fontaine-access-surveys-browser.json';
- await fs.writeFile(proof,JSON.stringify({cases:result,errors,...(earned?{source,level:94}: {})},null,2)+'\n');
+ const proof=process.env.LAB_TEST_OUTPUT?work+'/fontaine-access-surveys-browser.json':
+  earned?'evidence/earned-fontaine-access-surveys-browser.json':'evidence/fontaine-access-surveys-browser.json';
+ if(process.env.LAB_TEST_OUTPUT)await fs.mkdir(work,{recursive:true});
+ await fs.writeFile(proof,JSON.stringify({cases:result,errors,...(earned?{source,sourceSha256,level}: {})},null,2)+'\n');
  console.log('Both Fontaine surveys, depths, reports and arena conditions passed in Chrome.');
 }catch(error){
  console.error(await page.evaluate(()=>({
