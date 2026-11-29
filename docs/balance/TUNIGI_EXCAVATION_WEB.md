@@ -27,3 +27,5 @@
 Luaで砂風のジャンプ回避、噴き上げの固定位置、反撃時間、初回報告の額を確認した。Chromeでは装置音の切り替えと昇降台の往復に続けて、2種類の攻撃と反撃時間を確認した。討伐後は右端の退路から戻って報告し、セーブを読み直して展示した記録片を読めた。 [Luaの結果](../../evidence/tunigi-excavation-lua.json) · [Chromeの結果](../../evidence/tunigi-excavation-browser.json)
 
 割輪機単体の矩形数は標準4,866件から軽量16色で1,344件に減った。攻撃を予告した同じフレームでは、記録庫全体のLua描画指示が標準9,130件から2,431件になった。 [PNG](../../evidence/tunigi-excavation-boss-png.png) · [軽量16色](../../evidence/tunigi-excavation-boss-light.png) · [素材の内訳](../../evidence/wind-ring-art.json)
+
+記録庫で `M` を開き、背景・配置・画質の比較から「戦闘場面」を選びます。砂風を跳び越える高さと、噴き上げが予告時の位置に残ることを並べて確認できます。獲得済みLv133で昇降台の往復と、崩落後に準備した退路から戻るところまで再走しました。 [M地図と実戦の比較](../../evidence/earned-tunigi-bygone-scenes.json)

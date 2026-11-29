@@ -20,7 +20,8 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--water-legends':'water-legend-scenes','--snez-legends':'snez-legend-scenes',
  '--final-legends':'final-legend-scenes','--white-pass-bosses':'white-pass-boss-scenes',
  '--windward-sifter':'windward-sifter-scenes','--crawler-hare':'crawler-hare-scenes',
- '--boulder-plate':'boulder-plate-scenes'};
+ '--boulder-plate':'boulder-plate-scenes',
+ '--tunigi-bygone':'tunigi-bygone-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');

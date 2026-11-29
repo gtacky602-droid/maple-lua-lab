@@ -1,0 +1,1423 @@
+{
+  "runtime": "standard",
+  "summary": {
+    "arenas": 2,
+    "scenes": 13,
+    "profilesCompared": 3,
+    "sceneProfilePairs": 39,
+    "moves": 4,
+    "attackWindows": 5,
+    "restoredClears": 2,
+    "restoredQuestReports": 6,
+    "packedPoseFiles": 2,
+    "preservedEarlierArenas": 113,
+    "rectangleReductionPercent": {
+      "min": 72.02453987730063,
+      "max": 76.53236176596656,
+      "median": 75.9625611572006
+    },
+    "lightSilhouetteOverlapPercent": {
+      "min": 95.62383612662943,
+      "max": 96.7288474350433,
+      "median": 96.7288474350433
+    }
+  },
+  "lua": {
+    "tunigi-fragment-vault": {
+      "route": [
+        "tunigi-return-shelter",
+        "tunigi-elite-passage",
+        "tunigi-fragment-vault"
+      ],
+      "saveKey": "tunigi-fragment-vault",
+      "directScene": "wr02-active-1",
+      "playerLevel": 133,
+      "sourceSha256": "98ab8334d81fc43bb9f931142353abf8633ea282cfcea3d5bd908fb3b31cb7ef",
+      "moves": {
+        "WR01": {
+          "active": [
+            {
+              "tick": 65,
+              "playerX": 706.0,
+              "playerY": 378.1666666666667,
+              "left": 522,
+              "right": 906,
+              "top": 436,
+              "first": 65
+            }
+          ],
+          "warning": {
+            "tick": 64,
+            "playerHp": 384,
+            "zones": [
+              {
+                "left": 522,
+                "right": 906,
+                "top": 436,
+                "first": 65
+              }
+            ]
+          },
+          "recovery": {
+            "tick": 84,
+            "durationTicks": 118,
+            "playerHp": 384,
+            "damageFactor": 1.35
+          }
+        },
+        "WR02": {
+          "active": [
+            {
+              "tick": 77,
+              "playerX": 912.5,
+              "playerY": 480,
+              "left": 755.5,
+              "right": 887.5,
+              "top": 305,
+              "first": 77
+            }
+          ],
+          "warning": {
+            "tick": 76,
+            "playerHp": 384,
+            "zones": [
+              {
+                "left": 755.5,
+                "right": 887.5,
+                "top": 305,
+                "first": 77
+              }
+            ]
+          },
+          "recovery": {
+            "tick": 101,
+            "durationTicks": 128,
+            "playerHp": 384,
+            "damageFactor": 1.35
+          }
+        }
+      },
+      "bossLevel": 130,
+      "payout": "quest-report",
+      "killReward": {
+        "xp": 0,
+        "mora": 0
+      },
+      "progress": {
+        "sourceSha256": "98ab8334d81fc43bb9f931142353abf8633ea282cfcea3d5bd908fb3b31cb7ef",
+        "itineraries": [
+          {
+            "start": "sumeru-hub",
+            "destination": "tunigi-camp",
+            "stops": [
+              {
+                "previewX": 1380,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "sumeru-field",
+                "from": "sumeru-hub",
+                "region": "region-04",
+                "approach": "現在地から右へ",
+                "name": "スメール・雨林の道",
+                "level": 60
+              },
+              {
+                "previewX": 720,
+                "mode": "walk",
+                "label": "徒歩",
+                "from": "sumeru-field",
+                "region": "region-04",
+                "id": "tunigi-camp",
+                "name": "トゥニギの黒淵・入口拠点",
+                "level": 60
+              }
+            ]
+          },
+          {
+            "start": "tunigi-camp",
+            "destination": "tunigi-vent-shelf",
+            "stops": [
+              {
+                "previewX": 925,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "tunigi-vent-shelf",
+                "from": "tunigi-camp",
+                "region": "branch-04",
+                "approach": "現在地から左へ",
+                "name": "風鳴りの棚",
+                "level": 118
+              }
+            ]
+          },
+          {
+            "start": "tunigi-vent-shelf",
+            "destination": "tunigi-camp",
+            "stops": [
+              {
+                "previewX": 55,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "tunigi-camp",
+                "from": "tunigi-vent-shelf",
+                "region": "region-04",
+                "approach": "現在地から左へ",
+                "name": "トゥニギの黒淵・入口拠点",
+                "level": 60
+              }
+            ]
+          },
+          {
+            "start": "tunigi-camp",
+            "destination": "tunigi-baffle-workshop",
+            "stops": [
+              {
+                "previewX": 1095,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "tunigi-baffle-workshop",
+                "from": "tunigi-camp",
+                "region": "branch-04",
+                "approach": "現在地から左へ",
+                "name": "風よけ板の工房",
+                "level": 124
+              }
+            ]
+          },
+          {
+            "start": "tunigi-camp",
+            "destination": "tunigi-baffle-workshop",
+            "stops": [
+              {
+                "previewX": 1095,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "tunigi-baffle-workshop",
+                "from": "tunigi-camp",
+                "region": "branch-04",
+                "approach": "現在地から右へ",
+                "name": "風よけ板の工房",
+                "level": 124
+              }
+            ]
+          },
+          {
+            "start": "tunigi-baffle-workshop",
+            "destination": "tunigi-return-shelter",
+            "stops": [
+              {
+                "previewX": 1325,
+                "wind": {
+                  "seconds": 2,
+                  "calm": false
+                },
+                "label": "昇降機",
+                "level": 124,
+                "id": "tunigi-return-shelter",
+                "from": "tunigi-baffle-workshop",
+                "approach": "現在地から右へ",
+                "region": "branch-04",
+                "previewY": 393,
+                "mode": "lift",
+                "name": "発掘隊の風よけ所",
+                "hint": "上段の入口・退路確認用の昇降台・風が弱い間に通る・移動に1.25秒"
+              }
+            ]
+          },
+          {
+            "start": "tunigi-return-shelter",
+            "destination": "tunigi-baffle-workshop",
+            "stops": [
+              {
+                "previewX": 655,
+                "mode": "lift",
+                "label": "昇降機",
+                "id": "tunigi-baffle-workshop",
+                "from": "tunigi-return-shelter",
+                "level": 124,
+                "region": "branch-04",
+                "approach": "現在地から右へ",
+                "previewY": 387,
+                "name": "風よけ板の工房",
+                "hint": "上段の入口・工房へ戻る昇降台・移動に1.25秒"
+              }
+            ]
+          },
+          {
+            "start": "tunigi-baffle-workshop",
+            "destination": "tunigi-return-shelter",
+            "stops": [
+              {
+                "previewX": 1325,
+                "wind": {
+                  "seconds": 2,
+                  "calm": false
+                },
+                "label": "昇降機",
+                "level": 124,
+                "id": "tunigi-return-shelter",
+                "from": "tunigi-baffle-workshop",
+                "approach": "入口のそばにいます",
+                "region": "branch-04",
+                "previewY": 393,
+                "mode": "lift",
+                "name": "発掘隊の風よけ所",
+                "hint": "上段の入口・退路確認用の昇降台・風が弱い間に通る・移動に1.25秒"
+              }
+            ]
+          },
+          {
+            "start": "tunigi-return-shelter",
+            "destination": "tunigi-camp",
+            "stops": [
+              {
+                "previewX": 55,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "tunigi-camp",
+                "from": "tunigi-return-shelter",
+                "region": "region-04",
+                "approach": "現在地から左へ",
+                "name": "トゥニギの黒淵・入口拠点",
+                "level": 60
+              }
+            ]
+          },
+          {
+            "start": "tunigi-camp",
+            "destination": "tunigi-elite-passage",
+            "stops": [
+              {
+                "previewX": 1240,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "tunigi-return-shelter",
+                "from": "tunigi-camp",
+                "region": "branch-04",
+                "approach": "入口のそばにいます",
+                "name": "発掘隊の風よけ所",
+                "level": 124
+              },
+              {
+                "previewX": 1220,
+                "mode": "walk",
+                "label": "徒歩",
+                "from": "tunigi-return-shelter",
+                "region": "branch-04",
+                "id": "tunigi-elite-passage",
+                "name": "岩陰の発掘通路",
+                "level": 130
+              }
+            ]
+          },
+          {
+            "start": "tunigi-elite-passage",
+            "destination": "tunigi-fragment-vault",
+            "stops": [
+              {
+                "previewX": 1530,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "tunigi-fragment-vault",
+                "from": "tunigi-elite-passage",
+                "region": "branch-04",
+                "approach": "現在地から右へ",
+                "name": "風礫の記録庫",
+                "level": 130
+              }
+            ]
+          },
+          {
+            "start": "tunigi-fragment-vault",
+            "destination": "tunigi-camp",
+            "stops": [
+              {
+                "previewX": 1630,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "tunigi-return-shelter",
+                "from": "tunigi-fragment-vault",
+                "level": 124,
+                "region": "branch-04",
+                "approach": "現在地から右へ",
+                "name": "発掘隊の風よけ所",
+                "hint": "準備した退路"
+              },
+              {
+                "previewX": 55,
+                "mode": "walk",
+                "label": "徒歩",
+                "from": "tunigi-return-shelter",
+                "region": "region-04",
+                "id": "tunigi-camp",
+                "name": "トゥニギの黒淵・入口拠点",
+                "level": 60
+              }
+            ]
+          },
+          {
+            "start": "tunigi-camp",
+            "destination": "tunigi-camp",
+            "stops": []
+          }
+        ],
+        "reports": [
+          {
+            "quest": "tunigi-vent-record",
+            "xp": 450000,
+            "mora": 4800
+          },
+          {
+            "quest": "tunigi-return-design",
+            "xp": 630000,
+            "mora": 6200
+          },
+          {
+            "quest": "tunigi-fragment-return",
+            "xp": 364882,
+            "mora": 461918
+          }
+        ],
+        "battles": [
+          {
+            "node": "tunigi-vent-shelf",
+            "targets": [
+              "tunigi-vent-guard-1",
+              "tunigi-vent-guard-2",
+              "tunigi-vent-guard-3"
+            ],
+            "xp": 20004,
+            "kills": 3
+          },
+          {
+            "node": "tunigi-elite-passage",
+            "targets": [
+              "tunigi-elite-1",
+              "tunigi-elite-2"
+            ],
+            "xp": 34846,
+            "kills": 2
+          }
+        ],
+        "locks": [
+          {
+            "node": "tunigi-camp",
+            "target": "tunigi-baffle-workshop",
+            "reason": "依頼「風が鳴らす、古い返事」（報告まで 0/4）　風鳴りの棚：風鳴りの棚で3体の見張りを退ける"
+          },
+          {
+            "node": "tunigi-fragment-vault",
+            "target": "tunigi-elite-passage",
+            "reason": "崩れた壁で往路が塞がれました。右奥の記録片を回収し、準備した退路へ。"
+          }
+        ],
+        "returns": 0,
+        "restoredReports": [
+          "tunigi-vent-record",
+          "tunigi-return-design",
+          "tunigi-fragment-return"
+        ]
+      },
+      "restoredClears": 1
+    },
+    "bygone-bell-archive": {
+      "route": [
+        "bygone-camp",
+        "bygone-listening-gallery",
+        "bygone-bell-archive"
+      ],
+      "saveKey": "bygone-bell-archive",
+      "directScene": "bg01-active-2",
+      "playerLevel": 160,
+      "sourceSha256": "26929cd18fad13daca8bebaa68aebb7cc76449c66d11674c221bd24aaab4e8c0",
+      "moves": {
+        "BG01": {
+          "active": [
+            {
+              "tick": 68,
+              "playerX": 751.5,
+              "playerY": 378.1666666666667,
+              "left": 575,
+              "right": 851,
+              "top": 428,
+              "first": 68
+            },
+            {
+              "tick": 110,
+              "playerX": 891.5,
+              "playerY": 431.25,
+              "left": 1023,
+              "right": 1299,
+              "top": 428,
+              "first": 110
+            }
+          ],
+          "warning": {
+            "tick": 67,
+            "playerHp": 7134,
+            "zones": [
+              {
+                "left": 575,
+                "right": 851,
+                "top": 428,
+                "first": 68
+              },
+              {
+                "left": 1023,
+                "right": 1299,
+                "top": 428,
+                "first": 110
+              }
+            ]
+          },
+          "recovery": {
+            "tick": 128,
+            "durationTicks": 158,
+            "playerHp": 7134,
+            "damageFactor": 1.35
+          }
+        },
+        "BG02": {
+          "active": [
+            {
+              "tick": 85,
+              "playerX": 965.0,
+              "playerY": 480,
+              "left": 772.0,
+              "right": 938.0,
+              "top": 306,
+              "first": 85
+            }
+          ],
+          "warning": {
+            "tick": 84,
+            "playerHp": 7134,
+            "zones": [
+              {
+                "left": 772.0,
+                "right": 938.0,
+                "top": 306,
+                "first": 85
+              }
+            ]
+          },
+          "recovery": {
+            "tick": 105,
+            "durationTicks": 160,
+            "playerHp": 7134,
+            "damageFactor": 1.35
+          }
+        }
+      },
+      "bossLevel": 160,
+      "payout": "quest-report",
+      "killReward": {
+        "xp": 0,
+        "mora": 0
+      },
+      "progress": {
+        "sourceSha256": "26929cd18fad13daca8bebaa68aebb7cc76449c66d11674c221bd24aaab4e8c0",
+        "itineraries": [
+          {
+            "start": "fontaine-hub",
+            "destination": "bygone-camp",
+            "stops": [
+              {
+                "previewX": 1380,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "fontaine-field",
+                "from": "fontaine-hub",
+                "region": "region-05",
+                "approach": "現在地から右へ",
+                "name": "フォンテーヌ・水路沿い",
+                "level": 80
+              },
+              {
+                "previewX": 720,
+                "mode": "walk",
+                "label": "徒歩",
+                "from": "fontaine-field",
+                "region": "branch-05",
+                "id": "bygone-camp",
+                "name": "往日の海・入口拠点",
+                "level": 80
+              }
+            ]
+          },
+          {
+            "start": "bygone-camp",
+            "destination": "bygone-wp-68600",
+            "stops": [
+              {
+                "previewX": 435,
+                "mode": "water",
+                "label": "水路",
+                "id": "bygone-wp-68600",
+                "from": "bygone-camp",
+                "level": 90,
+                "region": "branch-05",
+                "approach": "現在地から左へ",
+                "name": "往日の海・珊瑚の浅い水路",
+                "hint": "珊瑚の浅い水路へ潜る・移動に2.4秒"
+              }
+            ]
+          },
+          {
+            "start": "bygone-wp-68600",
+            "destination": "bygone-camp",
+            "stops": [
+              {
+                "previewX": 1372,
+                "mode": "water",
+                "label": "水路",
+                "id": "bygone-camp",
+                "from": "bygone-wp-68600",
+                "level": 80,
+                "region": "branch-05",
+                "approach": "入口のそばにいます",
+                "previewY": 305,
+                "name": "往日の海・入口拠点",
+                "hint": "中層の門（今の深さで通れる）・浅い水路から入口拠点へ浮上・移動に2.4秒"
+              }
+            ]
+          },
+          {
+            "start": "bygone-camp",
+            "destination": "bygone-wp-68600",
+            "stops": [
+              {
+                "previewX": 435,
+                "mode": "water",
+                "label": "水路",
+                "id": "bygone-wp-68600",
+                "from": "bygone-camp",
+                "level": 90,
+                "region": "branch-05",
+                "approach": "入口のそばにいます",
+                "name": "往日の海・珊瑚の浅い水路",
+                "hint": "珊瑚の浅い水路へ潜る・移動に2.4秒"
+              }
+            ]
+          },
+          {
+            "start": "bygone-wp-68600",
+            "destination": "bygone-wp-68599",
+            "stops": [
+              {
+                "previewX": 76,
+                "mode": "swim",
+                "label": "遊泳",
+                "id": "bygone-wp-68599",
+                "from": "bygone-wp-68600",
+                "level": 93,
+                "region": "branch-05",
+                "approach": "現在地から左へ",
+                "previewY": 248,
+                "name": "往日の海・南西から潜る水門",
+                "hint": "浅い層の門（今の深さで通れる）"
+              }
+            ]
+          },
+          {
+            "start": "bygone-wp-68599",
+            "destination": "fon-wp-68345",
+            "stops": [
+              {
+                "previewX": 76,
+                "mode": "water",
+                "label": "水路",
+                "id": "fon-wp-68345",
+                "from": "bygone-wp-68599",
+                "level": 94,
+                "region": "region-05",
+                "approach": "現在地から左へ",
+                "previewY": 419,
+                "name": "ノストイ地区・海へ続く第一層",
+                "hint": "深い層の門（今の位置から潜る）・ノストイ地区の遺構へ戻る水路・移動に2.4秒"
+              }
+            ]
+          },
+          {
+            "start": "fon-wp-68345",
+            "destination": "fon-wp-68341",
+            "stops": [
+              {
+                "previewX": 76,
+                "mode": "water",
+                "label": "水路",
+                "id": "fon-wp-68341",
+                "from": "fon-wp-68345",
+                "level": 92,
+                "region": "region-05",
+                "approach": "現在地から左へ",
+                "previewY": 305,
+                "name": "ノストイ地区・島南の古い桟橋",
+                "hint": "中層の門（今の位置から浮上）・遺構から島南の桟橋へ浮上・移動に2.4秒"
+              }
+            ]
+          },
+          {
+            "start": "fon-wp-68341",
+            "destination": "fon-wp-68345",
+            "stops": [
+              {
+                "previewX": 1342,
+                "mode": "water",
+                "label": "水路",
+                "id": "fon-wp-68345",
+                "from": "fon-wp-68341",
+                "level": 94,
+                "region": "region-05",
+                "approach": "入口のそばにいます",
+                "name": "ノストイ地区・海へ続く第一層",
+                "hint": "島南から遺構に潜る水路・移動に2.4秒"
+              }
+            ]
+          },
+          {
+            "start": "fon-wp-68345",
+            "destination": "bygone-wp-68599",
+            "stops": [
+              {
+                "previewX": 1372,
+                "mode": "water",
+                "label": "水路",
+                "id": "bygone-wp-68599",
+                "from": "fon-wp-68345",
+                "level": 93,
+                "region": "branch-05",
+                "approach": "現在地から右へ",
+                "previewY": 419,
+                "name": "往日の海・南西から潜る水門",
+                "hint": "深い層の門（今の位置から潜る）・往日の海へ続く水路・移動に2.4秒"
+              }
+            ]
+          },
+          {
+            "start": "bygone-wp-68599",
+            "destination": "bygone-camp",
+            "stops": [
+              {
+                "previewX": 1372,
+                "mode": "swim",
+                "label": "遊泳",
+                "id": "bygone-wp-68600",
+                "from": "bygone-wp-68599",
+                "level": 90,
+                "region": "branch-05",
+                "approach": "現在地から右へ",
+                "previewY": 248,
+                "name": "往日の海・珊瑚の浅い水路",
+                "hint": "浅い層の門（今の位置から浮上）"
+              },
+              {
+                "previewX": 1372,
+                "mode": "water",
+                "label": "水路",
+                "id": "bygone-camp",
+                "from": "bygone-wp-68600",
+                "region": "branch-05",
+                "level": 80,
+                "previewY": 305,
+                "name": "往日の海・入口拠点",
+                "hint": "中層の門・浅い水路から入口拠点へ浮上・移動に2.4秒"
+              }
+            ]
+          },
+          {
+            "start": "bygone-camp",
+            "destination": "bygone-resonance-chamber",
+            "stops": [
+              {
+                "previewX": 831,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "bygone-waterway-pier",
+                "from": "bygone-camp",
+                "region": "branch-05",
+                "approach": "現在地から右へ",
+                "name": "水路の乗り継ぎ場",
+                "level": 148
+              },
+              {
+                "previewX": 821,
+                "mode": "water",
+                "label": "水路",
+                "id": "bygone-resonance-chamber",
+                "from": "bygone-waterway-pier",
+                "region": "branch-05",
+                "level": 148,
+                "name": "共鳴石の足場室",
+                "hint": "共鳴石のある足場室・移動に1.6秒"
+              }
+            ]
+          },
+          {
+            "start": "bygone-resonance-chamber",
+            "destination": "bygone-camp",
+            "stops": [
+              {
+                "previewX": 1605,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "bygone-camp",
+                "from": "bygone-resonance-chamber",
+                "region": "branch-05",
+                "approach": "現在地から右へ",
+                "name": "往日の海・入口拠点",
+                "level": 80
+              }
+            ]
+          },
+          {
+            "start": "bygone-camp",
+            "destination": "bygone-inscribed-hall",
+            "stops": [
+              {
+                "previewX": 1152,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "bygone-inscribed-hall",
+                "from": "bygone-camp",
+                "region": "branch-05",
+                "approach": "現在地から左へ",
+                "name": "三つの印の回廊",
+                "level": 154
+              }
+            ]
+          },
+          {
+            "start": "bygone-camp",
+            "destination": "bygone-inscribed-hall",
+            "stops": [
+              {
+                "previewX": 1152,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "bygone-inscribed-hall",
+                "from": "bygone-camp",
+                "region": "branch-05",
+                "approach": "現在地から右へ",
+                "name": "三つの印の回廊",
+                "level": 154
+              }
+            ]
+          },
+          {
+            "start": "bygone-inscribed-hall",
+            "destination": "bygone-listening-gallery",
+            "stops": [
+              {
+                "previewX": 1581,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "bygone-listening-gallery",
+                "from": "bygone-inscribed-hall",
+                "level": 154,
+                "region": "branch-05",
+                "approach": "現在地から右へ",
+                "previewY": 393,
+                "name": "音をたどる観賞路",
+                "hint": "上段の入口"
+              }
+            ]
+          },
+          {
+            "start": "bygone-listening-gallery",
+            "destination": "bygone-camp",
+            "stops": [
+              {
+                "previewX": 55,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "bygone-camp",
+                "from": "bygone-listening-gallery",
+                "region": "branch-05",
+                "approach": "現在地から左へ",
+                "name": "往日の海・入口拠点",
+                "level": 80
+              }
+            ]
+          },
+          {
+            "start": "bygone-camp",
+            "destination": "bygone-bell-archive",
+            "stops": [
+              {
+                "previewX": 1265,
+                "mode": "walk",
+                "label": "徒歩",
+                "id": "bygone-listening-gallery",
+                "from": "bygone-camp",
+                "region": "branch-05",
+                "approach": "入口のそばにいます",
+                "name": "音をたどる観賞路",
+                "level": 154
+              },
+              {
+                "previewX": 1390,
+                "mode": "walk",
+                "label": "徒歩",
+                "from": "bygone-listening-gallery",
+                "region": "branch-05",
+                "id": "bygone-bell-archive",
+                "name": "潮鐘の記録室",
+                "level": 160
+              }
+            ]
+          },
+          {
+            "start": "bygone-bell-archive",
+            "destination": "bygone-camp",
+            "stops": [
+              {
+                "previewX": 1715,
+                "mode": "walk",
+                "label": "徒歩",
+                "level": 154,
+                "id": "bygone-listening-gallery",
+                "from": "bygone-bell-archive",
+                "approach": "現在地から右へ",
+                "region": "branch-05",
+                "gateX": 1715,
+                "name": "音をたどる観賞路",
+                "hint": "右側の門・記録を持ち帰る出口"
+              },
+              {
+                "previewX": 55,
+                "mode": "walk",
+                "label": "徒歩",
+                "from": "bygone-listening-gallery",
+                "region": "branch-05",
+                "id": "bygone-camp",
+                "name": "往日の海・入口拠点",
+                "level": 80
+              }
+            ]
+          },
+          {
+            "start": "bygone-camp",
+            "destination": "bygone-camp",
+            "stops": []
+          }
+        ],
+        "reports": [
+          {
+            "quest": "bygone-stone-rubbings",
+            "xp": 810000,
+            "mora": 8000
+          },
+          {
+            "quest": "bygone-lit-passage",
+            "xp": 1280000,
+            "mora": 12300
+          },
+          {
+            "quest": "bygone-sound-book",
+            "xp": 2297237,
+            "mora": 660060
+          }
+        ],
+        "battles": [],
+        "locks": [
+          {
+            "node": "bygone-camp",
+            "target": "bygone-inscribed-hall",
+            "reason": "依頼「沈黙の楽譜を、拾いに」（報告まで 0/4）　共鳴石の足場室：入口の共鳴石の印「◇」を写す"
+          }
+        ],
+        "returns": 0,
+        "restoredReports": [
+          "bygone-stone-rubbings",
+          "bygone-lit-passage",
+          "bygone-sound-book"
+        ]
+      },
+      "restoredClears": 1
+    }
+  },
+  "browser": {
+    "tunigi-fragment-vault": {
+      "entryLevel": 133,
+      "route": [
+        "tunigi-return-shelter",
+        "tunigi-elite-passage",
+        "tunigi-fragment-vault"
+      ],
+      "stages": {
+        "wr01-warning": {
+          "label": "溝を走る砂風・予告",
+          "move": "WR01",
+          "tick": 64,
+          "camera": 306,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4890,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.27044025157232,
+              "meanRgbError": 12.56216888888889
+            },
+            "h48c32": {
+              "rectangles": 3008,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.95868798007058,
+              "meanRgbError": 16.82828390964565
+            },
+            "h32c16": {
+              "rectangles": 1368,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.62383612662943,
+              "meanRgbError": 23.10461971221465
+            }
+          }
+        },
+        "wr01-active-1": {
+          "label": "溝を走る砂風・発動",
+          "move": "WR01",
+          "tick": 65,
+          "camera": 306,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4890,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.27044025157232,
+              "meanRgbError": 12.56216888888889
+            },
+            "h48c32": {
+              "rectangles": 3008,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.95868798007058,
+              "meanRgbError": 16.82828390964565
+            },
+            "h32c16": {
+              "rectangles": 1368,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.62383612662943,
+              "meanRgbError": 23.10461971221465
+            }
+          }
+        },
+        "wr01-recovery": {
+          "label": "溝を走る砂風の後・反撃",
+          "move": "WR01",
+          "tick": 84,
+          "camera": 306,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4867,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.27044025157232,
+              "meanRgbError": 12.56216888888889
+            },
+            "h48c32": {
+              "rectangles": 2985,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.95868798007058,
+              "meanRgbError": 16.82828390964565
+            },
+            "h32c16": {
+              "rectangles": 1345,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.62383612662943,
+              "meanRgbError": 23.10461971221465
+            }
+          }
+        },
+        "wr02-warning": {
+          "label": "記録床の噴き上げ・予告",
+          "move": "WR02",
+          "tick": 76,
+          "camera": 512,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4876,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.27044025157232,
+              "meanRgbError": 12.5632
+            },
+            "h48c32": {
+              "rectangles": 2994,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.95868798007058,
+              "meanRgbError": 16.82692788066945
+            },
+            "h32c16": {
+              "rectangles": 1354,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.62383612662943,
+              "meanRgbError": 23.104259078942622
+            }
+          }
+        },
+        "wr02-active-1": {
+          "label": "記録床の噴き上げ・発動",
+          "move": "WR02",
+          "tick": 77,
+          "camera": 512,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4876,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.27044025157232,
+              "meanRgbError": 12.5632
+            },
+            "h48c32": {
+              "rectangles": 2994,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.95868798007058,
+              "meanRgbError": 16.82692788066945
+            },
+            "h32c16": {
+              "rectangles": 1354,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.62383612662943,
+              "meanRgbError": 23.104259078942622
+            }
+          }
+        },
+        "wr02-recovery": {
+          "label": "記録床の噴き上げの後・反撃",
+          "move": "WR02",
+          "tick": 101,
+          "camera": 512,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4867,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.27044025157232,
+              "meanRgbError": 12.5632
+            },
+            "h48c32": {
+              "rectangles": 2985,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.95868798007058,
+              "meanRgbError": 16.82692788066945
+            },
+            "h32c16": {
+              "rectangles": 1345,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.62383612662943,
+              "meanRgbError": 23.104259078942622
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "bygone-bell-archive": {
+      "entryLevel": 160,
+      "route": [
+        "bygone-camp",
+        "bygone-listening-gallery",
+        "bygone-bell-archive"
+      ],
+      "stages": {
+        "bg01-warning": {
+          "label": "左右に響く二つの鐘・予告",
+          "move": "BG01",
+          "tick": 67,
+          "camera": 348,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4701,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.34572366217935,
+              "meanRgbError": 7.01278035049487
+            },
+            "h48c32": {
+              "rectangles": 3218,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.73412884628276,
+              "meanRgbError": 10.364908429933466
+            },
+            "h32c16": {
+              "rectangles": 1130,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.7288474350433,
+              "meanRgbError": 15.595013430677044
+            }
+          }
+        },
+        "bg01-active-1": {
+          "label": "左右に響く二つの鐘・1拍目の発動",
+          "move": "BG01",
+          "tick": 68,
+          "camera": 352,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4701,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.34572366217935,
+              "meanRgbError": 7.01278035049487
+            },
+            "h48c32": {
+              "rectangles": 3218,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.73412884628276,
+              "meanRgbError": 10.364908429933466
+            },
+            "h32c16": {
+              "rectangles": 1130,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.7288474350433,
+              "meanRgbError": 15.595013430677044
+            }
+          }
+        },
+        "bg01-active-2": {
+          "label": "左右に響く二つの鐘・2拍目の発動",
+          "move": "BG01",
+          "tick": 110,
+          "camera": 492,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4683,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.34572366217935,
+              "meanRgbError": 7.01278035049487
+            },
+            "h48c32": {
+              "rectangles": 3200,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.73412884628276,
+              "meanRgbError": 10.364999885680316
+            },
+            "h32c16": {
+              "rectangles": 1112,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.7288474350433,
+              "meanRgbError": 15.595059347521639
+            }
+          }
+        },
+        "bg01-recovery": {
+          "label": "左右に響く二つの鐘の後・反撃",
+          "move": "BG01",
+          "tick": 128,
+          "camera": 530,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4666,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.34572366217935,
+              "meanRgbError": 7.01278035049487
+            },
+            "h48c32": {
+              "rectangles": 3183,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.73412884628276,
+              "meanRgbError": 10.364999885680316
+            },
+            "h32c16": {
+              "rectangles": 1095,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.7288474350433,
+              "meanRgbError": 15.595059347521639
+            }
+          }
+        },
+        "bg02-warning": {
+          "label": "鐘の真下へ落ちる響き・予告",
+          "move": "BG02",
+          "tick": 84,
+          "camera": 565,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4677,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.34572366217935,
+              "meanRgbError": 7.01278035049487
+            },
+            "h48c32": {
+              "rectangles": 3194,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.73412884628276,
+              "meanRgbError": 10.364999885680316
+            },
+            "h32c16": {
+              "rectangles": 1106,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.7288474350433,
+              "meanRgbError": 15.595059347521639
+            }
+          }
+        },
+        "bg02-active-1": {
+          "label": "鐘の真下へ落ちる響き・発動",
+          "move": "BG02",
+          "tick": 85,
+          "camera": 565,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4677,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.34572366217935,
+              "meanRgbError": 7.01278035049487
+            },
+            "h48c32": {
+              "rectangles": 3194,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.73412884628276,
+              "meanRgbError": 10.364999885680316
+            },
+            "h32c16": {
+              "rectangles": 1106,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.7288474350433,
+              "meanRgbError": 15.595059347521639
+            }
+          }
+        },
+        "bg02-recovery": {
+          "label": "鐘の真下へ落ちる響きの後・反撃",
+          "move": "BG02",
+          "tick": 105,
+          "camera": 565,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4666,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.34572366217935,
+              "meanRgbError": 7.01278035049487
+            },
+            "h48c32": {
+              "rectangles": 3183,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.73412884628276,
+              "meanRgbError": 10.364999885680316
+            },
+            "h32c16": {
+              "rectangles": 1095,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.7288474350433,
+              "meanRgbError": 15.595059347521639
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    }
+  }
+}

@@ -98,7 +98,7 @@ def enkanomiya(trip=None, *, fight_plate=None):
     return verify_reports(trip, first, second, third)
 
 
-def tunigi(trip=None):
+def tunigi(trip=None, *, fight_ring=None):
     camp, shelf, shop = 'tunigi-camp', 'tunigi-vent-shelf', 'tunigi-baffle-workshop'
     shelter, passage, vault = 'tunigi-return-shelter', 'tunigi-elite-passage', 'tunigi-fragment-vault'
     first, second, third = 'tunigi-vent-record', 'tunigi-return-design', 'tunigi-fragment-return'
@@ -134,8 +134,12 @@ def tunigi(trip=None):
     trip.travel(passage)
     assert trip.guide(vault)['status'] == 'blocked'
     battle(trip, third, 1)
-    trip.travel(vault)
-    battle(trip, third, 2)
+    if fight_ring:
+        fight_ring(trip)
+        assert trip.state.story.node == vault and trip.state.story.quests[third].count == 2
+    else:
+        trip.travel(vault)
+        battle(trip, third, 2)
     trip.confirm_lock(passage, '崩れた壁')
     trip.mark(third, 3)
     assert '準備した退路' in trip.travel(camp)[0]['hint']
@@ -144,7 +148,7 @@ def tunigi(trip=None):
     return verify_reports(trip, first, second, third)
 
 
-def bygone(trip=None):
+def bygone(trip=None, *, fight_bell=None):
     camp, chamber, hall = 'bygone-camp', 'bygone-resonance-chamber', 'bygone-inscribed-hall'
     gallery, archive = 'bygone-listening-gallery', 'bygone-bell-archive'
     first, second, third = 'bygone-stone-rubbings', 'bygone-lit-passage', 'bygone-sound-book'
@@ -185,8 +189,12 @@ def bygone(trip=None):
     trip.mark(second, 3)
     finish(trip, second)
     trip.act('story_accept:' + third)
-    trip.travel(archive)
-    battle(trip, third, 1)
+    if fight_bell:
+        fight_bell(trip)
+        assert trip.state.story.node == archive and trip.state.story.quests[third].count == 1
+    else:
+        trip.travel(archive)
+        battle(trip, third, 1)
     trip.mark(third, 2)
     trip.travel(camp)
     trip.mark(third, 3)
