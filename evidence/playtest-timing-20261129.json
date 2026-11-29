@@ -1,0 +1,109 @@
+{
+  "scope": "Scripted Chrome browser pilot for the current Lua lab. Wall time was recorded during the smoke test and does not represent human playtime.",
+  "quest": "amber-join",
+  "reported": true,
+  "companionJoined": true,
+  "reward": {
+    "mora": 100,
+    "xp": 76
+  },
+  "mobileWidth": true,
+  "first": {
+    "elapsedMs": 46492,
+    "totals": {
+      "travel": 13753,
+      "combat": 21115,
+      "quest": 5751,
+      "gear": 5873
+    },
+    "segments": [
+      {
+        "band": 1,
+        "node": "mond-town",
+        "label": "モンド・城門広場",
+        "milliseconds": {
+          "travel": 8819,
+          "combat": 865,
+          "quest": 5751,
+          "gear": 5873
+        }
+      },
+      {
+        "band": 1,
+        "node": "mond-road",
+        "label": "モンド・南の街道",
+        "milliseconds": {
+          "travel": 4934,
+          "combat": 20250,
+          "quest": 0,
+          "gear": 0
+        }
+      }
+    ]
+  },
+  "afterReload": {
+    "elapsedMs": 51559,
+    "totals": {
+      "travel": 13798,
+      "combat": 21115,
+      "quest": 10773,
+      "gear": 5873
+    },
+    "segments": [
+      {
+        "band": 1,
+        "node": "mond-town",
+        "label": "モンド・城門広場",
+        "milliseconds": {
+          "travel": 8864,
+          "combat": 865,
+          "quest": 10773,
+          "gear": 5873
+        }
+      },
+      {
+        "band": 1,
+        "node": "mond-road",
+        "label": "モンド・南の街道",
+        "milliseconds": {
+          "travel": 4934,
+          "combat": 20250,
+          "quest": 0,
+          "gear": 0
+        }
+      }
+    ]
+  },
+  "sameRecordAfterReload": true,
+  "visibilityEventExcludedTime": true,
+  "gamePauseExcludedTime": true,
+  "gearPanelRecognized": true,
+  "reloadPreserved": true,
+  "importedInNewTab": true,
+  "rejectedInvalidRecord": true,
+  "visibilityCheck": "The hidden-state signal was emulated in headless Chrome. The game pause was exercised with the P key.",
+  "checkpointBandTransition": {
+    "fromBand": 1,
+    "priorPreserved": true,
+    "checkpoint": "liyue-harbor",
+    "newBand": 20,
+    "addedMilliseconds": {
+      "travel": 564,
+      "combat": 0,
+      "quest": 0,
+      "gear": 0
+    },
+    "errors": []
+  },
+  "unitClockChecks": 2,
+  "gameSaveTransferRegression": {
+    "separateBrowserContexts": true,
+    "exportImport": true,
+    "questPreserved": true,
+    "invalidFilesPreserveSaveAndSession": true,
+    "networkFailurePreservesSave": true,
+    "storageFailureReportedAfterResume": true,
+    "mobileOverflow": false
+  },
+  "errors": []
+}

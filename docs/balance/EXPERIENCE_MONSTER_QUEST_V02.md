@@ -171,6 +171,10 @@ Luaで標準ルートを作るには `python test_cap_fresh_route.py --replay` �
 
 `python test_cap_fresh_route.py --replay --all-regional-sides` は、追加依頼の進行・報告を現行Luaで行い、途中セーブと各帯のログを `work/campaign-all-regional-sides` に出力する。標準設定のラボを起動し、`LAB_URL` を指定して `node test_campaign_checkpoints.mjs work/campaign-all-regional-sides/evidence/standard-campaign-checkpoints.json work/campaign-all-regional-sides/checkpoint-reloads.json` と `node test_cap_fresh_route.mjs --all-regional-sides` を実行すると、9つのセーブ復元と依頼手帳・上限後EXPを確認できる。
 
+### ラボで実時間を記録する
+
+「試遊時間」をオンにすると、前面のタブで進んだ実時間を探索・移動、戦闘、会話・依頼、装備整理に分け、地点とLv帯ごとに集計できる。会話を読み込む時間などは計測項目を指定して記録できる。背景化、ゲームの一時停止、再読込中の時間は集計から外し、記録を再開した時点から足す。区間を比較するときは、どの依頼を報告したかと自動戦闘の利用条件も合わせて記録する。 [ラボでの操作](../../README.md#試遊時間を記録する) · [モンドM01の操作・記録の持ち出し・再読込](../../evidence/playtest-timing-20261129.json)
+
 ### 極光谷・星脈坑・暁晶尾根の狩り
 
 獲得済みLv160・180・195のセーブから、それぞれ同じ編成・装備で入場して5分計測した。通常入力はスクリプトで移動・ジャンプ・通常攻撃を行い、同行者も戦う。討伐とEXPは対象狩場での戦闘から集計し、帰還・荷物整理・再入場は5分の範囲に含めた。
