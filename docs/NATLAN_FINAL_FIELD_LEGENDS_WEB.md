@@ -19,3 +19,9 @@
 A案の大きな色面を参考に、ピークは暗い角と白い牙、戦羊は湾曲した角、鉄爪は金色の腹と頭の飾り、テノチズトク人は幅広い帽子と暗い眼窩で描き分けた。4体それぞれに待機と見た目確認用の構え・動作を制作した。 [全12ポーズと16色比較](../evidence/natlan-final-legends-poses.png) · [画像の参照記録](../evidence/natlan-final-legends-art-sources.json)
 
 LuaでLv制限、帰還位置、二体の個別HPと一組分の報酬、再挑戦、セーブからの復元を確認した。Chromeで **M** の案内、**G** の調査、**F** の入退場、元PNGと軽量16色の表示を確認した。標準の矩形描画から軽量16色へ切り替えたときの画面全体の描画命令数は、ピークで9,475から2,666、戦羊と鉄爪で7,763から1,974、テノチズトク人で6,586から1,838に減った。 [Luaテスト](../evidence/natlan-final-legends-lua.json) · [ブラウザテスト](../evidence/natlan-final-legends-browser.json) · [実画面の比較](../evidence/natlan-final-legends-comparison.png)
+
+## M地図の戦闘比較
+
+会場を選び、「この地点の背景を比較」から「戦闘の場面」を開く。ピークの突進と二連の火礫、戦羊の突進と鉄爪の飛び込み・爪払い、最後のテノチズトク人の引き波と三つの水柱を選べる。ピークの岩棚と秘境脇の道標を調査し、戦羊と鉄爪の草地には秘境前と南岸の両方から入り直した。 [実戦と比較の記録](../evidence/earned-natlan-final-legend-scenes.json)
+
+6会場の再走と収録は `python -X utf8 tools/build_natlan_final_legend_scenes.py`。Chromeでは起動したラボの `LAB_URL` を指定して `node test_fontaine_field_scenes.mjs --natlan-final-legends` を実行する。

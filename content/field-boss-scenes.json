@@ -4750,6 +4750,1065 @@
       "tick": 56
     }
   },
+  "atocpan-battlegoat-ironclaw-field": {
+    "first-strike": {
+      "camera": 230,
+      "label": "鉄爪・飛び込みと爪払い・1段目の発動",
+      "move": "GB02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5591397849462365,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 124,
+              "kind": "rect",
+              "w": 352,
+              "x": 113.0,
+              "y": -124
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 124,
+              "kind": "rect",
+              "w": 94.86666666666667,
+              "x": 370.1333333333333,
+              "y": -124
+            },
+            {
+              "color": "#58372e",
+              "h": 5,
+              "kind": "rect",
+              "w": 354,
+              "x": 112.0,
+              "y": -7
+            },
+            {
+              "color": "#58372e",
+              "h": 124,
+              "kind": "rect",
+              "w": 4,
+              "x": 112.0,
+              "y": -124
+            },
+            {
+              "color": "#58372e",
+              "h": 124,
+              "kind": "rect",
+              "w": 4,
+              "x": 462.0,
+              "y": -124
+            },
+            {
+              "color": "#58372e",
+              "h": 4,
+              "kind": "rect",
+              "w": 94.86666666666667,
+              "x": 370.1333333333333,
+              "y": -124
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 352,
+              "x": 113.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 124,
+              "kind": "rect",
+              "w": 2,
+              "x": 113.0,
+              "y": -124
+            },
+            {
+              "color": "#ffa15b",
+              "h": 124,
+              "kind": "rect",
+              "w": 2,
+              "x": 463.0,
+              "y": -124
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 289.0,
+              "y": -131
+            },
+            {
+              "color": "#ffa15b20",
+              "h": 72,
+              "kind": "rect",
+              "w": 178.0,
+              "x": 144.0,
+              "y": -72
+            },
+            {
+              "color": "#58372e",
+              "h": 5,
+              "kind": "rect",
+              "w": 180.0,
+              "x": 143.0,
+              "y": -7
+            },
+            {
+              "color": "#58372e",
+              "h": 72,
+              "kind": "rect",
+              "w": 4,
+              "x": 143.0,
+              "y": -72
+            },
+            {
+              "color": "#58372e",
+              "h": 72,
+              "kind": "rect",
+              "w": 4,
+              "x": 319.0,
+              "y": -72
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 178.0,
+              "x": 144.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 72,
+              "kind": "rect",
+              "w": 2,
+              "x": 144.0,
+              "y": -72
+            },
+            {
+              "color": "#ffa15b",
+              "h": 72,
+              "kind": "rect",
+              "w": 2,
+              "x": 320.0,
+              "y": -72
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 233.0,
+              "y": -79
+            }
+          ],
+          "box": [
+            92,
+            183,
+            93,
+            93
+          ],
+          "file": "field-packed/legend-battlegoat-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 93,
+          "hover": 0,
+          "id": "boss-97094",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -103
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -102
+            }
+          ],
+          "name": "戦羊",
+          "species": "field-scene-legend-battlegoat-field-idle",
+          "x": 491.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6,
+          "box": [
+            687,
+            355,
+            55,
+            65
+          ],
+          "file": "field-packed/legend-ironclaw-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 65,
+          "hover": 0,
+          "id": "boss-97095",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -74
+            }
+          ],
+          "name": "鉄爪",
+          "species": "field-scene-legend-ironclaw-field-strike",
+          "x": 904.1333333333333,
+          "y": 480
+        }
+      ],
+      "tick": 70
+    },
+    "geo-first-strike": {
+      "camera": 230,
+      "label": "戦羊・角を下げて突進・1段目の発動",
+      "move": "GB01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.6274509803921569,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 93,
+              "kind": "rect",
+              "w": 412,
+              "x": -342.6444444444444,
+              "y": -93
+            },
+            {
+              "color": "#edd98e68",
+              "h": 93,
+              "kind": "rect",
+              "w": 132.3555555555556,
+              "x": -63.0,
+              "y": -93
+            },
+            {
+              "color": "#58372e",
+              "h": 5,
+              "kind": "rect",
+              "w": 414,
+              "x": -343.6444444444444,
+              "y": -7
+            },
+            {
+              "color": "#58372e",
+              "h": 93,
+              "kind": "rect",
+              "w": 4,
+              "x": -343.6444444444444,
+              "y": -93
+            },
+            {
+              "color": "#58372e",
+              "h": 93,
+              "kind": "rect",
+              "w": 4,
+              "x": 66.35555555555561,
+              "y": -93
+            },
+            {
+              "color": "#58372e",
+              "h": 4,
+              "kind": "rect",
+              "w": 132.3555555555556,
+              "x": -63.0,
+              "y": -93
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 412,
+              "x": -342.6444444444444,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 93,
+              "kind": "rect",
+              "w": 2,
+              "x": -342.6444444444444,
+              "y": -93
+            },
+            {
+              "color": "#edd98e",
+              "h": 93,
+              "kind": "rect",
+              "w": 2,
+              "x": 67.35555555555561,
+              "y": -93
+            }
+          ],
+          "box": [
+            656,
+            188,
+            102,
+            88
+          ],
+          "file": "field-packed/legend-battlegoat-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 88,
+          "hover": 0,
+          "id": "boss-97094",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -98
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -97
+            }
+          ],
+          "name": "戦羊",
+          "species": "field-scene-legend-battlegoat-field-strike",
+          "x": 770.6444444444444,
+          "y": 480
+        },
+        {
+          "anchorX": 0.43333333333333335,
+          "box": [
+            118,
+            354,
+            60,
+            66
+          ],
+          "file": "field-packed/legend-ironclaw-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 66,
+          "hover": 0,
+          "id": "boss-97095",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -76
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -75
+            }
+          ],
+          "name": "鉄爪",
+          "species": "field-scene-legend-ironclaw-field-idle",
+          "x": 913,
+          "y": 480
+        }
+      ],
+      "tick": 66
+    },
+    "geo-recovery": {
+      "camera": 230,
+      "label": "戦羊・角を下げて突進・反撃の隙",
+      "move": "GB01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5142857142857142,
+          "box": [
+            378,
+            199,
+            105,
+            77
+          ],
+          "file": "field-packed/legend-battlegoat-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 77,
+          "hover": 0,
+          "id": "boss-97094",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -87
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -86
+            }
+          ],
+          "name": "戦羊",
+          "species": "field-scene-legend-battlegoat-field-brace",
+          "x": 491.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.43333333333333335,
+          "box": [
+            118,
+            354,
+            60,
+            66
+          ],
+          "file": "field-packed/legend-ironclaw-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 66,
+          "hover": 0,
+          "id": "boss-97095",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -76
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -75
+            }
+          ],
+          "name": "鉄爪",
+          "species": "field-scene-legend-ironclaw-field-idle",
+          "x": 913,
+          "y": 480
+        }
+      ],
+      "tick": 111
+    },
+    "geo-warning": {
+      "camera": 122,
+      "label": "戦羊・角を下げて突進・予告",
+      "move": "GB01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5142857142857142,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 93,
+              "kind": "rect",
+              "w": 412,
+              "x": -349,
+              "y": -93
+            },
+            {
+              "color": "#58372e",
+              "h": 5,
+              "kind": "rect",
+              "w": 414,
+              "x": -350,
+              "y": -7
+            },
+            {
+              "color": "#58372e",
+              "h": 93,
+              "kind": "rect",
+              "w": 4,
+              "x": -350,
+              "y": -93
+            },
+            {
+              "color": "#58372e",
+              "h": 93,
+              "kind": "rect",
+              "w": 4,
+              "x": 60,
+              "y": -93
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 412,
+              "x": -349,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 93,
+              "kind": "rect",
+              "w": 2,
+              "x": -349,
+              "y": -93
+            },
+            {
+              "color": "#edd98e",
+              "h": 93,
+              "kind": "rect",
+              "w": 2,
+              "x": 61,
+              "y": -93
+            }
+          ],
+          "box": [
+            378,
+            199,
+            105,
+            77
+          ],
+          "file": "field-packed/legend-battlegoat-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 77,
+          "hover": 0,
+          "id": "boss-97094",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -87
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -86
+            }
+          ],
+          "name": "戦羊",
+          "species": "field-scene-legend-battlegoat-field-brace",
+          "x": 777,
+          "y": 480
+        },
+        {
+          "anchorX": 0.43333333333333335,
+          "box": [
+            118,
+            354,
+            60,
+            66
+          ],
+          "file": "field-packed/legend-ironclaw-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 66,
+          "hover": 0,
+          "id": "boss-97095",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -76
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -75
+            }
+          ],
+          "name": "鉄爪",
+          "species": "field-scene-legend-ironclaw-field-idle",
+          "x": 913,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    },
+    "recovery": {
+      "camera": 230,
+      "label": "鉄爪・飛び込みと爪払い・反撃の隙",
+      "move": "GB02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.5591397849462365,
+          "box": [
+            92,
+            183,
+            93,
+            93
+          ],
+          "file": "field-packed/legend-battlegoat-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 93,
+          "hover": 0,
+          "id": "boss-97094",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -103
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -102
+            }
+          ],
+          "name": "戦羊",
+          "species": "field-scene-legend-battlegoat-field-idle",
+          "x": 491.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.40384615384615385,
+          "box": [
+            411,
+            366,
+            52,
+            54
+          ],
+          "file": "field-packed/legend-ironclaw-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 54,
+          "hover": 0,
+          "id": "boss-97095",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -64
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -63
+            }
+          ],
+          "name": "鉄爪",
+          "species": "field-scene-legend-ironclaw-field-brace",
+          "x": 647.0,
+          "y": 480
+        }
+      ],
+      "tick": 147
+    },
+    "second-strike": {
+      "camera": 230,
+      "label": "鉄爪・飛び込みと爪払い・2段目の発動",
+      "move": "GB02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.5591397849462365,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 72,
+              "kind": "rect",
+              "w": 178.0,
+              "x": 144.0,
+              "y": -72
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 72,
+              "kind": "rect",
+              "w": 178.0,
+              "x": 144.0,
+              "y": -72
+            },
+            {
+              "color": "#58372e",
+              "h": 5,
+              "kind": "rect",
+              "w": 180.0,
+              "x": 143.0,
+              "y": -7
+            },
+            {
+              "color": "#58372e",
+              "h": 72,
+              "kind": "rect",
+              "w": 4,
+              "x": 143.0,
+              "y": -72
+            },
+            {
+              "color": "#58372e",
+              "h": 72,
+              "kind": "rect",
+              "w": 4,
+              "x": 319.0,
+              "y": -72
+            },
+            {
+              "color": "#58372e",
+              "h": 4,
+              "kind": "rect",
+              "w": 178.0,
+              "x": 144.0,
+              "y": -72
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 178.0,
+              "x": 144.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 72,
+              "kind": "rect",
+              "w": 2,
+              "x": 144.0,
+              "y": -72
+            },
+            {
+              "color": "#ffa15b",
+              "h": 72,
+              "kind": "rect",
+              "w": 2,
+              "x": 320.0,
+              "y": -72
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 233.0,
+              "y": -79
+            }
+          ],
+          "box": [
+            92,
+            183,
+            93,
+            93
+          ],
+          "file": "field-packed/legend-battlegoat-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 93,
+          "hover": 0,
+          "id": "boss-97094",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -103
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -102
+            }
+          ],
+          "name": "戦羊",
+          "species": "field-scene-legend-battlegoat-field-idle",
+          "x": 491.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.6,
+          "box": [
+            687,
+            355,
+            55,
+            65
+          ],
+          "file": "field-packed/legend-ironclaw-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 65,
+          "hover": 0,
+          "id": "boss-97095",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -75
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -74
+            }
+          ],
+          "name": "鉄爪",
+          "species": "field-scene-legend-ironclaw-field-strike",
+          "x": 647.0,
+          "y": 480
+        }
+      ],
+      "tick": 128
+    },
+    "warning": {
+      "camera": 230,
+      "label": "鉄爪・飛び込みと爪払い・予告",
+      "move": "GB02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5591397849462365,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 124,
+              "kind": "rect",
+              "w": 352,
+              "x": 113.0,
+              "y": -124
+            },
+            {
+              "color": "#58372e",
+              "h": 5,
+              "kind": "rect",
+              "w": 354,
+              "x": 112.0,
+              "y": -7
+            },
+            {
+              "color": "#58372e",
+              "h": 124,
+              "kind": "rect",
+              "w": 4,
+              "x": 112.0,
+              "y": -124
+            },
+            {
+              "color": "#58372e",
+              "h": 124,
+              "kind": "rect",
+              "w": 4,
+              "x": 462.0,
+              "y": -124
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 352,
+              "x": 113.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 124,
+              "kind": "rect",
+              "w": 2,
+              "x": 113.0,
+              "y": -124
+            },
+            {
+              "color": "#ffa15b",
+              "h": 124,
+              "kind": "rect",
+              "w": 2,
+              "x": 463.0,
+              "y": -124
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 289.0,
+              "y": -131
+            },
+            {
+              "color": "#ffa15b20",
+              "h": 72,
+              "kind": "rect",
+              "w": 178.0,
+              "x": 144.0,
+              "y": -72
+            },
+            {
+              "color": "#58372e",
+              "h": 5,
+              "kind": "rect",
+              "w": 180.0,
+              "x": 143.0,
+              "y": -7
+            },
+            {
+              "color": "#58372e",
+              "h": 72,
+              "kind": "rect",
+              "w": 4,
+              "x": 143.0,
+              "y": -72
+            },
+            {
+              "color": "#58372e",
+              "h": 72,
+              "kind": "rect",
+              "w": 4,
+              "x": 319.0,
+              "y": -72
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 178.0,
+              "x": 144.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 72,
+              "kind": "rect",
+              "w": 2,
+              "x": 144.0,
+              "y": -72
+            },
+            {
+              "color": "#ffa15b",
+              "h": 72,
+              "kind": "rect",
+              "w": 2,
+              "x": 320.0,
+              "y": -72
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 233.0,
+              "y": -79
+            }
+          ],
+          "box": [
+            92,
+            183,
+            93,
+            93
+          ],
+          "file": "field-packed/legend-battlegoat-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 93,
+          "hover": 0,
+          "id": "boss-97094",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27.0,
+              "y": -103
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26.0,
+              "y": -102
+            }
+          ],
+          "name": "戦羊",
+          "species": "field-scene-legend-battlegoat-field-idle",
+          "x": 491.0,
+          "y": 480
+        },
+        {
+          "anchorX": 0.40384615384615385,
+          "box": [
+            411,
+            366,
+            52,
+            54
+          ],
+          "file": "field-packed/legend-ironclaw-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 54,
+          "hover": 0,
+          "id": "boss-97095",
+          "marks": [
+            {
+              "color": "#1c162a",
+              "h": 5,
+              "kind": "rect",
+              "w": 54,
+              "x": -27,
+              "y": -64
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 52.0,
+              "x": -26,
+              "y": -63
+            }
+          ],
+          "name": "鉄爪",
+          "species": "field-scene-legend-ironclaw-field-brace",
+          "x": 913,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
   "atocpan-lava-field": {
     "cooled-rock": {
       "camera": 422,
@@ -9747,6 +10806,575 @@
         }
       ],
       "tick": 65
+    }
+  },
+  "atocpan-peak-cave": {
+    "first-strike": {
+      "camera": 286,
+      "label": "二連の火礫・1段目の発動",
+      "move": "PF02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.49743589743589745,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 122,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -65.0,
+              "y": -122
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 122,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -65.0,
+              "y": -122
+            },
+            {
+              "color": "#412b1f",
+              "h": 5,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -66.0,
+              "y": -7
+            },
+            {
+              "color": "#412b1f",
+              "h": 122,
+              "kind": "rect",
+              "w": 4,
+              "x": 102.0,
+              "y": -122
+            },
+            {
+              "color": "#412b1f",
+              "h": 122,
+              "kind": "rect",
+              "w": 4,
+              "x": -66.0,
+              "y": -122
+            },
+            {
+              "color": "#412b1f",
+              "h": 4,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -65.0,
+              "y": -122
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -65.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 122,
+              "kind": "rect",
+              "w": 2,
+              "x": 103.0,
+              "y": -122
+            },
+            {
+              "color": "#ffa15b",
+              "h": 122,
+              "kind": "rect",
+              "w": 2,
+              "x": -65.0,
+              "y": -122
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 20.0,
+              "y": -129
+            },
+            {
+              "color": "#ffa15b20",
+              "h": 119,
+              "kind": "rect",
+              "w": 180.0,
+              "x": -294.0,
+              "y": -119
+            },
+            {
+              "color": "#412b1f",
+              "h": 5,
+              "kind": "rect",
+              "w": 182.0,
+              "x": -295.0,
+              "y": -7
+            },
+            {
+              "color": "#412b1f",
+              "h": 119,
+              "kind": "rect",
+              "w": 4,
+              "x": -117.0,
+              "y": -119
+            },
+            {
+              "color": "#412b1f",
+              "h": 119,
+              "kind": "rect",
+              "w": 4,
+              "x": -295.0,
+              "y": -119
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 180.0,
+              "x": -294.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 119,
+              "kind": "rect",
+              "w": 2,
+              "x": -116.0,
+              "y": -119
+            },
+            {
+              "color": "#ffa15b",
+              "h": 119,
+              "kind": "rect",
+              "w": 2,
+              "x": -294.0,
+              "y": -119
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -204.0,
+              "y": -126
+            }
+          ],
+          "box": [
+            623,
+            26,
+            195,
+            106
+          ],
+          "file": "field-packed/legend-peak-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 106,
+          "hover": 0,
+          "id": "legend-natlan_peak",
+          "name": "ピーク",
+          "species": "field-scene-legend-peak-field-strike",
+          "x": 523.0,
+          "y": 480
+        }
+      ],
+      "tick": 68
+    },
+    "recovery": {
+      "camera": 286,
+      "label": "二連の火礫・反撃の隙",
+      "move": "PF02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.44508670520231214,
+          "box": [
+            355,
+            36,
+            173,
+            96
+          ],
+          "file": "field-packed/legend-peak-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 96,
+          "hover": 0,
+          "id": "legend-natlan_peak",
+          "name": "ピーク",
+          "species": "field-scene-legend-peak-field-brace",
+          "x": 523.0,
+          "y": 480
+        }
+      ],
+      "tick": 140
+    },
+    "second-strike": {
+      "camera": 286,
+      "label": "二連の火礫・2段目の発動",
+      "move": "PF02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.49743589743589745,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 119,
+              "kind": "rect",
+              "w": 180.0,
+              "x": -294.0,
+              "y": -119
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 119,
+              "kind": "rect",
+              "w": 180.0,
+              "x": -294.0,
+              "y": -119
+            },
+            {
+              "color": "#412b1f",
+              "h": 5,
+              "kind": "rect",
+              "w": 182.0,
+              "x": -295.0,
+              "y": -7
+            },
+            {
+              "color": "#412b1f",
+              "h": 119,
+              "kind": "rect",
+              "w": 4,
+              "x": -117.0,
+              "y": -119
+            },
+            {
+              "color": "#412b1f",
+              "h": 119,
+              "kind": "rect",
+              "w": 4,
+              "x": -295.0,
+              "y": -119
+            },
+            {
+              "color": "#412b1f",
+              "h": 4,
+              "kind": "rect",
+              "w": 180.0,
+              "x": -294.0,
+              "y": -119
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 180.0,
+              "x": -294.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 119,
+              "kind": "rect",
+              "w": 2,
+              "x": -116.0,
+              "y": -119
+            },
+            {
+              "color": "#ffa15b",
+              "h": 119,
+              "kind": "rect",
+              "w": 2,
+              "x": -294.0,
+              "y": -119
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -204.0,
+              "y": -126
+            }
+          ],
+          "box": [
+            623,
+            26,
+            195,
+            106
+          ],
+          "file": "field-packed/legend-peak-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 106,
+          "hover": 0,
+          "id": "legend-natlan_peak",
+          "name": "ピーク",
+          "species": "field-scene-legend-peak-field-strike",
+          "x": 523.0,
+          "y": 480
+        }
+      ],
+      "tick": 117
+    },
+    "signature": {
+      "camera": 286,
+      "label": "熱を帯びた突進・発動",
+      "move": "PF01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.49743589743589745,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 79,
+              "kind": "rect",
+              "w": 438,
+              "x": -371.05555555555554,
+              "y": -79
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 79,
+              "kind": "rect",
+              "w": 124.94444444444446,
+              "x": -58.0,
+              "y": -79
+            },
+            {
+              "color": "#412b1f",
+              "h": 5,
+              "kind": "rect",
+              "w": 440,
+              "x": -372.05555555555554,
+              "y": -7
+            },
+            {
+              "color": "#412b1f",
+              "h": 79,
+              "kind": "rect",
+              "w": 4,
+              "x": -372.05555555555554,
+              "y": -79
+            },
+            {
+              "color": "#412b1f",
+              "h": 79,
+              "kind": "rect",
+              "w": 4,
+              "x": 63.94444444444446,
+              "y": -79
+            },
+            {
+              "color": "#412b1f",
+              "h": 4,
+              "kind": "rect",
+              "w": 124.94444444444446,
+              "x": -58.0,
+              "y": -79
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 438,
+              "x": -371.05555555555554,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 79,
+              "kind": "rect",
+              "w": 2,
+              "x": -371.05555555555554,
+              "y": -79
+            },
+            {
+              "color": "#ffa15b",
+              "h": 79,
+              "kind": "rect",
+              "w": 2,
+              "x": 64.94444444444446,
+              "y": -79
+            }
+          ],
+          "box": [
+            623,
+            26,
+            195,
+            106
+          ],
+          "file": "field-packed/legend-peak-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 106,
+          "hover": 0,
+          "id": "legend-natlan_peak",
+          "name": "ピーク",
+          "species": "field-scene-legend-peak-field-strike",
+          "x": 836.0555555555555,
+          "y": 480
+        }
+      ],
+      "tick": 64
+    },
+    "warning": {
+      "camera": 286,
+      "label": "二連の火礫・予告",
+      "move": "PF02",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.44508670520231214,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 122,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -65.0,
+              "y": -122
+            },
+            {
+              "color": "#412b1f",
+              "h": 5,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -66.0,
+              "y": -7
+            },
+            {
+              "color": "#412b1f",
+              "h": 122,
+              "kind": "rect",
+              "w": 4,
+              "x": 102.0,
+              "y": -122
+            },
+            {
+              "color": "#412b1f",
+              "h": 122,
+              "kind": "rect",
+              "w": 4,
+              "x": -66.0,
+              "y": -122
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -65.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 122,
+              "kind": "rect",
+              "w": 2,
+              "x": 103.0,
+              "y": -122
+            },
+            {
+              "color": "#ffa15b",
+              "h": 122,
+              "kind": "rect",
+              "w": 2,
+              "x": -65.0,
+              "y": -122
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 20.0,
+              "y": -129
+            },
+            {
+              "color": "#ffa15b20",
+              "h": 119,
+              "kind": "rect",
+              "w": 180.0,
+              "x": -294.0,
+              "y": -119
+            },
+            {
+              "color": "#412b1f",
+              "h": 5,
+              "kind": "rect",
+              "w": 182.0,
+              "x": -295.0,
+              "y": -7
+            },
+            {
+              "color": "#412b1f",
+              "h": 119,
+              "kind": "rect",
+              "w": 4,
+              "x": -117.0,
+              "y": -119
+            },
+            {
+              "color": "#412b1f",
+              "h": 119,
+              "kind": "rect",
+              "w": 4,
+              "x": -295.0,
+              "y": -119
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 180.0,
+              "x": -294.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 119,
+              "kind": "rect",
+              "w": 2,
+              "x": -116.0,
+              "y": -119
+            },
+            {
+              "color": "#ffa15b",
+              "h": 119,
+              "kind": "rect",
+              "w": 2,
+              "x": -294.0,
+              "y": -119
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -204.0,
+              "y": -126
+            }
+          ],
+          "box": [
+            355,
+            36,
+            173,
+            96
+          ],
+          "file": "field-packed/legend-peak-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 96,
+          "hover": 0,
+          "id": "legend-natlan_peak",
+          "name": "ピーク",
+          "species": "field-scene-legend-peak-field-brace",
+          "x": 523.0,
+          "y": 480
+        }
+      ],
+      "tick": 0
     }
   },
   "baptist-field-sanctuary": {
@@ -43476,6 +45104,602 @@
       "tick": 0
     }
   },
+  "night-wind-rilai-clearing": {
+    "first-strike": {
+      "camera": 304,
+      "label": "氷弾の反射・1段目の発動",
+      "move": "NW02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.44871794871794873,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 157,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -307.0,
+              "y": -157
+            },
+            {
+              "color": "#a9dcff68",
+              "h": 157,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -307.0,
+              "y": -157
+            },
+            {
+              "color": "#152e4d",
+              "h": 5,
+              "kind": "rect",
+              "w": 138.0,
+              "x": -308.0,
+              "y": -7
+            },
+            {
+              "color": "#152e4d",
+              "h": 157,
+              "kind": "rect",
+              "w": 4,
+              "x": -308.0,
+              "y": -157
+            },
+            {
+              "color": "#152e4d",
+              "h": 157,
+              "kind": "rect",
+              "w": 4,
+              "x": -174.0,
+              "y": -157
+            },
+            {
+              "color": "#152e4d",
+              "h": 4,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -307.0,
+              "y": -157
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -307.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 157,
+              "kind": "rect",
+              "w": 2,
+              "x": -307.0,
+              "y": -157
+            },
+            {
+              "color": "#a9dcff",
+              "h": 157,
+              "kind": "rect",
+              "w": 2,
+              "x": -173.0,
+              "y": -157
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -239.0,
+              "y": -164
+            },
+            {
+              "color": "#a9dcff20",
+              "h": 184,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -118.0,
+              "y": -184
+            },
+            {
+              "color": "#152e4d",
+              "h": 5,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -119.0,
+              "y": -7
+            },
+            {
+              "color": "#152e4d",
+              "h": 184,
+              "kind": "rect",
+              "w": 4,
+              "x": -119.0,
+              "y": -184
+            },
+            {
+              "color": "#152e4d",
+              "h": 184,
+              "kind": "rect",
+              "w": 4,
+              "x": 49.0,
+              "y": -184
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -118.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 184,
+              "kind": "rect",
+              "w": 2,
+              "x": -118.0,
+              "y": -184
+            },
+            {
+              "color": "#a9dcff",
+              "h": 184,
+              "kind": "rect",
+              "w": 2,
+              "x": 50.0,
+              "y": -184
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -33.0,
+              "y": -191
+            }
+          ],
+          "box": [
+            685,
+            21,
+            78,
+            111
+          ],
+          "file": "field-packed/legend-rilai-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 111,
+          "hover": 0,
+          "id": "legend-natlan_rilai",
+          "name": "リライ",
+          "species": "field-scene-legend-rilai-field-strike",
+          "x": 845,
+          "y": 480
+        }
+      ],
+      "tick": 68
+    },
+    "recovery": {
+      "camera": 304,
+      "label": "氷弾の反射・反撃の隙",
+      "move": "NW02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.4533333333333333,
+          "box": [
+            398,
+            24,
+            75,
+            108
+          ],
+          "file": "field-packed/legend-rilai-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 108,
+          "hover": 0,
+          "id": "legend-natlan_rilai",
+          "name": "リライ",
+          "species": "field-scene-legend-rilai-field-brace",
+          "x": 845,
+          "y": 480
+        }
+      ],
+      "tick": 137
+    },
+    "second-strike": {
+      "camera": 304,
+      "label": "氷弾の反射・2段目の発動",
+      "move": "NW02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.44871794871794873,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 184,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -118.0,
+              "y": -184
+            },
+            {
+              "color": "#a9dcff68",
+              "h": 184,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -118.0,
+              "y": -184
+            },
+            {
+              "color": "#152e4d",
+              "h": 5,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -119.0,
+              "y": -7
+            },
+            {
+              "color": "#152e4d",
+              "h": 184,
+              "kind": "rect",
+              "w": 4,
+              "x": -119.0,
+              "y": -184
+            },
+            {
+              "color": "#152e4d",
+              "h": 184,
+              "kind": "rect",
+              "w": 4,
+              "x": 49.0,
+              "y": -184
+            },
+            {
+              "color": "#152e4d",
+              "h": 4,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -118.0,
+              "y": -184
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -118.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 184,
+              "kind": "rect",
+              "w": 2,
+              "x": -118.0,
+              "y": -184
+            },
+            {
+              "color": "#a9dcff",
+              "h": 184,
+              "kind": "rect",
+              "w": 2,
+              "x": 50.0,
+              "y": -184
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -33.0,
+              "y": -191
+            }
+          ],
+          "box": [
+            685,
+            21,
+            78,
+            111
+          ],
+          "file": "field-packed/legend-rilai-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 111,
+          "hover": 0,
+          "id": "legend-natlan_rilai",
+          "name": "リライ",
+          "species": "field-scene-legend-rilai-field-strike",
+          "x": 845,
+          "y": 480
+        }
+      ],
+      "tick": 117
+    },
+    "signature": {
+      "camera": 304,
+      "label": "氷砲の地走り・発動",
+      "move": "NW01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.44871794871794873,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 52,
+              "kind": "rect",
+              "w": 449,
+              "x": -392,
+              "y": -52
+            },
+            {
+              "color": "#a9dcff68",
+              "h": 52,
+              "kind": "rect",
+              "w": 123.57142857142856,
+              "x": -66.57142857142856,
+              "y": -52
+            },
+            {
+              "color": "#152e4d",
+              "h": 5,
+              "kind": "rect",
+              "w": 451,
+              "x": -393,
+              "y": -7
+            },
+            {
+              "color": "#152e4d",
+              "h": 52,
+              "kind": "rect",
+              "w": 4,
+              "x": -393,
+              "y": -52
+            },
+            {
+              "color": "#152e4d",
+              "h": 52,
+              "kind": "rect",
+              "w": 4,
+              "x": 54,
+              "y": -52
+            },
+            {
+              "color": "#152e4d",
+              "h": 4,
+              "kind": "rect",
+              "w": 123.57142857142856,
+              "x": -66.57142857142856,
+              "y": -52
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 449,
+              "x": -392,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 52,
+              "kind": "rect",
+              "w": 2,
+              "x": -392,
+              "y": -52
+            },
+            {
+              "color": "#a9dcff",
+              "h": 52,
+              "kind": "rect",
+              "w": 2,
+              "x": 55,
+              "y": -52
+            }
+          ],
+          "box": [
+            685,
+            21,
+            78,
+            111
+          ],
+          "file": "field-packed/legend-rilai-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 111,
+          "hover": 0,
+          "id": "legend-natlan_rilai",
+          "name": "リライ",
+          "species": "field-scene-legend-rilai-field-strike",
+          "x": 845,
+          "y": 480
+        }
+      ],
+      "tick": 64
+    },
+    "waiting": {
+      "camera": 384,
+      "label": "待機中・攻撃で挑戦",
+      "move": "idle",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.4625,
+          "box": [
+            107,
+            21,
+            80,
+            111
+          ],
+          "file": "field-packed/legend-rilai-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 111,
+          "hover": 0,
+          "id": "legend-natlan_rilai",
+          "name": "リライ",
+          "species": "field-scene-legend-rilai-field-idle",
+          "x": 845,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    },
+    "warning": {
+      "camera": 304,
+      "label": "氷弾の反射・予告",
+      "move": "NW02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.4533333333333333,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 157,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -307.0,
+              "y": -157
+            },
+            {
+              "color": "#152e4d",
+              "h": 5,
+              "kind": "rect",
+              "w": 138.0,
+              "x": -308.0,
+              "y": -7
+            },
+            {
+              "color": "#152e4d",
+              "h": 157,
+              "kind": "rect",
+              "w": 4,
+              "x": -308.0,
+              "y": -157
+            },
+            {
+              "color": "#152e4d",
+              "h": 157,
+              "kind": "rect",
+              "w": 4,
+              "x": -174.0,
+              "y": -157
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -307.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 157,
+              "kind": "rect",
+              "w": 2,
+              "x": -307.0,
+              "y": -157
+            },
+            {
+              "color": "#a9dcff",
+              "h": 157,
+              "kind": "rect",
+              "w": 2,
+              "x": -173.0,
+              "y": -157
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -239.0,
+              "y": -164
+            },
+            {
+              "color": "#a9dcff20",
+              "h": 184,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -118.0,
+              "y": -184
+            },
+            {
+              "color": "#152e4d",
+              "h": 5,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -119.0,
+              "y": -7
+            },
+            {
+              "color": "#152e4d",
+              "h": 184,
+              "kind": "rect",
+              "w": 4,
+              "x": -119.0,
+              "y": -184
+            },
+            {
+              "color": "#152e4d",
+              "h": 184,
+              "kind": "rect",
+              "w": 4,
+              "x": 49.0,
+              "y": -184
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -118.0,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 184,
+              "kind": "rect",
+              "w": 2,
+              "x": -118.0,
+              "y": -184
+            },
+            {
+              "color": "#a9dcff",
+              "h": 184,
+              "kind": "rect",
+              "w": 2,
+              "x": 50.0,
+              "y": -184
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -33.0,
+              "y": -191
+            }
+          ],
+          "box": [
+            398,
+            24,
+            75,
+            108
+          ],
+          "file": "field-packed/legend-rilai-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 108,
+          "hover": 0,
+          "id": "legend-natlan_rilai",
+          "name": "リライ",
+          "species": "field-scene-legend-rilai-field-brace",
+          "x": 845,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
   "ninianne-legend-bank": {
     "first-strike": {
       "camera": 304,
@@ -57833,6 +60057,876 @@
       "tick": 114
     }
   },
+  "ochka-bronzelock-island-court": {
+    "first-strike": {
+      "camera": 276,
+      "label": "三段の装甲打ち・1段目の発動",
+      "move": "BL02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.4377880184331797,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 132,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -12.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec868",
+              "h": 132,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -12.5,
+              "y": -132
+            },
+            {
+              "color": "#30251c",
+              "h": 5,
+              "kind": "rect",
+              "w": 174.0,
+              "x": -13.5,
+              "y": -7
+            },
+            {
+              "color": "#30251c",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": 156.5,
+              "y": -132
+            },
+            {
+              "color": "#30251c",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -13.5,
+              "y": -132
+            },
+            {
+              "color": "#30251c",
+              "h": 4,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -12.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -12.5,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": 157.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -12.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 73.5,
+              "y": -139
+            },
+            {
+              "color": "#e9dec820",
+              "h": 156,
+              "kind": "rect",
+              "w": 192.0,
+              "x": -182.5,
+              "y": -156
+            },
+            {
+              "color": "#30251c",
+              "h": 5,
+              "kind": "rect",
+              "w": 194.0,
+              "x": -183.5,
+              "y": -7
+            },
+            {
+              "color": "#30251c",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": 6.5,
+              "y": -156
+            },
+            {
+              "color": "#30251c",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": -183.5,
+              "y": -156
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 192.0,
+              "x": -182.5,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": 7.5,
+              "y": -156
+            },
+            {
+              "color": "#e9dec8",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": -182.5,
+              "y": -156
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -86.5,
+              "y": -163
+            },
+            {
+              "color": "#e9dec820",
+              "h": 132,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -332.5,
+              "y": -132
+            },
+            {
+              "color": "#30251c",
+              "h": 5,
+              "kind": "rect",
+              "w": 174.0,
+              "x": -333.5,
+              "y": -7
+            },
+            {
+              "color": "#30251c",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -163.5,
+              "y": -132
+            },
+            {
+              "color": "#30251c",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -333.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -332.5,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -162.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -332.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -246.5,
+              "y": -139
+            }
+          ],
+          "box": [
+            625,
+            172,
+            217,
+            104
+          ],
+          "file": "field-packed/legend-bronzelock-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 104,
+          "hover": 0,
+          "id": "legend-natlan_bronzelock",
+          "name": "銅の錠",
+          "species": "field-scene-legend-bronzelock-field-strike",
+          "x": 514.0,
+          "y": 480
+        }
+      ],
+      "tick": 73
+    },
+    "recovery": {
+      "camera": 276,
+      "label": "三段の装甲打ち・反撃の隙",
+      "move": "BL02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.4502923976608187,
+          "box": [
+            355,
+            183,
+            171,
+            93
+          ],
+          "file": "field-packed/legend-bronzelock-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 93,
+          "hover": 0,
+          "id": "legend-natlan_bronzelock",
+          "name": "銅の錠",
+          "species": "field-scene-legend-bronzelock-field-brace",
+          "x": 514.0,
+          "y": 480
+        }
+      ],
+      "tick": 185
+    },
+    "second-strike": {
+      "camera": 276,
+      "label": "三段の装甲打ち・2段目の発動",
+      "move": "BL02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.4377880184331797,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 156,
+              "kind": "rect",
+              "w": 192.0,
+              "x": -182.5,
+              "y": -156
+            },
+            {
+              "color": "#e9dec868",
+              "h": 156,
+              "kind": "rect",
+              "w": 192.0,
+              "x": -182.5,
+              "y": -156
+            },
+            {
+              "color": "#30251c",
+              "h": 5,
+              "kind": "rect",
+              "w": 194.0,
+              "x": -183.5,
+              "y": -7
+            },
+            {
+              "color": "#30251c",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": 6.5,
+              "y": -156
+            },
+            {
+              "color": "#30251c",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": -183.5,
+              "y": -156
+            },
+            {
+              "color": "#30251c",
+              "h": 4,
+              "kind": "rect",
+              "w": 192.0,
+              "x": -182.5,
+              "y": -156
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 192.0,
+              "x": -182.5,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": 7.5,
+              "y": -156
+            },
+            {
+              "color": "#e9dec8",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": -182.5,
+              "y": -156
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -86.5,
+              "y": -163
+            },
+            {
+              "color": "#e9dec820",
+              "h": 132,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -332.5,
+              "y": -132
+            },
+            {
+              "color": "#30251c",
+              "h": 5,
+              "kind": "rect",
+              "w": 174.0,
+              "x": -333.5,
+              "y": -7
+            },
+            {
+              "color": "#30251c",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -163.5,
+              "y": -132
+            },
+            {
+              "color": "#30251c",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -333.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -332.5,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -162.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -332.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -246.5,
+              "y": -139
+            }
+          ],
+          "box": [
+            625,
+            172,
+            217,
+            104
+          ],
+          "file": "field-packed/legend-bronzelock-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 104,
+          "hover": 0,
+          "id": "legend-natlan_bronzelock",
+          "name": "銅の錠",
+          "species": "field-scene-legend-bronzelock-field-strike",
+          "x": 514.0,
+          "y": 480
+        }
+      ],
+      "tick": 117
+    },
+    "signature": {
+      "camera": 276,
+      "label": "重装の突進・発動",
+      "move": "BL01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.4377880184331797,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 90,
+              "kind": "rect",
+              "w": 446,
+              "x": -374.42857142857144,
+              "y": -90
+            },
+            {
+              "color": "#e9dec868",
+              "h": 90,
+              "kind": "rect",
+              "w": 135.57142857142856,
+              "x": -64.0,
+              "y": -90
+            },
+            {
+              "color": "#30251c",
+              "h": 5,
+              "kind": "rect",
+              "w": 448,
+              "x": -375.42857142857144,
+              "y": -7
+            },
+            {
+              "color": "#30251c",
+              "h": 90,
+              "kind": "rect",
+              "w": 4,
+              "x": -375.42857142857144,
+              "y": -90
+            },
+            {
+              "color": "#30251c",
+              "h": 90,
+              "kind": "rect",
+              "w": 4,
+              "x": 68.57142857142856,
+              "y": -90
+            },
+            {
+              "color": "#30251c",
+              "h": 4,
+              "kind": "rect",
+              "w": 135.57142857142856,
+              "x": -64.0,
+              "y": -90
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 446,
+              "x": -374.42857142857144,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 90,
+              "kind": "rect",
+              "w": 2,
+              "x": -374.42857142857144,
+              "y": -90
+            },
+            {
+              "color": "#e9dec8",
+              "h": 90,
+              "kind": "rect",
+              "w": 2,
+              "x": 69.57142857142856,
+              "y": -90
+            }
+          ],
+          "box": [
+            625,
+            172,
+            217,
+            104
+          ],
+          "file": "field-packed/legend-bronzelock-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 104,
+          "hover": 0,
+          "id": "legend-natlan_bronzelock",
+          "name": "銅の錠",
+          "species": "field-scene-legend-bronzelock-field-strike",
+          "x": 824.4285714285714,
+          "y": 480
+        }
+      ],
+      "tick": 69
+    },
+    "third-strike": {
+      "camera": 276,
+      "label": "三段の装甲打ち・3段目の発動",
+      "move": "BL02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.4377880184331797,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 132,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -332.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec868",
+              "h": 132,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -332.5,
+              "y": -132
+            },
+            {
+              "color": "#30251c",
+              "h": 5,
+              "kind": "rect",
+              "w": 174.0,
+              "x": -333.5,
+              "y": -7
+            },
+            {
+              "color": "#30251c",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -163.5,
+              "y": -132
+            },
+            {
+              "color": "#30251c",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -333.5,
+              "y": -132
+            },
+            {
+              "color": "#30251c",
+              "h": 4,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -332.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -332.5,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -162.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -332.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -246.5,
+              "y": -139
+            }
+          ],
+          "box": [
+            625,
+            172,
+            217,
+            104
+          ],
+          "file": "field-packed/legend-bronzelock-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 104,
+          "hover": 0,
+          "id": "legend-natlan_bronzelock",
+          "name": "銅の錠",
+          "species": "field-scene-legend-bronzelock-field-strike",
+          "x": 514.0,
+          "y": 480
+        }
+      ],
+      "tick": 165
+    },
+    "warning": {
+      "camera": 276,
+      "label": "三段の装甲打ち・予告",
+      "move": "BL02",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.4502923976608187,
+          "behind": [
+            {
+              "color": "#e9dec820",
+              "h": 132,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -12.5,
+              "y": -132
+            },
+            {
+              "color": "#30251c",
+              "h": 5,
+              "kind": "rect",
+              "w": 174.0,
+              "x": -13.5,
+              "y": -7
+            },
+            {
+              "color": "#30251c",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": 156.5,
+              "y": -132
+            },
+            {
+              "color": "#30251c",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -13.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -12.5,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": 157.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -12.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 73.5,
+              "y": -139
+            },
+            {
+              "color": "#e9dec820",
+              "h": 156,
+              "kind": "rect",
+              "w": 192.0,
+              "x": -182.5,
+              "y": -156
+            },
+            {
+              "color": "#30251c",
+              "h": 5,
+              "kind": "rect",
+              "w": 194.0,
+              "x": -183.5,
+              "y": -7
+            },
+            {
+              "color": "#30251c",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": 6.5,
+              "y": -156
+            },
+            {
+              "color": "#30251c",
+              "h": 156,
+              "kind": "rect",
+              "w": 4,
+              "x": -183.5,
+              "y": -156
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 192.0,
+              "x": -182.5,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": 7.5,
+              "y": -156
+            },
+            {
+              "color": "#e9dec8",
+              "h": 156,
+              "kind": "rect",
+              "w": 2,
+              "x": -182.5,
+              "y": -156
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -86.5,
+              "y": -163
+            },
+            {
+              "color": "#e9dec820",
+              "h": 132,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -332.5,
+              "y": -132
+            },
+            {
+              "color": "#30251c",
+              "h": 5,
+              "kind": "rect",
+              "w": 174.0,
+              "x": -333.5,
+              "y": -7
+            },
+            {
+              "color": "#30251c",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -163.5,
+              "y": -132
+            },
+            {
+              "color": "#30251c",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -333.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "h": 3,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -332.5,
+              "y": -6
+            },
+            {
+              "color": "#e9dec8",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -162.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -332.5,
+              "y": -132
+            },
+            {
+              "color": "#e9dec8",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": -246.5,
+              "y": -139
+            }
+          ],
+          "box": [
+            355,
+            183,
+            171,
+            93
+          ],
+          "file": "field-packed/legend-bronzelock-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 93,
+          "hover": 0,
+          "id": "legend-natlan_bronzelock",
+          "name": "銅の錠",
+          "species": "field-scene-legend-bronzelock-field-brace",
+          "x": 514.0,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
   "papilla-field-hollow": {
     "fungus-airborne": {
       "camera": 397,
@@ -64187,6 +67281,575 @@
       "order": 2,
       "parts": [],
       "tick": 80
+    }
+  },
+  "sacred-mountain-east-isle-dais": {
+    "first-strike": {
+      "camera": 276,
+      "label": "左右の噴火・1段目の発動",
+      "move": "MH02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.4537037037037037,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 180,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -351.5,
+              "y": -180
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 180,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -351.5,
+              "y": -180
+            },
+            {
+              "color": "#452c22",
+              "h": 5,
+              "kind": "rect",
+              "w": 154.0,
+              "x": -352.5,
+              "y": -7
+            },
+            {
+              "color": "#452c22",
+              "h": 180,
+              "kind": "rect",
+              "w": 4,
+              "x": -352.5,
+              "y": -180
+            },
+            {
+              "color": "#452c22",
+              "h": 180,
+              "kind": "rect",
+              "w": 4,
+              "x": -202.5,
+              "y": -180
+            },
+            {
+              "color": "#452c22",
+              "h": 4,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -351.5,
+              "y": -180
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -351.5,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 180,
+              "kind": "rect",
+              "w": 2,
+              "x": -351.5,
+              "y": -180
+            },
+            {
+              "color": "#ffa15b",
+              "h": 180,
+              "kind": "rect",
+              "w": 2,
+              "x": -201.5,
+              "y": -180
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -275.5,
+              "y": -187
+            },
+            {
+              "color": "#ffa15b20",
+              "h": 185,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -113.5,
+              "y": -185
+            },
+            {
+              "color": "#452c22",
+              "h": 5,
+              "kind": "rect",
+              "w": 154.0,
+              "x": -114.5,
+              "y": -7
+            },
+            {
+              "color": "#452c22",
+              "h": 185,
+              "kind": "rect",
+              "w": 4,
+              "x": -114.5,
+              "y": -185
+            },
+            {
+              "color": "#452c22",
+              "h": 185,
+              "kind": "rect",
+              "w": 4,
+              "x": 35.5,
+              "y": -185
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -113.5,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 185,
+              "kind": "rect",
+              "w": 2,
+              "x": -113.5,
+              "y": -185
+            },
+            {
+              "color": "#ffa15b",
+              "h": 185,
+              "kind": "rect",
+              "w": 2,
+              "x": 36.5,
+              "y": -185
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -37.5,
+              "y": -192
+            }
+          ],
+          "box": [
+            622,
+            38,
+            216,
+            94
+          ],
+          "file": "field-packed/legend-infinitesimal-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 94,
+          "hover": 0,
+          "id": "legend-natlan_infinitesimal",
+          "name": "微末",
+          "species": "field-scene-legend-infinitesimal-field-strike",
+          "x": 832,
+          "y": 480
+        }
+      ],
+      "tick": 68
+    },
+    "recovery": {
+      "camera": 276,
+      "label": "左右の噴火・反撃の隙",
+      "move": "MH02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.4715909090909091,
+          "box": [
+            349,
+            49,
+            176,
+            83
+          ],
+          "file": "field-packed/legend-infinitesimal-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 83,
+          "hover": 0,
+          "id": "legend-natlan_infinitesimal",
+          "name": "微末",
+          "species": "field-scene-legend-infinitesimal-field-brace",
+          "x": 832,
+          "y": 480
+        }
+      ],
+      "tick": 134
+    },
+    "second-strike": {
+      "camera": 276,
+      "label": "左右の噴火・2段目の発動",
+      "move": "MH02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.4537037037037037,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 185,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -113.5,
+              "y": -185
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 185,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -113.5,
+              "y": -185
+            },
+            {
+              "color": "#452c22",
+              "h": 5,
+              "kind": "rect",
+              "w": 154.0,
+              "x": -114.5,
+              "y": -7
+            },
+            {
+              "color": "#452c22",
+              "h": 185,
+              "kind": "rect",
+              "w": 4,
+              "x": -114.5,
+              "y": -185
+            },
+            {
+              "color": "#452c22",
+              "h": 185,
+              "kind": "rect",
+              "w": 4,
+              "x": 35.5,
+              "y": -185
+            },
+            {
+              "color": "#452c22",
+              "h": 4,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -113.5,
+              "y": -185
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -113.5,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 185,
+              "kind": "rect",
+              "w": 2,
+              "x": -113.5,
+              "y": -185
+            },
+            {
+              "color": "#ffa15b",
+              "h": 185,
+              "kind": "rect",
+              "w": 2,
+              "x": 36.5,
+              "y": -185
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -37.5,
+              "y": -192
+            }
+          ],
+          "box": [
+            622,
+            38,
+            216,
+            94
+          ],
+          "file": "field-packed/legend-infinitesimal-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 94,
+          "hover": 0,
+          "id": "legend-natlan_infinitesimal",
+          "name": "微末",
+          "species": "field-scene-legend-infinitesimal-field-strike",
+          "x": 832,
+          "y": 480
+        }
+      ],
+      "tick": 112
+    },
+    "signature": {
+      "camera": 276,
+      "label": "火芯から走る熱波・発動",
+      "move": "MH01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.4537037037037037,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 57,
+              "kind": "rect",
+              "w": 431,
+              "x": -378,
+              "y": -57
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 57,
+              "kind": "rect",
+              "w": 114.33333333333337,
+              "x": -61.33333333333337,
+              "y": -57
+            },
+            {
+              "color": "#452c22",
+              "h": 5,
+              "kind": "rect",
+              "w": 433,
+              "x": -379,
+              "y": -7
+            },
+            {
+              "color": "#452c22",
+              "h": 57,
+              "kind": "rect",
+              "w": 4,
+              "x": -379,
+              "y": -57
+            },
+            {
+              "color": "#452c22",
+              "h": 57,
+              "kind": "rect",
+              "w": 4,
+              "x": 50,
+              "y": -57
+            },
+            {
+              "color": "#452c22",
+              "h": 4,
+              "kind": "rect",
+              "w": 114.33333333333337,
+              "x": -61.33333333333337,
+              "y": -57
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 431,
+              "x": -378,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 57,
+              "kind": "rect",
+              "w": 2,
+              "x": -378,
+              "y": -57
+            },
+            {
+              "color": "#ffa15b",
+              "h": 57,
+              "kind": "rect",
+              "w": 2,
+              "x": 51,
+              "y": -57
+            }
+          ],
+          "box": [
+            622,
+            38,
+            216,
+            94
+          ],
+          "file": "field-packed/legend-infinitesimal-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 94,
+          "hover": 0,
+          "id": "legend-natlan_infinitesimal",
+          "name": "微末",
+          "species": "field-scene-legend-infinitesimal-field-strike",
+          "x": 832,
+          "y": 480
+        }
+      ],
+      "tick": 61
+    },
+    "warning": {
+      "camera": 276,
+      "label": "左右の噴火・予告",
+      "move": "MH02",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.4715909090909091,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 180,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -351.5,
+              "y": -180
+            },
+            {
+              "color": "#452c22",
+              "h": 5,
+              "kind": "rect",
+              "w": 154.0,
+              "x": -352.5,
+              "y": -7
+            },
+            {
+              "color": "#452c22",
+              "h": 180,
+              "kind": "rect",
+              "w": 4,
+              "x": -352.5,
+              "y": -180
+            },
+            {
+              "color": "#452c22",
+              "h": 180,
+              "kind": "rect",
+              "w": 4,
+              "x": -202.5,
+              "y": -180
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -351.5,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 180,
+              "kind": "rect",
+              "w": 2,
+              "x": -351.5,
+              "y": -180
+            },
+            {
+              "color": "#ffa15b",
+              "h": 180,
+              "kind": "rect",
+              "w": 2,
+              "x": -201.5,
+              "y": -180
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -275.5,
+              "y": -187
+            },
+            {
+              "color": "#ffa15b20",
+              "h": 185,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -113.5,
+              "y": -185
+            },
+            {
+              "color": "#452c22",
+              "h": 5,
+              "kind": "rect",
+              "w": 154.0,
+              "x": -114.5,
+              "y": -7
+            },
+            {
+              "color": "#452c22",
+              "h": 185,
+              "kind": "rect",
+              "w": 4,
+              "x": -114.5,
+              "y": -185
+            },
+            {
+              "color": "#452c22",
+              "h": 185,
+              "kind": "rect",
+              "w": 4,
+              "x": 35.5,
+              "y": -185
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -113.5,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 185,
+              "kind": "rect",
+              "w": 2,
+              "x": -113.5,
+              "y": -185
+            },
+            {
+              "color": "#ffa15b",
+              "h": 185,
+              "kind": "rect",
+              "w": 2,
+              "x": 36.5,
+              "y": -185
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -37.5,
+              "y": -192
+            }
+          ],
+          "box": [
+            349,
+            49,
+            176,
+            83
+          ],
+          "file": "field-packed/legend-infinitesimal-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 83,
+          "hover": 0,
+          "id": "legend-natlan_infinitesimal",
+          "name": "微末",
+          "species": "field-scene-legend-infinitesimal-field-brace",
+          "x": 832,
+          "y": 480
+        }
+      ],
+      "tick": 0
     }
   },
   "seahorse-field-cavern": {
@@ -86148,6 +89811,876 @@
         }
       ],
       "tick": 63
+    }
+  },
+  "zapabay-tenochtzitoc-shallows": {
+    "first-strike": {
+      "camera": 286,
+      "label": "三つの水柱・1段目の発動",
+      "move": "ZT02",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5478260869565217,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 172,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -398.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd668",
+              "h": 172,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -398.0,
+              "y": -172
+            },
+            {
+              "color": "#17364a",
+              "h": 5,
+              "kind": "rect",
+              "w": 128.0,
+              "x": -399.0,
+              "y": -7
+            },
+            {
+              "color": "#17364a",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": -399.0,
+              "y": -172
+            },
+            {
+              "color": "#17364a",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": -275.0,
+              "y": -172
+            },
+            {
+              "color": "#17364a",
+              "h": 4,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -398.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -398.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": -398.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": -274.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -335.0,
+              "y": -179
+            },
+            {
+              "color": "#82dfd620",
+              "h": 188,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -247.0,
+              "y": -188
+            },
+            {
+              "color": "#17364a",
+              "h": 5,
+              "kind": "rect",
+              "w": 178.0,
+              "x": -248.0,
+              "y": -7
+            },
+            {
+              "color": "#17364a",
+              "h": 188,
+              "kind": "rect",
+              "w": 4,
+              "x": -248.0,
+              "y": -188
+            },
+            {
+              "color": "#17364a",
+              "h": 188,
+              "kind": "rect",
+              "w": 4,
+              "x": -74.0,
+              "y": -188
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -247.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 188,
+              "kind": "rect",
+              "w": 2,
+              "x": -247.0,
+              "y": -188
+            },
+            {
+              "color": "#82dfd6",
+              "h": 188,
+              "kind": "rect",
+              "w": 2,
+              "x": -73.0,
+              "y": -188
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -159.0,
+              "y": -195
+            },
+            {
+              "color": "#82dfd620",
+              "h": 172,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -46.0,
+              "y": -172
+            },
+            {
+              "color": "#17364a",
+              "h": 5,
+              "kind": "rect",
+              "w": 128.0,
+              "x": -47.0,
+              "y": -7
+            },
+            {
+              "color": "#17364a",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": -47.0,
+              "y": -172
+            },
+            {
+              "color": "#17364a",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": 77.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -46.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": -46.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": 78.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 17.0,
+              "y": -179
+            }
+          ],
+          "box": [
+            657,
+            448,
+            115,
+            116
+          ],
+          "file": "field-packed/legend-last-tenochtzitoc-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "legend-natlan_last_tenochtzitoc",
+          "name": "最後のテノチズトク人",
+          "species": "field-scene-legend-last-tenochtzitoc-field-strike",
+          "x": 845,
+          "y": 480
+        }
+      ],
+      "tick": 71
+    },
+    "recovery": {
+      "camera": 286,
+      "label": "三つの水柱・反撃の隙",
+      "move": "ZT02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.49523809523809526,
+          "box": [
+            380,
+            452,
+            105,
+            112
+          ],
+          "file": "field-packed/legend-last-tenochtzitoc-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 112,
+          "hover": 0,
+          "id": "legend-natlan_last_tenochtzitoc",
+          "name": "最後のテノチズトク人",
+          "species": "field-scene-legend-last-tenochtzitoc-field-brace",
+          "x": 845,
+          "y": 480
+        }
+      ],
+      "tick": 176
+    },
+    "second-strike": {
+      "camera": 286,
+      "label": "三つの水柱・2段目の発動",
+      "move": "ZT02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.5478260869565217,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 188,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -247.0,
+              "y": -188
+            },
+            {
+              "color": "#82dfd668",
+              "h": 188,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -247.0,
+              "y": -188
+            },
+            {
+              "color": "#17364a",
+              "h": 5,
+              "kind": "rect",
+              "w": 178.0,
+              "x": -248.0,
+              "y": -7
+            },
+            {
+              "color": "#17364a",
+              "h": 188,
+              "kind": "rect",
+              "w": 4,
+              "x": -248.0,
+              "y": -188
+            },
+            {
+              "color": "#17364a",
+              "h": 188,
+              "kind": "rect",
+              "w": 4,
+              "x": -74.0,
+              "y": -188
+            },
+            {
+              "color": "#17364a",
+              "h": 4,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -247.0,
+              "y": -188
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -247.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 188,
+              "kind": "rect",
+              "w": 2,
+              "x": -247.0,
+              "y": -188
+            },
+            {
+              "color": "#82dfd6",
+              "h": 188,
+              "kind": "rect",
+              "w": 2,
+              "x": -73.0,
+              "y": -188
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -159.0,
+              "y": -195
+            },
+            {
+              "color": "#82dfd620",
+              "h": 172,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -46.0,
+              "y": -172
+            },
+            {
+              "color": "#17364a",
+              "h": 5,
+              "kind": "rect",
+              "w": 128.0,
+              "x": -47.0,
+              "y": -7
+            },
+            {
+              "color": "#17364a",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": -47.0,
+              "y": -172
+            },
+            {
+              "color": "#17364a",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": 77.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -46.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": -46.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": 78.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 17.0,
+              "y": -179
+            }
+          ],
+          "box": [
+            657,
+            448,
+            115,
+            116
+          ],
+          "file": "field-packed/legend-last-tenochtzitoc-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "legend-natlan_last_tenochtzitoc",
+          "name": "最後のテノチズトク人",
+          "species": "field-scene-legend-last-tenochtzitoc-field-strike",
+          "x": 845,
+          "y": 480
+        }
+      ],
+      "tick": 112
+    },
+    "signature": {
+      "camera": 286,
+      "label": "浅瀬の引き波・発動",
+      "move": "ZT01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5478260869565217,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 56,
+              "kind": "rect",
+              "w": 498,
+              "x": -444,
+              "y": -56
+            },
+            {
+              "color": "#82dfd668",
+              "h": 56,
+              "kind": "rect",
+              "w": 117.28571428571433,
+              "x": -63.285714285714334,
+              "y": -56
+            },
+            {
+              "color": "#17364a",
+              "h": 5,
+              "kind": "rect",
+              "w": 500,
+              "x": -445,
+              "y": -7
+            },
+            {
+              "color": "#17364a",
+              "h": 56,
+              "kind": "rect",
+              "w": 4,
+              "x": -445,
+              "y": -56
+            },
+            {
+              "color": "#17364a",
+              "h": 56,
+              "kind": "rect",
+              "w": 4,
+              "x": 51,
+              "y": -56
+            },
+            {
+              "color": "#17364a",
+              "h": 4,
+              "kind": "rect",
+              "w": 117.28571428571433,
+              "x": -63.285714285714334,
+              "y": -56
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 498,
+              "x": -444,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 56,
+              "kind": "rect",
+              "w": 2,
+              "x": -444,
+              "y": -56
+            },
+            {
+              "color": "#82dfd6",
+              "h": 56,
+              "kind": "rect",
+              "w": 2,
+              "x": 52,
+              "y": -56
+            }
+          ],
+          "box": [
+            657,
+            448,
+            115,
+            116
+          ],
+          "file": "field-packed/legend-last-tenochtzitoc-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "legend-natlan_last_tenochtzitoc",
+          "name": "最後のテノチズトク人",
+          "species": "field-scene-legend-last-tenochtzitoc-field-strike",
+          "x": 845,
+          "y": 480
+        }
+      ],
+      "tick": 62
+    },
+    "third-strike": {
+      "camera": 286,
+      "label": "三つの水柱・3段目の発動",
+      "move": "ZT02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.5478260869565217,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 172,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -46.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd668",
+              "h": 172,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -46.0,
+              "y": -172
+            },
+            {
+              "color": "#17364a",
+              "h": 5,
+              "kind": "rect",
+              "w": 128.0,
+              "x": -47.0,
+              "y": -7
+            },
+            {
+              "color": "#17364a",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": -47.0,
+              "y": -172
+            },
+            {
+              "color": "#17364a",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": 77.0,
+              "y": -172
+            },
+            {
+              "color": "#17364a",
+              "h": 4,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -46.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -46.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": -46.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": 78.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 17.0,
+              "y": -179
+            }
+          ],
+          "box": [
+            657,
+            448,
+            115,
+            116
+          ],
+          "file": "field-packed/legend-last-tenochtzitoc-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 116,
+          "hover": 0,
+          "id": "legend-natlan_last_tenochtzitoc",
+          "name": "最後のテノチズトク人",
+          "species": "field-scene-legend-last-tenochtzitoc-field-strike",
+          "x": 845,
+          "y": 480
+        }
+      ],
+      "tick": 157
+    },
+    "warning": {
+      "camera": 286,
+      "label": "三つの水柱・予告",
+      "move": "ZT02",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.49523809523809526,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 172,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -398.0,
+              "y": -172
+            },
+            {
+              "color": "#17364a",
+              "h": 5,
+              "kind": "rect",
+              "w": 128.0,
+              "x": -399.0,
+              "y": -7
+            },
+            {
+              "color": "#17364a",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": -399.0,
+              "y": -172
+            },
+            {
+              "color": "#17364a",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": -275.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -398.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": -398.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": -274.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -335.0,
+              "y": -179
+            },
+            {
+              "color": "#82dfd620",
+              "h": 188,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -247.0,
+              "y": -188
+            },
+            {
+              "color": "#17364a",
+              "h": 5,
+              "kind": "rect",
+              "w": 178.0,
+              "x": -248.0,
+              "y": -7
+            },
+            {
+              "color": "#17364a",
+              "h": 188,
+              "kind": "rect",
+              "w": 4,
+              "x": -248.0,
+              "y": -188
+            },
+            {
+              "color": "#17364a",
+              "h": 188,
+              "kind": "rect",
+              "w": 4,
+              "x": -74.0,
+              "y": -188
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 176.0,
+              "x": -247.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 188,
+              "kind": "rect",
+              "w": 2,
+              "x": -247.0,
+              "y": -188
+            },
+            {
+              "color": "#82dfd6",
+              "h": 188,
+              "kind": "rect",
+              "w": 2,
+              "x": -73.0,
+              "y": -188
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -159.0,
+              "y": -195
+            },
+            {
+              "color": "#82dfd620",
+              "h": 172,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -46.0,
+              "y": -172
+            },
+            {
+              "color": "#17364a",
+              "h": 5,
+              "kind": "rect",
+              "w": 128.0,
+              "x": -47.0,
+              "y": -7
+            },
+            {
+              "color": "#17364a",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": -47.0,
+              "y": -172
+            },
+            {
+              "color": "#17364a",
+              "h": 172,
+              "kind": "rect",
+              "w": 4,
+              "x": 77.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -46.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": -46.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "h": 172,
+              "kind": "rect",
+              "w": 2,
+              "x": 78.0,
+              "y": -172
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "3",
+              "x": 17.0,
+              "y": -179
+            }
+          ],
+          "box": [
+            380,
+            452,
+            105,
+            112
+          ],
+          "file": "field-packed/legend-last-tenochtzitoc-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 112,
+          "hover": 0,
+          "id": "legend-natlan_last_tenochtzitoc",
+          "name": "最後のテノチズトク人",
+          "species": "field-scene-legend-last-tenochtzitoc-field-brace",
+          "x": 845,
+          "y": 480
+        }
+      ],
+      "tick": 0
     }
   }
 }
