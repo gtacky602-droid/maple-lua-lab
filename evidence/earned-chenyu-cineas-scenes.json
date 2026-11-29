@@ -1,0 +1,641 @@
+{
+  "runtime": "standard",
+  "lua": {
+    "chizhang-legend-terrace": {
+      "route": [
+        "chenyu-camp",
+        "liyue-wp-64830",
+        "chizhang-legend-terrace"
+      ],
+      "entryWarp": "liyue-wp-64830",
+      "saveKey": "chizhang-legend-terrace",
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "level": 100,
+      "equipment": {
+        "maxHp": 384,
+        "attack": 44,
+        "weapon": "SW01"
+      },
+      "walkedApproach": [
+        "liyue-entry",
+        "chenyu-camp",
+        "chenyu-depth",
+        "liyue-wp-64846",
+        "liyue-wp-64830"
+      ],
+      "attacks": {
+        "LC01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 11103,
+              "packedBossCommands": 7
+            },
+            "h48c32": {
+              "bossRectangles": 6942,
+              "packedBossCommands": 7
+            },
+            "h32c16": {
+              "bossRectangles": 2524,
+              "packedBossCommands": 7
+            }
+          }
+        },
+        "LC02": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 11054,
+              "packedBossCommands": 7
+            },
+            "h48c32": {
+              "bossRectangles": 6899,
+              "packedBossCommands": 7
+            },
+            "h32c16": {
+              "bossRectangles": 2521,
+              "packedBossCommands": 7
+            }
+          }
+        },
+        "LC03": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 11490,
+              "packedBossCommands": 8
+            },
+            "h48c32": {
+              "bossRectangles": 7227,
+              "packedBossCommands": 8
+            },
+            "h32c16": {
+              "bossRectangles": 2487,
+              "packedBossCommands": 8
+            }
+          }
+        }
+      },
+      "orderedAttackers": {
+        "first-strike": {
+          "subject": "赤璋巡岳府君・移即",
+          "element": "pyro",
+          "file": "field-packed/chizhang-ember-field-strike-sprites-v3.json"
+        },
+        "second-strike": {
+          "subject": "赤璋巡岳府君・天虞",
+          "element": "cryo",
+          "file": "field-packed/chizhang-frost-field-strike-sprites-v3.json"
+        }
+      },
+      "defeatXp": 208395,
+      "defeatMora": 280,
+      "restoredClears": 1
+    },
+    "cineas-legend-chamber": {
+      "route": [
+        "bygone-camp",
+        "bygone-wp-68610",
+        "cineas-legend-chamber"
+      ],
+      "entryWarp": "bygone-wp-68610",
+      "saveKey": "cineas-legend-chamber",
+      "sourceSha256": "4689c0d9f2a2872e38b071533b2cda461b33ae232ba3c4e49aff3fbbccefc08e",
+      "level": 160,
+      "equipment": {
+        "maxHp": 6306,
+        "attack": 1661,
+        "weapon": "SW05"
+      },
+      "walkedApproach": [
+        "fontaine-field",
+        "bygone-camp",
+        "bygone-depth",
+        "bygone-wp-68604",
+        "bygone-wp-68605",
+        "bygone-wp-68606",
+        "bygone-wp-68609",
+        "bygone-wp-68612",
+        "bygone-wp-68610"
+      ],
+      "attacks": {
+        "LW01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 5388,
+              "packedBossCommands": 6
+            },
+            "h48c32": {
+              "bossRectangles": 3232,
+              "packedBossCommands": 6
+            },
+            "h32c16": {
+              "bossRectangles": 1502,
+              "packedBossCommands": 6
+            }
+          }
+        },
+        "LW02": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 5388,
+              "packedBossCommands": 6
+            },
+            "h48c32": {
+              "bossRectangles": 3232,
+              "packedBossCommands": 6
+            },
+            "h32c16": {
+              "bossRectangles": 1502,
+              "packedBossCommands": 6
+            }
+          }
+        },
+        "LW03": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 5389,
+              "packedBossCommands": 7
+            },
+            "h48c32": {
+              "bossRectangles": 3233,
+              "packedBossCommands": 7
+            },
+            "h32c16": {
+              "bossRectangles": 1503,
+              "packedBossCommands": 7
+            }
+          }
+        }
+      },
+      "orderedAttackers": {
+        "first-strike": {
+          "subject": "シネアス",
+          "element": "hydro",
+          "file": "field-packed/cineas-field-strike-sprites-v2.json"
+        },
+        "second-strike": {
+          "subject": "シネアス",
+          "element": "hydro",
+          "file": "field-packed/cineas-field-strike-sprites-v2.json"
+        }
+      },
+      "defeatXp": 2816850,
+      "defeatMora": 440,
+      "restoredClears": 1,
+      "quest": {
+        "gateDepths": {
+          "bygone-wp-68604": 245,
+          "bygone-wp-68605": 390
+        },
+        "lockedBeforeReport": {
+          "node": "bygone-wp-68610",
+          "target": "cineas-legend-chamber",
+          "reason": "往日の海・入口拠点で依頼「珊瑚の間の水の通り道」を報告してください。"
+        },
+        "report": {
+          "quest": "fon-mapped-bygone-current",
+          "xp": 168000,
+          "mora": 13900
+        },
+        "reportRestored": true
+      }
+    }
+  },
+  "browser": {
+    "chizhang-legend-terrace": {
+      "entryLevel": 100,
+      "route": [
+        "chenyu-camp",
+        "liyue-wp-64830",
+        "chizhang-legend-terrace"
+      ],
+      "stages": {
+        "dash": {
+          "label": "移即の赤い踏み込み・移動中",
+          "move": "LC01",
+          "tick": 73,
+          "camera": 143,
+          "comparison": {
+            "legacy": {
+              "rectangles": 11103,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.7724452056494653
+            },
+            "h48c32": {
+              "rectangles": 6942,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.7336276674025,
+              "meanRgbError": 8.378996637052653
+            },
+            "h32c16": {
+              "rectangles": 2524,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.36,
+              "meanRgbError": 15.776771450494987
+            }
+          }
+        },
+        "warning": {
+          "label": "火と霜、二つの足場・二段の予告",
+          "move": "LC03",
+          "tick": 0,
+          "camera": 143,
+          "comparison": {
+            "legacy": {
+              "rectangles": 10811,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.2100008117542007
+            },
+            "h48c32": {
+              "rectangles": 6796,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.04410817772055,
+              "meanRgbError": 8.325329064389896
+            },
+            "h32c16": {
+              "rectangles": 2262,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.62733116419332,
+              "meanRgbError": 16.591549100968187
+            }
+          }
+        },
+        "first-strike": {
+          "label": "火と霜、二つの足場・移即の炎",
+          "move": "LC03",
+          "tick": 63,
+          "camera": 143,
+          "comparison": {
+            "legacy": {
+              "rectangles": 11463,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.263777136784576
+            },
+            "h48c32": {
+              "rectangles": 7216,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.08293472938873,
+              "meanRgbError": 7.996774441287151
+            },
+            "h32c16": {
+              "rectangles": 2452,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.04128898590403,
+              "meanRgbError": 15.048178537950871
+            }
+          }
+        },
+        "second-strike": {
+          "label": "火と霜、二つの足場・天虞の氷",
+          "move": "LC03",
+          "tick": 111,
+          "camera": 143,
+          "comparison": {
+            "legacy": {
+              "rectangles": 11489,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.021772683568645
+            },
+            "h48c32": {
+              "rectangles": 7226,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.08293472938873,
+              "meanRgbError": 7.95934772034918
+            },
+            "h32c16": {
+              "rectangles": 2486,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.04128898590403,
+              "meanRgbError": 15.581198556698384
+            }
+          }
+        },
+        "recovery": {
+          "label": "火と霜、二つの足場・反撃の隙",
+          "move": "LC03",
+          "tick": 123,
+          "camera": 143,
+          "comparison": {
+            "legacy": {
+              "rectangles": 10803,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.2100008117542007
+            },
+            "h48c32": {
+              "rectangles": 6788,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.04410817772055,
+              "meanRgbError": 8.325329064389896
+            },
+            "h32c16": {
+              "rectangles": 2254,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.62733116419332,
+              "meanRgbError": 16.591549100968187
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "cineas-legend-chamber": {
+      "entryLevel": 160,
+      "route": [
+        "bygone-camp",
+        "bygone-wp-68610",
+        "cineas-legend-chamber"
+      ],
+      "stages": {
+        "dash": {
+          "label": "波紋を残す突進・移動中",
+          "move": "LW01",
+          "tick": 80,
+          "camera": 367,
+          "comparison": {
+            "legacy": {
+              "rectangles": 5388,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.54989911531895,
+              "meanRgbError": 5.826889096767488
+            },
+            "h48c32": {
+              "rectangles": 3232,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.37997996455267,
+              "meanRgbError": 9.463506633958481
+            },
+            "h32c16": {
+              "rectangles": 1502,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.61286656058195,
+              "meanRgbError": 13.052130718954249
+            }
+          }
+        },
+        "warning": {
+          "label": "双つの浅瀬・二段の予告",
+          "move": "LW03",
+          "tick": 0,
+          "camera": 367,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4674,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.52559971356963,
+              "meanRgbError": 5.813082711274995
+            },
+            "h48c32": {
+              "rectangles": 2825,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.62768876692927,
+              "meanRgbError": 9.653368392419983
+            },
+            "h32c16": {
+              "rectangles": 1322,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.46125686394143,
+              "meanRgbError": 13.551158097647662
+            }
+          }
+        },
+        "first-strike": {
+          "label": "双つの浅瀬・1段目の発動",
+          "move": "LW03",
+          "tick": 63,
+          "camera": 367,
+          "comparison": {
+            "legacy": {
+              "rectangles": 5392,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.64246852168506,
+              "meanRgbError": 5.800104004160167
+            },
+            "h48c32": {
+              "rectangles": 3236,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.49460376194881,
+              "meanRgbError": 9.289897472391344
+            },
+            "h32c16": {
+              "rectangles": 1506,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.57762938230384,
+              "meanRgbError": 12.969199339985856
+            }
+          }
+        },
+        "second-strike": {
+          "label": "双つの浅瀬・2段目の発動",
+          "move": "LW03",
+          "tick": 116,
+          "camera": 367,
+          "comparison": {
+            "legacy": {
+              "rectangles": 5388,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.64246852168506,
+              "meanRgbError": 5.800104004160167
+            },
+            "h48c32": {
+              "rectangles": 3232,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.49460376194881,
+              "meanRgbError": 9.289897472391344
+            },
+            "h32c16": {
+              "rectangles": 1502,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.57762938230384,
+              "meanRgbError": 12.969199339985856
+            }
+          }
+        },
+        "recovery": {
+          "label": "双つの浅瀬・反撃の隙",
+          "move": "LW03",
+          "tick": 130,
+          "camera": 367,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4666,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.52559971356963,
+              "meanRgbError": 5.813082711274995
+            },
+            "h48c32": {
+              "rectangles": 2817,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.62768876692927,
+              "meanRgbError": 9.653368392419983
+            },
+            "h32c16": {
+              "rectangles": 1314,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.46125686394143,
+              "meanRgbError": 13.551158097647662
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    }
+  },
+  "restoredSceneCameraAfterSubjectFocus": true,
+  "packedPoseFilesMatchingLuaArchive": [
+    "field-packed/chizhang-ember-field-brace-sprites-v3.json",
+    "field-packed/chizhang-ember-field-strike-sprites-v3.json",
+    "field-packed/chizhang-frost-field-brace-sprites-v3.json",
+    "field-packed/chizhang-frost-field-idle-sprites-v3.json",
+    "field-packed/chizhang-frost-field-strike-sprites-v3.json",
+    "field-packed/cineas-field-brace-sprites-v2.json",
+    "field-packed/cineas-field-strike-sprites-v2.json"
+  ],
+  "preservedEarlierArenas": 56,
+  "fourPlayerLuaFixtureXp": {
+    "chizhang": 231550,
+    "cineas": 2816850
+  }
+}

@@ -65,8 +65,10 @@ def draw_layer(trip, mode, profile, include_cocoons):
 
 
 @lru_cache(maxsize=64)
-def pose_file(filename):
-    for folder in ('field-boss-packed/', 'motion-packed/', 'placement-packed/', ''):
+def pose_file(filename, preferred_directory=None):
+    directories = (preferred_directory,) if preferred_directory else (
+        'field-boss-packed/', 'motion-packed/', 'placement-packed/', '')
+    for folder in directories:
         path = folder + filename
         if (ROOT / 'assets' / path).is_file():
             data = read('assets/' + path)
@@ -112,8 +114,9 @@ def describe_vigil_stars(trip, draws, camera):
 
 
 class FieldBattleScenes:
-    def __init__(self, work):
+    def __init__(self, work, *, pose_directory=None):
         self.work = work
+        self.pose_directory = pose_directory
         work.mkdir(exist_ok=True, parents=True)
         self.files = sprite_files()
         self.nodes = {n['id']: n for n in read('content/story-graph.json')['nodes']}
@@ -157,7 +160,7 @@ class FieldBattleScenes:
             candidates = self.files[draw['source'], tuple(draw['box'])]
             assert len(candidates) == 1, (node, candidates)
             filename, = candidates
-            path, crop = pose_file(filename)
+            path, crop = pose_file(filename, self.pose_directory)
             assert crop == (draw['source'], draw['box'])
             if geo and filename == 'geo-shell-sprites.json':
                 shells += 1

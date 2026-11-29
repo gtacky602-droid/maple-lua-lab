@@ -14740,6 +14740,898 @@
       "tick": 48
     }
   },
+  "chizhang-legend-terrace": {
+    "dash": {
+      "camera": 143,
+      "label": "移即の赤い踏み込み・移動中",
+      "move": "LC01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5036231884057971,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 50,
+              "kind": "rect",
+              "w": 297.0,
+              "x": -140.61538461538464,
+              "y": -50
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 50,
+              "kind": "rect",
+              "w": 99.88461538461536,
+              "x": -46.0,
+              "y": -50
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 297.0,
+              "x": -140.61538461538464,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 50,
+              "kind": "rect",
+              "w": 2,
+              "x": -140.61538461538464,
+              "y": -50
+            },
+            {
+              "color": "#ffa15b",
+              "h": 50,
+              "kind": "rect",
+              "w": 2,
+              "x": 154.38461538461536,
+              "y": -50
+            }
+          ],
+          "box": [
+            5,
+            27,
+            276,
+            105
+          ],
+          "file": "field-packed/chizhang-ember-field-strike-sprites-v3.json",
+          "flip": false,
+          "h": 105,
+          "hover": 0,
+          "id": "legend-liyue_rulers_of_chizhang_mountains",
+          "name": "赤璋巡岳府君・移即",
+          "species": "field-scene-chizhang-ember-field-strike",
+          "x": 588.4153846153846,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5,
+          "box": [
+            28,
+            14,
+            232,
+            118
+          ],
+          "file": "field-packed/chizhang-frost-field-idle-sprites-v3.json",
+          "flip": false,
+          "h": 118,
+          "hover": 0,
+          "id": "boss-97022",
+          "name": "赤璋巡岳府君・天虞",
+          "species": "field-scene-chizhang-frost-field-idle",
+          "x": 940.8,
+          "y": 480
+        }
+      ],
+      "tick": 73
+    },
+    "first-strike": {
+      "camera": 143,
+      "label": "火と霜、二つの足場・移即の炎",
+      "move": "LC03",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5036231884057971,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 44,
+              "kind": "rect",
+              "w": 156,
+              "x": -163.79999999999995,
+              "y": -44
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 44,
+              "kind": "rect",
+              "w": 156,
+              "x": -163.79999999999995,
+              "y": -44
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 156,
+              "x": -163.79999999999995,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 44,
+              "kind": "rect",
+              "w": 2,
+              "x": -163.79999999999995,
+              "y": -44
+            },
+            {
+              "color": "#ffa15b",
+              "h": 44,
+              "kind": "rect",
+              "w": 2,
+              "x": -9.799999999999955,
+              "y": -44
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -85.79999999999995,
+              "y": -51
+            },
+            {
+              "color": "#a9dcff20",
+              "h": 52,
+              "kind": "rect",
+              "w": 162.0,
+              "x": -30.799999999999955,
+              "y": -52
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 162.0,
+              "x": -30.799999999999955,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 52,
+              "kind": "rect",
+              "w": 2,
+              "x": -30.799999999999955,
+              "y": -52
+            },
+            {
+              "color": "#a9dcff",
+              "h": 52,
+              "kind": "rect",
+              "w": 2,
+              "x": 129.20000000000005,
+              "y": -52
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 50.200000000000045,
+              "y": -59
+            }
+          ],
+          "box": [
+            5,
+            27,
+            276,
+            105
+          ],
+          "file": "field-packed/chizhang-ember-field-strike-sprites-v3.json",
+          "flip": false,
+          "h": 105,
+          "hover": 0,
+          "id": "legend-liyue_rulers_of_chizhang_mountains",
+          "name": "赤璋巡岳府君・移即",
+          "species": "field-scene-chizhang-ember-field-strike",
+          "x": 493.79999999999995,
+          "y": 480
+        },
+        {
+          "anchorX": 0.4469026548672566,
+          "box": [
+            43,
+            34,
+            226,
+            98
+          ],
+          "file": "field-packed/chizhang-frost-field-brace-sprites-v3.json",
+          "flip": false,
+          "h": 98,
+          "hover": 0,
+          "id": "boss-97022",
+          "name": "赤璋巡岳府君・天虞",
+          "species": "field-scene-chizhang-frost-field-brace",
+          "x": 940.8,
+          "y": 480
+        }
+      ],
+      "tick": 63
+    },
+    "recovery": {
+      "camera": 143,
+      "label": "火と霜、二つの足場・反撃の隙",
+      "move": "LC03",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.4469026548672566,
+          "box": [
+            43,
+            34,
+            226,
+            98
+          ],
+          "file": "field-packed/chizhang-ember-field-brace-sprites-v3.json",
+          "flip": false,
+          "h": 98,
+          "hover": 0,
+          "id": "legend-liyue_rulers_of_chizhang_mountains",
+          "name": "赤璋巡岳府君・移即",
+          "species": "field-scene-chizhang-ember-field-brace",
+          "x": 493.79999999999995,
+          "y": 480
+        },
+        {
+          "anchorX": 0.4469026548672566,
+          "box": [
+            43,
+            34,
+            226,
+            98
+          ],
+          "file": "field-packed/chizhang-frost-field-brace-sprites-v3.json",
+          "flip": false,
+          "h": 98,
+          "hover": 0,
+          "id": "boss-97022",
+          "name": "赤璋巡岳府君・天虞",
+          "species": "field-scene-chizhang-frost-field-brace",
+          "x": 940.8,
+          "y": 480
+        }
+      ],
+      "tick": 123
+    },
+    "second-strike": {
+      "camera": 143,
+      "label": "火と霜、二つの足場・天虞の氷",
+      "move": "LC03",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.4469026548672566,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 52,
+              "kind": "rect",
+              "w": 162.0,
+              "x": -30.799999999999955,
+              "y": -52
+            },
+            {
+              "color": "#a9dcff68",
+              "h": 52,
+              "kind": "rect",
+              "w": 162.0,
+              "x": -30.799999999999955,
+              "y": -52
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 162.0,
+              "x": -30.799999999999955,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 52,
+              "kind": "rect",
+              "w": 2,
+              "x": -30.799999999999955,
+              "y": -52
+            },
+            {
+              "color": "#a9dcff",
+              "h": 52,
+              "kind": "rect",
+              "w": 2,
+              "x": 129.20000000000005,
+              "y": -52
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 50.200000000000045,
+              "y": -59
+            }
+          ],
+          "box": [
+            43,
+            34,
+            226,
+            98
+          ],
+          "file": "field-packed/chizhang-ember-field-brace-sprites-v3.json",
+          "flip": false,
+          "h": 98,
+          "hover": 0,
+          "id": "legend-liyue_rulers_of_chizhang_mountains",
+          "name": "赤璋巡岳府君・移即",
+          "species": "field-scene-chizhang-ember-field-brace",
+          "x": 493.79999999999995,
+          "y": 480
+        },
+        {
+          "anchorX": 0.5036231884057971,
+          "box": [
+            5,
+            27,
+            276,
+            105
+          ],
+          "file": "field-packed/chizhang-frost-field-strike-sprites-v3.json",
+          "flip": false,
+          "h": 105,
+          "hover": 0,
+          "id": "boss-97022",
+          "name": "赤璋巡岳府君・天虞",
+          "species": "field-scene-chizhang-frost-field-strike",
+          "x": 940.8,
+          "y": 480
+        }
+      ],
+      "tick": 111
+    },
+    "warning": {
+      "camera": 143,
+      "label": "火と霜、二つの足場・二段の予告",
+      "move": "LC03",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.4469026548672566,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 44,
+              "kind": "rect",
+              "w": 156,
+              "x": -163.79999999999995,
+              "y": -44
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 156,
+              "x": -163.79999999999995,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 44,
+              "kind": "rect",
+              "w": 2,
+              "x": -163.79999999999995,
+              "y": -44
+            },
+            {
+              "color": "#ffa15b",
+              "h": 44,
+              "kind": "rect",
+              "w": 2,
+              "x": -9.799999999999955,
+              "y": -44
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -85.79999999999995,
+              "y": -51
+            },
+            {
+              "color": "#a9dcff20",
+              "h": 52,
+              "kind": "rect",
+              "w": 162.0,
+              "x": -30.799999999999955,
+              "y": -52
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 162.0,
+              "x": -30.799999999999955,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 52,
+              "kind": "rect",
+              "w": 2,
+              "x": -30.799999999999955,
+              "y": -52
+            },
+            {
+              "color": "#a9dcff",
+              "h": 52,
+              "kind": "rect",
+              "w": 2,
+              "x": 129.20000000000005,
+              "y": -52
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 50.200000000000045,
+              "y": -59
+            }
+          ],
+          "box": [
+            43,
+            34,
+            226,
+            98
+          ],
+          "file": "field-packed/chizhang-ember-field-brace-sprites-v3.json",
+          "flip": false,
+          "h": 98,
+          "hover": 0,
+          "id": "legend-liyue_rulers_of_chizhang_mountains",
+          "name": "赤璋巡岳府君・移即",
+          "species": "field-scene-chizhang-ember-field-brace",
+          "x": 493.79999999999995,
+          "y": 480
+        },
+        {
+          "anchorX": 0.4469026548672566,
+          "box": [
+            43,
+            34,
+            226,
+            98
+          ],
+          "file": "field-packed/chizhang-frost-field-brace-sprites-v3.json",
+          "flip": false,
+          "h": 98,
+          "hover": 0,
+          "id": "boss-97022",
+          "name": "赤璋巡岳府君・天虞",
+          "species": "field-scene-chizhang-frost-field-brace",
+          "x": 940.8,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
+  "cineas-legend-chamber": {
+    "dash": {
+      "camera": 367,
+      "label": "波紋を残す突進・移動中",
+      "move": "LW01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.6804733727810651,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 57,
+              "kind": "rect",
+              "w": 370,
+              "x": -176.375,
+              "y": -57
+            },
+            {
+              "color": "#82dfd668",
+              "h": 57,
+              "kind": "rect",
+              "w": 102.625,
+              "x": -47.0,
+              "y": -57
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 370,
+              "x": -176.375,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 57,
+              "kind": "rect",
+              "w": 2,
+              "x": -176.375,
+              "y": -57
+            },
+            {
+              "color": "#82dfd6",
+              "h": 57,
+              "kind": "rect",
+              "w": 2,
+              "x": 191.625,
+              "y": -57
+            }
+          ],
+          "box": [
+            605,
+            331,
+            169,
+            89
+          ],
+          "file": "field-packed/cineas-field-strike-sprites-v2.json",
+          "flip": false,
+          "h": 105,
+          "hover": 0,
+          "id": "legend-fontaine_cineas",
+          "name": "シネアス",
+          "species": "field-scene-cineas-field-strike",
+          "x": 778.375,
+          "y": 480
+        }
+      ],
+      "tick": 80
+    },
+    "first-strike": {
+      "camera": 367,
+      "label": "双つの浅瀬・1段目の発動",
+      "move": "LW03",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.6804733727810651,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 43,
+              "kind": "rect",
+              "w": 154.0,
+              "x": -24.0,
+              "y": -43
+            },
+            {
+              "color": "#82dfd668",
+              "h": 43,
+              "kind": "rect",
+              "w": 154.0,
+              "x": -24.0,
+              "y": -43
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 154.0,
+              "x": -24.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 43,
+              "kind": "rect",
+              "w": 2,
+              "x": 128.0,
+              "y": -43
+            },
+            {
+              "color": "#82dfd6",
+              "h": 43,
+              "kind": "rect",
+              "w": 2,
+              "x": -24.0,
+              "y": -43
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 53.0,
+              "y": -50
+            },
+            {
+              "color": "#82dfd620",
+              "h": 60,
+              "kind": "rect",
+              "w": 208.0,
+              "x": -239.0,
+              "y": -60
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 208.0,
+              "x": -239.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 60,
+              "kind": "rect",
+              "w": 2,
+              "x": -33.0,
+              "y": -60
+            },
+            {
+              "color": "#82dfd6",
+              "h": 60,
+              "kind": "rect",
+              "w": 2,
+              "x": -239.0,
+              "y": -60
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -135.0,
+              "y": -67
+            }
+          ],
+          "box": [
+            605,
+            331,
+            169,
+            89
+          ],
+          "file": "field-packed/cineas-field-strike-sprites-v2.json",
+          "flip": true,
+          "h": 105,
+          "hover": 0,
+          "id": "legend-fontaine_cineas",
+          "name": "シネアス",
+          "species": "field-scene-cineas-field-strike",
+          "x": 649.0,
+          "y": 480
+        }
+      ],
+      "tick": 63
+    },
+    "recovery": {
+      "camera": 367,
+      "label": "双つの浅瀬・反撃の隙",
+      "move": "LW03",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.6068965517241379,
+          "box": [
+            344,
+            337,
+            145,
+            83
+          ],
+          "file": "field-packed/cineas-field-brace-sprites-v2.json",
+          "flip": true,
+          "h": 98,
+          "hover": 0,
+          "id": "legend-fontaine_cineas",
+          "name": "シネアス",
+          "species": "field-scene-cineas-field-brace",
+          "x": 649.0,
+          "y": 480
+        }
+      ],
+      "tick": 130
+    },
+    "second-strike": {
+      "camera": 367,
+      "label": "双つの浅瀬・2段目の発動",
+      "move": "LW03",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.6804733727810651,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 60,
+              "kind": "rect",
+              "w": 208.0,
+              "x": -239.0,
+              "y": -60
+            },
+            {
+              "color": "#82dfd668",
+              "h": 60,
+              "kind": "rect",
+              "w": 208.0,
+              "x": -239.0,
+              "y": -60
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 208.0,
+              "x": -239.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 60,
+              "kind": "rect",
+              "w": 2,
+              "x": -33.0,
+              "y": -60
+            },
+            {
+              "color": "#82dfd6",
+              "h": 60,
+              "kind": "rect",
+              "w": 2,
+              "x": -239.0,
+              "y": -60
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -135.0,
+              "y": -67
+            }
+          ],
+          "box": [
+            605,
+            331,
+            169,
+            89
+          ],
+          "file": "field-packed/cineas-field-strike-sprites-v2.json",
+          "flip": true,
+          "h": 105,
+          "hover": 0,
+          "id": "legend-fontaine_cineas",
+          "name": "シネアス",
+          "species": "field-scene-cineas-field-strike",
+          "x": 649.0,
+          "y": 480
+        }
+      ],
+      "tick": 116
+    },
+    "warning": {
+      "camera": 367,
+      "label": "双つの浅瀬・二段の予告",
+      "move": "LW03",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.6068965517241379,
+          "behind": [
+            {
+              "color": "#82dfd620",
+              "h": 43,
+              "kind": "rect",
+              "w": 154.0,
+              "x": -24.0,
+              "y": -43
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 154.0,
+              "x": -24.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 43,
+              "kind": "rect",
+              "w": 2,
+              "x": 128.0,
+              "y": -43
+            },
+            {
+              "color": "#82dfd6",
+              "h": 43,
+              "kind": "rect",
+              "w": 2,
+              "x": -24.0,
+              "y": -43
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 53.0,
+              "y": -50
+            },
+            {
+              "color": "#82dfd620",
+              "h": 60,
+              "kind": "rect",
+              "w": 208.0,
+              "x": -239.0,
+              "y": -60
+            },
+            {
+              "color": "#82dfd6",
+              "h": 3,
+              "kind": "rect",
+              "w": 208.0,
+              "x": -239.0,
+              "y": -6
+            },
+            {
+              "color": "#82dfd6",
+              "h": 60,
+              "kind": "rect",
+              "w": 2,
+              "x": -33.0,
+              "y": -60
+            },
+            {
+              "color": "#82dfd6",
+              "h": 60,
+              "kind": "rect",
+              "w": 2,
+              "x": -239.0,
+              "y": -60
+            },
+            {
+              "color": "#82dfd6",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -135.0,
+              "y": -67
+            }
+          ],
+          "box": [
+            344,
+            337,
+            145,
+            83
+          ],
+          "file": "field-packed/cineas-field-brace-sprites-v2.json",
+          "flip": true,
+          "h": 98,
+          "hover": 0,
+          "id": "legend-fontaine_cineas",
+          "name": "シネアス",
+          "species": "field-scene-cineas-field-brace",
+          "x": 649.0,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
   "config-device-field-workshop": {
     "beam-first": {
       "camera": 397,
