@@ -17,12 +17,14 @@ def write(path,data):
 parser = ArgumentParser(description=__doc__)
 parser.add_argument('--from-save', type=Path)
 parser.add_argument('--output-dir', type=Path)
-parser.add_argument('--stygian-only', action='store_true', help='Run the seven Stygian commissions on an earned save')
+scope = parser.add_mutually_exclusive_group()
+scope.add_argument('--stygian-only', action='store_true', help='Run the seven Stygian commissions on an earned save')
+scope.add_argument('--weekly-only', action='store_true', help='Run the ranked and original weekly commissions')
 args = parser.parse_args()
 if bool(args.from_save) != bool(args.output_dir):
     parser.error('--from-save and --output-dir must be provided together')
-if args.stygian_only and not args.from_save:
-    parser.error('--stygian-only requires an earned input save and separate output directory')
+if (args.stygian_only or args.weekly_only) and not args.from_save:
+    parser.error('A limited tour requires an earned input save and separate output directory')
 source = args.from_save.resolve() if args.from_save else ROOT / 'evidence/northern-gates-save.json'
 if args.output_dir:
     args.output_dir.mkdir(parents=True, exist_ok=True)
@@ -39,6 +41,8 @@ cases=[q for q in quests.values() if q['kind']=='boss' and q['hub'] not in suspe
 if args.stygian_only:
     targets = {'stygian-'+match for match in matches}
     cases = [q for q in cases if q['target'] in targets]
+elif args.weekly_only:
+    cases = [q for q in cases if q['target'] in weekly]
 rows=[]
 for q in cases:
     hub,key,target=q['hub'],q['id'],q['target']
@@ -58,6 +62,7 @@ for q in cases:
         trip.act('artifact_recover')
     route_start = len(trip.itineraries)
     first_clear = None
+    mode = None
     if target in field:
         kind='field'
         b=field[target]
@@ -91,6 +96,10 @@ for q in cases:
                 trip.travel(origin)
                 trip.approach(gate['x'],gate.get('y',480),b['node'])
                 mode=trip.frame().weeklyDesk.modes[1]
+                record_key=f"{b['id']}:{mode.id}"
+                before=trip.snapshot()
+                prior_clears=before['endgame'].get('weekly', {}).get(record_key, {}).get('clears', 0)
+                xp, mora = s.progression.total, s.mora
                 trip.act('weekly_start:'+b['id']+':'+mode.id)
             encounter=s.weeklySlots[b['id']]
         else:
@@ -111,6 +120,16 @@ for q in cases:
         assert outcome.status=='clear',(key,outcome.status)
         battle = dict(seconds=round(outcome.elapsed, 2), moves=[move.id for move in outcome.moves.values()])
     assert s.story.quests[key].count==q['goal'],(key,s.story.quests[key].count)
+    if kind=='weekly' and mode is not None:
+        frame = trip.frame()
+        reward = frame.weeklyBoss.reward
+        assert bool(reward.first) == (prior_clears == 0)
+        assert (reward.xp, reward.mora) == (mode.xp + (mode.firstXp if reward.first else 0),
+                                            mode.mora + (mode.firstMora if reward.first else 0))
+        assert (s.progression.total - xp, s.mora - mora) == (reward.xp, reward.mora)
+        assert trip.snapshot()['endgame']['weekly'][record_key]['clears'] == prior_clears + 1
+        first_clear = dict(record=record_key, first=bool(reward.first), clears=prior_clears + 1,
+                           xp=reward.xp, mora=reward.mora)
     if kind=='stygian':
         reward = trip.frame().endgameRun.matchReward
         assert bool(reward.first) == (prior_clears == 0)

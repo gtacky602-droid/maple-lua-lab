@@ -390,6 +390,7 @@ export function initEndgameUI(action){
  const weeklyDesk=get('weeklyDesk'),weeklyDifficulty=get('weeklyDifficulty'),weeklyStart=get('weeklyChallengeStart');
  const weeklyDetails=get('weeklyChallengeDetails'),weeklyRecord=get('weeklyChallengeRecord'),weeklyResult=get('weeklyChallengeResult');
  const weeklyEntranceInfo=get('weeklyEntranceInfo');
+ const weeklyAttackWarning=get('weeklyAttackWarning');
  const goals=get('endgameGoals'),goalHelp=get('endgameGoalHelp');
  const gearCandidates=get('endgameGearCandidates');
  const gearParts=['','花 HP','羽 ATK','時計 ATK','杯 元素ダメージ','冠 会心ダメージ'];
@@ -416,6 +417,7 @@ export function initEndgameUI(action){
   const rewards=`勝利 ${amount(pick.xp)} EXP・${amount(pick.mora)}モラ${pick.record?'':` ｜ 初回追加 ${amount(pick.firstXp)} EXP・${amount(pick.firstMora)}モラ`}`;
   const pending=weeklyChallenge.wait>0?` ｜ 再出現まで ${weeklyChallenge.wait}秒`:'';
   weeklyDetails.textContent=`必要Lv${pick.level} ｜ ${hpLabel(pick)} ｜ こちらの与ダメージ×${pick.attackFactor} ｜ ${rewards}${pending}`;
+  weeklyAttackWarning.hidden=!weeklyChallenge.attackBlocked;
   weeklyRecord.hidden=!pick.record;
   weeklyRecord.textContent=pick.record?`${pick.name}の戦績　${record(pick.record)}`:'';
  }
@@ -458,7 +460,7 @@ export function initEndgameUI(action){
   weeklyDesk.hidden=!entry;
   if(entry){
    const changed=weeklyChallenge?.id!==entry.id;
-   weeklyChallenge={...entry,wait:Math.ceil(entry.remaining)};
+   weeklyChallenge={...entry,wait:Math.ceil(entry.remaining),attackBlocked:frame.artifactAttackBlocked};
    if(changed){
     get('weeklyChallengeName').textContent=entry.name;
     weeklyDifficulty.replaceChildren(...entry.modes.map(rank=>new Option(rank.name,rank.id)));
@@ -466,7 +468,7 @@ export function initEndgameUI(action){
     const cleared=entry.modes.findLast(rank=>rank.record&&rank.level<=frame.progression?.level);
     weeklyDifficulty.value=(remembered||cleared||entry.modes.find(rank=>rank.available)||entry.modes[0]).id;
    }
-   const signature=JSON.stringify([entry.id,entry.modes,weeklyChallenge.wait,entry.storyRecord,entry.resistance]);
+   const signature=JSON.stringify([entry.id,entry.modes,weeklyChallenge.wait,entry.storyRecord,entry.resistance,weeklyChallenge.attackBlocked]);
    if(signature!==weeklySignature){
     weeklySignature=signature;
     for(const [index,rank] of entry.modes.entries()){
