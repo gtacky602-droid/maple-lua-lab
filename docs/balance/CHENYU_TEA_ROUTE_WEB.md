@@ -28,3 +28,5 @@ node test_chenyu_tea_route.mjs
 ポート8865で起動したラボを使います。Lua検査はブラウザ検査の初期セーブを書き出します。Chromeでは登り道からの配達、荷車道での帰還、台の上昇・着地とセーブ再開、光界0での討伐、茶席の報告まで検査しました。 [Lua検査](../../evidence/chenyu-tea-lua.json) · [Chrome検査](../../evidence/chenyu-tea-browser.json)
 
 踏石獣の反撃時間を同じフレームで比較しました。画面全体の描画命令は標準矩形9,111件、軽量16色2,367件でした。細かな石目は簡略化されますが、四つの足と背の苔は見分けられます。 [PNG表示](../../evidence/chenyu-tea-boss-png.png) · [軽量16色](../../evidence/chenyu-tea-boss-light.png) · [背景とドット絵の記録](../../evidence/tea-boulder-art.json)
+
+踏石獣の谷で `M` を開き、背景・配置・画質の比較から「戦闘場面」を切り替えると、岩脈が岩の手前で止まるところと、足払いを跳び越えられる高さが分かります。獲得済みLv100で茶亭までの昇降機と依頼3件、討伐の保存復元を確認しました。 [M地図と実戦の比較](../../evidence/earned-boulder-plate-scenes.json)

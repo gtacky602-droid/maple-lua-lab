@@ -48,7 +48,7 @@ def dragonspine(trip=None, *, on_shelter=None, fight_hare=None):
     return verify_reports(trip, first, second, third)
 
 
-def chenyu(trip=None):
+def chenyu(trip=None, *, fight_boulder=None):
     camp, terrace, road = 'chenyu-camp', 'chenyu-tea-terraces', 'chenyu-cart-road'
     lift, pavilion = 'chenyu-tea-lift', 'chenyu-tea-pavilion'
     first, second, third = 'chenyu-tea-delivery', 'chenyu-loading-landing', 'chenyu-tea-with-friends'
@@ -81,8 +81,12 @@ def chenyu(trip=None):
 
     trip.travel(pavilion)
     trip.act('story_accept:' + third)
-    trip.travel('chenyu-boulder-gully')
-    battle(trip, third, 1)
+    if fight_boulder:
+        fight_boulder(trip)
+        assert trip.state.story.node == 'chenyu-boulder-gully' and trip.state.story.quests[third].count == 1
+    else:
+        trip.travel('chenyu-boulder-gully')
+        battle(trip, third, 1)
     trip.travel(pavilion)
     trip.mark(third, 2)
     trip.mark(third, 3)

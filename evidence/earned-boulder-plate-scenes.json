@@ -1,0 +1,1121 @@
+{
+  "runtime": "standard",
+  "summary": {
+    "arenas": 2,
+    "scenes": 13,
+    "profilesCompared": 3,
+    "sceneProfilePairs": 39,
+    "moves": 4,
+    "attackWindows": 4,
+    "restoredClears": 2,
+    "restoredQuestReports": 6,
+    "packedPoseFiles": 2,
+    "preservedEarlierArenas": 111,
+    "rectangleReductionPercent": {
+      "min": 70.49492385786802,
+      "max": 73.25939617991374,
+      "median": 70.70803500397773
+    },
+    "lightSilhouetteOverlapPercent": {
+      "min": 97.49557143729766,
+      "max": 97.72819144635783,
+      "median": 97.55231917757925
+    }
+  },
+  "lua": {
+    "chenyu-boulder-gully": {
+      "route": [
+        "chenyu-tea-pavilion",
+        "chenyu-boulder-gully"
+      ],
+      "saveKey": "chenyu-boulder-gully",
+      "directScene": "tb01-active",
+      "playerLevel": 100,
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "moves": {
+        "TB01": {
+          "warning": {
+            "tick": 71,
+            "left": 645,
+            "right": 924.4666666666667,
+            "playerHp": 140
+          },
+          "active": {
+            "tick": 72,
+            "playerX": 594.0,
+            "playerY": 480,
+            "left": 645,
+            "right": 924.4666666666667,
+            "top": 393,
+            "bossX": 924.4666666666667
+          },
+          "recovery": {
+            "tick": 94,
+            "damageFactor": 1.24,
+            "durationTicks": 161,
+            "baseDurationTicks": 161,
+            "playerHp": 140
+          }
+        },
+        "TB02": {
+          "warning": {
+            "tick": 66,
+            "left": 785.4666666666667,
+            "right": 1063.4666666666667,
+            "playerHp": 140
+          },
+          "active": {
+            "tick": 67,
+            "playerX": 993.0,
+            "playerY": 378.1666666666667,
+            "left": 785.4666666666667,
+            "right": 1063.4666666666667,
+            "top": 412,
+            "bossX": 924.4666666666667
+          },
+          "recovery": {
+            "tick": 87,
+            "damageFactor": 1.24,
+            "durationTicks": 169,
+            "baseDurationTicks": 169,
+            "playerHp": 140
+          }
+        }
+      },
+      "cover": {
+        "x": 511,
+        "y": 396,
+        "w": 134,
+        "cover": true
+      },
+      "bossLevel": 95,
+      "reward": {
+        "killXp": 208395,
+        "mora": 472
+      },
+      "restoredClears": 1,
+      "progress": {
+        "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+        "itineraries": [
+          {
+            "start": "liyue-harbor",
+            "destination": "chenyu-camp",
+            "stops": [
+              {
+                "level": 20,
+                "name": "璃月・北の入口",
+                "region": "region-02",
+                "label": "徒歩",
+                "previewX": 60,
+                "from": "liyue-harbor",
+                "mode": "walk",
+                "approach": "現在地から左へ",
+                "id": "liyue-entry"
+              },
+              {
+                "level": 20,
+                "name": "沈玉の谷・入口拠点",
+                "region": "branch-02",
+                "label": "徒歩",
+                "previewX": 720,
+                "from": "liyue-entry",
+                "mode": "walk",
+                "id": "chenyu-camp"
+              }
+            ]
+          },
+          {
+            "start": "chenyu-camp",
+            "destination": "chenyu-tea-terraces",
+            "stops": [
+              {
+                "level": 82,
+                "name": "茶畑の段丘道",
+                "region": "branch-02",
+                "label": "徒歩",
+                "previewX": 950,
+                "from": "chenyu-camp",
+                "mode": "walk",
+                "approach": "現在地から左へ",
+                "id": "chenyu-tea-terraces"
+              }
+            ]
+          },
+          {
+            "start": "chenyu-tea-terraces",
+            "destination": "chenyu-tea-pavilion",
+            "stops": [
+              {
+                "level": 82,
+                "name": "谷を望む茶亭",
+                "previewY": 384,
+                "hint": "上段の入口・展望亭への登り道",
+                "region": "branch-02",
+                "label": "徒歩",
+                "previewX": 1537,
+                "from": "chenyu-tea-terraces",
+                "mode": "walk",
+                "approach": "現在地から右へ",
+                "id": "chenyu-tea-pavilion"
+              }
+            ]
+          },
+          {
+            "start": "chenyu-tea-pavilion",
+            "destination": "chenyu-cart-road",
+            "stops": [
+              {
+                "level": 82,
+                "name": "谷沿いの荷車道",
+                "hint": "谷沿いの荷車道へ戻る",
+                "region": "branch-02",
+                "label": "徒歩",
+                "previewX": 55,
+                "from": "chenyu-tea-pavilion",
+                "mode": "walk",
+                "approach": "現在地から左へ",
+                "id": "chenyu-cart-road"
+              }
+            ]
+          },
+          {
+            "start": "chenyu-cart-road",
+            "destination": "chenyu-camp",
+            "stops": [
+              {
+                "level": 20,
+                "name": "沈玉の谷・入口拠点",
+                "region": "branch-02",
+                "label": "徒歩",
+                "previewX": 55,
+                "from": "chenyu-cart-road",
+                "mode": "walk",
+                "approach": "現在地から左へ",
+                "id": "chenyu-camp"
+              }
+            ]
+          },
+          {
+            "start": "chenyu-camp",
+            "destination": "chenyu-tea-lift",
+            "stops": [
+              {
+                "level": 88,
+                "name": "茶荷の昇降台",
+                "region": "branch-02",
+                "label": "徒歩",
+                "previewX": 1198,
+                "from": "chenyu-camp",
+                "mode": "walk",
+                "approach": "現在地から右へ",
+                "id": "chenyu-tea-lift"
+              }
+            ]
+          },
+          {
+            "start": "chenyu-camp",
+            "destination": "chenyu-tea-lift",
+            "stops": [
+              {
+                "level": 88,
+                "name": "茶荷の昇降台",
+                "region": "branch-02",
+                "label": "徒歩",
+                "previewX": 1198,
+                "from": "chenyu-camp",
+                "mode": "walk",
+                "approach": "現在地から右へ",
+                "id": "chenyu-tea-lift"
+              }
+            ]
+          },
+          {
+            "start": "chenyu-tea-lift",
+            "destination": "chenyu-tea-pavilion",
+            "stops": [
+              {
+                "level": 82,
+                "name": "谷を望む茶亭",
+                "previewY": 385,
+                "hint": "上段の入口・展望亭横の中継台・移動に1.35秒",
+                "region": "branch-02",
+                "label": "昇降機",
+                "previewX": 1245,
+                "from": "chenyu-tea-lift",
+                "mode": "lift",
+                "approach": "現在地から右へ",
+                "id": "chenyu-tea-pavilion"
+              }
+            ]
+          },
+          {
+            "start": "chenyu-tea-pavilion",
+            "destination": "chenyu-camp",
+            "stops": [
+              {
+                "level": 20,
+                "name": "沈玉の谷・入口拠点",
+                "previewY": 390,
+                "hint": "上段の入口",
+                "region": "branch-02",
+                "label": "徒歩",
+                "previewX": 560,
+                "from": "chenyu-tea-pavilion",
+                "mode": "walk",
+                "approach": "現在地から右へ",
+                "id": "chenyu-camp"
+              }
+            ]
+          },
+          {
+            "start": "chenyu-camp",
+            "destination": "chenyu-tea-pavilion",
+            "stops": [
+              {
+                "level": 82,
+                "name": "茶畑の段丘道",
+                "region": "branch-02",
+                "label": "徒歩",
+                "previewX": 950,
+                "from": "chenyu-camp",
+                "mode": "walk",
+                "approach": "現在地から右へ",
+                "id": "chenyu-tea-terraces"
+              },
+              {
+                "level": 82,
+                "name": "谷を望む茶亭",
+                "previewY": 384,
+                "hint": "上段の入口・展望亭への登り道",
+                "region": "branch-02",
+                "label": "徒歩",
+                "previewX": 1537,
+                "from": "chenyu-tea-terraces",
+                "mode": "walk",
+                "id": "chenyu-tea-pavilion"
+              }
+            ]
+          },
+          {
+            "start": "chenyu-boulder-gully",
+            "destination": "chenyu-tea-pavilion",
+            "stops": [
+              {
+                "level": 82,
+                "name": "谷を望む茶亭",
+                "region": "branch-02",
+                "label": "徒歩",
+                "previewX": 57,
+                "from": "chenyu-boulder-gully",
+                "mode": "walk",
+                "approach": "現在地から左へ",
+                "id": "chenyu-tea-pavilion"
+              }
+            ]
+          },
+          {
+            "start": "chenyu-tea-pavilion",
+            "destination": "chenyu-tea-pavilion",
+            "stops": []
+          }
+        ],
+        "reports": [
+          {
+            "quest": "chenyu-tea-delivery",
+            "xp": 122000,
+            "mora": 2100
+          },
+          {
+            "quest": "chenyu-loading-landing",
+            "xp": 191000,
+            "mora": 2800
+          },
+          {
+            "quest": "chenyu-tea-with-friends",
+            "xp": 55165,
+            "mora": 290472
+          }
+        ],
+        "battles": [],
+        "locks": [
+          {
+            "node": "chenyu-camp",
+            "target": "chenyu-tea-lift",
+            "reason": "依頼「茶葉より速く、帰り道」（報告まで 0/5）　茶畑の段丘道：茶畑の荷札で届け先の方角を調べる"
+          }
+        ],
+        "returns": 0,
+        "restoredReports": [
+          "chenyu-tea-delivery",
+          "chenyu-loading-landing",
+          "chenyu-tea-with-friends"
+        ]
+      }
+    },
+    "enkan-tablet-hollow": {
+      "route": [
+        "enkan-route-gallery",
+        "enkan-tablet-hollow"
+      ],
+      "saveKey": "enkan-tablet-hollow",
+      "directScene": "pt01-extra",
+      "playerLevel": 112,
+      "sourceSha256": "1f18024f94d6b4e4da4959551630fafbb1e892c910e2c0fc62ceb2da86f19640",
+      "moves": {
+        "PT01": {
+          "warning": {
+            "tick": 71,
+            "left": 650,
+            "right": 987.0,
+            "playerHp": 384
+          },
+          "active": {
+            "tick": 86,
+            "playerX": 597.5,
+            "playerY": 480,
+            "left": 760.5,
+            "right": 883.8666666666667,
+            "top": 396,
+            "bossX": 818.5
+          },
+          "recovery": {
+            "tick": 102,
+            "damageFactor": 1.24,
+            "durationTicks": 185,
+            "baseDurationTicks": 138,
+            "playerHp": 384
+          },
+          "extra": {
+            "tick": 240,
+            "remainingTicks": 47
+          }
+        },
+        "PT02": {
+          "warning": {
+            "tick": 66,
+            "left": 557.0,
+            "right": 859.0,
+            "playerHp": 384
+          },
+          "active": {
+            "tick": 67,
+            "playerX": 884.5,
+            "playerY": 480,
+            "left": 557.0,
+            "right": 859.0,
+            "top": 414,
+            "bossX": 708.0
+          },
+          "recovery": {
+            "tick": 88,
+            "damageFactor": 1.24,
+            "durationTicks": 158,
+            "baseDurationTicks": 158,
+            "playerHp": 384
+          }
+        }
+      },
+      "cover": {
+        "x": 510,
+        "y": 395,
+        "w": 140,
+        "cover": true
+      },
+      "bossLevel": 110,
+      "reward": {
+        "killXp": 309900,
+        "mora": 580
+      },
+      "restoredClears": 1,
+      "progress": {
+        "sourceSha256": "1f18024f94d6b4e4da4959551630fafbb1e892c910e2c0fc62ceb2da86f19640",
+        "itineraries": [
+          {
+            "start": "inazuma-town",
+            "destination": "enkanomiya-camp",
+            "stops": [
+              {
+                "level": 40,
+                "name": "稲妻・海辺の街道",
+                "region": "region-03",
+                "label": "徒歩",
+                "previewX": 60,
+                "from": "inazuma-town",
+                "mode": "walk",
+                "approach": "現在地から左へ",
+                "id": "inazuma-road"
+              },
+              {
+                "level": 40,
+                "name": "淵下宮・入口拠点",
+                "region": "branch-03",
+                "label": "徒歩",
+                "previewX": 720,
+                "from": "inazuma-road",
+                "mode": "walk",
+                "id": "enkanomiya-camp"
+              }
+            ]
+          },
+          {
+            "start": "enkanomiya-camp",
+            "destination": "enkan-guide-shelf",
+            "stops": [
+              {
+                "level": 100,
+                "name": "帰路しるべの棚",
+                "hint": "帰路しるべの棚へ",
+                "region": "branch-03",
+                "label": "徒歩",
+                "previewX": 942,
+                "from": "enkanomiya-camp",
+                "mode": "walk",
+                "approach": "現在地から左へ",
+                "id": "enkan-guide-shelf"
+              }
+            ]
+          },
+          {
+            "start": "enkan-guide-shelf",
+            "destination": "enkanomiya-camp",
+            "stops": [
+              {
+                "level": 40,
+                "name": "淵下宮・入口拠点",
+                "hint": "棚の手前から入口拠点へ",
+                "region": "branch-03",
+                "label": "徒歩",
+                "previewX": 55,
+                "from": "enkan-guide-shelf",
+                "mode": "walk",
+                "approach": "現在地から左へ",
+                "id": "enkanomiya-camp"
+              }
+            ]
+          },
+          {
+            "start": "enkanomiya-camp",
+            "destination": "enkan-lamp-chamber",
+            "stops": [
+              {
+                "level": 105,
+                "name": "照り影の灯室",
+                "region": "branch-03",
+                "label": "徒歩",
+                "previewX": 1125,
+                "from": "enkanomiya-camp",
+                "mode": "walk",
+                "approach": "現在地から右へ",
+                "id": "enkan-lamp-chamber"
+              }
+            ]
+          },
+          {
+            "start": "enkanomiya-camp",
+            "destination": "enkan-lamp-chamber",
+            "stops": [
+              {
+                "level": 105,
+                "name": "照り影の灯室",
+                "region": "branch-03",
+                "label": "徒歩",
+                "previewX": 1125,
+                "from": "enkanomiya-camp",
+                "mode": "walk",
+                "approach": "現在地から右へ",
+                "id": "enkan-lamp-chamber"
+              }
+            ]
+          },
+          {
+            "start": "enkan-lamp-chamber",
+            "destination": "enkan-route-gallery",
+            "stops": [
+              {
+                "level": 105,
+                "name": "道順記録の小間",
+                "previewY": 390,
+                "hint": "上段の入口・消灯中。影の足場へ",
+                "region": "branch-03",
+                "label": "徒歩",
+                "previewX": 896,
+                "from": "enkan-lamp-chamber",
+                "mode": "walk",
+                "approach": "現在地から右へ",
+                "id": "enkan-route-gallery"
+              }
+            ]
+          },
+          {
+            "start": "enkan-route-gallery",
+            "destination": "enkanomiya-camp",
+            "stops": [
+              {
+                "level": 40,
+                "name": "淵下宮・入口拠点",
+                "region": "branch-03",
+                "label": "徒歩",
+                "previewX": 55,
+                "from": "enkan-route-gallery",
+                "mode": "walk",
+                "approach": "現在地から左へ",
+                "id": "enkanomiya-camp"
+              }
+            ]
+          },
+          {
+            "start": "enkanomiya-camp",
+            "destination": "enkan-route-gallery",
+            "stops": [
+              {
+                "level": 105,
+                "name": "道順記録の小間",
+                "region": "branch-03",
+                "label": "徒歩",
+                "previewX": 1292,
+                "from": "enkanomiya-camp",
+                "mode": "walk",
+                "approach": "入口のそばにいます",
+                "id": "enkan-route-gallery"
+              }
+            ]
+          },
+          {
+            "start": "enkan-tablet-hollow",
+            "destination": "enkan-route-gallery",
+            "stops": [
+              {
+                "level": 105,
+                "name": "道順記録の小間",
+                "region": "branch-03",
+                "label": "徒歩",
+                "previewX": 58,
+                "from": "enkan-tablet-hollow",
+                "mode": "walk",
+                "approach": "現在地から左へ",
+                "id": "enkan-route-gallery"
+              }
+            ]
+          },
+          {
+            "start": "enkan-route-gallery",
+            "destination": "enkan-route-gallery",
+            "stops": []
+          }
+        ],
+        "reports": [
+          {
+            "quest": "enkan-safety-leaflet",
+            "xp": 284000,
+            "mora": 3200
+          },
+          {
+            "quest": "enkan-shadow-crossing",
+            "xp": 391000,
+            "mora": 4400
+          },
+          {
+            "quest": "enkan-coverless-log",
+            "xp": 103552,
+            "mora": 371745
+          }
+        ],
+        "battles": [],
+        "locks": [
+          {
+            "node": "enkanomiya-camp",
+            "target": "enkan-lamp-chamber",
+            "reason": "依頼「海の底の、遠足案内」（報告まで 0/3）　帰路しるべの棚：入口で地図に描かれた線を実際の遺構と見比べる"
+          }
+        ],
+        "returns": 0,
+        "restoredReports": [
+          "enkan-safety-leaflet",
+          "enkan-shadow-crossing",
+          "enkan-coverless-log"
+        ]
+      }
+    }
+  },
+  "browser": {
+    "chenyu-boulder-gully": {
+      "entryLevel": 100,
+      "route": [
+        "chenyu-tea-pavilion",
+        "chenyu-boulder-gully"
+      ],
+      "stages": {
+        "tb01-warning": {
+          "label": "谷を走る岩脈・予告",
+          "move": "TB01",
+          "tick": 71,
+          "camera": 194,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4885,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.13659688849067,
+              "meanRgbError": 4.5573905184454855
+            },
+            "h48c32": {
+              "rectangles": 2995,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.61313868613139,
+              "meanRgbError": 6.652164377552978
+            },
+            "h32c16": {
+              "rectangles": 1318,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.72819144635783,
+              "meanRgbError": 9.555509596293845
+            }
+          }
+        },
+        "tb01-active": {
+          "label": "谷を走る岩脈・発動",
+          "move": "TB01",
+          "tick": 72,
+          "camera": 194,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4885,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.13659688849067,
+              "meanRgbError": 4.5573905184454855
+            },
+            "h48c32": {
+              "rectangles": 2995,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.61313868613139,
+              "meanRgbError": 6.652164377552978
+            },
+            "h32c16": {
+              "rectangles": 1318,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.72819144635783,
+              "meanRgbError": 9.555509596293845
+            }
+          }
+        },
+        "tb01-recovery": {
+          "label": "谷を走る岩脈の後・動きが止まる・反撃",
+          "move": "TB01",
+          "tick": 94,
+          "camera": 194,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4869,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.13659688849067,
+              "meanRgbError": 4.5573905184454855
+            },
+            "h48c32": {
+              "rectangles": 2979,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.61313868613139,
+              "meanRgbError": 6.652164377552978
+            },
+            "h32c16": {
+              "rectangles": 1302,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.72819144635783,
+              "meanRgbError": 9.555509596293845
+            }
+          }
+        },
+        "tb02-warning": {
+          "label": "近場の石払い・予告",
+          "move": "TB02",
+          "tick": 66,
+          "camera": 593,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4885,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.13659688849067,
+              "meanRgbError": 4.557280968422206
+            },
+            "h48c32": {
+              "rectangles": 2995,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.61313868613139,
+              "meanRgbError": 6.6523014502289115
+            },
+            "h32c16": {
+              "rectangles": 1318,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.72819144635783,
+              "meanRgbError": 9.555509596293845
+            }
+          }
+        },
+        "tb02-active": {
+          "label": "近場の石払い・発動",
+          "move": "TB02",
+          "tick": 67,
+          "camera": 593,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4885,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.13659688849067,
+              "meanRgbError": 4.557280968422206
+            },
+            "h48c32": {
+              "rectangles": 2995,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.61313868613139,
+              "meanRgbError": 6.6523014502289115
+            },
+            "h32c16": {
+              "rectangles": 1318,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.72819144635783,
+              "meanRgbError": 9.555509596293845
+            }
+          }
+        },
+        "tb02-recovery": {
+          "label": "近場の石払いの後・動きが止まる・反撃",
+          "move": "TB02",
+          "tick": 87,
+          "camera": 593,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4869,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.13659688849067,
+              "meanRgbError": 4.557280968422206
+            },
+            "h48c32": {
+              "rectangles": 2979,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.61313868613139,
+              "meanRgbError": 6.6523014502289115
+            },
+            "h32c16": {
+              "rectangles": 1302,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.72819144635783,
+              "meanRgbError": 9.555509596293845
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "enkan-tablet-hollow": {
+      "entryLevel": 112,
+      "route": [
+        "enkan-route-gallery",
+        "enkan-tablet-hollow"
+      ],
+      "stages": {
+        "pt01-warning": {
+          "label": "板背の直進・予告",
+          "move": "PT01",
+          "tick": 71,
+          "camera": 198,
+          "comparison": {
+            "legacy": {
+              "rectangles": 6304,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.7309955860716,
+              "meanRgbError": 5.88310048639139
+            },
+            "h48c32": {
+              "rectangles": 4224,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.24239083838569,
+              "meanRgbError": 7.399659227860201
+            },
+            "h32c16": {
+              "rectangles": 1860,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.49557143729766,
+              "meanRgbError": 10.074013741829042
+            }
+          }
+        },
+        "pt01-active": {
+          "label": "板背の直進・発動",
+          "move": "PT01",
+          "tick": 86,
+          "camera": 198,
+          "comparison": {
+            "legacy": {
+              "rectangles": 6292,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.8579896270684,
+              "meanRgbError": 4.0210020816587315
+            },
+            "h48c32": {
+              "rectangles": 4212,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.230142690918,
+              "meanRgbError": 7.485328345802161
+            },
+            "h32c16": {
+              "rectangles": 1848,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.55231917757925,
+              "meanRgbError": 10.511081838330615
+            }
+          }
+        },
+        "pt01-recovery": {
+          "label": "板背の直進の後・岩で止まる・反撃",
+          "move": "PT01",
+          "tick": 102,
+          "camera": 198,
+          "comparison": {
+            "legacy": {
+              "rectangles": 6285,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.7309955860716,
+              "meanRgbError": 5.883431646486598
+            },
+            "h48c32": {
+              "rectangles": 4205,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.24239083838569,
+              "meanRgbError": 7.399617670282176
+            },
+            "h32c16": {
+              "rectangles": 1841,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.49557143729766,
+              "meanRgbError": 10.07376313096506
+            }
+          }
+        },
+        "pt01-extra": {
+          "label": "岩で延びた反撃時間",
+          "move": "PT01",
+          "tick": 240,
+          "camera": 198,
+          "comparison": {
+            "legacy": {
+              "rectangles": 6285,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.7309955860716,
+              "meanRgbError": 5.883431646486598
+            },
+            "h48c32": {
+              "rectangles": 4205,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.24239083838569,
+              "meanRgbError": 7.399617670282176
+            },
+            "h32c16": {
+              "rectangles": 1841,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.49557143729766,
+              "meanRgbError": 10.07376313096506
+            }
+          }
+        },
+        "pt02-warning": {
+          "label": "盤尾の払い・予告",
+          "move": "PT02",
+          "tick": 66,
+          "camera": 484,
+          "comparison": {
+            "legacy": {
+              "rectangles": 6302,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.7309955860716,
+              "meanRgbError": 5.884197454206768
+            },
+            "h48c32": {
+              "rectangles": 4222,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.24239083838569,
+              "meanRgbError": 7.400054024851432
+            },
+            "h32c16": {
+              "rectangles": 1858,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.49557143729766,
+              "meanRgbError": 10.073846667919721
+            }
+          }
+        },
+        "pt02-active": {
+          "label": "盤尾の払い・発動",
+          "move": "PT02",
+          "tick": 67,
+          "camera": 484,
+          "comparison": {
+            "legacy": {
+              "rectangles": 6302,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.7309955860716,
+              "meanRgbError": 5.884197454206768
+            },
+            "h48c32": {
+              "rectangles": 4222,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.24239083838569,
+              "meanRgbError": 7.400054024851432
+            },
+            "h32c16": {
+              "rectangles": 1858,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.49557143729766,
+              "meanRgbError": 10.073846667919721
+            }
+          }
+        },
+        "pt02-recovery": {
+          "label": "盤尾の払いの後・動きが止まる・反撃",
+          "move": "PT02",
+          "tick": 88,
+          "camera": 484,
+          "comparison": {
+            "legacy": {
+              "rectangles": 6285,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.7309955860716,
+              "meanRgbError": 5.884197454206768
+            },
+            "h48c32": {
+              "rectangles": 4205,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.24239083838569,
+              "meanRgbError": 7.400054024851432
+            },
+            "h32c16": {
+              "rectangles": 1841,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.49557143729766,
+              "meanRgbError": 10.073846667919721
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    }
+  }
+}

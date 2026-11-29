@@ -17162,6 +17162,742 @@
       "tick": 1
     }
   },
+  "chenyu-boulder-gully": {
+    "tb01-active": {
+      "camera": 194,
+      "label": "谷を走る岩脈・発動",
+      "move": "TB01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.544131455399061,
+          "behind": [
+            {
+              "color": "#fee9ab82",
+              "h": 87,
+              "kind": "rect",
+              "w": 279.4666666666667,
+              "x": -279.4666666666667,
+              "y": -87
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -276.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -259.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -242.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -225.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -208.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -191.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -174.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -157.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -140.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -123.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -106.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -89.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -72.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -55.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -38.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -21.466666666666697,
+              "y": -6
+            }
+          ],
+          "box": [
+            147,
+            142,
+            1065,
+            884
+          ],
+          "file": "field-boss-packed/tea-boulder-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 125,
+          "hover": 0,
+          "id": "original-tea-boulder",
+          "name": "苔衣の踏石獣",
+          "species": "field-scene-tea-boulder-field-idle",
+          "x": 924.4666666666667,
+          "y": 480
+        }
+      ],
+      "tick": 72
+    },
+    "tb01-recovery": {
+      "camera": 194,
+      "label": "谷を走る岩脈の後・動きが止まる・反撃",
+      "move": "TB01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.544131455399061,
+          "box": [
+            147,
+            142,
+            1065,
+            884
+          ],
+          "file": "field-boss-packed/tea-boulder-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 125,
+          "hover": 0,
+          "id": "original-tea-boulder",
+          "marks": [
+            {
+              "color": "#eaca7c",
+              "h": 3,
+              "kind": "rect",
+              "w": 38,
+              "x": -19.0,
+              "y": -4
+            }
+          ],
+          "name": "苔衣の踏石獣",
+          "species": "field-scene-tea-boulder-field-idle",
+          "x": 924.4666666666667,
+          "y": 480
+        }
+      ],
+      "tick": 94
+    },
+    "tb01-warning": {
+      "camera": 194,
+      "label": "谷を走る岩脈・予告",
+      "move": "TB01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.544131455399061,
+          "behind": [
+            {
+              "color": "#ffda842a",
+              "h": 87,
+              "kind": "rect",
+              "w": 279.4666666666667,
+              "x": -279.4666666666667,
+              "y": -87
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -276.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -259.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -242.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -225.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -208.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -191.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -174.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -157.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -140.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -123.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -106.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -89.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -72.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -55.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -38.4666666666667,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -21.466666666666697,
+              "y": -6
+            }
+          ],
+          "box": [
+            147,
+            142,
+            1065,
+            884
+          ],
+          "file": "field-boss-packed/tea-boulder-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 125,
+          "hover": 0,
+          "id": "original-tea-boulder",
+          "name": "苔衣の踏石獣",
+          "species": "field-scene-tea-boulder-field-idle",
+          "x": 924.4666666666667,
+          "y": 480
+        }
+      ],
+      "tick": 71
+    },
+    "tb02-active": {
+      "camera": 593,
+      "label": "近場の石払い・発動",
+      "move": "TB02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.544131455399061,
+          "behind": [
+            {
+              "color": "#fee9ab82",
+              "h": 68,
+              "kind": "rect",
+              "w": 278.0,
+              "x": -139.0,
+              "y": -68
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -136.0,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -119.0,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -102.0,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -85.0,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -68.0,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -51.0,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -34.0,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -17.0,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 0.0,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 17.0,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 34.0,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 51.0,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 68.0,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 85.0,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 102.0,
+              "y": -6
+            },
+            {
+              "color": "#fff7c7",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 119.0,
+              "y": -6
+            }
+          ],
+          "box": [
+            147,
+            142,
+            1065,
+            884
+          ],
+          "file": "field-boss-packed/tea-boulder-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 125,
+          "hover": 0,
+          "id": "original-tea-boulder",
+          "name": "苔衣の踏石獣",
+          "species": "field-scene-tea-boulder-field-idle",
+          "x": 924.4666666666667,
+          "y": 480
+        }
+      ],
+      "tick": 67
+    },
+    "tb02-recovery": {
+      "camera": 593,
+      "label": "近場の石払いの後・動きが止まる・反撃",
+      "move": "TB02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.544131455399061,
+          "box": [
+            147,
+            142,
+            1065,
+            884
+          ],
+          "file": "field-boss-packed/tea-boulder-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 125,
+          "hover": 0,
+          "id": "original-tea-boulder",
+          "marks": [
+            {
+              "color": "#eaca7c",
+              "h": 3,
+              "kind": "rect",
+              "w": 38,
+              "x": -19.0,
+              "y": -4
+            }
+          ],
+          "name": "苔衣の踏石獣",
+          "species": "field-scene-tea-boulder-field-idle",
+          "x": 924.4666666666667,
+          "y": 480
+        }
+      ],
+      "tick": 87
+    },
+    "tb02-warning": {
+      "camera": 593,
+      "label": "近場の石払い・予告",
+      "move": "TB02",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.544131455399061,
+          "behind": [
+            {
+              "color": "#ffda842a",
+              "h": 68,
+              "kind": "rect",
+              "w": 278.0,
+              "x": -139.0,
+              "y": -68
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -136.0,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -119.0,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -102.0,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -85.0,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -68.0,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -51.0,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -34.0,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -17.0,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 0.0,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 17.0,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 34.0,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 51.0,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 68.0,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 85.0,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 102.0,
+              "y": -6
+            },
+            {
+              "color": "#f5cd83",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 119.0,
+              "y": -6
+            }
+          ],
+          "box": [
+            147,
+            142,
+            1065,
+            884
+          ],
+          "file": "field-boss-packed/tea-boulder-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 125,
+          "hover": 0,
+          "id": "original-tea-boulder",
+          "name": "苔衣の踏石獣",
+          "species": "field-scene-tea-boulder-field-idle",
+          "x": 924.4666666666667,
+          "y": 480
+        }
+      ],
+      "tick": 66
+    }
+  },
   "chizhang-legend-terrace": {
     "dash": {
       "camera": 143,
@@ -31035,6 +31771,747 @@
         }
       ],
       "tick": 160
+    }
+  },
+  "enkan-tablet-hollow": {
+    "pt01-active": {
+      "camera": 198,
+      "label": "板背の直進・発動",
+      "move": "PT01",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.37087719298245614,
+          "behind": [
+            {
+              "color": "#c0f0e589",
+              "h": 84,
+              "kind": "rect",
+              "w": 123.36666666666667,
+              "x": -58.0,
+              "y": -84
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -55.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -37.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -19.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -1.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 17.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 35.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 53.0,
+              "y": -6
+            }
+          ],
+          "box": [
+            175,
+            70,
+            1425,
+            746
+          ],
+          "file": "field-boss-packed/plate-tail-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 132,
+          "hover": 0,
+          "id": "original-plate-tail",
+          "name": "灯断ちの盤尾獣",
+          "species": "field-scene-plate-tail-field-idle",
+          "x": 818.5,
+          "y": 480
+        }
+      ],
+      "tick": 86
+    },
+    "pt01-extra": {
+      "camera": 198,
+      "label": "岩で延びた反撃時間",
+      "move": "PT01",
+      "order": 3,
+      "parts": [
+        {
+          "anchorX": 0.37087719298245614,
+          "box": [
+            175,
+            70,
+            1425,
+            746
+          ],
+          "file": "field-boss-packed/plate-tail-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 132,
+          "hover": 0,
+          "id": "original-plate-tail",
+          "marks": [
+            {
+              "color": "#ffd797",
+              "h": 3,
+              "kind": "rect",
+              "w": 38,
+              "x": -19.0,
+              "y": -4
+            }
+          ],
+          "name": "灯断ちの盤尾獣",
+          "species": "field-scene-plate-tail-field-idle",
+          "x": 708.0,
+          "y": 480
+        }
+      ],
+      "tick": 240
+    },
+    "pt01-recovery": {
+      "camera": 198,
+      "label": "板背の直進の後・岩で止まる・反撃",
+      "move": "PT01",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.37087719298245614,
+          "box": [
+            175,
+            70,
+            1425,
+            746
+          ],
+          "file": "field-boss-packed/plate-tail-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 132,
+          "hover": 0,
+          "id": "original-plate-tail",
+          "marks": [
+            {
+              "color": "#ffd797",
+              "h": 3,
+              "kind": "rect",
+              "w": 38,
+              "x": -19.0,
+              "y": -4
+            }
+          ],
+          "name": "灯断ちの盤尾獣",
+          "species": "field-scene-plate-tail-field-idle",
+          "x": 708.0,
+          "y": 480
+        }
+      ],
+      "tick": 102
+    },
+    "pt01-warning": {
+      "camera": 198,
+      "label": "板背の直進・予告",
+      "move": "PT01",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.37087719298245614,
+          "behind": [
+            {
+              "color": "#b0dfcb20",
+              "h": 84,
+              "kind": "rect",
+              "w": 337.0,
+              "x": -279.0,
+              "y": -84
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -276.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -258.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -240.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -222.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -204.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -186.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -168.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -150.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -132.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -114.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -96.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -78.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -60.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -42.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -24.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -6.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 12.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 30.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 48.0,
+              "y": -6
+            }
+          ],
+          "box": [
+            175,
+            70,
+            1425,
+            746
+          ],
+          "file": "field-boss-packed/plate-tail-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 132,
+          "hover": 0,
+          "id": "original-plate-tail",
+          "name": "灯断ちの盤尾獣",
+          "species": "field-scene-plate-tail-field-idle",
+          "x": 929.0,
+          "y": 480
+        }
+      ],
+      "tick": 71
+    },
+    "pt02-active": {
+      "camera": 484,
+      "label": "盤尾の払い・発動",
+      "move": "PT02",
+      "order": 5,
+      "parts": [
+        {
+          "anchorX": 0.37087719298245614,
+          "behind": [
+            {
+              "color": "#c0f0e589",
+              "h": 66,
+              "kind": "rect",
+              "w": 302.0,
+              "x": -151.0,
+              "y": -66
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -148.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -130.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -112.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -94.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -76.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -58.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -40.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -22.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -4.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 14.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 32.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 50.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 68.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 86.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 104.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 122.0,
+              "y": -6
+            },
+            {
+              "color": "#e1ffdb",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 140.0,
+              "y": -6
+            }
+          ],
+          "box": [
+            175,
+            70,
+            1425,
+            746
+          ],
+          "file": "field-boss-packed/plate-tail-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 132,
+          "hover": 0,
+          "id": "original-plate-tail",
+          "name": "灯断ちの盤尾獣",
+          "species": "field-scene-plate-tail-field-idle",
+          "x": 708.0,
+          "y": 480
+        }
+      ],
+      "tick": 67
+    },
+    "pt02-recovery": {
+      "camera": 484,
+      "label": "盤尾の払いの後・動きが止まる・反撃",
+      "move": "PT02",
+      "order": 6,
+      "parts": [
+        {
+          "anchorX": 0.37087719298245614,
+          "box": [
+            175,
+            70,
+            1425,
+            746
+          ],
+          "file": "field-boss-packed/plate-tail-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 132,
+          "hover": 0,
+          "id": "original-plate-tail",
+          "marks": [
+            {
+              "color": "#ffd797",
+              "h": 3,
+              "kind": "rect",
+              "w": 38,
+              "x": -19.0,
+              "y": -4
+            }
+          ],
+          "name": "灯断ちの盤尾獣",
+          "species": "field-scene-plate-tail-field-idle",
+          "x": 708.0,
+          "y": 480
+        }
+      ],
+      "tick": 88
+    },
+    "pt02-warning": {
+      "camera": 484,
+      "label": "盤尾の払い・予告",
+      "move": "PT02",
+      "order": 4,
+      "parts": [
+        {
+          "anchorX": 0.37087719298245614,
+          "behind": [
+            {
+              "color": "#b0dfcb20",
+              "h": 66,
+              "kind": "rect",
+              "w": 302.0,
+              "x": -151.0,
+              "y": -66
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -148.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -130.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -112.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -94.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -76.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -58.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -40.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -22.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": -4.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 14.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 32.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 50.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 68.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 86.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 104.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 122.0,
+              "y": -6
+            },
+            {
+              "color": "#8dd9d3",
+              "h": 4,
+              "kind": "rect",
+              "w": 10,
+              "x": 140.0,
+              "y": -6
+            }
+          ],
+          "box": [
+            175,
+            70,
+            1425,
+            746
+          ],
+          "file": "field-boss-packed/plate-tail-field-idle-sprites-v1.json",
+          "flip": false,
+          "h": 132,
+          "hover": 0,
+          "id": "original-plate-tail",
+          "name": "灯断ちの盤尾獣",
+          "species": "field-scene-plate-tail-field-idle",
+          "x": 708.0,
+          "y": 480
+        }
+      ],
+      "tick": 66
     }
   },
   "erinnyes-corrouge-cleft": {

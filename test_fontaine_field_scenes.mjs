@@ -19,7 +19,8 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--natlan-final-legends':'natlan-final-legend-scenes','--nod-legends':'nod-legend-scenes',
  '--water-legends':'water-legend-scenes','--snez-legends':'snez-legend-scenes',
  '--final-legends':'final-legend-scenes','--white-pass-bosses':'white-pass-boss-scenes',
- '--windward-sifter':'windward-sifter-scenes','--crawler-hare':'crawler-hare-scenes'};
+ '--windward-sifter':'windward-sifter-scenes','--crawler-hare':'crawler-hare-scenes',
+ '--boulder-plate':'boulder-plate-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
