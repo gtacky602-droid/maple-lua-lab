@@ -32,3 +32,7 @@ node test_spine_observation.mjs
 ポート8862で起動したラボを使います。Lua検査はブラウザ検査に使う初期セーブを書き出します。Chromeで両方の道、依頼3件の報告、小屋の記録の保存と再開を確認しました。試作HPを455から1,040に調整し、Lv60・刻印0の編成で描画比較後から51.98秒で討伐できました。 [Lua検査](../../evidence/spine-observation-lua.json) · [Chrome検査](../../evidence/spine-observation-browser.json)
 
 岩兎の動きが止まった同じフレームで、画面全体の描画命令は標準矩形7,472件、軽量16色1,961件でした。軽量表示でも青い耳、背の霜筋、胸の橙色が残ります。 [PNG表示](../../evidence/spine-observation-boss-png.png) · [軽量16色](../../evidence/spine-observation-boss-light.png) · [背景とドット絵の記録](../../evidence/rime-hare-art.json)
+
+霜紋の稜線のM地図から「この地点の背景を比較」を開くと、片側の岩薙ぎ、霜棚の二拍の予告と各拍の発動、足が止まった後の反撃を比較できます。獲得済みLv60で山稜の依頼を再走し、片側の岩薙ぎはジャンプ、二拍は左右の攻撃範囲の間で回避しました。 [実戦と描画の検証](../../evidence/earned-crawler-hare-scenes.json)
+
+両戦の実戦比較は、リポジトリのルートをPythonの検索パスに含めて `python -X utf8 tools/build_crawler_hare_scenes.py` を実行すると再生成できます。ラボ起動後に `node test_fontaine_field_scenes.mjs --crawler-hare` で入口と画質を再検査できます。
