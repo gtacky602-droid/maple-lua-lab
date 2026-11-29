@@ -1,0 +1,1654 @@
+{
+  "scope": "The same earned Lv200 save through weekly and field commissions. Weekly battle variants and rewards are scripted in Lua, the representative Dvalin encounter and inventory warning in Chrome. Chrome also restores the all-arena save and follows the weekly approaches.",
+  "weeklyEntry": {
+    "reports": [
+      {
+        "approaches": [
+          {
+            "destination": "sumeru-hub",
+            "start": "sumeru-hub",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [
+            "WH10",
+            "WH11"
+          ],
+          "seconds": 4.18
+        },
+        "clearReward": {
+          "clears": 1,
+          "first": true,
+          "mora": 1726650,
+          "record": "boss-29150101:entry",
+          "xp": 5621013
+        },
+        "hub": "sumeru-hub",
+        "kind": "weekly",
+        "mora": 26500,
+        "name": "左道の再現戦・結合点",
+        "node": "sumeru-heretic-lattice",
+        "quest": "heretic-weekly-commission",
+        "xp": 1230000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "nod-town",
+            "start": "nod-town",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [],
+          "seconds": 0.17
+        },
+        "clearReward": {
+          "clears": 1,
+          "first": true,
+          "mora": 1413473,
+          "record": "boss-29130201:entry",
+          "xp": 3348515
+        },
+        "hub": "nod-town",
+        "kind": "weekly",
+        "mora": 21200,
+        "name": "偽月の再現戦・裂け目の向こう",
+        "node": "nod-false-moon-court",
+        "quest": "false-moon-weekly-commission",
+        "xp": 840000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "mond-town",
+            "start": "mond-town",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [
+            "WT03",
+            "WT18",
+            "WT09",
+            "WT19"
+          ],
+          "seconds": 26.23
+        },
+        "clearReward": {
+          "clears": 1,
+          "first": true,
+          "mora": 1141718,
+          "record": "boss-29122000:entry",
+          "xp": 1161407
+        },
+        "hub": "mond-town",
+        "kind": "weekly",
+        "mora": 16100,
+        "name": "扉の対局・駒を誘う",
+        "node": "mond-gate-chess-court",
+        "quest": "gate-weekly-commission",
+        "xp": 570000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "natlan-hub",
+            "start": "natlan-hub",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [],
+          "seconds": 0.02
+        },
+        "clearReward": {
+          "clears": 1,
+          "first": true,
+          "mora": 1036778,
+          "record": "boss-29091101:entry",
+          "xp": 701796
+        },
+        "hub": "natlan-hub",
+        "kind": "weekly",
+        "mora": 12800,
+        "name": "源焔の再現戦・虚界の障壁",
+        "node": "primal-fire-sundered-forge",
+        "quest": "primal-fire-weekly-commission",
+        "xp": 420000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "fontaine-hub",
+            "start": "fontaine-hub",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [
+            "WK01",
+            "WK11"
+          ],
+          "seconds": 4.95
+        },
+        "clearReward": {
+          "clears": 1,
+          "first": true,
+          "mora": 758700,
+          "record": "boss-29091001:entry",
+          "xp": 435743
+        },
+        "hub": "fontaine-hub",
+        "kind": "weekly",
+        "mora": 9600,
+        "name": "凶月の再現戦・命の契約",
+        "node": "knave-crimson-court",
+        "quest": "knave-weekly-commission",
+        "xp": 280000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "fontaine-hub",
+            "start": "fontaine-hub",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [],
+          "seconds": 0.17
+        },
+        "clearReward": {
+          "clears": 1,
+          "first": true,
+          "mora": 714150,
+          "record": "boss-29090101:entry",
+          "xp": 332461
+        },
+        "hub": "fontaine-hub",
+        "kind": "weekly",
+        "mora": 8500,
+        "name": "星海の再現戦・幻形の核",
+        "node": "narwhal-star-sea",
+        "quest": "narwhal-weekly-commission",
+        "xp": 230000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "sumeru-hub",
+            "start": "sumeru-hub",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [],
+          "seconds": 24.0
+        },
+        "clearReward": {
+          "clears": 1,
+          "first": true,
+          "mora": 542475,
+          "record": "boss-29080101:entry",
+          "xp": 152924
+        },
+        "hub": "sumeru-hub",
+        "kind": "weekly",
+        "mora": 5600,
+        "name": "オアシスの再現戦・心の防衛",
+        "node": "apep-oasis-heart-arena",
+        "quest": "apep-weekly-commission",
+        "xp": 90000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "sumeru-hub",
+            "start": "sumeru-hub",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [
+            "WN09",
+            "WN10",
+            "WN11"
+          ],
+          "seconds": 37.42
+        },
+        "clearReward": {
+          "clears": 1,
+          "first": true,
+          "mora": 501525,
+          "record": "boss-29070101:entry",
+          "xp": 114514
+        },
+        "hub": "sumeru-hub",
+        "kind": "weekly",
+        "mora": 5200,
+        "name": "工房の再現戦・端末と胸部",
+        "node": "shouki-godmaking-arena",
+        "quest": "shouki-weekly-commission",
+        "xp": 80000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "inazuma-town",
+            "start": "inazuma-town",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [],
+          "seconds": 0.63
+        },
+        "clearReward": {
+          "clears": 1,
+          "first": true,
+          "mora": 344925,
+          "record": "boss-29060201:entry",
+          "xp": 57797
+        },
+        "hub": "inazuma-town",
+        "kind": "weekly",
+        "mora": 3400,
+        "name": "悪曜の再現戦・追念の花蕊",
+        "node": "raiden-thunder-echo-arena",
+        "quest": "raiden-weekly-commission",
+        "xp": 44000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "inazuma-town",
+            "start": "inazuma-town",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [],
+          "seconds": 64.57
+        },
+        "clearReward": {
+          "clears": 1,
+          "first": true,
+          "mora": 308025,
+          "record": "boss-29050101:entry",
+          "xp": 42461
+        },
+        "hub": "inazuma-town",
+        "kind": "weekly",
+        "mora": 3000,
+        "name": "天守の再現戦・氷と焔",
+        "node": "signora-ten-shrine-arena",
+        "quest": "signora-weekly-commission",
+        "xp": 36000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "liyue-harbor",
+            "start": "liyue-harbor",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [],
+          "seconds": 0.42
+        },
+        "clearReward": {
+          "clears": 1,
+          "first": true,
+          "mora": 272250,
+          "record": "boss-29040101:entry",
+          "xp": 31241
+        },
+        "hub": "liyue-harbor",
+        "kind": "weekly",
+        "mora": 2200,
+        "name": "伏龍の再現戦・二つの地脈",
+        "node": "azhdaha-dragon-seal-arena",
+        "quest": "azhdaha-weekly-commission",
+        "xp": 24000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "liyue-harbor",
+            "start": "liyue-harbor",
+            "stops": []
+          }
+        ],
+        "battle": {
+          "moves": [],
+          "seconds": 7.63
+        },
+        "clearReward": {
+          "clears": 1,
+          "first": true,
+          "mora": 272250,
+          "record": "boss-29030101:entry",
+          "xp": 31241
+        },
+        "hub": "liyue-harbor",
+        "kind": "weekly",
+        "mora": 1800,
+        "name": "黄金屋の再現戦・水と雷",
+        "node": "childe-golden-house-arena",
+        "quest": "childe-weekly-commission",
+        "xp": 18000
+      },
+      {
+        "approaches": [
+          {
+            "destination": "mond-road",
+            "start": "mond-town",
+            "stops": [
+              {
+                "approach": "現在地から右へ",
+                "from": "mond-town",
+                "id": "mond-road",
+                "label": "徒歩",
+                "level": 1,
+                "mode": "walk",
+                "name": "モンド・南の街道",
+                "previewX": 1380,
+                "region": "region-01"
+              }
+            ]
+          }
+        ],
+        "battle": {
+          "moves": [
+            "WD01",
+            "WD04",
+            "WD02",
+            "WD08"
+          ],
+          "seconds": 11.37
+        },
+        "clearReward": {
+          "clears": 1,
+          "first": true,
+          "mora": 272250,
+          "record": "boss-29010101:entry",
+          "xp": 31241
+        },
+        "hub": "mond-town",
+        "kind": "weekly",
+        "mora": 360,
+        "name": "風龍の再現戦・首の結晶",
+        "node": "dvalin-sky-arena",
+        "quest": "dvalin-weekly-commission",
+        "xp": 1400
+      },
+      {
+        "approaches": [
+          {
+            "destination": "mond-road",
+            "start": "mond-town",
+            "stops": [
+              {
+                "approach": "現在地から右へ",
+                "from": "mond-town",
+                "id": "mond-road",
+                "label": "徒歩",
+                "level": 1,
+                "mode": "walk",
+                "name": "モンド・南の街道",
+                "previewX": 1380,
+                "region": "region-01"
+              }
+            ]
+          }
+        ],
+        "battle": {
+          "moves": [],
+          "seconds": 0.52
+        },
+        "clearReward": {
+          "clears": 1,
+          "first": true,
+          "mora": 272250,
+          "record": "boss-29020101:entry",
+          "xp": 31241
+        },
+        "hub": "mond-town",
+        "kind": "weekly",
+        "mora": 390,
+        "name": "王狼の再現戦・氷と北風",
+        "node": "andrius-wolf-ring",
+        "quest": "andrius-weekly-commission",
+        "xp": 1600
+      },
+      {
+        "approaches": [
+          {
+            "destination": "tide-calibration-hall",
+            "start": "liyue-harbor",
+            "stops": [
+              {
+                "approach": "現在地から右へ",
+                "from": "liyue-harbor",
+                "id": "tide-calibration-hall",
+                "label": "徒歩",
+                "level": 30,
+                "mode": "walk",
+                "name": "潮位較正室",
+                "previewX": 1120,
+                "region": "region-02"
+              }
+            ]
+          }
+        ],
+        "battle": {
+          "moves": [
+            "TS01"
+          ],
+          "seconds": 1.0
+        },
+        "hub": "liyue-harbor",
+        "kind": "weekly",
+        "mora": 420,
+        "name": "夜間の潮位点検",
+        "node": "tide-calibration-hall",
+        "quest": "surveyor-inspection",
+        "xp": 1800
+      },
+      {
+        "approaches": [
+          {
+            "destination": "buried-weaving-room",
+            "start": "liyue-harbor",
+            "stops": [
+              {
+                "approach": "現在地から右へ",
+                "from": "liyue-harbor",
+                "id": "buried-weaving-room",
+                "label": "徒歩",
+                "level": 34,
+                "mode": "walk",
+                "name": "埋もれた織房",
+                "previewX": 1240,
+                "region": "region-02"
+              }
+            ]
+          }
+        ],
+        "battle": {
+          "moves": [
+            "LW01"
+          ],
+          "seconds": 1.53
+        },
+        "hub": "liyue-harbor",
+        "kind": "weekly",
+        "mora": 450,
+        "name": "夜明けまでに織機を止める",
+        "node": "buried-weaving-room",
+        "quest": "loom-stopped",
+        "xp": 2100
+      }
+    ],
+    "seed": "stygian-tier-expedition-save.json",
+    "sourceSha256": "328cf7894fb4461daac6a2ea48112dc46cbbe84b42c3857052868a0029a1eb0a"
+  },
+  "separateRankedRegression": {
+    "sourceSha256": "ca0ce822fda1ebf17adfacd9ea80388330cb788487dc7c30c1e2b3671465a00c",
+    "higherFirstClears": 42,
+    "expertRematches": 14
+  },
+  "higherWeeklyTiers": {
+    "protectedInventorySha256": "328cf7894fb4461daac6a2ea48112dc46cbbe84b42c3857052868a0029a1eb0a",
+    "protectedItems": 78,
+    "repeats": [
+      {
+        "id": "boss-29010101",
+        "mode": "expert",
+        "mora": 1538640,
+        "node": "dvalin-sky-arena",
+        "ticks": 663,
+        "xp": 18999684
+      },
+      {
+        "id": "boss-29020101",
+        "mode": "expert",
+        "mora": 1538640,
+        "node": "andrius-wolf-ring",
+        "ticks": 22,
+        "xp": 18999684
+      },
+      {
+        "id": "boss-29030101",
+        "mode": "expert",
+        "mora": 1538640,
+        "node": "childe-golden-house-arena",
+        "ticks": 445,
+        "xp": 18999684
+      },
+      {
+        "id": "boss-29040101",
+        "mode": "expert",
+        "mora": 1538640,
+        "node": "azhdaha-dragon-seal-arena",
+        "ticks": 25,
+        "xp": 18999684
+      },
+      {
+        "id": "boss-29050101",
+        "mode": "expert",
+        "mora": 1538640,
+        "node": "signora-ten-shrine-arena",
+        "ticks": 3889,
+        "xp": 18999684
+      },
+      {
+        "id": "boss-29060201",
+        "mode": "expert",
+        "mora": 1538640,
+        "node": "raiden-thunder-echo-arena",
+        "ticks": 25,
+        "xp": 18999684
+      },
+      {
+        "id": "boss-29070101",
+        "mode": "expert",
+        "mora": 1538640,
+        "node": "shouki-godmaking-arena",
+        "ticks": 2260,
+        "xp": 18999684
+      },
+      {
+        "id": "boss-29080101",
+        "mode": "expert",
+        "mora": 1538640,
+        "node": "apep-oasis-heart-arena",
+        "ticks": 1455,
+        "xp": 18999684
+      },
+      {
+        "id": "boss-29090101",
+        "mode": "expert",
+        "mora": 1538640,
+        "node": "narwhal-star-sea",
+        "ticks": 20,
+        "xp": 18999684
+      },
+      {
+        "id": "boss-29091001",
+        "mode": "expert",
+        "mora": 1538640,
+        "node": "knave-crimson-court",
+        "ticks": 265,
+        "xp": 18999684
+      },
+      {
+        "id": "boss-29091101",
+        "mode": "expert",
+        "mora": 1538640,
+        "node": "primal-fire-sundered-forge",
+        "ticks": 1,
+        "xp": 18999684
+      },
+      {
+        "id": "boss-29122000",
+        "mode": "expert",
+        "mora": 1538640,
+        "node": "mond-gate-chess-court",
+        "ticks": 1574,
+        "xp": 18999684
+      },
+      {
+        "id": "boss-29130201",
+        "mode": "expert",
+        "mora": 1538640,
+        "node": "nod-false-moon-court",
+        "ticks": 25,
+        "xp": 18999684
+      },
+      {
+        "id": "boss-29150101",
+        "mode": "expert",
+        "mora": 1538640,
+        "node": "sumeru-heretic-lattice",
+        "ticks": 266,
+        "xp": 18999684
+      }
+    ],
+    "source": "commission-save.json",
+    "sourceSha256": "35138da0242ae358aa076130375c6724666a613ab152c5f41f5ee72248a191a7",
+    "wins": [
+      {
+        "id": "boss-29010101",
+        "mode": "standard",
+        "mora": 1094775,
+        "node": "dvalin-sky-arena",
+        "ticks": 663,
+        "xp": 725452
+      },
+      {
+        "id": "boss-29010101",
+        "mode": "advanced",
+        "mora": 2640240,
+        "node": "dvalin-sky-arena",
+        "ticks": 663,
+        "xp": 12955323
+      },
+      {
+        "id": "boss-29010101",
+        "mode": "expert",
+        "mora": 3590160,
+        "node": "dvalin-sky-arena",
+        "ticks": 663,
+        "xp": 32560274
+      },
+      {
+        "id": "boss-29020101",
+        "mode": "standard",
+        "mora": 1094775,
+        "node": "andrius-wolf-ring",
+        "ticks": 26,
+        "xp": 725452
+      },
+      {
+        "id": "boss-29020101",
+        "mode": "advanced",
+        "mora": 2640240,
+        "node": "andrius-wolf-ring",
+        "ticks": 20,
+        "xp": 12955323
+      },
+      {
+        "id": "boss-29020101",
+        "mode": "expert",
+        "mora": 3590160,
+        "node": "andrius-wolf-ring",
+        "ticks": 16,
+        "xp": 32560274
+      },
+      {
+        "id": "boss-29030101",
+        "mode": "standard",
+        "mora": 1094775,
+        "node": "childe-golden-house-arena",
+        "ticks": 458,
+        "xp": 725452
+      },
+      {
+        "id": "boss-29030101",
+        "mode": "advanced",
+        "mora": 2640240,
+        "node": "childe-golden-house-arena",
+        "ticks": 445,
+        "xp": 12955323
+      },
+      {
+        "id": "boss-29030101",
+        "mode": "expert",
+        "mora": 3590160,
+        "node": "childe-golden-house-arena",
+        "ticks": 445,
+        "xp": 32560274
+      },
+      {
+        "id": "boss-29040101",
+        "mode": "standard",
+        "mora": 1094775,
+        "node": "azhdaha-dragon-seal-arena",
+        "ticks": 10,
+        "xp": 725452
+      },
+      {
+        "id": "boss-29040101",
+        "mode": "advanced",
+        "mora": 2640240,
+        "node": "azhdaha-dragon-seal-arena",
+        "ticks": 25,
+        "xp": 12955323
+      },
+      {
+        "id": "boss-29040101",
+        "mode": "expert",
+        "mora": 3590160,
+        "node": "azhdaha-dragon-seal-arena",
+        "ticks": 25,
+        "xp": 32560274
+      },
+      {
+        "id": "boss-29050101",
+        "mode": "standard",
+        "mora": 1094775,
+        "node": "signora-ten-shrine-arena",
+        "ticks": 3902,
+        "xp": 725452
+      },
+      {
+        "id": "boss-29050101",
+        "mode": "advanced",
+        "mora": 2640240,
+        "node": "signora-ten-shrine-arena",
+        "ticks": 3889,
+        "xp": 12955323
+      },
+      {
+        "id": "boss-29050101",
+        "mode": "expert",
+        "mora": 3590160,
+        "node": "signora-ten-shrine-arena",
+        "ticks": 3889,
+        "xp": 32560274
+      },
+      {
+        "id": "boss-29060201",
+        "mode": "standard",
+        "mora": 1094775,
+        "node": "raiden-thunder-echo-arena",
+        "ticks": 25,
+        "xp": 725452
+      },
+      {
+        "id": "boss-29060201",
+        "mode": "advanced",
+        "mora": 2640240,
+        "node": "raiden-thunder-echo-arena",
+        "ticks": 25,
+        "xp": 12955323
+      },
+      {
+        "id": "boss-29060201",
+        "mode": "expert",
+        "mora": 3590160,
+        "node": "raiden-thunder-echo-arena",
+        "ticks": 25,
+        "xp": 32560274
+      },
+      {
+        "id": "boss-29070101",
+        "mode": "standard",
+        "mora": 1094775,
+        "node": "shouki-godmaking-arena",
+        "ticks": 2217,
+        "xp": 725452
+      },
+      {
+        "id": "boss-29070101",
+        "mode": "advanced",
+        "mora": 2640240,
+        "node": "shouki-godmaking-arena",
+        "ticks": 2260,
+        "xp": 12955323
+      },
+      {
+        "id": "boss-29070101",
+        "mode": "expert",
+        "mora": 3590160,
+        "node": "shouki-godmaking-arena",
+        "ticks": 2260,
+        "xp": 32560274
+      },
+      {
+        "id": "boss-29080101",
+        "mode": "standard",
+        "mora": 1094775,
+        "node": "apep-oasis-heart-arena",
+        "ticks": 1429,
+        "xp": 725452
+      },
+      {
+        "id": "boss-29080101",
+        "mode": "advanced",
+        "mora": 2640240,
+        "node": "apep-oasis-heart-arena",
+        "ticks": 1455,
+        "xp": 12955323
+      },
+      {
+        "id": "boss-29080101",
+        "mode": "expert",
+        "mora": 3590160,
+        "node": "apep-oasis-heart-arena",
+        "ticks": 1455,
+        "xp": 32560274
+      },
+      {
+        "id": "boss-29090101",
+        "mode": "standard",
+        "mora": 1094775,
+        "node": "narwhal-star-sea",
+        "ticks": 20,
+        "xp": 725452
+      },
+      {
+        "id": "boss-29090101",
+        "mode": "advanced",
+        "mora": 2640240,
+        "node": "narwhal-star-sea",
+        "ticks": 20,
+        "xp": 12955323
+      },
+      {
+        "id": "boss-29090101",
+        "mode": "expert",
+        "mora": 3590160,
+        "node": "narwhal-star-sea",
+        "ticks": 20,
+        "xp": 32560274
+      },
+      {
+        "id": "boss-29091001",
+        "mode": "standard",
+        "mora": 1094775,
+        "node": "knave-crimson-court",
+        "ticks": 278,
+        "xp": 725452
+      },
+      {
+        "id": "boss-29091001",
+        "mode": "advanced",
+        "mora": 2640240,
+        "node": "knave-crimson-court",
+        "ticks": 265,
+        "xp": 12955323
+      },
+      {
+        "id": "boss-29091001",
+        "mode": "expert",
+        "mora": 3590160,
+        "node": "knave-crimson-court",
+        "ticks": 265,
+        "xp": 32560274
+      },
+      {
+        "id": "boss-29091101",
+        "mode": "standard",
+        "mora": 1151975,
+        "node": "primal-fire-sundered-forge",
+        "ticks": 1,
+        "xp": 725452
+      },
+      {
+        "id": "boss-29091101",
+        "mode": "advanced",
+        "mora": 2640240,
+        "node": "primal-fire-sundered-forge",
+        "ticks": 1,
+        "xp": 12955323
+      },
+      {
+        "id": "boss-29091101",
+        "mode": "expert",
+        "mora": 3590160,
+        "node": "primal-fire-sundered-forge",
+        "ticks": 1,
+        "xp": 32560274
+      },
+      {
+        "id": "boss-29122000",
+        "mode": "standard",
+        "mora": 1268575,
+        "node": "mond-gate-chess-court",
+        "ticks": 1574,
+        "xp": 1200557
+      },
+      {
+        "id": "boss-29122000",
+        "mode": "advanced",
+        "mora": 2640240,
+        "node": "mond-gate-chess-court",
+        "ticks": 1574,
+        "xp": 12955323
+      },
+      {
+        "id": "boss-29122000",
+        "mode": "expert",
+        "mora": 3590160,
+        "node": "mond-gate-chess-court",
+        "ticks": 1574,
+        "xp": 32560274
+      },
+      {
+        "id": "boss-29130201",
+        "mode": "standard",
+        "mora": 1570525,
+        "node": "nod-false-moon-court",
+        "ticks": 10,
+        "xp": 3486467
+      },
+      {
+        "id": "boss-29130201",
+        "mode": "advanced",
+        "mora": 2640240,
+        "node": "nod-false-moon-court",
+        "ticks": 25,
+        "xp": 12955323
+      },
+      {
+        "id": "boss-29130201",
+        "mode": "expert",
+        "mora": 3590160,
+        "node": "nod-false-moon-court",
+        "ticks": 25,
+        "xp": 32560274
+      },
+      {
+        "id": "boss-29150101",
+        "mode": "standard",
+        "mora": 1918500,
+        "node": "sumeru-heretic-lattice",
+        "ticks": 269,
+        "xp": 5911296
+      },
+      {
+        "id": "boss-29150101",
+        "mode": "advanced",
+        "mora": 2640240,
+        "node": "sumeru-heretic-lattice",
+        "ticks": 266,
+        "xp": 12955323
+      },
+      {
+        "id": "boss-29150101",
+        "mode": "expert",
+        "mora": 3590160,
+        "node": "sumeru-heretic-lattice",
+        "ticks": 266,
+        "xp": 32560274
+      }
+    ]
+  },
+  "dvalinInChrome": {
+    "sourceSha256": "328cf7894fb4461daac6a2ea48112dc46cbbe84b42c3857052868a0029a1eb0a",
+    "arena": "dvalin-sky-arena",
+    "guide": [
+      {
+        "id": "mond-road",
+        "mode": "walk"
+      },
+      {
+        "id": "dvalin-sky-arena",
+        "mode": "walk"
+      }
+    ],
+    "first": {
+      "play": {
+        "won": true,
+        "seconds": 10.78,
+        "hp": 103928,
+        "returns": 0,
+        "moves": [
+          "WD01",
+          "WD04",
+          "WD02",
+          "WD08"
+        ],
+        "breaks": 1,
+        "falls": 0,
+        "aiLanded": false,
+        "manualLanded": false,
+        "manualCrystalDamage": 600
+      },
+      "payout": {
+        "first": true,
+        "xp": 32560274,
+        "mora": 3590160
+      },
+      "clears": 1
+    },
+    "repeat": {
+      "play": {
+        "won": true,
+        "seconds": 10.2,
+        "hp": 104140,
+        "returns": 0,
+        "moves": [
+          "WD01",
+          "WD04",
+          "WD02",
+          "WD08"
+        ],
+        "breaks": 1,
+        "falls": 0,
+        "aiLanded": false,
+        "manualLanded": true,
+        "manualCrystalDamage": 600
+      },
+      "payout": {
+        "first": false,
+        "xp": 18999684,
+        "mora": 1538640
+      },
+      "clears": 2
+    },
+    "savedRemaining": 3101,
+    "resumedRemaining": 40.55,
+    "restoredReports": 75,
+    "priorStygianRecordsPreserved": true,
+    "errors": []
+  },
+  "pendingArtifactWarningInChrome": {
+    "sourceSha256": "264dbceee9a94a78c81aad16ea59655e79dddd918d2fe7a2ee5d746833193706",
+    "boss": "boss-29091001",
+    "pendingBefore": 16,
+    "pendingAfter": 15,
+    "warning": "攻撃停止中。町でバッグに空きを作り、未回収品を取り寄せてください。",
+    "challengeReady": true,
+    "viewport390": true,
+    "errors": []
+  },
+  "baselineBlockedAttempt": {
+    "record": "boss-29091001:expert",
+    "hits": 0,
+    "status": "returned"
+  },
+  "weeklyRecordsInChrome": {
+    "sourceSha256": "a0add1ae3045bed0f55ecb89678f670d62a130235bc6bf8d7ae7defa238e48ea",
+    "reports": 90,
+    "stygianRecords": 28,
+    "results": [
+      {
+        "id": "boss-29010101",
+        "node": "dvalin-sky-arena",
+        "stops": [
+          {
+            "id": "mond-road",
+            "from": "mond-town",
+            "mode": "walk"
+          },
+          {
+            "id": "dvalin-sky-arena",
+            "from": "mond-road",
+            "mode": "walk"
+          }
+        ],
+        "modes": {
+          "entry": 1,
+          "standard": 1,
+          "advanced": 1,
+          "expert": 2
+        }
+      },
+      {
+        "id": "boss-29020101",
+        "node": "andrius-wolf-ring",
+        "stops": [
+          {
+            "id": "mond-road",
+            "from": "mond-town",
+            "mode": "walk"
+          },
+          {
+            "id": "andrius-wolf-ring",
+            "from": "mond-road",
+            "mode": "walk"
+          }
+        ],
+        "modes": {
+          "entry": 1,
+          "standard": 1,
+          "advanced": 1,
+          "expert": 2
+        }
+      },
+      {
+        "id": "original-tide-surveyor",
+        "node": "tide-calibration-hall",
+        "stops": [
+          {
+            "id": "tide-calibration-hall",
+            "from": "liyue-harbor",
+            "mode": "walk"
+          }
+        ],
+        "originalClear": 1,
+        "usedOriginalGate": true
+      },
+      {
+        "id": "original-twin-shuttle-loom",
+        "node": "buried-weaving-room",
+        "stops": [
+          {
+            "id": "buried-weaving-room",
+            "from": "liyue-harbor",
+            "mode": "walk"
+          }
+        ],
+        "originalClear": 1,
+        "usedOriginalGate": true
+      },
+      {
+        "id": "boss-29030101",
+        "node": "childe-golden-house-arena",
+        "stops": [
+          {
+            "id": "childe-golden-house-arena",
+            "from": "liyue-harbor",
+            "mode": "walk"
+          }
+        ],
+        "modes": {
+          "entry": 1,
+          "standard": 1,
+          "advanced": 1,
+          "expert": 2
+        }
+      },
+      {
+        "id": "boss-29040101",
+        "node": "azhdaha-dragon-seal-arena",
+        "stops": [
+          {
+            "id": "azhdaha-dragon-seal-arena",
+            "from": "liyue-harbor",
+            "mode": "walk"
+          }
+        ],
+        "modes": {
+          "entry": 1,
+          "standard": 1,
+          "advanced": 1,
+          "expert": 2
+        }
+      },
+      {
+        "id": "boss-29050101",
+        "node": "signora-ten-shrine-arena",
+        "stops": [
+          {
+            "id": "signora-ten-shrine-arena",
+            "from": "inazuma-town",
+            "mode": "walk"
+          }
+        ],
+        "modes": {
+          "entry": 1,
+          "standard": 1,
+          "advanced": 1,
+          "expert": 2
+        }
+      },
+      {
+        "id": "boss-29060201",
+        "node": "raiden-thunder-echo-arena",
+        "stops": [
+          {
+            "id": "raiden-thunder-echo-arena",
+            "from": "inazuma-town",
+            "mode": "walk"
+          }
+        ],
+        "modes": {
+          "entry": 1,
+          "standard": 1,
+          "advanced": 1,
+          "expert": 2
+        }
+      },
+      {
+        "id": "boss-29070101",
+        "node": "shouki-godmaking-arena",
+        "stops": [
+          {
+            "id": "shouki-godmaking-arena",
+            "from": "sumeru-hub",
+            "mode": "walk"
+          }
+        ],
+        "modes": {
+          "entry": 1,
+          "standard": 1,
+          "advanced": 1,
+          "expert": 2
+        }
+      },
+      {
+        "id": "boss-29080101",
+        "node": "apep-oasis-heart-arena",
+        "stops": [
+          {
+            "id": "apep-oasis-heart-arena",
+            "from": "sumeru-hub",
+            "mode": "walk"
+          }
+        ],
+        "modes": {
+          "entry": 1,
+          "standard": 1,
+          "advanced": 1,
+          "expert": 2
+        }
+      },
+      {
+        "id": "boss-29090101",
+        "node": "narwhal-star-sea",
+        "stops": [
+          {
+            "id": "narwhal-star-sea",
+            "from": "fontaine-hub",
+            "mode": "walk"
+          }
+        ],
+        "modes": {
+          "entry": 1,
+          "standard": 1,
+          "advanced": 1,
+          "expert": 2
+        }
+      },
+      {
+        "id": "boss-29091001",
+        "node": "knave-crimson-court",
+        "stops": [
+          {
+            "id": "knave-crimson-court",
+            "from": "fontaine-hub",
+            "mode": "walk"
+          }
+        ],
+        "modes": {
+          "entry": 1,
+          "standard": 1,
+          "advanced": 1,
+          "expert": 2
+        }
+      },
+      {
+        "id": "boss-29091101",
+        "node": "primal-fire-sundered-forge",
+        "stops": [
+          {
+            "id": "primal-fire-sundered-forge",
+            "from": "natlan-hub",
+            "mode": "walk"
+          }
+        ],
+        "modes": {
+          "entry": 1,
+          "standard": 1,
+          "advanced": 1,
+          "expert": 2
+        }
+      },
+      {
+        "id": "boss-29122000",
+        "node": "mond-gate-chess-court",
+        "stops": [
+          {
+            "id": "mond-gate-chess-court",
+            "from": "mond-town",
+            "mode": "walk"
+          }
+        ],
+        "modes": {
+          "entry": 1,
+          "standard": 1,
+          "advanced": 1,
+          "expert": 2
+        }
+      },
+      {
+        "id": "boss-29130201",
+        "node": "nod-false-moon-court",
+        "stops": [
+          {
+            "id": "nod-false-moon-court",
+            "from": "nod-town",
+            "mode": "walk"
+          }
+        ],
+        "modes": {
+          "entry": 1,
+          "standard": 1,
+          "advanced": 1,
+          "expert": 2
+        }
+      },
+      {
+        "id": "boss-29150101",
+        "node": "sumeru-heretic-lattice",
+        "stops": [
+          {
+            "id": "sumeru-heretic-lattice",
+            "from": "sumeru-hub",
+            "mode": "walk"
+          }
+        ],
+        "modes": {
+          "entry": 1,
+          "standard": 1,
+          "advanced": 1,
+          "expert": 2
+        }
+      }
+    ],
+    "errors": []
+  },
+  "fieldContinuation": {
+    "sourceSha256": "a0add1ae3045bed0f55ecb89678f670d62a130235bc6bf8d7ae7defa238e48ea",
+    "saveSha256": "b1d06b485b6b655f4abbe0025b17da36e33921eb665d685e6c2855624bb82701",
+    "reports": 139,
+    "restoredInChrome": {
+      "worldGraphSha256": "020810cda344c423cc9f6f4b4836f2752de9016ba366803445ea241b8f747918",
+      "browser": "158.0.8127.38",
+      "checkpoints": [
+        {
+          "level": 200,
+          "arrival": "novokichev-camp",
+          "saveSha256": "b1d06b485b6b655f4abbe0025b17da36e33921eb665d685e6c2855624bb82701",
+          "completedQuests": 139,
+          "equippedArtifacts": 4,
+          "companion": "amber"
+        }
+      ],
+      "errors": [],
+      "checks": [
+        "JSON import",
+        "page reload and Load button",
+        "level and EXP HUD",
+        "progression",
+        "inventory and weapons",
+        "endgame records",
+        "active companion",
+        "all quest states"
+      ]
+    },
+    "commissions": [
+      {
+        "quest": "anemo-commission",
+        "boss": "boss-20040201",
+        "scene": "anemo-field-basin",
+        "seconds": 2.08
+      },
+      {
+        "quest": "cryo-commission",
+        "boss": "boss-26020101",
+        "scene": "cryo-field-grove",
+        "seconds": 1.9
+      },
+      {
+        "quest": "pyro-commission",
+        "boss": "boss-26020201",
+        "scene": "pyro-field-grotto",
+        "seconds": 2.1
+      },
+      {
+        "quest": "electro-commission",
+        "boss": "boss-20040101",
+        "scene": "electro-field-shelf",
+        "seconds": 2.9
+      },
+      {
+        "quest": "geo-commission",
+        "boss": "boss-20040301",
+        "scene": "geo-field-court",
+        "seconds": 2.07
+      },
+      {
+        "quest": "oceanid-commission",
+        "boss": "boss-20050101",
+        "scene": "oceanid-field-reservoir",
+        "seconds": 2.18
+      },
+      {
+        "quest": "primo-commission",
+        "boss": "boss-26050101",
+        "scene": "primo-field-vault",
+        "seconds": 2.28
+      },
+      {
+        "quest": "maguu-commission",
+        "boss": "boss-25090101",
+        "scene": "maguu-field-dojo",
+        "seconds": 2.18
+      },
+      {
+        "quest": "array-commission",
+        "boss": "boss-24021101",
+        "scene": "array-field-court",
+        "seconds": 2.9
+      },
+      {
+        "quest": "thunder-commission",
+        "boss": "boss-20070101",
+        "scene": "thunder-field-crest",
+        "seconds": 2.18
+      },
+      {
+        "quest": "cryo-hypostasis-commission",
+        "boss": "boss-20040501",
+        "scene": "cryo-hypostasis-field-basin",
+        "seconds": 2.77
+      },
+      {
+        "quest": "pyro-hypostasis-commission",
+        "boss": "boss-20040601",
+        "scene": "pyro-hypostasis-field-terrace",
+        "seconds": 2.35
+      },
+      {
+        "quest": "hydro-hypostasis-commission",
+        "boss": "boss-20040401",
+        "scene": "hydro-hypostasis-field-cove",
+        "seconds": 2.9
+      },
+      {
+        "quest": "wolflord-commission",
+        "boss": "boss-22060101",
+        "scene": "wolflord-field-ruins",
+        "seconds": 2.33
+      },
+      {
+        "quest": "ruin-serpent-commission",
+        "boss": "boss-24010401",
+        "scene": "ruin-serpent-field-pit",
+        "seconds": 1.85
+      },
+      {
+        "quest": "bathysmal-commission",
+        "boss": "bathysmal-herd",
+        "scene": "bathysmal-field-sanctum",
+        "seconds": 1.82
+      },
+      {
+        "quest": "jadeplume-commission",
+        "boss": "boss-26110101",
+        "scene": "sumeru-jadeplume-grove",
+        "seconds": 2.3
+      },
+      {
+        "quest": "electro-regisvine-commission",
+        "boss": "boss-26020301",
+        "scene": "electro-regisvine-field-cave",
+        "seconds": 2.13
+      },
+      {
+        "quest": "aeonblight-commission",
+        "boss": "boss-24030301",
+        "scene": "aeonblight-field-chamber",
+        "seconds": 2.27
+      },
+      {
+        "quest": "dendro-hypostasis-commission",
+        "boss": "boss-20040701",
+        "scene": "dendro-hypostasis-field-den",
+        "seconds": 2.13
+      },
+      {
+        "quest": "asimon-commission",
+        "boss": "boss-24050101",
+        "scene": "asimon-field-ruins",
+        "seconds": 2.6
+      },
+      {
+        "quest": "wenut-commission",
+        "boss": "boss-26130101",
+        "scene": "wenut-field-cavern",
+        "seconds": 2.42
+      },
+      {
+        "quest": "baptist-commission",
+        "boss": "boss-22100501",
+        "scene": "baptist-field-sanctuary",
+        "seconds": 2.28
+      },
+      {
+        "quest": "emperor-commission",
+        "boss": "boss-26160302",
+        "scene": "emperor-field-cove",
+        "seconds": 2.38
+      },
+      {
+        "quest": "seahorse-commission",
+        "boss": "boss-26180101",
+        "scene": "seahorse-field-cavern",
+        "seconds": 2.15
+      },
+      {
+        "quest": "field-generator-commission",
+        "boss": "boss-24080101",
+        "scene": "field-generator-field-chamber",
+        "seconds": 2.42
+      },
+      {
+        "quest": "tulpa-commission",
+        "boss": "boss-20051201",
+        "scene": "tulpa-field-grotto",
+        "seconds": 2.42
+      },
+      {
+        "quest": "icewind-coppelia-commission",
+        "boss": "icewind-coppelia",
+        "scene": "icewind-coppelia-field",
+        "seconds": 2.28
+      },
+      {
+        "quest": "icewind-coppelius-commission",
+        "boss": "icewind-coppelius",
+        "scene": "icewind-coppelius-field",
+        "seconds": 2.27
+      },
+      {
+        "quest": "legatus-commission",
+        "boss": "boss-26140101",
+        "scene": "legatus-field-hall",
+        "seconds": 2.37
+      },
+      {
+        "quest": "suanni-commission",
+        "boss": "boss-26190101",
+        "scene": "suanni-field-sanctum",
+        "seconds": 2.2
+      },
+      {
+        "quest": "qucusaur-commission",
+        "boss": "boss-26230301",
+        "scene": "qucusaur-field-cavern",
+        "seconds": 2.45
+      },
+      {
+        "quest": "yumka-commission",
+        "boss": "boss-26220301",
+        "scene": "yumka-field-ravine",
+        "seconds": 2.68
+      },
+      {
+        "quest": "config-device-commission",
+        "boss": "boss-24090201",
+        "scene": "config-device-field-workshop",
+        "seconds": 2.7
+      },
+      {
+        "quest": "papilla-commission",
+        "boss": "boss-22120101",
+        "scene": "papilla-field-hollow",
+        "seconds": 2.57
+      },
+      {
+        "quest": "lava-dragon-commission",
+        "boss": "boss-26270301",
+        "scene": "atocpan-lava-field",
+        "seconds": 2.73
+      },
+      {
+        "quest": "overseer-commission",
+        "boss": "boss-24090501",
+        "scene": "atocpan-overseer-ruin",
+        "seconds": 2.9
+      },
+      {
+        "quest": "knuckle-duckle-commission",
+        "boss": "boss-24100101",
+        "scene": "nod-duckle-workyard",
+        "seconds": 2.48
+      },
+      {
+        "quest": "battleship-commission",
+        "boss": "boss-23090101",
+        "scene": "nod-battleship-depot",
+        "seconds": 2.75
+      },
+      {
+        "quest": "frostnight-herra-commission",
+        "boss": "boss-20081001",
+        "scene": "nod-herra-terrace",
+        "seconds": 2.72
+      },
+      {
+        "quest": "whisperer-nightmares-commission",
+        "boss": "boss-22150101",
+        "scene": "nod-nightmare-shore",
+        "seconds": 2.8
+      },
+      {
+        "quest": "moonfly-commission",
+        "boss": "boss-26301101",
+        "scene": "nod-moonfly-hollow",
+        "seconds": 3.5
+      },
+      {
+        "quest": "moongecko-commission",
+        "boss": "boss-26302101",
+        "scene": "nod-gecko-depths",
+        "seconds": 2.75
+      },
+      {
+        "quest": "spiritspeaker-commission",
+        "boss": "boss-25520101",
+        "scene": "spiritspeaker-field-grotto",
+        "seconds": 3.03
+      },
+      {
+        "quest": "fallen-vigil-commission",
+        "boss": "boss-24111101",
+        "scene": "windrest-vigil-court",
+        "seconds": 2.88
+      },
+      {
+        "quest": "flugel-commission",
+        "boss": "boss-26310501",
+        "scene": "flugel-tundra-basin",
+        "seconds": 2.75
+      },
+      {
+        "quest": "drifting-snow-commission",
+        "boss": "boss-25135202",
+        "scene": "drifting-snow-court",
+        "seconds": 2.8
+      },
+      {
+        "quest": "immortal-construct-commission",
+        "boss": "boss-25140101",
+        "scene": "immortal-construct-root-hollow",
+        "seconds": 2.8
+      },
+      {
+        "quest": "wavebinder-commission",
+        "boss": "boss-25134601",
+        "scene": "wavebinder-tide-cavern",
+        "seconds": 2.9
+      }
+    ]
+  }
+}
