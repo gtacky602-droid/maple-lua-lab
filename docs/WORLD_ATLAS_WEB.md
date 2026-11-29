@@ -494,6 +494,8 @@ Chromeで16戦に門から入場し、鯨の腹中・博士の裂け目は戦闘
 
 放浪者とロノヴァは極限の各14場面を比較できる。放浪者は風標の数で変わる決着の門と旅人の立ち位置、ロノヴァは冥路、安全門、相方への交代、復活の灯と二人の復帰を収録した。 [放浪者とロノヴァの実戦比較](../evidence/stygian-wanderer-ronova-recordings-20261129.json)
 
+レリルの結界と光の試練16場面、隊長の凍天の終式11場面、シュバランケの烈日激突と烈日連携17場面を追加した。幽境7会場の実戦103場面を比較できる。 [残り3会場の実戦比較](../evidence/stygian-rerir-capitano-xbalanque-recordings-20261129.json)
+
 現行の戦闘を週ボスの外観更新前後で比較するには、Luaラボと同じPython環境で `python test_weekly_visual_pass.py --visual-change 27cb63a5 --output work/weekly-visual-regression.json` を実行する。比較用の一時コピーで週ボスの描画呼び出しと配置設定を更新前に戻す。共通描画処理や後続のマップ・戦闘の更新は両方に含める。旅人の走行描画は `node test_running_palette_batches.mjs` で照合する。
 
 専用の5段階背景はラボ全1,528ステージ中199地点に対応した。秘境周辺の狩場と脇部屋（sites-hunt）124地点はすべて対応済み。別地域の狩場・脇部屋（branch-hunt）62地点は、往日の海3/3地点、沈玉の谷59/59地点に対応した。書き出し検査の locationCoverage に、地域別件数と残っている地点IDを記録する。フィールドボス配置表の120会場は3か所、週ボス配置表の18会場（内部マップを含む）は7か所に専用の5段階背景がある。[背景の対応範囲](../evidence/scenery-download-tiers.json)

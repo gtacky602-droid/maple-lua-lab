@@ -34,3 +34,5 @@ Luaで八つの技、連携三通りの発動時刻と子技の後隙、火球�
 描画設定を切り替えると同じ場面の輪郭と配色を見比べられる。烈日激突の同一フレームで、Lua描画命令は標準矩形5,205件、軽量16色1,417件（約73%減）、PNG54件だった。 [PNG](../../evidence/stygian-xbalanque-png.png) [標準矩形](../../evidence/stygian-xbalanque-standard.png) [軽量16色](../../evidence/stygian-xbalanque-light.png) [直拳と疾走](../../evidence/stygian-xbalanque-dash.png)
 
 技ごとの連続作画、効果音、ライブ3Dモデルと映像全編の照合、上位難度の通しプレイと難度調整、実マルチ、本番3D配置と幻境実機は残っている。
+
+M地図から極限の17場面を比較できる。烈日激突では中央の安全路と火帯内の位置、四段の被ダメージ、3秒の反撃を確認できる。烈日連携C・B・Aの二段もそれぞれ収録した。 [M地図の検証](../../evidence/stygian-rerir-capitano-xbalanque-recordings-20261129.json)
