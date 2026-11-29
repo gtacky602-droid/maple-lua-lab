@@ -1,0 +1,891 @@
+{
+  "saveLevel": 100,
+  "arenas": 5,
+  "observedMoves": 15,
+  "attackWindows": 20,
+  "scenes": 15,
+  "sceneProfiles": 45,
+  "unchangedExistingArenas": 49,
+  "standardRuntime": true,
+  "questReports": [
+    {
+      "quest": "fon-hidden-lab-access",
+      "xp": 162000,
+      "mora": 13600
+    }
+  ],
+  "liveLua": {
+    "yseut-legend-court": {
+      "route": [
+        "fontaine-hub",
+        "fon-wp-50058",
+        "yseut-legend-court"
+      ],
+      "entryWarp": "fon-wp-50058",
+      "saveKey": "yseut-legend-court",
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "level": 100,
+      "equipment": {
+        "maxHp": 384,
+        "attack": 44
+      },
+      "walkedApproach": [
+        "fon-wp-50077",
+        "fon-wp-50058"
+      ],
+      "attacks": {
+        "FD11": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "FD12": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true
+        },
+        "FD13": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        }
+      },
+      "defeatXp": 212400,
+      "defeatMora": 300,
+      "restoredClears": 1
+    },
+    "gravity-device-legend-terrace": {
+      "route": [
+        "fontaine-hub",
+        "fon-wp-53859",
+        "gravity-device-legend-terrace"
+      ],
+      "entryWarp": "fon-wp-53859",
+      "saveKey": "gravity-device-legend-terrace",
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "level": 100,
+      "equipment": {
+        "maxHp": 384,
+        "attack": 44
+      },
+      "walkedApproach": [
+        "fon-wp-50047",
+        "fon-wp-55761",
+        "fon-wp-55777",
+        "fon-wp-53855",
+        "fon-wp-53857",
+        "fon-wp-53859"
+      ],
+      "attacks": {
+        "FD21": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "FD22": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true
+        },
+        "FD23": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        }
+      },
+      "defeatXp": 212400,
+      "defeatMora": 360,
+      "restoredClears": 1
+    },
+    "rocky-legend-ledge": {
+      "route": [
+        "fontaine-hub",
+        "fon-wp-55780",
+        "rocky-legend-ledge"
+      ],
+      "entryWarp": "fon-wp-55780",
+      "saveKey": "rocky-legend-ledge",
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "level": 100,
+      "equipment": {
+        "maxHp": 384,
+        "attack": 44
+      },
+      "walkedApproach": [
+        "fon-wp-50047",
+        "fon-wp-55761",
+        "fon-wp-55778",
+        "fon-wp-55779",
+        "fon-wp-55780"
+      ],
+      "attacks": {
+        "FD31": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true
+        },
+        "FD32": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "FD33": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        }
+      },
+      "defeatXp": 212400,
+      "defeatMora": 300,
+      "restoredClears": 1
+    },
+    "liam-legend-pond": {
+      "route": [
+        "fontaine-hub",
+        "fon-wp-55781",
+        "liam-legend-pond"
+      ],
+      "entryWarp": "fon-wp-55781",
+      "saveKey": "liam-legend-pond",
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "level": 100,
+      "equipment": {
+        "maxHp": 384,
+        "attack": 44
+      },
+      "walkedApproach": [
+        "fon-wp-50047",
+        "fon-wp-55761",
+        "fon-wp-55778",
+        "fon-wp-55779",
+        "fon-wp-55782",
+        "fon-wp-55781"
+      ],
+      "attacks": {
+        "FD41": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true
+        },
+        "FD42": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "FD43": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        }
+      },
+      "defeatXp": 212400,
+      "defeatMora": 300,
+      "restoredClears": 1
+    },
+    "deianeira-legend-lab": {
+      "route": [
+        "fontaine-hub",
+        "fon-wp-55768",
+        "deianeira-legend-lab"
+      ],
+      "entryWarp": "fon-wp-55768",
+      "saveKey": "deianeira-legend-lab",
+      "sourceSha256": "3b9819a9a96a47d6f662943dd9bac1cd6d9e27035f1ef35618f1d020fb947e8c",
+      "level": 100,
+      "equipment": {
+        "maxHp": 384,
+        "attack": 44
+      },
+      "walkedApproach": [
+        "fon-wp-50047",
+        "fon-wp-50048",
+        "fon-wp-55775",
+        "fon-wp-55760",
+        "fon-wp-55772",
+        "fon-wp-55768"
+      ],
+      "attacks": {
+        "FD51": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        },
+        "FD52": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true
+        },
+        "FD53": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true
+        }
+      },
+      "defeatXp": 212400,
+      "defeatMora": 330,
+      "restoredClears": 1
+    }
+  },
+  "chrome": {
+    "yseut-legend-court": {
+      "entryLevel": 100,
+      "route": [
+        "fontaine-hub",
+        "fon-wp-50058",
+        "yseut-legend-court"
+      ],
+      "stages": {
+        "warning": {
+          "label": "霜の二列・二段の予告",
+          "move": "FD12",
+          "tick": 0,
+          "camera": 222,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3915,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 2.8445183952671473
+            },
+            "h48c32": {
+              "rectangles": 2301,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.92008757525998,
+              "meanRgbError": 12.04813365629464
+            },
+            "h32c16": {
+              "rectangles": 1005,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.9927536231884,
+              "meanRgbError": 21.34061760677375
+            }
+          }
+        },
+        "second-strike": {
+          "label": "霜の二列・2段目の発動",
+          "move": "FD12",
+          "tick": 106,
+          "camera": 222,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4861,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 2.6407894736842104
+            },
+            "h48c32": {
+              "rectangles": 2798,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.84401678483577,
+              "meanRgbError": 12.189194518387065
+            },
+            "h32c16": {
+              "rectangles": 1272,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.9518754423213,
+              "meanRgbError": 19.855780105226927
+            }
+          }
+        },
+        "recovery": {
+          "label": "霜の二列・反撃の隙",
+          "move": "FD12",
+          "tick": 119,
+          "camera": 222,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3901,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 2.8445183952671473
+            },
+            "h48c32": {
+              "rectangles": 2287,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.92008757525998,
+              "meanRgbError": 12.04813365629464
+            },
+            "h32c16": {
+              "rectangles": 991,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.9927536231884,
+              "meanRgbError": 21.34061760677375
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "gravity-device-legend-terrace": {
+      "entryLevel": 100,
+      "route": [
+        "fontaine-hub",
+        "fon-wp-53859",
+        "gravity-device-legend-terrace"
+      ],
+      "stages": {
+        "warning": {
+          "label": "二段の圧力区画・二段の予告",
+          "move": "FD22",
+          "tick": 0,
+          "camera": 261,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3314,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.59643751739493,
+              "meanRgbError": 6.52424200083834
+            },
+            "h48c32": {
+              "rectangles": 1988,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.97882579403273,
+              "meanRgbError": 10.251146037982974
+            },
+            "h32c16": {
+              "rectangles": 895,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.38928376161837,
+              "meanRgbError": 16.112140350877194
+            }
+          }
+        },
+        "second-strike": {
+          "label": "二段の圧力区画・2段目の発動",
+          "move": "FD22",
+          "tick": 112,
+          "camera": 261,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4589,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.53419226957384,
+              "meanRgbError": 6.374688837996614
+            },
+            "h48c32": {
+              "rectangles": 2753,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.7729279058362,
+              "meanRgbError": 11.080850057436313
+            },
+            "h32c16": {
+              "rectangles": 1228,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.37307617377752,
+              "meanRgbError": 16.43938310693494
+            }
+          }
+        },
+        "recovery": {
+          "label": "二段の圧力区画・反撃の隙",
+          "move": "FD22",
+          "tick": 129,
+          "camera": 261,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3300,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.59643751739493,
+              "meanRgbError": 6.52424200083834
+            },
+            "h48c32": {
+              "rectangles": 1974,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.97882579403273,
+              "meanRgbError": 10.251146037982974
+            },
+            "h32c16": {
+              "rectangles": 881,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.38928376161837,
+              "meanRgbError": 16.112140350877194
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "rocky-legend-ledge": {
+      "entryLevel": 100,
+      "route": [
+        "fontaine-hub",
+        "fon-wp-55780",
+        "rocky-legend-ledge"
+      ],
+      "stages": {
+        "warning": {
+          "label": "二度目の拳・二段の予告",
+          "move": "FD31",
+          "tick": 27,
+          "camera": 202,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3260,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.38493080471554,
+              "meanRgbError": 6.603403816400206
+            },
+            "h48c32": {
+              "rectangles": 1968,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.97825348284064,
+              "meanRgbError": 10.033524073752963
+            },
+            "h32c16": {
+              "rectangles": 896,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.80618591359892,
+              "meanRgbError": 14.566475661283787
+            }
+          }
+        },
+        "second-strike": {
+          "label": "二度目の拳・2段目の発動",
+          "move": "FD31",
+          "tick": 91,
+          "camera": 202,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3745,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.33378653976887,
+              "meanRgbError": 6.574048727073638
+            },
+            "h48c32": {
+              "rectangles": 2320,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.53502155172414,
+              "meanRgbError": 10.144086912489067
+            },
+            "h32c16": {
+              "rectangles": 1047,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.5752508361204,
+              "meanRgbError": 14.6571547305721
+            }
+          }
+        },
+        "recovery": {
+          "label": "二度目の拳・反撃の隙",
+          "move": "FD31",
+          "tick": 100,
+          "camera": 202,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3246,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.38493080471554,
+              "meanRgbError": 6.603403816400206
+            },
+            "h48c32": {
+              "rectangles": 1954,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.97825348284064,
+              "meanRgbError": 10.033524073752963
+            },
+            "h32c16": {
+              "rectangles": 882,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.80618591359892,
+              "meanRgbError": 14.566475661283787
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "liam-legend-pond": {
+      "entryLevel": 100,
+      "route": [
+        "fontaine-hub",
+        "fon-wp-55781",
+        "liam-legend-pond"
+      ],
+      "stages": {
+        "warning": {
+          "label": "二つの着弾地点・二段の予告",
+          "move": "FD41",
+          "tick": 44,
+          "camera": 331,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3516,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 1.7904312244255587
+            },
+            "h48c32": {
+              "rectangles": 2091,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.35370853522177,
+              "meanRgbError": 11.053854007146503
+            },
+            "h32c16": {
+              "rectangles": 989,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.41919650972551,
+              "meanRgbError": 17.91259145167501
+            }
+          }
+        },
+        "second-strike": {
+          "label": "二つの着弾地点・2段目の発動",
+          "move": "FD41",
+          "tick": 105,
+          "camera": 331,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3990,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 2.6329183049366534
+            },
+            "h48c32": {
+              "rectangles": 2376,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.148380860319,
+              "meanRgbError": 10.809397457158651
+            },
+            "h32c16": {
+              "rectangles": 1076,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 93.95231327964629,
+              "meanRgbError": 17.413333333333334
+            }
+          }
+        },
+        "recovery": {
+          "label": "二つの着弾地点・反撃の隙",
+          "move": "FD41",
+          "tick": 118,
+          "camera": 331,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3502,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 1.7904312244255587
+            },
+            "h48c32": {
+              "rectangles": 2077,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.35370853522177,
+              "meanRgbError": 11.053854007146503
+            },
+            "h32c16": {
+              "rectangles": 975,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.41919650972551,
+              "meanRgbError": 17.91259145167501
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "deianeira-legend-lab": {
+      "entryLevel": 100,
+      "route": [
+        "fontaine-hub",
+        "fon-wp-55768",
+        "deianeira-legend-lab"
+      ],
+      "stages": {
+        "warning": {
+          "label": "風圧の二列・二段の予告",
+          "move": "FD52",
+          "tick": 0,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3830,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.11674347158218,
+              "meanRgbError": 8.677170777906927
+            },
+            "h48c32": {
+              "rectangles": 2303,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.51162790697674,
+              "meanRgbError": 14.083682556312205
+            },
+            "h32c16": {
+              "rectangles": 1009,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.7767690585748,
+              "meanRgbError": 20.361194943795653
+            }
+          }
+        },
+        "second-strike": {
+          "label": "風圧の二列・2段目の発動",
+          "move": "FD52",
+          "tick": 111,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4217,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.35861992701537,
+              "meanRgbError": 9.07286217770358
+            },
+            "h48c32": {
+              "rectangles": 2584,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.79256360078278,
+              "meanRgbError": 14.521961184882533
+            },
+            "h32c16": {
+              "rectangles": 1178,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.68609385043925,
+              "meanRgbError": 20.827147921852607
+            }
+          }
+        },
+        "recovery": {
+          "label": "風圧の二列・反撃の隙",
+          "move": "FD52",
+          "tick": 125,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3816,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 99.11674347158218,
+              "meanRgbError": 8.677170777906927
+            },
+            "h48c32": {
+              "rectangles": 2289,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.51162790697674,
+              "meanRgbError": 14.083682556312205
+            },
+            "h32c16": {
+              "rectangles": 995,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.7767690585748,
+              "meanRgbError": 20.361194943795653
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    }
+  }
+}

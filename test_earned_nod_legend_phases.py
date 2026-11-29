@@ -33,7 +33,7 @@ def packed_scene(trip):
     return counts
 
 
-def observe_moves(trip, slot, spec):
+def observe_moves(trip, slot, spec, capture=None):
     target = slot.enemy
     hero = trip.actor
     returns = trip.state.returns
@@ -49,6 +49,8 @@ def observe_moves(trip, slot, spec):
             assert view['legendCue']['total'] == len(cast.strikes)
             seen[cast.move.id] = {'starts': [], 'warnings': [], 'recovery': False}
         if cast:
+            if capture:
+                capture(trip, cast)
             entry = seen[cast.move.id]
             for i, strike in enumerate(cast.strikes.values(), 1):
                 first, after = strike.step.first, strike.step.after

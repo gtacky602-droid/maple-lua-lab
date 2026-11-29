@@ -17308,6 +17308,301 @@
       "tick": 54
     }
   },
+  "deianeira-legend-lab": {
+    "recovery": {
+      "camera": 272,
+      "label": "風圧の二列・反撃の隙",
+      "move": "FD52",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.6344827586206897,
+          "box": [
+            340,
+            613,
+            145,
+            95
+          ],
+          "file": "legend-deianeira-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 106,
+          "hover": 0,
+          "id": "legend-fontaine_deianeira_of_snezhevna",
+          "name": "スネージヴナのディアンナラ",
+          "species": "field-scene-legend-deianeira-field-brace",
+          "x": 584.7166666666667,
+          "y": 480
+        }
+      ],
+      "tick": 125
+    },
+    "second-strike": {
+      "camera": 272,
+      "label": "風圧の二列・2段目の発動",
+      "move": "FD52",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5863874345549738,
+          "behind": [
+            {
+              "color": "#8be3d020",
+              "h": 114,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -24.783333333333303,
+              "y": -114
+            },
+            {
+              "color": "#8be3d068",
+              "h": 114,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -24.783333333333303,
+              "y": -114
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -25.783333333333303,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 114,
+              "kind": "rect",
+              "w": 4,
+              "x": 142.2166666666667,
+              "y": -114
+            },
+            {
+              "color": "#17344c",
+              "h": 114,
+              "kind": "rect",
+              "w": 4,
+              "x": -25.783333333333303,
+              "y": -114
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -24.783333333333303,
+              "y": -114
+            },
+            {
+              "color": "#8be3d0",
+              "h": 3,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -24.783333333333303,
+              "y": -6
+            },
+            {
+              "color": "#8be3d0",
+              "h": 114,
+              "kind": "rect",
+              "w": 2,
+              "x": 143.2166666666667,
+              "y": -114
+            },
+            {
+              "color": "#8be3d0",
+              "h": 114,
+              "kind": "rect",
+              "w": 2,
+              "x": -24.783333333333303,
+              "y": -114
+            },
+            {
+              "color": "#8be3d0",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 60.2166666666667,
+              "y": -121
+            }
+          ],
+          "box": [
+            608,
+            611,
+            191,
+            97
+          ],
+          "file": "legend-deianeira-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 108,
+          "hover": 0,
+          "id": "legend-fontaine_deianeira_of_snezhevna",
+          "name": "スネージヴナのディアンナラ",
+          "species": "field-scene-legend-deianeira-field-strike",
+          "x": 584.7166666666667,
+          "y": 480
+        }
+      ],
+      "tick": 111
+    },
+    "warning": {
+      "camera": 272,
+      "label": "風圧の二列・二段の予告",
+      "move": "FD52",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.6344827586206897,
+          "behind": [
+            {
+              "color": "#8be3d020",
+              "h": 132,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -168.7833333333333,
+              "y": -132
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 154.0,
+              "x": -169.7833333333333,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -19.783333333333303,
+              "y": -132
+            },
+            {
+              "color": "#17344c",
+              "h": 132,
+              "kind": "rect",
+              "w": 4,
+              "x": -169.7833333333333,
+              "y": -132
+            },
+            {
+              "color": "#8be3d0",
+              "h": 3,
+              "kind": "rect",
+              "w": 152.0,
+              "x": -168.7833333333333,
+              "y": -6
+            },
+            {
+              "color": "#8be3d0",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -18.783333333333303,
+              "y": -132
+            },
+            {
+              "color": "#8be3d0",
+              "h": 132,
+              "kind": "rect",
+              "w": 2,
+              "x": -168.7833333333333,
+              "y": -132
+            },
+            {
+              "color": "#8be3d0",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -92.7833333333333,
+              "y": -139
+            },
+            {
+              "color": "#8be3d020",
+              "h": 114,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -24.783333333333303,
+              "y": -114
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 172.0,
+              "x": -25.783333333333303,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 114,
+              "kind": "rect",
+              "w": 4,
+              "x": 142.2166666666667,
+              "y": -114
+            },
+            {
+              "color": "#17344c",
+              "h": 114,
+              "kind": "rect",
+              "w": 4,
+              "x": -25.783333333333303,
+              "y": -114
+            },
+            {
+              "color": "#8be3d0",
+              "h": 3,
+              "kind": "rect",
+              "w": 170.0,
+              "x": -24.783333333333303,
+              "y": -6
+            },
+            {
+              "color": "#8be3d0",
+              "h": 114,
+              "kind": "rect",
+              "w": 2,
+              "x": 143.2166666666667,
+              "y": -114
+            },
+            {
+              "color": "#8be3d0",
+              "h": 114,
+              "kind": "rect",
+              "w": 2,
+              "x": -24.783333333333303,
+              "y": -114
+            },
+            {
+              "color": "#8be3d0",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": 60.2166666666667,
+              "y": -121
+            }
+          ],
+          "box": [
+            340,
+            613,
+            145,
+            95
+          ],
+          "file": "legend-deianeira-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 106,
+          "hover": 0,
+          "id": "legend-fontaine_deianeira_of_snezhevna",
+          "name": "スネージヴナのディアンナラ",
+          "species": "field-scene-legend-deianeira-field-brace",
+          "x": 584.7166666666667,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
   "dendro-hypostasis-field-den": {
     "exposed-core": {
       "camera": 428,
@@ -29582,6 +29877,301 @@
       "tick": 72
     }
   },
+  "gravity-device-legend-terrace": {
+    "recovery": {
+      "camera": 261,
+      "label": "二段の圧力区画・反撃の隙",
+      "move": "FD22",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5061728395061729,
+          "box": [
+            391,
+            174,
+            81,
+            102
+          ],
+          "file": "legend-gravity-device-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 118,
+          "hover": 0,
+          "id": "legend-fontaine_automated_supercomputing_field_generator",
+          "name": "自律スーパー・コンピューティング型力場生成装置",
+          "species": "field-scene-legend-gravity-device-field-brace",
+          "x": 820,
+          "y": 480
+        }
+      ],
+      "tick": 129
+    },
+    "second-strike": {
+      "camera": 261,
+      "label": "二段の圧力区画・2段目の発動",
+      "move": "FD22",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.5691056910569106,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 130,
+              "kind": "rect",
+              "w": 198.0,
+              "x": -153.0,
+              "y": -130
+            },
+            {
+              "color": "#edd98e68",
+              "h": 130,
+              "kind": "rect",
+              "w": 198.0,
+              "x": -153.0,
+              "y": -130
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 200.0,
+              "x": -154.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 130,
+              "kind": "rect",
+              "w": 4,
+              "x": -154.0,
+              "y": -130
+            },
+            {
+              "color": "#17344c",
+              "h": 130,
+              "kind": "rect",
+              "w": 4,
+              "x": 42.0,
+              "y": -130
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 198.0,
+              "x": -153.0,
+              "y": -130
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 198.0,
+              "x": -153.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 130,
+              "kind": "rect",
+              "w": 2,
+              "x": -153.0,
+              "y": -130
+            },
+            {
+              "color": "#edd98e",
+              "h": 130,
+              "kind": "rect",
+              "w": 2,
+              "x": 43.0,
+              "y": -130
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -54.0,
+              "y": -137
+            }
+          ],
+          "box": [
+            650,
+            162,
+            123,
+            114
+          ],
+          "file": "legend-gravity-device-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 132,
+          "hover": 0,
+          "id": "legend-fontaine_automated_supercomputing_field_generator",
+          "name": "自律スーパー・コンピューティング型力場生成装置",
+          "species": "field-scene-legend-gravity-device-field-strike",
+          "x": 820,
+          "y": 480
+        }
+      ],
+      "tick": 112
+    },
+    "warning": {
+      "camera": 261,
+      "label": "二段の圧力区画・二段の予告",
+      "move": "FD22",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5061728395061729,
+          "behind": [
+            {
+              "color": "#edd98e20",
+              "h": 124,
+              "kind": "rect",
+              "w": 190.0,
+              "x": -350.0,
+              "y": -124
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 192.0,
+              "x": -351.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 124,
+              "kind": "rect",
+              "w": 4,
+              "x": -351.0,
+              "y": -124
+            },
+            {
+              "color": "#17344c",
+              "h": 124,
+              "kind": "rect",
+              "w": 4,
+              "x": -163.0,
+              "y": -124
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 190.0,
+              "x": -350.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 124,
+              "kind": "rect",
+              "w": 2,
+              "x": -350.0,
+              "y": -124
+            },
+            {
+              "color": "#edd98e",
+              "h": 124,
+              "kind": "rect",
+              "w": 2,
+              "x": -162.0,
+              "y": -124
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -255.0,
+              "y": -131
+            },
+            {
+              "color": "#edd98e20",
+              "h": 130,
+              "kind": "rect",
+              "w": 198.0,
+              "x": -153.0,
+              "y": -130
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 200.0,
+              "x": -154.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 130,
+              "kind": "rect",
+              "w": 4,
+              "x": -154.0,
+              "y": -130
+            },
+            {
+              "color": "#17344c",
+              "h": 130,
+              "kind": "rect",
+              "w": 4,
+              "x": 42.0,
+              "y": -130
+            },
+            {
+              "color": "#edd98e",
+              "h": 3,
+              "kind": "rect",
+              "w": 198.0,
+              "x": -153.0,
+              "y": -6
+            },
+            {
+              "color": "#edd98e",
+              "h": 130,
+              "kind": "rect",
+              "w": 2,
+              "x": -153.0,
+              "y": -130
+            },
+            {
+              "color": "#edd98e",
+              "h": 130,
+              "kind": "rect",
+              "w": 2,
+              "x": 43.0,
+              "y": -130
+            },
+            {
+              "color": "#edd98e",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -54.0,
+              "y": -137
+            }
+          ],
+          "box": [
+            391,
+            174,
+            81,
+            102
+          ],
+          "file": "legend-gravity-device-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 118,
+          "hover": 0,
+          "id": "legend-fontaine_automated_supercomputing_field_generator",
+          "name": "自律スーパー・コンピューティング型力場生成装置",
+          "species": "field-scene-legend-gravity-device-field-brace",
+          "x": 820,
+          "y": 480
+        }
+      ],
+      "tick": 0
+    }
+  },
   "hydro-hypostasis-field-cove": {
     "dolphin-airborne": {
       "camera": 495,
@@ -33464,6 +34054,301 @@
         }
       ],
       "tick": 54
+    }
+  },
+  "liam-legend-pond": {
+    "recovery": {
+      "camera": 331,
+      "label": "二つの着弾地点・反撃の隙",
+      "move": "FD41",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.4946236559139785,
+          "box": [
+            386,
+            464,
+            93,
+            100
+          ],
+          "file": "legend-liam-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 100,
+          "hover": 0,
+          "id": "legend-fontaine_liam",
+          "name": "リアム",
+          "species": "field-scene-legend-liam-field-brace",
+          "x": 890,
+          "y": 480
+        }
+      ],
+      "tick": 118
+    },
+    "second-strike": {
+      "camera": 331,
+      "label": "二つの着弾地点・2段目の発動",
+      "move": "FD41",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.6728395061728395,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 140,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -299.0,
+              "y": -140
+            },
+            {
+              "color": "#ffa15b68",
+              "h": 140,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -299.0,
+              "y": -140
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -300.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": -300.0,
+              "y": -140
+            },
+            {
+              "color": "#17344c",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": -158.0,
+              "y": -140
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -299.0,
+              "y": -140
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -299.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": -299.0,
+              "y": -140
+            },
+            {
+              "color": "#ffa15b",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": -157.0,
+              "y": -140
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -227.0,
+              "y": -147
+            }
+          ],
+          "box": [
+            611,
+            465,
+            162,
+            99
+          ],
+          "file": "legend-liam-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 99,
+          "hover": 0,
+          "id": "legend-fontaine_liam",
+          "name": "リアム",
+          "species": "field-scene-legend-liam-field-strike",
+          "x": 890,
+          "y": 480
+        }
+      ],
+      "tick": 105
+    },
+    "warning": {
+      "camera": 331,
+      "label": "二つの着弾地点・二段の予告",
+      "move": "FD41",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.4946236559139785,
+          "behind": [
+            {
+              "color": "#ffa15b20",
+              "h": 136,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -467.0,
+              "y": -136
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -468.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 136,
+              "kind": "rect",
+              "w": 4,
+              "x": -468.0,
+              "y": -136
+            },
+            {
+              "color": "#17344c",
+              "h": 136,
+              "kind": "rect",
+              "w": 4,
+              "x": -326.0,
+              "y": -136
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -467.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 136,
+              "kind": "rect",
+              "w": 2,
+              "x": -467.0,
+              "y": -136
+            },
+            {
+              "color": "#ffa15b",
+              "h": 136,
+              "kind": "rect",
+              "w": 2,
+              "x": -325.0,
+              "y": -136
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -395.0,
+              "y": -143
+            },
+            {
+              "color": "#ffa15b20",
+              "h": 140,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -299.0,
+              "y": -140
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 146.0,
+              "x": -300.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": -300.0,
+              "y": -140
+            },
+            {
+              "color": "#17344c",
+              "h": 140,
+              "kind": "rect",
+              "w": 4,
+              "x": -158.0,
+              "y": -140
+            },
+            {
+              "color": "#ffa15b",
+              "h": 3,
+              "kind": "rect",
+              "w": 144.0,
+              "x": -299.0,
+              "y": -6
+            },
+            {
+              "color": "#ffa15b",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": -299.0,
+              "y": -140
+            },
+            {
+              "color": "#ffa15b",
+              "h": 140,
+              "kind": "rect",
+              "w": 2,
+              "x": -157.0,
+              "y": -140
+            },
+            {
+              "color": "#ffa15b",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -227.0,
+              "y": -147
+            }
+          ],
+          "box": [
+            386,
+            464,
+            93,
+            100
+          ],
+          "file": "legend-liam-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 100,
+          "hover": 0,
+          "id": "legend-fontaine_liam",
+          "name": "リアム",
+          "species": "field-scene-legend-liam-field-brace",
+          "x": 890,
+          "y": 480
+        }
+      ],
+      "tick": 44
     }
   },
   "maguu-field-dojo": {
@@ -52925,6 +53810,301 @@
       "tick": 57
     }
   },
+  "rocky-legend-ledge": {
+    "recovery": {
+      "camera": 202,
+      "label": "二度目の拳・反撃の隙",
+      "move": "FD31",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5222222222222223,
+          "box": [
+            385,
+            328,
+            90,
+            92
+          ],
+          "file": "legend-rocky-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 97,
+          "hover": 0,
+          "id": "legend-fontaine_rocky_avildsen",
+          "name": "ロッキー・アヴィルドセン",
+          "species": "field-scene-legend-rocky-field-brace",
+          "x": 574.1000000000008,
+          "y": 480
+        }
+      ],
+      "tick": 100
+    },
+    "second-strike": {
+      "camera": 202,
+      "label": "二度目の拳・2段目の発動",
+      "move": "FD31",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.6258992805755396,
+          "behind": [
+            {
+              "color": "#ffc58420",
+              "h": 55,
+              "kind": "rect",
+              "w": 124.0,
+              "x": -129.10000000000082,
+              "y": -55
+            },
+            {
+              "color": "#ffc58468",
+              "h": 55,
+              "kind": "rect",
+              "w": 124.0,
+              "x": -129.10000000000082,
+              "y": -55
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -130.10000000000082,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 55,
+              "kind": "rect",
+              "w": 4,
+              "x": -130.10000000000082,
+              "y": -55
+            },
+            {
+              "color": "#17344c",
+              "h": 55,
+              "kind": "rect",
+              "w": 4,
+              "x": -8.100000000000819,
+              "y": -55
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 124.0,
+              "x": -129.10000000000082,
+              "y": -55
+            },
+            {
+              "color": "#ffc584",
+              "h": 3,
+              "kind": "rect",
+              "w": 124.0,
+              "x": -129.10000000000082,
+              "y": -6
+            },
+            {
+              "color": "#ffc584",
+              "h": 55,
+              "kind": "rect",
+              "w": 2,
+              "x": -129.10000000000082,
+              "y": -55
+            },
+            {
+              "color": "#ffc584",
+              "h": 55,
+              "kind": "rect",
+              "w": 2,
+              "x": -7.1000000000008185,
+              "y": -55
+            },
+            {
+              "color": "#ffc584",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -67.10000000000082,
+              "y": -62
+            }
+          ],
+          "box": [
+            633,
+            320,
+            139,
+            100
+          ],
+          "file": "legend-rocky-field-strike-sprites-v1.json",
+          "flip": false,
+          "h": 105,
+          "hover": 0,
+          "id": "legend-fontaine_rocky_avildsen",
+          "name": "ロッキー・アヴィルドセン",
+          "species": "field-scene-legend-rocky-field-strike",
+          "x": 574.1000000000008,
+          "y": 480
+        }
+      ],
+      "tick": 91
+    },
+    "warning": {
+      "camera": 202,
+      "label": "二度目の拳・二段の予告",
+      "move": "FD31",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5222222222222223,
+          "behind": [
+            {
+              "color": "#ffc58420",
+              "h": 48,
+              "kind": "rect",
+              "w": 240.0,
+              "x": -199.0,
+              "y": -48
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 242.0,
+              "x": -200.0,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 48,
+              "kind": "rect",
+              "w": 4,
+              "x": -200.0,
+              "y": -48
+            },
+            {
+              "color": "#17344c",
+              "h": 48,
+              "kind": "rect",
+              "w": 4,
+              "x": 38.0,
+              "y": -48
+            },
+            {
+              "color": "#ffc584",
+              "h": 3,
+              "kind": "rect",
+              "w": 240.0,
+              "x": -199.0,
+              "y": -6
+            },
+            {
+              "color": "#ffc584",
+              "h": 48,
+              "kind": "rect",
+              "w": 2,
+              "x": -199.0,
+              "y": -48
+            },
+            {
+              "color": "#ffc584",
+              "h": 48,
+              "kind": "rect",
+              "w": 2,
+              "x": 39.0,
+              "y": -48
+            },
+            {
+              "color": "#ffc584",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": -79.0,
+              "y": -55
+            },
+            {
+              "color": "#ffc58420",
+              "h": 55,
+              "kind": "rect",
+              "w": 124.0,
+              "x": -287.1000000000008,
+              "y": -55
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 126.0,
+              "x": -288.1000000000008,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 55,
+              "kind": "rect",
+              "w": 4,
+              "x": -288.1000000000008,
+              "y": -55
+            },
+            {
+              "color": "#17344c",
+              "h": 55,
+              "kind": "rect",
+              "w": 4,
+              "x": -166.10000000000082,
+              "y": -55
+            },
+            {
+              "color": "#ffc584",
+              "h": 3,
+              "kind": "rect",
+              "w": 124.0,
+              "x": -287.1000000000008,
+              "y": -6
+            },
+            {
+              "color": "#ffc584",
+              "h": 55,
+              "kind": "rect",
+              "w": 2,
+              "x": -287.1000000000008,
+              "y": -55
+            },
+            {
+              "color": "#ffc584",
+              "h": 55,
+              "kind": "rect",
+              "w": 2,
+              "x": -165.10000000000082,
+              "y": -55
+            },
+            {
+              "color": "#ffc584",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -225.10000000000082,
+              "y": -62
+            }
+          ],
+          "box": [
+            385,
+            328,
+            90,
+            92
+          ],
+          "file": "legend-rocky-field-brace-sprites-v1.json",
+          "flip": false,
+          "h": 97,
+          "hover": 0,
+          "id": "legend-fontaine_rocky_avildsen",
+          "name": "ロッキー・アヴィルドセン",
+          "species": "field-scene-legend-rocky-field-brace",
+          "x": 732.1000000000008,
+          "y": 480
+        }
+      ],
+      "tick": 27
+    }
+  },
   "ruin-serpent-field-pit": {
     "bomb-flight": {
       "camera": 341,
@@ -69105,6 +70285,301 @@
         }
       ],
       "tick": 111
+    }
+  },
+  "yseut-legend-court": {
+    "recovery": {
+      "camera": 222,
+      "label": "霜の二列・反撃の隙",
+      "move": "FD12",
+      "order": 2,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "box": [
+            397,
+            33,
+            70,
+            99
+          ],
+          "file": "legend-yseut-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 99,
+          "hover": 0,
+          "id": "legend-fontaine_yseut",
+          "name": "イゾルト",
+          "species": "field-scene-legend-yseut-field-brace",
+          "x": 589.7499999999994,
+          "y": 480
+        }
+      ],
+      "tick": 119
+    },
+    "second-strike": {
+      "camera": 222,
+      "label": "霜の二列・2段目の発動",
+      "move": "FD12",
+      "order": 1,
+      "parts": [
+        {
+          "anchorX": 0.6090225563909775,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 104,
+              "kind": "rect",
+              "w": 140.0,
+              "x": -184.75000000000057,
+              "y": -104
+            },
+            {
+              "color": "#a9dcff68",
+              "h": 104,
+              "kind": "rect",
+              "w": 140.0,
+              "x": -184.75000000000057,
+              "y": -104
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -185.75000000000057,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 104,
+              "kind": "rect",
+              "w": 4,
+              "x": -47.75000000000057,
+              "y": -104
+            },
+            {
+              "color": "#17344c",
+              "h": 104,
+              "kind": "rect",
+              "w": 4,
+              "x": -185.75000000000057,
+              "y": -104
+            },
+            {
+              "color": "#17344c",
+              "h": 4,
+              "kind": "rect",
+              "w": 140.0,
+              "x": -184.75000000000057,
+              "y": -104
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 140.0,
+              "x": -184.75000000000057,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 104,
+              "kind": "rect",
+              "w": 2,
+              "x": -46.75000000000057,
+              "y": -104
+            },
+            {
+              "color": "#a9dcff",
+              "h": 104,
+              "kind": "rect",
+              "w": 2,
+              "x": -184.75000000000057,
+              "y": -104
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -114.75000000000057,
+              "y": -111
+            }
+          ],
+          "box": [
+            639,
+            35,
+            133,
+            97
+          ],
+          "file": "legend-yseut-field-strike-sprites-v1.json",
+          "flip": true,
+          "h": 97,
+          "hover": 0,
+          "id": "legend-fontaine_yseut",
+          "name": "イゾルト",
+          "species": "field-scene-legend-yseut-field-strike",
+          "x": 589.7499999999994,
+          "y": 480
+        }
+      ],
+      "tick": 106
+    },
+    "warning": {
+      "camera": 222,
+      "label": "霜の二列・二段の予告",
+      "move": "FD12",
+      "order": 0,
+      "parts": [
+        {
+          "anchorX": 0.5,
+          "behind": [
+            {
+              "color": "#a9dcff20",
+              "h": 118,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -20.75000000000057,
+              "y": -118
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 138.0,
+              "x": -21.75000000000057,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 118,
+              "kind": "rect",
+              "w": 4,
+              "x": 112.24999999999943,
+              "y": -118
+            },
+            {
+              "color": "#17344c",
+              "h": 118,
+              "kind": "rect",
+              "w": 4,
+              "x": -21.75000000000057,
+              "y": -118
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 136.0,
+              "x": -20.75000000000057,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 118,
+              "kind": "rect",
+              "w": 2,
+              "x": 113.24999999999943,
+              "y": -118
+            },
+            {
+              "color": "#a9dcff",
+              "h": 118,
+              "kind": "rect",
+              "w": 2,
+              "x": -20.75000000000057,
+              "y": -118
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "1",
+              "x": 47.24999999999943,
+              "y": -125
+            },
+            {
+              "color": "#a9dcff20",
+              "h": 104,
+              "kind": "rect",
+              "w": 140.0,
+              "x": -184.75000000000057,
+              "y": -104
+            },
+            {
+              "color": "#17344c",
+              "h": 5,
+              "kind": "rect",
+              "w": 142.0,
+              "x": -185.75000000000057,
+              "y": -7
+            },
+            {
+              "color": "#17344c",
+              "h": 104,
+              "kind": "rect",
+              "w": 4,
+              "x": -47.75000000000057,
+              "y": -104
+            },
+            {
+              "color": "#17344c",
+              "h": 104,
+              "kind": "rect",
+              "w": 4,
+              "x": -185.75000000000057,
+              "y": -104
+            },
+            {
+              "color": "#a9dcff",
+              "h": 3,
+              "kind": "rect",
+              "w": 140.0,
+              "x": -184.75000000000057,
+              "y": -6
+            },
+            {
+              "color": "#a9dcff",
+              "h": 104,
+              "kind": "rect",
+              "w": 2,
+              "x": -46.75000000000057,
+              "y": -104
+            },
+            {
+              "color": "#a9dcff",
+              "h": 104,
+              "kind": "rect",
+              "w": 2,
+              "x": -184.75000000000057,
+              "y": -104
+            },
+            {
+              "color": "#a9dcff",
+              "kind": "text",
+              "size": 14,
+              "text": "2",
+              "x": -114.75000000000057,
+              "y": -111
+            }
+          ],
+          "box": [
+            397,
+            33,
+            70,
+            99
+          ],
+          "file": "legend-yseut-field-brace-sprites-v1.json",
+          "flip": true,
+          "h": 99,
+          "hover": 0,
+          "id": "legend-fontaine_yseut",
+          "name": "イゾルト",
+          "species": "field-scene-legend-yseut-field-brace",
+          "x": 589.7499999999994,
+          "y": 480
+        }
+      ],
+      "tick": 0
     }
   },
   "yumka-field-ravine": {
