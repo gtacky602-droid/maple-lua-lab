@@ -1,0 +1,110 @@
+{
+  "runtimeCommit": "51f36e61972cb0701bda4f1706374aa4f93ef3bb",
+  "scope": "Independent Chrome runs from the same earned Lv80 Fontaine arrival; no progress is added to the main save.",
+  "earnedSaveSha256": "344d6ed7d985c71593ffb4980d2d95da471b6e001561aeb1a46dfb3ff44045e6",
+  "parcelEscort": {
+    "source": "earned Lv80",
+    "sourceSha256": "344d6ed7d985c71593ffb4980d2d95da471b6e001561aeb1a46dfb3ff44045e6",
+    "startLevel": 80,
+    "samples": [
+      {
+        "mode": "sprite",
+        "tick": 17.850000000000268,
+        "cart": 1384.6999999999982,
+        "mark": 1384.6999999999982,
+        "calls": 52,
+        "pixel": [
+          255,
+          224,
+          129,
+          255
+        ]
+      },
+      {
+        "mode": "rect",
+        "tick": 17.850000000000268,
+        "cart": 1384.6999999999982,
+        "mark": 1384.6999999999982,
+        "calls": 6644,
+        "pixel": [
+          255,
+          224,
+          129,
+          255
+        ]
+      },
+      {
+        "mode": "h48c32",
+        "tick": 17.850000000000268,
+        "cart": 1384.6999999999982,
+        "mark": 1384.6999999999982,
+        "calls": 4062,
+        "pixel": [
+          255,
+          224,
+          129,
+          255
+        ]
+      },
+      {
+        "mode": "h32c16",
+        "tick": 17.850000000000268,
+        "cart": 1384.6999999999982,
+        "mark": 1384.6999999999982,
+        "calls": 1757,
+        "pixel": [
+          255,
+          224,
+          129,
+          255
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "simulanka": {
+    "bookDiscovery": true,
+    "frontBack": true,
+    "pageAfterReload": true,
+    "wrongBridgeFailed": true,
+    "safeReturn": true,
+    "lockedFoldsAfterReload": true,
+    "normalJumpAcross": true,
+    "guardsAndChest": true,
+    "souvenir": "boat",
+    "readbackAfterReload": true,
+    "twoWayShortcut": true,
+    "scene": {
+      "key": "paperValley",
+      "file": "paper-valley-background-v1.png",
+      "state": "ready"
+    },
+    "commands": {
+      "png": 18,
+      "standard": 5437,
+      "light": 1394
+    },
+    "firstReport": [
+      25500,
+      790,
+      2
+    ],
+    "secondReport": [
+      33400,
+      1060,
+      3
+    ],
+    "sourceSha256": "344d6ed7d985c71593ffb4980d2d95da471b6e001561aeb1a46dfb3ff44045e6",
+    "startLevel": 80,
+    "errors": []
+  },
+  "terrain": {
+    "sceneCount": 16,
+    "tiers": [
+      "source",
+      4096,
+      6144
+    ],
+    "verifiedIdenticalTo": "evidence/fontaine-terrain-scenes.json"
+  }
+}
