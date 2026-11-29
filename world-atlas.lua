@@ -452,7 +452,12 @@ return function(C, atlas)
  local function travel_itinerary(s,nodes,origin,target)
   if origin==target then return {status='here',stops={}} end
 
-  local function find(routeLevel,allowBlocked)
+  local function weeklyArena(id)
+   local point=positions[id]
+   return point and point.boss and point.boss.kind=='weekly'
+  end
+
+  local function find(routeLevel,allowBlocked,avoidWeekly)
    local gates=starting_gates(s,nodes[origin],routeLevel)
    local queue, previous={origin},{[origin]=false}
    -- A fresh boarding from the departure port has a new stop window.
@@ -466,6 +471,7 @@ return function(C, atlas)
      local edge=first and gates[candidate.to] and gates[candidate.to].edge or candidate
      local nextNode=nodes[edge.to]
      if nextNode and previous[edge.to]==nil
+       and (not avoidWeekly or edge.to==target or not weeklyArena(edge.to))
        and (first or not node.voyage or edge.to~=node.voyage.source) then
       local reason=C.atlasGateRestriction(s,id,edge,routeLevel,not first)
       local missed=first and edge.windowEnd and id==s.story.node and s.voyage
@@ -523,9 +529,23 @@ return function(C, atlas)
    end
    return {status=blocked and 'blocked' or 'ready',stops=stops,reason=blocked,afterTransfer=s.lift~=nil}
   end
+
+  local function preferFieldRoute(guide,routeLevel)
+   local point=positions[target]
+   if not (point and point.huntKind=='field') then return guide end
+   for index=1,#guide.stops-1 do
+    if weeklyArena(guide.stops[index].id) then
+     local alternate=find(routeLevel,false,true)
+     if alternate and #alternate.stops<=#guide.stops then return alternate end
+     break
+    end
+   end
+   return guide
+  end
+
   local currentLevel=s.progression.level
   local ready=find(currentLevel)
-  if ready then return ready end
+  if ready then return preferFieldRoute(ready,currentLevel) end
 
   -- Find the first level where a route opens under the current quest conditions.
   local highest=currentLevel
@@ -543,6 +563,7 @@ return function(C, atlas)
       low=level+1
      end
     end
+    guide=preferFieldRoute(guide,high)
     guide.requiredLevel=high
     guide.levelExpRemaining=C.expRemainingToLevel(s,high)
     return guide

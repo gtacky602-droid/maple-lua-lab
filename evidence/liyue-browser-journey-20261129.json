@@ -1,0 +1,780 @@
+{
+  "journeyRuntimeCommit": "a148d0b273139da86dbc94ea28f6fb0aabcc345c",
+  "sourceSha256": "ad7b16c1a574d1fbc4f2664df3d9581c22efa2e2953d09941863963c4f863fbf",
+  "destinationSha256": "8962caa964ab1705c9e119a749dd9e80966833e8a96281cde3847423b2642ce7",
+  "scope": "Earned Chrome Lv20 save, normal keyboard and UI actions. Built-in auto battle for hunting.",
+  "resumedAfterFailure": false,
+  "milestones": [
+    {
+      "id": "start",
+      "node": "liyue-harbor",
+      "luaSeconds": 0.48,
+      "level": 20,
+      "totalExp": 20692,
+      "questExp": 15482,
+      "killExp": 5210,
+      "kills": 553,
+      "returns": 0
+    },
+    {
+      "id": "liyue-market-delivery",
+      "node": "liyue-harbor",
+      "luaSeconds": 17.07,
+      "level": 22,
+      "totalExp": 31690,
+      "questExp": 26411,
+      "killExp": 5279,
+      "kills": 556,
+      "returns": 0
+    },
+    {
+      "id": "liyue-caravan-search",
+      "node": "liyue-harbor",
+      "luaSeconds": 35.88,
+      "level": 26,
+      "totalExp": 67247,
+      "questExp": 61646,
+      "killExp": 5601,
+      "kills": 564,
+      "returns": 0
+    },
+    {
+      "id": "liyue-market-opening",
+      "node": "liyue-harbor",
+      "luaSeconds": 62.33,
+      "level": 34,
+      "totalExp": 208137,
+      "questExp": 202349,
+      "killExp": 5788,
+      "kills": 567,
+      "returns": 0
+    },
+    {
+      "id": "beidou-join",
+      "node": "liyue-harbor",
+      "luaSeconds": 80.07,
+      "level": 34,
+      "totalExp": 212112,
+      "questExp": 206174,
+      "killExp": 5938,
+      "kills": 571,
+      "returns": 0
+    },
+    {
+      "id": "liyue-book-rescue",
+      "node": "liyue-harbor",
+      "luaSeconds": 115.1,
+      "level": 35,
+      "totalExp": 228735,
+      "questExp": 222617,
+      "killExp": 6118,
+      "kills": 583,
+      "returns": 0
+    },
+    {
+      "id": "liyue-hauling-shortcut",
+      "node": "liyue-harbor",
+      "luaSeconds": 133.48,
+      "level": 36,
+      "totalExp": 257147,
+      "questExp": 251029,
+      "killExp": 6118,
+      "kills": 583,
+      "returns": 0
+    },
+    {
+      "id": "inazuma-level-gate",
+      "node": "liyue-harbor",
+      "luaSeconds": 146.88,
+      "level": 36,
+      "totalExp": 257252,
+      "questExp": 251029,
+      "killExp": 6223,
+      "kills": 590,
+      "returns": 0
+    },
+    {
+      "id": "liyue-harbor-meal",
+      "node": "liyue-harbor",
+      "luaSeconds": 172.22,
+      "level": 37,
+      "totalExp": 265273,
+      "questExp": 258960,
+      "killExp": 6313,
+      "kills": 596,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "liyue-quarry-scree",
+      "luaSeconds": 182.5,
+      "level": 37,
+      "totalExp": 265273,
+      "questExp": 258960,
+      "killExp": 6313,
+      "kills": 596,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "liyue-quarry-scree",
+      "luaSeconds": 245.77,
+      "level": 37,
+      "totalExp": 276247,
+      "questExp": 258960,
+      "killExp": 17287,
+      "kills": 689,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-1",
+      "node": "liyue-harbor",
+      "luaSeconds": 257.68,
+      "level": 37,
+      "totalExp": 276601,
+      "questExp": 258960,
+      "killExp": 17641,
+      "kills": 692,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "liyue-quarry-scree",
+      "luaSeconds": 265.67,
+      "level": 37,
+      "totalExp": 276601,
+      "questExp": 258960,
+      "killExp": 17641,
+      "kills": 692,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "liyue-quarry-scree",
+      "luaSeconds": 336.43,
+      "level": 37,
+      "totalExp": 289699,
+      "questExp": 258960,
+      "killExp": 30739,
+      "kills": 803,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-2",
+      "node": "liyue-harbor",
+      "luaSeconds": 344.97,
+      "level": 37,
+      "totalExp": 290997,
+      "questExp": 258960,
+      "killExp": 32037,
+      "kills": 814,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "liyue-quarry-scree",
+      "luaSeconds": 352.85,
+      "level": 37,
+      "totalExp": 290997,
+      "questExp": 258960,
+      "killExp": 32037,
+      "kills": 814,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "liyue-quarry-scree",
+      "luaSeconds": 382.6,
+      "level": 38,
+      "totalExp": 296071,
+      "questExp": 258960,
+      "killExp": 37111,
+      "kills": 857,
+      "returns": 0
+    },
+    {
+      "id": "lv38",
+      "node": "liyue-harbor",
+      "luaSeconds": 388.08,
+      "level": 38,
+      "totalExp": 296307,
+      "questExp": 258960,
+      "killExp": 37347,
+      "kills": 859,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-7218",
+      "luaSeconds": 398.9,
+      "level": 38,
+      "totalExp": 296307,
+      "questExp": 258960,
+      "killExp": 37347,
+      "kills": 859,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-7218",
+      "luaSeconds": 468.65,
+      "level": 38,
+      "totalExp": 321297,
+      "questExp": 258960,
+      "killExp": 62337,
+      "kills": 961,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-4",
+      "node": "liyue-harbor",
+      "luaSeconds": 483.37,
+      "level": 38,
+      "totalExp": 322767,
+      "questExp": 258960,
+      "killExp": 63807,
+      "kills": 967,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-7218",
+      "luaSeconds": 494.37,
+      "level": 38,
+      "totalExp": 322767,
+      "questExp": 258960,
+      "killExp": 63807,
+      "kills": 967,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-7218",
+      "luaSeconds": 567.33,
+      "level": 39,
+      "totalExp": 345552,
+      "questExp": 258960,
+      "killExp": 86592,
+      "kills": 1060,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-5",
+      "node": "liyue-harbor",
+      "luaSeconds": 580.15,
+      "level": 39,
+      "totalExp": 346532,
+      "questExp": 258960,
+      "killExp": 87572,
+      "kills": 1064,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-7218",
+      "luaSeconds": 590.72,
+      "level": 39,
+      "totalExp": 346532,
+      "questExp": 258960,
+      "killExp": 87572,
+      "kills": 1064,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-7218",
+      "luaSeconds": 641.77,
+      "level": 39,
+      "totalExp": 362947,
+      "questExp": 258960,
+      "killExp": 103987,
+      "kills": 1131,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-6",
+      "node": "liyue-harbor",
+      "luaSeconds": 651.15,
+      "level": 39,
+      "totalExp": 363192,
+      "questExp": 258960,
+      "killExp": 104232,
+      "kills": 1132,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-7218",
+      "luaSeconds": 662.12,
+      "level": 39,
+      "totalExp": 363192,
+      "questExp": 258960,
+      "killExp": 104232,
+      "kills": 1132,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-7218",
+      "luaSeconds": 722.32,
+      "level": 40,
+      "totalExp": 383037,
+      "questExp": 258960,
+      "killExp": 124077,
+      "kills": 1213,
+      "returns": 0
+    },
+    {
+      "id": "lv40",
+      "node": "liyue-harbor",
+      "luaSeconds": 732.1,
+      "level": 40,
+      "totalExp": 383527,
+      "questExp": 258960,
+      "killExp": 124567,
+      "kills": 1215,
+      "returns": 0
+    },
+    {
+      "id": "inazuma-port",
+      "node": "inazuma-port",
+      "luaSeconds": 765.1,
+      "level": 40,
+      "totalExp": 383527,
+      "questExp": 258960,
+      "killExp": 124567,
+      "kills": 1215,
+      "returns": 0
+    }
+  ],
+  "quests": [
+    "liyue-market-delivery",
+    "liyue-caravan-search",
+    "liyue-market-opening",
+    "beidou-join",
+    "liyue-book-rescue",
+    "liyue-hauling-shortcut",
+    "liyue-harbor-meal"
+  ],
+  "hunting": {
+    "sorties": [
+      {
+        "site": "liyue-quarry-scree",
+        "kills": 93,
+        "exp": 10974,
+        "luaSeconds": 63.27
+      },
+      {
+        "site": "liyue-quarry-scree",
+        "kills": 111,
+        "exp": 13098,
+        "luaSeconds": 70.76
+      },
+      {
+        "site": "liyue-quarry-scree",
+        "kills": 43,
+        "exp": 5074,
+        "luaSeconds": 29.75
+      },
+      {
+        "site": "sites-hunt-7218",
+        "kills": 102,
+        "exp": 24990,
+        "luaSeconds": 69.75
+      },
+      {
+        "site": "sites-hunt-7218",
+        "kills": 93,
+        "exp": 22785,
+        "luaSeconds": 72.96
+      },
+      {
+        "site": "sites-hunt-7218",
+        "kills": 67,
+        "exp": 16415,
+        "luaSeconds": 51.05
+      },
+      {
+        "site": "sites-hunt-7218",
+        "kills": 81,
+        "exp": 19845,
+        "luaSeconds": 60.2
+      }
+    ],
+    "purchased": 0,
+    "eaten": 0
+  },
+  "guides": {
+    "liyue-quarry-scree-at-lv20": {
+      "status": "blocked",
+      "reason": "必要Lv34",
+      "stops": [
+        "liyue-wp-104",
+        "liyue-quarry-scree"
+      ]
+    },
+    "sites-hunt-7218": {
+      "status": "blocked",
+      "reason": "必要Lv38",
+      "stops": [
+        "childe-golden-house-arena",
+        "sites-hunt-7218"
+      ]
+    },
+    "liyue-quarry-scree": {
+      "status": "ready",
+      "stops": [
+        "liyue-wp-104",
+        "liyue-quarry-scree"
+      ]
+    },
+    "inazuma-port": {
+      "status": "ready",
+      "stops": [
+        "liyue-ferry",
+        "inazuma-port"
+      ]
+    }
+  },
+  "weapon": {
+    "id": "SW02",
+    "level": 1,
+    "cost": 80
+  },
+  "ferrySeconds": 30,
+  "wallMs": 794206,
+  "activityWallMs": {
+    "travel": 218986,
+    "combat": 558071,
+    "quest": 15674,
+    "gear": 1475
+  },
+  "cumulativeWallMs": 1423195,
+  "restored": true,
+  "firstInazumaQuestAvailable": true,
+  "errors": [],
+  "liyueOnlyTimingByScene": [
+    {
+      "band": 20,
+      "node": "liyue-harbor",
+      "label": "璃月・港の広場",
+      "milliseconds": {
+        "travel": 89746,
+        "combat": 5078,
+        "quest": 15624,
+        "gear": 1475
+      }
+    },
+    {
+      "band": 20,
+      "node": "liyue-loading-yard",
+      "label": "璃月・港外の仮置き場",
+      "milliseconds": {
+        "travel": 67,
+        "combat": 6800,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "liyue-river-trail",
+      "label": "璃月・川沿いの荷運び道",
+      "milliseconds": {
+        "travel": 551,
+        "combat": 9567,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "liyue-quarry-post",
+      "label": "璃月・石切り場の詰所",
+      "milliseconds": {
+        "travel": 11967,
+        "combat": 5850,
+        "quest": 17,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "liyue-quarry-storage",
+      "label": "璃月・奥の保管区画",
+      "milliseconds": {
+        "travel": 11451,
+        "combat": 8984,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "liyue-crux-wharf",
+      "label": "璃月・南十字の荷受け場",
+      "milliseconds": {
+        "travel": 1267,
+        "combat": 10717,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "liyue-field",
+      "label": "璃月・岩間の狩場",
+      "milliseconds": {
+        "travel": 2135,
+        "combat": 18017,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "liyue-book-camp",
+      "label": "璃月・石門裏の宝盗団の拠点",
+      "milliseconds": {
+        "travel": 6133,
+        "combat": 8234,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "liyue-cart-road",
+      "label": "璃月・港の荷車道",
+      "milliseconds": {
+        "travel": 3417,
+        "combat": 0,
+        "quest": 33,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "liyue-cliff-planks",
+      "label": "璃月・山腹の桟道",
+      "milliseconds": {
+        "travel": 4234,
+        "combat": 1816,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "liyue-wp-104",
+      "label": "璃月・港東の荷揚げ波止場",
+      "milliseconds": {
+        "travel": 36819,
+        "combat": 6267,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "liyue-quarry-scree",
+      "label": "璃月・港外の採石斜面",
+      "milliseconds": {
+        "travel": 4900,
+        "combat": 189460,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 20,
+      "node": "sites-hunt-7218",
+      "label": "港南の征討入口",
+      "milliseconds": {
+        "travel": 7699,
+        "combat": 280497,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "sites-hunt-7218",
+      "label": "港南の征討入口",
+      "milliseconds": {
+        "travel": 0,
+        "combat": 5601,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "liyue-wp-104",
+      "label": "璃月・港東の荷揚げ波止場",
+      "milliseconds": {
+        "travel": 3250,
+        "combat": 1183,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "liyue-harbor",
+      "label": "璃月・港の広場",
+      "milliseconds": {
+        "travel": 3885,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "liyue-ferry",
+      "label": "稲妻行き・船の甲板",
+      "milliseconds": {
+        "travel": 30385,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 40,
+      "node": "inazuma-port",
+      "label": "稲妻・離島の波止場",
+      "milliseconds": {
+        "travel": 1080,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    }
+  ],
+  "mealCombatSeparateBrowserRun": {
+    "source": "work/liyue-browser-journey/checkpoint-liyue-harbor-meal.json",
+    "site": "liyue-quarry-scree",
+    "purchaseMora": 45,
+    "stock": [
+      1,
+      2,
+      1
+    ],
+    "health": [
+      112,
+      140
+    ],
+    "errors": [],
+    "checkpointSha256": "e0a15c13497784214b4ac25b05a119a72a01b132807b7a3d7fb29266a059861f"
+  },
+  "luaClockComparison": {
+    "browserInputSeconds": 764.62,
+    "luaScriptInputSeconds": 767.62,
+    "interpretation": "Two runs using different input timing and equipment decisions."
+  },
+  "fieldGuideRegression": {
+    "policy": "Prefer an equally short route without an intermediate weekly arena for an ordinary field hunt.",
+    "originalLv37": {
+      "status": "blocked",
+      "reason": "必要Lv38",
+      "stops": [
+        "childe-golden-house-arena",
+        "sites-hunt-7218"
+      ]
+    },
+    "afterInChrome": {
+      "37": {
+        "file": "checkpoint-liyue-harbor-meal.json",
+        "status": "blocked",
+        "reason": "必要Lv38",
+        "stops": [
+          "liyue-wp-104",
+          "sites-hunt-7218"
+        ],
+        "journeys": []
+      },
+      "38": {
+        "file": "checkpoint-lv38.json",
+        "status": "ready",
+        "stops": [
+          "liyue-wp-104",
+          "sites-hunt-7218"
+        ],
+        "journeys": [
+          [
+            "liyue-harbor",
+            "liyue-wp-104",
+            "walk"
+          ],
+          [
+            "liyue-wp-104",
+            "sites-hunt-7218",
+            "walk"
+          ],
+          [
+            "sites-hunt-7218",
+            "liyue-wp-104",
+            "walk"
+          ],
+          [
+            "liyue-wp-104",
+            "liyue-harbor",
+            "walk"
+          ],
+          [
+            "liyue-harbor",
+            "childe-golden-house-arena",
+            "walk"
+          ],
+          [
+            "childe-golden-house-arena",
+            "sites-hunt-7218",
+            "raised"
+          ]
+        ]
+      }
+    },
+    "luaPasses": [
+      {
+        "source": "liyue-harbor",
+        "level": 37,
+        "stops": [
+          "liyue-wp-104",
+          "sites-hunt-7218"
+        ],
+        "status": "blocked"
+      },
+      {
+        "source": "liyue-harbor",
+        "level": 38,
+        "stops": [
+          "liyue-wp-104",
+          "sites-hunt-7218"
+        ],
+        "status": "ready"
+      },
+      {
+        "source": "childe-golden-house-arena",
+        "level": 38,
+        "stops": [
+          "sites-hunt-7218"
+        ],
+        "status": "ready"
+      }
+    ],
+    "activeAtlasFields": 979,
+    "activeBossesByKind": {
+      "normal": 63,
+      "weekly": 16,
+      "stygian": 7,
+      "legend": 56
+    },
+    "fieldStudioRuntime": "258 walking directions, 2 ferry directions, and two route-dependent quests passed",
+    "olderHuntSuite": {
+      "result": "pre-existing failure reproduced before and after",
+      "reason": "Four source approaches in sources/map-research/sites-geographic-fields.json no longer have huntLevels at those original host IDs."
+    }
+  }
+}
