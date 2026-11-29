@@ -1,0 +1,2711 @@
+{
+  "journeyRuntimeCommit": "51f36e61972cb0701bda4f1706374aa4f93ef3bb",
+  "scope": "Earned Chrome Lv80 save through three story quests, five local side quests and the Lv100 Natlan crossing via normal browser controls.",
+  "sourceSha256": "344d6ed7d985c71593ffb4980d2d95da471b6e001561aeb1a46dfb3ff44045e6",
+  "destinationSha256": "faffcc3342d239905bba2db25876182da9919fb0f9c67400f089217f49239f4c",
+  "milestones": [
+    {
+      "id": "start",
+      "node": "fontaine-hub",
+      "luaSeconds": 0.37,
+      "level": 80,
+      "totalExp": 10036868,
+      "questXp": 4977881,
+      "killExp": 5058987,
+      "kills": 4984,
+      "returns": 0
+    },
+    {
+      "id": "fontaine-moon-parcel",
+      "node": "fontaine-hub",
+      "luaSeconds": 47.05,
+      "level": 81,
+      "totalExp": 11370205,
+      "questXp": 6307766,
+      "killExp": 5062439,
+      "kills": 4986,
+      "returns": 0
+    },
+    {
+      "id": "fontaine-understage-crew",
+      "node": "fontaine-hub",
+      "luaSeconds": 108.43,
+      "level": 84,
+      "totalExp": 13295603,
+      "questXp": 8229712,
+      "killExp": 5065891,
+      "kills": 4988,
+      "returns": 0
+    },
+    {
+      "id": "fon-furina-cues",
+      "node": "fontaine-hub",
+      "luaSeconds": 128.45,
+      "level": 84,
+      "totalExp": 13905724,
+      "questXp": 8839833,
+      "killExp": 5065891,
+      "kills": 4988,
+      "returns": 0
+    },
+    {
+      "id": "fontaine-grand-finale",
+      "node": "fontaine-hub",
+      "luaSeconds": 179.16,
+      "level": 90,
+      "totalExp": 20480566,
+      "questXp": 15411223,
+      "killExp": 5069343,
+      "kills": 4991,
+      "returns": 0
+    },
+    {
+      "id": "fon-emilie-scent",
+      "node": "fontaine-hub",
+      "luaSeconds": 223.03,
+      "level": 91,
+      "totalExp": 20956900,
+      "questXp": 15876683,
+      "killExp": 5080217,
+      "kills": 4992,
+      "returns": 0
+    },
+    {
+      "id": "fon-navia-photo",
+      "node": "fontaine-hub",
+      "luaSeconds": 244.23,
+      "level": 91,
+      "totalExp": 21756643,
+      "questXp": 16676426,
+      "killExp": 5080217,
+      "kills": 4992,
+      "returns": 0
+    },
+    {
+      "id": "fon-lyney-magic",
+      "node": "fontaine-hub",
+      "luaSeconds": 297.33,
+      "level": 92,
+      "totalExp": 22785484,
+      "questXp": 17705267,
+      "killExp": 5080217,
+      "kills": 4992,
+      "returns": 0
+    },
+    {
+      "id": "fon-freminet-dive",
+      "node": "fontaine-hub",
+      "luaSeconds": 327.73,
+      "level": 93,
+      "totalExp": 24109052,
+      "questXp": 19028835,
+      "killExp": 5080217,
+      "kills": 4992,
+      "returns": 0
+    },
+    {
+      "id": "natlan-level-gate",
+      "node": "fontaine-hub",
+      "luaSeconds": 370.88,
+      "level": 93,
+      "totalExp": 24122515,
+      "questXp": 19028835,
+      "killExp": 5093680,
+      "kills": 4998,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 374.98,
+      "level": 93,
+      "totalExp": 24122515,
+      "questXp": 19028835,
+      "killExp": 5093680,
+      "kills": 4998,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 451.71,
+      "level": 93,
+      "totalExp": 24428515,
+      "questXp": 19028835,
+      "killExp": 5399680,
+      "kills": 5083,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-1",
+      "node": "fontaine-hub",
+      "luaSeconds": 456,
+      "level": 93,
+      "totalExp": 24428515,
+      "questXp": 19028835,
+      "killExp": 5399680,
+      "kills": 5083,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 459.91,
+      "level": 93,
+      "totalExp": 24428515,
+      "questXp": 19028835,
+      "killExp": 5399680,
+      "kills": 5083,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 527.58,
+      "level": 93,
+      "totalExp": 24712915,
+      "questXp": 19028835,
+      "killExp": 5684080,
+      "kills": 5162,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-2",
+      "node": "fontaine-hub",
+      "luaSeconds": 534.88,
+      "level": 93,
+      "totalExp": 24716515,
+      "questXp": 19028835,
+      "killExp": 5687680,
+      "kills": 5163,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 537.98,
+      "level": 93,
+      "totalExp": 24716515,
+      "questXp": 19028835,
+      "killExp": 5687680,
+      "kills": 5163,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 614.66,
+      "level": 93,
+      "totalExp": 24997315,
+      "questXp": 19028835,
+      "killExp": 5968480,
+      "kills": 5241,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-3",
+      "node": "fontaine-hub",
+      "luaSeconds": 619.6,
+      "level": 93,
+      "totalExp": 24997315,
+      "questXp": 19028835,
+      "killExp": 5968480,
+      "kills": 5241,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 622.81,
+      "level": 93,
+      "totalExp": 24997315,
+      "questXp": 19028835,
+      "killExp": 5968480,
+      "kills": 5241,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 690.66,
+      "level": 93,
+      "totalExp": 25281715,
+      "questXp": 19028835,
+      "killExp": 6252880,
+      "kills": 5320,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-4",
+      "node": "fontaine-hub",
+      "luaSeconds": 697.86,
+      "level": 93,
+      "totalExp": 25281715,
+      "questXp": 19028835,
+      "killExp": 6252880,
+      "kills": 5320,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 701.36,
+      "level": 93,
+      "totalExp": 25281715,
+      "questXp": 19028835,
+      "killExp": 6252880,
+      "kills": 5320,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 770.05,
+      "level": 94,
+      "totalExp": 25576915,
+      "questXp": 19028835,
+      "killExp": 6548080,
+      "kills": 5402,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-5",
+      "node": "fontaine-hub",
+      "luaSeconds": 774.28,
+      "level": 94,
+      "totalExp": 25594915,
+      "questXp": 19028835,
+      "killExp": 6566080,
+      "kills": 5407,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 777.75,
+      "level": 94,
+      "totalExp": 25594915,
+      "questXp": 19028835,
+      "killExp": 6566080,
+      "kills": 5407,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 854.7,
+      "level": 94,
+      "totalExp": 25879315,
+      "questXp": 19028835,
+      "killExp": 6850480,
+      "kills": 5486,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-6",
+      "node": "fontaine-hub",
+      "luaSeconds": 859.21,
+      "level": 94,
+      "totalExp": 25886515,
+      "questXp": 19028835,
+      "killExp": 6857680,
+      "kills": 5488,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 862.51,
+      "level": 94,
+      "totalExp": 25886515,
+      "questXp": 19028835,
+      "killExp": 6857680,
+      "kills": 5488,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 919.35,
+      "level": 94,
+      "totalExp": 26098915,
+      "questXp": 19028835,
+      "killExp": 7070080,
+      "kills": 5547,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-7",
+      "node": "fontaine-hub",
+      "luaSeconds": 924.58,
+      "level": 94,
+      "totalExp": 26098915,
+      "questXp": 19028835,
+      "killExp": 7070080,
+      "kills": 5547,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 928.08,
+      "level": 94,
+      "totalExp": 26098915,
+      "questXp": 19028835,
+      "killExp": 7070080,
+      "kills": 5547,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 995.71,
+      "level": 94,
+      "totalExp": 26365315,
+      "questXp": 19028835,
+      "killExp": 7336480,
+      "kills": 5621,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-8",
+      "node": "fontaine-hub",
+      "luaSeconds": 1006.13,
+      "level": 94,
+      "totalExp": 26383315,
+      "questXp": 19028835,
+      "killExp": 7354480,
+      "kills": 5626,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 1009.53,
+      "level": 94,
+      "totalExp": 26383315,
+      "questXp": 19028835,
+      "killExp": 7354480,
+      "kills": 5626,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 1086.68,
+      "level": 94,
+      "totalExp": 26721715,
+      "questXp": 19028835,
+      "killExp": 7692880,
+      "kills": 5720,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-9",
+      "node": "fontaine-hub",
+      "luaSeconds": 1097.11,
+      "level": 94,
+      "totalExp": 26739715,
+      "questXp": 19028835,
+      "killExp": 7710880,
+      "kills": 5725,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 1100.96,
+      "level": 94,
+      "totalExp": 26739715,
+      "questXp": 19028835,
+      "killExp": 7710880,
+      "kills": 5725,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 1177.96,
+      "level": 94,
+      "totalExp": 27031315,
+      "questXp": 19028835,
+      "killExp": 8002480,
+      "kills": 5806,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-10",
+      "node": "fontaine-hub",
+      "luaSeconds": 1183.16,
+      "level": 94,
+      "totalExp": 27031315,
+      "questXp": 19028835,
+      "killExp": 8002480,
+      "kills": 5806,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 1186.55,
+      "level": 94,
+      "totalExp": 27031315,
+      "questXp": 19028835,
+      "killExp": 8002480,
+      "kills": 5806,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-bank",
+      "luaSeconds": 1215.06,
+      "level": 95,
+      "totalExp": 27135715,
+      "questXp": 19028835,
+      "killExp": 8106880,
+      "kills": 5835,
+      "returns": 0
+    },
+    {
+      "id": "lv95",
+      "node": "fontaine-hub",
+      "luaSeconds": 1222.25,
+      "level": 95,
+      "totalExp": 27139315,
+      "questXp": 19028835,
+      "killExp": 8110480,
+      "kills": 5836,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1248.45,
+      "level": 95,
+      "totalExp": 27139315,
+      "questXp": 19028835,
+      "killExp": 8110480,
+      "kills": 5836,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1325.75,
+      "level": 95,
+      "totalExp": 27565367,
+      "questXp": 19028835,
+      "killExp": 8536532,
+      "kills": 5928,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-12",
+      "node": "fontaine-hub",
+      "luaSeconds": 1330.13,
+      "level": 95,
+      "totalExp": 27569998,
+      "questXp": 19028835,
+      "killExp": 8541163,
+      "kills": 5929,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1334.4,
+      "level": 95,
+      "totalExp": 27569998,
+      "questXp": 19028835,
+      "killExp": 8541163,
+      "kills": 5929,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1399.66,
+      "level": 95,
+      "totalExp": 27908061,
+      "questXp": 19028835,
+      "killExp": 8879226,
+      "kills": 6002,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-13",
+      "node": "fontaine-hub",
+      "luaSeconds": 1408.58,
+      "level": 95,
+      "totalExp": 27912692,
+      "questXp": 19028835,
+      "killExp": 8883857,
+      "kills": 6003,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1412.58,
+      "level": 95,
+      "totalExp": 27912692,
+      "questXp": 19028835,
+      "killExp": 8883857,
+      "kills": 6003,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1489.5,
+      "level": 95,
+      "totalExp": 28269279,
+      "questXp": 19028835,
+      "killExp": 9240444,
+      "kills": 6080,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-14",
+      "node": "fontaine-hub",
+      "luaSeconds": 1499.51,
+      "level": 95,
+      "totalExp": 28306327,
+      "questXp": 19028835,
+      "killExp": 9277492,
+      "kills": 6088,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1503.2,
+      "level": 95,
+      "totalExp": 28306327,
+      "questXp": 19028835,
+      "killExp": 9277492,
+      "kills": 6088,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1579.95,
+      "level": 95,
+      "totalExp": 28644390,
+      "questXp": 19028835,
+      "killExp": 9615555,
+      "kills": 6161,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-15",
+      "node": "fontaine-hub",
+      "luaSeconds": 1590.73,
+      "level": 95,
+      "totalExp": 28644390,
+      "questXp": 19028835,
+      "killExp": 9615555,
+      "kills": 6161,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1594.36,
+      "level": 95,
+      "totalExp": 28644390,
+      "questXp": 19028835,
+      "killExp": 9615555,
+      "kills": 6161,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1671.4,
+      "level": 96,
+      "totalExp": 29061180,
+      "questXp": 19028835,
+      "killExp": 10032345,
+      "kills": 6251,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-16",
+      "node": "fontaine-hub",
+      "luaSeconds": 1675.8,
+      "level": 96,
+      "totalExp": 29075073,
+      "questXp": 19028835,
+      "killExp": 10046238,
+      "kills": 6254,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1679.85,
+      "level": 96,
+      "totalExp": 29075073,
+      "questXp": 19028835,
+      "killExp": 10046238,
+      "kills": 6254,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1756.9,
+      "level": 96,
+      "totalExp": 29403874,
+      "questXp": 19028835,
+      "killExp": 10375039,
+      "kills": 6325,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-17",
+      "node": "fontaine-hub",
+      "luaSeconds": 1766.16,
+      "level": 96,
+      "totalExp": 29403874,
+      "questXp": 19028835,
+      "killExp": 10375039,
+      "kills": 6325,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1769.95,
+      "level": 96,
+      "totalExp": 29403874,
+      "questXp": 19028835,
+      "killExp": 10375039,
+      "kills": 6325,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1836.76,
+      "level": 96,
+      "totalExp": 29741937,
+      "questXp": 19028835,
+      "killExp": 10713102,
+      "kills": 6398,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-18",
+      "node": "fontaine-hub",
+      "luaSeconds": 1846.41,
+      "level": 96,
+      "totalExp": 29741937,
+      "questXp": 19028835,
+      "killExp": 10713102,
+      "kills": 6398,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1850,
+      "level": 96,
+      "totalExp": 29741937,
+      "questXp": 19028835,
+      "killExp": 10713102,
+      "kills": 6398,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1924.1,
+      "level": 96,
+      "totalExp": 30117048,
+      "questXp": 19028835,
+      "killExp": 11088213,
+      "kills": 6479,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-19",
+      "node": "fontaine-hub",
+      "luaSeconds": 1934.3,
+      "level": 96,
+      "totalExp": 30140203,
+      "questXp": 19028835,
+      "killExp": 11111368,
+      "kills": 6484,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 1937.61,
+      "level": 96,
+      "totalExp": 30140203,
+      "questXp": 19028835,
+      "killExp": 11111368,
+      "kills": 6484,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2010.53,
+      "level": 96,
+      "totalExp": 30455111,
+      "questXp": 19028835,
+      "killExp": 11426276,
+      "kills": 6552,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-20",
+      "node": "fontaine-hub",
+      "luaSeconds": 2014.61,
+      "level": 96,
+      "totalExp": 30459742,
+      "questXp": 19028835,
+      "killExp": 11430907,
+      "kills": 6553,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2018.18,
+      "level": 96,
+      "totalExp": 30459742,
+      "questXp": 19028835,
+      "killExp": 11430907,
+      "kills": 6553,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2094.78,
+      "level": 96,
+      "totalExp": 30876532,
+      "questXp": 19028835,
+      "killExp": 11847697,
+      "kills": 6643,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-21",
+      "node": "fontaine-hub",
+      "luaSeconds": 2104.95,
+      "level": 96,
+      "totalExp": 30885794,
+      "questXp": 19028835,
+      "killExp": 11856959,
+      "kills": 6645,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2108.73,
+      "level": 96,
+      "totalExp": 30885794,
+      "questXp": 19028835,
+      "killExp": 11856959,
+      "kills": 6645,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2185.65,
+      "level": 97,
+      "totalExp": 31265536,
+      "questXp": 19028835,
+      "killExp": 12236701,
+      "kills": 6727,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-22",
+      "node": "fontaine-hub",
+      "luaSeconds": 2194.13,
+      "level": 97,
+      "totalExp": 31270167,
+      "questXp": 19028835,
+      "killExp": 12241332,
+      "kills": 6728,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2198.3,
+      "level": 97,
+      "totalExp": 31270167,
+      "questXp": 19028835,
+      "killExp": 12241332,
+      "kills": 6728,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2253.71,
+      "level": 97,
+      "totalExp": 31515610,
+      "questXp": 19028835,
+      "killExp": 12486775,
+      "kills": 6781,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-23",
+      "node": "fontaine-hub",
+      "luaSeconds": 2265.05,
+      "level": 97,
+      "totalExp": 31515610,
+      "questXp": 19028835,
+      "killExp": 12486775,
+      "kills": 6781,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2269.35,
+      "level": 97,
+      "totalExp": 31515610,
+      "questXp": 19028835,
+      "killExp": 12486775,
+      "kills": 6781,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2346.45,
+      "level": 97,
+      "totalExp": 31913876,
+      "questXp": 19028835,
+      "killExp": 12885041,
+      "kills": 6867,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-24",
+      "node": "fontaine-hub",
+      "luaSeconds": 2352.91,
+      "level": 97,
+      "totalExp": 31913876,
+      "questXp": 19028835,
+      "killExp": 12885041,
+      "kills": 6867,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2356.71,
+      "level": 97,
+      "totalExp": 31913876,
+      "questXp": 19028835,
+      "killExp": 12885041,
+      "kills": 6867,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2420.61,
+      "level": 97,
+      "totalExp": 32238046,
+      "questXp": 19028835,
+      "killExp": 13209211,
+      "kills": 6937,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-25",
+      "node": "fontaine-hub",
+      "luaSeconds": 2432.01,
+      "level": 97,
+      "totalExp": 32256570,
+      "questXp": 19028835,
+      "killExp": 13227735,
+      "kills": 6941,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2436.23,
+      "level": 97,
+      "totalExp": 32256570,
+      "questXp": 19028835,
+      "killExp": 13227735,
+      "kills": 6941,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2496.41,
+      "level": 97,
+      "totalExp": 32529799,
+      "questXp": 19028835,
+      "killExp": 13500964,
+      "kills": 7000,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-26",
+      "node": "fontaine-hub",
+      "luaSeconds": 2500.36,
+      "level": 97,
+      "totalExp": 32529799,
+      "questXp": 19028835,
+      "killExp": 13500964,
+      "kills": 7000,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2504.8,
+      "level": 97,
+      "totalExp": 32529799,
+      "questXp": 19028835,
+      "killExp": 13500964,
+      "kills": 7000,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2577.5,
+      "level": 97,
+      "totalExp": 32867862,
+      "questXp": 19028835,
+      "killExp": 13839027,
+      "kills": 7073,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-27",
+      "node": "fontaine-hub",
+      "luaSeconds": 2587.65,
+      "level": 97,
+      "totalExp": 32867862,
+      "questXp": 19028835,
+      "killExp": 13839027,
+      "kills": 7073,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2591.5,
+      "level": 97,
+      "totalExp": 32867862,
+      "questXp": 19028835,
+      "killExp": 13839027,
+      "kills": 7073,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2663.73,
+      "level": 98,
+      "totalExp": 33238342,
+      "questXp": 19028835,
+      "killExp": 14209507,
+      "kills": 7153,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-28",
+      "node": "fontaine-hub",
+      "luaSeconds": 2667.51,
+      "level": 98,
+      "totalExp": 33238342,
+      "questXp": 19028835,
+      "killExp": 14209507,
+      "kills": 7153,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2671.2,
+      "level": 98,
+      "totalExp": 33238342,
+      "questXp": 19028835,
+      "killExp": 14209507,
+      "kills": 7153,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2744.65,
+      "level": 98,
+      "totalExp": 33594929,
+      "questXp": 19028835,
+      "killExp": 14566094,
+      "kills": 7230,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-29",
+      "node": "fontaine-hub",
+      "luaSeconds": 2755.66,
+      "level": 98,
+      "totalExp": 33599560,
+      "questXp": 19028835,
+      "killExp": 14570725,
+      "kills": 7231,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2759.43,
+      "level": 98,
+      "totalExp": 33599560,
+      "questXp": 19028835,
+      "killExp": 14570725,
+      "kills": 7231,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2827.15,
+      "level": 98,
+      "totalExp": 33932992,
+      "questXp": 19028835,
+      "killExp": 14904157,
+      "kills": 7303,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-30",
+      "node": "fontaine-hub",
+      "luaSeconds": 2831.45,
+      "level": 98,
+      "totalExp": 33932992,
+      "questXp": 19028835,
+      "killExp": 14904157,
+      "kills": 7303,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2835.63,
+      "level": 98,
+      "totalExp": 33932992,
+      "questXp": 19028835,
+      "killExp": 14904157,
+      "kills": 7303,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2912.96,
+      "level": 98,
+      "totalExp": 34335889,
+      "questXp": 19028835,
+      "killExp": 15307054,
+      "kills": 7390,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-31",
+      "node": "fontaine-hub",
+      "luaSeconds": 2918.41,
+      "level": 98,
+      "totalExp": 34363675,
+      "questXp": 19028835,
+      "killExp": 15334840,
+      "kills": 7396,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2922.43,
+      "level": 98,
+      "totalExp": 34363675,
+      "questXp": 19028835,
+      "killExp": 15334840,
+      "kills": 7396,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 2999.51,
+      "level": 98,
+      "totalExp": 34711000,
+      "questXp": 19028835,
+      "killExp": 15682165,
+      "kills": 7471,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-32",
+      "node": "fontaine-hub",
+      "luaSeconds": 3004.9,
+      "level": 98,
+      "totalExp": 34711000,
+      "questXp": 19028835,
+      "killExp": 15682165,
+      "kills": 7471,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 3008.48,
+      "level": 98,
+      "totalExp": 34711000,
+      "questXp": 19028835,
+      "killExp": 15682165,
+      "kills": 7471,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 3085.41,
+      "level": 98,
+      "totalExp": 35109266,
+      "questXp": 19028835,
+      "killExp": 16080431,
+      "kills": 7557,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-33",
+      "node": "fontaine-hub",
+      "luaSeconds": 3091.53,
+      "level": 98,
+      "totalExp": 35137052,
+      "questXp": 19028835,
+      "killExp": 16108217,
+      "kills": 7563,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 3095.18,
+      "level": 98,
+      "totalExp": 35137052,
+      "questXp": 19028835,
+      "killExp": 16108217,
+      "kills": 7563,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "fontaine-beryl-foothills",
+      "luaSeconds": 3120.18,
+      "level": 99,
+      "totalExp": 35238934,
+      "questXp": 19028835,
+      "killExp": 16210099,
+      "kills": 7585,
+      "returns": 0
+    },
+    {
+      "id": "lv99",
+      "node": "fontaine-hub",
+      "luaSeconds": 3125.83,
+      "level": 99,
+      "totalExp": 35248196,
+      "questXp": 19028835,
+      "killExp": 16219361,
+      "kills": 7587,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-50034",
+      "luaSeconds": 3132.43,
+      "level": 99,
+      "totalExp": 35248196,
+      "questXp": 19028835,
+      "killExp": 16219361,
+      "kills": 7587,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-50034",
+      "luaSeconds": 3208.9,
+      "level": 99,
+      "totalExp": 35760498,
+      "questXp": 19028835,
+      "killExp": 16731663,
+      "kills": 7673,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-35",
+      "node": "fontaine-hub",
+      "luaSeconds": 3215.81,
+      "level": 99,
+      "totalExp": 35772412,
+      "questXp": 19028835,
+      "killExp": 16743577,
+      "kills": 7675,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-50034",
+      "luaSeconds": 3221.2,
+      "level": 99,
+      "totalExp": 35772412,
+      "questXp": 19028835,
+      "killExp": 16743577,
+      "kills": 7675,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-50034",
+      "luaSeconds": 3297.68,
+      "level": 99,
+      "totalExp": 36260886,
+      "questXp": 19028835,
+      "killExp": 17232051,
+      "kills": 7757,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-36",
+      "node": "fontaine-hub",
+      "luaSeconds": 3302.48,
+      "level": 99,
+      "totalExp": 36272800,
+      "questXp": 19028835,
+      "killExp": 17243965,
+      "kills": 7759,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-50034",
+      "luaSeconds": 3307.93,
+      "level": 99,
+      "totalExp": 36272800,
+      "questXp": 19028835,
+      "killExp": 17243965,
+      "kills": 7759,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-50034",
+      "luaSeconds": 3384.91,
+      "level": 99,
+      "totalExp": 36779145,
+      "questXp": 19028835,
+      "killExp": 17750310,
+      "kills": 7844,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-37",
+      "node": "fontaine-hub",
+      "luaSeconds": 3391.68,
+      "level": 99,
+      "totalExp": 36797016,
+      "questXp": 19028835,
+      "killExp": 17768181,
+      "kills": 7847,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-50034",
+      "luaSeconds": 3397.31,
+      "level": 99,
+      "totalExp": 36797016,
+      "questXp": 19028835,
+      "killExp": 17768181,
+      "kills": 7847,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-50034",
+      "luaSeconds": 3443.16,
+      "level": 99,
+      "totalExp": 37100823,
+      "questXp": 19028835,
+      "killExp": 18071988,
+      "kills": 7898,
+      "returns": 0
+    },
+    {
+      "id": "hunt-return-38",
+      "node": "fontaine-hub",
+      "luaSeconds": 3450.53,
+      "level": 99,
+      "totalExp": 37118694,
+      "questXp": 19028835,
+      "killExp": 18089859,
+      "kills": 7901,
+      "returns": 0
+    },
+    {
+      "id": "hunt-start",
+      "node": "sites-hunt-50034",
+      "luaSeconds": 3456.46,
+      "level": 99,
+      "totalExp": 37118694,
+      "questXp": 19028835,
+      "killExp": 18089859,
+      "kills": 7901,
+      "returns": 0
+    },
+    {
+      "id": "hunt-stop",
+      "node": "sites-hunt-50034",
+      "luaSeconds": 3527.98,
+      "level": 100,
+      "totalExp": 37619082,
+      "questXp": 19028835,
+      "killExp": 18590247,
+      "kills": 7985,
+      "returns": 0
+    },
+    {
+      "id": "lv100",
+      "node": "fontaine-hub",
+      "luaSeconds": 3535.25,
+      "level": 100,
+      "totalExp": 37660781,
+      "questXp": 19028835,
+      "killExp": 18631946,
+      "kills": 7992,
+      "returns": 0
+    },
+    {
+      "id": "natlan-hub",
+      "node": "natlan-hub",
+      "luaSeconds": 3556.01,
+      "level": 100,
+      "totalExp": 37679374,
+      "questXp": 19028835,
+      "killExp": 18650539,
+      "kills": 7997,
+      "returns": 0
+    }
+  ],
+  "quests": [
+    "fontaine-moon-parcel",
+    "fontaine-understage-crew",
+    "fon-furina-cues",
+    "fontaine-grand-finale",
+    "fon-emilie-scent",
+    "fon-navia-photo",
+    "fon-lyney-magic",
+    "fon-freminet-dive"
+  ],
+  "carried": [
+    "inazuma-torii-maze",
+    "liyue-book-rescue",
+    "sum-nahida-map",
+    "sum-kaveh-model",
+    "mond-bennett-cave",
+    "beidou-join",
+    "sum-fungus-visitors",
+    "inazuma-lantern-contest",
+    "ina-walking-teahouse",
+    "sumeru-leaf-crossing",
+    "ina-itto-three-games",
+    "ayaka-join",
+    "liyue-harbor-meal",
+    "mond-old-trail",
+    "sum-collei-guide",
+    "sum-wanderer-observation",
+    "sum-mapped-north-quay",
+    "sumeru-observatory-map",
+    "liyue-caravan-search",
+    "liyue-market-opening",
+    "mond-rest-stop",
+    "inazuma-moving-lantern",
+    "mond-watchtower-clear",
+    "liyue-hauling-shortcut",
+    "mond-windmill",
+    "ina-window-fireworks",
+    "liyue-market-delivery",
+    "ina-sayu-quiet-route",
+    "sumeru-forest-levels",
+    "amber-join"
+  ],
+  "level": 100,
+  "wallMs": 3684181,
+  "activityWallMs": {
+    "travel": 650335,
+    "combat": 3017444,
+    "quest": 16402,
+    "gear": 0
+  },
+  "cumulativeWallMs": 9652194,
+  "bands": [
+    1,
+    20,
+    40,
+    60,
+    80,
+    100
+  ],
+  "resumed": true,
+  "restored": true,
+  "nextQuest": "natlan-ridge-flag",
+  "hunts": [
+    {
+      "site": "fontaine-beryl-bank",
+      "kills": 85,
+      "exp": 306000,
+      "luaSeconds": 76.73
+    },
+    {
+      "site": "fontaine-beryl-bank",
+      "kills": 79,
+      "exp": 284400,
+      "luaSeconds": 67.67
+    },
+    {
+      "site": "fontaine-beryl-bank",
+      "kills": 78,
+      "exp": 280800,
+      "luaSeconds": 76.68
+    },
+    {
+      "site": "fontaine-beryl-bank",
+      "kills": 79,
+      "exp": 284400,
+      "luaSeconds": 67.85
+    },
+    {
+      "site": "fontaine-beryl-bank",
+      "kills": 82,
+      "exp": 295200,
+      "luaSeconds": 68.69
+    },
+    {
+      "site": "fontaine-beryl-bank",
+      "kills": 79,
+      "exp": 284400,
+      "luaSeconds": 76.95
+    },
+    {
+      "site": "fontaine-beryl-bank",
+      "kills": 59,
+      "exp": 212400,
+      "luaSeconds": 56.84
+    },
+    {
+      "site": "fontaine-beryl-bank",
+      "kills": 74,
+      "exp": 266400,
+      "luaSeconds": 67.63
+    },
+    {
+      "site": "fontaine-beryl-bank",
+      "kills": 94,
+      "exp": 338400,
+      "luaSeconds": 77.15
+    },
+    {
+      "site": "fontaine-beryl-bank",
+      "kills": 81,
+      "exp": 291600,
+      "luaSeconds": 77
+    },
+    {
+      "site": "fontaine-beryl-bank",
+      "kills": 29,
+      "exp": 104400,
+      "luaSeconds": 28.51
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 92,
+      "exp": 426052,
+      "luaSeconds": 77.3
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 73,
+      "exp": 338063,
+      "luaSeconds": 65.26
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 77,
+      "exp": 356587,
+      "luaSeconds": 76.92
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 73,
+      "exp": 338063,
+      "luaSeconds": 76.75
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 90,
+      "exp": 416790,
+      "luaSeconds": 77.04
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 71,
+      "exp": 328801,
+      "luaSeconds": 77.05
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 73,
+      "exp": 338063,
+      "luaSeconds": 66.81
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 81,
+      "exp": 375111,
+      "luaSeconds": 74.1
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 68,
+      "exp": 314908,
+      "luaSeconds": 72.92
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 90,
+      "exp": 416790,
+      "luaSeconds": 76.6
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 82,
+      "exp": 379742,
+      "luaSeconds": 76.92
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 53,
+      "exp": 245443,
+      "luaSeconds": 55.41
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 86,
+      "exp": 398266,
+      "luaSeconds": 77.1
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 70,
+      "exp": 324170,
+      "luaSeconds": 63.9
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 59,
+      "exp": 273229,
+      "luaSeconds": 60.18
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 73,
+      "exp": 338063,
+      "luaSeconds": 72.7
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 80,
+      "exp": 370480,
+      "luaSeconds": 72.23
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 77,
+      "exp": 356587,
+      "luaSeconds": 73.45
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 72,
+      "exp": 333432,
+      "luaSeconds": 67.72
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 87,
+      "exp": 402897,
+      "luaSeconds": 77.33
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 75,
+      "exp": 347325,
+      "luaSeconds": 77.08
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 86,
+      "exp": 398266,
+      "luaSeconds": 76.93
+    },
+    {
+      "site": "fontaine-beryl-foothills",
+      "kills": 22,
+      "exp": 101882,
+      "luaSeconds": 25
+    },
+    {
+      "site": "sites-hunt-50034",
+      "kills": 86,
+      "exp": 512302,
+      "luaSeconds": 76.47
+    },
+    {
+      "site": "sites-hunt-50034",
+      "kills": 82,
+      "exp": 488474,
+      "luaSeconds": 76.48
+    },
+    {
+      "site": "sites-hunt-50034",
+      "kills": 85,
+      "exp": 506345,
+      "luaSeconds": 76.98
+    },
+    {
+      "site": "sites-hunt-50034",
+      "kills": 51,
+      "exp": 303807,
+      "luaSeconds": 45.85
+    },
+    {
+      "site": "sites-hunt-50034",
+      "kills": 84,
+      "exp": 500388,
+      "luaSeconds": 71.52
+    }
+  ],
+  "guides": {
+    "fon-wp-50035": {
+      "status": "ready",
+      "stops": [
+        [
+          "fontaine-hub",
+          "walk"
+        ],
+        [
+          "fon-wp-50053",
+          "walk"
+        ],
+        [
+          "fon-wp-50041",
+          "boat"
+        ],
+        [
+          "fon-wp-50039",
+          "walk"
+        ],
+        [
+          "fon-wp-50038",
+          "walk"
+        ],
+        [
+          "fon-wp-50037",
+          "walk"
+        ],
+        [
+          "fon-wp-50035",
+          "walk"
+        ]
+      ]
+    },
+    "fontaine-beryl-bank-before-hunt": {
+      "status": "ready",
+      "stops": [
+        [
+          "fontaine-beryl-bank",
+          "walk"
+        ]
+      ]
+    },
+    "fontaine-beryl-foothills-before-hunt": {
+      "status": "blocked",
+      "reason": "必要Lv95",
+      "stops": [
+        [
+          "fon-wp-50037",
+          "walk"
+        ],
+        [
+          "sites-corridor-beryl-ledge",
+          "walk"
+        ],
+        [
+          "fon-wp-50036",
+          "walk"
+        ],
+        [
+          "fontaine-beryl-foothills",
+          "walk"
+        ]
+      ]
+    },
+    "sites-hunt-50034-before-hunt": {
+      "status": "blocked",
+      "reason": "必要Lv99",
+      "stops": [
+        [
+          "sites-hunt-50034",
+          "walk"
+        ]
+      ]
+    },
+    "fon-wp-50036": {
+      "status": "ready",
+      "stops": [
+        [
+          "fon-wp-50053",
+          "walk"
+        ],
+        [
+          "fon-wp-50041",
+          "boat"
+        ],
+        [
+          "fon-wp-50042",
+          "walk"
+        ],
+        [
+          "fon-wp-50040",
+          "walk"
+        ],
+        [
+          "fon-wp-50036",
+          "walk"
+        ]
+      ]
+    },
+    "natlan-hub": {
+      "status": "ready",
+      "stops": [
+        [
+          "fontaine-field",
+          "walk"
+        ],
+        [
+          "natlan-entry",
+          "walk"
+        ],
+        [
+          "natlan-hub",
+          "walk"
+        ]
+      ]
+    }
+  },
+  "parcelEscort": {
+    "falseLeadRejected": true,
+    "waitedForPlayer": true,
+    "reachedOldDoor": true
+  },
+  "understage": {
+    "raisedWaveBoard": true,
+    "incorrectReceiptRejected": true
+  },
+  "finale": {
+    "layout": "deck",
+    "guardLevels": 2,
+    "bossCleared": true,
+    "earlyCueRejected": true
+  },
+  "photoPosted": "休憩写真",
+  "lyneyBackdrop": "light",
+  "freminetDive": {
+    "currentPushedBack": true,
+    "marker": "泡の列",
+    "originalPartyRestored": true
+  },
+  "restoredInFreshChrome": {
+    "freshChromeContext": true,
+    "saveSha256": "faffcc3342d239905bba2db25876182da9919fb0f9c67400f089217f49239f4c",
+    "clockSha256": "0dfc099b7b3952263ca93ed309a4fc5ce7e9af5349ffc41975825ed98472a5e3",
+    "place": "natlan-hub",
+    "level": 100,
+    "totalExp": 37679374,
+    "reports": 38,
+    "elapsedMs": 9652194,
+    "firstQuestAccepted": "natlan-ridge-flag",
+    "errors": []
+  },
+  "fontaineOnlyTimingByScene": [
+    {
+      "band": 80,
+      "node": "fontaine-hub",
+      "label": "フォンテーヌ・水辺の広場",
+      "milliseconds": {
+        "travel": 114985,
+        "combat": 24235,
+        "quest": 16402,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-parcel-counter",
+      "label": "水路の荷受け窓口",
+      "milliseconds": {
+        "travel": 5550,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-delivery-quay",
+      "label": "運搬メカの停車場",
+      "milliseconds": {
+        "travel": 20135,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-old-scenery-door",
+      "label": "旧搬入口の回廊",
+      "milliseconds": {
+        "travel": 4233,
+        "combat": 6517,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-moon-fly-loft",
+      "label": "月飾りの吊り場",
+      "milliseconds": {
+        "travel": 13818,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-stage-wings",
+      "label": "引き幕と書き割りの通路",
+      "milliseconds": {
+        "travel": 11667,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-lift-catwalk",
+      "label": "昇降台の上段通路",
+      "milliseconds": {
+        "travel": 6833,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-understage-workfloor",
+      "label": "波板の作業床",
+      "milliseconds": {
+        "travel": 12434,
+        "combat": 5834,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-parcel-storeroom",
+      "label": "舞台下の荷物保管室",
+      "milliseconds": {
+        "travel": 16551,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-rehearsal-room",
+      "label": "窓明かりの別稽古場",
+      "milliseconds": {
+        "travel": 23118,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-stage-watch",
+      "label": "幕裏の監視所",
+      "milliseconds": {
+        "travel": 5450,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-scenery-booth",
+      "label": "大道具の操作室",
+      "milliseconds": {
+        "travel": 9584,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-grand-stage-approach",
+      "label": "主舞台の二段通路",
+      "milliseconds": {
+        "travel": 7450,
+        "combat": 5084,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-grand-stage",
+      "label": "グラン・フィナーレの主舞台",
+      "milliseconds": {
+        "travel": 10150,
+        "combat": 12134,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fon-emilie-atelier",
+      "label": "フォンテーヌ・水辺の調香工房",
+      "milliseconds": {
+        "travel": 23685,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fon-emilie-scent-shore",
+      "label": "フォンテーヌ・香り草の船着き場",
+      "milliseconds": {
+        "travel": 13719,
+        "combat": 2065,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fon-photo-terrace",
+      "label": "フォンテーヌ・並木の写真広場",
+      "milliseconds": {
+        "travel": 19251,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fon-magic-wings",
+      "label": "フォンテーヌ・小劇場の舞台裏",
+      "milliseconds": {
+        "travel": 25850,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fon-magic-seats",
+      "label": "フォンテーヌ・小劇場の客席",
+      "milliseconds": {
+        "travel": 13552,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fon-toy-shallows",
+      "label": "フォンテーヌ・浅瀬の試験区画",
+      "milliseconds": {
+        "travel": 22468,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-field",
+      "label": "フォンテーヌ・水路沿い",
+      "milliseconds": {
+        "travel": 2217,
+        "combat": 14534,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fon-wp-50053",
+      "label": "フォンテーヌ廷・市街西の波止場",
+      "milliseconds": {
+        "travel": 13351,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fon-wp-50041",
+      "label": "フォンテーヌ南部・対岸を望む棚",
+      "milliseconds": {
+        "travel": 9467,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fon-wp-50039",
+      "label": "フォンテーヌ南部・西の林の道",
+      "milliseconds": {
+        "travel": 3034,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fon-wp-50038",
+      "label": "フォンテーヌ南部・西岸の神像",
+      "milliseconds": {
+        "travel": 6067,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fon-wp-50037",
+      "label": "フォンテーヌ南部・西の高台",
+      "milliseconds": {
+        "travel": 3083,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fon-wp-50035",
+      "label": "フォンテーヌ南部・入江の北岸",
+      "milliseconds": {
+        "travel": 40883,
+        "combat": 4415,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-beryl-bank",
+      "label": "フォンテーヌ・ベリルの入江の河原",
+      "milliseconds": {
+        "travel": 18568,
+        "combat": 808224,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fon-wp-50042",
+      "label": "フォンテーヌ南部・西岬の洞口",
+      "milliseconds": {
+        "travel": 3384,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fon-wp-50040",
+      "label": "フォンテーヌ南部・山裾の水たまり",
+      "milliseconds": {
+        "travel": 7283,
+        "combat": 0,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fon-wp-50036",
+      "label": "フォンテーヌ南部・西南の山道",
+      "milliseconds": {
+        "travel": 60154,
+        "combat": 5916,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "fontaine-beryl-foothills",
+      "label": "フォンテーヌ・ベリルの山裾",
+      "milliseconds": {
+        "travel": 83637,
+        "combat": 1725767,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 80,
+      "node": "sites-hunt-50034",
+      "label": "ベリルの秘境周辺",
+      "milliseconds": {
+        "travel": 5669,
+        "combat": 379985,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 100,
+      "node": "sites-hunt-50034",
+      "label": "ベリルの秘境周辺",
+      "milliseconds": {
+        "travel": 0,
+        "combat": 7683,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 100,
+      "node": "fon-wp-50035",
+      "label": "フォンテーヌ南部・入江の北岸",
+      "milliseconds": {
+        "travel": 0,
+        "combat": 467,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 100,
+      "node": "fontaine-hub",
+      "label": "フォンテーヌ・水辺の広場",
+      "milliseconds": {
+        "travel": 12393,
+        "combat": 917,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 100,
+      "node": "fontaine-field",
+      "label": "フォンテーヌ・水路沿い",
+      "milliseconds": {
+        "travel": 600,
+        "combat": 6200,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 100,
+      "node": "natlan-entry",
+      "label": "ナタ・地域の入口",
+      "milliseconds": {
+        "travel": 0,
+        "combat": 6250,
+        "quest": 0,
+        "gear": 0
+      }
+    },
+    {
+      "band": 100,
+      "node": "natlan-hub",
+      "label": "ナタ・谷の集落",
+      "milliseconds": {
+        "travel": 62,
+        "combat": 1217,
+        "quest": 0,
+        "gear": 0
+      }
+    }
+  ],
+  "clockResumeNotes": [
+    "Restarted at the earned Lv84 save after fixing the rehearsal timing input.",
+    "Restarted at the earned Lv91 save after waiting for the Lyney wheel phase before its quest increment.",
+    "Restarted at the earned Lv92 save after adding separate vertical input for the toy dive."
+  ],
+  "independentSimulankaAndRendering": "evidence/fontaine-earned-side-render-20261129.json",
+  "independentAccessSurveys": {
+    "cases": {
+      "fon-hidden-lab-access": {
+        "steps": 3,
+        "depths": [
+          {
+            "instrument": "gauge",
+            "direction": "up"
+          }
+        ],
+        "gateBefore": {
+          "from": "fon-wp-55768",
+          "reason": "必要Lv100",
+          "questReason": "フォンテーヌ・水辺の広場で依頼「水洞の奥の圧力扉」を報告してください。"
+        },
+        "gateAfter": {
+          "from": "fon-wp-55768",
+          "reason": "必要Lv100",
+          "questReason": null
+        },
+        "restoredReport": true,
+        "payoutXp": 162000,
+        "payoutMora": 13600
+      },
+      "fon-beryl-thermal-vents": {
+        "steps": 6,
+        "depths": [
+          {
+            "instrument": "temperature",
+            "direction": "down"
+          },
+          {
+            "instrument": "current",
+            "direction": "up"
+          }
+        ],
+        "gateBefore": {
+          "from": "iron-viscount-thermal-gallery",
+          "reason": "必要Lv100",
+          "questReason": "フォンテーヌ・水辺の広場で依頼「ベリル地下の排熱門」を報告してください。"
+        },
+        "gateAfter": {
+          "from": "iron-viscount-thermal-gallery",
+          "reason": "必要Lv100",
+          "questReason": null
+        },
+        "restoredReport": true,
+        "compression": {
+          "png": 23,
+          "standard": 3456,
+          "light": 897
+        },
+        "payoutXp": 172000,
+        "payoutMora": 13900
+      }
+    },
+    "errors": [],
+    "source": "work/fontaine-browser-journey/checkpoint-hunt-return-5.json",
+    "sourceSha256": "a48648f1786ace76cf5eb37ef47b6aafd185e8383dc424d57ec788444170e93a",
+    "level": 94
+  },
+  "independentFontaineWaypoints": {
+    "fontaine_markers": 100,
+    "bygone_markers": 17,
+    "floor_markers": 49,
+    "swimmable_stages": 37,
+    "reciprocal_routes": 170,
+    "directed_gates": 340,
+    "visited_stages": [
+      "bygone-camp",
+      "bygone-depth",
+      "bygone-wp-68599",
+      "bygone-wp-68600",
+      "bygone-wp-68603",
+      "bygone-wp-68604",
+      "bygone-wp-68605",
+      "bygone-wp-68606",
+      "bygone-wp-68607",
+      "bygone-wp-68608",
+      "bygone-wp-68609",
+      "bygone-wp-68610",
+      "bygone-wp-68611",
+      "bygone-wp-68612",
+      "bygone-wp-68613",
+      "bygone-wp-68614",
+      "bygone-wp-68615",
+      "fon-wp-50035",
+      "fon-wp-50036",
+      "fon-wp-50037",
+      "fon-wp-50038",
+      "fon-wp-50039",
+      "fon-wp-50040",
+      "fon-wp-50041",
+      "fon-wp-50042",
+      "fon-wp-50043",
+      "fon-wp-50044",
+      "fon-wp-50045",
+      "fon-wp-50046",
+      "fon-wp-50047",
+      "fon-wp-50048",
+      "fon-wp-50050",
+      "fon-wp-50052",
+      "fon-wp-50053",
+      "fon-wp-50056",
+      "fon-wp-50058",
+      "fon-wp-50059",
+      "fon-wp-50060",
+      "fon-wp-50061",
+      "fon-wp-50062",
+      "fon-wp-50063",
+      "fon-wp-50064",
+      "fon-wp-50065",
+      "fon-wp-50066",
+      "fon-wp-50068",
+      "fon-wp-50069",
+      "fon-wp-50070",
+      "fon-wp-50071",
+      "fon-wp-50072",
+      "fon-wp-50073",
+      "fon-wp-50074",
+      "fon-wp-50075",
+      "fon-wp-50076",
+      "fon-wp-50077",
+      "fon-wp-51964",
+      "fon-wp-52029",
+      "fon-wp-53848",
+      "fon-wp-53849",
+      "fon-wp-53850",
+      "fon-wp-53851",
+      "fon-wp-53852",
+      "fon-wp-53853",
+      "fon-wp-53854",
+      "fon-wp-53855",
+      "fon-wp-53856",
+      "fon-wp-53857",
+      "fon-wp-53858",
+      "fon-wp-53859",
+      "fon-wp-53860",
+      "fon-wp-53861",
+      "fon-wp-53862",
+      "fon-wp-53863",
+      "fon-wp-53864",
+      "fon-wp-53865",
+      "fon-wp-53866",
+      "fon-wp-53867",
+      "fon-wp-53868",
+      "fon-wp-53869",
+      "fon-wp-53870",
+      "fon-wp-53871",
+      "fon-wp-55760",
+      "fon-wp-55761",
+      "fon-wp-55762",
+      "fon-wp-55763",
+      "fon-wp-55764",
+      "fon-wp-55765",
+      "fon-wp-55766",
+      "fon-wp-55767",
+      "fon-wp-55768",
+      "fon-wp-55769",
+      "fon-wp-55770",
+      "fon-wp-55771",
+      "fon-wp-55772",
+      "fon-wp-55773",
+      "fon-wp-55774",
+      "fon-wp-55775",
+      "fon-wp-55776",
+      "fon-wp-55777",
+      "fon-wp-55778",
+      "fon-wp-55779",
+      "fon-wp-55780",
+      "fon-wp-55781",
+      "fon-wp-55782",
+      "fon-wp-55783",
+      "fon-wp-55784",
+      "fon-wp-55785",
+      "fon-wp-56363",
+      "fon-wp-68340",
+      "fon-wp-68341",
+      "fon-wp-68342",
+      "fon-wp-68343",
+      "fon-wp-68344",
+      "fon-wp-68345",
+      "fontaine-entry",
+      "fontaine-field",
+      "fontaine-hub",
+      "nostoi-castle-approach"
+    ],
+    "travel_modes": {
+      "direct": 244,
+      "lift": 28,
+      "waterway": 54,
+      "boat": 14
+    },
+    "reviewed_studio_pairs": 47,
+    "editor_deletions_confirmed_absent": 14,
+    "source_save": {
+      "path": "checkpoint-lv99.json",
+      "sha256": "0a5258a8836958ad61564df13afea04ff0e64d50d4f97a4e2a9d4a55ff4e8638",
+      "level": 99
+    },
+    "party_wipes": 0,
+    "shore_guides": [
+      [
+        {
+          "from": "fon-wp-50041",
+          "to": "fon-wp-50063",
+          "mode": "dive",
+          "label": "潜水口",
+          "hint": "門を通ると水中へ（中層）",
+          "departure_y": 480,
+          "arrival_y": 360
+        },
+        {
+          "from": "fon-wp-50063",
+          "to": "fon-wp-50041",
+          "mode": "land",
+          "label": "上陸口",
+          "hint": "中層の門（今の深さで通れる）",
+          "departure_y": 360,
+          "arrival_y": 480
+        }
+      ],
+      [
+        {
+          "from": "fon-wp-50061",
+          "to": "fon-wp-56363",
+          "mode": "dive",
+          "label": "潜水口",
+          "hint": "門を通ると水中へ（中層）",
+          "departure_y": 480,
+          "arrival_y": 360
+        },
+        {
+          "from": "fon-wp-56363",
+          "to": "fon-wp-50061",
+          "mode": "land",
+          "label": "上陸口",
+          "hint": "中層の門（今の深さで通れる）",
+          "departure_y": 360,
+          "arrival_y": 480
+        }
+      ],
+      [
+        {
+          "from": "fon-wp-53849",
+          "to": "fon-wp-53864",
+          "mode": "dive",
+          "label": "潜水口",
+          "hint": "門を通ると水中へ（中層）",
+          "departure_y": 480,
+          "arrival_y": 360
+        },
+        {
+          "from": "fon-wp-53864",
+          "to": "fon-wp-53849",
+          "mode": "land",
+          "label": "上陸口",
+          "hint": "中層の門（今の深さで通れる）",
+          "departure_y": 360,
+          "arrival_y": 480
+        }
+      ],
+      [
+        {
+          "from": "fon-wp-53849",
+          "to": "fon-wp-53866",
+          "mode": "dive",
+          "label": "潜水口",
+          "hint": "門を通ると水中へ（中層）",
+          "departure_y": 480,
+          "arrival_y": 360
+        },
+        {
+          "from": "fon-wp-53866",
+          "to": "fon-wp-53849",
+          "mode": "land",
+          "label": "上陸口",
+          "hint": "中層の門（今の深さで通れる）",
+          "departure_y": 360,
+          "arrival_y": 480
+        }
+      ],
+      [
+        {
+          "from": "fon-wp-53869",
+          "to": "fon-wp-53865",
+          "mode": "dive",
+          "label": "潜水口",
+          "hint": "門を通ると水中へ（中層）",
+          "departure_y": 480,
+          "arrival_y": 360
+        },
+        {
+          "from": "fon-wp-53865",
+          "to": "fon-wp-53869",
+          "mode": "land",
+          "label": "上陸口",
+          "hint": "中層の門（今の深さで通れる）",
+          "departure_y": 360,
+          "arrival_y": 480
+        }
+      ],
+      [
+        {
+          "from": "fon-wp-53871",
+          "to": "fon-wp-50071",
+          "mode": "dive",
+          "label": "潜水口",
+          "hint": "門を通ると水中へ（中層）",
+          "departure_y": 480,
+          "arrival_y": 360
+        },
+        {
+          "from": "fon-wp-50071",
+          "to": "fon-wp-53871",
+          "mode": "land",
+          "label": "上陸口",
+          "hint": "中層の門（今の深さで通れる）",
+          "departure_y": 360,
+          "arrival_y": 480
+        }
+      ],
+      [
+        {
+          "from": "fon-wp-55772",
+          "to": "fon-wp-55768",
+          "mode": "dive",
+          "label": "潜水口",
+          "hint": "門を通ると水中へ（中層）",
+          "departure_y": 480,
+          "arrival_y": 360
+        },
+        {
+          "from": "fon-wp-55768",
+          "to": "fon-wp-55772",
+          "mode": "land",
+          "label": "上陸口",
+          "hint": "中層の門（今の深さで通れる）",
+          "departure_y": 360,
+          "arrival_y": 480
+        }
+      ]
+    ],
+    "north_lock_approach": [
+      "fon-wp-50077",
+      "fon-wp-50058",
+      "fon-wp-50056",
+      "fon-wp-53867"
+    ],
+    "wrong_depth_rejected": true,
+    "pause_and_swim_bounds_verified": true,
+    "reported_quests": [
+      "fon-mapped-depth-samples",
+      "fon-mapped-north-lock",
+      "fon-mapped-bygone-current",
+      "fon-mapped-nostoi-record"
+    ],
+    "restored_visits_and_swim_warp": true
+  },
+  "independentFinaleRendering": {
+    "evacuation": true,
+    "deckAfterReload": true,
+    "twoGuardLevels": true,
+    "scene": {
+      "key": "fontaineGrandStage",
+      "file": "fontaine-grand-stage-background-v1.png",
+      "state": "ready"
+    },
+    "commands": {
+      "png": 39,
+      "standard": 16057,
+      "light": 4117
+    },
+    "battle": {
+      "moves": [
+        "GF02",
+        "GF01"
+      ],
+      "recovered": [
+        "GF02",
+        "GF01"
+      ],
+      "alive": true,
+      "returns": 0
+    },
+    "bossClearSaved": true,
+    "firstClearExp": 3020570,
+    "shutdownConfetti": true,
+    "earlyCueRejected": true,
+    "performance": true,
+    "performanceAfterReload": true,
+    "noBossAfterShow": true,
+    "reward": [
+      3550820,
+      6100,
+      5
+    ],
+    "errors": [],
+    "source": "work/fontaine-browser-journey/checkpoint-fon-furina-cues.json",
+    "sourceSha256": "5ae470d590af3726b715043aff8b1b9caedc66583d1a77e56d21443f8c10989e",
+    "startLevel": 84,
+    "restoredLevel": 90,
+    "rehearsal": [
+      "lights",
+      "wave",
+      "bow"
+    ]
+  }
+}

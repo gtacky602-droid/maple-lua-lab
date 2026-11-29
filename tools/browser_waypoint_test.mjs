@@ -58,7 +58,7 @@ export function waypointDriver(page,nodes,{walkTimeout=12000}={}){
  async function changeHeight(y){
   const start=(await actor()).y;
   if(start===y)return;
-  if(await page.evaluate(()=>Boolean(window.lab.frame.storySwim))){
+  if(await page.evaluate(()=>Boolean(window.lab.frame.storySwim||window.lab.frame.storyToyDive))){
    if(Math.abs(start-y)<12)return;
    const key=start>y?'KeyW':'KeyS';
    await page.keyboard.down(key);
