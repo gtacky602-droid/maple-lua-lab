@@ -175,10 +175,13 @@ until(s,lambda:cast.tick==mine.setAt)
 assert core.frame(s).fieldBoss.warnings[1].returnWindow and not core.frame(s).fieldBoss.warnings[1].active
 assert (mine.x,mine.y)==initial and a.hp==a.maxhp
 a.dir=-1
-assert not core.frame(s).storySwimCombat.reflect.ready
+wrong_way=core.frame(s).storySwimCombat.reflect
+assert not wrong_way.ready and wrong_way.hint=='faceRight'
+assert wrong_way.remaining==mine.first-cast.tick
 a.dir=1
 until(s,lambda:cast.tick==104)
 assert cast.tick<mine.first and (mine.x,mine.y)==initial
+assert core.frame(s).storySwimCombat.reflect.remaining==mine.first-104
 before=b.hp
 core.action(s,'skill1')
 assert mine.reflection and not mine.reflection.impact and b.hp==before

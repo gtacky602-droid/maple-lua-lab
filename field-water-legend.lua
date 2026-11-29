@@ -1,5 +1,5 @@
 return function(C)
- local combat={}
+ local combat={packRectArt=true}
  local pulseColor='#9beef4'
  local ordinaryWarningColor='#eebf81'
  local counterColor='#a1f5e0'
@@ -188,16 +188,28 @@ return function(C)
   return tick>=strike.first and tick<strike.after
  end
 
+ local function aimHint(actor,x,y,skill,offset,behind)
+  local dy=y-(actor.y-offset)
+  local forward=(x-actor.x)*actor.dir
+  if math.abs(dy)>skill.vertical then return dy<0 and 'up' or 'down' end
+  if forward<behind then return x<actor.x and 'faceLeft' or 'faceRight' end
+  if forward>skill.range then return 'closer' end
+ end
+
  local function returnTarget(actor,cast,skill)
   if not cast then return end
-  local candidate,distance
+  local candidate,distance,nearest,nearestDistance
   for _,strike in ipairs(cast.strikes) do
-   local dx,dy=(strike.x-actor.x)*actor.dir,math.abs(strike.y-(actor.y-28))
-   if canReturn(strike,cast.tick) and dx>=-12 and dx<=skill.range and dy<=skill.vertical and (not distance or dx+dy<distance) then
-    candidate,distance=strike,dx+dy
+   if canReturn(strike,cast.tick) then
+    local dx,dy=(strike.x-actor.x)*actor.dir,math.abs(strike.y-(actor.y-28))
+    if not aimHint(actor,strike.x,strike.y,skill,28,-12) and (not distance or dx+dy<distance) then
+     candidate,distance=strike,dx+dy
+    end
+    local span=math.abs(dx)+dy
+    if not nearestDistance or span<nearestDistance then nearest,nearestDistance=strike,span end
    end
   end
-  return candidate
+  return candidate,nearest
  end
 
  function combat.swimAction(s,boss,spec,key,cast)
@@ -243,8 +255,7 @@ return function(C)
    a.cd.swimSonar=sonar.cooldown
    local y=a.y-27
    s.effects[#s.effects+1]={x=a.x+a.dir*sonar.range/2,y=y,w=sonar.range,h=sonar.vertical*2,life=.28,color=echoColor}
-   local forward=(boss.x-a.x)*a.dir
-   if boss.underground and cast and forward>=0 and forward<=sonar.range and math.abs(y-boss.y)<=sonar.vertical then
+   if boss.underground and cast and not aimHint(a,boss.x,boss.y,sonar,27,0) then
     boss.underground=nil
     boss.waterPose='idle'
     cast.revealedUntil=cast.tick+sonar.exposureTicks
@@ -283,10 +294,20 @@ return function(C)
    status.counter={cooldown=a.cd.swimGuard or 0,guarding=s.t<(a.swimGuardUntil or 0),ready=s.t<(a.swimCounterUntil or 0)}
   end
   if spec.swimPlayer.reflect then
-   status.reflect={cooldown=a.cd.swimReflect or 0,ready=boss.hp>0 and returnTarget(a,cast,spec.swimPlayer.reflect)~=nil}
+   local reflect=spec.swimPlayer.reflect
+   local target,nearest
+   if boss.hp>0 then target,nearest=returnTarget(a,cast,reflect) end
+   local orb=target or nearest
+   status.reflect={cooldown=a.cd.swimReflect or 0,ready=target~=nil}
+   if orb then
+    status.reflect.remaining=(orb.setAt and orb.first or orb.after)-cast.tick
+    status.reflect.hint=not target and aimHint(a,orb.x,orb.y,reflect,28,-12) or nil
+   end
   end
   if spec.swimPlayer.sonar then
-   status.sonar={cooldown=a.cd.swimSonar or 0,hidden=boss.underground==true,
+   local hidden=boss.hp>0 and boss.underground==true
+   local hint=hidden and aimHint(a,boss.x,boss.y,spec.swimPlayer.sonar,27,0) or nil
+   status.sonar={cooldown=a.cd.swimSonar or 0,hidden=hidden,ready=hidden and not hint,hint=hint,
     exposed=cast and cast.revealedUntil and (cast.revealedUntil-cast.tick)/60 or 0}
   end
   return status
