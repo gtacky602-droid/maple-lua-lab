@@ -15,7 +15,9 @@ def read(path):
 
 
 def write(path, data):
-    (ROOT / path).write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n', encoding='utf8')
+    target = ROOT / path
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n', encoding='utf8')
 
 
 graph = read('content/story-graph.json')
@@ -91,9 +93,16 @@ assert undersea['mode'] in edges[undersea['to'],undersea['from']]
 parser = ArgumentParser(description=__doc__)
 parser.add_argument('--from-save', type=Path, help='Earned late-Fontaine checkpoint at the hub')
 parser.add_argument('--north-surveys', action='store_true', help='Continue the two northern surveys from the earned Lv92 save')
+parser.add_argument('--output-directory', type=Path, help='Write browser seed and reports under this directory')
 args = parser.parse_args()
 if args.north_surveys and not args.from_save:
     parser.error('--north-surveys requires --from-save')
+
+
+def output_path(path):
+    return args.output_directory / Path(path).name if args.output_directory else path
+
+
 lua, core = runtime()
 source_save = None
 if args.from_save:
@@ -112,7 +121,7 @@ north_work = ROOT/'work/earned-fontaine-surveys'
 if args.north_surveys:
     assert source_save['level']==92 and state.endgame.bosses['boss-26140101'].clears==1
     north_work.mkdir(exist_ok=True)
-write(north_work/'surveys-ready.json' if args.north_surveys else 'work/fontaine-waypoint-browser-save.json',
+write(output_path(north_work/'surveys-ready.json' if args.north_surveys else 'work/fontaine-waypoint-browser-save.json'),
       validate_save(native(core.checkpoint(state))))
 trail = TrailWalk(lua,core,state,edges,exits)
 depth_checks, payouts = [], {}
@@ -218,8 +227,8 @@ if args.north_surveys:
     assert all(restored.story.quests[q].status=='complete' and restored.story.quests[q].cycles==1
                for q in (samples,lock))
     assert core.frame(restored).storySwimGate is None
-    write(north_work/'surveys-complete.json',save)
-    write('evidence/earned-fontaine-surveys.json',dict(source=source_save,reports=payouts,
+    write(output_path(north_work/'surveys-complete.json'),save)
+    write(output_path('evidence/earned-fontaine-surveys.json'),dict(source=source_save,reports=payouts,
           crossings=sorted(trail.crossings),depthChecks=depth_checks,northApproach=north_lock_approach,
           restoredBothReports=True,partyWipes=state.returns))
     print('Earned northern surveys reported and restored, including a dive and return to the second gate level.')
@@ -272,7 +281,7 @@ assert a.y==restored.storySwimming.bottom
 core.action(restored,'story_fast:fontaine-hub')
 assert not restored.storySwimming and restored.story.node=='fontaine-hub'
 
-write('evidence/fontaine-waypoint-test.json',{
+write(output_path('evidence/fontaine-waypoint-test.json'),{
     'fontaine_markers':100,'bygone_markers':17,'floor_markers':len(floors),
     'swimmable_stages':len(review['swim_markers']),'reciprocal_routes':len(sweep.crossings)//2,
     'directed_gates':len(sweep.crossings),'visited_stages':sorted(stages),
