@@ -16,7 +16,7 @@ const routeOutputs={'--early':'early-field-scenes','--oceanid-maguu':'oceanid-ma
  '--suanni-vigil':'suanni-vigil-atlas-scenes','--fontaine-land-legends':'fontaine-land-legend-scenes',
  '--fontaine-lake-legends':'fontaine-lake-legend-scenes','--chenyu-cineas':'chenyu-cineas-scenes',
  '--natlan-night-trials':'natlan-night-trial-scenes','--natlan-entry-legends':'natlan-entry-legend-scenes',
- '--natlan-final-legends':'natlan-final-legend-scenes'};
+ '--natlan-final-legends':'natlan-final-legend-scenes','--nod-legends':'nod-legend-scenes'};
 const routeOutput=routeOutputs[process.argv[2]];
 const output='work/'+(routeOutput??'fontaine-field-scenes');
 const scenes=await read('content/field-boss-scenes.json');
@@ -31,8 +31,9 @@ const fontaineEntrances={
  'legatus-field-hall':['legatus','nostoi-castle-approach']
 };
 const cases=routeOutput
- ?Object.entries(await read(output+'/route.json')).map(([id,{route,report,saveKey,entryWarp,atlasSearch,soloEntry}])=>({
-   id,route,entryWarp,atlasSearch,soloEntry,source:output+'/'+(saveKey??report.quest.replace('-commission',''))+'-ready.json'
+ ?Object.entries(await read(output+'/route.json')).map(([id,{route,report,saveKey,entryWarp,entryShelves,atlasSearch,soloEntry,directScene}])=>({
+   id,route,entryWarp,entryShelves,atlasSearch,soloEntry,directScene,
+   source:output+'/'+(saveKey??report.quest.replace('-commission',''))+'-ready.json'
  }))
  :Object.entries(fontaineEntrances).map(([id,[seed,entrance]])=>({
    id,route:['fontaine-hub',entrance,id],source:'work/earned-fontaine-'+seed+'/'+seed+'-ready.json'
@@ -84,7 +85,7 @@ const questHints={
 };
 
 try{
- for(const {id,route,source,entryWarp,atlasSearch,soloEntry} of cases){
+ for(const {id,route,source,entryWarp,entryShelves,atlasSearch,soloEntry,directScene} of cases){
   const views=scenes[id];
   const context=await browser.newContext({viewport:{width:1400,height:900}});
   try{
@@ -108,7 +109,13 @@ try{
     if(route[0]!==entryWarp)await drive.warp(entryWarp);
     stops=stops.slice(1);
    }
-   if(!atlasSearch)for(const stop of stops)await drive.cross(stop);
+   if(!atlasSearch)for(const stop of stops){
+    if(stop===id)for(const [x,y] of entryShelves??[]){
+     await drive.walk(x);
+     await drive.changeHeight(y);
+    }
+    await drive.cross(stop);
+   }
    if(soloEntry)assert.ok(await page.evaluate(()=>window.lab.frame.storyTravelerTrial));
    await page.locator('#game').click();
    await page.keyboard.press('KeyM');
@@ -182,12 +189,13 @@ try{
     await view.locator('main').screenshot({path:`${output}/${id}-${key}.png`});
     stages[key]={label:scene.label,move:scene.move,tick:scene.tick,camera:scene.camera,comparison};
    }
-   if(entryWarp||atlasSearch){
+   const direct=directScene||((entryWarp||atlasSearch)&&'second-strike');
+   if(direct){
     const url=new URL(view.url());
-    url.searchParams.set('weeklyScene','second-strike');
+    url.searchParams.set('weeklyScene',direct);
     await view.goto(url.href);
-    await waitScene('second-strike',views['second-strike'].camera);
-    assert.deepEqual((await result()).placements,placements(views['second-strike']));
+    await waitScene(direct,views[direct].camera);
+    assert.deepEqual((await result()).placements,placements(views[direct]));
    }
    await view.selectOption('#weeklyScene','');
    await waitScene('',initial.camera);
@@ -199,7 +207,7 @@ try{
    }));
    assert.deepEqual(errors,[]);
    report[id]={entryLevel,route,stages,openingRestored:true,narrowViewport:true,
-    ...((entryWarp||atlasSearch)&&{directSceneRestored:true}),...(soloEntry&&{soloEntry:true})};
+    ...(direct&&{directSceneRestored:true}),...(soloEntry&&{soloEntry:true})};
    console.log(id,Object.keys(stages).length,'scenes matched');
   }finally{
    await context.close();

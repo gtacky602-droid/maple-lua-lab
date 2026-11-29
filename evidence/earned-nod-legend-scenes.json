@@ -1,0 +1,2519 @@
+{
+  "runtime": "standard",
+  "summary": {
+    "arenas": 6,
+    "scenes": 44,
+    "profilesCompared": 3,
+    "matchingSceneProfilePairs": 132,
+    "moves": 12,
+    "attackWindows": 20,
+    "restoredClears": 6,
+    "restoredQuestReports": 4,
+    "preservedEarlierArenas": 80,
+    "packedPoseFiles": 12,
+    "rectangleReductionPercent": {
+      "min": 70.44515832950896,
+      "max": 76.12403100775194,
+      "median": 73.17712870759678
+    },
+    "lightSilhouetteOverlapPercent": {
+      "min": 93.02526452170157,
+      "max": 96.93995381062355,
+      "median": 95.14793073102231
+    }
+  },
+  "fieldStudio": {
+    "snapshotRevision": 1,
+    "sameOperations": 306,
+    "submittedFileSha256": "325b06da252da056a8c5409337051e36e4a26e3aa9d7163f63343510c209b6c0",
+    "report": "evidence/field-studio-20261127-lua-travel.json"
+  },
+  "lua": {
+    "nod-sigurd-grave-court": {
+      "route": [
+        "nod-town",
+        "nod-wp-88148",
+        "nod-bonemos-grave-path",
+        "nod-sigurd-grave-court"
+      ],
+      "saveKey": "nod-sigurd-grave-court",
+      "directScene": "second-strike",
+      "entryWarp": "nod-wp-88148",
+      "sourceSha256": "926ae362229a02d2833f743463ac539fd1017a41363f72ec0d1f6a2eb903e12b",
+      "playerLevel": 133,
+      "bossLevel": 132,
+      "entrance": [
+        {
+          "id": "nod-sigurd-grave-court",
+          "level": 132,
+          "approach": "現在地から右へ",
+          "label": "徒歩",
+          "name": "ボーンモス荒原の東・シグルドの墓前",
+          "from": "nod-bonemos-grave-path",
+          "hint": "墓前で身構える・シグルド",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 1410
+        }
+      ],
+      "stats": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "moves": {
+        "NSG01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 2685,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 1634,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 773,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "NSG02": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 2686,
+              "packedBossCommands": 11
+            },
+            "h48c32": {
+              "bossRectangles": 1635,
+              "packedBossCommands": 11
+            },
+            "h32c16": {
+              "bossRectangles": 774,
+              "packedBossCommands": 11
+            }
+          }
+        }
+      },
+      "reward": {
+        "xp": 988100,
+        "mora": 680
+      },
+      "questRoute": [
+        {
+          "id": "nod-wp-88128",
+          "level": 120,
+          "approach": "現在地から右へ",
+          "previewY": 340,
+          "label": "徒歩",
+          "name": "レンポ島・町北の神像",
+          "from": "nod-town",
+          "hint": "上段の入口・広場中央の左にある長い足場へ、門の真下からジャンプ・町北の神像へ",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 530
+        },
+        {
+          "level": 122,
+          "name": "レンポ島・灯台へ向かう坂",
+          "id": "nod-wp-88147",
+          "label": "徒歩",
+          "from": "nod-wp-88128",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 1372
+        },
+        {
+          "level": 124,
+          "name": "レンポ島・東の灯台下",
+          "id": "nod-wp-88148",
+          "label": "徒歩",
+          "from": "nod-wp-88147",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 1372
+        },
+        {
+          "level": 125,
+          "previewY": 410,
+          "name": "ボーンモス荒原の東・浜辺の墓道",
+          "id": "nod-bonemos-grave-path",
+          "hint": "上段の入口・東の灯台から浜辺の墓道へ",
+          "label": "徒歩",
+          "from": "nod-wp-88148",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 1100
+        }
+      ],
+      "blockedReason": "三つの供え物を墓前に置いてください。",
+      "locks": [
+        {
+          "node": "nod-bonemos-grave-path",
+          "target": "nod-sigurd-grave-court",
+          "reason": "三つの供え物を墓前に置いてください。"
+        }
+      ],
+      "interactions": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "restoredClears": 1,
+      "reports": [
+        {
+          "quest": "nod-bonemos-offerings",
+          "xp": 823000,
+          "mora": 25100
+        }
+      ]
+    },
+    "nod-crab-tsar-palace": {
+      "route": [
+        "nod-town",
+        "nod-wp-88138",
+        "nod-hiisi-mirror-court",
+        "nod-crab-tsar-palace"
+      ],
+      "saveKey": "nod-crab-tsar-palace",
+      "directScene": "second-strike",
+      "entryWarp": "nod-wp-88138",
+      "sourceSha256": "0ed8cd7a46933ac6398637d72fff4c54f8846a9684181a700f71ca4aafad477c",
+      "playerLevel": 136,
+      "bossLevel": 136,
+      "entrance": [
+        {
+          "id": "nod-crab-tsar-palace",
+          "level": 136,
+          "approach": "現在地から右へ",
+          "previewY": 409,
+          "label": "徒歩",
+          "name": "ヒーシ島地下・カニ皇帝の宮殿",
+          "from": "nod-hiisi-mirror-court",
+          "hint": "上段の入口・鏡の回廊から地下宮殿へ",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 1320
+        }
+      ],
+      "stats": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "moves": {
+        "NCT01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 3770,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 2357,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 1004,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "NCT02": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 3771,
+              "packedBossCommands": 11
+            },
+            "h48c32": {
+              "bossRectangles": 2358,
+              "packedBossCommands": 11
+            },
+            "h32c16": {
+              "bossRectangles": 1005,
+              "packedBossCommands": 11
+            }
+          }
+        }
+      },
+      "reward": {
+        "xp": 1271150,
+        "mora": 715
+      },
+      "questRoute": [
+        {
+          "id": "nod-field",
+          "level": 120,
+          "label": "徒歩",
+          "approach": "現在地から左へ",
+          "from": "nod-town",
+          "name": "ナド・クライ・月明かりの道",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 60
+        },
+        {
+          "level": 120,
+          "name": "ナド・クライ・到着港",
+          "id": "nod-port",
+          "label": "徒歩",
+          "from": "nod-field",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 60
+        },
+        {
+          "level": 123,
+          "name": "レンポ島・南西の波止場",
+          "id": "nod-wp-88139",
+          "label": "徒歩",
+          "from": "nod-port",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 550
+        },
+        {
+          "level": 125,
+          "name": "ヒーシ島・南岬の神像",
+          "id": "nod-wp-88127",
+          "hint": "レンポ島とヒーシ島の小舟・移動に3.6秒",
+          "label": "舟・寄港",
+          "from": "nod-wp-88139",
+          "region": "region-07",
+          "mode": "boat",
+          "previewX": 76
+        },
+        {
+          "level": 124,
+          "name": "ヒーシ島・南の斜面",
+          "id": "nod-wp-88130",
+          "label": "徒歩",
+          "from": "nod-wp-88127",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 76
+        },
+        {
+          "level": 125,
+          "name": "ヒーシ島・東の林道",
+          "id": "nod-wp-88131",
+          "label": "徒歩",
+          "from": "nod-wp-88130",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 724
+        },
+        {
+          "level": 126,
+          "name": "ヒーシ島・東の林の地下の庭",
+          "id": "nod-wp-88138",
+          "hint": "林道から地下の庭へ降りる昇降機・移動に2.5秒",
+          "label": "昇降機",
+          "from": "nod-wp-88131",
+          "region": "region-07",
+          "mode": "lift",
+          "previewX": 940
+        },
+        {
+          "level": 128,
+          "previewY": 390,
+          "name": "ヒーシ島地下・鏡の回廊",
+          "id": "nod-hiisi-mirror-court",
+          "hint": "上段の入口・地下の庭から鏡の回廊へ",
+          "label": "徒歩",
+          "from": "nod-wp-88138",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 1020
+        }
+      ],
+      "blockedReason": "二つの鏡で刻線のある結晶を照らしてください。",
+      "locks": [],
+      "interactions": [
+        2,
+        3
+      ],
+      "mirrorBridgeBuilt": true,
+      "restoredClears": 1,
+      "reports": [
+        {
+          "quest": "nod-hiisi-palace-mirrors",
+          "xp": 871000,
+          "mora": 26500
+        }
+      ]
+    },
+    "nod-raskolnikov-upper-ring": {
+      "route": [
+        "nod-town",
+        "nod-wp-88171",
+        "nod-bureau-upper-lift-station",
+        "nod-raskolnikov-upper-ring"
+      ],
+      "saveKey": "nod-raskolnikov-upper-ring",
+      "directScene": "second-strike",
+      "entryWarp": "nod-wp-88171",
+      "sourceSha256": "a327a361dd80ba7afab5abffd67844e3a1c70a57cad1abe17c0bdd2450f8960f",
+      "playerLevel": 140,
+      "bossLevel": 140,
+      "entrance": [
+        {
+          "id": "nod-raskolnikov-upper-ring",
+          "level": 140,
+          "approach": "現在地から右へ",
+          "previewY": 407,
+          "label": "昇降機",
+          "name": "実験設計局・ラスコルニコフの最上層",
+          "from": "nod-bureau-upper-lift-station",
+          "hint": "上段の入口・最上層への昇降機・移動に2.2秒",
+          "region": "region-07",
+          "mode": "lift",
+          "previewX": 1320
+        }
+      ],
+      "stats": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "moves": {
+        "NRK01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 3069,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 1822,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 806,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "NRK02": {
+          "starts": [
+            1,
+            2,
+            3
+          ],
+          "warnings": [
+            1,
+            2,
+            3
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 3070,
+              "packedBossCommands": 11
+            },
+            "h48c32": {
+              "bossRectangles": 1823,
+              "packedBossCommands": 11
+            },
+            "h32c16": {
+              "bossRectangles": 807,
+              "packedBossCommands": 11
+            }
+          }
+        }
+      },
+      "reward": {
+        "xp": 1150400,
+        "mora": 750
+      },
+      "questRoute": [
+        {
+          "id": "nod-wp-88128",
+          "level": 120,
+          "approach": "現在地から右へ",
+          "previewY": 340,
+          "label": "徒歩",
+          "name": "レンポ島・町北の神像",
+          "from": "nod-town",
+          "hint": "上段の入口・広場中央の左にある長い足場へ、門の真下からジャンプ・町北の神像へ",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 530
+        },
+        {
+          "level": 122,
+          "name": "レンポ島・灯台へ向かう坂",
+          "id": "nod-wp-88147",
+          "label": "徒歩",
+          "from": "nod-wp-88128",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 1372
+        },
+        {
+          "level": 124,
+          "name": "レンポ島・東の灯台下",
+          "id": "nod-wp-88148",
+          "label": "徒歩",
+          "from": "nod-wp-88147",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 1372
+        },
+        {
+          "level": 122,
+          "name": "レンポ島・東沖の岬",
+          "id": "nod-wp-88154",
+          "hint": "東沖の岬への小舟・移動に2.8秒",
+          "label": "舟・寄港",
+          "from": "nod-wp-88148",
+          "region": "region-07",
+          "mode": "boat",
+          "previewX": 1362
+        },
+        {
+          "level": 123,
+          "name": "レンポ島・北岬東の道",
+          "id": "nod-wp-88155",
+          "label": "徒歩",
+          "from": "nod-wp-88154",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 1362
+        },
+        {
+          "level": 121,
+          "name": "レンポ島・北岬の桟橋",
+          "id": "nod-wp-88157",
+          "label": "徒歩",
+          "from": "nod-wp-88155",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 724
+        },
+        {
+          "level": 124,
+          "name": "パハ島周辺・南の連絡桟橋",
+          "id": "nod-wp-88160",
+          "hint": "北岬からパハ島への連絡船・移動に3.7秒",
+          "label": "舟・寄港",
+          "from": "nod-wp-88157",
+          "region": "region-07",
+          "mode": "boat",
+          "previewX": 76
+        },
+        {
+          "level": 124,
+          "name": "パハ島周辺・西の支柱の岸",
+          "id": "nod-wp-88162",
+          "label": "徒歩",
+          "from": "nod-wp-88160",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 262
+        },
+        {
+          "level": 124,
+          "name": "パハ島周辺・北の桟橋",
+          "id": "nod-wp-88168",
+          "label": "徒歩",
+          "from": "nod-wp-88162",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 505
+        },
+        {
+          "level": 129,
+          "name": "パハ島周辺・中央施設の上層",
+          "id": "nod-wp-88171",
+          "hint": "中央施設上層の昇降機・移動に2.5秒",
+          "label": "昇降機",
+          "from": "nod-wp-88168",
+          "region": "region-07",
+          "mode": "lift",
+          "previewX": 505
+        },
+        {
+          "level": 129,
+          "previewY": 390,
+          "name": "実験設計局・上層の搬入口",
+          "id": "nod-bureau-upper-lift-station",
+          "hint": "上段の入口・実験設計局の上層搬入口へ",
+          "label": "徒歩",
+          "from": "nod-wp-88171",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 1008
+        }
+      ],
+      "blockedReason": "搬送札と昇降機の操作盤を点検してください。",
+      "locks": [
+        {
+          "node": "nod-bureau-upper-lift-station",
+          "target": "nod-raskolnikov-upper-ring",
+          "reason": "搬送札と昇降機の操作盤を点検してください。"
+        }
+      ],
+      "interactions": [
+        1,
+        1
+      ],
+      "restoredClears": 1,
+      "reports": [
+        {
+          "quest": "nod-bureau-lift-check",
+          "xp": 907000,
+          "mora": 27600
+        }
+      ]
+    },
+    "nod-mandragora-cliff-foot": {
+      "route": [
+        "nod-north-harbor",
+        "nod-wp-92875",
+        "nod-pyramid-seaward-steps",
+        "nod-mandragora-cliff-foot"
+      ],
+      "saveKey": "nod-mandragora-cliff-foot",
+      "directScene": "second-strike",
+      "entryWarp": "nod-wp-92875",
+      "sourceSha256": "a327a361dd80ba7afab5abffd67844e3a1c70a57cad1abe17c0bdd2450f8960f",
+      "playerLevel": 140,
+      "bossLevel": 138,
+      "entrance": [
+        {
+          "id": "nod-mandragora-cliff-foot",
+          "level": 138,
+          "approach": "現在地から右へ",
+          "label": "徒歩",
+          "name": "ピラミダの西・十六倍マンドラゴラの海岸",
+          "from": "nod-pyramid-seaward-steps",
+          "hint": "崖下の海岸・十六倍マンドラゴラ",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 1300
+        }
+      ],
+      "stats": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "moves": {
+        "NNM01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 1790,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 1048,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 434,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "NNM02": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 1791,
+              "packedBossCommands": 11
+            },
+            "h48c32": {
+              "bossRectangles": 1049,
+              "packedBossCommands": 11
+            },
+            "h32c16": {
+              "bossRectangles": 435,
+              "packedBossCommands": 11
+            }
+          }
+        }
+      },
+      "reward": {
+        "xp": 1441750,
+        "mora": 748
+      },
+      "surveyed": "崖下の道しるべ",
+      "surveyPath": "coast",
+      "restoredClears": 1
+    },
+    "nod-hiljetta-peninsula-camp": {
+      "route": [
+        "nod-north-harbor",
+        "nod-wp-92879",
+        "nod-wind-fort-peninsula",
+        "nod-hiljetta-peninsula-camp"
+      ],
+      "saveKey": "nod-hiljetta-peninsula-camp",
+      "directScene": "second-strike",
+      "entryWarp": "nod-wp-92879",
+      "sourceSha256": "a327a361dd80ba7afab5abffd67844e3a1c70a57cad1abe17c0bdd2450f8960f",
+      "playerLevel": 140,
+      "bossLevel": 138,
+      "entrance": [
+        {
+          "id": "nod-hiljetta-peninsula-camp",
+          "level": 138,
+          "approach": "現在地から右へ",
+          "label": "徒歩",
+          "name": "西風の砦の南東・ハイジェードのキャンプ",
+          "from": "nod-wind-fort-peninsula",
+          "hint": "半島のキャンプ・ハイジェード",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 987
+        }
+      ],
+      "stats": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "moves": {
+        "NNH01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 2627,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 1624,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 727,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "NNH02": {
+          "starts": [
+            1,
+            2
+          ],
+          "warnings": [
+            1,
+            2
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 2628,
+              "packedBossCommands": 11
+            },
+            "h48c32": {
+              "bossRectangles": 1625,
+              "packedBossCommands": 11
+            },
+            "h32c16": {
+              "bossRectangles": 728,
+              "packedBossCommands": 11
+            }
+          }
+        }
+      },
+      "reward": {
+        "xp": 1441750,
+        "mora": 753
+      },
+      "surveyed": "半島の道しるべ",
+      "surveyPath": "peninsula",
+      "restoredClears": 1
+    },
+    "nod-homesick-wolf-lakeland": {
+      "route": [
+        "nod-north-harbor",
+        "nod-wp-92889",
+        "nod-aamsvaltnir-east-ridge",
+        "nod-homesick-wolf-lakeland"
+      ],
+      "saveKey": "nod-homesick-wolf-lakeland",
+      "directScene": "second-strike",
+      "entryWarp": "nod-wp-92889",
+      "entryShelves": [
+        [
+          570,
+          412
+        ],
+        [
+          836,
+          345
+        ]
+      ],
+      "sourceSha256": "a327a361dd80ba7afab5abffd67844e3a1c70a57cad1abe17c0bdd2450f8960f",
+      "playerLevel": 140,
+      "bossLevel": 140,
+      "entrance": [
+        {
+          "id": "nod-homesick-wolf-lakeland",
+          "level": 140,
+          "approach": "現在地から右へ",
+          "previewY": 345,
+          "label": "徒歩",
+          "name": "アームスヴァルトニル湖の東・孤独の狼の広間",
+          "from": "nod-aamsvaltnir-east-ridge",
+          "hint": "上段の入口・湖の東の広間・故郷を偲ぶ孤独の狼",
+          "region": "region-07",
+          "mode": "walk",
+          "previewX": 1360
+        }
+      ],
+      "stats": {
+        "attack": 44,
+        "maxHp": 384
+      },
+      "moves": {
+        "NNW01": {
+          "starts": [
+            1
+          ],
+          "warnings": [
+            1
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 4344,
+              "packedBossCommands": 10
+            },
+            "h48c32": {
+              "bossRectangles": 2626,
+              "packedBossCommands": 10
+            },
+            "h32c16": {
+              "bossRectangles": 1274,
+              "packedBossCommands": 10
+            }
+          }
+        },
+        "NNW02": {
+          "starts": [
+            1,
+            2,
+            3
+          ],
+          "warnings": [
+            1,
+            2,
+            3
+          ],
+          "recovery": true,
+          "draws": {
+            "legacy": {
+              "bossRectangles": 4345,
+              "packedBossCommands": 11
+            },
+            "h48c32": {
+              "bossRectangles": 2627,
+              "packedBossCommands": 11
+            },
+            "h32c16": {
+              "bossRectangles": 1275,
+              "packedBossCommands": 11
+            }
+          }
+        }
+      },
+      "reward": {
+        "xp": 1150400,
+        "mora": 785
+      },
+      "surveyed": "尾根の道しるべ",
+      "surveyPath": "ridge",
+      "restoredClears": 1,
+      "reports": [
+        {
+          "quest": "nod-north-landmark-round",
+          "xp": 1005000,
+          "mora": 29400
+        }
+      ]
+    }
+  },
+  "browser": {
+    "nod-sigurd-grave-court": {
+      "entryLevel": 133,
+      "route": [
+        "nod-town",
+        "nod-wp-88148",
+        "nod-bonemos-grave-path",
+        "nod-sigurd-grave-court"
+      ],
+      "stages": {
+        "signature-warning": {
+          "label": "低い踏み込み・予告",
+          "move": "NSG01",
+          "tick": 65,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2720,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.7052044336783383
+            },
+            "h48c32": {
+              "rectangles": 1605,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.33420026007802,
+              "meanRgbError": 16.103095079046984
+            },
+            "h32c16": {
+              "rectangles": 745,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 93.2477913336138,
+              "meanRgbError": 23.819535303406273
+            }
+          }
+        },
+        "signature": {
+          "label": "低い踏み込み・発動",
+          "move": "NSG01",
+          "tick": 66,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2685,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 4.5324490407673865
+            },
+            "h48c32": {
+              "rectangles": 1634,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.78349600709849,
+              "meanRgbError": 15.572771029108411
+            },
+            "h32c16": {
+              "rectangles": 773,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 93.02526452170157,
+              "meanRgbError": 25.01323119777159
+            }
+          }
+        },
+        "signature-recovery": {
+          "label": "低い踏み込み・反撃の隙",
+          "move": "NSG01",
+          "tick": 99,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2713,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.7052044336783383
+            },
+            "h48c32": {
+              "rectangles": 1598,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.33420026007802,
+              "meanRgbError": 16.103095079046984
+            },
+            "h32c16": {
+              "rectangles": 738,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 93.2477913336138,
+              "meanRgbError": 23.819535303406273
+            }
+          }
+        },
+        "warning": {
+          "label": "返しの剣筋・予告",
+          "move": "NSG02",
+          "tick": 69,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2727,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 4.051090068266902
+            },
+            "h48c32": {
+              "rectangles": 1612,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.27036395147314,
+              "meanRgbError": 16.52256867112101
+            },
+            "h32c16": {
+              "rectangles": 752,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 93.31089608750526,
+              "meanRgbError": 23.931695220919746
+            }
+          }
+        },
+        "first-strike": {
+          "label": "返しの剣筋・1段目の発動",
+          "move": "NSG02",
+          "tick": 70,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2692,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 4.308003597122302
+            },
+            "h48c32": {
+              "rectangles": 1641,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.76705048715678,
+              "meanRgbError": 16.37871853546911
+            },
+            "h32c16": {
+              "rectangles": 780,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 93.02874302874302,
+              "meanRgbError": 24.950810852355698
+            }
+          }
+        },
+        "second-strike": {
+          "label": "返しの剣筋・2段目の発動",
+          "move": "NSG02",
+          "tick": 118,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2685,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 4.308003597122302
+            },
+            "h48c32": {
+              "rectangles": 1634,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.76705048715678,
+              "meanRgbError": 16.37871853546911
+            },
+            "h32c16": {
+              "rectangles": 773,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 93.02874302874302,
+              "meanRgbError": 24.950810852355698
+            }
+          }
+        },
+        "recovery": {
+          "label": "返しの剣筋・反撃の隙",
+          "move": "NSG02",
+          "tick": 139,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2713,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 4.051090068266902
+            },
+            "h48c32": {
+              "rectangles": 1598,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.27036395147314,
+              "meanRgbError": 16.52256867112101
+            },
+            "h32c16": {
+              "rectangles": 738,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 93.31089608750526,
+              "meanRgbError": 23.931695220919746
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "nod-crab-tsar-palace": {
+      "entryLevel": 136,
+      "route": [
+        "nod-town",
+        "nod-wp-88138",
+        "nod-hiisi-mirror-court",
+        "nod-crab-tsar-palace"
+      ],
+      "stages": {
+        "signature-warning": {
+          "label": "殻から走る波・予告",
+          "move": "NCT01",
+          "tick": 63,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3232,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.083836450203701
+            },
+            "h48c32": {
+              "rectangles": 1929,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.46266471449488,
+              "meanRgbError": 15.516084262701362
+            },
+            "h32c16": {
+              "rectangles": 777,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.92213697073032,
+              "meanRgbError": 22.699254431442256
+            }
+          }
+        },
+        "signature": {
+          "label": "殻から走る波・発動",
+          "move": "NCT01",
+          "tick": 64,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3770,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.313303689460401
+            },
+            "h48c32": {
+              "rectangles": 2357,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.09682407517545,
+              "meanRgbError": 15.574794874904006
+            },
+            "h32c16": {
+              "rectangles": 1004,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.35910815939279,
+              "meanRgbError": 24.047548717948718
+            }
+          }
+        },
+        "signature-recovery": {
+          "label": "殻から走る波・反撃の隙",
+          "move": "NCT01",
+          "tick": 105,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3225,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.083836450203701
+            },
+            "h48c32": {
+              "rectangles": 1922,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.46266471449488,
+              "meanRgbError": 15.516084262701362
+            },
+            "h32c16": {
+              "rectangles": 770,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.92213697073032,
+              "meanRgbError": 22.699254431442256
+            }
+          }
+        },
+        "warning": {
+          "label": "左右のはさみ打ち・予告",
+          "move": "NCT02",
+          "tick": 71,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3239,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.083836450203701
+            },
+            "h48c32": {
+              "rectangles": 1936,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.46266471449488,
+              "meanRgbError": 15.516084262701362
+            },
+            "h32c16": {
+              "rectangles": 784,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.92213697073032,
+              "meanRgbError": 22.699254431442256
+            }
+          }
+        },
+        "first-strike": {
+          "label": "左右のはさみ打ち・1段目の発動",
+          "move": "NCT02",
+          "tick": 72,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3777,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.313303689460401
+            },
+            "h48c32": {
+              "rectangles": 2364,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.09682407517545,
+              "meanRgbError": 15.574794874904006
+            },
+            "h32c16": {
+              "rectangles": 1011,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.35910815939279,
+              "meanRgbError": 24.047548717948718
+            }
+          }
+        },
+        "second-strike": {
+          "label": "左右のはさみ打ち・2段目の発動",
+          "move": "NCT02",
+          "tick": 121,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3770,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.313303689460401
+            },
+            "h48c32": {
+              "rectangles": 2357,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.09682407517545,
+              "meanRgbError": 15.574794874904006
+            },
+            "h32c16": {
+              "rectangles": 1004,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.35910815939279,
+              "meanRgbError": 24.047548717948718
+            }
+          }
+        },
+        "recovery": {
+          "label": "左右のはさみ打ち・反撃の隙",
+          "move": "NCT02",
+          "tick": 142,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3225,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.083836450203701
+            },
+            "h48c32": {
+              "rectangles": 1922,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.46266471449488,
+              "meanRgbError": 15.516084262701362
+            },
+            "h32c16": {
+              "rectangles": 770,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.92213697073032,
+              "meanRgbError": 22.699254431442256
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "nod-raskolnikov-upper-ring": {
+      "entryLevel": 140,
+      "route": [
+        "nod-town",
+        "nod-wp-88171",
+        "nod-bureau-upper-lift-station",
+        "nod-raskolnikov-upper-ring"
+      ],
+      "stages": {
+        "signature-warning": {
+          "label": "床を走る火花・予告",
+          "move": "NRK01",
+          "tick": 65,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2843,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.057881773399015
+            },
+            "h48c32": {
+              "rectangles": 1698,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.24994907313098,
+              "meanRgbError": 16.921309872922777
+            },
+            "h32c16": {
+              "rectangles": 776,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.63658099222953,
+              "meanRgbError": 25.70548611111111
+            }
+          }
+        },
+        "signature": {
+          "label": "床を走る火花・発動",
+          "move": "NRK01",
+          "tick": 66,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3069,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.112468970784801
+            },
+            "h48c32": {
+              "rectangles": 1822,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.61363636363636,
+              "meanRgbError": 16.404410813607555
+            },
+            "h32c16": {
+              "rectangles": 806,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.82027649769586,
+              "meanRgbError": 25.9828278900985
+            }
+          }
+        },
+        "signature-recovery": {
+          "label": "床を走る火花・反撃の隙",
+          "move": "NRK01",
+          "tick": 109,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2836,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.057881773399015
+            },
+            "h48c32": {
+              "rectangles": 1691,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.24994907313098,
+              "meanRgbError": 16.921309872922777
+            },
+            "h32c16": {
+              "rectangles": 769,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.63658099222953,
+              "meanRgbError": 25.70548611111111
+            }
+          }
+        },
+        "warning": {
+          "label": "三段の噴射・予告",
+          "move": "NRK02",
+          "tick": 71,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2857,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.057881773399015
+            },
+            "h48c32": {
+              "rectangles": 1712,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.24994907313098,
+              "meanRgbError": 16.921309872922777
+            },
+            "h32c16": {
+              "rectangles": 790,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.63658099222953,
+              "meanRgbError": 25.70548611111111
+            }
+          }
+        },
+        "first-strike": {
+          "label": "三段の噴射・1段目の発動",
+          "move": "NRK02",
+          "tick": 72,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3083,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.112468970784801
+            },
+            "h48c32": {
+              "rectangles": 1836,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.61363636363636,
+              "meanRgbError": 16.404410813607555
+            },
+            "h32c16": {
+              "rectangles": 820,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.82027649769586,
+              "meanRgbError": 25.9828278900985
+            }
+          }
+        },
+        "second-strike": {
+          "label": "三段の噴射・2段目の発動",
+          "move": "NRK02",
+          "tick": 112,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3076,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.112468970784801
+            },
+            "h48c32": {
+              "rectangles": 1829,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.61363636363636,
+              "meanRgbError": 16.404410813607555
+            },
+            "h32c16": {
+              "rectangles": 813,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.82027649769586,
+              "meanRgbError": 25.9828278900985
+            }
+          }
+        },
+        "third-strike": {
+          "label": "三段の噴射・3段目の発動",
+          "move": "NRK02",
+          "tick": 153,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3069,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.112468970784801
+            },
+            "h48c32": {
+              "rectangles": 1822,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.61363636363636,
+              "meanRgbError": 16.404410813607555
+            },
+            "h32c16": {
+              "rectangles": 806,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.82027649769586,
+              "meanRgbError": 25.9828278900985
+            }
+          }
+        },
+        "recovery": {
+          "label": "三段の噴射・反撃の隙",
+          "move": "NRK02",
+          "tick": 173,
+          "camera": 272,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2836,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 5.057881773399015
+            },
+            "h48c32": {
+              "rectangles": 1691,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.24994907313098,
+              "meanRgbError": 16.921309872922777
+            },
+            "h32c16": {
+              "rectangles": 769,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.63658099222953,
+              "meanRgbError": 25.70548611111111
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "nod-mandragora-cliff-foot": {
+      "entryLevel": 140,
+      "route": [
+        "nod-north-harbor",
+        "nod-wp-92875",
+        "nod-pyramid-seaward-steps",
+        "nod-mandragora-cliff-foot"
+      ],
+      "stages": {
+        "signature-warning": {
+          "label": "地を走る根・予告",
+          "move": "NNM01",
+          "tick": 64,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1388,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 2.9477561306581372
+            },
+            "h48c32": {
+              "rectangles": 899,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.99196787148594,
+              "meanRgbError": 10.562158469945356
+            },
+            "h32c16": {
+              "rectangles": 337,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.93995381062355,
+              "meanRgbError": 15.993845542981934
+            }
+          }
+        },
+        "signature": {
+          "label": "地を走る根・発動",
+          "move": "NNM01",
+          "tick": 65,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1790,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.395426287744227
+            },
+            "h48c32": {
+              "rectangles": 1048,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.27433628318585,
+              "meanRgbError": 9.59597778778328
+            },
+            "h32c16": {
+              "rectangles": 434,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.29150495903407,
+              "meanRgbError": 15.600985221674877
+            }
+          }
+        },
+        "signature-recovery": {
+          "label": "地を走る根・反撃の隙",
+          "move": "NNM01",
+          "tick": 104,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1381,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 2.9477561306581372
+            },
+            "h48c32": {
+              "rectangles": 892,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.99196787148594,
+              "meanRgbError": 10.562158469945356
+            },
+            "h32c16": {
+              "rectangles": 330,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.93995381062355,
+              "meanRgbError": 15.993845542981934
+            }
+          }
+        },
+        "warning": {
+          "label": "二つの根の噴き上げ・予告",
+          "move": "NNM02",
+          "tick": 71,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1395,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 2.9477561306581372
+            },
+            "h48c32": {
+              "rectangles": 906,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.99196787148594,
+              "meanRgbError": 10.562158469945356
+            },
+            "h32c16": {
+              "rectangles": 344,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.93995381062355,
+              "meanRgbError": 15.993845542981934
+            }
+          }
+        },
+        "first-strike": {
+          "label": "二つの根の噴き上げ・1段目の発動",
+          "move": "NNM02",
+          "tick": 72,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1797,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.395426287744227
+            },
+            "h48c32": {
+              "rectangles": 1055,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.27433628318585,
+              "meanRgbError": 9.59597778778328
+            },
+            "h32c16": {
+              "rectangles": 441,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.29150495903407,
+              "meanRgbError": 15.600985221674877
+            }
+          }
+        },
+        "second-strike": {
+          "label": "二つの根の噴き上げ・2段目の発動",
+          "move": "NNM02",
+          "tick": 122,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1790,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.395426287744227
+            },
+            "h48c32": {
+              "rectangles": 1048,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 98.27433628318585,
+              "meanRgbError": 9.59597778778328
+            },
+            "h32c16": {
+              "rectangles": 434,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.29150495903407,
+              "meanRgbError": 15.600985221674877
+            }
+          }
+        },
+        "recovery": {
+          "label": "二つの根の噴き上げ・反撃の隙",
+          "move": "NNM02",
+          "tick": 143,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 1381,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 2.9477561306581372
+            },
+            "h48c32": {
+              "rectangles": 892,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.99196787148594,
+              "meanRgbError": 10.562158469945356
+            },
+            "h32c16": {
+              "rectangles": 330,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.93995381062355,
+              "meanRgbError": 15.993845542981934
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "nod-hiljetta-peninsula-camp": {
+      "entryLevel": 140,
+      "route": [
+        "nod-north-harbor",
+        "nod-wp-92879",
+        "nod-wind-fort-peninsula",
+        "nod-hiljetta-peninsula-camp"
+      ],
+      "stages": {
+        "signature-warning": {
+          "label": "踏み込みの突き・予告",
+          "move": "NNH01",
+          "tick": 65,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2416,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.4660829952309773
+            },
+            "h48c32": {
+              "rectangles": 1448,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.5557917109458,
+              "meanRgbError": 11.02316630355846
+            },
+            "h32c16": {
+              "rectangles": 631,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.11138613861387,
+              "meanRgbError": 17.825923516229306
+            }
+          }
+        },
+        "signature": {
+          "label": "踏み込みの突き・発動",
+          "move": "NNH01",
+          "tick": 66,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2627,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 6.455525432481281
+            },
+            "h48c32": {
+              "rectangles": 1624,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.78710415871805,
+              "meanRgbError": 11.251333073221485
+            },
+            "h32c16": {
+              "rectangles": 727,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.47511312217195,
+              "meanRgbError": 18.550355450236967
+            }
+          }
+        },
+        "signature-recovery": {
+          "label": "踏み込みの突き・反撃の隙",
+          "move": "NNH01",
+          "tick": 102,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2409,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.4660829952309773
+            },
+            "h48c32": {
+              "rectangles": 1441,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.5557917109458,
+              "meanRgbError": 11.023384168482208
+            },
+            "h32c16": {
+              "rectangles": 624,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.11138613861387,
+              "meanRgbError": 17.825923516229306
+            }
+          }
+        },
+        "warning": {
+          "label": "横薙ぎと返し・予告",
+          "move": "NNH02",
+          "tick": 69,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2423,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.7011886967043917
+            },
+            "h48c32": {
+              "rectangles": 1455,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.61904761904762,
+              "meanRgbError": 11.157738095238095
+            },
+            "h32c16": {
+              "rectangles": 638,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.11138613861387,
+              "meanRgbError": 17.818839008168872
+            }
+          }
+        },
+        "first-strike": {
+          "label": "横薙ぎと返し・1段目の発動",
+          "move": "NNH02",
+          "tick": 70,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2634,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.7026852569067907
+            },
+            "h48c32": {
+              "rectangles": 1631,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.92262245092434,
+              "meanRgbError": 10.490982223952251
+            },
+            "h32c16": {
+              "rectangles": 734,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.47511312217195,
+              "meanRgbError": 17.478738809899948
+            }
+          }
+        },
+        "second-strike": {
+          "label": "横薙ぎと返し・2段目の発動",
+          "move": "NNH02",
+          "tick": 121,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2627,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.7026852569067907
+            },
+            "h48c32": {
+              "rectangles": 1624,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.92262245092434,
+              "meanRgbError": 10.490982223952251
+            },
+            "h32c16": {
+              "rectangles": 727,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.47511312217195,
+              "meanRgbError": 17.478738809899948
+            }
+          }
+        },
+        "recovery": {
+          "label": "横薙ぎと返し・反撃の隙",
+          "move": "NNH02",
+          "tick": 141,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 2409,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.7011886967043917
+            },
+            "h48c32": {
+              "rectangles": 1441,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.61904761904762,
+              "meanRgbError": 11.157738095238095
+            },
+            "h32c16": {
+              "rectangles": 624,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.11138613861387,
+              "meanRgbError": 17.818839008168872
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    },
+    "nod-homesick-wolf-lakeland": {
+      "entryLevel": 140,
+      "route": [
+        "nod-north-harbor",
+        "nod-wp-92889",
+        "nod-aamsvaltnir-east-ridge",
+        "nod-homesick-wolf-lakeland"
+      ],
+      "stages": {
+        "signature-warning": {
+          "label": "氷牙の飛び込み・予告",
+          "move": "NNW01",
+          "tick": 67,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3973,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.331577948571971
+            },
+            "h48c32": {
+              "rectangles": 2385,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.57906521130703,
+              "meanRgbError": 11.946412352406902
+            },
+            "h32c16": {
+              "rectangles": 1073,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.55465864003284,
+              "meanRgbError": 17.436888052862585
+            }
+          }
+        },
+        "signature": {
+          "label": "氷牙の飛び込み・発動",
+          "move": "NNW01",
+          "tick": 68,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4344,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.218725766295253
+            },
+            "h48c32": {
+              "rectangles": 2626,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.78816311800794,
+              "meanRgbError": 11.528751346424725
+            },
+            "h32c16": {
+              "rectangles": 1274,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 95.18447532343076,
+              "meanRgbError": 16.909807869787734
+            }
+          }
+        },
+        "signature-recovery": {
+          "label": "氷牙の飛び込み・反撃の隙",
+          "move": "NNW01",
+          "tick": 104,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3966,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.331577948571971
+            },
+            "h48c32": {
+              "rectangles": 2378,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.57906521130703,
+              "meanRgbError": 11.946364548974616
+            },
+            "h32c16": {
+              "rectangles": 1066,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.55465864003284,
+              "meanRgbError": 17.43765976944967
+            }
+          }
+        },
+        "warning": {
+          "label": "三連の霜爪・予告",
+          "move": "NNW02",
+          "tick": 74,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3987,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.6037574722459436
+            },
+            "h48c32": {
+              "rectangles": 2399,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.54798935126804,
+              "meanRgbError": 12.146509623671358
+            },
+            "h32c16": {
+              "rectangles": 1087,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.36542669584244,
+              "meanRgbError": 17.501690821256037
+            }
+          }
+        },
+        "first-strike": {
+          "label": "三連の霜爪・1段目の発動",
+          "move": "NNW02",
+          "tick": 75,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4358,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.3885963838210684
+            },
+            "h48c32": {
+              "rectangles": 2640,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.88026981450253,
+              "meanRgbError": 11.790583944630942
+            },
+            "h32c16": {
+              "rectangles": 1288,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.9868389566882,
+              "meanRgbError": 16.91346517193601
+            }
+          }
+        },
+        "second-strike": {
+          "label": "三連の霜爪・2段目の発動",
+          "move": "NNW02",
+          "tick": 118,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4351,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.3885963838210684
+            },
+            "h48c32": {
+              "rectangles": 2633,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.88026981450253,
+              "meanRgbError": 11.790583944630942
+            },
+            "h32c16": {
+              "rectangles": 1281,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.9868389566882,
+              "meanRgbError": 16.91346517193601
+            }
+          }
+        },
+        "third-strike": {
+          "label": "三連の霜爪・3段目の発動",
+          "move": "NNW02",
+          "tick": 163,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 4344,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.3885963838210684
+            },
+            "h48c32": {
+              "rectangles": 2626,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 96.88026981450253,
+              "meanRgbError": 11.790583944630942
+            },
+            "h32c16": {
+              "rectangles": 1274,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.9868389566882,
+              "meanRgbError": 16.91346517193601
+            }
+          }
+        },
+        "recovery": {
+          "label": "三連の霜爪・反撃の隙",
+          "move": "NNW02",
+          "tick": 183,
+          "camera": 268,
+          "comparison": {
+            "legacy": {
+              "rectangles": 3966,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 100,
+              "meanRgbError": 3.6037574722459436
+            },
+            "h48c32": {
+              "rectangles": 2378,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 97.54798935126804,
+              "meanRgbError": 12.146509623671358
+            },
+            "h32c16": {
+              "rectangles": 1066,
+              "differentPixels": {
+                "png": 0,
+                "rect": 0
+              },
+              "spriteOverlapPercent": 94.36542669584244,
+              "meanRgbError": 17.501690821256037
+            }
+          }
+        }
+      },
+      "openingRestored": true,
+      "narrowViewport": true,
+      "directSceneRestored": true
+    }
+  }
+}

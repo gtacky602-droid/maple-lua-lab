@@ -416,6 +416,10 @@ Lv140で3か所の入場条件を確認。白虹峠の乗車券を報告した�
 
 再生成は、白虹峠の乗車券報告済みの `work/earned-white-pass-ticket/ticket-reported.json` と雪国到着時の `work/earned-nod-snow-border/snow-town-save.json` を用意し、`python -X utf8 tools/build_snez_boss_scenes.py` を実行する。ラボを起動し、`node test_fontaine_field_scenes.mjs --snez-bosses` でM地図を再検査できる。
 
+ナド・クライの地方伝説6会場では、M地図の「この地点の背景を比較」から「戦闘の場面」を選ぶ。シグルド、カニ皇帝、ラスコルニコフの入場には依頼の進行が必要。カニ皇帝は二つ目の鏡を合わせて足場を出し、ラスコルニコフは操作盤を点検して最上層への昇降機に乗る。十六倍マンドラゴラ、ハイジェード、故郷を偲ぶ孤独の狼への道では北部の道しるべを調べられる。44場面に12技の予告・発動・反撃の隙を収録した。 [入場・戦闘・描画の検証](../evidence/earned-nod-legend-scenes.json)
+
+再生成は、獲得済みの `hunt-lv133.json`、`hunt-lv136.json`、`hunt-lv140.json` を `work/earned-nod-snow-border` に置き、リポジトリのルートをPythonの検索パスに含めて `python -X utf8 tools/build_nod_legend_scenes.py` を実行する。セーブを別のフォルダに置いた場合は `--save-dir` で指定する。ラボ起動後に `node test_fontaine_field_scenes.mjs --nod-legends` で入口から再検査できる。
+
 昏き浜、幻月蝶の岩窟、波追いの峠の月石洞では、M地図から「この地点の背景を比較」を開いて「戦闘の場面」を選ぶ。昏き魘夢の主は、潜行中の裂け目の印と、闇の漁師を1体・2体倒した場合を比較できる。幻月蝶では草・炎・炎の三波に加え、旅人の位置に集光の繭の印が付き、回復で消える場面を見られる。月ヤモリは錨月の岩の残り層、掃蕩と中断時の転倒を表示する。闇の漁師と錨月の岩は本体から個別に選べる。
 
 獲得Lv128の進行でLv130・Lv132の門を確認し、工房、噂、花見、灯台守の4依頼をChromeで報告した。Lv130で魘夢の主、Lv131で幻月蝶へ通常入場。北の林縁のトウヒ棚で通常狩りをしてLv132になり、月ヤモリを討伐した。3戦の依頼報告と再出現待ちを保存から復元した。 [4依頼の進行](../evidence/nod-light-quest-progression-browser.json) · [Luaの試走](../evidence/nod-light-scenes-lua.json)
