@@ -2,7 +2,7 @@
   "scope": "Sites geographic and branch hunts and their side rooms. Movement starts from regional fixtures; combat does not gate these paths.",
   "fieldRoundTrips": 103,
   "sideRoomRoundTrips": 83,
-  "uniqueDirectedCrossings": 372,
+  "uniqueDirectedCrossings": 380,
   "separateLevelBoundaries": 167,
   "savedVisitsRestored": 186,
   "stages": [
@@ -235,7 +235,7 @@
     },
     {
       "stage": "sites-hunt-7190",
-      "host": "liyue-field",
+      "host": "liyue-wp-100",
       "intermediate": [],
       "kind": "field",
       "level": 38,
@@ -244,7 +244,7 @@
     },
     {
       "stage": "sites-hunt-7190-pocket-1",
-      "host": "liyue-field",
+      "host": "liyue-wp-100",
       "intermediate": [
         "sites-hunt-7190"
       ],
@@ -609,7 +609,7 @@
     },
     {
       "stage": "sites-hunt-28755",
-      "host": "sum-wp-28726",
+      "host": "sum-wp-28721",
       "intermediate": [],
       "kind": "field",
       "level": 79,
@@ -618,7 +618,7 @@
     },
     {
       "stage": "sites-hunt-28755-pocket-1",
-      "host": "sum-wp-28726",
+      "host": "sum-wp-28721",
       "intermediate": [
         "sites-hunt-28755"
       ],
@@ -678,7 +678,7 @@
     },
     {
       "stage": "sites-hunt-36704",
-      "host": "sum-wp-36691",
+      "host": "sum-wp-41823",
       "intermediate": [],
       "kind": "field",
       "level": 79,
@@ -687,7 +687,7 @@
     },
     {
       "stage": "sites-hunt-36704-pocket-1",
-      "host": "sum-wp-36691",
+      "host": "sum-wp-41823",
       "intermediate": [
         "sites-hunt-36704"
       ],
@@ -1103,7 +1103,7 @@
     },
     {
       "stage": "sites-hunt-88122",
-      "host": "nod-wp-88144",
+      "host": "nod-wp-88127",
       "intermediate": [],
       "kind": "field",
       "level": 140,
@@ -1112,7 +1112,7 @@
     },
     {
       "stage": "sites-hunt-88122-pocket-1",
-      "host": "nod-wp-88144",
+      "host": "nod-wp-88127",
       "intermediate": [
         "sites-hunt-88122"
       ],
@@ -1212,7 +1212,7 @@
     },
     {
       "stage": "sites-hunt-100707",
-      "host": "sne-wp-100695",
+      "host": "snezhnaya-field",
       "intermediate": [],
       "kind": "field",
       "level": 159,
@@ -1845,6 +1845,129 @@
       "level": 148,
       "belowLevelRejected": true,
       "restoredAt": "bygone-camp"
+    }
+  ],
+  "fieldStudioApproachChanges": [
+    {
+      "stage": "sites-hunt-7190",
+      "retired": "liyue-field",
+      "approved": [
+        "liyue-wp-100"
+      ]
+    },
+    {
+      "stage": "sites-hunt-28755",
+      "retired": "sum-wp-28726",
+      "approved": [
+        "sum-wp-28721",
+        "sum-wp-28728"
+      ]
+    },
+    {
+      "stage": "sites-hunt-36704",
+      "retired": "sum-wp-36691",
+      "approved": [
+        "sum-wp-41823",
+        "sum-wp-41825"
+      ]
+    },
+    {
+      "stage": "sites-hunt-88122",
+      "retired": "nod-wp-88144",
+      "approved": [
+        "nod-wp-88127",
+        "nod-wp-88139",
+        "nod-wp-88140"
+      ]
+    },
+    {
+      "stage": "sites-hunt-100707",
+      "retired": "sne-wp-100695",
+      "approved": [
+        "snezhnaya-field"
+      ]
+    }
+  ],
+  "additionalApproachRoundTrips": [
+    {
+      "stage": "sites-hunt-28755",
+      "host": "sum-wp-28728",
+      "intermediate": [],
+      "kind": "field",
+      "level": 79,
+      "belowLevelRejected": true,
+      "restoredAt": "sumeru-hub"
+    },
+    {
+      "stage": "sites-hunt-28755-pocket-1",
+      "host": "sum-wp-28728",
+      "intermediate": [
+        "sites-hunt-28755"
+      ],
+      "kind": "elite",
+      "level": 80,
+      "belowLevelRejected": true,
+      "restoredAt": "sumeru-hub"
+    },
+    {
+      "stage": "sites-hunt-36704",
+      "host": "sum-wp-41825",
+      "intermediate": [],
+      "kind": "field",
+      "level": 79,
+      "belowLevelRejected": true,
+      "restoredAt": "sumeru-hub"
+    },
+    {
+      "stage": "sites-hunt-36704-pocket-1",
+      "host": "sum-wp-41825",
+      "intermediate": [
+        "sites-hunt-36704"
+      ],
+      "kind": "elite",
+      "level": 80,
+      "belowLevelRejected": true,
+      "restoredAt": "sumeru-hub"
+    },
+    {
+      "stage": "sites-hunt-88122",
+      "host": "nod-wp-88139",
+      "intermediate": [],
+      "kind": "field",
+      "level": 140,
+      "belowLevelRejected": true,
+      "restoredAt": "nod-town"
+    },
+    {
+      "stage": "sites-hunt-88122-pocket-1",
+      "host": "nod-wp-88139",
+      "intermediate": [
+        "sites-hunt-88122"
+      ],
+      "kind": "elite",
+      "level": 140,
+      "belowLevelRejected": false,
+      "restoredAt": "nod-town"
+    },
+    {
+      "stage": "sites-hunt-88122",
+      "host": "nod-wp-88140",
+      "intermediate": [],
+      "kind": "field",
+      "level": 140,
+      "belowLevelRejected": true,
+      "restoredAt": "nod-town"
+    },
+    {
+      "stage": "sites-hunt-88122-pocket-1",
+      "host": "nod-wp-88140",
+      "intermediate": [
+        "sites-hunt-88122"
+      ],
+      "kind": "elite",
+      "level": 140,
+      "belowLevelRejected": false,
+      "restoredAt": "nod-town"
     }
   ]
 }

@@ -1,5 +1,6 @@
 """Follow the M map to each added Sites hunt and side room, then verify the return."""
 import json
+from itertools import pairwise
 
 from experience import LEVELS
 from runtime import ROOT, native, runtime
@@ -25,6 +26,9 @@ sources = (
     ('sites-geographic-fields', 'approach'),
     ('sites-branch-hunts', 'host'),
 )
+adoption = read('evidence/field-studio-20261127-runtime-routes.json')['routes']
+removed = {frozenset(row['stages']) for row in adoption if row['result'] == 'removed_direct_gates'}
+added = [row['stages'] for row in adoption if row['result'] == 'added_provisional_gates']
 lua, core = runtime()
 
 
@@ -52,6 +56,15 @@ def guide(s, target):
     data = native(view.guide)
     core.action(s, 'world_map_close')
     return data
+
+
+def current_approaches(host, hunt):
+    if frozenset((host, hunt)) not in removed:
+        return [host]
+    assert (host, hunt) not in edges and (hunt, host) not in edges
+    approaches = sorted(next(stage for stage in pair if stage != hunt) for pair in added if hunt in pair)
+    assert approaches, (host, hunt)
+    return approaches
 
 
 def check_route(host, path, kind):
@@ -99,21 +112,28 @@ def check_route(host, path, kind):
 
 
 def main():
-    records, crossed = [], set()
+    records, alternatives, remapped = [], [], []
+    crossed, expected = set(), set()
     for source, approach_key in sources:
         for row in read(f'sources/map-research/{source}.json')['routes']:
             host, hunt = row[approach_key], row['stage']
-            assert nodes[hunt]['level'] in points[host]['huntLevels']
+            approaches = current_approaches(host, hunt)
+            if approaches != [host]:
+                remapped.append(dict(stage=hunt, retired=host, approved=approaches))
             destinations = [([hunt], 'field')]
             destinations.extend(([hunt, pocket], 'elite') for pocket in row['pockets'])
-            for path, kind in destinations:
-                assert points[path[-1]]['huntKind'] == kind
-                record, crossings = check_route(host, path, kind)
-                records.append(record)
-                crossed.update(crossings)
+            for index, approach in enumerate(approaches):
+                assert nodes[hunt]['level'] in points[approach]['huntLevels']
+                for path, kind in destinations:
+                    assert points[path[-1]]['huntKind'] == kind
+                    record, crossings = check_route(approach, path, kind)
+                    (alternatives if index else records).append(record)
+                    crossed.update(crossings)
+                    for a, b in pairwise([approach, *path]):
+                        expected.update(((a, b), (b, a)))
 
     assert len({row['stage'] for row in records}) == len(records) == 186
-    assert len(crossed) == len(records) * 2
+    assert crossed == expected
     for host, level in (('mond-wp-21', 14), ('mond-wp-21', 15), ('liyue-wp-104', 36)):
         s = ready(host, level)
         write(f'work/hunt-atlas-{host}-{level}.json', validate_save(native(core.checkpoint(s))))
@@ -126,10 +146,12 @@ def main():
         separateLevelBoundaries=sum(row['belowLevelRejected'] for row in records),
         savedVisitsRestored=len(records),
         stages=records,
+        fieldStudioApproachChanges=remapped,
+        additionalApproachRoundTrips=alternatives,
     )
     write('evidence/world-hunt-routes-lua.json', evidence)
-    print(f'{len(records)} guided round trips, {len(crossed)} unique directions, '
-          f'{evidence["separateLevelBoundaries"]} level boundaries, and {len(records)} save restores passed.')
+    print(f'{len(records)} guided round trips, {len(alternatives)} alternate round trips, '
+          f'{len(crossed)} unique directions, and {len(records)+len(alternatives)} save restores passed.')
 
 
 if __name__ == '__main__':

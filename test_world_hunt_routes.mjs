@@ -11,7 +11,7 @@ const browser=await chromium.launch({headless:true,channel:'chrome',args:['--dis
 async function play(host, test) {
  const context=await browser.newContext({viewport:{width:1280,height:940}});
  const page=await context.newPage(), errors=[];
- const drive=waypointDriver(page,nodes);
+ const drive=waypointDriver(page,nodes,{walkTimeout:24000});
  const map=page.locator('#worldAtlas');
  page.setDefaultTimeout(24000);
  page.on('pageerror',error=>errors.push(error.message));
@@ -52,6 +52,10 @@ async function play(host, test) {
 
 async function checkPocket({page,drive,map,load,open,select,close}){
  const host='mond-wp-21', hunt='sites-hunt-7092', pocket='sites-hunt-7092-pocket-1';
+ const crossHunt=async move=>{
+  await page.keyboard.down('KeyJ');
+  try{await move()}finally{await page.keyboard.up('KeyJ')}
+ };
  await load(14);
  await open();
  const blocked=await select(pocket);
@@ -62,7 +66,7 @@ async function checkPocket({page,drive,map,load,open,select,close}){
  await close();
  await drive.cross(hunt);
  const entry=nodes[hunt].exits.find(edge=>edge.to===pocket);
- await drive.walk(entry.x);
+ await crossHunt(()=>drive.walk(entry.x));
  await page.waitForFunction(pocket=>{
   const gate=window.lab.frame.storyNearbyPortal;
   return gate?.to===pocket&&!gate.available&&gate.level===15;
@@ -78,7 +82,8 @@ async function checkPocket({page,drive,map,load,open,select,close}){
  const gates=allowed.stops.map(leg=>leg.id);
  assert.deepEqual(gates,[hunt,pocket]);
  await close();
- for(const id of gates)await drive.cross(id);
+ await drive.cross(hunt);
+ await crossHunt(()=>drive.cross(pocket));
  await page.locator('#saveProgress').click();
  await page.waitForFunction(pocket=>{
   const save=JSON.parse(localStorage.getItem('maple-lua-lab.checkpoint.v1'));
@@ -88,7 +93,8 @@ async function checkPocket({page,drive,map,load,open,select,close}){
  const returning=await select(host);
  assert.deepEqual(returning.stops.map(leg=>leg.id),[hunt,host]);
  await close();
- for(const leg of returning.stops)await drive.cross(leg.id);
+ await drive.cross(hunt);
+ await crossHunt(()=>drive.cross(host));
  await page.locator('#loadProgress').click();
  await drive.waitNode(nodes[host].checkpoint);
  return {blockedAt:14,enteredAt:15,gates,returning: returning.stops.map(leg=>leg.id),
