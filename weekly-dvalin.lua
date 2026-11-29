@@ -2,6 +2,7 @@ return function(C)
  local dragon={}
  local resolve,avoid=C.resolveCast,C.aiAvoidTarget
  local crystalOpen,crystalClose=42,462
+ local diveStart,diveEnd,diveWidth=72,102,520
  local teal,pale,purple,ink='#51ddda','#e3ffff','#c775f1','#223554'
  local function actorKey(s,a) return s.actorOwners and a or a.id end
  local function clamp(x,a,b) return math.max(a,math.min(b,x)) end
@@ -224,8 +225,8 @@ return function(C)
    nextCast(s,w,spec,'WD08');updateParts(w,spec);return
   end
   local c=w.cast;local m,t=c.move,c.tick
-  if m.kind=='dive' and t>=72 and t<102 then
-   local q=(t-72)/30;local x=c.dir<0 and c.right-(c.right-c.left)*q or c.left+(c.right-c.left)*q
+  if m.kind=='dive' and t>=diveStart and t<diveEnd then
+   local q=(t-diveStart)/(diveEnd-diveStart);local x=c.dir<0 and c.right-(c.right-c.left)*q or c.left+(c.right-c.left)*q
    C.hitFieldCapsule(s,{id=w.primary.id,owner=w.primary,damageElement='anemo'},c.seen[1],x-18,x+18,450,28,m.damage)
   elseif m.kind=='bite' and t>=90 and t<102 then area(s,w,c.seen[1],c.biteLeft,c.biteRight,410,m.damage)
   elseif m.kind=='breath' and t>=90 and t<234 then
@@ -348,14 +349,42 @@ return function(C)
    bodyX,bodyY,bodyH=center+(flip and -32 or 32),c.move.kind=='bite' and 506 or 500,231
    pose=c.move.kind=='bite' and 'perch-body' or 'breath-body'
   end
-  if c and c.move.kind=='exposure' then bodyX,bodyY,bodyH=w.crystalX,512,125 end
-  if c and c.move.kind=='dive' and c.left and c.tick>=72 and c.tick<102 then
-   local q=(c.tick-72)/30
-   bodyX=c.dir<0 and c.right-(c.right-c.left)*q or c.left+(c.right-c.left)*q
-   bodyY,bodyH,flip=490,130,c.dir>0
+  local ease=C.stygianEase
+  local settle,rise=0,0
+  if pose=='down' then
+   settle=ease(c.tick/crystalOpen)
+   rise=ease((c.tick-402)/(c.move.total-402))
+   bodyX,bodyY,bodyH=w.crystalX,471+41*settle-143*rise,125
+  elseif pose=='glide' then
+   local glide=C.dvalinWeeklyArt.glide
+   bodyH=diveWidth*glide.box[4]/glide.box[3]
+   if c.left then
+    local t=c.tick
+    local first,last=c.dir<0 and c.right or c.left,c.dir<0 and c.left or c.right
+    local enter=ease((t-c.move.lock)/(diveStart-c.move.lock))
+    local leave=ease((t-diveEnd)/29)
+    if t<diveStart then bodyX=bodyX+(first-bodyX)*enter
+    elseif t<diveEnd then bodyX=first+(last-first)*(t-diveStart)/(diveEnd-diveStart)
+    else bodyX=last+(bodyX-last)*leave end
+    bodyY=bodyY+(490-bodyY)*enter*(1-leave)
+    flip=c.dir>0
+   end
   end
   if pose=='hover' then bodyY=bodyY+math.floor(3*math.sin(w.visualTime*3)+.5) end
-  C.drawDvalinWeeklyArt(layer,bodyX,bodyY,pose,bodyH,mode,profile,flip)
+  if pose=='glide' or pose=='down' or pose=='hover' and w.visualTime>0 then
+   local beat=math.sin(w.visualTime*(pose=='glide' and 9 or 6))
+   local function flightPose(u,v)
+    local wing=pose=='hover' and math.abs(2*u-1)^2 or math.max(0,2*u-.6)^2*.5
+    if pose=='down' then
+     local neck=ease((.62-u)/.62)
+     return (8*settle-6*rise)*neck*(1-v),(18*settle-28*rise)*neck*(1-v)^.8
+    end
+    return 0,beat*wing*(1-v)*(pose=='glide' and 12 or 15)
+   end
+   C.drawBossPose(layer,C.dvalinWeeklyArt[pose],bodyX,bodyY,bodyH,mode,profile,flightPose,nil,6,flip)
+  else
+   C.drawDvalinWeeklyArt(layer,bodyX,bodyY,pose,bodyH,mode,profile,flip)
+  end
   if c then
    local m,t=c.move,c.tick
    if m.kind=='bite' or m.kind=='breath' then
@@ -363,7 +392,11 @@ return function(C)
      local part=w.parts[i];C.drawDvalinWeeklyArt(layer,part.x,part.y,'claw',100,mode,profile,i==2)
      if not part.underground then rect(layer,part.x-29,part.y-4,58,3,teal)end
     end
-    C.drawDvalinWeeklyArt(layer,center+(flip and 25 or -25),430,'head',115,mode,profile,flip)
+    local impactAge=t-90
+    local coil=ease((impactAge+26)/26)*(1-ease((impactAge+7)/7))
+    local reach=ease((impactAge+5)/10)*(1-ease((impactAge-5)/19))
+    local headX=center+(flip and 1 or -1)*(25-12*coil+22*reach)
+    C.drawDvalinWeeklyArt(layer,headX,430-9*coil+12*reach,'head',115,mode,profile,flip)
    end
    if expose(w) then
     C.drawDvalinWeeklyArt(foreground,w.crystalX,spec.crystalY,'crystal',spec.crystalHeight,mode,profile,false)
@@ -371,8 +404,8 @@ return function(C)
     if t>=402 then text(foreground,w.crystalX,304,'起き上がる',pale)end
    end
    if c.left then
-    if m.kind=='dive' and t<102 then
-     for x=c.left,c.right,18 do rect(layer,x,474,10,3,t>=72 and teal or pale)end
+    if m.kind=='dive' and t<diveEnd then
+     for x=c.left,c.right,18 do rect(layer,x,474,10,3,t>=diveStart and teal or pale)end
     elseif m.kind=='bite' and t<102 then
      for x=c.biteLeft,c.biteRight,16 do rect(layer,x,473,8,3,t>=90 and teal or pale)end
     elseif m.kind=='breath' and t<234 then

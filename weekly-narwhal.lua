@@ -471,6 +471,48 @@ return function(C)
   end
   if previousAvoid then return previousAvoid(s,a) end
  end
+ local function drawWhale(f,s,w,spec,mode,profile)
+  local e,c,stage=w.primary,w.cast,w.stage
+  local t=w.stageTick
+  local art=C.narwhalWeeklyArt.whale
+  local h=spec.artHeight
+  local y=spec.floorY-spec.openingPose.hover
+  local ease=C.stygianEase
+  local sink,wake,mouth=0,1,0
+  if stage=='outer' then
+   if not c then y=y+math.floor(4*math.sin(w.clock/18)+.5) end
+   if c and c.id=='WV02' and c.t>=92 and c.t<156 then
+    local lift=math.sin(math.pi*(c.t-92)/(156-92))^2
+    y=y-110*lift;wake=1+.36*lift
+   elseif c and c.id=='WV05' and c.t<spec.eye.expiry then
+    y=y-66*ease(c.t/35)*(1-ease((c.t-spec.eye.expiry+48)/48))
+   end
+  elseif stage=='swallow' then
+   local gather=ease(t/spec.transition.sceneTick)
+   y=y-39*gather;mouth=gather;wake=1.26
+  elseif stage=='expel' then
+   sink=ease((t-spec.transition.sceneTick)/(spec.moves.WV14.total-spec.transition.sceneTick))
+   wake=1-.72*sink
+  elseif stage=='weak' then
+   sink=1-ease((t-spec.transition.weakClose)/(spec.moves.WV15.total-spec.transition.weakClose))
+   wake=1-.72*sink
+  end
+  y=y+17*sink
+  local x=e.x-s.camera
+  if w.clock==0 then
+   C.drawFieldDisplayArt(f,art,x,y,h,mode,profile,e.dir>0)
+   return
+  end
+  local function swimPose(u,v)
+   local tail=ease((u-.47)/.53)
+   local fin=ease((.46-math.abs(u-.46))/.46)*ease((v-.62)/.38)
+   local tip=math.sin(w.clock/10-u*1.8)
+   local jaw=ease((.36-math.abs(u-.23))/.36)*ease((v-.57)/.22)
+   local slack=tail*(1-v)
+   return 0,tip*(21*tail+9*fin)*wake+18*mouth*jaw+16*sink*slack
+  end
+  C.drawBossPose(f,art,x,y,h,mode,profile,swimPose,nil,8,e.dir>0)
+ end
  function controller.observe(f,s,w,spec,mode,profile)
   local v,e,c,stage=f.weeklyBoss,w.primary,w.cast,w.stage
   local scene=s.story.node==spec.innerNode and 'inner' or 'outer'
@@ -509,14 +551,7 @@ return function(C)
   local back={draws={},rectIndex=f.rectIndex,rectBatches=f.rectBatches}
   if scene=='outer' then
    if stage~='swallow' or w.stageTick<spec.transition.sceneTick then
-    local h=stage=='weak' and 178 or spec.artHeight
-    local y=spec.floorY-spec.openingPose.hover
-    if stage=='outer' and not c then y=y+math.floor(4*math.sin(w.clock/18)+.5) end
-    if c and c.id=='WV02' and c.t>=96 and c.t<156 then y=y-math.sin(math.pi*(c.t-96)/120)*110
-    elseif c and c.id=='WV05' and c.t<spec.eye.expiry then y=y-66;h=218
-    elseif stage=='swallow' then h=244+math.sin(w.stageTick*.017)*38
-    end
-    C.drawFieldDisplayArt(back,C.narwhalWeeklyArt.whale,e.x-s.camera,y,h,mode,profile,e.dir>0)
+    drawWhale(back,s,w,spec,mode,profile)
    end
   elseif shadow and shadow.hp>0 then
    local height=c and c.successUntil and 123 or 140

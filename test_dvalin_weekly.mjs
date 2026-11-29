@@ -4,7 +4,7 @@ import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {chromium} from 'playwright';
 import {dvalinGate,driveDvalin} from './tools/browser_dvalin_test.mjs';
-import {waypointDriver} from './tools/browser_waypoint_test.mjs';
+import {holdPortalFrame,waypointDriver} from './tools/browser_waypoint_test.mjs';
 import {captureRectTransfer} from './tools/browser_rect_transfer.mjs';
 
 const browser=await chromium.launch({headless:true,channel:'chrome'});
@@ -105,7 +105,7 @@ async function play(){
  await page.keyboard.press('Escape');
  await atlas.waitFor({state:'hidden'});
  await gate(1380,road);
- let rank;
+ let rank,resumeEntry;
  if(earned){
   await earned.drive.walk(1280);
   await page.locator('#weeklyDesk').waitFor();
@@ -113,14 +113,34 @@ async function play(){
   await page.waitForFunction(()=>!document.getElementById('weeklyChallengeStart').disabled);
   rank=(await frame()).weeklyDesk.modes.find(m=>m.id==='expert');
   assert.ok(rank.available&&!rank.record);
+  resumeEntry=await holdPortalFrame(page,'weekly_start:'+id+':expert');
   await page.locator('#weeklyChallengeStart').click();
   await earned.drive.waitNode(arena);
   assert.equal((await frame()).weeklyBoss.difficulty,'最上級');
- }else await gate(1280,arena);
+ }else{
+  resumeEntry=await holdPortalFrame(page);
+  await gate(1280,arena);
+ }
  const scenery=await page.evaluate(async()=>{const {sceneryStatus,backgroundReady}=await import('./scenery.js');await backgroundReady;return sceneryStatus(window.lab.frame)});
  assert.equal(scenery.key,'dvalinWeekly');assert.equal(scenery.state,'ready');
  const before=await frame();
  await driveDvalin(page,earned?{firstCrystalLimit:300}:{});
+ await resumeEntry();
+ const glide=await freeze('WD01',82);
+ assert.ok(glide.weeklyBoss.tick<102&&glide.weeklyBoss.attack?.left!=null);
+ assert.ok(glide.draws.filter(d=>d.source==='dvalin-weekly-body-source-v1.png').length>1);
+ await canvas.screenshot({path:prefix+'-dive.png'});
+ const diveRaw=await captureRectTransfer(page,'h32c16',false,async()=>{
+  await page.locator('#renderMode').selectOption('h32c16');
+  await page.locator('#packRectArt').uncheck();
+ });
+ const divePacked=await captureRectTransfer(page,'h32c16',true,()=>page.locator('#packRectArt').check());
+ assert.ok(diveRaw.raster===divePacked.raster&&divePacked.gzipBytes<diveRaw.gzipBytes);
+ assert.equal(divePacked.snapshot.t,glide.t);
+ const diveTransfer={tick:glide.weeklyBoss.tick,rawGzip:diveRaw.gzipBytes,packedGzip:divePacked.gzipBytes,pixelMatch:true};
+ await canvas.screenshot({path:prefix+'-dive-light.png'});
+ await page.locator('#renderMode').selectOption('sprite');
+ await resume();
  const perch=await freeze('WD02',50);assert.equal(perch.weeklyBoss.maxhp,600);
  await canvas.screenshot({path:prefix+'-perch.png'});await page.evaluate(()=>{window.dvalinFight=true});await resume();
  const png=await freeze('WD08',170,true);assert.ok(png.weeklyBoss.exposed);
@@ -200,7 +220,7 @@ async function play(){
   await fs.writeFile(path.join(path.dirname(prefix),'dvalin-complete.json'),JSON.stringify(save,null,2)+'\n');
  }
  await page.setViewportSize({width:390,height:844});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));assert.deepEqual(errors,[]);
- await fs.writeFile(prefix+'-browser.json',JSON.stringify({browser:'Chrome',companion:save.companion,play,scenery,mapRoute,crystalCue,firstCrystalDamage:landing.weeklyBoss.crystal.damage,
+ await fs.writeFile(prefix+'-browser.json',JSON.stringify({browser:'Chrome',companion:save.companion,play,scenery,mapRoute,crystalCue,diveTransfer,firstCrystalDamage:landing.weeklyBoss.crystal.damage,
   uiQuestAccepted:true,questReport:payout,savedWeeklyRespawn:true,sameSceneCommands:{png:png.commands,standard:standard.commands,light:light.commands},viewport390:true,
   ...(earned&&{sourceSha256:earned.sourceSha256,expertWins:1,firstReward,transfer,
    trialAttack:before.actors[0].atk,trialHp:before.actors[0].maxhp}),errors},null,2)+'\n');
