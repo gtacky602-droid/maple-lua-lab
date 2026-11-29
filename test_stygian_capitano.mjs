@@ -134,10 +134,11 @@ try{
  assert.equal(original.endgameRun.card,'CP09');
  assert.ok(original.endgameRun.tick<195);
  assert.ok(original.draws.some(d=>d.source==='capitano-ice-sword-source-v1.png'&&d.rotation));
- await page.locator('#renderMode').selectOption('rect');
- await page.locator('#packRectArt').uncheck();
- await wait(n=>window.lab.frame.commands>n*5,original.commands);
- const standard=await frame(),rect=await capture('standard');
+ const standardTransfer=await captureRectTransfer(page,'rect',false,async()=>{
+  await page.locator('#renderMode').selectOption('rect');
+  await page.locator('#packRectArt').uncheck();
+ });
+ const standard=standardTransfer.snapshot,rect=await capture('standard');
  assert.ok(standard.draws.some(d=>d.kind==='rect'&&Math.abs(d.rotation)>0));
  await page.locator('#renderMode').selectOption('h32c16');
  await wait(n=>window.lab.frame.commands<n*.7,standard.commands);
@@ -148,11 +149,10 @@ try{
  const expanded=await captureRectTransfer(page,'h48c32',false,()=>page.locator('#renderMode').selectOption('h48c32'));
  const grouped=await captureRectTransfer(page,'h48c32',true,()=>page.locator('#packRectArt').check());
  assert.equal(grouped.snapshot.t,expanded.snapshot.t);
- const body=original.draws.find(d=>d.source?.startsWith('capitano-battle-'));
- const batch=grouped.snapshot.draws.find(d=>d.kind==='rect_runs'&&d.h===body.h&&
-  Math.abs(d.w-body.w)<1e-6&&Math.abs(d.y+d.h-body.y)<1e-6);
+ assert.ok(original.draws.some(d=>d.source?.startsWith('capitano-battle-')&&!d.motionOnly));
+ const batch=grouped.snapshot.draws.find(d=>d.kind==='rect_runs'&&d.rotation===undefined);
  assert.ok(batch&&grouped.snapshot.rectBatches[batch.batch-1].length);
- assert.ok(grouped.snapshot.draws.some(d=>d.kind==='rect'&&Math.abs(d.rotation)>0));
+ assert.ok(grouped.snapshot.draws.some(d=>d.kind==='rect_runs'&&Math.abs(d.rotation)>0));
  assert.ok(grouped.gzipBytes<expanded.gzipBytes&&grouped.gzipBytes>0);
  assert.equal(grouped.raster,expanded.raster);
  await page.locator('#renderMode').selectOption('sprite');

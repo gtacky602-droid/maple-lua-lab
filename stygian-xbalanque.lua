@@ -262,13 +262,20 @@ return function(C,G,M)
     for j=begin,#back.draws do back.draws[j].motionOnly=true end
    end
   end
-  C.drawFieldDisplayArt(back,art[kind][side],b.x-s.camera,b.y,84,mode,profile,false)
+  local wind,hit,settle,index=C.stygianBeat(c and c.t,c and c.data.windows,c and c.data.recovery)
+  local bow=clear and C.stygianEase((run.endAge or 0)/22)*(1-C.stygianEase(((run.endAge or 0)-42)/42)) or 0
+  local weight=c and c.key=='XB05' and 1.35 or 1
+  local lean=b.dir*(-13*wind+(index%2==0 and 13 or 18)*hit+8*settle+15*bow)*weight
+  local breathe=not clear and math.sin(run.age*7/60)*1.6 or 0
+  local dip=14*wind+8*hit+11*settle+16*bow+breathe
+  C.drawBracedBoss(back,art[kind][side],b.x-s.camera,b.y,84,mode,profile,lean,dip)
   if not clear and run.phase~='enter' then
    local hands=art.hands[kind][side]
-   local front=b.x+b.dir*hands.x
-   local height=striking and 21 or 13
-   flame(rect,front,b.y-hands.y+6,height,clock,run.stage,kind=='punch' and .61 or .48)
-   if window and c.t-window[1]<2 then rect(front-3,b.y-hands.y-5,6,7,M.white,.87) end
+   local dx,dy=C.stygianGrip(lean,dip,84,hands.y)
+   local front=b.x+b.dir*hands.x+dx
+   local heat=striking and 23 or 13+8*wind
+   flame(rect,front,b.y-hands.y+dy+6,heat,clock,run.stage,kind=='punch' and .61 or .48)
+   if window and c.t-window[1]<2 then rect(front-3,b.y-hands.y+dy-5,6,7,M.white,.87) end
   end
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws);f.draws=back.draws;f.commands=#f.draws
   if not c then return end

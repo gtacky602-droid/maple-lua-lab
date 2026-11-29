@@ -1,0 +1,350 @@
+{
+  "runtimeFights": {
+    "farka": {
+      "source": "farka",
+      "questAndSaveRestored": true,
+      "viewport390": true,
+      "identicalCanvas": true,
+      "rawGzip": 48985,
+      "packedGzip": 31313,
+      "commands": {
+        "png": 34,
+        "standard": 9741,
+        "light": 2509
+      },
+      "trail": {
+        "stages": [
+          1,
+          2,
+          3
+        ],
+        "cards": [
+          "FK01",
+          "FK02",
+          "FK06",
+          "FK03",
+          "FK04",
+          "FK05",
+          "FK07"
+        ],
+        "plunges": [
+          "FK03",
+          "FK07"
+        ],
+        "burstLow": true,
+        "burstHigh": true,
+        "burstContacts": [],
+        "firstChain": "A",
+        "chainRecovery": true,
+        "landedAttack": true,
+        "dual": true,
+        "dirs": [
+          "farka-body-left-source-v1.png",
+          "farka-body-right-source-v1.png"
+        ],
+        "allowFinish": true
+      }
+    },
+    "beidou": {
+      "source": "beidou",
+      "questAndSaveRestored": true,
+      "viewport390": true,
+      "identicalCanvas": true,
+      "rawGzip": 40909,
+      "packedGzip": 26456,
+      "commands": {
+        "png": 26,
+        "standard": 7856,
+        "light": 2104
+      }
+    },
+    "wanderer": {
+      "source": "wanderer-wide-edge",
+      "questAndSaveRestored": true,
+      "viewport390": true,
+      "identicalCanvas": true,
+      "rawGzip": 35677,
+      "packedGzip": 26646,
+      "commands": {
+        "png": 178,
+        "standard": 5683,
+        "light": 1627
+      },
+      "trail": {
+        "stages": [
+          1,
+          2,
+          3
+        ],
+        "cards": [
+          "WD01",
+          "WD02",
+          "WD03",
+          "WD06"
+        ],
+        "updrafts": 3,
+        "marks": {
+          "WD03": 1,
+          "WD06": 2
+        },
+        "heightAtLastMark": 290,
+        "floorGlide": true,
+        "firstAirHit": false,
+        "airOpening": false,
+        "safeFinal": true,
+        "finalContacts": [],
+        "directions": [
+          "wanderer-idle-left-source-v3.png",
+          "wanderer-idle-right-source-v3.png"
+        ]
+      },
+      "result": {
+        "damage": 0,
+        "width": 160
+      },
+      "route": {
+        "marks": 2,
+        "offset": 60
+      }
+    },
+    "capitano": {
+      "source": "capitano",
+      "questAndSaveRestored": true,
+      "viewport390": true,
+      "identicalCanvas": true,
+      "rawGzip": 91114,
+      "packedGzip": 53979,
+      "commands": {
+        "png": 36,
+        "standard": 9328,
+        "light": 2384
+      },
+      "finaleDamage": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "xbalanque": {
+      "source": "xbalanque",
+      "questAndSaveRestored": true,
+      "viewport390": true,
+      "identicalCanvas": true,
+      "rawGzip": 31343,
+      "packedGzip": 24322,
+      "commands": {
+        "png": 61,
+        "standard": 5624,
+        "light": 1506
+      },
+      "trail": {
+        "stages": [
+          1,
+          2,
+          3
+        ],
+        "cards": [
+          "XB01",
+          "XB04",
+          "XB06",
+          "XB08"
+        ],
+        "centralLeft": true,
+        "centralRight": true,
+        "groundedCentral": true,
+        "guard": true,
+        "punch": true,
+        "left": true,
+        "right": true
+      },
+      "finaleDamage": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "plainDraws": 1506,
+      "packedDraws": 61
+    },
+    "rerir": {
+      "source": "rerir",
+      "questAndSaveRestored": true,
+      "viewport390": true,
+      "identicalCanvas": true,
+      "rawGzip": 46851,
+      "packedGzip": 35128,
+      "commands": {
+        "png": 167,
+        "standard": 8567,
+        "light": 2317
+      },
+      "trail": {
+        "stages": [
+          1,
+          2
+        ],
+        "lamps": [
+          1,
+          0
+        ],
+        "air": [
+          1,
+          2
+        ],
+        "pickups": {
+          "1": {
+            "count": 3,
+            "high": true,
+            "jumps": 1
+          },
+          "2": {
+            "count": 3,
+            "high": true,
+            "jumps": 1
+          }
+        },
+        "bursts": {
+          "1": {
+            "damage": 0,
+            "protected": true
+          },
+          "2": {
+            "damage": 0,
+            "protected": true
+          }
+        },
+        "endGauges": {
+          "1": 2180,
+          "2": 2470
+        },
+        "firstMiss": true,
+        "arts": [
+          "rerir-idle-left-source-v1.png",
+          "rerir-idle-right-source-v1.png"
+        ],
+        "interlude": true,
+        "secondResolved": true
+      },
+      "target": 3
+    },
+    "ronova": {
+      "source": "ronova",
+      "questAndSaveRestored": true,
+      "viewport390": true,
+      "identicalCanvas": true,
+      "rawGzip": 61594,
+      "packedGzip": 42868,
+      "commands": {
+        "png": 178,
+        "standard": 12543,
+        "light": 3410
+      },
+      "trail": {
+        "stages": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "moves": [
+          "RN01",
+          "RN02",
+          "RN03",
+          "RN04",
+          "RN05",
+          "RN06",
+          "RN07",
+          "RN12",
+          "RN08"
+        ],
+        "authority": 0,
+        "lamps": 0,
+        "returns": 0,
+        "pickups": {
+          "RN03": 3,
+          "RN06": 2,
+          "RN08": 2
+        },
+        "down": 0,
+        "road": 4,
+        "lifeMin": 46,
+        "lifeMax": 100,
+        "gate": true,
+        "wing": true
+      },
+      "lampsAtWin": 5
+    }
+  },
+  "atlas": {
+    "arenas": 7,
+    "difficulties": 28,
+    "spriteProfiles": 21,
+    "backgroundTiers": 35,
+    "differentPixels": 0
+  },
+  "localGallery": {
+    "entries": 7,
+    "scenes": 21,
+    "images": 42,
+    "viewport390": true
+  },
+  "wandererDefaultRoute": {
+    "background": {
+      "key": "windcourt",
+      "file": "wanderer-windcourt-background-v1.png",
+      "state": "ready"
+    },
+    "normalClear": true,
+    "trail": {
+      "stages": [
+        1,
+        2,
+        3
+      ],
+      "cards": [
+        "WD01",
+        "WD02",
+        "WD03",
+        "WD06"
+      ],
+      "updrafts": 3,
+      "marks": {
+        "WD03": 2,
+        "WD06": 2
+      },
+      "heightAtLastMark": 290,
+      "floorGlide": true,
+      "firstAirHit": true,
+      "airOpening": true,
+      "safeFinal": true,
+      "finalContacts": [],
+      "directions": [
+        "wanderer-idle-left-source-v3.png",
+        "wanderer-idle-right-source-v3.png"
+      ]
+    },
+    "questReportSaveRestore": true,
+    "viewport390": true,
+    "route": null,
+    "gateText": "風標 2 / 2 ｜ 門幅 160px ｜ 安全門の内側",
+    "resultText": "風標 2 / 2 ｜ 門幅 160px ｜ 最後の風の被ダメージなし",
+    "result": {
+      "width": 160,
+      "damage": 0
+    },
+    "commands": {
+      "png": 178,
+      "standard": 5683,
+      "light": 1627
+    },
+    "transfer": {
+      "plainDraws": 1627,
+      "packedDraws": 178,
+      "plainGzip": 35832,
+      "packedGzip": 26786,
+      "identicalCanvas": true
+    },
+    "errors": []
+  }
+}

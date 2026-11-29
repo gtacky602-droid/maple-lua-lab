@@ -192,7 +192,25 @@ return function(C,G,M)
   end
   local side=b.dir>0 and 'right' or 'left'
   local opacity=(run.phase=='fog-entry' or c and c.key=='RR05' and c.t<84) and .23 or nil
-  C.drawFieldDisplayArt(back,C.stygianRerirArt[side],b.x-s.camera,b.y,144,mode,profile,false,nil,nil,opacity)
+  local wind,hit,settle,index=C.stygianBeat(c and c.t,c and c.data.active_windows,c and c.data.recovery[1])
+  local stalking=run.phase=='fog' or run.phase=='fog-entry'
+  local cloak=math.sin(run.age*(stalking and 9 or 6)/60)
+  local lunge=run.stage==1 and 24 or 18
+  local lean=b.dir*(-15*wind+lunge*hit+12*settle+5*(index%2)*hit)
+  local dip=wind*(stalking and 23 or 13)+11*hit+20*settle+(clear and 13 or 0)
+  local function huntPose(u,v)
+   local upper=(1-v)^1.25
+   local side=(u-.5)*2
+   local hem=math.max(0,-side*b.dir)*math.sin(math.pi*v)
+   return lean*upper+b.dir*hem*(cloak*5-18*hit-12*settle),
+          dip*math.min(1,(1-v)/.66)-hem*(cloak*3+8*hit)
+  end
+  local art=C.stygianRerirArt[side]
+  if run.age==0 and not c and not clear then
+   C.drawFieldDisplayArt(back,art,b.x-s.camera,b.y,144,mode,profile,false,nil,nil,opacity)
+  else
+   C.drawBossPose(back,art,b.x-s.camera,b.y,144,mode,profile,huntPose,opacity,3)
+  end
   if not clear then actionPose(rect,b,c,run.stage) end
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws)
   f.draws=back.draws
