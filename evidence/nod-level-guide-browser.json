@@ -1,0 +1,98 @@
+{
+  "cases": [
+    {
+      "level": 100,
+      "required": 120,
+      "gate": "natlan-voyage",
+      "recommendation": "natlan-quarry-road",
+      "remainingExp": 72664071,
+      "route": [
+        [
+          "natlan-field",
+          "walk"
+        ],
+        [
+          "natlan-quarry-road",
+          "walk"
+        ]
+      ],
+      "sourceSha256": "faffcc3342d239905bba2db25876182da9919fb0f9c67400f089217f49239f4c"
+    },
+    {
+      "level": 120,
+      "required": 140,
+      "gate": "snezhnaya-entry",
+      "recommendation": "nod-field",
+      "remainingExp": 251484349,
+      "route": [
+        [
+          "nod-field",
+          "walk"
+        ]
+      ],
+      "sourceSha256": "a03d92b26bd5370bc4193ad0e9a6cdb693430cd26b5d2dd1a68592c1c0c6cf53"
+    },
+    {
+      "level": 131,
+      "required": 140,
+      "gate": "snezhnaya-entry",
+      "recommendation": "nod-north-spruce-shelves",
+      "remainingExp": 151165408,
+      "route": [
+        [
+          "nod-wp-88128",
+          "walk"
+        ],
+        [
+          "nod-wp-88145",
+          "walk"
+        ],
+        [
+          "nod-north-spruce-shelves",
+          "walk"
+        ]
+      ],
+      "sourceSha256": "3dfc6a4d224a897d5af274573db1ef57e36ef966289807190d2dfe59ff479e11"
+    },
+    {
+      "level": 133,
+      "required": 140,
+      "gate": "snezhnaya-entry",
+      "recommendation": "nod-west-frost-slope",
+      "remainingExp": 125205138,
+      "route": [
+        [
+          "nod-wp-88128",
+          "walk"
+        ],
+        [
+          "nod-wp-88145",
+          "walk"
+        ],
+        [
+          "nod-wp-88144",
+          "walk"
+        ],
+        [
+          "nod-west-frost-slope",
+          "walk"
+        ]
+      ],
+      "sourceSha256": "df5f7a9dab4250cbbe9b5882f56e4704cf05d7f9f75075eb4d31c845aad7be37"
+    },
+    {
+      "level": 136,
+      "required": 140,
+      "gate": "snezhnaya-entry",
+      "recommendation": "winter-frontier-switchback",
+      "remainingExp": 78188374,
+      "route": [
+        [
+          "winter-frontier-switchback",
+          "walk"
+        ]
+      ],
+      "sourceSha256": "4969221b662897e02f8653dd1bfe74bb79ea1700e42f99032ba70f72f91cf729"
+    }
+  ]
+}

@@ -20,4 +20,6 @@ Lv100で旗取りの依頼を報告すると、谷の集落で「得意な道だ
 
 Chromeの継続試走で浮き台に乗った同じフレームを切り替えると、描画命令数はPNG13件、標準矩形5,764件、軽量16色1,394件でした。以前の試走の画像も比較できます。 [継続試走の比較記録](../../evidence/earned-natlan-two-trials-browser.json) · [以前のPNG版](../../evidence/natlan-two-trials-raft-png.png) · [以前の軽量16色版](../../evidence/natlan-two-trials-raft-light.png)
 
+比較ページでは同じ位置の浮き台を元PNGと16色で重ね、境界を動かして見比べられます。比較に使ったフレームは標準矩形6,275件、16色1,531件です。 [浮き台の比較ページ](../../compare.html#raft-comparison) · [Chromeの操作記録](../../evidence/natlan-raft-comparison-browser.json)
+
 [Luaでの検証](../../evidence/natlan-two-trials-lua.json) · [Chromeでの検証](../../evidence/natlan-two-trials-browser.json) · [方向転換の合図](../../evidence/natlan-two-trials-turn.png) · [対戦札](../../evidence/natlan-two-trials-match-card.png)
