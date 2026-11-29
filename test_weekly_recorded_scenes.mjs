@@ -11,12 +11,108 @@ const graph=await read('content/story-graph.json');
 const nodes=Object.fromEntries(graph.nodes.map(node=>[node.id,node]));
 const openings=await read('evidence/weekly-opening-poses-lua.json');
 const index=await read('content/weekly-recorded-scenes.json');
+const weekly=await read('content/weekly-boss-spawns.json');
+const innerByArena=new Map(weekly.weeklyBosses.filter(boss=>boss.innerNode).map(boss=>[boss.node,boss.innerNode]));
 const profiles=['legacy','h48c32','h32c16'];
 const available=Object.keys(openings).filter(name=>Object.hasOwn(index,openings[name].node));
 const selection=process.argv.slice(2);
 assert.ok(selection.every(name=>available.includes(name)),'Unknown recorded encounter');
 const browser=await chromium.launch({channel:'chrome',args:['--disable-accelerated-2d-canvas']});
 const report={};
+
+function waitRecordedScene(view,id,key=''){
+ return view.waitForFunction(([id,key])=>{
+  const a=window.mapArt;
+  return a?.ready&&a.node===id&&a.weeklyScene===key&&a.backgroundState==='ready'&&(key?a.recordedScene===key:!a.recordedScene);
+ },[id,key]);
+}
+
+async function verifyRecordedArena(view,id,name,approach){
+ const transfers=[];
+ const collectTransfer=response=>{
+  if(response.url().includes('/assets/weekly-atlas/'))transfers.push(response);
+ };
+ view.on('response',collectTransfer);
+ const waitScene=key=>waitRecordedScene(view,id,key);
+ await waitScene('');
+ const opening=await view.evaluate(()=>({placements:window.mapArt.placements,camera:window.mapArt.camera}));
+ const travelerMarkers=view.locator('.recorded-traveler:visible');
+ assert.equal(opening.placements.length,1);
+ assert.ok(await view.locator('#camera').isEnabled());
+ assert.equal(transfers.length,0);
+ await view.uncheck('#decodedBackground');
+ await view.uncheck('#matchSpritePng');
+ const stages={};
+ const selections=Object.entries(index[id].views).sort(([,a],[,b])=>a.order-b.order);
+ for(const [key,entry] of selections){
+  await view.selectOption('#weeklyScene',key);
+  await waitScene(key);
+  assert.ok(await view.locator('#fidelityControls').isHidden());
+  assert.ok(await view.locator('#camera').isDisabled());
+  assert.equal(await view.evaluate(()=>window.mapArt.camera),entry.camera);
+  const traveler=entry.traveler;
+  const markers=await travelerMarkers.evaluateAll(elements=>elements.map(marker=>({
+   x:Number.parseFloat(marker.style.left)*9.6,y:Number.parseFloat(marker.style.top)*5.4,text:marker.textContent
+  })));
+  assert.equal(markers.length,traveler?2:0);
+  for(const marker of markers){
+   assert.ok(Math.abs(marker.x-(traveler.x-entry.camera))<.01);
+   assert.ok(Math.abs(marker.y-traveler.y)<.01);
+   assert.equal(marker.text,traveler.damage===undefined?'旅人':`旅人・被ダメージ ${traveler.damage}`);
+  }
+  if(traveler)assert.match(await view.locator('#recordedTravelerSummary').innerText(),/^旅人/);
+  const frame=await read(work+'/'+id+'/'+key+'.json');
+  const stage={...nodes[id],platforms:frame.platforms};
+  const comparison={};
+  for(const profile of profiles){
+   await view.selectOption('#profile',profile);
+   await view.waitForFunction(profile=>window.mapArt?.ready&&window.mapArt.profile===profile,profile);
+   const pixels=await compareOpeningPixels(view,frame.png,frame[profile],stage,entry.camera);
+   assert.deepEqual(pixels,{png:0,rect:0},id+' '+key+' '+profile);
+   const rectangles=frame[profile].filter(d=>d.kind==='rect').length;
+   assert.ok((await view.locator('#viewportCost').innerText()).includes('矩形 '+rectangles.toLocaleString('ja-JP')+'個'));
+   comparison[profile]={rectangles,differentPixels:pixels};
+  }
+  await view.locator('main').screenshot({path:work+'/'+id+'/'+key+'.png'});
+  stages[key]={label:entry.label,move:entry.move,moveTick:entry.moveTick,camera:entry.camera,comparison,...(traveler&&{traveler})};
+ }
+ view.off('response',collectTransfer);
+ assert.equal(transfers.length,1);
+ const transfer=transfers[0];
+ assert.ok(transfer.url().endsWith(index[id].file));
+ const headers=transfer.headers();
+ const transferBytes=Number(headers['content-length']);
+ if(process.env.LAB_RECORDING_EXPECT_GZIP){
+  assert.equal(headers['content-encoding'],'gzip');
+  assert.ok(transferBytes<(await fs.stat(index[id].file)).size*.25);
+ }
+ await view.selectOption('#weeklyScene','');
+ await waitScene('');
+ assert.ok(await view.locator('#camera').isEnabled());
+ assert.equal(await travelerMarkers.count(),0);
+ assert.ok(await view.locator('#recordedTravelerSummary').isHidden());
+ assert.deepEqual(await view.evaluate(()=>({placements:window.mapArt.placements,camera:window.mapArt.camera})),opening);
+ const key=(selections.find(([,frame])=>frame.camera!==0||frame.traveler)??selections.at(-1))[0];
+ await view.setViewportSize({width:390,height:844});
+ const mobile=await view.evaluate(()=>{
+  const [a,b]=['png','rect'].map(id=>document.getElementById(id).getBoundingClientRect());
+  return a.width===b.width&&a.x===b.x&&b.y>=a.bottom&&b.right<=innerWidth;
+ });
+ assert.ok(mobile);
+ const directUrl=new URL(view.url());
+ directUrl.searchParams.set('weeklyScene',key);
+ directUrl.searchParams.set('camera','0');
+ await view.goto(directUrl.href);
+ await waitScene(key);
+ assert.equal(await view.evaluate(()=>window.mapArt.camera),index[id].views[key].camera);
+ if(index[id].views[key].traveler)assert.equal(await travelerMarkers.count(),2);
+ await view.selectOption('#weeklyScene','');
+ await waitScene('');
+ assert.deepEqual(await view.evaluate(()=>window.mapArt.placements),opening.placements);
+ console.log(id,Object.keys(stages).length,'recordings matched');
+ return {name,cameraLockedToRecording:true,approach,stages,narrowViewport:mobile,returnedToOpening:true,restoredDirectLink:true,
+  transfer:{encoding:headers['content-encoding']??'identity',bytes:transferBytes,loadsDuringComparison:1}};
+}
 
 try{
  for(const name of selection.length?selection:available){
@@ -38,92 +134,20 @@ try{
   const link=page.locator('#atlasBackgroundCompare[href*="'+id+'"]');
   const [view]=await Promise.all([page.waitForEvent('popup'),link.click()]);
   view.on('pageerror',error=>errors.push(error.message));
-  const transfers=[];
-  view.on('response',response=>{
-   if(response.url().includes('/assets/weekly-atlas/'))transfers.push(response);
-  });
-  const waitScene=key=>view.waitForFunction(([id,key])=>{
-   const a=window.mapArt;
-   return a?.ready&&a.node===id&&a.weeklyScene===key&&a.backgroundState==='ready'&&(key?a.recordedScene===key:!a.recordedScene);
-  },[id,key]);
-  await waitScene('');
-  const opening=await view.evaluate(()=>({placements:window.mapArt.placements,camera:window.mapArt.camera}));
-  const travelerMarkers=view.locator('.recorded-traveler:visible');
-  assert.equal(opening.placements.length,1);
-  assert.ok(await view.locator('#camera').isEnabled());
-  assert.equal(transfers.length,0);
-  await view.uncheck('#decodedBackground');
-  await view.uncheck('#matchSpritePng');
-  const stages={};
-  const selections=Object.entries(index[id].views).sort(([,a],[,b])=>a.order-b.order);
-  for(const [key,entry] of selections){
-   await view.selectOption('#weeklyScene',key);
-   await waitScene(key);
-   assert.ok(await view.locator('#fidelityControls').isHidden());
-   assert.ok(await view.locator('#camera').isDisabled());
-   assert.equal(await view.evaluate(()=>window.mapArt.camera),entry.camera);
-   const traveler=entry.traveler;
-   const markers=await travelerMarkers.evaluateAll(elements=>elements.map(marker=>({
-    x:Number.parseFloat(marker.style.left)*9.6,y:Number.parseFloat(marker.style.top)*5.4,text:marker.textContent
-   })));
-   assert.equal(markers.length,traveler?2:0);
-   for(const marker of markers){
-    assert.ok(Math.abs(marker.x-(traveler.x-entry.camera))<.01);
-    assert.ok(Math.abs(marker.y-traveler.y)<.01);
-    assert.equal(marker.text,traveler.damage===undefined?'旅人':`旅人・被ダメージ ${traveler.damage}`);
-   }
-   if(traveler)assert.match(await view.locator('#recordedTravelerSummary').innerText(),/^旅人/);
-   const frame=await read(work+'/'+id+'/'+key+'.json');
-   const stage={...nodes[id],platforms:frame.platforms};
-   const comparison={};
-   for(const profile of profiles){
-    await view.selectOption('#profile',profile);
-    await view.waitForFunction(profile=>window.mapArt?.ready&&window.mapArt.profile===profile,profile);
-    const pixels=await compareOpeningPixels(view,frame.png,frame[profile],stage,entry.camera);
-    assert.deepEqual(pixels,{png:0,rect:0},id+' '+key+' '+profile);
-    const rectangles=frame[profile].filter(d=>d.kind==='rect').length;
-    assert.ok((await view.locator('#viewportCost').innerText()).includes('矩形 '+rectangles.toLocaleString('ja-JP')+'個'));
-    comparison[profile]={rectangles,differentPixels:pixels};
-   }
-   await view.locator('main').screenshot({path:work+'/'+id+'/'+key+'.png'});
-   stages[key]={label:entry.label,move:entry.move,moveTick:entry.moveTick,camera:entry.camera,comparison,...(traveler&&{traveler})};
+  report[id]=await verifyRecordedArena(view,id,name,entrance.approach);
+  const inner=innerByArena.get(id);
+  if(inner&&index[inner]){
+   const guide=view.locator('#battleTransferGuide a');
+   await guide.click();
+   await waitRecordedScene(view,inner);
+   await view.setViewportSize({width:1420,height:970});
+   report[inner]=await verifyRecordedArena(view,inner,name,[id,inner]);
+   await guide.click();
+   await waitRecordedScene(view,id);
+   report[inner].visitedFrom=id;
+   report[inner].linkedBackTo=id;
   }
-  assert.equal(transfers.length,1);
-  const transfer=transfers[0];
-  assert.ok(transfer.url().endsWith(index[id].file));
-  const headers=transfer.headers();
-  const transferBytes=Number(headers['content-length']);
-  if(process.env.LAB_RECORDING_EXPECT_GZIP){
-   assert.equal(headers['content-encoding'],'gzip');
-   assert.ok(transferBytes<(await fs.stat(index[id].file)).size*.25);
-  }
-  await view.selectOption('#weeklyScene','');
-  await waitScene('');
-  assert.ok(await view.locator('#camera').isEnabled());
-  assert.equal(await travelerMarkers.count(),0);
-  assert.ok(await view.locator('#recordedTravelerSummary').isHidden());
-  assert.deepEqual(await view.evaluate(()=>({placements:window.mapArt.placements,camera:window.mapArt.camera})),opening);
-  const key=(selections.find(([,frame])=>frame.camera!==0||frame.traveler)??selections.at(-1))[0];
-  await view.setViewportSize({width:390,height:844});
-  const mobile=await view.evaluate(()=>{
-   const [a,b]=['png','rect'].map(id=>document.getElementById(id).getBoundingClientRect());
-   return a.width===b.width&&a.x===b.x&&b.y>=a.bottom&&b.right<=innerWidth;
-  });
-  assert.ok(mobile);
-  const directUrl=new URL(view.url());
-  directUrl.searchParams.set('weeklyScene',key);
-  directUrl.searchParams.set('camera','0');
-  await view.goto(directUrl.href);
-  await waitScene(key);
-  assert.equal(await view.evaluate(()=>window.mapArt.camera),index[id].views[key].camera);
-  if(index[id].views[key].traveler)assert.equal(await travelerMarkers.count(),2);
-  await view.selectOption('#weeklyScene','');
-  await waitScene('');
-  assert.deepEqual(await view.evaluate(()=>window.mapArt.placements),opening.placements);
   assert.deepEqual(errors,[]);
-  report[id]={name,cameraLockedToRecording:true,approach:entrance.approach,stages,narrowViewport:mobile,returnedToOpening:true,restoredDirectLink:true,
-   transfer:{encoding:headers['content-encoding']??'identity',bytes:transferBytes,loadsDuringComparison:1}};
-  console.log(id,Object.keys(stages).length,'recordings matched');
   await view.close();
   await page.close();
  }

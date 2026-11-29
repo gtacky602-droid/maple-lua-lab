@@ -720,7 +720,8 @@ try{
    const params=new URLSearchParams(otherView),link=guide.querySelector('a');
    params.set('node',transfer.to);params.set('placements','live');
    link.href='map-art.html?'+params;
-   link.textContent=nodes.get(transfer.to).name+'の配置と見比べる';
+   const destination=nodes.get(transfer.to).name;
+   link.textContent=destination+(recordedIndex[transfer.to]?'の戦闘場面を見る':'の配置と見比べる');
   }
   const passage=$('nightTrialPassage'),gate=n.exits.find(e=>e.nightTotem);
   passage.hidden=!(liveView&&gate);
