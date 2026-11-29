@@ -1,0 +1,369 @@
+{
+  "scope": "Independent Chrome rehearsal using the archived Lv100 Fontaine route. The ongoing Fontaine journey has its own checkpoint.",
+  "source": "evidence/fontaine-revisit-save.json",
+  "sourceSha256": "b60a759ae6a20dd159e21bbab89b65561a05eb8d23464e1f5f38e57c193cce05",
+  "destinationSha256": "81565820d38b0f913ff2b0ce7932cd8e90cf979b7d9baf8ae0ce1aab7f3a3e41",
+  "quests": [
+    "natlan-ridge-flag",
+    "natlan-two-trials",
+    "natlan-sunset-duel",
+    "natlan-kachina-charms",
+    "natlan-mualani-surf",
+    "natlan-kinich-ambush",
+    "natlan-xilonen-springs",
+    "natlan-iansan-self-test"
+  ],
+  "partyWipes": 0,
+  "level": 111,
+  "totalExp": 70537727,
+  "milestones": [
+    {
+      "id": "start",
+      "node": "natlan-hub",
+      "luaSeconds": 0.72,
+      "level": 100,
+      "totalExp": 37630242,
+      "questXp": 19028835,
+      "killExp": 18601407,
+      "kills": 8625,
+      "returns": 0
+    },
+    {
+      "id": "natlan-ridge-flag",
+      "node": "natlan-hub",
+      "luaSeconds": 35.43,
+      "level": 101,
+      "totalExp": 41407664,
+      "questXp": 22797761,
+      "killExp": 18609903,
+      "kills": 8627,
+      "returns": 0
+    },
+    {
+      "id": "natlan-two-trials",
+      "node": "natlan-hub",
+      "luaSeconds": 114.17,
+      "level": 103,
+      "totalExp": 45805382,
+      "questXp": 27161495,
+      "killExp": 18643887,
+      "kills": 8635,
+      "returns": 0
+    },
+    {
+      "id": "natlan-sunset-duel",
+      "node": "natlan-hub",
+      "luaSeconds": 151.87,
+      "level": 109,
+      "totalExp": 60655876,
+      "questXp": 42011989,
+      "killExp": 18643887,
+      "kills": 8636,
+      "returns": 0
+    },
+    {
+      "id": "natlan-main-chapter",
+      "node": "natlan-hub",
+      "luaSeconds": 153.25,
+      "level": 109,
+      "totalExp": 60655876,
+      "questXp": 42011989,
+      "killExp": 18643887,
+      "kills": 8636,
+      "returns": 0
+    },
+    {
+      "id": "natlan-kachina-charms",
+      "node": "natlan-hub",
+      "luaSeconds": 176.9,
+      "level": 109,
+      "totalExp": 61982646,
+      "questXp": 43331113,
+      "killExp": 18651533,
+      "kills": 8638,
+      "returns": 0
+    },
+    {
+      "id": "natlan-mualani-surf",
+      "node": "natlan-hub",
+      "luaSeconds": 194.57,
+      "level": 109,
+      "totalExp": 63387513,
+      "questXp": 44735980,
+      "killExp": 18651533,
+      "kills": 8638,
+      "returns": 0
+    },
+    {
+      "id": "natlan-kinich-ambush",
+      "node": "natlan-hub",
+      "luaSeconds": 237.47,
+      "level": 110,
+      "totalExp": 65221588,
+      "questXp": 46543293,
+      "killExp": 18678295,
+      "kills": 8639,
+      "returns": 0
+    },
+    {
+      "id": "natlan-xilonen-springs",
+      "node": "natlan-hub",
+      "luaSeconds": 255.5,
+      "level": 111,
+      "totalExp": 67546634,
+      "questXp": 48868339,
+      "killExp": 18678295,
+      "kills": 8639,
+      "returns": 0
+    },
+    {
+      "id": "natlan-iansan-self-test",
+      "node": "natlan-hub",
+      "luaSeconds": 283.09,
+      "level": 111,
+      "totalExp": 70537727,
+      "questXp": 51859432,
+      "killExp": 18678295,
+      "kills": 8639,
+      "returns": 0
+    },
+    {
+      "id": "natlan-character-stories",
+      "node": "natlan-hub",
+      "luaSeconds": 284.35,
+      "level": 111,
+      "totalExp": 70537727,
+      "questXp": 51859432,
+      "killExp": 18678295,
+      "kills": 8639,
+      "returns": 0
+    }
+  ],
+  "trialPaths": {
+    "water": 4,
+    "high": 4
+  },
+  "iansanRounds": {
+    "baseline": {
+      "ticks": 590,
+      "hits": 1,
+      "stopped": [
+        34,
+        143,
+        12
+      ]
+    },
+    "retest": {
+      "ticks": 594,
+      "hits": 0,
+      "stopped": [
+        36,
+        157,
+        0
+      ]
+    }
+  },
+  "terrainCounts": {
+    "natlan-resort-terrain-scenes.json": 32,
+    "natlan-underground-terrain-scenes.json": 26,
+    "sky-temple-terrain-scenes.json": 20
+  },
+  "uniqueTerrainIds": 78,
+  "gatesFromEarnedLv111": [
+    {
+      "gate": "natlan-east-valley-rocks",
+      "level": 115,
+      "remainingExp": 12881102,
+      "hunt": "natlan-terrace-red-clay"
+    },
+    {
+      "gate": "sites-hunt-73159",
+      "level": 119,
+      "remainingExp": 33723474,
+      "hunt": "natlan-terrace-red-clay"
+    },
+    {
+      "gate": "natlan-voyage",
+      "level": 120,
+      "remainingExp": 39766002,
+      "hunt": "natlan-terrace-red-clay"
+    }
+  ],
+  "independentArchivedLv120Ferry": {
+    "source": "evidence/natlan-after-fontaine-save.json",
+    "sourceSha256": "615a466e73329c4802efff05b03caf01f186a84df7ad93e472d0a2201208afa3",
+    "scope": "Independent archived Lv120 voyage via Ochkanatlan.",
+    "departSeconds": 90,
+    "earlyStopBlocked": true,
+    "disembarked": "ochkanatlan-dock",
+    "resumedSeconds": 40,
+    "resumedSecondsAtFirstFrame": 39.98333333333334,
+    "mapPausedVoyage": true,
+    "arrived": "nod-town",
+    "errors": []
+  },
+  "earnedLv111ToNodKrai": {
+    "lua": {
+      "sourceSha256": "81565820d38b0f913ff2b0ce7932cd8e90cf979b7d9baf8ae0ce1aab7f3a3e41",
+      "route": [
+        {
+          "id": "lv115",
+          "seconds": 2549.92,
+          "level": 115,
+          "total": 83449853,
+          "questXp": 51859432,
+          "killXp": 31590421,
+          "kills": 10726
+        },
+        {
+          "id": "lv119",
+          "seconds": 5419.95,
+          "level": 119,
+          "total": 104289221,
+          "questXp": 51859432,
+          "killXp": 52429789,
+          "kills": 13180
+        },
+        {
+          "id": "lv120",
+          "seconds": 6100.65,
+          "level": 120,
+          "total": 110374446,
+          "questXp": 51859432,
+          "killXp": 58515014,
+          "kills": 13737
+        },
+        {
+          "id": "nod-town",
+          "seconds": 6234.53,
+          "level": 120,
+          "total": 110436423,
+          "questXp": 51859432,
+          "killXp": 58576991,
+          "kills": 13750
+        }
+      ],
+      "completedQuests": [
+        "natlan-ridge-flag",
+        "natlan-two-trials",
+        "natlan-sunset-duel",
+        "natlan-kachina-charms",
+        "natlan-mualani-surf",
+        "natlan-kinich-ambush",
+        "natlan-xilonen-springs",
+        "natlan-iansan-self-test"
+      ],
+      "hunts": [
+        {
+          "stage": "natlan-terrace-red-clay",
+          "sorties": 46,
+          "kills": 1931,
+          "xp": 11968338,
+          "seconds": 2191.15
+        },
+        {
+          "stage": "natlan-east-valley-rocks",
+          "sorties": 57,
+          "kills": 2129,
+          "xp": 18079468,
+          "seconds": 2543.42
+        },
+        {
+          "stage": "sites-hunt-73159",
+          "sorties": 12,
+          "kills": 524,
+          "xp": 5724700,
+          "seconds": 589.4
+        }
+      ],
+      "equippedEarnedArtifactIds": {
+        "1": [],
+        "2": []
+      },
+      "recoveryTrips": 108,
+      "inventoryTrips": 4,
+      "partyWipes": 0,
+      "ferrySeconds": 90.0,
+      "stopoverResumeSeconds": 40,
+      "seaSaveRestoredToPort": true,
+      "mapPausesVoyage": true,
+      "savedAndRestored": true,
+      "firstNodQuestAvailable": "nod-first-treasure",
+      "scope": "Continuation of the new Lv1 adventure. Scripted Lua inputs and auto-battle for hunting.",
+      "startLevel": 111,
+      "preservedPriorQuests": 46,
+      "carriedArtifacts": 78,
+      "levelGuides": [
+        {
+          "target": "natlan-voyage",
+          "atLevel": 111,
+          "level": 120,
+          "remainingExp": 39801896,
+          "hunt": "natlan-terrace-red-clay"
+        },
+        {
+          "target": "sites-hunt-73159",
+          "atLevel": 115,
+          "level": 119,
+          "remainingExp": 20822392,
+          "hunt": "natlan-east-valley-rocks"
+        },
+        {
+          "target": "natlan-voyage",
+          "atLevel": 119,
+          "level": 120,
+          "remainingExp": 6066968,
+          "hunt": "sites-hunt-73159"
+        }
+      ]
+    },
+    "readySaveSha256": "f2dd398333280854d4a2d6eeff24a49556cab1b518305886737a0352461df7af",
+    "browser": {
+      "importedLevel": 120,
+      "arrivalLevel": 120,
+      "route": [
+        [
+          "natlan-voyage",
+          "boat"
+        ],
+        [
+          "nod-port",
+          "boat"
+        ],
+        [
+          "nod-field",
+          "walk"
+        ],
+        [
+          "nod-town",
+          "walk"
+        ]
+      ],
+      "hunts": [
+        "natlan-entry",
+        "natlan-field",
+        "natlan-quarry-road",
+        "natlan-riverside-range",
+        "natlan-terrace-red-clay",
+        "natlan-east-valley-rocks"
+      ],
+      "completedQuests": [
+        "natlan-ridge-flag",
+        "natlan-two-trials",
+        "natlan-sunset-duel",
+        "natlan-kachina-charms",
+        "natlan-mualani-surf",
+        "natlan-kinich-ambush",
+        "natlan-xilonen-springs",
+        "natlan-iansan-self-test"
+      ],
+      "ferrySeconds": 90,
+      "autoLanded": true,
+      "mapPausedVoyage": true,
+      "firstNodQuestAccepted": "nod-first-treasure",
+      "travelKillXp": 46410,
+      "errors": []
+    },
+    "nodSaveSha256": "2192cdda4692425511375a4f9ac2c09973638246c9bd96fc17f10b104340b64b"
+  }
+}
