@@ -29,7 +29,7 @@ def main():
     with lab() as url:
         subprocess.run(
             ['node', str(ROOT/'test_coop_render_profiles.mjs'), str(output)],
-            env={**os.environ, 'LAB_URL': url+'/'}, cwd=ROOT, timeout=240, check=True,
+            env={**os.environ, 'LAB_URL': url+'/'}, cwd=ROOT, timeout=360, check=True,
         )
     result = json.loads((output/'browser.json').read_text(encoding='utf-8'))
     result.update({

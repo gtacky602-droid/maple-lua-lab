@@ -1,5 +1,12 @@
 return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
  local indexedAssets=setmetatable({},{__mode='k'})
+ local batchIds=setmetatable({},{__mode='k'})
+ local nextBatchId=0
+ function C.rectBatchIds(batches)
+  local ids={}
+  for i,runs in ipairs(batches) do ids[i]=batchIds[runs] or false end
+  return ids
+ end
  local function indexedRuns(asset)
   local cached=indexedAssets[asset]
   if cached then return cached end
@@ -19,6 +26,11 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
   if not index then
    index=#f.rectBatches+1
    f.rectBatches[index],f.rectIndex[asset]=asset.runs,index
+   -- Asset run tables are immutable. Per-frame clipped runs have no reusable ID.
+   if not batchIds[asset.runs] then
+    nextBatchId=nextBatchId+1
+    batchIds[asset.runs]=nextBatchId
+   end
   end
   return index
  end

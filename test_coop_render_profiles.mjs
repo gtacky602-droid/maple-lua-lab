@@ -9,10 +9,13 @@ const [output]=process.argv.slice(2);
 const options={
  sprite:{mode:'sprite',label:'元PNG'},
  rect:{mode:'rect',label:'標準矩形'},
+ rectReuse:{mode:'rect',label:'標準矩形・再利用',reuse:true},
  light:{mode:'h32c16',label:'軽量16色'},
+ lightReuse:{mode:'h32c16',label:'軽量16色・再利用',reuse:true},
  palette:{mode:'h32c16',label:'軽量16色・原寸合成',palette:true},
 };
-const order=['sprite','rect','light','palette','palette','light','rect','sprite'];
+const forward=Object.keys(options);
+const order=[...forward,...[...forward].reverse()];
 const {nodes}=JSON.parse(await fs.readFile('content/story-graph.json','utf8'));
 const graph=Object.fromEntries(nodes.map(node=>[node.id,node]));
 const frame=page=>page.evaluate(()=>window.lab.frame);
@@ -44,9 +47,12 @@ async function start(companion){
 }
 
 async function setProfile(page,profile){
- const {mode,palette}=options[profile];
+ const {mode,palette,reuse}=options[profile];
  await page.locator('#renderMode').selectOption(mode);
- if(mode!=='sprite')await page.locator('#livePalettePixels').setChecked(Boolean(palette));
+ if(mode!=='sprite'){
+  await page.locator('#livePalettePixels').setChecked(Boolean(palette));
+  await page.locator('#reuseRectBatches').setChecked(Boolean(reuse));
+ }
  await page.locator('#frameTransferSize').waitFor({state:'visible'});
  assert.match(await page.locator('#frameTransferSize').textContent(),/フレーム応答.*B/);
 }
@@ -96,14 +102,21 @@ async function measureProfiles(players){
  for(const profile of order){
   await Promise.all(players.map(({page})=>setProfile(page,profile)));
   await delay(450);
+  if(options[profile].reuse){
+   const page=players[0].page;
+   const response=await page.waitForResponse(res=>res.url().endsWith('/api/frame')&&
+    res.request().postDataJSON()?.rectBatchCache?.known.length>0);
+   assert.ok((await response.json()).rectBatches.some(batch=>batch===null));
+  }
   await Promise.all(players.map(({page})=>page.evaluate(()=>{
    window.beginRenderSample=window.lab.records.at(-1);
   })));
   const packets=[],latencies=[];
   const observe=response=>{
    if(!response.url().endsWith('/api/frame')||!response.ok())return;
-   const {profile:mode,restore,checkpoint}=response.request().postDataJSON();
-   if(mode!==options[profile].mode||restore||checkpoint)return;
+   const {profile:mode,restore,checkpoint,rectBatchCache}=response.request().postDataJSON();
+   if(mode!==options[profile].mode||restore||checkpoint||
+    Boolean(rectBatchCache)!==Boolean(options[profile].reuse))return;
    const bytes=Number(response.headers()['content-length']);
    assert.ok(bytes>0);
    packets.push({bytes,encoding:response.headers()['content-encoding']??'identity'});
@@ -152,7 +165,7 @@ async function snapshot(page){
   page.route(routePattern,async route=>{
    try{
     const body=route.request().postDataJSON();
-    const response=await route.fetch({postData:{...body,render:'rect',profile:'h32c16',packRectArt:true,
+    const response=await route.fetch({postData:{...body,render:'rect',profile:'h32c16',packRectArt:true,rectBatchCache:{},
      compare:true,profiles:['png','rect']}});
     const data=await response.json();
     await route.fulfill({response});
@@ -160,13 +173,16 @@ async function snapshot(page){
    }catch(error){reject(error)}
   },{times:1}).catch(reject);
  });
- const {comparisons,...base}=snapshot;
+ const {comparisons,rectBatchCache:coldCache,...base}=snapshot;
  assert.ok(comparisons.length===2&&comparisons.every(row=>row.t===base.t));
  assert.ok(base.rectBatches.length&&base.coop.peers.length===3);
  const variants=Object.fromEntries(comparisons.map(row=>[row.profile==='png'?'sprite':'rect',
   {...base,draws:row.draws,commands:row.commands,rectBatches:null}]));
- variants.light=base;
+ assert.ok(coldCache.ids.some(Boolean)&&base.rectBatches.every(Array.isArray));
+ variants.light={...base,rectBatchCache:coldCache};
  variants.palette=base;
+ variants.lightReuse={...base,rectBatchCache:coldCache,
+  rectBatches:base.rectBatches.map((batch,i)=>coldCache.ids[i]?null:batch)};
  const images={};
  let held=base;
  const replay=route=>{
@@ -188,18 +204,19 @@ async function snapshot(page){
  }finally{
   await page.unroute(routePattern,replay);
  }
+ assert.equal(images.lightReuse,images.light,'Reusing rectangle batches changed Canvas pixels');
  return {sameSimulationTick:base.coop.tick,images};
 }
 
 async function writeComparison(images,profiles,tick){
  const kb=n=>(n/1024).toFixed(1);
- const panels=Object.entries(options).map(([id,{label}])=>{
+ const panels=Object.entries(options).filter(([id])=>images[id]).map(([id,{label}])=>{
   const p=profiles[id];
   return `<figure><figcaption><strong>${label}</strong><span>応答中央値 ${kb(p.responseBodyBytes.p50)} KiB ／ 入力中央値 ${p.inputToCanvasMs.p50} ms</span></figcaption><img src="${images[id]}" alt="${label}で描画した4人の共有狩場"></figure>`;
  }).join('');
  const html=`<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
  <title>南の街道の描画比較</title><style>body{margin:0;background:#13252b;color:#eff4ef;font:16px system-ui,sans-serif}main{margin:auto;padding:24px;max-width:1400px}h1{margin:0;font-size:1.65rem}p{line-height:1.6;color:#c4d6d5}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,450px),1fr));gap:16px}figure{margin:0;background:#1d333b;border:1px solid #516872;border-radius:8px;overflow:hidden}figcaption{padding:8px 12px}span{display:block;color:#c4d6d5;font-size:.88rem}img{width:100%;display:block;image-rendering:pixelated}</style>
- <main><h1>南の街道の描画比較</h1><p>4人・8キャラ・敵16体の共有マップ。同じLuaのフレーム（tick ${tick}）を4通りで描画しました。Chromeの4画面で、移動入力からCanvasへの反映と、プレイ中のフレーム応答本文を測りました。画像の初回読み込みは集計対象外です。</p><section>${panels}</section></main></html>`;
+ <main><h1>南の街道の描画比較</h1><p>4人・8キャラ・敵16体の共有マップ。同じLuaのフレーム（tick ${tick}）を描画しました。Chromeの4画面で、移動入力からCanvasへの反映と、プレイ中のフレーム応答本文を測りました。画像の初回読み込みは集計対象外です。</p><section>${panels}</section></main></html>`;
  await fs.writeFile(join(output,'comparison.html'),html);
 }
 
@@ -229,7 +246,7 @@ try{
  const result={
   field,players:4,characters:8,sharedEnemies:16,browser:browser.version(),
   workload:'four foreground local pages, simultaneous alternating left/right input, companions hold attacks',
-  packRectArt:true,profilesOrder:order,sameSimulationTick:scene.sameSimulationTick,profiles,
+  packRectArt:true,profilesOrder:order,sameSimulationTick:scene.sameSimulationTick,reusedPixelsIdentical:true,profiles,
  };
  await fs.writeFile(join(output,'browser.json'),JSON.stringify(result,null,2)+'\n');
 }finally{
