@@ -1,0 +1,31 @@
+{
+  "source": "evidence/natlan-two-trials-browser.json",
+  "commands": {
+    "png": 19,
+    "standard": 6275,
+    "light": 1531
+  },
+  "sizes": [
+    {
+      "width": 1240,
+      "keyboard": true,
+      "independent": true
+    },
+    {
+      "width": 390,
+      "keyboard": true,
+      "independent": true
+    }
+  ],
+  "images": [
+    {
+      "path": "evidence/natlan-two-trials-raft-png.png",
+      "sha256": "e656527567290ef8d3e85ee46c665524a44c23c6e9dded30f51013c40e94db5a"
+    },
+    {
+      "path": "evidence/natlan-two-trials-raft-light.png",
+      "sha256": "19b9aac29e13da89c2574c3ebbd9675f87fdcb9c652fa94d743f250c159e5f8e"
+    }
+  ],
+  "errors": []
+}

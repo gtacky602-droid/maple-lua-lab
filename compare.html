@@ -34,5 +34,14 @@
  </div>
  <label class="comparison-slider">元PNG<input id="finaleSplit" data-frame-split type="range" min="0" max="100" value="50" aria-controls="finaleFrames" aria-label="主舞台の元PNG表示割合" aria-valuetext="50パーセント"><span>16色</span></label>
 </section>
+<section id="raft-comparison" class="inspect">
+ <h2>ナタ・水辺の試練の浮き台</h2>
+ <p>浮き台に乗って川を渡る場面です。板や縄、旅人たちの輪郭を同じ位置で見比べられます。画面全体の描画指示は標準矩形で6,275件、16色で1,531件でした。</p>
+ <div id="raftFrames" class="comparison-wipe playfield-crop">
+  <img src="evidence/natlan-two-trials-raft-light.png" loading="lazy" width="1220" height="809" alt="16色で描いた浮き台と旅人たち">
+  <img class="comparison-source" src="evidence/natlan-two-trials-raft-png.png" loading="lazy" width="1220" height="809" alt="同じ時刻と画角の浮き台の元PNG">
+ </div>
+ <label class="comparison-slider">元PNG<input id="raftSplit" data-frame-split type="range" min="0" max="100" value="50" aria-controls="raftFrames" aria-label="浮き台の元PNG表示割合" aria-valuetext="50パーセント"><span>16色</span></label>
+</section>
 <section class="catalog"><h2>初期場面での比較結果</h2><p>旅人＋アンバー＋敵20体。行を押すとB側へ反映します。pxはキャラの高さ、敵はその半分です。16／32色はキャラごとの総色数で、同じキャラの2ポーズは共通パレットです。</p><div class="tablewrap"><table><thead><tr><th>設定</th><th>場面の描画指示</th><th>従来比</th><th>Lua中央値</th><th>Lua p95</th><th>素材8セルのJSON</th></tr></thead><tbody id="table"></tbody></table></div></section>
 <p class="note">色の細部を減らす処理にディザリングは使っていません。低解像度化では顔や髪の輪郭も変わります。原画像と従来版は保持しています。元画像自体の輪郭の色残りや、連続アニメーションの品質は別の課題です。幻境実機のUI部品数・FPSは未検証です。</p></main><script type="module" src="compare.js"></script></html>

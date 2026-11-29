@@ -15,8 +15,13 @@ return function(C, atlas)
    gates={['fontaine-beryl-bank']=true,['fontaine-beryl-foothills']=true,['sites-hunt-50034']=true,['natlan-entry']=true},
   },
   ['region-06']={
-   order={'sites-hunt-73159','natlan-east-valley-rocks','natlan-terrace-red-clay'},
-   gates={['natlan-east-valley-rocks']=true,['sites-hunt-73159']=true,['natlan-voyage']=true},
+   order={'sites-hunt-73159','natlan-east-valley-rocks','natlan-terrace-red-clay','natlan-quarry-road'},
+   gates={['natlan-terrace-red-clay']=true,['natlan-east-valley-rocks']=true,['sites-hunt-73159']=true,['natlan-voyage']=true},
+  },
+  ['region-07']={
+   order={'winter-frontier-switchback','nod-west-frost-slope','nod-north-spruce-shelves','nod-field'},
+   gates={['nod-north-spruce-shelves']=true,['nod-west-frost-slope']=true,
+    ['winter-frontier-switchback']=true,['snezhnaya-entry']=true},
   },
  }
 

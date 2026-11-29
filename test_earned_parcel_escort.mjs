@@ -109,9 +109,12 @@ try{
  assert.equal(await page.locator('#finaleSplit').inputValue(),'50');
  await compareFrames('finaleSplit','finaleFrames');
  assert.equal(await page.locator('#escortSplit').inputValue(),'1');
+ assert.equal(await page.locator('#raftSplit').inputValue(),'50');
+ await compareFrames('raftSplit','raftFrames');
+ assert.equal(await page.locator('#finaleSplit').inputValue(),'1');
  assert.deepEqual(errors,[]);
  await fs.writeFile(output+'/parcel-escort-guide-browser.json',JSON.stringify({
-  source:'earned Lv80',sourceSha256,startLevel,samples,comparisonSections:['escort','finale'],errors
+  source:'earned Lv80',sourceSha256,startLevel,samples,comparisonSections:['escort','finale','raft'],errors
  },null,2)+'\n');
  console.log('Earned escort: bell, separation, four render profiles, reunion, open shutter and next guards.');
 }finally{await browser.close()}
