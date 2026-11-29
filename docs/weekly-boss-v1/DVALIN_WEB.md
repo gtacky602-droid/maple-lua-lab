@@ -62,3 +62,5 @@ Chromeで急降下を止めて測定した。16色の矩形を一括送信する
 - 2戦の38場面を元絵・中間・軽量で比較した。結晶が露出している同じフレームで、標準の描画命令14,075件に対して軽量16色は3,822件だった。軽量版はパック前後でCanvasの画素が一致し、gzip転送量は72,449 Bから51,445 Bになった。 [比較の記録](../../evidence/earned-dvalin-rematch-frames-browser.json)
 
 最上級初回後のセーブから、`python -X utf8 test_earned_dvalin_crystal.py --from-save work/earned-dvalin/first/dvalin-complete.json --output-dir work/earned-dvalin/replays --chain --weapon SW04` で2戦を再現できる。ラボを起動し、`node test_earned_weekly_frames.mjs work/earned-dvalin/replays work/earned-dvalin/comparison` で3画質を比較する。
+
+M地図の「戦闘の場面」に最上級の実戦12場面を追加した。急降下から上昇までの翼、噛みつきの頭と前脚、危険床、結晶の露出と踏み場の降下を元PNGと矩形3画質で比較できる。 [戦闘と画質の照合](../../evidence/weekly-recorded-scenes-20261129.json)

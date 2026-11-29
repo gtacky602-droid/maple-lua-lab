@@ -18,7 +18,7 @@ MOTION_CUES = {
 }
 
 
-def replay(source, output, use_first_window, *, weapon='SW06', next_save=None):
+def replay(source, output, use_first_window, *, weapon='SW06', next_save=None, observe=None):
     spec=next(boss for boss in read('content/weekly-boss-spawns.json')['weeklyBosses']
               if boss['controller']=='dvalin')
     trip, slot, start, loadout, mode, key, prior=expert_rematch(
@@ -40,6 +40,8 @@ def replay(source, output, use_first_window, *, weapon='SW06', next_save=None):
         card=slot.cast
         frames[label]=capture_scene(trip,tick,slot.stage,card.move.id if card else 'idle',
                                     card.tick if card else 0)
+        if observe:
+            observe(trip, label, tick, card.move.id if card else 'idle', card.tick if card else 0)
 
     sample('開戦',0)
     jump=lambda:trip.act('jump')
@@ -56,7 +58,7 @@ def replay(source, output, use_first_window, *, weapon='SW06', next_save=None):
             sample('前脚・体勢への攻撃',tick-1)
         if slot.hazard:
             observed_hazards.add(slot.hazard.zone)
-            if move=='WD05' and '危険床と安全な足場' not in frames:
+            if (move=='WD05' or observe and move!='WD08') and '危険床と安全な足場' not in frames:
                 sample('危険床と安全な足場',tick-1)
             if slot.hazard.warning==60 and slot.cycle and rewarning is None:
                 rewarning=tick-1

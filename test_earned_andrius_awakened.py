@@ -16,7 +16,7 @@ cues = {
 }
 
 
-def replay(source, output, save_rematch=False, weapon='SW06', *, entry=False):
+def replay(source, output, save_rematch=False, weapon='SW06', *, entry=False, observe=None):
     engine = runtime()
     driver = engine[0].execute((ROOT / 'tools/earned_boss_driver.lua').read_text(encoding='utf-8'))
     spec = next(b for b in read('content/weekly-boss-spawns.json')['weeklyBosses'] if b['controller'] == 'andrius')
@@ -44,6 +44,8 @@ def replay(source, output, save_rematch=False, weapon='SW06', *, entry=False):
         label = cues.get((move, move_tick))
         if label and label not in frames:
             frames[label] = capture_scene(trip, tick, stage, move, move_tick)
+            if observe:
+                observe(trip, label, tick, move, move_tick)
 
     def can_attack():
         if slot.stage == 'P1':

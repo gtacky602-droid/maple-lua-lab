@@ -53,7 +53,7 @@ STATIC_JSON = frozenset(ROOT / directory / name for directory, names in (
 ) for name in names)
 PACKED_JSON_DIRS = frozenset(ROOT / 'assets' / name for name in (
     'base-packed', 'field-boss-packed', 'field-packed', 'motion-packed', 'placement-packed',
-    'placement-palettes', 'quest-packed', 'stygian-packed', 'weekly-packed',
+    'placement-palettes', 'quest-packed', 'stygian-packed', 'weekly-packed', 'weekly-atlas',
 ))
 
 

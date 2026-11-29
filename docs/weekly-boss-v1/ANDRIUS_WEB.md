@@ -59,3 +59,5 @@ M地図で城門広場から南の街道を経由して狼の領を選ぶ。入�
 `LAB_URL=http://127.0.0.1:8850 node test_andrius_weekly.mjs`：Chromeで受注・門・両形態・移行中の操作/AIの上段退避・風無効・同一時刻PNG/軽量・氷雨/咆哮・討伐・帰還報告・待ち時間保存・390px幅を確認する。実測は [Lua](../../evidence/andrius-weekly-lua.json)、[Chrome](../../evidence/andrius-weekly-browser.json)、[回帰](../../evidence/andrius-weekly-regressions.json)。描画命令数の削減は幻境実機の性能保証ではない。
 
 装備/難度別バランス、全モーションの作画、週ボス全体の共闘、幻境実機は未完。今回の接続で王狼を完成扱いにしない。
+
+M地図の「戦闘の場面」に最上級の覚醒後9場面を追加した。氷柱と冷気床、咆哮の三波、氷影の予告・疾走・接触を元PNGと矩形3画質で比較できる。 [戦闘と画質の照合](../../evidence/weekly-recorded-scenes-20261129.json)
