@@ -55,7 +55,7 @@ def verify_reports(trip, *ids):
     return trip.proof() | {'restoredReports': ids}
 
 
-def enkanomiya(trip=None):
+def enkanomiya(trip=None, *, fight_plate=None):
     camp = 'enkanomiya-camp'
     shelf, room, gallery = 'enkan-guide-shelf', 'enkan-lamp-chamber', 'enkan-route-gallery'
     first, second, third = 'enkan-safety-leaflet', 'enkan-shadow-crossing', 'enkan-coverless-log'
@@ -78,13 +78,19 @@ def enkanomiya(trip=None):
     trip.travel(room)
     assert trip.frame().storyLocalLight.mode == 'bright'
     interact(trip, 224)
-    assert '灯りを消して' in trip.travel(gallery)[0]['hint']
+    route = trip.travel(gallery)
+    assert [leg['id'] for leg in route] == [gallery] and route[0]['from'] == room, route
+    assert any(text in route[0]['hint'] for text in ('灯りを消して', '消灯中')), route
     trip.mark(second, 3)
     finish(trip, second)
     trip.travel(gallery)
     trip.act('story_accept:' + third)
-    trip.travel('enkan-tablet-hollow')
-    battle(trip, third, 1)
+    if fight_plate:
+        fight_plate(trip)
+        assert trip.state.story.node == 'enkan-tablet-hollow' and trip.state.story.quests[third].count == 1
+    else:
+        trip.travel('enkan-tablet-hollow')
+        battle(trip, third, 1)
     trip.mark(third, 2)
     trip.travel(gallery)
     trip.mark(third, 3)

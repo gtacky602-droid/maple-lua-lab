@@ -31,3 +31,5 @@ node test_enkan_lamp_route.mjs
 ポート8866で起動したラボを使います。Lua検査はブラウザ検査に使う初期セーブを書き出します。Chromeで二つの照明、点灯時の安全な床への復帰、保存からの観測再開、岩で止まる突進、依頼の報告と探検記の読み返しを確認しました。 [Lua検査](../../evidence/enkan-lamp-lua.json) · [Chrome検査](../../evidence/enkan-lamp-browser.json) · [点灯](../../evidence/enkan-lamp-lit.png) · [消灯](../../evidence/enkan-lamp-dark.png)
 
 刻印0の編成で、描画比較後から70.32秒で盤尾獣を討伐できました。同じ反撃場面の画面全体の描画命令は標準矩形10,531件、軽量16色2,910件でした。軽量表示でも二枚の青緑の板と長い尾を見分けられます。 [PNG表示](../../evidence/enkan-lamp-boss-png.png) · [軽量16色](../../evidence/enkan-lamp-boss-light.png) · [背景とドット絵の記録](../../evidence/plate-tail-art.json)
+
+窪みで `M` を開き、背景・配置・画質の比較から「戦闘場面」を切り替えると、突進中に本体と一緒に動く攻撃範囲と、岩の前で止まった後の反撃時間を見比べられます。岩で止まった試走では138ティックの時点でまだ反撃でき、反撃時間は47ティック延びました。獲得済みLv112で灯室と依頼3件、討伐の保存復元を確認しました。 [M地図と実戦の比較](../../evidence/earned-boulder-plate-scenes.json)
