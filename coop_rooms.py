@@ -155,6 +155,7 @@ class CoopRooms:
             if source.storyDuelReplay:
                 room.core.resumeDuelPractice(state, source.storyDuelReplay)
             state.swap = source.swap
+            state.holdAllyFire = source.holdAllyFire
             if source.companionRest is not None:
                 reserve = native(source.companionRest)
                 for member in reserve.values():

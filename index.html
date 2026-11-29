@@ -201,6 +201,7 @@
 .dailyCards article{min-width:0;padding:9px 11px;background:#23443e;border:1px solid #6b8872;border-radius:7px;overflow-wrap:anywhere}
 .dailyCards h3,.dailyCards p{margin:0 0 6px}
 .dailyCards h3{font-size:15px;color:#fff0bf}
+.dailyCards article>a{display:block;width:fit-content;margin-bottom:6px}
 .dailyCards progress{width:min(100%,170px);accent-color:#8dba9d}
 .dailyCards small{display:block;margin-top:6px;color:#e2cea6}
 #dailyBoardNotice:empty{display:none}
@@ -644,6 +645,7 @@ canvas.sight-picture{display:block;width:min(100%,162px);height:auto;aspect-rati
 <details id="dailyBoard" hidden>
  <summary id="dailyBoardTitle">日次依頼</summary>
  <p id="dailyBoardPeriod"></p>
+ <p id="dailyCoopCredit" hidden>協力中の討伐は、敵の近くで攻撃に参加した人の依頼に加算されます。</p>
  <a href="daily-field-guide.html" target="_blank" rel="noopener">8地域の日替わり依頼と対象のドット絵を見る</a>
  <p id="dailyBoardNotice" role="status"></p>
  <section id="dailyActive" hidden><h2>今日の依頼</h2><div class="dailyCards"></div></section>
