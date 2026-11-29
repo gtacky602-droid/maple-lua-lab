@@ -188,8 +188,18 @@ async function run(){
   assert.deepEqual(gathering,{key:'sumeruColleiWelcome',file:'sum-collei-guide-welcome-background-v1.png',state:'ready'});
   await interact(512,'コレイと新人の案内を始める');
   await count(6);
-  await wait(()=>window.lab.frame.storyColleiGuide?.guestX>610);
+  await wait(()=>{
+    const frame=window.lab.frame;
+    return frame.storyColleiGuide?.guestX>610 && frame.storyColleiGuide.guestX<708 &&
+      frame.draws.filter(d=>d.source==='sum-collei-guest-source-v1.png').length>1;
+  });
   await shot('welcome');
+  await wait(()=>{
+    const frame=window.lab.frame;
+    return frame.storyColleiGuide?.guestX===708 &&
+      frame.draws.filter(d=>d.source==='sum-collei-guest-source-v1.png').length>1;
+  });
+  await shot('guest-bow');
   await gate(965,hub);
   const before=await frame();
   await questButton('報告','complete');
@@ -243,7 +253,7 @@ async function run(){
   assert.equal(end.progression.questXp,after.progression.questXp);
   assert.deepEqual(errors,[]);
   const proof={scenes:[practice,rain,gathering],wrongChoicesThenSuccess:true,rainClosesOriginalRoute:true,
-    realJumps:true,movingGuest:true,reportedBeforeLetter:true,restAndShortcutAfterReload:true,
+    realJumps:true,movingGuest:true,guestBowAtStop:true,reportedBeforeLetter:true,restAndShortcutAfterReload:true,
     optionalLetterAcrossRegionsAndReload:true,commands,reward,errors};
   await fs.writeFile(prefix+'-browser.json',JSON.stringify(proof,null,2)+'\n');
   console.log(proof);

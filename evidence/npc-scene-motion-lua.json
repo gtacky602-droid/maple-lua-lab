@@ -1,0 +1,148 @@
+{
+  "baseline": "5789ace4aa1fe0a0a82b74933e27d994e47bf8b6",
+  "cases": {
+    "bennett": {
+      "ticks": 102,
+      "frames": 26,
+      "packedComparisons": 52,
+      "spritePiecesByPhase": {
+        "待機": 1,
+        "会話": 24
+      },
+      "gestureTick": 40,
+      "rectangles": {
+        "h48c32": 779,
+        "h32c16": 355
+      }
+    },
+    "noelle": {
+      "ticks": 215,
+      "frames": 54,
+      "packedComparisons": 108,
+      "spritePiecesByPhase": {
+        "待機": 1,
+        "会話・立ち姿": 23,
+        "着席": 23,
+        "お茶": 23
+      },
+      "gestureTick": 104,
+      "rectangles": {
+        "h48c32": 1206,
+        "h32c16": 522
+      }
+    },
+    "collei-guest": {
+      "ticks": 212,
+      "frames": 53,
+      "packedComparisons": 106,
+      "spritePiecesByPhase": {
+        "待機": 1,
+        "歩行": 24,
+        "会釈": 24
+      },
+      "gestureTick": 148,
+      "rectangles": {
+        "h48c32": 674,
+        "h32c16": 315
+      }
+    },
+    "emilie": {
+      "ticks": 110,
+      "frames": 28,
+      "packedComparisons": 56,
+      "spritePiecesByPhase": {
+        "待機": 1,
+        "会話": 26
+      },
+      "gestureTick": 40,
+      "rectangles": {
+        "h48c32": 757,
+        "h32c16": 315
+      }
+    }
+  },
+  "matchedQuestTicks": 639,
+  "packedComparisons": 322,
+  "sampledGestureTotals": {
+    "h48c32": 3416,
+    "h32c16": 1507
+  },
+  "reduction32To16Percent": 55.88,
+  "regression": {
+    "bennett": {
+      "rockfall_damage": 12,
+      "collapse_hp_bag_and_mora_preserved": true,
+      "paused_collapse_resumes": true,
+      "mid_collapse_save_resumes_through_shaft": true,
+      "two_way_shortcut_and_repeatable_hunting": true,
+      "ore_once": 1,
+      "ore_upgrade_discount_mora": 400,
+      "one_time_report": {
+        "xp": 967,
+        "mora": 160
+      },
+      "legacy_save_without_ore_loads": true
+    },
+    "noelle": {
+      "prerequisite_and_gate": true,
+      "ordinary_combat": true,
+      "defeated_guard_survives_save": true,
+      "grounded_jump_for_boards": true,
+      "sweeping_bench_and_chair": true,
+      "chair_and_healing_survive_restore": true,
+      "healing_active_actor_and_capped": true,
+      "one_time_report": {
+        "xp": 26,
+        "mora": 120
+      }
+    },
+    "collei": {
+      "prerequisiteAndWrongChoices": true,
+      "jumpAndSafeRest": true,
+      "rainGateAndRestore": true,
+      "guestMovesAndPauses": true,
+      "finishedBeforeLetter": true,
+      "mapRestAndDryShortcut": true,
+      "optionalLetterAndReread": true,
+      "letterRestoresAndRejectsInvalid": true,
+      "reward": [
+        220004,
+        2100
+      ]
+    },
+    "emilie": {
+      "quest": "fon-emilie-scent",
+      "firstArrival": true,
+      "stagedGatheringAndBattle": true,
+      "resumeBeforeBattle": true,
+      "singleReportRewards": [
+        [
+          465460,
+          2900
+        ],
+        [
+          465460,
+          2900
+        ],
+        [
+          465460,
+          2900
+        ]
+      ],
+      "equalStarterEquipment": {
+        "weapon": {
+          "name": "調香師の入門長柄",
+          "atk": 1
+        },
+        "useFlower": true,
+        "flower": {
+          "name": "水辺の庭の花",
+          "hp": 10
+        }
+      },
+      "threeVialVariantsRestored": true,
+      "reportUnlocksCompanion": true,
+      "mainQuestIndependent": true
+    }
+  }
+}

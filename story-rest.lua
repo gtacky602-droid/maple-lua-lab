@@ -37,6 +37,7 @@ return function(C)
   local item=nearby(s,q,state)
   if not item then return false end
   if item==q.rest.tea then
+   s.restNpcGestureAt=s.t
    local actor=s.actors[s.active]
    local hp=actor.hp
    C.healActor(s,actor,item.heal)
@@ -50,8 +51,10 @@ return function(C)
   elseif item==q.rest.leaves then
    s.restNotice='落ち葉が片付き、ノエルがベンチを直してくれました。'
   elseif item==q.rest.bench then
+   s.restNpcGestureAt=s.t
    s.restNotice='ノエルがお茶を運んでいます。座る場所が一つ足りません。'
   else
+   s.restNpcGestureAt=s.t
    s.restNotice='ノエル「私の分まで……？ では、少しだけご一緒させてください」'
   end
   return true
@@ -107,7 +110,7 @@ return function(C)
    rect(boxes,x-3,462,6,18,'#714c3b')
   end
   local noelleX=count>=5 and spec.chair.x or spec.bench.x+50
-  C.drawNoelleArt(layer,noelleX-c,480,count>=5,mode,profile)
+  C.drawNoelleArt(layer,noelleX-c,480,count>=5,mode,profile,s)
   boxes[#boxes+1]={kind='text',x=noelleX-c,y=count>=5 and 390 or 385,text='ノエル',size=14,color='#fff0bd'}
   local item=nearby(s,q,state)
   if item then f.storyNearbyRest={label=item.label} end

@@ -29,8 +29,10 @@ return function(C)
   local item=site(s,q,state)
   if not item or not near(s,item) then return false end
   if item==q.cave.guide then
+   s.caveGuideGestureAt=s.t
    s.caveNotice='ベネット「ひびのある岩の下で止まるなよ。先に石が落ちたら、次までじゅうぶん間がある！」'
   elseif item==q.cave.chest then
+   s.caveGuideGestureAt=s.t
    s.caveNotice='箱の中は空だった。ベネット「来た道を戻ろう。床の細いひびに気をつけて！」'
   else
    C.grantUpgradeOre(s,item.quantity)
@@ -112,7 +114,7 @@ return function(C)
   if upper then
    local guide=spec.guide
    if n<=2 and guide.x-camera>=-60 then
-    C.drawBennettArt(layer,guide.x-camera,guide.y,mode,profile)
+    C.drawBennettArt(layer,guide.x-camera,guide.y,mode,profile,s)
     label(draws,guide.x-camera,guide.y-87,'ベネット')
    end
    chest(draws,spec.chest,camera,n>=2)
@@ -141,7 +143,7 @@ return function(C)
    end
   elseif n==3 then
    local guideX=spec.landing.x+42-camera
-   C.drawBennettArt(layer,guideX,480,mode,profile)
+   C.drawBennettArt(layer,guideX,480,mode,profile,s)
    label(draws,guideX,393,'ベネット')
    local x=spec.ore.x-camera
    rect(draws,x-26,468,52,12,'#526266')

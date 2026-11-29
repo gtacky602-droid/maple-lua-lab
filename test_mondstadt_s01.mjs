@@ -140,9 +140,13 @@ try{
  await checkSite(3,[866,442],[212,167,107]);
  await inspect(925,'ノエルに声をかける');
  await progress(4);
+ await page.waitForFunction(sprite=>window.lab.frame.draws.filter(d=>d.source===sprite).length>1,sprite);
  await checkSite(4,[1011,451],[206,157,100]);
  await inspect(1050,'ノエルの椅子を置く');
  await progress(5);
+ await page.waitForFunction(sprite=>window.lab.frame.draws.filter(d=>d.source===sprite).length>1,sprite);
+ await canvas.screenshot({path:'evidence/mondstadt-s01-seated-gesture.png'});
+ await page.waitForFunction(sprite=>window.lab.frame.draws.filter(d=>d.source===sprite).length===1,sprite);
  const seated=(await frame()).draws.find(d=>d.source===sprite);
  assert.ok(seated?.h<standing.h&&seated.box[0]>standing.box[0]);
  await inspect(990,'お茶を飲んで休む');
@@ -183,7 +187,7 @@ try{
  assert.deepEqual(errors,[]);
  await fs.writeFile('evidence/mondstadt-s01-browser.json',JSON.stringify({
   browser:'Chrome', actual_controls:true, platform_jump_and_guards:true, quest_and_room_restore:true,
-  dedicated_temporary_background:true, standing_and_seated_png:true,
+  dedicated_temporary_background:true, standing_and_seated_png:true, standing_and_seated_gestures:true,
   same_scene_commands:{standard,light}, report:{xp:26,mora:120},viewport_390:true,errors
  },null,2)+'\n');
  console.log('Mondstadt S01 Chrome route, chair, PNG/rectangle comparison, report and restore passed');

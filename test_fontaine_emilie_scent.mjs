@@ -119,6 +119,8 @@ try{
  assert.deepEqual(atelierBackground,{key:'fontaineScentAtelier',file:'fon-emilie-scent-atelier-background-v1.png',state:'ready'});
  await collect(456,'エミリエに依頼の話を聞く');
  await count(1);
+ await wait(()=>window.lab.frame.draws.filter(d=>d.source==='emilie-idle-source-v2.png').length>1);
+ await shot('offering');
  await gate(1275,shore);
  const shoreBackground=await scene();
  assert.deepEqual(shoreBackground,{key:'fontaineScentShore',file:'fon-emilie-scent-shore-background-v1.png',state:'ready'});
@@ -175,7 +177,7 @@ try{
  assert.deepEqual(errors,[]);
  const report=earned?'evidence/earned-fontaine-emilie-browser.json':prefix+'-web.json';
  await fs.writeFile(report,JSON.stringify({
-  quest,atelierBackground,shoreBackground,normalAttackBattle:true,assignedCompanion:'emilie',
+  quest,atelierBackground,shoreBackground,normalAttackBattle:true,assignedCompanion:'emilie',offeringPose:true,
   restoredBottle:'花のやわらかさ',calls,errors,...(earned?{source,restoredReport:true}:{})
  },null,2)+'\n');
  console.log(quest,calls);

@@ -112,6 +112,8 @@ try{
  console.log('Bennett profile rectangles:',counts);
  await walk(270);
  await interact('ベネットに洞窟の道を聞く',1);
+ await page.waitForFunction(()=>window.lab.frame.draws.filter(d=>d.source==='bennett-cave-guide-source-v1.png').length>1);
+ await canvas.screenshot({path:'evidence/mondstadt-s03-guide-gesture.png'});
  await trackedPreview(2,upper);
  assert.match(await preview.locator('#surveyPointNote').innerText(),/上段の宝箱.*1170, 315/);
  await pixelAt(1180,288,[174,114,68]);
@@ -155,6 +157,7 @@ try{
  const collapse=await frame();
  assert.ok(collapse.platforms.every(p=>p.x!==670));
  await page.waitForFunction(node=>window.lab.frame.story.node===node,depth);
+ await page.waitForFunction(source=>window.lab.frame.draws.filter(d=>d.source===source).length>1,guideSource);
  await page.waitForFunction(node=>document.getElementById('trackedQuestMap').dataset.node===node,depth);
  await trackedPreview(4,depth);
  assert.match(await preview.locator('#surveyPointNote').innerText(),/強化鉱石.*480, 480/);
@@ -211,7 +214,7 @@ try{
  await fs.writeFile('evidence/mondstadt-s03-browser.json',JSON.stringify({
   browser:'Chrome',actual_controls:true,cave_platforms_and_collapse:true,shared_temporary_background:true,
   collapse_hp_preserved:true,two_way_shortcut:true,save_restore_and_ore_consumption:true,report:{xp:967,mora:160},
-  guideComparison:{sameTick:frozen.t,standard,light}, viewport_390:true,errors
+  guideComparison:{sameTick:frozen.t,standard,light,talkingPose:true,collapseGreeting:true}, viewport_390:true,errors
  },null,2)+'\n');
  console.log('Mondstadt S03 browser cave, safe collapse, shortcut, and ore enhancement passed');
 }catch(error){

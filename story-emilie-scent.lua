@@ -58,7 +58,7 @@ return function(C,canInspect)
   local scene=q.scent
   art(f,s,'table',scene.table.x,scene.table.y,mode,profile)
   if s.companion~='emilie' and visible(s,scene.emilie.x,62) then
-   C.drawCompanionArt(f,s,{x=scene.emilie.x,y=scene.emilie.y,dir=1},mode,profile,'emilie')
+   C.drawEmilieOfferingArt(f,s,scene.emilie,mode,profile)
    named(f,s,scene.emilie,'エミリエ')
   end
   if state.count>=5 then

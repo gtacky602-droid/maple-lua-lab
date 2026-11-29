@@ -669,6 +669,10 @@ return function(C,data,delivery,rail,cooking,book,stone,construction,lantern,for
  local function completeMilestone(s,state,milestone,parent,quest)
   state.count=state.count+1
   s.storyNotice=milestone.notice
+  local scentQuest=nodes[s.story.node].scentQuest
+  if scentQuest and s.story.node==quests[scentQuest].target and s.story.quests[scentQuest]==state then
+   s.emilieGestureAt=s.t
+  end
   if milestone.ore then C.grantUpgradeOre(s,milestone.ore) end
   if milestone.mora then s.mora=s.mora+milestone.mora end
   if milestone.bridge then
@@ -1271,6 +1275,7 @@ return function(C,data,delivery,rail,cooking,book,stone,construction,lantern,for
   s.wandererAssistAt=nil
   s.visitorDeparture=nil
   s.colleiWelcomeAt,s.colleiLetterNotice=nil,nil
+  s.emilieGestureAt,s.caveGuideGestureAt,s.restNpcGestureAt=nil,nil,nil
   s.kavehModelOpen=nil
   s.nahidaMapOpen=nil
   s.furinaRun=nil
@@ -2129,6 +2134,7 @@ return function(C,data,delivery,rail,cooking,book,stone,construction,lantern,for
     local spec=caveQuest.cave
     enter(s,spec.depth,spec.landing.x,nil,spec.landing.y)
     s.caveNotice='ベネット「大丈夫か？ ほら、奥に鉱石が光ってる。風も吹き込んでるぞ！」'
+    s.caveGuideGestureAt=s.t
    end
    return
   end

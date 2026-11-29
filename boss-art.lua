@@ -492,12 +492,64 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
   local height=art.profiles.legacy.height
   draw(f,art,x,y,height*h/C.jadeplumeArt.idle.profiles.legacy.height,mode,profile,flip)
  end
- function C.drawBennettArt(f,x,y,mode,profile)
-  draw(f,C.bennettArt,x,y,C.bennettArt.profiles.legacy.height,mode,profile)
+ local function gesture(now,at,length)
+  local age=at and now-at
+  return age and age>=0 and age<length and math.sin(math.pi*age/length)^2 or 0
  end
- function C.drawNoelleArt(f,x,y,seated,mode,profile)
+ local function nodPose(strength,reach,bow,lift)
+  return function(u,v)
+   local upper=(1-v)^2
+   local hand=math.max(0,(u-.5)*2)*(1-v)
+   return strength*(2*upper+reach*hand),strength*(bow*upper-lift*hand)
+  end
+ end
+ local function drawTalkPose(f,art,x,y,mode,profile,s,at,reach,bow,lift)
+  local h=art.profiles.legacy.height
+  local amount=s and gesture(s.t,at,.86) or 0
+  if amount>0 then
+   C.drawBossPose(f,art,x,y,h,mode,profile,nodPose(amount,reach,bow,lift),nil,3)
+  else
+   local elapsed=s and s.t-(s.storyEnteredAt or s.t) or 0
+   -- Keep the floor or seat anchor fixed during the resting motion.
+   local breath=.008*(1-math.cos(elapsed*3.4))
+   draw(f,art,x,y,h,mode,profile,false,nil,nil,nil,breath>0 and .28+breath or nil)
+  end
+ end
+ function C.drawBennettArt(f,x,y,mode,profile,s)
+  drawTalkPose(f,C.bennettArt,x,y,mode,profile,s,s and s.caveGuideGestureAt,11,7,17)
+ end
+ function C.drawNoelleArt(f,x,y,seated,mode,profile,s)
   local art=C.noelleArt[seated and 'seated' or 'standing']
-  draw(f,art,x,y,art.profiles.legacy.height,mode,profile)
+  drawTalkPose(f,art,x,y,mode,profile,s,s and s.restNpcGestureAt,seated and 3 or 7,
+               seated and 6 or 8,seated and 4 or 9)
+ end
+ function C.drawGuideGuestArt(f,art,x,y,h,mode,profile,flip,elapsed,duration)
+  if elapsed and elapsed>0 and elapsed<duration then
+   local stride=math.sin(elapsed*17)
+   local function walk(u,v)
+    local side=(u-.5)*2
+    local leg=math.max(0,(v-.6)/.4)
+    return stride*side*(7*leg+2*(1-v)), -math.max(0,stride*side)*4*leg
+   end
+   C.drawBossPose(f,art,x,y,h,mode,profile,walk,nil,3,flip)
+   return
+  end
+  local greeting=elapsed and gesture(elapsed,duration,.82) or 0
+  if greeting>0 then
+   C.drawBossPose(f,art,x,y,h,mode,profile,nodPose(greeting,5,12,4),nil,3,flip)
+  else
+   draw(f,art,x,y,h,mode,profile,flip)
+  end
+ end
+ function C.drawEmilieOfferingArt(f,s,actor,mode,profile)
+  local amount=gesture(s.t,s.emilieGestureAt,.92)
+  if amount==0 then
+   C.drawCompanionArt(f,s,{x=actor.x,y=actor.y,dir=1},mode,profile,'emilie')
+   return
+  end
+  local art=C.companionArt.emilie
+  C.drawTallerHumanArt(f,art,actor.x-s.camera,actor.y,art.height,mode,profile,false,nil,s.t,
+                       nodPose(amount,13,6,15),3)
  end
  function C.drawAmberArt(f,s,a,mode,profile,art) C.drawTallerHumanArt(f,art,a.x-s.camera,a.y,88,mode,profile,a.dir<0,nil,s.t) end
  function C.drawTravelerIdleArt(f,s,a,mode,profile) C.drawTallerHumanArt(f,C.travelerIdleArt[a.dir<0 and 'left' or 'right'],a.x-s.camera,a.y,88,mode,profile,false,nil,s.t) end
