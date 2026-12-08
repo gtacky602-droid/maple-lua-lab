@@ -20,8 +20,9 @@
 
 | 順 | 分野 | 状態 | 現状と受入条件 | 根拠 |
 | --- | --- | --- | --- | --- |
-| 1 | 新規開始・モンドの入口 | 実機未確認 | 標準候補に適用する開始処理で、城門広場Lv1、Qでアンバーの最初の依頼を受注、訓練から戻ったときの受注状態の維持をLuaで検査。対象候補はMAPLE_R395。 | [開始処理](../native/first-adventure.mjs) · [モンド新規ルート](../test_mondstadt_fresh_route.py) |
-| 2 | 地域・地図・舟 | 実機未確認 | モンド1→璃月20→稲妻40→スメール60、神像・地図・入口・舟を通常操作で往復。必要な門の開閉と復路を確認する。 | [璃月の航路](../evidence/liyue-browser-journey-20261129.json) · [稲妻からスメール](../evidence/inazuma-browser-journey-20261129.json) · [スメール国境](../evidence/sumeru-border-routes-lua.json) |
+| 1 | 新規開始・モンドの入口 | 完了 | MAPLE_R395の原神ソロで城門広場Lv1、最初の配達依頼0/4、訓練からの復帰後も0/4を確認。 | [開始処理](../native/first-adventure.mjs) · [修正PR](https://github.com/gtacky602-droid/maple-lua-lab/pull/324) |
+| 2a | 地図・依頼の移動権限 | 実機未確認 | MAPLE_R396候補でM地図とQ依頼を既存の移動判定へ接続。Lv不足と未到達の拒否、訪問済みの拠点へ戻れることをLuaで確認。 | [移動処理](../native/travel-rules.mjs) |
+| 2b | 地域・地図・舟 | 実機未確認 | モンド1→璃月20→稲妻40→スメール60、神像・地図・入口・舟を通常操作で往復。必要な門の開閉と復路を確認する。 | [璃月の航路](../evidence/liyue-browser-journey-20261129.json) · [稲妻からスメール](../evidence/inazuma-browser-journey-20261129.json) · [スメール国境](../evidence/sumeru-border-routes-lua.json) |
 | 3 | 成長と保存 | 未完了 | WebでLv80到達、EXP・依頼・装備の再読込を確認済み。幻境で共有Lv・装備・発見・仲間・進捗を保存し、同じ通常進行に復元する。ベータのLv80上限、上限後EXP、既存の保存を保った移行を検証する。 | [WebのLv80と復元](../evidence/sumeru-browser-journey-20261129.json) · [保存スキーマ](../savegame.py) |
 | 4 | メイン依頼12本 | 実機未確認 | 四地域の各3本を順に受注、実条件を達成して報告し、EXP・モラ・次の依頼を照合する。途中再開と二重受取の防止を試す。 | [設計153件の台帳](quest-v1/MANIFEST.json) · [通常全地域のLua試走](../evidence/standard-campaign-all-regional-sides-20261129.json) |
 | 5 | 通常サブ依頼20本 | 実機未確認 | 各地域の5本を通常導線から受注して報告する。同行加入の依頼が本編の進み方で見つかることと、失敗後のやり直しを確認する。 | [全地域の通常サブ40本を含む試走](../evidence/standard-campaign-all-regional-sides-20261129.json) |
