@@ -1,6 +1,6 @@
 return function(codec, text, newClient, checkpoint)
  local recordCount=9
- local cfg={records=recordCount,characters=1000}
+ local cfg={records=recordCount,characters=500}
  local calls={}
  game={ServerSignal=function(name)
   local args={}

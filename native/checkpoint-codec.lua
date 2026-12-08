@@ -24,6 +24,39 @@ local function readLittleEndian(bytes,at,count)
  return value,at+count
 end
 
+local doubleFraction=2^52
+local smallestNormal=2^-1022
+local smallestSubnormal=2^-1074
+
+local function doubleBits(number)
+ local negative=number<0 or (number==0 and 1/number<0)
+ local magnitude=math.abs(number)
+ local exponent,fraction=0,0
+ if magnitude>=smallestNormal then
+  local power=math.min(1023,math.floor(math.log(magnitude,2)))
+  local scale=2^power
+  if magnitude<scale then power,scale=power-1,scale/2
+  elseif magnitude>=2*scale then power,scale=power+1,scale*2 end
+  exponent=power+1023
+  fraction=math.tointeger((magnitude/scale-1)*doubleFraction)
+ elseif magnitude>0 then
+  fraction=math.tointeger(magnitude/smallestSubnormal)
+ end
+ assert(fraction and fraction>=0 and fraction<doubleFraction,'invalid checkpoint number')
+ return ((negative and 1 or 0)<<63)|(exponent<<52)|fraction
+end
+
+local function unpackDouble(bits)
+ local exponent=(bits>>52)&0x7ff
+ local fraction=bits&0xfffffffffffff
+ assert(exponent<2047,'invalid checkpoint number')
+ local magnitude
+ if exponent==0 then magnitude=fraction*smallestSubnormal
+ else magnitude=(1+fraction/doubleFraction)*2^(exponent-1023) end
+ if bits<0 then return -magnitude end
+ return magnitude
+end
+
 local function varint(n)
  local bytes={}
  repeat
@@ -43,26 +76,38 @@ end
 -- A flag byte describes up to eight literals or references. The latter use
 -- a 12-bit backward distance and a 4-bit match length, biased by 1 and 3.
 local function compress(bytes)
- local out,latest={},{}
+ local out,latest,previous={}, {}, {}
  local at=1
  while at<=#bytes do
   local flags,parts=0,{}
   for bit=0,7 do
    if at>#bytes then break end
    local key=bytes:sub(at,at+2)
-   local previous=latest[key]
+   local candidate=latest[key]
+   local best=0
    local used=1
-   if #key==3 and previous and at-previous<=4096 then
-    used=3
-    while used<18 and at+used<=#bytes and bytes:byte(at+used)==bytes:byte(previous+used) do
-     used=used+1
+   if #key==3 then
+    for _=1,6 do
+     if not candidate or at-candidate>4096 then break end
+     local length=3
+     while length<18 and at+length<=#bytes and bytes:byte(at+length)==bytes:byte(candidate+length) do
+      length=length+1
+     end
+     if length>used then used,best=length,candidate end
+     if used==18 then break end
+     candidate=previous[candidate]
     end
+   end
+   if best>0 then
     flags=flags|(1<<bit)
-    parts[#parts+1]=littleEndian(((at-previous-1)<<4)|(used-3),2)
+    parts[#parts+1]=littleEndian(((at-best-1)<<4)|(used-3),2)
    else
     parts[#parts+1]=bytes:sub(at,at)
    end
-   for i=at,math.min(at+used-1,#bytes-2) do latest[bytes:sub(i,i+2)]=i end
+   for i=at,math.min(at+used-1,#bytes-2) do
+    local prefix=bytes:sub(i,i+2)
+    previous[i],latest[prefix]=latest[prefix],i
+   end
    at=at+used
   end
   out[#out+1]=string.char(flags)..table.concat(parts)
@@ -112,13 +157,11 @@ local function encode(root)
     if v>=-2147483648 and v<=2147483647 then
      write('\2'..varint(v<0 and -2*v-1 or 2*v))
     else
-     local number=tostring(v)
-     write('\7'..varint(#number)..number)
+     write('\7'..littleEndian(v,8))
     end
    else
     assert(v==v and math.abs(v)<math.huge,'invalid checkpoint number')
-    local number=string.format('%.17g',v)
-    write('\3'..varint(#number)..number)
+    write('\3'..littleEndian(doubleBits(v),8))
    end
   elseif kind=='string' then
    local index=strings[v]
@@ -220,15 +263,10 @@ local function decode(bytes)
    return n&1==0 and n//2 or -(n//2)-1
   end
   if tag==3 or tag==7 then
-   local length=readVarint()
-   assert(length>=1 and length<=24 and at+length<=#bytes+1,'invalid checkpoint number length')
-   local decimal=bytes:sub(at,at+length-1)
-   at=at+length
-   local n=tonumber(decimal)
-   assert(n and n==n and math.abs(n)<math.huge,'invalid checkpoint number')
-   if tag==7 then return assert(math.tointeger(n),'invalid checkpoint integer') end
-   if n==0 and decimal:sub(1,1)=='-' then return -0.0 end
-   return n+0.0
+   local bits
+   bits,at=readLittleEndian(bytes,at,8)
+   if tag==7 then return bits end
+   return unpackDouble(bits)
   end
   if tag==4 then
    local length=readVarint()

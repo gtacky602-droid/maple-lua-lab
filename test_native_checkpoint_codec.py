@@ -17,14 +17,14 @@ test_client = lua.execute((Path(__file__).parent / 'tools' / 'native_checkpoint_
 checkpoints = []
 round_trip_lua = lua.eval("""function(codec, text, checkpoint)
  local bytes=assert(codec.encode(checkpoint))
- local parts=assert(text.encode(bytes,9,1000))
- assert(#parts==9 and text.decode(parts,9,1000)==bytes)
- local restored=assert(codec.decode(text.decode(parts,9,1000)))
+ local parts=assert(text.encode(bytes,9,500))
+ assert(#parts==9 and text.decode(parts,9,500)==bytes)
+ local restored=assert(codec.decode(text.decode(parts,9,500)))
  assert(codec.encode(restored)==bytes)
  local byte=bytes:byte(5) ~ 1
  assert(not codec.decode(bytes:sub(1,4)..string.char(byte)..bytes:sub(6)))
  parts[1]=parts[1]:sub(1,-4)..'xyz'
- assert(not text.decode(parts,9,1000))
+ assert(not text.decode(parts,9,500))
  assert(not text.encode(bytes,1,10))
  return restored,#bytes
 end""")
@@ -47,6 +47,7 @@ round_trip('scalar types', lua.eval("""{
  name='スメール', empty='', boolean=false, ok=true, delay=0.375,
  t={[-5]=true, [4]='スメール', [1]='', [2]=2147483647, [3]=-2147483648},
  large=9223372036854775807, negative=-9223372036854775807-1,
+ tiny=2^-1074,largeFloat=0x1.fffffffffffffp1023,negativeZero=-0.0,
 }"""))
 bad = lua.eval('function() local t={} t.self=t return t end')()
 assert codec.encode(bad)[0] is None

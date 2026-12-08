@@ -1,5 +1,6 @@
 export const checkpointRecords = 9;
-export const fragmentCharacters = 1000;
+// 500 three-byte characters fit the largest fragment verified in the native client.
+export const fragmentCharacters = 500;
 export const archiveKey = '1_chip_2';
 
 // Assemble the complete revision before updating the single persistent slot.
@@ -86,7 +87,7 @@ g.server({id:${graphId},name:'_GSTS_MapleArchive',variables:{
         f.set('received',0n);
       }
       ${buffer}
-      if (f.get('received')===${checkpointRecords}n) {
+      if (f.get('received')===${checkpointRecords}n && f.get('fragment0')!=='') {
         ${assemble}
         const snapshot=f.getCustomVariable(player,'MAPLE_MAKE_ARCHIVE').asType('int_list');
         f.setCustomVariable(player,'${archiveKey}',snapshot,false);
