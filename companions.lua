@@ -43,7 +43,8 @@ return function(C)
  end
  function C.companionAI(s,a,nearest)
   if s.companion=='wanderer' then
-   local danger=(nearest.warning or 0)>0 and math.abs(nearest.x-a.x)<170
+   local impact=C.nextFieldImpact and C.nextFieldImpact(s,a)
+   local danger=(impact and impact<=.4) or ((nearest.warning or 0)>0 and math.abs(nearest.x-a.x)<170)
    if danger and C.attack(s,a,'skill3') then return true end
    for _,key in ipairs({'skill1','skill4','skill2','normal'}) do if C.attack(s,a,key) then break end end
    return true

@@ -247,13 +247,19 @@ def autonomous(source,engine,owner):
 
 def browser_trial(source,engine,output):
     trip=prepare(source,engine,'mitya',town=SHELTER)
-    write(output/'mitya-start.json',trip.snapshot())
+    return browser_dodge(trip, output)
+
+
+def browser_dodge(trip, output):
+    output.mkdir(parents=True, exist_ok=True)
+    owner=trip.state.companion
+    write(output/f'{owner}-start.json',trip.snapshot())
     with LabServer(('127.0.0.1',0),Handler,daily_path=':memory:',ranking_path=':memory:',
                    draft_balance=True) as server:
         worker=Thread(target=server.serve_forever,daemon=True)
         worker.start()
         try:
-            subprocess.run(['node',str(ROOT/'test_earned_companion_skill_audit.mjs'),str(output)],
+            subprocess.run(['node',str(ROOT/'test_earned_companion_skill_audit.mjs'),str(output),owner],
                            env={**os.environ,'LAB_URL':f'http://127.0.0.1:{server.server_port}/'},
                            cwd=ROOT,check=True,timeout=90)
         finally:
