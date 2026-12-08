@@ -1,0 +1,95 @@
+{
+  "referenceStage": "R416_INAZUMA_CHAPTER",
+  "referenceBoss": "inazuma-lantern-contest",
+  "referenceHunt": "inazuma-road",
+  "bossAndHuntLevel": 40,
+  "earnedPlayerLevelAfterReport": 52,
+  "bossHostToHostSeconds": [
+    8.717,
+    7.9,
+    8.233
+  ],
+  "medianCycleSeconds": 8.233,
+  "huntSeconds": 75.35,
+  "huntKills": 49,
+  "huntExp": 14729,
+  "huntMora": 490,
+  "betaReward": {
+    "exp": 1448,
+    "mora": 54,
+    "artifacts": 1
+  },
+  "nativeSolo": {
+    "stage": "R418_LANTERN_REWARDS",
+    "sha256": "36bbdb3c36ff8e3398f9d5f1ee304aad5e1873fadd23ebbe4103b41679c9e6e8",
+    "loadTier": "high",
+    "capacity": [
+      4000,
+      4000
+    ],
+    "initial": {
+      "level": 45,
+      "questCount": [
+        0,
+        5
+      ],
+      "hp": [
+        140,
+        140
+      ]
+    },
+    "firstQuestCounts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "afterReport": {
+      "level": 52,
+      "xpPercent": 45.39,
+      "state": "complete",
+      "hp": [
+        140,
+        140
+      ]
+    },
+    "replay": {
+      "xpPercent": [
+        48.93,
+        50.05,
+        51.17,
+        52.29
+      ],
+      "hp": [
+        140,
+        140
+      ],
+      "questState": "complete",
+      "rewardNotice": {
+        "exp": 1448,
+        "mora": 54,
+        "artifacts": 1
+      },
+      "inventoryTail": "gladiator"
+    },
+    "evidenceDirectory": "outputs/maple-native-r418-lantern-replay-rewards/evidence",
+    "screenshots": {
+      "07-grid.png": "0fe827199e8744b635f13b1813edc91e5c0f0efa11aff03491be4fc0a5be378d",
+      "09-high.png": "79ac918ae1eac0c9f24bdea25381a9ef0452228ad3780f96b7d17db90e3aab77",
+      "20-first-field.png": "b8a2a4c077ea49e4be59812186f5bd9375f15317aa494149096ebe93d7106d3d",
+      "22-shell-start.png": "f63e096f725764536fd7c4b32c328ea842ff44a5e29f0199387ab83b93a9f86a",
+      "24-shell-defeat.png": "80a4130a7618294cf0b052f73b49bb73bb8aad417c32f7f140963a6495118f89",
+      "26-right-answer.png": "b6a82423e7622955668e05481959e9df89f0e3f7880eb0bc0a7cf2767e0b55ee",
+      "28-first-win.png": "c783bb23244658af16a6f41dc6f50a0f437368ad5c12813078ebdcd548fbe62c",
+      "33-quest-five.png": "6a9ad54b8f9dd1f5ab9de8c3c120f690cf4dad14c489c4195333484e76717db0",
+      "36-reported.png": "029d6549320d7d02e10be572d5fe2091458e6390e3ee0d8e5d8bc74d5b74b5b6",
+      "53-host-aligned.png": "846af386ad9c75dba79aeed9ef0a37e7db9522d9c32ce3f5b93962dc0df21836",
+      "58-replay-settlement.png": "9a517cde4520cbc3dfbc65ab8590f7db769d0a6348c9b3739f08f1c775c271c3",
+      "63-replay-caption.png": "4d4bb0549b5d9d486fd43ce1dc4c1f6491a01ec183848fd4a8f447ce1fcc67d4",
+      "68-reward-sample-2.png": "01c7d3e4a80e02223acb9882f26b30072e616a9d645345f30d5927e310b271de",
+      "71-last-item.png": "b6f1c3828c700172635e7d589a2c00e91653cacaf49210d620c0a27e45caa589"
+    }
+  }
+}

@@ -158,6 +158,10 @@ return function(C)
    if stage==3 then
     s.storyNotice=replay and '再戦はここまで。親分は笑ってお辞儀をしました。'
      or '化け力が尽き、親分は尻もち。笑い声とともに葉の幕が開きました。'
+    local reward=q.contest.chapterReplayReward
+    if replay and reward and not C.sharesCoopField(s) then
+     C.grantChapterReplay(s,reward,{level=reward.level,x=enemy.x,y=enemy.y})
+    end
     return not replay
    end
   end
