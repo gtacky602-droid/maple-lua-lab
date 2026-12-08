@@ -1,0 +1,37 @@
+{
+  "environment": "Packaged Lua readback with recorded normal campaign opening and simulated native keyboard input",
+  "stages": {
+    "mond": {
+      "stage": "R416_MOND_CHAPTER",
+      "sha256": "02cdb3cc92b0c46e183d7b87eb287e5b4cab0f12618412edf93e4e663cff3cb3",
+      "loadTier": "high",
+      "readbackScripts": 57,
+      "inputResults": [
+        "街道の大親分: 45/45; HP disappears in quest menu and after actual keyboard-driven victory; quest count 1.",
+        "Reported once with 4771 EXP and 220 Mora; repeated report did not grant rewards.",
+        "Reentered via restored road; the cleared target does not respawn."
+      ]
+    },
+    "liyue": {
+      "stage": "R416_LIYUE_CHAPTER",
+      "sha256": "35913c12b610617e2bb7a5dd5ce074286b9831adbdff14ea6359ab9f5d8511e6",
+      "loadTier": "high",
+      "readbackScripts": 57,
+      "inputResults": [
+        "石切り場の番人: 70/70; HP disappears in quest menu and after actual keyboard-driven victory; quest count 2.",
+        "Reported once with 67646 EXP and 500 Mora; repeated report did not grant rewards.",
+        "Reentered directly from the harbor; the cleared target does not respawn."
+      ]
+    }
+  },
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinaryEnemyLocations": 7,
+    "ordinaryEnemyFrames": 175,
+    "emilieHeadPixels": 36,
+    "emilieHeightPixels": 88,
+    "saveFragments": 9
+  },
+  "nativeSolo": "pending"
+}
