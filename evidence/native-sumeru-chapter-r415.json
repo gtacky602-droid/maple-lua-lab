@@ -1,0 +1,123 @@
+{
+  "stage": "R415_CANOPY_NATIVE",
+  "stageSha256": "e24a4e0ed65aedcc98d1699c8819a59716f774f9074850a8d1e09b08e03c47f6",
+  "loadTier": "high",
+  "chapterQuest": "sumeru-observatory-map",
+  "boss": "original-canopy-fungus",
+  "opening": {
+    "kind": "checkpoint from normal packed campaign",
+    "source": "MAPLE_R413",
+    "level": 64,
+    "xpPercent": 37.65,
+    "travelerHp": [
+      98,
+      140
+    ],
+    "questCount": [
+      1,
+      4
+    ]
+  },
+  "firstBattle": {
+    "bossHp": [
+      375,
+      261,
+      88,
+      3,
+      0
+    ],
+    "travelerHpAfter": [
+      51,
+      140
+    ],
+    "questCountAfter": [
+      2,
+      4
+    ]
+  },
+  "report": {
+    "questCount": [
+      4,
+      4
+    ],
+    "state": "complete",
+    "level": 68,
+    "xpPercent": 42.33,
+    "travelerHp": [
+      140,
+      140
+    ]
+  },
+  "replay": {
+    "bossHp": [
+      375,
+      0
+    ],
+    "travelerHpAfter": [
+      37,
+      140
+    ],
+    "questStateAfter": "complete",
+    "xpPercentBeforeAndAfter": 42.33,
+    "attackNames": [
+      "枝下に広がる胞子",
+      "足元から伸びる芽"
+    ]
+  },
+  "evidenceDirectory": "outputs/maple-native-r415-chapter-boss-audit/evidence",
+  "screenshots": {
+    "title": {
+      "file": "native-solo/07-grid.png",
+      "sha256": "d5065de7226ca2ff9140803901bdcb0283558301b4e0a84bbb3e539464fa77b9"
+    },
+    "loadRequirement": {
+      "file": "native-solo/09-high.png",
+      "sha256": "5718ecf382d2f037e0cc9ee41886283c3351e08cd2809f2e2be8a14463b33a00"
+    },
+    "opening": {
+      "file": "native-solo/20-first-field.png",
+      "sha256": "fda7f8d1a59c7d10de6f31a796ca3c59c7a3095430199e48d23a3001fa5313b6"
+    },
+    "firstBattle": {
+      "file": "native-solo/21-boss-approach.png",
+      "sha256": "22d56f195093b3d26974e579eba07e15cc0480ed9da16067d5b06c92e98f31f8"
+    },
+    "firstDefeat": {
+      "file": "native-solo/25-first-defeat.png",
+      "sha256": "896d04931f8eea6c5d39687636336b7f69c4a13b94f563f451e3733185471d8f"
+    },
+    "lookout": {
+      "file": "native-solo/28-lookout.png",
+      "sha256": "4f8ee1f25969cdd9e01aa391d20ee3c0476e09bd8927d2dd16445b0cdf9fd318"
+    },
+    "recorded": {
+      "file": "native-solo/35-observatory-map-recorded.png",
+      "sha256": "354f54f1a0de6b518f105bfc257c64f84f67138f6d3808e975fe24b3f406e604"
+    },
+    "report": {
+      "file": "native-solo/40-observatory-reported.png",
+      "sha256": "83b7b45061f9cbdcd1c1a6b26644b5c35623e213c6c9bcd946a4746e727c8ffa"
+    },
+    "reopenedRoute": {
+      "file": "native-solo/42-replay-observatory.png",
+      "sha256": "5caffee86dc1b2e725367f6a2e5c238e09a562d812881c040b8225d0ad4d93ca"
+    },
+    "replaySpores": {
+      "file": "native-solo/45-replay-boss.png",
+      "sha256": "d671902ecf3982df5a3791cf77bd71e4dbd5e59a73a5899a2ccc144534f9fcfd"
+    },
+    "replaySprouts": {
+      "file": "native-solo/46-replay-second-tell.png",
+      "sha256": "b32330d6506554b6b8158ea71579718d2339b6912913b7131b00c5a23307e4f2"
+    },
+    "replayDefeat": {
+      "file": "native-solo/51-replay-defeat.png",
+      "sha256": "1f41323e50e0047b1d7ce0da81ef5607ed35f58a7dc8ff530a3d947e25763ba1"
+    }
+  },
+  "pending": [
+    "native chapter fights in Mondstadt, Liyue and the first Inazuma round",
+    "per-clear EXP, Mora and artifact rewards for chapter replays",
+    "uninterrupted native Lv1–80"
+  ]
+}
