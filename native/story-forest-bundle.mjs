@@ -53,13 +53,16 @@ export function showForestClues(source) {
   const line = source.includes('\r\n') ? '\r\n' : '\n';
   const notice = "if section=='quest'then say('Notice',questText())";
   const arrival = "elseif portal and portal.automaticArrival then";
+  const saveNotice = 'archiveAge<noticeUntil and not menuOpen';
   assert.equal(source.split(notice).length, 2, 'Unexpected quest notice control');
   assert.equal(source.split(arrival).length, 2, 'Unexpected field prompt control');
+  assert.equal(source.split(saveNotice).length, 2, 'Unexpected save notice control');
   return source.replace(notice, [
-    notice,
-    "elseif not menuOpen and frame.storyForest then say('Notice',frame.storyForest.message)",
+    "if not menuOpen and frame.storyForest then say('Notice',frame.storyForest.message)",
+    "elseif section=='quest'then say('Notice',questText())",
   ].join(line)).replace(arrival, [
     "elseif frame.storyNearbyForest then routeText='Z　'..frame.storyNearbyForest.label",
     '  ' + arrival,
-  ].join(line));
+  ].join(line)).replace(saveNotice,
+    saveNotice + " and (not frame.storyForest or saveMessage~='進行の保存を受け付けました')");
 }
