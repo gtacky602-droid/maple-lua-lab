@@ -1,0 +1,244 @@
+{
+  "stage": "R413_BETA_QUEST_ORDER",
+  "stageSha256": "c675161c5e08d05ff30211d563a116eb0bd43ad83bf66d81e3b600338e2f0b5f",
+  "source": "packed Lua readback",
+  "inputScope": "Scripted field movement and quest actions using the normal campaign. Built-in auto-battle for leveling in hunting fields.",
+  "checkpointSha256": "87ce3045a5a877b08291b1515bba9494aaf724c633798bbc91f2c48e3657ce15",
+  "finalLevel": 80,
+  "finalNode": "fontaine-hub",
+  "mainQuests": [
+    {
+      "designId": "Q-MON-M01",
+      "id": "amber-join",
+      "title": "配達は、スライム待ち！",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-MON-M02",
+      "id": "mond-old-trail",
+      "title": "看板の向こうに、何がある？",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-MON-M03",
+      "id": "mond-watchtower-clear",
+      "title": "街道を取り戻せ！",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-LIY-M01",
+      "id": "liyue-market-delivery",
+      "title": "港に着いたら、ひと仕事！",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-LIY-M02",
+      "id": "liyue-caravan-search",
+      "title": "山道に消えた商隊",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-LIY-M03",
+      "id": "liyue-market-opening",
+      "title": "開幕！ 山海の大市",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-INA-M01",
+      "id": "inazuma-moving-lantern",
+      "title": "その灯籠、今、動きました？",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-INA-M02",
+      "id": "inazuma-torii-maze",
+      "title": "くぐって、戻って、もう一度？",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-INA-M03",
+      "id": "inazuma-lantern-contest",
+      "title": "今宵、化かし合いの大勝負！",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-SUM-M01",
+      "id": "sumeru-leaf-crossing",
+      "title": "地図には、道があるんだけど？",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-SUM-M02",
+      "id": "sumeru-forest-levels",
+      "title": "森の上にも、森がある",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-SUM-M03",
+      "id": "sumeru-observatory-map",
+      "title": "空の観測所へ！",
+      "status": "complete",
+      "reports": 1
+    }
+  ],
+  "sideQuests": [
+    {
+      "designId": "Q-MON-S01",
+      "id": "mond-rest-stop",
+      "title": "休憩するための大仕事",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-MON-S02",
+      "id": "mond-return-box-quest",
+      "title": "返却箱の小さな逃亡者",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-MON-S03",
+      "id": "mond-bennett-cave",
+      "title": "大当たりは、帰り道",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-MON-S04",
+      "id": "mond-night-banner-quest",
+      "title": "断罪の皇女と、夜の大怪鳥",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-MON-S05",
+      "id": "mond-windmill",
+      "title": "風車の上まで、あと一跳び！",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-LIY-S01",
+      "id": "beidou-join",
+      "title": "南十字の、ひと仕事",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-LIY-S02",
+      "id": "liyue-harbor-meal",
+      "title": "山のごちそう、港の一皿",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-LIY-S03",
+      "id": "liyue-book-rescue",
+      "title": "侠客の宝は、箱の中",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-LIY-S04",
+      "id": "liyue-stone-marks",
+      "title": "ただの石にも、旅はある",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-LIY-S05",
+      "id": "liyue-hauling-shortcut",
+      "title": "荷車だって、近道したい！",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-INA-S01",
+      "id": "ayaka-join",
+      "title": "絵図にない、ひとつの景色",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-INA-S02",
+      "id": "ina-window-fireworks",
+      "title": "遠くの人にも、届く一発",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-INA-S03",
+      "id": "ina-sayu-quiet-route",
+      "title": "最短ルートは、静かなルート",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-INA-S04",
+      "id": "ina-itto-three-games",
+      "title": "荒瀧天下一・本気の三番勝負！",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-INA-S05",
+      "id": "ina-walking-teahouse",
+      "title": "歩く茶屋の事件簿",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-SUM-S01",
+      "id": "sum-wanderer-observation",
+      "title": "上から見るだけじゃ、分からない",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-SUM-S02",
+      "id": "sum-fungus-visitors",
+      "title": "観測器に、お客さん？",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-SUM-S03",
+      "id": "sum-collei-guide",
+      "title": "今日の案内役は、私！",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-SUM-S04",
+      "id": "sum-kaveh-model",
+      "title": "模型の中では、大冒険",
+      "status": "complete",
+      "reports": 1
+    },
+    {
+      "designId": "Q-SUM-S05",
+      "id": "sum-nahida-map",
+      "title": "教科書にない、大発見",
+      "status": "complete",
+      "reports": 1
+    }
+  ],
+  "passedRouteChecks": [
+    "test_inazuma_fresh_route.py",
+    "test_liyue_fresh_route.py",
+    "test_mondstadt_fresh_route.py",
+    "test_sumeru_borders.py",
+    "test_sumeru_fresh_route.py"
+  ]
+}
