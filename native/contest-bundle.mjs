@@ -7,7 +7,7 @@ export function installLanternContest(bundle, contest, replayReward) {
   assert.equal(pieces.length, 2, 'Expected one contest module');
   const tail = pieces[1].split(nextModule);
   assert.equal(tail.length, 2, 'Expected the sights module after the contest');
-  assert.match(tail[0], /return l\s+end\s+end\s*$/);
+  assert(/return (?:l|contest)\s+end\s+end\s*$/.test(tail[0]), 'Unexpected existing lantern contest footer');
   assert.match(contest, /^return function\(C\)/);
   assert.match(contest, /return contest\s+end\s*$/);
   if (replayReward) {
