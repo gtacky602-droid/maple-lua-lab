@@ -41,6 +41,15 @@ return function(C,config)
   if p.level==activeCap then p.overflowXp=p.overflowXp+p.xp;p.xp=0 end
  end
 
+ function C.grantChapterReplay(s,reward,enemy)
+  C.grantExp(s,reward.exp,'kill')
+  s.mora=s.mora+reward.mora
+  C.dropHuntArtifact(s,enemy)
+  local text='再戦報酬　EXP +'..reward.exp..'　モラ +'..reward.mora..'　聖遺物 1個'
+  s.storyNotice=text
+  s.chapterReplayNotice={text=text,node=s.story.node,ends=s.t+5}
+ end
+
  local function levelFactor(gap)
   local draft=config.gap
   if gap>40 then return draft.player_higher_by_over_40 end

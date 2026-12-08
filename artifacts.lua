@@ -238,16 +238,19 @@ return function(C,imprint,artifactSets)
   return true
  end
  function C.artifactSalePrice(item) return item.itemLv*item.rarity*10 end
- C.onKill=function(s,e)
-  if onKill then onKill(s,e) end
-  if not s.campaign then return end
+ function C.dropHuntArtifact(s,e)
   setup(s)
-  if roll(s,100)>(e.boss and 25 or 1) then return end
   local chance=roll(s,100);local delta=chance<=5 and -6 or chance<=15 and -4 or chance<=35 and -2 or chance<=65 and 0 or chance<=85 and 2 or chance<=95 and 4 or 6
   local level=e.level or 1;local r=roll(s,100);local rank
   if level<40 then rank=r<=96 and 3 or 4 elseif level<80 then rank=r<=65 and 3 or r<=99 and 4 or 5 elseif level<120 then rank=r<=25 and 3 or r<=90 and 4 or 5 elseif level<160 then rank=r<=5 and 3 or r<=70 and 4 or 5 else rank=r<=45 and 4 or 5 end
   C.dropArtifact(s,roll(s,5),math.min(220,level+20+delta),rank,e.x or 200,e.y or 480)
   s.inventory.message='聖遺物が落ちました。近づくと回収します。'
+ end
+ C.onKill=function(s,e)
+  if onKill then onKill(s,e) end
+  if not s.campaign then return end
+  setup(s)
+  if roll(s,100)<=(e.boss and 25 or 1) then C.dropHuntArtifact(s,e) end
  end
  function C.action(s,key)
   setup(s);local bag=s.inventory

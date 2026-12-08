@@ -33,13 +33,20 @@ def check_original_boss_retry(lua, core, state, boss, quest, reenter):
     assert any(e.fieldBoss == boss and e.hp > 0 for e in state.enemies.values())
     core.step(state, 1 / 60, idle)
     before = state.kills, state.mora, state.progression.killXp, state.progression.questXp
+    next_item = state.inventory.nextId
     assert core.defeatEnemy(state, slot.enemy, 1)
     core.action(state, 'story_report:' + quest)
     after = state.kills, state.mora, state.progression.killXp, state.progression.questXp
     rewards = tuple(end - start for start, end in zip(before, after))
     specs = json.loads((ROOT / 'content/field-boss-spawns.json').read_text(encoding='utf8'))
     spec = next(row for row in specs['fieldBosses'] if row['id'] == boss)
-    if spec.get('questRewardsOnly'):
+    replay = spec.get('chapterReplayReward')
+    if replay:
+        assert rewards == (1, replay['mora'], replay['exp'], 0), (boss, rewards)
+        assert state.inventory.nextId == next_item + 1
+        assert not core.defeatEnemy(state, slot.enemy, 1)
+        assert state.inventory.nextId == next_item + 1
+    elif spec.get('questRewardsOnly'):
         assert rewards == (1, 0, 0, 0), (boss, rewards)
     else:
         assert rewards[0:2] == (1, spec['mora']) and rewards[2] > 0 and rewards[3] == 0
