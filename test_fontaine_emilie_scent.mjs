@@ -119,7 +119,7 @@ try{
  assert.deepEqual(atelierBackground,{key:'fontaineScentAtelier',file:'fon-emilie-scent-atelier-background-v1.png',state:'ready'});
  await collect(456,'エミリエに依頼の話を聞く');
  await count(1);
- await wait(()=>window.lab.frame.draws.filter(d=>d.source==='emilie-idle-source-v2.png').length>1);
+ await wait(()=>window.lab.frame.draws.filter(d=>d.source==='emilie-idle-chibi-v3.png').length>1);
  await shot('offering');
  await gate(1275,shore);
  const shoreBackground=await scene();

@@ -78,7 +78,7 @@ async function compareWater(){
  await wait(()=>window.lab.frame.paused);
  const png=await frame();
  assert.ok(png.draws.some(d=>d.source==='fon-freminet-dive-props-source-v1.png'));
- assert.ok(!png.draws.some(d=>d.source==='emilie-idle-source-v2.png'));
+ assert.ok(!png.draws.some(d=>d.source==='emilie-idle-chibi-v3.png'));
  await shot('shallows-png');
  const menu=page.locator('#renderMode');
  await menu.selectOption('rect');
