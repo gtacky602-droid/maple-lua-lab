@@ -8,7 +8,7 @@ return function(C,config)
  local function spent(level) return levels[level].maple_reference_total_exp_to_reach end
  function C.expRemainingToLevel(s,level)
   local p=s.progression
-  if p and level>p.level and levels[level] then return math.max(0,spent(level)-spent(p.level)-p.xp) end
+  if p and level>p.level and level<=(p.contentCap or cap) and levels[level] then return math.max(0,spent(level)-spent(p.level)-p.xp) end
  end
 
  local function setup(s)
@@ -18,6 +18,15 @@ return function(C,config)
   end
  end
 
+ function C.setContentLevelCap(s,limit)
+  setup(s)
+  local p=s.progression
+  if not p or type(limit)~='number' or limit%1~=0 or limit<p.level or limit>cap then return false end
+  p.contentCap=limit
+  if p.level==limit then p.overflowXp=p.overflowXp+p.xp;p.xp=0 end
+  return true
+ end
+
  function C.grantExp(s,amount,source,bonus)
   setup(s);local p=s.progression
   if not p or amount<=0 then return end
@@ -25,10 +34,11 @@ return function(C,config)
   p.total=p.total+awarded;p.baseXp=p.baseXp+amount
   if source=='quest' then p.questXp=p.questXp+awarded else p.killXp=p.killXp+awarded end
   p.xp=p.xp+awarded
-  while p.level<cap and p.xp>=C.expNeeded(p.level) do
+  local activeCap=p.contentCap or cap
+  while p.level<activeCap and p.xp>=C.expNeeded(p.level) do
    p.xp=p.xp-C.expNeeded(p.level);p.level=p.level+1
   end
-  if p.level==cap then p.overflowXp=p.overflowXp+p.xp;p.xp=0 end
+  if p.level==activeCap then p.overflowXp=p.overflowXp+p.xp;p.xp=0 end
  end
 
  local function levelFactor(gap)
@@ -71,7 +81,10 @@ return function(C,config)
  function C.frame(s,mode,profile)
   local f=frame(s,mode,profile);setup(s)
   if s.progression then
-   f.progression=s.progression;f.nextExp=C.expNeeded(s.progression.level);f.levelCap=cap;f.regionEligibility={}
+   local p=s.progression
+   f.progression=p;f.levelCap=p.contentCap or cap
+   f.nextExp=p.level<f.levelCap and C.expNeeded(p.level) or 0
+   f.regionEligibility={}
    for i,name in ipairs(regions) do
     local required=math.max(1,(i-1)*20)
     f.regionEligibility[i]={name=name,required=required,eligible=s.progression.level>=required,mapImplemented=false}
@@ -95,6 +108,7 @@ return function(C,config)
   if past then
    local p=s.progression
    for key in pairs(p) do if past[key]~=nil then p[key]=past[key] end end
+   if past.contentCap then C.setContentLevelCap(s,past.contentCap) end
    if not past.curve then
     local oldNeeded=100+20*(p.level-1)^2
     p.overflowXp=p.level==cap and past.xp or 0

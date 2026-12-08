@@ -533,7 +533,7 @@ def validate_save(data):
         p=data['progression']
         legacy_fields={'level','xp','total','killXp','questXp','lastKills','questRewarded'}
         curve_fields={'curve','baseXp','overflowXp','curveAdjustment'}
-        if not isinstance(p,dict) or set(p) not in (legacy_fields,legacy_fields | curve_fields):
+        if not isinstance(p,dict) or set(p) not in (legacy_fields,legacy_fields | curve_fields,legacy_fields | curve_fields | {'contentCap'}):
             raise ValueError('経験値の保存項目が不正です')
         current='curve' in p
         numeric=(legacy_fields-{'questRewarded'}) | ({'baseXp','overflowXp'} if current else set())
@@ -550,10 +550,13 @@ def validate_save(data):
                 raise ValueError('経験値表または基礎累計が不正です')
             row=LEVELS[level-1]
             spent=row['maple_reference_total_exp_to_reach']
-            if level==CAP:
+            content_cap=p.get('contentCap',CAP)
+            if type(content_cap) is not int or not level<=content_cap<=CAP:
+                raise ValueError('コンテンツのレベル上限が不正です')
+            if level==content_cap:
                 aligned=p['xp']==0
             else:
-                aligned=p['overflowXp']==0 and p['xp']<row['required_exp_to_next']
+                aligned=(p['overflowXp']==0 or 'contentCap' in p) and p['xp']<row['required_exp_to_next']
             balanced=spent+p['xp']+p['overflowXp']==p['total']+p['curveAdjustment']
         else:
             needed=100+20*(level-1)**2
