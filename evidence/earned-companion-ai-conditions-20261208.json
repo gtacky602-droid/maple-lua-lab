@@ -1,0 +1,368 @@
+{
+  "sourceSha256": "b5af04cb2e51c9998385c250f8f3ac9e4b4b14217740680b5e43a10c70d0acf7",
+  "draftBalance": true,
+  "conditions": {
+    "amber_3": {
+      "field": "spine-trace-ridge",
+      "boss": "original-rime-hare",
+      "attack": "RH01",
+      "key": "skill4",
+      "secondsToImpact": 0.4,
+      "choseDefense": true,
+      "companionDamage": 0,
+      "travelerDamage": 17
+    },
+    "wanderer_3": {
+      "field": "spine-trace-ridge",
+      "boss": "original-rime-hare",
+      "attack": "RH01",
+      "key": "skill3",
+      "secondsToImpact": 0.4,
+      "choseDefense": true,
+      "companionDamage": 0,
+      "travelerDamage": 17
+    },
+    "ayaka_3": {
+      "field": "spine-trace-ridge",
+      "boss": "original-rime-hare",
+      "attack": "RH01",
+      "key": "skill3",
+      "secondsToImpact": 0.4,
+      "choseDefense": true,
+      "companionDamage": 0,
+      "travelerDamage": 17
+    },
+    "mitya_3": {
+      "field": "spine-trace-ridge",
+      "boss": "original-rime-hare",
+      "attack": "RH01",
+      "key": "skill3",
+      "secondsToImpact": 0.4,
+      "choseDefense": true,
+      "companionDamage": 0,
+      "travelerDamage": 17
+    },
+    "beidou_1": {
+      "field": "spine-trace-ridge",
+      "attack": "RH01",
+      "counterOnCooldown": false,
+      "afterGuard": 0,
+      "shieldAbsorbed": 0,
+      "hpLost": 0,
+      "counterHitsOnBoss": 5
+    },
+    "beidou_3": {
+      "field": "spine-trace-ridge",
+      "attack": "RH01",
+      "counterOnCooldown": true,
+      "afterGuard": 8,
+      "shieldAbsorbed": 8,
+      "hpLost": 0,
+      "counterHitsOnBoss": 0
+    },
+    "wanderer_2": {
+      "field": "dawn-crystal-field",
+      "castOnlyInFlight": true,
+      "castAltitude": 380.0,
+      "hitsOnTarget": 6
+    },
+    "emilie_3": {
+      "field": "dawn-crystal-field",
+      "target": "dawn-crystal-field-1-1",
+      "hits": [
+        {
+          "cast": "emilie:skill4",
+          "target": 1,
+          "damage": 5,
+          "bonus": 0,
+          "burning": false
+        },
+        {
+          "cast": "emilie:skill4",
+          "target": 1,
+          "damage": 5,
+          "bonus": 0,
+          "burning": false
+        },
+        {
+          "cast": "emilie:skill4",
+          "target": 1,
+          "damage": 5,
+          "bonus": 0,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill1",
+          "target": 1,
+          "damage": 4,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill4",
+          "target": 1,
+          "damage": 6,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill4",
+          "target": 1,
+          "damage": 6,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill2",
+          "target": 1,
+          "damage": 6,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill2",
+          "target": 1,
+          "damage": 6,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill2",
+          "target": 1,
+          "damage": 6,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill2",
+          "target": 1,
+          "damage": 6,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill4",
+          "target": 1,
+          "damage": 6,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill1",
+          "target": 1,
+          "damage": 4,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:normal",
+          "target": 1,
+          "damage": 4,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill4",
+          "target": 1,
+          "damage": 6,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:normal",
+          "target": 1,
+          "damage": 4,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill4",
+          "target": 1,
+          "damage": 6,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill4",
+          "target": 1,
+          "damage": 6,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:normal",
+          "target": 1,
+          "damage": 4,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:normal",
+          "target": 1,
+          "damage": 4,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill4",
+          "target": 1,
+          "damage": 6,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill1",
+          "target": 1,
+          "damage": 4,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:normal",
+          "target": 1,
+          "damage": 4,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:normal",
+          "target": 1,
+          "damage": 4,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill1",
+          "target": 1,
+          "damage": 4,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:normal",
+          "target": 1,
+          "damage": 4,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:normal",
+          "target": 1,
+          "damage": 4,
+          "bonus": 0.3,
+          "burning": true
+        },
+        {
+          "cast": "emilie:skill1",
+          "target": 1,
+          "damage": 3,
+          "bonus": 0,
+          "burning": false
+        }
+      ],
+      "didNotUseWithoutBurning": true,
+      "usedWithBurning": true
+    },
+    "kachina_3": {
+      "field": "white-pass-station",
+      "groundOnlyDoesNotTrigger": true,
+      "climbMultiplier": 1.25,
+      "pixelsPerTick": 5.4722,
+      "reachedVineTop": true
+    }
+  },
+  "noTelegraph": {
+    "amber": {
+      "field": "dawn-crystal-field",
+      "ordinaryAttackHit": true,
+      "skillsNotUsed": [
+        "skill4"
+      ]
+    },
+    "wanderer": {
+      "field": "dawn-crystal-field",
+      "ordinaryAttackHit": true,
+      "skillsNotUsed": [
+        "skill3"
+      ]
+    },
+    "ayaka": {
+      "field": "dawn-crystal-field",
+      "ordinaryAttackHit": true,
+      "skillsNotUsed": [
+        "skill3"
+      ]
+    },
+    "mitya": {
+      "field": "dawn-crystal-field",
+      "ordinaryAttackHit": true,
+      "skillsNotUsed": [
+        "skill3"
+      ]
+    },
+    "beidou": {
+      "field": "dawn-crystal-field",
+      "ordinaryAttackHit": true,
+      "skillsNotUsed": [
+        "skill1",
+        "skill3"
+      ]
+    }
+  },
+  "lunarSupport": {
+    "field": "dawn-crystal-field",
+    "domainBeforeMark": true,
+    "travelerReactions": [
+      "moon-support"
+    ]
+  },
+  "continuousAi": {
+    "amber": {
+      "field": "spine-trace-ridge",
+      "attack": "RH01",
+      "hpLost": 0,
+      "defense": "jump"
+    },
+    "wanderer": {
+      "field": "spine-trace-ridge",
+      "attack": "RH01",
+      "hpLost": 0,
+      "defense": "float"
+    }
+  },
+  "healingAfterDamage": {
+    "field": "spine-trace-ridge",
+    "hpRecovered": 3.75,
+    "afterOrdinaryDamage": 17
+  },
+  "chrome": {
+    "amber": {
+      "level": 200,
+      "field": "spine-trace-ridge",
+      "attack": "RH01",
+      "enableAiAtTick": 39,
+      "companion": "amber",
+      "skill": "skill4",
+      "evadeAtTick": 41,
+      "evadeY": 469.0833333333333,
+      "companionDamage": 0,
+      "travelerDamage": 17,
+      "aiChoseDefenseFirst": true,
+      "screenshot": "amber-hare-jump.png"
+    },
+    "wanderer": {
+      "level": 200,
+      "field": "spine-trace-ridge",
+      "attack": "RH01",
+      "enableAiAtTick": 38,
+      "companion": "wanderer",
+      "skill": "skill3",
+      "evadeAtTick": 40,
+      "evadeY": 480,
+      "companionDamage": 0,
+      "travelerDamage": 17,
+      "aiChoseDefenseFirst": true,
+      "screenshot": "wanderer-hare-evade.png"
+    }
+  }
+}

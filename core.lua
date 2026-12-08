@@ -658,14 +658,17 @@ function C.step(s,dt,input)
      local skillElement=a.id==1 and 'anemo' or 'pyro'
      s.growthAIActor=not s.auto and a.id~=s.active and a.id or nil
      if a.id==2 and C.companionAI and C.companionAI(s,a,nearest) then
-     elseif a.id==2 and nearest.immune~=skillElement then
-      local danger=false
+     elseif a.id==2 then
+      local impact=C.nextFieldImpact and C.nextFieldImpact(s,a)
+      local danger=impact and impact<=.4
       for _,e in ipairs(s.enemies) do
        if e.hp>0 and abs(e.x-a.x)<160 and (e.warning or 0)>0 then danger=true end
       end
       local b=s.encounter
       if b and b.phase=='clap_warning' and abs(a.x-b.target)<125 then danger=true end
-      if not (danger and C.attack(s,a,'skill4')) and not C.attack(s,a,'skill2') and not C.attack(s,a,'skill3') and not C.attack(s,a,'skill1') then C.attack(s,a,'normal') end
+      if not (danger and C.attack(s,a,'skill4')) then
+       if nearest.immune==skillElement or not (C.attack(s,a,'skill2') or C.attack(s,a,'skill3') or C.attack(s,a,'skill1')) then C.attack(s,a,'normal') end
+      end
      elseif nearest.immune==skillElement or not C.attack(s,a,'skill1') then C.attack(s,a,'normal') end
      s.growthAIActor=nil
     elseif abs(leader.x-a.x)>75 then move=leader.x>a.x and 1 or -1 end
