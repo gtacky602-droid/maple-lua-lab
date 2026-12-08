@@ -1,17 +1,9 @@
 import assert from 'node:assert/strict';
 
+// The native Arrival label displays one line. Keep the reason beside the gate name.
 export function fitGateCaption(source) {
-  const edits = [
-    ["routeText=portal.name..'　｜　'..portal.reason", "routeText=portal.name..'\\n'..portal.reason"],
-    [
-      "hud.Arrival=anchor('Arrival',0,ch/2-78)",
-      "hud.Arrival=anchor('Arrival',0,ch/2-86)\nhud.Arrival:SetSizeDelta(cw-500,64)",
-    ],
-  ];
   const newline = source.includes('\r\n') ? '\r\n' : '\n';
-  for (const [before, after] of edits) {
-    assert.equal(source.split(before).length, 2, 'Unexpected MapleView source: ' + before);
-    source = source.replace(before, after.replaceAll('\n', newline));
-  }
-  return source;
+  const anchor = "hud.Arrival=anchor('Arrival',0,ch/2-78)";
+  assert.equal(source.split(anchor).length, 2, 'Unexpected MapleView Arrival control');
+  return source.replace(anchor, anchor + newline + 'hud.Arrival:SetSizeDelta(cw-500,36)');
 }
