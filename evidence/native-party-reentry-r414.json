@@ -1,0 +1,42 @@
+{
+  "stage": "R414_PARTY_NATIVE",
+  "source": "native solo temporary Player 1 data",
+  "level": 69,
+  "xpPercent": 63.67,
+  "controlPreset": "WASD",
+  "companion": "ayaka",
+  "reenteredActive": "ayaka",
+  "hpAfterSwap": {
+    "traveler": [
+      140,
+      140
+    ],
+    "ayaka": [
+      150,
+      150
+    ]
+  },
+  "evidenceDirectory": "outputs/maple-native-r414-party-controls/evidence",
+  "screenshots": {
+    "beforeExit": {
+      "file": "native-solo/56-save-ayaka-active.png",
+      "sha256": "af2f1b88de63e2e1db8bb9991201f916a93775dc39d0a4248ee18b6ba5e492cc"
+    },
+    "saveSelected": {
+      "file": "native-solo/66-resume-history-selected.png",
+      "sha256": "1de56219f588901ceeafbfa1d3d42a8d5c3788b8d6e8a3e180e96e4ea3e77aa1"
+    },
+    "reentered": {
+      "file": "native-solo/75-resume-hud.png",
+      "sha256": "55c783453bdf7bdf2a88125766c2e98dfe48a7954cd0ea38d630e244ab00249f"
+    },
+    "switchedToTraveler": {
+      "file": "native-solo/78-resume-switch-traveler.png",
+      "sha256": "b5e1b77813d684f96b7b3220b5fa1d39049c5748adc33e7b9c2f2a16625aecd0"
+    },
+    "switchedToAyaka": {
+      "file": "native-solo/79-resume-switch-ayaka.png",
+      "sha256": "eb7effd59d209ae81368c063156e2bc568dd9b0e217463edd663ca5ccebab84c"
+    }
+  }
+}
