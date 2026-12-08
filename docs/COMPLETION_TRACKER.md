@@ -20,7 +20,7 @@
 
 | 順 | 分野 | 状態 | 現状と受入条件 | 根拠 |
 | --- | --- | --- | --- | --- |
-| 1 | 新規開始・モンドの入口 | 未完了 | R394標準の初期画面は訓練場。新規ソロでモンド・城門広場Lv1を直接開き、Qの依頼一覧から最初の依頼へ入る。既存の訓練入口も初期状態から選べるようにする。 | [モンド新規ルート](../test_mondstadt_fresh_route.py) |
+| 1 | 新規開始・モンドの入口 | 実機未確認 | 標準候補に適用する開始処理で、城門広場Lv1、Qでアンバーの最初の依頼を受注、訓練から戻ったときの受注状態の維持をLuaで検査。対象候補はMAPLE_R395。 | [開始処理](../native/first-adventure.mjs) · [モンド新規ルート](../test_mondstadt_fresh_route.py) |
 | 2 | 地域・地図・舟 | 実機未確認 | モンド1→璃月20→稲妻40→スメール60、神像・地図・入口・舟を通常操作で往復。必要な門の開閉と復路を確認する。 | [璃月の航路](../evidence/liyue-browser-journey-20261129.json) · [稲妻からスメール](../evidence/inazuma-browser-journey-20261129.json) · [スメール国境](../evidence/sumeru-border-routes-lua.json) |
 | 3 | 成長と保存 | 未完了 | WebでLv80到達、EXP・依頼・装備の再読込を確認済み。幻境で共有Lv・装備・発見・仲間・進捗を保存し、同じ通常進行に復元する。ベータのLv80上限、上限後EXP、既存の保存を保った移行を検証する。 | [WebのLv80と復元](../evidence/sumeru-browser-journey-20261129.json) · [保存スキーマ](../savegame.py) |
 | 4 | メイン依頼12本 | 実機未確認 | 四地域の各3本を順に受注、実条件を達成して報告し、EXP・モラ・次の依頼を照合する。途中再開と二重受取の防止を試す。 | [設計153件の台帳](quest-v1/MANIFEST.json) · [通常全地域のLua試走](../evidence/standard-campaign-all-regional-sides-20261129.json) |
