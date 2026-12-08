@@ -18,5 +18,72 @@
     "exp": 64914,
     "mora": 507,
     "artifacts": 1
+  },
+  "nativeSolo": {
+    "stage": "R417_CANOPY_REWARDS",
+    "sha256": "03e22c536f57ab6626833ae0df51fb758e856e65860c74449489302fa5bd4d53",
+    "loadTier": "high",
+    "capacity": [
+      4000,
+      4000
+    ],
+    "startingFrom": "normal campaign fixed checkpoint before first battle",
+    "initial": {
+      "level": 64,
+      "xpPercent": 37.65,
+      "questCount": [
+        1,
+        4
+      ],
+      "hp": [
+        98,
+        140
+      ]
+    },
+    "afterFirstBattle": {
+      "questCount": [
+        2,
+        4
+      ],
+      "xpPercent": 37.65
+    },
+    "afterReport": {
+      "level": 68,
+      "xpPercent": 42.33,
+      "state": "complete",
+      "hp": [
+        140,
+        140
+      ]
+    },
+    "replay": {
+      "bossHp": [
+        375,
+        0
+      ],
+      "level": 68,
+      "xpPercent": 64.27,
+      "hp": [
+        37,
+        140
+      ],
+      "rewardNotice": {
+        "exp": 64914,
+        "mora": 507,
+        "artifacts": 1
+      },
+      "inventoryTail": "gladiator +0"
+    },
+    "evidenceDirectory": "outputs/maple-native-r417-canopy-replay-rewards/evidence",
+    "screenshots": {
+      "07-grid.png": "e12c5396a5250abe4e92f5c8495726e076146bc6fedb4c700925d8000ee7c195",
+      "09-high.png": "f21567171b943e720f34060a8b61c51d47a947986e380737de9a1f8e8be64d3e",
+      "18-first-field.png": "fda7f8d1a59c7d10de6f31a796ca3c59c7a3095430199e48d23a3001fa5313b6",
+      "23-first-defeat.png": "5d7df8f3569895f03617f8700649201144383656ee31c460396b8add30c4d235",
+      "35-reported.png": "83b7b45061f9cbdcd1c1a6b26644b5c35623e213c6c9bcd946a4746e727c8ffa",
+      "40-replay-boss.png": "7a8455137f9d48d2f57837861c05a299cb9afb649850429cd189e87b3a45614b",
+      "44-replay-reward.png": "307843a12aeb2835d83f53da1f08bedbe751aa2ea0e3668dde39597f1d1e4707",
+      "47-bag-last-item.png": "ed51617eab5150c33a9e0a4f7cf9c721cca92f65dc56089882a338c6a8607f8a"
+    }
   }
 }
