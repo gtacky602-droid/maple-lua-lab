@@ -1,0 +1,107 @@
+{
+  "diagnostic": "R405_LANTERN",
+  "sha256": "3895a79d14069c92b7dfae7cebeb7a4117b84a544af4f16662531e8f85d91780",
+  "checkedOn": "2026-12-08",
+  "source": "Packaged Lua with simulated input, clock, and built-in hunt patrol",
+  "eachRegionMainReports": {
+    "mondstadt": [
+      {
+        "id": "amber-join",
+        "level": 3,
+        "total": 85,
+        "questXp": 76,
+        "killXp": 9
+      },
+      {
+        "id": "mond-old-trail",
+        "level": 9,
+        "total": 2578,
+        "questXp": 2562,
+        "killXp": 16
+      },
+      {
+        "id": "mond-watchtower-clear",
+        "level": 16,
+        "total": 12509,
+        "questXp": 12485,
+        "killXp": 24
+      }
+    ],
+    "liyue": [
+      {
+        "id": "liyue-market-delivery",
+        "level": 22,
+        "total": 31765,
+        "questXp": 27668,
+        "killXp": 4097
+      },
+      {
+        "id": "liyue-caravan-search",
+        "level": 26,
+        "total": 67299,
+        "questXp": 62903,
+        "killXp": 4396
+      },
+      {
+        "id": "liyue-market-opening",
+        "level": 34,
+        "total": 208210,
+        "questXp": 203606,
+        "killXp": 4604
+      }
+    ],
+    "inazuma": [
+      {
+        "id": "inazuma-moving-lantern",
+        "level": 42,
+        "total": 505548,
+        "questXp": 397616,
+        "killXp": 107932
+      },
+      {
+        "id": "inazuma-torii-maze",
+        "level": 45,
+        "total": 695409,
+        "questXp": 584177,
+        "killXp": 111232
+      },
+      {
+        "id": "inazuma-lantern-contest",
+        "level": 52,
+        "total": 1418077,
+        "questXp": 1303479,
+        "killXp": 114598
+      }
+    ],
+    "sumeru": [
+      {
+        "id": "sumeru-leaf-crossing",
+        "level": 61,
+        "total": 3174361,
+        "questXp": 2171240,
+        "killXp": 1003121
+      },
+      {
+        "id": "sumeru-forest-levels",
+        "level": 64,
+        "total": 3700618,
+        "questXp": 2697497,
+        "killXp": 1003121
+      },
+      {
+        "id": "sumeru-observatory-map",
+        "level": 68,
+        "total": 4736180,
+        "questXp": 3730662,
+        "killXp": 1005518
+      }
+    ]
+  },
+  "reachedLevel": 80,
+  "questGuideMismatches": 36,
+  "evidenceDirectory": "outputs/maple-native-r405-lantern-contest/evidence/campaign-controls",
+  "pending": [
+    "the original native client full Lv1 to Lv80 campaign",
+    "formal native quest guide acceptance"
+  ]
+}
