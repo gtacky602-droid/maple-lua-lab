@@ -1,0 +1,396 @@
+{
+  "sourceSha256": "b5af04cb2e51c9998385c250f8f3ac9e4b4b14217740680b5e43a10c70d0acf7",
+  "balance": "Existing provisional balance, including durable enemies for repeated hits.",
+  "sameAttackUnguarded": {
+    "field": "spine-trace-ridge",
+    "boss": "original-rime-hare",
+    "attack": "RH01",
+    "input": null,
+    "landedDamage": 17,
+    "secondsToImpact": 0.4,
+    "shieldAbsorbed": 0
+  },
+  "manual": {
+    "amber_0": {
+      "field": "dawn-crystal-field",
+      "input": "normal",
+      "hits": 4,
+      "targets": 2,
+      "effect": null
+    },
+    "amber_1": {
+      "field": "dawn-crystal-field",
+      "input": "skill1",
+      "hits": 16,
+      "targets": 5,
+      "effect": null
+    },
+    "amber_2": {
+      "field": "dawn-crystal-field",
+      "input": "skill3",
+      "hits": 18,
+      "targets": 6,
+      "effect": null
+    },
+    "amber_3": {
+      "field": "dawn-crystal-field",
+      "input": "skill4",
+      "hits": 9,
+      "targets": 3,
+      "effect": null
+    },
+    "amber_4": {
+      "field": "dawn-crystal-field",
+      "input": "skill2",
+      "hits": 28,
+      "targets": 5,
+      "effect": null
+    },
+    "beidou_0": {
+      "field": "dawn-crystal-field",
+      "input": "normal",
+      "hits": 4,
+      "targets": 2,
+      "effect": null
+    },
+    "beidou_1": {
+      "field": "spine-trace-ridge",
+      "boss": "original-rime-hare",
+      "attack": "RH01",
+      "input": "skill1",
+      "landedDamage": 0,
+      "secondsToImpact": 0.4,
+      "retaliationHit": true
+    },
+    "beidou_2": {
+      "field": "dawn-crystal-field",
+      "input": "skill2",
+      "hits": 8,
+      "targets": 2,
+      "effect": null
+    },
+    "beidou_3": {
+      "field": "spine-trace-ridge",
+      "boss": "original-rime-hare",
+      "attack": "RH01",
+      "input": "skill3",
+      "landedDamage": 8,
+      "secondsToImpact": 0.4,
+      "shieldAbsorbed": 0
+    },
+    "beidou_4": {
+      "field": "dawn-crystal-field",
+      "input": "skill4",
+      "hits": 21,
+      "targets": 3,
+      "effect": {
+        "shieldCapacity": 27
+      }
+    },
+    "ayaka_0": {
+      "field": "dawn-crystal-field",
+      "input": "normal",
+      "hits": 6,
+      "targets": 2,
+      "effect": null
+    },
+    "ayaka_1": {
+      "field": "dawn-crystal-field",
+      "input": "skill1",
+      "hits": 9,
+      "targets": 5,
+      "effect": null
+    },
+    "ayaka_2": {
+      "field": "dawn-crystal-field",
+      "input": "skill2",
+      "hits": 12,
+      "targets": 2,
+      "effect": null
+    },
+    "ayaka_3": {
+      "field": "spine-trace-ridge",
+      "boss": "original-rime-hare",
+      "attack": "RH01",
+      "input": "skill3",
+      "landedDamage": 0,
+      "secondsToImpact": 0.4
+    },
+    "ayaka_4": {
+      "field": "dawn-crystal-field",
+      "input": "skill4",
+      "hits": 72,
+      "targets": 6,
+      "effect": null
+    },
+    "wanderer_0": {
+      "field": "dawn-crystal-field",
+      "input": "normal",
+      "hits": 9,
+      "targets": 3,
+      "effect": null
+    },
+    "wanderer_1": {
+      "field": "dawn-crystal-field",
+      "input": "skill1",
+      "hits": 0,
+      "targets": 0,
+      "effect": {
+        "floatingY": 380.0,
+        "seconds": 9.583333333333332
+      }
+    },
+    "wanderer_2": {
+      "field": "dawn-crystal-field",
+      "input": "skill2",
+      "hits": 36,
+      "targets": 6,
+      "effect": null
+    },
+    "wanderer_3": {
+      "field": "dawn-crystal-field",
+      "input": "skill3",
+      "hits": 12,
+      "targets": 4,
+      "effect": null
+    },
+    "wanderer_4": {
+      "field": "dawn-crystal-field",
+      "input": "skill4",
+      "hits": 64,
+      "targets": 8,
+      "effect": null
+    },
+    "emilie_0": {
+      "field": "dawn-crystal-field",
+      "input": "normal",
+      "hits": 6,
+      "targets": 3,
+      "effect": null
+    },
+    "emilie_1": {
+      "field": "dawn-crystal-field",
+      "input": "skill1",
+      "hits": 60,
+      "targets": 6,
+      "effect": null
+    },
+    "emilie_2": {
+      "field": "dawn-crystal-field",
+      "input": "skill2",
+      "hits": 20,
+      "targets": 5,
+      "effect": null
+    },
+    "emilie_3": {
+      "field": "dawn-crystal-field",
+      "input": "skill3",
+      "hits": 0,
+      "targets": 0,
+      "effect": {
+        "boostSeconds": 8.0,
+        "nearbyBurning": true
+      }
+    },
+    "emilie_4": {
+      "field": "dawn-crystal-field",
+      "input": "skill4",
+      "hits": 80,
+      "targets": 9,
+      "effect": null
+    },
+    "kachina_0": {
+      "field": "dawn-crystal-field",
+      "input": "normal",
+      "hits": 6,
+      "targets": 3,
+      "effect": null
+    },
+    "kachina_1": {
+      "field": "dawn-crystal-field",
+      "input": "skill1",
+      "hits": 48,
+      "targets": 6,
+      "effect": null
+    },
+    "kachina_2": {
+      "field": "dawn-crystal-field",
+      "input": "skill2",
+      "hits": 25,
+      "targets": 8,
+      "effect": null
+    },
+    "kachina_3": {
+      "field": "dawn-crystal-field",
+      "input": "skill3",
+      "hits": 0,
+      "targets": 0,
+      "effect": {
+        "climbMultiplier": 1.25
+      }
+    },
+    "kachina_4": {
+      "field": "dawn-crystal-field",
+      "input": "skill4",
+      "hits": 49,
+      "targets": 7,
+      "effect": null
+    },
+    "columbina_0": {
+      "field": "dawn-crystal-field",
+      "input": "normal",
+      "hits": 9,
+      "targets": 3,
+      "effect": null
+    },
+    "columbina_1": {
+      "field": "dawn-crystal-field",
+      "input": "skill1",
+      "hits": 45,
+      "targets": 5,
+      "effect": null
+    },
+    "columbina_2": {
+      "field": "dawn-crystal-field",
+      "input": "skill2",
+      "hits": 36,
+      "targets": 5,
+      "effect": null
+    },
+    "columbina_3": {
+      "field": "dawn-crystal-field",
+      "input": "skill3",
+      "hits": 0,
+      "targets": 0,
+      "effect": {
+        "markSeconds": 10.0
+      }
+    },
+    "columbina_4": {
+      "field": "dawn-crystal-field",
+      "input": "skill4",
+      "hits": 49,
+      "targets": 5,
+      "effect": null
+    },
+    "mitya_0": {
+      "field": "dawn-crystal-field",
+      "input": "normal",
+      "hits": 6,
+      "targets": 3,
+      "effect": null
+    },
+    "mitya_1": {
+      "field": "dawn-crystal-field",
+      "input": "skill1",
+      "hits": 25,
+      "targets": 5,
+      "effect": null
+    },
+    "mitya_2": {
+      "field": "dawn-crystal-field",
+      "input": "skill2",
+      "hits": 48,
+      "targets": 6,
+      "effect": {
+        "fieldSeconds": 10.0
+      }
+    },
+    "mitya_3": {
+      "field": "dawn-crystal-field",
+      "input": "skill3",
+      "hits": 12,
+      "targets": 4,
+      "effect": null
+    },
+    "mitya_4": {
+      "field": "dawn-crystal-field",
+      "input": "skill4",
+      "hits": 56,
+      "targets": 8,
+      "effect": null
+    }
+  },
+  "damagingSkills": 34,
+  "autonomous": {
+    "amber": {
+      "restoredCompanion": "amber",
+      "aiHitObserved": true
+    },
+    "beidou": {
+      "restoredCompanion": "beidou",
+      "aiHitObserved": true
+    },
+    "ayaka": {
+      "restoredCompanion": "ayaka",
+      "aiHitObserved": true
+    },
+    "wanderer": {
+      "restoredCompanion": "wanderer",
+      "aiHitObserved": true
+    },
+    "emilie": {
+      "restoredCompanion": "emilie",
+      "aiHitObserved": true
+    },
+    "kachina": {
+      "restoredCompanion": "kachina",
+      "aiHitObserved": true
+    },
+    "columbina": {
+      "restoredCompanion": "columbina",
+      "aiHitObserved": true
+    },
+    "mitya": {
+      "restoredCompanion": "mitya",
+      "aiHitObserved": true
+    }
+  },
+  "mityaTelegraph": {
+    "field": "spine-trace-ridge",
+    "boss": "original-rime-hare",
+    "attack": "RH01",
+    "input": "AI:skill3",
+    "landedDamage": 0,
+    "secondsToImpact": 0.4
+  },
+  "support": {
+    "shield": {
+      "field": "spine-trace-ridge",
+      "boss": "original-rime-hare",
+      "attack": "RH01",
+      "input": "skill4",
+      "landedDamage": 0,
+      "secondsToImpact": 0.4,
+      "shieldAbsorbed": 17
+    },
+    "waterHealing": {
+      "field": "spine-trace-ridge",
+      "hpRecovered": 3.75,
+      "afterOrdinaryDamage": 17
+    },
+    "vineClimb": {
+      "field": "white-pass-station",
+      "risePerTick": 5.4722,
+      "vineTop": 320,
+      "climbMultiplier": 1.25
+    },
+    "moonMark": {
+      "field": "dawn-crystal-field",
+      "reactions": [
+        "moon-electro"
+      ]
+    }
+  },
+  "chrome": {
+    "level": 200,
+    "field": "spine-trace-ridge",
+    "attack": "RH01",
+    "enableAiAtTick": 38,
+    "jumpAtTick": 40,
+    "jumpY": 469.0833333333333,
+    "companionDamage": 0,
+    "travelerDamage": 17,
+    "aiChoseJumpBeforeField": true
+  }
+}
