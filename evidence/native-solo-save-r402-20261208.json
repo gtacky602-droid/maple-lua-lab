@@ -1,0 +1,67 @@
+{
+  "stage": "R402_SAVE_BOUNDED",
+  "stageId": 1073742361,
+  "playedOn": "2026-12-08",
+  "loadTier": "high",
+  "stageSha256": "ff31dc5f74ba68964467b3db37e189e0b9c44109f8a414697ebebee0093dbd12",
+  "playerRecordsBefore": 0,
+  "rawDecoded": true,
+  "officialSaveSha256": "8831f0afa0a1a34c1359de50a7975b2f14444e80492139dc0cc30a61648f5523",
+  "savedEpoch": 1796733101,
+  "revision": 13,
+  "fragmentCharacters": [
+    500,
+    29,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "saved": {
+    "level": 1,
+    "xp": 9,
+    "location": "mond-road",
+    "quest": {
+      "id": "amber-join",
+      "count": 3,
+      "state": "active"
+    },
+    "travelerHp": 98,
+    "visited": [
+      "mond-road",
+      "mond-town"
+    ]
+  },
+  "reentered": {
+    "location": "mond-town",
+    "level": 1,
+    "xpPercent": 60,
+    "travelerHp": 98,
+    "travelerHpMax": 140,
+    "trackedQuestCount": 3,
+    "trackedQuestTarget": 4
+  },
+  "packedLuaChecks": {
+    "archives": 9,
+    "field": 50,
+    "weekly": 16,
+    "ordinaryEnemyFrames": 175,
+    "ordinaryEnemyLocations": 7,
+    "emilieHead": 36,
+    "emilieHeight": 88
+  },
+  "evidenceDirectory": "outputs/maple-native-r402-save/evidence",
+  "screenshots": {
+    "high": "bounded-solo/14-high.png",
+    "beforeExit": "bounded-solo/34-pause.png",
+    "selection": "bounded-solo/43-selected.png",
+    "afterReentry": "bounded-solo/52-resume-proof.png"
+  },
+  "pending": [
+    "full level 1–80 native playthrough",
+    "native persistence of later equipment and companion loadouts"
+  ]
+}
