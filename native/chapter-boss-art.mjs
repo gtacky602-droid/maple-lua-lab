@@ -17,3 +17,21 @@ export function installWatchtowerShield(source, canonical) {
   patched = before + art + '\n' + sourceStart + after.slice(0, drawEnd) + '\n' + shield + after.slice(drawEnd);
   return patched.replaceAll('\n', newline);
 }
+
+export function installQuarryKeeperLanterns(source, canonical) {
+  const start = ' local quarryKeeperLantern=';
+  const draw = 'function C.drawEnemyIdleArt(';
+  const anchor = " if e.spawnId=='mond-watchtower-1' then drawWatchtowerShield(f,s,e) end";
+  const call = " if e.spawnId=='liyue-quarry-storage-keeper' then drawQuarryKeeperLanterns(f,s,e) end";
+  const newline = source.includes('\r\n') ? '\r\n' : '\n';
+  const lua = source.replaceAll('\r\n', '\n');
+  const reference = canonical.replaceAll('\r\n', '\n');
+  assert.equal(reference.split(start).length, 2, 'Unexpected quarry keeper lantern source');
+  const art = start + reference.split(start)[1].split(draw)[0].trimEnd();
+  assert.equal(lua.split(draw).length, 2, 'Unexpected packed enemy draw function');
+  assert.equal(lua.split(anchor).length, 2, 'Missing packed watchtower shield');
+  assert(!lua.includes(start), 'Quarry keeper lanterns are already installed');
+  return lua.replace(draw, () => art + '\n' + draw)
+    .replace(anchor, () => anchor + '\n' + call)
+    .replaceAll('\n', newline);
+}
