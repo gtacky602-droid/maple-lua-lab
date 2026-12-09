@@ -1,0 +1,58 @@
+{
+  "stage": "R426_LIYUE_JOURNEY",
+  "questId": "ayaka-join",
+  "questTitle": "絵図にない、ひとつの景色",
+  "sequence": [
+    "離島で受注",
+    "桜並木・屋根越しの高台・海の坂を調査",
+    "港を見渡す橋から案内絵図を開く",
+    "絵図の屋根越しの高台を選ぶ",
+    "離島に報告",
+    "綾華を同行に選びFで操作"
+  ],
+  "level": 52,
+  "hpWhenControllingAyaka": [
+    150,
+    150
+  ],
+  "activeLabel": "操作 綾華（仮表示）",
+  "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "frames": [
+    {
+      "file": "441-ayaka-accepted.png",
+      "sha256": "f860983197736183963309f9d57f9b66230a9a34e67a7091d4fc1893d77c4634"
+    },
+    {
+      "file": "446-ayaka-first-prop-inspected.png",
+      "sha256": "c310c5b57fc17c3ebdb710a4187ad7d3ccab1c9f95c7d2ffc3f7107c75f1a40d"
+    },
+    {
+      "file": "449-ayaka-roof-inspect.png",
+      "sha256": "8a22126fbe2490ef646bcb1c0083c2fabb8c5f5a2274f1fabb0bfae8027817d7"
+    },
+    {
+      "file": "451-ayaka-slope-inspect.png",
+      "sha256": "e0b76b8f194cc69f23ecb079b3d5eafab5436d70e84c8a4fbd0f8c64f360d7ad"
+    },
+    {
+      "file": "455-ayaka-sight-option-three.png",
+      "sha256": "f8a82247d525d679ca1b6f2bd3decd246d332f5a32b4cd81727d7e61ef72bf3d"
+    },
+    {
+      "file": "456-ayaka-sight-recorded.png",
+      "sha256": "a7718343904c11da23ee385e09c5a800efc10dddeee8b37d23239a3b19a27284"
+    },
+    {
+      "file": "462-ayaka-earned.png",
+      "sha256": "eaf06a0880ecdbac72c2a73f2d7fa68bb806e6745fe11b74883d11ee69aae59e"
+    },
+    {
+      "file": "463-ayaka-following.png",
+      "sha256": "92f22c05beb419d5b73702ca789f9c64176994713dbdee03a2b004ddf3355391"
+    },
+    {
+      "file": "465-ayaka-playable.png",
+      "sha256": "c4be0548942c5c5ca5aaff28e6eb766ae570fd0bde91ff0e1b7b6466970b462d"
+    }
+  ]
+}
