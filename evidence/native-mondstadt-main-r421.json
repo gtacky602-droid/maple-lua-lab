@@ -1,0 +1,121 @@
+{
+  "nativeStage": "MAPLE_R421",
+  "nativeStageSha256": "828f810c089af796659286ebb410e1c4c909dd55666e7cc85f36da044fd0bca8",
+  "standardCandidate": "MAPLE_R422",
+  "standardCandidateSha256": "c44aa93e4aee64e3648e2de8f61f470d9d10494d90f2bbf26c5d85afd661e703",
+  "runtimeScriptsMatch": 57,
+  "loadTier": "high",
+  "startingState": {
+    "newSoloOptions": {
+      "file": "standard-journey/16-new-solo-options.png",
+      "sha256": "6ba7e59fb20e5783821abb8b5c6b5fc2dab5ffd9b1648ced4d3837970a7ea561"
+    },
+    "lv": 1,
+    "expPercent": 0,
+    "scene": {
+      "file": "standard-journey/21-fresh-mondstadt.png",
+      "sha256": "a612a5a4a2fa8e4722d6b181adc5defecf51c5853ace4ef9ce790f9d7873f024"
+    }
+  },
+  "nativeVersion": {
+    "file": "standard-journey/07-standard-confirm.png",
+    "sha256": "eaf41fb2e74921db8493369c4629056dc97a8200a15a39011addf654ef495cdf"
+  },
+  "nativeHigh": {
+    "file": "standard-journey/11-standard-high.png",
+    "sha256": "bb0991c23d738f1d2998834daf8b28e76b1ff1228400f4bb0284b2479250d9e4"
+  },
+  "main": [
+    {
+      "designId": "Q-MON-M01",
+      "questId": "amber-join",
+      "accepted": {
+        "file": "standard-journey/23-m1-accepted.png",
+        "sha256": "7005ad153f256129f807d54a213e5a9335112f1fd47f9650cd94a2a9ad596c3d"
+      },
+      "fulfilled": {
+        "file": "standard-journey/38-m1-four-of-four.png",
+        "sha256": "353d49ad4f30bd82561a6847b25448542365dcad4bb3f0ccbd2440d0f7de2c17"
+      },
+      "reported": {
+        "file": "standard-journey/41-m1-reported.png",
+        "sha256": "925d69fbc5117331632e83419bf5031d865a0cdcae1a72da59542e133f26a6bd"
+      }
+    },
+    {
+      "designId": "Q-MON-M02",
+      "questId": "mond-old-trail",
+      "accepted": {
+        "file": "standard-journey/43-m2-accepted.png",
+        "sha256": "e3e70b3ce57617654f73c069102c7f154929e5070b6fce4291051c0548dd6081"
+      },
+      "lowerTrail": {
+        "file": "standard-journey/50-lower-trail.png",
+        "sha256": "4a1f35e1302eeb65fccbf6a84a5cec229a8131370fee4febf3f4579e9511a19b"
+      },
+      "wheelRuts": {
+        "file": "standard-journey/52-wheel-ruts-read.png",
+        "sha256": "f64d05a9e5d82c91e8166209aed7e99f9db34176013a5d5a1408620bb24f06d2"
+      },
+      "fulfilled": {
+        "file": "standard-journey/56-m2-guard-defeated.png",
+        "sha256": "7bfd54b53ee7d9809a0eca31bc904517f87d8351565157cf417720af3ca56d9f"
+      },
+      "reported": {
+        "file": "standard-journey/59-m2-reported.png",
+        "sha256": "216cd23f350d7f7c3afc36b661ecd9bcb7a1781efb748e6d5c0c81fffe7bbaa3"
+      }
+    },
+    {
+      "designId": "Q-MON-M03",
+      "questId": "mond-watchtower-clear",
+      "accepted": {
+        "file": "standard-journey/61-m3-accepted.png",
+        "sha256": "0ebefa3b261bb842152383eabf1f4b0b3faba906c3170d462291a1d905c78cbc"
+      },
+      "watchtowerGate": {
+        "file": "standard-journey/69-watchtower-ledge.png",
+        "sha256": "2c58aac8404e754a2da6ff3201d6f4eb945dbc5bbb5f7cb4f162a350a6508422"
+      },
+      "firstBossHp": 45,
+      "firstBoss": {
+        "file": "standard-journey/71-m3-boss-approach-1.png",
+        "sha256": "f09fafe54a8e9b4f25cd79789a67885eeef60e6512474001281aada7cbe5c3bb"
+      },
+      "fulfilled": {
+        "file": "standard-journey/71-m3-boss-approach-2.png",
+        "sha256": "da62d908a484117767bbcf841ece04ae56a2b00806bcd85ac52b346a31088769"
+      },
+      "carriageRoad": {
+        "file": "standard-journey/73-m3-restored-road.png",
+        "sha256": "b47c222adb58a4398b746b0b472eeeee55f56bb0e1a0d6c9085d81e10e7a232e"
+      },
+      "reported": {
+        "file": "standard-journey/77-m3-reported.png",
+        "sha256": "9c9bddeaa0d5cb3e4ae7ec1671a87e45c88f582429b3cb410722130e13bfef37"
+      },
+      "endingLevel": 16,
+      "endingExpPercent": 85.18
+    }
+  ],
+  "earnedAmber": {
+    "active": {
+      "file": "standard-journey/80-amber-operated.png",
+      "sha256": "f605fedb8d8da2cb1d82aa464aa1d347af605ad402cf908c51a8a62daf98fd19"
+    },
+    "traveler": {
+      "file": "standard-journey/79-amber-earned.png",
+      "sha256": "206c47469d37a85ab177b74cac5e3c92051b348dcbf21520c0870bb0938aacdc"
+    }
+  },
+  "pending": [
+    "Mondstadt regional side reports and crossing into Liyue in this same run",
+    "Liyue, Inazuma and Sumeru normal main journeys"
+  ],
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinarySites": 7,
+    "ordinaryFrames": 175
+  }
+}
