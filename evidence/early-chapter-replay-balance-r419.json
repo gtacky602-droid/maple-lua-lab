@@ -40,5 +40,92 @@
       "mora": 132,
       "artifacts": 1
     }
+  },
+  "verification": {
+    "standard": {
+      "name": "MAPLE_R419",
+      "sha256": "2ee9c389e6434f692763763734274fc8b05c3a1a79b0deefe4e2e821d75226e0",
+      "loadTier": "high",
+      "readbackScripts": 57,
+      "fieldChecks": 50,
+      "weeklyChecks": 16,
+      "ordinaryEnemySites": 7,
+      "ordinaryEnemyFrames": 175
+    },
+    "nativeSolo": {
+      "start": "Fixed checkpoints after first-turn quest reports, using live keyboard and companion combat.",
+      "stage": "R419_CHAPTER_REPLAYS_UI",
+      "sha256": "2ea12cfd78b025759bb5376dacce7a9c07b04e0679b3b42c3f72fb233cdcac71",
+      "stageIdentity": {
+        "file": "native-solo/05-confirm.png",
+        "sha256": "0f9d5d6b8789fa5a2024b31f96baa8d50348b4f1f74fb471f3acd102ebeb5728"
+      },
+      "highLoad": {
+        "used": 4000,
+        "capacity": 4000,
+        "file": "native-solo/09-high.png",
+        "sha256": "e8bb323d4aaf7bed35958fad1de850f3d84befd94c9a80da41dc2fbedde0ec96"
+      },
+      "regions": {
+        "mond": {
+          "ready": {
+            "file": "native-solo/18-ready.png",
+            "sha256": "4db93980f03a5ccbea80c8651797519ffc938e846147b5681c37610832312355"
+          },
+          "encounter": {
+            "file": "native-solo/20-mond-approach.png",
+            "sha256": "75cbeb88b264d1f6f4d882e2fc876709da2758fd7376a3c2810ea439eb059d8a"
+          },
+          "reward": {
+            "file": "native-solo/21-mond-reward-1.png",
+            "sha256": "c828f5d23cdf03a95be85cf5a9a775c594582fa413d5074a3ed0da34dbe05e24"
+          },
+          "expPercent": [
+            81.77,
+            82.27
+          ]
+        },
+        "inazuma": {
+          "ready": {
+            "file": "native-solo/22-ina-ready.png",
+            "sha256": "bd46d8581ff5f1532fcd2ce4276b7100817b9b5d449792e04655d81ce09bd823"
+          },
+          "encounter": {
+            "file": "native-solo/23-ina-shell.png",
+            "sha256": "c27113b05ba8dbe2f991ce5080e98dbf724a6f13060a46223f37b44af1ce35a0"
+          },
+          "reward": {
+            "file": "native-solo/27-ina-reward-3.png",
+            "sha256": "0a660c6c144e0715718ac45c47da9f000809aaee621037301bc204562bd68246"
+          },
+          "expPercent": [
+            46.92,
+            48.04
+          ]
+        },
+        "liyue": {
+          "ready": {
+            "file": "native-solo/36-cycle-stable.png",
+            "sha256": "df66494f87fa8fa8ed3c2d967ec1dfdfc0e3b3fcc719df66cbefa13440969ab7"
+          },
+          "encounter": {
+            "file": "native-solo/46-liyue-reward-1.png",
+            "sha256": "355cbcb6403fa51f723ec663d27af251f9ccedffc53b27879fab161ee1046df2"
+          },
+          "reward": {
+            "file": "native-solo/46-liyue-reward-4.png",
+            "sha256": "503a3d1f001db843346262d16ad30abb64ea9e63e4d5da586e0be9067630404c"
+          },
+          "expPercent": [
+            78.27,
+            79.21
+          ]
+        }
+      },
+      "pending": [
+        "Native re-entry with subsequent replay rewards",
+        "Normal native progression through Mondstadt and Liyue first fights and reports"
+      ]
+    }
   }
 }
