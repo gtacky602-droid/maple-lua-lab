@@ -1,0 +1,155 @@
+{
+  "nativeStage": "MAPLE_R421",
+  "nativeStageSha256": "828f810c089af796659286ebb410e1c4c909dd55666e7cc85f36da044fd0bca8",
+  "standardCandidate": "MAPLE_R423",
+  "standardCandidateSha256": "75d882695f3cb877d5e2f3e214f4bf2ed62c66ad28ce368696eaf79a6a24dfc9",
+  "scriptHashesMatch": 57,
+  "loadTier": "high",
+  "nativeScope": "Same standard solo run that began at Lv1, after three normal main reports.",
+  "quests": [
+    {
+      "id": "mond-rest-stop",
+      "designId": "Q-MON-S01",
+      "accepted": {
+        "file": "standard-journey/84-s1-accepted.png",
+        "sha256": "936b34f6a5bca237ca55a9f03be029299bca046e51e85b917cc7f4f047ac0e5a"
+      },
+      "fulfilled": {
+        "file": "standard-journey/102-s1-seat-placed.png",
+        "sha256": "047dad540fc3c96f0282a6bf312efc880f8ba479a60963d60cd20925a2ef387c"
+      },
+      "reported": {
+        "file": "standard-journey/107-s1-reported.png",
+        "sha256": "b32ce78a306681774beada8ac184dacfe6893134a4ebe500826fd20512e5fd6e"
+      },
+      "hpBeforeTea": [
+        126,
+        140
+      ],
+      "hpAfterTea": [
+        140,
+        140
+      ],
+      "tea": {
+        "file": "standard-journey/104-s1-restored-hp.png",
+        "sha256": "482f71670785583e02905468b9b14c2053e2155496964a7264c1c1af43804f5d"
+      }
+    },
+    {
+      "id": "mond-return-box-quest",
+      "designId": "Q-MON-S02",
+      "accepted": {
+        "file": "standard-journey/109-s2-accepted.png",
+        "sha256": "03f843f0a0392804d892a7ae11bd0c86470a471731f24528206bd58e350193ae"
+      },
+      "fulfilled": {
+        "file": "standard-journey/124-s2-seven-of-seven.png",
+        "sha256": "f5002d9d35a173cd3edc2e2cd7798298e639e3c3a0e0c5e5fb6ea9880d3a0ff0"
+      },
+      "reported": {
+        "file": "standard-journey/127-s2-reported.png",
+        "sha256": "7e42fb21c498523fa89bbea78cb2560c893e38e0a683cf45cefafb6ca6501388"
+      },
+      "book": {
+        "file": "standard-journey/124-s2-seven-of-seven.png",
+        "sha256": "f5002d9d35a173cd3edc2e2cd7798298e639e3c3a0e0c5e5fb6ea9880d3a0ff0"
+      }
+    },
+    {
+      "id": "mond-bennett-cave",
+      "designId": "Q-MON-S03",
+      "accepted": {
+        "file": "standard-journey/129-s3-accepted.png",
+        "sha256": "5124bb2a1d783a8ec8198fdadb5d9b17f35a1cc983377b75515816465fad8e00"
+      },
+      "fulfilled": {
+        "file": "standard-journey/153-cave-ore.png",
+        "sha256": "40f9ba40f79473b20c0d046ed916855b324f7dd2eb9c9adac56aad17cb40bc2e"
+      },
+      "reported": {
+        "file": "standard-journey/158-s3-reported.png",
+        "sha256": "339b1331d260b0aea5d319c23a8a5e4c7dc11201d4dbc4ffda71c0bb8d1dc9cd"
+      },
+      "collapse": {
+        "file": "standard-journey/151-cave-collapsed.png",
+        "sha256": "ce84202806031fa0c6a3ab6661484cd430cdd2f199492638210ba9a30f276362"
+      },
+      "shortcut": {
+        "file": "standard-journey/155-cave-exit.png",
+        "sha256": "47fcddcfdde9641472bcc3fc59aa7ff6b2cbaab52a7b7bf330a9e4f694b483af"
+      }
+    },
+    {
+      "id": "mond-night-banner-quest",
+      "designId": "Q-MON-S04",
+      "accepted": {
+        "file": "standard-journey/160-s4-accepted.png",
+        "sha256": "3d760f7cc61f19f8805a6f1d07d1e316154b1113d33cc057ff92788785af0465"
+      },
+      "fulfilled": {
+        "file": "standard-journey/179-banner-posted.png",
+        "sha256": "3cba3109c21457afd4f9ed5489515e80b41572231adc6322cf77d7c808636c86"
+      },
+      "reported": {
+        "file": "standard-journey/182-s4-reported.png",
+        "sha256": "5c8fba1ea0ca0739faff40153bbfc1d6b405d0ffcfb87ca2daa29e34faf76fc0"
+      },
+      "slimes": {
+        "file": "standard-journey/174-night-fight.png",
+        "sha256": "11042bcdcba61732d5e1fcaca11415bac8fb1bbcb5f1de46d3c1293619494b89"
+      },
+      "banner": {
+        "file": "standard-journey/179-banner-posted.png",
+        "sha256": "3cba3109c21457afd4f9ed5489515e80b41572231adc6322cf77d7c808636c86"
+      }
+    },
+    {
+      "id": "mond-windmill",
+      "designId": "Q-MON-S05",
+      "accepted": {
+        "file": "standard-journey/184-s5-accepted.png",
+        "sha256": "ed6feb7c58bf9cacf73fdf371f37f2dbe150356c0698c5b596e880315fde9619"
+      },
+      "fulfilled": {
+        "file": "standard-journey/204-windmill-complete.png",
+        "sha256": "a167fa93b0ce076fece64c362ef5a633eff0537007432d8477229630a30d5c78"
+      },
+      "reported": {
+        "file": "standard-journey/207-s5-reported.png",
+        "sha256": "9fac8d2f041b38dcb69bd20f89ff04d4ea37edafec383176865dae981d67754a"
+      },
+      "firstUpdraft": {
+        "file": "standard-journey/196-first-wind-flight.png",
+        "sha256": "fd8dbe17a13d03edf75b97894394d739da1e27a883b4db9f51d7e6b93634004d"
+      },
+      "secondUpdraft": {
+        "file": "standard-journey/200-second-flight.png",
+        "sha256": "76e19dd683b887716cc80320d71f9f9b5780f3b423547e3acee132ad664b9614"
+      }
+    }
+  ],
+  "afterFiveReports": {
+    "lv": 18,
+    "expPercent": 73.19,
+    "hud": {
+      "file": "standard-journey/207-s5-reported.png",
+      "sha256": "9fac8d2f041b38dcb69bd20f89ff04d4ea37edafec383176865dae981d67754a"
+    }
+  },
+  "borderRefusal": {
+    "lv": 18,
+    "requiredLv": 20,
+    "from": "mond-border",
+    "target": "liyue-entry",
+    "hud": {
+      "file": "standard-journey/214-liyue-lv18-refused.png",
+      "sha256": "9e733713a6abcb77e92f6183412f34d2d6c63c1d81b82d328afb643a0271c4d5"
+    }
+  },
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinarySites": 7,
+    "ordinaryFrames": 175
+  }
+}
