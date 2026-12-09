@@ -1,0 +1,97 @@
+{
+  "standard": {
+    "stage": "MAPLE_R421",
+    "sha256": "828f810c089af796659286ebb410e1c4c909dd55666e7cc85f36da044fd0bca8",
+    "sourceCommit": "577062ddb3a111ccb6047625b4928d8203a1a92d",
+    "loadTier": "high",
+    "readbackScripts": 57,
+    "baseline": "MAPLE_R420",
+    "changedScripts": []
+  },
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinaryAreas": 7,
+    "ordinaryFrames": 175
+  },
+  "native": {
+    "stage": {
+      "stage": "R421_QUEST_TRAVEL",
+      "sha256": "4692190d0e19388f68b796e0370bc2467e9b23efefd3ae1467a1848ff66e4c3b",
+      "sourceCommit": "577062ddb3a111ccb6047625b4928d8203a1a92d",
+      "loadTier": "high",
+      "readbackScripts": 57,
+      "baseline": "MAPLE_R420",
+      "changedScripts": [
+        "MapleView"
+      ]
+    },
+    "start": "Three fixed conditions. Q and the displayed action were used manually.",
+    "unmodifiedProductionScripts": true,
+    "stageIdentity": {
+      "file": "native-solo/07-confirm.png",
+      "sha256": "bbfed4c56fed85677b826a88c995d71f865163a13bb1d23aca3e13fb00d20802"
+    },
+    "highLoad": {
+      "file": "native-solo/11-high.png",
+      "sha256": "97e02259605fc9fdde31b669e5d2f10fae72574d04a096f826d097663a9fc648"
+    },
+    "cases": [
+      {
+        "startingNode": "mond-town",
+        "level": 1,
+        "target": "liyue-harbor",
+        "reached": "mond-town",
+        "visitedBefore": false,
+        "blocked": true,
+        "notice": "必要レベル 20 に達していません。　Vで地図",
+        "before": {
+          "file": "native-solo/20-case1-menu.png",
+          "sha256": "fe15005119dadddbc059f11b46f4993481aa79c7014f64de96dda4228db4981d"
+        },
+        "after": {
+          "file": "native-solo/21-blocked-level.png",
+          "sha256": "cc6a7d70c290287a6919b0400a8476d306f3bc4a45e5892eb781ec66b1b8b991"
+        }
+      },
+      {
+        "startingNode": "mond-town",
+        "level": 20,
+        "target": "liyue-harbor",
+        "reached": "mond-town",
+        "visitedBefore": false,
+        "blocked": true,
+        "notice": "到達済みの拠点・ワープ地点か、登録済みの休憩場所を選んでください。　Vで地図",
+        "before": {
+          "file": "native-solo/23-case2-menu.png",
+          "sha256": "4886c760b0f7e5b2bc58488ad28df1b10ebd96ab7fd23989caa5cab7535889b8"
+        },
+        "after": {
+          "file": "native-solo/24-blocked-unvisited.png",
+          "sha256": "2ca1512dc9176fbb1f1f5ac51dbc7b5ede3e9404a7af2c9e8132eeb50b139c36"
+        }
+      },
+      {
+        "startingNode": "mond-road",
+        "level": 20,
+        "target": "mond-town",
+        "reached": "mond-town",
+        "visitedBefore": true,
+        "blocked": false,
+        "notice": "発動／移動で受注　アンバー「荷馬車を城へ戻したいんだ。こっちは私に任せて、街道のスライムと落ちた荷物をお願い！」",
+        "before": {
+          "file": "native-solo/26-case3-menu.png",
+          "sha256": "1b8cd57506ab8f0a25917f40c3bc3e1d153cb0de74b8128ad52047c3dd0e5e28"
+        },
+        "after": {
+          "file": "native-solo/27-returned.png",
+          "sha256": "191074100e7b2107f5a6c606848b9af1c3faa064e43ab2c9eea52b3f1ea700a7"
+        }
+      }
+    ],
+    "worldMapUnvisitedRefusal": {
+      "file": "native-solo/24d-map-refused.png",
+      "sha256": "8eeb4a40c333ad09d1f00513de6af2f1cb809f9a73727d7a58b8796120715434"
+    }
+  }
+}
