@@ -1,0 +1,42 @@
+{
+  "source": "Private native solo on fixture from high-tier GIL",
+  "build": "R425_WATCHTOWER_ART",
+  "buildSha256": "4b47ad5075a03eb98ecc80af3e876dd78365425b22812d5a9c3153c0c62e660d",
+  "stageReadback": "MAPLE_R425",
+  "productionLuaSha256": "9dbccaac7a105e5beea9510851ed04e14b7eeffa60c42693110927c5c606939e",
+  "nativeEvidenceRoot": "outputs/maple-native-r425-watchtower-art/evidence/native-solo",
+  "nativeLoad": "high (4000 / 4000)",
+  "enemy": "mond-watchtower-1",
+  "maxHp": 45,
+  "observedBossHp": 29,
+  "nativeQuestCountBefore": 0,
+  "nativeQuestCountAfter": 1,
+  "playerLevelAfter": 13,
+  "shieldOnNamedBoss": true,
+  "shieldOnOrdinaryHilichurl": false,
+  "packedShieldPoseCases": 36,
+  "nativePoseTimingMeasured": false,
+  "packedRegression": {
+    "field": 50,
+    "weekly": 16,
+    "ordinaryFrames": 175
+  },
+  "frames": {
+    "stage": {
+      "file": "13-r425-stage-name.png",
+      "sha256": "eaa7aa44747ac4a98fe181488ae83736795f93065e42229516506d94b7510dde"
+    },
+    "loadTier": {
+      "file": "15-r425-high.png",
+      "sha256": "9ebb0a995f5d1c372bf1777e1880e8a1aed0b0f677612cb2b0e92f759f0e4dd2"
+    },
+    "shield": {
+      "file": "24-r425-gameplay-ready.png",
+      "sha256": "045b1210de2d67fce8cc0abb0d545f262069f0d1247d118257111f2099fb17a0"
+    },
+    "clear": {
+      "file": "25-r425-shield-stance.png",
+      "sha256": "b3b04b0fe1f5c681e04c8ed683e6735465584618257033525108c69124192662"
+    }
+  }
+}
