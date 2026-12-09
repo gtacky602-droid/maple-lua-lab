@@ -1,0 +1,116 @@
+{
+  "standard": {
+    "stage": "MAPLE_R420",
+    "sha256": "113aafdbb4ca0f1e53f7e2659ece8bec08a47c29d16bc7e76f7074ca90afa9da",
+    "sourceCommit": "66dc7984f074a3fac5337b46b6204cc486594a29",
+    "loadTier": "high",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleView"
+    ],
+    "seededCheckpoint": null
+  },
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinarySites": 7,
+    "ordinaryFrames": 175
+  },
+  "packedArchive": {
+    "stage": "MAPLE_R420",
+    "revision": 8,
+    "fragments": 9,
+    "level": 69,
+    "itemCount": 20,
+    "travelerArtifact": 1,
+    "companionArtifact": 2,
+    "companion": "amber",
+    "activeActor": 2,
+    "wasd": true,
+    "confirmed": [
+      "Town equip and unequip",
+      "Cannot unequip from the other character",
+      "Field cannot change equipment",
+      "Re-entry from transmitted fragments restores progression, exact inventory, stats, owner and controls"
+    ]
+  },
+  "nativeSolo": {
+    "fixture": {
+      "stage": "R420_ARTIFACT_SAVE",
+      "sha256": "9ee6ed25616dfa5b7b4a7670cb1b71a4a5fbb3159e371ebbd44773e26d0a3e93",
+      "sourceCommit": "66dc7984f074a3fac5337b46b6204cc486594a29",
+      "loadTier": "high",
+      "readbackScripts": 57,
+      "changedScripts": [
+        "MapleView"
+      ],
+      "seededCheckpoint": "444fcd8a6a1eda3e67df08b9fe5a60066e8573ffeaea5c091cf01ec9a8d069f2"
+    },
+    "start": "Sumeru hub, level 69, from prior normal progression",
+    "stageIdentity": {
+      "file": "native-solo/07-confirm.png",
+      "sha256": "ac9ad2109b9e3c1acb17cbc6bffc3989af472d68fe4eb6cb6ddcea4460188748"
+    },
+    "highLoad": {
+      "file": "native-solo/11-high.png",
+      "sha256": "8f4359299eb4333ec49270c1e4c3eb59825e3f0c1444ddc6bd5860b91ee10f8a"
+    },
+    "beforeExit": {
+      "unassignedTraveler": {
+        "file": "native-solo/23-traveler-before.png",
+        "sha256": "ce80569e523015ab4d8c65127c383b96572a4abd6571d5e701d89a76419dbbb8"
+      },
+      "equippedTraveler": {
+        "file": "native-solo/24-traveler-equipped.png",
+        "sha256": "316615e9aba036412c8665a76ebd66ff66fea131d1fcd3f64d2e3e626338fdf7"
+      },
+      "unassignedCompanion": {
+        "file": "native-solo/28-amber-before.png",
+        "sha256": "bae723581ae14e449fa20377b1fd8e0c229ee7687805b22238adcf61947d17c8"
+      },
+      "equippedCompanion": {
+        "file": "native-solo/29-amber-equipped.png",
+        "sha256": "29c57164b67da5488acc03f1b86b3213493248264fbb065a4c1c76885c83cb4f"
+      },
+      "hud": {
+        "file": "native-solo/31-wasd-save.png",
+        "sha256": "37c2cddc60a29e054758db180ebfd0fa94c3addddd5033fa15e4fc9270a2eaba"
+      }
+    },
+    "reentered": {
+      "selectedTemporaryData": {
+        "file": "native-solo/46-save-selected.png",
+        "sha256": "7997369aa2850d6be6ab85100583b574dbc13aea957fe2ad7d778c7e870b37dc"
+      },
+      "timestampJst": "2026-12-09 21:06:50",
+      "hud": {
+        "file": "native-solo/51-reentered.png",
+        "sha256": "d939695f8c218a60252fd9df25c80f461b634c290a44698739b3760989c7cdec"
+      },
+      "equippedTraveler": {
+        "file": "native-solo/53-restored-clock.png",
+        "sha256": "6664ae93a8241fc72dc9688c6b6e34c51147e27457a52088f61a54a6d2e1779f"
+      },
+      "equippedCompanion": {
+        "file": "native-solo/54-restored-feather.png",
+        "sha256": "6df1899d82d8b2f05ed26956a94225a508da0db5f2a1ad77fcdb9e7dd6e791a9"
+      },
+      "lv": 69,
+      "expPercent": 63.67,
+      "active": "amber",
+      "preset": "WASD",
+      "travelerArtifact": {
+        "type": "clock",
+        "lv": 19,
+        "rarity": 3,
+        "owner": "traveler"
+      },
+      "companionArtifact": {
+        "type": "feather",
+        "lv": 31,
+        "rarity": 3,
+        "owner": "amber"
+      }
+    }
+  }
+}
