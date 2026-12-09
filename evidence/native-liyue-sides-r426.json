@@ -1,0 +1,122 @@
+{
+  "stage": "R426_LIYUE_JOURNEY",
+  "scope": "Native solo through normal quest interaction from the packed initial harbor checkpoint",
+  "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "companion": "beidou",
+  "separateJoinProof": "native-beidou-join-r426.json",
+  "newlyReported": [
+    "liyue-harbor-meal",
+    "liyue-book-rescue",
+    "liyue-stone-marks",
+    "liyue-hauling-shortcut"
+  ],
+  "meal": "香草の香り",
+  "mural": [
+    "切り出す",
+    "運ぶ",
+    "組み立てる"
+  ],
+  "selectedConstruction": "ground",
+  "level": 37,
+  "hp": 140,
+  "maxHp": 140,
+  "experiencePercent": 63.08,
+  "frames": [
+    {
+      "file": "97-cooking-fish-taken.png",
+      "sha256": "2ce00c677a3595d4717278f7f0f77c17362588edac33510b469a0773cf302ee6"
+    },
+    {
+      "file": "104-herb-taken.png",
+      "sha256": "53d23118327f4857ea7deabc4670d27a65fd87aee64d03de53e0e4d4f76ee1c6"
+    },
+    {
+      "file": "111-mushroom-taken.png",
+      "sha256": "703f434dce39264aeefe452d1a3409dbd4ec82bb7b99bbbfacdc4d468baf169b"
+    },
+    {
+      "file": "115-cooking-menu.png",
+      "sha256": "4e8ca53d0635a86b97f180c285781f24438a2e943f12713ea9a497f889462ace"
+    },
+    {
+      "file": "118-meal-reported.png",
+      "sha256": "66c09fff75ae4e685d7052913dcee842c615dc019e59649cb4c23ae2df372881"
+    },
+    {
+      "file": "125-book-print-proof-taken.png",
+      "sha256": "d3c315444745e021d555d82b407c38b59eb8e339fdce90c6fcdba13b67aa959d"
+    },
+    {
+      "file": "128-stone-arch-checked.png",
+      "sha256": "29c36d19cbad494df9ef84370d2dbfaa5f34ca9614a826e8f7ca02dd3b0a8b47"
+    },
+    {
+      "file": "145-book-carton-recovered.png",
+      "sha256": "34d5bc0b55ab1b1ef65dd85d58af7d8bac88df875f4aef017dd20eced605cba9"
+    },
+    {
+      "file": "152-book-reported.png",
+      "sha256": "96fec3481fadf4d3d13b12047b278766d1760030bd2a506f41e9f8496f828cc0"
+    },
+    {
+      "file": "159-stone-river-carving-read.png",
+      "sha256": "24177645ae9a4d7c11795c19d5400ae53e100f51dc295ab32d7869755ec6256c"
+    },
+    {
+      "file": "172-toolmark-read.png",
+      "sha256": "da2312be45c239d5a241ca02a6626c989d3eb8822b146b0f526fa4115f1f5bbb"
+    },
+    {
+      "file": "177-quarry-paving-read.png",
+      "sha256": "80149ceb00ef901c036a6804ed38e9c6bbd1ec7e5d3746594d8df7a4470650d5"
+    },
+    {
+      "file": "192-mural-solved.png",
+      "sha256": "831305258aec8625e80a23448236d99d0e8221e8d5b5886ff7e98c7260ad203d"
+    },
+    {
+      "file": "198-model-recovered.png",
+      "sha256": "ff6e545b9777c71254a10adc5210388a254ff5380aba27a06d79ee64fa45968c"
+    },
+    {
+      "file": "201-stone-reported.png",
+      "sha256": "7cfe02313b5bd603eb2fd5f1199426b9c30baed979b2cc92f1de4ed3a7d06c0a"
+    },
+    {
+      "file": "220-harbor-roof-landing.png",
+      "sha256": "92ef7b48b4afb74dc7e74743527eb15559670172aa451059f2df2fd699603f8c"
+    },
+    {
+      "file": "222-roof-survey-complete.png",
+      "sha256": "9f2b135e0df456de1c95c97183ddd9b99105c1de30dbedc4e20b358a48df7b3a"
+    },
+    {
+      "file": "224-detour-survey-complete.png",
+      "sha256": "d173a84ef1403ec7b723e7d19276512d8e5a8a351f71048bdca8eda9e5dd3928"
+    },
+    {
+      "file": "228-old-lift-surveyed.png",
+      "sha256": "36b86b1e2efe00422795f4397b9efafd3194785ffe5ff4fa5f52113824dbcafc"
+    },
+    {
+      "file": "232-keqing-plan-menu.png",
+      "sha256": "39dd20556731f293776994d5ada8c22be6fa2eae101930d0dda7928be711444e"
+    },
+    {
+      "file": "236-shortcut-materials-delivered.png",
+      "sha256": "ac8fb233163363471f82384d3141044ca3996732ab40c76646fa08bbe2aad049"
+    },
+    {
+      "file": "238-shortcut-reported.png",
+      "sha256": "30d592efa5208164388badaa7c9d8a52d00ad794e37395d22dd868bd94e87c69"
+    },
+    {
+      "file": "240-new-cart-route.png",
+      "sha256": "dccd78f4f395a804cd57cebed7a050b85f60e6276b4d085acb6c03c8255133d0"
+    },
+    {
+      "sha256": "aeaad2826826bfef7443cfce056d5137b258c5b8585cfad406161b689e40b987",
+      "file": "242-cart-link-to-hunting.png"
+    }
+  ]
+}
