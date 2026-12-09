@@ -1,0 +1,44 @@
+{
+  "mond": {
+    "bossNode": "mond-watchtower",
+    "huntNode": "mond-road",
+    "targetLevel": 1,
+    "earnedLevel": 16,
+    "cycleSeconds": [
+      6.733,
+      6.8,
+      6.617
+    ],
+    "medianCycleSeconds": 6.733,
+    "huntSeconds": 75.017,
+    "huntKills": 116,
+    "huntExp": 116,
+    "huntMora": 1160,
+    "reward": {
+      "exp": 9,
+      "mora": 104,
+      "artifacts": 1
+    }
+  },
+  "liyue": {
+    "bossNode": "liyue-quarry-storage",
+    "huntNode": "liyue-field",
+    "targetLevel": 20,
+    "earnedLevel": 34,
+    "cycleSeconds": [
+      11.85,
+      13.75,
+      12.75
+    ],
+    "medianCycleSeconds": 12.75,
+    "huntSeconds": 75.2,
+    "huntKills": 78,
+    "huntExp": 1170,
+    "huntMora": 780,
+    "reward": {
+      "exp": 179,
+      "mora": 132,
+      "artifacts": 1
+    }
+  }
+}

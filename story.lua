@@ -1130,9 +1130,19 @@ return function(C,data,delivery,rail,cooking,book,stone,construction,lantern,for
   if n.clearPath then return state and state.pathProgress and state.pathProgress[n.clearPath] end
   return state
  end
+ function C.chapterReplayAvailable(s,n)
+  local spec=n.chapterReplay
+  local state=spec and s.story.quests[n.clearedBy]
+  return state and state.status=='complete' and not s.chapterReplay and not C.sharesCoopField(s)
+ end
+ function C.chapterReplayNearby(s,n)
+  if not C.chapterReplayAvailable(s,n) or s.paused then return false end
+  local actor=s.actors[s.active]
+  return actor.hp>0 and math.abs(actor.x-n.chapterReplay.x)<54 and math.abs(actor.y-480)<34
+ end
  local function cleared(s,n)
   -- Some routes remove their quest targets while the surrounding patrols stay active.
-  if n.keepOtherEnemies then return false end
+  if n.keepOtherEnemies or s.chapterReplay==n.id then return false end
   local state=clearState(s,n)
   return state and state.count>=(n.clearCount or quests[n.clearedBy].goal)
  end
@@ -1203,13 +1213,13 @@ return function(C,data,delivery,rail,cooking,book,stone,construction,lantern,for
   local quest=quests[n.clearedBy or (n.stealthRoute and n.stealthRoute.quest)]
   return total,counts,quest and quest.name,#absent>0 and absent or nil
  end
- local function spawnEnemies(s,n,phase,recovered,defeated)
+ local function spawnEnemies(s,n,phase,recovered,defeated,replayTarget)
   s.enemies={}
   if not n.hub and not n.peaceful and not cleared(s,n) then
    local placements=assert(C.enemySpawns and C.enemySpawns[n.id],'Missing story enemy placements: '..n.id)
    local fresh=C.new(math.max(12,math.ceil(#placements/3)))
    for i,placement in ipairs(placements) do
-    if placementActive(placement,phase,recovered,defeated) then
+    if placementActive(placement,phase,recovered,defeated) and (not replayTarget or placement.id==replayTarget) then
      local e=fresh.enemies[i];local p=assert(data.basePlatforms(n)[placement.platform+1],'Invalid enemy support')
      e.x=placement.x;e.home=e.x;e.y=p.y;e.kind=placement.kind;e.art=placement.art;e.spawnId=placement.id
      e.storyName=placement.name
@@ -1237,6 +1247,7 @@ return function(C,data,delivery,rail,cooking,book,stone,construction,lantern,for
      e.barrier=n.barrier or 0;if e.barrier>0 then e.hp=60;e.maxhp=60 end
      if C.applyOrdinaryFieldHp then C.applyOrdinaryFieldHp(e,n,placement) end
      if C.applyHuntPaceTrial then C.applyHuntPaceTrial(s,e,n,placement) end
+     if replayTarget then e.rewardMora=0 end
      s.enemies[#s.enemies+1]=e
     end
    end
@@ -1252,6 +1263,7 @@ return function(C,data,delivery,rail,cooking,book,stone,construction,lantern,for
  end
  local function enter(s,id,spawn,elapsed,arrivalY)
   finishTravelerTrial(s)
+  s.chapterReplay=nil
   local previous=s.story.node
   local sameArena=previous==id
   local n=nodes[id]
@@ -1644,6 +1656,13 @@ return function(C,data,delivery,rail,cooking,book,stone,construction,lantern,for
   if key=='story_collect' then
    if s.paused or not s.story.active then return end
    local node=nodes[s.story.node]
+   if C.chapterReplayNearby(s,node) then
+    local spec=node.chapterReplay
+    s.chapterReplay=node.id
+    spawnEnemies(s,node,spec.phase,nil,nil,spec.enemy)
+    s.storyNotice='章ボスとの再戦を始めました。'
+    return
+   end
    for _,hint in ipairs(node.hints or {}) do
     if not s.story.discovered[hint.group] and nearHint(s.actors[s.active],hint) then
      C.action(s,'story_discover:'..hint.group);return
@@ -1970,6 +1989,15 @@ return function(C,data,delivery,rail,cooking,book,stone,construction,lantern,for
   if route then stealth.fence(s,route,s.story.quests[route.quest]) end
  end
  function C.onKill(s,e)
+  if s.chapterReplay then
+   local spec=nodes[s.chapterReplay].chapterReplay
+   if spec.enemy==e.spawnId then
+    s.chapterReplay=nil
+    e.respawn=math.huge
+    if spec.reward then C.grantChapterReplay(s,spec.reward,e) end
+    return
+   end
+  end
   if onKill then onKill(s,e) end
   if s.story and s.story.active then
    if nodes[s.story.node].branch and not nodes[s.story.node].hub and e.spawnId and not e.boss then
@@ -2910,6 +2938,15 @@ return function(C,data,delivery,rail,cooking,book,stone,construction,lantern,for
     end
    elseif C.dailyNearbyClue then
     f.storyNearbyClue=C.dailyNearbyClue(s)
+   end
+   if C.chapterReplayAvailable(s,n) then
+    local x=n.chapterReplay.x-s.camera
+    markers[#markers+1]={kind='rect',x=x-5,y=442,w=10,h=38,color='#74513a'}
+    markers[#markers+1]={kind='rect',x=x-27,y=424,w=54,h=24,color='#b88c61'}
+    markers[#markers+1]={kind='text',x=x,y=409,text='再戦の合図',color='#ffe3ae',size=15}
+    if C.chapterReplayNearby(s,n) then
+     f.storyNearbyClue={id='chapter-replay',name='再戦の合図',label='章ボスに再戦を申し込む'}
+    end
    end
    for _,q in ipairs(data.quests) do
     if q.delivery or q.rail or q.cooking or q.book or q.stone or q.construction or q.lantern or q.forest then

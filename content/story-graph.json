@@ -640,6 +640,7 @@
       "width": 1760,
       "checkpoint": "mond-town",
       "clearedBy": "mond-watchtower-clear",
+      "chapterReplay": {"x": 160, "phase": 0, "enemy": "mond-watchtower-1", "reward": {"exp": 9, "mora": 104}},
       "platforms": [
         {
           "x": 0,
@@ -1320,6 +1321,7 @@
         }
       ],
       "clearedBy": "liyue-market-opening",
+      "chapterReplay": {"x": 160, "phase": 1, "enemy": "liyue-quarry-storage-keeper", "reward": {"exp": 179, "mora": 132}},
       "clearCount": 2
     },
     {
