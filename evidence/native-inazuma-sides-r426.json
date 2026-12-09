@@ -1,0 +1,176 @@
+{
+  "stage": "R426_LIYUE_JOURNEY",
+  "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "start": "璃月メイン1本目報告後の開始状態。稲妻のメイン3本と同じ原神ソロ。",
+  "quests": [
+    {
+      "id": "ayaka-join",
+      "title": "絵図にない、ひとつの景色",
+      "objectives": 4,
+      "levelAtReport": 52,
+      "check": "案内絵図に屋根越しの高台を選び、離島で報告",
+      "frames": [
+        {
+          "file": "456-ayaka-sight-recorded.png",
+          "sha256": "a7718343904c11da23ee385e09c5a800efc10dddeee8b37d23239a3b19a27284"
+        },
+        {
+          "file": "462-ayaka-earned.png",
+          "sha256": "eaf06a0880ecdbac72c2a73f2d7fa68bb806e6745fe11b74883d11ee69aae59e"
+        }
+      ]
+    },
+    {
+      "id": "ina-window-fireworks",
+      "title": "遠くの人にも、届く一発",
+      "objectives": 5,
+      "levelAtReport": 53,
+      "check": "松・崖・海岸の高台の見通しを調べ、海の青・輪で打ち上げて城下で報告",
+      "frames": [
+        {
+          "file": "472-yoimiya-spoken.png",
+          "sha256": "b0c215964f1628087f39851ec3f89e33719a6e5d952a2d6dea2280ab6d748182"
+        },
+        {
+          "file": "476-fireworks-pine-inspected.png",
+          "sha256": "0a24238cd084fcec99a29ae46eb2841f142eca6debb5d5f7219986a8af31a94b"
+        },
+        {
+          "file": "480-fireworks-cliff-inspect.png",
+          "sha256": "b9a4e912404eaf731fb46cf4abdda8801189cdb1ab779255bd2c09803225fc62"
+        },
+        {
+          "file": "483-fireworks-coast-inspect.png",
+          "sha256": "4559a91901be9c7ae14da88bb2a929bb1f06ed1bf7a65da1ab99bc9e2e70f55a"
+        },
+        {
+          "file": "486-fireworks-launchpad-menu.png",
+          "sha256": "493798e6ecda4cf3905ecf80433f6cf05501d444875f42c95e873923e1806af9"
+        },
+        {
+          "file": "489-fireworks-ring-burst.png",
+          "sha256": "cd303734d0e7146a28d1414ca13856a6a922a384735a19701dcc8caf3471e6a5"
+        },
+        {
+          "file": "491-fireworks-finished.png",
+          "sha256": "9ac9b17c574e051f1618c92c8c762053904b79a184e882c5798e17e9d061daa9"
+        },
+        {
+          "file": "494-fireworks-report.png",
+          "sha256": "3fe3eaf9efd21615c01f43cf20e7026e0f7784da152f20181eaf395299d4ad1c"
+        }
+      ]
+    },
+    {
+      "id": "ina-sayu-quiet-route",
+      "title": "最短ルートは、静かなルート",
+      "objectives": 6,
+      "levelAtReport": 53,
+      "check": "草むら・洞穴・大木を調べ、根元の抜け穴から戻り、昼寝場所を調べて報告",
+      "frames": [
+        {
+          "file": "504-sayu-grass.png",
+          "sha256": "f9f763ca5e41da1fa5d11407cb203f1b242bd7146f576925c4288ee0667edeaf"
+        },
+        {
+          "file": "505-sayu-cave.png",
+          "sha256": "da09c3c4302aaf1cdaa063ef011b3b96dccfe567055da5d4b932ea7a62db01fb"
+        },
+        {
+          "file": "506-sayu-tree.png",
+          "sha256": "452278f25e95c7260657a9db24c9cef62d2d77e1a4ccd7894fbc5a83f82f0a56"
+        },
+        {
+          "file": "508-sayu-shortcut-ended.png",
+          "sha256": "4c7d9c1a329ac2fbd885871fe33b883256812cc741c0d42340f38d9acce1de6b"
+        },
+        {
+          "file": "510-sayu-nap.png",
+          "sha256": "19b10f0e9cc7d975d59ae5c229a29072fa6af707b2474daed63240d88089aceb"
+        },
+        {
+          "file": "512-sayu-reported.png",
+          "sha256": "b53fc319ee64720603020bb39a63cb326a384a395280878e2a85028ba8d16fac"
+        }
+      ]
+    },
+    {
+      "id": "ina-itto-three-games",
+      "title": "荒瀧天下一・本気の三番勝負！",
+      "objectives": 4,
+      "levelAtReport": 54,
+      "check": "旗集め・訓練的・子どもの応援競走を順に開始し、各終了後に進捗が増えて報告",
+      "frames": [
+        {
+          "file": "518-itto-flags-start.png",
+          "sha256": "75613b3fe549022a42ea67c85fe4c1be5578352ddf6d5a9ab1358262a6493862"
+        },
+        {
+          "file": "520-itto-flag-run-2.png",
+          "sha256": "be42dee9a6b3f565ffbbb3f109cb2446617ef96a9b44159751b4ce1b2cb730ea"
+        },
+        {
+          "file": "522-itto-targets-start.png",
+          "sha256": "feba63ace258d634b80c60e7fcdd56229f8747d6a442a14d37b3676d88010b62"
+        },
+        {
+          "file": "524-itto-targets-attack.png",
+          "sha256": "f3b2e14d8c80c305e9132e621f90f8be5576f7e7800c918a1fde68cfe344c328"
+        },
+        {
+          "file": "525-itto-targets-ended.png",
+          "sha256": "cab62bbaf64e28708a7f26ee5ff193b0a0f163d19e9b9f2309875f4e3395f781"
+        },
+        {
+          "file": "526-itto-cheer-start.png",
+          "sha256": "13cd6a894cc24ee8beecc8f8143749021fe52d48f9605ff3aee6c4d6f7dd0920"
+        },
+        {
+          "file": "529-itto-cheer-result.png",
+          "sha256": "220036daa440be5d515b564726781546535c8e497469bfa0c2f339a1b273b325"
+        },
+        {
+          "file": "532-itto-reported.png",
+          "sha256": "eb5ee404b9fe1b0ba80daf5456356cd104b6647ca38047b674f58c70c752a749"
+        }
+      ]
+    },
+    {
+      "id": "ina-walking-teahouse",
+      "title": "歩く茶屋の事件簿",
+      "objectives": 7,
+      "levelAtReport": 55,
+      "check": "包み紙と聞き込みを集め、車輪跡と夕方の証言を選び、店主が来た後でお茶を受け取り報告",
+      "frames": [
+        {
+          "file": "539-tea-crossroads-tracks.png",
+          "sha256": "8197bf8671f82fd5f99787e57813e0a0e2350a8153e0e722e21ed7f326a741e4"
+        },
+        {
+          "file": "542-tea-evening-slip.png",
+          "sha256": "1ed943fbba8caceb34df0ca2e8bdf2926cef394c932178e03af64af2a905f801"
+        },
+        {
+          "file": "545-tea-ruts-selected.png",
+          "sha256": "0e5c70ab8e16e3f9d26f9a3656c8217850df7cece0498327ce9e2601a3bab006"
+        },
+        {
+          "file": "547-tea-dusk-option.png",
+          "sha256": "1747797e13b66c7541b57fc4aae986b9cd5c228877598ddb029cb587f40ea242"
+        },
+        {
+          "file": "550-tea-two-cards-correct.png",
+          "sha256": "c0b38032d4cdc9ba265317c070d204b49195f70b245ae31323a079393d87b4fd"
+        },
+        {
+          "file": "552-tea-report-menu.png",
+          "sha256": "541066b322c93e28b69f5ee9195f6402f5b1c51af365147908b848fdbba364e0"
+        },
+        {
+          "file": "554-tea-reported.png",
+          "sha256": "5e58ac740ccf6966ca3b392da87bce0db8a04fe7a92f0f21ca43b00661ae10a9"
+        }
+      ]
+    }
+  ]
+}
