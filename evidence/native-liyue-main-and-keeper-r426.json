@@ -1,0 +1,110 @@
+{
+  "stage": "R426_LIYUE_JOURNEY",
+  "stageSha256": "e5cc91845746ec4e0ecb611b2050081a258408c5b7c20d5fa98d4e81fc49833d",
+  "load": "high (4000 / 4000)",
+  "checkpointSha256": "1b12582e70ffc385a70300618659306d6955b92a583832126bf653a3c0d1e3e2",
+  "checkpointLevel": 22,
+  "checkpointScope": "Liyue main quest 1 reported using the packed Lua controls. The prior R421 temporary save did not appear after switching stages.",
+  "originalLiveJourney": "MAPLE_R421: fresh Lv1 through Liyue main quest 1 report, then accepted main quest 2",
+  "liveLiyueReports": [
+    "liyue-market-delivery",
+    "liyue-caravan-search",
+    "liyue-market-opening"
+  ],
+  "guard": {
+    "spawn": "liyue-quarry-storage-keeper",
+    "health": [
+      42,
+      10
+    ],
+    "maxHp": 70,
+    "normalLanternsVisible": true,
+    "warningLanternsVisible": true,
+    "questBefore": 1,
+    "questAfter": 2
+  },
+  "finalLevel": 34,
+  "finalHp": 140,
+  "finalMaxHp": 140,
+  "finalExpPercent": 80.61,
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinaryFrames": 175,
+    "keeperVisualCases": 18
+  },
+  "frames": {
+    "stage": {
+      "file": "outputs/maple-native-r426-liyue-journey/evidence/native-solo/10-r426-stage-grid.png",
+      "sha256": "b405b2e117dae15951676b5af10df890814ac0853880e12795035a0a0597fe0e"
+    },
+    "high": {
+      "file": "outputs/maple-native-r426-liyue-journey/evidence/native-solo/12-r426-high.png",
+      "sha256": "92bb9b2e258d2de96e6f38e2522b955bc6c9cf688ca57de1b5319aef9205c1a8"
+    },
+    "start": {
+      "file": "outputs/maple-native-r426-liyue-journey/evidence/native-solo/20-r426-arrival.png",
+      "sha256": "494d3a7b8c4b091a6cb73fad173f64f3f12ee88cbf2821bd09c0d54a870639f9"
+    },
+    "ruts": {
+      "file": "outputs/maple-native-r426-liyue-journey/evidence/native-solo/27-wheel-ruts-read.png",
+      "sha256": "7c929853aec380cc88825798e660298bd849eb9421e148da24d97aedd35ccbe9"
+    },
+    "caravan": {
+      "file": "outputs/maple-native-r426-liyue-journey/evidence/native-solo/31-caravan-found.png",
+      "sha256": "c833fdf5e289d5f4163f809cf33f86d08019cdd45f11f3fa57fa65be2415c967"
+    },
+    "guard": {
+      "file": "outputs/maple-native-r426-liyue-journey/evidence/native-solo/33-quarry-guard-shot.png",
+      "sha256": "caf2720b20775a3805079bc7b140b1db1a704845f857fce87856cca02a6e3d79"
+    },
+    "caravanReport": {
+      "file": "outputs/maple-native-r426-liyue-journey/evidence/native-solo/37-caravan-reported.png",
+      "sha256": "c50adde0ccf970a83789c75062d1c7b2823c509ea12b7821489ddec5dc4b0e07"
+    },
+    "storage": {
+      "file": "outputs/maple-native-r426-liyue-journey/evidence/native-solo/50-storage-entry.png",
+      "sha256": "7c954408ea8d1ada47fff78a41fa8cd4d76d09be9e959557a016238011b362f2"
+    },
+    "release": {
+      "file": "outputs/maple-native-r426-liyue-journey/evidence/native-solo/57-cart-first-stop.png",
+      "sha256": "969b1f266a37a9439be8b309257d193881092fd3577cf8c33aa7d7d58dc6f860"
+    },
+    "lanternIdle": {
+      "file": "outputs/maple-native-r426-liyue-journey/evidence/native-solo/58-keeper-overlook-2.png",
+      "sha256": "26baa87338e3b09eda4bb5ce23f781a6825a95e4c3a8fdc459e7db2d4c068b04"
+    },
+    "lanternWarning": {
+      "file": "outputs/maple-native-r426-liyue-journey/evidence/native-solo/59-keeper-native-idle.png",
+      "sha256": "a0004a2c27e927f30d2230a7f2097da4e7247281587e4afcfa523a2d4a04f3a4"
+    },
+    "keeperClear": {
+      "file": "outputs/maple-native-r426-liyue-journey/evidence/native-solo/60-keeper-defeated.png",
+      "sha256": "9864f5dc7ff9ea02283f2eb6ad66dc1e61f37c951261ad283ddf653fa8d3aebd"
+    },
+    "dispatch": {
+      "file": "outputs/maple-native-r426-liyue-journey/evidence/native-solo/62-market-cart-dispatch.png",
+      "sha256": "a8c77c7289072cc8f3b7aa273e48ef25d65ba2d29715763df2bf30e00747504a"
+    },
+    "marketReport": {
+      "file": "outputs/maple-native-r426-liyue-journey/evidence/native-solo/66-market-reported.png",
+      "sha256": "669b8122087340b202a688386885256a1db36f09f2b1263a0bb62c0e7a4acbc9"
+    },
+    "deliveryReport": {
+      "file": "outputs/maple-native-r421-quest-travel/evidence/standard-journey/348-liyue-main1-reported.png",
+      "sha256": "0bcb5e190f6c9790bdc9d9e945c8fd2a48b1e3ab03e05d672e868700ff5552f3"
+    },
+    "priorSaveAck": {
+      "file": "outputs/maple-native-r421-quest-travel/evidence/standard-journey/353-liyue-main2-saved.png",
+      "sha256": "739f831856b3977f1d25a1b692f0bdd472e3b111ee827e97d7acc3a055d7dcd1"
+    },
+    "priorSaveList": {
+      "file": "outputs/maple-native-r425-watchtower-art/evidence/native-solo/42-r421-temp-data-read.png",
+      "sha256": "6111c720383a2b7d4d80eafdd931b86ebf5422b499b16f0210058e4b434d182a"
+    },
+    "priorSaveManagement": {
+      "file": "outputs/maple-native-r425-watchtower-art/evidence/native-solo/45-r421-data-manager.png",
+      "sha256": "5ccfc28efde0cbb4f57b0e1e35e282de9190497f9f3832db460f0602b8d81bbd"
+    }
+  }
+}
