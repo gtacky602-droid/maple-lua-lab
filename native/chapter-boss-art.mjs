@@ -35,3 +35,22 @@ export function installQuarryKeeperLanterns(source, canonical) {
     .replace(anchor, () => anchor + '\n' + call)
     .replaceAll('\n', newline);
 }
+
+export function installCanopyFungusMotes(source, canonical) {
+  const start = ' local canopyMotes=';
+  const canonicalFrame = ' function C.frame(s,mode,profile)';
+  const packedFrame = 'function C.frame(s,bE,aX)';
+  const draw = 'b.draw(aZ,s,h,c,cast,bE,aX)';
+  const call = "if c.id=='original-canopy-fungus' then drawCanopyMotes(aZ,s,h) end";
+  const newline = source.includes('\r\n') ? '\r\n' : '\n';
+  const lua = source.replaceAll('\r\n', '\n');
+  const reference = canonical.replaceAll('\r\n', '\n');
+  assert.equal(reference.split(start).length, 2, 'Unexpected canopy motes source');
+  assert.equal(lua.split(packedFrame).length, 2, 'Unexpected packed field frame');
+  assert.equal(lua.split(draw).length, 2, 'Unexpected packed field boss draw call');
+  assert(!lua.includes(start), 'Canopy fungus motes are already installed');
+  const art = start + reference.split(start)[1].split(canonicalFrame)[0].trimEnd();
+  return lua.replace(packedFrame, () => art + '\n' + packedFrame)
+    .replace(draw, () => draw + '\n' + call)
+    .replaceAll('\n', newline);
+}

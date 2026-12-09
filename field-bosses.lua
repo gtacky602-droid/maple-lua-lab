@@ -623,6 +623,18 @@ return function(C,configs,controllers)
   return s
  end
 
+ local canopyMotes={{-42,-115,0},{-22,-139,1.4},{18,-136,2.8},{41,-111,4.2}}
+ local function drawCanopyMotes(layer,s,boss)
+  local x,y=math.floor(boss.x-s.camera),math.floor(boss.y)
+  for _,mote in ipairs(canopyMotes) do
+   local phase=s.t*2+mote[3]
+   local px=x+mote[1]+math.floor(math.sin(phase)*4+.5)
+   local py=y+mote[2]+math.floor(math.cos(phase)*5+.5)
+   layer.draws[#layer.draws+1]={kind='rect',x=px,y=py,w=4,h=3,color='#89954e'}
+   layer.draws[#layer.draws+1]={kind='rect',x=px+1,y=py,w=2,h=2,color='#e4df93'}
+  end
+ end
+
  function C.frame(s,mode,profile)
   local f=frame(s,mode,profile)
   local spec=byNode[current(s)]
@@ -683,6 +695,7 @@ return function(C,configs,controllers)
     layer.rectBatches,layer.rectIndex=f.rectBatches,{}
    end
    behavior.draw(layer,s,boss,spec,cast,mode,profile)
+   if spec.id=='original-canopy-fungus' then drawCanopyMotes(layer,s,boss) end
    f.fieldBoss.drawCount=#layer.draws
    for _,draw in ipairs(f.draws) do layer.draws[#layer.draws+1]=draw end
    if behavior.drawOverlay then
