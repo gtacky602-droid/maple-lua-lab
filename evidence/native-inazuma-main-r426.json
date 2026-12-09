@@ -1,0 +1,132 @@
+{
+  "stage": "R426_LIYUE_JOURNEY",
+  "checkpoint": "璃月メイン1本目報告後の開始状態。同じ原神ソロで璃月から稲妻へ移動し、稲妻の依頼をすべて通常操作で報告。",
+  "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "quests": [
+    {
+      "id": "inazuma-moving-lantern",
+      "title": "その灯籠、今、動きました？",
+      "objectives": 6,
+      "levelAtReport": 42,
+      "hpAtReport": [
+        162,
+        162
+      ],
+      "checks": [
+        "離島から灯隠れの小径と三つ灯籠の広場へ進み、手がかりと並んだ灯籠を調べて報告"
+      ],
+      "frames": [
+        {
+          "file": "346-inazuma-lantern-accepted.png",
+          "sha256": "d6c07d139c152bf019cf26da2ea46d6ed86569ae03b72704ef86e9bf7b7fbe99"
+        },
+        {
+          "file": "367-lantern-invitation-collected.png",
+          "sha256": "3c714e0eae56c27339484013de097f3589d41109fab29515704afc5bfcc7b62f"
+        },
+        {
+          "file": "370-inazuma-lantern-reported.png",
+          "sha256": "c761676f1636a24f955cebcf6ac88bdf42622321f1e228b1eba80ace83985655"
+        }
+      ]
+    },
+    {
+      "id": "inazuma-torii-maze",
+      "title": "くぐって、戻って、もう一度？",
+      "objectives": 5,
+      "levelAtReport": 45,
+      "hpAtReport": [
+        162,
+        162
+      ],
+      "checks": [
+        "鳥居から入口に戻る仕掛け、足跡・石像・水たまりの選択、守備敵を退けて化け狸と話し報告"
+      ],
+      "frames": [
+        {
+          "file": "372-inazuma-torii-accepted.png",
+          "sha256": "6d57d6d6f7410c029a99ca8a42cb4f8cc19d9ccfd66e3ac4b8d92d91bc4ad60d"
+        },
+        {
+          "file": "385-torii-first-gate-trial.png",
+          "sha256": "7fcfa5aef9b3ccb8367ab99c9ed6c02584675c52539c688e172bbd46343a555a"
+        },
+        {
+          "file": "388-torii-rock-hold.png",
+          "sha256": "d56c7cafc80680e04827c18f2e9a6c67a1b52879da0ef35ea5d1283bce220736"
+        },
+        {
+          "file": "392-torii-correct-statue.png",
+          "sha256": "2f17afc43cdf5e53321983906690ae3859125ba3c341e1774e6758c3424c98c9"
+        },
+        {
+          "file": "396-torii-correct-pool.png",
+          "sha256": "d88945d481a678d9f070d3fdbc8fcfe6a7fcbe2234a27505e174db0901d18a4b"
+        },
+        {
+          "file": "402-torii-guard-2-combat.png",
+          "sha256": "d026e2862750d370b3164811bad571cb3072a14c60ad62256541a3422d003391"
+        },
+        {
+          "file": "404-torii-tanuki.png",
+          "sha256": "9c0f4ffc10f45a7248214574088f8c5e85031a90d58388c49c91028b004e850f"
+        },
+        {
+          "file": "407-torii-reported.png",
+          "sha256": "086750fa5089d78430c3113500278a0cc32c80a76c01c2301f8ca21bc3b7803f"
+        }
+      ]
+    },
+    {
+      "id": "inazuma-lantern-contest",
+      "title": "今宵、化かし合いの大勝負！",
+      "objectives": 5,
+      "levelAtReport": 52,
+      "hpAtReport": [
+        162,
+        162
+      ],
+      "checks": [
+        "洞穴で招待を調べて勝負開始",
+        "偽物を調べると紙吹雪が出て進捗は2/5",
+        "本体を見つけて3/5、残りの化け力16/28を撮影",
+        "撃破後4/5、潮見の岬で5/5、離島に報告"
+      ],
+      "frames": [
+        {
+          "file": "412-contest-accepted.png",
+          "sha256": "c7e7662c13ecb918048c4971412c540f3f0dff14db0fcc51a6e8bf89cd7ae6a7"
+        },
+        {
+          "file": "421-contest-invitation-inspected.png",
+          "sha256": "65cfb84dd5e94cfe674b8577fba2d0f1ff1cf9ac95cccd61d457a76b98953748"
+        },
+        {
+          "file": "425-contest-paper-decoy.png",
+          "sha256": "6fd53fde5f54de5642ea16d2ab4a0a84057468a2a3977e354aa603dbc7ebe7d9"
+        },
+        {
+          "file": "427-contest-real-revealed.png",
+          "sha256": "92d8da4a8953a50d272f4aecf5bbb6aaf8d18f30aa7c96a7150e8ff4eac1fce2"
+        },
+        {
+          "file": "429-contest-real-defeated.png",
+          "sha256": "90b186ddab40d466ea97702d433f0f8d8bde09ea80a24024a25799ec7f8bf121"
+        },
+        {
+          "file": "432-contest-cape-marker-inspected.png",
+          "sha256": "dbf9a3bdfb738ff35f0132e6dbc234c70e176d21ad4c8b471abe2f2fc8abaa25"
+        },
+        {
+          "file": "435-contest-reported.png",
+          "sha256": "80a551c7f55d1a7b9fa1d406afaffca55eec28d6e7b41ed9f78aad613856f066"
+        }
+      ]
+    }
+  ],
+  "pending": [
+    "綾華の通常加入と稲妻の通常サブ5本",
+    "稲妻の章ボス外観差分R429の原神確認",
+    "スメールへ進むLv60の通常導線"
+  ]
+}
