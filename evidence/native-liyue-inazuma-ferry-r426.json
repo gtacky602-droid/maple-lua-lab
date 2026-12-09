@@ -1,0 +1,54 @@
+{
+  "stage": "R426_LIYUE_JOURNEY",
+  "checkpoint": "After Liyue main quest 1 completed via packed Lua",
+  "area": "Liyue harbor, Inazuma Ritou docks, Liyue harbor",
+  "levelDenied": 37,
+  "minimumLevel": 40,
+  "roundTrip": true,
+  "levelReachedByNormalCombat": 40,
+  "hpAtPort": 162,
+  "maxHpAtPort": 162,
+  "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "frames": [
+    {
+      "file": "246-ferry-level37-denial.png",
+      "sha256": "3fbe8d3272938767307cc155514d6e0b80b7a68dcdd683277a072bc3f0320193"
+    },
+    {
+      "file": "264-scree-reach-38-11.png",
+      "sha256": "6004b03250e1c9b3918f6c446aedf89a7e013876cef66d52186af3e955e92033"
+    },
+    {
+      "file": "311-level39-wharf.png",
+      "sha256": "6568469b1adee8101a090e2ba5e82031408ee33988e19233b2a6b28a9e4426e6"
+    },
+    {
+      "file": "324-conquest-lv40-last-wave-6.png",
+      "sha256": "d8c5e7e230b2e8d60008f24731e3c1be6c2bd03be1c1cf4f5711bbde956ce829"
+    },
+    {
+      "file": "328-lv40-harbor-rest.png",
+      "sha256": "ed022812325ed60a4ee8039859cb74e94ba38e483fec4cb939004659b28d63fd"
+    },
+    {
+      "file": "330-lv40-ferry-boarded.png",
+      "sha256": "a14a0b5ed5c5fc0be3cdf83603ad3b6cc56d5162b17ace4b8fc20adc356881db"
+    },
+    {
+      "file": "332-ferry-starboard-4.png",
+      "sha256": "27b7e066925c0f8a8616551a8be34648def4f55db806c2a81dff7ad957297912"
+    },
+    {
+      "file": "333-ferry-landing-action.png",
+      "sha256": "d367d5787481a9a7ea706c9ba2a2bb8b408c5039b31733bb772699f3ff814925"
+    },
+    {
+      "file": "337-return-ferry-deck.png",
+      "sha256": "b7b31aa548b30abc57c0e5730766b21af0e33ade5ac2b922dcd0f3d01e0ad083"
+    },
+    {
+      "file": "339-return-arrival-harbor.png",
+      "sha256": "edf7fb672dfbfe8d75734df5debbed34acb579715ac6403d4c4e4e87dfe8213a"
+    }
+  ]
+}
