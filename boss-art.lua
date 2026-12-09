@@ -512,12 +512,33 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
    f.draws[#f.draws+1]={kind='rect',x=left,y=y+dy,w=w,h=h,color=color}
   end
  end
+ local quarryKeeperLantern={
+  {-4,-7,8,14,'#31272b'},{-6,-4,12,8,'#31272b'},
+  {-3,-5,6,10,'#bc8748'},{-4,-2,8,4,'#bc8748'},
+  {-2,-3,4,6,'#93653c'},{-3,-1,6,2,'#93653c'},
+  {-2,-2,4,4},{-1,-1,2,2,'#fff2ba'},{-1,7,2,3,'#918373'},
+ }
+ local function drawQuarryKeeperLanterns(f,s,e)
+  local warning=e.warning>0
+  local core=warning and '#ffc45c' or '#8dc8b2'
+  local sway=math.floor(math.sin(s.t*4)+.5)
+  local x,y=math.floor(e.x-s.camera),math.floor(e.y-130)
+  for side=-1,1,2 do
+   local lx=x+side*48
+   local ly=y+(warning and -5 or side*sway)
+   for _,piece in ipairs(quarryKeeperLantern) do
+    local dx,dy,w,h,color=table.unpack(piece)
+    f.draws[#f.draws+1]={kind='rect',x=lx+dx,y=ly+dy,w=w,h=h,color=color or core}
+   end
+  end
+ end
  function C.drawEnemyIdleArt(f,s,e,mode,profile)
   local layout,art=C.enemyArtLayout[e.art],C.enemyIdleArt[e.art]
   if not (C.drawOrdinaryEnemyMotion and C.drawOrdinaryEnemyMotion(f,s,e,art,layout,mode,profile)) then
    draw(f,art,e.x-s.camera,e.y-layout.hover,layout.height,mode,profile,false)
   end
   if e.spawnId=='mond-watchtower-1' then drawWatchtowerShield(f,s,e) end
+  if e.spawnId=='liyue-quarry-storage-keeper' then drawQuarryKeeperLanterns(f,s,e) end
  end
  function C.drawDanukiArt(f,x,y,mode,profile) draw(f,C.danukiArt,x,y,56,mode,profile,false) end
  function C.drawFieldRegisvine(f,data,x,y,h,flip,pose,mode,profile)
