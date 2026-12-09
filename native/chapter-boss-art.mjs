@@ -35,3 +35,21 @@ export function installQuarryKeeperLanterns(source, canonical) {
     .replace(anchor, () => anchor + '\n' + call)
     .replaceAll('\n', newline);
 }
+
+export function installLanternChiefTrim(source, canonical) {
+  const start = '  chiefTrim={';
+  const motif = '  split={{';
+  const lantern = "   emit('lantern',bossX,480,scale)";
+  const trim = "   emit('chiefTrim',bossX,480,scale)";
+  const newline = source.includes('\r\n') ? '\r\n' : '\n';
+  const lua = source.replaceAll('\r\n', '\n');
+  const reference = canonical.replaceAll('\r\n', '\n');
+  assert.equal(reference.split(start).length, 2, 'Unexpected chief lantern trim motif');
+  assert.equal(lua.split(motif).length, 2, 'Unexpected packed chief lantern motifs');
+  assert.equal(lua.split(lantern).length, 2, 'Missing packed large lantern draw');
+  assert(!lua.includes(start), 'Chief lantern trim is already installed');
+  const art = start + reference.split(start)[1].split(motif)[0];
+  return lua.replace(motif, () => art + motif)
+    .replace(lantern, () => lantern + '\n' + trim)
+    .replaceAll('\n', newline);
+}
