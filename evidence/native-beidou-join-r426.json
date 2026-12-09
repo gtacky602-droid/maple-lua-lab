@@ -1,0 +1,56 @@
+{
+  "stage": "R426_LIYUE_JOURNEY",
+  "level": 35,
+  "hp": 140,
+  "maxHp": 140,
+  "experiencePercent": 1.18,
+  "scope": "From the Liyue continuation playtest, with the first Liyue main quest supplied by the packed Lua checkpoint",
+  "quest": "beidou-join",
+  "report": "南十字の、ひと仕事",
+  "objSequence": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "companion": "北斗",
+  "companionSelected": true,
+  "selectedControlByF": true,
+  "nextSide": "liyue-harbor-meal",
+  "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "frames": [
+    {
+      "file": "70-beidou-accepted.png",
+      "sha256": "86a7bebd017a2862e1539e86f30cfd6ba1e351b134ecfdd024cdcd384fc427b8"
+    },
+    {
+      "file": "75-wharf-barrel-interact.png",
+      "sha256": "9bb713b4a9683744da02d1ac36bf31843c6526e68aa20c56b9f8dbd40d98881f"
+    },
+    {
+      "file": "77-wharf-rock-crate.png",
+      "sha256": "6a7eec07b3ba082504a7526663d7eedfb5ae06b2c3100b4019884de495119759"
+    },
+    {
+      "file": "80-wharf-sail-taken.png",
+      "sha256": "39c8dacfe799b8f1fd8961efd2ff86ae8d68b87023895189f872e5f1f60bd789"
+    },
+    {
+      "file": "82-wharf-retreat-cleared.png",
+      "sha256": "486d748ca7aede1a3f4bb99ce8fd84799ef098eafc68c2cab5e639174da33e76"
+    },
+    {
+      "file": "86-beidou-joined.png",
+      "sha256": "784c6fc701a24c1409cf24df0f0554ab99389b052bee1225b6106469abdd3269"
+    },
+    {
+      "file": "87-beidou-companion-chosen.png",
+      "sha256": "84212548daf5b2376b61c78b068327d043c64b46fa70fa1477be4abb7ef5185a"
+    },
+    {
+      "file": "89-beidou-playable.png",
+      "sha256": "a00f6b403283515d881e664ba69c68c6c204d359df80c8bc242e845a27ce92f5"
+    }
+  ]
+}
