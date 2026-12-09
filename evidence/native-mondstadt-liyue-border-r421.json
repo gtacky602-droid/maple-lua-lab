@@ -1,0 +1,84 @@
+{
+  "stage": "MAPLE_R421",
+  "stageSha256": "828f810c089af796659286ebb410e1c4c909dd55666e7cc85f36da044fd0bca8",
+  "loadTier": "high",
+  "nextCandidate": "MAPLE_R424",
+  "nextCandidateSha256": "1d012eca55f0a42b88e04ba69013862b8a56c8984bf5e0b6fb5138888e3f49e1",
+  "readbackScriptsMatch": 57,
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinarySites": 7,
+    "ordinaryFrames": 175
+  },
+  "playthrough": {
+    "newSolo": {
+      "file": "standard-journey/21-fresh-mondstadt.png",
+      "sha256": "a612a5a4a2fa8e4722d6b181adc5defecf51c5853ace4ef9ce790f9d7873f024",
+      "capturedAtUtc": "2026-12-09T12:32:54+00:00"
+    },
+    "initialBorderRefusal": {
+      "file": "standard-journey/214-liyue-lv18-refused.png",
+      "sha256": "9e733713a6abcb77e92f6183412f34d2d6c63c1d81b82d328afb643a0271c4d5",
+      "capturedAtUtc": "2026-12-09T13:11:55+00:00"
+    },
+    "level18HuntStart": {
+      "file": "standard-journey/218-hunt-valley.png",
+      "sha256": "36506641fd61ff2ab25b20e904c97705dde5409899618738d7dde6589ec08d3d",
+      "capturedAtUtc": "2026-12-09T13:14:07+00:00"
+    },
+    "level19Reached": {
+      "file": "standard-journey/224-valley-leveling-2.png",
+      "sha256": "e599db3324dac6dcc708a02c6fc29de5b5bb49540a26e4ac05f2aa038c3685cf",
+      "capturedAtUtc": "2026-12-09T13:16:58+00:00"
+    },
+    "townReturnsDuringHunt": [
+      {
+        "file": "standard-journey/237-valley-retreat.png",
+        "sha256": "403c6e783f7afa8cc9d1614493717e23ef667e441de84a06ba641b77da15d1dc",
+        "capturedAtUtc": "2026-12-09T13:22:44+00:00"
+      },
+      {
+        "file": "standard-journey/284-valley-or-town.png",
+        "sha256": "98c381f1f165b325fc64da0ee24aa1c103a09dd599dcce2a69f0dbaf19676b1c",
+        "capturedAtUtc": "2026-12-09T13:36:35+00:00"
+      }
+    ],
+    "earnedEquipment": {
+      "file": "standard-journey/251-native-earned-equipped.png",
+      "sha256": "3b6cf40729ce9ca192fc2f7c2aaf3e1061d12901ac0088d7268672284046c665",
+      "capturedAtUtc": "2026-12-09T13:26:20+00:00"
+    },
+    "level20Reached": {
+      "file": "standard-journey/295-valley-level20-attempt-10.png",
+      "sha256": "78e7c56867b6309963375cfaf41216d7f075cf48daa0943b7441aa0dc9622df8",
+      "capturedAtUtc": "2026-12-09T13:41:46+00:00"
+    },
+    "mondstadtToLiyue": {
+      "file": "standard-journey/301-first-liyue.png",
+      "sha256": "d89268e65807af11ac058a38779e2909c1a096f7ea16df390aa175e8f7dad86b",
+      "capturedAtUtc": "2026-12-09T13:43:07+00:00"
+    },
+    "liyueToMondstadt": {
+      "file": "standard-journey/303-liyue-to-mond.png",
+      "sha256": "00f680e3c4a9f2186041b7bbca0be5d4d1fc6f4930e949d4d2285e5ce1ae0bc6",
+      "capturedAtUtc": "2026-12-09T13:43:37+00:00"
+    },
+    "reenteredLiyue": {
+      "file": "standard-journey/305-liyue-north-revisit.png",
+      "sha256": "889072ebe4f47d4d2b3d0d74e6af08d4051e22feda729b9ce022d1c3c42309a1",
+      "capturedAtUtc": "2026-12-09T13:43:54+00:00"
+    },
+    "arrivedAtLiyueHarbor": {
+      "file": "standard-journey/308-first-liyue-harbor.png",
+      "sha256": "8e013b43090e6840501c12f2f4fb4fe69fed9bd4303a8288363081e729e45e57",
+      "capturedAtUtc": "2026-12-09T13:44:36+00:00"
+    },
+    "arrivedLevel": 20,
+    "arrivedExpPercent": 0.35,
+    "arrivedHP": [
+      140,
+      140
+    ]
+  }
+}
