@@ -47,5 +47,9 @@ export function installEarlyChapterReplay(scripts, storySource, storyNodes) {
     "  elseif frame.storyNearbyContest then routeText='Z　'..frame.storyNearbyContest.label\n  elseif frame.storyNearbyClue and frame.storyNearbyClue.id=='chapter-replay' then routeText='Z　'..frame.storyNearbyClue.label");
   view = replaceUnique(view, "if quest and quest.status=='active' and quest.count==count then",
     "if target and (s.chapterReplay==s.story.node or quest and quest.status=='active' and quest.count==count) then");
+  view = replaceUnique(view, "if not menuOpen and replay and replay.node==s.story.node and s.t<replay.ends then say('Notice',replay.text)",
+    "local showReplay=not menuOpen and replay and replay.node==s.story.node and s.t<replay.ends\nif showReplay then say('Notice',replay.text)");
+  view = replaceUnique(view, '(not frame.storyForest and not frame.storyContest and not frame.storyAirflow)',
+    '(not showReplay and not frame.storyForest and not frame.storyContest and not frame.storyAirflow)');
   scripts.set('MapleView', view);
 }
