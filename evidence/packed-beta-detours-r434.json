@@ -1,0 +1,71 @@
+{
+  "stage": "MAPLE_R434",
+  "gilSha256": "527ac56896161fda065e995df26dd3da44b9e07ab36b5097534e83c48c8753c9",
+  "scope": "packed Lua, initialized boundary fixture, movement and portal actions",
+  "deniedAt59": true,
+  "northBridgeDeniedAt60": true,
+  "unvisitedHubWarpDenied": true,
+  "visitedHubWarpAllowed": true,
+  "physicalRoute": [
+    {
+      "from": "inazuma-town",
+      "to": "sumeru-entry",
+      "level": 60
+    },
+    {
+      "from": "sumeru-entry",
+      "to": "sites-corridor-sumeru-bridge",
+      "level": 60
+    },
+    {
+      "from": "sites-corridor-sumeru-bridge",
+      "to": "sum-wp-28700",
+      "level": 60
+    },
+    {
+      "from": "sum-wp-28700",
+      "to": "sites-corridor-sumeru-bridge",
+      "level": 60
+    },
+    {
+      "from": "sites-corridor-sumeru-bridge",
+      "to": "sumeru-entry",
+      "level": 60
+    },
+    {
+      "from": "sumeru-entry",
+      "to": "sumeru-hub",
+      "level": 60
+    },
+    {
+      "from": "sumeru-hub",
+      "to": "sites-sumeru-north-bridge",
+      "level": 61
+    },
+    {
+      "from": "sites-sumeru-north-bridge",
+      "to": "sum-wp-28745",
+      "level": 61
+    },
+    {
+      "from": "sum-wp-28745",
+      "to": "sites-sumeru-north-bridge",
+      "level": 61
+    },
+    {
+      "from": "sites-sumeru-north-bridge",
+      "to": "sumeru-hub",
+      "level": 61
+    },
+    {
+      "from": "sumeru-hub",
+      "to": "sumeru-entry",
+      "level": 61
+    },
+    {
+      "from": "sumeru-entry",
+      "to": "inazuma-town",
+      "level": 61
+    }
+  ]
+}

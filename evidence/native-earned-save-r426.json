@@ -1,0 +1,38 @@
+{
+  "stage": "R426_LIYUE_JOURNEY",
+  "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "saveSelection": "プレイヤー1の一時データ",
+  "previousLocation": "離れ小島の秘境周辺",
+  "restoredLocation": "稲妻・離島の波止場",
+  "levelBeforeAndAfter": 57,
+  "expPercentBeforeAndAfter": 11.97,
+  "hpBeforeAndAfter": [
+    162,
+    162
+  ],
+  "bridgeReconnected": true,
+  "gameProcessRestarted": false,
+  "scope": "同じステージの一時データを選んで原神ソロへ再入場",
+  "frames": [
+    {
+      "file": "653-isle-last-observed-before-input-block.png",
+      "sha256": "ef4da6bce53e8df761a93bd30ad80981fc29664c53dfa4398d11a31460a6241c"
+    },
+    {
+      "file": "659-editor-grid-from-settings.png",
+      "sha256": "1597be22b9eba3cdc064fa5ff3dbe60f23669f06fc0a3a64b26c4be166db6674"
+    },
+    {
+      "file": "661-r426-manager-current.png",
+      "sha256": "fa1b6920765a763139e85f11ec046ca13c1153cc67d6fde4cea8aa385147f432"
+    },
+    {
+      "file": "673-r426-use-lv57-save.png",
+      "sha256": "92cf3643aa49466a8322c7f156ef8eae25cbf94e6900517a77585513300af13c"
+    },
+    {
+      "file": "678-r426-save-restore-final.png",
+      "sha256": "4094fbe679601b877586715d7c6e0ef4503a7e76e9f01262c1804bcb535c3a9e"
+    }
+  ]
+}
