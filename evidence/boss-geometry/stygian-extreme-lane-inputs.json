@@ -1,0 +1,1259 @@
+[
+  {
+    "move": "CP06",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "first",
+    "reaction": 0,
+    "latency": 0,
+    "cue": 0,
+    "lock": 30,
+    "active_end": 120,
+    "idle": true,
+    "cast_damage": 51,
+    "hits": [
+      {
+        "tick": 108,
+        "damage": 51,
+        "x": 606.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 89,
+    "goal": 533.4,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 30,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 72,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      }
+    ]
+  },
+  {
+    "move": "CP06",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "first",
+    "reaction": 15,
+    "latency": 0,
+    "cue": 0,
+    "lock": 30,
+    "active_end": 120,
+    "idle": false,
+    "cast_damage": 51,
+    "hits": [
+      {
+        "tick": 108,
+        "damage": 51,
+        "x": 532.5
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 89,
+    "goal": 533.4,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 30,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 72,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      }
+    ]
+  },
+  {
+    "move": "CP06",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "first",
+    "reaction": 15,
+    "latency": 15,
+    "cue": 0,
+    "lock": 30,
+    "active_end": 120,
+    "idle": false,
+    "cast_damage": 51,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 533.4,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 30,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 72,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      }
+    ]
+  },
+  {
+    "move": "CP06",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "first",
+    "reaction": 15,
+    "latency": 30,
+    "cue": 0,
+    "lock": 30,
+    "active_end": 120,
+    "idle": false,
+    "cast_damage": 51,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 533.4,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 30,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 72,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      }
+    ]
+  },
+  {
+    "move": "CP06",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "first",
+    "reaction": 24,
+    "latency": 0,
+    "cue": 0,
+    "lock": 30,
+    "active_end": 120,
+    "idle": false,
+    "cast_damage": 51,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 533.4,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 30,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 72,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      }
+    ]
+  },
+  {
+    "move": "CP06",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "first",
+    "reaction": 24,
+    "latency": 15,
+    "cue": 0,
+    "lock": 30,
+    "active_end": 120,
+    "idle": false,
+    "cast_damage": 51,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 533.4,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 30,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 72,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      }
+    ]
+  },
+  {
+    "move": "CP06",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "first",
+    "reaction": 24,
+    "latency": 30,
+    "cue": 0,
+    "lock": 30,
+    "active_end": 120,
+    "idle": false,
+    "cast_damage": 51,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 533.4,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 30,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 72,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      }
+    ]
+  },
+  {
+    "move": "CP06",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 0,
+    "cue": 30,
+    "lock": 30,
+    "active_end": 120,
+    "idle": false,
+    "cast_damage": 51,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 533.4,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 30,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 72,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      }
+    ]
+  },
+  {
+    "move": "CP06",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 15,
+    "cue": 30,
+    "lock": 30,
+    "active_end": 120,
+    "idle": false,
+    "cast_damage": 51,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 533.4,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 30,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 72,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      }
+    ]
+  },
+  {
+    "move": "CP06",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 30,
+    "cue": 30,
+    "lock": 30,
+    "active_end": 120,
+    "idle": false,
+    "cast_damage": 51,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 533.4,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 30,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 72,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      }
+    ]
+  },
+  {
+    "move": "CP06",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 0,
+    "cue": 30,
+    "lock": 30,
+    "active_end": 120,
+    "idle": false,
+    "cast_damage": 51,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 533.4,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 30,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 72,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      }
+    ]
+  },
+  {
+    "move": "CP06",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 15,
+    "cue": 30,
+    "lock": 30,
+    "active_end": 120,
+    "idle": false,
+    "cast_damage": 51,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 533.4,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 30,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 72,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      }
+    ]
+  },
+  {
+    "move": "CP06",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 30,
+    "cue": 30,
+    "lock": 30,
+    "active_end": 120,
+    "idle": false,
+    "cast_damage": 51,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 533.4,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 30,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      },
+      {
+        "tick": 72,
+        "hint": "三本の床線から離れる。上段へも退ける"
+      }
+    ]
+  },
+  {
+    "move": "CP07",
+    "mode": "extreme",
+    "offset": 160,
+    "basis": "first",
+    "reaction": 0,
+    "latency": 0,
+    "cue": 0,
+    "lock": 30,
+    "active_end": 138,
+    "idle": true,
+    "cast_damage": 53,
+    "hits": [
+      {
+        "tick": 111,
+        "damage": 53,
+        "x": 526.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 87,
+    "goal": 710,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 30,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 102,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      }
+    ]
+  },
+  {
+    "move": "CP07",
+    "mode": "extreme",
+    "offset": 160,
+    "basis": "first",
+    "reaction": 15,
+    "latency": 0,
+    "cue": 0,
+    "lock": 30,
+    "active_end": 138,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 710,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 30,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 102,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      }
+    ]
+  },
+  {
+    "move": "CP07",
+    "mode": "extreme",
+    "offset": 160,
+    "basis": "first",
+    "reaction": 15,
+    "latency": 15,
+    "cue": 0,
+    "lock": 30,
+    "active_end": 138,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 710,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 30,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 102,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      }
+    ]
+  },
+  {
+    "move": "CP07",
+    "mode": "extreme",
+    "offset": 160,
+    "basis": "first",
+    "reaction": 15,
+    "latency": 30,
+    "cue": 0,
+    "lock": 30,
+    "active_end": 138,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 710,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 30,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 102,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      }
+    ]
+  },
+  {
+    "move": "CP07",
+    "mode": "extreme",
+    "offset": 160,
+    "basis": "first",
+    "reaction": 24,
+    "latency": 0,
+    "cue": 0,
+    "lock": 30,
+    "active_end": 138,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 710,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 30,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 102,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      }
+    ]
+  },
+  {
+    "move": "CP07",
+    "mode": "extreme",
+    "offset": 160,
+    "basis": "first",
+    "reaction": 24,
+    "latency": 15,
+    "cue": 0,
+    "lock": 30,
+    "active_end": 138,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 710,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 30,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 102,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      }
+    ]
+  },
+  {
+    "move": "CP07",
+    "mode": "extreme",
+    "offset": 160,
+    "basis": "first",
+    "reaction": 24,
+    "latency": 30,
+    "cue": 0,
+    "lock": 30,
+    "active_end": 138,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 710,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 30,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 102,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      }
+    ]
+  },
+  {
+    "move": "CP07",
+    "mode": "extreme",
+    "offset": 160,
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 0,
+    "cue": 30,
+    "lock": 30,
+    "active_end": 138,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 710,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 30,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 102,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      }
+    ]
+  },
+  {
+    "move": "CP07",
+    "mode": "extreme",
+    "offset": 160,
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 15,
+    "cue": 30,
+    "lock": 30,
+    "active_end": 138,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 710,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 30,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 102,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      }
+    ]
+  },
+  {
+    "move": "CP07",
+    "mode": "extreme",
+    "offset": 160,
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 30,
+    "cue": 30,
+    "lock": 30,
+    "active_end": 138,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 710,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 30,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 102,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      }
+    ]
+  },
+  {
+    "move": "CP07",
+    "mode": "extreme",
+    "offset": 160,
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 0,
+    "cue": 30,
+    "lock": 30,
+    "active_end": 138,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 710,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 30,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 102,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      }
+    ]
+  },
+  {
+    "move": "CP07",
+    "mode": "extreme",
+    "offset": 160,
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 15,
+    "cue": 30,
+    "lock": 30,
+    "active_end": 138,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 710,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 30,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 102,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      }
+    ]
+  },
+  {
+    "move": "CP07",
+    "mode": "extreme",
+    "offset": 160,
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 30,
+    "cue": 30,
+    "lock": 30,
+    "active_end": 138,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [
+      {
+        "tick": 102,
+        "damage": 53,
+        "x": 589.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 87,
+    "goal": 710,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 30,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      },
+      {
+        "tick": 102,
+        "hint": "氷板の前に破片が散る。背後か射線の外へ"
+      }
+    ]
+  },
+  {
+    "move": "XB05",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "first",
+    "reaction": 0,
+    "latency": 0,
+    "cue": 0,
+    "lock": 18,
+    "active_end": 90,
+    "idle": true,
+    "cast_damage": 53,
+    "hits": [
+      {
+        "tick": 84,
+        "damage": 53,
+        "x": 600.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 87,
+    "goal": 48,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 18,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 84,
+        "hint": "着地の印から離れる"
+      }
+    ]
+  },
+  {
+    "move": "XB05",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "first",
+    "reaction": 15,
+    "latency": 0,
+    "cue": 0,
+    "lock": 18,
+    "active_end": 90,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 48,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 18,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 84,
+        "hint": "着地の印から離れる"
+      }
+    ]
+  },
+  {
+    "move": "XB05",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "first",
+    "reaction": 15,
+    "latency": 15,
+    "cue": 0,
+    "lock": 18,
+    "active_end": 90,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 48,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 18,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 84,
+        "hint": "着地の印から離れる"
+      }
+    ]
+  },
+  {
+    "move": "XB05",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "first",
+    "reaction": 15,
+    "latency": 30,
+    "cue": 0,
+    "lock": 18,
+    "active_end": 90,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 48,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 18,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 84,
+        "hint": "着地の印から離れる"
+      }
+    ]
+  },
+  {
+    "move": "XB05",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "first",
+    "reaction": 24,
+    "latency": 0,
+    "cue": 0,
+    "lock": 18,
+    "active_end": 90,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 48,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 18,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 84,
+        "hint": "着地の印から離れる"
+      }
+    ]
+  },
+  {
+    "move": "XB05",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "first",
+    "reaction": 24,
+    "latency": 15,
+    "cue": 0,
+    "lock": 18,
+    "active_end": 90,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 48,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 18,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 84,
+        "hint": "着地の印から離れる"
+      }
+    ]
+  },
+  {
+    "move": "XB05",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "first",
+    "reaction": 24,
+    "latency": 30,
+    "cue": 0,
+    "lock": 18,
+    "active_end": 90,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 48,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 18,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 84,
+        "hint": "着地の印から離れる"
+      }
+    ]
+  },
+  {
+    "move": "XB05",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 0,
+    "cue": 18,
+    "lock": 18,
+    "active_end": 90,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 48,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 18,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 84,
+        "hint": "着地の印から離れる"
+      }
+    ]
+  },
+  {
+    "move": "XB05",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 15,
+    "cue": 18,
+    "lock": 18,
+    "active_end": 90,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 48,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 18,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 84,
+        "hint": "着地の印から離れる"
+      }
+    ]
+  },
+  {
+    "move": "XB05",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 30,
+    "cue": 18,
+    "lock": 18,
+    "active_end": 90,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [
+      {
+        "tick": 84,
+        "damage": 53,
+        "x": 526.5
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 87,
+    "goal": 48,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 18,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 84,
+        "hint": "着地の印から離れる"
+      }
+    ]
+  },
+  {
+    "move": "XB05",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 0,
+    "cue": 18,
+    "lock": 18,
+    "active_end": 90,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "goal": 48,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 18,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 84,
+        "hint": "着地の印から離れる"
+      }
+    ]
+  },
+  {
+    "move": "XB05",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 15,
+    "cue": 18,
+    "lock": 18,
+    "active_end": 90,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [
+      {
+        "tick": 84,
+        "damage": 53,
+        "x": 505.5
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 87,
+    "goal": 48,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 18,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 84,
+        "hint": "着地の印から離れる"
+      }
+    ]
+  },
+  {
+    "move": "XB05",
+    "mode": "extreme",
+    "offset": 80,
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 30,
+    "cue": 18,
+    "lock": 18,
+    "active_end": 90,
+    "idle": false,
+    "cast_damage": 53,
+    "hits": [
+      {
+        "tick": 84,
+        "damage": 53,
+        "x": 558.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 87,
+    "goal": 48,
+    "hints": [
+      {
+        "tick": 0,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 18,
+        "hint": "着地の印から離れる"
+      },
+      {
+        "tick": 84,
+        "hint": "着地の印から離れる"
+      }
+    ]
+  }
+]

@@ -1,0 +1,695 @@
+[
+  {
+    "start": 132,
+    "reaction": 0,
+    "latency": 0,
+    "route": "stay",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 180,
+        "loss": 10,
+        "kind": "floor",
+        "x": 132.0
+      },
+      {
+        "tick": 240,
+        "loss": 10,
+        "kind": "floor",
+        "x": 132.0
+      }
+    ],
+    "jumps": [],
+    "falls": 0
+  },
+  {
+    "start": 132,
+    "reaction": 15,
+    "latency": 0,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 133,
+        "loss": 18,
+        "kind": "fall",
+        "x": 335.0
+      }
+    ],
+    "jumps": [],
+    "falls": 1
+  },
+  {
+    "start": 132,
+    "reaction": 15,
+    "latency": 15,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 148,
+        "loss": 18,
+        "kind": "fall",
+        "x": 335.0
+      }
+    ],
+    "jumps": [],
+    "falls": 1
+  },
+  {
+    "start": 132,
+    "reaction": 15,
+    "latency": 30,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 163,
+        "loss": 18,
+        "kind": "fall",
+        "x": 335.0
+      }
+    ],
+    "jumps": [],
+    "falls": 1
+  },
+  {
+    "start": 132,
+    "reaction": 24,
+    "latency": 0,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 142,
+        "loss": 18,
+        "kind": "fall",
+        "x": 335.0
+      }
+    ],
+    "jumps": [],
+    "falls": 1
+  },
+  {
+    "start": 132,
+    "reaction": 24,
+    "latency": 15,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 157,
+        "loss": 18,
+        "kind": "fall",
+        "x": 335.0
+      }
+    ],
+    "jumps": [],
+    "falls": 1
+  },
+  {
+    "start": 132,
+    "reaction": 24,
+    "latency": 30,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 172,
+        "loss": 18,
+        "kind": "fall",
+        "x": 335.0
+      }
+    ],
+    "jumps": [],
+    "falls": 1
+  },
+  {
+    "start": 132,
+    "reaction": 15,
+    "latency": 0,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      98
+    ],
+    "falls": 0
+  },
+  {
+    "start": 132,
+    "reaction": 15,
+    "latency": 15,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      113
+    ],
+    "falls": 0
+  },
+  {
+    "start": 132,
+    "reaction": 15,
+    "latency": 30,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      128
+    ],
+    "falls": 0
+  },
+  {
+    "start": 132,
+    "reaction": 24,
+    "latency": 0,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      107
+    ],
+    "falls": 0
+  },
+  {
+    "start": 132,
+    "reaction": 24,
+    "latency": 15,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      122
+    ],
+    "falls": 0
+  },
+  {
+    "start": 132,
+    "reaction": 24,
+    "latency": 30,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      137
+    ],
+    "falls": 0
+  },
+  {
+    "start": 436,
+    "reaction": 0,
+    "latency": 0,
+    "route": "stay",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 180,
+        "loss": 10,
+        "kind": "floor",
+        "x": 436.0
+      },
+      {
+        "tick": 240,
+        "loss": 10,
+        "kind": "floor",
+        "x": 436.0
+      }
+    ],
+    "jumps": [],
+    "falls": 0
+  },
+  {
+    "start": 436,
+    "reaction": 15,
+    "latency": 0,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 133,
+        "loss": 18,
+        "kind": "fall",
+        "x": 233.0
+      }
+    ],
+    "jumps": [],
+    "falls": 1
+  },
+  {
+    "start": 436,
+    "reaction": 15,
+    "latency": 15,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 148,
+        "loss": 18,
+        "kind": "fall",
+        "x": 233.0
+      }
+    ],
+    "jumps": [],
+    "falls": 1
+  },
+  {
+    "start": 436,
+    "reaction": 15,
+    "latency": 30,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 163,
+        "loss": 18,
+        "kind": "fall",
+        "x": 233.0
+      }
+    ],
+    "jumps": [],
+    "falls": 1
+  },
+  {
+    "start": 436,
+    "reaction": 24,
+    "latency": 0,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 142,
+        "loss": 18,
+        "kind": "fall",
+        "x": 233.0
+      }
+    ],
+    "jumps": [],
+    "falls": 1
+  },
+  {
+    "start": 436,
+    "reaction": 24,
+    "latency": 15,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 157,
+        "loss": 18,
+        "kind": "fall",
+        "x": 233.0
+      }
+    ],
+    "jumps": [],
+    "falls": 1
+  },
+  {
+    "start": 436,
+    "reaction": 24,
+    "latency": 30,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 172,
+        "loss": 18,
+        "kind": "fall",
+        "x": 233.0
+      }
+    ],
+    "jumps": [],
+    "falls": 1
+  },
+  {
+    "start": 436,
+    "reaction": 15,
+    "latency": 0,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      98
+    ],
+    "falls": 0
+  },
+  {
+    "start": 436,
+    "reaction": 15,
+    "latency": 15,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      113
+    ],
+    "falls": 0
+  },
+  {
+    "start": 436,
+    "reaction": 15,
+    "latency": 30,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      128
+    ],
+    "falls": 0
+  },
+  {
+    "start": 436,
+    "reaction": 24,
+    "latency": 0,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      107
+    ],
+    "falls": 0
+  },
+  {
+    "start": 436,
+    "reaction": 24,
+    "latency": 15,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      122
+    ],
+    "falls": 0
+  },
+  {
+    "start": 436,
+    "reaction": 24,
+    "latency": 30,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      137
+    ],
+    "falls": 0
+  },
+  {
+    "start": 740,
+    "reaction": 0,
+    "latency": 0,
+    "route": "stay",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 180,
+        "loss": 10,
+        "kind": "floor",
+        "x": 740.0
+      },
+      {
+        "tick": 240,
+        "loss": 10,
+        "kind": "floor",
+        "x": 740.0
+      }
+    ],
+    "jumps": [],
+    "falls": 0
+  },
+  {
+    "start": 740,
+    "reaction": 15,
+    "latency": 0,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 133,
+        "loss": 18,
+        "kind": "fall",
+        "x": 537.0
+      },
+      {
+        "tick": 220,
+        "loss": 18,
+        "kind": "fall",
+        "x": 232.5
+      }
+    ],
+    "jumps": [],
+    "falls": 2
+  },
+  {
+    "start": 740,
+    "reaction": 15,
+    "latency": 15,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 148,
+        "loss": 18,
+        "kind": "fall",
+        "x": 537.0
+      },
+      {
+        "tick": 235,
+        "loss": 18,
+        "kind": "fall",
+        "x": 232.5
+      }
+    ],
+    "jumps": [],
+    "falls": 2
+  },
+  {
+    "start": 740,
+    "reaction": 15,
+    "latency": 30,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 163,
+        "loss": 18,
+        "kind": "fall",
+        "x": 537.0
+      }
+    ],
+    "jumps": [],
+    "falls": 1
+  },
+  {
+    "start": 740,
+    "reaction": 24,
+    "latency": 0,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 142,
+        "loss": 18,
+        "kind": "fall",
+        "x": 537.0
+      },
+      {
+        "tick": 229,
+        "loss": 18,
+        "kind": "fall",
+        "x": 232.5
+      }
+    ],
+    "jumps": [],
+    "falls": 2
+  },
+  {
+    "start": 740,
+    "reaction": 24,
+    "latency": 15,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 157,
+        "loss": 18,
+        "kind": "fall",
+        "x": 537.0
+      }
+    ],
+    "jumps": [],
+    "falls": 1
+  },
+  {
+    "start": 740,
+    "reaction": 24,
+    "latency": 30,
+    "route": "walk",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [
+      {
+        "tick": 172,
+        "loss": 18,
+        "kind": "fall",
+        "x": 537.0
+      }
+    ],
+    "jumps": [],
+    "falls": 1
+  },
+  {
+    "start": 740,
+    "reaction": 15,
+    "latency": 0,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      98,
+      184
+    ],
+    "falls": 0
+  },
+  {
+    "start": 740,
+    "reaction": 15,
+    "latency": 15,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      113,
+      199
+    ],
+    "falls": 0
+  },
+  {
+    "start": 740,
+    "reaction": 15,
+    "latency": 30,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      128,
+      214
+    ],
+    "falls": 0
+  },
+  {
+    "start": 740,
+    "reaction": 24,
+    "latency": 0,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      107,
+      193
+    ],
+    "falls": 0
+  },
+  {
+    "start": 740,
+    "reaction": 24,
+    "latency": 15,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      122,
+      208
+    ],
+    "falls": 0
+  },
+  {
+    "start": 740,
+    "reaction": 24,
+    "latency": 30,
+    "route": "jump",
+    "safe_labels": 2,
+    "cue": 60,
+    "floor_activation": 180,
+    "hits": [],
+    "jumps": [
+      137,
+      223
+    ],
+    "falls": 0
+  }
+]
