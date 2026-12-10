@@ -1,0 +1,2294 @@
+{
+  "before": {
+    "outcomes": {
+      "win": 12,
+      "loss": 12
+    },
+    "allMedianSecondsByOutcome": {
+      "win": 181.8,
+      "loss": 170.2
+    },
+    "winsPast480": 0,
+    "hitsAtCommonTime": {
+      "TS04": 86,
+      "TS05": 85,
+      "TS06": 39,
+      "TS09": 17,
+      "TS08": 14,
+      "TS02": 8
+    }
+  },
+  "after": {
+    "outcomes": {
+      "win": 5,
+      "loss": 19
+    },
+    "allMedianSecondsByOutcome": {
+      "win": 115.0,
+      "loss": 217.9
+    },
+    "winsPast480": 0,
+    "hitsAtCommonTime": {
+      "TS06": 73,
+      "TS04": 113,
+      "TS05": 53,
+      "TS08": 11,
+      "TS09": 3,
+      "TS02": 8
+    }
+  },
+  "conditions": [
+    {
+      "reaction": 15,
+      "lag": 0,
+      "pairs": [
+        {
+          "seed": 229758416,
+          "outlinesRead": 9,
+          "commonSeconds": 114.7,
+          "before": {
+            "outcome": "win",
+            "seconds": 141.1,
+            "bossHp": 0,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": null,
+            "hits": {},
+            "outgoingDpsBySkill": {
+              "1/skill2": 91.552,
+              "1/skill1": 94.401,
+              "1/normal": 56.697,
+              "2/beidou:normal": 108.965,
+              "2/beidou:skill4": 21.311,
+              "2/beidou:skill2": 44.904,
+              "1/reaction:swirl": 7.399
+            }
+          },
+          "after": {
+            "outcome": "win",
+            "seconds": 114.7,
+            "bossHp": 0,
+            "actorHp": [
+              379,
+              390
+            ],
+            "lastDamageFrom": null,
+            "hits": {
+              "TS06": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 98.065,
+              "1/skill1": 102.476,
+              "1/normal": 44.638,
+              "2/beidou:normal": 172.589,
+              "2/beidou:skill4": 28.753,
+              "2/beidou:skill2": 64.446,
+              "1/reaction:swirl": 12.136
+            }
+          },
+          "commonBefore": {
+            "hits": {},
+            "outgoingDpsBySkill": {
+              "1/skill2": 95.466,
+              "1/skill1": 107.027,
+              "1/normal": 55.798,
+              "2/beidou:normal": 91.578,
+              "2/beidou:skill4": 16.914,
+              "2/beidou:skill2": 41.43,
+              "1/reaction:swirl": 7.585
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS06": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 98.065,
+              "1/skill1": 102.476,
+              "1/normal": 44.638,
+              "2/beidou:normal": 172.589,
+              "2/beidou:skill4": 28.753,
+              "2/beidou:skill2": 64.446,
+              "1/reaction:swirl": 12.136
+            }
+          }
+        },
+        {
+          "seed": 687859569,
+          "outlinesRead": 9,
+          "commonSeconds": 115.05,
+          "before": {
+            "outcome": "win",
+            "seconds": 140.3,
+            "bossHp": 0,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": null,
+            "hits": {},
+            "outgoingDpsBySkill": {
+              "1/skill2": 92.074,
+              "1/skill1": 94.939,
+              "1/normal": 58.161,
+              "2/beidou:normal": 108.703,
+              "2/beidou:skill4": 20.741,
+              "2/beidou:skill2": 45.16,
+              "1/reaction:swirl": 7.441
+            }
+          },
+          "after": {
+            "outcome": "win",
+            "seconds": 115.05,
+            "bossHp": 0,
+            "actorHp": [
+              379,
+              390
+            ],
+            "lastDamageFrom": null,
+            "hits": {
+              "TS06": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 99.991,
+              "1/skill1": 99.105,
+              "1/normal": 45.198,
+              "2/beidou:normal": 172.064,
+              "2/beidou:skill4": 28.805,
+              "2/beidou:skill2": 64.25,
+              "1/reaction:swirl": 12.099
+            }
+          },
+          "commonBefore": {
+            "hits": {},
+            "outgoingDpsBySkill": {
+              "1/skill2": 94.637,
+              "1/skill1": 105.172,
+              "1/normal": 56.323,
+              "2/beidou:normal": 91.299,
+              "2/beidou:skill4": 16.862,
+              "2/beidou:skill2": 41.304,
+              "1/reaction:swirl": 7.562
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS06": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 99.991,
+              "1/skill1": 99.105,
+              "1/normal": 45.198,
+              "2/beidou:normal": 172.064,
+              "2/beidou:skill4": 28.805,
+              "2/beidou:skill2": 64.25,
+              "1/reaction:swirl": 12.099
+            }
+          }
+        },
+        {
+          "seed": 922849643,
+          "outlinesRead": 9,
+          "commonSeconds": 115.0,
+          "before": {
+            "outcome": "win",
+            "seconds": 140.3,
+            "bossHp": 0,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": null,
+            "hits": {},
+            "outgoingDpsBySkill": {
+              "1/skill2": 95.167,
+              "1/skill1": 91.803,
+              "1/normal": 58.161,
+              "2/beidou:normal": 108.703,
+              "2/beidou:skill4": 20.741,
+              "2/beidou:skill2": 45.16,
+              "1/reaction:swirl": 7.441
+            }
+          },
+          "after": {
+            "outcome": "win",
+            "seconds": 115.0,
+            "bossHp": 0,
+            "actorHp": [
+              379,
+              390
+            ],
+            "lastDamageFrom": null,
+            "hits": {
+              "TS06": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 98.783,
+              "1/skill1": 99.148,
+              "1/normal": 46.609,
+              "2/beidou:normal": 172.139,
+              "2/beidou:skill4": 28.678,
+              "2/beidou:skill2": 64.278,
+              "1/reaction:swirl": 12.104
+            }
+          },
+          "commonBefore": {
+            "hits": {},
+            "outgoingDpsBySkill": {
+              "1/skill2": 96.835,
+              "1/skill1": 102.922,
+              "1/normal": 56.348,
+              "2/beidou:normal": 91.339,
+              "2/beidou:skill4": 16.87,
+              "2/beidou:skill2": 41.322,
+              "1/reaction:swirl": 7.565
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS06": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 98.783,
+              "1/skill1": 99.148,
+              "1/normal": 46.609,
+              "2/beidou:normal": 172.139,
+              "2/beidou:skill4": 28.678,
+              "2/beidou:skill2": 64.278,
+              "1/reaction:swirl": 12.104
+            }
+          }
+        },
+        {
+          "seed": 1025407742,
+          "outlinesRead": 9,
+          "commonSeconds": 114.6,
+          "before": {
+            "outcome": "win",
+            "seconds": 140.3,
+            "bossHp": 0,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": null,
+            "hits": {},
+            "outgoingDpsBySkill": {
+              "1/skill2": 95.167,
+              "1/skill1": 90.549,
+              "1/normal": 59.872,
+              "2/beidou:normal": 108.703,
+              "2/beidou:skill4": 20.741,
+              "2/beidou:skill2": 45.16,
+              "1/reaction:swirl": 7.441
+            }
+          },
+          "after": {
+            "outcome": "win",
+            "seconds": 114.6,
+            "bossHp": 0,
+            "actorHp": [
+              379,
+              390
+            ],
+            "lastDamageFrom": null,
+            "hits": {
+              "TS06": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 99.86,
+              "1/skill1": 97.19,
+              "1/normal": 48.866,
+              "2/beidou:normal": 172.216,
+              "2/beidou:skill4": 28.778,
+              "2/beidou:skill2": 64.503,
+              "1/reaction:swirl": 12.147
+            }
+          },
+          "commonBefore": {
+            "hits": {},
+            "outgoingDpsBySkill": {
+              "1/skill2": 98.796,
+              "1/skill1": 101.745,
+              "1/normal": 58.639,
+              "2/beidou:normal": 91.658,
+              "2/beidou:skill4": 16.928,
+              "2/beidou:skill2": 41.466,
+              "1/reaction:swirl": 7.592
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS06": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 99.86,
+              "1/skill1": 97.19,
+              "1/normal": 48.866,
+              "2/beidou:normal": 172.216,
+              "2/beidou:skill4": 28.778,
+              "2/beidou:skill2": 64.503,
+              "1/reaction:swirl": 12.147
+            }
+          }
+        }
+      ],
+      "before": {
+        "outcomes": {
+          "win": 4
+        },
+        "allMedianSecondsByOutcome": {
+          "win": 140.3
+        },
+        "winsPast480": 0,
+        "hitsAtCommonTime": {}
+      },
+      "after": {
+        "outcomes": {
+          "win": 4
+        },
+        "allMedianSecondsByOutcome": {
+          "win": 114.85
+        },
+        "winsPast480": 0,
+        "hitsAtCommonTime": {
+          "TS06": 4
+        }
+      }
+    },
+    {
+      "reaction": 15,
+      "lag": 15,
+      "pairs": [
+        {
+          "seed": 229758416,
+          "outlinesRead": 30,
+          "commonSeconds": 266.85,
+          "before": {
+            "outcome": "win",
+            "seconds": 266.85,
+            "bossHp": 0,
+            "actorHp": [
+              0,
+              94
+            ],
+            "lastDamageFrom": null,
+            "hits": {
+              "TS04": 1,
+              "TS05": 3,
+              "TS06": 1,
+              "TS09": 4,
+              "TS08": 4
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 56.942,
+              "1/skill1": 42.398,
+              "1/normal": 16.189,
+              "2/beidou:normal": 62.829,
+              "2/beidou:skill4": 9.088,
+              "2/beidou:skill2": 34.139,
+              "1/reaction:swirl": 3.26
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 355.75,
+            "bossHp": 5661,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS09",
+            "hits": {
+              "TS04": 3,
+              "TS06": 4,
+              "TS05": 1,
+              "TS08": 4,
+              "TS09": 4
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 51.185,
+              "1/skill1": 27.154,
+              "1/normal": 10.344,
+              "2/beidou:normal": 36.908,
+              "2/beidou:skill4": 4.908,
+              "2/beidou:skill2": 20.779,
+              "1/reaction:swirl": 1.467
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS04": 1,
+              "TS05": 3,
+              "TS06": 1,
+              "TS09": 4,
+              "TS08": 4
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 56.942,
+              "1/skill1": 42.398,
+              "1/normal": 16.189,
+              "2/beidou:normal": 62.829,
+              "2/beidou:skill4": 9.088,
+              "2/beidou:skill2": 34.139,
+              "1/reaction:swirl": 3.26
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS04": 3,
+              "TS06": 4,
+              "TS05": 1,
+              "TS08": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 68.237,
+              "1/skill1": 36.2,
+              "1/normal": 13.791,
+              "2/beidou:normal": 43.905,
+              "2/beidou:skill4": 6.543,
+              "2/beidou:skill2": 19.786,
+              "1/reaction:swirl": 1.956
+            }
+          }
+        },
+        {
+          "seed": 687859569,
+          "outlinesRead": 30,
+          "commonSeconds": 266.85,
+          "before": {
+            "outcome": "win",
+            "seconds": 266.85,
+            "bossHp": 0,
+            "actorHp": [
+              0,
+              94
+            ],
+            "lastDamageFrom": null,
+            "hits": {
+              "TS04": 1,
+              "TS05": 3,
+              "TS06": 1,
+              "TS09": 4,
+              "TS08": 4
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 56.477,
+              "1/skill1": 43.058,
+              "1/normal": 15.889,
+              "2/beidou:normal": 62.829,
+              "2/beidou:skill4": 9.088,
+              "2/beidou:skill2": 34.244,
+              "1/reaction:swirl": 3.26
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 355.75,
+            "bossHp": 5671,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS09",
+            "hits": {
+              "TS04": 3,
+              "TS06": 4,
+              "TS05": 1,
+              "TS08": 4,
+              "TS09": 4
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 51.359,
+              "1/skill1": 27.401,
+              "1/normal": 9.895,
+              "2/beidou:normal": 36.908,
+              "2/beidou:skill4": 4.908,
+              "2/beidou:skill2": 20.779,
+              "1/reaction:swirl": 1.467
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS04": 1,
+              "TS05": 3,
+              "TS06": 1,
+              "TS09": 4,
+              "TS08": 4
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 56.477,
+              "1/skill1": 43.058,
+              "1/normal": 15.889,
+              "2/beidou:normal": 62.829,
+              "2/beidou:skill4": 9.088,
+              "2/beidou:skill2": 34.244,
+              "1/reaction:swirl": 3.26
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS04": 3,
+              "TS06": 4,
+              "TS05": 1,
+              "TS08": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 68.469,
+              "1/skill1": 36.53,
+              "1/normal": 13.191,
+              "2/beidou:normal": 43.905,
+              "2/beidou:skill4": 6.543,
+              "2/beidou:skill2": 19.786,
+              "1/reaction:swirl": 1.956
+            }
+          }
+        },
+        {
+          "seed": 922849643,
+          "outlinesRead": 30,
+          "commonSeconds": 256.85,
+          "before": {
+            "outcome": "win",
+            "seconds": 256.85,
+            "bossHp": 0,
+            "actorHp": [
+              0,
+              152
+            ],
+            "lastDamageFrom": null,
+            "hits": {
+              "TS04": 1,
+              "TS05": 3,
+              "TS06": 1,
+              "TS09": 4,
+              "TS08": 3
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 59.159,
+              "1/skill1": 44.049,
+              "1/normal": 17.442,
+              "2/beidou:normal": 65.275,
+              "2/beidou:skill4": 9.441,
+              "2/beidou:skill2": 34.433,
+              "1/reaction:swirl": 3.387
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 355.75,
+            "bossHp": 5395,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS09",
+            "hits": {
+              "TS04": 3,
+              "TS06": 4,
+              "TS05": 1,
+              "TS08": 4,
+              "TS09": 4
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 51.708,
+              "1/skill1": 27.154,
+              "1/normal": 10.569,
+              "2/beidou:normal": 36.908,
+              "2/beidou:skill4": 4.908,
+              "2/beidou:skill2": 20.779,
+              "1/reaction:swirl": 1.467
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS04": 1,
+              "TS05": 3,
+              "TS06": 1,
+              "TS09": 4,
+              "TS08": 3
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 59.159,
+              "1/skill1": 44.049,
+              "1/normal": 17.442,
+              "2/beidou:normal": 65.275,
+              "2/beidou:skill4": 9.441,
+              "2/beidou:skill2": 34.433,
+              "1/reaction:swirl": 3.387
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS04": 3,
+              "TS06": 4,
+              "TS05": 1,
+              "TS08": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 71.618,
+              "1/skill1": 37.609,
+              "1/normal": 14.639,
+              "2/beidou:normal": 45.614,
+              "2/beidou:skill4": 6.798,
+              "2/beidou:skill2": 20.557,
+              "1/reaction:swirl": 2.032
+            }
+          }
+        },
+        {
+          "seed": 1025407742,
+          "outlinesRead": 27,
+          "commonSeconds": 256.7,
+          "before": {
+            "outcome": "win",
+            "seconds": 256.7,
+            "bossHp": 0,
+            "actorHp": [
+              0,
+              152
+            ],
+            "lastDamageFrom": null,
+            "hits": {
+              "TS04": 1,
+              "TS05": 3,
+              "TS06": 1,
+              "TS09": 4,
+              "TS08": 3
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 58.469,
+              "1/skill1": 45.446,
+              "1/normal": 17.764,
+              "2/beidou:normal": 65.314,
+              "2/beidou:skill4": 9.447,
+              "2/beidou:skill2": 33.907,
+              "1/reaction:swirl": 3.389
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 303.65,
+            "bossHp": 11581,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS09",
+            "hits": {
+              "TS04": 3,
+              "TS06": 4,
+              "TS05": 1,
+              "TS09": 5,
+              "TS08": 3
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 49.224,
+              "1/skill1": 29.824,
+              "1/normal": 15.017,
+              "2/beidou:normal": 35.923,
+              "2/beidou:skill4": 5.431,
+              "2/beidou:skill2": 22.605,
+              "1/reaction:swirl": 1.433
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS04": 1,
+              "TS05": 3,
+              "TS06": 1,
+              "TS09": 4,
+              "TS08": 3
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 58.469,
+              "1/skill1": 45.446,
+              "1/normal": 17.764,
+              "2/beidou:normal": 65.314,
+              "2/beidou:skill4": 9.447,
+              "2/beidou:skill2": 33.907,
+              "1/reaction:swirl": 3.389
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS04": 3,
+              "TS06": 4,
+              "TS05": 1,
+              "TS09": 3,
+              "TS08": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 58.228,
+              "1/skill1": 35.279,
+              "1/normal": 17.764,
+              "2/beidou:normal": 39.346,
+              "2/beidou:skill4": 6.424,
+              "2/beidou:skill2": 20.569,
+              "1/reaction:swirl": 1.695
+            }
+          }
+        }
+      ],
+      "before": {
+        "outcomes": {
+          "win": 4
+        },
+        "allMedianSecondsByOutcome": {
+          "win": 261.85
+        },
+        "winsPast480": 0,
+        "hitsAtCommonTime": {
+          "TS04": 4,
+          "TS05": 12,
+          "TS06": 4,
+          "TS09": 16,
+          "TS08": 14
+        }
+      },
+      "after": {
+        "outcomes": {
+          "loss": 4
+        },
+        "allMedianSecondsByOutcome": {
+          "loss": 355.75
+        },
+        "winsPast480": 0,
+        "hitsAtCommonTime": {
+          "TS04": 12,
+          "TS06": 16,
+          "TS05": 4,
+          "TS08": 8,
+          "TS09": 3
+        }
+      }
+    },
+    {
+      "reaction": 15,
+      "lag": 30,
+      "pairs": [
+        {
+          "seed": 229758416,
+          "outlinesRead": 21,
+          "commonSeconds": 203.8,
+          "before": {
+            "outcome": "loss",
+            "seconds": 207.75,
+            "bossHp": 27348,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS05",
+            "hits": {
+              "TS02": 1,
+              "TS05": 9,
+              "TS04": 7
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 39.981,
+              "2/beidou:skill4": 11.206,
+              "1/skill1": 18.012,
+              "1/normal": 15.403,
+              "2/beidou:normal": 50.561,
+              "2/beidou:skill2": 20.332,
+              "1/reaction:swirl": 1.675
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 203.8,
+            "bossHp": 33386,
+            "actorHp": [
+              0,
+              0
+            ],
+            "lastDamageFrom": "TS04",
+            "hits": {
+              "TS02": 1,
+              "TS05": 4,
+              "TS06": 5,
+              "TS04": 6
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 26.869,
+              "2/beidou:skill4": 12.851,
+              "1/skill1": 20.922,
+              "1/normal": 9.421,
+              "2/beidou:normal": 37.664,
+              "2/beidou:skill2": 20.726,
+              "1/reaction:swirl": 2.134
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS02": 1,
+              "TS05": 7,
+              "TS04": 6
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 40.756,
+              "2/beidou:skill4": 11.423,
+              "1/skill1": 18.361,
+              "1/normal": 15.702,
+              "2/beidou:normal": 50.55,
+              "2/beidou:skill2": 20.726,
+              "1/reaction:swirl": 1.708
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS02": 1,
+              "TS05": 4,
+              "TS06": 5,
+              "TS04": 6
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 26.869,
+              "2/beidou:skill4": 12.851,
+              "1/skill1": 20.922,
+              "1/normal": 9.421,
+              "2/beidou:normal": 37.664,
+              "2/beidou:skill2": 20.726,
+              "1/reaction:swirl": 2.134
+            }
+          }
+        },
+        {
+          "seed": 687859569,
+          "outlinesRead": 21,
+          "commonSeconds": 203.8,
+          "before": {
+            "outcome": "loss",
+            "seconds": 207.75,
+            "bossHp": 27286,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS05",
+            "hits": {
+              "TS02": 1,
+              "TS05": 9,
+              "TS04": 7
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 39.085,
+              "2/beidou:skill4": 11.206,
+              "1/skill1": 18.436,
+              "1/normal": 16.173,
+              "2/beidou:normal": 50.561,
+              "2/beidou:skill2": 20.332,
+              "1/reaction:swirl": 1.675
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 203.8,
+            "bossHp": 33192,
+            "actorHp": [
+              0,
+              0
+            ],
+            "lastDamageFrom": "TS04",
+            "hits": {
+              "TS02": 1,
+              "TS05": 4,
+              "TS06": 5,
+              "TS04": 6
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 26.565,
+              "2/beidou:skill4": 12.851,
+              "1/skill1": 21.786,
+              "1/normal": 9.814,
+              "2/beidou:normal": 37.664,
+              "2/beidou:skill2": 20.726,
+              "1/reaction:swirl": 2.134
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS02": 1,
+              "TS05": 7,
+              "TS04": 6
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 39.843,
+              "2/beidou:skill4": 11.423,
+              "1/skill1": 18.793,
+              "1/normal": 16.487,
+              "2/beidou:normal": 50.55,
+              "2/beidou:skill2": 20.726,
+              "1/reaction:swirl": 1.708
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS02": 1,
+              "TS05": 4,
+              "TS06": 5,
+              "TS04": 6
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 26.565,
+              "2/beidou:skill4": 12.851,
+              "1/skill1": 21.786,
+              "1/normal": 9.814,
+              "2/beidou:normal": 37.664,
+              "2/beidou:skill2": 20.726,
+              "1/reaction:swirl": 2.134
+            }
+          }
+        },
+        {
+          "seed": 922849643,
+          "outlinesRead": 27,
+          "commonSeconds": 232.25,
+          "before": {
+            "outcome": "loss",
+            "seconds": 257.9,
+            "bossHp": 29254,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS04",
+            "hits": {
+              "TS02": 1,
+              "TS05": 4,
+              "TS06": 3,
+              "TS04": 9
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 27.67,
+              "2/beidou:skill4": 10.155,
+              "1/skill1": 10.12,
+              "1/normal": 4.963,
+              "2/beidou:normal": 40.729,
+              "2/beidou:skill2": 24.568,
+              "1/reaction:swirl": 1.012
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 232.25,
+            "bossHp": 24909,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS04",
+            "hits": {
+              "TS02": 1,
+              "TS05": 5,
+              "TS04": 9,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 34.695,
+              "2/beidou:skill4": 9.188,
+              "1/skill1": 19.117,
+              "1/normal": 14.123,
+              "2/beidou:normal": 47.836,
+              "2/beidou:skill2": 25.008,
+              "1/reaction:swirl": 1.124
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS02": 1,
+              "TS05": 4,
+              "TS06": 3,
+              "TS04": 7
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 30.726,
+              "2/beidou:skill4": 11.277,
+              "1/skill1": 11.238,
+              "1/normal": 5.511,
+              "2/beidou:normal": 45.227,
+              "2/beidou:skill2": 22.734,
+              "1/reaction:swirl": 1.124
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS02": 1,
+              "TS05": 5,
+              "TS04": 9,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 34.695,
+              "2/beidou:skill4": 9.188,
+              "1/skill1": 19.117,
+              "1/normal": 14.123,
+              "2/beidou:normal": 47.836,
+              "2/beidou:skill2": 25.008,
+              "1/reaction:swirl": 1.124
+            }
+          }
+        },
+        {
+          "seed": 1025407742,
+          "outlinesRead": 21,
+          "commonSeconds": 203.8,
+          "before": {
+            "outcome": "loss",
+            "seconds": 207.75,
+            "bossHp": 26684,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS05",
+            "hits": {
+              "TS02": 1,
+              "TS05": 9,
+              "TS04": 7
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 39.981,
+              "2/beidou:skill4": 11.206,
+              "1/skill1": 19.283,
+              "1/normal": 17.329,
+              "2/beidou:normal": 50.561,
+              "2/beidou:skill2": 20.332,
+              "1/reaction:swirl": 1.675
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 203.8,
+            "bossHp": 32908,
+            "actorHp": [
+              0,
+              0
+            ],
+            "lastDamageFrom": "TS04",
+            "hits": {
+              "TS02": 1,
+              "TS05": 4,
+              "TS06": 5,
+              "TS04": 6
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 27.174,
+              "2/beidou:skill4": 12.851,
+              "1/skill1": 21.786,
+              "1/normal": 10.599,
+              "2/beidou:normal": 37.664,
+              "2/beidou:skill2": 20.726,
+              "1/reaction:swirl": 2.134
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS02": 1,
+              "TS05": 7,
+              "TS04": 6
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 40.756,
+              "2/beidou:skill4": 11.423,
+              "1/skill1": 19.657,
+              "1/normal": 17.664,
+              "2/beidou:normal": 50.55,
+              "2/beidou:skill2": 20.726,
+              "1/reaction:swirl": 1.708
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS02": 1,
+              "TS05": 4,
+              "TS06": 5,
+              "TS04": 6
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 27.174,
+              "2/beidou:skill4": 12.851,
+              "1/skill1": 21.786,
+              "1/normal": 10.599,
+              "2/beidou:normal": 37.664,
+              "2/beidou:skill2": 20.726,
+              "1/reaction:swirl": 2.134
+            }
+          }
+        }
+      ],
+      "before": {
+        "outcomes": {
+          "loss": 4
+        },
+        "allMedianSecondsByOutcome": {
+          "loss": 207.75
+        },
+        "winsPast480": 0,
+        "hitsAtCommonTime": {
+          "TS02": 4,
+          "TS05": 25,
+          "TS04": 25,
+          "TS06": 3
+        }
+      },
+      "after": {
+        "outcomes": {
+          "loss": 4
+        },
+        "allMedianSecondsByOutcome": {
+          "loss": 203.8
+        },
+        "winsPast480": 0,
+        "hitsAtCommonTime": {
+          "TS02": 4,
+          "TS05": 17,
+          "TS06": 17,
+          "TS04": 27
+        }
+      }
+    },
+    {
+      "reaction": 24,
+      "lag": 0,
+      "pairs": [
+        {
+          "seed": 229758416,
+          "outlinesRead": 27,
+          "commonSeconds": 181.8,
+          "before": {
+            "outcome": "win",
+            "seconds": 181.8,
+            "bossHp": 0,
+            "actorHp": [
+              189,
+              390
+            ],
+            "lastDamageFrom": null,
+            "hits": {
+              "TS06": 4,
+              "TS05": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 72.415,
+              "1/skill1": 71.331,
+              "1/normal": 22.002,
+              "2/beidou:normal": 103.333,
+              "2/beidou:skill4": 18.674,
+              "2/beidou:skill2": 34.851,
+              "1/reaction:swirl": 7.178
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 547.75,
+            "bossHp": 2310,
+            "actorHp": [
+              0,
+              0
+            ],
+            "lastDamageFrom": "TS09",
+            "hits": {
+              "TS06": 6,
+              "TS04": 3,
+              "TS08": 1,
+              "TS09": 6
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 24.374,
+              "1/skill1": 19.381,
+              "1/normal": 5.404,
+              "2/beidou:normal": 23.971,
+              "2/beidou:skill4": 2.479,
+              "2/beidou:skill2": 28.918,
+              "1/reaction:swirl": 0.794
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS06": 4,
+              "TS05": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 72.415,
+              "1/skill1": 71.331,
+              "1/normal": 22.002,
+              "2/beidou:normal": 103.333,
+              "2/beidou:skill4": 18.674,
+              "2/beidou:skill2": 34.851,
+              "1/reaction:swirl": 7.178
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS06": 6,
+              "TS04": 3,
+              "TS08": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 73.438,
+              "1/skill1": 58.394,
+              "1/normal": 16.282,
+              "2/beidou:normal": 41.111,
+              "2/beidou:skill4": 7.47,
+              "2/beidou:skill2": 20.33,
+              "1/reaction:swirl": 2.393
+            }
+          }
+        },
+        {
+          "seed": 687859569,
+          "outlinesRead": 27,
+          "commonSeconds": 181.8,
+          "before": {
+            "outcome": "win",
+            "seconds": 181.8,
+            "bossHp": 0,
+            "actorHp": [
+              189,
+              390
+            ],
+            "lastDamageFrom": null,
+            "hits": {
+              "TS06": 4,
+              "TS05": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 72.415,
+              "1/skill1": 71.331,
+              "1/normal": 21.562,
+              "2/beidou:normal": 103.333,
+              "2/beidou:skill4": 18.674,
+              "2/beidou:skill2": 34.851,
+              "1/reaction:swirl": 7.178
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 547.75,
+            "bossHp": 2390,
+            "actorHp": [
+              0,
+              0
+            ],
+            "lastDamageFrom": "TS09",
+            "hits": {
+              "TS06": 6,
+              "TS04": 3,
+              "TS08": 1,
+              "TS09": 6
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 23.921,
+              "1/skill1": 19.542,
+              "1/normal": 5.55,
+              "2/beidou:normal": 23.971,
+              "2/beidou:skill4": 2.479,
+              "2/beidou:skill2": 28.918,
+              "1/reaction:swirl": 0.794
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS06": 4,
+              "TS05": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 72.415,
+              "1/skill1": 71.331,
+              "1/normal": 21.562,
+              "2/beidou:normal": 103.333,
+              "2/beidou:skill4": 18.674,
+              "2/beidou:skill2": 34.851,
+              "1/reaction:swirl": 7.178
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS06": 6,
+              "TS04": 3,
+              "TS08": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 72.074,
+              "1/skill1": 58.878,
+              "1/normal": 16.722,
+              "2/beidou:normal": 41.111,
+              "2/beidou:skill4": 7.47,
+              "2/beidou:skill2": 20.33,
+              "1/reaction:swirl": 2.393
+            }
+          }
+        },
+        {
+          "seed": 922849643,
+          "outlinesRead": 27,
+          "commonSeconds": 181.8,
+          "before": {
+            "outcome": "win",
+            "seconds": 181.8,
+            "bossHp": 0,
+            "actorHp": [
+              189,
+              390
+            ],
+            "lastDamageFrom": null,
+            "hits": {
+              "TS06": 4,
+              "TS05": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 71.733,
+              "1/skill1": 71.331,
+              "1/normal": 22.442,
+              "2/beidou:normal": 103.333,
+              "2/beidou:skill4": 18.674,
+              "2/beidou:skill2": 34.851,
+              "1/reaction:swirl": 7.178
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 547.75,
+            "bossHp": 2330,
+            "actorHp": [
+              0,
+              0
+            ],
+            "lastDamageFrom": "TS09",
+            "hits": {
+              "TS06": 6,
+              "TS04": 3,
+              "TS08": 1,
+              "TS09": 6
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 23.695,
+              "1/skill1": 20.024,
+              "1/normal": 5.404,
+              "2/beidou:normal": 23.971,
+              "2/beidou:skill4": 2.479,
+              "2/beidou:skill2": 28.918,
+              "1/reaction:swirl": 0.794
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS06": 4,
+              "TS05": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 71.733,
+              "1/skill1": 71.331,
+              "1/normal": 22.442,
+              "2/beidou:normal": 103.333,
+              "2/beidou:skill4": 18.674,
+              "2/beidou:skill2": 34.851,
+              "1/reaction:swirl": 7.178
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS06": 6,
+              "TS04": 3,
+              "TS08": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 71.392,
+              "1/skill1": 60.33,
+              "1/normal": 16.282,
+              "2/beidou:normal": 41.111,
+              "2/beidou:skill4": 7.47,
+              "2/beidou:skill2": 20.33,
+              "1/reaction:swirl": 2.393
+            }
+          }
+        },
+        {
+          "seed": 1025407742,
+          "outlinesRead": 30,
+          "commonSeconds": 189.75,
+          "before": {
+            "outcome": "win",
+            "seconds": 189.75,
+            "bossHp": 0,
+            "actorHp": [
+              264,
+              390
+            ],
+            "lastDamageFrom": null,
+            "hits": {
+              "TS04": 1,
+              "TS05": 1,
+              "TS09": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 85.592,
+              "1/skill1": 69.27,
+              "1/normal": 24.875,
+              "2/beidou:normal": 88.358,
+              "2/beidou:skill4": 19.426,
+              "2/beidou:skill2": 22.725,
+              "1/reaction:swirl": 5.96
+            }
+          },
+          "after": {
+            "outcome": "win",
+            "seconds": 224.8,
+            "bossHp": 0,
+            "actorHp": [
+              158,
+              390
+            ],
+            "lastDamageFrom": null,
+            "hits": {
+              "TS04": 1,
+              "TS06": 2,
+              "TS09": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 81.277,
+              "1/skill1": 43.754,
+              "1/normal": 25.623,
+              "2/beidou:normal": 70.903,
+              "2/beidou:skill4": 16.828,
+              "2/beidou:skill2": 23.488,
+              "1/reaction:swirl": 5.031
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS04": 1,
+              "TS05": 1,
+              "TS09": 1
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 85.592,
+              "1/skill1": 69.27,
+              "1/normal": 24.875,
+              "2/beidou:normal": 88.358,
+              "2/beidou:skill4": 19.426,
+              "2/beidou:skill2": 22.725,
+              "1/reaction:swirl": 5.96
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS04": 1,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 96.29,
+              "1/skill1": 43.584,
+              "1/normal": 26.983,
+              "2/beidou:normal": 53.228,
+              "2/beidou:skill4": 15.336,
+              "2/beidou:skill2": 19.478,
+              "1/reaction:swirl": 4.585
+            }
+          }
+        }
+      ],
+      "before": {
+        "outcomes": {
+          "win": 4
+        },
+        "allMedianSecondsByOutcome": {
+          "win": 181.8
+        },
+        "winsPast480": 0,
+        "hitsAtCommonTime": {
+          "TS06": 12,
+          "TS05": 4,
+          "TS04": 1,
+          "TS09": 1
+        }
+      },
+      "after": {
+        "outcomes": {
+          "loss": 3,
+          "win": 1
+        },
+        "allMedianSecondsByOutcome": {
+          "loss": 547.75,
+          "win": 224.8
+        },
+        "winsPast480": 0,
+        "hitsAtCommonTime": {
+          "TS06": 20,
+          "TS04": 10,
+          "TS08": 3
+        }
+      }
+    },
+    {
+      "reaction": 24,
+      "lag": 15,
+      "pairs": [
+        {
+          "seed": 229758416,
+          "outlinesRead": 39,
+          "commonSeconds": 156.65,
+          "before": {
+            "outcome": "loss",
+            "seconds": 156.65,
+            "bossHp": 32515,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS05",
+            "hits": {
+              "TS02": 1,
+              "TS04": 7,
+              "TS05": 6,
+              "TS06": 3
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 45.554,
+              "2/beidou:skill4": 14.242,
+              "1/skill1": 24.449,
+              "1/reaction:swirl": 3.332,
+              "1/normal": 20.938,
+              "2/beidou:normal": 39.974,
+              "2/beidou:skill2": 26.965
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 217.9,
+            "bossHp": 24050,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS04",
+            "hits": {
+              "TS02": 1,
+              "TS04": 13,
+              "TS05": 1,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 42.065,
+              "2/beidou:skill4": 10.239,
+              "1/skill1": 20.376,
+              "1/reaction:swirl": 2.795,
+              "1/normal": 20.927,
+              "2/beidou:normal": 37.081,
+              "2/beidou:skill2": 31.501
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS02": 1,
+              "TS04": 7,
+              "TS05": 6,
+              "TS06": 3
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 45.554,
+              "2/beidou:skill4": 14.242,
+              "1/skill1": 24.449,
+              "1/reaction:swirl": 3.332,
+              "1/normal": 20.938,
+              "2/beidou:normal": 39.974,
+              "2/beidou:skill2": 26.965
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS02": 1,
+              "TS04": 8,
+              "TS05": 1,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 58.513,
+              "2/beidou:skill4": 14.242,
+              "1/skill1": 28.343,
+              "1/reaction:swirl": 3.888,
+              "1/normal": 29.109,
+              "2/beidou:normal": 43.843,
+              "2/beidou:skill2": 26.965
+            }
+          }
+        },
+        {
+          "seed": 687859569,
+          "outlinesRead": 39,
+          "commonSeconds": 156.65,
+          "before": {
+            "outcome": "loss",
+            "seconds": 156.65,
+            "bossHp": 32417,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS05",
+            "hits": {
+              "TS02": 1,
+              "TS04": 7,
+              "TS05": 6,
+              "TS06": 3
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 45.158,
+              "2/beidou:skill4": 14.242,
+              "1/skill1": 24.449,
+              "1/reaction:swirl": 3.332,
+              "1/normal": 21.96,
+              "2/beidou:normal": 39.974,
+              "2/beidou:skill2": 26.965
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 217.9,
+            "bossHp": 24102,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS04",
+            "hits": {
+              "TS02": 1,
+              "TS04": 13,
+              "TS05": 1,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 41.496,
+              "2/beidou:skill4": 10.239,
+              "1/skill1": 19.972,
+              "1/reaction:swirl": 2.795,
+              "1/normal": 21.661,
+              "2/beidou:normal": 37.081,
+              "2/beidou:skill2": 31.501
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS02": 1,
+              "TS04": 7,
+              "TS05": 6,
+              "TS06": 3
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 45.158,
+              "2/beidou:skill4": 14.242,
+              "1/skill1": 24.449,
+              "1/reaction:swirl": 3.332,
+              "1/normal": 21.96,
+              "2/beidou:normal": 39.974,
+              "2/beidou:skill2": 26.965
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS02": 1,
+              "TS04": 8,
+              "TS05": 1,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 57.721,
+              "2/beidou:skill4": 14.242,
+              "1/skill1": 27.782,
+              "1/reaction:swirl": 3.888,
+              "1/normal": 30.131,
+              "2/beidou:normal": 43.843,
+              "2/beidou:skill2": 26.965
+            }
+          }
+        },
+        {
+          "seed": 922849643,
+          "outlinesRead": 39,
+          "commonSeconds": 156.65,
+          "before": {
+            "outcome": "loss",
+            "seconds": 156.65,
+            "bossHp": 32621,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS05",
+            "hits": {
+              "TS02": 1,
+              "TS04": 7,
+              "TS05": 6,
+              "TS06": 3
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 45.95,
+              "2/beidou:skill4": 14.242,
+              "1/skill1": 23.888,
+              "1/reaction:swirl": 3.332,
+              "1/normal": 20.428,
+              "2/beidou:normal": 39.974,
+              "2/beidou:skill2": 26.965
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 217.9,
+            "bossHp": 24182,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS04",
+            "hits": {
+              "TS02": 1,
+              "TS04": 13,
+              "TS05": 1,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 42.634,
+              "2/beidou:skill4": 10.239,
+              "1/skill1": 19.569,
+              "1/reaction:swirl": 2.795,
+              "1/normal": 20.56,
+              "2/beidou:normal": 37.081,
+              "2/beidou:skill2": 31.501
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS02": 1,
+              "TS04": 7,
+              "TS05": 6,
+              "TS06": 3
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 45.95,
+              "2/beidou:skill4": 14.242,
+              "1/skill1": 23.888,
+              "1/reaction:swirl": 3.332,
+              "1/normal": 20.428,
+              "2/beidou:normal": 39.974,
+              "2/beidou:skill2": 26.965
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS02": 1,
+              "TS04": 8,
+              "TS05": 1,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 59.304,
+              "2/beidou:skill4": 14.242,
+              "1/skill1": 27.22,
+              "1/reaction:swirl": 3.888,
+              "1/normal": 28.599,
+              "2/beidou:normal": 43.843,
+              "2/beidou:skill2": 26.965
+            }
+          }
+        },
+        {
+          "seed": 1025407742,
+          "outlinesRead": 39,
+          "commonSeconds": 156.65,
+          "before": {
+            "outcome": "loss",
+            "seconds": 156.65,
+            "bossHp": 31949,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS05",
+            "hits": {
+              "TS02": 1,
+              "TS04": 7,
+              "TS05": 6,
+              "TS06": 3
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 49.116,
+              "2/beidou:skill4": 14.242,
+              "1/skill1": 25.011,
+              "1/reaction:swirl": 3.332,
+              "1/normal": 20.428,
+              "2/beidou:normal": 39.974,
+              "2/beidou:skill2": 26.965
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 217.9,
+            "bossHp": 23598,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS04",
+            "hits": {
+              "TS02": 1,
+              "TS04": 13,
+              "TS05": 1,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 43.772,
+              "2/beidou:skill4": 10.239,
+              "1/skill1": 20.376,
+              "1/reaction:swirl": 2.795,
+              "1/normal": 21.294,
+              "2/beidou:normal": 37.081,
+              "2/beidou:skill2": 31.501
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS02": 1,
+              "TS04": 7,
+              "TS05": 6,
+              "TS06": 3
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 49.116,
+              "2/beidou:skill4": 14.242,
+              "1/skill1": 25.011,
+              "1/reaction:swirl": 3.332,
+              "1/normal": 20.428,
+              "2/beidou:normal": 39.974,
+              "2/beidou:skill2": 26.965
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS02": 1,
+              "TS04": 8,
+              "TS05": 1,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 60.887,
+              "2/beidou:skill4": 14.242,
+              "1/skill1": 28.343,
+              "1/reaction:swirl": 3.888,
+              "1/normal": 29.62,
+              "2/beidou:normal": 43.843,
+              "2/beidou:skill2": 26.965
+            }
+          }
+        }
+      ],
+      "before": {
+        "outcomes": {
+          "loss": 4
+        },
+        "allMedianSecondsByOutcome": {
+          "loss": 156.65
+        },
+        "winsPast480": 0,
+        "hitsAtCommonTime": {
+          "TS02": 4,
+          "TS04": 28,
+          "TS05": 24,
+          "TS06": 12
+        }
+      },
+      "after": {
+        "outcomes": {
+          "loss": 4
+        },
+        "allMedianSecondsByOutcome": {
+          "loss": 217.9
+        },
+        "winsPast480": 0,
+        "hitsAtCommonTime": {
+          "TS02": 4,
+          "TS04": 32,
+          "TS05": 4,
+          "TS06": 8
+        }
+      }
+    },
+    {
+      "reaction": 24,
+      "lag": 30,
+      "pairs": [
+        {
+          "seed": 229758416,
+          "outlinesRead": 22,
+          "commonSeconds": 163.55,
+          "before": {
+            "outcome": "loss",
+            "seconds": 170.2,
+            "bossHp": 23528,
+            "actorHp": [
+              0,
+              0
+            ],
+            "lastDamageFrom": "TS06",
+            "hits": {
+              "TS04": 7,
+              "TS05": 7,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 41.927,
+              "2/beidou:normal": 78.331,
+              "2/beidou:skill4": 19.377,
+              "2/beidou:skill2": 37.227,
+              "1/reaction:swirl": 3.067,
+              "1/normal": 22.092,
+              "1/skill1": 12.268
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 163.55,
+            "bossHp": 27429,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS04",
+            "hits": {
+              "TS04": 8,
+              "TS05": 7,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 37.615,
+              "2/beidou:normal": 86.457,
+              "2/beidou:skill4": 18.979,
+              "2/beidou:skill2": 38.74,
+              "1/reaction:swirl": 2.66,
+              "1/normal": 8.315,
+              "1/skill1": 6.383
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS04": 7,
+              "TS05": 5,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 43.632,
+              "2/beidou:normal": 81.516,
+              "2/beidou:skill4": 20.165,
+              "2/beidou:skill2": 38.74,
+              "1/reaction:swirl": 3.192,
+              "1/normal": 22.99,
+              "1/skill1": 12.767
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS04": 8,
+              "TS05": 7,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 37.615,
+              "2/beidou:normal": 86.457,
+              "2/beidou:skill4": 18.979,
+              "2/beidou:skill2": 38.74,
+              "1/reaction:swirl": 2.66,
+              "1/normal": 8.315,
+              "1/skill1": 6.383
+            }
+          }
+        },
+        {
+          "seed": 687859569,
+          "outlinesRead": 22,
+          "commonSeconds": 163.55,
+          "before": {
+            "outcome": "loss",
+            "seconds": 170.2,
+            "bossHp": 23484,
+            "actorHp": [
+              0,
+              0
+            ],
+            "lastDamageFrom": "TS06",
+            "hits": {
+              "TS04": 7,
+              "TS05": 7,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 42.656,
+              "2/beidou:normal": 78.331,
+              "2/beidou:skill4": 19.377,
+              "2/beidou:skill2": 37.227,
+              "1/reaction:swirl": 3.067,
+              "1/normal": 21.622,
+              "1/skill1": 12.268
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 163.55,
+            "bossHp": 27429,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS04",
+            "hits": {
+              "TS04": 8,
+              "TS05": 7,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 37.615,
+              "2/beidou:normal": 86.457,
+              "2/beidou:skill4": 18.979,
+              "2/beidou:skill2": 38.74,
+              "1/reaction:swirl": 2.66,
+              "1/normal": 8.315,
+              "1/skill1": 6.383
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS04": 7,
+              "TS05": 5,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 44.39,
+              "2/beidou:normal": 81.516,
+              "2/beidou:skill4": 20.165,
+              "2/beidou:skill2": 38.74,
+              "1/reaction:swirl": 3.192,
+              "1/normal": 22.501,
+              "1/skill1": 12.767
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS04": 8,
+              "TS05": 7,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 37.615,
+              "2/beidou:normal": 86.457,
+              "2/beidou:skill4": 18.979,
+              "2/beidou:skill2": 38.74,
+              "1/reaction:swirl": 2.66,
+              "1/normal": 8.315,
+              "1/skill1": 6.383
+            }
+          }
+        },
+        {
+          "seed": 922849643,
+          "outlinesRead": 22,
+          "commonSeconds": 163.55,
+          "before": {
+            "outcome": "loss",
+            "seconds": 170.2,
+            "bossHp": 23652,
+            "actorHp": [
+              0,
+              0
+            ],
+            "lastDamageFrom": "TS06",
+            "hits": {
+              "TS04": 7,
+              "TS05": 7,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 41.199,
+              "2/beidou:normal": 78.331,
+              "2/beidou:skill4": 19.377,
+              "2/beidou:skill2": 37.227,
+              "1/reaction:swirl": 3.067,
+              "1/normal": 22.092,
+              "1/skill1": 12.268
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 163.55,
+            "bossHp": 27553,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS04",
+            "hits": {
+              "TS04": 8,
+              "TS05": 7,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 36.857,
+              "2/beidou:normal": 86.457,
+              "2/beidou:skill4": 18.979,
+              "2/beidou:skill2": 38.74,
+              "1/reaction:swirl": 2.66,
+              "1/normal": 8.315,
+              "1/skill1": 6.383
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS04": 7,
+              "TS05": 5,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 42.874,
+              "2/beidou:normal": 81.516,
+              "2/beidou:skill4": 20.165,
+              "2/beidou:skill2": 38.74,
+              "1/reaction:swirl": 3.192,
+              "1/normal": 22.99,
+              "1/skill1": 12.767
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS04": 8,
+              "TS05": 7,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 36.857,
+              "2/beidou:normal": 86.457,
+              "2/beidou:skill4": 18.979,
+              "2/beidou:skill2": 38.74,
+              "1/reaction:swirl": 2.66,
+              "1/normal": 8.315,
+              "1/skill1": 6.383
+            }
+          }
+        },
+        {
+          "seed": 1025407742,
+          "outlinesRead": 22,
+          "commonSeconds": 163.55,
+          "before": {
+            "outcome": "loss",
+            "seconds": 170.2,
+            "bossHp": 22980,
+            "actorHp": [
+              0,
+              0
+            ],
+            "lastDamageFrom": "TS06",
+            "hits": {
+              "TS04": 7,
+              "TS05": 7,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 44.113,
+              "2/beidou:normal": 78.331,
+              "2/beidou:skill4": 19.377,
+              "2/beidou:skill2": 37.227,
+              "1/reaction:swirl": 3.067,
+              "1/normal": 22.092,
+              "1/skill1": 13.302
+            }
+          },
+          "after": {
+            "outcome": "loss",
+            "seconds": 163.55,
+            "bossHp": 27119,
+            "actorHp": [
+              426,
+              390
+            ],
+            "lastDamageFrom": "TS04",
+            "hits": {
+              "TS04": 8,
+              "TS05": 7,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 39.511,
+              "2/beidou:normal": 86.457,
+              "2/beidou:skill4": 18.979,
+              "2/beidou:skill2": 38.74,
+              "1/reaction:swirl": 2.66,
+              "1/normal": 8.315,
+              "1/skill1": 6.383
+            }
+          },
+          "commonBefore": {
+            "hits": {
+              "TS04": 7,
+              "TS05": 5,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 45.906,
+              "2/beidou:normal": 81.516,
+              "2/beidou:skill4": 20.165,
+              "2/beidou:skill2": 38.74,
+              "1/reaction:swirl": 3.192,
+              "1/normal": 22.99,
+              "1/skill1": 13.843
+            }
+          },
+          "commonAfter": {
+            "hits": {
+              "TS04": 8,
+              "TS05": 7,
+              "TS06": 2
+            },
+            "outgoingDpsBySkill": {
+              "1/skill2": 39.511,
+              "2/beidou:normal": 86.457,
+              "2/beidou:skill4": 18.979,
+              "2/beidou:skill2": 38.74,
+              "1/reaction:swirl": 2.66,
+              "1/normal": 8.315,
+              "1/skill1": 6.383
+            }
+          }
+        }
+      ],
+      "before": {
+        "outcomes": {
+          "loss": 4
+        },
+        "allMedianSecondsByOutcome": {
+          "loss": 170.2
+        },
+        "winsPast480": 0,
+        "hitsAtCommonTime": {
+          "TS04": 28,
+          "TS05": 20,
+          "TS06": 8
+        }
+      },
+      "after": {
+        "outcomes": {
+          "loss": 4
+        },
+        "allMedianSecondsByOutcome": {
+          "loss": 163.55
+        },
+        "winsPast480": 0,
+        "hitsAtCommonTime": {
+          "TS04": 32,
+          "TS05": 28,
+          "TS06": 8
+        }
+      }
+    }
+  ]
+}

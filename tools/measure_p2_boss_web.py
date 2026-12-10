@@ -193,6 +193,10 @@ def main():
                    help="Use the delayed amber column and normal dodge key for TS01 / TS02")
     p.add_argument("--surveyor-pulse-cue", action="store_true",
                    help="Time one ordinary jump from the first visible wide floor outline")
+    p.add_argument("--surveyor-pendulum-cue", action="store_true",
+                   help="Hold a safe side of the two displayed TS05 pendulum strikes")
+    p.add_argument("--surveyor-vary-reaction", action="store_true",
+                   help="Sample a 15, 18, 21 or 24 tick reaction for each visible cast")
     p.add_argument("--surveyor-reaction", type=int, choices=[0, 15, 18, 21, 24],
                    help="Plan from the latest screen observation old enough for this reaction, in ticks")
     p.add_argument("--surveyor-lag", type=int, choices=[0, 15, 30], default=0,
@@ -235,9 +239,13 @@ def main():
         p.error("--beidou-lag and --beidou-solo require --beidou-visible")
     if args.surveyor_counter and not args.surveyor_probe:
         p.error("--surveyor-counter requires --surveyor-probe")
-    timed_surveyor = args.surveyor_reaction is not None or args.surveyor_lag != 0
+    timed_surveyor = args.surveyor_reaction is not None or args.surveyor_lag != 0 or args.surveyor_vary_reaction
+    if args.surveyor_vary_reaction and (args.surveyor_reaction is not None or not args.surveyor_column_cue):
+        p.error("per-cast timing requires the column policy and replaces a fixed reaction")
     if args.surveyor_pulse_cue and not timed_surveyor:
         p.error("--surveyor-pulse-cue needs a reaction or delivery delay")
+    if args.surveyor_pendulum_cue and not args.surveyor_column_cue:
+        p.error("--surveyor-pendulum-cue requires the matched column and pulse policy")
     if args.surveyor_column_cue and not args.surveyor_pulse_cue:
         p.error("--surveyor-column-cue requires --surveyor-pulse-cue for the paired comparison")
     if timed_surveyor and not args.surveyor_counter:
@@ -401,6 +409,16 @@ def main():
             assert script.count(marker) == 1
             script = script.replace(marker, "  let columnCue=null; const columnLog=[];\n" + marker)
             script = script.replace("return {pulseLog,visualSamples", "return {columnLog,pulseLog,visualSamples")
+        if args.surveyor_pendulum_cue:
+            pendulum = Path(__file__).with_name("p2_surveyor_pendulum.js").read_text(encoding="utf8")
+            marker = '    if(timingProfile && bossId==="xbalanque"){'
+            assert script.count(marker) == 1
+            script = script.replace(marker, pendulum + "\n" + marker)
+            script = script.replace("  let columnCue=null;", "  let swingPlan=null; const swingLog=[]; let columnCue=null;")
+            script = script.replace("return {columnLog,pulseLog", "return {swingLog,columnLog,pulseLog")
+        if args.surveyor_vary_reaction:
+            from p2_surveyor_varied_reaction import varied_reaction
+            script = varied_reaction(script, cue)
         transport = Path(__file__).with_name("andrius_delay_transport.js").read_text(encoding="utf-8-sig")
         script = (f"async opts=>{{const lag={args.surveyor_lag},reaction={args.surveyor_reaction or 0};"
                   + transport + ";const result=await (" + script
