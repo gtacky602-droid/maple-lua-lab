@@ -12,7 +12,8 @@ from scipy.ndimage import distance_transform_edt
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from runtime import runtime
+from runtime import native, runtime
+from audit_packed_roar import load_engine
 
 CAPTAIN = tuple(f'CP{i:02}' for i in range(1, 10))
 RONOVA = ('RN04', 'RN05', 'RN07', 'RN11')
@@ -23,6 +24,19 @@ XBALANQUE = ('XB01','XB02','XB03','XB04','XB05','XB06','XB07-A','XB07-B','XB07-C
 
 def read(name):
     return json.loads((ROOT / 'content' / name).read_text(encoding='utf8'))
+
+
+def packed_ronova_spec(directory, base):
+    # R449 stores the original card (lock 84) in its boot data. Later adapters
+    # copy it on start and set lock 42. Supply the same source table as the game.
+    if base is None:
+        base = directory if (directory / 'MapleBoot.lua').is_file() else directory.parent / 'before'
+    if not (base / 'MapleBoot.lua').is_file():
+        raise ValueError('Packed Ronova audit requires --packed-base <full matching readback directory>')
+    _, ctx = load_engine(base, directory)
+    spec = ctx.refs[601].ronova
+    assert spec.cards.RN05.id == 'RN05', 'Missing embedded Ronova card data in packed boot refs'
+    return native(spec)
 
 
 def rectangles(lua_rows):
@@ -89,7 +103,7 @@ def overlay(path, hit_rects, draw_rects, bottom=540):
 
 
 def audit(start, spec, move, direction, output, args):
-    tick, first, last = start(spec, move, direction)
+    tick, first, last, *details = start(spec, move, direction)
     periods, warnings, failures = [], [], []
     interval = None
     latest_warn = None
@@ -154,7 +168,8 @@ def audit(start, spec, move, direction, output, args):
             'warning_frames_inclusive': warnings, 'hit_periods': periods, 'active_frames': frames,
             'timing_error_frames': time_errors, 'spatial_error_frames_with_both_masks': spatial_errors,
             'pass': time_errors <= args.max_timing_frames and spatial_errors == 0,
-            'failed_ticks': failures, 'overlay': filename}
+            'failed_ticks': failures, 'overlay': filename,
+            **({'cast_lock_tick':details[0]} if args.packed and move=='RN05' else {})}
 
 
 def inventory(weekly, matches):
@@ -196,6 +211,7 @@ def main():
     p.add_argument('--module-ref', help='Read the measured boss/geometry Lua modules from this Git revision')
     p.add_argument('--only', nargs='+', help='Measure only the named moves')
     p.add_argument('--packed', type=Path, help='Read measured module closures from unpacked MapleLogic*.lua')
+    p.add_argument('--packed-base', type=Path, help='Full readback for a partial --packed overlay')
     args = p.parse_args()
     if args.max_distance < 0 or args.max_timing_frames < 0:
         p.error('thresholds must be nonnegative')
@@ -223,6 +239,8 @@ def main():
     cards = json.loads((ROOT / 'docs/stygian-motion-v1/MANIFEST.json').read_text(encoding='utf8'))
     ronova = matches['ronova']
     ronova['cards'] = {c['id']: c for c in cards['entries'] if c['boss'] == 'ronova'}
+    if args.packed and (not args.only or set(args.only).intersection(RONOVA)):
+        ronova = packed_ronova_spec(args.packed, args.packed_base)
     suites = [(wolf, ('WA10',)), (dragon, ('WD03',)), (matches['capitano'], CAPTAIN), (ronova, RONOVA)]
     if not args.packed:
         for boss in weekly:
@@ -260,6 +278,8 @@ def main():
     report = {'fps': 60, 'view_px': [960, 540], 'max_distance_px': args.max_distance,
               'max_timing_error_frames': args.max_timing_frames, 'coverage': coverage,
               'casts': audits}
+    if args.packed and measured.intersection(RONOVA):
+        report['packed_RN05_source_lock_ticks'] = ronova['cards']['RN05']['lock_ticks']
     (args.out / 'results.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n',
                                            encoding='utf8')
     print(f'{sum(a["pass"] for a in audits)}/{len(audits)} direction/cast pairs passed')

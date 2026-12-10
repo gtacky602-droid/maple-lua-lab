@@ -210,7 +210,7 @@ return function(C, loadModule, packed)
      end
     end,run,c,{})
     return t,frame.hit,frame.damage,frame.warning
-   end,0,c.stop
+   end,0,c.stop,c.data.lock_ticks[1]
   end
   local cardId=key:match('^(LW%d%d)') or key
   local m=spec.moves[cardId]
