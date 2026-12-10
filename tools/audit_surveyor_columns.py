@@ -47,7 +47,10 @@ def run(x, r, d, route, first=None, capture=None):
                     for v in frame.draws.values()
                 )
                 inside = z.left - 10 < a.x < z.right + 10
-                dest = z.right + 22 if x < 480 else z.left - 22
+                exits = [
+                    edge for edge in (z.left - 22, z.right + 22) if 20 <= edge <= 940
+                ]
+                dest = min(exits, key=lambda edge: abs(edge - a.x))
                 cues.append(dict(cue=t, lo=z.left, hi=z.right, inZone=inside))
                 if inside:
                     due = t + r + d
