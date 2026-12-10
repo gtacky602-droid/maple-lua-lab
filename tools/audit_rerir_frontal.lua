@@ -34,7 +34,7 @@ return function(C,G,M,view,levelXP)
     local f={draws={},endgameRun={}}
     render(f,s,r,r.spec,'sprite','h64c32')
     for _,d in ipairs(f.draws) do
-     if d.color=='#be4468' and d.translucentFill then cue=t;break end
+     if d.color=='#be4468' and (d.translucentFill or d.opacity==.7 or d.opacity==.91) then cue=t;break end
     end
    end
    if t==c.data.lock_ticks[1] then lock=c.dir end

@@ -254,7 +254,14 @@ return function(C,G,M)
       rect(960-edge-6,32,6,434,crimson,entry.active and .83 or .42,true)
      end
     else
-     G.drawShape(rect,z,entry.active and pink or crimson,entry.active,true)
+     local draw=rect
+     if not entry.active and (c.key=='RR01' or c.key=='RR06' or c.key=='RR10') then
+      -- The packed foreground paints translucent fills solid. Keep the four edges visible.
+      draw=function(x,y,w,h,color,opacity,fill)
+       if not fill then rect(x,y,w,h,color,opacity) end
+      end
+     end
+     G.drawShape(draw,z,entry.active and pink or crimson,entry.active,true)
     end
     v.areas[#v.areas+1]={left=z.left,right=z.right,top=z.top,bottom=z.bottom,index=entry.index,active=entry.active,final=entry.final}
    end
