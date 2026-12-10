@@ -14,7 +14,7 @@ from tools.staged_weekly_test_support import staged_runtime
 
 def pixels(runs,width):
     height=width*9//16
-    img=Image.new('RGB',(width,height))
+    img=Image.new('RGBA',(width,height))
     draw=ImageDraw.Draw(img)
     for i in range(1,len(runs)+1):
         run=runs[i]
@@ -22,7 +22,8 @@ def pixels(runs,width):
         left,top=round(x*width/960),round(y*height/540)
         right,bottom=round((x+w)*width/960),round((y+h)*height/540)
         draw.rectangle((left,top,right-1,bottom-1),fill=run[5])
-    return img
+    backdrop = Image.new('RGBA', img.size, 'black')
+    return Image.alpha_composite(backdrop, img).convert('RGB')
 
 def instrument(gil,patched):
     tmp=tempfile.TemporaryDirectory()
