@@ -185,6 +185,12 @@ return function(C,G,M)
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws)
   f.draws=back.draws
   if c then cues(painter(f,s.camera),r,c,v) end
+  if r.slashPreview then
+   local g=M.cues(r,r.slashPreview)[1].area
+   G.drawShape(painter(f,s.camera),g,amber,false,true)
+   v.slashPreview={left=g.left,right=g.right,top=g.top,bottom=g.bottom}
+   v.hint=hints.FK01
+  end
   f.commands=#f.draws
  end
 end
