@@ -39,7 +39,7 @@ return function(C,G,M)
    pixelsLine(rect,tipX-b.dir*3,tipY+4,headX,headY,pale,3)
    rect(startX-3,startY-2,7,7,'#c8a198')
   elseif c and not c.lamp and c.t<c.data.recovery[1] and (c.key~='RR05' or c.t>=48) then
-   local foot=c.key=='RR01' and c.t>=96
+   local foot=c.key=='RR01' and c.t>=c.windows[4].first-18
    local sy=b.y-(foot and 28 or 59)
    for i=0,2 do
     local length=active and 28 or 12
@@ -254,7 +254,14 @@ return function(C,G,M)
       rect(960-edge-6,32,6,434,crimson,entry.active and .83 or .42,true)
      end
     else
-     G.drawShape(rect,z,entry.active and pink or crimson,entry.active,true)
+     local draw=rect
+     if not entry.active and (c.key=='RR01' or c.key=='RR06' or c.key=='RR10') then
+      -- The packed foreground paints translucent fills solid. Keep the four edges visible.
+      draw=function(x,y,w,h,color,opacity,fill)
+       if not fill then rect(x,y,w,h,color,opacity) end
+      end
+     end
+     G.drawShape(draw,z,entry.active and pink or crimson,entry.active,true)
     end
     v.areas[#v.areas+1]={left=z.left,right=z.right,top=z.top,bottom=z.bottom,index=entry.index,active=entry.active,final=entry.final}
    end
