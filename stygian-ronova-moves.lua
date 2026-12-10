@@ -85,7 +85,7 @@ return function(C,G,A)
  end
  local function sampleShots(s,r,c)
   local arena=r.spec.arena
-  c.boltFrame=nil
+  c.boltFrame=nil;c.waveFrame=nil
   for i=#c.shots,1,-1 do
    local p=c.shots[i]
    if c.t>=p.expires then
@@ -94,6 +94,8 @@ return function(C,G,A)
     local nx,ny=G.clamp(r.spec,p.x+p.dx,5),p.y+p.dy
     if p.kind=='wave' then
      local area=G.groundBox(r.spec,math.min(p.x,nx)-p.radius,math.max(p.x,nx)+p.radius,arena.floor-.4*arena.unit,arena.floor)
+     c.waveFrame=c.waveFrame or {}
+     c.waveFrame[#c.waveFrame+1]=area
      for _,party in ipairs(r.parties or {s}) do
       local a=party.actors[party.active]
       local progress=M.progress(party,c)

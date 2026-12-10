@@ -64,6 +64,7 @@ def load_web(baseline):
             anchor='G.eachContact(s,r,p.seen,function(a,key)'
             return once(src,anchor,'table.insert(c.auditSegments,{p.x,p.y,nx,ny,p.radius})\n     '+anchor)
         anchor="  for _,p in ipairs(c.shots) do"
+        if anchor not in src: anchor="  for _,g in ipairs(c.waveFrame or {}) do"  # wave drawn from its hit box
         src=once(src,anchor,"  c.auditDraw={}\n  do local paint=rect\n  local function rect(x,y,w,h,col,alpha,soft,angle) table.insert(c.auditDraw,{x,y,w,h,angle or 0});return paint(x,y,w,h,col,alpha,soft,angle) end\n"+anchor)
         return once(src,'  v.areas={}','  end\n  v.areas={}')
     with patch.object(Path,'read_text',inject):

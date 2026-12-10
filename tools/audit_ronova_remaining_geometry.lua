@@ -111,9 +111,9 @@ return function(C,loadModule)
  local ink,crimson,pink='#432036','#d44862','#ff91a8'
  local function classify(d,c,floor)
   -- Attack colours a player reads as "this hurts now".
-  for _,p in ipairs(c.shots) do
-   if p.kind=='wave' and math.abs(d.w-2*p.radius)<1e-6 and
-      (d.y==floor-27 and d.color==ink or d.y==floor-30 and d.color==pink or d.y==floor-7 and d.color==crimson) then
+  for _,g in ipairs(c.waveFrame or {}) do
+   if d.x==g.left and math.abs(d.w-(g.right-g.left))<1e-6 and
+      (d.y==g.top and (d.color==ink or d.color==pink) or d.y==g.bottom-4 and d.color==crimson) then
     return 'damage'
    end
   end
@@ -135,6 +135,11 @@ return function(C,loadModule)
   if branch:match('p3') then run.stage=3 elseif branch:match('p4') then run.stage=4 end
   if branch=='life1' then run.life=1 end
   if branch=='protected' then run.protected=1 end
+  if branch=='wall' then
+   -- The wave reaches the arena wall (and is removed) before its 96-tick life ends.
+   a.x=dir==-1 and spec.arena.left+30 or spec.arena.right-30
+   b.x=a.x-dir*220
+  end
   local c=R.begin(s,run,card)
   run.cast=c
   if branch=='waived' then R.waive(s,c) end

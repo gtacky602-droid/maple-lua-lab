@@ -13,7 +13,7 @@ from audit_boss_geometry import compare, overlay, rectangles
 
 # (move, branch, expected to submit a hit)
 CASES = [
-    ('RN02', '', True),
+    ('RN02', '', True), ('RN02', 'wall', True),
     ('RN03', 'split', False), ('RN03', 'collected', False), ('RN03', 'life1', False),
     ('RN06', 'fail', True), ('RN06', 'exempt', False), ('RN06', 'protected', False),
     ('RN09', '', False), ('RN09', 'afterRN12', False), ('RN09', 'afterRN08', False),
