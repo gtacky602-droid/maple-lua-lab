@@ -1,0 +1,58 @@
+{
+  "stage": "R426_LIYUE_JOURNEY",
+  "checkpoint": "Continuation of the R426 Liyue checkpoint native solo using ordinary inputs.",
+  "bridgeRecovery": {
+    "reacquireSeconds": 7,
+    "verifiedExamples": [
+      "706-isle-lv58-fresh-14-after-focus-2.png",
+      "707-isle-lv58-continue-4-after-focus-1.png"
+    ]
+  },
+  "requiredLevel": 60,
+  "levelDenied": 55,
+  "levelReachedByNormalCombat": 60,
+  "roundTrip": true,
+  "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "frames": [
+    {
+      "file": "557-sumeru-lv55-refused.png",
+      "observation": "Lv55で必要Lv60を表示",
+      "sha256": "6e2a3b6ac505b9d2a1338bf57472a75c93fe2f556da1a2bb984584f3fe16966b"
+    },
+    {
+      "file": "721-actual-lv60.png",
+      "observation": "通常戦闘でLv60・EXP4.11%・HP120/162",
+      "sha256": "fab7cf6df28bbb2ae0bc5815e8fe8a1450bbbbbe99ada999515667c6cf8e980a"
+    },
+    {
+      "file": "721-lv60-return-port.png",
+      "observation": "離島の波止場でHP162/162",
+      "sha256": "616262cf581003a62a6fb8a2acd35eeaf71e10a56300ac861ddb3a1b6cfb5ed7"
+    },
+    {
+      "file": "723-inazuma-town.png",
+      "observation": "稲妻・城下の広場",
+      "sha256": "3f1cf05e48028f46f7371eb22d14aae10f0cc5ace3f33cc19937b5953fbf961e"
+    },
+    {
+      "file": "724-ferry-to-sumeru-boarding.png",
+      "observation": "稲妻からスメール行きの渡し舟、残り5秒",
+      "sha256": "e88362554769e9dd856e446ec4a0d9d4966c8c7a66c74bbbc734521a79ff935a"
+    },
+    {
+      "file": "724-ferry-to-sumeru-arrival.png",
+      "observation": "スメール・地域の入口、Lv60・EXP5.76%",
+      "sha256": "f482d77ff33a0b02677d8087145c3149e85ba030f63e59e77cf0673431a3ed0f"
+    },
+    {
+      "file": "725-ferry-to-inazuma-boarding.png",
+      "observation": "スメールから稲妻行きの渡し舟、残り5秒",
+      "sha256": "905e778df9777b39bd8f53beed104a538c724a709b76a9257e410c0fdaa23353"
+    },
+    {
+      "file": "725-ferry-to-inazuma-arrival.png",
+      "observation": "稲妻・城下の広場、Lv60・EXP6.48%",
+      "sha256": "557e18cc8f2a317fe7784799943f5afcee77f3a0f76c2a82083190e8262ad32d"
+    }
+  ]
+}
