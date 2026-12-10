@@ -143,7 +143,11 @@ def prepare(sid, case, entry, variant, seed):
         core.action(s, "story_accept:stygian-beidou-commission")
     core.enterStoryNode(s, entry["node"])
     if entry["kind"] == "stygian":
+        if case.get("solo"):
+            s.actors[2].hp=0
         core.action(s, "stygian_start:beidou:hard:troupe")
+        if case.get("solo"):
+            assert s.actors[2].hp==0 and s.active==1
         assert s.endgameRun.rules.id == "hard"
     f = core.frame(s, "sprite", "foreground")
     controller = f.weeklyBoss if entry["kind"] == "weekly" else f.endgameRun
@@ -189,7 +193,7 @@ def main():
                    help="Use the delayed amber column and normal dodge key for TS01 / TS02")
     p.add_argument("--surveyor-pulse-cue", action="store_true",
                    help="Time one ordinary jump from the first visible wide floor outline")
-    p.add_argument("--surveyor-reaction", type=int, choices=[0, 15, 24],
+    p.add_argument("--surveyor-reaction", type=int, choices=[0, 15, 18, 21, 24],
                    help="Plan from the latest screen observation old enough for this reaction, in ticks")
     p.add_argument("--surveyor-lag", type=int, choices=[0, 15, 30], default=0,
                    help="Delay delivery of each held key or one-shot input by this many ticks")
@@ -219,7 +223,16 @@ def main():
         action="store_true",
         help="Follow the observed pose and locked ice segment; P2 data stay unchanged",
     )
+    p.add_argument("--beidou-visible",type=int,choices=[15,18,21,24],metavar="REACTION_TICKS")
+    p.add_argument("--beidou-lag",type=int,choices=[0,15,30],default=0)
+    p.add_argument("--beidou-solo",action="store_true")
+    p.add_argument("--beidou-escape",choices=["walk","dash","dash-jump"],default="walk")
     args = p.parse_args()
+    if args.beidou_visible is not None:
+        if args.boss!="beidou-hard" or args.variant!="p2" or args.beidou_probe or args.skill!="expert":
+            p.error("--beidou-visible requires expert P2 Beidou, with this controller only")
+    elif args.beidou_lag or args.beidou_solo or args.beidou_escape!="walk":
+        p.error("--beidou-lag and --beidou-solo require --beidou-visible")
     if args.surveyor_counter and not args.surveyor_probe:
         p.error("--surveyor-counter requires --surveyor-probe")
     timed_surveyor = args.surveyor_reaction is not None or args.surveyor_lag != 0
@@ -257,7 +270,7 @@ def main():
             p.error("--diagnostic-hp requires --variant p2")
         if args.boss == "tide-surveyor" and args.surveyor_counter:
             section, source_id = "weekly", case["boss"]
-        elif args.boss == "beidou-hard" and args.beidou_probe == "wait-walk":
+        elif args.boss == "beidou-hard" and (args.beidou_probe == "wait-walk" or args.beidou_visible is not None):
             section, source_id = "stygian", "beidou:hard"
         else:
             p.error("--diagnostic-hp requires the Surveyor counter or Beidou wait-walk policy")
@@ -342,7 +355,7 @@ def main():
     }
 """ + marker)
     if timed_surveyor:
-        # All six requested reaction/lag combinations are multiples of three ticks.
+        # All configured reaction and input delays are multiples of three ticks.
         # Keep the same observation interval in every delayed run, including lag zero.
         step = "Math.min(timingProfile ? 3 : 6,maxTicks-elapsedTicks)"
         assert script.count(step) == 1
@@ -419,6 +432,14 @@ def main():
             "    const plan=wolfProbe({boss,actor:a,interval:decisionTicks,tick:elapsedTicks,firstSeen:wolfSeen});if(plan){input=plan.input;actions=plan.actions;return;}\n"
             + marker,
         )
+    handler=SurveyorFrame if args.surveyor_probe else Quiet
+    if args.beidou_visible is not None:
+        from p2_beidou_visible import BeidouFrame,human_driver
+        handler=BeidouFrame
+        script=human_driver(script,args.beidou_visible,args.beidou_lag,args.beidou_escape)
+        fingerprints["policy/p2_beidou_visible.py"]=hashlib.sha256(Path(__file__).with_name("p2_beidou_visible.py").read_bytes()).hexdigest()
+        fingerprints["diagnostic/beidou-party"]="solo" if args.beidou_solo else case["ally"]
+        case["solo"]=args.beidou_solo
     if args.beidou_probe:
         assert args.boss == "beidou-hard"
 
@@ -482,7 +503,7 @@ def main():
     with (
         LabServer(
             ("127.0.0.1", 0),
-            SurveyorFrame if args.surveyor_probe else Quiet,
+            handler,
             daily_path=":memory:",
             ranking_path=":memory:",
             p2_trial=args.variant == "p2",
@@ -542,7 +563,7 @@ def main():
                         **entry,
                         skill=args.skill,
                         gear=case["gear"],
-                        party=case["ally"],
+                        party="solo" if case.get("solo") else case["ally"],
                         seed=seed,
                         sid=sid,
                         maxTicks=case["limit"] * 60,

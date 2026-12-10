@@ -1,0 +1,623 @@
+{
+  "ayaka-dash-r18-d15": {
+    "samples": [
+      {
+        "seed": 595633544,
+        "ticks": 10800,
+        "seconds": 180.0,
+        "end": "loss",
+        "cause": "180-second limit",
+        "remainingBossHp": 137005,
+        "lastDisplayedHp": [
+          0,
+          135
+        ],
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "tell",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "lastHurt": {
+          "actor": 1,
+          "source": 990002,
+          "amount": 595,
+          "t": 77.91666666666353,
+          "observedMove": "wake",
+          "sourceSkill": "wake"
+        },
+        "observations": 158,
+        "dodgePresses": 38,
+        "jumpPresses": 0,
+        "reaction": 18,
+        "lag": 15
+      },
+      {
+        "seed": 1699004711,
+        "ticks": 10800,
+        "seconds": 180.0,
+        "end": "loss",
+        "cause": "180-second limit",
+        "remainingBossHp": 132794,
+        "lastDisplayedHp": [
+          0,
+          135
+        ],
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "tell",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "lastHurt": {
+          "actor": 1,
+          "source": 990002,
+          "amount": 595,
+          "t": 77.91666666666353,
+          "observedMove": "wake",
+          "sourceSkill": "wake"
+        },
+        "observations": 158,
+        "dodgePresses": 38,
+        "jumpPresses": 0,
+        "reaction": 18,
+        "lag": 15
+      },
+      {
+        "seed": 890342898,
+        "ticks": 10800,
+        "seconds": 180.0,
+        "end": "loss",
+        "cause": "180-second limit",
+        "remainingBossHp": 135295,
+        "lastDisplayedHp": [
+          0,
+          135
+        ],
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "tell",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "lastHurt": {
+          "actor": 1,
+          "source": 990002,
+          "amount": 595,
+          "t": 77.91666666666353,
+          "observedMove": "wake",
+          "sourceSkill": "wake"
+        },
+        "observations": 158,
+        "dodgePresses": 38,
+        "jumpPresses": 0,
+        "reaction": 18,
+        "lag": 15
+      }
+    ],
+    "outcomes": {
+      "loss": 3
+    },
+    "causes": {
+      "180-second limit": 3
+    },
+    "medianSeconds": 180.0
+  },
+  "ayaka-jump-r18-d15": {
+    "samples": [
+      {
+        "seed": 595633544,
+        "ticks": 10182,
+        "seconds": 169.7,
+        "end": "win",
+        "cause": "clear",
+        "remainingBossHp": 0,
+        "lastDisplayedHp": [
+          992,
+          0
+        ],
+        "terminal": {
+          "status": "clear",
+          "remaining": 10.299999999972812,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "lastHurt": {
+          "actor": 2,
+          "source": 990002,
+          "amount": 595,
+          "t": 120.73333333332776,
+          "observedMove": "quiet",
+          "sourceSkill": "quiet"
+        },
+        "observations": 156,
+        "dodgePresses": 16,
+        "jumpPresses": 19,
+        "reaction": 18,
+        "lag": 15
+      },
+      {
+        "seed": 1699004711,
+        "ticks": 9903,
+        "seconds": 165.05,
+        "end": "win",
+        "cause": "clear",
+        "remainingBossHp": 0,
+        "lastDisplayedHp": [
+          992,
+          0
+        ],
+        "terminal": {
+          "status": "clear",
+          "remaining": 14.949999999976512,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "lastHurt": {
+          "actor": 2,
+          "source": 990002,
+          "amount": 595,
+          "t": 120.73333333332776,
+          "observedMove": "quiet",
+          "sourceSkill": "quiet"
+        },
+        "observations": 152,
+        "dodgePresses": 16,
+        "jumpPresses": 18,
+        "reaction": 18,
+        "lag": 15
+      },
+      {
+        "seed": 890342898,
+        "ticks": 10206,
+        "seconds": 170.1,
+        "end": "win",
+        "cause": "clear",
+        "remainingBossHp": 0,
+        "lastDisplayedHp": [
+          992,
+          0
+        ],
+        "terminal": {
+          "status": "clear",
+          "remaining": 9.899999999972493,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "lastHurt": {
+          "actor": 2,
+          "source": 990002,
+          "amount": 595,
+          "t": 120.73333333332776,
+          "observedMove": "quiet",
+          "sourceSkill": "quiet"
+        },
+        "observations": 156,
+        "dodgePresses": 16,
+        "jumpPresses": 19,
+        "reaction": 18,
+        "lag": 15
+      }
+    ],
+    "outcomes": {
+      "win": 3
+    },
+    "causes": {
+      "clear": 3
+    },
+    "medianSeconds": 169.7
+  },
+  "ayaka-r18-d15": {
+    "samples": [
+      {
+        "seed": 595633544,
+        "ticks": 5796,
+        "seconds": 96.6,
+        "end": "loss",
+        "cause": "actor 2: overhead",
+        "remainingBossHp": 192116,
+        "lastDisplayedHp": [
+          0,
+          0
+        ],
+        "terminal": {
+          "status": "fighting",
+          "remaining": 83.4000000000042,
+          "phase": "strike",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "lastHurt": {
+          "actor": 2,
+          "source": 990002,
+          "amount": 595,
+          "t": 96.5999999999958,
+          "observedMove": "overhead",
+          "sourceSkill": "overhead"
+        },
+        "observations": 63,
+        "dodgePresses": 0,
+        "jumpPresses": 0,
+        "reaction": 18,
+        "lag": 15
+      },
+      {
+        "seed": 1699004711,
+        "ticks": 5796,
+        "seconds": 96.6,
+        "end": "loss",
+        "cause": "actor 2: overhead",
+        "remainingBossHp": 191916,
+        "lastDisplayedHp": [
+          0,
+          0
+        ],
+        "terminal": {
+          "status": "fighting",
+          "remaining": 83.4000000000042,
+          "phase": "strike",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "lastHurt": {
+          "actor": 2,
+          "source": 990002,
+          "amount": 595,
+          "t": 96.5999999999958,
+          "observedMove": "overhead",
+          "sourceSkill": "overhead"
+        },
+        "observations": 63,
+        "dodgePresses": 0,
+        "jumpPresses": 0,
+        "reaction": 18,
+        "lag": 15
+      },
+      {
+        "seed": 890342898,
+        "ticks": 5796,
+        "seconds": 96.6,
+        "end": "loss",
+        "cause": "actor 2: overhead",
+        "remainingBossHp": 194083,
+        "lastDisplayedHp": [
+          0,
+          0
+        ],
+        "terminal": {
+          "status": "fighting",
+          "remaining": 83.4000000000042,
+          "phase": "strike",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "lastHurt": {
+          "actor": 2,
+          "source": 990002,
+          "amount": 595,
+          "t": 96.5999999999958,
+          "observedMove": "overhead",
+          "sourceSkill": "overhead"
+        },
+        "observations": 63,
+        "dodgePresses": 0,
+        "jumpPresses": 0,
+        "reaction": 18,
+        "lag": 15
+      }
+    ],
+    "outcomes": {
+      "loss": 3
+    },
+    "causes": {
+      "actor 2: overhead": 3
+    },
+    "medianSeconds": 96.6
+  },
+  "solo-dash-r18-d15": {
+    "samples": [
+      {
+        "seed": 595633544,
+        "ticks": 4677,
+        "seconds": 77.95,
+        "end": "loss",
+        "cause": "actor 1: wake",
+        "remainingBossHp": 204277,
+        "lastDisplayedHp": [
+          992,
+          730
+        ],
+        "terminal": {
+          "status": "failed",
+          "remaining": 102.0666666666698,
+          "phase": "strike",
+          "returns": 1,
+          "initialReturns": 0
+        },
+        "lastHurt": {
+          "actor": 1,
+          "source": 990002,
+          "amount": 595,
+          "t": 77.91666666666353,
+          "observedMove": "transition-unattributed",
+          "sourceSkill": "wake"
+        },
+        "observations": 69,
+        "dodgePresses": 17,
+        "jumpPresses": 0,
+        "reaction": 18,
+        "lag": 15
+      },
+      {
+        "seed": 1699004711,
+        "ticks": 4677,
+        "seconds": 77.95,
+        "end": "loss",
+        "cause": "actor 1: wake",
+        "remainingBossHp": 203360,
+        "lastDisplayedHp": [
+          992,
+          730
+        ],
+        "terminal": {
+          "status": "failed",
+          "remaining": 102.0666666666698,
+          "phase": "strike",
+          "returns": 1,
+          "initialReturns": 0
+        },
+        "lastHurt": {
+          "actor": 1,
+          "source": 990002,
+          "amount": 595,
+          "t": 77.91666666666353,
+          "observedMove": "transition-unattributed",
+          "sourceSkill": "wake"
+        },
+        "observations": 69,
+        "dodgePresses": 17,
+        "jumpPresses": 0,
+        "reaction": 18,
+        "lag": 15
+      },
+      {
+        "seed": 890342898,
+        "ticks": 4677,
+        "seconds": 77.95,
+        "end": "loss",
+        "cause": "actor 1: wake",
+        "remainingBossHp": 203960,
+        "lastDisplayedHp": [
+          992,
+          730
+        ],
+        "terminal": {
+          "status": "failed",
+          "remaining": 102.0666666666698,
+          "phase": "strike",
+          "returns": 1,
+          "initialReturns": 0
+        },
+        "lastHurt": {
+          "actor": 1,
+          "source": 990002,
+          "amount": 595,
+          "t": 77.91666666666353,
+          "observedMove": "transition-unattributed",
+          "sourceSkill": "wake"
+        },
+        "observations": 69,
+        "dodgePresses": 17,
+        "jumpPresses": 0,
+        "reaction": 18,
+        "lag": 15
+      }
+    ],
+    "outcomes": {
+      "loss": 3
+    },
+    "causes": {
+      "actor 1: wake": 3
+    },
+    "medianSeconds": 77.95
+  },
+  "solo-jump-r18-d15": {
+    "samples": [
+      {
+        "seed": 595633544,
+        "ticks": 10800,
+        "seconds": 180.0,
+        "end": "loss",
+        "cause": "180-second limit",
+        "remainingBossHp": 84811,
+        "lastDisplayedHp": [
+          992,
+          0
+        ],
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "lastHurt": {},
+        "observations": 165,
+        "dodgePresses": 17,
+        "jumpPresses": 20,
+        "reaction": 18,
+        "lag": 15
+      },
+      {
+        "seed": 1699004711,
+        "ticks": 10800,
+        "seconds": 180.0,
+        "end": "loss",
+        "cause": "180-second limit",
+        "remainingBossHp": 79523,
+        "lastDisplayedHp": [
+          992,
+          0
+        ],
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "lastHurt": {},
+        "observations": 165,
+        "dodgePresses": 17,
+        "jumpPresses": 20,
+        "reaction": 18,
+        "lag": 15
+      },
+      {
+        "seed": 890342898,
+        "ticks": 10800,
+        "seconds": 180.0,
+        "end": "loss",
+        "cause": "180-second limit",
+        "remainingBossHp": 86170,
+        "lastDisplayedHp": [
+          992,
+          0
+        ],
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "lastHurt": {},
+        "observations": 165,
+        "dodgePresses": 17,
+        "jumpPresses": 20,
+        "reaction": 18,
+        "lag": 15
+      }
+    ],
+    "outcomes": {
+      "loss": 3
+    },
+    "causes": {
+      "180-second limit": 3
+    },
+    "medianSeconds": 180.0
+  },
+  "solo-r18-d15": {
+    "samples": [
+      {
+        "seed": 595633544,
+        "ticks": 2238,
+        "seconds": 37.3,
+        "end": "loss",
+        "cause": "actor 1: overhead",
+        "remainingBossHp": 227258,
+        "lastDisplayedHp": [
+          0,
+          0
+        ],
+        "terminal": {
+          "status": "fighting",
+          "remaining": 142.70000000000084,
+          "phase": "strike",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "lastHurt": {
+          "actor": 1,
+          "source": 990002,
+          "amount": 595,
+          "t": 37.299999999999166,
+          "observedMove": "overhead",
+          "sourceSkill": "overhead"
+        },
+        "observations": 24,
+        "dodgePresses": 0,
+        "jumpPresses": 0,
+        "reaction": 18,
+        "lag": 15
+      },
+      {
+        "seed": 1699004711,
+        "ticks": 2238,
+        "seconds": 37.3,
+        "end": "loss",
+        "cause": "actor 1: overhead",
+        "remainingBossHp": 226884,
+        "lastDisplayedHp": [
+          0,
+          0
+        ],
+        "terminal": {
+          "status": "fighting",
+          "remaining": 142.70000000000084,
+          "phase": "strike",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "lastHurt": {
+          "actor": 1,
+          "source": 990002,
+          "amount": 595,
+          "t": 37.299999999999166,
+          "observedMove": "overhead",
+          "sourceSkill": "overhead"
+        },
+        "observations": 24,
+        "dodgePresses": 0,
+        "jumpPresses": 0,
+        "reaction": 18,
+        "lag": 15
+      },
+      {
+        "seed": 890342898,
+        "ticks": 2238,
+        "seconds": 37.3,
+        "end": "loss",
+        "cause": "actor 1: overhead",
+        "remainingBossHp": 226663,
+        "lastDisplayedHp": [
+          0,
+          0
+        ],
+        "terminal": {
+          "status": "fighting",
+          "remaining": 142.70000000000084,
+          "phase": "strike",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "lastHurt": {
+          "actor": 1,
+          "source": 990002,
+          "amount": 595,
+          "t": 37.299999999999166,
+          "observedMove": "overhead",
+          "sourceSkill": "overhead"
+        },
+        "observations": 24,
+        "dodgePresses": 0,
+        "jumpPresses": 0,
+        "reaction": 18,
+        "lag": 15
+      }
+    ],
+    "outcomes": {
+      "loss": 3
+    },
+    "causes": {
+      "actor 1: overhead": 3
+    },
+    "medianSeconds": 37.3
+  }
+}
