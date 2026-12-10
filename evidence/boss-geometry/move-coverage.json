@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 263,
-  "remainingMoves": 34,
+  "measuredMoves": 274,
+  "remainingMoves": 23,
   "groups": [
     {
       "source": "results.json",
@@ -180,6 +180,12 @@
       "source": "apep-moves/results.json",
       "packed": "apep-moves/stage.json",
       "cases": 48
+    },
+    {
+      "boss": "weekly/raiden",
+      "source": "raiden-remaining/results.json",
+      "packed": "raiden-remaining/stage.json",
+      "cases": 32
     }
   ],
   "byBoss": {
@@ -301,27 +307,26 @@
     },
     "weekly/raiden": {
       "measured": [
-        "WR05",
-        "WR05.triple",
-        "WR10",
-        "WR11",
-        "WR11.sweep",
-        "WR12",
-        "WR13"
-      ],
-      "remaining": [
         "WR01",
         "WR02",
         "WR03",
         "WR04",
+        "WR05",
+        "WR05.triple",
         "WR06",
         "WR07",
         "WR09",
+        "WR10",
+        "WR11",
+        "WR11.sweep",
+        "WR12",
+        "WR13",
         "WR14",
         "WR15",
         "WR16",
         "WR17"
-      ]
+      ],
+      "remaining": []
     },
     "weekly/shouki": {
       "measured": [

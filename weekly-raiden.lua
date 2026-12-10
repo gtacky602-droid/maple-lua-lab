@@ -241,6 +241,7 @@ return function(C)
    return ahead(x,d,24,352,y,49)
   elseif id=='WR13' then return i==3 and band(c.land,106,y,112) or ahead(x,d,22,227,y,99) end
  end
+ local function shadeWave(y) return {lo=156,hi=804,y=y,h=57} end
  local function deal(s,w,spec,c,i,a,x)
   if w.primary.hp<=0 then return end
   local hit=c.hit[i]
@@ -305,7 +306,7 @@ return function(C)
     elseif id=='WR05' then
      for _,eye in ipairs(w.objects) do if eye.hp>0 then area(s,w,spec,c,eye.index,band(eye.x,88,y,176)) end end
     elseif id=='WR06' then
-     area(s,w,spec,c,i,{lo=156,hi=804,y=y,h=57})
+     area(s,w,spec,c,i,shadeWave(y))
     elseif id=='WR15' and t==win[1] then
      c.slashResults={}
      for _,a in ipairs(s.actors) do
@@ -579,8 +580,11 @@ return function(C)
   stamp(parts[3],span-tip,tip)
  end
  local function drawArmReach(f,s,c,b,at)
-  if c.id~='WR10' and c.id~='WR11' and c.id~='WR13' then return end
+  -- The outline is the exact box area() tests. Arm casts show it for the whole tell;
+  -- the weapon casts and WR06's low wave show it from 60 ticks before the window.
+  local arm=c.id=='WR10' or c.id=='WR11' or c.id=='WR13'
   local active=c.t>=at
+  if not arm and c.t<at-60 then return end
   local left,right=math.max(0,b.lo),math.min(960,b.hi)
   local top,bottom=b.y-b.h,b.y+6
   if right<=left then return end
@@ -593,6 +597,7 @@ return function(C)
   paint(left,top,2,bottom-top,ink,alpha)
   paint(right-2,top,2,bottom-top,ink,alpha)
   paint(left,bottom-2,right-left,2,ink,alpha)
+  if not arm then return end
   if c.key=='WR11' then
    drawStraightThrust(paint,c,at,left,right,top,bottom)
    return
@@ -708,6 +713,12 @@ return function(C)
    end
    b.warnings[#b.warnings+1]={lo=hint.b.lo,hi=hint.b.hi,y=hint.b.y,h=hint.b.h,starts=hint.at}
   end
+  if c and c.id=='WR06' and not c.downUntil then
+   -- The low wave under the shades: same box as attack(), gone once the true body is found.
+   for _,win in ipairs(c.move.windows) do
+    if c.t<win[2] then drawArmReach(f,s,c,shadeWave(y),win[1]) end
+   end
+  end
   if c and c.posts and c.t<486 then
    for i,x in ipairs(c.posts) do
     local pulse=c.move.launches[i]-c.t
@@ -792,15 +803,23 @@ return function(C)
    end
    if flower.protected then
     local r=spec.objects.flowerRadius
-    edge(x-r,y-4,r*2,'#b6f6eb')
+    -- Every mark's outer corner lies on inDome's ellipse (the rim and the top mark sit
+    -- 1px inside), so the marked dome is never larger than the protected one.
+    edge(x-r+1,y-4,r*2-2,'#b6f6eb')
     for i=0,24 do
      local angle=math.pi*i/24
-     rect(x+r*math.cos(angle)-5,y-126*math.sin(angle)-6,10,7,'#b6f6eb')
+     local h=math.max(126*math.sin(angle),7)
+     local half=r*math.sqrt(math.max(0,1-(h/126)^2))
+     if half<5 then rect(x-5,y-h+1,10,7,'#b6f6eb')
+     else rect(i<12 and x+half-10 or x-half,y-h,10,7,'#b6f6eb') end
     end
     label(x,y-145,'花蕊の保護域','#b6f6eb')
    end
    if c.id=='WR15' and c.t<90 then
-    for i=1,34 do rect(930-i*23,60+i*10,23,11,c.t>=60 and pale or dark) end
+    -- The cut resolves on one tick (the first of its window): attack colour on that
+    -- tick only, then a purple afterimage.
+    local at=c.move.windows[1][1]
+    for i=1,34 do rect(930-i*23,60+i*10,23,11,c.t<at and dark or c.t==at and pale or purple) end
    end
   end
  end
