@@ -41,8 +41,22 @@ return function(C)
  end
  local function ring(x,r,y,h,color) return band(x-r,x+r,y,h,color) end
  local function curse(z) z.erosion=true;return z end
+ local function footBounds(z)
+  return z.y-z.h,z.y+4
+ end
  local function inside(a,z)
-  return a.hp>0 and a.x>=z.lo and a.x<=z.hi and a.y>=z.y-z.h and a.y<=z.y+4
+  local top,bottom=footBounds(z)
+  return a.hp>0 and a.x>=z.lo and a.x<=z.hi and a.y>=top and a.y<=bottom
+ end
+ local function trialOutline(rect,z,t)
+  local top,bottom=footBounds(z)
+  local active=t>=z.at
+  local stroke=active and 4 or 2
+  local color=active and '#ff8d61' or '#ffe394'
+  rect(z.lo,top,z.hi-z.lo,stroke,color)
+  rect(z.lo,bottom-stroke,z.hi-z.lo,stroke,color)
+  rect(z.lo,top+stroke,stroke,bottom-top-2*stroke,color)
+  rect(z.hi-stroke,top+stroke,stroke,bottom-top-2*stroke,color)
  end
  local function project(w,spec,x,pad) return clamp(x,w.left+pad,spec.arena.right-pad) end
  local function ledge(spec,left)
@@ -667,6 +681,10 @@ return function(C)
    local sx,sy=C.stygianGrip(lean,dip,height,108)
    blade(rear,e.x+46+sx,e.y-108+32*slump+sy,1,lift+.43*later-.66*release+.17*returning,violet,'#7047b2',length)
   end
+  local trialZones=c and (c.key=='WG14' or c.key=='WG15') and warnings(w,spec,c)
+  if trialZones then
+   for _,z in ipairs(trialZones) do trialOutline(rear,z,c.t) end
+  end
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws);f.draws=back.draws
   local rect=painter(f,s)
   local cutoff=c and c.key=='WG09' and c.t<spec.arena.cutTick
@@ -702,11 +720,13 @@ return function(C)
   if (c.key=='WG04' and c.t>=180 and c.t<210) or (c.key=='WG13' and c.t>=288 and c.t<336) then
    rect(c.returnX-32,e.y-6,64,3,pale)
   end
-  for _,z in ipairs(warnings(w,spec,c)) do
-   local opacity=c.t>=z.at and 1 or .62
-   rect(z.lo,z.y-2,z.hi-z.lo,3,z.color,opacity)
-   rect(z.lo,z.y-z.h,2,z.h,z.color,opacity);rect(z.hi-2,z.y-z.h,2,z.h,z.color,opacity)
-   if c.t>=z.at or c.key=='WG05' or c.key=='WG14' then rect(z.lo,z.y-z.h,z.hi-z.lo,2,pale,opacity) end
+  for _,z in ipairs(trialZones or warnings(w,spec,c)) do
+   if not trialZones then
+    local opacity=c.t>=z.at and 1 or .62
+    rect(z.lo,z.y-2,z.hi-z.lo,3,z.color,opacity)
+    rect(z.lo,z.y-z.h,2,z.h,z.color,opacity);rect(z.hi-2,z.y-z.h,2,z.h,z.color,opacity)
+    if c.t>=z.at or c.key=='WG05' then rect(z.lo,z.y-z.h,z.hi-z.lo,2,pale,opacity) end
+   end
    v.warnings[#v.warnings+1]=z
   end
   v.closing=c.move.accept and c.move.accept[2] or trials[c.key] and c.move.total

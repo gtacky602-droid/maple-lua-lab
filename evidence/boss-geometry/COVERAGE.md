@@ -2,7 +2,7 @@
 
 本番Luaを呼んで危険表示と被弾形状を測定した範囲。1行が1体。通常入力での退避は [入力試験](reaction-routes.md)、画素差と発動区間は [全コマの集計](results.json) にある。
 
-週ボス16体と幽境7体の計297技のうち、179技を検査済み。残り118技。共通検査の99技・212ケースに、放浪者6技・16ケース、タルタリヤ12技・30ケース、召使16技・36ケース、正機の神15技（R481の10ケースとR483の44ケース）、雷電将軍7技・14ケース、レリル13技（通常・派生26ケースと試練終端100ケース）、北斗5技・44ケース、淑女の転位と変身2技・4ケースを加えた。双子の門の着地と環攻撃4技は左右8ケース。技の数はボスごとのIDで重複を除き、左右・派生の試行数は別に記録した。攻撃のない構えは判定が出ないことを検査した。[技IDと参照した検査結果](move-coverage.json)
+週ボス16体と幽境7体の計297技のうち、181技を検査済み。残り116技。共通検査の99技・212ケースに、放浪者6技・16ケース、タルタリヤ12技・30ケース、召使16技・36ケース、正機の神15技（R481の10ケースとR483の44ケース）、雷電将軍7技・14ケース、レリル13技（通常・派生26ケースと試練終端100ケース）、源焔の主2技・18ケース、北斗5技・44ケース、淑女の転位と変身2技・4ケースを加えた。双子の門の着地と環攻撃4技は左右8ケース。技の数はボスごとのIDで重複を除き、左右・派生の試行数は別に記録した。攻撃のない構えは判定が出ないことを検査した。[技IDと参照した検査結果](move-coverage.json)
 
 | ボス | 対象数 | 測定済み | 未測定 |
 |---|---:|---|---|
@@ -18,7 +18,7 @@
 | weekly/apep | 18 | — | WP01、WP01_PRIME、WP02、WP02_SHORT、WP03、WP04、WP05、WP07、WP07_RANGED、WP09、WP11、WP12、WP13、WP14、WP15、WP16、WP17、WP18 |
 | weekly/narwhal | 15 | — | WV01、WV02、WV03、WV04、WV04.constellation、WV05、WV07、WV08、WV09、WV10、WV12、WV12.jellyfish、WV12.vishap、WV14、WV15 |
 | weekly/knave | 16 | [WK01〜WK18の攻撃・変身・露出、左右と中断](knave.md) | — |
-| weekly/primal_fire | 17 | — | WG01、WG02、WG03、WG04、WG05、WG06、WG07、WG08、WG09、WG10、WG11、WG12、WG13、WG14、WG15、WG16、WG17 |
+| weekly/primal_fire | 17 | WG14、WG15 | WG01、WG02、WG03、WG04、WG05、WG06、WG07、WG08、WG09、WG10、WG11、WG12、WG13、WG16、WG17 |
 | weekly/game_before_gate | 20 | [駒王の三歩](gate-king-steps/README.md)・[十字、内外環、礼砲](gate-ring-landings/README.md) | WT02、WT03、WT04、WT05、WT06、WT07、WT09、WT10、WT11、WT12、WT14、WT16、WT17、WT18、WT19、WT20 |
 | weekly/false_moon | 18 | WM01、WM02、WM03、WM04、WM05、WM06、WM07、WM08 | WM09、WM10、WM11、WM12、WM13、WM14、WM15、WM16、WM17、WM18 |
 | weekly/heretic | 20 | WH02、WH03、WH04、WH05、WH06、WH07、WH08、WH09、WH11、WH12、WH15、WH16、WH17、WH18 | WH01、WH10、WH13、WH14、WH19、WH20 |

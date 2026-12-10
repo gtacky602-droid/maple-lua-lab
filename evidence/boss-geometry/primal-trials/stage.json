@@ -1,0 +1,21 @@
+{
+  "build": {
+    "stage": "MAPLE_R499",
+    "loadTier": "high",
+    "sha256": "c5b2c584071ff334c6a0789f4ef76f5162ff51773c56efed678e095790aa2fbd",
+    "baseStage": "MAPLE_R498",
+    "baseSha256": "1765da445329cc40c9b0728cfd13daa06664b24bf3e5a61ccc3230a0b95b89dd",
+    "sourceCommit": "b11c2d5fed3ced7034918ecb7e53c8cc98a5c7b0",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleLogic011"
+    ]
+  },
+  "geometry": {
+    "cases": 18,
+    "frames": 10800,
+    "failedFrames": 0
+  },
+  "inputRoutes": 137,
+  "foregrounds": 24
+}

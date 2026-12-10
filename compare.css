@@ -6,3 +6,13 @@
 .comparison-wipe::after{content:"";position:absolute;top:0;bottom:0;left:var(--split);border-left:1px solid #fff7d4;pointer-events:none}
 .comparison-slider{display:flex;max-width:1178px;margin:10px auto 0;align-items:center;gap:10px}
 .comparison-slider input{flex:1;min-width:0}
+#chapter-boss-art .title{justify-content:flex-start;flex-wrap:wrap;padding-inline:0}
+#chapter-boss-art .title select{max-width:100%}
+.chapter-figures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,3vw,32px);max-width:960px}
+.chapter-figures[hidden]{display:none}
+.chapter-figures figure{min-width:0;margin:0}
+.chapter-figures figcaption{margin-bottom:8px;font-weight:600}
+.chapter-figures canvas{max-width:100%;height:auto}
+.chapter-wipe{position:relative}
+.chapter-wipe i{position:absolute;top:0;bottom:0;width:1px;background:#ffefd0;pointer-events:none}
+@media(max-width:540px){.chapter-figures{grid-template-columns:1fr}.chapter-figures figure{max-width:360px}}
