@@ -160,6 +160,8 @@ def main():
                         width = 960
                         cost = len(frame.draws)
                     path = f"{move}-{tick}.png"
+                    if move in ("TS03", "TS07"):
+                        im.save(a.out / ("full-" + path))
                     im.crop(
                         (
                             max(0, int(w.primary.x) - 165),
@@ -189,7 +191,9 @@ def main():
                     )
                 c.step(s, 1 / 60, vm.table())
     (a.out / "pulse.json.gz").write_bytes(
-        gzip.compress(json.dumps(pulse, separators=(",", ":")).encode(), mtime=0)
+        gzip.compress(
+            json.dumps(pulse, sort_keys=True, separators=(",", ":")).encode(), mtime=0
+        )
     )
     out = json.dumps(rows, separators=(",", ":")).encode()
     (a.out / "trace.json.gz").write_bytes(gzip.compress(out, mtime=0))
@@ -201,7 +205,9 @@ def main():
                 "samples": samples,
                 "pulseFrames": len(pulse),
                 "maxPulseRects": max(q[3] for q in pulse),
-                "pulseSha": hashlib.sha256(json.dumps(pulse).encode()).hexdigest(),
+                "pulseSha": hashlib.sha256(
+                    json.dumps(pulse, sort_keys=True).encode()
+                ).hexdigest(),
             },
             indent=2,
         ),
