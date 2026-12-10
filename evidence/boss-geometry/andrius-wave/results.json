@@ -1,0 +1,64 @@
+{
+  "cases": {
+    "WA07-R-210": {
+      "failedTicks": 0,
+      "frames": 240,
+      "firstCue": 1,
+      "oldFirstCue": 54,
+      "oldLastCue": 239,
+      "active": [
+        90,
+        168
+      ],
+      "oldMissingPixelFrames": 20260,
+      "oldExtraPixelFrames": 17212,
+      "maxRuns": 5480,
+      "minWidth": 528
+    },
+    "WA07-L-750": {
+      "failedTicks": 0,
+      "frames": 240,
+      "firstCue": 1,
+      "oldFirstCue": 54,
+      "oldLastCue": 239,
+      "active": [
+        90,
+        168
+      ],
+      "oldMissingPixelFrames": 19948,
+      "oldExtraPixelFrames": 18304,
+      "maxRuns": 5482,
+      "minWidth": 528
+    },
+    "WA07-R-480": {
+      "failedTicks": 0,
+      "frames": 240,
+      "firstCue": 1,
+      "oldFirstCue": 54,
+      "oldLastCue": 239,
+      "active": [
+        90,
+        168
+      ],
+      "oldMissingPixelFrames": 12316,
+      "oldExtraPixelFrames": 10808,
+      "maxRuns": 0,
+      "minWidth": null
+    },
+    "WA07-L-480": {
+      "failedTicks": 0,
+      "frames": 240,
+      "firstCue": 1,
+      "oldFirstCue": 54,
+      "oldLastCue": 239,
+      "active": [
+        90,
+        168
+      ],
+      "oldMissingPixelFrames": 12112,
+      "oldExtraPixelFrames": 11546,
+      "maxRuns": 0,
+      "minWidth": null
+    }
+  }
+}

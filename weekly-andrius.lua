@@ -81,33 +81,31 @@ return function(C)
  local function chargeX(c,t)
   return c.origin+(c.finish-c.origin)*math.max(0,math.min(23,t-84))/24
  end
- local function drawChargeZone(layer,c,camera,paint)
-  if c.move.kind~='dash' or not c.finish or c.tick>=108 then return end
-  local active=c.tick>=84
-  local from=active and c.dashFrom or c.origin
-  local to=active and c.dashTo or chargeX(c,107)
-  if not from or not to then return end
+ local function capsuleInk(layer,from,to,centerY,radius,camera,color,solid,paint)
   local lo,hi=math.min(from,to),math.max(from,to)
-  local color=active and '#ffe0ad' or '#aff2ff'
   -- Trace the two-pixel shell of the horizontal swept capsule at pixel centers.
   local function span(radius,dy)
    local width=math.sqrt(radius*radius-dy*dy)
    return math.max(0,math.floor(lo-width-.5)+1),math.min(960,math.ceil(hi+width-.5))
   end
   local last={}
-  for y=404,479 do
-   local dy=y+.5-442
-   local left,right=span(38,dy)
+  for y=centerY-radius,centerY+radius-1 do
+   local dy=y+.5-centerY
+   local left,right=span(radius,dy)
    local a,b=right,right
-   if math.abs(dy)<36 then a,b=span(36,dy) end
+   if not solid and math.abs(dy)<radius-2 then a,b=span(radius-2,dy) end
+   local shade=color
+   if solid then
+    if dy < -radius*.35 then shade='#dbfaff' elseif dy>radius*.45 then shade='#70c9e5' end
+   end
    local nextRow={}
    local function edge(x,ending)
     if ending<=x then return end
-    local id=x..':'..ending
+    local id=x..':'..ending..shade
     local r=last[id]
     if r then r.h=r.h+1
     else
-     paint(layer,x-camera,y,ending-x,1,color)
+     paint(layer,x-camera,y,ending-x,1,shade)
      r=layer.draws[#layer.draws]
     end
     nextRow[id]=r
@@ -115,6 +113,27 @@ return function(C)
    edge(left,a)
    edge(b,right)
    last=nextRow
+  end
+ end
+ local function drawChargeZone(layer,c,camera,paint)
+  if c.move.kind~='dash' or not c.finish or c.tick>=108 then return end
+  local active=c.tick>=84
+  local from=active and c.dashFrom or c.origin
+  local to=active and c.dashTo or chargeX(c,107)
+  if not from or not to then return end
+  capsuleInk(layer,from,to,442,38,camera,active and '#ffe0ad' or '#aff2ff',false,paint)
+ end
+ local function wavePath(c)
+  local start=c.origin+c.dir*70
+  return start,start+c.dir*650
+ end
+ local function drawWaveZone(layer,c,floor,camera,paint)
+  if c.tick<1 or c.tick>168 then return end
+  if c.tick<90 then
+   local from,to=wavePath(c)
+   capsuleInk(layer,from,to,floor-14,18,camera,'#83d7ef',false,paint)
+  elseif c.waveFrom and c.waveX then
+   capsuleInk(layer,c.waveFrom,c.waveX,floor-14,18,camera,'#b6ecff',true,paint)
   end
  end
  local function start(s,w,spec,id)
@@ -151,7 +170,7 @@ return function(C)
   elseif m=='spin' then
    c.left,c.right=spinBounds(c)
   elseif m=='wave' or m=='blades' then
-   c.startX=c.origin+c.dir*70;c.finishX=c.startX+c.dir*650
+   c.startX,c.finishX=wavePath(c)
   elseif m=='rain' then
    c.points={};c.floorY=spec.floorY
    local left,right=90,870
@@ -277,7 +296,8 @@ return function(C)
   elseif m.kind=='wave' then
    if t>=90 and t<=168 and not c.waveEnded then
     local x=lerp(c.startX,c.finishX,clamp((t-90+1)/78,0,1));c.waveX=x
-    capsule(s,w,c.seen[1],c.lastWaveX or c.startX,x,spec.floorY-14,18,m.damage)
+    c.waveFrom=c.lastWaveX or c.startX
+    capsule(s,w,c.seen[1],c.waveFrom,x,spec.floorY-14,18,m.damage)
     c.lastWaveX=x;if t==168 then c.waveEnded=true end
    end
   elseif m.kind=='blades' then
@@ -508,11 +528,8 @@ return function(C)
      rect(layer,c.origin+dx-1,257,3,6,ice)
     end
    end
-   if m=='wave' and c.startX then
-    line(layer,math.min(c.startX,c.finishX),math.max(c.startX,c.finishX),478,ice)
-    if c.waveX and not c.waveEnded then
-     local x=c.waveX;rect(layer,x-22,462,44,18,ice);rect(layer,x-13,448,26,14,pale)
-    end
+   if m=='wave' then
+    drawWaveZone(layer,c,spec.floorY,s.camera,rect)
    elseif m=='blades' and c.startX then
     text(layer,e.x,270,'低 → 高 → 低（1.5秒間隔）',wind)
     for i,spawn in ipairs({96,186,276})do if t<spawn then
