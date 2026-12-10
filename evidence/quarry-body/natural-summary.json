@@ -1,0 +1,38 @@
+{
+  "frames": 1100,
+  "poses": {
+    "idle": 187,
+    "wake": 152,
+    "windup": 38,
+    "strike": 11,
+    "stagger": 21,
+    "offscreen": 691
+  },
+  "widths": [
+    592,
+    624,
+    640
+  ],
+  "peakForeground": 5495,
+  "uiWrites": 1727843,
+  "first": [
+    1,
+    "idle",
+    140,
+    70,
+    740,
+    640,
+    4858,
+    19432
+  ],
+  "last": [
+    1100,
+    "offscreen",
+    126,
+    0,
+    675.0,
+    640,
+    1800,
+    0
+  ]
+}
