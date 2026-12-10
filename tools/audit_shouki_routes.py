@@ -6,7 +6,7 @@ from audit_shouki_remaining import ROOT,GROUPS,VARIANTS
 from tools.staged_weekly_test_support import staged_runtime
 from test_shouki_compact_cast_budget import setup
 
-def check(stage,overlay,out):
+def check(stage,overlay,out,old_wind=False):
     ctx,lua=staged_runtime(stage,overlay,('MapleLogic010',) if overlay else ())
     C=ctx.C;mod=ctx.modules['weekly-shouki']()(C)
     make=lua.execute((ROOT/'tools/measure_shouki_remaining.lua').read_bytes())
@@ -38,7 +38,7 @@ def check(stage,overlay,out):
                         if variant=='upper':
                             a.ground=False
                         hp=a.hp
-                        first=(84 if key=='WN03' else 120 if key=='WN10' else 55)
+                        first=((120 if old_wind else 84) if key=='WN03' else 120 if key=='WN10' else 55)
                         return hp,run(C,s,w,int(spec.moves[key].total)-1,kind,d,first)
                     hp,(rest,hit)=play('idle',1)
                     route=None
@@ -49,10 +49,11 @@ def check(stage,overlay,out):
                                 if play(kind,d)[1][0]==hp:route=[kind,d];break
                             if route:break
                     results.append(dict(move=key,variant=variant,face=face,x=480+face*offset,
-                                        firstInput=(84 if key=='WN03' else 120 if key=='WN10' else 55),idleHP=rest,firstLoss=hit,unhurtRoute=route))
+                                        firstInput=((120 if old_wind else 84) if key=='WN03' else 120 if key=='WN10' else 55),idleHP=rest,firstLoss=hit,unhurtRoute=route))
     out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text(json.dumps(results,separators=(',',':'))+'\n',encoding='utf8')
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('stage',type=Path);p.add_argument('out',type=Path);p.add_argument('--overlay',type=Path)
-    a=p.parse_args();check(a.stage.resolve(),a.overlay,a.out)
+    p.add_argument('--old-wind',action='store_true',help='Use R482 wind tell at t66')
+    a=p.parse_args();check(a.stage.resolve(),a.overlay,a.out,a.old_wind)

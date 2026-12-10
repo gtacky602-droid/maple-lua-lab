@@ -13,7 +13,7 @@ from test_weekly_composed_tiles import instrument
 from test_shouki_compact_cast_budget import setup
 
 
-def audit(stage,overlay,out):
+def audit(stage,overlay,out,legacy=False):
     out.mkdir(parents=True,exist_ok=True)
     with TemporaryDirectory() as temp:
         if stage:
@@ -36,7 +36,7 @@ def audit(stage,overlay,out):
                 f=C.frame(s,'sprite','h64c32');hint=f.weeklyBoss.shouki.core
                 assert bool(hint.exposed)==(branch!='trial-locked')
                 shapes=[d for d in f.draws.values() if d.color=='#a1ffe3']
-                assert bool(shapes)==bool(hint.exposed)
+                assert bool(shapes)==(bool(hint.exposed) and not legacy)
                 if shapes:
                     bounds=[min(d.x for d in shapes),min(d.y for d in shapes),max(d.x+d.w for d in shapes),max(d.y+d.h for d in shapes)]
                     assert bounds==[hint.x-23,hint.y-25,hint.x+23,hint.y+25]
@@ -66,13 +66,25 @@ def audit(stage,overlay,out):
                     else:
                         C.action(s,'encounter_target:'+aim);C.action(s,'encounter_confirm')
                         fired,hit_at=None,None
+                        tracked=0;visible=0;trajectory=None
                         for t in range(1,181):
                             C.step(s,1/60,lua.table())
-                            if w.charge==0 and fired is None:fired=t
+                            aiming=C.frame(s,'sprite','h64c32')
+                            target=aiming.weeklyBoss.shouki.core
+                            outline=[d for d in aiming.draws.values() if d.color=='#a1ffe3']
+                            assert bool(outline)==(bool(target and target.exposed) and not legacy)
+                            if outline:
+                                edges=[min(d.x for d in outline),min(d.y for d in outline),max(d.x+d.w for d in outline),max(d.y+d.h for d in outline)]
+                                assert edges==[target.x-23,target.y-25,target.x+23,target.y+25]
+                                visible+=1
+                            tracked+=1
+                            if w.charge==0 and fired is None:
+                                fired=t;trajectory=dict(target=[w.aim.tx,w.aim.ty],launch=[w.aim.launchX,w.aim.launchY],speed=spec.charge.shotSpeed)
                             if w.stage=='collapse' or (branch=='shield' and w.shield<100):
                                 hit_at=t;break
+                            if fired and not w.aim and not w.shot:break
                         assert fired==60 and bool(hit_at)==(aim=='core'),(x,branch,aim,fired,hit_at)
-                        core.append(dict(x=x,branch=branch,aim=aim,fired=fired,hit=hit_at))
+                        core.append(dict(x=x,branch=branch,aim=aim,fired=fired,hit=hit_at,frames=tracked,targetVisibleFrames=visible,trajectory=trajectory))
         for element,width in [('pyro',141),('cryo',141),('pyro',80),('cryo',80),('cryo',176)]:
             for dx,dy,ground in [(0,0,True),(width/2-.01,4.99,True),(-width/2+.01,-4.99,True),
                                  (width/2,0,True),(-width/2,0,True),(0,5,True),(0,-5,True),(0,0,False)]:
@@ -93,4 +105,5 @@ def audit(stage,overlay,out):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('out',type=Path);p.add_argument('--stage',type=Path);p.add_argument('--overlay',type=Path)
-    a=p.parse_args();audit(a.stage and a.stage.resolve(),a.overlay,a.out)
+    p.add_argument('--legacy',action='store_true',help='Measure the old shot without the new target outline')
+    a=p.parse_args();audit(a.stage and a.stage.resolve(),a.overlay,a.out,a.legacy)
