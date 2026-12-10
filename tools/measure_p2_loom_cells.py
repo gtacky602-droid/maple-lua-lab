@@ -17,6 +17,10 @@ p.add_argument("--cap",type=int,default=600)
 p.add_argument("--boss",default="original-twin-shuttle-loom")
 p.add_argument("--reuse-formal",action="store_true")
 p.add_argument("--stygian-mode",choices=("normal","hard"))
+p.add_argument("--farka-cue",type=int,nargs=2,metavar=("REACTION","DELAY"))
+p.add_argument("--cue-policy",choices=("retreat","near-edge","control"),default="retreat")
+p.add_argument("--sample-ticks",type=int,choices=(1,3),default=3)
+p.add_argument("--seed",type=int,default=222497079)
 a=p.parse_args()
 root=a.game_root;sys.path[:0]=[str(root/"tools"),str(root),str(a.sol)]
 import measure_p2_boss_web as b
@@ -68,6 +72,12 @@ if level<20 and a.gear=="standard": case["upgrades"]=min(5,level//4)
 entry=next(x for x in b.roster() if x["bossId"]==identity)
 if a.stygian_mode:entry.update(level=level,mode=a.stygian_mode)
 script=(root/"tools/web_boss_driver.js").read_text(encoding="utf8")
+if a.farka_cue:
+    assert identity=="farka" and a.stygian_mode=="hard"
+    script=script.replace("timingProfile ? 3 : 6",f"timingProfile ? {a.sample_ticks} : 6")
+    point='    if(timingProfile && bossId==="xbalanque"){'
+    assert script.count(point)==1
+    script=script.replace(point,Path(__file__).with_name("farka_visible_walk.js").read_text(encoding="utf-8-sig")+"\n"+point)
 anchor="    let holdInteract = false;"
 assert script.count(anchor)==1
 if identity=="original-twin-shuttle-loom": script=script.replace(anchor,"""    if (boss.stage==="sealed") {
@@ -86,13 +96,14 @@ with b.LabServer(("127.0.0.1",0),b.Quiet,daily_path=":memory:",ranking_path=":me
     page=chrome.new_page();page.route("**/probe",lambda route:route.fulfill(status=200,body="<title>Loom</title>",content_type="text/html"))
     page.goto(f"http://127.0.0.1:{host.server_port}/probe")
     for skill,decision in [("novice",36),("regular",21),("expert",12)]:
+        if a.farka_cue and skill!="regular": continue
         if a.reuse_formal and identity in ("boss-29020101","original-tide-surveyor") and a.gear=="standard" and party==ally and skill in ("regular","expert"):
             continue
         if a.reuse_formal and proposal_id=="beidou:hard" and a.gear=="ahead" and party==ally and skill=="expert":
             continue
         file=a.out/f"{skill}-{a.gear}-{party}.json.gz"
         if file.exists(): continue
-        seed=222497079
+        seed=a.seed
         sid=page.evaluate("async()=>(await(await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session")
         with b.LOCK:
             if quest["id"]!=ally+"-join":
@@ -108,7 +119,7 @@ with b.LabServer(("127.0.0.1",0),b.Quiet,daily_path=":memory:",ranking_path=":me
             assert receipt["allyWeapon"]==sol.FX["companions"][ally]["weapon"]
             if a.party=="solo":
                 state=b.SESSIONS[sid]["state"];state.actors[2].hp=0
-        row=page.evaluate(script,dict(**entry,skill=skill,gear=a.gear,party=party,seed=seed,sid=sid,maxTicks=a.cap*60,decisionTicks=decision,eventTrace=True,readMechanics=True,collectMoths=(identity!="original-twin-shuttle-loom"),compactFrames=True))
+        row=page.evaluate(script,dict(**entry,skill=skill,gear=a.gear,party=party,seed=seed,sid=sid,maxTicks=a.cap*60,timingProfile=dict(reaction=a.farka_cue[0],delay=a.farka_cue[1],policy=a.cue_policy) if a.farka_cue else None,decisionTicks=decision,eventTrace=True,readMechanics=True,collectMoths=(identity!="original-twin-shuttle-loom"),compactFrames=True))
         assert row["opening"]["node"]==entry["node"] and row["opening"]["bossHp"]==proposal["P2"]["hp"]
         assert (row["opening"]["allyHp"]==0)==(a.party=="solo")
         assert row["outcome"] in ["win","loss","timeout"]
