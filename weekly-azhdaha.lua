@@ -437,6 +437,35 @@ return function(C)
   if avoid then return avoid(s,a) end
  end
 
+ -- WZ09 keeps the forefeet planted while its horn, shoulder and tree tail
+ -- take different paths through each configured earth-shock window.
+ local function absorptionPose(c)
+  if not c or c.id~='WZ09' then return end
+  local function ease(value)
+   local k=math.max(0,math.min(1,value))
+   return k*k*(3-2*k)
+  end
+  local t=c.t
+  local charge=ease(t/60)*(1-ease((t-c.move.recovery)/38))
+  local brace,impact,tail=0,0,0
+  for i,window in ipairs(c.move.windows) do
+   local age=t-window[1]
+   local weight=i==#c.move.windows and 1.5 or 1
+   brace=brace+weight*ease((age+26)/18)*(1-ease((age+8)/9))
+   impact=impact+weight*ease((age+8)/9)*(1-ease((age-3)/17))
+   tail=tail+weight*ease((age+1)/13)*(1-ease((age-14)/18))
+  end
+  return function(u,v)
+   local planted=1-ease((v-.58)/.42)
+   local neck=1-ease((u-.16)/.36)
+   local back=ease((u-.20)/.29)*(1-ease((u-.65)/.25))
+   local branch=ease((u-.60)/.29)*(1-ease((v-.30)/.35))
+   return planted*((8*brace-18*impact)*neck+(10*tail-6*brace)*branch),
+    planted*((-7*charge-18*brace+24*impact)*neck+(-6*charge+9*impact)*back+
+             (-10*charge+14*brace-23*tail)*branch)
+  end
+ end
+
  local function strikePose(c)
   if not c or (c.id~='WZ01' and c.id~='WZ03') then return end
   local age=c.t-c.move.windows[1][1]
@@ -579,7 +608,7 @@ return function(C)
    local breath=not c and math.floor(2*math.sin(w.clock/20)+.5) or 0
    local height=e.drawHeight*3.34+breath
    local layer={draws=f.draws,rectBatches=f.rectBatches,clipToViewport=spec.openingPose.clipToViewport}
-   local pose=strikePose(c)
+   local pose=absorptionPose(c) or strikePose(c)
    if pose then
     C.drawBossPose(layer,art,e.x-s.camera,e.y,height,mode,profile,pose,nil,6,flip)
    else
