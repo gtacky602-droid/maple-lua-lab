@@ -482,6 +482,23 @@ return function(C)
    return sword*dx+palms*(7*wind-8*stroke),sword*dy+palms*(-11*wind+6*stroke)
   end
  end
+ local function drawArmReach(f,s,c,b,at)
+  if c.id~='WR10' and c.id~='WR11' and c.id~='WR13' then return end
+  local active=c.t>=at
+  local left,right=math.max(0,b.lo),math.min(960,b.hi)
+  local top,bottom=b.y-b.h,b.y+6
+  if right<=left then return end
+  local function paint(x,y,w,h,color,opacity)
+   f.draws[#f.draws+1]={kind='rect',x=x-s.camera,y=y,w=w,h=h,color=color,opacity=opacity}
+  end
+  if active then paint(left,top,right-left,bottom-top,'#ad77f1',.32) end
+  local ink=active and '#ebcfff' or '#adbbff'
+  local alpha=active and .91 or .53
+  paint(left,top,right-left,2,ink,alpha)
+  paint(left,top,2,bottom-top,ink,alpha)
+  paint(right-2,top,2,bottom-top,ink,alpha)
+  paint(left,bottom-2,right-left,2,ink,alpha)
+ end
  function controller.observe(f,s,w,spec,mode,profile)
   local b,e,c,stage=f.weeklyBoss,w.primary,w.cast,w.stage
   local gestures={switch='持ち替え',awaken='悪曜の顕現',collapse='悪曜装甲の崩壊',repair='修復と再始動'}
@@ -524,6 +541,7 @@ return function(C)
   local y=spec.floorY
   b.warnings={}
   for _,hint in ipairs(warnings(spec,c)) do
+   drawArmReach(f,s,c,hint.b,hint.at)
    edge(hint.b.lo,hint.b.y-4,hint.b.hi-hint.b.lo,c.t>=hint.at and purple or pale)
    b.warnings[#b.warnings+1]={lo=hint.b.lo,hi=hint.b.hi,y=hint.b.y,h=hint.b.h,starts=hint.at}
   end
