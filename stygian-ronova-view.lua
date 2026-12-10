@@ -34,12 +34,12 @@ return function(C,G,M)
   rect(p.x-3,p.y+8,6,4,white)
   rect(p.x-10,p.sole-3,20,2,outlineColor,.78)
  end
- local function gate(rect,x,w,y)
+ local function gate(rect,x,w,y,openInterior)
   rect(x-w,y-107,4,108,safe,.92)
   rect(x+w-3,y-107,4,108,safe,.92)
   rect(x-w,y-109,w*2,4,safe,.92)
   rect(x-w,y-3,w*2,4,safe,.84)
-  rect(x-w+3,y-104,w*2-6,101,safe,.13,true)
+  if not openInterior then rect(x-w+3,y-104,w*2-6,101,safe,.13,true) end
   for i=0,5 do
    local dx=i*36+9
    local y0=y-9-i%2*7
@@ -73,6 +73,24 @@ return function(C,G,M)
   if c.key=='RN02' then return '床の波はジャンプで避け、落ちた命は影から回収する' end
   if c.key=='RN03' then return '離れた命を、床と上段の影に触れて取り戻す' end
   return c.data.title
+ end
+ local function verdictEye(rect,g,tick,lock,active)
+  -- Center the eye in the live personal lane, even where the arena clips it.
+  local x=math.floor((g.left+g.right)/2)
+  local y=math.floor(g.top)+18
+  local half=math.min(13,math.floor((g.right-g.left)/2)-3)
+  if half<5 then return end
+  local open=active and 7 or tick>=lock and 5 or 2+math.floor(2*tick/lock)
+  local rim='#702b46';local lid='#f093a4'
+  rect(x-half,y-1,2*half,3,rim)
+  rect(x-half+3,y-open+1,2*half-6,2*open-1,rim)
+  rect(x-half+6,y-open,2*half-12,2,lid)
+  rect(x-half+6,y+open-1,2*half-12,2,lid)
+  rect(x-2,y-open+1,4,2*open-2,active and '#fff6d9' or '#ffdae0')
+  if tick>=lock then
+   rect(x-1,y+open+2,2,active and 16 or 4,'#ffb6b8')
+   if active then rect(x-4,y+open+12,8,2,'#fff6d9') end
+  end
  end
  local function battleCues(rect,r,c,v)
   local b=r.boss
@@ -131,6 +149,7 @@ return function(C,G,M)
    if z.judge and c.t>=c.data.lock_ticks[1] then
     for y=g.top,g.bottom-10,20 do line(rect,g.left,y,g.right,y+10,pink,2,.77) end
    end
+   if z.judge then verdictEye(rect,g,c.t,c.data.lock_ticks[1],z.active) end
    v.areas[#v.areas+1]={left=g.left,right=g.right,top=g.top,bottom=g.bottom,active=z.active,judge=z.judge}
   end
   if c.key=='RN07' and c.t<252 then
@@ -170,7 +189,7 @@ return function(C,G,M)
    if p.gateX and c.t<846 then
     local w=.7*r.spec.arena.unit
     v.gate={x=p.gateX,width=w,inside=M.gate(s,r,c)}
-    gate(rect,p.gateX,w,floor)
+    gate(rect,p.gateX,w,floor,true)
    end
    if c.t>=612 and c.t<846 then
     for x=52,912,23 do
