@@ -1,0 +1,5168 @@
+{
+  "order": "solo / withAyaka",
+  "cells": {
+    "r15-d0": {
+      "trials": [
+        {
+          "seed": 958201778,
+          "secondsInCommon": 144.6,
+          "solo": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 16143,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 82509,
+              "1/skill2": 31832,
+              "1/skill1": 26683
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 144.6,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              142
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 95.39999999999279,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 2.749999999999995,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 1
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 14670,
+              "2/ayaka:skill2": 24856,
+              "2/ayaka:skill1": 10374,
+              "2/ayaka:normal": 65142,
+              "1/normal": 78817,
+              "1/skill2": 30416,
+              "1/reaction:swirl": 4123,
+              "1/skill1": 31243
+            }
+          }
+        },
+        {
+          "seed": 248430797,
+          "secondsInCommon": 209.0,
+          "solo": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 20307,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 130160,
+              "1/skill1": 34501,
+              "1/skill2": 42211
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 209.0,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 30.999999999941537,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 60.56666666666451,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 8780,
+              "2/ayaka:skill2": 9844,
+              "2/ayaka:skill1": 4996,
+              "2/ayaka:normal": 29123,
+              "1/normal": 127683,
+              "1/skill1": 43051,
+              "1/reaction:swirl": 1953,
+              "1/skill2": 33992
+            }
+          }
+        },
+        {
+          "seed": 597888758,
+          "secondsInCommon": 145.2,
+          "solo": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 15059,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 80894,
+              "1/skill1": 29533,
+              "1/skill2": 26739
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 145.2,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              142
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 94.81666666665899,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 2.749999999999995,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 1
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 14786,
+              "2/ayaka:skill2": 24608,
+              "2/ayaka:skill1": 10374,
+              "2/ayaka:normal": 64942,
+              "1/normal": 86039,
+              "1/skill1": 23846,
+              "1/reaction:swirl": 3472,
+              "1/skill2": 31633
+            }
+          }
+        },
+        {
+          "seed": 2002930274,
+          "secondsInCommon": 136.9,
+          "solo": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 28624,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "ready",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 83217,
+              "1/skill2": 34827,
+              "1/skill1": 18983
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 136.9,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              142
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 103.1166666666656,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 2.749999999999995,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 1
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 17560,
+              "2/ayaka:skill2": 23256,
+              "2/ayaka:skill1": 9889,
+              "2/ayaka:normal": 61609,
+              "1/normal": 92217,
+              "1/skill2": 33999,
+              "1/reaction:swirl": 3255,
+              "1/skill1": 17915
+            }
+          }
+        },
+        {
+          "seed": 517478416,
+          "secondsInCommon": 193.45,
+          "solo": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 15280,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 109367,
+              "1/skill1": 40201,
+              "1/skill2": 45903
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 193.45,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 46.54999999995391,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 60.816666666664496,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 8664,
+              "2/ayaka:skill2": 10828,
+              "2/ayaka:skill1": 4705,
+              "2/ayaka:normal": 29755,
+              "1/normal": 112631,
+              "1/skill1": 46973,
+              "1/reaction:swirl": 1736,
+              "1/skill2": 43617
+            }
+          }
+        },
+        {
+          "seed": 1975225940,
+          "secondsInCommon": 145.05,
+          "solo": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 10983,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 82301,
+              "1/skill1": 33089,
+              "1/skill2": 30094
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 145.05,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              142
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 94.98333333332579,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 2.749999999999995,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 1
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 15481,
+              "2/ayaka:skill2": 23988,
+              "2/ayaka:skill1": 10180,
+              "2/ayaka:normal": 66391,
+              "1/normal": 81269,
+              "1/skill1": 23846,
+              "1/reaction:swirl": 3906,
+              "1/skill2": 34639
+            }
+          }
+        },
+        {
+          "seed": 165108614,
+          "secondsInCommon": 200.65,
+          "solo": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 17063,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 113473,
+              "1/skill2": 53032,
+              "1/skill1": 37011
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 200.65,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 39.34999999994818,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 60.56666666666451,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 8664,
+              "2/ayaka:skill2": 9596,
+              "2/ayaka:skill1": 4996,
+              "2/ayaka:normal": 29441,
+              "1/normal": 120251,
+              "1/skill2": 43969,
+              "1/reaction:swirl": 1736,
+              "1/skill1": 41029
+            }
+          }
+        },
+        {
+          "seed": 1738124895,
+          "secondsInCommon": 146.3,
+          "solo": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 37079,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 79692,
+              "1/skill2": 24395,
+              "1/skill1": 26012
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 146.3,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              142
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 93.7333333333248,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 48,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 48,
+              "firstActive": 147,
+              "xAtDelivery": 446
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 2.749999999999995,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 1
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 13978,
+              "2/ayaka:skill2": 24219,
+              "2/ayaka:skill1": 10277,
+              "2/ayaka:normal": 67252,
+              "1/normal": 91818,
+              "1/skill2": 24981,
+              "1/reaction:swirl": 3255,
+              "1/skill1": 23920
+            }
+          }
+        }
+      ],
+      "pairedEndings": {
+        "game-timeout / win": 8
+      },
+      "solo": {
+        "outcomes": {
+          "game-timeout": 8
+        },
+        "count": 8,
+        "wilson95": [
+          0,
+          0.3244
+        ],
+        "medianWinSeconds": null,
+        "winsOver480": 0,
+        "heroHitsOnFirstStrike": 0
+      },
+      "withAyaka": {
+        "outcomes": {
+          "win": 8
+        },
+        "count": 8,
+        "wilson95": [
+          0.6756,
+          1.0
+        ],
+        "medianWinSeconds": 145.75,
+        "winsOver480": 0,
+        "heroHitsOnFirstStrike": 0
+      }
+    },
+    "r15-d15": {
+      "trials": [
+        {
+          "seed": 958201778,
+          "secondsInCommon": 208.6,
+          "solo": {
+            "result": "win",
+            "seconds": 221.3,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 18.716666666598428,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 49470,
+              "1/skill2": 55397,
+              "1/normal": 138691
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 208.6,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 31.416666666608535,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 2888,
+              "2/ayaka:skill2": 4552,
+              "2/ayaka:skill1": 1346,
+              "2/ayaka:normal": 10703,
+              "1/skill1": 49457,
+              "1/reaction:swirl": 434,
+              "1/skill2": 47813,
+              "1/normal": 142507
+            }
+          }
+        },
+        {
+          "seed": 248430797,
+          "secondsInCommon": 205.35,
+          "solo": {
+            "result": "win",
+            "seconds": 228.15,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 11.849999999926297,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 46220,
+              "1/skill1": 56556,
+              "1/normal": 129727
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 205.35,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 34.64999999994444,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 44132,
+              "2/ayaka:skill4": 3004,
+              "2/ayaka:skill2": 4552,
+              "2/ayaka:skill1": 1152,
+              "2/ayaka:normal": 11088,
+              "1/skill1": 42451,
+              "1/reaction:swirl": 651,
+              "1/normal": 152568
+            }
+          }
+        },
+        {
+          "seed": 597888758,
+          "secondsInCommon": 215.55,
+          "solo": {
+            "result": "win",
+            "seconds": 216.55,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 23.449999999935528,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 152106,
+              "1/skill1": 60461,
+              "1/skill2": 46841
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 215.55,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 24.483333333269684,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 2888,
+              "2/ayaka:skill2": 4676,
+              "2/ayaka:skill1": 1152,
+              "2/ayaka:normal": 10626,
+              "1/normal": 145758,
+              "1/skill1": 58343,
+              "1/reaction:swirl": 434,
+              "1/skill2": 35823
+            }
+          }
+        },
+        {
+          "seed": 2002930274,
+          "secondsInCommon": 211.3,
+          "solo": {
+            "result": "win",
+            "seconds": 222.1,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 17.89999999993111,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 60540,
+              "1/skill1": 47326,
+              "1/normal": 139622
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 211.3,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 28.699999999939706,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 3004,
+              "2/ayaka:skill2": 4676,
+              "2/ayaka:skill1": 1249,
+              "2/ayaka:normal": 10549,
+              "1/skill2": 56657,
+              "1/reaction:swirl": 434,
+              "1/skill1": 35002,
+              "1/normal": 148127
+            }
+          }
+        },
+        {
+          "seed": 517478416,
+          "secondsInCommon": 201.2,
+          "solo": {
+            "result": "win",
+            "seconds": 216.75,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 23.24999999993537,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 48544,
+              "1/skill1": 46729,
+              "1/normal": 143662
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 201.2,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 38.816666666614424,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 58312,
+              "2/ayaka:skill4": 2888,
+              "2/ayaka:skill2": 4676,
+              "2/ayaka:skill1": 1249,
+              "2/ayaka:normal": 10395,
+              "1/skill1": 44055,
+              "1/reaction:swirl": 651,
+              "1/normal": 137474
+            }
+          }
+        },
+        {
+          "seed": 1975225940,
+          "secondsInCommon": 204.0,
+          "solo": {
+            "result": "win",
+            "seconds": 224.8,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 15.216666666595643,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 50285,
+              "1/normal": 140590,
+              "1/skill2": 40350
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 204.0,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 35.999999999945516,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 52065,
+              "2/ayaka:skill4": 2888,
+              "2/ayaka:skill2": 4552,
+              "2/ayaka:skill1": 1249,
+              "2/ayaka:normal": 10703,
+              "1/reaction:swirl": 868,
+              "1/normal": 140840,
+              "1/skill2": 46358
+            }
+          }
+        },
+        {
+          "seed": 165108614,
+          "secondsInCommon": 197.9,
+          "solo": {
+            "result": "win",
+            "seconds": 216.45,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 23.549999999935608,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 47313,
+              "1/normal": 138242,
+              "1/skill2": 53785
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 197.9,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 42.11666666661705,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 2888,
+              "2/ayaka:skill2": 4676,
+              "2/ayaka:skill1": 1443,
+              "2/ayaka:normal": 10318,
+              "1/skill1": 40214,
+              "1/reaction:swirl": 434,
+              "1/normal": 148286,
+              "1/skill2": 51441
+            }
+          }
+        },
+        {
+          "seed": 1738124895,
+          "secondsInCommon": 211.3,
+          "solo": {
+            "result": "win",
+            "seconds": 224.75,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 15.249999999929003,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 46992,
+              "1/normal": 143751,
+              "1/skill2": 52121
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 211.3,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 28.716666666606386,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 63,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 63,
+              "firstActive": 147,
+              "xAtDelivery": 498.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 3004,
+              "2/ayaka:skill2": 4552,
+              "2/ayaka:skill1": 1249,
+              "2/ayaka:normal": 10626,
+              "1/skill1": 50529,
+              "1/reaction:swirl": 434,
+              "1/normal": 135828,
+              "1/skill2": 53478
+            }
+          }
+        }
+      ],
+      "pairedEndings": {
+        "win / win": 8
+      },
+      "solo": {
+        "outcomes": {
+          "win": 8
+        },
+        "count": 8,
+        "wilson95": [
+          0.6756,
+          1.0
+        ],
+        "medianWinSeconds": 221.7,
+        "winsOver480": 0,
+        "heroHitsOnFirstStrike": 0
+      },
+      "withAyaka": {
+        "outcomes": {
+          "win": 8
+        },
+        "count": 8,
+        "wilson95": [
+          0.6756,
+          1.0
+        ],
+        "medianWinSeconds": 206.975,
+        "winsOver480": 0,
+        "heroHitsOnFirstStrike": 0
+      }
+    },
+    "r15-d30": {
+      "trials": [
+        {
+          "seed": 958201778,
+          "secondsInCommon": 94.65,
+          "solo": {
+            "result": "defeat",
+            "seconds": 94.65,
+            "bossHp": 137629,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 145.36666666667077,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 94.61666666666258,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 69904,
+              "1/skill2": 23706,
+              "1/skill1": 28461
+            }
+          },
+          "withAyaka": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 19544,
+            "endingDisplayedHp": [
+              0,
+              142
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 67.46666666666412,
+              "observedMove": "FK04",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 1,
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 50722,
+              "2/ayaka:skill4": 8432,
+              "2/ayaka:skill2": 11200,
+              "2/ayaka:skill1": 4323,
+              "2/ayaka:normal": 41657,
+              "1/skill2": 19076,
+              "1/reaction:swirl": 2387,
+              "1/skill1": 14943
+            }
+          }
+        },
+        {
+          "seed": 248430797,
+          "secondsInCommon": 94.65,
+          "solo": {
+            "result": "defeat",
+            "seconds": 94.65,
+            "bossHp": 137280,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 145.36666666667077,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 94.61666666666258,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 23706,
+              "1/skill1": 21668,
+              "1/normal": 77046
+            }
+          },
+          "withAyaka": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 22624,
+            "endingDisplayedHp": [
+              0,
+              142
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 67.46666666666412,
+              "observedMove": "FK04",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 1,
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 11443,
+              "2/ayaka:skill4": 8780,
+              "2/ayaka:skill2": 10952,
+              "2/ayaka:skill1": 4004,
+              "2/ayaka:normal": 40502,
+              "1/skill1": 14943,
+              "1/reaction:swirl": 1736,
+              "1/normal": 55704
+            }
+          }
+        },
+        {
+          "seed": 597888758,
+          "secondsInCommon": 94.65,
+          "solo": {
+            "result": "defeat",
+            "seconds": 94.65,
+            "bossHp": 138779,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 145.36666666667077,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 94.61666666666258,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 26927,
+              "1/normal": 69936,
+              "1/skill2": 24058
+            }
+          },
+          "withAyaka": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 23009,
+            "endingDisplayedHp": [
+              0,
+              142
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 67.46666666666412,
+              "observedMove": "FK04",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 1,
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 18037,
+              "2/ayaka:skill4": 8780,
+              "2/ayaka:skill2": 10950,
+              "2/ayaka:skill1": 4129,
+              "2/ayaka:normal": 41965,
+              "1/normal": 49379,
+              "1/skill2": 12542,
+              "1/reaction:swirl": 2170
+            }
+          }
+        },
+        {
+          "seed": 2002930274,
+          "secondsInCommon": 96.3,
+          "solo": {
+            "result": "defeat",
+            "seconds": 96.3,
+            "bossHp": 139448,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 143.71666666667085,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 96.26666666666249,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 78690,
+              "1/skill1": 14237,
+              "1/skill2": 27325
+            }
+          },
+          "withAyaka": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 23009,
+            "endingDisplayedHp": [
+              0,
+              142
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 67.46666666666412,
+              "observedMove": "FK04",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 1,
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 54026,
+              "2/ayaka:skill4": 8780,
+              "2/ayaka:skill2": 11076,
+              "2/ayaka:skill1": 4032,
+              "2/ayaka:normal": 42658,
+              "1/skill1": 9962,
+              "1/reaction:swirl": 1953,
+              "1/skill2": 17421
+            }
+          }
+        },
+        {
+          "seed": 517478416,
+          "secondsInCommon": 94.65,
+          "solo": {
+            "result": "defeat",
+            "seconds": 94.65,
+            "bossHp": 135900,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 145.36666666667077,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 94.61666666666258,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 28160,
+              "1/skill1": 22408,
+              "1/normal": 73232
+            }
+          },
+          "withAyaka": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 20853,
+            "endingDisplayedHp": [
+              0,
+              142
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 67.46666666666412,
+              "observedMove": "FK04",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 1,
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 22671,
+              "2/ayaka:skill4": 8664,
+              "2/ayaka:skill2": 10952,
+              "2/ayaka:skill1": 4323,
+              "2/ayaka:normal": 40425,
+              "1/skill1": 11984,
+              "1/reaction:swirl": 1953,
+              "1/normal": 51057
+            }
+          }
+        },
+        {
+          "seed": 1975225940,
+          "secondsInCommon": 94.65,
+          "solo": {
+            "result": "defeat",
+            "seconds": 94.65,
+            "bossHp": 138275,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 145.36666666667077,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 94.61666666666258,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 15418,
+              "1/normal": 77759,
+              "1/skill2": 28248
+            }
+          },
+          "withAyaka": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 19159,
+            "endingDisplayedHp": [
+              0,
+              142
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 67.46666666666412,
+              "observedMove": "FK04",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 1,
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 15065,
+              "2/ayaka:skill4": 8432,
+              "2/ayaka:skill2": 10704,
+              "2/ayaka:skill1": 4420,
+              "2/ayaka:normal": 42012,
+              "1/reaction:swirl": 1736,
+              "1/normal": 49902,
+              "1/skill2": 19750
+            }
+          }
+        },
+        {
+          "seed": 165108614,
+          "secondsInCommon": 94.65,
+          "solo": {
+            "result": "defeat",
+            "seconds": 94.65,
+            "bossHp": 138518,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 145.36666666667077,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 94.61666666666258,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 23779,
+              "1/normal": 71792,
+              "1/skill1": 25611
+            }
+          },
+          "withAyaka": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 21700,
+            "endingDisplayedHp": [
+              0,
+              142
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 67.46666666666412,
+              "observedMove": "FK04",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 1,
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 19662,
+              "2/ayaka:skill4": 8664,
+              "2/ayaka:skill2": 10704,
+              "2/ayaka:skill1": 4226,
+              "2/ayaka:normal": 41087,
+              "1/normal": 45624,
+              "1/skill1": 17440,
+              "1/reaction:swirl": 2170
+            }
+          }
+        },
+        {
+          "seed": 1738124895,
+          "secondsInCommon": 96.6,
+          "solo": {
+            "result": "defeat",
+            "seconds": 96.6,
+            "bossHp": 138638,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 143.40000000000418,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 96.58333333332914,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 22408,
+              "1/normal": 78288,
+              "1/skill2": 20366
+            }
+          },
+          "withAyaka": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 27090,
+            "endingDisplayedHp": [
+              0,
+              142
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 78,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 78,
+              "firstActive": 147,
+              "xAtDelivery": 551
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 67.63333333333078,
+              "observedMove": "FK04",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 1,
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 14956,
+              "2/ayaka:skill4": 8548,
+              "2/ayaka:skill2": 11936,
+              "2/ayaka:skill1": 4420,
+              "2/ayaka:normal": 41041,
+              "1/normal": 53088,
+              "1/skill2": 8659,
+              "1/reaction:swirl": 1953
+            }
+          }
+        }
+      ],
+      "pairedEndings": {
+        "defeat / game-timeout": 8
+      },
+      "solo": {
+        "outcomes": {
+          "defeat": 8
+        },
+        "count": 8,
+        "wilson95": [
+          0,
+          0.3244
+        ],
+        "medianWinSeconds": null,
+        "winsOver480": 0,
+        "heroHitsOnFirstStrike": 0
+      },
+      "withAyaka": {
+        "outcomes": {
+          "game-timeout": 8
+        },
+        "count": 8,
+        "wilson95": [
+          0,
+          0.3244
+        ],
+        "medianWinSeconds": null,
+        "winsOver480": 0,
+        "heroHitsOnFirstStrike": 0
+      }
+    },
+    "r24-d0": {
+      "trials": [
+        {
+          "seed": 958201778,
+          "secondsInCommon": 215.3,
+          "solo": {
+            "result": "win",
+            "seconds": 228.6,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 11.416666666592619,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 142155,
+              "1/skill2": 51694,
+              "1/skill1": 51588
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 215.3,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 24.716666666603203,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 2888,
+              "2/ayaka:skill2": 4552,
+              "2/ayaka:skill1": 1346,
+              "2/ayaka:normal": 10626,
+              "1/normal": 144620,
+              "1/skill2": 44980,
+              "1/reaction:swirl": 217,
+              "1/skill1": 50471
+            }
+          }
+        },
+        {
+          "seed": 248430797,
+          "secondsInCommon": 215.45,
+          "solo": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 156,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 55647,
+              "1/skill1": 45535,
+              "1/normal": 136257
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 215.45,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 24.549999999936404,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 2772,
+              "2/ayaka:skill2": 4552,
+              "2/ayaka:skill1": 1152,
+              "2/ayaka:normal": 11011,
+              "1/skill2": 51030,
+              "1/reaction:swirl": 651,
+              "1/skill1": 42589,
+              "1/normal": 145490
+            }
+          }
+        },
+        {
+          "seed": 597888758,
+          "secondsInCommon": 224.0,
+          "solo": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 94,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 44585,
+              "1/normal": 149830,
+              "1/skill1": 47692
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 224.0,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 16.01666666659628,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 2888,
+              "2/ayaka:skill2": 4552,
+              "2/ayaka:skill1": 1152,
+              "2/ayaka:normal": 10549,
+              "1/skill2": 51085,
+              "1/reaction:swirl": 434,
+              "1/normal": 143126,
+              "1/skill1": 45914
+            }
+          }
+        },
+        {
+          "seed": 2002930274,
+          "secondsInCommon": 225.1,
+          "solo": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 2226,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 143389,
+              "1/skill2": 48028,
+              "1/skill1": 46960
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 225.1,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 14.899999999928724,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 3004,
+              "2/ayaka:skill2": 4676,
+              "2/ayaka:skill1": 1249,
+              "2/ayaka:normal": 10549,
+              "1/normal": 139704,
+              "1/skill2": 50469,
+              "1/reaction:swirl": 651,
+              "1/skill1": 49117
+            }
+          }
+        },
+        {
+          "seed": 517478416,
+          "secondsInCommon": 217.85,
+          "solo": {
+            "result": "win",
+            "seconds": 228.9,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 11.0999999999257,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 149322,
+              "1/skill1": 43649,
+              "1/skill2": 55088
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 217.85,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 22.149999999934494,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 2888,
+              "2/ayaka:skill2": 4676,
+              "2/ayaka:skill1": 1249,
+              "2/ayaka:normal": 10549,
+              "1/normal": 146887,
+              "1/skill1": 49823,
+              "1/reaction:swirl": 434,
+              "1/skill2": 43011
+            }
+          }
+        },
+        {
+          "seed": 1975225940,
+          "secondsInCommon": 217.45,
+          "solo": {
+            "result": "win",
+            "seconds": 232.15,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 7.8666666665897935,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 148913,
+              "1/skill2": 48174,
+              "1/skill1": 46607
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 217.45,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 22.566666666601492,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 3120,
+              "2/ayaka:skill2": 4428,
+              "2/ayaka:skill1": 1152,
+              "2/ayaka:normal": 10703,
+              "1/normal": 148543,
+              "1/skill2": 42905,
+              "1/reaction:swirl": 434,
+              "1/skill1": 48415
+            }
+          }
+        },
+        {
+          "seed": 165108614,
+          "secondsInCommon": 213.3,
+          "solo": {
+            "result": "win",
+            "seconds": 227.15,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 12.849999999927093,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 49580,
+              "1/normal": 139536,
+              "1/skill2": 56994
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 213.3,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 26.699999999938115,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 2888,
+              "2/ayaka:skill2": 4800,
+              "2/ayaka:skill1": 1346,
+              "2/ayaka:normal": 10318,
+              "1/skill1": 42698,
+              "1/reaction:swirl": 434,
+              "1/normal": 149828,
+              "1/skill2": 47251
+            }
+          }
+        },
+        {
+          "seed": 1738124895,
+          "secondsInCommon": 220.25,
+          "solo": {
+            "result": "win",
+            "seconds": 235.45,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 4.549999999920487,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 141390,
+              "1/skill2": 50636,
+              "1/skill1": 49621
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 220.25,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 19.749999999932584,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 57,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 57,
+              "firstActive": 147,
+              "xAtDelivery": 477.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 21.9666666666667,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "2/ayaka:skill4": 3004,
+              "2/ayaka:skill2": 4428,
+              "2/ayaka:skill1": 1152,
+              "2/ayaka:normal": 10626,
+              "1/normal": 130395,
+              "1/skill2": 47891,
+              "1/reaction:swirl": 434,
+              "1/skill1": 61578
+            }
+          }
+        }
+      ],
+      "pairedEndings": {
+        "win / win": 5,
+        "game-timeout / win": 3
+      },
+      "solo": {
+        "outcomes": {
+          "win": 5,
+          "game-timeout": 3
+        },
+        "count": 8,
+        "wilson95": [
+          0.3057,
+          0.8632
+        ],
+        "medianWinSeconds": 228.9,
+        "winsOver480": 0,
+        "heroHitsOnFirstStrike": 0
+      },
+      "withAyaka": {
+        "outcomes": {
+          "win": 8
+        },
+        "count": 8,
+        "wilson95": [
+          0.6756,
+          1.0
+        ],
+        "medianWinSeconds": 217.64999999999998,
+        "winsOver480": 0,
+        "heroHitsOnFirstStrike": 0
+      }
+    },
+    "r24-d15": {
+      "trials": [
+        {
+          "seed": 958201778,
+          "secondsInCommon": 138.65,
+          "solo": {
+            "result": "win",
+            "seconds": 203.85,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 36.149999999945635,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 103208,
+              "1/skill2": 38358,
+              "1/skill1": 38776
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 138.65,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 101.38333333333088,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 110.88333333332832,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 95077,
+              "2/ayaka:skill4": 14324,
+              "2/ayaka:skill2": 16732,
+              "2/ayaka:skill1": 7013,
+              "2/ayaka:normal": 49531,
+              "1/skill2": 27999,
+              "1/reaction:swirl": 3689,
+              "1/skill1": 45335
+            }
+          }
+        },
+        {
+          "seed": 248430797,
+          "secondsInCommon": 143.5,
+          "solo": {
+            "result": "win",
+            "seconds": 203.6,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 36.399999999945834,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 39090,
+              "1/normal": 109611,
+              "1/skill1": 33089
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 143.5,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 96.51666666666034,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 113.83333333332816,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 29933,
+              "2/ayaka:skill4": 14904,
+              "2/ayaka:skill2": 18332,
+              "2/ayaka:skill1": 7876,
+              "2/ayaka:normal": 49588,
+              "1/normal": 97566,
+              "1/skill1": 37812,
+              "1/reaction:swirl": 3689
+            }
+          }
+        },
+        {
+          "seed": 597888758,
+          "secondsInCommon": 121.0,
+          "solo": {
+            "result": "win",
+            "seconds": 214.5,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 25.49999999993716,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 23018,
+              "1/normal": 89330,
+              "1/skill2": 34636
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 121.0,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              142
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 119.01666666667225,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 3.049999999999994,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 1
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 31803,
+              "2/ayaka:skill4": 14904,
+              "2/ayaka:skill2": 21774,
+              "2/ayaka:skill1": 7393,
+              "2/ayaka:normal": 53746,
+              "1/normal": 93618,
+              "1/skill2": 32556,
+              "1/reaction:swirl": 3906
+            }
+          }
+        },
+        {
+          "seed": 2002930274,
+          "secondsInCommon": 142.1,
+          "solo": {
+            "result": "win",
+            "seconds": 211.6,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 28.416666666606147,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 109066,
+              "1/skill2": 30094,
+              "1/skill1": 30252
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 142.1,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 97.91666666666146,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 112.53333333332823,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 103463,
+              "2/ayaka:skill4": 14672,
+              "2/ayaka:skill2": 19081,
+              "2/ayaka:skill1": 5857,
+              "2/ayaka:normal": 49434,
+              "1/skill2": 29506,
+              "1/reaction:swirl": 4123,
+              "1/skill1": 33564
+            }
+          }
+        },
+        {
+          "seed": 517478416,
+          "secondsInCommon": 131.55,
+          "solo": {
+            "result": "win",
+            "seconds": 203.55,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 36.449999999945874,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 31779,
+              "1/skill1": 33089,
+              "1/normal": 102947
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 131.55,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 108.46666666666985,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 110.88333333332832,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 32629,
+              "2/ayaka:skill4": 15020,
+              "2/ayaka:skill2": 17633,
+              "2/ayaka:skill1": 6916,
+              "2/ayaka:normal": 47278,
+              "1/skill1": 38057,
+              "1/reaction:swirl": 4123,
+              "1/normal": 98044
+            }
+          }
+        },
+        {
+          "seed": 1975225940,
+          "secondsInCommon": 143.05,
+          "solo": {
+            "result": "win",
+            "seconds": 195.95,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 44.0666666666186,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 42454,
+              "1/normal": 103625,
+              "1/skill2": 38090
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 143.05,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 96.94999999999402,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 113.83333333332816,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 33930,
+              "2/ayaka:skill4": 14324,
+              "2/ayaka:skill2": 18704,
+              "2/ayaka:skill1": 7779,
+              "2/ayaka:normal": 49896,
+              "1/normal": 98354,
+              "1/skill2": 32034,
+              "1/reaction:swirl": 3906
+            }
+          }
+        },
+        {
+          "seed": 165108614,
+          "secondsInCommon": 127.7,
+          "solo": {
+            "result": "win",
+            "seconds": 204.25,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 35.78333333327868,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 33801,
+              "1/normal": 97569,
+              "1/skill1": 35207
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 127.7,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 112.30000000000597,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 118.2333333333279,
+              "observedMove": "FK04",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 1,
+              "FK04": 1
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 33786,
+              "2/ayaka:skill4": 14208,
+              "2/ayaka:skill2": 20302,
+              "2/ayaka:skill1": 7684,
+              "2/ayaka:normal": 53669,
+              "1/normal": 94536,
+              "1/skill1": 30958,
+              "1/reaction:swirl": 4557
+            }
+          }
+        },
+        {
+          "seed": 1738124895,
+          "secondsInCommon": 123.55,
+          "solo": {
+            "result": "win",
+            "seconds": 207.6,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              0
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 32.39999999994265,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": null,
+            "receivedBySkill": {},
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 87942,
+              "1/skill2": 25743,
+              "1/skill1": 31677
+            }
+          },
+          "withAyaka": {
+            "result": "win",
+            "seconds": 123.55,
+            "bossHp": 0,
+            "endingDisplayedHp": [
+              677,
+              142
+            ],
+            "terminal": {
+              "status": "clear",
+              "remaining": 116.48333333333906,
+              "phase": "clear",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 72,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 72,
+              "firstActive": 147,
+              "xAtDelivery": 530
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 3.049999999999994,
+              "observedMove": "FK01",
+              "sourceSkill": "FK01"
+            },
+            "receivedBySkill": {
+              "FK01": 1
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 96473,
+              "2/ayaka:skill4": 14208,
+              "2/ayaka:skill2": 23132,
+              "2/ayaka:skill1": 6819,
+              "2/ayaka:normal": 56595,
+              "1/skill2": 28849,
+              "1/reaction:swirl": 4774,
+              "1/skill1": 28850
+            }
+          }
+        }
+      ],
+      "pairedEndings": {
+        "win / win": 8
+      },
+      "solo": {
+        "outcomes": {
+          "win": 8
+        },
+        "count": 8,
+        "wilson95": [
+          0.6756,
+          1.0
+        ],
+        "medianWinSeconds": 204.05,
+        "winsOver480": 0,
+        "heroHitsOnFirstStrike": 0
+      },
+      "withAyaka": {
+        "outcomes": {
+          "win": 8
+        },
+        "count": 8,
+        "wilson95": [
+          0.6756,
+          1.0
+        ],
+        "medianWinSeconds": 135.10000000000002,
+        "winsOver480": 0,
+        "heroHitsOnFirstStrike": 0
+      }
+    },
+    "r24-d30": {
+      "trials": [
+        {
+          "seed": 958201778,
+          "secondsInCommon": 67.5,
+          "solo": {
+            "result": "defeat",
+            "seconds": 91.15,
+            "bossHp": 133164,
+            "endingDisplayedHp": [
+              0,
+              0
+            ],
+            "terminal": {
+              "status": "fighting",
+              "remaining": 148.8500000000039,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 91.14999999999611,
+              "observedMove": "FK04",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 53811,
+              "1/skill2": 16219,
+              "1/skill1": 20290
+            }
+          },
+          "withAyaka": {
+            "result": "defeat",
+            "seconds": 67.5,
+            "bossHp": 126229,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 172.5166666666692,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 67.46666666666412,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 2,
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 51795,
+              "2/ayaka:skill4": 8086,
+              "2/ayaka:skill2": 9228,
+              "2/ayaka:skill1": 2692,
+              "2/ayaka:normal": 24024,
+              "1/skill2": 16827,
+              "1/reaction:swirl": 1736,
+              "1/skill1": 19083
+            }
+          }
+        },
+        {
+          "seed": 248430797,
+          "secondsInCommon": 87.25,
+          "solo": {
+            "result": "defeat",
+            "seconds": 87.25,
+            "bossHp": 138738,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 152.76666666667035,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 87.216666666663,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 23867,
+              "1/skill1": 21349,
+              "1/normal": 75746
+            }
+          },
+          "withAyaka": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 18235,
+            "endingDisplayedHp": [
+              0,
+              142
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 60.1833333333312,
+              "observedMove": "FK04",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 1,
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 18329,
+              "2/ayaka:skill4": 8896,
+              "2/ayaka:skill2": 10456,
+              "2/ayaka:skill1": 3074,
+              "2/ayaka:normal": 37932,
+              "1/skill1": 9962,
+              "1/reaction:swirl": 1302,
+              "1/normal": 59874
+            }
+          }
+        },
+        {
+          "seed": 597888758,
+          "secondsInCommon": 67.5,
+          "solo": {
+            "result": "defeat",
+            "seconds": 94.65,
+            "bossHp": 135163,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 145.36666666667077,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 94.61666666666258,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 20521,
+              "1/normal": 51102,
+              "1/skill2": 12029
+            }
+          },
+          "withAyaka": {
+            "result": "defeat",
+            "seconds": 67.5,
+            "bossHp": 125678,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 172.5166666666692,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 67.46666666666412,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 2,
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 18390,
+              "2/ayaka:skill4": 8202,
+              "2/ayaka:skill2": 10336,
+              "2/ayaka:skill1": 2880,
+              "2/ayaka:normal": 25256,
+              "1/normal": 56365,
+              "1/reaction:swirl": 1736,
+              "1/skill2": 10857
+            }
+          }
+        },
+        {
+          "seed": 2002930274,
+          "secondsInCommon": 67.5,
+          "solo": {
+            "result": "defeat",
+            "seconds": 94.65,
+            "bossHp": 136824,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 145.36666666667077,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 94.61666666666258,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 55134,
+              "1/skill2": 15721,
+              "1/skill1": 14590
+            }
+          },
+          "withAyaka": {
+            "result": "defeat",
+            "seconds": 67.5,
+            "bossHp": 129574,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 172.5166666666692,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 67.46666666666412,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 2,
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/normal": 51456,
+              "2/ayaka:skill4": 8202,
+              "2/ayaka:skill2": 9352,
+              "2/ayaka:skill1": 2977,
+              "2/ayaka:normal": 25355,
+              "1/skill2": 17245,
+              "1/reaction:swirl": 1302,
+              "1/skill1": 14237
+            }
+          }
+        },
+        {
+          "seed": 517478416,
+          "secondsInCommon": 64.05,
+          "solo": {
+            "result": "defeat",
+            "seconds": 87.25,
+            "bossHp": 134019,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 152.76666666667035,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 87.216666666663,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 17157,
+              "1/normal": 53934,
+              "1/skill1": 17780
+            }
+          },
+          "withAyaka": {
+            "result": "defeat",
+            "seconds": 64.05,
+            "bossHp": 112754,
+            "endingDisplayedHp": [
+              0,
+              0
+            ],
+            "terminal": {
+              "status": "fighting",
+              "remaining": 175.95000000000235,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 2,
+              "source": 990001,
+              "amount": 406,
+              "t": 64.04999999999765,
+              "observedMove": "FK04",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 1,
+              "FK04": 3
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 19076,
+              "2/ayaka:skill4": 8664,
+              "2/ayaka:skill2": 11936,
+              "2/ayaka:skill1": 3842,
+              "2/ayaka:normal": 31080,
+              "1/normal": 53226,
+              "1/reaction:swirl": 2170,
+              "1/skill1": 16952
+            }
+          }
+        },
+        {
+          "seed": 1975225940,
+          "secondsInCommon": 67.5,
+          "solo": {
+            "result": "defeat",
+            "seconds": 94.65,
+            "bossHp": 137116,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 145.36666666667077,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 94.61666666666258,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 16830,
+              "1/normal": 53703,
+              "1/skill2": 17919
+            }
+          },
+          "withAyaka": {
+            "result": "defeat",
+            "seconds": 67.5,
+            "bossHp": 127938,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 172.5166666666692,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 67.46666666666412,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 2,
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 17902,
+              "2/ayaka:skill4": 8434,
+              "1/normal": 48746,
+              "2/ayaka:skill2": 9104,
+              "2/ayaka:skill1": 2692,
+              "2/ayaka:normal": 24948,
+              "1/skill2": 18417,
+              "1/reaction:swirl": 1519
+            }
+          }
+        },
+        {
+          "seed": 165108614,
+          "secondsInCommon": 85.7,
+          "solo": {
+            "result": "defeat",
+            "seconds": 85.7,
+            "bossHp": 136268,
+            "endingDisplayedHp": [
+              0,
+              0
+            ],
+            "terminal": {
+              "status": "fighting",
+              "remaining": 154.3000000000036,
+              "phase": "cast",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 85.69999999999642,
+              "observedMove": "FK04",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 27662,
+              "1/normal": 72656,
+              "1/skill1": 23114
+            }
+          },
+          "withAyaka": {
+            "result": "game-timeout",
+            "seconds": 240.0,
+            "bossHp": 15694,
+            "endingDisplayedHp": [
+              0,
+              142
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 0,
+              "phase": "ready",
+              "returns": 0,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 63.91666666666432,
+              "observedMove": "FK04",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 1,
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill2": 21604,
+              "2/ayaka:skill4": 8664,
+              "2/ayaka:skill2": 11812,
+              "2/ayaka:skill1": 3745,
+              "2/ayaka:normal": 36190,
+              "1/normal": 51426,
+              "1/skill1": 13518,
+              "1/reaction:swirl": 2170
+            }
+          }
+        },
+        {
+          "seed": 1738124895,
+          "secondsInCommon": 67.5,
+          "solo": {
+            "result": "defeat",
+            "seconds": 91.1,
+            "bossHp": 135734,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 148.91666666667055,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 91.06666666666278,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 21349,
+              "1/normal": 51333,
+              "1/skill2": 17919
+            }
+          },
+          "withAyaka": {
+            "result": "defeat",
+            "seconds": 67.5,
+            "bossHp": 128644,
+            "endingDisplayedHp": [
+              677,
+              548
+            ],
+            "terminal": {
+              "status": "failed",
+              "remaining": 172.5166666666692,
+              "phase": "cast",
+              "returns": 1,
+              "initialReturns": 0
+            },
+            "firstCue": {
+              "move": "FK01",
+              "forecast": true,
+              "actor": 1,
+              "cue": 33,
+              "due": 87,
+              "left": 374.19999999999993,
+              "right": 545.8000000000001,
+              "x": 393.5,
+              "direction": -1,
+              "delivered": 87,
+              "firstActive": 147,
+              "xAtDelivery": 561.5
+            },
+            "firstContact147": {
+              "1": false,
+              "2": false
+            },
+            "lastHurt": {
+              "actor": 1,
+              "source": 990001,
+              "amount": 406,
+              "t": 67.46666666666412,
+              "observedMove": "transition-unattributed",
+              "sourceSkill": "FK04"
+            },
+            "receivedBySkill": {
+              "FK01": 2,
+              "FK04": 2
+            },
+            "damageBySkillThroughCommonTime": {
+              "1/skill1": 21702,
+              "2/ayaka:skill4": 8318,
+              "2/ayaka:skill2": 9104,
+              "2/ayaka:skill1": 2401,
+              "2/ayaka:normal": 24332,
+              "1/normal": 49043,
+              "1/reaction:swirl": 1519,
+              "1/skill2": 14637
+            }
+          }
+        }
+      ],
+      "pairedEndings": {
+        "defeat / defeat": 6,
+        "defeat / game-timeout": 2
+      },
+      "solo": {
+        "outcomes": {
+          "defeat": 8
+        },
+        "count": 8,
+        "wilson95": [
+          0,
+          0.3244
+        ],
+        "medianWinSeconds": null,
+        "winsOver480": 0,
+        "heroHitsOnFirstStrike": 0
+      },
+      "withAyaka": {
+        "outcomes": {
+          "defeat": 6,
+          "game-timeout": 2
+        },
+        "count": 8,
+        "wilson95": [
+          0,
+          0.3244
+        ],
+        "medianWinSeconds": null,
+        "winsOver480": 0,
+        "heroHitsOnFirstStrike": 0
+      }
+    }
+  }
+}

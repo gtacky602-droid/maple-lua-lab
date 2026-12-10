@@ -10,7 +10,7 @@ from summarize_p2_boss_web import wilson
 from compare_p2_farka_display import observed
 
 
-def score(root):
+def score(root, party="ayaka"):
     used=[seed_for(i) for i in range(900,908)]
     assert len(set(used))==8 and set(used).isdisjoint({222497079,88661777})
     cells={}
@@ -20,10 +20,11 @@ def score(root):
             label=f'r{reaction}-d{lag}'
             rows=[]
             for i,seed in enumerate(used,start=900):
-                path=root/label/str(i)/'expert-ahead-ayaka.json.gz'
+                path=root/label/str(i)/f'expert-ahead-{party}.json.gz'
                 rec=json.loads(gzip.decompress(path.read_bytes()))
                 r=rec['result']
-                assert r['seed']==seed and (r['skill'],r['gear'],r['party'])==('expert','ahead','ayaka')
+                assert r['seed']==seed and (r['skill'],r['gear'],r['party'])==('expert','ahead',party)
+                assert r['opening']['allyHp']==(548 if party=='ayaka' else 0)
                 assert r['timingProfile']=={'reaction':reaction,'delay':lag,'policy':'near-edge'}
                 assert rec['setup']['actors']==[[380,677],[162,548]] and rec['setup']['bossHp']==259700
                 assert rec['setup']['limit']==240 and rec['farkaDisplay']['version']=='r510'
@@ -48,7 +49,8 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('directory',type=Path)
     p.add_argument('output',type=Path)
+    p.add_argument('--party',choices=('ayaka','solo'),default='ayaka')
     args=p.parse_args()
-    result=score(args.directory)
+    result=score(args.directory,args.party)
     args.output.write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
     print([(key,row['outcomes'],row['medianWinSeconds'],row['wilson95']) for key,row in result['cells'].items()])
