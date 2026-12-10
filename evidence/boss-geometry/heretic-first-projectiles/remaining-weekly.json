@@ -1,0 +1,752 @@
+{
+ "selection": "Existing rank_band <=2, hard down, or documented base damage >=15; null lead means unmeasured.",
+ "remaining": 101,
+ "encounters": 16,
+ "withMeasuredLead": [
+  [
+   53,
+   "surveyor",
+   "TS06"
+  ],
+  [
+   54,
+   "heretic",
+   "WH07"
+  ],
+  [
+   59,
+   "surveyor",
+   "TS09"
+  ],
+  [
+   60,
+   "azhdaha",
+   "WZ12"
+  ],
+  [
+   60,
+   "azhdaha",
+   "WZ12.cryo"
+  ],
+  [
+   60,
+   "heretic",
+   "WH08"
+  ],
+  [
+   60,
+   "heretic",
+   "WH12"
+  ],
+  [
+   60,
+   "loom",
+   "LW01"
+  ],
+  [
+   60,
+   "loom",
+   "LW02"
+  ],
+  [
+   60,
+   "loom",
+   "LW03"
+  ],
+  [
+   60,
+   "loom",
+   "LW04"
+  ],
+  [
+   63,
+   "surveyor",
+   "TS03"
+  ],
+  [
+   67,
+   "surveyor",
+   "TS08"
+  ],
+  [
+   85,
+   "heretic",
+   "WH04"
+  ],
+  [
+   85,
+   "heretic",
+   "WH05"
+  ],
+  [
+   85,
+   "heretic",
+   "WH06"
+  ],
+  [
+   85,
+   "heretic",
+   "WH11"
+  ],
+  [
+   101,
+   "azhdaha",
+   "WZ06"
+  ],
+  [
+   107,
+   "azhdaha",
+   "WZ03"
+  ],
+  [
+   119,
+   "signora",
+   "WS12"
+  ],
+  [
+   131,
+   "azhdaha",
+   "WZ07"
+  ]
+ ],
+ "weekly": {
+  "dvalin": [
+   {
+    "move": "WD02",
+    "damage": 20,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WD04",
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WD07",
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "andrius": [
+   {
+    "move": "WA01",
+    "damage": 20,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA02",
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA03",
+    "damage": 24,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA04",
+    "damage": 25,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA05",
+    "damage": 22,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA06",
+    "damage": 20,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA07",
+    "damage": 20,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA08",
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA09",
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA11",
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "surveyor": [
+   {
+    "move": "TS06",
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 53
+   },
+   {
+    "move": "TS09",
+    "damage": 21,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 59
+   },
+   {
+    "move": "TS03",
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 63
+   },
+   {
+    "move": "TS08",
+    "damage": 20,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 67
+   }
+  ],
+  "loom": [
+   {
+    "move": "LW01",
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   },
+   {
+    "move": "LW02",
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   },
+   {
+    "move": "LW03",
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   },
+   {
+    "move": "LW04",
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   }
+  ],
+  "childe": [
+   {
+    "move": "WC06",
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WC08",
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WC09",
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WC11",
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WC12",
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "azhdaha": [
+   {
+    "move": "WZ12",
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   },
+   {
+    "move": "WZ12.cryo",
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   },
+   {
+    "move": "WZ06",
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 101
+   },
+   {
+    "move": "WZ03",
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 107
+   },
+   {
+    "move": "WZ07",
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 131
+   }
+  ],
+  "signora": [
+   {
+    "move": "WS12",
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 119
+   },
+   {
+    "move": "WS11",
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "raiden": [
+   {
+    "move": "WR02",
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WR05",
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WR05.triple",
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WR07",
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WR10",
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WR11",
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WR11.sweep",
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WR13",
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "shouki": [
+   {
+    "move": "WN01",
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WN04",
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WN05",
+    "damage": 20,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WN09",
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WN11",
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WN12",
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WN13",
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "apep": [
+   {
+    "move": "WP01",
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WP01_PRIME",
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WP02",
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WP02_SHORT",
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WP03",
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WP04",
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WP14",
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WP15",
+    "damage": 20,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "narwhal": [
+   {
+    "move": "WV01",
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV02",
+    "damage": 23,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV03",
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV04",
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV04.constellation",
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV08",
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV09",
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV10",
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV12.jellyfish",
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV12.vishap",
+    "damage": 21,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "knave": [
+   {
+    "move": "WK04",
+    "damage": 27,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WK12",
+    "damage": 23,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WK13",
+    "damage": 27,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WK16",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "primal_fire": [
+   {
+    "move": "WG02",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG03",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG04",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG05",
+    "damage": 26,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG07",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG08",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG09",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG10",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG11",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG13",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "game_before_gate": [
+   {
+    "move": "WT01",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT02",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT04",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT05",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT07",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT08",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT10",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT11",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT12",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT13",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT14",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT15",
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "false_moon": [
+   {
+    "move": "WM13",
+    "damage": 28,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WM15",
+    "damage": 38,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "heretic": [
+   {
+    "move": "WH07",
+    "damage": 35,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 54
+   },
+   {
+    "move": "WH08",
+    "damage": 35,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   },
+   {
+    "move": "WH12",
+    "damage": 35,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   },
+   {
+    "move": "WH04",
+    "damage": 35,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 85
+   },
+   {
+    "move": "WH05",
+    "damage": 35,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 85
+   },
+   {
+    "move": "WH06",
+    "damage": 35,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 85
+   },
+   {
+    "move": "WH11",
+    "damage": 35,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 85
+   }
+  ]
+ }
+}
