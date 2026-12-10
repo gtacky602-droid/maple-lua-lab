@@ -1,0 +1,199 @@
+{
+  "scope": "standalone GIL readback and packed Lua; native playtest pending",
+  "stage": "MAPLE_R437",
+  "sha256": "227b17902828d4e9f5d603b7bbf3dc8e66bd1e193534dbb844a32faac82aa0cd",
+  "sourceChanges": [
+    {
+      "pull": 358,
+      "revision": "6c93bed28ff1d4a3c4cfbd37f08bf57a877aa310",
+      "file": "story-contest.lua",
+      "install": "installLanternChiefTrim",
+      "script": "MapleLogic001"
+    },
+    {
+      "pull": 361,
+      "revision": "c5bd6d5155220ebdda2784110a577c2bc3d833e9",
+      "file": "field-bosses.lua",
+      "install": "installCanopyFungusMotes",
+      "script": "MapleLogic009"
+    }
+  ],
+  "loadTier": "high",
+  "readbackScripts": 57,
+  "baseline": "MAPLE_R435",
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinarySites": 7,
+    "ordinaryFrames": 175
+  },
+  "chapterArt": {
+    "inazumaPhaseAndAnswerCases": 18,
+    "sumeruFrameCases": 30,
+    "profiles": [
+      "legacy",
+      "h48c32",
+      "h32c16"
+    ],
+    "stableEarlyBossModules": [
+      {
+        "anchor": "drawWatchtowerShield",
+        "module": "MapleLogic005",
+        "sha256": "b839e2c1571e2b35609e7357c198c6382ea0763e7625695a225cf22c0d5a5a3f"
+      },
+      {
+        "anchor": "drawQuarryKeeperLanterns",
+        "module": "MapleLogic005",
+        "sha256": "b839e2c1571e2b35609e7357c198c6382ea0763e7625695a225cf22c0d5a5a3f"
+      }
+    ]
+  },
+  "weeklyOpeningBaseline": [
+    {
+      "controller": "dvalin",
+      "arena": "dvalin-sky-arena",
+      "openingPose": "hover",
+      "anchor": [
+        480,
+        330
+      ],
+      "displayHeight": 244,
+      "viewProfileRuns": {
+        "legacy": 12636,
+        "h48c32": 7915,
+        "h32c16": 3472
+      },
+      "sizeTrials": [
+        {
+          "displayHeight": 244,
+          "top": 86.0,
+          "left": 345.65,
+          "right": 614.4
+        },
+        {
+          "displayHeight": 264,
+          "top": 66.0,
+          "left": 334.63,
+          "right": 625.42
+        }
+      ],
+      "sheet": {
+        "file": "トワリン風魔龍 設定資料シート.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGB",
+        "sha256": "2e91bb0844e6135299f08fe35b6ccd4b644e50c67664e540fbeba99f8059aac0"
+      },
+      "scope": "existing opening only; sheet is visual reference"
+    },
+    {
+      "controller": "andrius",
+      "arena": "andrius-wolf-ring",
+      "openingPose": "normal-ready",
+      "anchor": [
+        480,
+        480
+      ],
+      "displayHeight": 180.0,
+      "viewProfileRuns": {
+        "legacy": 13306,
+        "h48c32": 8248,
+        "h32c16": 3644
+      },
+      "sizeTrials": [
+        {
+          "displayHeight": 180,
+          "top": 300.0,
+          "left": 339.57,
+          "right": 613.8
+        },
+        {
+          "displayHeight": 220,
+          "top": 260.0,
+          "left": 308.36,
+          "right": 643.52
+        },
+        {
+          "displayHeight": 264,
+          "top": 216.0,
+          "left": 274.03,
+          "right": 676.21
+        }
+      ],
+      "sheet": {
+        "file": "アンドリアス北風の王狼 設定資料集.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGB",
+        "sha256": "e8b758071aa5a73165fd117bc54f384ece48a26778030426056a3f8bb1e7e95f"
+      },
+      "scope": "existing opening only; sheet is visual reference"
+    }
+  ],
+  "questsReportedOnce": {
+    "Q-MON-M01": "amber-join",
+    "Q-MON-S02": "mond-return-box-quest",
+    "Q-MON-S04": "mond-night-banner-quest",
+    "Q-MON-S01": "mond-rest-stop",
+    "Q-MON-M02": "mond-old-trail",
+    "Q-MON-S03": "mond-bennett-cave",
+    "Q-MON-S05": "mond-windmill",
+    "Q-MON-M03": "mond-watchtower-clear",
+    "Q-LIY-M01": "liyue-market-delivery",
+    "Q-LIY-M02": "liyue-caravan-search",
+    "Q-LIY-M03": "liyue-market-opening",
+    "Q-LIY-S02": "liyue-harbor-meal",
+    "Q-LIY-S03": "liyue-book-rescue",
+    "Q-LIY-S04": "liyue-stone-marks",
+    "Q-LIY-S05": "liyue-hauling-shortcut",
+    "Q-LIY-S01": "beidou-join",
+    "Q-INA-S02": "ina-window-fireworks",
+    "Q-INA-S03": "ina-sayu-quiet-route",
+    "Q-INA-S04": "ina-itto-three-games",
+    "Q-INA-S05": "ina-walking-teahouse",
+    "Q-INA-M01": "inazuma-moving-lantern",
+    "Q-INA-M02": "inazuma-torii-maze",
+    "Q-INA-M03": "inazuma-lantern-contest",
+    "Q-INA-S01": "ayaka-join",
+    "Q-SUM-S01": "sum-wanderer-observation",
+    "Q-SUM-S02": "sum-fungus-visitors",
+    "Q-SUM-S03": "sum-collei-guide",
+    "Q-SUM-S04": "sum-kaveh-model",
+    "Q-SUM-S05": "sum-nahida-map",
+    "Q-SUM-M01": "sumeru-leaf-crossing",
+    "Q-SUM-M02": "sumeru-forest-levels",
+    "Q-SUM-M03": "sumeru-observatory-map"
+  },
+  "companionQuestsReported": [
+    "amber-join",
+    "beidou-join",
+    "ayaka-join",
+    "sum-wanderer-observation"
+  ],
+  "campaignTests": [
+    "test_inazuma_fresh_route.py",
+    "test_liyue_fresh_route.py",
+    "test_mondstadt_fresh_route.py",
+    "test_sumeru_borders.py",
+    "test_sumeru_fresh_route.py"
+  ],
+  "levelCapHuntArchive": {
+    "stage": "MAPLE_R437",
+    "scope": "packed Lua from the earned Lv80 route save; normal attack inputs after placing player in a hunt",
+    "site": "sites-hunt-28752",
+    "level": 80,
+    "capRetained": true,
+    "normalKillExp": 2309,
+    "overflowBefore": 6125,
+    "overflowAfter": 8434,
+    "restoreVerified": true,
+    "saveBytesBefore": 3365,
+    "saveBytesAfter": 3392,
+    "storageSlots": 9
+  },
+  "evidenceRoot": "outputs/maple-native-r437-chapter-art-reviewed/evidence"
+}
