@@ -5288,8 +5288,9 @@
         "WH02": {
           "title": "炎立方の散射",
           "total": 300,
+          "shotWarningTicks": 72,
           "locks": [
-            42
+            1
           ],
           "windows": [],
           "recovery": 240,
@@ -5418,9 +5419,10 @@
         "WH09": {
           "title": "位相の二波",
           "total": 420,
+          "shotWarningTicks": 71,
           "locks": [
-            42,
-            204
+            1,
+            169
           ],
           "windows": [],
           "recovery": 348,

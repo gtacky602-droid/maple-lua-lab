@@ -178,7 +178,7 @@ return function(C)
   end
   for _,shots in ipairs(c.move.shots) do
    for i,t in ipairs(shots.spawn_ticks) do
-    if c.t>=t-48 and c.t<t and (i==1 or c.t>=shots.spawn_ticks[i-1]) then
+    if c.t>=t-(c.move.shotWarningTicks or 48) and c.t<t and (i==1 or c.t>=shots.spawn_ticks[i-1]) then
      if key=='WH15' then
       local x=M.x(spec,i==1 and 1.8 or 8.2)
       out[#out+1]=zone(x,x+(i==1 and 4 or -4)*U,y,.45*U,i==1 and '#f3d394' or '#e0b6ff')
