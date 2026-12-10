@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 195,
-  "remainingMoves": 102,
+  "measuredMoves": 205,
+  "remainingMoves": 92,
   "groups": [
     {
       "source": "results.json",
@@ -144,6 +144,12 @@
       "source": "heretic-remaining/results.json",
       "packed": "heretic-remaining/stage.json",
       "cases": 20
+    },
+    {
+      "boss": "weekly/false_moon",
+      "source": "false-moon-remaining/results.json",
+      "packed": "false-moon-remaining/stage.json",
+      "cases": 36
     }
   ],
   "byBoss": {
@@ -430,9 +436,7 @@
         "WM05",
         "WM06",
         "WM07",
-        "WM08"
-      ],
-      "remaining": [
+        "WM08",
         "WM09",
         "WM10",
         "WM11",
@@ -443,7 +447,8 @@
         "WM16",
         "WM17",
         "WM18"
-      ]
+      ],
+      "remaining": []
     },
     "weekly/heretic": {
       "measured": [
