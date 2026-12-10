@@ -526,13 +526,28 @@ return function(C)
   for _,a in ipairs(s.actors) do if a.hp>0 then return end end
   cleanupCast(s,w);w.rechallenge=true;w.primary.invulnerable=true
  end
- local function warnings(spec,c)
+ local function armWaveRim(b,active,draw)
+  local left,right,top,bottom=b.lo,b.hi,b.y-b.h,b.y+5
+  local color=active and '#e4a8ff' or '#ad8bce'
+  local width=active and 4 or 2
+  draw(left,top,right-left,width,color)
+  draw(left,top,width,bottom-top,color)
+  draw(right-width,top,width,bottom-top,color)
+  draw(left,bottom-width,right-left,width,color)
+ end
+ local function armWaveStart(w,c,i,first)
+  if c.id~='WN02' or i==3 then return first end
+  local untilTick=w.suppressed[i==1 and 'left' or 'right'] or 0
+  return math.max(first,c.t+untilTick-w.clock)
+ end
+ local function warnings(spec,c,w)
   local out={}
   if not c or c.t>=c.move.recovery then return out end
   for i,win in ipairs(c.move.windows) do
-   if c.t<win[2] and (c.id~='WN13' or i==1 or c.t>=144) then
+   local start=armWaveStart(w,c,i,win[1])
+   if c.t<win[2] and start<win[2] and (c.id~='WN13' or i==1 or c.t>=144) then
     local b=castShape(spec,c,i)
-    if b then out[#out+1]={b=b,start=win[1],element=elementFor(c,i)} end
+    if b then out[#out+1]={b=b,start=start,element=elementFor(c,i)} end
    end
   end
   return out
@@ -540,7 +555,7 @@ return function(C)
  function C.aiAvoidTarget(s,a)
   local w,spec=C.currentWeeklyBoss(s)
   if w and spec.controller=='shouki' then
-   for _,hint in ipairs(warnings(spec,w.cast)) do
+   for _,hint in ipairs(warnings(spec,w.cast,w)) do
     local b=hint.b
     if hint.start-w.cast.t<=36 and inside(a,b) then
      local l,r=b.lo-19,b.hi+19
@@ -727,14 +742,16 @@ return function(C)
    for dx=4,p.width-4,13 do rect(p.x-p.width/2+dx,y-11,(p.element=='cryo' and 6 or 4),7,colors[p.element]) end
   end
   b.warnings={}
-  for _,hint in ipairs(warnings(spec,c)) do
+  for _,hint in ipairs(warnings(spec,c,w)) do
    local bnd=hint.b
    local on=hint.start<=c.t
    local color=colors[hint.element]
-   rect(bnd.lo,bnd.y-bnd.h,bnd.hi-bnd.lo,3,color,on and .9 or .52)
-   rect(bnd.lo,bnd.y-bnd.h,3,bnd.h,color,.46)
-   rect(bnd.hi-3,bnd.y-bnd.h,3,bnd.h,color,.46)
-   rect(bnd.lo,bnd.y-4,bnd.hi-bnd.lo,4,on and color or colors.gold)
+   if c.id=='WN02' then armWaveRim(bnd,on,rect) else
+    rect(bnd.lo,bnd.y-bnd.h,bnd.hi-bnd.lo,3,color,on and .9 or .52)
+    rect(bnd.lo,bnd.y-bnd.h,3,bnd.h,color,.46)
+    rect(bnd.hi-3,bnd.y-bnd.h,3,bnd.h,color,.46)
+    rect(bnd.lo,bnd.y-4,bnd.hi-bnd.lo,4,on and color or colors.gold)
+   end
    b.warnings[#b.warnings+1]={lo=bnd.lo,hi=bnd.hi,y=bnd.y,h=bnd.h,starts=hint.start}
   end
   if c then for _,p in ipairs(c.shots) do
