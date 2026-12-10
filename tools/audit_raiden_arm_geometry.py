@@ -102,6 +102,17 @@ def run(src, vm, core, out, packed):
                 hit_rects = [[l, u, r - l, b - u] for _, l, u, r, b in refs]
                 ref = raster(hit_rects)
                 vis = raster(active_rects)
+                # Only a closed outline communicates a filled attack region.
+                # Flood from outside the visible shape so open slashes stay open.
+                if vis.any():
+                    ys, xs = np.where(vis)
+                    x1, x2 = xs.min(), xs.max() + 1
+                    y1, y2 = ys.min(), ys.max() + 1
+                    outline = Image.fromarray(
+                        np.pad(vis[y1:y2, x1:x2].astype("uint8") * 255, 1)
+                    )
+                    ImageDraw.floodfill(outline, (0, 0), 128)
+                    vis[y1:y2, x1:x2] = np.asarray(outline)[1:-1, 1:-1] != 128
                 under = int((ref & ~vis).sum())
                 over = int((vis & ~ref).sum())
                 bad_frames += bool(under or over)

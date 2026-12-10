@@ -491,13 +491,36 @@ return function(C)
   local function paint(x,y,w,h,color,opacity)
    f.draws[#f.draws+1]={kind='rect',x=x-s.camera,y=y,w=w,h=h,color=color,opacity=opacity}
   end
-  if active then paint(left,top,right-left,bottom-top,'#ad77f1',.32) end
   local ink=active and '#ebcfff' or '#adbbff'
   local alpha=active and .91 or .53
   paint(left,top,right-left,2,ink,alpha)
   paint(left,top,2,bottom-top,ink,alpha)
   paint(right-2,top,2,bottom-top,ink,alpha)
   paint(left,bottom-2,right-left,2,ink,alpha)
+  -- Keep the center open; the packed foreground raster does not alpha-blend.
+  -- The sword tip, backstroke and impact column stay inside the marked reach.
+  if not active then return end
+  local center=(left+right)/2
+  local phase=math.min(1,(c.t-at+.5)/9)
+  if c.id=='WR13' and at==c.move.windows[3][1] then
+   for i=0,7 do
+    local zigzag=i%4<2 and -1 or 1
+    local x=center+zigzag*(6+7*phase)+i*.6
+    paint(x,top+3+i*(b.h-8)/8,6,(b.h-8)/8,'#e2c5ff',1)
+   end
+  else
+   for i=0,8 do
+    local u=(i+.5)/9
+    local stride=(right-left-8)/9
+    local rise=c.key=='WR11' and .50 or .24+.43*math.sin(math.pi*u)
+    if c.id=='WR13' or c.key=='WR11.sweep' then rise=.20+.57*u end
+    if at~=c.move.windows[1][1] then rise=1-rise end
+    local x=c.dir>0 and left+4+i*stride or right-4-(i+1)*stride
+    local y=bottom-8-b.h*rise
+    paint(x,y,stride,math.max(2,5-3*u),'#dbb1ff',1)
+    if math.abs(phase-u)<.23 then paint(x,y-3,stride,2,'#fff1ff',1) end
+   end
+  end
  end
  function controller.observe(f,s,w,spec,mode,profile)
   local b,e,c,stage=f.weeklyBoss,w.primary,w.cast,w.stage
