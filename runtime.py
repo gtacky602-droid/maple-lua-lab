@@ -74,10 +74,16 @@ def field_art(lua, prefix, poses, *, idle=None, idle_anchor=None, variants=None,
     return loader(read, asset_entries, prepare_grid)
 
 
-def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=False, hunt_pace_trial=None):
+def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=False, hunt_pace_trial=None, p2_trial=False):
     draft_balance = draft_balance or draft_field_moves
     lua = LuaRuntime(unpack_returned_tuples=True)
     core = lua.execute((ROOT / 'core.lua').read_text(encoding='utf-8'))
+    if p2_trial:
+        if draft_balance or draft_field_moves or hunt_pace_trial:
+            raise ValueError('P2 trial requires the standard combat rules')
+        import p2_web_trial
+        trial = p2_web_trial.read_proposals(ROOT)
+        core.p2Trial = True
     skill_settings = json.loads((ROOT / 'content/skill-runtime-settings.json').read_text(encoding='utf8'))
     core.tornadoPull = skill_settings['tornado']['pull_pixels_per_hit']
     lua.execute((ROOT / 'campaign.lua').read_text(encoding='utf-8'))(core)
@@ -193,6 +199,8 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
             for move in spec['moves']:
                 move.update(overrides.get(move['id'], {}))
     weekly_specs=resolve_weekly_rewards(json.loads((ROOT/'content/weekly-boss-spawns.json').read_text(encoding='utf8'))['weeklyBosses'])
+    if p2_trial:
+        p2_web_trial.apply_weekly(weekly_specs, trial['weekly'])
     if draft_balance:
         for spec in weekly_specs:
             hp_by_mode = balance['weeklyBossHp'].get(spec['id'], {})
@@ -203,6 +211,8 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
         target:spec['node'] for spec in field_specs+weekly_specs
         for target in (spec['id'],spec.get('storyChallenge')) if target}
     stygian=resolve_stygian_exp(json.loads((ROOT/'content/stygian-matches.json').read_text(encoding='utf8'))['matches'])
+    if p2_trial:
+        p2_web_trial.apply_stygian(stygian, trial['stygian'])
     if draft_balance:
         for match, hp_by_mode in balance['stygianBossHp'].items():
             for mode in stygian[match]['modes']:
@@ -349,7 +359,10 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
     })
     core.amberBowArt=single(motion_poses,motion['amber']['bow'])
     core.oceanidArt=alias(motion_poses,lua.table_from(motion['oceanid']))
-    core.enemySpawns=lua.table_from(json.loads((ROOT/'content/enemy-spawns.json').read_text(encoding='utf8'))['nodes'],recursive=True)
+    placements=json.loads((ROOT/'content/enemy-spawns.json').read_text(encoding='utf8'))['nodes']
+    if p2_trial:
+        p2_web_trial.apply_placements(placements, trial)
+    core.enemySpawns=lua.table_from(placements,recursive=True)
     enemy_layout=json.loads((ROOT/'content/enemy-art-layout.json').read_text(encoding='utf8'))
     core.enemyArtLayout=lua.table_from(enemy_layout,recursive=True)
     enemy_files=enemy_pose_files(enemy_layout)
@@ -579,6 +592,8 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
             core,hunt_pace_trial,lua.table_from(trial,recursive=True))
     lua.execute((ROOT/'party-checkpoint.lua').read_text(encoding='utf8'))(core)
     lua.execute((ROOT/'party-presets.lua').read_text(encoding='utf8'))(core)
+    if p2_trial:
+        p2_web_trial.install_combat_hooks(ROOT, lua, core, trial)
     return lua, core
 
 def native(value):

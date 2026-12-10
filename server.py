@@ -85,11 +85,12 @@ class LabServer(ThreadingHTTPServer):
 
     def __init__(self, *args, daily_path=None, daily_period=period_at,
                  ranking_path=None, ranking_week=week_start, draft_balance=False, draft_field_moves=False,
-                 hunt_pace_trial=None, **kwargs):
+                 hunt_pace_trial=None, p2_trial=False, **kwargs):
         self.draft_balance = draft_balance or draft_field_moves
         self.draft_field_moves = draft_field_moves
         self.hunt_pace_trial = hunt_pace_trial
-        self.comparison_mode = self.draft_balance or hunt_pace_trial is not None
+        self.p2_trial = p2_trial
+        self.comparison_mode = self.draft_balance or hunt_pace_trial is not None or p2_trial
         if self.comparison_mode:
             daily_path = ranking_path = ':memory:'
         if ranking_path is None:
@@ -188,6 +189,8 @@ class Handler(SimpleHTTPRequestHandler):
     def do_GET(self):
         if self.path == '/api/lab-info':
             info = {'draftBalance': self.server.draft_balance,'draftFieldMoves': self.server.draft_field_moves}
+            if self.server.p2_trial:
+                info['p2Trial'] = 'five-site'
             if self.server.hunt_pace_trial is not None:
                 info['huntPaceTrial'] = self.server.hunt_pace_trial
             self.send_json(200, info)
@@ -280,7 +283,8 @@ class Handler(SimpleHTTPRequestHandler):
                         raise ValueError('日次依頼の保存日時がラボの更新日より先です')
                     lua,core=runtime(draft_balance=self.server.draft_balance,
                                      draft_field_moves=self.server.draft_field_moves,
-                                     hunt_pace_trial=self.server.hunt_pace_trial)
+                                     hunt_pace_trial=self.server.hunt_pace_trial,
+                                     **({'p2_trial': True} if self.server.p2_trial else {}))
                     density=int(req.get('density',16));density=density if density in (12,16,20,40) else 16
                     state = core.restore(lua.table_from(saved, recursive=True), density) if saved is not None else core.new(density)
                     rank_player = None

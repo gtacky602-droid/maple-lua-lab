@@ -1,0 +1,72 @@
+{
+  "modes": [
+    "standard",
+    "P2-trial"
+  ],
+  "cases": [
+    {
+      "source": 0,
+      "reader": 0,
+      "status": "unfinished",
+      "storedHP": 900,
+      "before": 893,
+      "restoredHP": 900
+    },
+    {
+      "source": 0,
+      "reader": 0,
+      "status": "respawning",
+      "storedHP": 0,
+      "restoredHP": 0,
+      "waitTicks": 120
+    },
+    {
+      "source": 0,
+      "reader": 1,
+      "status": "unfinished",
+      "storedHP": 900,
+      "before": 893,
+      "restoredHP": 145700
+    },
+    {
+      "source": 0,
+      "reader": 1,
+      "status": "respawning",
+      "storedHP": 0,
+      "restoredHP": 0,
+      "waitTicks": 120
+    },
+    {
+      "source": 1,
+      "reader": 0,
+      "status": "unfinished",
+      "storedHP": 900,
+      "before": 145693,
+      "restoredHP": 900
+    },
+    {
+      "source": 1,
+      "reader": 0,
+      "status": "respawning",
+      "storedHP": 0,
+      "restoredHP": 0,
+      "waitTicks": 120
+    },
+    {
+      "source": 1,
+      "reader": 1,
+      "status": "unfinished",
+      "storedHP": 900,
+      "before": 145693,
+      "restoredHP": 145700
+    },
+    {
+      "source": 1,
+      "reader": 1,
+      "status": "respawning",
+      "storedHP": 0,
+      "restoredHP": 0,
+      "waitTicks": 120
+    }
+  ]
+}

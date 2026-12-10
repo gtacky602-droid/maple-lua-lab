@@ -1,0 +1,860 @@
+[
+  {
+    "source": "mondstadt-fresh-route/lv9-save.json",
+    "sha256": "63a8319a195d82400235ac3757093407fd5d4c0a10ff7bf0c747fd5d27a3bbc1",
+    "case": "original",
+    "level": 9,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 140,
+        "maxHP": 140,
+        "atk": 4
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 140,
+        "maxHP": 212,
+        "atk": 40
+      },
+      {
+        "hp": 140,
+        "maxHP": 222,
+        "atk": 30
+      }
+    ],
+    "items": 1,
+    "equipped": 0
+  },
+  {
+    "source": "mondstadt-fresh-route/lv9-save.json",
+    "sha256": "63a8319a195d82400235ac3757093407fd5d4c0a10ff7bf0c747fd5d27a3bbc1",
+    "case": "legacy-without-party-combat",
+    "level": 9,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 140,
+        "maxHP": 140,
+        "atk": 4
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 212,
+        "maxHP": 212,
+        "atk": 40
+      },
+      {
+        "hp": 212,
+        "maxHP": 222,
+        "atk": 30
+      }
+    ],
+    "items": 1,
+    "equipped": 0
+  },
+  {
+    "source": "mondstadt-fresh-route/lv16-save.json",
+    "sha256": "a5d316800828ff11a653f12ade583d226fb7422542d582c7d76548c4bc33d583",
+    "case": "original",
+    "level": 16,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 140,
+        "maxHP": 140,
+        "atk": 4
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 140,
+        "maxHP": 268,
+        "atk": 68
+      },
+      {
+        "hp": 140,
+        "maxHP": 278,
+        "atk": 51
+      }
+    ],
+    "items": 1,
+    "equipped": 0
+  },
+  {
+    "source": "mondstadt-fresh-route/lv16-save.json",
+    "sha256": "a5d316800828ff11a653f12ade583d226fb7422542d582c7d76548c4bc33d583",
+    "case": "legacy-without-party-combat",
+    "level": 16,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 140,
+        "maxHP": 140,
+        "atk": 4
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 268,
+        "maxHP": 268,
+        "atk": 68
+      },
+      {
+        "hp": 268,
+        "maxHP": 278,
+        "atk": 51
+      }
+    ],
+    "items": 1,
+    "equipped": 0
+  },
+  {
+    "source": "mondstadt-fresh-route/lv18-save.json",
+    "sha256": "afd7457784d57377b740e5c05b7dbb934f704a24d077247841b8f93ce3ba8498",
+    "case": "original",
+    "level": 18,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 140,
+        "maxHP": 140,
+        "atk": 4
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 140,
+        "maxHP": 284,
+        "atk": 76
+      },
+      {
+        "hp": 140,
+        "maxHP": 294,
+        "atk": 57
+      }
+    ],
+    "items": 1,
+    "equipped": 0
+  },
+  {
+    "source": "mondstadt-fresh-route/lv18-save.json",
+    "sha256": "afd7457784d57377b740e5c05b7dbb934f704a24d077247841b8f93ce3ba8498",
+    "case": "legacy-without-party-combat",
+    "level": 18,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 140,
+        "maxHP": 140,
+        "atk": 4
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 284,
+        "maxHP": 284,
+        "atk": 76
+      },
+      {
+        "hp": 284,
+        "maxHP": 294,
+        "atk": 57
+      }
+    ],
+    "items": 1,
+    "equipped": 0
+  },
+  {
+    "source": "mondstadt-fresh-route/liyue-save.json",
+    "sha256": "661ce5fe54f4f615efb4f6a539c7769bce8c22b166d75d79a0967e9d64b8a1a9",
+    "case": "original",
+    "level": 20,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 140,
+        "maxHP": 140,
+        "atk": 4
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 140,
+        "maxHP": 300,
+        "atk": 84
+      },
+      {
+        "hp": 140,
+        "maxHP": 310,
+        "atk": 63
+      }
+    ],
+    "items": 3,
+    "equipped": 0
+  },
+  {
+    "source": "mondstadt-fresh-route/liyue-save.json",
+    "sha256": "661ce5fe54f4f615efb4f6a539c7769bce8c22b166d75d79a0967e9d64b8a1a9",
+    "case": "equip-earned-items",
+    "level": 20,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 151,
+        "maxHP": 151,
+        "atk": 37
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 151,
+        "maxHP": 324,
+        "atk": 87
+      },
+      {
+        "hp": 140,
+        "maxHP": 310,
+        "atk": 63
+      }
+    ],
+    "items": 3,
+    "equipped": 1
+  },
+  {
+    "source": "mondstadt-fresh-route/liyue-save.json",
+    "sha256": "661ce5fe54f4f615efb4f6a539c7769bce8c22b166d75d79a0967e9d64b8a1a9",
+    "case": "traveler-hp-0",
+    "level": 20,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 0,
+        "maxHP": 151,
+        "atk": 37
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 0,
+        "maxHP": 324,
+        "atk": 87
+      },
+      {
+        "hp": 140,
+        "maxHP": 310,
+        "atk": 63
+      }
+    ],
+    "items": 3,
+    "equipped": 1
+  },
+  {
+    "source": "mondstadt-fresh-route/liyue-save.json",
+    "sha256": "661ce5fe54f4f615efb4f6a539c7769bce8c22b166d75d79a0967e9d64b8a1a9",
+    "case": "traveler-hp-1",
+    "level": 20,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 1,
+        "maxHP": 151,
+        "atk": 37
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 1,
+        "maxHP": 324,
+        "atk": 87
+      },
+      {
+        "hp": 140,
+        "maxHP": 310,
+        "atk": 63
+      }
+    ],
+    "items": 3,
+    "equipped": 1
+  },
+  {
+    "source": "mondstadt-fresh-route/liyue-save.json",
+    "sha256": "661ce5fe54f4f615efb4f6a539c7769bce8c22b166d75d79a0967e9d64b8a1a9",
+    "case": "legacy-without-party-combat",
+    "level": 20,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 140,
+        "maxHP": 140,
+        "atk": 4
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 300,
+        "maxHP": 300,
+        "atk": 84
+      },
+      {
+        "hp": 300,
+        "maxHP": 310,
+        "atk": 63
+      }
+    ],
+    "items": 3,
+    "equipped": 0
+  },
+  {
+    "source": "liyue-fresh-route/inazuma-save.json",
+    "sha256": "23a365c3cc04c26f228f3943c6789922d6e35a7789c121338c60ce3ee4215ed3",
+    "case": "original",
+    "level": 40,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 140,
+        "maxHP": 140,
+        "atk": 4
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 140,
+        "maxHP": 460,
+        "atk": 164
+      },
+      {
+        "hp": 140,
+        "maxHP": 470,
+        "atk": 123
+      }
+    ],
+    "items": 11,
+    "equipped": 0
+  },
+  {
+    "source": "liyue-fresh-route/inazuma-save.json",
+    "sha256": "23a365c3cc04c26f228f3943c6789922d6e35a7789c121338c60ce3ee4215ed3",
+    "case": "equip-earned-items",
+    "level": 40,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 356,
+        "maxHP": 356,
+        "atk": 90
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 356,
+        "maxHP": 471,
+        "atk": 218
+      },
+      {
+        "hp": 140,
+        "maxHP": 470,
+        "atk": 123
+      }
+    ],
+    "items": 11,
+    "equipped": 2
+  },
+  {
+    "source": "liyue-fresh-route/inazuma-save.json",
+    "sha256": "23a365c3cc04c26f228f3943c6789922d6e35a7789c121338c60ce3ee4215ed3",
+    "case": "traveler-hp-0",
+    "level": 40,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 0,
+        "maxHP": 356,
+        "atk": 90
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 0,
+        "maxHP": 471,
+        "atk": 218
+      },
+      {
+        "hp": 140,
+        "maxHP": 470,
+        "atk": 123
+      }
+    ],
+    "items": 11,
+    "equipped": 2
+  },
+  {
+    "source": "liyue-fresh-route/inazuma-save.json",
+    "sha256": "23a365c3cc04c26f228f3943c6789922d6e35a7789c121338c60ce3ee4215ed3",
+    "case": "traveler-hp-1",
+    "level": 40,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 1,
+        "maxHP": 356,
+        "atk": 90
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 1,
+        "maxHP": 471,
+        "atk": 218
+      },
+      {
+        "hp": 140,
+        "maxHP": 470,
+        "atk": 123
+      }
+    ],
+    "items": 11,
+    "equipped": 2
+  },
+  {
+    "source": "liyue-fresh-route/inazuma-save.json",
+    "sha256": "23a365c3cc04c26f228f3943c6789922d6e35a7789c121338c60ce3ee4215ed3",
+    "case": "legacy-without-party-combat",
+    "level": 40,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 140,
+        "maxHP": 140,
+        "atk": 4
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 460,
+        "maxHP": 460,
+        "atk": 164
+      },
+      {
+        "hp": 460,
+        "maxHP": 470,
+        "atk": 123
+      }
+    ],
+    "items": 11,
+    "equipped": 0
+  },
+  {
+    "source": "inazuma-fresh-route/sumeru-save.json",
+    "sha256": "bd34e21ffba53cdfa3f337a9a905e39eb9b1892fa006787bbac214f61b3d9dac",
+    "case": "original",
+    "level": 60,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 140,
+        "maxHP": 140,
+        "atk": 4
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 140,
+        "maxHP": 620,
+        "atk": 244
+      },
+      {
+        "hp": 140,
+        "maxHP": 630,
+        "atk": 183
+      }
+    ],
+    "items": 25,
+    "equipped": 0
+  },
+  {
+    "source": "inazuma-fresh-route/sumeru-save.json",
+    "sha256": "bd34e21ffba53cdfa3f337a9a905e39eb9b1892fa006787bbac214f61b3d9dac",
+    "case": "equip-earned-items",
+    "level": 60,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 918,
+        "maxHP": 918,
+        "atk": 228
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 757,
+        "maxHP": 757,
+        "atk": 295
+      },
+      {
+        "hp": 140,
+        "maxHP": 630,
+        "atk": 183
+      }
+    ],
+    "items": 25,
+    "equipped": 2
+  },
+  {
+    "source": "inazuma-fresh-route/sumeru-save.json",
+    "sha256": "bd34e21ffba53cdfa3f337a9a905e39eb9b1892fa006787bbac214f61b3d9dac",
+    "case": "traveler-hp-0",
+    "level": 60,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 0,
+        "maxHP": 918,
+        "atk": 228
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 0,
+        "maxHP": 757,
+        "atk": 295
+      },
+      {
+        "hp": 140,
+        "maxHP": 630,
+        "atk": 183
+      }
+    ],
+    "items": 25,
+    "equipped": 2
+  },
+  {
+    "source": "inazuma-fresh-route/sumeru-save.json",
+    "sha256": "bd34e21ffba53cdfa3f337a9a905e39eb9b1892fa006787bbac214f61b3d9dac",
+    "case": "traveler-hp-1",
+    "level": 60,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 1,
+        "maxHP": 918,
+        "atk": 228
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 1,
+        "maxHP": 757,
+        "atk": 295
+      },
+      {
+        "hp": 140,
+        "maxHP": 630,
+        "atk": 183
+      }
+    ],
+    "items": 25,
+    "equipped": 2
+  },
+  {
+    "source": "inazuma-fresh-route/sumeru-save.json",
+    "sha256": "bd34e21ffba53cdfa3f337a9a905e39eb9b1892fa006787bbac214f61b3d9dac",
+    "case": "legacy-without-party-combat",
+    "level": 60,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 140,
+        "maxHP": 140,
+        "atk": 4
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 620,
+        "maxHP": 620,
+        "atk": 244
+      },
+      {
+        "hp": 620,
+        "maxHP": 630,
+        "atk": 183
+      }
+    ],
+    "items": 25,
+    "equipped": 0
+  },
+  {
+    "source": "sumeru-fresh-route/fontaine-save.json",
+    "sha256": "917129af439de20203ddd51c7c3c19b0345902fee9d9741a52b3e5b283626b0d",
+    "case": "original",
+    "level": 80,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 140,
+        "maxHP": 140,
+        "atk": 4
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 140,
+        "maxHP": 780,
+        "atk": 324
+      },
+      {
+        "hp": 140,
+        "maxHP": 790,
+        "atk": 243
+      }
+    ],
+    "items": 51,
+    "equipped": 0
+  },
+  {
+    "source": "sumeru-fresh-route/fontaine-save.json",
+    "sha256": "917129af439de20203ddd51c7c3c19b0345902fee9d9741a52b3e5b283626b0d",
+    "case": "equip-earned-items",
+    "level": 80,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 2101,
+        "maxHP": 2101,
+        "atk": 402
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 939,
+        "maxHP": 939,
+        "atk": 428
+      },
+      {
+        "hp": 140,
+        "maxHP": 790,
+        "atk": 243
+      }
+    ],
+    "items": 51,
+    "equipped": 2
+  },
+  {
+    "source": "sumeru-fresh-route/fontaine-save.json",
+    "sha256": "917129af439de20203ddd51c7c3c19b0345902fee9d9741a52b3e5b283626b0d",
+    "case": "traveler-hp-0",
+    "level": 80,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 0,
+        "maxHP": 2101,
+        "atk": 402
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 0,
+        "maxHP": 939,
+        "atk": 428
+      },
+      {
+        "hp": 140,
+        "maxHP": 790,
+        "atk": 243
+      }
+    ],
+    "items": 51,
+    "equipped": 2
+  },
+  {
+    "source": "sumeru-fresh-route/fontaine-save.json",
+    "sha256": "917129af439de20203ddd51c7c3c19b0345902fee9d9741a52b3e5b283626b0d",
+    "case": "traveler-hp-1",
+    "level": 80,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 1,
+        "maxHP": 2101,
+        "atk": 402
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 1,
+        "maxHP": 939,
+        "atk": 428
+      },
+      {
+        "hp": 140,
+        "maxHP": 790,
+        "atk": 243
+      }
+    ],
+    "items": 51,
+    "equipped": 2
+  },
+  {
+    "source": "sumeru-fresh-route/fontaine-save.json",
+    "sha256": "917129af439de20203ddd51c7c3c19b0345902fee9d9741a52b3e5b283626b0d",
+    "case": "legacy-without-party-combat",
+    "level": 80,
+    "companion": "amber",
+    "before": [
+      {
+        "hp": 140,
+        "maxHP": 140,
+        "atk": 4
+      },
+      {
+        "hp": 140,
+        "maxHP": 150,
+        "atk": 3
+      }
+    ],
+    "after": [
+      {
+        "hp": 780,
+        "maxHP": 780,
+        "atk": 324
+      },
+      {
+        "hp": 780,
+        "maxHP": 790,
+        "atk": 243
+      }
+    ],
+    "items": 51,
+    "equipped": 0
+  }
+]

@@ -126,6 +126,7 @@ return function(C,imprint,artifactSets)
  function C.artifactStats(item)
   local factor=rarity[item.rarity]*(.2+.8*item.enhance/caps[item.rarity])
   local base=item.slot==1 and anchor(flower,item.itemLv) or item.slot==2 and anchor(feather,item.itemLv) or ({[3]=25,[4]=12,[5]=30})[item.slot]
+  if C.p2Trial and item.slot<=2 then base=base*(item.slot==1 and .05 or .1) end
   local multipliers=item.slot<=2 and imprint.fixedMainStatMultipliers or imprint.percentMainStatMultipliers
   factor=factor*multipliers[(item.imprintStars or 0)+1]
   if item.slot<=2 then return math.floor(base*factor+.5) end
@@ -197,9 +198,10 @@ return function(C,imprint,artifactSets)
    local weaponAtk=C.weaponAttack and C.weaponAttack(s,i)
    if not weaponAtk then weaponAtk=i==1 and 4 or 3+(starter and starter.weapon.atk or 0) end
    local old=a.maxhp
-   a.maxhp=math.floor((140+hp)*(1+hpPct/100))
+   local growthLevel=C.p2Trial and s.progression and s.progression.level or 0
+   a.maxhp=math.floor((140+8*growthLevel+hp)*(1+hpPct/100))
    a.hp=math.min(a.maxhp,keepHp and a.hp or math.floor(a.hp/old*a.maxhp))
-   a.atk=math.floor((weaponAtk+atk)*(1+pct/100));a.elementBonus=element/100;a.critDamageBonus=crit/100
+   a.atk=math.floor((weaponAtk+(i==1 and 4 or 3)*growthLevel+atk)*(1+pct/100));a.elementBonus=element/100;a.critDamageBonus=crit/100
    a.imprint=stars
   end
  end

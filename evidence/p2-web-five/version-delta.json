@@ -1,0 +1,454 @@
+{
+  "base": "82b0e313",
+  "webTestBase": "e704edf8a81a6a46464e304941a77b0639892446",
+  "fixtures": [
+    {
+      "key": "/weekly_bosses/original-tide-surveyor/moves/TS01/impacts/0/at",
+      "old": 0.9836666666666667,
+      "new": 1.0290666666666666
+    },
+    {
+      "key": "/weekly_bosses/original-tide-surveyor/moves/TS01/total",
+      "old": 2.1666666666666665,
+      "new": 2.2666666666666666
+    },
+    {
+      "key": "/weekly_bosses/original-tide-surveyor/moves/TS04/impacts/0/at",
+      "old": 1.0139333333333334,
+      "new": 1.3090333333333333
+    },
+    {
+      "key": "/weekly_bosses/original-tide-surveyor/moves/TS04/total",
+      "old": 2.2333333333333334,
+      "new": 2.8833333333333333
+    },
+    {
+      "key": "/weekly_bosses/original-tide-surveyor/moves/TS05/impacts/0/at",
+      "old": 1.4376666666666664,
+      "new": 1.7554666666666667
+    },
+    {
+      "key": "/weekly_bosses/original-tide-surveyor/moves/TS05/total",
+      "old": 3.1666666666666665,
+      "new": 3.8666666666666667
+    },
+    {
+      "key": "/weekly_bosses/original-tide-surveyor/moves/TS06/impacts/0/at",
+      "old": 1.3922666666666668,
+      "new": 1.6117
+    },
+    {
+      "key": "/weekly_bosses/original-tide-surveyor/moves/TS06/total",
+      "old": 3.066666666666667,
+      "new": 3.55
+    }
+  ],
+  "sourceChangeCounts": {
+    "weekly-boss-spawns": 22,
+    "stygian-matches": 57,
+    "enemy-spawns": 0,
+    "progression-model": 0,
+    "skill-catalog": 0
+  },
+  "timingChanges": {
+    "weekly-boss-spawns": [
+      {
+        "key": "/weeklyBosses/original-tide-surveyor/moves/TS01/recover",
+        "old": 66,
+        "new": 72
+      },
+      {
+        "key": "/weeklyBosses/original-tide-surveyor/moves/TS01/total",
+        "old": 130,
+        "new": 136
+      },
+      {
+        "key": "/weeklyBosses/original-tide-surveyor/moves/TS01/warning",
+        "old": 54,
+        "new": 60
+      },
+      {
+        "key": "/weeklyBosses/original-tide-surveyor/moves/TS04/recover",
+        "old": 62,
+        "new": 101
+      },
+      {
+        "key": "/weeklyBosses/original-tide-surveyor/moves/TS04/total",
+        "old": 134,
+        "new": 173
+      },
+      {
+        "key": "/weeklyBosses/original-tide-surveyor/moves/TS04/warning",
+        "old": 48,
+        "new": 87
+      },
+      {
+        "key": "/weeklyBosses/original-tide-surveyor/moves/TS05/recover",
+        "old": 120,
+        "new": 162
+      },
+      {
+        "key": "/weeklyBosses/original-tide-surveyor/moves/TS05/total",
+        "old": 190,
+        "new": 232
+      },
+      {
+        "key": "/weeklyBosses/original-tide-surveyor/moves/TS05/warning",
+        "old": 48,
+        "new": 90
+      },
+      {
+        "key": "/weeklyBosses/original-tide-surveyor/moves/TS06/recover",
+        "old": 110,
+        "new": 139
+      },
+      {
+        "key": "/weeklyBosses/original-tide-surveyor/moves/TS06/total",
+        "old": 184,
+        "new": 213
+      },
+      {
+        "key": "/weeklyBosses/original-tide-surveyor/moves/TS06/warning",
+        "old": 54,
+        "new": 83
+      },
+      {
+        "key": "/weeklyBosses/boss-29122000/moves/WT01/locks/0",
+        "old": 30,
+        "new": 12
+      },
+      {
+        "key": "/weeklyBosses/boss-29122000/moves/WT01/locks/1",
+        "old": 90,
+        "new": 72
+      },
+      {
+        "key": "/weeklyBosses/boss-29122000/moves/WT01/locks/2",
+        "old": 150,
+        "new": 140
+      },
+      {
+        "key": "/weeklyBosses/boss-29122000/moves/WT13/locks/0",
+        "old": 42,
+        "new": 41
+      },
+      {
+        "key": "/weeklyBosses/boss-29150101/moves/WH02/locks/0",
+        "old": 42,
+        "new": 1
+      },
+      {
+        "key": "/weeklyBosses/boss-29150101/moves/WH02/shotWarningTicks",
+        "old": null,
+        "new": 72
+      },
+      {
+        "key": "/weeklyBosses/boss-29150101/moves/WH07/wallWarningStart",
+        "old": null,
+        "new": 83
+      },
+      {
+        "key": "/weeklyBosses/boss-29150101/moves/WH09/locks/0",
+        "old": 42,
+        "new": 1
+      },
+      {
+        "key": "/weeklyBosses/boss-29150101/moves/WH09/locks/1",
+        "old": 204,
+        "new": 169
+      },
+      {
+        "key": "/weeklyBosses/boss-29150101/moves/WH09/shotWarningTicks",
+        "old": null,
+        "new": 71
+      }
+    ],
+    "stygian-matches": [
+      {
+        "key": "/matches/capitano/moves/CP01/recovery",
+        "old": 72,
+        "new": 111
+      },
+      {
+        "key": "/matches/capitano/moves/CP01/total",
+        "old": 126,
+        "new": 165
+      },
+      {
+        "key": "/matches/capitano/moves/CP01/windows/0/0",
+        "old": 36,
+        "new": 75
+      },
+      {
+        "key": "/matches/capitano/moves/CP01/windows/0/1",
+        "old": 42,
+        "new": 81
+      },
+      {
+        "key": "/matches/capitano/moves/CP01/windows/1/0",
+        "old": 54,
+        "new": 93
+      },
+      {
+        "key": "/matches/capitano/moves/CP01/windows/1/1",
+        "old": 60,
+        "new": 99
+      },
+      {
+        "key": "/matches/capitano/moves/CP02/lateTell",
+        "old": 90,
+        "new": 114
+      },
+      {
+        "key": "/matches/capitano/moves/CP02/recovery",
+        "old": 129,
+        "new": 153
+      },
+      {
+        "key": "/matches/capitano/moves/CP02/total",
+        "old": 204,
+        "new": 228
+      },
+      {
+        "key": "/matches/capitano/moves/CP02/windows/0/0",
+        "old": 51,
+        "new": 75
+      },
+      {
+        "key": "/matches/capitano/moves/CP02/windows/0/1",
+        "old": 57,
+        "new": 81
+      },
+      {
+        "key": "/matches/capitano/moves/CP02/windows/1/0",
+        "old": 75,
+        "new": 99
+      },
+      {
+        "key": "/matches/capitano/moves/CP02/windows/1/1",
+        "old": 81,
+        "new": 105
+      },
+      {
+        "key": "/matches/capitano/moves/CP02/windows/2/0",
+        "old": 123,
+        "new": 147
+      },
+      {
+        "key": "/matches/capitano/moves/CP02/windows/2/1",
+        "old": 129,
+        "new": 153
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB01/recovery",
+        "old": 66,
+        "new": 106
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB01/total",
+        "old": 108,
+        "new": 148
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB01/windows/0/0",
+        "old": 36,
+        "new": 76
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB01/windows/0/1",
+        "old": 42,
+        "new": 82
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB01/windows/1/0",
+        "old": 54,
+        "new": 94
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB01/windows/1/1",
+        "old": 60,
+        "new": 100
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB02/raiseTell",
+        "old": 54,
+        "new": 88
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB02/recovery",
+        "old": 102,
+        "new": 136
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB02/total",
+        "old": 156,
+        "new": 190
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB02/windows/0/0",
+        "old": 42,
+        "new": 76
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB02/windows/0/1",
+        "old": 48,
+        "new": 82
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB02/windows/1/0",
+        "old": 66,
+        "new": 100
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB02/windows/1/1",
+        "old": 72,
+        "new": 106
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB02/windows/2/0",
+        "old": 90,
+        "new": 124
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB02/windows/2/1",
+        "old": 96,
+        "new": 130
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB03/recovery",
+        "old": 192,
+        "new": 219
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB03/total",
+        "old": 240,
+        "new": 267
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB03/windows/0/0",
+        "old": 48,
+        "new": 75
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB03/windows/0/1",
+        "old": 138,
+        "new": 165
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB03/windows/1/0",
+        "old": 72,
+        "new": 99
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB03/windows/1/1",
+        "old": 162,
+        "new": 189
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB03/windows/2/0",
+        "old": 96,
+        "new": 123
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB03/windows/2/1",
+        "old": 186,
+        "new": 213
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/locks/1",
+        "old": 126,
+        "new": 166
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/recovery",
+        "old": 210,
+        "new": 284
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/total",
+        "old": 318,
+        "new": 392
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/variants/A/children/1/at",
+        "old": 108,
+        "new": 148
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/variants/A/recovery",
+        "old": 210,
+        "new": 284
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/variants/A/total",
+        "old": 318,
+        "new": 392
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/variants/B/children/1/at",
+        "old": 156,
+        "new": 190
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/variants/B/recovery",
+        "old": 348,
+        "new": 409
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/variants/B/total",
+        "old": 456,
+        "new": 517
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/windows/0/0",
+        "old": 36,
+        "new": 76
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/windows/0/1",
+        "old": 42,
+        "new": 82
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/windows/1/0",
+        "old": 54,
+        "new": 94
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/windows/1/1",
+        "old": 60,
+        "new": 100
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/windows/2/0",
+        "old": 150,
+        "new": 224
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/windows/2/1",
+        "old": 156,
+        "new": 230
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/windows/3/0",
+        "old": 174,
+        "new": 248
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/windows/3/1",
+        "old": 180,
+        "new": 254
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/windows/4/0",
+        "old": 198,
+        "new": 272
+      },
+      {
+        "key": "/matches/xbalanque/moves/XB07/windows/4/1",
+        "old": 204,
+        "new": 278
+      }
+    ]
+  }
+}
