@@ -1,0 +1,272 @@
+{
+  "ordered": {
+    "stage": "MAPLE_R476",
+    "mode": "rect",
+    "profile": "h48c32",
+    "poses": {
+      "idle": {
+        "frames": 110,
+        "body": 2362,
+        "peakForeground": 4477,
+        "writes": 83693,
+        "minWidth": 640
+      },
+      "sporeWarning": {
+        "frames": 134,
+        "body": 1841,
+        "peakForeground": 4028,
+        "writes": 20231,
+        "minWidth": 640
+      },
+      "sporeRelease": {
+        "frames": 124,
+        "body": 2050,
+        "peakForeground": 4254,
+        "writes": 33326,
+        "minWidth": 640
+      },
+      "recover": {
+        "frames": 534,
+        "body": 2254,
+        "peakForeground": 4468,
+        "writes": 58395,
+        "minWidth": 640
+      },
+      "jump": {
+        "frames": 158,
+        "body": 1974,
+        "peakForeground": 4185,
+        "writes": 602662,
+        "minWidth": 640
+      },
+      "landing": {
+        "frames": 40,
+        "body": 2155,
+        "peakForeground": 4380,
+        "writes": 68823,
+        "minWidth": 640
+      }
+    },
+    "frameCount": 1100,
+    "totalWrites": 867130,
+    "peakWrites": 17596,
+    "peakForeground": 4477,
+    "semanticSha256": "0b38734da653ab62774857a759222cf41f37af4d338a751945e24592b1862fe4"
+  },
+  "spatial": {
+    "stage": "MAPLE_R476",
+    "mode": "rect",
+    "profile": "h48c32",
+    "poses": {
+      "idle": {
+        "frames": 110,
+        "body": 2362,
+        "peakForeground": 4477,
+        "writes": 83693,
+        "minWidth": 640
+      },
+      "sporeWarning": {
+        "frames": 134,
+        "body": 1841,
+        "peakForeground": 4028,
+        "writes": 20231,
+        "minWidth": 640
+      },
+      "sporeRelease": {
+        "frames": 124,
+        "body": 2050,
+        "peakForeground": 4254,
+        "writes": 33326,
+        "minWidth": 640
+      },
+      "recover": {
+        "frames": 534,
+        "body": 2254,
+        "peakForeground": 4468,
+        "writes": 58395,
+        "minWidth": 640
+      },
+      "jump": {
+        "frames": 158,
+        "body": 1974,
+        "peakForeground": 4185,
+        "writes": 602662,
+        "minWidth": 640
+      },
+      "landing": {
+        "frames": 40,
+        "body": 2155,
+        "peakForeground": 4380,
+        "writes": 68823,
+        "minWidth": 640
+      }
+    },
+    "frameCount": 1100,
+    "totalWrites": 867130,
+    "peakWrites": 17596,
+    "peakForeground": 4477,
+    "semanticSha256": "0b38734da653ab62774857a759222cf41f37af4d338a751945e24592b1862fe4"
+  },
+  "recipe": {
+    "stage": "MAPLE_R476",
+    "mode": "rect",
+    "profile": "h48c32",
+    "poses": {
+      "idle": {
+        "frames": 110,
+        "body": 2362,
+        "peakForeground": 4477,
+        "writes": 83693,
+        "minWidth": 640
+      },
+      "sporeWarning": {
+        "frames": 134,
+        "body": 1841,
+        "peakForeground": 4028,
+        "writes": 20231,
+        "minWidth": 640
+      },
+      "sporeRelease": {
+        "frames": 124,
+        "body": 2050,
+        "peakForeground": 4254,
+        "writes": 33326,
+        "minWidth": 640
+      },
+      "recover": {
+        "frames": 534,
+        "body": 2254,
+        "peakForeground": 4468,
+        "writes": 58395,
+        "minWidth": 640
+      },
+      "jump": {
+        "frames": 158,
+        "body": 1974,
+        "peakForeground": 4185,
+        "writes": 602662,
+        "minWidth": 640
+      },
+      "landing": {
+        "frames": 40,
+        "body": 2155,
+        "peakForeground": 4380,
+        "writes": 68823,
+        "minWidth": 640
+      }
+    },
+    "frameCount": 1100,
+    "totalWrites": 867130,
+    "peakWrites": 17596,
+    "peakForeground": 4477,
+    "semanticSha256": "0b38734da653ab62774857a759222cf41f37af4d338a751945e24592b1862fe4"
+  },
+  "guide": {
+    "stage": "MAPLE_R476",
+    "mode": "rect",
+    "profile": "h48c32",
+    "poses": {
+      "idle": {
+        "frames": 110,
+        "body": 2362,
+        "peakForeground": 4477,
+        "writes": 83693,
+        "minWidth": 640
+      },
+      "sporeWarning": {
+        "frames": 134,
+        "body": 1841,
+        "peakForeground": 4028,
+        "writes": 20231,
+        "minWidth": 640
+      },
+      "sporeRelease": {
+        "frames": 124,
+        "body": 2050,
+        "peakForeground": 4254,
+        "writes": 33326,
+        "minWidth": 640
+      },
+      "recover": {
+        "frames": 534,
+        "body": 2254,
+        "peakForeground": 4468,
+        "writes": 58395,
+        "minWidth": 640
+      },
+      "jump": {
+        "frames": 158,
+        "body": 1974,
+        "peakForeground": 4185,
+        "writes": 602662,
+        "minWidth": 640
+      },
+      "landing": {
+        "frames": 40,
+        "body": 2155,
+        "peakForeground": 4380,
+        "writes": 68823,
+        "minWidth": 640
+      }
+    },
+    "frameCount": 1100,
+    "totalWrites": 867130,
+    "peakWrites": 17596,
+    "peakForeground": 4477,
+    "semanticSha256": "0b38734da653ab62774857a759222cf41f37af4d338a751945e24592b1862fe4"
+  },
+  "paired": {
+    "stage": "MAPLE_R476",
+    "mode": "rect",
+    "profile": "h48c32",
+    "poses": {
+      "idle": {
+        "frames": 110,
+        "body": 2362,
+        "peakForeground": 4477,
+        "writes": 83693,
+        "minWidth": 640
+      },
+      "sporeWarning": {
+        "frames": 134,
+        "body": 1841,
+        "peakForeground": 4028,
+        "writes": 20231,
+        "minWidth": 640
+      },
+      "sporeRelease": {
+        "frames": 124,
+        "body": 2050,
+        "peakForeground": 4254,
+        "writes": 33326,
+        "minWidth": 640
+      },
+      "recover": {
+        "frames": 534,
+        "body": 2254,
+        "peakForeground": 4468,
+        "writes": 58395,
+        "minWidth": 640
+      },
+      "jump": {
+        "frames": 158,
+        "body": 1974,
+        "peakForeground": 4185,
+        "writes": 602662,
+        "minWidth": 640
+      },
+      "landing": {
+        "frames": 40,
+        "body": 2155,
+        "peakForeground": 4380,
+        "writes": 68823,
+        "minWidth": 640
+      }
+    },
+    "frameCount": 1100,
+    "totalWrites": 867130,
+    "peakWrites": 17596,
+    "peakForeground": 4477,
+    "semanticSha256": "0b38734da653ab62774857a759222cf41f37af4d338a751945e24592b1862fe4"
+  }
+}

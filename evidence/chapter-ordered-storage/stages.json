@@ -1,0 +1,93 @@
+{
+  "BASE": {
+    "kind": "BASE",
+    "sha256": "40084fb45b51c9814e4db84ff62cded891487fe92ded0abb92e2ad6d29f4a17a",
+    "bytes": 21595553,
+    "delta": 0,
+    "changed": [],
+    "loadTier": "high",
+    "readback": 57
+  },
+  "LAMP": {
+    "kind": "LAMP",
+    "sha256": "9c5e02923e2719d1d5be81bc0572d05da3dc698a371b9a27e3958365e0a497f4",
+    "bytes": 21595083,
+    "delta": -470,
+    "changed": [
+      "MapleArt023"
+    ],
+    "loadTier": "high",
+    "readback": 57
+  },
+  "PACK": {
+    "kind": "PACK",
+    "sha256": "a502b4a31f7cd5a1822b53d833e4437e0e7e85ba49b8c11047debb5e9790738f",
+    "bytes": 21603886,
+    "delta": 8333,
+    "changed": [
+      "MapleArt023",
+      "MapleCodec"
+    ],
+    "loadTier": "high",
+    "readback": 57
+  },
+  "SORT": {
+    "kind": "SORT",
+    "sha256": "1d7776bdc4052e67f1f9a4246b42457123b4860fc130971b795a6ad2389ad6e1",
+    "bytes": 21601483,
+    "delta": 5930,
+    "changed": [
+      "MapleArt023",
+      "MapleCodec"
+    ],
+    "loadTier": "high",
+    "readback": 57
+  },
+  "RECP": {
+    "kind": "RECP",
+    "sha256": "605ce27809388aba5d6fbf4a1c27f8b19ec203501d389079b777273dc84f3740",
+    "bytes": 21593652,
+    "delta": -1901,
+    "changed": [
+      "MapleArt023",
+      "MapleCodec"
+    ],
+    "loadTier": "high",
+    "readback": 57
+  },
+  "FAST": {
+    "kind": "FAST",
+    "sha256": "21a19d49b66a4ba8b02d2e5422341532bba4f7d5250fed8858460c1cb0aec910",
+    "bytes": 21597276,
+    "delta": 1723,
+    "changed": [
+      "MapleArt023",
+      "MapleCodec"
+    ],
+    "loadTier": "high",
+    "readback": 57
+  },
+  "SHIP": {
+    "kind": "SHIP",
+    "sha256": "c18c6a5b89e5b722f703fd3e50cd3370cafceb9580ba8bf41eec6938465c060c",
+    "bytes": 21591568,
+    "delta": -3985,
+    "changed": [
+      "MapleArt023"
+    ],
+    "loadTier": "high",
+    "readback": 57
+  },
+  "PAIR": {
+    "kind": "PAIR",
+    "sha256": "f4c8aae0bf5f617fb6eea4488f28a4bf8841faaf80debd4b011dd71613bc9776",
+    "bytes": 21593291,
+    "delta": -2262,
+    "changed": [
+      "MapleArt023",
+      "MapleCodec"
+    ],
+    "loadTier": "high",
+    "readback": 57
+  }
+}
