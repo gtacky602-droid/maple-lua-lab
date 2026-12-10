@@ -210,6 +210,11 @@ for key in ('WK14', 'WK15', 'WK16', 'WK18'):
         assert a.hp == before  # Standing outside the locked attacks with debt cleared below.
     core.healActor(s, a, a.maxhp)
 
+# Card order: P1 shows WK01-04 alone, declares the contract (WK07) before WK10;
+# P2 opens on WK05, then WK12/13/16, then WK14/15/18.
+assert list(spec.first.values()) == ['WK01', 'WK02', 'WK03', 'WK04', 'WK06', 'WK07', 'WK10']
+assert list(spec.second.values()) == ['WK05', 'WK12', 'WK13', 'WK16', 'WK14', 'WK15', 'WK18']
+
 # WK18: descent fixed at t90, orbs and descent shown from t240, LOCK at t270 without re-aiming.
 c = move(s, w, spec, 'WK18')
 a = s.actors[s.active]

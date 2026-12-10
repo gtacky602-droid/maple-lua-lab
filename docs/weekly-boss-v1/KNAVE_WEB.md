@@ -47,3 +47,8 @@ LuaとChromeで確認した範囲は検査記録に記載した。装備違い�
 最上級初回のセーブから、`python -X utf8 test_earned_knave_feast.py --from-save work/earned-knave/first/knave-complete.json --output-dir work/earned-knave/replays --chain --weapon SW07` で2戦を再現できる。ラボを起動し、`node test_earned_weekly_frames.mjs work/earned-knave/replays work/earned-knave/comparison` で3画質を比較する。
 
 M地図の召使の会場では、片鎌の二連、双鎌への変身、命の契約、返済灯と羽印、赤宴を含む16場面を3画質で見られる。羽印で中断した場面と、前方奔流の一段目・二段目を範囲外に移動して避けた場面を収録した。回避したときの旅人の位置は両方の比較図に表示する。 [M地図の16場面と検証](../../evidence/weekly-fontaine-recordings-20261129.json)
+
+## 設計票との照合（2026-12-11）
+
+- 技の順番は、前半が WK01→02→03→04→06→07→10、後半が WK05→12→13→16→14→15→18。血償の宣告（WK07）は赤宴・地紋（WK10）より先、後半は空中輪刈（WK05）から始まる。
+- 赤月降臨（WK18）の降下点はt90で決まる。6つの球と降下の範囲はt240から表示し、t270の固定では位置を変えない（設計票の「後から安全点へ追い直さない」に合わせる）。`test_knave_weekly.py` がt239で非表示、t240で7枠、t270の固定後も同じ位置であることを検査する。

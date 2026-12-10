@@ -126,6 +126,29 @@ s,w,b,a=make();move(s,w,'WD03');until(s,w,'WD03',89);spot(a,w.cast.left)
 old=w.cast;strike(s,w.parts[1],atk=1000);hp=a.hp;ticks(s)
 assert w.cast.move.id=='WD08' and w.breaks==1 and a.hp==hp and b.hp==600
 
+# A break during the breath leaves the stopped beam as a 12-tick mark that never damages.
+def tail_marks(s):
+ return [d for d in C.frame(s,'sprite','legacy').draws.values() if d.kind=='rect' and d.color=='#51ddda55']
+# The break above came before the beam (t89), so its mark sits at the cast's centre.
+assert w.breakTail.ticks==12 and len(w.breakTail["items"])==1 and len(tail_marks(s))==1
+s,w,b,a=make();move(s,w,'WD03');old=until(s,w,'WD03',120);spot(a,60 if old.beamX>480 else 900)
+strike(s,w.parts[1],atk=1000);hp=a.hp;ticks(s)
+assert w.cast.move.id=='WD08' and w.breakTail.ticks==12 and len(w.breakTail['items'])==1 and len(tail_marks(s))==1
+spot(a,old.beamX);ticks(s,11);assert w.breakTail.ticks==1 and len(tail_marks(s))==1 and a.hp==hp
+ticks(s);assert w.breakTail is None and not tail_marks(s) and a.hp==hp
+
+# First loop shows WD01-04 only, the loop after the first crystal window adds WD05,
+# and WD06/WD07 join from the loop after that.
+assert spec['opening']==['WD01','WD04','WD02','WD03']
+assert spec['secondCycle'][0]=='WD05' and not {'WD06','WD07'}&set(spec['secondCycle'])
+assert {'WD05','WD06','WD07'}<=set(spec['rotation'])
+for cycle,order in enumerate((spec['opening'],spec['secondCycle'],spec['rotation'])):
+ s,w,b,a=make();a.maxhp=a.hp=10**6;w.cycle=cycle;seen=[]
+ for _ in range(len(order)*2):
+  ticks(s);seen.append(w.cast.move.id)
+  while w.cast:ticks(s)
+ assert seen==order*2,(cycle,seen)
+
 # Hazard lasts 600 active ticks, respects airborne/safe actors and pauses/re-warns on down.
 s,w,b,a=make();move(s,w,'WD05');until(s,w,'WD05',179);ticks(s)
 assert w.hazard.zone==2 and w.hazard.remaining==599
