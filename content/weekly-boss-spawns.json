@@ -522,7 +522,7 @@
       "floorY": 480,
       "noticeTicks": 42,
       "respawnTicks": 3600,
-      "edge": 44,
+      "edge": 22,
       "restTicks": 24,
       "directionApproach": 145,
       "guardFactor": 0.45,
@@ -3576,19 +3576,20 @@
       },
       "first": [
         "WK01",
+        "WK02",
         "WK03",
         "WK04",
-        "WK10",
-        "WK02",
-        "WK05",
-        "WK06"
+        "WK06",
+        "WK07",
+        "WK10"
       ],
       "second": [
-        "WK14",
+        "WK05",
         "WK12",
         "WK13",
-        "WK15",
         "WK16",
+        "WK14",
+        "WK15",
         "WK18"
       ],
       "closeMoves": {
