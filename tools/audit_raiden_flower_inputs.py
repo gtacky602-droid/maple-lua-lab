@@ -2,7 +2,7 @@
 import json
 from audit_boss_reaction_routes import C, LEVELS, ROOT, step
 
-def run(reaction, latency, idle=False, upper=False):
+def run(reaction, latency, idle=False, upper=False, mirror=False):
     s=C.new(12)
     C.action(s,'story_start')
     C.grantExp(s,LEVELS[47]['maple_reference_total_exp_to_reach'],'quest')
@@ -11,6 +11,7 @@ def run(reaction, latency, idle=False, upper=False):
     r,spec=C.currentWeeklyBoss(s)
     a=s.actors[1]
     a.x,a.y,a.vy,a.ground=(250,355,0,True) if upper else (420,480,0,True)
+    if mirror: a.x=960-a.x
     s.actors[2].hp=0
     r.omen=spec.omen.max
     for _ in range(spec.moves.WR09.total+2): step(s)
@@ -34,11 +35,16 @@ def run(reaction, latency, idle=False, upper=False):
         # is inside the visible dome once five ordinary hits have charged the flower.
         if acting and a.ground and a.y<480:
             C.action(s,'drop')
-        step(s,left=acting and a.x>target+36,attack=acting and c.id=='WR14' and a.x<=target+75)
+        step(s,left=acting and not mirror and a.x>target+36,
+             right=acting and mirror and a.x<target-36,
+             attack=acting and c.id=='WR14' and abs(a.x-target)<=75)
         if c.id=='WR14' and c.charges and (not charges or charges[-1]['charge']!=c.charges):
             charges.append(dict(charge=c.charges,card_tick=c.t,x=round(a.x,1)))
         if c.id=='WR15' and c.t==60:
             result=C.frame(s,'rect','standard').weeklyBoss.flower.slashResult
+            if not result:
+                protected=any(e.kind=='raiden:WR15:protected' for e in s.events.values())
+                result='protected' if protected and a.hp==start_hp else 'hit' if a.hp<start_hp else 'unobserved'
             return dict(reaction=reaction,input_delay=latency,idle=idle,upper=upper,flower_ready=first_ready,
                         charges=charges,slash_tick=60,actor_x=a.x,hp_before=start_hp,hp_after=a.hp,result=result)
     raise AssertionError('Missing weekly slash verdict')

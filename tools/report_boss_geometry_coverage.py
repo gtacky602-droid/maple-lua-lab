@@ -5,6 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1] / "evidence" / "boss-geometry"
 ADDITIONAL = {
+    "weekly/raiden": ("raiden-arms/results.json", "raiden-arms/stage.json", "failedFrames"),
     "weekly/childe": ("childe-web/results.json", "childe-r472.json", "newFailed"),
     "weekly/shouki": ("shouki-arm-web/results.json", "shouki-r481.json", "candidateFailed"),
     "weekly/knave": ("knave-web/results.json", "knave-r474.json", "candidateFailedContactFrames"),

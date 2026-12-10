@@ -1,6 +1,7 @@
 """Play the chapter finale with regular movement, interactions, and combat."""
 import json
 
+from quest_entry_test_support import check_entry
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 
@@ -79,12 +80,7 @@ def approach_storage():
 
 
 def check_storage_entry(hilichurl, slime, guard):
-    core.action(session,'world_map_focus:'+room)
-    selected=core.frame(session).worldMap.selected
-    assert selected.id==room and selected.fieldEnemyCount==4
-    assert selected.entryEnemyCount==hilichurl+slime+guard
-    assert native(selected.entrySpecies)=={'hilichurl':hilichurl,'pyro-slime':slime,'ruin-guard':guard}
-    core.action(session,'world_map_close')
+    check_entry(core, session, room, {'hilichurl':hilichurl,'pyro-slime':slime,'ruin-guard':guard})
 
 
 def saved():
