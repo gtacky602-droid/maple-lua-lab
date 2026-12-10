@@ -28,3 +28,5 @@
 数字は60Hz、両端込み。元版では攻撃を評価した940コマ中936コマに差があった。最大不足55,854px²はWK14、最大過剰140px²はWK13。最遠距離は不可視側404.495px、着色だけの側7px。候補は全940攻撃コマで不可視・過剰とも0px²、発生と消失のずれも0コマだった。左右のケースごとの最大差はJSON内の activeFrames から確認できる。
 
 [Web元版・毎コマ](knave-web-baseline/results.json) · [Web候補・毎コマ](knave-web/results.json) · [WK14元版](knave-web-baseline/WK14-normal-R.png) · [WK14候補](knave-web/WK14-normal-R.png)。重ね描きの白は一致、赤は命中だけ、青は着色だけ。各ケースに1枚ずつ最大差のコマがある。直接攻撃のないケースには重ね画像がない。原神ソロの視認性と入力は未確認。
+
+R472収録Luaの元版と適用候補も、36ケースすべてで対応するWeb版と同じ値になった。通常の戦闘状態による最終合成ではWK03・WK10斜線・WK18の全命中コマと予告開始、計135コマで幅640を維持。候補の最大前景は3,781／5,504だった。比較はR472の元版を上、候補を下に配置している。[旧版の各コマ](knave-r472-baseline/results.json)・[候補の各コマ](knave-r472-candidate/results.json)・[最終合成とHP](knave-r472-compositor.json)・[画面比較](knave-r472-compositor.png)。ステージへは native/knave-hazard-geometry.mjs の installKnaveHazardGeometry(MapleLogic011) を1回適用する。
