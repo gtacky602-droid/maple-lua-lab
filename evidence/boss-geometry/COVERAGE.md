@@ -10,7 +10,7 @@
 | weekly/loom | 4 | LW01、LW02、LW03、LW04 | — |
 | weekly/childe | 12 | — | WC01、WC02、WC03、WC04、WC05、WC06、WC07、WC08、WC09、WC10、WC11、WC12 |
 | weekly/azhdaha | 19 | — | WZ01、WZ02、WZ03、WZ04、WZ04.infused、WZ05、WZ05.cryo、WZ05.electro、WZ06、WZ07、WZ08、WZ09、WZ10、WZ10.hydro、WZ11、WZ11.cryo、WZ12、WZ12.cryo、WZ14 |
-| weekly/signora | 17 | — | WS01、WS02、WS02.seeking、WS03、WS04、WS05、WS05.pyro、WS06、WS07、WS09、WS10、WS10.long、WS11、WS12、WS13、WS13.giant、WS14 |
+| weekly/signora | 17 | WS01、WS02、WS02.seeking、WS03、WS04、WS05、WS06、WS07、WS10、WS10.long、WS11、WS12、WS13、WS13.giant、WS14 | WS05.pyro、WS09 |
 | weekly/raiden | 18 | — | WR01、WR02、WR03、WR04、WR05、WR05.triple、WR06、WR07、WR09、WR10、WR11、WR11.sweep、WR12、WR13、WR14、WR15、WR16、WR17 |
 | weekly/shouki | 15 | — | WN01、WN02、WN03、WN04、WN05、WN07、WN08、WN09、WN10、WN11、WN12、WN13、WN14、WN16、WN17 |
 | weekly/apep | 18 | — | WP01、WP01_PRIME、WP02、WP02_SHORT、WP03、WP04、WP05、WP07、WP07_RANGED、WP09、WP11、WP12、WP13、WP14、WP15、WP16、WP17、WP18 |
@@ -101,4 +101,4 @@
 
 床の短い縁線を残し、その背景色を実際の攻撃矩形の高さに広げた。予兆は不透明度19%、命中中は38%。投射物は従来の中心の光を残し、外側を実際の接触半径の大きさにした。WS14は移動予定の道を予告し、攻撃中は現在の竜巻の位置に合わせて色を付ける。
 
-[同じ15種類を再計測](signora-aligned/results.json)し、30/30ケース・9,540コマで合格。実際に判定がある2,508コマの全矩形で差は0px、時間差0コマ。[変更前後のフレーム別照合](signora-aligned/command-counts.json)では、全コマの判定の位置・大きさ、ボスと環境の描画命令数が一致した。本体ドットは両側で同じように省略している。3技39試行の入力・HP記録は変更前後のSHA-256が一致（`f195980c89d4fb5b1a29fd7f55105f016c7cae75ba456da78d8e77ffac94a665`）。技能の時刻、装置・繭・週ボス撃破のLua回帰も通過した。収録Luaと実機画面は別途確認する。
+[同じ15種類を再計測](signora-aligned/results.json)し、30/30ケース・9,540コマで合格。実際に判定がある2,508コマの全矩形で差は0px、時間差0コマ。[変更前後のフレーム別照合](signora-aligned/command-counts.json)では、全コマの判定の位置・大きさ、ボスと環境の描画命令数が一致した。本体ドットは両側で同じように省略している。3技39試行の入力・HP記録は変更前後のSHA-256が一致（`f195980c89d4fb5b1a29fd7f55105f016c7cae75ba456da78d8e77ffac94a665`）。技能の時刻、装置・繭・週ボス撃破のLua回帰も通過した。高で書き出したR463の収録Luaでも再検した。原神ソロの見え方は最終確認に残る。 [R463の結果](signora-r463.json)
