@@ -5,6 +5,25 @@
 <div class="summary"><strong id="reduction">—</strong><span id="state">接続中</span><button id="export">比較データを保存</button></div>
 <p class="note">Lua時間は描画指示を作る処理、Canvas時間はブラウザが描く処理。各表示は直近60サンプルの中央値です。通信とJSON変換は含みません。左右2画面を描いているため、単独プレイのFPS測定ではありません。</p>
 <section class="inspect"><div class="title"><h2>顔・輪郭・装飾を拡大して確認</h2><label>素材 <select id="asset"><option value="1">旅人・待機</option><option value="2">旅人・旧走行ポーズ</option><option value="3">アンバー・待機</option><option value="4">アンバー・射撃</option><option value="5">水スライム</option><option value="6">水スライム・跳躍</option><option value="7">炎スライム</option><option value="8">足場</option></select></label><label>拡大 <select id="zoom"><option value="1">実表示サイズ</option><option value="3" selected>3倍</option></select></label></div><div class="portraits"><article><b>原画像 PNG</b><canvas id="original" width="440" height="320"></canvas><p>同じ表示寸法の参照画像</p></article><article><b id="labelA">A</b><canvas id="portraitA" width="440" height="320"></canvas><p id="detailA"></p></article><article><b id="labelB">B</b><canvas id="portraitB" width="440" height="320"></canvas><p id="detailB"></p></article></div></section>
+<section id="chapter-boss-art" class="inspect" aria-labelledby="chapterHeading">
+ <div class="title"><h2 id="chapterHeading">章ボスのドット絵を見比べる</h2>
+  <label>ボス <select name="chapterBoss"><option value="canopy">枝傘の大キノコン</option><option value="lantern">千化け大灯籠</option></select></label>
+  <label>姿勢 <select name="chapterPose"></select></label>
+ </div>
+ <p role="status" aria-live="polite"></p>
+ <div class="chapter-figures" hidden>
+  <figure><figcaption data-versions></figcaption>
+   <div class="chapter-wipe"><canvas data-wipe aria-label="従来版と軽量版を同じ位置で比較"></canvas><i data-boundary aria-hidden="true"></i></div>
+   <label class="comparison-slider">軽量版のみ<input aria-label="従来版の表示割合" type="range" min="0" max="100" value="50">従来版のみ</label>
+  </figure>
+  <figure><figcaption data-pixels></figcaption>
+   <canvas data-delta aria-label="比較画像の色が変わった画素を橙で表示"></canvas>
+   <p>同じ姿勢を重ね、色が変わった位置を橙で示しています。</p>
+  </figure>
+ </div>
+ <p><span data-note></span> <a data-report href="evidence/canopy-ordered-r487/README.md">収録Luaの検証記録</a></p>
+</section>
+<script type="module" src="chapter-boss-comparison.js"></script>
 <section class="inspect"><h2>依頼中の小物と案内役</h2>
  <p>調査地点で元PNGと軽量版を並べて、輪郭や色を確認できます。</p>
  <a href="map-art.html?placements=live&amp;node=fon-emilie-scent-shore&amp;quest=fon-emilie-scent&amp;step=2">船着き場で摘む港花</a> ·

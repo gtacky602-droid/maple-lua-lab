@@ -1,0 +1,134 @@
+[
+  {
+    "boss": "canopy",
+    "pose": "idle",
+    "changedPixels": 2331,
+    "dimensions": [
+      240,
+      178
+    ],
+    "rectangles": "待機の本体　3,193 → 2,362 矩形（26.0%減）",
+    "sheetSha256": "1566b1b8f4250088951833519bfc9fa0c4c2d83a261550a41568de8a477facc7"
+  },
+  {
+    "boss": "canopy",
+    "pose": "sporeWarning",
+    "changedPixels": 3554,
+    "dimensions": [
+      240,
+      178
+    ],
+    "rectangles": "胞子の予兆の本体　2,717 → 1,841 矩形（32.2%減）",
+    "sheetSha256": "1566b1b8f4250088951833519bfc9fa0c4c2d83a261550a41568de8a477facc7"
+  },
+  {
+    "boss": "canopy",
+    "pose": "sporeRelease",
+    "changedPixels": 2248,
+    "dimensions": [
+      240,
+      178
+    ],
+    "rectangles": "胞子の放出の本体　2,926 → 2,050 矩形（29.9%減）",
+    "sheetSha256": "1566b1b8f4250088951833519bfc9fa0c4c2d83a261550a41568de8a477facc7"
+  },
+  {
+    "boss": "canopy",
+    "pose": "jump",
+    "changedPixels": 4033,
+    "dimensions": [
+      240,
+      178
+    ],
+    "rectangles": "跳躍の本体　2,844 → 1,974 矩形（30.6%減）",
+    "sheetSha256": "1566b1b8f4250088951833519bfc9fa0c4c2d83a261550a41568de8a477facc7"
+  },
+  {
+    "boss": "canopy",
+    "pose": "landing",
+    "changedPixels": 2739,
+    "dimensions": [
+      240,
+      178
+    ],
+    "rectangles": "着地の本体　3,018 → 2,155 矩形（28.6%減）",
+    "sheetSha256": "1566b1b8f4250088951833519bfc9fa0c4c2d83a261550a41568de8a477facc7"
+  },
+  {
+    "boss": "canopy",
+    "pose": "recover",
+    "changedPixels": 2663,
+    "dimensions": [
+      240,
+      178
+    ],
+    "rectangles": "反撃の隙の本体　3,302 → 2,254 矩形（31.7%減）",
+    "sheetSha256": "1566b1b8f4250088951833519bfc9fa0c4c2d83a261550a41568de8a477facc7"
+  },
+  {
+    "boss": "lantern",
+    "pose": "idle",
+    "changedPixels": 516,
+    "dimensions": [
+      170,
+      177
+    ],
+    "rectangles": "待機の本体　1,288 → 1,200 矩形（6.8%減）",
+    "sheetSha256": "2440e655772227d57328cc0292a901889a81bf7ef5edd7287c3a99bafb8f2804"
+  },
+  {
+    "boss": "lantern",
+    "pose": "fold",
+    "changedPixels": 1321,
+    "dimensions": [
+      170,
+      177
+    ],
+    "rectangles": "折りたたみの本体　1,512 → 1,200 矩形（20.6%減）",
+    "sheetSha256": "2440e655772227d57328cc0292a901889a81bf7ef5edd7287c3a99bafb8f2804"
+  },
+  {
+    "boss": "lantern",
+    "pose": "swayLeft",
+    "changedPixels": 784,
+    "dimensions": [
+      170,
+      177
+    ],
+    "rectangles": "左に揺れるの本体　1,326 → 1,200 矩形（9.5%減）",
+    "sheetSha256": "2440e655772227d57328cc0292a901889a81bf7ef5edd7287c3a99bafb8f2804"
+  },
+  {
+    "boss": "lantern",
+    "pose": "swayRight",
+    "changedPixels": 1623,
+    "dimensions": [
+      170,
+      177
+    ],
+    "rectangles": "右に揺れるの本体　1,482 → 1,200 矩形（19.0%減）",
+    "sheetSha256": "2440e655772227d57328cc0292a901889a81bf7ef5edd7287c3a99bafb8f2804"
+  },
+  {
+    "boss": "lantern",
+    "pose": "cracked",
+    "changedPixels": 1104,
+    "dimensions": [
+      170,
+      177
+    ],
+    "rectangles": "決勝のひび割れの本体　1,445 → 1,200 矩形（17.0%減）",
+    "sheetSha256": "2440e655772227d57328cc0292a901889a81bf7ef5edd7287c3a99bafb8f2804"
+  },
+  {
+    "boss": "lantern",
+    "pose": "settled",
+    "changedPixels": 103,
+    "dimensions": [
+      170,
+      177
+    ],
+    "rectangles": "撃破後の本体　1,260 → 1,200 矩形（4.8%減）",
+    "sheetSha256": "2440e655772227d57328cc0292a901889a81bf7ef5edd7287c3a99bafb8f2804"
+  }
+]
