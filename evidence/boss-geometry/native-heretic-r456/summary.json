@@ -1,0 +1,44 @@
+{
+  "base": "MAPLE_R456",
+  "stage_sha256": "d18a96391a172c63c4657daabacdd103cd2a66561b41fa0476e1e925ce4e220f",
+  "logic012_before": "5a5a56a1a0c32cf64ead52b6051e0ec048182f67252133da128fc64a6b2e9310",
+  "logic012_after": "fb24a8f725bcd9f4c48d62fae66230fa12dc47ce5df0c824464784fb590b9d18",
+  "budget": 5504,
+  "casts": {
+    "WH02": {
+      "frames": 300,
+      "peak_before": 2708,
+      "peak_after": 2708,
+      "min_headroom": 2796,
+      "max_increase": 2
+    },
+    "WH03": {
+      "frames": 360,
+      "peak_before": 3228,
+      "peak_after": 3228,
+      "min_headroom": 2276,
+      "max_increase": 3
+    },
+    "WH09": {
+      "frames": 420,
+      "peak_before": 3175,
+      "peak_after": 3170,
+      "min_headroom": 2334,
+      "max_increase": 0
+    },
+    "WH15": {
+      "frames": 540,
+      "peak_before": 2666,
+      "peak_after": 2666,
+      "min_headroom": 2838,
+      "max_increase": 1
+    },
+    "WH16": {
+      "frames": 540,
+      "peak_before": 2672,
+      "peak_after": 2674,
+      "min_headroom": 2830,
+      "max_increase": 2
+    }
+  }
+}

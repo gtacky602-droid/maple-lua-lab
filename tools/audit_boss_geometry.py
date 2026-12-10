@@ -224,7 +224,10 @@ def main():
         packed = lua.table()
         ctx = lua.table(modules=packed)
         for name in ('MapleLogic009', 'MapleLogic012', 'MapleLogic013'):
-            lua.execute((args.packed / (name + '.lua')).read_text(encoding='utf8'))(ctx)
+            file=args.packed / (name + '.lua')
+            if not file.is_file() and args.packed_base:
+                file=args.packed_base / file.name
+            lua.execute(file.read_text(encoding='utf8'))(ctx)
     def module(name):
         if packed is not None and not name.startswith('tools/'):
             return packed[name]()
@@ -244,6 +247,11 @@ def main():
     if args.packed and (not args.only or set(args.only).intersection(RONOVA)):
         ronova = packed_ronova_spec(args.packed, args.packed_base)
     suites = [(wolf, ('WA10',)), (dragon, ('WD03',)), (matches['capitano'], CAPTAIN), (ronova, RONOVA)]
+    if args.packed and (not args.only or set(args.only).intersection(HERETIC)):
+        base=args.packed_base or (args.packed if (args.packed/'MapleBoot.lua').exists() else args.packed.parent/'before')
+        _, packed_ctx=load_engine(base,args.packed)
+        boss=next(b for b in packed_ctx.refs[547].values() if b.controller=='heretic')
+        suites.append((native(boss),HERETIC))
     if not args.packed:
         for boss in weekly:
             if boss['controller'] in ('loom','surveyor'):

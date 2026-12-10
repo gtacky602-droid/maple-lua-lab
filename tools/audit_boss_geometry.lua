@@ -213,7 +213,7 @@ return function(C, loadModule, packed)
    end,0,c.stop,c.data.lock_ticks[1]
   end
   if key:sub(1,2)=='WH' then
-   return loadModule('tools/audit_heretic_geometry')(ctx,loadModule,up,s,b,spec,key)
+   return loadModule('tools/audit_heretic_geometry')(ctx,loadModule,up,s,b,spec,key,packed)
   end
   local cardId=key:match('^(LW%d%d)') or key
   local m=spec.moves[cardId]

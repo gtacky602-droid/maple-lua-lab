@@ -1,13 +1,14 @@
 -- Isolate the actual Heretic damage submissions and production hazard draw commands.
-return function(ctx,loadModule,up,s,b,spec,key)
+return function(ctx,loadModule,up,s,b,spec,key,packed)
  local attacks=loadModule('weekly-heretic-attacks')(ctx)
  local boss=loadModule('weekly-heretic')(ctx,attacks)
- local impact=up(attacks.tick,'impact')
- local inside=up(impact,'inside')
+ local impactName,insideName=packed and 'K' or 'impact',packed and 'S' or 'inside'
+ local impact=up(attacks.tick,impactName)
+ local inside=up(impact,insideName)
  local hit,cache={},{}
  local projectile=false
  for i=1,100 do
-  if debug.getupvalue(attacks.tick,i)=='impact' then
+  if debug.getupvalue(attacks.tick,i)==impactName then
    debug.setupvalue(attacks.tick,i,function(s,w,c,group,...)
     projectile=type(group)=='string' and group:sub(1,4)=='shot'
     impact(s,w,c,group,...)
@@ -17,7 +18,7 @@ return function(ctx,loadModule,up,s,b,spec,key)
   end
  end
  for i=1,100 do
-  if debug.getupvalue(impact,i)=='inside' then
+  if debug.getupvalue(impact,i)==insideName then
    debug.setupvalue(impact,i,function(_,zone)
     local k=table.concat({zone.lo,zone.hi,zone.y,zone.h,projectile and 1 or 0},',')
     local row=cache[k]
@@ -45,9 +46,9 @@ return function(ctx,loadModule,up,s,b,spec,key)
    break
   end
  end
- local draw=up(boss.observe,'hazards')
+ local draw=up(boss.observe,packed and 'aj' or 'hazards')
  local w={primary=b,anchors={},clock=0,form=2,trialId=1}
- local c=up(up(boss.finish,'tick'),'start')(s,w,spec,key)
+ local c=up(up(boss.finish,packed and 'ac' or 'tick'),packed and 'Y' or 'start')(s,w,spec,key)
 
  return function(t)
   c.t=t;hit={}
