@@ -22,10 +22,11 @@ p.add_argument("--farka-cue",type=int,nargs=2,metavar=("REACTION","DELAY"))
 p.add_argument("--cue-policy",choices=("retreat","near-edge","control"),default="retreat")
 p.add_argument("--farka-display", choices=("frozen","r510"), help="Use the archived Farka drawing and enable pre-cast observation")
 p.add_argument("--cue-skill",choices=("regular","expert"),default="regular")
+p.add_argument("--farka-all-keys",action="store_true",help="Buffer normal attacks and movement as well as escape keys")
 p.add_argument("--sample-ticks",type=int,choices=(1,3),default=3)
 p.add_argument("--seed",type=int,default=222497079)
 a=p.parse_args()
-if (a.farka_display or a.cue_skill!="regular") and not a.farka_cue:
+if (a.farka_display or a.farka_all_keys or a.cue_skill!="regular") and not a.farka_cue:
     p.error("--farka-display and --cue-skill require --farka-cue")
 root=a.game_root;sys.path[:0]=[str(root/"tools"),str(root),str(a.sol)]
 import measure_p2_boss_web as b
@@ -95,7 +96,13 @@ if a.farka_cue:
     const areas = forecast ? [v.slashPreview] : castAreas;
     const observedMove = forecast ? "FK01" : current;
 """).replace("warning.move !== current", "warning.move !== observedMove").replace("move:current, actor:body.id", "move:observedMove, forecast:Boolean(forecast), actor:body.id")
-    script=script.replace(point, controller+"\n"+point)
+    if a.farka_all_keys:
+        if not a.farka_display or a.cue_policy!="near-edge":
+            p.error("--farka-all-keys requires a recorded display and near-edge policy")
+        from p2_farka_delayed_input import delayed_driver
+        script=delayed_driver(script,*a.farka_cue,interval={"regular":21,"expert":12}[a.cue_skill])
+    else:
+        script=script.replace(point, controller+"\n"+point)
 anchor="    let holdInteract = false;"
 assert script.count(anchor)==1
 if identity=="original-twin-shuttle-loom": script=script.replace(anchor,"""    if (boss.stage==="sealed") {

@@ -18,14 +18,18 @@ if __name__=='__main__':
     parser.add_argument('--out',type=Path,required=True)
     parser.add_argument('--reaction',type=int,required=True,choices=(15,24))
     parser.add_argument('--party', choices=('companion','solo'), default='companion')
+    parser.add_argument('--all-keys',action='store_true')
+    parser.add_argument('--indices',type=int,nargs='+',default=list(range(900,908)))
+    parser.add_argument('--lags',type=int,nargs='+',choices=(0,15,30),default=[30,15,0])
     args=parser.parse_args()
     harness=Path(__file__).with_name('measure_p2_loom_cells.py')
-    for lag in (30,15,0):
-        for index in range(900,908):
+    for lag in args.lags:
+        for index in args.indices:
             seed=seed_for(index)
             destination=args.out/f'r{args.reaction}-d{lag}'/str(index)
             subprocess.run([sys.executable,str(harness),'--game-root',str(args.game_root),
                             '--sol',str(args.sol),'--boss','farka','--stygian-mode','hard',
                             '--gear','ahead','--party',args.party,'--farka-cue',str(args.reaction),str(lag),
                             '--cue-policy','near-edge','--farka-display','r510','--cue-skill','expert',
+                            *(['--farka-all-keys'] if args.all_keys else []),
                             '--cap','240','--seed',str(seed),'--out',str(destination)],check=True)
