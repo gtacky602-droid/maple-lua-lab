@@ -31,6 +31,7 @@ def measure(x, out, case, read_events, moves, key="WT01"):
         truth = [list(b.values()) for b in values.values()]
         frame = engine.C.frame(s, "rect", "standard")
         zone_draw = []
+        live_parts = []
         cues = []
         draw = list(frame.draws.values())
         for i, d in enumerate(draw):
@@ -45,10 +46,11 @@ def measure(x, out, case, read_events, moves, key="WT01"):
                 rects = [[v.x + s.camera, v.y, v.w, v.h] for v in quads]
                 if d.color == "#ff865c":
                     zone_draw.extend(rects)
+                    live_parts.append(rects)
                 else:
                     cues.append(rects[0])
             elif (
-                d.color in ("#e7bd77", "#cbaeef", "#8bcfff")
+                d.color in ("#e7bd77", "#cbaeef", "#8bcfff", "#ff986b")
                 and d.y in (spec.floorY - 2, spec.board.top - 2)
                 and d.h == 3
                 and i + 2 < len(draw)
@@ -62,6 +64,7 @@ def measure(x, out, case, read_events, moves, key="WT01"):
                 rects = [[v.x + s.camera, v.y, v.w, v.h] for v in quads]
                 if d.opacity == 1:
                     zone_draw.extend(rects)
+                    live_parts.append(rects)
                 else:
                     cues.append(rects[0])
         if truth:
@@ -94,13 +97,31 @@ def measure(x, out, case, read_events, moves, key="WT01"):
         extra = int((visual & ~real).sum())
         missmax = max(missmax, miss)
         extramax = max(extramax, extra)
-        if miss or extra:
+        part_errors = []
+
+        def position(rects):
+            return (min(r[0] for r in rects), min(r[1] for r in rects))
+
+        if key != "WT01":
+            assert len(live_parts) == len(truth), (case, t, live_parts, truth)
+            for (left, top, right, bottom), parts in zip(
+                sorted(truth), sorted(live_parts, key=position)
+            ):
+                target = raster([[left, top, right - left, bottom - top]])
+                part = enclosed_region(raster(parts))
+                part_errors.append(
+                    [int((target & ~part).sum()), int((part & ~target).sum())]
+                )
+        if miss or extra or any(a or b for a, b in part_errors):
             bad.append(t)
         now = {tuple(v) for v in cues}
         for v in now - last:
             starts.setdefault(str(v), []).append(t)
         last = now
-        timeline.append([t, truth, zone_draw, cues, miss, extra])
+        row = [t, truth, zone_draw, cues, miss, extra]
+        if key != "WT01":
+            row.append(part_errors)
+        timeline.append(row)
         img = np.zeros((218, 960, 3), dtype="uint8")
         img[real[270:488]] = [215, 80, 56]
         img[visual[270:488]] = [77, 135, 235]

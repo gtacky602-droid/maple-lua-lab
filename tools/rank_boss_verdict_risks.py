@@ -20,7 +20,7 @@ MEASURED={
 'azhdaha':'WZ02 WZ04 WZ04.infused WZ05 WZ05.cryo WZ05.electro WZ09 WZ12 WZ12.cryo',
 'signora':'WS06 WS07 WS14',
 'raiden':'WR05 WR05.triple WR10 WR11 WR11.sweep WR12 WR13 WR14 WR15','apep':'WP12 WP16 WP17','shouki':'WN15 WN16','narwhal':'WV05 WV07 WV11',
-'primal_fire':'WG14 WG15','game_before_gate':'WT01 WT16 WT17','false_moon':'WM02 WM03 WM04 WM05 WM06 WM07 WM08 WM09 WM10 WM12','heretic':'WH02 WH03 WH07 WH08 WH09 WH12 WH13 WH15 WH16 WH17 WH18',
+'primal_fire':'WG14 WG15','game_before_gate':'WT01 WT08 WT13 WT15 WT16 WT17','false_moon':'WM02 WM03 WM04 WM05 WM06 WM07 WM08 WM09 WM10 WM12','heretic':'WH02 WH03 WH07 WH08 WH09 WH12 WH13 WH15 WH16 WH17 WH18',
 'capitano':'CP01 CP02 CP03 CP04 CP05 CP06 CP07 CP08 CP09','ronova':'RN04 RN05 RN06 RN07 RN08 RN11 RN12','xbalanque':'XB01 XB02 XB03 XB04 XB05 XB06 XB07 XB07-A XB07-B XB07-C XB08','farka':'FK07','rerir':'RR09 RR13',
 'wanderer':'WD06','beidou':'baited quiet'}
 PROTECTED={'ronova':{'RN05','RN06','RN08'}}
@@ -84,6 +84,10 @@ def build():
                 proof=read(E/'gate-king-steps/r496-steps.json')['cells'][0]
                 known=not read(E/'gate-king-steps/stage.json')['geometry']['failedFrames']
                 gaps=[tick-cue for (tick,_),cue in zip(proof['hits'],proof['cues'])]
+            if boss=='game_before_gate' and key in ('WT08','WT13','WT15'):
+                proof=read(E/'gate-ring-landings'/'r498'/key/'contacts.json')
+                known=not read(E/'gate-ring-landings/stage.json')['geometry']['failedFrames']
+                gaps=[row['start']-row['cue'] for row in proof if row['action'] is None]
             hard=key in PROTECTED.get(boss,set())
             status='six_input_conditions' if key in MEASURED.get(boss,'').split() else 'unmeasured_input'
             if key in ('WT16','WT17') and 'failure_window' in move:

@@ -865,6 +865,21 @@
     "geometry": true
   },
   {
+    "encounter": "weekly/game_before_gate",
+    "move": "WT13",
+    "title": "水兵の内外環",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": null,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 31,
+    "damage_key": "damage.normal",
+    "authored_first_active": 108,
+    "measured_cue_lead_ticks": 67,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
     "encounter": "weekly/surveyor",
     "move": "TS08",
     "title": "水門整流",
@@ -1000,6 +1015,21 @@
     "geometry": true
   },
   {
+    "encounter": "weekly/game_before_gate",
+    "move": "WT08",
+    "title": "十字と斜めの盤面",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": null,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 31,
+    "damage_key": "damage.normal",
+    "authored_first_active": 120,
+    "measured_cue_lead_ticks": 72,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
     "encounter": "weekly/azhdaha",
     "move": "WZ09",
     "title": "地脈吸収・連震",
@@ -1026,6 +1056,21 @@
     "damage_key": "moves.WZ05.cryo.damage",
     "authored_first_active": 84,
     "measured_cue_lead_ticks": 72,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
+    "encounter": "weekly/game_before_gate",
+    "move": "WT15",
+    "title": "轟音の礼砲",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": null,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 31,
+    "damage_key": "damage.normal",
+    "authored_first_active": 150,
+    "measured_cue_lead_ticks": 74,
     "input_coverage": "six_input_conditions",
     "geometry": true
   },
@@ -1976,21 +2021,6 @@
   },
   {
     "encounter": "weekly/game_before_gate",
-    "move": "WT08",
-    "title": "十字と斜めの盤面",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": null,
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 31,
-    "damage_key": "damage.normal",
-    "authored_first_active": 120,
-    "measured_cue_lead_ticks": null,
-    "input_coverage": "unmeasured_input",
-    "geometry": false
-  },
-  {
-    "encounter": "weekly/game_before_gate",
     "move": "WT10",
     "title": "王剣・体当り・旋斬",
     "rank_band": 4,
@@ -2036,21 +2066,6 @@
   },
   {
     "encounter": "weekly/game_before_gate",
-    "move": "WT13",
-    "title": "水兵の内外環",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": null,
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 31,
-    "damage_key": "damage.normal",
-    "authored_first_active": 108,
-    "measured_cue_lead_ticks": null,
-    "input_coverage": "unmeasured_input",
-    "geometry": false
-  },
-  {
-    "encounter": "weekly/game_before_gate",
     "move": "WT14",
     "title": "水渦と火炎追走",
     "rank_band": 4,
@@ -2060,21 +2075,6 @@
     "damage": 31,
     "damage_key": "damage.normal",
     "authored_first_active": 228,
-    "measured_cue_lead_ticks": null,
-    "input_coverage": "unmeasured_input",
-    "geometry": false
-  },
-  {
-    "encounter": "weekly/game_before_gate",
-    "move": "WT15",
-    "title": "轟音の礼砲",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": null,
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 31,
-    "damage_key": "damage.normal",
-    "authored_first_active": 150,
     "measured_cue_lead_ticks": null,
     "input_coverage": "unmeasured_input",
     "geometry": false
