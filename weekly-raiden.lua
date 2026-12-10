@@ -245,7 +245,7 @@ return function(C)
   if hit[a] then return end
   hit[a]=true
   local party=s.actorOwners and s.actorOwners[a] or s
-  local n=C.damageActor(party,a,c.move.damage,{id=w.primary.id,x=x,y=spec.floorY,damageElement='electro'},true,true)
+  local n=C.damageActor(party,a,c.move.damage,{id=w.primary.id,x=x,y=spec.floorY,damageElement='electro'},true,true,c.id)
   if n>0 then
    ownLog(party,w,c.id..':hit',a.id,i)
    if w.stage=='normal' and not c.raised and a.id==party.active and not party.auto then

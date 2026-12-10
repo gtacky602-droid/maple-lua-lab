@@ -135,6 +135,7 @@ async ({bossId,kind,node,entity,skill,gear,party,seed,sid,maxTicks,readMechanics
         lastHurt={actor:e.actor,source:e.target,amount:e.value,t:e.t,observedMove:attribution};
         const linked=events.filter(q=>q.t===e.t && q.actor===e.actor && q.target===e.target && q.value===e.value
           && /:(hit|impact|damage)$/.test(q.kind) && /(?:^|:)[A-Z]{2}[0-9]{2}(?=:|$)/.test(q.kind));
+        if(e.skill) lastHurt.sourceSkill=e.skill;
         if(linked.length===1) lastHurt.confirmedEncounterEvent=linked[0].kind;
         hurtEvents.push(lastHurt);
       }else if(e.kind.startsWith("cast:")){

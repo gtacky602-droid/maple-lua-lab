@@ -138,7 +138,7 @@ return function(C,D)
   if hits[a] then return end
   hits[a]=true
   local party=owner(s,a)
-  local damage=C.damageActor(party,a,amount,{id=w.primary.id,x=x,y=spec.floorY,damageElement='dendro'},true,true)
+  local damage=C.damageActor(party,a,amount,{id=w.primary.id,x=x,y=spec.floorY,damageElement='dendro'},true,true,c.id)
   if damage>0 then
    ownLog(party,w,c.id..':hit',a.id,group)
   end

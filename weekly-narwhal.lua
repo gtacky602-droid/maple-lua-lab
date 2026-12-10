@@ -267,7 +267,7 @@ return function(C)
   if hit[a] then return end
   hit[a]=true
   local party=s.actorOwners and s.actorOwners[a] or s
-  if C.damageActor(party,a,c.move.damage,{id=w.primary.id,x=x,y=y,damageElement=element},true,true)>0 then
+  if C.damageActor(party,a,c.move.damage,{id=w.primary.id,x=x,y=y,damageElement=element},true,true,c.key)>0 then
    ownLog(party,w,c.key..':hit',a.id,group)
   end
  end

@@ -45,7 +45,7 @@ return function(C,G)
   e.tick=c.offset+c.t;e.childTick=c.t;e.cast=c.parent;e.group=index
  end
  local function hit(s,run,c,a,index)
-  local n=C.damageActor(s,a,c.damage,run.boss,true,true)
+  local n=C.damageActor(s,a,c.damage,run.boss,true,true,c.key)
   if c.finaleDamage then
    local hits=c.finaleDamage[index] or {};c.finaleDamage[index]=hits
    hits[a]=n

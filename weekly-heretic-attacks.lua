@@ -28,7 +28,7 @@ return function(C)
  end
  local function hurt(s,w,c,a,amount)
   local party=s.actorOwners and s.actorOwners[a] or s
-  local n=C.damageActor(party,a,amount,w.primary,true,true)
+  local n=C.damageActor(party,a,amount,w.primary,true,true,c.key)
   if c.failureDamage then c.failureDamage[a]=n end
   if n>0 then C.combatEvent(party,'heretic:'..c.key..':hit',a.id,w.primary.id,n) end
  end

@@ -154,7 +154,7 @@ return function(C)
        local party=state.actorOwners and state.actorOwners[actor] or state
        local feedback=cast.move.feedback and slot.marks[actor]
        local damage=cast.move.damage+(feedback and spec.feedbackDamage or 0)
-       if C.damageActor(party,actor,damage,slot.primary,false,true)>0 then
+       if C.damageActor(party,actor,damage,slot.primary,false,true,cast.move.id)>0 then
         if feedback then
          slot.marks[actor]=nil
          C.combatEvent(party,'surveyor_feedback',actor.id,slot.primary.id,spec.feedbackDamage)

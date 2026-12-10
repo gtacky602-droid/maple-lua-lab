@@ -106,7 +106,7 @@ return function(C)
    if a.hp>0 and w.clock>=(w.floorClock[a] or 0) and a.ground and math.abs(a.y-spec.floorY)<5 then
     for _,f in ipairs(w.floors) do if math.abs(a.x-f.x)<f.width/2 then
      w.floorClock[a]=w.clock+spec.hazards.interval
-     if C.damageActor(party,a,spec.hazards.damage,{id=w.primary.id,x=f.x,y=spec.floorY,damageElement=f.element},false,false)>0 then
+     if C.damageActor(party,a,spec.hazards.damage,{id=w.primary.id,x=f.x,y=spec.floorY,damageElement=f.element},false,false,'WN18:floor')>0 then
       ownEvent(party,w,'WN18:floor-hit',a.id)
      end
      break
@@ -264,7 +264,7 @@ return function(C)
    if inside(a,b) and not hit[a] then
     hit[a]=true
     local party=actorParty(s,a)
-    local dealt=C.damageActor(party,a,c.move.damage,{id=w.primary.id,x=(b.lo+b.hi)/2,y=b.y,damageElement=element},true,true)
+    local dealt=C.damageActor(party,a,c.move.damage,{id=w.primary.id,x=(b.lo+b.hi)/2,y=b.y,damageElement=element},true,true,c.id)
     if result then result[a]=dealt end
     if dealt>0 then
      ownEvent(party,w,c.id..':hit',a.id,i)

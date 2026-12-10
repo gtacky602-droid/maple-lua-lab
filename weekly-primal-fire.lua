@@ -101,7 +101,7 @@ return function(C)
  end
  local function damage(s,w,spec,a,amount,erosion,tag)
   local party=owner(s,a)
-  local actual=C.damageActor(party,a,amount,w.primary,true,true)
+  local actual=C.damageActor(party,a,amount,w.primary,true,true,tag)
   if actual<=0 then return end
   if erosion then recordErosion(party,w,spec,a) end
   ownLog(party,w,tag..':hit',a.id,actual)
@@ -125,7 +125,7 @@ return function(C)
     while d.marks[1] and d.marks[1].due<=w.clock do
      local mark=table.remove(d.marks,1)
      local party=owner(s,a)
-     C.damageActor(party,a,math.max(1,a.maxhp*spec.erosion.ratio),w.primary,false,false)
+     C.damageActor(party,a,math.max(1,a.maxhp*spec.erosion.ratio),w.primary,false,false,'WG18:erosion')
      ownLog(party,w,'WG18:resolve',a.id,mark.id)
      if a.hp<=0 then d.marks={};break end
     end
@@ -190,7 +190,7 @@ return function(C)
      if w.clock>=data.fallAt then
       data.fallAt=w.clock+spec.arena.fallGrace;w.serial=w.serial+1
       local party=owner(s,a)
-      C.damageActor(party,a,a.maxhp*spec.arena.fallRatio,w.primary,false,false)
+      C.damageActor(party,a,a.maxhp*spec.arena.fallRatio,w.primary,false,false,'WG18:fall')
       ownLog(party,w,'WG18:fall',a.id,w.serial)
      end
      if a.hp>0 then

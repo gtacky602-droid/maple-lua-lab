@@ -387,7 +387,7 @@ return function(C,M)
     if c.g==0 then start(s,w,spec,'WT18');return end
     for _,a in ipairs(s.actors) do
      local party=s.actorOwners and s.actorOwners[a] or s
-     if a.hp>1 then C.damageActor(party,a,math.min(a.hp-1,spec.damage.fallback),w.king,false,true) end
+     if a.hp>1 then C.damageActor(party,a,math.min(a.hp-1,spec.damage.fallback),w.king,false,true,'fallback') end
     end
     log(s,w,'WT05:expired')
    end
@@ -442,8 +442,8 @@ return function(C,M)
   local w,spec=C.currentWeeklyBoss(s)
   if w and spec.controller=='game_before_gate' and not w.waitUntil then return w,spec end
  end
- function C.damageActor(s,a,amount,source,blockable,telegraphed)
-  local dealt=damageActor(s,a,amount,source,blockable,telegraphed)
+ function C.damageActor(s,a,amount,source,blockable,telegraphed,skill)
+  local dealt=damageActor(s,a,amount,source,blockable,telegraphed,skill)
   if dealt>0 then
    local w=live(s)
    local h=w and w.cast and w.cast.hold

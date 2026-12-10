@@ -131,7 +131,7 @@ return function(C,G)
   G.eachContact(s,run,m.seen,function(a)
    return a.x>=m.lo and a.x<=m.hi and a.y>m.ground-m.height
   end,function(party,a)
-   local n=C.damageActor(party,a,m.damage,b,true,true)
+   local n=C.damageActor(party,a,m.damage,b,true,true,m.key)
    local reply=b.guardReply
    if reply then
     local hits=reply.impacts[a] or {}

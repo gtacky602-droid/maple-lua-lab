@@ -176,7 +176,7 @@ return function(C,G)
   G.eachContact(s,r,c.seen[i],function(a,_,party)
    return touches(bands or zones(r,c,i,party),a)
   end,function(party,a)
-   local amount=C.damageActor(party,a,c.damage,r.boss,true,true)
+   local amount=C.damageActor(party,a,c.damage,r.boss,true,true,c.key)
    if personal then
     local progress=M.progress(party,c)
     progress.finalDamage=progress.finalDamage or {}

@@ -106,7 +106,7 @@ return function(C,G)
   return list
  end
  local function damage(s,run,c,a,w,source)
-  local amount=C.damageActor(s,a,c.damage,source or run.boss,true,true)
+  local amount=C.damageActor(s,a,c.damage,source or run.boss,true,true,c.key)
   M.log(s,run,c,'contact',a.id,amount,w.index)
   return amount
  end
@@ -193,7 +193,7 @@ return function(C,G)
       personal.burstDamage[a.id]=0
       M.log(party,run,c,'protected',a.id,1,w.index)
      else
-      local n=C.damageActor(party,a,math.floor(run.spec.damage.collapse*run.rules.damageScale+.5),run.boss,false,true)
+      local n=C.damageActor(party,a,math.floor(run.spec.damage.collapse*run.rules.damageScale+.5),run.boss,false,true,c.key)
       personal.burstDamage[a.id]=n
       M.log(party,run,c,'collapse',a.id,n,w.index)
      end

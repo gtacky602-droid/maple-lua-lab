@@ -108,7 +108,7 @@ return function(C,G,A)
       return (c.hits[key] or 0)<2 and G.boltContact(p.x,p.y,nx,ny,p.radius,a)
      end,function(party,a,key)
       c.hits[key]=(c.hits[key] or 0)+1
-      C.damageActor(party,a,c.damage,{id=r.boss.id,x=p.x,y=p.y+30},true,true)
+      C.damageActor(party,a,c.damage,{id=r.boss.id,x=p.x,y=p.y+30},true,true,c.key)
      end)
     end
     p.x,p.y=nx,ny
@@ -259,7 +259,7 @@ return function(C,G,A)
    end
    return G.bodyContact(area,a)
   end,function(party,a)
-   C.damageActor(party,a,c.damage,r.boss,true,true)
+   C.damageActor(party,a,c.damage,r.boss,true,true,c.key)
   end)
  end
  local function verdict(s,r,c,p)

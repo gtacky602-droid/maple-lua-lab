@@ -125,7 +125,7 @@ return function(C)
   if not cast then return end
   for _,area in ipairs(cast.zones) do
    if aliveSource(slot,area) and cast.tick>=area.at and cast.tick<area.untilTick then
-    C.hitFieldArea(state,slot.primary,area.seen,area.left,area.right,area.top,cast.move.damage,area.bottom)
+    C.hitFieldArea(state,slot.primary,area.seen,area.left,area.right,area.top,cast.move.damage,area.bottom,nil,cast.move.id)
    end
   end
   if cast.tick>=cast.move.total then slot.cast=nil end
