@@ -60,7 +60,11 @@ def run(element, x, r, d, route, legacy=False):
                 assert boxes
                 lo, hi = min(z[0] for z in boxes), max(z[1] for z in boxes)
                 options = [v for v in (lo - 16, hi + 16) if 20 <= v <= spec.width - 20]
-                dest = options[-1] if lo - 9 <= a.x <= hi + 9 else a.x
+                dest = (
+                    options[0 if route == "reverse" else -1]
+                    if lo - 9 <= a.x <= hi + 9
+                    else a.x
+                )
                 scheduled = None
             if route == "locked" and element == "cryo":
                 if t in (144, 264, 384):
@@ -87,7 +91,7 @@ def run(element, x, r, d, route, legacy=False):
             if abs(a.x - queue[when - 1]) > 32:
                 dodges[when] = t
         if (
-            route == "timed"
+            route in ("timed", "reverse")
             and element == "cryo"
             and t + d in tuple(cue + 55 for cue in (120, 240, 360))
         ):
@@ -131,6 +135,11 @@ if __name__ == "__main__":
     p.add_argument("--packed", type=Path)
     p.add_argument("--floor-grid", action="store_true")
     p.add_argument(
+        "--retry-cryo",
+        action="store_true",
+        help="Try the opposite visible edge at the nine floor starts where the first strategies took damage.",
+    )
+    p.add_argument(
         "--legacy",
         action="store_true",
         help="Use only the later safe-lane cue visible in R479 and earlier.",
@@ -143,6 +152,16 @@ if __name__ == "__main__":
         ctx, vm = packed_runtime(a.packed, a.packed.parent, a.packed.stem)
         C = engine.C = ctx.C
         engine.L, engine.empty = vm, vm.table()
+    if a.retry_cryo:
+        rows = [
+            run("cryo", x, 24, 30, "reverse", a.legacy) for x in range(540, 701, 20)
+        ]
+        assert all(not v["hits"] for v in rows)
+        assert all(t[2] - t[1] == v["delay"] for v in rows for t in v["commands"])
+        a.out.write_text(
+            json.dumps(rows, separators=(",", ":")) + "\n", encoding="utf8"
+        )
+        raise SystemExit
     offsets = (
         list(range(20, 1037, 20)) + [1036]
         if a.floor_grid

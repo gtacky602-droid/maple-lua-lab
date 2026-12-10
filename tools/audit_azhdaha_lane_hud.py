@@ -72,7 +72,7 @@ def record(out, packed=None):
             i = (60, 120, 180).index(tick)
             full = C.frame(s, "sprite", "h64c32")
             shot = to_image(ctx.raster(full, 640, 360), 640)
-            panel.paste(shot.crop((0, 320, 960, 474)).convert("RGB"), (0, i * 170 + 16))
+            panel.paste(shot.crop((0, 342, 960, 496)).convert("RGB"), (0, i * 170 + 16))
             labels.text(
                 (2, i * 170 + 1),
                 f"{packed.stem}  WZ12 electro  t{tick}  green refuge / amber danger / orange active",
