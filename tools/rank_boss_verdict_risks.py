@@ -31,7 +31,7 @@ def build():
     matches=read(ROOT/'content/stygian-matches.json')['matches']
     weekly_by={b['controller']:b for b in weekly}
     geometry=read(E/'results.json')
-    refreshed=read(E/'capitano-close/geometry/results.json')['casts']+read(E/'xbalanque-r471/geometry/results.json')['casts']+read(E/'surveyor-pendulum/geometry/results.json')['casts']+read(E/'heretic-first-projectiles/geometry/results.json')['casts']+read(E/'surveyor-columns/geometry/results.json')['casts']
+    refreshed=read(E/'capitano-close/geometry/results.json')['casts']+read(E/'xbalanque-r471/geometry/results.json')['casts']+read(E/'surveyor-pendulum/geometry/results.json')['casts']+read(E/'heretic-first-projectiles/geometry/results.json')['casts']+read(E/'heretic-ice-walls/geometry/results.json')['casts']+read(E/'surveyor-columns/geometry/results.json')['casts']
     keys={r['move'] for r in refreshed}
     geometry['casts']=[r for r in geometry['casts'] if r['move'] not in keys]+refreshed
     cards={}
