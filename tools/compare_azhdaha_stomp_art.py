@@ -50,6 +50,16 @@ def main():
             pos=(390*j,i*142);board.paste(crop,(pos[0],pos[1]+21))
             pen.text((pos[0]+4,pos[1]+4),f'{"Before" if j==0 else "After"} | {label} | t={tick}',fill='white')
     board.save(a.out/'stomp-comparison.png')
+    detail=Image.new('RGB',(4*156,119),'#182331')
+    caption=ImageDraw.Draw(detail)
+    for i,(key,tick,label) in enumerate(chosen[2:]):
+        trace=next(row for row in ticks if row[:3]==[key,-1,tick])
+        edge=trace[3][-3:]
+        x=min(r[0] for r in edge); y=min(r[1] for r in edge)
+        im=Image.open(a.after/f'{key}--1-{tick}.png')
+        piece=im.crop((int(x)-10,int(y)-3,int(x)+38,int(y)+27)).resize((144,90),Image.Resampling.NEAREST)
+        detail.paste(piece,(i*156+6,23));caption.text((i*156+6,5),label,fill='white')
+    detail.save(a.out/'element-tips.png')
     def toe(tick):
         image=Image.open(a.after/f'WZ02--1-{tick}.png')
         return max(y for y in range(399,479) for x in range(215,276) if image.getpixel((x,y))!=image.getpixel((8,420)))
