@@ -107,18 +107,18 @@ place(a,b.x-77)
 step(s,12)
 before=first.child.dir
 place(a,b.x+99)
-step(s,52)
-assert first.child.dir==before and [e.tick for e in events(s,'XB01:window')]==[36,54]
+step(s,92)
+assert first.child.dir==before and [e.tick for e in events(s,'XB01:window')]==[76,94]
 assert not events(s,'XB01:contact')
 second=at_card(s,run,'XB02')
-step(s,99)
-assert [e.tick for e in events(s,'XB02:window')]==[42,66,90]
+step(s,133)
+assert [e.tick for e in events(s,'XB02:window')]==[76,100,124]
 third=at_card(s,run,'XB03')
 place(a,b.x-155)
 a.inv=0
 hp=a.hp
-step(s,119)
-assert [e.tick for e in events(s,'XB03:launch',third.serial)]==[48,72,96]
+step(s,146)
+assert [e.tick for e in events(s,'XB03:launch',third.serial)]==[75,99,123]
 assert [e.group for e in events(s,'XB03:contact',third.serial)]==[1,2,3]
 assert a.hp<hp
 a.inv=99999
@@ -217,7 +217,7 @@ for variant in ['A','B','C']:
 # A late finish remains valid and clears a launched child projectile immediately.
 run.start=s.t-370
 combo=at_card(s,run,'XB07','B')
-step(s,206)
+step(s,267)
 assert run.status=='fighting' and len(combo.child.shots)==1 and frame(s).endgameRun.remaining is None
 cast(s,b)
 assert run.cast is None and b.hp==0
@@ -249,7 +249,7 @@ fixture=validate_save(native(core.checkpoint(s)))
 proof={'cards':list(cards),'rank_levels':[m['level'] for m in spec['modes']],
        'locked_direction':True,'ground_beam_single_contact':True,'three_fireballs':True,
        'jump_root_height_px':1.7*88,'landing_only_contact_tick':84,
-       'parent_card_lengths':{'A':318,'B':456,'C':420},'child_recoveries_and_exact_offsets':True,
+       'parent_card_lengths':{'A':392,'B':517,'C':420},'child_recoveries_and_exact_offsets':True,
        'first_solo_before_chain':True,'finale_windows':[144,228,300,390],
        'central_safe_width_U':1.6,'lane_indicator_requires_body_clearance':True,
        'finale_recovery':180,'three_ordinary_cards_between_finales':True,

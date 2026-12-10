@@ -258,6 +258,18 @@ def main():
         for controller, moves in needed:
             boss = next(b for b in packed_ctx.refs[547].values() if b.controller == controller)
             suites.append((native(boss), moves))
+    if args.packed and (not args.only or set(args.only).intersection(XBALANQUE)):
+        base = args.packed_base or args.packed
+        vm, loaded = load_engine(base, args.packed)
+        spec = loaded.refs[601].xbalanque
+        state = loaded.C.new(12)
+        # D.spawn applies the stage's own card upgrade before any move is started.
+        geometry = loaded.modules['stygian-geometry']()
+        moves = loaded.modules['stygian-xbalanque-moves']()(loaded.C, geometry)
+        controller = loaded.modules['stygian-xbalanque']()(loaded.C, geometry, moves)
+        run = vm.table(rules=vm.table(level=188, hp=12000))
+        controller.spawn(state, run, spec)
+        suites.append((native(run.spec), XBALANQUE))
     azhdaha=None
     if not args.packed:
         for boss in weekly:

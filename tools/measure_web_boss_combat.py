@@ -138,16 +138,28 @@ def main():
     parser.add_argument("--collect-moths",action="store_true",help="Use the crimson moth route during the Signora cocoon benchmark.")
     parser.add_argument("--capture-roster", action="store_true")
     parser.add_argument("--output", type=Path, default=OUT)
+    parser.add_argument("--xbalanque-mode", choices=("normal","extreme"))
+    parser.add_argument("--reaction-ticks",type=int,choices=(15,24))
+    parser.add_argument("--input-delay",type=int,choices=(0,15,30))
     args = parser.parse_args()
+    if (args.reaction_ticks is None)!=(args.input_delay is None):
+        parser.error("--reaction-ticks and --input-delay must be supplied together")
+    if (args.xbalanque_mode or args.reaction_ticks is not None) and args.boss!=["xbalanque"]:
+        parser.error("The response profile requires --boss xbalanque")
+    timing=None if args.reaction_ticks is None else {"reaction":args.reaction_ticks,"delay":args.input_delay}
     if args.collect_moths and not args.read_mechanics:
         parser.error("--collect-moths requires --read-mechanics")
     args.output.mkdir(parents=True, exist_ok=True)
     attempts = args.output / "attempts.ndjson"
     cases = roster()
+    if args.xbalanque_mode:
+        case=next(c for c in cases if c["bossId"]=="xbalanque")
+        rule=next(m for m in content("stygian-matches.json")["matches"]["xbalanque"]["modes"] if m["id"]==args.xbalanque_mode)
+        case.update(mode=rule["id"],level=rule["level"])
     dump(args.output / "scope.json", [dict(case, skill=skill, gear=gear, party=party)
          for case, skill, gear, party in itertools.product(cases, SKILLS, GEAR, PARTIES)])
     script = (HARNESS_ROOT / "tools/web_boss_driver.js").read_text(encoding="utf-8")
-    fingerprint = hashlib.sha256((Path(__file__).read_bytes() + script.encode("utf-8") + bytes([args.read_mechanics,args.arm_companion,args.collect_moths]))).hexdigest()
+    fingerprint = hashlib.sha256((Path(__file__).read_bytes() + script.encode("utf-8") + bytes([args.read_mechanics,args.arm_companion,args.collect_moths])+json.dumps([args.xbalanque_mode,timing]).encode())).hexdigest()
     with LabServer(("127.0.0.1", args.port), Quiet, daily_path=":memory:", ranking_path=":memory:") as server, sync_playwright() as pw:
         threading.Thread(target=server.serve_forever, daemon=True).start()
         browser = pw.chromium.launch(channel="chrome", headless=True, args=["--disable-gpu"])
@@ -201,7 +213,7 @@ def main():
                 sid = page.evaluate("async () => (await (await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session")
                 try:
                     settings = setup(sid, case, gear, party, seed, args.arm_companion)
-                    row = page.evaluate(script, dict(**case, collectMoths=args.collect_moths, eventTrace=args.event_trace, compactFrames=args.compact_frames, skill=skill, gear=gear, party=party, readMechanics=args.read_mechanics, seed=seed, sid=sid, maxTicks=args.seconds*60))
+                    row = page.evaluate(script, dict(**case, timingProfile=timing, collectMoths=args.collect_moths, eventTrace=args.event_trace, compactFrames=args.compact_frames, skill=skill, gear=gear, party=party, readMechanics=args.read_mechanics, seed=seed, sid=sid, maxTicks=args.seconds*60))
                     row.update(collectMoths=args.collect_moths, seedScheme=args.seed_scheme,encoding="projection-v1" if args.compact_frames else "full-response",policy="mechanic-aware" if args.read_mechanics else "baseline",harnessHash=fingerprint,build=BUILD, mode=case["mode"],setup=settings, maxTicks=args.seconds*60, channel="headless-chrome-fetch-api-frame")
                     with attempts.open("a",encoding="utf-8") as f:
                         f.write(json.dumps(row, ensure_ascii=False)+"\n")

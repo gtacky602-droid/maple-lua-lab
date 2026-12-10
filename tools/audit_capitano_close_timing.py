@@ -155,7 +155,7 @@ def capture_frames(ctx, folder):
     (folder / "close-compositor.json").write_text(json.dumps(results, indent=2) + "\n")
 
 
-def packed(gil, out, readback, stage="CP_CLOSE_TIMING_TEST", captures=False):
+def packed_runtime(gil, readback, stage):
     # The established mock starts all original embedded R465 modules; it adds
     # test-only state access. All executable script byte strings are verified first.
     harness_root = gil.parent.parent / "maple-native-r393-companion-ai"
@@ -183,6 +183,11 @@ def packed(gil, out, readback, stage="CP_CLOSE_TIMING_TEST", captures=False):
 
     with patch.object(Path, "read_text", signals):
         ctx, lua = h.load()
+    return ctx, lua
+
+
+def packed(gil, out, readback, stage="CP_CLOSE_TIMING_TEST", captures=False):
+    ctx, lua = packed_runtime(gil, readback, stage)
     with ExitStack() as stack:
         core = ctx.C
         for module, name, value in [

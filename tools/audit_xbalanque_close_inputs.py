@@ -5,14 +5,18 @@ from audit_boss_reaction_routes import C, ROOT, LEVELS, step
 from audit_moon_captain_inputs import CONDITIONS
 
 
-def run(key, route, reaction, delay, offset):
+def run(key, route, reaction, delay, offset, mode="extreme", prepare=None):
     s = C.new(12)
     C.action(s, "story_start")
-    C.grantExp(s, LEVELS[187]["maple_reference_total_exp_to_reach"], "quest")
+    C.grantExp(
+        s,
+        LEVELS[187 if mode == "extreme" else 111]["maple_reference_total_exp_to_reach"],
+        "quest",
+    )
     C.enterStoryNode(s, "natlan-hub")
     C.action(s, "story_accept:stygian-xbalanque-commission")
     C.enterStoryNode(s, "natlan-solar-court")
-    C.action(s, "stygian_start:xbalanque:extreme:troupe")
+    C.action(s, "stygian_start:xbalanque:" + mode + ":troupe")
     w = s.endgameRun
     a = s.actors[1]
     s.actors[2].hp = 0
@@ -22,9 +26,12 @@ def run(key, route, reaction, delay, offset):
     order = w.spec.p1Order if w.stage == 1 else w.rules.p2Order
     w.index = list(order.values()).index(key) + 1
     a.x, a.y, a.inv, a.ground = w.boss.x + offset, 480, 0, True
+    restore = prepare(w) if prepare else None
     while not w.cast:
         step(s)
     c = w.cast
+    if restore:
+        restore()
     assert c.key == key
     start = a.hp
     cue = arrived = dodge_at = None
@@ -58,7 +65,7 @@ def run(key, route, reaction, delay, offset):
     assert cue is not None and cue < first, (key, cue)
     return dict(
         move=key,
-        mode="extreme",
+        mode=mode,
         offset=offset,
         reaction=reaction,
         delay=delay,
