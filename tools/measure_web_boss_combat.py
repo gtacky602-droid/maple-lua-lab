@@ -1,0 +1,210 @@
+"""Measure actual loopback Web frames. Run from the lab root; see the evidence README."""
+import argparse
+import hashlib
+from functools import cache
+import itertools
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import threading
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from experience import LEVELS
+from runtime import native
+from server import Handler, LabServer, LOCK, SESSIONS
+from playwright.sync_api import sync_playwright
+
+OUT = ROOT / "evidence/web-boss-combat"
+SKILLS = ("novice", "regular", "expert")
+GEAR = ("early", "current", "advanced")
+PARTIES = ("solo", "amber")
+BUILD = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
+def content(name):
+    return json.loads((ROOT / "content" / name).read_text(encoding="utf-8"))
+
+
+def roster():
+    weekly = {s["id"]: s for s in content("weekly-boss-spawns.json")["weeklyBosses"]}
+    stygian = content("stygian-matches.json")["matches"]
+    result = []
+    for row in content("encounters.json")["encounters"]:
+        if row["kind"] == "weekly":
+            spec = weekly[row["id"]]
+            result.append(dict(bossId=row["id"], kind="weekly", node=spec["node"], level=spec["level"], entity=spec["entity"], mode="weekly-standard"))
+    for row in content("stygian-encounters.json")["encounters"]:
+        spec = stygian[row["id"]]
+        level = next(r["level"] for r in spec["modes"] if r["id"] == "extreme")
+        result.append(dict(bossId=row["id"], kind="stygian", node=spec["node"], level=level, entity=spec["entity"], mode="extreme"))
+    return result
+
+
+@cache
+def reachable_artifact(level, gear):
+    # A zero-delta roll is available for every ordinary field drop.
+    candidates=[]
+    for node, group in content("enemy-spawns.json")["nodes"].items():
+        for enemy in group:
+            source=enemy.get("level")
+            if source and enemy.get("expRole")=="normal":
+                candidates.append((source,node,enemy["id"]))
+    desired=max(1,level+{"early":-30,"current":-20,"advanced":-10}[gear])
+    source,node,enemy=min(candidates,key=lambda rec:(abs(rec[0]-desired),rec))
+    ranks=(3,4) if source<40 else (3,4,5) if source<160 else (4,5)
+    rank=ranks[0] if gear=="early" else ranks[-1] if gear=="advanced" else ranks[len(ranks)//2]
+    return min(220,source+20),rank,dict(node=node,enemyId=enemy,sourceLevel=source,dropDelta=0)
+
+
+def setup(sid, case, gear, party, seed, arm_companion=False):
+    with LOCK:
+        env = SESSIONS[sid]
+        s, core, lua = env["state"], env["core"], env["lua"]
+        core.action(s, "story_start")
+        level = case["level"]
+        core.grantExp(s, LEVELS[level - 1]["maple_reference_total_exp_to_reach"], "quest")
+        item_level,rank,source=reachable_artifact(level,gear)
+        owners=(1,2) if arm_companion and party=="amber" else (1,)
+        for owner in owners:
+            s.active=owner
+            for slot in range(1, 6):
+                item_id=s.inventory.nextId
+                assert core.giveArtifact(s, slot, item_level, rank)
+                core.action(s, f"artifact_equip:{item_id}")
+        s.active=1
+        if party == "amber":
+            s.story.quests["amber-join"] = lua.table_from({"status":"complete", "count":4, "cycles":1,
+                "recovered":{"basket":True,"toolbox":True,"crate":True}}, recursive=True)
+        core.enterStoryNode(s, case["node"])
+        if case["kind"] == "stygian":
+            core.action(s, f"stygian_start:{case['bossId']}:{case['mode']}:troupe")
+        # Explicitly model single-actor and Amber party after arena initialization.
+        s.actors[2].hp = s.actors[2].maxhp if party == "amber" else 0
+        s.inventory.combatRng = seed
+        items=native(s.inventory["items"])
+        assert all(sum(item["owner"]==owner for item in items)==5 for owner in owners)
+        return dict(equippedActors=list(owners),gearSource=source,itemLevel=item_level, rarity=rank, level=s.progression.level,
+            equipped=native(s.inventory["items"]), actorStats=[dict(hp=a.hp, atk=a.atk, maxHp=a.maxhp)
+            for a in (s.actors[1], s.actors[2])])
+
+
+class Quiet(Handler):
+    # Only this isolated benchmark server negotiates a compact HTTP response.
+    # Handler.do_POST still executes the normal Lua steps and full frame renderer.
+    protocol_version = "HTTP/1.1"
+    disable_nagle_algorithm = True
+
+    def send_json(self,status,result,ranking_cookie=None,*,frame=False):
+        if frame and self.headers.get("X-Lab-Benchmark")=="projection-v1":
+            fields=("session","storyGraphRevision","t","actors","boss","weeklyBoss","endgameRun","returns")
+            compact={key:result[key] for key in fields if key in result}
+            compact["story"]={"node":result.get("story",{}).get("node")}
+            compact["progression"]={"level":result["progression"]["level"]}
+            after=int(self.headers.get("X-Lab-Event-After","0"))
+            events=result.get("events",[])
+            compact["events"]=[event for event in events if event["seq"]>after]
+            result=compact
+        super().send_json(status,result,ranking_cookie,frame=frame)
+
+    def log_request(self, *args):
+        pass
+
+
+def dump(path, data):
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--boss", action="append")
+    parser.add_argument("--skill", choices=SKILLS, action="append")
+    parser.add_argument("--gear", choices=GEAR, action="append")
+    parser.add_argument("--party", choices=PARTIES, action="append")
+    parser.add_argument("--seed", type=int, default=1103)
+    parser.add_argument("--seconds", type=int, default=420)
+    parser.add_argument("--repeat-seeds",type=int,default=1)
+    parser.add_argument("--seed-scheme",choices=("consecutive","mixed"),default="consecutive")
+    parser.add_argument("--kind",choices=("weekly","stygian"))
+    parser.add_argument("--port", type=int, default=8967)
+    parser.add_argument("--arm-companion",action="store_true")
+    parser.add_argument("--compact-frames",action="store_true")
+    parser.add_argument("--read-mechanics",action="store_true")
+    parser.add_argument("--capture-roster", action="store_true")
+    parser.add_argument("--output", type=Path, default=OUT)
+    args = parser.parse_args()
+    args.output.mkdir(parents=True, exist_ok=True)
+    attempts = args.output / "attempts.ndjson"
+    cases = roster()
+    dump(args.output / "scope.json", [dict(case, skill=skill, gear=gear, party=party)
+         for case, skill, gear, party in itertools.product(cases, SKILLS, GEAR, PARTIES)])
+    script = (ROOT / "tools/web_boss_driver.js").read_text(encoding="utf-8")
+    fingerprint = hashlib.sha256((Path(__file__).read_bytes() + script.encode("utf-8") + bytes([args.read_mechanics,args.arm_companion]))).hexdigest()
+    with LabServer(("127.0.0.1", args.port), Quiet, daily_path=":memory:", ranking_path=":memory:") as server, sync_playwright() as pw:
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        browser = pw.chromium.launch(channel="chrome", headless=True, args=["--disable-gpu"])
+        try:
+            page = browser.new_page(viewport={"width":1200,"height":940})
+            page.goto(f"http://127.0.0.1:{server.server_port}/")
+            page.wait_for_function("window.lab?.frame",timeout=60000)
+            # Stop the page's animation polling once it has rendered the opening screen.
+            if args.capture_roster:
+                capture_dir=args.output/"openings"
+                capture_dir.mkdir(exist_ok=True)
+                for first in cases:
+                    if args.boss and first["bossId"] not in args.boss:
+                        continue
+                    # A fresh live page renders the real canvas with its ordinary animation loop.
+                    live_page=browser.new_page(viewport={"width":1200,"height":940})
+                    live_page.goto(f"http://127.0.0.1:{server.server_port}/")
+                    live_page.wait_for_function("window.lab?.frame", timeout=60000)
+                    live=live_page.evaluate("window.lab.frame.session")
+                    setup(live,first,"current","solo",args.seed)
+                    live_page.wait_for_function("node=>window.lab.frame.story?.node===node",arg=first["node"])
+                    live_page.keyboard.down("d")
+                    live_page.wait_for_timeout(180)
+                    live_page.keyboard.up("d")
+                    opened=live_page.evaluate("() => {const f=window.lab.frame,b=f.weeklyBoss||f.endgameRun;return {node:f.story.node, bossId:b.id||b.match, mode:b.mode||'weekly-standard', phase:b.phase,level:f.progression.level, t:f.t, heroX:f.actors[0].x}}")
+                    assert opened["bossId"]==first["bossId"],opened
+                    assert opened["mode"]==("極限" if first["mode"]=="extreme" else "weekly-standard"),opened
+                    live_page.locator("#game").screenshot(path=str(capture_dir/(first["bossId"]+".png")))
+                    dump(capture_dir/(first["bossId"]+".json"),opened)
+                    live_page.close()
+                    with LOCK:
+                        SESSIONS.pop(live,None)
+                    print("capture",first["bossId"],flush=True)
+                return
+            page.evaluate("window.requestAnimationFrame = () => 0")
+            page.wait_for_timeout(450)
+            used=set()
+            if attempts.exists():
+                for line in attempts.read_text(encoding="utf-8").splitlines():
+                    old=json.loads(line)
+                    if old.get("harnessHash")==fingerprint and old.get("build")==BUILD and old.get("maxTicks")==args.seconds*60:
+                        used.add((old["bossId"],old["skill"],old["gear"],old["party"],old["seed"]))
+            seeds=list(range(args.seed,args.seed+args.repeat_seeds))
+            if args.seed_scheme=="mixed":
+                seeds=[1+int.from_bytes(hashlib.sha256(f"maple-boss-benchmark:{index}".encode("ascii")).digest()[:8],"big")%2147483646 for index in seeds]
+            for seed, case, skill, gear, party in itertools.product(seeds,cases, args.skill or SKILLS, args.gear or GEAR, args.party or PARTIES):
+                if (case["bossId"],skill,gear,party,seed) in used or args.kind and args.kind!=case["kind"]:
+                    continue
+                if args.boss and case["bossId"] not in args.boss:
+                    continue
+                sid = page.evaluate("async () => (await (await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session")
+                try:
+                    settings = setup(sid, case, gear, party, seed, args.arm_companion)
+                    row = page.evaluate(script, dict(**case, compactFrames=args.compact_frames, skill=skill, gear=gear, party=party, readMechanics=args.read_mechanics, seed=seed, sid=sid, maxTicks=args.seconds*60))
+                    row.update(seedScheme=args.seed_scheme,encoding="projection-v1" if args.compact_frames else "full-response",policy="mechanic-aware" if args.read_mechanics else "baseline",harnessHash=fingerprint,build=BUILD, mode=case["mode"],setup=settings, maxTicks=args.seconds*60, channel="headless-chrome-fetch-api-frame")
+                    with attempts.open("a",encoding="utf-8") as f:
+                        f.write(json.dumps(row, ensure_ascii=False)+"\n")
+                    print(case["bossId"],skill,gear,party,row["outcome"],row["elapsedTicks"],flush=True)
+                finally:
+                    with LOCK:
+                        SESSIONS.pop(sid, None)
+        finally:
+            browser.close()
+            server.shutdown()
+
+
+if __name__ == "__main__":
+    main()
