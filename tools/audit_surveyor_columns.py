@@ -6,7 +6,7 @@ from audit_surveyor_pendulum_inputs import CONDITIONS
 from pathlib import Path
 
 
-def run(x, r, d, route, first=None, capture=None):
+def run(x, r, d, route, first=None, capture=None, key="TS06"):
     s = C.new(12)
     C.action(s, "story_start")
     C.grantExp(s, LEVELS[29]["maple_reference_total_exp_to_reach"], "quest")
@@ -14,13 +14,13 @@ def run(x, r, d, route, first=None, capture=None):
     C.action(s, "story_accept:surveyor-inspection")
     C.enterStoryNode(s, "tide-calibration-hall")
     w = s.weeklySlots["original-tide-surveyor"]
-    w.intro, w.transition, w.stage, w.sequence = 0, 0, 2, 3
+    w.intro, w.transition, w.stage, w.sequence = 0, 0, 2 if key == "TS06" else 3, 3
     a = s.actors[1]
     a.x, a.y, a.ground, a.inv = x, 480, True, 0
     s.actors[2].hp = 0
     step(s)
     cast = w.cast
-    assert cast.move.id == "TS06"
+    assert key in ("TS06", "TS09") and cast.move.id == key
     if first is not None:
         # Copy the cast card for the boundary search so the underlying spec stays unchanged.
         import audit_boss_reaction_routes as engine
@@ -35,8 +35,8 @@ def run(x, r, d, route, first=None, capture=None):
     hits = []
     target = due = None
     for t in range(cast.tick, cast.move.recover):
-        if len(cues) < 2 and (
-            len(cues) == 0 or t >= cast.zones[2].at - cast.move.warning
+        if len(cues) < len(cast.zones) and (
+            len(cues) == 0 or t >= cast.zones[len(cues) + 1].at - cast.move.warning
         ):
             frame = C.frame(s, "rect", "standard")
             for z in frame.weeklyBoss.zones.values():
@@ -69,14 +69,14 @@ def run(x, r, d, route, first=None, capture=None):
         )
         if a.hp < before:
             hits.append([t + 1, before - a.hp, round(a.x, 2)])
-    assert len(cues) == 2
+    assert len(cues) == len(cast.zones)
     return dict(
         x=x,
         route=route,
         reaction=r,
         delay=d,
         firstImpact=cast.zones[1].at,
-        secondImpact=cast.zones[2].at,
+        secondImpact=cast.zones[len(cast.zones)].at,
         cues=cues,
         hits=hits,
     )
@@ -90,7 +90,11 @@ if __name__ == "__main__":
     p.add_argument("--packed", type=Path)
     p.add_argument("--minimum", action="store_true")
     p.add_argument("--capture", action="store_true")
+    p.add_argument("--move", choices=["TS06", "TS09"], default="TS06")
+    p.add_argument("--floor-grid", action="store_true")
     a = p.parse_args()
+    if a.move == "TS09" and (a.minimum or a.capture):
+        p.error("The boundary scan and edge screenshot apply to TS06.")
     if a.packed:
         from audit_capitano_close_timing import packed_runtime
         import audit_boss_reaction_routes as engine
@@ -158,13 +162,45 @@ if __name__ == "__main__":
             939,
             940,
         )
+        if a.move == "TS09":
+            starts = (
+                20,
+                55,
+                65,
+                95,
+                195,
+                275,
+                325,
+                335,
+                355,
+                380,
+                480,
+                580,
+                605,
+                625,
+                635,
+                765,
+                865,
+                895,
+                905,
+                940,
+            )
+        if a.floor_grid:
+            starts = range(20, 941, 10)
+        conditions = [(24, 30)] if a.floor_grid else CONDITIONS
         rows = [
-            run(x, r, d, method)
+            run(x, r, d, method, key=a.move)
             for x in starts
             for method, r, d in [("idle", 0, 0)]
-            + [(m, r, d) for m in ("walk", "dodge") for r, d in CONDITIONS]
+            + [(m, r, d) for m in ("walk", "dodge") for r, d in conditions]
         ]
         from collections import Counter
 
         print(Counter((v["route"], bool(v["hits"])) for v in rows))
+    if a.move == "TS09":
+        routes = [row for row in rows if row["route"] == "dodge"]
+        assert len(routes) == (93 if a.floor_grid else 120) and all(
+            not row["hits"] for row in routes
+        )
+        assert any(row["hits"] for row in rows if row["route"] == "idle")
     a.out.write_text(json.dumps(rows, separators=(",", ":")) + "\n", encoding="utf8")
