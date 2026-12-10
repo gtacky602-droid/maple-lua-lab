@@ -78,6 +78,8 @@ def trial(core, lua, earned, seed, tier, party, skill, native, position, opening
     traces = []
     attack = True
     resume_attack = 0
+    retreat_cues = 0
+    retreat_ticks = 0
     if opening:
         s.p2OpeningHp = lua.table_from(
             {"loss": [0, 0], "ko": [False, False]}, recursive=True
@@ -97,8 +99,6 @@ def trial(core, lua, earned, seed, tier, party, skill, native, position, opening
                     if (h.cd[k] or 0) <= 0:
                         core.action(s, k)
                         key_counts[k] += 1
-        target_x = boss.x if position == "close" else 720
-        direction = 0 if abs(target_x - h.x) < 3 else (1 if target_x > h.x else -1)
         if boss.warning and boss.warning > 0:
             if cue_at is None:
                 if first_cue is None:
@@ -118,7 +118,17 @@ def trial(core, lua, earned, seed, tier, party, skill, native, position, opening
                 )
         else:
             cue_at = None
-        if tick == cue_at:
+        if position == "retreat":
+            response_active = cue_at is not None and tick >= cue_at
+            if tick == cue_at:
+                retreat_cues += 1
+            retreat_ticks += int(response_active)
+            side = -1 if h.x <= boss.x else 1
+            target_x = boss.x + side * (90 if response_active else 42)
+        else:
+            target_x = boss.x if position == "close" else 720
+        direction = 0 if abs(target_x - h.x) < 3 else (1 if target_x > h.x else -1)
+        if tick == cue_at and position != "retreat":
             core.action(s, "dodge")
             dodges += 1
             resume_attack = tick + 20
@@ -160,6 +170,11 @@ def trial(core, lua, earned, seed, tier, party, skill, native, position, opening
         result = "timeout"
     return {
         "contact": native(metrics),
+        **(
+            {"retreatCues": retreat_cues, "retreatTicks": retreat_ticks}
+            if position == "retreat"
+            else {}
+        ),
         "seed": seed,
         "skill": skill,
         "position": position,
