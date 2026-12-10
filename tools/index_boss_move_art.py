@@ -18,8 +18,8 @@ SHEETS={
     'rerir':'レリル','ronova':'ロノヴァ'}
 # Track this body-motion pass separately from older work recorded in each arena.
 WEEKLY_REVIEW={
-    'dvalin':('WD03 WD06', '広域ブレスと巨大風弾に翼・首の姿勢を追加。WD03の吐息の中継と床終端が残る。'),
-    'andrius':('WA10', '既存の頭・たてがみの3パルスを確認。残りは順11の床風紋。'),
+    'dvalin':('WD03 WD06', '広域ブレスと巨大風弾に翼・首の姿勢を追加。R456で順12の中継と床終端を確認。'),
+    'andrius':('WA10', '既存の頭・たてがみの3パルスを確認。R456で順11の床風紋を確認。'),
     'shouki':('WN01 WN02', '順13の巨腕はR458で確認。属性別の床煙と可動部の初回表示は実機未確認。'),
     'raiden':('WR10 WR11 WR11.sweep WR13 WR15', '順15の巨大形態で腕の動きを確認。斬線・雷柱と接触境界の全コマ照合は未完。'),
     'azhdaha':('WZ09', 'R460で形態移行の角・前肩・樹尾を確認。R467で19技の危険表示を判定と照合した。WZ02・04の本体の踏み込みは素材との照合が残る。'),
@@ -31,11 +31,47 @@ WEEKLY_REVIEW={
     'primal_fire':('WG01 WG02', 'WG01の紫翼の発射とWG02の橙翼の振り下ろしを収録Luaで照合。WG03以降は個別未確認。'),
     'false_moon':('', 'WM01・02の移動前後の月輪と、腕から残る斬線。'),
     'heretic':('', 'R459の投射体変更後にWH01・02の本体の門・射出姿勢を照合。'),
-    'game_before_gate':('', '順14未着。WT01・02・04の踏み込み、直進、跳躍。'),
-    'surveyor':('', '順16未着。TS01・04の測距器、支点、水面パルス。'),
-    'loom':('', '順17未着。LW01・03の左右の杼、横糸、支点。')}
+    'game_before_gate':('WT01 WT02 WT04', 'R505で既存配色の駒王と城駒・跳馬・戦車を比較。原神での視認性が残る。'),
+    'surveyor':('TS01 TS03 TS04 TS07', 'R504で測距器、振り子、水面パルスを確認。原神での視認性が残る。'),
+    'loom':('LW01 LW03 LW04', 'R506で左右の送り糸・中央の結び目を確認。原神での視認性が残る。')}
 EXTRA_NODES={'narwhal':['narwhal-inner-echo'],'false_moon':['nod-false-moon-rift']}
+# Move IDs use the runtime names. A combined PNG has a separate brief for each half.
+EFFECT_REQUESTS = {
+    "andrius": {11: "WA10"},
+    "dvalin": {12: "WD03"},
+    "shouki": {13: "WN01 WN02"},
+    "game_before_gate": {14: "WT01 WT02 WT04"},
+    "raiden": {15: "WR10 WR11 WR11.sweep WR13 WR15"},
+    "surveyor": {16: "TS01 TS03 TS04 TS07"},
+    "loom": {17: "LW01 LW03 LW04"},
+    "rerir": {18: "RR01 RR02", 24: "RR09 RR13"},
+    "ronova": {19: "RN05 RN08"},
+    "azhdaha": {20: "WZ02 WZ04 WZ04.infused"},
+    "primal_fire": {21: "WG02"},
+    "signora": {22: "WS07 WS14"},
+    "beidou": {23: "baited quiet"},
+}
+
+def effect_references(sheet_dir):
+    receipt = json.loads((ROOT/"evidence/priority4-sheets/inventory.json").read_text(encoding="utf8"))
+    by_order = {}
+    for item in receipt["files"]:
+        if item["group"] != "priority4":
+            continue
+        source = sheet_dir / item["file"]
+        if not source.exists():
+            continue  # A checkout can still index an earlier, smaller sheet delivery.
+        digest = sha256(source.read_bytes()).hexdigest()
+        if digest != item["sha256"]:
+            raise ValueError(f"Reference changed since receipt: {source.name}")
+        for order in item["requestOrders"]:
+            if order in by_order:
+                raise ValueError(f"Duplicate reference for order {order}")
+            by_order[order] = {"file": source.name, "sha256": digest, "order": order}
+    return by_order
+
 def inventory(sheet_dir):
+    by_order = effect_references(sheet_dir)
     roster=content('encounters')['encounters']
     weekly={b['id']:b for b in content('weekly-boss-spawns')['weeklyBosses']}
     stygian=content('stygian-matches')['matches']
@@ -71,21 +107,13 @@ def inventory(sheet_dir):
             for view,cap in records[kind].get(node,{}).get('views',{}).items():
                 if cap.get('move'):
                     frames.setdefault(cap['move'],[]).append({'node':node,'view':view,'tick':cap.get('moveTick'),'label':cap.get('label')})
-        effect_sheets={}
-        if key in ('andrius','dvalin'):
-            effect_move,prefix={'andrius':('WA10','アンドリアス 北風の咆哮エフェクト素材集'),
-                                'dvalin':('WD03','トワリン広域ブレス素材シート')}[key]
-            extra=list(sheet_dir.glob(prefix+'*.png'))
-            assert len(extra)<=1
-            if extra:
-                effect_sheets[effect_move]={'file':extra[0].name,'sha256':sha256(extra[0].read_bytes()).hexdigest()}
-        numbered={'shouki':(13,['WN01','WN02']),'raiden':(15,['WR10','WR11','WR11.sweep','WR13','WR15'])}
-        if key in numbered:
-            number,targets=numbered[key]
-            matching=list(sheet_dir.glob(f'*（順{number}）.png'))
-            if len(matching)==1:
-                extra=matching[0]
-                for move in targets:effect_sheets[move]={'file':extra.name,'sha256':sha256(extra.read_bytes()).hexdigest()}
+        effect_sheets = {}
+        for order, target_ids in EFFECT_REQUESTS.get(key, {}).items():
+            for move in target_ids.split():
+                if move not in moves:
+                    raise ValueError(f"Unknown move {key}/{move} in request {order}")
+                if order in by_order:
+                    effect_sheets[move] = by_order[order]
         entries=[]
         for move,m in moves.items():
             entry={'move':move,'name':m.get('title',m.get('name',move))}

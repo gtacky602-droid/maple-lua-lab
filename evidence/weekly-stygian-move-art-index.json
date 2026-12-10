@@ -467,6 +467,11 @@
         "move": "WZ02",
         "name": "前脚の三震",
         "recordedViews": [],
+        "effectSheet": {
+          "file": "若陀龍王 攻撃素材シート（順20）.png",
+          "sha256": "ac14378949b0754330dee62ae10cecc5ec43b9108598c55d536d241aad79a865",
+          "order": 20
+        },
         "locks": [
           48
         ],
@@ -507,6 +512,11 @@
         "move": "WZ04",
         "name": "樹尾の叩き付け",
         "recordedViews": [],
+        "effectSheet": {
+          "file": "若陀龍王 攻撃素材シート（順20）.png",
+          "sha256": "ac14378949b0754330dee62ae10cecc5ec43b9108598c55d536d241aad79a865",
+          "order": 20
+        },
         "locks": [
           42
         ],
@@ -938,6 +948,11 @@
         "move": "WZ04.infused",
         "name": "樹尾の叩き付け",
         "recordedViews": [],
+        "effectSheet": {
+          "file": "若陀龍王 攻撃素材シート（順20）.png",
+          "sha256": "ac14378949b0754330dee62ae10cecc5ec43b9108598c55d536d241aad79a865",
+          "order": 20
+        },
         "locks": [
           42
         ],
@@ -2028,7 +2043,7 @@
         "name": "炎立方の散射",
         "recordedViews": [],
         "locks": [
-          42
+          1
         ],
         "shots": [
           {
@@ -2151,8 +2166,8 @@
         "name": "位相の二波",
         "recordedViews": [],
         "locks": [
-          42,
-          204
+          1,
+          169
         ],
         "shots": [
           {
@@ -2596,6 +2611,11 @@
         "move": "WS07",
         "name": "刻まれる氷槍",
         "recordedViews": [],
+        "effectSheet": {
+          "file": "淑女 氷炎の魔女 攻撃素材シート（順22）.png",
+          "sha256": "c12fed2b0318a5655ede076f02caf21b91323b8b1323076b623c00bc735db49c",
+          "order": 22
+        },
         "locks": [
           60
         ],
@@ -2795,6 +2815,11 @@
             "label": "竜巻が止み、反撃できる"
           }
         ],
+        "effectSheet": {
+          "file": "淑女 氷炎の魔女 攻撃素材シート（順22）.png",
+          "sha256": "c12fed2b0318a5655ede076f02caf21b91323b8b1323076b623c00bc735db49c",
+          "order": 22
+        },
         "locks": [
           60
         ],
@@ -2936,6 +2961,11 @@
             "label": "焔剣の落断・橙の翼を引く"
           }
         ],
+        "effectSheet": {
+          "file": "蝕まれし源焔の主 翼の攻撃素材シート（順21）.png",
+          "sha256": "58896fa229786cfc3f2cbb80091968a6c45c5ec7f167084d543b6fdb7cd7b2f2",
+          "order": 21
+        },
         "locks": [
           54
         ],
@@ -3363,14 +3393,14 @@
         "name": "霜路の突進",
         "recordedViews": [],
         "kind": "dash",
-        "lock": 42
+        "lock": 24
       },
       {
         "move": "WA05",
         "name": "周身の旋爪",
         "recordedViews": [],
         "kind": "spin",
-        "lock": 54
+        "lock": 24
       },
       {
         "move": "WA06",
@@ -3391,7 +3421,7 @@
         "name": "北風の三刃",
         "recordedViews": [],
         "kind": "blades",
-        "lock": 60
+        "lock": 26
       },
       {
         "move": "WA09",
@@ -3444,7 +3474,8 @@
         ],
         "effectSheet": {
           "file": "アンドリアス 北風の咆哮エフェクト素材集（順11）.png",
-          "sha256": "f854e1ebbbabfef80d72e4880d3d0bc0f7ee6b64b6da88f64f9f8cf9390640a3"
+          "sha256": "f854e1ebbbabfef80d72e4880d3d0bc0f7ee6b64b6da88f64f9f8cf9390640a3",
+          "order": 11
         },
         "kind": "roar",
         "lock": 72
@@ -3481,7 +3512,7 @@
       "candidateMoveIds": [
         "WA10"
       ],
-      "remaining": "既存の頭・たてがみの3パルスを確認。残りは順11の床風紋。"
+      "remaining": "既存の頭・たてがみの3パルスを確認。R456で順11の床風紋を確認。"
     }
   },
   {
@@ -3699,7 +3730,8 @@
         ],
         "effectSheet": {
           "file": "雷電将軍・多腕攻撃素材シート（順15）.png",
-          "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e"
+          "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e",
+          "order": 15
         },
         "locks": [
           54
@@ -3721,7 +3753,8 @@
         "recordedViews": [],
         "effectSheet": {
           "file": "雷電将軍・多腕攻撃素材シート（順15）.png",
-          "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e"
+          "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e",
+          "order": 15
         },
         "locks": [
           54
@@ -3739,7 +3772,8 @@
         "recordedViews": [],
         "effectSheet": {
           "file": "雷電将軍・多腕攻撃素材シート（順15）.png",
-          "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e"
+          "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e",
+          "order": 15
         },
         "locks": [
           66
@@ -3775,7 +3809,8 @@
         "recordedViews": [],
         "effectSheet": {
           "file": "雷電将軍・多腕攻撃素材シート（順15）.png",
-          "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e"
+          "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e",
+          "order": 15
         },
         "locks": [
           60
@@ -3865,7 +3900,8 @@
         ],
         "effectSheet": {
           "file": "雷電将軍・多腕攻撃素材シート（順15）.png",
-          "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e"
+          "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e",
+          "order": 15
         },
         "locks": [
           0
@@ -3959,7 +3995,8 @@
         ],
         "effectSheet": {
           "file": "正機の神・巨腕攻撃素材集（順13）.png",
-          "sha256": "b9ea15e5c68ae61e913753422b2775f1b71bb243c2876da9d3c79deb6acb5743"
+          "sha256": "b9ea15e5c68ae61e913753422b2775f1b71bb243c2876da9d3c79deb6acb5743",
+          "order": 13
         },
         "locks": [
           42
@@ -4003,7 +4040,8 @@
         ],
         "effectSheet": {
           "file": "正機の神・巨腕攻撃素材集（順13）.png",
-          "sha256": "b9ea15e5c68ae61e913753422b2775f1b71bb243c2876da9d3c79deb6acb5743"
+          "sha256": "b9ea15e5c68ae61e913753422b2775f1b71bb243c2876da9d3c79deb6acb5743",
+          "order": 13
         },
         "locks": [
           36
@@ -4419,7 +4457,8 @@
         "recordedViews": [],
         "effectSheet": {
           "file": "トワリン広域ブレス素材シート（順12）.png",
-          "sha256": "3c6ad4acaff1b10a9fb9a80e79251e7b38898f998d90453a07e665779b49cc81"
+          "sha256": "3c6ad4acaff1b10a9fb9a80e79251e7b38898f998d90453a07e665779b49cc81",
+          "order": 12
         },
         "kind": "breath",
         "lock": 48
@@ -4512,7 +4551,7 @@
         "WD03",
         "WD06"
       ],
-      "remaining": "広域ブレスと巨大風弾に翼・首の姿勢を追加。WD03の吐息の中継と床終端が残る。"
+      "remaining": "広域ブレスと巨大風弾に翼・首の姿勢を追加。R456で順12の中継と床終端を確認。"
     }
   },
   {
@@ -4917,10 +4956,15 @@
         "move": "WT01",
         "name": "駒王の三歩",
         "recordedViews": [],
+        "effectSheet": {
+          "file": "扉に通ずる対局 攻撃素材シート（順14）.png",
+          "sha256": "166dfc0cac575c7a0ed713e6a46512ef9b1e9abcde9e4a3281f45e26d122c0de",
+          "order": 14
+        },
         "locks": [
-          30,
-          90,
-          150
+          12,
+          72,
+          140
         ],
         "windows": [
           [
@@ -4941,6 +4985,11 @@
         "move": "WT02",
         "name": "城駒と跳馬",
         "recordedViews": [],
+        "effectSheet": {
+          "file": "扉に通ずる対局 攻撃素材シート（順14）.png",
+          "sha256": "166dfc0cac575c7a0ed713e6a46512ef9b1e9abcde9e4a3281f45e26d122c0de",
+          "order": 14
+        },
         "locks": [
           42
         ],
@@ -4973,6 +5022,11 @@
         "move": "WT04",
         "name": "戦車の誘導突進",
         "recordedViews": [],
+        "effectSheet": {
+          "file": "扉に通ずる対局 攻撃素材シート（順14）.png",
+          "sha256": "166dfc0cac575c7a0ed713e6a46512ef9b1e9abcde9e4a3281f45e26d122c0de",
+          "order": 14
+        },
         "locks": [
           72
         ],
@@ -5131,7 +5185,7 @@
         "name": "水兵の内外環",
         "recordedViews": [],
         "locks": [
-          42
+          41
         ],
         "windows": [
           [
@@ -5205,8 +5259,12 @@
     ],
     "otherRecordedStates": {},
     "bodyMotionReview": {
-      "candidateMoveIds": [],
-      "remaining": "順14未着。WT01・02・04の踏み込み、直進、跳躍。"
+      "candidateMoveIds": [
+        "WT01",
+        "WT02",
+        "WT04"
+      ],
+      "remaining": "R505で既存配色の駒王と城駒・跳馬・戦車を比較。原神での視認性が残る。"
     }
   },
   {
@@ -5640,6 +5698,11 @@
         "move": "TS01",
         "name": "測距パルス",
         "recordedViews": [],
+        "effectSheet": {
+          "file": "測潮機関士と双杼織機の可動部品（順16・17）.png",
+          "sha256": "33aa70ae08690b140f0c8f87517bc744339c228b53f2939bc1b91791155bc630",
+          "order": 16
+        },
         "pose": "sight",
         "warning": 60,
         "mark": true
@@ -5655,6 +5718,11 @@
         "move": "TS03",
         "name": "床下の圧力波",
         "recordedViews": [],
+        "effectSheet": {
+          "file": "測潮機関士と双杼織機の可動部品（順16・17）.png",
+          "sha256": "33aa70ae08690b140f0c8f87517bc744339c228b53f2939bc1b91791155bc630",
+          "order": 16
+        },
         "pose": "meter",
         "warning": 64
       },
@@ -5662,27 +5730,37 @@
         "move": "TS04",
         "name": "振り子払い",
         "recordedViews": [],
+        "effectSheet": {
+          "file": "測潮機関士と双杼織機の可動部品（順16・17）.png",
+          "sha256": "33aa70ae08690b140f0c8f87517bc744339c228b53f2939bc1b91791155bc630",
+          "order": 16
+        },
         "pose": "swing",
-        "warning": 48
+        "warning": 87
       },
       {
         "move": "TS05",
         "name": "二連振り子",
         "recordedViews": [],
         "pose": "swing",
-        "warning": 48
+        "warning": 90
       },
       {
         "move": "TS06",
         "name": "左右の検査光",
         "recordedViews": [],
         "pose": "pendulum",
-        "warning": 54
+        "warning": 83
       },
       {
         "move": "TS07",
         "name": "排水弁の三連波",
         "recordedViews": [],
+        "effectSheet": {
+          "file": "測潮機関士と双杼織機の可動部品（順16・17）.png",
+          "sha256": "33aa70ae08690b140f0c8f87517bc744339c228b53f2939bc1b91791155bc630",
+          "order": 16
+        },
         "pose": "stand",
         "warning": 66
       },
@@ -5703,8 +5781,13 @@
     ],
     "otherRecordedStates": {},
     "bodyMotionReview": {
-      "candidateMoveIds": [],
-      "remaining": "順16未着。TS01・04の測距器、支点、水面パルス。"
+      "candidateMoveIds": [
+        "TS01",
+        "TS03",
+        "TS04",
+        "TS07"
+      ],
+      "remaining": "R504で測距器、振り子、水面パルスを確認。原神での視認性が残る。"
     }
   },
   {
@@ -5724,7 +5807,12 @@
       {
         "move": "LW01",
         "name": "左右の送り糸",
-        "recordedViews": []
+        "recordedViews": [],
+        "effectSheet": {
+          "file": "測潮機関士と双杼織機の可動部品（順16・17）.png",
+          "sha256": "33aa70ae08690b140f0c8f87517bc744339c228b53f2939bc1b91791155bc630",
+          "order": 17
+        }
       },
       {
         "move": "LW02",
@@ -5734,18 +5822,32 @@
       {
         "move": "LW03",
         "name": "床を走る横糸",
-        "recordedViews": []
+        "recordedViews": [],
+        "effectSheet": {
+          "file": "測潮機関士と双杼織機の可動部品（順16・17）.png",
+          "sha256": "33aa70ae08690b140f0c8f87517bc744339c228b53f2939bc1b91791155bc630",
+          "order": 17
+        }
       },
       {
         "move": "LW04",
         "name": "上糸・中央の返し縫い",
-        "recordedViews": []
+        "recordedViews": [],
+        "effectSheet": {
+          "file": "測潮機関士と双杼織機の可動部品（順16・17）.png",
+          "sha256": "33aa70ae08690b140f0c8f87517bc744339c228b53f2939bc1b91791155bc630",
+          "order": 17
+        }
       }
     ],
     "otherRecordedStates": {},
     "bodyMotionReview": {
-      "candidateMoveIds": [],
-      "remaining": "順17未着。LW01・03の左右の杼、横糸、支点。"
+      "candidateMoveIds": [
+        "LW01",
+        "LW03",
+        "LW04"
+      ],
+      "remaining": "R506で左右の送り糸・中央の結び目を確認。原神での視認性が残る。"
     }
   },
   {
@@ -5963,7 +6065,12 @@
             "tick": 0,
             "label": "構えを待つ・見切りの一閃の予告"
           }
-        ]
+        ],
+        "effectSheet": {
+          "file": "超高難度ボス共通エフェクト素材（順23・24）.png",
+          "sha256": "e427db7e0897cbcf9f5b7a0337564108e3d0e29f32bddb8e955d184bc4f3e880",
+          "order": 23
+        }
       },
       {
         "move": "baited",
@@ -5987,7 +6094,12 @@
             "tick": 0,
             "label": "構えに打ち込む・誘い返しの予告"
           }
-        ]
+        ],
+        "effectSheet": {
+          "file": "超高難度ボス共通エフェクト素材（順23・24）.png",
+          "sha256": "e427db7e0897cbcf9f5b7a0337564108e3d0e29f32bddb8e955d184bc4f3e880",
+          "order": 23
+        }
       },
       {
         "move": "wake",
@@ -6255,12 +6367,12 @@
         "lock": 12,
         "windows": [
           [
-            36,
-            42
+            75,
+            81
           ],
           [
-            54,
-            60
+            93,
+            99
           ]
         ],
         "shapes": [
@@ -6289,16 +6401,16 @@
         "lock": 24,
         "windows": [
           [
-            51,
-            57
-          ],
-          [
             75,
             81
           ],
           [
-            123,
-            129
+            99,
+            105
+          ],
+          [
+            147,
+            153
           ]
         ],
         "shapes": [
@@ -6592,12 +6704,12 @@
         ],
         "windows": [
           [
-            36,
-            42
+            76,
+            82
           ],
           [
-            54,
-            60
+            94,
+            100
           ]
         ],
         "shapes": [
@@ -6626,16 +6738,16 @@
         ],
         "windows": [
           [
-            42,
-            48
+            76,
+            82
           ],
           [
-            66,
-            72
+            100,
+            106
           ],
           [
-            90,
-            96
+            124,
+            130
           ]
         ],
         "shapes": [
@@ -6672,16 +6784,16 @@
         ],
         "windows": [
           [
-            48,
-            138
+            75,
+            165
           ],
           [
-            72,
-            162
+            99,
+            189
           ],
           [
-            96,
-            186
+            123,
+            213
           ]
         ]
       },
@@ -6797,28 +6909,28 @@
         ],
         "locks": [
           12,
-          126
+          166
         ],
         "windows": [
           [
-            36,
-            42
+            76,
+            82
           ],
           [
-            54,
-            60
+            94,
+            100
           ],
           [
-            150,
-            156
+            224,
+            230
           ],
           [
-            174,
-            180
+            248,
+            254
           ],
           [
-            198,
-            204
+            272,
+            278
           ]
         ]
       },
@@ -6968,12 +7080,22 @@
       {
         "move": "RR01",
         "name": "狩人の六連",
-        "recordedViews": []
+        "recordedViews": [],
+        "effectSheet": {
+          "file": "レリルのボス攻撃素材シート（順18）.png",
+          "sha256": "5f079f5809c26e54797ba8d4076ac3021f869afb22f62f8acbf5ab0c30edc0ce",
+          "order": 18
+        }
       },
       {
         "move": "RR02",
         "name": "狩爪突進",
-        "recordedViews": []
+        "recordedViews": [],
+        "effectSheet": {
+          "file": "レリルのボス攻撃素材シート（順18）.png",
+          "sha256": "5f079f5809c26e54797ba8d4076ac3021f869afb22f62f8acbf5ab0c30edc0ce",
+          "order": 18
+        }
       },
       {
         "move": "RR03",
@@ -7070,7 +7192,12 @@
             "tick": 1080,
             "label": "第1試練・被弾後の反撃"
           }
-        ]
+        ],
+        "effectSheet": {
+          "file": "超高難度ボス共通エフェクト素材（順23・24）.png",
+          "sha256": "e427db7e0897cbcf9f5b7a0337564108e3d0e29f32bddb8e955d184bc4f3e880",
+          "order": 24
+        }
       },
       {
         "move": "RR10",
@@ -7128,7 +7255,12 @@
             "tick": 1080,
             "label": "第2試練・被弾後の反撃"
           }
-        ]
+        ],
+        "effectSheet": {
+          "file": "超高難度ボス共通エフェクト素材（順23・24）.png",
+          "sha256": "e427db7e0897cbcf9f5b7a0337564108e3d0e29f32bddb8e955d184bc4f3e880",
+          "order": 24
+        }
       }
     ],
     "otherRecordedStates": {}
@@ -7173,7 +7305,12 @@
       {
         "move": "RN05",
         "name": "死の指名",
-        "recordedViews": []
+        "recordedViews": [],
+        "effectSheet": {
+          "file": "ロノヴァ「裁定」エフェクト素材集（順19）.png",
+          "sha256": "5a5eddf1a26a56b13a640465fc85c16d3f1e8dea8735e111762dae59c9435151",
+          "order": 19
+        }
       },
       {
         "move": "RN06",
@@ -7255,7 +7392,12 @@
             "tick": 411,
             "label": "終告・死影を2つ回収"
           }
-        ]
+        ],
+        "effectSheet": {
+          "file": "ロノヴァ「裁定」エフェクト素材集（順19）.png",
+          "sha256": "5a5eddf1a26a56b13a640465fc85c16d3f1e8dea8735e111762dae59c9435151",
+          "order": 19
+        }
       },
       {
         "move": "RN09",
