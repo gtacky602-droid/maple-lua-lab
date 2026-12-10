@@ -385,6 +385,12 @@ return function(C)
    end
    if recovery(c) then text(layer,e.x,e.y-200,'反撃の好機',wind)end
    if m=='tail' and c.variant=='ranged' then text(layer,e.x,300,'尾＋氷片3本',ice)end
+   if m=='rain' and t>=71 and t<132 then
+    for _,dx in ipairs({-14,0,14}) do
+     rect(layer,c.origin+dx-4,250,9,7,ice)
+     rect(layer,c.origin+dx-1,257,3,6,ice)
+    end
+   end
    if m=='wave' and c.startX then
     line(layer,math.min(c.startX,c.finishX),math.max(c.startX,c.finishX),478,ice)
     if c.waveX and not c.waveEnded then

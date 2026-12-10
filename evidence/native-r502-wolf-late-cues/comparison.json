@@ -1,0 +1,667 @@
+{
+  "staticPathsWithIdenticalHPAndTicks": 20,
+  "trackedInputsMatchingParent": 60,
+  "differentTargetsEarlyLock": 15,
+  "singleLockChanged": [
+    {
+      "original": {
+        "move": "WA09",
+        "x": 160,
+        "high": true,
+        "action": "right",
+        "state": {
+          "floor": 480,
+          "points": [
+            288.5,
+            408.5,
+            528.5
+          ],
+          "x": 419.0,
+          "y": 480
+        }
+      },
+      "candidate": {
+        "move": "WA09",
+        "x": 160,
+        "high": true,
+        "action": "right",
+        "state": {
+          "y": 480,
+          "points": [
+            285.0,
+            405.0,
+            525.0
+          ],
+          "x": 419.0,
+          "floor": 480
+        }
+      }
+    },
+    {
+      "original": {
+        "move": "WA09",
+        "x": 160,
+        "high": true,
+        "action": "drop",
+        "state": {
+          "floor": 480,
+          "points": [
+            90,
+            160.0,
+            280.0
+          ],
+          "x": 160.0,
+          "y": 361.96666666666664
+        }
+      },
+      "candidate": {
+        "move": "WA09",
+        "x": 160,
+        "high": true,
+        "action": "drop",
+        "state": {
+          "y": 361.96666666666664,
+          "points": [
+            66,
+            160.0,
+            190
+          ],
+          "x": 160.0,
+          "floor": 356.8
+        }
+      }
+    },
+    {
+      "original": {
+        "move": "WA09",
+        "x": 160,
+        "high": true,
+        "action": "dodge",
+        "state": {
+          "floor": 356.8,
+          "points": [
+            66,
+            66,
+            180.0
+          ],
+          "x": 60.0,
+          "y": 356.8
+        }
+      },
+      "candidate": {
+        "move": "WA09",
+        "x": 160,
+        "high": true,
+        "action": "dodge",
+        "state": {
+          "y": 356.8,
+          "points": [
+            66,
+            160.0,
+            190
+          ],
+          "x": 60.0,
+          "floor": 356.8
+        }
+      }
+    },
+    {
+      "original": {
+        "move": "WA09",
+        "x": 800,
+        "high": true,
+        "action": "left",
+        "state": {
+          "floor": 480,
+          "points": [
+            431.5,
+            551.5,
+            671.5
+          ],
+          "x": 541.0,
+          "y": 480
+        }
+      },
+      "candidate": {
+        "move": "WA09",
+        "x": 800,
+        "high": true,
+        "action": "left",
+        "state": {
+          "y": 480,
+          "points": [
+            435.0,
+            555.0,
+            675.0
+          ],
+          "x": 541.0,
+          "floor": 480
+        }
+      }
+    },
+    {
+      "original": {
+        "move": "WA09",
+        "x": 800,
+        "high": true,
+        "action": "drop",
+        "state": {
+          "floor": 480,
+          "points": [
+            680.0,
+            800.0,
+            870
+          ],
+          "x": 800.0,
+          "y": 361.96666666666664
+        }
+      },
+      "candidate": {
+        "move": "WA09",
+        "x": 800,
+        "high": true,
+        "action": "drop",
+        "state": {
+          "y": 361.96666666666664,
+          "points": [
+            770,
+            800.0,
+            894
+          ],
+          "x": 800.0,
+          "floor": 356.8
+        }
+      }
+    },
+    {
+      "original": {
+        "move": "WA09",
+        "x": 800,
+        "high": true,
+        "action": "dodge",
+        "state": {
+          "floor": 356.8,
+          "points": [
+            780.0,
+            894,
+            894
+          ],
+          "x": 900.0,
+          "y": 356.8
+        }
+      },
+      "candidate": {
+        "move": "WA09",
+        "x": 800,
+        "high": true,
+        "action": "dodge",
+        "state": {
+          "y": 356.8,
+          "points": [
+            770,
+            800.0,
+            894
+          ],
+          "x": 900.0,
+          "floor": 356.8
+        }
+      }
+    },
+    {
+      "original": {
+        "move": "WA09",
+        "x": 400,
+        "high": false,
+        "action": "left",
+        "state": {
+          "floor": 480,
+          "points": [
+            90,
+            151.5,
+            271.5
+          ],
+          "x": 141.0,
+          "y": 480
+        }
+      },
+      "candidate": {
+        "move": "WA09",
+        "x": 400,
+        "high": false,
+        "action": "left",
+        "state": {
+          "y": 480,
+          "points": [
+            90,
+            155.0,
+            275.0
+          ],
+          "x": 141.0,
+          "floor": 480
+        }
+      }
+    },
+    {
+      "original": {
+        "move": "WA09",
+        "x": 400,
+        "high": false,
+        "action": "right",
+        "state": {
+          "floor": 480,
+          "points": [
+            528.5,
+            648.5,
+            768.5
+          ],
+          "x": 659.0,
+          "y": 480
+        }
+      },
+      "candidate": {
+        "move": "WA09",
+        "x": 400,
+        "high": false,
+        "action": "right",
+        "state": {
+          "y": 480,
+          "points": [
+            525.0,
+            645.0,
+            765.0
+          ],
+          "x": 659.0,
+          "floor": 480
+        }
+      }
+    },
+    {
+      "original": {
+        "move": "WA09",
+        "x": 400,
+        "high": false,
+        "action": "dodge",
+        "state": {
+          "floor": 480,
+          "points": [
+            180.0,
+            300.0,
+            420.0
+          ],
+          "x": 300.0,
+          "y": 480
+        }
+      },
+      "candidate": {
+        "move": "WA09",
+        "x": 400,
+        "high": false,
+        "action": "dodge",
+        "state": {
+          "y": 480,
+          "points": [
+            280.0,
+            400.0,
+            520.0
+          ],
+          "x": 300.0,
+          "floor": 480
+        }
+      }
+    },
+    {
+      "original": {
+        "move": "WA09",
+        "x": 215,
+        "high": true,
+        "action": "right",
+        "state": {
+          "floor": 480,
+          "points": [
+            343.5,
+            463.5,
+            583.5
+          ],
+          "x": 474.0,
+          "y": 480
+        }
+      },
+      "candidate": {
+        "move": "WA09",
+        "x": 215,
+        "high": true,
+        "action": "right",
+        "state": {
+          "y": 480,
+          "points": [
+            340.0,
+            460.0,
+            580.0
+          ],
+          "x": 474.0,
+          "floor": 480
+        }
+      }
+    },
+    {
+      "original": {
+        "move": "WA09",
+        "x": 215,
+        "high": true,
+        "action": "drop",
+        "state": {
+          "floor": 480,
+          "points": [
+            95.0,
+            215.0,
+            335.0
+          ],
+          "x": 215.0,
+          "y": 361.96666666666664
+        }
+      },
+      "candidate": {
+        "move": "WA09",
+        "x": 215,
+        "high": true,
+        "action": "drop",
+        "state": {
+          "y": 361.96666666666664,
+          "points": [
+            95.0,
+            190,
+            190
+          ],
+          "x": 215.0,
+          "floor": 356.8
+        }
+      }
+    },
+    {
+      "original": {
+        "move": "WA09",
+        "x": 215,
+        "high": true,
+        "action": "dodge",
+        "state": {
+          "floor": 356.8,
+          "points": [
+            66,
+            115.0,
+            190
+          ],
+          "x": 115.0,
+          "y": 356.8
+        }
+      },
+      "candidate": {
+        "move": "WA09",
+        "x": 215,
+        "high": true,
+        "action": "dodge",
+        "state": {
+          "y": 356.8,
+          "points": [
+            95.0,
+            190,
+            190
+          ],
+          "x": 115.0,
+          "floor": 356.8
+        }
+      }
+    },
+    {
+      "original": {
+        "move": "WA09",
+        "x": 745,
+        "high": true,
+        "action": "left",
+        "state": {
+          "floor": 480,
+          "points": [
+            376.5,
+            496.5,
+            616.5
+          ],
+          "x": 486.0,
+          "y": 480
+        }
+      },
+      "candidate": {
+        "move": "WA09",
+        "x": 745,
+        "high": true,
+        "action": "left",
+        "state": {
+          "y": 480,
+          "points": [
+            380.0,
+            500.0,
+            620.0
+          ],
+          "x": 486.0,
+          "floor": 480
+        }
+      }
+    },
+    {
+      "original": {
+        "move": "WA09",
+        "x": 745,
+        "high": true,
+        "action": "drop",
+        "state": {
+          "floor": 480,
+          "points": [
+            625.0,
+            745.0,
+            865.0
+          ],
+          "x": 745.0,
+          "y": 361.96666666666664
+        }
+      },
+      "candidate": {
+        "move": "WA09",
+        "x": 745,
+        "high": true,
+        "action": "drop",
+        "state": {
+          "y": 361.96666666666664,
+          "points": [
+            770,
+            770,
+            865.0
+          ],
+          "x": 745.0,
+          "floor": 356.8
+        }
+      }
+    },
+    {
+      "original": {
+        "move": "WA09",
+        "x": 745,
+        "high": true,
+        "action": "dodge",
+        "state": {
+          "floor": 356.8,
+          "points": [
+            770,
+            845.0,
+            894
+          ],
+          "x": 845.0,
+          "y": 356.8
+        }
+      },
+      "candidate": {
+        "move": "WA09",
+        "x": 745,
+        "high": true,
+        "action": "dodge",
+        "state": {
+          "y": 356.8,
+          "points": [
+            770,
+            770,
+            865.0
+          ],
+          "x": 845.0,
+          "floor": 356.8
+        }
+      }
+    }
+  ],
+  "parent": {
+    "WA08/15+0": {
+      "safe": 10,
+      "minMargin": 15
+    },
+    "WA08/15+15": {
+      "safe": 6,
+      "minMargin": 0
+    },
+    "WA08/15+30": {
+      "safe": 6,
+      "minMargin": -15
+    },
+    "WA08/24+0": {
+      "safe": 6,
+      "minMargin": 6
+    },
+    "WA08/24+15": {
+      "safe": 6,
+      "minMargin": -9
+    },
+    "WA08/24+30": {
+      "safe": 4,
+      "minMargin": -24
+    },
+    "WA09/15+0": {
+      "safe": 10,
+      "minMargin": 39
+    },
+    "WA09/15+15": {
+      "safe": 10,
+      "minMargin": 24
+    },
+    "WA09/15+30": {
+      "safe": 10,
+      "minMargin": 9
+    },
+    "WA09/24+0": {
+      "safe": 10,
+      "minMargin": 30
+    },
+    "WA09/24+15": {
+      "safe": 10,
+      "minMargin": 15
+    },
+    "WA09/24+30": {
+      "safe": 9,
+      "minMargin": 0
+    }
+  },
+  "singleLock": {
+    "WA08/15+0": {
+      "safe": 10,
+      "minMargin": 49
+    },
+    "WA08/15+15": {
+      "safe": 10,
+      "minMargin": 34
+    },
+    "WA08/15+30": {
+      "safe": 10,
+      "minMargin": 19
+    },
+    "WA08/24+0": {
+      "safe": 10,
+      "minMargin": 40
+    },
+    "WA08/24+15": {
+      "safe": 10,
+      "minMargin": 25
+    },
+    "WA08/24+30": {
+      "safe": 10,
+      "minMargin": 10
+    },
+    "WA09/15+0": {
+      "safe": 10,
+      "minMargin": 40
+    },
+    "WA09/15+15": {
+      "safe": 10,
+      "minMargin": 25
+    },
+    "WA09/15+30": {
+      "safe": 10,
+      "minMargin": 10
+    },
+    "WA09/24+0": {
+      "safe": 10,
+      "minMargin": 31
+    },
+    "WA09/24+15": {
+      "safe": 10,
+      "minMargin": 16
+    },
+    "WA09/24+30": {
+      "safe": 10,
+      "minMargin": 1
+    }
+  },
+  "twoStage": {
+    "WA08/15+0": {
+      "safe": 10,
+      "minMargin": 49
+    },
+    "WA08/15+15": {
+      "safe": 10,
+      "minMargin": 34
+    },
+    "WA08/15+30": {
+      "safe": 10,
+      "minMargin": 19
+    },
+    "WA08/24+0": {
+      "safe": 10,
+      "minMargin": 40
+    },
+    "WA08/24+15": {
+      "safe": 10,
+      "minMargin": 25
+    },
+    "WA08/24+30": {
+      "safe": 10,
+      "minMargin": 10
+    },
+    "WA09/15+0": {
+      "safe": 10,
+      "minMargin": 40
+    },
+    "WA09/15+15": {
+      "safe": 10,
+      "minMargin": 25
+    },
+    "WA09/15+30": {
+      "safe": 10,
+      "minMargin": 10
+    },
+    "WA09/24+0": {
+      "safe": 10,
+      "minMargin": 31
+    },
+    "WA09/24+15": {
+      "safe": 10,
+      "minMargin": 16
+    },
+    "WA09/24+30": {
+      "safe": 10,
+      "minMargin": 1
+    }
+  }
+}
