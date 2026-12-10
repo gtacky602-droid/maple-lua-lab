@@ -15,6 +15,18 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--game-root", type=Path, required=True)
     p.add_argument("--out", type=Path, required=True)
+    p.add_argument(
+        "--floor-cue-tick",
+        type=int,
+        help="Diagnostic VM only: lock WA04/05 on this tick",
+    )
+    p.add_argument(
+        "--sample-lag",
+        type=int,
+        choices=range(6),
+        default=0,
+        help="Extra ticks before the browser receives the first visible cue",
+    )
     args = p.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     case = CASES["andrius"]
@@ -23,6 +35,12 @@ def main():
     state = core.new(16)
     SESSIONS["case"] = {"lua": lua, "core": core, "state": state}
     prepare("case", case, entry, "p2", 7244183)
+    if args.floor_cue_tick is not None:
+        assert 1 <= args.floor_cue_tick <= 42
+        _, spec = core.currentWeeklyBoss(state)
+        assert spec.moves["WA04"].lock == 42 and spec.moves["WA05"].lock == 54
+        for ident in ("WA04", "WA05"):
+            spec.moves[ident].lock = args.floor_cue_tick
     baseline = core.checkpoint(state)
     run = lua.execute(Path(__file__).with_suffix(".lua").read_text(encoding="utf8"))
     rows = []
@@ -46,6 +64,7 @@ def main():
                         delay,
                         route,
                         cue,
+                        args.sample_lag,
                     )
                 )
             )
