@@ -1,0 +1,1587 @@
+{
+  "web": {
+    "WN01": [
+      {
+        "tick": 30,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 72,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": [
+          {
+            "width": 162.0,
+            "index": 1,
+            "shoulderY": 181.328,
+            "y": 164.83199999999997,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 184.248,
+            "firstDraw": 24,
+            "height": 162.0,
+            "x": 85.18400000000003
+          }
+        ]
+      },
+      {
+        "tick": 90,
+        "hp": 124,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [
+          1
+        ],
+        "arms": [
+          {
+            "width": 148.51999999999998,
+            "index": 1,
+            "shoulderY": 232,
+            "y": 403.74,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 215,
+            "firstDraw": 24,
+            "height": 148.51999999999998,
+            "x": 300.0
+          }
+        ],
+        "h48c32": {
+          "raw": 4739,
+          "packedCommands": 1863,
+          "expanded": 4739
+        },
+        "h32c16": {
+          "raw": 3108,
+          "packedCommands": 1006,
+          "expanded": 3108
+        }
+      },
+      {
+        "tick": 101,
+        "hp": 124,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [
+          1
+        ],
+        "arms": [
+          {
+            "width": 148.51999999999998,
+            "index": 1,
+            "shoulderY": 232,
+            "y": 403.74,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 215,
+            "firstDraw": 24,
+            "height": 148.51999999999998,
+            "x": 300.0
+          }
+        ]
+      },
+      {
+        "tick": 115,
+        "hp": 124,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": [
+          {
+            "width": 148.51999999999998,
+            "index": 1,
+            "shoulderY": 222.17656705539358,
+            "y": 366.23234693877555,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 206.06960641399417,
+            "firstDraw": 24,
+            "height": 148.51999999999998,
+            "x": 62.45153061224491
+          }
+        ]
+      },
+      {
+        "tick": 127,
+        "hp": 124,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": [
+          {
+            "width": 148.51999999999998,
+            "index": 1,
+            "shoulderY": 210.70353498542275,
+            "y": 322.4262244897959,
+            "side": -1,
+            "lastDraw": 2724,
+            "shoulderX": 195.63957725947523,
+            "firstDraw": 2,
+            "height": 148.51999999999998,
+            "x": -214.98724489795916
+          }
+        ]
+      },
+      {
+        "tick": 148,
+        "hp": 124,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": [
+          {
+            "width": 162,
+            "index": 2,
+            "shoulderY": 184.121472,
+            "y": 187.354368,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 185.295552,
+            "firstDraw": 24,
+            "height": 162.0,
+            "x": 54.28121599999997
+          }
+        ]
+      },
+      {
+        "tick": 168,
+        "hp": 108,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [
+          2
+        ],
+        "arms": [
+          {
+            "width": 156,
+            "index": 2,
+            "shoulderY": 232,
+            "y": 400.0,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 215,
+            "firstDraw": 24,
+            "height": 156.0,
+            "x": 325.0
+          }
+        ],
+        "h48c32": {
+          "raw": 4735,
+          "packedCommands": 1859,
+          "expanded": 4735
+        },
+        "h32c16": {
+          "raw": 3104,
+          "packedCommands": 1002,
+          "expanded": 3104
+        }
+      },
+      {
+        "tick": 179,
+        "hp": 108,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [
+          2
+        ],
+        "arms": [
+          {
+            "width": 156,
+            "index": 2,
+            "shoulderY": 232,
+            "y": 400.0,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 215,
+            "firstDraw": 24,
+            "height": 156.0,
+            "x": 325.0
+          }
+        ]
+      },
+      {
+        "tick": 201,
+        "hp": 108,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": [
+          {
+            "width": 156,
+            "index": 2,
+            "shoulderY": 213.4375,
+            "y": 329.125,
+            "side": -1,
+            "lastDraw": 2724,
+            "shoulderX": 198.125,
+            "firstDraw": 2,
+            "height": 156.0,
+            "x": -144.96875
+          }
+        ]
+      },
+      {
+        "tick": 216,
+        "hp": 108,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": []
+      }
+    ],
+    "WN02": [
+      {
+        "tick": 30,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 56,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": [
+          {
+            "width": 162.0,
+            "index": 1,
+            "shoulderY": 179.271808,
+            "y": 148.253952,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 183.476928,
+            "firstDraw": 24,
+            "height": 162.0,
+            "x": 107.93062400000002
+          }
+        ]
+      },
+      {
+        "tick": 72,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          1
+        ],
+        "arms": [
+          {
+            "width": 82.72,
+            "index": 1,
+            "shoulderY": 232,
+            "y": 436.64,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 215,
+            "firstDraw": 24,
+            "height": 82.72,
+            "x": 240.0
+          }
+        ]
+      },
+      {
+        "tick": 77,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          1
+        ],
+        "arms": [
+          {
+            "width": 82.72,
+            "index": 1,
+            "shoulderY": 232,
+            "y": 436.64,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 215,
+            "firstDraw": 24,
+            "height": 82.72,
+            "x": 240.0
+          }
+        ]
+      },
+      {
+        "tick": 88,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": [
+          {
+            "width": 82.72,
+            "index": 1,
+            "shoulderY": 225.5860058309038,
+            "y": 412.15020408163264,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 209.16909620991254,
+            "firstDraw": 24,
+            "height": 82.72,
+            "x": 102.39067055393585
+          },
+          {
+            "width": 162.0,
+            "index": 2,
+            "shoulderY": 205.355136,
+            "y": 358.550784,
+            "side": 1,
+            "lastDraw": 5444,
+            "shoulderX": 766.741824,
+            "firstDraw": 2747,
+            "height": 176.72727272727272,
+            "x": 1140.616192
+          }
+        ]
+      },
+      {
+        "tick": 112,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": [
+          {
+            "width": 135.83796085571234,
+            "index": 2,
+            "shoulderY": 195.81975421028676,
+            "y": 225.74795672932726,
+            "side": 1,
+            "lastDraw": 2721,
+            "shoulderX": 766.4401456531634,
+            "firstDraw": 24,
+            "height": 148.18686638804982,
+            "x": 799.0605370960401
+          }
+        ]
+      },
+      {
+        "tick": 120,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          2
+        ],
+        "arms": [
+          {
+            "width": 82.72,
+            "index": 2,
+            "shoulderY": 232,
+            "y": 432.88,
+            "side": 1,
+            "lastDraw": 2721,
+            "shoulderX": 745,
+            "firstDraw": 24,
+            "height": 90.24000000000001,
+            "x": 720.0
+          }
+        ],
+        "h48c32": {
+          "raw": 4709,
+          "packedCommands": 1834,
+          "expanded": 4709
+        },
+        "h32c16": {
+          "raw": 3070,
+          "packedCommands": 967,
+          "expanded": 3070
+        }
+      },
+      {
+        "tick": 125,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          2
+        ],
+        "arms": [
+          {
+            "width": 82.72,
+            "index": 2,
+            "shoulderY": 232,
+            "y": 432.88,
+            "side": 1,
+            "lastDraw": 2721,
+            "shoulderX": 745,
+            "firstDraw": 24,
+            "height": 90.24000000000001,
+            "x": 720.0
+          }
+        ]
+      },
+      {
+        "tick": 145,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": [
+          {
+            "width": 82.72,
+            "index": 2,
+            "shoulderY": 210.56063060144695,
+            "y": 351.02058956916096,
+            "side": 1,
+            "lastDraw": 2721,
+            "shoulderX": 764.4903358168664,
+            "firstDraw": 24,
+            "height": 90.24000000000001,
+            "x": 1179.9719252780478
+          },
+          {
+            "width": 162,
+            "index": 3,
+            "shoulderY": 189.264,
+            "y": 228.816,
+            "side": -1,
+            "lastDraw": 5444,
+            "shoulderX": 187.224,
+            "firstDraw": 2722,
+            "height": 162.0,
+            "x": -2.608000000000004
+          }
+        ]
+      },
+      {
+        "tick": 155,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": [
+          {
+            "width": 162,
+            "index": 3,
+            "shoulderY": 178,
+            "y": 138.0,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 183,
+            "firstDraw": 24,
+            "height": 162.0,
+            "x": 122.0
+          },
+          {
+            "width": 162,
+            "index": 3,
+            "shoulderY": 178,
+            "y": 138.0,
+            "side": 1,
+            "lastDraw": 5444,
+            "shoulderX": 777,
+            "firstDraw": 2747,
+            "height": 176.72727272727272,
+            "x": 838.0
+          }
+        ]
+      },
+      {
+        "tick": 168,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          3
+        ],
+        "arms": [
+          {
+            "width": 42,
+            "index": 3,
+            "shoulderY": 232,
+            "y": 457.0,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 215,
+            "firstDraw": 24,
+            "height": 42.0,
+            "x": 459.0
+          },
+          {
+            "width": 42,
+            "index": 3,
+            "shoulderY": 232,
+            "y": 455.09090909090907,
+            "side": 1,
+            "lastDraw": 5444,
+            "shoulderX": 745,
+            "firstDraw": 2747,
+            "height": 45.81818181818182,
+            "x": 501.0
+          }
+        ],
+        "h48c32": {
+          "raw": 6512,
+          "packedCommands": 3627,
+          "expanded": 6512
+        },
+        "h32c16": {
+          "raw": 4010,
+          "packedCommands": 1903,
+          "expanded": 4010
+        }
+      },
+      {
+        "tick": 173,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          3
+        ],
+        "arms": [
+          {
+            "width": 42,
+            "index": 3,
+            "shoulderY": 232,
+            "y": 457.0,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 215,
+            "firstDraw": 24,
+            "height": 42.0,
+            "x": 459.0
+          },
+          {
+            "width": 42,
+            "index": 3,
+            "shoulderY": 232,
+            "y": 455.09090909090907,
+            "side": 1,
+            "lastDraw": 5444,
+            "shoulderX": 745,
+            "firstDraw": 2747,
+            "height": 45.81818181818182,
+            "x": 501.0
+          }
+        ]
+      },
+      {
+        "tick": 190,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": [
+          {
+            "width": 42,
+            "index": 3,
+            "shoulderY": 218.6588921282799,
+            "y": 406.0612244897959,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 202.87172011661806,
+            "firstDraw": 24,
+            "height": 42.0,
+            "x": 39.96793002915456
+          },
+          {
+            "width": 42,
+            "index": 3,
+            "shoulderY": 218.6588921282799,
+            "y": 404.15213358070497,
+            "side": 1,
+            "lastDraw": 5444,
+            "shoulderX": 757.1282798833819,
+            "firstDraw": 2747,
+            "height": 45.81818181818182,
+            "x": 920.0320699708454
+          }
+        ]
+      },
+      {
+        "tick": 205,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": []
+      }
+    ],
+    "WN02-left-suppressed": [
+      {
+        "tick": 72,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          1
+        ],
+        "arms": []
+      },
+      {
+        "tick": 168,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          3
+        ],
+        "arms": [
+          {
+            "width": 42,
+            "index": 3,
+            "shoulderY": 232,
+            "y": 457.0,
+            "side": -1,
+            "lastDraw": 2746,
+            "shoulderX": 215,
+            "firstDraw": 24,
+            "height": 42.0,
+            "x": 459.0
+          },
+          {
+            "width": 42,
+            "index": 3,
+            "shoulderY": 232,
+            "y": 455.09090909090907,
+            "side": 1,
+            "lastDraw": 5444,
+            "shoulderX": 745,
+            "firstDraw": 2747,
+            "height": 45.81818181818182,
+            "x": 501.0
+          }
+        ],
+        "h48c32": {
+          "raw": 6513,
+          "packedCommands": 3628,
+          "expanded": 6513
+        },
+        "h32c16": {
+          "raw": 4011,
+          "packedCommands": 1904,
+          "expanded": 4011
+        }
+      }
+    ]
+  },
+  "baseline": {
+    "WN01": [
+      {
+        "tick": 30,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 72,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 90,
+        "hp": 124,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [
+          1
+        ],
+        "arms": []
+      },
+      {
+        "tick": 101,
+        "hp": 124,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [
+          1
+        ],
+        "arms": []
+      },
+      {
+        "tick": 115,
+        "hp": 124,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 127,
+        "hp": 124,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 148,
+        "hp": 124,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 168,
+        "hp": 108,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [
+          2
+        ],
+        "arms": []
+      },
+      {
+        "tick": 179,
+        "hp": 108,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [
+          2
+        ],
+        "arms": []
+      },
+      {
+        "tick": 201,
+        "hp": 108,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 216,
+        "hp": 108,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": []
+      }
+    ],
+    "WN02": [
+      {
+        "tick": 30,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 56,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 72,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          1
+        ],
+        "arms": []
+      },
+      {
+        "tick": 77,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          1
+        ],
+        "arms": []
+      },
+      {
+        "tick": 88,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 112,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 120,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          2
+        ],
+        "arms": []
+      },
+      {
+        "tick": 125,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          2
+        ],
+        "arms": []
+      },
+      {
+        "tick": 145,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 155,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 168,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          3
+        ],
+        "arms": []
+      },
+      {
+        "tick": 173,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          3
+        ],
+        "arms": []
+      },
+      {
+        "tick": 190,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 205,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": []
+      }
+    ],
+    "WN02-left-suppressed": [
+      {
+        "tick": 72,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          1
+        ],
+        "arms": []
+      },
+      {
+        "tick": 168,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          3
+        ],
+        "arms": []
+      }
+    ]
+  },
+  "nativeCandidate": {
+    "WN01": [
+      {
+        "tick": 30,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 72,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": [
+          {
+            "x": 85.18400000000003,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 162.0,
+            "firstDraw": 2,
+            "index": 1,
+            "height": 162.0,
+            "shoulderY": 181.328,
+            "shoulderX": 184.248,
+            "y": 164.83199999999997
+          }
+        ]
+      },
+      {
+        "tick": 90,
+        "hp": 124,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [
+          1
+        ],
+        "arms": [
+          {
+            "x": 300.0,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 148.51999999999998,
+            "firstDraw": 2,
+            "index": 1,
+            "height": 148.51999999999998,
+            "shoulderY": 232,
+            "shoulderX": 215,
+            "y": 403.74
+          }
+        ],
+        "h48c32": {
+          "raw": 4737,
+          "packedCommands": 4737,
+          "expanded": 4737
+        },
+        "h32c16": {
+          "raw": 2871,
+          "packedCommands": 2871,
+          "expanded": 2871
+        }
+      },
+      {
+        "tick": 101,
+        "hp": 124,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [
+          1
+        ],
+        "arms": [
+          {
+            "x": 300.0,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 148.51999999999998,
+            "firstDraw": 2,
+            "index": 1,
+            "height": 148.51999999999998,
+            "shoulderY": 232,
+            "shoulderX": 215,
+            "y": 403.74
+          }
+        ]
+      },
+      {
+        "tick": 115,
+        "hp": 124,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": [
+          {
+            "x": 62.45153061224491,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 148.51999999999998,
+            "firstDraw": 2,
+            "index": 1,
+            "height": 148.51999999999998,
+            "shoulderY": 222.17656705539358,
+            "shoulderX": 206.06960641399417,
+            "y": 366.23234693877555
+          }
+        ]
+      },
+      {
+        "tick": 127,
+        "hp": 124,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": [
+          {
+            "x": -214.98724489795916,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 148.51999999999998,
+            "firstDraw": 2,
+            "index": 1,
+            "height": 148.51999999999998,
+            "shoulderY": 210.70353498542275,
+            "shoulderX": 195.63957725947523,
+            "y": 322.4262244897959
+          }
+        ]
+      },
+      {
+        "tick": 148,
+        "hp": 124,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": [
+          {
+            "x": 54.28121599999997,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 162,
+            "firstDraw": 2,
+            "index": 2,
+            "height": 162.0,
+            "shoulderY": 184.121472,
+            "shoulderX": 185.295552,
+            "y": 187.354368
+          }
+        ]
+      },
+      {
+        "tick": 168,
+        "hp": 108,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [
+          2
+        ],
+        "arms": [
+          {
+            "x": 325.0,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 156,
+            "firstDraw": 2,
+            "index": 2,
+            "height": 156.0,
+            "shoulderY": 232,
+            "shoulderX": 215,
+            "y": 400.0
+          }
+        ],
+        "h48c32": {
+          "raw": 4723,
+          "packedCommands": 4723,
+          "expanded": 4723
+        },
+        "h32c16": {
+          "raw": 2857,
+          "packedCommands": 2857,
+          "expanded": 2857
+        }
+      },
+      {
+        "tick": 179,
+        "hp": 108,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [
+          2
+        ],
+        "arms": [
+          {
+            "x": 325.0,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 156,
+            "firstDraw": 2,
+            "index": 2,
+            "height": 156.0,
+            "shoulderY": 232,
+            "shoulderX": 215,
+            "y": 400.0
+          }
+        ]
+      },
+      {
+        "tick": 201,
+        "hp": 108,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": [
+          {
+            "x": -144.96875,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 156,
+            "firstDraw": 2,
+            "index": 2,
+            "height": 156.0,
+            "shoulderY": 213.4375,
+            "shoulderX": 198.125,
+            "y": 329.125
+          }
+        ]
+      },
+      {
+        "tick": 216,
+        "hp": 108,
+        "bossHP": 1630,
+        "cast": "WN01",
+        "contacts": [],
+        "arms": []
+      }
+    ],
+    "WN02": [
+      {
+        "tick": 30,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": []
+      },
+      {
+        "tick": 56,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": [
+          {
+            "x": 107.93062400000002,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 162.0,
+            "firstDraw": 2,
+            "index": 1,
+            "height": 162.0,
+            "shoulderY": 179.271808,
+            "shoulderX": 183.476928,
+            "y": 148.253952
+          }
+        ]
+      },
+      {
+        "tick": 72,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          1
+        ],
+        "arms": [
+          {
+            "x": 240.0,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 82.72,
+            "firstDraw": 2,
+            "index": 1,
+            "height": 82.72,
+            "shoulderY": 232,
+            "shoulderX": 215,
+            "y": 436.64
+          }
+        ]
+      },
+      {
+        "tick": 77,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          1
+        ],
+        "arms": [
+          {
+            "x": 240.0,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 82.72,
+            "firstDraw": 2,
+            "index": 1,
+            "height": 82.72,
+            "shoulderY": 232,
+            "shoulderX": 215,
+            "y": 436.64
+          }
+        ]
+      },
+      {
+        "tick": 88,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": [
+          {
+            "x": 102.39067055393585,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 82.72,
+            "firstDraw": 2,
+            "index": 1,
+            "height": 82.72,
+            "shoulderY": 225.5860058309038,
+            "shoulderX": 209.16909620991254,
+            "y": 412.15020408163264
+          },
+          {
+            "x": 1140.616192,
+            "side": 1,
+            "lastDraw": 5422,
+            "width": 162.0,
+            "firstDraw": 2725,
+            "index": 2,
+            "height": 176.72727272727272,
+            "shoulderY": 205.355136,
+            "shoulderX": 766.741824,
+            "y": 358.550784
+          }
+        ]
+      },
+      {
+        "tick": 112,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": [
+          {
+            "x": 799.0605370960401,
+            "side": 1,
+            "lastDraw": 2699,
+            "width": 135.83796085571234,
+            "firstDraw": 2,
+            "index": 2,
+            "height": 148.18686638804982,
+            "shoulderY": 195.81975421028676,
+            "shoulderX": 766.4401456531634,
+            "y": 225.74795672932726
+          }
+        ]
+      },
+      {
+        "tick": 120,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          2
+        ],
+        "arms": [
+          {
+            "x": 720.0,
+            "side": 1,
+            "lastDraw": 2699,
+            "width": 82.72,
+            "firstDraw": 2,
+            "index": 2,
+            "height": 90.24000000000001,
+            "shoulderY": 232,
+            "shoulderX": 745,
+            "y": 432.88
+          }
+        ],
+        "h48c32": {
+          "raw": 4674,
+          "packedCommands": 4674,
+          "expanded": 4674
+        },
+        "h32c16": {
+          "raw": 2798,
+          "packedCommands": 2798,
+          "expanded": 2798
+        }
+      },
+      {
+        "tick": 125,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          2
+        ],
+        "arms": [
+          {
+            "x": 720.0,
+            "side": 1,
+            "lastDraw": 2699,
+            "width": 82.72,
+            "firstDraw": 2,
+            "index": 2,
+            "height": 90.24000000000001,
+            "shoulderY": 232,
+            "shoulderX": 745,
+            "y": 432.88
+          }
+        ]
+      },
+      {
+        "tick": 145,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": [
+          {
+            "x": 1179.9719252780478,
+            "side": 1,
+            "lastDraw": 2699,
+            "width": 82.72,
+            "firstDraw": 2,
+            "index": 2,
+            "height": 90.24000000000001,
+            "shoulderY": 210.56063060144695,
+            "shoulderX": 764.4903358168664,
+            "y": 351.02058956916096
+          },
+          {
+            "x": -2.608000000000004,
+            "side": -1,
+            "lastDraw": 5422,
+            "width": 162,
+            "firstDraw": 2700,
+            "index": 3,
+            "height": 162.0,
+            "shoulderY": 189.264,
+            "shoulderX": 187.224,
+            "y": 228.816
+          }
+        ]
+      },
+      {
+        "tick": 155,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": [
+          {
+            "x": 122.0,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 162,
+            "firstDraw": 2,
+            "index": 3,
+            "height": 162.0,
+            "shoulderY": 178,
+            "shoulderX": 183,
+            "y": 138.0
+          },
+          {
+            "x": 838.0,
+            "side": 1,
+            "lastDraw": 5422,
+            "width": 162,
+            "firstDraw": 2725,
+            "index": 3,
+            "height": 176.72727272727272,
+            "shoulderY": 178,
+            "shoulderX": 777,
+            "y": 138.0
+          }
+        ]
+      },
+      {
+        "tick": 168,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          3
+        ],
+        "arms": [
+          {
+            "x": 459.0,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 42,
+            "firstDraw": 2,
+            "index": 3,
+            "height": 42.0,
+            "shoulderY": 232,
+            "shoulderX": 215,
+            "y": 457.0
+          },
+          {
+            "x": 501.0,
+            "side": 1,
+            "lastDraw": 5422,
+            "width": 42,
+            "firstDraw": 2725,
+            "index": 3,
+            "height": 45.81818181818182,
+            "shoulderY": 232,
+            "shoulderX": 745,
+            "y": 455.09090909090907
+          }
+        ],
+        "h48c32": {
+          "raw": 6467,
+          "packedCommands": 6467,
+          "expanded": 6467
+        },
+        "h32c16": {
+          "raw": 3734,
+          "packedCommands": 3734,
+          "expanded": 3734
+        }
+      },
+      {
+        "tick": 173,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          3
+        ],
+        "arms": [
+          {
+            "x": 459.0,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 42,
+            "firstDraw": 2,
+            "index": 3,
+            "height": 42.0,
+            "shoulderY": 232,
+            "shoulderX": 215,
+            "y": 457.0
+          },
+          {
+            "x": 501.0,
+            "side": 1,
+            "lastDraw": 5422,
+            "width": 42,
+            "firstDraw": 2725,
+            "index": 3,
+            "height": 45.81818181818182,
+            "shoulderY": 232,
+            "shoulderX": 745,
+            "y": 455.09090909090907
+          }
+        ]
+      },
+      {
+        "tick": 190,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": [
+          {
+            "x": 39.96793002915456,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 42,
+            "firstDraw": 2,
+            "index": 3,
+            "height": 42.0,
+            "shoulderY": 218.6588921282799,
+            "shoulderX": 202.87172011661806,
+            "y": 406.0612244897959
+          },
+          {
+            "x": 920.0320699708454,
+            "side": 1,
+            "lastDraw": 5422,
+            "width": 42,
+            "firstDraw": 2725,
+            "index": 3,
+            "height": 45.81818181818182,
+            "shoulderY": 218.6588921282799,
+            "shoulderX": 757.1282798833819,
+            "y": 404.15213358070497
+          }
+        ]
+      },
+      {
+        "tick": 205,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [],
+        "arms": []
+      }
+    ],
+    "WN02-left-suppressed": [
+      {
+        "tick": 72,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          1
+        ],
+        "arms": []
+      },
+      {
+        "tick": 168,
+        "hp": 140,
+        "bossHP": 1630,
+        "cast": "WN02",
+        "contacts": [
+          3
+        ],
+        "arms": [
+          {
+            "x": 459.0,
+            "side": -1,
+            "lastDraw": 2724,
+            "width": 42,
+            "firstDraw": 2,
+            "index": 3,
+            "height": 42.0,
+            "shoulderY": 232,
+            "shoulderX": 215,
+            "y": 457.0
+          },
+          {
+            "x": 501.0,
+            "side": 1,
+            "lastDraw": 5422,
+            "width": 42,
+            "firstDraw": 2725,
+            "index": 3,
+            "height": 45.81818181818182,
+            "shoulderY": 232,
+            "shoulderX": 745,
+            "y": 455.09090909090907
+          }
+        ],
+        "h48c32": {
+          "raw": 6468,
+          "packedCommands": 6468,
+          "expanded": 6468
+        },
+        "h32c16": {
+          "raw": 3735,
+          "packedCommands": 3735,
+          "expanded": 3735
+        }
+      }
+    ]
+  },
+  "baselineGilSha256": "fe8611e503b95167ebbede4ba932cf8e55ed26a7b2f192f7b6c488fadaf64c11"
+}

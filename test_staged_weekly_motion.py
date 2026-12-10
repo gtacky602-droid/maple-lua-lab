@@ -5,10 +5,8 @@ the established native-script harness only after it checks the original bytes.
 """
 import argparse
 import json
-import sys
 from hashlib import sha256
 from pathlib import Path
-from unittest.mock import patch
 from experience import LEVELS
 from runtime import ROOT, native
 
@@ -19,28 +17,7 @@ parser.add_argument('output',type=Path)
 args=parser.parse_args()
 base=args.baseline.resolve()
 patched=args.patched.resolve()
-outputs=base.parent.parent
-sys.path.insert(0,str(outputs/'maple-native-r393-companion-ai'))
-import verify_readback as harness
-harness.GIL=base
-harness.ROOT=base.parent/'work'/base.stem
-driver=harness.OLD_HARNESS/'verify.py'
-original=Path.read_text
-def load(use_patch):
-    def prepare(path,*a,**kw):
-        source=original(path,*a,**kw)
-        if path!=driver: return source
-        anchor='ctx=lua.eval('
-        assert source.count(anchor)==1
-        source=source.replace(anchor,'lua.execute("""\nfunction script:RegisterServerSignalHandler() end\nfunction script:UnregisterServerSignalHandler() end\nfunction game.ServerSignal() local m={} function m:AddInt() end function m:AddIntList() end function m:AddString() end function m:SendSignal() end return m end\n""")\n'+anchor)
-        if use_patch:
-            anchor='    lua.execute(code)(ctx)'
-            assert source.count(anchor)==1
-            source=source.replace(anchor,"    if m in ('MapleLogic005','MapleLogic009'): code=(Path("+repr(str(patched))+")/(m+'.lua')).read_bytes()\n"+anchor)
-        return source
-    with patch.object(Path,'read_text',prepare):
-        return harness.load()
-
+from tools.staged_weekly_test_support import staged_runtime
 def observe(ctx,lua,boss,move,times):
     row=next(x for x in json.loads((ROOT/'content/weekly-boss-spawns.json').read_text(encoding='utf8'))['weeklyBosses'] if x['controller']==boss)
     C=ctx.C
@@ -79,7 +56,7 @@ def observe(ctx,lua,boss,move,times):
     return result
 states={}
 for label,modified in [('baseline',False),('staged',True)]:
-    ctx,lua=load(modified)
+    ctx,lua=staged_runtime(base,patched if modified else None,('MapleLogic005','MapleLogic009'))
     states[label]={}
     for boss,move,times in [('dvalin','WD03',[39,75,90,130,180,232,257]),('andrius','WA10',[39,96,108,121,138,151,168,192])]:
         states[label][move]=observe(ctx,lua,boss,move,times)
