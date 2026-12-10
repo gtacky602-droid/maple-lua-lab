@@ -1,0 +1,450 @@
+{
+  "solo-30": {
+    "wins": 3,
+    "gameTimeouts": 7,
+    "medianVictorySeconds": 177.3,
+    "trials": [
+      {
+        "seed": 8744478,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 12691,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 236309
+      },
+      {
+        "seed": 374218914,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 10170,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 238830
+      },
+      {
+        "seed": 1790789301,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 4620,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 244380
+      },
+      {
+        "seed": 616744890,
+        "outcome": "win",
+        "seconds": 172.6,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 258696
+      },
+      {
+        "seed": 790288126,
+        "outcome": "win",
+        "seconds": 177.3,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 252328
+      },
+      {
+        "seed": 1593938444,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 8029,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 240971
+      },
+      {
+        "seed": 1077816218,
+        "outcome": "win",
+        "seconds": 177.7,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 250364
+      },
+      {
+        "seed": 1282965049,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 21986,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 227014
+      },
+      {
+        "seed": 1028919834,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 4876,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 244124
+      },
+      {
+        "seed": 149495721,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 1133,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 247867
+      }
+    ]
+  },
+  "solo-260": {
+    "wins": 0,
+    "gameTimeouts": 10,
+    "medianVictorySeconds": null,
+    "trials": [
+      {
+        "seed": 1198773653,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 14932,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 983209327,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 12495,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 1555911463,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 3502,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 1218781430,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 21661,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 434107907,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 13176,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 398243027,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 18653,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 132176264,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 16628,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 209041168,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 7661,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 400999396,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 18492,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 1589693941,
+        "outcome": "timeLimit",
+        "seconds": 180.0,
+        "endBossHp": 8126,
+        "endActorHp": [
+          992,
+          0
+        ]
+      }
+    ]
+  },
+  "duo-30": {
+    "wins": 10,
+    "gameTimeouts": 0,
+    "medianVictorySeconds": 128.95,
+    "trials": [
+      {
+        "seed": 8744478,
+        "outcome": "win",
+        "seconds": 147.4,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 293208
+      },
+      {
+        "seed": 374218914,
+        "outcome": "win",
+        "seconds": 129.5,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 315826
+      },
+      {
+        "seed": 1790789301,
+        "outcome": "win",
+        "seconds": 121.9,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          135
+        ],
+        "priorDamageAtOriginalHp": 317300
+      },
+      {
+        "seed": 616744890,
+        "outcome": "win",
+        "seconds": 114.4,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          135
+        ],
+        "priorDamageAtOriginalHp": 317300
+      },
+      {
+        "seed": 790288126,
+        "outcome": "win",
+        "seconds": 130.1,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 317300
+      },
+      {
+        "seed": 1593938444,
+        "outcome": "win",
+        "seconds": 128.4,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 315850
+      },
+      {
+        "seed": 1077816218,
+        "outcome": "win",
+        "seconds": 128.0,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 317300
+      },
+      {
+        "seed": 1282965049,
+        "outcome": "win",
+        "seconds": 135.5,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 304232
+      },
+      {
+        "seed": 1028919834,
+        "outcome": "win",
+        "seconds": 118.7,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          135
+        ],
+        "priorDamageAtOriginalHp": 317300
+      },
+      {
+        "seed": 149495721,
+        "outcome": "win",
+        "seconds": 140.7,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ],
+        "priorDamageAtOriginalHp": 305142
+      }
+    ]
+  },
+  "duo-260": {
+    "wins": 10,
+    "gameTimeouts": 0,
+    "medianVictorySeconds": 139.7,
+    "trials": [
+      {
+        "seed": 1198773653,
+        "outcome": "win",
+        "seconds": 145.5,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 983209327,
+        "outcome": "win",
+        "seconds": 148.9,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 1555911463,
+        "outcome": "win",
+        "seconds": 125.9,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 1218781430,
+        "outcome": "win",
+        "seconds": 133.9,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 434107907,
+        "outcome": "win",
+        "seconds": 130.9,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 398243027,
+        "outcome": "win",
+        "seconds": 146.9,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 132176264,
+        "outcome": "win",
+        "seconds": 145.5,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 209041168,
+        "outcome": "win",
+        "seconds": 130.2,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 400999396,
+        "outcome": "win",
+        "seconds": 154.0,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ]
+      },
+      {
+        "seed": 1589693941,
+        "outcome": "win",
+        "seconds": 127.6,
+        "endBossHp": 0,
+        "endActorHp": [
+          992,
+          0
+        ]
+      }
+    ]
+  }
+}

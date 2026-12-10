@@ -275,5 +275,361 @@
         "TS03": 4
       }
     }
+  ],
+  "timedJump": [
+    {
+      "group": "r15-d0",
+      "paired": [
+        {
+          "seed": 1654097995,
+          "before": "loss",
+          "after": "win",
+          "secondsBefore": 309.1,
+          "secondsAfter": 314.15,
+          "pulseHitsBefore": 6,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 6,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 0,
+          "lastHit": "TS01"
+        },
+        {
+          "seed": 1038779131,
+          "before": "loss",
+          "after": "win",
+          "secondsBefore": 309.1,
+          "secondsAfter": 317.35,
+          "pulseHitsBefore": 6,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 6,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 0,
+          "lastHit": "TS01"
+        },
+        {
+          "seed": 1232398555,
+          "before": "loss",
+          "after": "win",
+          "secondsBefore": 576.4,
+          "secondsAfter": 318.6,
+          "pulseHitsBefore": 6,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 6,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 0,
+          "lastHit": "TS09"
+        },
+        {
+          "seed": 2020635984,
+          "before": "loss",
+          "after": "win",
+          "secondsBefore": 309.1,
+          "secondsAfter": 315.0,
+          "pulseHitsBefore": 6,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 6,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 0,
+          "lastHit": "TS01"
+        }
+      ],
+      "medianAfter": 316.175,
+      "wins": 4
+    },
+    {
+      "group": "r15-d15",
+      "paired": [
+        {
+          "seed": 1654097995,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 107.5,
+          "secondsAfter": 462.9,
+          "pulseHitsBefore": 13,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 8,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 58618,
+          "lastHit": "TS02"
+        },
+        {
+          "seed": 1038779131,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 104.85,
+          "secondsAfter": 462.9,
+          "pulseHitsBefore": 14,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 8,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 58638,
+          "lastHit": "TS02"
+        },
+        {
+          "seed": 1232398555,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 104.85,
+          "secondsAfter": 529.8,
+          "pulseHitsBefore": 14,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 8,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 55549,
+          "lastHit": "TS02"
+        },
+        {
+          "seed": 2020635984,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 104.85,
+          "secondsAfter": 462.9,
+          "pulseHitsBefore": 14,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 8,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 58664,
+          "lastHit": "TS02"
+        }
+      ],
+      "medianAfter": 462.9,
+      "wins": 0
+    },
+    {
+      "group": "r15-d30",
+      "paired": [
+        {
+          "seed": 1654097995,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 142.6,
+          "secondsAfter": 249.6,
+          "pulseHitsBefore": 17,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 9,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 80705,
+          "lastHit": "TS04"
+        },
+        {
+          "seed": 1038779131,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 142.6,
+          "secondsAfter": 221.65,
+          "pulseHitsBefore": 17,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 9,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 74883,
+          "lastHit": "TS04"
+        },
+        {
+          "seed": 1232398555,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 142.6,
+          "secondsAfter": 249.6,
+          "pulseHitsBefore": 17,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 9,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 80865,
+          "lastHit": "TS04"
+        },
+        {
+          "seed": 2020635984,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 142.6,
+          "secondsAfter": 249.6,
+          "pulseHitsBefore": 17,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 9,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 80617,
+          "lastHit": "TS04"
+        }
+      ],
+      "medianAfter": 249.6,
+      "wins": 0
+    },
+    {
+      "group": "r24-d0",
+      "paired": [
+        {
+          "seed": 1654097995,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 115.05,
+          "secondsAfter": 203.7,
+          "pulseHitsBefore": 14,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 8,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 83880,
+          "lastHit": "TS02"
+        },
+        {
+          "seed": 1038779131,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 115.05,
+          "secondsAfter": 203.7,
+          "pulseHitsBefore": 14,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 8,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 83766,
+          "lastHit": "TS02"
+        },
+        {
+          "seed": 1232398555,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 115.05,
+          "secondsAfter": 203.7,
+          "pulseHitsBefore": 14,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 8,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 84076,
+          "lastHit": "TS02"
+        },
+        {
+          "seed": 2020635984,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 115.05,
+          "secondsAfter": 203.7,
+          "pulseHitsBefore": 14,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 8,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 83916,
+          "lastHit": "TS02"
+        }
+      ],
+      "medianAfter": 203.7,
+      "wins": 0
+    },
+    {
+      "group": "r24-d15",
+      "paired": [
+        {
+          "seed": 1654097995,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 130.15,
+          "secondsAfter": 176.3,
+          "pulseHitsBefore": 14,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 7,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 87214,
+          "lastHit": "TS05"
+        },
+        {
+          "seed": 1038779131,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 130.15,
+          "secondsAfter": 180.55,
+          "pulseHitsBefore": 14,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 7,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 85372,
+          "lastHit": "TS02"
+        },
+        {
+          "seed": 1232398555,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 130.15,
+          "secondsAfter": 176.3,
+          "pulseHitsBefore": 14,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 7,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 87426,
+          "lastHit": "TS05"
+        },
+        {
+          "seed": 2020635984,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 130.15,
+          "secondsAfter": 180.55,
+          "pulseHitsBefore": 14,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 7,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 85398,
+          "lastHit": "TS02"
+        }
+      ],
+      "medianAfter": 178.425,
+      "wins": 0
+    },
+    {
+      "group": "r24-d30",
+      "paired": [
+        {
+          "seed": 1654097995,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 135.05,
+          "secondsAfter": 259.4,
+          "pulseHitsBefore": 17,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 9,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 79280,
+          "lastHit": "TS04"
+        },
+        {
+          "seed": 1038779131,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 135.05,
+          "secondsAfter": 259.4,
+          "pulseHitsBefore": 17,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 9,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 79112,
+          "lastHit": "TS04"
+        },
+        {
+          "seed": 1232398555,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 135.05,
+          "secondsAfter": 259.4,
+          "pulseHitsBefore": 17,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 9,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 79280,
+          "lastHit": "TS04"
+        },
+        {
+          "seed": 2020635984,
+          "before": "loss",
+          "after": "loss",
+          "secondsBefore": 135.05,
+          "secondsAfter": 259.4,
+          "pulseHitsBefore": 17,
+          "pulseHitsAfter": 0,
+          "travelerPulseHitsBefore": 9,
+          "travelerPulseHitsAfter": 0,
+          "endBossHp": 79218,
+          "lastHit": "TS04"
+        }
+      ],
+      "medianAfter": 259.4,
+      "wins": 0
+    }
   ]
 }
