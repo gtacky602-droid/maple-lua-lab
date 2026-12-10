@@ -1,0 +1,620 @@
+{
+  "original-0": {
+    "WA08/15+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 20,
+      "minimumDecisionToStationaryHitTicks": 20,
+      "hitPositions": []
+    },
+    "WA08/15+15": {
+      "noDamage": 6,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 5,
+      "minimumDecisionToStationaryHitTicks": 5,
+      "hitPositions": [
+        [
+          400,
+          "floor"
+        ],
+        [
+          410,
+          "floor"
+        ],
+        [
+          550,
+          "floor"
+        ],
+        [
+          560,
+          "floor"
+        ]
+      ]
+    },
+    "WA08/15+30": {
+      "noDamage": 6,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": -10,
+      "minimumDecisionToStationaryHitTicks": -10,
+      "hitPositions": [
+        [
+          400,
+          "floor"
+        ],
+        [
+          410,
+          "floor"
+        ],
+        [
+          550,
+          "floor"
+        ],
+        [
+          560,
+          "floor"
+        ]
+      ]
+    },
+    "WA08/24+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 11,
+      "minimumDecisionToStationaryHitTicks": 11,
+      "hitPositions": []
+    },
+    "WA08/24+15": {
+      "noDamage": 6,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": -4,
+      "minimumDecisionToStationaryHitTicks": -4,
+      "hitPositions": [
+        [
+          400,
+          "floor"
+        ],
+        [
+          410,
+          "floor"
+        ],
+        [
+          550,
+          "floor"
+        ],
+        [
+          560,
+          "floor"
+        ]
+      ]
+    },
+    "WA08/24+30": {
+      "noDamage": 4,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": -19,
+      "minimumDecisionToStationaryHitTicks": -19,
+      "hitPositions": [
+        [
+          160,
+          "floor"
+        ],
+        [
+          400,
+          "floor"
+        ],
+        [
+          410,
+          "floor"
+        ],
+        [
+          550,
+          "floor"
+        ],
+        [
+          560,
+          "floor"
+        ],
+        [
+          800,
+          "floor"
+        ]
+      ]
+    },
+    "WA09/15+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 44,
+      "minimumDecisionToStationaryHitTicks": 44,
+      "hitPositions": []
+    },
+    "WA09/15+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 29,
+      "minimumDecisionToStationaryHitTicks": 29,
+      "hitPositions": []
+    },
+    "WA09/15+30": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 14,
+      "minimumDecisionToStationaryHitTicks": 14,
+      "hitPositions": []
+    },
+    "WA09/24+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 35,
+      "minimumDecisionToStationaryHitTicks": 35,
+      "hitPositions": []
+    },
+    "WA09/24+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 20,
+      "minimumDecisionToStationaryHitTicks": 20,
+      "hitPositions": []
+    },
+    "WA09/24+30": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 5,
+      "minimumDecisionToStationaryHitTicks": 5,
+      "hitPositions": []
+    }
+  },
+  "original-5": {
+    "WA08/15+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 15,
+      "minimumDecisionToStationaryHitTicks": 15,
+      "hitPositions": []
+    },
+    "WA08/15+15": {
+      "noDamage": 6,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 0,
+      "minimumDecisionToStationaryHitTicks": 0,
+      "hitPositions": [
+        [
+          400,
+          "floor"
+        ],
+        [
+          410,
+          "floor"
+        ],
+        [
+          550,
+          "floor"
+        ],
+        [
+          560,
+          "floor"
+        ]
+      ]
+    },
+    "WA08/15+30": {
+      "noDamage": 6,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": -15,
+      "minimumDecisionToStationaryHitTicks": -15,
+      "hitPositions": [
+        [
+          400,
+          "floor"
+        ],
+        [
+          410,
+          "floor"
+        ],
+        [
+          550,
+          "floor"
+        ],
+        [
+          560,
+          "floor"
+        ]
+      ]
+    },
+    "WA08/24+0": {
+      "noDamage": 6,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 6,
+      "minimumDecisionToStationaryHitTicks": 6,
+      "hitPositions": [
+        [
+          400,
+          "floor"
+        ],
+        [
+          410,
+          "floor"
+        ],
+        [
+          550,
+          "floor"
+        ],
+        [
+          560,
+          "floor"
+        ]
+      ]
+    },
+    "WA08/24+15": {
+      "noDamage": 6,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": -9,
+      "minimumDecisionToStationaryHitTicks": -9,
+      "hitPositions": [
+        [
+          400,
+          "floor"
+        ],
+        [
+          410,
+          "floor"
+        ],
+        [
+          550,
+          "floor"
+        ],
+        [
+          560,
+          "floor"
+        ]
+      ]
+    },
+    "WA08/24+30": {
+      "noDamage": 4,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": -24,
+      "minimumDecisionToStationaryHitTicks": -24,
+      "hitPositions": [
+        [
+          160,
+          "floor"
+        ],
+        [
+          400,
+          "floor"
+        ],
+        [
+          410,
+          "floor"
+        ],
+        [
+          550,
+          "floor"
+        ],
+        [
+          560,
+          "floor"
+        ],
+        [
+          800,
+          "floor"
+        ]
+      ]
+    },
+    "WA09/15+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 39,
+      "minimumDecisionToStationaryHitTicks": 39,
+      "hitPositions": []
+    },
+    "WA09/15+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 24,
+      "minimumDecisionToStationaryHitTicks": 24,
+      "hitPositions": []
+    },
+    "WA09/15+30": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 9,
+      "minimumDecisionToStationaryHitTicks": 9,
+      "hitPositions": []
+    },
+    "WA09/24+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 30,
+      "minimumDecisionToStationaryHitTicks": 30,
+      "hitPositions": []
+    },
+    "WA09/24+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 15,
+      "minimumDecisionToStationaryHitTicks": 15,
+      "hitPositions": []
+    },
+    "WA09/24+30": {
+      "noDamage": 9,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 0,
+      "minimumDecisionToStationaryHitTicks": 0,
+      "hitPositions": [
+        [
+          800,
+          "platform"
+        ]
+      ]
+    }
+  },
+  "proposal-0": {
+    "WA08/15+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 54,
+      "minimumDecisionToStationaryHitTicks": 54,
+      "hitPositions": []
+    },
+    "WA08/15+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 39,
+      "minimumDecisionToStationaryHitTicks": 39,
+      "hitPositions": []
+    },
+    "WA08/15+30": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 24,
+      "minimumDecisionToStationaryHitTicks": 24,
+      "hitPositions": []
+    },
+    "WA08/24+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 45,
+      "minimumDecisionToStationaryHitTicks": 45,
+      "hitPositions": []
+    },
+    "WA08/24+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 30,
+      "minimumDecisionToStationaryHitTicks": 30,
+      "hitPositions": []
+    },
+    "WA08/24+30": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 15,
+      "minimumDecisionToStationaryHitTicks": 15,
+      "hitPositions": []
+    },
+    "WA09/15+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 45,
+      "minimumDecisionToStationaryHitTicks": 45,
+      "hitPositions": []
+    },
+    "WA09/15+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 30,
+      "minimumDecisionToStationaryHitTicks": 30,
+      "hitPositions": []
+    },
+    "WA09/15+30": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 15,
+      "minimumDecisionToStationaryHitTicks": 15,
+      "hitPositions": []
+    },
+    "WA09/24+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 36,
+      "minimumDecisionToStationaryHitTicks": 36,
+      "hitPositions": []
+    },
+    "WA09/24+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 21,
+      "minimumDecisionToStationaryHitTicks": 21,
+      "hitPositions": []
+    },
+    "WA09/24+30": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 6,
+      "minimumDecisionToStationaryHitTicks": 6,
+      "hitPositions": []
+    }
+  },
+  "proposal-5": {
+    "WA08/15+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 49,
+      "minimumDecisionToStationaryHitTicks": 49,
+      "hitPositions": []
+    },
+    "WA08/15+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 34,
+      "minimumDecisionToStationaryHitTicks": 34,
+      "hitPositions": []
+    },
+    "WA08/15+30": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 19,
+      "minimumDecisionToStationaryHitTicks": 19,
+      "hitPositions": []
+    },
+    "WA08/24+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 40,
+      "minimumDecisionToStationaryHitTicks": 40,
+      "hitPositions": []
+    },
+    "WA08/24+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 25,
+      "minimumDecisionToStationaryHitTicks": 25,
+      "hitPositions": []
+    },
+    "WA08/24+30": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 10,
+      "minimumDecisionToStationaryHitTicks": 10,
+      "hitPositions": []
+    },
+    "WA09/15+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 40,
+      "minimumDecisionToStationaryHitTicks": 40,
+      "hitPositions": []
+    },
+    "WA09/15+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 25,
+      "minimumDecisionToStationaryHitTicks": 25,
+      "hitPositions": []
+    },
+    "WA09/15+30": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 10,
+      "minimumDecisionToStationaryHitTicks": 10,
+      "hitPositions": []
+    },
+    "WA09/24+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 31,
+      "minimumDecisionToStationaryHitTicks": 31,
+      "hitPositions": []
+    },
+    "WA09/24+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 16,
+      "minimumDecisionToStationaryHitTicks": 16,
+      "hitPositions": []
+    },
+    "WA09/24+30": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 1,
+      "minimumDecisionToStationaryHitTicks": 1,
+      "hitPositions": []
+    }
+  },
+  "one-later": {
+    "WA08/15+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 48,
+      "minimumDecisionToStationaryHitTicks": 48,
+      "hitPositions": []
+    },
+    "WA08/15+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 33,
+      "minimumDecisionToStationaryHitTicks": 33,
+      "hitPositions": []
+    },
+    "WA08/15+30": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 18,
+      "minimumDecisionToStationaryHitTicks": 18,
+      "hitPositions": []
+    },
+    "WA08/24+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 39,
+      "minimumDecisionToStationaryHitTicks": 39,
+      "hitPositions": []
+    },
+    "WA08/24+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 24,
+      "minimumDecisionToStationaryHitTicks": 24,
+      "hitPositions": []
+    },
+    "WA08/24+30": {
+      "noDamage": 8,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 9,
+      "minimumDecisionToStationaryHitTicks": 9,
+      "hitPositions": [
+        [
+          400,
+          "floor"
+        ],
+        [
+          560,
+          "floor"
+        ]
+      ]
+    },
+    "WA09/15+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 39,
+      "minimumDecisionToStationaryHitTicks": 39,
+      "hitPositions": []
+    },
+    "WA09/15+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 24,
+      "minimumDecisionToStationaryHitTicks": 24,
+      "hitPositions": []
+    },
+    "WA09/15+30": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 9,
+      "minimumDecisionToStationaryHitTicks": 9,
+      "hitPositions": []
+    },
+    "WA09/24+0": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 30,
+      "minimumDecisionToStationaryHitTicks": 30,
+      "hitPositions": []
+    },
+    "WA09/24+15": {
+      "noDamage": 10,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 15,
+      "minimumDecisionToStationaryHitTicks": 15,
+      "hitPositions": []
+    },
+    "WA09/24+30": {
+      "noDamage": 9,
+      "trials": 10,
+      "minimumFirstInputToStationaryHitTicks": 0,
+      "minimumDecisionToStationaryHitTicks": 0,
+      "hitPositions": [
+        [
+          800,
+          "platform"
+        ]
+      ]
+    }
+  }
+}
