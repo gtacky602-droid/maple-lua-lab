@@ -1,0 +1,412 @@
+[
+  {
+    "source": "canopy-fungus-sheet-poses-v2.json",
+    "sourceHash": "2857fc4912bf0ce79094a915942385f5ed8a8d5d2fd7f6ded129a4a3906bc020",
+    "candidateHash": "af964a99ffda9f9d989ed8a3ef95f476dafac9db2ce73a9a902d445806b07017",
+    "rows": [
+      {
+        "pose": "idle",
+        "profile": "legacy",
+        "method": "overpaint-runs",
+        "existing": 7858,
+        "largest2d": 7840,
+        "overpaint-area": 5736,
+        "overpaint-runs": 5646,
+        "selected": 5646,
+        "differentPixels": 0
+      },
+      {
+        "pose": "idle",
+        "profile": "h48c32",
+        "method": "overpaint-runs",
+        "existing": 4754,
+        "largest2d": 4759,
+        "overpaint-area": 3538,
+        "overpaint-runs": 3536,
+        "selected": 3536,
+        "differentPixels": 0
+      },
+      {
+        "pose": "idle",
+        "profile": "h32c16",
+        "method": "overpaint-runs",
+        "existing": 2020,
+        "largest2d": 2013,
+        "overpaint-area": 1452,
+        "overpaint-runs": 1441,
+        "selected": 1441,
+        "differentPixels": 0
+      },
+      {
+        "pose": "sporeWarning",
+        "profile": "legacy",
+        "method": "overpaint-runs",
+        "existing": 4471,
+        "largest2d": 4469,
+        "overpaint-area": 3343,
+        "overpaint-runs": 3289,
+        "selected": 3289,
+        "differentPixels": 0
+      },
+      {
+        "pose": "sporeWarning",
+        "profile": "h48c32",
+        "method": "overpaint-runs",
+        "existing": 4478,
+        "largest2d": 4469,
+        "overpaint-area": 3340,
+        "overpaint-runs": 3286,
+        "selected": 3286,
+        "differentPixels": 0
+      },
+      {
+        "pose": "sporeWarning",
+        "profile": "h32c16",
+        "method": "overpaint-runs",
+        "existing": 2312,
+        "largest2d": 2295,
+        "overpaint-area": 1639,
+        "overpaint-runs": 1634,
+        "selected": 1634,
+        "differentPixels": 0
+      },
+      {
+        "pose": "sporeRelease",
+        "profile": "legacy",
+        "method": "overpaint-area",
+        "existing": 4744,
+        "largest2d": 4753,
+        "overpaint-area": 3464,
+        "overpaint-runs": 3481,
+        "selected": 3464,
+        "differentPixels": 0
+      },
+      {
+        "pose": "sporeRelease",
+        "profile": "h48c32",
+        "method": "overpaint-area",
+        "existing": 4568,
+        "largest2d": 4567,
+        "overpaint-area": 3371,
+        "overpaint-runs": 3414,
+        "selected": 3371,
+        "differentPixels": 0
+      },
+      {
+        "pose": "sporeRelease",
+        "profile": "h32c16",
+        "method": "overpaint-area",
+        "existing": 2157,
+        "largest2d": 2146,
+        "overpaint-area": 1517,
+        "overpaint-runs": 1520,
+        "selected": 1517,
+        "differentPixels": 0
+      },
+      {
+        "pose": "jump",
+        "profile": "legacy",
+        "method": "overpaint-runs",
+        "existing": 4787,
+        "largest2d": 4782,
+        "overpaint-area": 3585,
+        "overpaint-runs": 3459,
+        "selected": 3459,
+        "differentPixels": 0
+      },
+      {
+        "pose": "jump",
+        "profile": "h48c32",
+        "method": "overpaint-runs",
+        "existing": 4836,
+        "largest2d": 4830,
+        "overpaint-area": 3596,
+        "overpaint-runs": 3549,
+        "selected": 3549,
+        "differentPixels": 0
+      },
+      {
+        "pose": "jump",
+        "profile": "h32c16",
+        "method": "overpaint-runs",
+        "existing": 2392,
+        "largest2d": 2390,
+        "overpaint-area": 1709,
+        "overpaint-runs": 1691,
+        "selected": 1691,
+        "differentPixels": 0
+      },
+      {
+        "pose": "landing",
+        "profile": "legacy",
+        "method": "overpaint-runs",
+        "existing": 5643,
+        "largest2d": 5653,
+        "overpaint-area": 4197,
+        "overpaint-runs": 4151,
+        "selected": 4151,
+        "differentPixels": 0
+      },
+      {
+        "pose": "landing",
+        "profile": "h48c32",
+        "method": "overpaint-runs",
+        "existing": 5097,
+        "largest2d": 5083,
+        "overpaint-area": 3762,
+        "overpaint-runs": 3713,
+        "selected": 3713,
+        "differentPixels": 0
+      },
+      {
+        "pose": "landing",
+        "profile": "h32c16",
+        "method": "overpaint-area",
+        "existing": 2453,
+        "largest2d": 2455,
+        "overpaint-area": 1758,
+        "overpaint-runs": 1771,
+        "selected": 1758,
+        "differentPixels": 0
+      },
+      {
+        "pose": "recover",
+        "profile": "legacy",
+        "method": "overpaint-runs",
+        "existing": 5822,
+        "largest2d": 5836,
+        "overpaint-area": 4263,
+        "overpaint-runs": 4242,
+        "selected": 4242,
+        "differentPixels": 0
+      },
+      {
+        "pose": "recover",
+        "profile": "h48c32",
+        "method": "overpaint-runs",
+        "existing": 5086,
+        "largest2d": 5098,
+        "overpaint-area": 3736,
+        "overpaint-runs": 3728,
+        "selected": 3728,
+        "differentPixels": 0
+      },
+      {
+        "pose": "recover",
+        "profile": "h32c16",
+        "method": "overpaint-area",
+        "existing": 2590,
+        "largest2d": 2577,
+        "overpaint-area": 1842,
+        "overpaint-runs": 1851,
+        "selected": 1842,
+        "differentPixels": 0
+      }
+    ]
+  },
+  {
+    "source": "lantern-chapter-sheet-poses-v1.json",
+    "sourceHash": "fbd829ab7fb4406e281b6c132baf2c090e4b1e98c45430867536d411c8c14157",
+    "candidateHash": "9d80e84c8649774ccc8dd1a118ff3efa9ccd54f494e6a9bcf417e54bd1138ab8",
+    "rows": [
+      {
+        "pose": "idle",
+        "profile": "legacy",
+        "method": "overpaint-runs",
+        "existing": 2117,
+        "largest2d": 2113,
+        "overpaint-area": 1512,
+        "overpaint-runs": 1510,
+        "selected": 1510,
+        "differentPixels": 0
+      },
+      {
+        "pose": "idle",
+        "profile": "h48c32",
+        "method": "overpaint-area",
+        "existing": 1288,
+        "largest2d": 1282,
+        "overpaint-area": 940,
+        "overpaint-runs": 942,
+        "selected": 940,
+        "differentPixels": 0
+      },
+      {
+        "pose": "idle",
+        "profile": "h32c16",
+        "method": "overpaint-runs",
+        "existing": 579,
+        "largest2d": 578,
+        "overpaint-area": 421,
+        "overpaint-runs": 410,
+        "selected": 410,
+        "differentPixels": 0
+      },
+      {
+        "pose": "fold",
+        "profile": "legacy",
+        "method": "overpaint-runs",
+        "existing": 2388,
+        "largest2d": 2359,
+        "overpaint-area": 1689,
+        "overpaint-runs": 1672,
+        "selected": 1672,
+        "differentPixels": 0
+      },
+      {
+        "pose": "fold",
+        "profile": "h48c32",
+        "method": "overpaint-area",
+        "existing": 1512,
+        "largest2d": 1492,
+        "overpaint-area": 1082,
+        "overpaint-runs": 1085,
+        "selected": 1082,
+        "differentPixels": 0
+      },
+      {
+        "pose": "fold",
+        "profile": "h32c16",
+        "method": "overpaint-runs",
+        "existing": 585,
+        "largest2d": 581,
+        "overpaint-area": 433,
+        "overpaint-runs": 418,
+        "selected": 418,
+        "differentPixels": 0
+      },
+      {
+        "pose": "swayLeft",
+        "profile": "legacy",
+        "method": "overpaint-area",
+        "existing": 2131,
+        "largest2d": 2129,
+        "overpaint-area": 1563,
+        "overpaint-runs": 1564,
+        "selected": 1563,
+        "differentPixels": 0
+      },
+      {
+        "pose": "swayLeft",
+        "profile": "h48c32",
+        "method": "overpaint-runs",
+        "existing": 1326,
+        "largest2d": 1329,
+        "overpaint-area": 1004,
+        "overpaint-runs": 994,
+        "selected": 994,
+        "differentPixels": 0
+      },
+      {
+        "pose": "swayLeft",
+        "profile": "h32c16",
+        "method": "overpaint-runs",
+        "existing": 561,
+        "largest2d": 561,
+        "overpaint-area": 432,
+        "overpaint-runs": 428,
+        "selected": 428,
+        "differentPixels": 0
+      },
+      {
+        "pose": "swayRight",
+        "profile": "legacy",
+        "method": "overpaint-area",
+        "existing": 2466,
+        "largest2d": 2456,
+        "overpaint-area": 1811,
+        "overpaint-runs": 1815,
+        "selected": 1811,
+        "differentPixels": 0
+      },
+      {
+        "pose": "swayRight",
+        "profile": "h48c32",
+        "method": "overpaint-runs",
+        "existing": 1482,
+        "largest2d": 1472,
+        "overpaint-area": 1111,
+        "overpaint-runs": 1109,
+        "selected": 1109,
+        "differentPixels": 0
+      },
+      {
+        "pose": "swayRight",
+        "profile": "h32c16",
+        "method": "overpaint-area",
+        "existing": 655,
+        "largest2d": 658,
+        "overpaint-area": 488,
+        "overpaint-runs": 488,
+        "selected": 488,
+        "differentPixels": 0
+      },
+      {
+        "pose": "cracked",
+        "profile": "legacy",
+        "method": "overpaint-runs",
+        "existing": 2429,
+        "largest2d": 2388,
+        "overpaint-area": 1768,
+        "overpaint-runs": 1757,
+        "selected": 1757,
+        "differentPixels": 0
+      },
+      {
+        "pose": "cracked",
+        "profile": "h48c32",
+        "method": "overpaint-runs",
+        "existing": 1445,
+        "largest2d": 1426,
+        "overpaint-area": 1106,
+        "overpaint-runs": 1095,
+        "selected": 1095,
+        "differentPixels": 0
+      },
+      {
+        "pose": "cracked",
+        "profile": "h32c16",
+        "method": "overpaint-runs",
+        "existing": 639,
+        "largest2d": 636,
+        "overpaint-area": 488,
+        "overpaint-runs": 480,
+        "selected": 480,
+        "differentPixels": 0
+      },
+      {
+        "pose": "settled",
+        "profile": "legacy",
+        "method": "overpaint-runs",
+        "existing": 2149,
+        "largest2d": 2126,
+        "overpaint-area": 1636,
+        "overpaint-runs": 1627,
+        "selected": 1627,
+        "differentPixels": 0
+      },
+      {
+        "pose": "settled",
+        "profile": "h48c32",
+        "method": "overpaint-runs",
+        "existing": 1260,
+        "largest2d": 1251,
+        "overpaint-area": 977,
+        "overpaint-runs": 975,
+        "selected": 975,
+        "differentPixels": 0
+      },
+      {
+        "pose": "settled",
+        "profile": "h32c16",
+        "method": "overpaint-runs",
+        "existing": 540,
+        "largest2d": 533,
+        "overpaint-area": 426,
+        "overpaint-runs": 424,
+        "selected": 424,
+        "differentPixels": 0
+      }
+    ]
+  }
+]
