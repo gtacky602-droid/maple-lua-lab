@@ -1,0 +1,147 @@
+{
+  "stage": {
+    "stage": "MAPLE_R495",
+    "loadTier": "high",
+    "sha256": "f1b85f7beb3b6747a285c569f16906acc9d4dcff5afa1d11e424d6a144d9e5a6",
+    "baseStage": "MAPLE_R494",
+    "baseSha256": "39da03352436138da0ac3b2124deef0b9093a2462e0f5a7f1bf88c2d992cc8e6",
+    "sourceCommit": "39d0477223bd5100d85f5bf3c943167945eb7466",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleView"
+    ]
+  },
+  "packagedNativeSoloObserved": false,
+  "GIL": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r495-ingredient-guidance/MAPLE_R495.gil",
+  "containerValid": true,
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinaryAreas": 7,
+    "ordinaryFrames": 175
+  },
+  "originalNativeFrame": {
+    "name": "1500-r454-collect-herb-gate.png",
+    "sha256": "9d5796f36d12a62b9e10a263864642fdab01023ae5657461b58a6c38044624a5",
+    "observed": "魚・香草を採った2/4で港の広場を案内。残るキノコは岩間の狩場。"
+  },
+  "samples": {
+    "matchedLabels": 90,
+    "changedNotices": 66,
+    "orders": 6,
+    "examples": [
+      {
+        "before": {
+          "case": "fish-herb-mushroom-local-herb",
+          "node": "liyue-cliff-planks",
+          "action": "travel",
+          "target": "liyue-harbor",
+          "notice": "目的地「璃月・港の広場」　Vで地図、門のそばで進む",
+          "nearby": null
+        },
+        "after": {
+          "case": "fish-herb-mushroom-local-herb",
+          "node": "liyue-cliff-planks",
+          "action": "objective",
+          "target": "西の低い足場から二段目へ上がる。山の香草のそばでZを押して採集する。",
+          "notice": "西の低い足場から二段目へ上がる。山の香草のそばでZを押して採集する。",
+          "nearby": "Z　山の香草を採集する"
+        }
+      },
+      {
+        "before": {
+          "case": "fish-herb-mushroom-collected-herb",
+          "node": "liyue-cliff-planks",
+          "action": "travel",
+          "target": "liyue-harbor",
+          "notice": "目的地「璃月・港の広場」　Vで地図、門のそばで進む",
+          "nearby": null
+        },
+        "after": {
+          "case": "fish-herb-mushroom-collected-herb",
+          "node": "liyue-cliff-planks",
+          "action": "travel",
+          "target": "liyue-field",
+          "notice": "木陰のキノコを採集する。　目的地「璃月・岩間の狩場」",
+          "nearby": null
+        }
+      },
+      {
+        "before": {
+          "case": "fish-herb-mushroom-collected-mushroom",
+          "node": "liyue-field",
+          "action": "travel",
+          "target": "liyue-harbor",
+          "notice": "目的地「璃月・港の広場」　Vで地図、門のそばで進む",
+          "nearby": "璃月・海辺に出る長橋　｜　必要レベル 24"
+        },
+        "after": {
+          "case": "fish-herb-mushroom-collected-mushroom",
+          "node": "liyue-field",
+          "action": "travel",
+          "target": "liyue-harbor",
+          "notice": "食材がそろった。港で香菱と料理を試作する。　目的地「璃月・港の広場」",
+          "nearby": "璃月・海辺に出る長橋　｜　必要レベル 24"
+        }
+      },
+      {
+        "before": {
+          "case": "fish-herb-mushroom-old-stall",
+          "node": "liyue-harbor",
+          "action": "objective",
+          "target": "香菱「山と海の食材を合わせた料理を作ってみたいの。川魚と香草とキノコ、集めてきてくれる？」",
+          "notice": "香菱「山と海の食材を合わせた料理を作ってみたいの。川魚と香草とキノコ、集めてきてくれる？」",
+          "nearby": "Z　香菱の屋台"
+        },
+        "after": {
+          "case": "fish-herb-mushroom-old-stall",
+          "node": "liyue-harbor",
+          "action": "objective",
+          "target": "港の西側の屋台でZを押し、味を選んで試作する。",
+          "notice": "港の西側の屋台でZを押し、味を選んで試作する。",
+          "nearby": "Z　香菱の屋台"
+        }
+      },
+      {
+        "before": {
+          "case": "fish-herb-mushroom-market",
+          "node": "liyue-harbor",
+          "action": "objective",
+          "target": "香菱「山と海の食材を合わせた料理を作ってみたいの。川魚と香草とキノコ、集めてきてくれる？」",
+          "notice": "香菱「山と海の食材を合わせた料理を作ってみたいの。川魚と香草とキノコ、集めてきてくれる？」",
+          "nearby": "Z　香菱の屋台"
+        },
+        "after": {
+          "case": "fish-herb-mushroom-market",
+          "node": "liyue-harbor",
+          "action": "objective",
+          "target": "市が立った広場の屋台でZを押し、味を選んで試作する。",
+          "notice": "市が立った広場の屋台でZを押し、味を選んで試作する。",
+          "nearby": "Z　香菱の屋台"
+        }
+      }
+    ]
+  },
+  "playthroughs": {
+    "webAndPackagedPassed": {
+      "M01_required_M02_independent": true,
+      "normal_inputs_gather_all_three": true,
+      "caravan_deeper_gate_unchanged": true,
+      "partial_save": true,
+      "flavors_differ_cosmetically_with_same_cost_and_healing": true,
+      "stall_moves_at_market_opening": true,
+      "limit_and_insufficient_funds": true,
+      "healing_after_field_damage_and_full_dead_paused_rejected": true,
+      "one_time_reward": {
+        "xp": 7931,
+        "mora": 180,
+        "free_meals": 1
+      }
+    }
+  },
+  "rawEvidence": {
+    "r494-notices.json": "d734866f638c2f5ed0771c72e23de6ab6e29b52179ce7464e622430660aa98bb",
+    "r495-notices.json": "f710a70d440e49e75f96d3837db94f8c49165ad23bc9bf1bc0c3cafc0f537adb",
+    "container.json": "016d721503c8ec0f1c79cc5547744da8fd7a26bae755df3baf0df576151af694"
+  }
+}
