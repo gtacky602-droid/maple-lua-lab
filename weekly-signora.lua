@@ -547,6 +547,59 @@ return function(C)
    end
   end
  end
+ local function iceEdge(rect,band,active)
+  local left,right=band.lo+3,band.hi-3
+  local y=band.y-7
+  local ink=active and '#3377a7' or '#83bddd'
+  local light=active and '#c6f5ff' or '#b3dbed'
+  for _,side in ipairs({-1,1}) do
+   local x=side<0 and left or right-3
+   rect(x,y-9,3,9,ink)
+   rect(x+(side<0 and 3 or -3),y-6,3,6,light)
+  end
+  local count=math.max(1,math.floor((right-left)/24))
+  for i=1,count do
+   local x=math.floor(left+(right-left)*(i-.5)/count)-3
+   rect(x,y-3,4,3,ink)
+   rect(x+3,y-6,3,active and 6 or 3,light)
+  end
+ end
+ local function windRoute(rect,c)
+  local window=c.t<c.move.windows[1][1] and 1 or
+   c.t>=c.move.windows[1][2] and c.t<c.move.windows[2][1] and 2
+  if not window then return end
+  local origin=window==1 and c.tornadoStart or c.tornadoEnd
+  local goal=window==1 and c.tornadoEnd or c.tornadoStart
+  local dir=goal>origin and 1 or -1
+  local y=c.floor-12
+  for step=1,5 do
+   local x=math.floor(origin+(goal-origin)*step/6)
+   rect(x-6,y,12,2,'#d78b62')
+  end
+  rect(goal-4,y-1,8,4,'#edba85')
+  rect(goal+(dir>0 and -7 or 4),y-3,3,8,'#d78b62')
+ end
+ local function windBody(rect,c)
+  local windows=c.move.windows
+  local x=c.twister or (c.t<windows[1][2] and c.tornadoStart or c.t<windows[2][2] and c.tornadoEnd or c.tornadoStart)
+  local turn=math.floor(c.t/8)%2==0 and -1 or 1
+  if not c.twister then
+   for i=1,3 do
+    local side=i%2==0 and turn or -turn
+    rect(x+side*i*4-8,c.floor-8-i*13,16,3,'#d78b62')
+   end
+   return
+  end
+  for i=1,5 do
+   local width=16+i*11
+   local side=i%2==0 and turn or -turn
+   local left=math.floor(x-width/2)+side*5
+   local y=c.floor-5-i*17
+   rect(left,y,width,6,i%2==0 and '#f9a66a' or '#ec684d')
+   local rim=side>0 and left+width-12 or left
+   rect(rim,y-3,12,3,'#ffcc8a')
+  end
+ end
  function controller.observe(f,s,w,spec,mode,profile)
   local e,c,seal=w.primary,w.cast,w.seal
   local v=f.weeklyBoss
@@ -615,10 +668,14 @@ return function(C)
    end
   end
   if c then
-   for _,warn in ipairs(warnings(c,true)) do local b=warn.shape
+   local bounds=warnings(c,true)
+   for _,warn in ipairs(bounds) do local b=warn.shape
     rect(b.lo,b.y-b.h,b.hi-b.lo,b.h,warn.active and '#ff875c' or '#ffe3a8',warn.active and .38 or .19)
     rect(b.lo+2,b.y-4,b.hi-b.lo-4,3,warn.active and '#ff875c' or '#ffecb1')
    end
+   if c.id=='WS07' then
+    for _,warn in ipairs(bounds) do iceEdge(rect,warn.shape,warn.active) end
+   elseif c.id=='WS14' then windRoute(rect,c) end
    if c.id=='WS04' and c.t>=117 and c.t<147 then text(c.origin+c.dir*205,c.floor-65,'↶ 折り返し','#e9faff') end
    if c.id=='WS05' and c.t<102 then rect(c.dest-38,c.floor-6,76,6,pale[element]) end
    for _,p in ipairs(c.projectiles) do
@@ -627,11 +684,7 @@ return function(C)
     rect(x-math.floor(p.radius/2),y-10,p.radius,6,pale[element])
    end
    if c.id=='WS14' and e.underground then
-    local x=c.twister or (c.t<144 and c.tornadoStart or c.t<264 and c.tornadoEnd or c.tornadoStart)
-    for i=1,5 do
-     local offset=math.sin(c.t*.14+i)*(c.twister and 7 or 26)
-     rect(x-38+offset,c.floor-i*19,76,7,i%2==0 and '#f9a66a' or '#ec684d')
-    end
+    windBody(rect,c)
    end
   end
   if w.stage=='seal' or w.stage=='transform' then
