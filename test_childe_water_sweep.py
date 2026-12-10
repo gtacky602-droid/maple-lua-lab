@@ -10,7 +10,7 @@ from experience import LEVELS
 from test_coop_local import expand_rectangles
 from test_weekly_composed_tiles import instrument,pixels
 
-def fight(C,lua,offset,ctx=None,canvas=None,column=0):
+def fight(C,lua,offset,ctx=None,canvas=None,column=0,compare_hazards=True):
     s=C.new(12);C.action(s,'story_start')
     C.grantExp(s,LEVELS[27]['maple_reference_total_exp_to_reach'],'quest')
     C.enterStoryNode(s,'liyue-harbor');C.enterStoryNode(s,'childe-golden-house-arena')
@@ -20,15 +20,15 @@ def fight(C,lua,offset,ctx=None,canvas=None,column=0):
     empty=lua.table();C.step(s,1/60,empty);c=w.cast
     assert c.id=='WC04' and bool(c.spin)==(abs(offset)<70)
     trace=sha256();minwidth=640;worst=[0,0];hp=[];web={}
-    select=lua.eval("""function(f) local rest={};local tiles=0
+    select=lua.eval("""function(f,hazards) local rest={};local tiles=0
       for _,d in ipairs(f.draws)do if d.source=='childe-idle-source-v1.png' then tiles=tiles+1
-       else rest[#rest+1]=d end end
+       elseif hazards or not (d.color=='#352942' or d.color=='#fa8d72' or d.color=='#ffe5ac' or d.color=='#ed956e' or d.color=='#c1ab91') then rest[#rest+1]=d end end
       return rest,tiles end""")
     for t in range(0,int(c.total)):
         if c.tick<t:C.step(s,1/60,empty)
         assert c.tick==t and w.cast
         f=C.frame(s,'sprite','h64c32')
-        other,tiles=select(f)
+        other,tiles=select(f,compare_hazards)
         trace.update(json.dumps([t,s.actors[1].hp,w.primary.hp,c.origin,c.dir,c.floor,c.spin,native(other)],
                                 sort_keys=True,separators=(',',':')).encode())
         if not hp or hp[-1][1]!=a.hp:hp.append([t,a.hp])
@@ -51,7 +51,7 @@ def fight(C,lua,offset,ctx=None,canvas=None,column=0):
             'semanticTrace':trace.hexdigest(),'hpChanges':hp,'minWidth':minwidth,'worst640':worst,'webPacked':web}
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('gil',type=Path);p.add_argument('staged',type=Path);p.add_argument('out',type=Path);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('gil',type=Path);p.add_argument('staged',type=Path);p.add_argument('out',type=Path);p.add_argument('--changed-hazards',action='store_true');a=p.parse_args()
     report={};canvas=Image.new('RGB',(940,600))
     with tempfile.TemporaryDirectory() as td:
         base=Path(td);(base/'MapleView.lua').write_bytes((a.gil.parent/'work'/a.gil.stem/'work/readback/MapleView.lua').read_bytes())
@@ -60,7 +60,7 @@ if __name__=='__main__':
             for label,path in [('original',base),('candidate',a.staged)]:
                 ctx,lua,tmp=instrument(a.gil.resolve(),path.resolve())
                 img=canvas if idx<3 and (label=='candidate' or idx==0) else None
-                entries.append(fight(ctx.C,lua,offset,ctx,img,0 if label=='original' else idx+1))
+                entries.append(fight(ctx.C,lua,offset,ctx,img,0 if label=='original' else idx+1,not a.changed_hazards))
             assert entries[0]['semanticTrace']==entries[1]['semanticTrace'],offset
             lua,C=runtime();web=fight(C,lua,offset)
             assert web['hpChanges']==entries[1]['hpChanges']
