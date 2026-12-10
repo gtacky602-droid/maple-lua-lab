@@ -15,6 +15,9 @@ export function installFarkaOpeningCue(source, battleSource, viewSource) {
   }
   const forecast = block(battleSource, '  if r.pendingStage and canShift', "  if r.phase=='enter' or r.phase=='phase' then\n   if r.age");
   const fixed = block(battleSource, "  if key=='FK01' and r.slashPreview", "  r.cast,r.phase=c,'cast'");
+  const outline=block(viewSource,' local function slashOutline',' local function cues').replaceAll(',amber,',',E,').replaceAll(',white,',',u,');
+  once('local function ak(e,r,c,v)',outline+'local function ak(e,r,c,v)');
+  once('G.drawShape(e,g,m,false,c.t>=c.lock)','if z.preview then slashOutline(e,g) else G.drawShape(e,g,m,false,c.t>=c.lock) end');
   const draw = block(viewSource, '  if r.slashPreview then', '  f.commands=#f.draws');
   once("local function W(s,r,j)\nr.age=r.age+1\nlocal b=r.boss",
        "local function W(s,r,j)\nr.age=r.age+1\nlocal b=r.boss\n" + forecast.replaceAll('canShift(r)', 'F(r)').replace(/\bspec\b/g,'j'));

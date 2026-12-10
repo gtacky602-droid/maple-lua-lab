@@ -111,12 +111,21 @@ return function(C,G,M)
   end
   return hints[c.key]
  end
+ local function slashOutline(rect,g)
+  local x,y,w,h=g.left,g.top,g.right-g.left,g.bottom-g.top
+  if w<=0 or h<=0 then return end
+  rect(x,y,w,2,amber,.92)
+  rect(x,y,2,h,amber,.92)
+  rect(g.right-2,y,2,h,amber,.92)
+  rect(x,g.bottom-3,w,3,amber,.95)
+  for mark=x+5,g.right-6,18 do rect(mark,g.bottom-8,5,3,white,.95) end
+ end
  local function cues(rect,r,c,v)
   v.areas={}
   for _,z in ipairs(M.cues(r,c)) do
    local g=z.area
    local color=z.high and ink or amber
-   G.drawShape(rect,g,color,false,c.t>=c.lock)
+   if z.preview then slashOutline(rect,g) else G.drawShape(rect,g,color,false,c.t>=c.lock) end
    if z.active then
     if g.kind=='rect' then
      rect(g.left+3,g.top+3,g.right-g.left-6,g.bottom-g.top-6,z.high and wind or fire,.31,true)
@@ -187,7 +196,7 @@ return function(C,G,M)
   if c then cues(painter(f,s.camera),r,c,v) end
   if r.slashPreview then
    local g=M.cues(r,r.slashPreview)[1].area
-   G.drawShape(painter(f,s.camera),g,amber,false,true)
+   slashOutline(painter(f,s.camera),g)
    v.slashPreview={left=g.left,right=g.right,top=g.top,bottom=g.bottom}
    v.hint=hints.FK01
   end
