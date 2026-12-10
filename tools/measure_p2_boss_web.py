@@ -68,6 +68,23 @@ CASES = {
 }
 
 
+class SurveyorFrame(Quiet):
+    """Retain the bounds of the machine sprite the player sees on the Web canvas."""
+
+    def send_json(self, status, result, ranking_cookie=None, *, frame=False):
+        if frame and result.get("weeklyBoss", {}).get("id") == "original-tide-surveyor":
+            tiles = [d for d in result["draws"] if d.get("source") == "tide-surveyor-source-v1.png"]
+            if tiles:
+                bounds = []
+                for d in tiles:
+                    anchor = d.get("anchorX", 0.5)
+                    left = d["x"] - d["w"] * (1 - anchor if d.get("flip") else anchor)
+                    bounds.append((left, left + d["w"]))
+                result["weeklyBoss"] = {**result["weeklyBoss"], "visibleBounds":
+                    [min(left for left, _ in bounds), max(right for _, right in bounds)]}
+        super().send_json(status, result, ranking_cookie, frame=frame)
+
+
 def equip(s, core, lua, owner, items):
     if not items:
         return
@@ -161,6 +178,10 @@ def main():
     p.add_argument("--seed-start", type=int, default=0)
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--inspect", action="store_true")
+    p.add_argument("--surveyor-probe", action="store_true",
+                   help="Move from visible column outlines and clear the controlled actor's mark")
+    p.add_argument("--surveyor-counter", action="store_true",
+                   help="Use ready attacks while standing safely outside the measured column")
     p.add_argument("--proposed-values", type=Path,
                    help="Sol's original proposed-values.json, needed for the separate surveyor experiment")
     p.add_argument(
@@ -187,6 +208,8 @@ def main():
         help="Follow the observed pose and locked ice segment; P2 data stay unchanged",
     )
     args = p.parse_args()
+    if args.surveyor_counter and not args.surveyor_probe:
+        p.error("--surveyor-counter requires --surveyor-probe")
     assert BUILD == "37dd35fd0c45cc352426ae9fc2fd3c92d741308a", (
         "P2 game revision",
         BUILD,
@@ -246,6 +269,56 @@ def main():
     if args.boss=="tide-surveyor":
         fingerprints['model/proposed-values.json'] = hashlib.sha256(proposal_raw).hexdigest()
     script = (Path(__file__).with_name("web_boss_driver.js")).read_text(encoding="utf8")
+    if args.surveyor_probe:
+        if args.boss != "tide-surveyor":
+            p.error("--surveyor-probe requires --boss tide-surveyor")
+        policy = Path(__file__).with_name("p2_surveyor_movement.js").read_text(encoding="utf8")
+        anchor = "  function plan(f, boss, a){"
+        assert script.count(anchor) == 1
+        script = script.replace(anchor, policy + "\n" + anchor)
+        anchor = "    const x = critical?.x ?? b.x ?? boss.x ?? previous?.x;"
+        assert script.count(anchor) == 1
+        script = script.replace(anchor, """
+    const extent = boss.visibleBounds;
+    const x = extent ? (extent[0] + extent[1])/2 : targetX;
+    if (!Number.isFinite(x)) {input={};return;}
+""")
+        anchor = "    const dx = dest - a.x;"
+        assert script.count(anchor) == 1
+        script = script.replace(anchor, """
+    const survey = surveyorMovement(boss,a,dest);
+    dest = survey.goal;
+    if (survey.jump) actions.push("jump");
+    const objective = [boss.move ?? "ready",survey.hint,Math.round(dest)].join("/");
+    if (objective !== lastObjective || survey.jump) {
+      mechanicInputs.push({tick:elapsedTicks,card:boss.move,cardTick:boss.tick,
+        hint:survey.hint,to:dest,from:a.x,y:a.y,actor:a.id,ground:a.ground??null,
+        body:extent,jump:survey.jump,mark:boss.marks?.[String(a.id)] ?? 0});
+      lastObjective = objective;
+    }
+    if (survey.hint !== "attack" && survey.hint !== "cleanse") {
+      input = {left:dest<a.x-12, right:dest>a.x+12, jump:Boolean(survey.hold)};
+      return;
+    }
+""" + anchor)
+        if args.surveyor_counter:
+            marker = '    if (survey.hint !== "attack" && survey.hint !== "cleanse") {'
+            assert script.count(marker) == 1
+            script = script.replace(marker, """
+    const away = Math.abs(targetX-a.x);
+    const winding = survey.hint === "jump-low-pulse";
+    if (!winding && (survey.hint === "wait-outside-column" || survey.hint === "attack")) {
+      const wait = survey.hint === "wait-outside-column";
+      const facing = (targetX-a.x)*a.dir >= -5;
+      input = {attack:facing && away<=125,
+        left:!wait && (dest<a.x-18 || (away<125 && !facing && targetX<a.x)),
+        right:!wait && (dest>a.x+18 || (away<125 && !facing && targetX>a.x))};
+      if ((a.cd?.skill2 ?? 0)<=0 && away<=350 && facing) actions.push("skill2");
+      else if ((a.cd?.skill1 ?? 0)<=0 && away<=160 && facing) actions.push("skill1");
+      else if ((a.cd?.light ?? 0)<=0 && a.id===1 && facing) actions.push("light");
+      return;
+    }
+""" + marker)
     if args.wolf_probe:
         assert args.boss == "andrius" and args.variant == "p2"
         wolf = (
@@ -335,7 +408,7 @@ def main():
     with (
         LabServer(
             ("127.0.0.1", 0),
-            Quiet,
+            SurveyorFrame if args.surveyor_probe else Quiet,
             daily_path=":memory:",
             ranking_path=":memory:",
             p2_trial=args.variant == "p2",

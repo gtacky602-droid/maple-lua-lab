@@ -1,0 +1,184 @@
+{
+  "pairedSeeds": [
+    222497079,
+    174980903,
+    701477353,
+    1468657405,
+    2015681892,
+    641488272,
+    703011062,
+    343830975,
+    1217525817,
+    857693891,
+    795092923,
+    568426711,
+    408036125,
+    517695649,
+    1738164719,
+    1954650419,
+    761033298,
+    590909611,
+    765204607,
+    1790157659,
+    815807859,
+    1372556325,
+    1381408533,
+    1339142299,
+    1457625335,
+    1988581792,
+    1855947529,
+    1356279887,
+    75012547,
+    1610150207
+  ],
+  "comparison": {
+    "regular": {
+      "modelP2": {
+        "original": {
+          "runs": 1000,
+          "win_rate": 0.486,
+          "win_time_mean": 285.44,
+          "timeout_rate": 0.0,
+          "time_mean": 291.5
+        },
+        "currentTiming": {
+          "runs": 1000,
+          "win_rate": 0.67,
+          "win_time_mean": 280.0,
+          "timeout_rate": 0.0,
+          "time_mean": 293.49
+        }
+      },
+      "standard": {
+        "outcomes": {
+          "win": 30
+        },
+        "meanWinSeconds": 5.663,
+        "medianTerminalSeconds": 4.1,
+        "medianBossHpRemaining": 0.0,
+        "openingHp": {
+          "heroHp": 465,
+          "allyHp": 150,
+          "bossHp": 650
+        },
+        "outgoingDamageEventsByActor": {
+          "2": 1558,
+          "1": 17942
+        },
+        "receivedDamageBySkill": {
+          "TS02": 276,
+          "TS03": 126,
+          "TS07": 48,
+          "TS01": 48
+        },
+        "finalHit": {},
+        "gameCommit": "37dd35fd0c45cc352426ae9fc2fd3c92d741308a",
+        "file": "surveyor-standard-regular.jsonl.gz",
+        "sha256": "35a6041a7db510cbc97b8c98fbb25dde3ffa6aecaca646f4f6e9b10843fed4e2"
+      },
+      "p2": {
+        "outcomes": {
+          "loss": 30
+        },
+        "meanWinSeconds": null,
+        "medianTerminalSeconds": 42.0,
+        "medianBossHpRemaining": 224254.0,
+        "openingHp": {
+          "heroHp": 426,
+          "allyHp": 390,
+          "bossHp": 233200
+        },
+        "outgoingDamageEventsByActor": {
+          "2": 204120,
+          "1": 61659
+        },
+        "receivedDamageBySkill": {
+          "TS02": 13710,
+          "TS03": 7800,
+          "TS01": 5250
+        },
+        "finalHit": {
+          "TS02": 30
+        },
+        "gameCommit": "37dd35fd0c45cc352426ae9fc2fd3c92d741308a",
+        "file": "surveyor-p2-regular.jsonl.gz",
+        "sha256": "30de13d2f0a3be910c1e11a073c2690609acfbc9b866ade84d48745fe369082c"
+      }
+    },
+    "expert": {
+      "modelP2": {
+        "original": {
+          "runs": 1000,
+          "win_rate": 1.0,
+          "win_time_mean": 262.22,
+          "timeout_rate": 0.0,
+          "time_mean": 262.22
+        },
+        "currentTiming": {
+          "runs": 1000,
+          "win_rate": 1.0,
+          "win_time_mean": 253.96,
+          "timeout_rate": 0.0,
+          "time_mean": 253.96
+        }
+      },
+      "standard": {
+        "outcomes": {
+          "win": 30
+        },
+        "meanWinSeconds": 5.41,
+        "medianTerminalSeconds": 4.1,
+        "medianBossHpRemaining": 0.0,
+        "openingHp": {
+          "heroHp": 465,
+          "allyHp": 150,
+          "bossHp": 650
+        },
+        "outgoingDamageEventsByActor": {
+          "2": 1483,
+          "1": 18017
+        },
+        "receivedDamageBySkill": {
+          "TS02": 204,
+          "TS03": 108,
+          "TS01": 36,
+          "TS07": 48,
+          "TS08": 40,
+          "TS09": 21
+        },
+        "finalHit": {},
+        "gameCommit": "37dd35fd0c45cc352426ae9fc2fd3c92d741308a",
+        "file": "surveyor-standard-expert.jsonl.gz",
+        "sha256": "1c8064cf75faec15cc4a815ad8b7ab5b40a39966b57de260bd09d2474f0f48c3"
+      },
+      "p2": {
+        "outcomes": {
+          "loss": 30
+        },
+        "meanWinSeconds": null,
+        "medianTerminalSeconds": 42.0,
+        "medianBossHpRemaining": 221830.0,
+        "openingHp": {
+          "heroHp": 426,
+          "allyHp": 390,
+          "bossHp": 233200
+        },
+        "outgoingDamageEventsByActor": {
+          "2": 276840,
+          "1": 64020
+        },
+        "receivedDamageBySkill": {
+          "TS02": 13710,
+          "TS03": 7800,
+          "TS01": 5250
+        },
+        "finalHit": {
+          "TS02": 30
+        },
+        "gameCommit": "37dd35fd0c45cc352426ae9fc2fd3c92d741308a",
+        "file": "surveyor-p2-expert.jsonl.gz",
+        "sha256": "6d34c2042b1d972edbdca9df24cea233d656c5085fab605ddc51ef0e3743cc91"
+      }
+    }
+  }
+}
