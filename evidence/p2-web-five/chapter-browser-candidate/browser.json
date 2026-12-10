@@ -1,0 +1,293 @@
+{
+  "route": [
+    "mond-town",
+    "mond-road",
+    "mond-hill",
+    "mond-watchtower"
+  ],
+  "samples": [
+    {
+      "seconds": 0,
+      "hp": 268,
+      "x": 160,
+      "y": 480,
+      "bossHp": 70000
+    },
+    {
+      "seconds": 10.000000000000048,
+      "hp": 268,
+      "x": 706,
+      "y": 480,
+      "bossHp": 67821
+    },
+    {
+      "seconds": 20.099999999999476,
+      "hp": 268,
+      "x": 727,
+      "y": 480,
+      "bossHp": 64488
+    },
+    {
+      "seconds": 30.099999999998907,
+      "hp": 268,
+      "x": 727,
+      "y": 480,
+      "bossHp": 61095
+    },
+    {
+      "seconds": 40.09999999999834,
+      "hp": 268,
+      "x": 727,
+      "y": 480,
+      "bossHp": 58301
+    },
+    {
+      "seconds": 50.09999999999777,
+      "hp": 268,
+      "x": 727,
+      "y": 480,
+      "bossHp": 54020
+    },
+    {
+      "seconds": 60.09999999999721,
+      "hp": 268,
+      "x": 727,
+      "y": 480,
+      "bossHp": 51639
+    },
+    {
+      "seconds": 70.09999999999664,
+      "hp": 268,
+      "x": 727,
+      "y": 480,
+      "bossHp": 49080
+    },
+    {
+      "seconds": 80.09999999999607,
+      "hp": 268,
+      "x": 727,
+      "y": 480,
+      "bossHp": 44877
+    },
+    {
+      "seconds": 90.0999999999955,
+      "hp": 268,
+      "x": 727,
+      "y": 480,
+      "bossHp": 41940
+    },
+    {
+      "seconds": 100.09999999999494,
+      "hp": 268,
+      "x": 727,
+      "y": 480,
+      "bossHp": 38466
+    },
+    {
+      "seconds": 110.09999999999437,
+      "hp": 268,
+      "x": 727,
+      "y": 480,
+      "bossHp": 35568
+    },
+    {
+      "seconds": 120.09999999999575,
+      "hp": 268,
+      "x": 727,
+      "y": 480,
+      "bossHp": 32354
+    },
+    {
+      "seconds": 130.00000000000364,
+      "hp": 268,
+      "x": 706,
+      "y": 480,
+      "bossHp": 29081
+    },
+    {
+      "seconds": 140.0000000000116,
+      "hp": 268,
+      "x": 706,
+      "y": 480,
+      "bossHp": 26152
+    },
+    {
+      "seconds": 150.00000000001955,
+      "hp": 268,
+      "x": 706,
+      "y": 480,
+      "bossHp": 22974
+    },
+    {
+      "seconds": 160.0000000000275,
+      "hp": 268,
+      "x": 706,
+      "y": 480,
+      "bossHp": 19974
+    },
+    {
+      "seconds": 170.00000000003547,
+      "hp": 268,
+      "x": 706,
+      "y": 480,
+      "bossHp": 17410
+    },
+    {
+      "seconds": 180.00000000004343,
+      "hp": 268,
+      "x": 706,
+      "y": 480,
+      "bossHp": 13522
+    },
+    {
+      "seconds": 190.0000000000514,
+      "hp": 268,
+      "x": 706,
+      "y": 480,
+      "bossHp": 10378
+    },
+    {
+      "seconds": 200.00000000005934,
+      "hp": 268,
+      "x": 706,
+      "y": 480,
+      "bossHp": 7112
+    },
+    {
+      "seconds": 210.0000000000673,
+      "hp": 268,
+      "x": 706,
+      "y": 480,
+      "bossHp": 4077
+    },
+    {
+      "seconds": 220.00000000007526,
+      "hp": 268,
+      "x": 706,
+      "y": 480,
+      "bossHp": 1192
+    }
+  ],
+  "inputs": {
+    "weapon_upgrade:SW01": 4,
+    "right": 1189,
+    "attack": 2327,
+    "story_portal:mond-road": 1,
+    "jump": 8,
+    "story_portal:mond-hill": 1,
+    "left": 1120,
+    "story_portal:mond-watchtower": 1,
+    "skill2": 2200,
+    "skill1": 2200
+  },
+  "done": true,
+  "last": {
+    "node": "mond-watchtower",
+    "x": 727,
+    "y": 480,
+    "hp": 292,
+    "t": 232.70000000007732,
+    "notice": "見張り台が静かになりました。荷馬車の街道から城へ戻れます。"
+  },
+  "entry": {
+    "maxhp": 70000,
+    "name": "街道の大親分",
+    "hp": 70000,
+    "t": 10.200000000000086,
+    "level": 16,
+    "party": [
+      {
+        "atk": 71,
+        "hp": 268,
+        "maxhp": 268
+      },
+      {
+        "atk": 51,
+        "hp": 278,
+        "maxhp": 278
+      }
+    ],
+    "location": "モンド・丘の見張り台（本編試作）"
+  },
+  "result": {
+    "seconds": 222.50000000007725,
+    "returns": 0,
+    "node": "mond-watchtower",
+    "remainingBossHp": null,
+    "quest": {
+      "cycles": 0,
+      "count": 1,
+      "status": "active"
+    },
+    "partyHp": [
+      292,
+      302
+    ],
+    "events": [
+      {
+        "t": 232.33333333341037,
+        "critical": false,
+        "kind": "hit",
+        "target": 1,
+        "actor": 2,
+        "skill": "normal",
+        "seq": 1997,
+        "value": 46,
+        "reaction": false,
+        "element": "physical"
+      },
+      {
+        "t": 232.50000000007716,
+        "critical": false,
+        "kind": "hit",
+        "target": 1,
+        "actor": 1,
+        "skill": "normal",
+        "seq": 1998,
+        "value": 74,
+        "reaction": false,
+        "element": "physical"
+      },
+      {
+        "seq": 1999,
+        "kind": "cast:normal",
+        "target": 0,
+        "actor": 1,
+        "value": 1,
+        "t": 232.50000000007716
+      },
+      {
+        "t": 232.60000000007724,
+        "critical": false,
+        "kind": "hit",
+        "target": 1,
+        "actor": 1,
+        "skill": "skill2",
+        "seq": 2000,
+        "value": 57,
+        "reaction": false,
+        "element": "anemo"
+      },
+      {
+        "t": 232.6333333334106,
+        "critical": false,
+        "kind": "hit",
+        "target": 1,
+        "actor": 1,
+        "skill": "normal",
+        "seq": 2001,
+        "value": 42,
+        "reaction": false,
+        "element": "physical"
+      },
+      {
+        "seq": 2002,
+        "kind": "kill",
+        "target": 1,
+        "actor": 1,
+        "value": 10,
+        "t": 232.6333333334106
+      }
+    ]
+  }
+}

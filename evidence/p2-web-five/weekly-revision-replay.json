@@ -1,0 +1,638 @@
+{
+  "originalRun": "beta-v1-9f4ba84e6978-seed20261210-r1000",
+  "currentSourceSha256": {
+    "weekly-boss-spawns.json": "43ceb8d674999139caa613f143f6d666b2d16d26dcfe55cd7fd3698b551fc8e2",
+    "stygian-matches.json": "3780f7dad04a26ed37f5a9704182752d841b2daad61a3c72a2f1f1d64bd3dc9e"
+  },
+  "weekly": [
+    {
+      "id": "boss-29010101",
+      "name": "空を裂く魔龍・トワリン",
+      "level": 20,
+      "hasP2": true
+    },
+    {
+      "id": "boss-29020101",
+      "name": "北風の王狼・アンドリアス",
+      "level": 24,
+      "hasP2": true
+    },
+    {
+      "id": "original-tide-surveyor",
+      "name": "測潮機関士",
+      "level": 30,
+      "hasP2": true
+    },
+    {
+      "id": "original-twin-shuttle-loom",
+      "name": "双杼織機",
+      "level": 34,
+      "hasP2": true
+    },
+    {
+      "id": "boss-29030101",
+      "name": "「公子」",
+      "level": 28,
+      "hasP2": true
+    },
+    {
+      "id": "boss-29040101",
+      "name": "若陀龍王",
+      "level": 32,
+      "hasP2": true
+    },
+    {
+      "id": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "hasP2": true
+    },
+    {
+      "id": "boss-29060201",
+      "name": "禍津御建鳴神命",
+      "level": 48,
+      "hasP2": true
+    },
+    {
+      "id": "boss-29070101",
+      "name": "正機の神",
+      "level": 64,
+      "hasP2": true
+    },
+    {
+      "id": "boss-29080101",
+      "name": "アペプのオアシス守護者",
+      "level": 68,
+      "hasP2": true
+    },
+    {
+      "id": "boss-29090101",
+      "name": "呑星の鯨",
+      "level": 84,
+      "hasP2": false
+    },
+    {
+      "id": "boss-29091001",
+      "name": "召使",
+      "level": 88,
+      "hasP2": false
+    },
+    {
+      "id": "boss-29091101",
+      "name": "蝕まれし源焔の主",
+      "level": 104,
+      "hasP2": false
+    },
+    {
+      "id": "boss-29122000",
+      "name": "扉に通ずる対局",
+      "level": 112,
+      "hasP2": false
+    },
+    {
+      "id": "boss-29130201",
+      "name": "「博士」・偽月の異端者",
+      "level": 132,
+      "hasP2": false
+    },
+    {
+      "id": "boss-29150101",
+      "name": "ドットーレ・左道の真諦者",
+      "level": 144,
+      "hasP2": false
+    }
+  ],
+  "stygianModes": [
+    {
+      "id": "beidou:normal",
+      "name": "北斗・反撃読み合い",
+      "level": 30,
+      "hasP2": true
+    },
+    {
+      "id": "beidou:hard",
+      "name": "北斗・反撃読み合い",
+      "level": 58,
+      "hasP2": true
+    },
+    {
+      "id": "beidou:master",
+      "name": "北斗・反撃読み合い",
+      "level": 103,
+      "hasP2": false
+    },
+    {
+      "id": "beidou:extreme",
+      "name": "北斗・反撃読み合い",
+      "level": 165,
+      "hasP2": false
+    },
+    {
+      "id": "capitano:normal",
+      "name": "隊長・凍天の演武",
+      "level": 144,
+      "hasP2": false
+    },
+    {
+      "id": "capitano:hard",
+      "name": "隊長・凍天の演武",
+      "level": 159,
+      "hasP2": false
+    },
+    {
+      "id": "capitano:master",
+      "name": "隊長・凍天の演武",
+      "level": 176,
+      "hasP2": false
+    },
+    {
+      "id": "capitano:extreme",
+      "name": "隊長・凍天の演武",
+      "level": 195,
+      "hasP2": false
+    },
+    {
+      "id": "xbalanque:normal",
+      "name": "シュバランケ・烈日の手合わせ",
+      "level": 112,
+      "hasP2": false
+    },
+    {
+      "id": "xbalanque:hard",
+      "name": "シュバランケ・烈日の手合わせ",
+      "level": 138,
+      "hasP2": false
+    },
+    {
+      "id": "xbalanque:master",
+      "name": "シュバランケ・烈日の手合わせ",
+      "level": 163,
+      "hasP2": false
+    },
+    {
+      "id": "xbalanque:extreme",
+      "name": "シュバランケ・烈日の手合わせ",
+      "level": 188,
+      "hasP2": false
+    },
+    {
+      "id": "rerir:normal",
+      "name": "レリル・霧と月の狩場",
+      "level": 124,
+      "hasP2": false
+    },
+    {
+      "id": "rerir:hard",
+      "name": "レリル・霧と月の狩場",
+      "level": 150,
+      "hasP2": false
+    },
+    {
+      "id": "rerir:master",
+      "name": "レリル・霧と月の狩場",
+      "level": 175,
+      "hasP2": false
+    },
+    {
+      "id": "rerir:extreme",
+      "name": "レリル・霧と月の狩場",
+      "level": 193,
+      "hasP2": false
+    },
+    {
+      "id": "ronova:normal",
+      "name": "死の執政・ロノヴァ",
+      "level": 164,
+      "hasP2": false
+    },
+    {
+      "id": "ronova:hard",
+      "name": "死の執政・ロノヴァ",
+      "level": 179,
+      "hasP2": false
+    },
+    {
+      "id": "ronova:master",
+      "name": "死の執政・ロノヴァ",
+      "level": 192,
+      "hasP2": false
+    },
+    {
+      "id": "ronova:extreme",
+      "name": "死の執政・ロノヴァ",
+      "level": 200,
+      "hasP2": false
+    },
+    {
+      "id": "wanderer:normal",
+      "name": "放浪者・空中決闘",
+      "level": 66,
+      "hasP2": true
+    },
+    {
+      "id": "wanderer:hard",
+      "name": "放浪者・空中決闘",
+      "level": 92,
+      "hasP2": false
+    },
+    {
+      "id": "wanderer:master",
+      "name": "放浪者・空中決闘",
+      "level": 121,
+      "hasP2": false
+    },
+    {
+      "id": "wanderer:extreme",
+      "name": "放浪者・空中決闘",
+      "level": 157,
+      "hasP2": false
+    },
+    {
+      "id": "farka:normal",
+      "name": "ファルカ・二刀の鍛錬",
+      "level": 12,
+      "hasP2": true
+    },
+    {
+      "id": "farka:hard",
+      "name": "ファルカ・二刀の鍛錬",
+      "level": 42,
+      "hasP2": true
+    },
+    {
+      "id": "farka:master",
+      "name": "ファルカ・二刀の鍛錬",
+      "level": 89,
+      "hasP2": false
+    },
+    {
+      "id": "farka:extreme",
+      "name": "ファルカ・二刀の鍛錬",
+      "level": 152,
+      "hasP2": false
+    }
+  ],
+  "changedBoss": "original-tide-surveyor",
+  "replayed": [
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|beginner|behind|solo",
+      "skill": "beginner",
+      "gear": "behind",
+      "party": "solo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "timeout_rate": 0.0,
+        "time_mean": 75.29
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "timeout_rate": 0.0,
+        "time_mean": 93.53
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|beginner|behind|duo",
+      "skill": "beginner",
+      "gear": "behind",
+      "party": "duo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "timeout_rate": 0.0,
+        "time_mean": 140.37
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "timeout_rate": 0.0,
+        "time_mean": 170.54
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|beginner|standard|solo",
+      "skill": "beginner",
+      "gear": "standard",
+      "party": "solo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "timeout_rate": 0.0,
+        "time_mean": 84.25
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "timeout_rate": 0.0,
+        "time_mean": 104.64
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|beginner|standard|duo",
+      "skill": "beginner",
+      "gear": "standard",
+      "party": "duo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "timeout_rate": 0.0,
+        "time_mean": 145.72
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "timeout_rate": 0.0,
+        "time_mean": 176.61
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|beginner|ahead|solo",
+      "skill": "beginner",
+      "gear": "ahead",
+      "party": "solo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "timeout_rate": 0.0,
+        "time_mean": 100.64
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 0.002,
+        "win_time_mean": 247.64,
+        "timeout_rate": 0.0,
+        "time_mean": 125.19
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|beginner|ahead|duo",
+      "skill": "beginner",
+      "gear": "ahead",
+      "party": "duo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 0.018,
+        "win_time_mean": 176.73,
+        "timeout_rate": 0.0,
+        "time_mean": 163.96
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 0.162,
+        "win_time_mean": 186.45,
+        "timeout_rate": 0.0,
+        "time_mean": 191.67
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|average|behind|solo",
+      "skill": "average",
+      "gear": "behind",
+      "party": "solo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 0.002,
+        "win_time_mean": 559.27,
+        "timeout_rate": 0.0,
+        "time_mean": 237.97
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 0.004,
+        "win_time_mean": 552.54,
+        "timeout_rate": 0.0,
+        "time_mean": 266.91
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|average|behind|duo",
+      "skill": "average",
+      "gear": "behind",
+      "party": "duo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 0.16,
+        "win_time_mean": 337.4,
+        "timeout_rate": 0.001,
+        "time_mean": 311.55
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 0.296,
+        "win_time_mean": 329.62,
+        "timeout_rate": 0.001,
+        "time_mean": 333.71
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|average|standard|solo",
+      "skill": "average",
+      "gear": "standard",
+      "party": "solo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 0.032,
+        "win_time_mean": 437.32,
+        "timeout_rate": 0.0,
+        "time_mean": 261.43
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 0.107,
+        "win_time_mean": 432.24,
+        "timeout_rate": 0.0,
+        "time_mean": 293.33
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|average|standard|duo",
+      "skill": "average",
+      "gear": "standard",
+      "party": "duo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 0.486,
+        "win_time_mean": 285.44,
+        "timeout_rate": 0.0,
+        "time_mean": 291.5
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 0.67,
+        "win_time_mean": 280.0,
+        "timeout_rate": 0.0,
+        "time_mean": 293.49
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|average|ahead|solo",
+      "skill": "average",
+      "gear": "ahead",
+      "party": "solo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 0.922,
+        "win_time_mean": 197.16,
+        "timeout_rate": 0.0,
+        "time_mean": 194.91
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 0.965,
+        "win_time_mean": 195.48,
+        "timeout_rate": 0.0,
+        "time_mean": 194.33
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|average|ahead|duo",
+      "skill": "average",
+      "gear": "ahead",
+      "party": "duo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 0.993,
+        "win_time_mean": 145.73,
+        "timeout_rate": 0.0,
+        "time_mean": 146.56
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 0.999,
+        "win_time_mean": 144.62,
+        "timeout_rate": 0.0,
+        "time_mean": 144.69
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|skilled|behind|solo",
+      "skill": "skilled",
+      "gear": "behind",
+      "party": "solo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 0.889,
+        "win_time_mean": 507.67,
+        "timeout_rate": 0.0,
+        "time_mean": 497.89
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 0.926,
+        "win_time_mean": 498.75,
+        "timeout_rate": 0.0,
+        "time_mean": 492.48
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|skilled|behind|duo",
+      "skill": "skilled",
+      "gear": "behind",
+      "party": "duo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 0.994,
+        "win_time_mean": 313.73,
+        "timeout_rate": 0.001,
+        "time_mean": 314.05
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 0.999,
+        "win_time_mean": 299.41,
+        "timeout_rate": 0.001,
+        "time_mean": 299.71
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|skilled|standard|solo",
+      "skill": "skilled",
+      "gear": "standard",
+      "party": "solo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 0.984,
+        "win_time_mean": 398.28,
+        "timeout_rate": 0.0,
+        "time_mean": 397.23
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 0.992,
+        "win_time_mean": 390.18,
+        "timeout_rate": 0.0,
+        "time_mean": 389.71
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|skilled|standard|duo",
+      "skill": "skilled",
+      "gear": "standard",
+      "party": "duo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 1.0,
+        "win_time_mean": 262.22,
+        "timeout_rate": 0.0,
+        "time_mean": 262.22
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 1.0,
+        "win_time_mean": 253.96,
+        "timeout_rate": 0.0,
+        "time_mean": 253.96
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|skilled|ahead|solo",
+      "skill": "skilled",
+      "gear": "ahead",
+      "party": "solo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 1.0,
+        "win_time_mean": 186.81,
+        "timeout_rate": 0.0,
+        "time_mean": 186.81
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 1.0,
+        "win_time_mean": 180.05,
+        "timeout_rate": 0.0,
+        "time_mean": 180.05
+      }
+    },
+    {
+      "id": "boss|P2|weekly|original-tide-surveyor|skilled|ahead|duo",
+      "skill": "skilled",
+      "gear": "ahead",
+      "party": "duo",
+      "original": {
+        "runs": 1000,
+        "win_rate": 1.0,
+        "win_time_mean": 139.81,
+        "timeout_rate": 0.0,
+        "time_mean": 139.81
+      },
+      "updated": {
+        "runs": 1000,
+        "win_rate": 1.0,
+        "win_time_mean": 136.86,
+        "timeout_rate": 0.0,
+        "time_mean": 136.86
+      }
+    }
+  ]
+}

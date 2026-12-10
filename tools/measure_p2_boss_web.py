@@ -1,4 +1,4 @@
-"""Measure two Sol P2 conditions with real Chrome requests to an isolated Web lab."""
+"""Measure Sol P2 conditions with real Chrome requests to an isolated Web lab."""
 
 import argparse
 import gzip
@@ -57,6 +57,13 @@ CASES = {
             "standard": [[1801, 6018], [399, 1711], 1250],
             "p2": [[570, 992], [235, 730], 500100],
         },
+    },
+    "tide-surveyor": {
+        "boss": "original-tide-surveyor", "level": 30, "ally": "beidou", "mode": "story",
+        "gear": "standard", "weapon": "SW02", "weaponQuest": "liyue-market-delivery",
+        "upgrades": 5, "allyUpgrades": 0, "limit": 600, "heroItems": (50, 3, 4, 2),
+        "allyItems": None,
+        "expected": {"standard":[[138,465],[3,150],650], "p2":[[153,426],[93,390],233200]},
     },
 }
 
@@ -154,6 +161,8 @@ def main():
     p.add_argument("--seed-start", type=int, default=0)
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--inspect", action="store_true")
+    p.add_argument("--proposed-values", type=Path,
+                   help="Sol's original proposed-values.json, needed for the separate surveyor experiment")
     p.add_argument(
         "--yield-file",
         type=Path,
@@ -183,6 +192,22 @@ def main():
         BUILD,
     )
     case = deepcopy(CASES[args.boss])
+    if args.boss == "tide-surveyor":
+        if args.proposed_values is None:
+            p.error("--boss tide-surveyor requires --proposed-values")
+        import p2_web_trial
+        proposal_raw = args.proposed_values.read_bytes()
+        proposed = json.loads(proposal_raw)
+        assert proposed['evidence_run_id'] == 'beta-v1-9f4ba84e6978-seed20261210-r1000'
+        surveyor, = (r for r in proposed['weekly_bosses'] if r['id']==case['boss'])
+        five_site_proposals = p2_web_trial.read_proposals
+
+        def surveyor_trial(root):
+            rows = five_site_proposals(root)
+            rows["weekly"] = surveyor
+            return rows
+
+        p2_web_trial.read_proposals = surveyor_trial
     if args.diagnostic_hp is not None:
         assert (
             args.variant == "p2"
@@ -218,6 +243,8 @@ def main():
         name: hashlib.sha256((args.game_root / name).read_bytes()).hexdigest()
         for name in sources
     }
+    if args.boss=="tide-surveyor":
+        fingerprints['model/proposed-values.json'] = hashlib.sha256(proposal_raw).hexdigest()
     script = (Path(__file__).with_name("web_boss_driver.js")).read_text(encoding="utf8")
     if args.wolf_probe:
         assert args.boss == "andrius" and args.variant == "p2"
