@@ -1,0 +1,11 @@
+﻿boss,controller,name,level,hp,damageScale,perHitCap,measured,decided,attempts,wins,losses,gameTimeout,observationCensored,unresolved,policyCoverage
+boss-29010101,dvalin,空を裂く魔龍・トワリン,20,148900,3.0,149,18,18,18,0,18,0,0,0,crystal location and jump; no explicit claw/guard or on-step controller
+boss-29020101,andrius,北風の王狼・アンドリアス,24,145700,3.4,166,18,18,76,0,76,0,0,0,generic aim and jump; no dedicated high-platform or P2 ice-pattern input
+original-tide-surveyor,surveyor,測潮機関士,30,233200,2.94,191,18,18,76,0,76,0,0,0,base fallback position; no dedicated stripe or cleanse-pad input
+original-twin-shuttle-loom,loom,双杼織機,34,253600,2.58,208,18,13,18,11,2,0,5,0,"targets live shuttles, then the exposed core"
+boss-29030101,childe,「公子」,28,230700,6.19,183,18,18,18,0,18,0,0,0,generic dodge and attack; no dedicated mark-clearing or sequence navigation
+boss-29040101,azhdaha,若陀龍王,32,274200,8.58,199,18,18,18,0,18,0,0,0,generic movement and attack; no explicit elemental-phase route
+boss-29050101,signora,淑女,44,437400,8.92,256,18,18,18,0,18,0,0,0,collects and spends visible moths on the cocoon; no dedicated temperature rotation
+boss-29060201,raiden,禍津御建鳴神命,48,469900,10.1,275,18,18,18,0,18,0,0,0,generic movement and attack; no complete multi-arm or shield sequence
+boss-29070101,shouki,正機の神,64,576500,13.8,365,18,18,18,0,18,0,0,0,interact/confirm for visible aim flags; no complete energy-block/floor routing
+boss-29080101,apep,アペプのオアシス守護者,68,691200,14.0,393,18,18,18,0,18,0,0,0,prioritizes unguarded defense units and visible shelter domes

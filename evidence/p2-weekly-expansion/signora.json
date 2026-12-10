@@ -1,0 +1,400 @@
+{
+  "boss": {
+    "boss": "boss-29050101",
+    "controller": "signora",
+    "name": "淑女",
+    "level": 44,
+    "hp": 437400,
+    "damageScale": 8.92,
+    "perHitCap": 256,
+    "measured": 18,
+    "decided": 18,
+    "attempts": 18,
+    "wins": 0,
+    "losses": 18,
+    "gameTimeout": 0,
+    "observationCensored": 0,
+    "unresolved": 0,
+    "policyCoverage": "collects and spends visible moths on the cocoon; no dedicated temperature rotation"
+  },
+  "cells": [
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "novice",
+      "gear": "behind",
+      "party": "solo",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "WS04": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "novice",
+      "gear": "behind",
+      "party": "companion",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "WS02": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "novice",
+      "gear": "standard",
+      "party": "solo",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "WS04": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "novice",
+      "gear": "standard",
+      "party": "companion",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "WS02": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "novice",
+      "gear": "ahead",
+      "party": "solo",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "WS06": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "novice",
+      "gear": "ahead",
+      "party": "companion",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "WS02": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "regular",
+      "gear": "behind",
+      "party": "solo",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "floor:cryo": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "regular",
+      "gear": "behind",
+      "party": "companion",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "WS06": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "regular",
+      "gear": "standard",
+      "party": "solo",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "WS04": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "regular",
+      "gear": "standard",
+      "party": "companion",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "WS06": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "regular",
+      "gear": "ahead",
+      "party": "solo",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "WS04": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "regular",
+      "gear": "ahead",
+      "party": "companion",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "WS06": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "expert",
+      "gear": "behind",
+      "party": "solo",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "floor:cryo": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "expert",
+      "gear": "behind",
+      "party": "companion",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "WS04": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "expert",
+      "gear": "standard",
+      "party": "solo",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "WS05": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "expert",
+      "gear": "standard",
+      "party": "companion",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "temperature:cryo": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "expert",
+      "gear": "ahead",
+      "party": "solo",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "WS04": 1
+      },
+      "unknownDeaths": 0
+    },
+    {
+      "boss": "boss-29050101",
+      "name": "淑女",
+      "level": 44,
+      "controller": "signora",
+      "skill": "expert",
+      "gear": "ahead",
+      "party": "companion",
+      "sourcePolicy": "weekly-default",
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeout": 0,
+      "observationCensored": 0,
+      "unresolved": 0,
+      "meanWinSeconds": null,
+      "deathCauses": {
+        "WS06": 1
+      },
+      "unknownDeaths": 0
+    }
+  ]
+}

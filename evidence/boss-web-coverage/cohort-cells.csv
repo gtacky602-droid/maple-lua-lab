@@ -1409,12 +1409,172 @@ surveyor-counter,p2,original-tide-surveyor,weekly,expert,standard,companion,"[""
 surveyor-counter,p2,original-tide-surveyor,weekly,regular,standard,companion,"[""beidou""]","[""C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\counter-surveyor-p2-regular.jsonl.gz""]",3,3,0,0,0,0,528.0,{},0
 surveyor-cue,p2,original-tide-surveyor,weekly,expert,standard,companion,"[""beidou""]","[""C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\cue-surveyor-p2-expert.jsonl.gz""]",3,0,3,0,0,0,,"{""TS02"": 3}",0
 surveyor-cue,p2,original-tide-surveyor,weekly,regular,standard,companion,"[""beidou""]","[""C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\cue-surveyor-p2-regular.jsonl.gz""]",3,0,3,0,0,0,,"{""TS03"": 3}",0
-surveyor-holdout,p2,original-tide-surveyor,weekly,expert,standard,companion,"[""beidou""]","[""C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\holdout-surveyor-p2-expert.jsonl.gz""]",5,5,0,0,0,0,399.24,{},0
-surveyor-holdout,p2,original-tide-surveyor,weekly,regular,standard,companion,"[""beidou""]","[""C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\holdout-surveyor-p2-regular.jsonl.gz""]",3,3,0,0,0,0,545.967,{},0
+surveyor-holdout,p2,original-tide-surveyor,weekly,expert,standard,companion,"[""beidou""]","[""C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\holdout-surveyor-p2-expert.jsonl.gz""]",12,12,0,0,0,0,399.342,{},0
+surveyor-holdout,p2,original-tide-surveyor,weekly,regular,standard,companion,"[""beidou""]","[""C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\holdout-surveyor-p2-regular.jsonl.gz""]",12,12,0,0,0,0,528.958,{},0
+surveyor-hp137,p2,original-tide-surveyor,weekly,expert,standard,companion,"[""beidou""]","[""C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\hp137-surveyor-p2-expert.jsonl.gz""]",5,5,0,0,0,0,232.24,{},0
+surveyor-hp137,p2,original-tide-surveyor,weekly,regular,standard,companion,"[""beidou""]","[""C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\hp137-surveyor-p2-regular.jsonl.gz""]",3,3,0,0,0,0,327.733,{},0
 surveyor-located,p2,original-tide-surveyor,weekly,expert,standard,companion,"[""beidou""]","[""C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\located-surveyor-p2-expert.jsonl.gz""]",2,0,2,0,0,0,,"{""TS03"": 2}",0
 surveyor-located,p2,original-tide-surveyor,weekly,regular,standard,companion,"[""beidou""]","[""C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\located-surveyor-p2-regular.jsonl.gz""]",2,0,2,0,0,0,,"{""TS01"": 2}",0
 surveyor-locked,p2,original-tide-surveyor,weekly,expert,standard,companion,"[""beidou""]","[""C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\locked-surveyor-p2-expert.jsonl.gz""]",3,0,0,0,3,0,,{},0
 surveyor-locked,p2,original-tide-surveyor,weekly,regular,standard,companion,"[""beidou""]","[""C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\locked-surveyor-p2-regular.jsonl.gz""]",3,0,0,0,3,0,,{},0
+weekly-default,p2,boss-29010101,weekly,expert,ahead,companion,"[""beidou""]","[""boss-29010101/expert-ahead-beidou.json.gz""]",1,0,1,0,0,0,,"{""WD05"": 1}",0
+weekly-default,p2,boss-29010101,weekly,expert,ahead,solo,"[""solo""]","[""boss-29010101/expert-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WD05"": 1}",0
+weekly-default,p2,boss-29010101,weekly,expert,behind,companion,"[""beidou""]","[""boss-29010101/expert-behind-beidou.json.gz""]",1,0,1,0,0,0,,"{""WD05"": 1}",0
+weekly-default,p2,boss-29010101,weekly,expert,behind,solo,"[""solo""]","[""boss-29010101/expert-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WD05"": 1}",0
+weekly-default,p2,boss-29010101,weekly,expert,standard,companion,"[""beidou""]","[""boss-29010101/expert-standard-beidou.json.gz""]",1,0,1,0,0,0,,"{""WD05"": 1}",0
+weekly-default,p2,boss-29010101,weekly,expert,standard,solo,"[""solo""]","[""boss-29010101/expert-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WD05"": 1}",0
+weekly-default,p2,boss-29010101,weekly,novice,ahead,companion,"[""beidou""]","[""boss-29010101/novice-ahead-beidou.json.gz""]",1,0,1,0,0,0,,"{""WD02"": 1}",0
+weekly-default,p2,boss-29010101,weekly,novice,ahead,solo,"[""solo""]","[""boss-29010101/novice-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WD05"": 1}",0
+weekly-default,p2,boss-29010101,weekly,novice,behind,companion,"[""beidou""]","[""boss-29010101/novice-behind-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29010101,weekly,novice,behind,solo,"[""solo""]","[""boss-29010101/novice-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WD05"": 1}",0
+weekly-default,p2,boss-29010101,weekly,novice,standard,companion,"[""beidou""]","[""boss-29010101/novice-standard-beidou.json.gz""]",1,0,1,0,0,0,,"{""WD06"": 1}",0
+weekly-default,p2,boss-29010101,weekly,novice,standard,solo,"[""solo""]","[""boss-29010101/novice-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WD05"": 1}",0
+weekly-default,p2,boss-29010101,weekly,regular,ahead,companion,"[""beidou""]","[""boss-29010101/regular-ahead-beidou.json.gz""]",1,0,1,0,0,0,,"{""WD05"": 1}",0
+weekly-default,p2,boss-29010101,weekly,regular,ahead,solo,"[""solo""]","[""boss-29010101/regular-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WD05"": 1}",0
+weekly-default,p2,boss-29010101,weekly,regular,behind,companion,"[""beidou""]","[""boss-29010101/regular-behind-beidou.json.gz""]",1,0,1,0,0,0,,"{""WD05"": 1}",0
+weekly-default,p2,boss-29010101,weekly,regular,behind,solo,"[""solo""]","[""boss-29010101/regular-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WD02"": 1}",0
+weekly-default,p2,boss-29010101,weekly,regular,standard,companion,"[""beidou""]","[""boss-29010101/regular-standard-beidou.json.gz""]",1,0,1,0,0,0,,"{""WD05"": 1}",0
+weekly-default,p2,boss-29010101,weekly,regular,standard,solo,"[""solo""]","[""boss-29010101/regular-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WD02"": 1}",0
+weekly-default,p2,boss-29020101,weekly,expert,ahead,companion,"[""beidou""]","[""boss-29020101/expert-ahead-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29020101,weekly,expert,ahead,solo,"[""solo""]","[""boss-29020101/expert-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WA04"": 1}",0
+weekly-default,p2,boss-29020101,weekly,expert,behind,companion,"[""beidou""]","[""boss-29020101/expert-behind-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29020101,weekly,expert,behind,solo,"[""solo""]","[""boss-29020101/expert-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WA03"": 1}",0
+weekly-default,p2,boss-29020101,weekly,expert,standard,solo,"[""solo""]","[""boss-29020101/expert-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WA03"": 1}",0
+weekly-default,p2,boss-29020101,weekly,novice,ahead,companion,"[""beidou""]","[""boss-29020101/novice-ahead-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29020101,weekly,novice,ahead,solo,"[""solo""]","[""boss-29020101/novice-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WA02"": 1}",0
+weekly-default,p2,boss-29020101,weekly,novice,behind,companion,"[""beidou""]","[""boss-29020101/novice-behind-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29020101,weekly,novice,behind,solo,"[""solo""]","[""boss-29020101/novice-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WA01"": 1}",0
+weekly-default,p2,boss-29020101,weekly,novice,standard,companion,"[""beidou""]","[""boss-29020101/novice-standard-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29020101,weekly,novice,standard,solo,"[""solo""]","[""boss-29020101/novice-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WA01"": 1}",0
+weekly-default,p2,boss-29020101,weekly,regular,ahead,companion,"[""beidou""]","[""boss-29020101/regular-ahead-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29020101,weekly,regular,ahead,solo,"[""solo""]","[""boss-29020101/regular-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WA04"": 1}",0
+weekly-default,p2,boss-29020101,weekly,regular,behind,companion,"[""beidou""]","[""boss-29020101/regular-behind-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29020101,weekly,regular,behind,solo,"[""solo""]","[""boss-29020101/regular-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WA03"": 1}",0
+weekly-default,p2,boss-29020101,weekly,regular,standard,solo,"[""solo""]","[""boss-29020101/regular-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WA03"": 1}",0
+weekly-default,p2,boss-29030101,weekly,expert,ahead,companion,"[""beidou""]","[""boss-29030101/expert-ahead-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29030101,weekly,expert,ahead,solo,"[""solo""]","[""boss-29030101/expert-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WC02"": 1}",0
+weekly-default,p2,boss-29030101,weekly,expert,behind,companion,"[""beidou""]","[""boss-29030101/expert-behind-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29030101,weekly,expert,behind,solo,"[""solo""]","[""boss-29030101/expert-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WC03"": 1}",0
+weekly-default,p2,boss-29030101,weekly,expert,standard,companion,"[""beidou""]","[""boss-29030101/expert-standard-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29030101,weekly,expert,standard,solo,"[""solo""]","[""boss-29030101/expert-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WC03"": 1}",0
+weekly-default,p2,boss-29030101,weekly,novice,ahead,companion,"[""beidou""]","[""boss-29030101/novice-ahead-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29030101,weekly,novice,ahead,solo,"[""solo""]","[""boss-29030101/novice-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WC05"": 1}",0
+weekly-default,p2,boss-29030101,weekly,novice,behind,companion,"[""beidou""]","[""boss-29030101/novice-behind-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29030101,weekly,novice,behind,solo,"[""solo""]","[""boss-29030101/novice-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WC02"": 1}",0
+weekly-default,p2,boss-29030101,weekly,novice,standard,companion,"[""beidou""]","[""boss-29030101/novice-standard-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29030101,weekly,novice,standard,solo,"[""solo""]","[""boss-29030101/novice-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WC02"": 1}",0
+weekly-default,p2,boss-29030101,weekly,regular,ahead,companion,"[""beidou""]","[""boss-29030101/regular-ahead-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29030101,weekly,regular,ahead,solo,"[""solo""]","[""boss-29030101/regular-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WC03"": 1}",0
+weekly-default,p2,boss-29030101,weekly,regular,behind,companion,"[""beidou""]","[""boss-29030101/regular-behind-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29030101,weekly,regular,behind,solo,"[""solo""]","[""boss-29030101/regular-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WC03"": 1}",0
+weekly-default,p2,boss-29030101,weekly,regular,standard,companion,"[""beidou""]","[""boss-29030101/regular-standard-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29030101,weekly,regular,standard,solo,"[""solo""]","[""boss-29030101/regular-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WC03"": 1}",0
+weekly-default,p2,boss-29040101,weekly,expert,ahead,companion,"[""beidou""]","[""boss-29040101/expert-ahead-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29040101,weekly,expert,ahead,solo,"[""solo""]","[""boss-29040101/expert-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WZ07"": 1}",0
+weekly-default,p2,boss-29040101,weekly,expert,behind,companion,"[""beidou""]","[""boss-29040101/expert-behind-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29040101,weekly,expert,behind,solo,"[""solo""]","[""boss-29040101/expert-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WZ07"": 1}",0
+weekly-default,p2,boss-29040101,weekly,expert,standard,companion,"[""beidou""]","[""boss-29040101/expert-standard-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29040101,weekly,expert,standard,solo,"[""solo""]","[""boss-29040101/expert-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WZ07"": 1}",0
+weekly-default,p2,boss-29040101,weekly,novice,ahead,companion,"[""beidou""]","[""boss-29040101/novice-ahead-beidou.json.gz""]",1,0,1,0,0,0,,"{""WZ07"": 1}",0
+weekly-default,p2,boss-29040101,weekly,novice,ahead,solo,"[""solo""]","[""boss-29040101/novice-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WZ07"": 1}",0
+weekly-default,p2,boss-29040101,weekly,novice,behind,companion,"[""beidou""]","[""boss-29040101/novice-behind-beidou.json.gz""]",1,0,1,0,0,0,,"{""WZ04"": 1}",0
+weekly-default,p2,boss-29040101,weekly,novice,behind,solo,"[""solo""]","[""boss-29040101/novice-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WZ04"": 1}",0
+weekly-default,p2,boss-29040101,weekly,novice,standard,companion,"[""beidou""]","[""boss-29040101/novice-standard-beidou.json.gz""]",1,0,1,0,0,0,,"{""WZ04"": 1}",0
+weekly-default,p2,boss-29040101,weekly,novice,standard,solo,"[""solo""]","[""boss-29040101/novice-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WZ04"": 1}",0
+weekly-default,p2,boss-29040101,weekly,regular,ahead,companion,"[""beidou""]","[""boss-29040101/regular-ahead-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29040101,weekly,regular,ahead,solo,"[""solo""]","[""boss-29040101/regular-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WZ07"": 1}",0
+weekly-default,p2,boss-29040101,weekly,regular,behind,companion,"[""beidou""]","[""boss-29040101/regular-behind-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29040101,weekly,regular,behind,solo,"[""solo""]","[""boss-29040101/regular-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WZ03"": 1}",0
+weekly-default,p2,boss-29040101,weekly,regular,standard,companion,"[""beidou""]","[""boss-29040101/regular-standard-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29040101,weekly,regular,standard,solo,"[""solo""]","[""boss-29040101/regular-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WZ03"": 1}",0
+weekly-default,p2,boss-29050101,weekly,expert,ahead,companion,"[""ayaka""]","[""boss-29050101/expert-ahead-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WS06"": 1}",0
+weekly-default,p2,boss-29050101,weekly,expert,ahead,solo,"[""solo""]","[""boss-29050101/expert-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WS04"": 1}",0
+weekly-default,p2,boss-29050101,weekly,expert,behind,companion,"[""ayaka""]","[""boss-29050101/expert-behind-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WS04"": 1}",0
+weekly-default,p2,boss-29050101,weekly,expert,behind,solo,"[""solo""]","[""boss-29050101/expert-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""floor:cryo"": 1}",0
+weekly-default,p2,boss-29050101,weekly,expert,standard,companion,"[""ayaka""]","[""boss-29050101/expert-standard-ayaka.json.gz""]",1,0,1,0,0,0,,"{""temperature:cryo"": 1}",0
+weekly-default,p2,boss-29050101,weekly,expert,standard,solo,"[""solo""]","[""boss-29050101/expert-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WS05"": 1}",0
+weekly-default,p2,boss-29050101,weekly,novice,ahead,companion,"[""ayaka""]","[""boss-29050101/novice-ahead-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WS02"": 1}",0
+weekly-default,p2,boss-29050101,weekly,novice,ahead,solo,"[""solo""]","[""boss-29050101/novice-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WS06"": 1}",0
+weekly-default,p2,boss-29050101,weekly,novice,behind,companion,"[""ayaka""]","[""boss-29050101/novice-behind-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WS02"": 1}",0
+weekly-default,p2,boss-29050101,weekly,novice,behind,solo,"[""solo""]","[""boss-29050101/novice-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WS04"": 1}",0
+weekly-default,p2,boss-29050101,weekly,novice,standard,companion,"[""ayaka""]","[""boss-29050101/novice-standard-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WS02"": 1}",0
+weekly-default,p2,boss-29050101,weekly,novice,standard,solo,"[""solo""]","[""boss-29050101/novice-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WS04"": 1}",0
+weekly-default,p2,boss-29050101,weekly,regular,ahead,companion,"[""ayaka""]","[""boss-29050101/regular-ahead-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WS06"": 1}",0
+weekly-default,p2,boss-29050101,weekly,regular,ahead,solo,"[""solo""]","[""boss-29050101/regular-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WS04"": 1}",0
+weekly-default,p2,boss-29050101,weekly,regular,behind,companion,"[""ayaka""]","[""boss-29050101/regular-behind-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WS06"": 1}",0
+weekly-default,p2,boss-29050101,weekly,regular,behind,solo,"[""solo""]","[""boss-29050101/regular-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""floor:cryo"": 1}",0
+weekly-default,p2,boss-29050101,weekly,regular,standard,companion,"[""ayaka""]","[""boss-29050101/regular-standard-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WS06"": 1}",0
+weekly-default,p2,boss-29050101,weekly,regular,standard,solo,"[""solo""]","[""boss-29050101/regular-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WS04"": 1}",0
+weekly-default,p2,boss-29060201,weekly,expert,ahead,companion,"[""ayaka""]","[""boss-29060201/expert-ahead-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WR06"": 1}",0
+weekly-default,p2,boss-29060201,weekly,expert,ahead,solo,"[""solo""]","[""boss-29060201/expert-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WR04"": 1}",0
+weekly-default,p2,boss-29060201,weekly,expert,behind,companion,"[""ayaka""]","[""boss-29060201/expert-behind-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WR04"": 1}",0
+weekly-default,p2,boss-29060201,weekly,expert,behind,solo,"[""solo""]","[""boss-29060201/expert-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WR05"": 1}",0
+weekly-default,p2,boss-29060201,weekly,expert,standard,companion,"[""ayaka""]","[""boss-29060201/expert-standard-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WR06"": 1}",0
+weekly-default,p2,boss-29060201,weekly,expert,standard,solo,"[""solo""]","[""boss-29060201/expert-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WR03"": 1}",0
+weekly-default,p2,boss-29060201,weekly,novice,ahead,companion,"[""ayaka""]","[""boss-29060201/novice-ahead-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WR07"": 1}",0
+weekly-default,p2,boss-29060201,weekly,novice,ahead,solo,"[""solo""]","[""boss-29060201/novice-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WR04"": 1}",0
+weekly-default,p2,boss-29060201,weekly,novice,behind,companion,"[""ayaka""]","[""boss-29060201/novice-behind-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WR06"": 1}",0
+weekly-default,p2,boss-29060201,weekly,novice,behind,solo,"[""solo""]","[""boss-29060201/novice-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WR03"": 1}",0
+weekly-default,p2,boss-29060201,weekly,novice,standard,companion,"[""ayaka""]","[""boss-29060201/novice-standard-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WR06"": 1}",0
+weekly-default,p2,boss-29060201,weekly,novice,standard,solo,"[""solo""]","[""boss-29060201/novice-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WR04"": 1}",0
+weekly-default,p2,boss-29060201,weekly,regular,ahead,companion,"[""ayaka""]","[""boss-29060201/regular-ahead-ayaka.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29060201,weekly,regular,ahead,solo,"[""solo""]","[""boss-29060201/regular-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WR04"": 1}",0
+weekly-default,p2,boss-29060201,weekly,regular,behind,companion,"[""ayaka""]","[""boss-29060201/regular-behind-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WR06"": 1}",0
+weekly-default,p2,boss-29060201,weekly,regular,behind,solo,"[""solo""]","[""boss-29060201/regular-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WR02"": 1}",0
+weekly-default,p2,boss-29060201,weekly,regular,standard,companion,"[""ayaka""]","[""boss-29060201/regular-standard-ayaka.json.gz""]",1,0,1,0,0,0,,"{""WR04"": 1}",0
+weekly-default,p2,boss-29060201,weekly,regular,standard,solo,"[""solo""]","[""boss-29060201/regular-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WR03"": 1}",0
+weekly-default,p2,boss-29070101,weekly,expert,ahead,companion,"[""wanderer""]","[""boss-29070101/expert-ahead-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29070101,weekly,expert,ahead,solo,"[""solo""]","[""boss-29070101/expert-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WN01"": 1}",0
+weekly-default,p2,boss-29070101,weekly,expert,behind,companion,"[""wanderer""]","[""boss-29070101/expert-behind-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29070101,weekly,expert,behind,solo,"[""solo""]","[""boss-29070101/expert-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WN03"": 1}",0
+weekly-default,p2,boss-29070101,weekly,expert,standard,companion,"[""wanderer""]","[""boss-29070101/expert-standard-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29070101,weekly,expert,standard,solo,"[""solo""]","[""boss-29070101/expert-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WN04"": 1}",0
+weekly-default,p2,boss-29070101,weekly,novice,ahead,companion,"[""wanderer""]","[""boss-29070101/novice-ahead-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29070101,weekly,novice,ahead,solo,"[""solo""]","[""boss-29070101/novice-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WN05"": 1}",0
+weekly-default,p2,boss-29070101,weekly,novice,behind,companion,"[""wanderer""]","[""boss-29070101/novice-behind-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29070101,weekly,novice,behind,solo,"[""solo""]","[""boss-29070101/novice-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WN03"": 1}",0
+weekly-default,p2,boss-29070101,weekly,novice,standard,companion,"[""wanderer""]","[""boss-29070101/novice-standard-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29070101,weekly,novice,standard,solo,"[""solo""]","[""boss-29070101/novice-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WN03"": 1}",0
+weekly-default,p2,boss-29070101,weekly,regular,ahead,companion,"[""wanderer""]","[""boss-29070101/regular-ahead-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29070101,weekly,regular,ahead,solo,"[""solo""]","[""boss-29070101/regular-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WN05"": 1}",0
+weekly-default,p2,boss-29070101,weekly,regular,behind,companion,"[""wanderer""]","[""boss-29070101/regular-behind-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29070101,weekly,regular,behind,solo,"[""solo""]","[""boss-29070101/regular-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WN03"": 1}",0
+weekly-default,p2,boss-29070101,weekly,regular,standard,companion,"[""wanderer""]","[""boss-29070101/regular-standard-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29070101,weekly,regular,standard,solo,"[""solo""]","[""boss-29070101/regular-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WN03"": 1}",0
+weekly-default,p2,boss-29080101,weekly,expert,ahead,companion,"[""wanderer""]","[""boss-29080101/expert-ahead-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29080101,weekly,expert,ahead,solo,"[""solo""]","[""boss-29080101/expert-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WP02"": 1}",0
+weekly-default,p2,boss-29080101,weekly,expert,behind,companion,"[""wanderer""]","[""boss-29080101/expert-behind-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29080101,weekly,expert,behind,solo,"[""solo""]","[""boss-29080101/expert-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WP03"": 1}",0
+weekly-default,p2,boss-29080101,weekly,expert,standard,companion,"[""wanderer""]","[""boss-29080101/expert-standard-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29080101,weekly,expert,standard,solo,"[""solo""]","[""boss-29080101/expert-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WP03"": 1}",0
+weekly-default,p2,boss-29080101,weekly,novice,ahead,companion,"[""wanderer""]","[""boss-29080101/novice-ahead-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29080101,weekly,novice,ahead,solo,"[""solo""]","[""boss-29080101/novice-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WP04"": 1}",0
+weekly-default,p2,boss-29080101,weekly,novice,behind,companion,"[""wanderer""]","[""boss-29080101/novice-behind-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29080101,weekly,novice,behind,solo,"[""solo""]","[""boss-29080101/novice-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WP03"": 1}",0
+weekly-default,p2,boss-29080101,weekly,novice,standard,companion,"[""wanderer""]","[""boss-29080101/novice-standard-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29080101,weekly,novice,standard,solo,"[""solo""]","[""boss-29080101/novice-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WP04"": 1}",0
+weekly-default,p2,boss-29080101,weekly,regular,ahead,companion,"[""wanderer""]","[""boss-29080101/regular-ahead-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29080101,weekly,regular,ahead,solo,"[""solo""]","[""boss-29080101/regular-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""WP04"": 1}",0
+weekly-default,p2,boss-29080101,weekly,regular,behind,companion,"[""wanderer""]","[""boss-29080101/regular-behind-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29080101,weekly,regular,behind,solo,"[""solo""]","[""boss-29080101/regular-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""WP03"": 1}",0
+weekly-default,p2,boss-29080101,weekly,regular,standard,companion,"[""wanderer""]","[""boss-29080101/regular-standard-wanderer.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,boss-29080101,weekly,regular,standard,solo,"[""solo""]","[""boss-29080101/regular-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""WP01"": 1}",0
+weekly-default,p2,original-tide-surveyor,weekly,expert,ahead,companion,"[""beidou""]","[""original-tide-surveyor/expert-ahead-beidou.json.gz""]",1,0,1,0,0,0,,"{""TS02"": 1}",0
+weekly-default,p2,original-tide-surveyor,weekly,expert,ahead,solo,"[""solo""]","[""original-tide-surveyor/expert-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""TS02"": 1}",0
+weekly-default,p2,original-tide-surveyor,weekly,expert,behind,companion,"[""beidou""]","[""original-tide-surveyor/expert-behind-beidou.json.gz""]",1,0,1,0,0,0,,"{""TS03"": 1}",0
+weekly-default,p2,original-tide-surveyor,weekly,expert,behind,solo,"[""solo""]","[""original-tide-surveyor/expert-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""TS02"": 1}",0
+weekly-default,p2,original-tide-surveyor,weekly,expert,standard,solo,"[""solo""]","[""original-tide-surveyor/expert-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""TS03"": 1}",0
+weekly-default,p2,original-tide-surveyor,weekly,novice,ahead,companion,"[""beidou""]","[""original-tide-surveyor/novice-ahead-beidou.json.gz""]",1,0,1,0,0,0,,"{""TS02"": 1}",0
+weekly-default,p2,original-tide-surveyor,weekly,novice,ahead,solo,"[""solo""]","[""original-tide-surveyor/novice-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""TS01"": 1}",0
+weekly-default,p2,original-tide-surveyor,weekly,novice,behind,companion,"[""beidou""]","[""original-tide-surveyor/novice-behind-beidou.json.gz""]",1,0,1,0,0,0,,{},1
+weekly-default,p2,original-tide-surveyor,weekly,novice,behind,solo,"[""solo""]","[""original-tide-surveyor/novice-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""TS01"": 1}",0
+weekly-default,p2,original-tide-surveyor,weekly,novice,standard,companion,"[""beidou""]","[""original-tide-surveyor/novice-standard-beidou.json.gz""]",1,0,1,0,0,0,,"{""TS01"": 1}",0
+weekly-default,p2,original-tide-surveyor,weekly,novice,standard,solo,"[""solo""]","[""original-tide-surveyor/novice-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""TS02"": 1}",0
+weekly-default,p2,original-tide-surveyor,weekly,regular,ahead,companion,"[""beidou""]","[""original-tide-surveyor/regular-ahead-beidou.json.gz""]",1,0,1,0,0,0,,"{""TS02"": 1}",0
+weekly-default,p2,original-tide-surveyor,weekly,regular,ahead,solo,"[""solo""]","[""original-tide-surveyor/regular-ahead-solo.json.gz""]",1,0,1,0,0,0,,"{""TS02"": 1}",0
+weekly-default,p2,original-tide-surveyor,weekly,regular,behind,companion,"[""beidou""]","[""original-tide-surveyor/regular-behind-beidou.json.gz""]",1,0,1,0,0,0,,"{""TS03"": 1}",0
+weekly-default,p2,original-tide-surveyor,weekly,regular,behind,solo,"[""solo""]","[""original-tide-surveyor/regular-behind-solo.json.gz""]",1,0,1,0,0,0,,"{""TS02"": 1}",0
+weekly-default,p2,original-tide-surveyor,weekly,regular,standard,solo,"[""solo""]","[""original-tide-surveyor/regular-standard-solo.json.gz""]",1,0,1,0,0,0,,"{""TS03"": 1}",0
 wolf-platform-lag0,p2,boss-29020101,weekly,specialist,standard,companion,"[""beidou""]","[""wolf-holdout""]",30,30,0,0,0,0,292.473,{},0
 wolf-platform-lag15,p2,boss-29020101,weekly,specialist,standard,companion,"[""beidou""]","[""wolf-holdout""]",3,3,0,0,0,0,522.333,{},0
 wolf-platform-lag30,p2,boss-29020101,weekly,specialist,standard,companion,"[""beidou""]","[""wolf-holdout""]",3,0,3,0,0,0,,{},3

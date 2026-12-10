@@ -137,6 +137,15 @@
     },
     "surveyor-holdout/p2": {
       "cells": 2,
+      "attempts": 24,
+      "wins": 24,
+      "losses": 0,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "surveyor-hp137/p2": {
+      "cells": 2,
       "attempts": 8,
       "wins": 8,
       "losses": 0,
@@ -160,6 +169,15 @@
       "losses": 0,
       "gameTimeouts": 0,
       "observationCensored": 6,
+      "unresolved": 0
+    },
+    "weekly-default/p2": {
+      "cells": 158,
+      "attempts": 158,
+      "wins": 0,
+      "losses": 158,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
       "unresolved": 0
     },
     "wolf-platform-lag0/p2": {
@@ -383,11 +401,19 @@
     },
     "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\holdout-surveyor-p2-expert.jsonl.gz": {
       "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\holdout-surveyor-p2-expert.jsonl.gz",
-      "sha256": "73eec7dbd8a2b50187199ee984a7ff07f7027164e2f38f0e5bf2fede97b2af1d"
+      "sha256": "881eb80eb765607f881cb2a0bc2b1a07e30c53778dcc97aa732b3d7c6a0c4eb7"
     },
     "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\holdout-surveyor-p2-regular.jsonl.gz": {
       "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\holdout-surveyor-p2-regular.jsonl.gz",
-      "sha256": "e6d3cfb339030a606ff1a7e23c7c3ffe74c17285152b61f8c22a7d9f3f685542"
+      "sha256": "c7720300b1d089cc4197ec01d323b1f7dde778e5d41f9e69e4ecb74e1ef70c81"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\hp137-surveyor-p2-expert.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\hp137-surveyor-p2-expert.jsonl.gz",
+      "sha256": "782ccc3d448eca4812063e3abdc029f9aad87778befc9cdf5d4921677d2cc48d"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\hp137-surveyor-p2-regular.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\hp137-surveyor-p2-regular.jsonl.gz",
+      "sha256": "8b6e192fb795b0569e3aa7524251dd76935b01a960de70bb8b2cbb88513f6796"
     },
     "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\located-surveyor-p2-expert.jsonl.gz": {
       "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\located-surveyor-p2-expert.jsonl.gz",
@@ -476,6 +502,638 @@
     "regular-standard-solo.json.gz": {
       "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\regular-standard-solo.json.gz",
       "sha256": "105c38b609b5bd967b56d7771e3b282b88c3ad7752610b3a550c426831e22b0c"
+    },
+    "boss-29010101/expert-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\expert-ahead-beidou.json.gz",
+      "sha256": "f92bfcb2179bee566b0157372f2af6e0221797ca596bbff1a0c522a6491b2ecf"
+    },
+    "boss-29010101/expert-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\expert-ahead-solo.json.gz",
+      "sha256": "5ab1525c5ff6e8d5453983eaa81a18238356d69d8d1d4adb5e72d41a5cb823f2"
+    },
+    "boss-29010101/expert-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\expert-behind-beidou.json.gz",
+      "sha256": "ba6115212f113f91345266d3d94d041f0549437f663e02f514e92ae4953a7c95"
+    },
+    "boss-29010101/expert-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\expert-behind-solo.json.gz",
+      "sha256": "a7b3462480b71c56437d747bd34b48fd94fe5a09ac9cbf5a5abd6f17322e7877"
+    },
+    "boss-29010101/expert-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\expert-standard-beidou.json.gz",
+      "sha256": "1c3ed011bebbae65892a8098ba95a6966477dc7458103128eee4e50c7e728607"
+    },
+    "boss-29010101/expert-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\expert-standard-solo.json.gz",
+      "sha256": "84d3187593351fb1fd084270ec6e11f75eccf02268b13d100968028ab54ac58a"
+    },
+    "boss-29010101/novice-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\novice-ahead-beidou.json.gz",
+      "sha256": "4f9bc0dc1b547e02d6223871d3bacc3e9be8365cff6e90525d2550528d93db7f"
+    },
+    "boss-29010101/novice-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\novice-ahead-solo.json.gz",
+      "sha256": "31d8b9065cd37df8369615efe8351bdc631529d3c188746c53ee210319452ab7"
+    },
+    "boss-29010101/novice-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\novice-behind-beidou.json.gz",
+      "sha256": "288ddf613e92321a96cabd1125bbdfbe5c01d4564267eb663d3d6fcedb01a9d1"
+    },
+    "boss-29010101/novice-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\novice-behind-solo.json.gz",
+      "sha256": "7826318a18add799c5d34b6c41b4f33e0e71d43b69aaf1cf50d6bd9707f304cb"
+    },
+    "boss-29010101/novice-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\novice-standard-beidou.json.gz",
+      "sha256": "b9e1e6cdd1c0eddaca7fb0d5de1b7e008d97883c1d0765a001544f501d3e36b8"
+    },
+    "boss-29010101/novice-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\novice-standard-solo.json.gz",
+      "sha256": "948ebfc4f216fda3722f55e6ea1018930e5a11e3d0c4dd315cd50aeca2cddeed"
+    },
+    "boss-29010101/regular-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\regular-ahead-beidou.json.gz",
+      "sha256": "99b7847776b3a9c1a2bdf02853ba4bdec66121df9a8bc59db0abd759b7ecd327"
+    },
+    "boss-29010101/regular-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\regular-ahead-solo.json.gz",
+      "sha256": "6ccb32f8ff732f4ad19943690d679ce24b4dc1dd513f6cb0fe54ae199d51d81d"
+    },
+    "boss-29010101/regular-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\regular-behind-beidou.json.gz",
+      "sha256": "2ad3e2a79f87230ddaf84e67f7dac4b7e3cac6268f4bcbb1ede0683d5a9526ac"
+    },
+    "boss-29010101/regular-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\regular-behind-solo.json.gz",
+      "sha256": "27353282f7d215fc44511e6c64c92a659e80c12ac44abdbf2e567c53c4d22152"
+    },
+    "boss-29010101/regular-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\regular-standard-beidou.json.gz",
+      "sha256": "95986ee22a410e8f72037eb0aec9cf6e67d47c02b632887911fdcb3e310daa60"
+    },
+    "boss-29010101/regular-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29010101\\regular-standard-solo.json.gz",
+      "sha256": "a986e4bb5ef6a8b40580e8303a82366a8d7ea61872d4d453186624928e54da76"
+    },
+    "boss-29020101/expert-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\expert-ahead-beidou.json.gz",
+      "sha256": "e3a22d94188a250ed8054f9f42211efce26d47685ff288795dc391f5b03acbda"
+    },
+    "boss-29020101/expert-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\expert-ahead-solo.json.gz",
+      "sha256": "824bfabf2291a2b63405aa57593a4836e3623a85acd826974cef22ff392ee633"
+    },
+    "boss-29020101/expert-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\expert-behind-beidou.json.gz",
+      "sha256": "4f896a64521316672cf02cc50bac668be04add584472d51e9fd630a463fdf5d5"
+    },
+    "boss-29020101/expert-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\expert-behind-solo.json.gz",
+      "sha256": "c173cde14d87af06c58bd9a53e69041c89071a37bfb86ca96da2c86056b71ab7"
+    },
+    "boss-29020101/expert-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\expert-standard-solo.json.gz",
+      "sha256": "dc0a194fbcb29f6f6468f4aeca89add40854d336672dd4fc258e76c028028eb8"
+    },
+    "boss-29020101/novice-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\novice-ahead-beidou.json.gz",
+      "sha256": "ffb1485f48710e15ea2734ff015fba337caf27ac630bb12f5c044dbd4f86edc5"
+    },
+    "boss-29020101/novice-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\novice-ahead-solo.json.gz",
+      "sha256": "b76feefe933ecdec1fcee249dc773750b825d025b658327827a9a4b5e17de9b2"
+    },
+    "boss-29020101/novice-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\novice-behind-beidou.json.gz",
+      "sha256": "00e7cab266cc7026b72d4e54ed9f75e07a7309b850129a92d712453263946998"
+    },
+    "boss-29020101/novice-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\novice-behind-solo.json.gz",
+      "sha256": "361874e04a3721bf8e12f531c27a1948e724f40c3ab3bedfd853607b2098c9eb"
+    },
+    "boss-29020101/novice-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\novice-standard-beidou.json.gz",
+      "sha256": "047c03cfeb60f4e1d62f1f13524506535105c011140416ee4c8017447cf58423"
+    },
+    "boss-29020101/novice-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\novice-standard-solo.json.gz",
+      "sha256": "916d5d20ef945459817498d1af138847a328086cdb4b45dadba46f67380c8caf"
+    },
+    "boss-29020101/regular-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\regular-ahead-beidou.json.gz",
+      "sha256": "4a5d329fd77983df53e9d0c876ff89ad9af3cfa4e98fef0597c37a5009f54547"
+    },
+    "boss-29020101/regular-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\regular-ahead-solo.json.gz",
+      "sha256": "27f5aedabed352542c00c8b93109598b77d2321b17ff3812e1a6f3a2212f97e0"
+    },
+    "boss-29020101/regular-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\regular-behind-beidou.json.gz",
+      "sha256": "ae2f37356e1c37403964c27be32885ca0750f70117b7c9f6d3306f1603576157"
+    },
+    "boss-29020101/regular-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\regular-behind-solo.json.gz",
+      "sha256": "8cf6c76de5ca389507f99a65d6ce82192464d6b643b4495c981567db98a37512"
+    },
+    "boss-29020101/regular-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29020101\\regular-standard-solo.json.gz",
+      "sha256": "f7f6562aaf03814d43dbb742e5a774ae5bae448e8c55c889cbafb1f3ef6c31e9"
+    },
+    "boss-29030101/expert-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\expert-ahead-beidou.json.gz",
+      "sha256": "2557e6d4208fe4931e40d83471734649bcfd95fc46ff2e512f535eea34716c55"
+    },
+    "boss-29030101/expert-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\expert-ahead-solo.json.gz",
+      "sha256": "b18626130911ef9cfed1488fe9bbb37cbf438447460dd5b6dedf7d2dd068a3d6"
+    },
+    "boss-29030101/expert-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\expert-behind-beidou.json.gz",
+      "sha256": "f404ae4ab8f82bc060a898f3c8512a97adc38812be5faabb403e1014f46124dd"
+    },
+    "boss-29030101/expert-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\expert-behind-solo.json.gz",
+      "sha256": "6ea71af421865a605d512fb64c35475b6d7125ea7bc90db043b92a547bf14c06"
+    },
+    "boss-29030101/expert-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\expert-standard-beidou.json.gz",
+      "sha256": "ad766f124b5f3283753a271ab7a06ec68ff83667fa12a41f6ba5ab51cd480563"
+    },
+    "boss-29030101/expert-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\expert-standard-solo.json.gz",
+      "sha256": "dba1bdc4a4cda8bd13cb5ef6d26b5865b2f5131df0d0789cf7b024d3a071e7eb"
+    },
+    "boss-29030101/novice-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\novice-ahead-beidou.json.gz",
+      "sha256": "feb30a6f2e1d1e02484bc791b9f70012ea61121871ab5274fb60eed301782b92"
+    },
+    "boss-29030101/novice-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\novice-ahead-solo.json.gz",
+      "sha256": "ec74a2588ca66dde6c7787548fd190640c91875a0945bf765bc94867fcb1ae62"
+    },
+    "boss-29030101/novice-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\novice-behind-beidou.json.gz",
+      "sha256": "1fc23e26443ca1d4cdb50fd5a215271a4e114cd9dfe5379d3853f06def7b85d9"
+    },
+    "boss-29030101/novice-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\novice-behind-solo.json.gz",
+      "sha256": "1724510a0314c27d3403f936519204362067ff367dcc08197c2c101e79cecc1b"
+    },
+    "boss-29030101/novice-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\novice-standard-beidou.json.gz",
+      "sha256": "e9301bd13c696f6c14165fdf8d1553861ab87e2c7727a8ed4197acf3126d42c7"
+    },
+    "boss-29030101/novice-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\novice-standard-solo.json.gz",
+      "sha256": "f5ae44f9323f98cf91d61d1bebebe2fd03862de952f2f0c892bbf632c7dcbfc1"
+    },
+    "boss-29030101/regular-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\regular-ahead-beidou.json.gz",
+      "sha256": "1c67c383aced74588a9710a72f1dbe8410621fe96d4c7b39e3bac13983981000"
+    },
+    "boss-29030101/regular-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\regular-ahead-solo.json.gz",
+      "sha256": "1d4cea431a4f6e2c42d3e76aeee8e0848dc25e2efdf6739817b2f14592711efe"
+    },
+    "boss-29030101/regular-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\regular-behind-beidou.json.gz",
+      "sha256": "f3004b8bb8eae2f2941b124f2eaa0e65c0e1973b738ad2239c2ed73fbb4eb955"
+    },
+    "boss-29030101/regular-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\regular-behind-solo.json.gz",
+      "sha256": "a623a066de67fa68664f4a616d2a5b998e2e5907beb6557416118ea143727f91"
+    },
+    "boss-29030101/regular-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\regular-standard-beidou.json.gz",
+      "sha256": "24c1bcc04fee9d6670e95c2cc31e96cd8d93739b156423ddada600c4d26a627b"
+    },
+    "boss-29030101/regular-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29030101\\regular-standard-solo.json.gz",
+      "sha256": "24f9f2ff9cdb7eba2dbbcc33677a35e4690f2aa1bbec81b61637740a50d7ae8a"
+    },
+    "boss-29040101/expert-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\expert-ahead-beidou.json.gz",
+      "sha256": "06cb60eef1159316bbc18d71fb903dfb5efba47a5aa5bfe66ac6c693138f93cb"
+    },
+    "boss-29040101/expert-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\expert-ahead-solo.json.gz",
+      "sha256": "fe26e84c8c9447fbd885cf755fdd937c186c87ca1b336ab33678ad11faaf2831"
+    },
+    "boss-29040101/expert-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\expert-behind-beidou.json.gz",
+      "sha256": "5052a6170f2bf7c9909a1802a0823f79e078c0e84a8335810a37cacc9dedc91b"
+    },
+    "boss-29040101/expert-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\expert-behind-solo.json.gz",
+      "sha256": "26fed26f82fe28fbe8b333f4751739a7937831edaa8fcde4dbeafb60b258b866"
+    },
+    "boss-29040101/expert-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\expert-standard-beidou.json.gz",
+      "sha256": "42ba0569c0714d7927f776b34d2ff9c8b9a01916aa078df6719ca53cb8c0c4ab"
+    },
+    "boss-29040101/expert-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\expert-standard-solo.json.gz",
+      "sha256": "3b709c13f8868a409ab0e08d364e569103d36ac8d1d77304a8be56c4d5cdfdb6"
+    },
+    "boss-29040101/novice-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\novice-ahead-beidou.json.gz",
+      "sha256": "c6124f381057735711ac71acd0f0040df02ed00b8a51914924bb4c4767141dc8"
+    },
+    "boss-29040101/novice-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\novice-ahead-solo.json.gz",
+      "sha256": "eb073052db295b6caf30c9386d8a6addab8d8d2fc7a59e284f23123266747931"
+    },
+    "boss-29040101/novice-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\novice-behind-beidou.json.gz",
+      "sha256": "0fd6a55387d80458e05dca9b110ee9564c09bb82791e590111b247ddcd9409f4"
+    },
+    "boss-29040101/novice-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\novice-behind-solo.json.gz",
+      "sha256": "90eb2392cb22c09bc382de1b32e999d4222691dd1aef1984867b3c93357d63f6"
+    },
+    "boss-29040101/novice-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\novice-standard-beidou.json.gz",
+      "sha256": "8ae484c4296296a18e4c8e3a4cc8524dce5dd8a2d09f7db7642dc579b2a2abbe"
+    },
+    "boss-29040101/novice-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\novice-standard-solo.json.gz",
+      "sha256": "9a12a1fce2cffcc9c9fef3a62b269e8228913e5d2eafcc40663a147d55185a62"
+    },
+    "boss-29040101/regular-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\regular-ahead-beidou.json.gz",
+      "sha256": "da36ed5c5db6d0ca24002ffb2482af60c9085d9a9488953b218f58c4ef215a37"
+    },
+    "boss-29040101/regular-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\regular-ahead-solo.json.gz",
+      "sha256": "8b2a1bbad92c99f9952dbb2437062bb02b593d7c9ce9c415434886d62c1e0535"
+    },
+    "boss-29040101/regular-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\regular-behind-beidou.json.gz",
+      "sha256": "5307a6c7b8389f0edeb1f714d6e4a4380c269f1f8b7899c3e96b4fd1dbbd070c"
+    },
+    "boss-29040101/regular-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\regular-behind-solo.json.gz",
+      "sha256": "496633fa14b917870a708bec437c57863f131c421a3a6b2e5413a2616460d3d7"
+    },
+    "boss-29040101/regular-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\regular-standard-beidou.json.gz",
+      "sha256": "7505ca72626cf30c6476e295398672585ffee3811f26550098f0bb5ba70dc1c5"
+    },
+    "boss-29040101/regular-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29040101\\regular-standard-solo.json.gz",
+      "sha256": "4ebf65c2ce57b67689ab13060a99128db05a444c2dc050f0914e16667d7939bb"
+    },
+    "boss-29050101/expert-ahead-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\expert-ahead-ayaka.json.gz",
+      "sha256": "446e9646d731f95e03cb84af2b114fe76fd3765d30dd9d3e9cccbf514b81b293"
+    },
+    "boss-29050101/expert-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\expert-ahead-solo.json.gz",
+      "sha256": "0131335654caf461ea6c69126b72078503be2fbe4c1e5797d99b52ecdff246cb"
+    },
+    "boss-29050101/expert-behind-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\expert-behind-ayaka.json.gz",
+      "sha256": "6761493ece9e667b607c1074f4fd4f52c6b46b54b5e6d8b274190784d65d3099"
+    },
+    "boss-29050101/expert-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\expert-behind-solo.json.gz",
+      "sha256": "cf5d6d59f6cf783e773b584758a2c5fbb452ebebf7b91e3afc37a849d13f5674"
+    },
+    "boss-29050101/expert-standard-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\expert-standard-ayaka.json.gz",
+      "sha256": "3b51e1379e178a7a728ca83c4b631c754f68085460f0cf340eae35f1a1cee086"
+    },
+    "boss-29050101/expert-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\expert-standard-solo.json.gz",
+      "sha256": "f3ada59140dc83aa7295e6e0b15b900f8a552ebb6d829babb08c5e63ab32b1d0"
+    },
+    "boss-29050101/novice-ahead-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\novice-ahead-ayaka.json.gz",
+      "sha256": "a5bb2b94c066ad94ecf9c44a7112cf2d6ad36b28c0ff361bc22ad3309360fec5"
+    },
+    "boss-29050101/novice-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\novice-ahead-solo.json.gz",
+      "sha256": "c22831b8abf55ff062ef9748bb7a1cbb729005bb0fe8a155a5ec90fbd74bab63"
+    },
+    "boss-29050101/novice-behind-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\novice-behind-ayaka.json.gz",
+      "sha256": "79ff596e5171925e62894a9d29a0975372557d3e1bab26ebbb82f78178e5f963"
+    },
+    "boss-29050101/novice-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\novice-behind-solo.json.gz",
+      "sha256": "29231b678d64d6f79cb319ef1c219a2ade8be797eaa1d96661c92c970af50380"
+    },
+    "boss-29050101/novice-standard-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\novice-standard-ayaka.json.gz",
+      "sha256": "a776e7221f518481d02c4a2cc53b59e65d402f1706dc78fc2d6a61849820e4cc"
+    },
+    "boss-29050101/novice-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\novice-standard-solo.json.gz",
+      "sha256": "b75b82c6034949ba4fc697f86e64849cc23180789d4baed51fb5d38a9a2646d2"
+    },
+    "boss-29050101/regular-ahead-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\regular-ahead-ayaka.json.gz",
+      "sha256": "4d5653fe997136d59bc42e91337e84ccc1faa301778dc25496aa770d349a659b"
+    },
+    "boss-29050101/regular-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\regular-ahead-solo.json.gz",
+      "sha256": "ac48d68f625914305c475bbf686cce3983c106f8ea1e2c7d8371fe2a6259c580"
+    },
+    "boss-29050101/regular-behind-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\regular-behind-ayaka.json.gz",
+      "sha256": "a57b087fe8889e62d717379275edf5287c44782ade01510f679a2d19dd3fc176"
+    },
+    "boss-29050101/regular-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\regular-behind-solo.json.gz",
+      "sha256": "33ef455be6f066faef065aefac90d6da91f146b8184638b3533e1ea90701ade7"
+    },
+    "boss-29050101/regular-standard-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\regular-standard-ayaka.json.gz",
+      "sha256": "7be338af6856c3e5e5ba7cf539c72d88ad3954d038eb7005b99c60fa63b4d5b4"
+    },
+    "boss-29050101/regular-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29050101\\regular-standard-solo.json.gz",
+      "sha256": "536d3dfe9433f7aecd3fb0f5b5b5a59b9274f307efdd9847c4d6fba405026c1f"
+    },
+    "boss-29060201/expert-ahead-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\expert-ahead-ayaka.json.gz",
+      "sha256": "63f94bf6c91a2f6c9f27b1de35c1756b29938012cf6b0ea51ea7d704188530f6"
+    },
+    "boss-29060201/expert-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\expert-ahead-solo.json.gz",
+      "sha256": "0d693bb96ed745a9b157708ade530f355d1264c4e7d953f78848438ca169f78c"
+    },
+    "boss-29060201/expert-behind-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\expert-behind-ayaka.json.gz",
+      "sha256": "7f291628aa77f2bcc03daabf1a6f26f04d2906937eadbcf8c0ad81a065b6cc98"
+    },
+    "boss-29060201/expert-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\expert-behind-solo.json.gz",
+      "sha256": "e8f46f0816b26847e947665e4a3125e8ca0834a1a1ca11fb96df2e8a0a6f54c5"
+    },
+    "boss-29060201/expert-standard-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\expert-standard-ayaka.json.gz",
+      "sha256": "d2d3d05037e156c6d30b76950a3f2768f349d7f4b5093dac412ba177ad9143c6"
+    },
+    "boss-29060201/expert-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\expert-standard-solo.json.gz",
+      "sha256": "ca14895e1c22dbc0b5c9c026ea954b957737188e33cf2663c32c926770b09b6b"
+    },
+    "boss-29060201/novice-ahead-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\novice-ahead-ayaka.json.gz",
+      "sha256": "82fff662c4619e33eb61c55e58b99ab8d415de6f727e73b27fd89d9fc1c511ef"
+    },
+    "boss-29060201/novice-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\novice-ahead-solo.json.gz",
+      "sha256": "c8f1be4b148f45a7d9ddb8bd597f17b3010d22873f3935e8f1eac5b7ca24faa2"
+    },
+    "boss-29060201/novice-behind-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\novice-behind-ayaka.json.gz",
+      "sha256": "161f706226342d33dd79f378e072159e3d2316727efd127760b3c2b0e599e75f"
+    },
+    "boss-29060201/novice-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\novice-behind-solo.json.gz",
+      "sha256": "1dbd0536950f8ec25ef2c0d84cee7199f23b5a74b9e4a68151454674262824ec"
+    },
+    "boss-29060201/novice-standard-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\novice-standard-ayaka.json.gz",
+      "sha256": "dfedd17a40c170a033852363ac638f8e7ac51f3cbff2e015a91887f49ae8ab53"
+    },
+    "boss-29060201/novice-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\novice-standard-solo.json.gz",
+      "sha256": "465bc33a7ec03a3526bfd661cfbdbf5e4397034f9e9ad1fae48d13a35af6e384"
+    },
+    "boss-29060201/regular-ahead-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\regular-ahead-ayaka.json.gz",
+      "sha256": "88db7b6bc769f897cb675b543a729df1039a7972a3e87c3c9d0221ae327cbf89"
+    },
+    "boss-29060201/regular-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\regular-ahead-solo.json.gz",
+      "sha256": "62fcf4edc1eaabecd869a5568b3640a3bfcdd82783d3cc714243468d06fd92d4"
+    },
+    "boss-29060201/regular-behind-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\regular-behind-ayaka.json.gz",
+      "sha256": "e3a46b438b189efd1a7b54be1ac113952e174232f109a08ebb3822e7e69f7ff6"
+    },
+    "boss-29060201/regular-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\regular-behind-solo.json.gz",
+      "sha256": "667df538c5668d8b5241f592b0652c5de6da2296aa46c1c8c35f5b9dd9dd227b"
+    },
+    "boss-29060201/regular-standard-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\regular-standard-ayaka.json.gz",
+      "sha256": "7c1f9624cb11fab513dfc33e6730b78bedd50f74cff464306607ef2d00df4630"
+    },
+    "boss-29060201/regular-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29060201\\regular-standard-solo.json.gz",
+      "sha256": "abbfd8846b46ca216b7e02ee8ec730dcbf31d54400f2713cebc96dcc6a1d4121"
+    },
+    "boss-29070101/expert-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\expert-ahead-solo.json.gz",
+      "sha256": "092a89f931947381919c33b398880bfab9e6fe3e09f06deef53ebf78e62e3a93"
+    },
+    "boss-29070101/expert-ahead-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\expert-ahead-wanderer.json.gz",
+      "sha256": "32829b5754c4c760be47c8c17003acaa21bbd37a86941a140a4aaa31565fee8c"
+    },
+    "boss-29070101/expert-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\expert-behind-solo.json.gz",
+      "sha256": "dce09fb390db1cbde85e19fa6c5967782d61e1d938236e0a7aba5dcdab856b72"
+    },
+    "boss-29070101/expert-behind-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\expert-behind-wanderer.json.gz",
+      "sha256": "ac44f6ebbb502f551d0e319d95345425d0716f954727f9ea1f4142bedbd5fcfa"
+    },
+    "boss-29070101/expert-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\expert-standard-solo.json.gz",
+      "sha256": "ce19439d7caed303f7608320cbee6286ff5ba9bc99bb7f55ae0f2d14344cfcb0"
+    },
+    "boss-29070101/expert-standard-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\expert-standard-wanderer.json.gz",
+      "sha256": "bc0d081abecb31bff1a5c162c222665aa6c0a51503231f2e57943f125938d624"
+    },
+    "boss-29070101/novice-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\novice-ahead-solo.json.gz",
+      "sha256": "c1223d35136174914b2849ec3ae6662a05ff1307d257da68392ca1a5ed104259"
+    },
+    "boss-29070101/novice-ahead-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\novice-ahead-wanderer.json.gz",
+      "sha256": "bed0d1185be9c547a900c559fbe86308e9a922ce031fad36d380d47da717670f"
+    },
+    "boss-29070101/novice-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\novice-behind-solo.json.gz",
+      "sha256": "3e1a2e7d9c546e96ff5aa92113290d1aea7b9a1997820d3570fb125450ee18e5"
+    },
+    "boss-29070101/novice-behind-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\novice-behind-wanderer.json.gz",
+      "sha256": "4c088144ccbaa6e4831a68f740de458f7325ad766f181ecce4bd5564a5dce782"
+    },
+    "boss-29070101/novice-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\novice-standard-solo.json.gz",
+      "sha256": "654f5e4108e6d02848561053e15bb2c2610e0759176663291cc5de706f0d9eca"
+    },
+    "boss-29070101/novice-standard-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\novice-standard-wanderer.json.gz",
+      "sha256": "24ace75cefa890f955943521f6d6d6414f701340a558e2eb8845bc87a014dbc7"
+    },
+    "boss-29070101/regular-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\regular-ahead-solo.json.gz",
+      "sha256": "deb10789a86dbffb867072b5a28d92747168474b804089889de1a671b6325174"
+    },
+    "boss-29070101/regular-ahead-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\regular-ahead-wanderer.json.gz",
+      "sha256": "37ecdd8eaca4d10c4b6c4cd05e15fe665a97f5e01b118cc73155bfade40a8766"
+    },
+    "boss-29070101/regular-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\regular-behind-solo.json.gz",
+      "sha256": "a6dae06407d1a2d7249070edb945758855a32fae393478cee93a77fa9c013354"
+    },
+    "boss-29070101/regular-behind-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\regular-behind-wanderer.json.gz",
+      "sha256": "a24717f1b556d71cef62b00378cb0823a64ff9000bf69fdcd6806d5e613ad8e6"
+    },
+    "boss-29070101/regular-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\regular-standard-solo.json.gz",
+      "sha256": "cccfd3a48e8ac96a54488067aa8cfa6779949b7f5981ee92760cf6599e82c988"
+    },
+    "boss-29070101/regular-standard-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29070101\\regular-standard-wanderer.json.gz",
+      "sha256": "9487beb6064e8b50ba6ac68b2b222de3c355e07decace3fe1a05a9fc6bd5fa27"
+    },
+    "boss-29080101/expert-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\expert-ahead-solo.json.gz",
+      "sha256": "cd0a8886cd6d36e0cd221fe55d0cd37dd8a4cbf7d38693ff74aaf6a0f4244b08"
+    },
+    "boss-29080101/expert-ahead-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\expert-ahead-wanderer.json.gz",
+      "sha256": "5d573f6ec8404be644c9fadc5caca0d520d73deee6f2b46211cdb3504be98b63"
+    },
+    "boss-29080101/expert-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\expert-behind-solo.json.gz",
+      "sha256": "d4c8a6f20f163711800218a1786fcbc4e4a1735e1f9d0261dde82313c4591d7e"
+    },
+    "boss-29080101/expert-behind-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\expert-behind-wanderer.json.gz",
+      "sha256": "44c1d38e94f35ec7abe780730e34ed0194a6f41ebdbc2a8db29aa0bfd241768e"
+    },
+    "boss-29080101/expert-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\expert-standard-solo.json.gz",
+      "sha256": "dc13280f49b340cb44b63ceff02f1e50556c216d7123993d4a502179a553bcae"
+    },
+    "boss-29080101/expert-standard-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\expert-standard-wanderer.json.gz",
+      "sha256": "e2e616c39b7780b90c8eb9eedd1584e3b77cc1c07c3ab5a7b75f16bb6a4033db"
+    },
+    "boss-29080101/novice-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\novice-ahead-solo.json.gz",
+      "sha256": "0accd930f92418f2e63bc9089dd552fe09f7779732756a24a48ec670502adca0"
+    },
+    "boss-29080101/novice-ahead-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\novice-ahead-wanderer.json.gz",
+      "sha256": "61a10dadf8d73a8c5753094b43e73d99dee7108bcd8d4b0c4179809b26b7c365"
+    },
+    "boss-29080101/novice-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\novice-behind-solo.json.gz",
+      "sha256": "210998410873d660be1108a10c8b3d796a1ad8f4ea2d05ef52afc76fda3f1aa1"
+    },
+    "boss-29080101/novice-behind-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\novice-behind-wanderer.json.gz",
+      "sha256": "71073911cb86fc0f6310dab7b64c51ab7554619e05929931078248bc1a557795"
+    },
+    "boss-29080101/novice-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\novice-standard-solo.json.gz",
+      "sha256": "1637b17b8daf88acf8d4abc396c9f3ee2ab48412b54113563a55844171680d9b"
+    },
+    "boss-29080101/novice-standard-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\novice-standard-wanderer.json.gz",
+      "sha256": "d4f1689d72c2ca101f8a9ab8c9dad0f6341dfa7b0e6056f7f1adff72845c1ba2"
+    },
+    "boss-29080101/regular-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\regular-ahead-solo.json.gz",
+      "sha256": "d7911bd15e53ea6b6977a25510ebe20f039722b663191b8f998e5df8b5f863f8"
+    },
+    "boss-29080101/regular-ahead-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\regular-ahead-wanderer.json.gz",
+      "sha256": "134ba2a4e9eebb4ddfa332e8e39624ef3189e9052446a9ae51630edca9ee351a"
+    },
+    "boss-29080101/regular-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\regular-behind-solo.json.gz",
+      "sha256": "950a288aed08fb40dc430ee6b9a1c494af6cd3153be8da7af5ad96b90ef9afcd"
+    },
+    "boss-29080101/regular-behind-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\regular-behind-wanderer.json.gz",
+      "sha256": "f4b8b746e0ab24f09eb38a189d76674bfd3bd95467fa9f1941fd0be31fa84490"
+    },
+    "boss-29080101/regular-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\regular-standard-solo.json.gz",
+      "sha256": "351545fb397ff1aae1ed4104bb1ee9b42e41257c6e3b61bde06918affb11ba94"
+    },
+    "boss-29080101/regular-standard-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\boss-29080101\\regular-standard-wanderer.json.gz",
+      "sha256": "09784037563b26a118dcf0557543d518d54be68438a7ae847911c7df64904ed1"
+    },
+    "original-tide-surveyor/expert-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\expert-ahead-beidou.json.gz",
+      "sha256": "e0c4ee1094258ad329d9b67fc4ab934e71d5e99b7176924553da7dd07659e168"
+    },
+    "original-tide-surveyor/expert-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\expert-ahead-solo.json.gz",
+      "sha256": "78ec01f1072f1e925811f4ff1b9d00591f70bc886adf0fa525b3f33a5770e538"
+    },
+    "original-tide-surveyor/expert-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\expert-behind-beidou.json.gz",
+      "sha256": "48494daf161c3f8d0ca7bd2fa2e92df87f57d81923ef94d086b5a233ebbf99c4"
+    },
+    "original-tide-surveyor/expert-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\expert-behind-solo.json.gz",
+      "sha256": "b0ffe9ce0aa66c90abb066d8482bfd0bebfdb73dab016b56d37fffc41c81f8ca"
+    },
+    "original-tide-surveyor/expert-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\expert-standard-solo.json.gz",
+      "sha256": "333814c7ce435d05e6ac9a8c9f8a4105900dbc968b3f44adc15a91f4a83dc5a2"
+    },
+    "original-tide-surveyor/novice-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\novice-ahead-beidou.json.gz",
+      "sha256": "8e8faf5be0716803da7cbf69e4b48b7ec322f4b6470295ca630bac89ad8fc1f2"
+    },
+    "original-tide-surveyor/novice-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\novice-ahead-solo.json.gz",
+      "sha256": "8bc95e5519f746574a2dd7d876d1e48fa30aa97569c92d43436d6e5568fa8abc"
+    },
+    "original-tide-surveyor/novice-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\novice-behind-beidou.json.gz",
+      "sha256": "9448c36231956f2b1b07beeede9ac930fbba209f84506bde87f47e6516242b6f"
+    },
+    "original-tide-surveyor/novice-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\novice-behind-solo.json.gz",
+      "sha256": "ead3a144450c517aa8078de7ce3b323c64d95b96546077255335c5a8dfaf938d"
+    },
+    "original-tide-surveyor/novice-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\novice-standard-beidou.json.gz",
+      "sha256": "9bb8d526b6fecf5851925b011450e4b7c030ed3579b4c6d407938c1b254ee311"
+    },
+    "original-tide-surveyor/novice-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\novice-standard-solo.json.gz",
+      "sha256": "2d1877730bcb4f33e8fa3291ff647b253baad61954ee636036a77ea037e90d4c"
+    },
+    "original-tide-surveyor/regular-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\regular-ahead-beidou.json.gz",
+      "sha256": "a398790e3ae85d2f55b58fa2b97361ff6c18bb4e63f770d4972723c0e3cfc120"
+    },
+    "original-tide-surveyor/regular-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\regular-ahead-solo.json.gz",
+      "sha256": "01665cafd0fccdaf140a90a7ee0f55c382f172d0d0d7e29a40c1b5cb899cb1e8"
+    },
+    "original-tide-surveyor/regular-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\regular-behind-beidou.json.gz",
+      "sha256": "d49ccea7686097605eeaa14fa29592c488b092fa3b795b0a5ecf85a527e54b4c"
+    },
+    "original-tide-surveyor/regular-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\regular-behind-solo.json.gz",
+      "sha256": "6275c42281b18a64e55e043f5e1980760eb620f4c97f6295c9fff15701adccae"
+    },
+    "original-tide-surveyor/regular-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\regular-standard-solo.json.gz",
+      "sha256": "a3c6f07ebc128664d53da2b85993df2698510976c98d08eedf04190ad6ff2730"
     },
     "wolf-holdout": {
       "source": "evidence\\p2-andrius-inputs\\holdout\\trials.jsonl.gz",

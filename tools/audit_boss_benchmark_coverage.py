@@ -103,6 +103,15 @@ for file in sorted(a.loom.glob("*.json.gz")):
     add("loom-targeted","p2",r["bossId"],"weekly",r["skill"],r["gear"],r["party"],r["seed"],r["outcome"],r["elapsedTicks"]/60,file.name,emitted_cause(r),r["terminalState"])
 (a.out/"loom-results.json").write_text(json.dumps(loom_trials,indent=2)+"\n",encoding="utf8")
 assert sum(len(tries) for k,tries in data.items() if k[0]=="loom-targeted")==18
+expansion=a.outputs/"maple-web-boss-coverage-audit/weekly-expansion"
+for file in sorted(expansion.glob("*/*.json.gz")):
+    if file.parent.name not in ids:
+        continue
+    raw=file.read_bytes();src=file.parent.name+"/"+file.name
+    cite(src,file,raw)
+    r=json.loads(gzip.decompress(raw))["result"]
+    assert r["bossId"]==file.parent.name and ids[r["bossId"]][0]=="weekly"
+    add("weekly-default","p2",r["bossId"],"weekly",r["skill"],r["gear"],r["party"],r["seed"],r["outcome"],r["simulatedSeconds"],src,emitted_cause(r),r["terminalState"])
 # Supplementary custom controllers have no calibrated novice/regular/expert category.
 def custom(r,label,src):
     add(label,"p2","boss-29020101","weekly","specialist","standard","beidou",r["seed"],r["end"],r["ticks"]/60,src)
@@ -134,7 +143,7 @@ for v in ["standard","p2"]:
     for (b,m),s,g,p in itertools.product(targets,["novice","regular","expert"],["behind","standard","ahead"],["solo","companion"]):
         eligible=[r for r in long if (r["variant"],r["boss"],r["mode"],r["skill"],r["gear"],r["party"])==(v,b,m,s,g,p)]
         # A single documented reference source per cell. Other measured controllers stay separate above.
-        preferred=["r496-paired","r473-mixed","r473-matrix","five-site-default"] if v=="standard" else ["loom-targeted","five-site-default"]
+        preferred=["r496-paired","r473-mixed","r473-matrix","five-site-default"] if v=="standard" else ["loom-targeted","five-site-default","weekly-default"]
         selected=next((r for co in preferred for r in eligible if r["cohort"]==co),None)
         key=(b,m);covered=key in available
         result.append(dict(variant=v,boss=b,name=ids[b][1],kind=ids[b][0],mode=m,level=available.get(key,levels[b]),p2ValuesAvailable=covered,skill=s,gear=g,party=p,

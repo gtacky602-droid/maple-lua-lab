@@ -1,0 +1,84 @@
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55171)
+Traceback (most recent call last):
+  File "C:\Python314\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\tacky\.codex\worktrees\maple-p2-web-validation\maple-lua-lab\server.py", line 123, in __init__
+    def __init__(self,*a,**kw): super().__init__(*a,directory=str(ROOT),**kw)
+                                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\http\server.py", line 732, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Python314\Lib\http\server.py", line 498, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\http\server.py", line 484, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "C:\Users\tacky\.codex\worktrees\maple-p2-web-validation\maple-lua-lab\server.py", line 358, in do_POST
+    frame = core.frame(state, mode, req.get('profile'))
+  File "lupa/lua53.pyx", line 946, in lupa.lua53._LuaObject.__call__
+  File "lupa/lua53.pyx", line 1911, in lupa.lua53.call_lua
+  File "lupa/lua53.pyx", line 1938, in lupa.lua53.execute_lua_call
+  File "lupa/lua53.pyx", line 1819, in lupa.lua53.raise_lua_error
+lupa.lua53.LuaError: [string "<python>"]:570: attempt to index a nil value (local 'current')
+stack traceback:
+	[string "<python>"]:88: in function <[string "<python>"]:87>
+	[string "<python>"]:103: in upvalue 'frame'
+	[string "<python>"]:907: in upvalue 'frame'
+	[string "<python>"]:141: in upvalue 'frame'
+	[string "<python>"]:73: in upvalue 'frame'
+	[string "<python>"]:409: in upvalue 'frame'
+	[string "<python>"]:279: in upvalue 'frame'
+	[string "<python>"]:364: in upvalue 'frame'
+	[string "<python>"]:570: in field 'observe'
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55179)
+Traceback (most recent call last):
+  File "C:\Python314\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\tacky\.codex\worktrees\maple-p2-web-validation\maple-lua-lab\server.py", line 123, in __init__
+    def __init__(self,*a,**kw): super().__init__(*a,directory=str(ROOT),**kw)
+                                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\http\server.py", line 732, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Python314\Lib\http\server.py", line 498, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\http\server.py", line 484, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "C:\Users\tacky\.codex\worktrees\maple-p2-web-validation\maple-lua-lab\server.py", line 358, in do_POST
+    frame = core.frame(state, mode, req.get('profile'))
+  File "lupa/lua53.pyx", line 946, in lupa.lua53._LuaObject.__call__
+  File "lupa/lua53.pyx", line 1911, in lupa.lua53.call_lua
+  File "lupa/lua53.pyx", line 1938, in lupa.lua53.execute_lua_call
+  File "lupa/lua53.pyx", line 1819, in lupa.lua53.raise_lua_error
+lupa.lua53.LuaError: [string "<python>"]:570: attempt to index a nil value (local 'current')
+stack traceback:
+	[string "<python>"]:88: in function <[string "<python>"]:87>
+	[string "<python>"]:103: in upvalue 'frame'
+	[string "<python>"]:907: in upvalue 'frame'
+	[string "<python>"]:141: in upvalue 'frame'
+	[string "<python>"]:73: in upvalue 'frame'
+	[string "<python>"]:409: in upvalue 'frame'
+	[string "<python>"]:279: in upvalue 'frame'
+	[string "<python>"]:364: in upvalue 'frame'
+	[string "<python>"]:570: in field 'observe'
+----------------------------------------

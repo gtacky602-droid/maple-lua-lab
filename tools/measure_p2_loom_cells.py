@@ -12,19 +12,21 @@ p.add_argument("--game-root",type=Path,required=True)
 p.add_argument("--sol",type=Path,required=True)
 p.add_argument("--out",type=Path,required=True)
 p.add_argument("--gear",choices=["behind","standard","ahead"],required=True)
-p.add_argument("--party",choices=["solo","beidou"],required=True)
+p.add_argument("--party",choices=["solo","beidou","companion"],required=True)
 p.add_argument("--cap",type=int,default=600)
+p.add_argument("--boss",default="original-twin-shuttle-loom")
+p.add_argument("--reuse-formal",action="store_true")
 a=p.parse_args()
 root=a.game_root;sys.path[:0]=[str(root/"tools"),str(root),str(a.sol)]
 import measure_p2_boss_web as b
 import p2_web_trial
 import simulate as sol
-identity="original-twin-shuttle-loom"
+identity=a.boss
 values=(a.sol/"proposed-values.json").read_bytes()
 proposal=next(row for row in json.loads(values)["weekly_bosses"] if row["id"]==identity)
 game=next(row for row in json.loads((root/"content/weekly-boss-spawns.json").read_bytes())["weeklyBosses"] if row["id"]==identity)
 level=proposal["level_used"]
-assert level==game["level"]==34 and game["hp"]==proposal["current"]["hp"]
+assert level==game["level"] and game["hp"]==proposal["current"]["hp"]
 source=p2_web_trial.read_proposals
 def override(r):
     data=source(r); data["weekly"]=proposal; return data
@@ -38,8 +40,19 @@ def items(gear):
     enhance=definition["enhance"]
     if enhance=="max": enhance=sol.FX["artifacts"]["caps"][str(rarity)]
     return level+definition["item_level_offset"],rarity,enhance,len(definition["slots"])
-case=dict(boss=identity,level=level,ally="beidou",mode="story",gear=a.gear,
-          weapon=sol.pick(sol.A["sword_by_level"],level),weaponQuest="liyue-market-delivery",
+ally=sol.pick(sol.A["companion_by_level"],level)
+quest=next(q for q in json.loads((root/"content/story-graph.json").read_bytes())["quests"] if q.get("join")==ally and q.get("starter"))
+sol_flower=sol.FX["companions"][ally]["flower_hp"]
+game_flower=quest["starter"]["flower"]["hp"]
+sol_ally_hp=stats[1]["maxhp"]
+if a.gear!="ahead":
+    stats[1]["maxhp"]+=game_flower-sol_flower
+weapon=sol.pick(sol.A["sword_by_level"],level)
+weapons=json.loads((root/"content/weapon-settings.json").read_bytes())["items"]
+weapon_quest=next(w for w in weapons if w["id"]==weapon).get("quest",ally+"-join")
+party="solo" if a.party=="solo" else ally
+case=dict(boss=identity,level=level,ally=ally,mode="story",gear=a.gear,
+          weapon=weapon,weaponQuest=weapon_quest,
           upgrades=sol.A["gear_tiers"][a.gear]["weapon_tier"],allyUpgrades=5 if a.gear=="ahead" else 0,
           heroItems=items(a.gear),allyItems=items("standard") if a.gear=="ahead" else None,
           expected={"p2":[*[ [actor["atk"],actor["maxhp"]] for actor in stats],proposal["P2"]["hp"]]})
@@ -47,7 +60,7 @@ entry=next(x for x in b.roster() if x["bossId"]==identity)
 script=(root/"tools/web_boss_driver.js").read_text(encoding="utf8")
 anchor="    let holdInteract = false;"
 assert script.count(anchor)==1
-script=script.replace(anchor,"""    if (boss.stage==="sealed") {
+if identity=="original-twin-shuttle-loom": script=script.replace(anchor,"""    if (boss.stage==="sealed") {
       const live=Object.values(boss.shuttles??{}).filter(s=>!s.broken && s.hp>0);
       live.sort((left,right)=>Math.abs(left.x-a.x)-Math.abs(right.x-a.x));
       if(live.length) dest=live[0].x+(a.x<=live[0].x?-32:32);
@@ -63,15 +76,23 @@ with b.LabServer(("127.0.0.1",0),b.Quiet,daily_path=":memory:",ranking_path=":me
     page=chrome.new_page();page.route("**/probe",lambda route:route.fulfill(status=200,body="<title>Loom</title>",content_type="text/html"))
     page.goto(f"http://127.0.0.1:{host.server_port}/probe")
     for skill,decision in [("novice",36),("regular",21),("expert",12)]:
-        file=a.out/f"{skill}-{a.gear}-{a.party}.json.gz"
+        if a.reuse_formal and identity in ("boss-29020101","original-tide-surveyor") and a.gear=="standard" and party==ally and skill in ("regular","expert"):
+            continue
+        file=a.out/f"{skill}-{a.gear}-{party}.json.gz"
         if file.exists(): continue
         seed=222497079
         sid=page.evaluate("async()=>(await(await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session")
         with b.LOCK:
+            if quest["id"]!=ally+"-join":
+                session=b.SESSIONS[sid];state=session["state"]
+                session["core"].action(state,"story_start")
+                state.story.quests[quest["id"]]=session["lua"].table_from({"status":"complete","cycles":1,"count":4})
             receipt=b.prepare(sid,case,entry,"p2",seed)
+            receipt["starterAudit"]={"quest":quest["id"],"solFlowerHP":sol_flower,"gameFlowerHP":game_flower,"solAllyHP":sol_ally_hp,"gameAllyHP":receipt["actors"][1][1]}
+            assert receipt["allyWeapon"]==sol.FX["companions"][ally]["weapon"]
             if a.party=="solo":
                 state=b.SESSIONS[sid]["state"];state.actors[2].hp=0
-        row=page.evaluate(script,dict(**entry,skill=skill,gear=a.gear,party=a.party,seed=seed,sid=sid,maxTicks=a.cap*60,decisionTicks=decision,eventTrace=True,readMechanics=True,compactFrames=True))
+        row=page.evaluate(script,dict(**entry,skill=skill,gear=a.gear,party=party,seed=seed,sid=sid,maxTicks=a.cap*60,decisionTicks=decision,eventTrace=True,readMechanics=True,collectMoths=(identity!="original-twin-shuttle-loom"),compactFrames=True))
         assert row["opening"]["node"]==entry["node"] and row["opening"]["bossHp"]==proposal["P2"]["hp"]
         assert (row["opening"]["allyHp"]==0)==(a.party=="solo")
         assert row["outcome"] in ["win","loss","timeout"]
