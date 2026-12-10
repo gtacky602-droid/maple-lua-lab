@@ -1,0 +1,1848 @@
+{
+  "originalModelCommit": "3f2245b1",
+  "correctedModelCommit": "a4c2b643",
+  "correctedModelFixturesSHA256": "07087b7aaa6a955438967072c6c4d40f6d0ba8b5542923d75c5d080f38c6b0f4",
+  "matrix": {
+    "novice-behind-solo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 3,
+        "timeouts": 0,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 316676,
+        "dps": 125.21739130434814,
+        "winSeconds": null,
+        "wipeSeconds": 4.983333333333321
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "wipe",
+          "seconds": 4.983333333333321,
+          "bossHP": 316676,
+          "dps": 125.21739130434814,
+          "heroDamage": 624,
+          "allyDamage": 0,
+          "heroHit": 2,
+          "allyHit": 0,
+          "hurtSources": {
+            "baited": 1,
+            "wake": 1
+          },
+          "lastObservedHurt": "wake"
+        },
+        {
+          "seed": 568426711,
+          "outcome": "wipe",
+          "seconds": 4.983333333333321,
+          "bossHP": 316676,
+          "dps": 125.21739130434814,
+          "heroDamage": 624,
+          "allyDamage": 0,
+          "heroHit": 2,
+          "allyHit": 0,
+          "hurtSources": {
+            "baited": 1,
+            "wake": 1
+          },
+          "lastObservedHurt": "wake"
+        },
+        {
+          "seed": 408036125,
+          "outcome": "wipe",
+          "seconds": 4.983333333333321,
+          "bossHP": 316676,
+          "dps": 125.21739130434814,
+          "heroDamage": 624,
+          "allyDamage": 0,
+          "heroHit": 2,
+          "allyHit": 0,
+          "hurtSources": {
+            "baited": 1,
+            "wake": 1
+          },
+          "lastObservedHurt": "wake"
+        }
+      ]
+    },
+    "novice-behind-duo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 3,
+        "timeouts": 0,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 313068,
+        "dps": 325.81231838936753,
+        "winSeconds": null,
+        "wipeSeconds": 12.800000000000216
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "wipe",
+          "seconds": 12.800000000000216,
+          "bossHP": 313072,
+          "dps": 330.31249999999443,
+          "heroDamage": 624,
+          "allyDamage": 3604,
+          "heroHit": 2,
+          "allyHit": 2,
+          "hurtSources": {
+            "baited": 2,
+            "wake": 1,
+            "sweep": 1
+          },
+          "lastObservedHurt": "baited"
+        },
+        {
+          "seed": 568426711,
+          "outcome": "wipe",
+          "seconds": 12.800000000000216,
+          "bossHP": 313072,
+          "dps": 330.31249999999443,
+          "heroDamage": 624,
+          "allyDamage": 3604,
+          "heroHit": 2,
+          "allyHit": 2,
+          "hurtSources": {
+            "baited": 2,
+            "wake": 1,
+            "sweep": 1
+          },
+          "lastObservedHurt": "baited"
+        },
+        {
+          "seed": 408036125,
+          "outcome": "wipe",
+          "seconds": 13.383333333333578,
+          "bossHP": 313060,
+          "dps": 316.81195516811374,
+          "heroDamage": 624,
+          "allyDamage": 3616,
+          "heroHit": 2,
+          "allyHit": 2,
+          "hurtSources": {
+            "baited": 2,
+            "wake": 2
+          },
+          "lastObservedHurt": "wake"
+        }
+      ]
+    },
+    "novice-standard-solo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 3,
+        "timeouts": 0,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 316418.6666666667,
+        "dps": 176.85618729097033,
+        "winSeconds": null,
+        "wipeSeconds": 4.983333333333321
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "wipe",
+          "seconds": 4.983333333333321,
+          "bossHP": 316441,
+          "dps": 172.37458193979975,
+          "heroDamage": 859,
+          "allyDamage": 0,
+          "heroHit": 2,
+          "allyHit": 0,
+          "hurtSources": {
+            "baited": 1,
+            "wake": 1
+          },
+          "lastObservedHurt": "wake"
+        },
+        {
+          "seed": 568426711,
+          "outcome": "wipe",
+          "seconds": 4.983333333333321,
+          "bossHP": 316374,
+          "dps": 185.8193979933115,
+          "heroDamage": 926,
+          "allyDamage": 0,
+          "heroHit": 2,
+          "allyHit": 0,
+          "hurtSources": {
+            "baited": 1,
+            "wake": 1
+          },
+          "lastObservedHurt": "wake"
+        },
+        {
+          "seed": 408036125,
+          "outcome": "wipe",
+          "seconds": 4.983333333333321,
+          "bossHP": 316441,
+          "dps": 172.37458193979975,
+          "heroDamage": 859,
+          "allyDamage": 0,
+          "heroHit": 2,
+          "allyHit": 0,
+          "hurtSources": {
+            "baited": 1,
+            "wake": 1
+          },
+          "lastObservedHurt": "wake"
+        }
+      ]
+    },
+    "novice-standard-duo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 3,
+        "timeouts": 0,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 312810.6666666667,
+        "dps": 345.6497444478977,
+        "winSeconds": null,
+        "wipeSeconds": 12.800000000000216
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "wipe",
+          "seconds": 12.800000000000216,
+          "bossHP": 312837,
+          "dps": 348.67187499999415,
+          "heroDamage": 859,
+          "allyDamage": 3604,
+          "heroHit": 2,
+          "allyHit": 2,
+          "hurtSources": {
+            "baited": 2,
+            "wake": 1,
+            "sweep": 1
+          },
+          "lastObservedHurt": "baited"
+        },
+        {
+          "seed": 568426711,
+          "outcome": "wipe",
+          "seconds": 12.800000000000216,
+          "bossHP": 312770,
+          "dps": 353.90624999999403,
+          "heroDamage": 926,
+          "allyDamage": 3604,
+          "heroHit": 2,
+          "allyHit": 2,
+          "hurtSources": {
+            "baited": 2,
+            "wake": 1,
+            "sweep": 1
+          },
+          "lastObservedHurt": "baited"
+        },
+        {
+          "seed": 408036125,
+          "outcome": "wipe",
+          "seconds": 13.383333333333578,
+          "bossHP": 312825,
+          "dps": 334.371108343705,
+          "heroDamage": 859,
+          "allyDamage": 3616,
+          "heroHit": 2,
+          "allyHit": 2,
+          "hurtSources": {
+            "baited": 2,
+            "wake": 2
+          },
+          "lastObservedHurt": "wake"
+        }
+      ]
+    },
+    "novice-ahead-solo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 3,
+        "timeouts": 0,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 315054,
+        "dps": 450.70234113712485,
+        "winSeconds": null,
+        "wipeSeconds": 4.983333333333321
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "wipe",
+          "seconds": 4.983333333333321,
+          "bossHP": 315054,
+          "dps": 450.70234113712485,
+          "heroDamage": 2246,
+          "allyDamage": 0,
+          "heroHit": 2,
+          "allyHit": 0,
+          "hurtSources": {
+            "baited": 1,
+            "wake": 1
+          },
+          "lastObservedHurt": "wake"
+        },
+        {
+          "seed": 568426711,
+          "outcome": "wipe",
+          "seconds": 4.983333333333321,
+          "bossHP": 314831,
+          "dps": 495.4515050167236,
+          "heroDamage": 2469,
+          "allyDamage": 0,
+          "heroHit": 2,
+          "allyHit": 0,
+          "hurtSources": {
+            "baited": 1,
+            "wake": 1
+          },
+          "lastObservedHurt": "wake"
+        },
+        {
+          "seed": 408036125,
+          "outcome": "wipe",
+          "seconds": 4.983333333333321,
+          "bossHP": 315277,
+          "dps": 405.9531772575261,
+          "heroDamage": 2023,
+          "allyDamage": 0,
+          "heroHit": 2,
+          "allyHit": 0,
+          "hurtSources": {
+            "baited": 1,
+            "wake": 1
+          },
+          "lastObservedHurt": "wake"
+        }
+      ]
+    },
+    "novice-ahead-duo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 3,
+        "timeouts": 0,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 310041,
+        "dps": 559.077645029048,
+        "winSeconds": null,
+        "wipeSeconds": 12.800000000000216
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "wipe",
+          "seconds": 12.800000000000216,
+          "bossHP": 310084,
+          "dps": 563.7499999999905,
+          "heroDamage": 2023,
+          "allyDamage": 5193,
+          "heroHit": 2,
+          "allyHit": 2,
+          "hurtSources": {
+            "baited": 2,
+            "wake": 1,
+            "sweep": 1
+          },
+          "lastObservedHurt": "baited"
+        },
+        {
+          "seed": 568426711,
+          "outcome": "wipe",
+          "seconds": 12.800000000000216,
+          "bossHP": 309815,
+          "dps": 584.7656249999901,
+          "heroDamage": 2469,
+          "allyDamage": 5016,
+          "heroHit": 2,
+          "allyHit": 2,
+          "hurtSources": {
+            "baited": 2,
+            "wake": 1,
+            "sweep": 1
+          },
+          "lastObservedHurt": "baited"
+        },
+        {
+          "seed": 408036125,
+          "outcome": "wipe",
+          "seconds": 13.383333333333578,
+          "bossHP": 310224,
+          "dps": 528.7173100871635,
+          "heroDamage": 2023,
+          "allyDamage": 5053,
+          "heroHit": 2,
+          "allyHit": 2,
+          "hurtSources": {
+            "baited": 2,
+            "wake": 2
+          },
+          "lastObservedHurt": "wake"
+        }
+      ]
+    },
+    "regular-behind-solo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 0,
+        "timeouts": 3,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 256720.33333333334,
+        "dps": 336.55370370363755,
+        "winSeconds": null,
+        "wipeSeconds": null
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 259397,
+          "dps": 321.68333333327007,
+          "heroDamage": 57903,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 568426711,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 252444,
+          "dps": 360.3111111110403,
+          "heroDamage": 64856,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 408036125,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 258320,
+          "dps": 327.6666666666022,
+          "heroDamage": 58980,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        }
+      ]
+    },
+    "regular-behind-duo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 0,
+        "timeouts": 3,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 203239.66666666666,
+        "dps": 633.668518518394,
+        "winSeconds": null,
+        "wipeSeconds": null
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 217142,
+          "dps": 556.4333333332239,
+          "heroDamage": 58504,
+          "allyDamage": 41654,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 568426711,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 187966,
+          "dps": 718.5222222220809,
+          "heroDamage": 66194,
+          "allyDamage": 63140,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 408036125,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 204611,
+          "dps": 626.049999999877,
+          "heroDamage": 60261,
+          "allyDamage": 52428,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "quiet": 1,
+            "wake": 1
+          },
+          "lastObservedHurt": null
+        }
+      ]
+    },
+    "regular-standard-solo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 0,
+        "timeouts": 3,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 236992,
+        "dps": 446.15555555546786,
+        "winSeconds": null,
+        "wipeSeconds": null
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 240630,
+          "dps": 425.9444444443607,
+          "heroDamage": 76670,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 568426711,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 230558,
+          "dps": 481.8999999999053,
+          "heroDamage": 86742,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 408036125,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 239788,
+          "dps": 430.62222222213757,
+          "heroDamage": 77512,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        }
+      ]
+    },
+    "regular-standard-duo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 0,
+        "timeouts": 3,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 183227.33333333334,
+        "dps": 744.8481481480018,
+        "winSeconds": null,
+        "wipeSeconds": null
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 198216,
+          "dps": 661.5777777776477,
+          "heroDamage": 77430,
+          "allyDamage": 41654,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 568426711,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 165726,
+          "dps": 842.0777777776123,
+          "heroDamage": 88434,
+          "allyDamage": 63140,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 408036125,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 185740,
+          "dps": 730.8888888887452,
+          "heroDamage": 79132,
+          "allyDamage": 52428,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "quiet": 1,
+            "wake": 1
+          },
+          "lastObservedHurt": null
+        }
+      ]
+    },
+    "regular-ahead-solo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 0,
+        "timeouts": 3,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 121440.33333333333,
+        "dps": 1088.1092592590453,
+        "winSeconds": null,
+        "wipeSeconds": null
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 128301,
+          "dps": 1049.994444444238,
+          "heroDamage": 188999,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 568426711,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 103622,
+          "dps": 1187.0999999997666,
+          "heroDamage": 213678,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 408036125,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 132398,
+          "dps": 1027.2333333331314,
+          "heroDamage": 184902,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        }
+      ]
+    },
+    "regular-ahead-duo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 0,
+        "timeouts": 3,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 45621.666666666664,
+        "dps": 1509.3240740737774,
+        "winSeconds": null,
+        "wipeSeconds": null
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 70098,
+          "dps": 1373.3444444441745,
+          "heroDamage": 190273,
+          "allyDamage": 56929,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 568426711,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 14295,
+          "dps": 1683.3611111107803,
+          "heroDamage": 214403,
+          "allyDamage": 88602,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 408036125,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 52472,
+          "dps": 1471.2666666663774,
+          "heroDamage": 192727,
+          "allyDamage": 72101,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "quiet": 1,
+            "wake": 1
+          },
+          "lastObservedHurt": null
+        }
+      ]
+    },
+    "expert-behind-solo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 0,
+        "timeouts": 3,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 242896.66666666666,
+        "dps": 413.3518518517706,
+        "winSeconds": null,
+        "wipeSeconds": null
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 247282,
+          "dps": 388.9888888888124,
+          "heroDamage": 70018,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 568426711,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 243172,
+          "dps": 411.82222222214125,
+          "heroDamage": 74128,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 408036125,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 238236,
+          "dps": 439.2444444443581,
+          "heroDamage": 79064,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        }
+      ]
+    },
+    "expert-behind-duo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 0,
+        "timeouts": 3,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 198408.66666666666,
+        "dps": 660.5074074072776,
+        "winSeconds": null,
+        "wipeSeconds": null
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 209422,
+          "dps": 599.3222222221044,
+          "heroDamage": 71549,
+          "allyDamage": 36329,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 1,
+            "quiet": 1
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 568426711,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 190191,
+          "dps": 706.1611111109723,
+          "heroDamage": 75273,
+          "allyDamage": 51836,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 408036125,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 195613,
+          "dps": 676.038888888756,
+          "heroDamage": 80674,
+          "allyDamage": 41013,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        }
+      ]
+    },
+    "expert-standard-solo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 0,
+        "timeouts": 3,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 218680.66666666666,
+        "dps": 547.8851851850775,
+        "winSeconds": null,
+        "wipeSeconds": null
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 225170,
+          "dps": 511.8333333332327,
+          "heroDamage": 92130,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 568426711,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 217957,
+          "dps": 551.9055555554471,
+          "heroDamage": 99343,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 408036125,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 212915,
+          "dps": 579.9166666665527,
+          "heroDamage": 104385,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        }
+      ]
+    },
+    "expert-standard-duo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 0,
+        "timeouts": 3,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 173814.66666666666,
+        "dps": 797.1407407405841,
+        "winSeconds": null,
+        "wipeSeconds": null
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 186905,
+          "dps": 724.4166666665243,
+          "heroDamage": 94066,
+          "allyDamage": 36329,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 1,
+            "quiet": 1
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 568426711,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 164673,
+          "dps": 847.9277777776111,
+          "heroDamage": 100791,
+          "allyDamage": 51836,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 408036125,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 169866,
+          "dps": 819.0777777776168,
+          "heroDamage": 106421,
+          "allyDamage": 41013,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        }
+      ]
+    },
+    "expert-ahead-solo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 0,
+        "timeouts": 3,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 78670.66666666667,
+        "dps": 1325.718518518258,
+        "winSeconds": null,
+        "wipeSeconds": null
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 94021,
+          "dps": 1240.4388888886451,
+          "heroDamage": 223279,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 568426711,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 75613,
+          "dps": 1342.7055555552915,
+          "heroDamage": 241687,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 408036125,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 66378,
+          "dps": 1394.011111110837,
+          "heroDamage": 250922,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        }
+      ]
+    },
+    "expert-ahead-duo": {
+      "summary": {
+        "n": 3,
+        "wins": 0,
+        "wipes": 0,
+        "timeouts": 3,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.5614970356393196
+        ],
+        "bossHP": 15510,
+        "dps": 1676.6111111107816,
+        "winSeconds": null,
+        "wipeSeconds": null
+      },
+      "runs": [
+        {
+          "seed": 795092923,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 40436,
+          "dps": 1538.133333333031,
+          "heroDamage": 226333,
+          "allyDamage": 50531,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 1,
+            "quiet": 1
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 568426711,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 4013,
+          "dps": 1740.4833333329912,
+          "heroDamage": 240714,
+          "allyDamage": 72573,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 408036125,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 2081,
+          "dps": 1751.2166666663225,
+          "heroDamage": 258381,
+          "allyDamage": 56838,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        }
+      ]
+    }
+  },
+  "independent": {
+    "solo": {
+      "summary": {
+        "n": 10,
+        "wins": 0,
+        "wipes": 0,
+        "timeouts": 10,
+        "winRate": 0.0,
+        "winWilson95": [
+          0,
+          0.2775328030260577
+        ],
+        "bossHP": 73211.7,
+        "dps": 1356.0461111108445,
+        "winSeconds": null,
+        "wipeSeconds": null
+      },
+      "runs": [
+        {
+          "seed": 8744478,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 80991,
+          "dps": 1312.8277777775197,
+          "heroDamage": 236309,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 374218914,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 78470,
+          "dps": 1326.8333333330725,
+          "heroDamage": 238830,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 1790789301,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 72920,
+          "dps": 1357.6666666663998,
+          "heroDamage": 244380,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 616744890,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 58604,
+          "dps": 1437.1999999997174,
+          "heroDamage": 258696,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 790288126,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 64972,
+          "dps": 1401.8222222219467,
+          "heroDamage": 252328,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 1593938444,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 76329,
+          "dps": 1338.7277777775146,
+          "heroDamage": 240971,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 1077816218,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 66936,
+          "dps": 1390.9111111108377,
+          "heroDamage": 250364,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 1282965049,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 90286,
+          "dps": 1261.188888888641,
+          "heroDamage": 227014,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 1028919834,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 73176,
+          "dps": 1356.2444444441778,
+          "heroDamage": 244124,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 149495721,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 69433,
+          "dps": 1377.0388888886182,
+          "heroDamage": 247867,
+          "allyDamage": 0,
+          "heroHit": 0,
+          "allyHit": 0,
+          "hurtSources": {},
+          "lastObservedHurt": null
+        }
+      ]
+    },
+    "duo": {
+      "summary": {
+        "n": 10,
+        "wins": 5,
+        "wipes": 0,
+        "timeouts": 5,
+        "winRate": 0.5,
+        "winWilson95": [
+          0.23659308901147935,
+          0.7634069109885206
+        ],
+        "bossHP": 5224.2,
+        "dps": 1847.9460751562199,
+        "winSeconds": 152.93333333334718,
+        "wipeSeconds": null
+      },
+      "runs": [
+        {
+          "seed": 8744478,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 24092,
+          "dps": 1628.933333333013,
+          "heroDamage": 236724,
+          "allyDamage": 56484,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 374218914,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 1474,
+          "dps": 1754.588888888544,
+          "heroDamage": 245489,
+          "allyDamage": 70337,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 1790789301,
+          "outcome": "win",
+          "seconds": 149.31666666667763,
+          "bossHP": 0,
+          "dps": 2125.013952449894,
+          "heroDamage": 203779,
+          "allyDamage": 113521,
+          "heroHit": 0,
+          "allyHit": 1,
+          "hurtSources": {
+            "baited": 1
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 616744890,
+          "outcome": "win",
+          "seconds": 146.41666666667533,
+          "bossHP": 0,
+          "dps": 2167.103016505279,
+          "heroDamage": 212634,
+          "allyDamage": 104666,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 790288126,
+          "outcome": "win",
+          "seconds": 177.60000000003348,
+          "bossHP": 0,
+          "dps": 1786.5990990987623,
+          "heroDamage": 246971,
+          "allyDamage": 70329,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 1593938444,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 1450,
+          "dps": 1754.7222222218772,
+          "heroDamage": 245035,
+          "allyDamage": 70815,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 1077816218,
+          "outcome": "win",
+          "seconds": 176.05000000003224,
+          "bossHP": 0,
+          "dps": 1802.328883839488,
+          "heroDamage": 246624,
+          "allyDamage": 70676,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 1282965049,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 13068,
+          "dps": 1690.1777777774455,
+          "heroDamage": 232751,
+          "allyDamage": 71481,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 1028919834,
+          "outcome": "win",
+          "seconds": 152.93333333334718,
+          "bossHP": 0,
+          "dps": 2074.760244114895,
+          "heroDamage": 206643,
+          "allyDamage": 110657,
+          "heroHit": 0,
+          "allyHit": 1,
+          "hurtSources": {
+            "wake": 1
+          },
+          "lastObservedHurt": null
+        },
+        {
+          "seed": 149495721,
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "bossHP": 12158,
+          "dps": 1695.233333333,
+          "heroDamage": 248064,
+          "allyDamage": 57078,
+          "heroHit": 0,
+          "allyHit": 2,
+          "hurtSources": {
+            "wake": 2
+          },
+          "lastObservedHurt": null
+        }
+      ]
+    }
+  },
+  "gear": {
+    "behind": {
+      "weapon": "SW03",
+      "allyWeapon": "START-AYAKA",
+      "web": [
+        {
+          "atk": 238,
+          "maxhp": 604,
+          "crit": 0.0,
+          "crit_dmg": 0.0,
+          "normal_bonus": 0,
+          "skill_bonus": 0,
+          "element_bonus": 0.0
+        },
+        {
+          "atk": 178,
+          "maxhp": 614,
+          "crit": 0.0,
+          "crit_dmg": 0.0,
+          "normal_bonus": 0,
+          "skill_bonus": 0,
+          "element_bonus": 0.0
+        }
+      ],
+      "solOriginal": [
+        {
+          "atk": 238,
+          "maxhp": 604,
+          "crit": 0.0,
+          "crit_dmg": 0.0,
+          "normal_bonus": 0,
+          "skill_bonus": 0,
+          "element_bonus": 0.0
+        },
+        {
+          "atk": 178,
+          "maxhp": 604,
+          "crit": 0.0,
+          "crit_dmg": 0.0,
+          "normal_bonus": 0,
+          "skill_bonus": 0,
+          "element_bonus": 0.0
+        }
+      ],
+      "solCorrected": [
+        {
+          "atk": 238,
+          "maxhp": 604,
+          "crit": 0.0,
+          "crit_dmg": 0.0,
+          "normal_bonus": 0,
+          "skill_bonus": 0,
+          "element_bonus": 0.0
+        },
+        {
+          "atk": 178,
+          "maxhp": 614,
+          "crit": 0.0,
+          "crit_dmg": 0.0,
+          "normal_bonus": 0,
+          "skill_bonus": 0,
+          "element_bonus": 0.0
+        }
+      ],
+      "artifacts": {}
+    },
+    "standard": {
+      "weapon": "SW03",
+      "allyWeapon": "START-AYAKA",
+      "web": [
+        {
+          "atk": 302,
+          "maxhp": 730,
+          "crit": 0.08,
+          "crit_dmg": 0.0,
+          "normal_bonus": 0,
+          "skill_bonus": 0,
+          "element_bonus": 0.0
+        },
+        {
+          "atk": 178,
+          "maxhp": 614,
+          "crit": 0.0,
+          "crit_dmg": 0.0,
+          "normal_bonus": 0,
+          "skill_bonus": 0,
+          "element_bonus": 0.0
+        }
+      ],
+      "solOriginal": [
+        {
+          "atk": 302,
+          "maxhp": 730,
+          "crit": 0.08,
+          "crit_dmg": 0.0,
+          "normal_bonus": 0,
+          "skill_bonus": 0,
+          "element_bonus": 0.0
+        },
+        {
+          "atk": 178,
+          "maxhp": 604,
+          "crit": 0.0,
+          "crit_dmg": 0.0,
+          "normal_bonus": 0,
+          "skill_bonus": 0,
+          "element_bonus": 0.0
+        }
+      ],
+      "solCorrected": [
+        {
+          "atk": 302,
+          "maxhp": 730,
+          "crit": 0.08,
+          "crit_dmg": 0.0,
+          "normal_bonus": 0,
+          "skill_bonus": 0,
+          "element_bonus": 0.0
+        },
+        {
+          "atk": 178,
+          "maxhp": 614,
+          "crit": 0.0,
+          "crit_dmg": 0.0,
+          "normal_bonus": 0,
+          "skill_bonus": 0,
+          "element_bonus": 0.0
+        }
+      ],
+      "artifacts": [
+        {
+          "owner": 1,
+          "itemLv": 78,
+          "enhance": 4,
+          "id": 1,
+          "subpair": "hp_crit",
+          "slot": 1,
+          "setId": "gladiator",
+          "rarity": 4
+        },
+        {
+          "owner": 1,
+          "itemLv": 78,
+          "enhance": 4,
+          "id": 2,
+          "subpair": "atk_crit",
+          "slot": 2,
+          "setId": "troupe",
+          "rarity": 4
+        }
+      ]
+    },
+    "ahead": {
+      "weapon": "SW03",
+      "allyWeapon": "START-AYAKA",
+      "web": [
+        {
+          "atk": 570,
+          "maxhp": 992,
+          "crit": 0.2,
+          "crit_dmg": 0.24,
+          "normal_bonus": 0.2,
+          "skill_bonus": 0,
+          "element_bonus": 0.096
+        },
+        {
+          "atk": 235,
+          "maxhp": 730,
+          "crit": 0.08,
+          "crit_dmg": 0.0,
+          "normal_bonus": 0,
+          "skill_bonus": 0,
+          "element_bonus": 0.0
+        }
+      ],
+      "solOriginal": [
+        {
+          "atk": 570,
+          "maxhp": 992,
+          "crit": 0.2,
+          "crit_dmg": 0.24,
+          "normal_bonus": 0.2,
+          "skill_bonus": 0,
+          "element_bonus": 0.096
+        },
+        {
+          "atk": 235,
+          "maxhp": 730,
+          "crit": 0.08,
+          "crit_dmg": 0.0,
+          "normal_bonus": 0,
+          "skill_bonus": 0,
+          "element_bonus": 0.0
+        }
+      ],
+      "solCorrected": [
+        {
+          "atk": 570,
+          "maxhp": 992,
+          "crit": 0.2,
+          "crit_dmg": 0.24,
+          "normal_bonus": 0.2,
+          "skill_bonus": 0,
+          "element_bonus": 0.096
+        },
+        {
+          "atk": 235,
+          "maxhp": 730,
+          "crit": 0.08,
+          "crit_dmg": 0.0,
+          "normal_bonus": 0,
+          "skill_bonus": 0,
+          "element_bonus": 0.0
+        }
+      ],
+      "artifacts": [
+        {
+          "owner": 1,
+          "enhance": 16,
+          "slot": 1,
+          "subpair": "hp_crit",
+          "setId": "gladiator",
+          "itemLv": 84,
+          "id": 1,
+          "rarity": 4
+        },
+        {
+          "owner": 1,
+          "enhance": 16,
+          "slot": 2,
+          "subpair": "atk_crit",
+          "setId": "gladiator",
+          "itemLv": 84,
+          "id": 2,
+          "rarity": 4
+        },
+        {
+          "owner": 1,
+          "enhance": 16,
+          "slot": 3,
+          "subpair": "hp_crit",
+          "setId": "gladiator",
+          "itemLv": 84,
+          "id": 3,
+          "rarity": 4
+        },
+        {
+          "owner": 1,
+          "enhance": 16,
+          "slot": 4,
+          "subpair": "atk_crit",
+          "setId": "gladiator",
+          "itemLv": 84,
+          "id": 4,
+          "rarity": 4
+        },
+        {
+          "owner": 1,
+          "enhance": 16,
+          "slot": 5,
+          "subpair": "atk_crit",
+          "setId": "gladiator",
+          "itemLv": 84,
+          "id": 5,
+          "rarity": 4
+        },
+        {
+          "owner": 2,
+          "enhance": 4,
+          "slot": 1,
+          "subpair": "hp_crit",
+          "setId": "gladiator",
+          "companionId": "ayaka",
+          "itemLv": 78,
+          "id": 6,
+          "rarity": 4
+        },
+        {
+          "owner": 2,
+          "enhance": 4,
+          "slot": 2,
+          "subpair": "atk_crit",
+          "setId": "troupe",
+          "companionId": "ayaka",
+          "itemLv": 78,
+          "id": 7,
+          "rarity": 4
+        }
+      ]
+    }
+  },
+  "expertDuoCohorts": {
+    "hpSelection": {
+      "n": 10,
+      "wins": 3,
+      "wipes": 0,
+      "timeouts": 7,
+      "winRate": 0.3,
+      "winWilson95": [
+        0.10779126655639398,
+        0.6032218546540291
+      ],
+      "bossHP": 5009.5,
+      "dps": 1741.5168331925884,
+      "winSeconds": 177.3333333333666,
+      "wipeSeconds": null
+    },
+    "previouslyUnseen": {
+      "n": 20,
+      "wins": 5,
+      "wipes": 0,
+      "timeouts": 15,
+      "winRate": 0.25,
+      "winWilson95": [
+        0.11186170069997625,
+        0.46870087939258864
+      ],
+      "bossHP": 12099.8,
+      "dps": 1705.6185645367473,
+      "winSeconds": 177.9000000000337,
+      "wipeSeconds": null
+    },
+    "independent": {
+      "n": 10,
+      "wins": 5,
+      "wipes": 0,
+      "timeouts": 5,
+      "winRate": 0.5,
+      "winWilson95": [
+        0.23659308901147935,
+        0.7634069109885206
+      ],
+      "bossHP": 5224.2,
+      "dps": 1847.9460751562199,
+      "winSeconds": 152.93333333334718,
+      "wipeSeconds": null
+    },
+    "distinctAfterSelection": {
+      "n": 30,
+      "wins": 10,
+      "wipes": 0,
+      "timeouts": 20,
+      "winRate": 0.3333333333333333,
+      "winWilson95": [
+        0.19230497996726426,
+        0.5121994849532198
+      ],
+      "bossHP": 9807.933333333332,
+      "dps": 1753.0610680765715,
+      "winSeconds": 175.31666666669832,
+      "wipeSeconds": null
+    }
+  },
+  "inputSHA256": {
+    "novice-behind-solo": "678b05093d3210cda583fd24f8431077ca9d59c9234f7edbbd25a718d784257a",
+    "novice-behind-duo": "30546a05a16cbdd89917c6412d2155684e0f0e108879047d0e7d7312d10a3e2b",
+    "novice-standard-solo": "732c124fbd133b107961b3dba77bb55d989a41fb4555e056fe1189c21c8d36fa",
+    "novice-standard-duo": "d0fce53e843b6027af0961f2510886f8b2f758fe0a24774126886ccd1e8c5855",
+    "novice-ahead-solo": "5fa51e55c866651d33778efdc0b72f5466a55b0bb982a13f8462cc9554bc05e9",
+    "novice-ahead-duo": "bfa201cb4f9ee33c3bdba5de0e07df262fbb39e3f8a60d202f4b7413112b791a",
+    "regular-behind-solo": "09cff88a04c41cfbf6a1923666f4adc0d9fe01bbed3c2ea5b411fee18afd3cf9",
+    "regular-behind-duo": "c8142276af8534fd88715c5c61760e7f26b2e1f2096c4926dbdaa5968d84bae3",
+    "regular-standard-solo": "769c6df17e72e7a46dde58b9dbee250469fb3579e7a76d9f40b7312c511ce071",
+    "regular-standard-duo": "28f14f2ba19bf66f92b44511c4b1ea342a9cef559144ebd81ede4023969287dc",
+    "regular-ahead-solo": "ed3ce8f8420fc7e3a80ca8ceaf7c8a324ae820b7b4a91c8a13ec6d0beb661df2",
+    "regular-ahead-duo": "c957814f01fed0caf84bbe7d7aecc150df908202bd40365497c1ff68e9cc471e",
+    "expert-behind-solo": "3e02b8160701e5220e6e0bc2fe43f262150996cd601607fd70245e429d4c7b4d",
+    "expert-behind-duo": "4c1665e23445ad6c8e492fe7af7d21878dff247345549ed8245a550047802710",
+    "expert-standard-solo": "2de5aa376d81346891ffc191e7d615ac5dee3f3d6bc2017ed485df9afd5b7d72",
+    "expert-standard-duo": "b0a2a20aa408343e81f16f36be503bd4737519cf2cbd41c54c3b21c205d86780",
+    "expert-ahead-solo": "3988208799f0efed58914fa85549cbafb6f87fb3a8c44db87964db3864f4f1d5",
+    "expert-ahead-duo": "4d44a6486f52a8999b36abfbf8fefd9895075441a0f3f6fed370035388280f46",
+    "expert-ahead-solo-new": "056b3305cb321781bd0d242bb46c6f2c6194ce7cdf23b641728e852981602f93",
+    "expert-ahead-duo-new": "087e63277f8f37908a8d5654e87f61f3861f54a995d20111c2fe1e786b70aca4"
+  }
+}
