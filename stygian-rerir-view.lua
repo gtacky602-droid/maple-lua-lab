@@ -99,6 +99,64 @@ return function(C,G,M)
    if v.lampReady then ring(rect,b.x,b.y-52,37,57,pink,.85) end
   end
  end
+ local markOffsets={{36,-125},{-36,-125},{65,-75},{-65,-75},{65,-40},{-65,-40},{65,-8},{-65,-8},{0,-158}}
+ local markBridges={{9,8,5,4},{6,12,4,7},{19,8,5,4},{22,12,4,7},{10,24,12,4}}
+ local markLights={{16,6},{6,22},{26,22}}
+ local function protectionMark(f,s,a,c)
+  -- Candidate centers are relative to the active owner's feet. Keep two pixels clear.
+  local x,y=a.x-s.camera,a.y
+  local obstacles={}
+  local function block(l,t,r,b) obstacles[#obstacles+1]={l,t,r,b} end
+  block(x-45,y-105,x+45,y+10)
+  block(x-12,y-136,x+12,y-112)
+  local function blockActor(p)
+   if p.hp>0 then block(p.x-s.camera-38,p.y-95,p.x-s.camera+38,p.y+3) end
+  end
+  blockActor(s.actors[3-s.active])
+  if s.coop then
+   for _,m in ipairs(s.coop.members) do
+    if m~=s.coopMember and m.online and C.sharesCoopField(m.state) then
+     for _,p in ipairs(m.state.actors) do blockActor(p) end
+     local p=m.state.actors[m.state.active]
+     if p.hp>0 then block(p.x-s.camera,p.y-127,p.x-s.camera+65,p.y-101) end
+    end
+   end
+  end
+  for _,e in ipairs(s.enemies) do
+   if not e.fieldBoss and e.hp<e.maxhp and C.canTargetEnemy(e) then
+    local l,t=math.floor(e.x-s.camera-20),math.floor(C.enemyHeadY(e)-9)
+    block(l,t,l+40,t+4)
+   end
+  end
+  local places={}
+  for _,o in ipairs(markOffsets) do
+   local l,t=math.floor(x+o[1]-16+.5),math.floor(y+o[2]-16+.5)
+   local free=l>=2 and t>=2 and l+34<=960 and t+34<=540
+   for _,b in ipairs(obstacles) do
+    if l<b[3]+2 and l+34>b[1] and t<b[4]+2 and t+34>b[2] then free=false;break end
+   end
+   if free then places[#places+1]={l,t} end
+  end
+  if #places==0 then return end
+  local l,t=places[1][1],places[1][2]
+  local phase=math.floor(c.t/12)%2
+  f.endgameRun.protectionMark={places=places,phase=phase}
+  local function ink(x0,y0,w,h,color)
+   f.draws[#f.draws+1]={kind='rect',x=l+x0,y=t+y0,w=w,h=h,color=color,rerirMark=true}
+  end
+  -- A broken triangular band with three square lanterns, never a filled strike zone.
+  local shadow='#4b3441';local brass='#deab53';local core=phase==0 and '#fff1ae' or '#fffde0'
+  for _,seg in ipairs(markBridges) do
+   ink(seg[1],seg[2],seg[3],seg[4],brass)
+  end
+  for _,p in ipairs(markLights) do
+   ink(p[1]-5,p[2]-5,10,10,shadow)
+   ink(p[1]-4,p[2]-3,8,6,brass)
+   ink(p[1]-2,p[2]-2-phase,4,4+2*phase,core)
+  end
+ end
+
+
  local function pickups(rect,s,c,progress)
   if c.t<120 then return end
   for _,p in ipairs(progress.pickups) do
@@ -281,6 +339,9 @@ return function(C,G,M)
    end
    if progress and run.status=='fighting' then pickups(rect,s,c,progress) end
    shots(rect,hints.rays,c.shots,spec.arena.floor)
+   if progress and progress.collected==3 and c.t>=120 and c.t<1020 and run.status=='fighting' and s.actors[s.active].hp>0 then
+    protectionMark(f,s,s.actors[s.active],c)
+   end
   end
   f.commands=#f.draws
  end
