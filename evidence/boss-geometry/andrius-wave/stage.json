@@ -1,0 +1,18 @@
+{
+  "geometry": {
+    "cases": 4,
+    "failedFrames": 0,
+    "frames": 960
+  },
+  "conditions": 312,
+  "safeBefore": 240,
+  "safeAfter": 312,
+  "edgeSamples": 60,
+  "relatedFrames": 1224,
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinaryAreas": 7,
+    "ordinaryFrames": 175
+  }
+}

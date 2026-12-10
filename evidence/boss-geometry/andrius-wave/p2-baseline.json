@@ -1,0 +1,93 @@
+{
+  "source": "C:\\Users\\tacky\\.codex\\worktrees\\maple-p2-web-validation\\maple-lua-lab\\evidence\\p2-wolf-human-policy\\blade-lock26\\cuejump",
+  "trials": [
+    {
+      "file": "145700-regular-r24-l15-s1851.json.gz",
+      "sha256": "5ea34248a4e6881f24b529108fd85323f19f60e4b11383d93ae68c36e1f0b2f3",
+      "seed": 597440565,
+      "lastHit": {
+        "t": 416.0999999999502,
+        "source": "WA07",
+        "actor": 2,
+        "v": 68
+      },
+      "cue": {
+        "seen": 24930,
+        "decided": 24954,
+        "delivered": 24969,
+        "castTick": 54,
+        "shade": null,
+        "bounds": null,
+        "move": "WA07",
+        "cue": "WA07-floor"
+      },
+      "companion": "beidou"
+    },
+    {
+      "file": "145700-regular-r24-l15-s1852.json.gz",
+      "sha256": "3f5921c7c7d051c2a2daf17cb18f642ee2dedd8394fa046045badb629284e70a",
+      "seed": 1350701258,
+      "lastHit": {
+        "t": 418.69999999994786,
+        "source": "WA07",
+        "actor": 2,
+        "v": 68
+      },
+      "cue": {
+        "seen": 25086,
+        "decided": 25110,
+        "delivered": 25125,
+        "castTick": 54,
+        "shade": null,
+        "bounds": null,
+        "move": "WA07",
+        "cue": "WA07-floor"
+      },
+      "companion": "beidou"
+    },
+    {
+      "file": "90100-regular-r24-l15-s1851.json.gz",
+      "sha256": "2079a166b0c95520310f92a22704f64acc869a1a2589f9ecc89fa75f3ce1475b",
+      "seed": 597440565,
+      "lastHit": {
+        "t": 172.20000000002918,
+        "source": "WA07",
+        "actor": 2,
+        "v": 68
+      },
+      "cue": {
+        "seen": 10296,
+        "decided": 10320,
+        "delivered": 10335,
+        "castTick": 54,
+        "shade": null,
+        "bounds": null,
+        "move": "WA07",
+        "cue": "WA07-floor"
+      },
+      "companion": "beidou"
+    },
+    {
+      "file": "90100-regular-r24-l15-s1852.json.gz",
+      "sha256": "5c5d830f4c450c8533afd2c0145338f2e8da8528c836ab86f686282f51696930",
+      "seed": 1350701258,
+      "lastHit": {
+        "t": 172.20000000002918,
+        "source": "WA07",
+        "actor": 2,
+        "v": 68
+      },
+      "cue": {
+        "seen": 10296,
+        "decided": 10320,
+        "delivered": 10335,
+        "castTick": 54,
+        "shade": null,
+        "bounds": null,
+        "move": "WA07",
+        "cue": "WA07-floor"
+      },
+      "companion": "beidou"
+    }
+  ]
+}
