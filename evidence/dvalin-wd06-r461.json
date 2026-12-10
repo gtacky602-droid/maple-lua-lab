@@ -1,0 +1,321 @@
+{
+  "baselineSHA256": "229c980c7f0b78c343a7d31ebd8bec1a3af1379d3983f08a6300bf0e94e0430c",
+  "zone1": {
+    "baseline": {
+      "ticks": 299,
+      "lock": [
+        1,
+        0,
+        264,
+        132.0
+      ],
+      "hp": [
+        [
+          1,
+          140
+        ],
+        [
+          180,
+          112
+        ]
+      ],
+      "allNonBodyAndState": "d3d1edc69d1a7d3ce1c0651695d539e7fbf510e975b2083e5a4f6a76e7873ed0",
+      "minWidth": 512,
+      "worst640": [
+        189,
+        7786
+      ],
+      "packed": {}
+    },
+    "candidate": {
+      "ticks": 299,
+      "lock": [
+        1,
+        0,
+        264,
+        132.0
+      ],
+      "hp": [
+        [
+          1,
+          140
+        ],
+        [
+          180,
+          112
+        ]
+      ],
+      "allNonBodyAndState": "d3d1edc69d1a7d3ce1c0651695d539e7fbf510e975b2083e5a4f6a76e7873ed0",
+      "minWidth": 640,
+      "worst640": [
+        189,
+        4574
+      ],
+      "packed": {}
+    }
+  },
+  "zone2": {
+    "baseline": {
+      "ticks": 299,
+      "lock": [
+        2,
+        303.6,
+        567.6,
+        435.6
+      ],
+      "hp": [
+        [
+          1,
+          140
+        ],
+        [
+          180,
+          112
+        ]
+      ],
+      "allNonBodyAndState": "6512fb4a420d8a3fc4e0a0dc58a674e7d366956253d43f9e706447234819adb1",
+      "minWidth": 512,
+      "worst640": [
+        189,
+        7795
+      ],
+      "packed": {}
+    },
+    "candidate": {
+      "ticks": 299,
+      "lock": [
+        2,
+        303.6,
+        567.6,
+        435.6
+      ],
+      "hp": [
+        [
+          1,
+          140
+        ],
+        [
+          180,
+          112
+        ]
+      ],
+      "allNonBodyAndState": "6512fb4a420d8a3fc4e0a0dc58a674e7d366956253d43f9e706447234819adb1",
+      "minWidth": 640,
+      "worst640": [
+        189,
+        4583
+      ],
+      "packed": {}
+    },
+    "web": {
+      "ticks": 299,
+      "lock": [
+        2,
+        303.6,
+        567.6,
+        435.6
+      ],
+      "hp": [
+        [
+          1,
+          140
+        ],
+        [
+          180,
+          112
+        ]
+      ],
+      "allNonBodyAndState": "314d3f452e234b0e64139c21f4dc8217670f9fb1ee8f4d58e706c93ac72c2dcd",
+      "minWidth": 640,
+      "worst640": [
+        0,
+        0
+      ],
+      "packed": {
+        "60-h48c32": [
+          10414,
+          50,
+          36
+        ],
+        "60-h32c16": [
+          4804,
+          50,
+          36
+        ],
+        "120-h48c32": [
+          10622,
+          51,
+          36
+        ],
+        "120-h32c16": [
+          4891,
+          51,
+          36
+        ],
+        "180-h48c32": [
+          10622,
+          51,
+          36
+        ],
+        "180-h32c16": [
+          4891,
+          51,
+          36
+        ]
+      }
+    }
+  },
+  "zone3": {
+    "baseline": {
+      "ticks": 299,
+      "lock": [
+        3,
+        607.2,
+        871.2,
+        739.2
+      ],
+      "hp": [
+        [
+          1,
+          140
+        ],
+        [
+          180,
+          112
+        ]
+      ],
+      "allNonBodyAndState": "8cc8862f7dba4e0ca7b5a81cf8307897ba3025fc4bfa6b44e683df0fd21e60b4",
+      "minWidth": 512,
+      "worst640": [
+        188,
+        7788
+      ],
+      "packed": {}
+    },
+    "candidate": {
+      "ticks": 299,
+      "lock": [
+        3,
+        607.2,
+        871.2,
+        739.2
+      ],
+      "hp": [
+        [
+          1,
+          140
+        ],
+        [
+          180,
+          112
+        ]
+      ],
+      "allNonBodyAndState": "8cc8862f7dba4e0ca7b5a81cf8307897ba3025fc4bfa6b44e683df0fd21e60b4",
+      "minWidth": 640,
+      "worst640": [
+        141,
+        4577
+      ],
+      "packed": {}
+    }
+  },
+  "zone2-escape": {
+    "baseline": {
+      "ticks": 299,
+      "lock": [
+        2,
+        303.6,
+        567.6,
+        435.6
+      ],
+      "hp": [
+        [
+          1,
+          140
+        ]
+      ],
+      "allNonBodyAndState": "63d17340182e00290f03caf5fc933bbd31c7d901abae20e78b965b0f9c7d9113",
+      "minWidth": 512,
+      "worst640": [
+        188,
+        7788
+      ],
+      "packed": {}
+    },
+    "candidate": {
+      "ticks": 299,
+      "lock": [
+        2,
+        303.6,
+        567.6,
+        435.6
+      ],
+      "hp": [
+        [
+          1,
+          140
+        ]
+      ],
+      "allNonBodyAndState": "63d17340182e00290f03caf5fc933bbd31c7d901abae20e78b965b0f9c7d9113",
+      "minWidth": 640,
+      "worst640": [
+        181,
+        4578
+      ],
+      "packed": {}
+    },
+    "web": {
+      "ticks": 299,
+      "lock": [
+        2,
+        303.6,
+        567.6,
+        435.6
+      ],
+      "hp": [
+        [
+          1,
+          140
+        ]
+      ],
+      "allNonBodyAndState": "7be0716e28ca1b3e9c5cb3c3a84f3b72200dfdad90eee25657462dd696318f55",
+      "minWidth": 640,
+      "worst640": [
+        0,
+        0
+      ],
+      "packed": {
+        "60-h48c32": [
+          10414,
+          50,
+          36
+        ],
+        "60-h32c16": [
+          4804,
+          50,
+          36
+        ],
+        "120-h48c32": [
+          10622,
+          51,
+          36
+        ],
+        "120-h32c16": [
+          4891,
+          51,
+          36
+        ],
+        "180-h48c32": [
+          10622,
+          51,
+          36
+        ],
+        "180-h32c16": [
+          4891,
+          51,
+          36
+        ]
+      }
+    }
+  }
+}

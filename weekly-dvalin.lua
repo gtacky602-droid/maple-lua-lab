@@ -321,6 +321,26 @@ return function(C)
  local function orb(f,x,y,size,mode,profile)
   C.drawDvalinWeeklyArt(f,x,y,'orb',size,mode,profile,false)
  end
+ -- WD06 uses the original front-facing roar. Open both outer wings during
+ -- the lock, tip the breast and jaw into the launch, then let the primaries recoil.
+ local function giantOrbPose(t)
+  local function ease(k)
+   local a=math.max(0,math.min(1,k))
+   return a*a*(3-2*a)
+  end
+  local inhale=ease((t-20)/40)*(1-ease((t-98)/22))
+  local thrust=ease((t-98)/22)*(1-ease((t-122)/26))
+  local recoil=ease((t-121)/15)*(1-ease((t-147)/33))
+  local settle=ease((t-164)/16)*(1-ease((t-181)/37))
+  return function(u,v)
+   local side=2*u-1
+   local wing=ease((math.abs(side)-.20)/.72)*(1-ease((v-.35)/.37))
+   local chest=(1-ease(math.abs(side)/.57))*(1-ease((v-.30)/.48))
+   local tail=ease((v-.63)/.30)
+   return side*wing*(13*inhale-18*thrust+7*recoil)+chest*(-6*thrust+3*recoil)+tail*5*settle,
+    wing*(-14*inhale+19*thrust-8*recoil)+chest*(-8*inhale+18*thrust-7*recoil+4*settle)
+  end
+ end
  function dragon.observe(f,s,w,spec,mode,profile)
   local c=w.cast;local p=spec.platforms[w.perch];local center=p.x+p.w/2
   local b=f.weeklyBoss;b.stage=w.stage;b.guard=w.guard;b.maxGuard=spec.guard;b.guardHits=w.guardHits
@@ -403,6 +423,8 @@ return function(C)
     return 0,beat*wing*(1-v)*(pose=='glide' and 12 or 15)
    end
    C.drawBossPose(layer,C.dvalinWeeklyArt[pose],bodyX,bodyY,bodyH,mode,profile,flightPose,nil,6,flip)
+  elseif c and c.move.kind=='giant' then
+   C.drawBossPose(layer,C.dvalinWeeklyArt[pose],bodyX,bodyY,bodyH,mode,profile,giantOrbPose(c.tick),nil,5,flip)
   else
    C.drawDvalinWeeklyArt(layer,bodyX,bodyY,pose,bodyH,mode,profile,flip)
   end

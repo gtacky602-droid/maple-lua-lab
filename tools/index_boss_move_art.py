@@ -18,7 +18,7 @@ SHEETS={
     'rerir':'レリル','ronova':'ロノヴァ'}
 # Track this body-motion pass separately from older work recorded in each arena.
 WEEKLY_REVIEW={
-    'dvalin':('WD03', '既存の翼・首の吸気と吐き終わりを確認。残りは吐息の中継と床終端。'),
+    'dvalin':('WD03 WD06', '広域ブレスと巨大風弾に翼・首の姿勢を追加。WD03の吐息の中継と床終端が残る。'),
     'andrius':('WA10', '既存の頭・たてがみの3パルスを確認。残りは順11の床風紋。'),
     'shouki':('WN01 WN02', '順13の巨腕はR458で確認。属性別の床煙と可動部の初回表示は実機未確認。'),
     'raiden':('WR10 WR11 WR11.sweep WR13 WR15', '順15の巨大形態で腕の動きを確認。斬線・雷柱と接触境界の全コマ照合は未完。'),

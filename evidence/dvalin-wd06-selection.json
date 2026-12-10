@@ -1,0 +1,78 @@
+{
+  "source": "web-boss-equipped-matrix/move-calibration.json",
+  "matrixSha256": "f4747b5e04e63ac84993ff7708b7f0b1832451809b2c9bf60628bf4b636a14ce",
+  "sampleInterpretation": "Counts include all observed attempts and both party settings. They are not per-player hit probabilities.",
+  "topNamedWeekly": [
+    {
+      "boss": "boss-29050101",
+      "move": "WS08",
+      "hits": 3608,
+      "damage": 22728
+    },
+    {
+      "boss": "boss-29010101",
+      "move": "WD06",
+      "hits": 456,
+      "damage": 4830
+    },
+    {
+      "boss": "boss-29010101",
+      "move": "WD02",
+      "hits": 331,
+      "damage": 4660
+    },
+    {
+      "boss": "boss-29070101",
+      "move": "WN11",
+      "hits": 327,
+      "damage": 2425
+    },
+    {
+      "boss": "boss-29070101",
+      "move": "WN09",
+      "hits": 287,
+      "damage": 5166
+    },
+    {
+      "boss": "boss-29040101",
+      "move": "WZ09",
+      "hits": 276,
+      "damage": 4140
+    },
+    {
+      "boss": "boss-29070101",
+      "move": "WN12",
+      "hits": 231,
+      "damage": 1155
+    },
+    {
+      "boss": "boss-29070101",
+      "move": "WN16",
+      "hits": 142,
+      "damage": 10224
+    },
+    {
+      "boss": "original-tide-surveyor",
+      "move": "TS02",
+      "hits": 116,
+      "damage": 1856
+    },
+    {
+      "boss": "original-tide-surveyor",
+      "move": "TS03",
+      "hits": 115,
+      "damage": 2070
+    }
+  ],
+  "WD06": {
+    "observedCells": 6,
+    "totalAttemptsListed": 30,
+    "partyHitsReceived": 456,
+    "damage": 4830,
+    "observedTicks": 33474
+  },
+  "sheets": {
+    "トワリン広域ブレス素材シート（順12）.png": "3c6ad4acaff1b10a9fb9a80e79251e7b38898f998d90453a07e665779b49cc81",
+    "トワリン風魔龍 設定資料シート.png": "2e91bb0844e6135299f08fe35b6ccd4b644e50c67664e540fbeba99f8059aac0"
+  }
+}
