@@ -10,7 +10,7 @@ GEAR_LEVEL_INDEX = 143
 CONDITIONS = [(r, d) for r in (15, 24) for d in (0, 15, 30)]
 
 
-def run(key, offset, reaction, delay, route):
+def run(key, offset, reaction, delay, route, capture=None):
     s = C.new(12)
     C.action(s, "story_start")
     C.grantExp(
@@ -68,6 +68,12 @@ def run(key, offset, reaction, delay, route):
                         t=tick, due=due, lo=z.lo, hi=z.hi, origin=w.primary.x, dest=dest
                     )
                 )
+        if (
+            capture
+            and cues
+            and tick in (cues[0]["t"], first_shots[0], first_shots[0] + 8)
+        ):
+            capture(s, key, tick, a.hp)
         if route != "idle" and due == tick:
             target = cues[-1]["dest"]
         if route in ("dodge", "ledge_dodge") and target is not None and tick == due + 1:
@@ -103,11 +109,42 @@ def run(key, offset, reaction, delay, route):
     )
 
 
+def capture_examples(ctx, out):
+    from PIL import Image, ImageDraw
+    from measure_canopy_native_cleanup import to_image
+
+    panel = Image.new("RGB", (3 * 480, 3 * 204), "#242938")
+    labels = ImageDraw.Draw(panel)
+    for j, key in enumerate(COLORS):
+        index = 0
+
+        def add(state, key, t, hp):
+            nonlocal index
+            frame = ctx.C.frame(state, "sprite", "h64c32")
+            shot = to_image(ctx.raster(frame, 640, 360), 640)
+            crop = shot.crop((240, 305, 720, 493)).convert("RGB")
+            panel.paste(crop, (480 * index, 204 * j + 16))
+            labels.text(
+                (480 * index + 2, 204 * j), f"{key}  t{t}  HP {hp}", fill="white"
+            )
+            index += 1
+
+        run(key, -40, 24, 30, "idle", add)
+        assert index == 3
+    panel.save(out)
+
+
 if __name__ == "__main__":
     p = ArgumentParser()
     p.add_argument("output", type=Path)
     p.add_argument("--small", action="store_true")
     p.add_argument("--packed", type=Path)
+    p.add_argument(
+        "--floor-grid",
+        action="store_true",
+        help="Ground starts every 20px, including both board edges, at maximum latency",
+    )
+    p.add_argument("--capture", action="store_true")
     a = p.parse_args()
     if a.packed:
         from audit_capitano_close_timing import packed_runtime
@@ -116,15 +153,23 @@ if __name__ == "__main__":
         ctx, lua = packed_runtime(a.packed, a.packed.parent, a.packed.stem)
         C = engine.C = ctx.C
         engine.L, engine.empty = lua, lua.table()
+    if a.capture:
+        if not a.packed:
+            p.error("--capture requires --packed")
+        capture_examples(ctx, a.output)
+        raise SystemExit
+    offsets = (
+        range(-440, 441, 20)
+        if a.floor_grid
+        else ((-40, 40) if a.small else (-320, -120, -60, -20, -1, 1, 20, 60, 120, 320))
+    )
     rows = []
     for key in COLORS:
-        for off in (
-            (-40, 40) if a.small else (-320, -120, -60, -20, -1, 1, 20, 60, 120, 320)
-        ):
+        for off in offsets:
             for route, r, d in [("idle", 0, 0)] + [
                 (p, r, d)
                 for p in ("walk", "dodge", "ledge", "ledge_dodge")
-                for r, d in ([(24, 30)] if a.small else CONDITIONS)
+                for r, d in ([(24, 30)] if a.small or a.floor_grid else CONDITIONS)
             ]:
                 rows.append(run(key, off, r, d, route))
     a.output.write_text(json.dumps(rows, separators=(",", ":")) + "\n", encoding="utf8")

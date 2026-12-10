@@ -536,21 +536,6 @@
   },
   {
     "encounter": "weekly/heretic",
-    "move": "WH02",
-    "title": "炎立方の散射",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": null,
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 33,
-    "damage_key": "damage.projectile",
-    "authored_first_active": null,
-    "measured_cue_lead_ticks": 48,
-    "input_coverage": "unmeasured_input",
-    "geometry": true
-  },
-  {
-    "encounter": "weekly/heretic",
     "move": "WH03",
     "title": "空中の雷片",
     "rank_band": 4,
@@ -561,22 +546,7 @@
     "damage_key": "damage.projectile",
     "authored_first_active": null,
     "measured_cue_lead_ticks": 48,
-    "input_coverage": "unmeasured_input",
-    "geometry": true
-  },
-  {
-    "encounter": "weekly/heretic",
-    "move": "WH09",
-    "title": "位相の二波",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": null,
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 33,
-    "damage_key": "damage.projectile",
-    "authored_first_active": null,
-    "measured_cue_lead_ticks": 48,
-    "input_coverage": "unmeasured_input",
+    "input_coverage": "six_input_conditions",
     "geometry": true
   },
   {
@@ -910,6 +880,21 @@
     "geometry": true
   },
   {
+    "encounter": "weekly/heretic",
+    "move": "WH09",
+    "title": "位相の二波",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": null,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 33,
+    "damage_key": "damage.projectile",
+    "authored_first_active": null,
+    "measured_cue_lead_ticks": 71,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
     "encounter": "weekly/signora",
     "move": "WS10",
     "title": "紅蓮の鞭",
@@ -975,6 +960,21 @@
     "damage": 33,
     "damage_key": "damage.RN07",
     "authored_first_active": 72,
+    "measured_cue_lead_ticks": 72,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
+    "encounter": "weekly/heretic",
+    "move": "WH02",
+    "title": "炎立方の散射",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": null,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 33,
+    "damage_key": "damage.projectile",
+    "authored_first_active": null,
     "measured_cue_lead_ticks": 72,
     "input_coverage": "six_input_conditions",
     "geometry": true
