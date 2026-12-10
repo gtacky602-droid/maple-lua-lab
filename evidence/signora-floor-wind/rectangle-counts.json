@@ -1,0 +1,243 @@
+{
+  "sheet": {
+    "name": "淑女 氷炎の魔女 攻撃素材シート（順22）.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "colorMode": "RGB",
+    "rgbColors": 247399,
+    "alphaRange": [
+      255,
+      255
+    ],
+    "sha256": "c12fed2b0318a5655ede076f02caf21b91323b8b1323076b623c00bc735db49c"
+  },
+  "extraction": {
+    "size": [
+      39,
+      43
+    ],
+    "display": [
+      78,
+      86
+    ],
+    "pillow": "12.2.0",
+    "hashFormat": "unscaled 39x43 RGBA8 row-major, transparent black",
+    "palette6": [
+      [
+        84,
+        33,
+        54
+      ],
+      [
+        141,
+        50,
+        65
+      ],
+      [
+        197,
+        62,
+        59
+      ],
+      [
+        237,
+        97,
+        66
+      ],
+      [
+        252,
+        159,
+        75
+      ],
+      [
+        255,
+        213,
+        109
+      ]
+    ],
+    "palette16": [
+      [
+        254,
+        245,
+        179
+      ],
+      [
+        253,
+        239,
+        169
+      ],
+      [
+        251,
+        218,
+        137
+      ],
+      [
+        243,
+        184,
+        112
+      ],
+      [
+        248,
+        142,
+        91
+      ],
+      [
+        190,
+        144,
+        141
+      ],
+      [
+        253,
+        111,
+        85
+      ],
+      [
+        213,
+        110,
+        97
+      ],
+      [
+        247,
+        100,
+        85
+      ],
+      [
+        231,
+        80,
+        77
+      ],
+      [
+        204,
+        72,
+        73
+      ],
+      [
+        145,
+        78,
+        93
+      ],
+      [
+        204,
+        49,
+        70
+      ],
+      [
+        182,
+        44,
+        66
+      ],
+      [
+        127,
+        40,
+        60
+      ],
+      [
+        111,
+        19,
+        48
+      ]
+    ],
+    "shared16Method": "median cut of opaque samples from both poses, nearest RGB, no dithering"
+  },
+  "poses": {
+    "A": {
+      "sourceBox": [
+        548,
+        635,
+        844,
+        813
+      ],
+      "cropRgbColors": 19799,
+      "fullColor": {
+        "colorsUsed": 893,
+        "opaquePixels": 938,
+        "rowRectangles": 933,
+        "mergedRectangles": 929,
+        "saved": 4,
+        "savedPercent": 0.43,
+        "rawRgbaSha256": "f4650571c1b7769fd11201b1b2727b6873850695f0050cfec0f5ad2efcbc6006",
+        "rowRgbaSha256": "f4650571c1b7769fd11201b1b2727b6873850695f0050cfec0f5ad2efcbc6006",
+        "mergedRgbaSha256": "f4650571c1b7769fd11201b1b2727b6873850695f0050cfec0f5ad2efcbc6006",
+        "mismatchedPixels": 0,
+        "changedOpaquePixelsVsFullColor": 0
+      },
+      "flat16": {
+        "colorsUsed": 16,
+        "opaquePixels": 938,
+        "rowRectangles": 616,
+        "mergedRectangles": 555,
+        "saved": 61,
+        "savedPercent": 9.9,
+        "rawRgbaSha256": "ec7b16dbf8db77fa6d1b6038538617dc53ca7986568275f0c01f40c8f9a9680c",
+        "rowRgbaSha256": "ec7b16dbf8db77fa6d1b6038538617dc53ca7986568275f0c01f40c8f9a9680c",
+        "mergedRgbaSha256": "ec7b16dbf8db77fa6d1b6038538617dc53ca7986568275f0c01f40c8f9a9680c",
+        "mismatchedPixels": 0,
+        "changedOpaquePixelsVsFullColor": 937
+      },
+      "shipped6": {
+        "colorsUsed": 6,
+        "opaquePixels": 938,
+        "rowRectangles": 458,
+        "mergedRectangles": 402,
+        "saved": 56,
+        "savedPercent": 12.23,
+        "rawRgbaSha256": "95102240d1920e40d4aa3b7ed14454cb74880c5d3345b271a81089bdeb38c3dd",
+        "rowRgbaSha256": "95102240d1920e40d4aa3b7ed14454cb74880c5d3345b271a81089bdeb38c3dd",
+        "mergedRgbaSha256": "95102240d1920e40d4aa3b7ed14454cb74880c5d3345b271a81089bdeb38c3dd",
+        "mismatchedPixels": 0,
+        "changedOpaquePixelsVsFullColor": 938
+      },
+      "actualLuaRectangles": 402
+    },
+    "B": {
+      "sourceBox": [
+        908,
+        628,
+        1184,
+        813
+      ],
+      "cropRgbColors": 17656,
+      "fullColor": {
+        "colorsUsed": 837,
+        "opaquePixels": 895,
+        "rowRectangles": 891,
+        "mergedRectangles": 887,
+        "saved": 4,
+        "savedPercent": 0.45,
+        "rawRgbaSha256": "720eb96a642552be4e33d3b9956eeaa99b57767d951766da7a982936a823209b",
+        "rowRgbaSha256": "720eb96a642552be4e33d3b9956eeaa99b57767d951766da7a982936a823209b",
+        "mergedRgbaSha256": "720eb96a642552be4e33d3b9956eeaa99b57767d951766da7a982936a823209b",
+        "mismatchedPixels": 0,
+        "changedOpaquePixelsVsFullColor": 0
+      },
+      "flat16": {
+        "colorsUsed": 16,
+        "opaquePixels": 895,
+        "rowRectangles": 576,
+        "mergedRectangles": 544,
+        "saved": 32,
+        "savedPercent": 5.56,
+        "rawRgbaSha256": "21b466aba08652520a4e64e7851a5d488333ed310da3a676d948e1ea728a9595",
+        "rowRgbaSha256": "21b466aba08652520a4e64e7851a5d488333ed310da3a676d948e1ea728a9595",
+        "mergedRgbaSha256": "21b466aba08652520a4e64e7851a5d488333ed310da3a676d948e1ea728a9595",
+        "mismatchedPixels": 0,
+        "changedOpaquePixelsVsFullColor": 892
+      },
+      "shipped6": {
+        "colorsUsed": 6,
+        "opaquePixels": 895,
+        "rowRectangles": 392,
+        "mergedRectangles": 365,
+        "saved": 27,
+        "savedPercent": 6.89,
+        "rawRgbaSha256": "ddb165d74856893ec48a6b1f482c4da1ccec3a700263a6ce959dc376decb744b",
+        "rowRgbaSha256": "ddb165d74856893ec48a6b1f482c4da1ccec3a700263a6ce959dc376decb744b",
+        "mergedRgbaSha256": "ddb165d74856893ec48a6b1f482c4da1ccec3a700263a6ce959dc376decb744b",
+        "mismatchedPixels": 0,
+        "changedOpaquePixelsVsFullColor": 895
+      },
+      "actualLuaRectangles": 365
+    }
+  }
+}

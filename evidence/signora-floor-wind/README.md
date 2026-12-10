@@ -19,3 +19,5 @@ R511正式版（r4）を親にしたR512を負荷「高」で書き出し、57�
 Web版の通常設定では、予告19%、発動38%のアルファ値を実際のChrome Canvasで確認した。地面と人物を模した2色の上で、それぞれ期待する混色になった。[Canvasの画素値](web/tint.json)。収録側での原神実機の見た目は未確認。フィールド50・週ボス16・通常敵7地点175コマの回帰はすべて通過した。[フィールド](field.json)・[週ボス](weekly.json)・[通常敵](ordinary.json)。
 
 設定資料の絵は tools/build_signora_wind_frames.py に元シートと weekly-signora.lua を渡し、--check で同じパレット・両ポーズを再現できる。全コマ検査は tools/check_signora_ground_art.py の --full-foreground、実際の被弾境界は tools/check_signora_ground_edges.py。いずれも入力は親GILと候補GILの読み戻しフォルダ。
+
+[原色・共通16色・実6色の矩形数と復元画像](rectangle-counts.md)。
