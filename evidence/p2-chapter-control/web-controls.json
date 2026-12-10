@@ -1,0 +1,5678 @@
+{
+  "encounter": "mond-watchtower-1",
+  "sourceSaveSha256": "5f573788bf3630eab9be0cbf88d7b6f002e304a3fb1bb64e7811692c1d157a40",
+  "seedList": [
+    1973,
+    3911,
+    9043,
+    12143,
+    18493
+  ],
+  "potionUsage": 0,
+  "rows": [
+    {
+      "contact": {
+        "combatFrames": 1445,
+        "travelerWithin": 4,
+        "inRangeFrames": 1336,
+        "travelerAlive": 7,
+        "releases": 21
+      },
+      "seed": 1973,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 80.467,
+      "bossHp": 67433,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 1320,
+        "2/normal": 7728,
+        "1/normal": 3408,
+        "1/skill1": 2079,
+        "2/skill1": 2952,
+        "1/reaction:swirl": 114,
+        "2/skill3": 291,
+        "2/skill2": 1275
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          669,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          900,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1362,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1593,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2286,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 21,
+      "firstWarningTick": 170,
+      "dodgePresses": 12,
+      "skillPresses": {
+        "skill2": 38,
+        "skill1": 42
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 14077,
+        "travelerWithin": 7,
+        "inRangeFrames": 253,
+        "travelerAlive": 29,
+        "releases": 29
+      },
+      "seed": 1973,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 237.117,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        219,
+        302
+      ],
+      "lowestHp": [
+        201,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8800,
+        "1/normal": 20519,
+        "2/normal": 23201,
+        "1/skill1": 14091,
+        "2/skill1": 9512,
+        "1/reaction:swirl": 1216,
+        "2/skill3": 4365,
+        "2/skill2": 4896
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 67
+      },
+      "firstHits": [
+        [
+          5508,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 29,
+      "firstWarningTick": 920,
+      "dodgePresses": 14,
+      "skillPresses": {
+        "skill2": 55,
+        "skill1": 183
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 1445,
+        "travelerWithin": 4,
+        "inRangeFrames": 1336,
+        "travelerAlive": 7,
+        "releases": 21
+      },
+      "seed": 1973,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 80.467,
+      "bossHp": 67127,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 1368,
+        "2/normal": 7728,
+        "1/normal": 3552,
+        "1/skill1": 2187,
+        "2/skill1": 2952,
+        "1/reaction:swirl": 120,
+        "2/skill3": 291,
+        "2/skill2": 1275
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          669,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          900,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1362,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1593,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2286,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 21,
+      "firstWarningTick": 170,
+      "dodgePresses": 12,
+      "skillPresses": {
+        "skill2": 38,
+        "skill1": 42
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 13891,
+        "travelerWithin": 7,
+        "inRangeFrames": 253,
+        "travelerAlive": 28,
+        "releases": 28
+      },
+      "seed": 1973,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 234.017,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        219,
+        302
+      ],
+      "lowestHp": [
+        201,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8949,
+        "1/normal": 20868,
+        "2/normal": 23000,
+        "1/skill1": 14389,
+        "2/skill1": 9184,
+        "1/reaction:swirl": 1240,
+        "2/skill3": 4074,
+        "2/skill2": 4896
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 67
+      },
+      "firstHits": [
+        [
+          5508,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 28,
+      "firstWarningTick": 920,
+      "dodgePresses": 14,
+      "skillPresses": {
+        "skill2": 55,
+        "skill1": 182
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 1445,
+        "travelerWithin": 4,
+        "inRangeFrames": 1336,
+        "travelerAlive": 7,
+        "releases": 7
+      },
+      "seed": 1973,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 26.567,
+      "bossHp": 79793,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 1320,
+        "1/normal": 3408,
+        "1/skill1": 2079
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          669,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          900,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1362,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1593,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 7,
+      "firstWarningTick": 170,
+      "dodgePresses": 3,
+      "skillPresses": {
+        "skill2": 8,
+        "skill1": 21
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 18317,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 1973,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 307.783,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 15840,
+        "1/normal": 43733,
+        "1/skill1": 27027
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 70,
+        "skill1": 249
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 1445,
+        "travelerWithin": 4,
+        "inRangeFrames": 1336,
+        "travelerAlive": 7,
+        "releases": 7
+      },
+      "seed": 1973,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 26.567,
+      "bossHp": 79493,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 1368,
+        "1/normal": 3552,
+        "1/skill1": 2187
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          669,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          900,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1362,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1593,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 7,
+      "firstWarningTick": 170,
+      "dodgePresses": 3,
+      "skillPresses": {
+        "skill2": 8,
+        "skill1": 21
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 17606,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 1973,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 295.933,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 15732,
+        "1/normal": 43652,
+        "1/skill1": 27216
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 68,
+        "skill1": 236
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 7682,
+        "travelerWithin": 5,
+        "inRangeFrames": 6664,
+        "travelerAlive": 34,
+        "releases": 46
+      },
+      "seed": 1973,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 176.767,
+      "bossHp": 21228,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 6985,
+        "1/skill1": 10395,
+        "2/normal": 18124,
+        "1/normal": 18318,
+        "2/skill1": 5576,
+        "1/reaction:swirl": 760,
+        "2/skill3": 1746,
+        "2/skill2": 3468
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          210,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2982,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3444,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          7833,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          8295,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 46,
+      "firstWarningTick": 173,
+      "dodgePresses": 43,
+      "skillPresses": {
+        "skill2": 42,
+        "skill1": 232
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 18330,
+        "travelerWithin": 11,
+        "inRangeFrames": 480,
+        "travelerAlive": 34,
+        "releases": 34
+      },
+      "seed": 1973,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 308.05,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        146,
+        302
+      ],
+      "lowestHp": [
+        134,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 5720,
+        "1/normal": 16240,
+        "2/normal": 30820,
+        "1/skill1": 9471,
+        "2/skill1": 11644,
+        "1/reaction:swirl": 1026,
+        "2/skill3": 4947,
+        "2/skill2": 6732
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 134
+      },
+      "firstHits": [
+        [
+          5551,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          6427,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 34,
+      "firstWarningTick": 921,
+      "dodgePresses": 28,
+      "skillPresses": {
+        "skill2": 71,
+        "skill1": 356
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 7682,
+        "travelerWithin": 5,
+        "inRangeFrames": 6664,
+        "travelerAlive": 34,
+        "releases": 46
+      },
+      "seed": 1973,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 176.767,
+      "bossHp": 19620,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 7239,
+        "1/skill1": 10935,
+        "2/normal": 18124,
+        "1/normal": 19092,
+        "2/skill1": 5576,
+        "1/reaction:swirl": 800,
+        "2/skill3": 1746,
+        "2/skill2": 3468
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          210,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2982,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3444,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          7833,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          8295,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 46,
+      "firstWarningTick": 173,
+      "dodgePresses": 43,
+      "skillPresses": {
+        "skill2": 42,
+        "skill1": 232
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 18042,
+        "travelerWithin": 11,
+        "inRangeFrames": 480,
+        "travelerAlive": 33,
+        "releases": 33
+      },
+      "seed": 1973,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 303.25,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        146,
+        302
+      ],
+      "lowestHp": [
+        134,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 5928,
+        "1/normal": 16428,
+        "2/normal": 30285,
+        "1/skill1": 9720,
+        "2/skill1": 11480,
+        "1/reaction:swirl": 1080,
+        "2/skill3": 4947,
+        "2/skill2": 6732
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 134
+      },
+      "firstHits": [
+        [
+          5551,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          6427,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 33,
+      "firstWarningTick": 921,
+      "dodgePresses": 27,
+      "skillPresses": {
+        "skill2": 71,
+        "skill1": 352
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3293,
+        "travelerWithin": 4,
+        "inRangeFrames": 2837,
+        "travelerAlive": 15,
+        "releases": 15
+      },
+      "seed": 1973,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 57.417,
+      "bossHp": 71552,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 3080,
+        "1/skill1": 4158,
+        "1/normal": 7810
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          210,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2520,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2982,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3444,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 15,
+      "firstWarningTick": 173,
+      "dodgePresses": 15,
+      "skillPresses": {
+        "skill2": 10,
+        "skill1": 63
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 17418,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 1973,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 292.85,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 15400,
+        "1/normal": 47176,
+        "1/skill1": 24024
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 58,
+        "skill1": 370
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3293,
+        "travelerWithin": 4,
+        "inRangeFrames": 2837,
+        "travelerAlive": 15,
+        "releases": 15
+      },
+      "seed": 1973,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 57.417,
+      "bossHp": 70894,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 3192,
+        "1/skill1": 4374,
+        "1/normal": 8140
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          210,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2520,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2982,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3444,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 15,
+      "firstWarningTick": 173,
+      "dodgePresses": 15,
+      "skillPresses": {
+        "skill2": 10,
+        "skill1": 63
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 16707,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 1973,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 281.0,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 15331,
+        "1/normal": 47212,
+        "1/skill1": 24057
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 57,
+        "skill1": 359
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 2369,
+        "travelerWithin": 5,
+        "inRangeFrames": 2159,
+        "travelerAlive": 11,
+        "releases": 21
+      },
+      "seed": 3911,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 80.517,
+      "bossHp": 62601,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2200,
+        "1/skill1": 3465,
+        "2/normal": 7728,
+        "1/normal": 4970,
+        "2/skill1": 2952,
+        "1/reaction:swirl": 266,
+        "2/skill3": 582,
+        "2/skill2": 1836
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          672,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1365,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2058,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2520,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 21,
+      "firstWarningTick": 173,
+      "dodgePresses": 11,
+      "skillPresses": {
+        "skill2": 9,
+        "skill1": 56
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 15011,
+        "travelerWithin": 9,
+        "inRangeFrames": 352,
+        "travelerAlive": 32,
+        "releases": 32
+      },
+      "seed": 3911,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 252.733,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        302
+      ],
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 7260,
+        "1/normal": 19724,
+        "2/normal": 25208,
+        "1/skill1": 12936,
+        "2/skill1": 10168,
+        "1/reaction:swirl": 1140,
+        "2/skill3": 4656,
+        "2/skill2": 5508
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 32,
+      "firstWarningTick": 921,
+      "dodgePresses": 18,
+      "skillPresses": {
+        "skill2": 56,
+        "skill1": 208
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 2369,
+        "travelerWithin": 5,
+        "inRangeFrames": 2159,
+        "travelerAlive": 11,
+        "releases": 21
+      },
+      "seed": 3911,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 80.517,
+      "bossHp": 62117,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2280,
+        "1/skill1": 3645,
+        "2/normal": 7728,
+        "1/normal": 5180,
+        "2/skill1": 2952,
+        "1/reaction:swirl": 280,
+        "2/skill3": 582,
+        "2/skill2": 1836
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          672,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1365,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2058,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2520,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 21,
+      "firstWarningTick": 173,
+      "dodgePresses": 11,
+      "skillPresses": {
+        "skill2": 9,
+        "skill1": 56
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 14693,
+        "travelerWithin": 8,
+        "inRangeFrames": 320,
+        "travelerAlive": 30,
+        "releases": 30
+      },
+      "seed": 3911,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 247.433,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        302
+      ],
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 7296,
+        "1/normal": 20424,
+        "2/normal": 24564,
+        "1/skill1": 13608,
+        "2/skill1": 9840,
+        "1/reaction:swirl": 1160,
+        "2/skill3": 4365,
+        "2/skill2": 5343
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 31,
+      "firstWarningTick": 921,
+      "dodgePresses": 17,
+      "skillPresses": {
+        "skill2": 54,
+        "skill1": 206
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 1907,
+        "travelerWithin": 4,
+        "inRangeFrames": 1728,
+        "travelerAlive": 9,
+        "releases": 9
+      },
+      "seed": 3911,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 34.317,
+      "bossHp": 78092,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 1760,
+        "1/skill1": 2772,
+        "1/normal": 3976
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          672,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1134,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1365,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2058,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 9,
+      "firstWarningTick": 173,
+      "dodgePresses": 5,
+      "skillPresses": {
+        "skill2": 5,
+        "skill1": 28
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 18628,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 3911,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 313.017,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 16115,
+        "1/normal": 43878,
+        "1/skill1": 26607
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 64,
+        "skill1": 269
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 1907,
+        "travelerWithin": 4,
+        "inRangeFrames": 1728,
+        "travelerAlive": 9,
+        "releases": 9
+      },
+      "seed": 3911,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 34.317,
+      "bossHp": 77716,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 1824,
+        "1/skill1": 2916,
+        "1/normal": 4144
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          672,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1134,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1365,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2058,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 9,
+      "firstWarningTick": 173,
+      "dodgePresses": 5,
+      "skillPresses": {
+        "skill2": 5,
+        "skill1": 28
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 17826,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 3911,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 299.65,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 15960,
+        "1/normal": 43667,
+        "1/skill1": 26973
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 62,
+        "skill1": 256
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 4217,
+        "travelerWithin": 6,
+        "inRangeFrames": 3760,
+        "travelerAlive": 19,
+        "releases": 45
+      },
+      "seed": 3911,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 172.867,
+      "bossHp": 39807,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 3080,
+        "2/normal": 17848,
+        "1/skill1": 5544,
+        "1/normal": 10437,
+        "2/skill1": 4592,
+        "1/reaction:swirl": 456,
+        "2/skill3": 1164,
+        "2/skill2": 3672
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          669,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3903,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          4134,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          4365,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          5058,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 45,
+      "firstWarningTick": 170,
+      "dodgePresses": 38,
+      "skillPresses": {
+        "skill2": 97,
+        "skill1": 302
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 14827,
+        "travelerWithin": 11,
+        "inRangeFrames": 395,
+        "travelerAlive": 26,
+        "releases": 26
+      },
+      "seed": 3911,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 249.617,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        219,
+        302
+      ],
+      "lowestHp": [
+        201,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8525,
+        "1/normal": 21158,
+        "2/normal": 24656,
+        "1/skill1": 11858,
+        "2/skill1": 9266,
+        "1/reaction:swirl": 1264,
+        "2/skill3": 4365,
+        "2/skill2": 5508
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 67
+      },
+      "firstHits": [
+        [
+          11577,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 26,
+      "firstWarningTick": 920,
+      "dodgePresses": 22,
+      "skillPresses": {
+        "skill2": 57,
+        "skill1": 298
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 4217,
+        "travelerWithin": 6,
+        "inRangeFrames": 3760,
+        "travelerAlive": 19,
+        "releases": 45
+      },
+      "seed": 3911,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 172.867,
+      "bossHp": 38942,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 3192,
+        "2/normal": 17848,
+        "1/skill1": 5832,
+        "1/normal": 10878,
+        "2/skill1": 4592,
+        "1/reaction:swirl": 480,
+        "2/skill3": 1164,
+        "2/skill2": 3672
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          669,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3903,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          4134,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          4365,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          5058,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 45,
+      "firstWarningTick": 170,
+      "dodgePresses": 38,
+      "skillPresses": {
+        "skill2": 97,
+        "skill1": 302
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 14629,
+        "travelerWithin": 11,
+        "inRangeFrames": 395,
+        "travelerAlive": 26,
+        "releases": 26
+      },
+      "seed": 3911,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 246.317,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        219,
+        302
+      ],
+      "lowestHp": [
+        201,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8664,
+        "1/normal": 21608,
+        "2/normal": 24380,
+        "1/skill1": 12150,
+        "2/skill1": 9184,
+        "1/reaction:swirl": 1240,
+        "2/skill3": 4365,
+        "2/skill2": 5009
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 67
+      },
+      "firstHits": [
+        [
+          11577,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 26,
+      "firstWarningTick": 920,
+      "dodgePresses": 22,
+      "skillPresses": {
+        "skill2": 55,
+        "skill1": 292
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3293,
+        "travelerWithin": 4,
+        "inRangeFrames": 2878,
+        "travelerAlive": 15,
+        "releases": 15
+      },
+      "seed": 3911,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 57.367,
+      "bossHp": 71775,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 2200,
+        "1/skill1": 4389,
+        "1/normal": 8236
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          669,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1131,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1824,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3441,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 15,
+      "firstWarningTick": 170,
+      "dodgePresses": 13,
+      "skillPresses": {
+        "skill2": 15,
+        "skill1": 62
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 17382,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 3911,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 292.2,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 15112,
+        "1/normal": 47002,
+        "1/skill1": 24486
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 82,
+        "skill1": 338
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3293,
+        "travelerWithin": 4,
+        "inRangeFrames": 2878,
+        "travelerAlive": 15,
+        "releases": 15
+      },
+      "seed": 3911,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 57.367,
+      "bossHp": 71119,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 2280,
+        "1/skill1": 4617,
+        "1/normal": 8584
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          669,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1131,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1824,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3441,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 15,
+      "firstWarningTick": 170,
+      "dodgePresses": 13,
+      "skillPresses": {
+        "skill2": 15,
+        "skill1": 62
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 16601,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 3911,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 279.183,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 15048,
+        "1/normal": 46766,
+        "1/skill1": 24786
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 77,
+        "skill1": 323
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 2138,
+        "travelerWithin": 6,
+        "inRangeFrames": 1986,
+        "travelerAlive": 10,
+        "releases": 18
+      },
+      "seed": 9043,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 68.917,
+      "bossHp": 65835,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2090,
+        "2/normal": 6716,
+        "1/skill1": 3003,
+        "1/normal": 4260,
+        "2/skill1": 2624,
+        "1/reaction:swirl": 266,
+        "2/skill3": 582,
+        "2/skill2": 1224
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          438,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1362,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1593,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2286,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2748,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 18,
+      "firstWarningTick": 170,
+      "dodgePresses": 7,
+      "skillPresses": {
+        "skill2": 9,
+        "skill1": 54
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 15770,
+        "travelerWithin": 7,
+        "inRangeFrames": 241,
+        "travelerAlive": 32,
+        "releases": 32
+      },
+      "seed": 9043,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 265.333,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        302
+      ],
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8360,
+        "2/normal": 26266,
+        "1/skill1": 11932,
+        "1/normal": 18602,
+        "2/skill1": 10824,
+        "1/reaction:swirl": 1064,
+        "2/skill3": 4656,
+        "2/skill2": 4896
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 32,
+      "firstWarningTick": 920,
+      "dodgePresses": 14,
+      "skillPresses": {
+        "skill2": 55,
+        "skill1": 230
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 2138,
+        "travelerWithin": 6,
+        "inRangeFrames": 1986,
+        "travelerAlive": 10,
+        "releases": 18
+      },
+      "seed": 9043,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 68.917,
+      "bossHp": 65409,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2166,
+        "2/normal": 6716,
+        "1/skill1": 3159,
+        "1/normal": 4440,
+        "2/skill1": 2624,
+        "1/reaction:swirl": 280,
+        "2/skill3": 582,
+        "2/skill2": 1224
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          438,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1362,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1593,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2286,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2748,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 18,
+      "firstWarningTick": 170,
+      "dodgePresses": 7,
+      "skillPresses": {
+        "skill2": 9,
+        "skill1": 54
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 15558,
+        "travelerWithin": 7,
+        "inRangeFrames": 241,
+        "travelerAlive": 32,
+        "releases": 32
+      },
+      "seed": 9043,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 261.8,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        302
+      ],
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8664,
+        "2/normal": 25862,
+        "1/skill1": 12150,
+        "1/normal": 18796,
+        "2/skill1": 10496,
+        "1/reaction:swirl": 1080,
+        "2/skill3": 4656,
+        "2/skill2": 4896
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 32,
+      "firstWarningTick": 920,
+      "dodgePresses": 14,
+      "skillPresses": {
+        "skill2": 55,
+        "skill1": 227
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 1445,
+        "travelerWithin": 4,
+        "inRangeFrames": 1330,
+        "travelerAlive": 7,
+        "releases": 7
+      },
+      "seed": 9043,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 26.567,
+      "bossHp": 80272,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 1320,
+        "1/skill1": 2310,
+        "1/normal": 2698
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          438,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1131,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1362,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1593,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 7,
+      "firstWarningTick": 170,
+      "dodgePresses": 3,
+      "skillPresses": {
+        "skill2": 5,
+        "skill1": 17
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 18975,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 9043,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 318.75,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 16720,
+        "1/skill1": 27027,
+        "1/normal": 42853
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 59,
+        "skill1": 280
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 1445,
+        "travelerWithin": 4,
+        "inRangeFrames": 1330,
+        "travelerAlive": 7,
+        "releases": 7
+      },
+      "seed": 9043,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 26.567,
+      "bossHp": 79990,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 1368,
+        "1/skill1": 2430,
+        "1/normal": 2812
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          438,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1131,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1362,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1593,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 7,
+      "firstWarningTick": 170,
+      "dodgePresses": 3,
+      "skillPresses": {
+        "skill2": 5,
+        "skill1": 17
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 18105,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 9043,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 304.25,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 16416,
+        "1/skill1": 27216,
+        "1/normal": 42968
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 57,
+        "skill1": 270
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3986,
+        "travelerWithin": 4,
+        "inRangeFrames": 3503,
+        "travelerAlive": 18,
+        "releases": 36
+      },
+      "seed": 9043,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 138.267,
+      "bossHp": 46235,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 3080,
+        "2/normal": 14260,
+        "1/skill1": 5775,
+        "1/normal": 9940,
+        "2/skill1": 3280,
+        "1/reaction:swirl": 418,
+        "2/skill3": 1164,
+        "2/skill2": 2448
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          1365,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2982,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          4137,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          4368,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 36,
+      "firstWarningTick": 173,
+      "dodgePresses": 30,
+      "skillPresses": {
+        "skill2": 33,
+        "skill1": 223
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 15844,
+        "travelerWithin": 13,
+        "inRangeFrames": 509,
+        "travelerAlive": 34,
+        "releases": 34
+      },
+      "seed": 9043,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 266.617,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        302
+      ],
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 7920,
+        "1/normal": 20022,
+        "2/normal": 26312,
+        "1/skill1": 10217,
+        "2/skill1": 10496,
+        "1/reaction:swirl": 1178,
+        "2/skill3": 4947,
+        "2/skill2": 5508
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 34,
+      "firstWarningTick": 921,
+      "dodgePresses": 28,
+      "skillPresses": {
+        "skill2": 63,
+        "skill1": 310
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3986,
+        "travelerWithin": 4,
+        "inRangeFrames": 3503,
+        "travelerAlive": 18,
+        "releases": 36
+      },
+      "seed": 9043,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 138.267,
+      "bossHp": 45381,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 3192,
+        "2/normal": 14260,
+        "1/skill1": 6075,
+        "1/normal": 10360,
+        "2/skill1": 3280,
+        "1/reaction:swirl": 440,
+        "2/skill3": 1164,
+        "2/skill2": 2448
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          1365,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2982,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          4137,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          4368,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 36,
+      "firstWarningTick": 173,
+      "dodgePresses": 30,
+      "skillPresses": {
+        "skill2": 33,
+        "skill1": 223
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 15247,
+        "travelerWithin": 13,
+        "inRangeFrames": 509,
+        "travelerAlive": 32,
+        "releases": 32
+      },
+      "seed": 9043,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 256.667,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        302
+      ],
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8208,
+        "1/normal": 20868,
+        "2/normal": 25392,
+        "1/skill1": 10692,
+        "2/skill1": 10036,
+        "1/reaction:swirl": 1240,
+        "2/skill3": 4656,
+        "2/skill2": 5508
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 32,
+      "firstWarningTick": 921,
+      "dodgePresses": 27,
+      "skillPresses": {
+        "skill2": 61,
+        "skill1": 297
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3293,
+        "travelerWithin": 4,
+        "inRangeFrames": 2900,
+        "travelerAlive": 15,
+        "releases": 15
+      },
+      "seed": 9043,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 57.417,
+      "bossHp": 70575,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 3080,
+        "1/skill1": 4851,
+        "1/normal": 8094
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          1365,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2982,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3444,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 15,
+      "firstWarningTick": 173,
+      "dodgePresses": 12,
+      "skillPresses": {
+        "skill2": 13,
+        "skill1": 68
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 17447,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 9043,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 293.333,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 15400,
+        "1/normal": 46860,
+        "1/skill1": 24340
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 69,
+        "skill1": 345
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3293,
+        "travelerWithin": 4,
+        "inRangeFrames": 2900,
+        "travelerAlive": 15,
+        "releases": 15
+      },
+      "seed": 9043,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 57.417,
+      "bossHp": 69869,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 3192,
+        "1/skill1": 5103,
+        "1/normal": 8436
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          1365,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2982,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3444,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 15,
+      "firstWarningTick": 173,
+      "dodgePresses": 12,
+      "skillPresses": {
+        "skill2": 13,
+        "skill1": 68
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 16725,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 9043,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 281.3,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 15141,
+        "1/normal": 46916,
+        "1/skill1": 24543
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 67,
+        "skill1": 328
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 1214,
+        "travelerWithin": 5,
+        "inRangeFrames": 1128,
+        "travelerAlive": 6,
+        "releases": 11
+      },
+      "seed": 12143,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 41.967,
+      "bossHp": 75035,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 880,
+        "1/normal": 2414,
+        "2/normal": 4094,
+        "1/skill1": 1848,
+        "2/skill1": 1312,
+        "1/reaction:swirl": 114,
+        "2/skill3": 291,
+        "2/skill2": 612
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          207,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          438,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          900,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1362,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1593,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 11,
+      "firstWarningTick": 170,
+      "dodgePresses": 2,
+      "skillPresses": {
+        "skill2": 9,
+        "skill1": 56
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 17931,
+        "travelerWithin": 6,
+        "inRangeFrames": 252,
+        "travelerAlive": 32,
+        "releases": 32
+      },
+      "seed": 12143,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 301.35,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        302
+      ],
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 6600,
+        "1/normal": 15762,
+        "2/normal": 30176,
+        "1/skill1": 10857,
+        "2/skill1": 11057,
+        "1/reaction:swirl": 760,
+        "2/skill3": 4656,
+        "2/skill2": 6732
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 32,
+      "firstWarningTick": 920,
+      "dodgePresses": 14,
+      "skillPresses": {
+        "skill2": 62,
+        "skill1": 244
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 1214,
+        "travelerWithin": 5,
+        "inRangeFrames": 1128,
+        "travelerAlive": 6,
+        "releases": 11
+      },
+      "seed": 12143,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 41.967,
+      "bossHp": 74799,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 912,
+        "1/normal": 2516,
+        "2/normal": 4094,
+        "1/skill1": 1944,
+        "2/skill1": 1312,
+        "1/reaction:swirl": 120,
+        "2/skill3": 291,
+        "2/skill2": 612
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          207,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          438,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          900,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1362,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1593,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 11,
+      "firstWarningTick": 170,
+      "dodgePresses": 2,
+      "skillPresses": {
+        "skill2": 9,
+        "skill1": 56
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 17731,
+        "travelerWithin": 6,
+        "inRangeFrames": 252,
+        "travelerAlive": 32,
+        "releases": 32
+      },
+      "seed": 12143,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 298.017,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        302
+      ],
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 6840,
+        "1/normal": 15904,
+        "2/normal": 29808,
+        "1/skill1": 11178,
+        "2/skill1": 10824,
+        "1/reaction:swirl": 760,
+        "2/skill3": 4656,
+        "2/skill2": 6630
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 32,
+      "firstWarningTick": 920,
+      "dodgePresses": 14,
+      "skillPresses": {
+        "skill2": 62,
+        "skill1": 242
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 1214,
+        "travelerWithin": 4,
+        "inRangeFrames": 1125,
+        "travelerAlive": 6,
+        "releases": 6
+      },
+      "seed": 12143,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 22.717,
+      "bossHp": 81458,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 880,
+        "1/normal": 2414,
+        "1/skill1": 1848
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          207,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          438,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          900,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1362,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 6,
+      "firstWarningTick": 170,
+      "dodgePresses": 2,
+      "skillPresses": {
+        "skill2": 4,
+        "skill1": 24
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 18957,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 12143,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 318.45,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 16720,
+        "1/normal": 42458,
+        "1/skill1": 27422
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 63,
+        "skill1": 259
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 1214,
+        "travelerWithin": 4,
+        "inRangeFrames": 1125,
+        "travelerAlive": 6,
+        "releases": 6
+      },
+      "seed": 12143,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 22.717,
+      "bossHp": 81228,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 912,
+        "1/normal": 2516,
+        "1/skill1": 1944
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          207,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          438,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          900,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1362,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 6,
+      "firstWarningTick": 170,
+      "dodgePresses": 2,
+      "skillPresses": {
+        "skill2": 4,
+        "skill1": 24
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 18189,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 12143,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 305.65,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 16416,
+        "1/normal": 42482,
+        "1/skill1": 27702
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 61,
+        "skill1": 248
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 1907,
+        "travelerWithin": 5,
+        "inRangeFrames": 1690,
+        "travelerAlive": 9,
+        "releases": 32
+      },
+      "seed": 12143,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 122.817,
+      "bossHp": 58288,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 1760,
+        "2/normal": 12512,
+        "1/skill1": 2772,
+        "1/normal": 4402,
+        "2/skill1": 3608,
+        "1/reaction:swirl": 228,
+        "2/skill3": 582,
+        "2/skill2": 2448
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          438,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          669,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1593,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2055,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2979,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 32,
+      "firstWarningTick": 170,
+      "dodgePresses": 27,
+      "skillPresses": {
+        "skill2": 24,
+        "skill1": 213
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 13464,
+        "travelerWithin": 10,
+        "inRangeFrames": 390,
+        "travelerAlive": 25,
+        "releases": 25
+      },
+      "seed": 12143,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 226.9,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        302
+      ],
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8655,
+        "1/normal": 22720,
+        "2/normal": 22264,
+        "1/skill1": 13629,
+        "2/skill1": 9184,
+        "1/reaction:swirl": 1178,
+        "2/skill3": 4074,
+        "2/skill2": 4896
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 25,
+      "firstWarningTick": 920,
+      "dodgePresses": 20,
+      "skillPresses": {
+        "skill2": 61,
+        "skill1": 226
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 1907,
+        "travelerWithin": 5,
+        "inRangeFrames": 1690,
+        "travelerAlive": 9,
+        "releases": 32
+      },
+      "seed": 12143,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 122.817,
+      "bossHp": 57882,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 1824,
+        "2/normal": 12512,
+        "1/skill1": 2916,
+        "1/normal": 4588,
+        "2/skill1": 3608,
+        "1/reaction:swirl": 240,
+        "2/skill3": 582,
+        "2/skill2": 2448
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          438,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          669,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1593,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2055,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2979,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 32,
+      "firstWarningTick": 170,
+      "dodgePresses": 27,
+      "skillPresses": {
+        "skill2": 24,
+        "skill1": 213
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 13220,
+        "travelerWithin": 10,
+        "inRangeFrames": 390,
+        "travelerAlive": 25,
+        "releases": 25
+      },
+      "seed": 12143,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 222.833,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        302
+      ],
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8664,
+        "1/normal": 23088,
+        "2/normal": 21797,
+        "1/skill1": 14094,
+        "2/skill1": 9184,
+        "1/reaction:swirl": 1160,
+        "2/skill3": 4074,
+        "2/skill2": 4539
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 25,
+      "firstWarningTick": 920,
+      "dodgePresses": 20,
+      "skillPresses": {
+        "skill2": 60,
+        "skill1": 218
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 1445,
+        "travelerWithin": 4,
+        "inRangeFrames": 1268,
+        "travelerAlive": 7,
+        "releases": 7
+      },
+      "seed": 12143,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 26.567,
+      "bossHp": 79793,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 1320,
+        "1/skill1": 2079,
+        "1/normal": 3408
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          438,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          669,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1131,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1593,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 7,
+      "firstWarningTick": 170,
+      "dodgePresses": 5,
+      "skillPresses": {
+        "skill2": 4,
+        "skill1": 29
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 17450,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 12143,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 293.333,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 15400,
+        "1/normal": 46576,
+        "1/skill1": 24624
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 60,
+        "skill1": 345
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 1445,
+        "travelerWithin": 4,
+        "inRangeFrames": 1268,
+        "travelerAlive": 7,
+        "releases": 7
+      },
+      "seed": 12143,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 26.567,
+      "bossHp": 79493,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 1368,
+        "1/skill1": 2187,
+        "1/normal": 3552
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          438,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          669,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1131,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1593,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 7,
+      "firstWarningTick": 170,
+      "dodgePresses": 5,
+      "skillPresses": {
+        "skill2": 4,
+        "skill1": 29
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 16764,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 12143,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 281.9,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 15268,
+        "1/normal": 46546,
+        "1/skill1": 24786
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 59,
+        "skill1": 330
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3062,
+        "travelerWithin": 4,
+        "inRangeFrames": 2741,
+        "travelerAlive": 14,
+        "releases": 26
+      },
+      "seed": 18493,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 99.767,
+      "bossHp": 57197,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2200,
+        "1/skill1": 4620,
+        "2/normal": 9798,
+        "1/normal": 6390,
+        "2/skill1": 3280,
+        "1/reaction:swirl": 304,
+        "2/skill3": 873,
+        "2/skill2": 1938
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          210,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          441,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2058,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3444,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 26,
+      "firstWarningTick": 173,
+      "dodgePresses": 17,
+      "skillPresses": {
+        "skill2": 18,
+        "skill1": 86
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 16804,
+        "travelerWithin": 8,
+        "inRangeFrames": 292,
+        "travelerAlive": 35,
+        "releases": 35
+      },
+      "seed": 18493,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 282.617,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        302
+      ],
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 6160,
+        "1/normal": 17040,
+        "2/normal": 28202,
+        "1/skill1": 11088,
+        "2/skill1": 11152,
+        "1/reaction:swirl": 988,
+        "2/skill3": 5238,
+        "2/skill2": 6732
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 35,
+      "firstWarningTick": 921,
+      "dodgePresses": 15,
+      "skillPresses": {
+        "skill2": 49,
+        "skill1": 225
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3062,
+        "travelerWithin": 4,
+        "inRangeFrames": 2741,
+        "travelerAlive": 14,
+        "releases": 26
+      },
+      "seed": 18493,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 99.767,
+      "bossHp": 56591,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2280,
+        "1/skill1": 4860,
+        "2/normal": 9798,
+        "1/normal": 6660,
+        "2/skill1": 3280,
+        "1/reaction:swirl": 320,
+        "2/skill3": 873,
+        "2/skill2": 1938
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          210,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          441,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2058,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3444,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 26,
+      "firstWarningTick": 173,
+      "dodgePresses": 17,
+      "skillPresses": {
+        "skill2": 18,
+        "skill1": 86
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 16270,
+        "travelerWithin": 8,
+        "inRangeFrames": 292,
+        "travelerAlive": 33,
+        "releases": 33
+      },
+      "seed": 18493,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 273.717,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        302
+      ],
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 6384,
+        "1/normal": 17760,
+        "2/normal": 27249,
+        "1/skill1": 11664,
+        "2/skill1": 10824,
+        "1/reaction:swirl": 1040,
+        "2/skill3": 4947,
+        "2/skill2": 6732
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 33,
+      "firstWarningTick": 921,
+      "dodgePresses": 15,
+      "skillPresses": {
+        "skill2": 47,
+        "skill1": 217
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3062,
+        "travelerWithin": 4,
+        "inRangeFrames": 2738,
+        "travelerAlive": 14,
+        "releases": 14
+      },
+      "seed": 18493,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 53.567,
+      "bossHp": 73390,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 2200,
+        "1/skill1": 4620,
+        "1/normal": 6390
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          210,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          441,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2058,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 14,
+      "firstWarningTick": 173,
+      "dodgePresses": 10,
+      "skillPresses": {
+        "skill2": 12,
+        "skill1": 41
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 18831,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 18493,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 316.4,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 16445,
+        "1/normal": 43359,
+        "1/skill1": 26796
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 58,
+        "skill1": 280
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3062,
+        "travelerWithin": 4,
+        "inRangeFrames": 2738,
+        "travelerAlive": 14,
+        "releases": 14
+      },
+      "seed": 18493,
+      "skill": "beginner",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 53.567,
+      "bossHp": 72800,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 2280,
+        "1/skill1": 4860,
+        "1/normal": 6660
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          210,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          441,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2058,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 14,
+      "firstWarningTick": 173,
+      "dodgePresses": 10,
+      "skillPresses": {
+        "skill2": 12,
+        "skill1": 41
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 18000,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 18493,
+      "skill": "beginner",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 302.55,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 16416,
+        "1/normal": 43211,
+        "1/skill1": 26973
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 56,
+        "skill1": 266
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3524,
+        "travelerWithin": 5,
+        "inRangeFrames": 3144,
+        "travelerAlive": 16,
+        "releases": 31
+      },
+      "seed": 18493,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 119.017,
+      "bossHp": 52207,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2750,
+        "1/skill1": 4620,
+        "2/normal": 12604,
+        "1/normal": 8378,
+        "2/skill1": 2952,
+        "1/reaction:swirl": 380,
+        "2/skill3": 873,
+        "2/skill2": 1836
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          2058,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3444,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3675,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          4830,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 31,
+      "firstWarningTick": 173,
+      "dodgePresses": 23,
+      "skillPresses": {
+        "skill2": 108,
+        "skill1": 220
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 16456,
+        "travelerWithin": 11,
+        "inRangeFrames": 464,
+        "travelerAlive": 31,
+        "releases": 31
+      },
+      "seed": 18493,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "duo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 276.817,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        219,
+        302
+      ],
+      "lowestHp": [
+        201,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 7480,
+        "1/normal": 18744,
+        "2/normal": 27876,
+        "1/skill1": 10472,
+        "2/skill1": 10496,
+        "1/reaction:swirl": 1047,
+        "2/skill3": 4365,
+        "2/skill2": 6120
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 67
+      },
+      "firstHits": [
+        [
+          11617,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 31,
+      "firstWarningTick": 921,
+      "dodgePresses": 26,
+      "skillPresses": {
+        "skill2": 60,
+        "skill1": 308
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3524,
+        "travelerWithin": 5,
+        "inRangeFrames": 3144,
+        "travelerAlive": 16,
+        "releases": 31
+      },
+      "seed": 18493,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 119.017,
+      "bossHp": 51493,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2850,
+        "1/skill1": 4860,
+        "2/normal": 12604,
+        "1/normal": 8732,
+        "2/skill1": 2952,
+        "1/reaction:swirl": 400,
+        "2/skill3": 873,
+        "2/skill2": 1836
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          2058,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3444,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3675,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          4830,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 31,
+      "firstWarningTick": 173,
+      "dodgePresses": 23,
+      "skillPresses": {
+        "skill2": 108,
+        "skill1": 220
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 15894,
+        "travelerWithin": 11,
+        "inRangeFrames": 464,
+        "travelerAlive": 30,
+        "releases": 30
+      },
+      "seed": 18493,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 267.45,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        219,
+        302
+      ],
+      "lowestHp": [
+        201,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 7752,
+        "1/normal": 19536,
+        "2/normal": 26928,
+        "1/skill1": 10935,
+        "2/skill1": 10496,
+        "1/reaction:swirl": 1080,
+        "2/skill3": 4365,
+        "2/skill2": 5508
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 67
+      },
+      "firstHits": [
+        [
+          11617,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 30,
+      "firstWarningTick": 921,
+      "dodgePresses": 25,
+      "skillPresses": {
+        "skill2": 58,
+        "skill1": 298
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3524,
+        "travelerWithin": 4,
+        "inRangeFrames": 3132,
+        "travelerAlive": 16,
+        "releases": 16
+      },
+      "seed": 18493,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 61.267,
+      "bossHp": 70852,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 2750,
+        "1/skill1": 4620,
+        "1/normal": 8378
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          2058,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3444,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3675,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 16,
+      "firstWarningTick": 173,
+      "dodgePresses": 12,
+      "skillPresses": {
+        "skill2": 12,
+        "skill1": 64
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 17610,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 18493,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 0,
+      "party": "solo",
+      "startingStats": [
+        [
+          68,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 296.05,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 15400,
+        "1/normal": 46718,
+        "1/skill1": 24482
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 58,
+        "skill1": 347
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 3524,
+        "travelerWithin": 4,
+        "inRangeFrames": 3132,
+        "travelerAlive": 16,
+        "releases": 16
+      },
+      "seed": 18493,
+      "skill": "average",
+      "position": "close",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 61.267,
+      "bossHp": 70158,
+      "active": 1,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        67,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 2850,
+        "1/skill1": 4860,
+        "1/normal": 8732
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268
+      },
+      "firstHits": [
+        [
+          2058,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3444,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3675,
+          1,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 16,
+      "firstWarningTick": 173,
+      "dodgePresses": 12,
+      "skillPresses": {
+        "skill2": 12,
+        "skill1": 64
+      }
+    },
+    {
+      "contact": {
+        "combatFrames": 16850,
+        "travelerWithin": 0,
+        "inRangeFrames": 0,
+        "travelerAlive": 0,
+        "releases": 0
+      },
+      "seed": 18493,
+      "skill": "average",
+      "position": "floor720",
+      "weaponTier": 4,
+      "party": "solo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          0,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 283.383,
+      "bossHp": 0,
+      "active": 1,
+      "partyHp": [
+        292,
+        0
+      ],
+      "lowestHp": [
+        268,
+        0
+      ],
+      "damageToBoss": {
+        "1/skill2": 15447,
+        "1/normal": 46610,
+        "1/skill1": 24543
+      },
+      "receivedDamage": {},
+      "firstHits": [],
+      "visibleWarnings": 0,
+      "firstWarningTick": null,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 57,
+        "skill1": 334
+      }
+    }
+  ]
+}
