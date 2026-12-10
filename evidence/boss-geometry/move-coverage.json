@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 173,
-  "remainingMoves": 124,
+  "measuredMoves": 175,
+  "remainingMoves": 122,
   "groups": [
     {
       "source": "results.json",
@@ -54,6 +54,12 @@
       "source": "wanderer-web/results.json",
       "packed": "wanderer-r469.json",
       "cases": 16
+    },
+    {
+      "boss": "stygian/rerir",
+      "source": "rerir-trials/results.json",
+      "packed": "rerir-trials/stage.json",
+      "cases": 100
     },
     {
       "boss": "weekly/raiden",
@@ -467,14 +473,13 @@
         "RR06",
         "RR07",
         "RR08",
+        "RR09",
         "RR10",
         "RR11",
-        "RR12"
-      ],
-      "remaining": [
-        "RR09",
+        "RR12",
         "RR13"
-      ]
+      ],
+      "remaining": []
     },
     "stygian/ronova": {
       "measured": [
