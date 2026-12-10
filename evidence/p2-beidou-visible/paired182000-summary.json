@@ -1,0 +1,3475 @@
+{
+  "trainingSeeds": [
+    595633544,
+    890342898,
+    1699004711
+  ],
+  "holdoutSeeds": {
+    "443": 714866111,
+    "444": 520947772,
+    "445": 750934768
+  },
+  "stages": {
+    "249000": {
+      "files": {
+        "solo-jump-holdout-r15-d0.jsonl.gz": "2f0c8eb8d89030aac9aa550679ba8524ddfd6f26aaaf9ddb96cf59513a856ec7",
+        "solo-jump-holdout-r15-d15.jsonl.gz": "6d7290718dc1ad317380d53cd062fceeb3610600ba930454e84e68fc5e1d6b29",
+        "solo-jump-holdout-r15-d30.jsonl.gz": "c152f6495220eaad089a9c8dcac226e4cfe30bb8e86f5d1c9816545e3c5c414d",
+        "solo-jump-holdout-r24-d0.jsonl.gz": "7050f8575ba8f824cae012085a8d5fdf5d65f2c79f6263353401e23ba93515eb",
+        "solo-jump-holdout-r24-d15.jsonl.gz": "ed55ee6baaf7ab96c48c94b9ccbf6e65f9ced16097d5964c4b0a173dc7adbdec",
+        "solo-jump-holdout-r24-d30.jsonl.gz": "499f5278dc6caaba5e0087767dabcc213a7caedbb2cc9c66481f8469f1246ab1",
+        "ayaka-jump-holdout-r15-d0.jsonl.gz": "d763b12965fd2665a04ed8471fbc4d6c39ed3e4eba842cb6c75acde3428bcbf2",
+        "ayaka-jump-holdout-r15-d15.jsonl.gz": "ea5e6673165767fd5b927602261d2873cf70edfe8bc0e738a7b30745c26805fe",
+        "ayaka-jump-holdout-r15-d30.jsonl.gz": "cd4876345feb778a47c08b8817f51e4707cffaabe4fb6574cf42422c61fafa6b",
+        "ayaka-jump-holdout-r24-d0.jsonl.gz": "61b19aee5638a8d17a5a4fd4855bb74841eab842d9663918c434ac39af4d6276",
+        "ayaka-jump-holdout-r24-d15.jsonl.gz": "119de12fffb0eb3e111a2e12ee844c49f24a7ae673c5876b9b408bc334e84fca",
+        "ayaka-jump-holdout-r24-d30.jsonl.gz": "60d27b0e07b75b740c415fc858fe1332573671684d7029705231d7042d386705"
+      },
+      "samples": [
+        {
+          "seed": 714866111,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 38072,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 181,
+          "dodgePresses": 23,
+          "jumpPresses": 16,
+          "reaction": 15,
+          "lag": 0,
+          "party": "solo",
+          "seedIndex": 443,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 210928,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 41249,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 181,
+          "dodgePresses": 23,
+          "jumpPresses": 16,
+          "reaction": 15,
+          "lag": 0,
+          "party": "solo",
+          "seedIndex": 444,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 207751,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 42082,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 181,
+          "dodgePresses": 23,
+          "jumpPresses": 16,
+          "reaction": 15,
+          "lag": 0,
+          "party": "solo",
+          "seedIndex": 445,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 206918,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 85316,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 165,
+          "dodgePresses": 18,
+          "jumpPresses": 17,
+          "reaction": 15,
+          "lag": 15,
+          "party": "solo",
+          "seedIndex": 443,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 163684,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 89568,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 165,
+          "dodgePresses": 18,
+          "jumpPresses": 17,
+          "reaction": 15,
+          "lag": 15,
+          "party": "solo",
+          "seedIndex": 444,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 159432,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 90266,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 165,
+          "dodgePresses": 18,
+          "jumpPresses": 17,
+          "reaction": 15,
+          "lag": 15,
+          "party": "solo",
+          "seedIndex": 445,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 158734,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 108784,
+          "lastDisplayedHp": [
+            397,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 17.583333333333616,
+            "observedMove": "overhead",
+            "sourceSkill": "overhead"
+          },
+          "observations": 178,
+          "dodgePresses": 19,
+          "jumpPresses": 26,
+          "reaction": 15,
+          "lag": 30,
+          "party": "solo",
+          "seedIndex": 443,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 140216,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 110376,
+          "lastDisplayedHp": [
+            397,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 17.583333333333616,
+            "observedMove": "overhead",
+            "sourceSkill": "overhead"
+          },
+          "observations": 178,
+          "dodgePresses": 19,
+          "jumpPresses": 26,
+          "reaction": 15,
+          "lag": 30,
+          "party": "solo",
+          "seedIndex": 444,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 138624,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 110028,
+          "lastDisplayedHp": [
+            397,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 17.583333333333616,
+            "observedMove": "overhead",
+            "sourceSkill": "overhead"
+          },
+          "observations": 178,
+          "dodgePresses": 19,
+          "jumpPresses": 26,
+          "reaction": 15,
+          "lag": 30,
+          "party": "solo",
+          "seedIndex": 445,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 138972,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 65838,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 167,
+          "dodgePresses": 18,
+          "jumpPresses": 19,
+          "reaction": 24,
+          "lag": 0,
+          "party": "solo",
+          "seedIndex": 443,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 183162,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 67543,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 167,
+          "dodgePresses": 18,
+          "jumpPresses": 19,
+          "reaction": 24,
+          "lag": 0,
+          "party": "solo",
+          "seedIndex": 444,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 181457,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 68535,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 167,
+          "dodgePresses": 18,
+          "jumpPresses": 19,
+          "reaction": 24,
+          "lag": 0,
+          "party": "solo",
+          "seedIndex": 445,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 180465,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 4416,
+          "seconds": 73.6,
+          "end": "loss",
+          "cause": "actor 1: overhead",
+          "remainingBossHp": 223048,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 106.41666666666956,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 73.56666666666378,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "overhead"
+          },
+          "observations": 73,
+          "dodgePresses": 9,
+          "jumpPresses": 8,
+          "reaction": 24,
+          "lag": 15,
+          "party": "solo",
+          "seedIndex": 443,
+          "simulatedSeconds": 73.583333,
+          "coreDamage": 25952,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 4416,
+          "seconds": 73.6,
+          "end": "loss",
+          "cause": "actor 1: overhead",
+          "remainingBossHp": 223885,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 106.41666666666956,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 73.56666666666378,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "overhead"
+          },
+          "observations": 73,
+          "dodgePresses": 9,
+          "jumpPresses": 8,
+          "reaction": 24,
+          "lag": 15,
+          "party": "solo",
+          "seedIndex": 444,
+          "simulatedSeconds": 73.583333,
+          "coreDamage": 25115,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 4416,
+          "seconds": 73.6,
+          "end": "loss",
+          "cause": "actor 1: overhead",
+          "remainingBossHp": 224606,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 106.41666666666956,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 73.56666666666378,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "overhead"
+          },
+          "observations": 73,
+          "dodgePresses": 9,
+          "jumpPresses": 8,
+          "reaction": 24,
+          "lag": 15,
+          "party": "solo",
+          "seedIndex": 445,
+          "simulatedSeconds": 73.583333,
+          "coreDamage": 24394,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 5415,
+          "seconds": 90.25,
+          "end": "loss",
+          "cause": "actor 1: baited",
+          "remainingBossHp": 217361,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 89.7666666666705,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 90.21666666666283,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "baited"
+          },
+          "observations": 83,
+          "dodgePresses": 8,
+          "jumpPresses": 11,
+          "reaction": 24,
+          "lag": 30,
+          "party": "solo",
+          "seedIndex": 443,
+          "simulatedSeconds": 90.233333,
+          "coreDamage": 31639,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 5415,
+          "seconds": 90.25,
+          "end": "loss",
+          "cause": "actor 1: baited",
+          "remainingBossHp": 217371,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 89.7666666666705,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 90.21666666666283,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "baited"
+          },
+          "observations": 83,
+          "dodgePresses": 8,
+          "jumpPresses": 11,
+          "reaction": 24,
+          "lag": 30,
+          "party": "solo",
+          "seedIndex": 444,
+          "simulatedSeconds": 90.233333,
+          "coreDamage": 31629,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 5415,
+          "seconds": 90.25,
+          "end": "loss",
+          "cause": "actor 1: baited",
+          "remainingBossHp": 218579,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 89.7666666666705,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 90.21666666666283,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "baited"
+          },
+          "observations": 83,
+          "dodgePresses": 8,
+          "jumpPresses": 11,
+          "reaction": 24,
+          "lag": 30,
+          "party": "solo",
+          "seedIndex": 445,
+          "simulatedSeconds": 90.233333,
+          "coreDamage": 30421,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 7311,
+          "seconds": 121.85,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            135
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 58.15000000000563,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 93.28333333332932,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          },
+          "observations": 118,
+          "dodgePresses": 13,
+          "jumpPresses": 13,
+          "reaction": 15,
+          "lag": 0,
+          "party": "ayaka",
+          "seedIndex": 443,
+          "simulatedSeconds": 121.85,
+          "coreDamage": 249000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 7356,
+          "seconds": 122.6,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            135
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 57.400000000005676,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 93.28333333332932,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          },
+          "observations": 118,
+          "dodgePresses": 13,
+          "jumpPresses": 13,
+          "reaction": 15,
+          "lag": 0,
+          "party": "ayaka",
+          "seedIndex": 444,
+          "simulatedSeconds": 122.6,
+          "coreDamage": 249000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 7383,
+          "seconds": 123.05,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            135
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 56.9500000000057,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 93.28333333332932,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          },
+          "observations": 118,
+          "dodgePresses": 13,
+          "jumpPresses": 13,
+          "reaction": 15,
+          "lag": 0,
+          "party": "ayaka",
+          "seedIndex": 445,
+          "simulatedSeconds": 123.05,
+          "coreDamage": 249000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 9264,
+          "seconds": 154.4,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            135
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 25.616666666651668,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 7.733333333333311,
+            "observedMove": "sweep",
+            "sourceSkill": "sweep"
+          },
+          "observations": 143,
+          "dodgePresses": 16,
+          "jumpPresses": 14,
+          "reaction": 15,
+          "lag": 15,
+          "party": "ayaka",
+          "seedIndex": 443,
+          "simulatedSeconds": 154.383333,
+          "coreDamage": 249000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 9384,
+          "seconds": 156.4,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            135
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 23.599999999983396,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 7.733333333333311,
+            "observedMove": "sweep",
+            "sourceSkill": "sweep"
+          },
+          "observations": 144,
+          "dodgePresses": 16,
+          "jumpPresses": 14,
+          "reaction": 15,
+          "lag": 15,
+          "party": "ayaka",
+          "seedIndex": 444,
+          "simulatedSeconds": 156.4,
+          "coreDamage": 249000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 9501,
+          "seconds": 158.35,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            135
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 21.683333333315204,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 7.733333333333311,
+            "observedMove": "sweep",
+            "sourceSkill": "sweep"
+          },
+          "observations": 147,
+          "dodgePresses": 16,
+          "jumpPresses": 15,
+          "reaction": 15,
+          "lag": 15,
+          "party": "ayaka",
+          "seedIndex": 445,
+          "simulatedSeconds": 158.316667,
+          "coreDamage": 249000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 80043,
+          "lastDisplayedHp": [
+            397,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 46.916666666665286,
+            "observedMove": "sweep",
+            "sourceSkill": "sweep"
+          },
+          "observations": 178,
+          "dodgePresses": 19,
+          "jumpPresses": 26,
+          "reaction": 15,
+          "lag": 30,
+          "party": "ayaka",
+          "seedIndex": 443,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 168957,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 80867,
+          "lastDisplayedHp": [
+            397,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 46.916666666665286,
+            "observedMove": "sweep",
+            "sourceSkill": "sweep"
+          },
+          "observations": 178,
+          "dodgePresses": 19,
+          "jumpPresses": 26,
+          "reaction": 15,
+          "lag": 30,
+          "party": "ayaka",
+          "seedIndex": 444,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 168133,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 81930,
+          "lastDisplayedHp": [
+            397,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 46.916666666665286,
+            "observedMove": "sweep",
+            "sourceSkill": "sweep"
+          },
+          "observations": 178,
+          "dodgePresses": 19,
+          "jumpPresses": 26,
+          "reaction": 15,
+          "lag": 30,
+          "party": "ayaka",
+          "seedIndex": 445,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 167070,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 14800,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 74.83333333333037,
+            "observedMove": "overhead",
+            "sourceSkill": "overhead"
+          },
+          "observations": 167,
+          "dodgePresses": 18,
+          "jumpPresses": 19,
+          "reaction": 24,
+          "lag": 0,
+          "party": "ayaka",
+          "seedIndex": 443,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 234200,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 12349,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 74.83333333333037,
+            "observedMove": "overhead",
+            "sourceSkill": "overhead"
+          },
+          "observations": 167,
+          "dodgePresses": 18,
+          "jumpPresses": 19,
+          "reaction": 24,
+          "lag": 0,
+          "party": "ayaka",
+          "seedIndex": 444,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 236651,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 13575,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 74.83333333333037,
+            "observedMove": "overhead",
+            "sourceSkill": "overhead"
+          },
+          "observations": 167,
+          "dodgePresses": 18,
+          "jumpPresses": 19,
+          "reaction": 24,
+          "lag": 0,
+          "party": "ayaka",
+          "seedIndex": 445,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 235425,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 4416,
+          "seconds": 73.6,
+          "end": "loss",
+          "cause": "actor 1: overhead",
+          "remainingBossHp": 177840,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 106.41666666666956,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 73.56666666666378,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "overhead"
+          },
+          "observations": 73,
+          "dodgePresses": 9,
+          "jumpPresses": 8,
+          "reaction": 24,
+          "lag": 15,
+          "party": "ayaka",
+          "seedIndex": 443,
+          "simulatedSeconds": 73.583333,
+          "coreDamage": 71160,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 4416,
+          "seconds": 73.6,
+          "end": "loss",
+          "cause": "actor 1: overhead",
+          "remainingBossHp": 176750,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 106.41666666666956,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 73.56666666666378,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "overhead"
+          },
+          "observations": 73,
+          "dodgePresses": 9,
+          "jumpPresses": 8,
+          "reaction": 24,
+          "lag": 15,
+          "party": "ayaka",
+          "seedIndex": 444,
+          "simulatedSeconds": 73.583333,
+          "coreDamage": 72250,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 4416,
+          "seconds": 73.6,
+          "end": "loss",
+          "cause": "actor 1: overhead",
+          "remainingBossHp": 177419,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 106.41666666666956,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 73.56666666666378,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "overhead"
+          },
+          "observations": 73,
+          "dodgePresses": 9,
+          "jumpPresses": 8,
+          "reaction": 24,
+          "lag": 15,
+          "party": "ayaka",
+          "seedIndex": 445,
+          "simulatedSeconds": 73.583333,
+          "coreDamage": 71581,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 5415,
+          "seconds": 90.25,
+          "end": "loss",
+          "cause": "actor 1: baited",
+          "remainingBossHp": 199522,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 89.7666666666705,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 90.21666666666283,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "baited"
+          },
+          "observations": 83,
+          "dodgePresses": 8,
+          "jumpPresses": 11,
+          "reaction": 24,
+          "lag": 30,
+          "party": "ayaka",
+          "seedIndex": 443,
+          "simulatedSeconds": 90.233333,
+          "coreDamage": 49478,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 5415,
+          "seconds": 90.25,
+          "end": "loss",
+          "cause": "actor 1: baited",
+          "remainingBossHp": 199869,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 89.7666666666705,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 90.21666666666283,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "baited"
+          },
+          "observations": 83,
+          "dodgePresses": 8,
+          "jumpPresses": 11,
+          "reaction": 24,
+          "lag": 30,
+          "party": "ayaka",
+          "seedIndex": 444,
+          "simulatedSeconds": 90.233333,
+          "coreDamage": 49131,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 5415,
+          "seconds": 90.25,
+          "end": "loss",
+          "cause": "actor 1: baited",
+          "remainingBossHp": 201610,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 89.7666666666705,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 90.21666666666283,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "baited"
+          },
+          "observations": 83,
+          "dodgePresses": 8,
+          "jumpPresses": 11,
+          "reaction": 24,
+          "lag": 30,
+          "party": "ayaka",
+          "seedIndex": 445,
+          "simulatedSeconds": 90.233333,
+          "coreDamage": 47390,
+          "terminalClass": "defeat_before_limit"
+        }
+      ],
+      "cells": {
+        "solo/15+0": {
+          "time_limit": 3
+        },
+        "solo/15+15": {
+          "time_limit": 3
+        },
+        "solo/15+30": {
+          "time_limit": 3
+        },
+        "solo/24+0": {
+          "time_limit": 3
+        },
+        "solo/24+15": {
+          "defeat_before_limit": 3
+        },
+        "solo/24+30": {
+          "defeat_before_limit": 3
+        },
+        "ayaka/15+0": {
+          "clear": 3
+        },
+        "ayaka/15+15": {
+          "clear": 3
+        },
+        "ayaka/15+30": {
+          "time_limit": 3
+        },
+        "ayaka/24+0": {
+          "time_limit": 3
+        },
+        "ayaka/24+15": {
+          "defeat_before_limit": 3
+        },
+        "ayaka/24+30": {
+          "defeat_before_limit": 3
+        }
+      },
+      "parties": {
+        "solo": {
+          "time_limit": 12,
+          "defeat_before_limit": 6
+        },
+        "ayaka": {
+          "clear": 6,
+          "time_limit": 6,
+          "defeat_before_limit": 6
+        }
+      }
+    },
+    "182000": {
+      "files": {
+        "solo-jump-holdout-r15-d0.jsonl.gz": "34b2b4a235f124c35445b191b04b894607ae2b33ddc9a2e427868574727df031",
+        "solo-jump-holdout-r15-d15.jsonl.gz": "6b6b79678f70ca9379e2f7b80141f85de64abe708e72ac90e4537930f88635e3",
+        "solo-jump-holdout-r15-d30.jsonl.gz": "c5b0d071a85809b133d15e37f2859538c12aa12da5d9ecfb95644c2d7a8dd3a8",
+        "solo-jump-holdout-r24-d0.jsonl.gz": "7d7e6b4cf070ec158cc1242877ed9b4b79101050c05d4ef321fc7f0bbf7168d1",
+        "solo-jump-holdout-r24-d15.jsonl.gz": "de9adb47273972103a76a7ee4fce69bb3719cb118051cd42b345a72a683092e0",
+        "solo-jump-holdout-r24-d30.jsonl.gz": "0b17ba17341ce7960fd965e20d469e4f3c698dfca55e3c39285768a7df327fa9",
+        "ayaka-jump-holdout-r15-d0.jsonl.gz": "dbed168cef2fce9bca6dca1820607707304734cd002238a5bb90a53ed9340b90",
+        "ayaka-jump-holdout-r15-d15.jsonl.gz": "db3258796ff5508f43171b6397b7baa0a29b3a381b9248ffb71517913af3edf1",
+        "ayaka-jump-holdout-r15-d30.jsonl.gz": "6cfef812eb39fbda1818cfdc173d3500cd72543cc1731fe67cffcfb4a1c5f7ea",
+        "ayaka-jump-holdout-r24-d0.jsonl.gz": "0e43cbd70ee73799837317d4f4a6c70788fc0c89947c651f58f86909ccba6f03",
+        "ayaka-jump-holdout-r24-d15.jsonl.gz": "7eeb1956cdcb0c8b98624235911caf061a03c7ddf9c6f2ab2f89bc0e2d61706f",
+        "ayaka-jump-holdout-r24-d30.jsonl.gz": "33e9b288539c80dd0e3b119f877c8abfd36a12596a4717c8d17d5bdb6957f797"
+      },
+      "samples": [
+        {
+          "seed": 714866111,
+          "ticks": 9300,
+          "seconds": 155.0,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 24.99999999998451,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 153,
+          "dodgePresses": 19,
+          "jumpPresses": 14,
+          "reaction": 15,
+          "lag": 0,
+          "party": "solo",
+          "seedIndex": 443,
+          "simulatedSeconds": 155.0,
+          "coreDamage": 182000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 9327,
+          "seconds": 155.45,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 24.583333333317512,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 153,
+          "dodgePresses": 19,
+          "jumpPresses": 14,
+          "reaction": 15,
+          "lag": 0,
+          "party": "solo",
+          "seedIndex": 444,
+          "simulatedSeconds": 155.416667,
+          "coreDamage": 182000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 9342,
+          "seconds": 155.7,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 24.299999999983953,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 154,
+          "dodgePresses": 19,
+          "jumpPresses": 14,
+          "reaction": 15,
+          "lag": 0,
+          "party": "solo",
+          "seedIndex": 445,
+          "simulatedSeconds": 155.7,
+          "coreDamage": 182000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 18316,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 165,
+          "dodgePresses": 18,
+          "jumpPresses": 17,
+          "reaction": 15,
+          "lag": 15,
+          "party": "solo",
+          "seedIndex": 443,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 163684,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 22568,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 165,
+          "dodgePresses": 18,
+          "jumpPresses": 17,
+          "reaction": 15,
+          "lag": 15,
+          "party": "solo",
+          "seedIndex": 444,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 159432,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 23266,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 165,
+          "dodgePresses": 18,
+          "jumpPresses": 17,
+          "reaction": 15,
+          "lag": 15,
+          "party": "solo",
+          "seedIndex": 445,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 158734,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 41784,
+          "lastDisplayedHp": [
+            397,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 17.583333333333616,
+            "observedMove": "overhead",
+            "sourceSkill": "overhead"
+          },
+          "observations": 178,
+          "dodgePresses": 19,
+          "jumpPresses": 26,
+          "reaction": 15,
+          "lag": 30,
+          "party": "solo",
+          "seedIndex": 443,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 140216,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 43376,
+          "lastDisplayedHp": [
+            397,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 17.583333333333616,
+            "observedMove": "overhead",
+            "sourceSkill": "overhead"
+          },
+          "observations": 178,
+          "dodgePresses": 19,
+          "jumpPresses": 26,
+          "reaction": 15,
+          "lag": 30,
+          "party": "solo",
+          "seedIndex": 444,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 138624,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 43028,
+          "lastDisplayedHp": [
+            397,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 17.583333333333616,
+            "observedMove": "overhead",
+            "sourceSkill": "overhead"
+          },
+          "observations": 178,
+          "dodgePresses": 19,
+          "jumpPresses": 26,
+          "reaction": 15,
+          "lag": 30,
+          "party": "solo",
+          "seedIndex": 445,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 138972,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 10782,
+          "seconds": 179.7,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 0.3333333332982136,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 167,
+          "dodgePresses": 18,
+          "jumpPresses": 19,
+          "reaction": 24,
+          "lag": 0,
+          "party": "solo",
+          "seedIndex": 443,
+          "simulatedSeconds": 179.666667,
+          "coreDamage": 182000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 543,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 167,
+          "dodgePresses": 18,
+          "jumpPresses": 19,
+          "reaction": 24,
+          "lag": 0,
+          "party": "solo",
+          "seedIndex": 444,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 181457,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 1535,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 167,
+          "dodgePresses": 18,
+          "jumpPresses": 19,
+          "reaction": 24,
+          "lag": 0,
+          "party": "solo",
+          "seedIndex": 445,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 180465,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 4416,
+          "seconds": 73.6,
+          "end": "loss",
+          "cause": "actor 1: overhead",
+          "remainingBossHp": 156048,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 106.41666666666956,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 73.56666666666378,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "overhead"
+          },
+          "observations": 73,
+          "dodgePresses": 9,
+          "jumpPresses": 8,
+          "reaction": 24,
+          "lag": 15,
+          "party": "solo",
+          "seedIndex": 443,
+          "simulatedSeconds": 73.583333,
+          "coreDamage": 25952,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 4416,
+          "seconds": 73.6,
+          "end": "loss",
+          "cause": "actor 1: overhead",
+          "remainingBossHp": 156885,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 106.41666666666956,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 73.56666666666378,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "overhead"
+          },
+          "observations": 73,
+          "dodgePresses": 9,
+          "jumpPresses": 8,
+          "reaction": 24,
+          "lag": 15,
+          "party": "solo",
+          "seedIndex": 444,
+          "simulatedSeconds": 73.583333,
+          "coreDamage": 25115,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 4416,
+          "seconds": 73.6,
+          "end": "loss",
+          "cause": "actor 1: overhead",
+          "remainingBossHp": 157606,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 106.41666666666956,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 73.56666666666378,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "overhead"
+          },
+          "observations": 73,
+          "dodgePresses": 9,
+          "jumpPresses": 8,
+          "reaction": 24,
+          "lag": 15,
+          "party": "solo",
+          "seedIndex": 445,
+          "simulatedSeconds": 73.583333,
+          "coreDamage": 24394,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 5415,
+          "seconds": 90.25,
+          "end": "loss",
+          "cause": "actor 1: baited",
+          "remainingBossHp": 150361,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 89.7666666666705,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 90.21666666666283,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "baited"
+          },
+          "observations": 83,
+          "dodgePresses": 8,
+          "jumpPresses": 11,
+          "reaction": 24,
+          "lag": 30,
+          "party": "solo",
+          "seedIndex": 443,
+          "simulatedSeconds": 90.233333,
+          "coreDamage": 31639,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 5415,
+          "seconds": 90.25,
+          "end": "loss",
+          "cause": "actor 1: baited",
+          "remainingBossHp": 150371,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 89.7666666666705,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 90.21666666666283,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "baited"
+          },
+          "observations": 83,
+          "dodgePresses": 8,
+          "jumpPresses": 11,
+          "reaction": 24,
+          "lag": 30,
+          "party": "solo",
+          "seedIndex": 444,
+          "simulatedSeconds": 90.233333,
+          "coreDamage": 31629,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 5415,
+          "seconds": 90.25,
+          "end": "loss",
+          "cause": "actor 1: baited",
+          "remainingBossHp": 151579,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 89.7666666666705,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 90.21666666666283,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "baited"
+          },
+          "observations": 83,
+          "dodgePresses": 8,
+          "jumpPresses": 11,
+          "reaction": 24,
+          "lag": 30,
+          "party": "solo",
+          "seedIndex": 445,
+          "simulatedSeconds": 90.233333,
+          "coreDamage": 30421,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 5391,
+          "seconds": 89.85,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 90.15000000000381,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {},
+          "observations": 88,
+          "dodgePresses": 10,
+          "jumpPresses": 9,
+          "reaction": 15,
+          "lag": 0,
+          "party": "ayaka",
+          "seedIndex": 443,
+          "simulatedSeconds": 89.85,
+          "coreDamage": 182000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 5631,
+          "seconds": 93.85,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            135
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 86.18333333333737,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 93.28333333332932,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          },
+          "observations": 93,
+          "dodgePresses": 11,
+          "jumpPresses": 9,
+          "reaction": 15,
+          "lag": 0,
+          "party": "ayaka",
+          "seedIndex": 444,
+          "simulatedSeconds": 93.816667,
+          "coreDamage": 182000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 5631,
+          "seconds": 93.85,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            135
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 86.18333333333737,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 93.28333333332932,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          },
+          "observations": 93,
+          "dodgePresses": 11,
+          "jumpPresses": 9,
+          "reaction": 15,
+          "lag": 0,
+          "party": "ayaka",
+          "seedIndex": 445,
+          "simulatedSeconds": 93.816667,
+          "coreDamage": 182000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 7203,
+          "seconds": 120.05,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            135
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 59.95000000000553,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 7.733333333333311,
+            "observedMove": "sweep",
+            "sourceSkill": "sweep"
+          },
+          "observations": 111,
+          "dodgePresses": 12,
+          "jumpPresses": 11,
+          "reaction": 15,
+          "lag": 15,
+          "party": "ayaka",
+          "seedIndex": 443,
+          "simulatedSeconds": 120.05,
+          "coreDamage": 182000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 6960,
+          "seconds": 116.0,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            135
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 64.01666666667197,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 7.733333333333311,
+            "observedMove": "sweep",
+            "sourceSkill": "sweep"
+          },
+          "observations": 107,
+          "dodgePresses": 12,
+          "jumpPresses": 10,
+          "reaction": 15,
+          "lag": 15,
+          "party": "ayaka",
+          "seedIndex": 444,
+          "simulatedSeconds": 115.983333,
+          "coreDamage": 182000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 7230,
+          "seconds": 120.5,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            135
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 59.53333333333889,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 7.733333333333311,
+            "observedMove": "sweep",
+            "sourceSkill": "sweep"
+          },
+          "observations": 111,
+          "dodgePresses": 12,
+          "jumpPresses": 11,
+          "reaction": 15,
+          "lag": 15,
+          "party": "ayaka",
+          "seedIndex": 445,
+          "simulatedSeconds": 120.466667,
+          "coreDamage": 182000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 13043,
+          "lastDisplayedHp": [
+            397,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 46.916666666665286,
+            "observedMove": "sweep",
+            "sourceSkill": "sweep"
+          },
+          "observations": 178,
+          "dodgePresses": 19,
+          "jumpPresses": 26,
+          "reaction": 15,
+          "lag": 30,
+          "party": "ayaka",
+          "seedIndex": 443,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 168957,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 13867,
+          "lastDisplayedHp": [
+            397,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 46.916666666665286,
+            "observedMove": "sweep",
+            "sourceSkill": "sweep"
+          },
+          "observations": 178,
+          "dodgePresses": 19,
+          "jumpPresses": 26,
+          "reaction": 15,
+          "lag": 30,
+          "party": "ayaka",
+          "seedIndex": 444,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 168133,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 10800,
+          "seconds": 180.0,
+          "end": "loss",
+          "cause": "180-second limit",
+          "remainingBossHp": 14930,
+          "lastDisplayedHp": [
+            397,
+            0
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 0,
+            "phase": "tell",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 46.916666666665286,
+            "observedMove": "sweep",
+            "sourceSkill": "sweep"
+          },
+          "observations": 178,
+          "dodgePresses": 19,
+          "jumpPresses": 26,
+          "reaction": 15,
+          "lag": 30,
+          "party": "ayaka",
+          "seedIndex": 445,
+          "simulatedSeconds": 180.0,
+          "coreDamage": 167070,
+          "terminalClass": "time_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 7503,
+          "seconds": 125.05,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 54.98333333333915,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 74.83333333333037,
+            "observedMove": "overhead",
+            "sourceSkill": "overhead"
+          },
+          "observations": 116,
+          "dodgePresses": 12,
+          "jumpPresses": 14,
+          "reaction": 24,
+          "lag": 0,
+          "party": "ayaka",
+          "seedIndex": 443,
+          "simulatedSeconds": 125.016667,
+          "coreDamage": 182000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 7470,
+          "seconds": 124.5,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 55.533333333339115,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 74.83333333333037,
+            "observedMove": "overhead",
+            "sourceSkill": "overhead"
+          },
+          "observations": 116,
+          "dodgePresses": 12,
+          "jumpPresses": 14,
+          "reaction": 24,
+          "lag": 0,
+          "party": "ayaka",
+          "seedIndex": 444,
+          "simulatedSeconds": 124.466667,
+          "coreDamage": 182000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 7476,
+          "seconds": 124.6,
+          "end": "win",
+          "cause": "clear",
+          "remainingBossHp": 0,
+          "lastDisplayedHp": [
+            992,
+            0
+          ],
+          "terminal": {
+            "status": "clear",
+            "remaining": 55.40000000000579,
+            "phase": "recover",
+            "returns": 0,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 74.83333333333037,
+            "observedMove": "overhead",
+            "sourceSkill": "overhead"
+          },
+          "observations": 116,
+          "dodgePresses": 12,
+          "jumpPresses": 14,
+          "reaction": 24,
+          "lag": 0,
+          "party": "ayaka",
+          "seedIndex": 445,
+          "simulatedSeconds": 124.6,
+          "coreDamage": 182000,
+          "terminalClass": "clear"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 4416,
+          "seconds": 73.6,
+          "end": "loss",
+          "cause": "actor 1: overhead",
+          "remainingBossHp": 110840,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 106.41666666666956,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 73.56666666666378,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "overhead"
+          },
+          "observations": 73,
+          "dodgePresses": 9,
+          "jumpPresses": 8,
+          "reaction": 24,
+          "lag": 15,
+          "party": "ayaka",
+          "seedIndex": 443,
+          "simulatedSeconds": 73.583333,
+          "coreDamage": 71160,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 4416,
+          "seconds": 73.6,
+          "end": "loss",
+          "cause": "actor 1: overhead",
+          "remainingBossHp": 109750,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 106.41666666666956,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 73.56666666666378,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "overhead"
+          },
+          "observations": 73,
+          "dodgePresses": 9,
+          "jumpPresses": 8,
+          "reaction": 24,
+          "lag": 15,
+          "party": "ayaka",
+          "seedIndex": 444,
+          "simulatedSeconds": 73.583333,
+          "coreDamage": 72250,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 4416,
+          "seconds": 73.6,
+          "end": "loss",
+          "cause": "actor 1: overhead",
+          "remainingBossHp": 110419,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 106.41666666666956,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 73.56666666666378,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "overhead"
+          },
+          "observations": 73,
+          "dodgePresses": 9,
+          "jumpPresses": 8,
+          "reaction": 24,
+          "lag": 15,
+          "party": "ayaka",
+          "seedIndex": 445,
+          "simulatedSeconds": 73.583333,
+          "coreDamage": 71581,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 714866111,
+          "ticks": 5415,
+          "seconds": 90.25,
+          "end": "loss",
+          "cause": "actor 1: baited",
+          "remainingBossHp": 132522,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 89.7666666666705,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 90.21666666666283,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "baited"
+          },
+          "observations": 83,
+          "dodgePresses": 8,
+          "jumpPresses": 11,
+          "reaction": 24,
+          "lag": 30,
+          "party": "ayaka",
+          "seedIndex": 443,
+          "simulatedSeconds": 90.233333,
+          "coreDamage": 49478,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 520947772,
+          "ticks": 5415,
+          "seconds": 90.25,
+          "end": "loss",
+          "cause": "actor 1: baited",
+          "remainingBossHp": 132869,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 89.7666666666705,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 90.21666666666283,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "baited"
+          },
+          "observations": 83,
+          "dodgePresses": 8,
+          "jumpPresses": 11,
+          "reaction": 24,
+          "lag": 30,
+          "party": "ayaka",
+          "seedIndex": 444,
+          "simulatedSeconds": 90.233333,
+          "coreDamage": 49131,
+          "terminalClass": "defeat_before_limit"
+        },
+        {
+          "seed": 750934768,
+          "ticks": 5415,
+          "seconds": 90.25,
+          "end": "loss",
+          "cause": "actor 1: baited",
+          "remainingBossHp": 134610,
+          "lastDisplayedHp": [
+            992,
+            730
+          ],
+          "terminal": {
+            "status": "failed",
+            "remaining": 89.7666666666705,
+            "phase": "strike",
+            "returns": 1,
+            "initialReturns": 0
+          },
+          "lastHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 90.21666666666283,
+            "observedMove": "transition-unattributed",
+            "sourceSkill": "baited"
+          },
+          "observations": 83,
+          "dodgePresses": 8,
+          "jumpPresses": 11,
+          "reaction": 24,
+          "lag": 30,
+          "party": "ayaka",
+          "seedIndex": 445,
+          "simulatedSeconds": 90.233333,
+          "coreDamage": 47390,
+          "terminalClass": "defeat_before_limit"
+        }
+      ],
+      "cells": {
+        "solo/15+0": {
+          "clear": 3
+        },
+        "solo/15+15": {
+          "time_limit": 3
+        },
+        "solo/15+30": {
+          "time_limit": 3
+        },
+        "solo/24+0": {
+          "clear": 1,
+          "time_limit": 2
+        },
+        "solo/24+15": {
+          "defeat_before_limit": 3
+        },
+        "solo/24+30": {
+          "defeat_before_limit": 3
+        },
+        "ayaka/15+0": {
+          "clear": 3
+        },
+        "ayaka/15+15": {
+          "clear": 3
+        },
+        "ayaka/15+30": {
+          "time_limit": 3
+        },
+        "ayaka/24+0": {
+          "clear": 3
+        },
+        "ayaka/24+15": {
+          "defeat_before_limit": 3
+        },
+        "ayaka/24+30": {
+          "defeat_before_limit": 3
+        }
+      },
+      "parties": {
+        "solo": {
+          "clear": 4,
+          "time_limit": 8,
+          "defeat_before_limit": 6
+        },
+        "ayaka": {
+          "clear": 9,
+          "time_limit": 3,
+          "defeat_before_limit": 6
+        }
+      }
+    }
+  },
+  "pairs": [
+    {
+      "party": "solo",
+      "reaction": 15,
+      "lag": 0,
+      "seed": 714866111,
+      "originalRemainingHP": 38072,
+      "predictedClear": true,
+      "observed": "clear",
+      "compareBeforeTick": 9297,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 279,
+          "candidate": 279,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 0,
+          "candidate": 0,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "lag": 0,
+      "seed": 520947772,
+      "originalRemainingHP": 41249,
+      "predictedClear": true,
+      "observed": "clear",
+      "compareBeforeTick": 9324,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 282,
+          "candidate": 282,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 0,
+          "candidate": 0,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "lag": 0,
+      "seed": 750934768,
+      "originalRemainingHP": 42082,
+      "predictedClear": true,
+      "observed": "clear",
+      "compareBeforeTick": 9339,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 285,
+          "candidate": 285,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 0,
+          "candidate": 0,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "lag": 15,
+      "seed": 714866111,
+      "originalRemainingHP": 85316,
+      "predictedClear": false,
+      "observed": "time_limit",
+      "compareBeforeTick": 10797,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 284,
+          "candidate": 284,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 0,
+          "candidate": 0,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "lag": 15,
+      "seed": 520947772,
+      "originalRemainingHP": 89568,
+      "predictedClear": false,
+      "observed": "time_limit",
+      "compareBeforeTick": 10797,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 284,
+          "candidate": 284,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 0,
+          "candidate": 0,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "lag": 15,
+      "seed": 750934768,
+      "originalRemainingHP": 90266,
+      "predictedClear": false,
+      "observed": "time_limit",
+      "compareBeforeTick": 10797,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 284,
+          "candidate": 284,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 0,
+          "candidate": 0,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "lag": 30,
+      "seed": 714866111,
+      "originalRemainingHP": 108784,
+      "predictedClear": false,
+      "observed": "time_limit",
+      "compareBeforeTick": 10797,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 267,
+          "candidate": 267,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 1,
+          "candidate": 1,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "lag": 30,
+      "seed": 520947772,
+      "originalRemainingHP": 110376,
+      "predictedClear": false,
+      "observed": "time_limit",
+      "compareBeforeTick": 10797,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 267,
+          "candidate": 267,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 1,
+          "candidate": 1,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "lag": 30,
+      "seed": 750934768,
+      "originalRemainingHP": 110028,
+      "predictedClear": false,
+      "observed": "time_limit",
+      "compareBeforeTick": 10797,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 267,
+          "candidate": 267,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 1,
+          "candidate": 1,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "lag": 0,
+      "seed": 714866111,
+      "originalRemainingHP": 65838,
+      "predictedClear": true,
+      "observed": "clear",
+      "compareBeforeTick": 10779,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 289,
+          "candidate": 289,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 0,
+          "candidate": 0,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "lag": 0,
+      "seed": 520947772,
+      "originalRemainingHP": 67543,
+      "predictedClear": false,
+      "observed": "time_limit",
+      "compareBeforeTick": 10797,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 291,
+          "candidate": 291,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 0,
+          "candidate": 0,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "lag": 0,
+      "seed": 750934768,
+      "originalRemainingHP": 68535,
+      "predictedClear": false,
+      "observed": "time_limit",
+      "compareBeforeTick": 10797,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 291,
+          "candidate": 291,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 0,
+          "candidate": 0,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "lag": 15,
+      "seed": 714866111,
+      "originalRemainingHP": 223048,
+      "predictedClear": false,
+      "observed": "defeat_before_limit",
+      "compareBeforeTick": 4413,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 50,
+          "candidate": 50,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 1,
+          "candidate": 1,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "lag": 15,
+      "seed": 520947772,
+      "originalRemainingHP": 223885,
+      "predictedClear": false,
+      "observed": "defeat_before_limit",
+      "compareBeforeTick": 4413,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 50,
+          "candidate": 50,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 1,
+          "candidate": 1,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "lag": 15,
+      "seed": 750934768,
+      "originalRemainingHP": 224606,
+      "predictedClear": false,
+      "observed": "defeat_before_limit",
+      "compareBeforeTick": 4413,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 50,
+          "candidate": 50,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 1,
+          "candidate": 1,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "lag": 30,
+      "seed": 714866111,
+      "originalRemainingHP": 217361,
+      "predictedClear": false,
+      "observed": "defeat_before_limit",
+      "compareBeforeTick": 5412,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 66,
+          "candidate": 66,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 1,
+          "candidate": 1,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "lag": 30,
+      "seed": 520947772,
+      "originalRemainingHP": 217371,
+      "predictedClear": false,
+      "observed": "defeat_before_limit",
+      "compareBeforeTick": 5412,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 66,
+          "candidate": 66,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 1,
+          "candidate": 1,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "lag": 30,
+      "seed": 750934768,
+      "originalRemainingHP": 218579,
+      "predictedClear": false,
+      "observed": "defeat_before_limit",
+      "compareBeforeTick": 5412,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 66,
+          "candidate": 66,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 1,
+          "candidate": 1,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 15,
+      "lag": 0,
+      "seed": 714866111,
+      "originalRemainingHP": 0,
+      "predictedClear": true,
+      "observed": "clear",
+      "compareBeforeTick": 5388,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 542,
+          "candidate": 542,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 0,
+          "candidate": 0,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 15,
+      "lag": 0,
+      "seed": 520947772,
+      "originalRemainingHP": 0,
+      "predictedClear": true,
+      "observed": "clear",
+      "compareBeforeTick": 5628,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 560,
+          "candidate": 560,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 1,
+          "candidate": 1,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 15,
+      "lag": 0,
+      "seed": 750934768,
+      "originalRemainingHP": 0,
+      "predictedClear": true,
+      "observed": "clear",
+      "compareBeforeTick": 5628,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 560,
+          "candidate": 560,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 1,
+          "candidate": 1,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 15,
+      "lag": 15,
+      "seed": 714866111,
+      "originalRemainingHP": 0,
+      "predictedClear": true,
+      "observed": "clear",
+      "compareBeforeTick": 7200,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 657,
+          "candidate": 657,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 1,
+          "candidate": 1,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 15,
+      "lag": 15,
+      "seed": 520947772,
+      "originalRemainingHP": 0,
+      "predictedClear": true,
+      "observed": "clear",
+      "compareBeforeTick": 6957,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 646,
+          "candidate": 646,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 1,
+          "candidate": 1,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 15,
+      "lag": 15,
+      "seed": 750934768,
+      "originalRemainingHP": 0,
+      "predictedClear": true,
+      "observed": "clear",
+      "compareBeforeTick": 7227,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 661,
+          "candidate": 661,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 1,
+          "candidate": 1,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 15,
+      "lag": 30,
+      "seed": 714866111,
+      "originalRemainingHP": 80043,
+      "predictedClear": false,
+      "observed": "time_limit",
+      "compareBeforeTick": 10797,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 434,
+          "candidate": 434,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 3,
+          "candidate": 3,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 15,
+      "lag": 30,
+      "seed": 520947772,
+      "originalRemainingHP": 80867,
+      "predictedClear": false,
+      "observed": "time_limit",
+      "compareBeforeTick": 10797,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 434,
+          "candidate": 434,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 3,
+          "candidate": 3,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 15,
+      "lag": 30,
+      "seed": 750934768,
+      "originalRemainingHP": 81930,
+      "predictedClear": false,
+      "observed": "time_limit",
+      "compareBeforeTick": 10797,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 434,
+          "candidate": 434,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 3,
+          "candidate": 3,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 24,
+      "lag": 0,
+      "seed": 714866111,
+      "originalRemainingHP": 14800,
+      "predictedClear": true,
+      "observed": "clear",
+      "compareBeforeTick": 7500,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 518,
+          "candidate": 518,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 2,
+          "candidate": 2,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 24,
+      "lag": 0,
+      "seed": 520947772,
+      "originalRemainingHP": 12349,
+      "predictedClear": true,
+      "observed": "clear",
+      "compareBeforeTick": 7467,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 516,
+          "candidate": 516,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 2,
+          "candidate": 2,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 24,
+      "lag": 0,
+      "seed": 750934768,
+      "originalRemainingHP": 13575,
+      "predictedClear": true,
+      "observed": "clear",
+      "compareBeforeTick": 7473,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 517,
+          "candidate": 517,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 2,
+          "candidate": 2,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 24,
+      "lag": 15,
+      "seed": 714866111,
+      "originalRemainingHP": 177840,
+      "predictedClear": false,
+      "observed": "defeat_before_limit",
+      "compareBeforeTick": 4413,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 302,
+          "candidate": 302,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 3,
+          "candidate": 3,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 24,
+      "lag": 15,
+      "seed": 520947772,
+      "originalRemainingHP": 176750,
+      "predictedClear": false,
+      "observed": "defeat_before_limit",
+      "compareBeforeTick": 4413,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 302,
+          "candidate": 302,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 3,
+          "candidate": 3,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 24,
+      "lag": 15,
+      "seed": 750934768,
+      "originalRemainingHP": 177419,
+      "predictedClear": false,
+      "observed": "defeat_before_limit",
+      "compareBeforeTick": 4413,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 302,
+          "candidate": 302,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 3,
+          "candidate": 3,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 24,
+      "lag": 30,
+      "seed": 714866111,
+      "originalRemainingHP": 199522,
+      "predictedClear": false,
+      "observed": "defeat_before_limit",
+      "compareBeforeTick": 5412,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 171,
+          "candidate": 171,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 3,
+          "candidate": 3,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 24,
+      "lag": 30,
+      "seed": 520947772,
+      "originalRemainingHP": 199869,
+      "predictedClear": false,
+      "observed": "defeat_before_limit",
+      "compareBeforeTick": 5412,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 171,
+          "candidate": 171,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 3,
+          "candidate": 3,
+          "identical": true
+        }
+      }
+    },
+    {
+      "party": "ayaka",
+      "reaction": 24,
+      "lag": 30,
+      "seed": 750934768,
+      "originalRemainingHP": 201610,
+      "predictedClear": false,
+      "observed": "defeat_before_limit",
+      "compareBeforeTick": 5412,
+      "eventPrefixes": {
+        "damageEvents": {
+          "original": 171,
+          "candidate": 171,
+          "identical": true
+        },
+        "hurtEvents": {
+          "original": 3,
+          "candidate": 3,
+          "identical": true
+        }
+      }
+    }
+  ]
+}
