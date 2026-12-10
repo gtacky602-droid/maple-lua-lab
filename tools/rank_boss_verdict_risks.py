@@ -18,7 +18,7 @@ MEASURED={
 'dvalin':'WD01 WD06','andrius':'WA10','surveyor':'TS07','childe':'WC05 WC10',
 'raiden':'WR14 WR15','apep':'WP12 WP16 WP17','shouki':'WN15 WN16','narwhal':'WV05 WV07 WV11',
 'primal_fire':'WG14 WG15','game_before_gate':'WT16 WT17','false_moon':'WM08 WM09 WM10 WM12','heretic':'WH13 WH15 WH16 WH17 WH18',
-'capitano':'CP04 CP09','ronova':'RN05 RN06 RN08 RN11 RN12','xbalanque':'XB06 XB08','farka':'FK07','rerir':'RR09 RR13',
+'capitano':'CP04 CP09','ronova':'RN05 RN06 RN08 RN11 RN12','xbalanque':'XB06 XB07 XB07-A XB07-B XB07-C XB08','farka':'FK07','rerir':'RR09 RR13',
 'beidou':'baited quiet'}
 PROTECTED={'ronova':{'RN05','RN06','RN08'}}
 ESCAPE={'RN05':'確定した線の外へ移動','RN06':'魂の捜索','RN08':'魂の捜索と門の通過'}
@@ -36,13 +36,22 @@ def build():
     for ident,coverage in geometry['coverage'].items():
         category,boss=ident.split('/')
         cfg=weekly_by[boss] if category=='weekly' else matches[boss]
-        moves=cfg.get('moves',{})
+        moves=dict(cfg.get('moves',{}))
+        if boss=='xbalanque':
+            chain=moves['XB07']
+            for variant,pattern in chain['variants'].items():
+                moves['XB07-'+variant]=dict(title=chain['title']+' '+variant,
+                    children=[child['key'] for child in pattern['children']])
+            moves['XB07']=dict(chain,children=sorted({child['key'] for p in chain['variants'].values() for child in p['children']}))
         keys=set(coverage)|set(moves)|{k for b,k in cards if b==boss}
         for key in keys:
             meta=cards.get((boss,key),{})
             move=moves.get(key,{})
             damage=move.get('damage')
             damage=damage if isinstance(damage,(int,float)) else None
+            if boss=='xbalanque' and move.get('children'):
+                damage=max(moves[child]['damage'] for child in move['children'])
+                source='max child base damage: '+','.join(move['children'])
             named=cfg.get('damage',{})
             source='moves.'+key+'.damage' if damage is not None else None
             alias=SPECIAL.get(boss,{}).get(key,key)
@@ -62,7 +71,8 @@ def build():
             windows=meta.get('active_windows',move.get('windows',[])) or []
             scheduled=min((w[0] for w in windows if isinstance(w,list) and w and isinstance(w[0],int)),default=None)
             # Several bosses share WD01–WD06 identifiers. Use the boss-specific coverage map.
-            selected=[a for a in geometry['casts'] if coverage.get(key) and (a['move']==key or a['move'].startswith(key+'-'))]
+            known=coverage.get(key) or boss=='xbalanque' and key.startswith('XB07-') and coverage.get('XB07')
+            selected=[a for a in geometry['casts'] if known and (a['move']==key or a['move'].startswith(key+'-'))]
             gaps=[segment['start']-segment['preceding_warning_start'] for a in selected for segment in a.get('hit_periods',[]) if segment.get('preceding_warning_start') is not None]
             hard=key in PROTECTED.get(boss,set())
             status='six_input_conditions' if key in MEASURED.get(boss,'').split() else 'unmeasured_input'
@@ -73,7 +83,7 @@ def build():
             rows.append(dict(encounter=ident,move=key,title=meta.get('title') or move.get('title') or move.get('name'),rank_band=level,
                  hard_down=hard,failure_condition=ESCAPE.get(key) if hard else None,
                  damage=damage,damage_key=source,authored_first_active=scheduled,measured_cue_lead_ticks=min(gaps,default=None),
-                 input_coverage=status,geometry=bool(coverage.get(key))))
+                 input_coverage=status,geometry=bool(known)))
     rows.sort(key=lambda r:(r['rank_band'],r['measured_cue_lead_ticks'] if r['measured_cue_lead_ticks'] is not None else 100000,-(r['damage'] or 0),r['encounter'],r['move']))
     return rows
 

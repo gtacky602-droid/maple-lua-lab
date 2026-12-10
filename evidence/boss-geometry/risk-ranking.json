@@ -154,6 +154,20 @@
     "geometry": false
   },
   {
+    "encounter": "stygian/xbalanque",
+    "move": "XB07",
+    "title": "烈日連携",
+    "rank_band": 2,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 44,
+    "damage_key": "moves.XB07.damage",
+    "authored_first_active": 36,
+    "measured_cue_lead_ticks": 36,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
     "encounter": "weekly/heretic",
     "move": "WH15",
     "title": "模倣・王と后",
@@ -220,6 +234,20 @@
     "damage_key": "moves.XB08.damage",
     "authored_first_active": 144,
     "measured_cue_lead_ticks": 72,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
+    "encounter": "stygian/xbalanque",
+    "move": "XB07-C",
+    "title": "烈日連携 C",
+    "rank_band": 2,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 44,
+    "damage_key": "moves.XB07-C.damage",
+    "authored_first_active": null,
+    "measured_cue_lead_ticks": 84,
     "input_coverage": "six_input_conditions",
     "geometry": true
   },
@@ -308,20 +336,6 @@
     "geometry": false
   },
   {
-    "encounter": "stygian/xbalanque",
-    "move": "XB07",
-    "title": "烈日連携",
-    "rank_band": 3,
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": null,
-    "damage_key": null,
-    "authored_first_active": 36,
-    "measured_cue_lead_ticks": 36,
-    "input_coverage": "unmeasured_input",
-    "geometry": true
-  },
-  {
     "encounter": "stygian/farka",
     "move": "FK07",
     "title": "終盤連係",
@@ -364,6 +378,20 @@
     "geometry": true
   },
   {
+    "encounter": "stygian/xbalanque",
+    "move": "XB07-A",
+    "title": "烈日連携 A",
+    "rank_band": 4,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 27,
+    "damage_key": "moves.XB07-A.damage",
+    "authored_first_active": null,
+    "measured_cue_lead_ticks": 36,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
     "encounter": "stygian/capitano",
     "move": "CP01",
     "title": "氷剣二連",
@@ -389,6 +417,20 @@
     "authored_first_active": 36,
     "measured_cue_lead_ticks": 36,
     "input_coverage": "unmeasured_input",
+    "geometry": true
+  },
+  {
+    "encounter": "stygian/xbalanque",
+    "move": "XB07-B",
+    "title": "烈日連携 B",
+    "rank_band": 4,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 29,
+    "damage_key": "moves.XB07-B.damage",
+    "authored_first_active": null,
+    "measured_cue_lead_ticks": 42,
+    "input_coverage": "six_input_conditions",
     "geometry": true
   },
   {
