@@ -206,6 +206,47 @@ return function(C)
   draws[#draws+1]={kind='text',x=x,y=y,text=label,color=color,size=size or 12}
  end
  local ease=C.stygianEase
+ local function surveyorToolPose(cast)
+  if not cast then return end
+  local pose=cast.move.pose
+  if cast.tick>=cast.move.recover or (pose~='sight' and pose~='swing') then return end
+  local age=cast.tick-cast.zones[1].at
+  local travel=age<0 and -C.stygianEase(1+age/38) or (1-C.stygianEase(age/21))
+  if pose=='sight' then
+   return function(u,v)
+    -- The lens is at the leading edge. Leave the face, hand and boot planted.
+    local lever=math.max(0,1-u/.42)*math.max(0,1-math.abs(v-.33)/.39)
+    return -4*lever*travel,14*lever*travel
+   end
+  end
+  return function(u,v)
+   -- Swing the source weight around the left-hand grip; its flex grows down the chain.
+   local lever=(1-C.stygianEase((u-.23)/.17))*C.stygianEase((v-.59)/.18)
+   return 13*travel*lever,-11*travel*lever
+  end
+ end
+ local function waterPulse(draws,move,tick,area)
+  if move~='TS03' and move~='TS07' then return end
+  local age=tick-area.at
+  local width=area.right-area.left
+  local fading=area.untilTick-tick<=4
+  for k=0,2 do
+   local center=area.left+width*(.22+.28*k)
+   local y=area.bottom-7
+   if age<0 or fading then
+    local ink=age<0 and '#68b5f2' or '#42b0d8'
+    for j=-2,2 do rect(draws,center+j*5,y-(2-math.abs(j))*2,5,2,ink) end
+   else
+    for j=-2,2 do
+     local h=3+(2-math.abs(j))*3
+     rect(draws,center+j*5,y-h,5,h,'#195589')
+     rect(draws,center+j*5,y-h,5,2,'#5ccbed')
+    end
+   end
+  end
+ end
+
+
  local function mechanismShape(slot,spec,now)
   if slot.phase~='combat' then return end
   local load,recoil=0,0
@@ -265,6 +306,7 @@ return function(C)
      rect(draws,area.left,area.top,area.right-area.left,area.bottom-area.top,live and '#ff791858' or '#ffc55f26')
      rect(draws,area.left,area.bottom-3,area.right-area.left,3,color)
      rect(draws,area.left,area.top,area.right-area.left,2,color)
+     waterPulse(draws,cast.move.id,cast.tick,area)
      info.zones[#info.zones+1]={left=area.left,right=area.right,top=area.top,bottom=area.bottom,active=live}
     end
    end
@@ -274,7 +316,7 @@ return function(C)
   if slot.transition>0 then pose='reset'
   elseif cast and cast.tick<cast.move.recover then pose=cast.move.pose end
   local boss=slot.primary
-  C.drawSurveyorArt({draws=draws},boss.x,boss.y,pose,mode,profile,boss.dir>0,mechanismShape(slot,spec,now))
+  C.drawSurveyorArt({draws=draws},boss.x,boss.y,pose,mode,profile,boss.dir>0,surveyorToolPose(cast) or mechanismShape(slot,spec,now))
   for i=portalPrefix+1,#existing do draws[#draws+1]=existing[i] end
   for _,actor in ipairs(state.actors) do
    if slot.marks[actor] then text(draws,actor.x,actor.y-130,'測距印',plum) end
