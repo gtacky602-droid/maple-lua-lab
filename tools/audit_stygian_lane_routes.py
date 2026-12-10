@@ -2,7 +2,7 @@
 import json
 from audit_boss_reaction_routes import C,LEVELS,ROOT,step
 
-def run(move,offset,basis,reaction,delay,idle=False):
+def run(move,offset,basis,reaction,delay,idle=False,route='walk'):
     solar=move=='XB05'
     boss,hub,arena,level=('xbalanque','natlan-hub','natlan-solar-court',188) if solar else (
         'capitano','snezhnaya-hub','sne-stygian-frost-court',195)
@@ -45,9 +45,11 @@ def run(move,offset,basis,reaction,delay,idle=False):
                 goal=(c.shapes[1].left+c.shapes[3].right)/2
         walk=not idle and t>=cue+reaction+delay
         before=a.hp
+        if walk and route=='dodge' and t==max(cue+reaction+delay,first-5):
+            C.action(s,'dodge')
         step(s,left=walk and a.x>goal+2,right=walk and a.x<goal-2)
         if a.hp<before:hits.append(dict(tick=t+1,damage=before-a.hp,x=round(a.x,1)))
-    return dict(move=move,mode='extreme',offset=offset,basis=basis,reaction=reaction,latency=delay,
+    return dict(move=move,mode='extreme',route=route,offset=offset,basis=basis,reaction=reaction,latency=delay,
                 cue=cue,lock=lock,active_end=last,idle=idle,cast_damage=c.child.damage if solar else c.damage,hits=hits,
                 hp_before=hp,hp_after=a.hp,goal=goal,hints=observations)
 

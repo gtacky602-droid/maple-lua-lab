@@ -20,6 +20,7 @@ RONOVA = ('RN04', 'RN05', 'RN07', 'RN11')
 FARKA = ('FK01','FK02','FK03','FK04','FK05','FK06','FK07-A','FK07-B')
 MOON = tuple(f'WM{i:02}' for i in range(1,9))
 HERETIC = ('WH02','WH03','WH04','WH05','WH06','WH07','WH08','WH09','WH11','WH12','WH15','WH16','WH17','WH18')
+SURVEYOR = tuple(f'TS{i:02}' for i in range(1, 10))
 XBALANQUE = ('XB01','XB02','XB03','XB04','XB05','XB06','XB07-A','XB07-B','XB07-C','XB08')
 
 
@@ -247,11 +248,15 @@ def main():
     if args.packed and (not args.only or set(args.only).intersection(RONOVA)):
         ronova = packed_ronova_spec(args.packed, args.packed_base)
     suites = [(wolf, ('WA10',)), (dragon, ('WD03',)), (matches['capitano'], CAPTAIN), (ronova, RONOVA)]
-    if args.packed and (not args.only or set(args.only).intersection(HERETIC)):
+    embedded_suites = [('heretic', HERETIC), ('surveyor', SURVEYOR)]
+    needed = [(controller, moves) for controller, moves in embedded_suites
+              if not args.only or set(args.only).intersection(moves)]
+    if args.packed and needed:
         base=args.packed_base or (args.packed if (args.packed/'MapleBoot.lua').exists() else args.packed.parent/'before')
         _, packed_ctx=load_engine(base,args.packed)
-        boss=next(b for b in packed_ctx.refs[547].values() if b.controller=='heretic')
-        suites.append((native(boss),HERETIC))
+        for controller, moves in needed:
+            boss = next(b for b in packed_ctx.refs[547].values() if b.controller == controller)
+            suites.append((native(boss), moves))
     if not args.packed:
         for boss in weekly:
             if boss['controller'] in ('loom','surveyor'):

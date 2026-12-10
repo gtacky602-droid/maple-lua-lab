@@ -1,14 +1,14 @@
 """Replay the extreme RN04 frontal shock using only walk input from the floor."""
 import json
-from audit_ronova_verdicts import ROOT,advance,encounter,fixed_card,view
+from audit_ronova_verdicts import ROOT,advance,core,encounter,fixed_card,view
 
-def run(offset,basis,reaction,latency,idle=False):
+def run(offset,basis,reaction,latency,idle=False,route='cross'):
     boss_x=encounter['arena']['bossX']
     s,c,a=fixed_card('RN04',boss_x-offset)
     lock=c.data.lock_ticks[1]
     first,last,_=c.data.active_windows[1].values()
     cue=0 if basis=='first' else lock
-    goal=boss_x+55
+    goal=boss_x+55 if route=='cross' else encounter['arena']['left']+8
     hp=a.hp
     hits=[]
     snapshots=[]
@@ -17,9 +17,12 @@ def run(offset,basis,reaction,latency,idle=False):
             f=view(s)
             snapshots.append(dict(tick=tick,hint=f.hint,direction=c.dir))
         before=a.hp
-        advance(s,right=not idle and tick>=cue+reaction+latency and a.x<goal)
+        active=not idle and tick>=cue+reaction+latency
+        if route=='dodge' and tick==max(cue+reaction+latency,first-5):
+            core.action(s,'dodge')
+        advance(s,left=active and a.x>goal+2,right=active and a.x<goal-2)
         if a.hp<before:hits.append(dict(tick=tick+1,damage=before-a.hp,x=round(a.x,1)))
-    return dict(move='RN04',mode='extreme',offset=offset,basis=basis,reaction=reaction,latency=latency,
+    return dict(move='RN04',mode='extreme',route=route,offset=offset,basis=basis,reaction=reaction,latency=latency,
                 cue=cue,lock=lock,active=[first,last],idle=idle,cast_damage=c.damage,
                 hits=hits,hp_before=hp,hp_after=a.hp,snapshots=snapshots)
 

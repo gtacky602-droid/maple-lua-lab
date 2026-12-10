@@ -1,0 +1,197 @@
+{
+  "stage": {
+    "stage": "MAPLE_R461",
+    "loadTier": "high",
+    "sha256": "229c980c7f0b78c343a7d31ebd8bec1a3af1379d3983f08a6300bf0e94e0430c",
+    "baseSha256": "826737d308641fdb2ab38ca0cd42ac6e695a458ea16b17767c117172ab89eaf1",
+    "sourceCommit": "2153bb156760cedba390211a6be43b2711898513",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleLogic009"
+    ]
+  },
+  "geometry": {
+    "TS01": [
+      {
+        "direction": -1,
+        "before": {
+          "frames_checked": 130,
+          "warning_frames_inclusive": [
+            [
+              1,
+              53
+            ]
+          ],
+          "hit_periods": [
+            {
+              "start": 54,
+              "end": 65,
+              "preceding_warning_start": 1,
+              "warning_to_hit_seconds": 0.8833
+            }
+          ],
+          "timing_error_frames": 0
+        },
+        "after": {
+          "frames_checked": 136,
+          "warning_frames_inclusive": [
+            [
+              1,
+              59
+            ]
+          ],
+          "hit_periods": [
+            {
+              "start": 60,
+              "end": 71,
+              "preceding_warning_start": 1,
+              "warning_to_hit_seconds": 0.9833
+            }
+          ],
+          "timing_error_frames": 0
+        }
+      },
+      {
+        "direction": 1,
+        "before": {
+          "frames_checked": 130,
+          "warning_frames_inclusive": [
+            [
+              1,
+              53
+            ]
+          ],
+          "hit_periods": [
+            {
+              "start": 54,
+              "end": 65,
+              "preceding_warning_start": 1,
+              "warning_to_hit_seconds": 0.8833
+            }
+          ],
+          "timing_error_frames": 0
+        },
+        "after": {
+          "frames_checked": 136,
+          "warning_frames_inclusive": [
+            [
+              1,
+              59
+            ]
+          ],
+          "hit_periods": [
+            {
+              "start": 60,
+              "end": 71,
+              "preceding_warning_start": 1,
+              "warning_to_hit_seconds": 0.9833
+            }
+          ],
+          "timing_error_frames": 0
+        }
+      }
+    ],
+    "TS02": [
+      {
+        "direction": -1,
+        "before": {
+          "frames_checked": 152,
+          "warning_frames_inclusive": [
+            [
+              1,
+              65
+            ]
+          ],
+          "hit_periods": [
+            {
+              "start": 66,
+              "end": 77,
+              "preceding_warning_start": 1,
+              "warning_to_hit_seconds": 1.0833
+            }
+          ],
+          "timing_error_frames": 0
+        },
+        "after": {
+          "frames_checked": 152,
+          "warning_frames_inclusive": [
+            [
+              1,
+              65
+            ]
+          ],
+          "hit_periods": [
+            {
+              "start": 66,
+              "end": 77,
+              "preceding_warning_start": 1,
+              "warning_to_hit_seconds": 1.0833
+            }
+          ],
+          "timing_error_frames": 0
+        }
+      },
+      {
+        "direction": 1,
+        "before": {
+          "frames_checked": 152,
+          "warning_frames_inclusive": [
+            [
+              1,
+              65
+            ]
+          ],
+          "hit_periods": [
+            {
+              "start": 66,
+              "end": 77,
+              "preceding_warning_start": 1,
+              "warning_to_hit_seconds": 1.0833
+            }
+          ],
+          "timing_error_frames": 0
+        },
+        "after": {
+          "frames_checked": 152,
+          "warning_frames_inclusive": [
+            [
+              1,
+              65
+            ]
+          ],
+          "hit_periods": [
+            {
+              "start": 66,
+              "end": 77,
+              "preceding_warning_start": 1,
+              "warning_to_hit_seconds": 1.0833
+            }
+          ],
+          "timing_error_frames": 0
+        }
+      }
+    ]
+  },
+  "inputCasesPerStage": 56,
+  "ts01DodgeSuccess": {
+    "before": 8,
+    "after": 9
+  },
+  "inputLogSha256": "c6261e25c420a083a17f26c66a15691aa58917f1079ce2aaca617b41c05f09ed",
+  "regressions": {
+    "field": {
+      "count": 50,
+      "sha256": "bec78433289cf22a7578cbb1df68f561399974660bd7c817682c58b09f0f4f0d"
+    },
+    "weekly": {
+      "count": 16,
+      "sha256": "a36c1e96b5127446ce6e90a6faa91e2fa4bea3a593e0785a8498fa1ec86c5ffa",
+      "adjustedAssertions": "TS01 timing assertions 53/53/54 → 59/59/60"
+    },
+    "ordinary": {
+      "count": 175,
+      "sha256": "d1a75090d451420d851a8576696770f3b8324f3e8a444e6c57cf8d45eb7bfd24"
+    }
+  },
+  "nativeSoloChecked": false
+}

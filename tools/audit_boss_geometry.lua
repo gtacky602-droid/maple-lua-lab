@@ -361,9 +361,12 @@ return function(C, loadModule, packed)
     return true
    end
    local px,py=xy('x',0),xy('y',0)
+   s.t=1/60
+   surveyor.prepare(s,slot,spec)
+   local duration=slot.cast.move.total
    return function(t)
     s.t=t/60;frame={hit={},damage={},warning={}}
-    surveyor.prepare(s,slot,spec)
+    if t>1 then surveyor.prepare(s,slot,spec) end
     local tick=slot.cast.tick
     local x,y,hp=a.x,a.y,a.hp
     a.x,a.y,a.hp=px,py,0
@@ -377,7 +380,7 @@ return function(C, loadModule, packed)
      if dst and d.kind=='rect' then dst[#dst+1]={d.x,d.y,d.w,d.h} end
     end
     return tick,frame.hit,frame.damage,frame.warning
-   end,1,m.total
+   end,1,duration
   end
   if key:sub(1,2)=='LW' then
    ctx.drawLoomArt=noop
