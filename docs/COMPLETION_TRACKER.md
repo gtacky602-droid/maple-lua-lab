@@ -43,6 +43,8 @@
 | 稲妻 Lv40–59 | 3／5 | 綾華 | 1戦 | 実機未確認 | [メイン3本と章ボスの原神記録](../evidence/native-inazuma-main-r426.json) · [通常サブ5本](../evidence/native-inazuma-sides-r426.json) · [設計](quest-v1/regions/03_INAZUMA.md) · [Web](../evidence/inazuma-browser-journey-20261129.json) |
 | スメール Lv60–80 | メイン3/3・サブ5/5確認 | 放浪者加入・操作確認 | 初戦・報告確認 | 実機未確認 | [サブ5本と放浪者の原神記録](../evidence/native-sumeru-sides-join-r426.json) · [メイン3本と章ボスの原神記録](../evidence/native-sumeru-main-r426.json) · [設計](quest-v1/regions/04_SUMERU.md) · [Web](../evidence/sumeru-browser-journey-20261129.json) |
 
+標準MAPLE_R454の原神ソロはLv1・EXP0から開始し、同じ進行でモンドのメイン3件と街道の大親分、通常サブの「休憩するための大仕事」を報告した。街道脇の休憩所の茶でHP112/140→140/140、城門広場でサブ1の報告後はLv16・EXP99.16%。モンドの残りの通常サブとLv20国境へ進む。 [連続プレイの撮影記録](../evidence/native-r454-continuous-mondstadt-checkpoint.json)
+
 ## ボス外観
 
 参照フォルダはワークスペースの `outputs/maple-boss-art-chatgpt-20261208/sheets` 。約4頭身のSD設定資料は髪・衣装・装飾・姿勢の参照に使う。ゲームの表示高・頭身・足の接地線は各ボスの既存基準を照合し、当たり判定と戦闘数値の差分は描画変更と切り離して検査する。改稿ごとに同じ場面の修正前後を撮り、描画プロファイルごとの矩形数も記録する。
