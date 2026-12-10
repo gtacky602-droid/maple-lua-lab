@@ -16,6 +16,7 @@ def main():
     p.add_argument("out", type=Path)
     p.add_argument("--seed-index", type=int, default=0)
     p.add_argument("--policy", default="platform-physical")
+    p.add_argument("--latency", type=int, choices=(0, 15, 30), default=0)
     a = p.parse_args()
     root = a.source.resolve()
     sys.argv = ["bench", "--game-root", str(root)]
@@ -23,7 +24,15 @@ def main():
     import measure_p2_boss_web as b
 
     with gzip.open(a.formal / "p2-andrius-expert.jsonl.gz", "rt", encoding="utf8") as f:
-        baseline = list(map(json.loads, f))[a.seed_index]
+        formal_rows = list(map(json.loads, f))
+    baseline = formal_rows[0]
+    raw_key = f"maple-boss-benchmark:{7244183 + a.seed_index}".encode("ascii")
+    selected_seed = (
+        1 + int.from_bytes(hashlib.sha256(raw_key).digest()[:8], "big") % 2147483646
+    )
+    existing = next((r for r in formal_rows if r["seed"] == selected_seed), None)
+    if a.seed_index >= 30:
+        assert existing is None
     for key, digest in baseline["sources"].items():
         if not key.startswith("policy/"):
             assert hashlib.sha256((root / key).read_bytes()).hexdigest() == digest, key
@@ -61,16 +70,38 @@ def main():
                 "async()=>(await(await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session"
             )
             entry = next(e for e in b.roster() if e["bossId"] == "boss-29020101")
-            seed = baseline["seed"]
+            seed = selected_seed
             with b.LOCK:
                 setup = b.prepare(sid, b.CASES["andrius"], entry, "p2", seed)
-            row = page.evaluate(driver, {"sid": sid, "seed": seed, "policy": a.policy})
+            execute = driver
+            if a.latency:
+                transport = (
+                    Path(__file__)
+                    .with_name("andrius_delay_transport.js")
+                    .read_text(encoding="utf-8-sig")
+                )
+                execute = (
+                    "async opts=>{const lag="
+                    + str(a.latency)
+                    + ";"
+                    + transport
+                    + ";const result=await ("
+                    + driver
+                    + ")(opts); return {...result,deliveries,deliveredActions};}"
+                )
+            row = page.evaluate(execute, {"sid": sid, "seed": seed, "policy": a.policy})
             row.update(
                 setup=setup,
-                baseline={
-                    "hp": baseline["result"]["bossHp"],
-                    "ticks": baseline["result"]["elapsedTicks"],
-                },
+                baseline=(
+                    {
+                        "hp": existing["result"]["bossHp"],
+                        "ticks": existing["result"]["elapsedTicks"],
+                    }
+                    if existing
+                    else None
+                ),
+                index=a.seed_index,
+                lagTicks=a.latency,
                 codeSha256=hashlib.sha256(driver.encode()).hexdigest(),
                 game=baseline["sources"],
             )
