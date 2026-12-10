@@ -1,0 +1,146 @@
+[
+  {
+    "reaction": 0,
+    "delay": 0,
+    "idle": true,
+    "freeze": [],
+    "charge": null,
+    "collision": false,
+    "result_tick": 727,
+    "hp_before": 140,
+    "hp_after": 50,
+    "damage": [
+      {
+        "tick": 720,
+        "before": 140,
+        "after": 50
+      }
+    ]
+  },
+  {
+    "reaction": 15,
+    "delay": 0,
+    "idle": false,
+    "freeze": [
+      [
+        139,
+        50
+      ],
+      [
+        350,
+        100
+      ]
+    ],
+    "charge": null,
+    "collision": true,
+    "result_tick": 350,
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "reaction": 15,
+    "delay": 15,
+    "idle": false,
+    "freeze": [
+      [
+        154,
+        50
+      ],
+      [
+        365,
+        100
+      ]
+    ],
+    "charge": null,
+    "collision": true,
+    "result_tick": 365,
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "reaction": 15,
+    "delay": 30,
+    "idle": false,
+    "freeze": [
+      [
+        169,
+        50
+      ],
+      [
+        380,
+        100
+      ]
+    ],
+    "charge": null,
+    "collision": true,
+    "result_tick": 380,
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "reaction": 24,
+    "delay": 0,
+    "idle": false,
+    "freeze": [
+      [
+        148,
+        50
+      ],
+      [
+        359,
+        100
+      ]
+    ],
+    "charge": null,
+    "collision": true,
+    "result_tick": 359,
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "reaction": 24,
+    "delay": 15,
+    "idle": false,
+    "freeze": [
+      [
+        163,
+        50
+      ],
+      [
+        374,
+        100
+      ]
+    ],
+    "charge": null,
+    "collision": true,
+    "result_tick": 374,
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "reaction": 24,
+    "delay": 30,
+    "idle": false,
+    "freeze": [
+      [
+        178,
+        50
+      ],
+      [
+        389,
+        100
+      ]
+    ],
+    "charge": null,
+    "collision": true,
+    "result_tick": 389,
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  }
+]

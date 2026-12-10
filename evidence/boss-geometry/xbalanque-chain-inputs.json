@@ -1,0 +1,951 @@
+[
+  {
+    "variant": "A",
+    "basis": "lock",
+    "reaction": 0,
+    "delay": 0,
+    "idle": true,
+    "cues": [
+      {
+        "child": "XB01",
+        "at": 12
+      },
+      {
+        "child": "XB02",
+        "at": 126
+      }
+    ],
+    "hit": [
+      {
+        "tick": 36,
+        "move": "XB01",
+        "damage": 23
+      },
+      {
+        "tick": 150,
+        "move": "XB02",
+        "damage": 27
+      },
+      {
+        "tick": 198,
+        "move": "XB02",
+        "damage": 27
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 63
+  },
+  {
+    "variant": "A",
+    "basis": "first",
+    "reaction": 15,
+    "delay": 0,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB01",
+        "at": 0
+      },
+      {
+        "child": "XB02",
+        "at": 108
+      }
+    ],
+    "hit": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "variant": "A",
+    "basis": "first",
+    "reaction": 15,
+    "delay": 15,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB01",
+        "at": 0
+      },
+      {
+        "child": "XB02",
+        "at": 108
+      }
+    ],
+    "hit": [
+      {
+        "tick": 36,
+        "move": "XB01",
+        "damage": 23
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 117
+  },
+  {
+    "variant": "A",
+    "basis": "first",
+    "reaction": 15,
+    "delay": 30,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB01",
+        "at": 0
+      },
+      {
+        "child": "XB02",
+        "at": 108
+      }
+    ],
+    "hit": [
+      {
+        "tick": 36,
+        "move": "XB01",
+        "damage": 23
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 117
+  },
+  {
+    "variant": "A",
+    "basis": "first",
+    "reaction": 24,
+    "delay": 0,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB01",
+        "at": 0
+      },
+      {
+        "child": "XB02",
+        "at": 108
+      }
+    ],
+    "hit": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "variant": "A",
+    "basis": "first",
+    "reaction": 24,
+    "delay": 15,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB01",
+        "at": 0
+      },
+      {
+        "child": "XB02",
+        "at": 108
+      }
+    ],
+    "hit": [
+      {
+        "tick": 36,
+        "move": "XB01",
+        "damage": 23
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 117
+  },
+  {
+    "variant": "A",
+    "basis": "first",
+    "reaction": 24,
+    "delay": 30,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB01",
+        "at": 0
+      },
+      {
+        "child": "XB02",
+        "at": 108
+      }
+    ],
+    "hit": [
+      {
+        "tick": 36,
+        "move": "XB01",
+        "damage": 23
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 117
+  },
+  {
+    "variant": "A",
+    "basis": "lock",
+    "reaction": 15,
+    "delay": 0,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB01",
+        "at": 12
+      },
+      {
+        "child": "XB02",
+        "at": 126
+      }
+    ],
+    "hit": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "variant": "A",
+    "basis": "lock",
+    "reaction": 15,
+    "delay": 15,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB01",
+        "at": 12
+      },
+      {
+        "child": "XB02",
+        "at": 126
+      }
+    ],
+    "hit": [
+      {
+        "tick": 36,
+        "move": "XB01",
+        "damage": 23
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 117
+  },
+  {
+    "variant": "A",
+    "basis": "lock",
+    "reaction": 15,
+    "delay": 30,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB01",
+        "at": 12
+      },
+      {
+        "child": "XB02",
+        "at": 126
+      }
+    ],
+    "hit": [
+      {
+        "tick": 36,
+        "move": "XB01",
+        "damage": 23
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 117
+  },
+  {
+    "variant": "A",
+    "basis": "lock",
+    "reaction": 24,
+    "delay": 0,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB01",
+        "at": 12
+      },
+      {
+        "child": "XB02",
+        "at": 126
+      }
+    ],
+    "hit": [
+      {
+        "tick": 36,
+        "move": "XB01",
+        "damage": 23
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 117
+  },
+  {
+    "variant": "A",
+    "basis": "lock",
+    "reaction": 24,
+    "delay": 15,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB01",
+        "at": 12
+      },
+      {
+        "child": "XB02",
+        "at": 126
+      }
+    ],
+    "hit": [
+      {
+        "tick": 36,
+        "move": "XB01",
+        "damage": 23
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 117
+  },
+  {
+    "variant": "A",
+    "basis": "lock",
+    "reaction": 24,
+    "delay": 30,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB01",
+        "at": 12
+      },
+      {
+        "child": "XB02",
+        "at": 126
+      }
+    ],
+    "hit": [
+      {
+        "tick": 36,
+        "move": "XB01",
+        "damage": 23
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 117
+  },
+  {
+    "variant": "B",
+    "basis": "lock",
+    "reaction": 0,
+    "delay": 0,
+    "idle": true,
+    "cues": [
+      {
+        "child": "XB02",
+        "at": 18
+      },
+      {
+        "child": "XB03",
+        "at": 174
+      }
+    ],
+    "hit": [
+      {
+        "tick": 42,
+        "move": "XB02",
+        "damage": 27
+      },
+      {
+        "tick": 90,
+        "move": "XB02",
+        "damage": 27
+      },
+      {
+        "tick": 204,
+        "move": "XB03",
+        "damage": 29
+      },
+      {
+        "tick": 252,
+        "move": "XB03",
+        "damage": 29
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 28
+  },
+  {
+    "variant": "B",
+    "basis": "first",
+    "reaction": 15,
+    "delay": 0,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB02",
+        "at": 0
+      },
+      {
+        "child": "XB03",
+        "at": 156
+      }
+    ],
+    "hit": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "variant": "B",
+    "basis": "first",
+    "reaction": 15,
+    "delay": 15,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB02",
+        "at": 0
+      },
+      {
+        "child": "XB03",
+        "at": 156
+      }
+    ],
+    "hit": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "variant": "B",
+    "basis": "first",
+    "reaction": 15,
+    "delay": 30,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB02",
+        "at": 0
+      },
+      {
+        "child": "XB03",
+        "at": 156
+      }
+    ],
+    "hit": [
+      {
+        "tick": 42,
+        "move": "XB02",
+        "damage": 27
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 113
+  },
+  {
+    "variant": "B",
+    "basis": "first",
+    "reaction": 24,
+    "delay": 0,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB02",
+        "at": 0
+      },
+      {
+        "child": "XB03",
+        "at": 156
+      }
+    ],
+    "hit": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "variant": "B",
+    "basis": "first",
+    "reaction": 24,
+    "delay": 15,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB02",
+        "at": 0
+      },
+      {
+        "child": "XB03",
+        "at": 156
+      }
+    ],
+    "hit": [
+      {
+        "tick": 42,
+        "move": "XB02",
+        "damage": 27
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 113
+  },
+  {
+    "variant": "B",
+    "basis": "first",
+    "reaction": 24,
+    "delay": 30,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB02",
+        "at": 0
+      },
+      {
+        "child": "XB03",
+        "at": 156
+      }
+    ],
+    "hit": [
+      {
+        "tick": 42,
+        "move": "XB02",
+        "damage": 27
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 113
+  },
+  {
+    "variant": "B",
+    "basis": "lock",
+    "reaction": 15,
+    "delay": 0,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB02",
+        "at": 18
+      },
+      {
+        "child": "XB03",
+        "at": 174
+      }
+    ],
+    "hit": [
+      {
+        "tick": 42,
+        "move": "XB02",
+        "damage": 27
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 113
+  },
+  {
+    "variant": "B",
+    "basis": "lock",
+    "reaction": 15,
+    "delay": 15,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB02",
+        "at": 18
+      },
+      {
+        "child": "XB03",
+        "at": 174
+      }
+    ],
+    "hit": [
+      {
+        "tick": 42,
+        "move": "XB02",
+        "damage": 27
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 113
+  },
+  {
+    "variant": "B",
+    "basis": "lock",
+    "reaction": 15,
+    "delay": 30,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB02",
+        "at": 18
+      },
+      {
+        "child": "XB03",
+        "at": 174
+      }
+    ],
+    "hit": [
+      {
+        "tick": 42,
+        "move": "XB02",
+        "damage": 27
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 113
+  },
+  {
+    "variant": "B",
+    "basis": "lock",
+    "reaction": 24,
+    "delay": 0,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB02",
+        "at": 18
+      },
+      {
+        "child": "XB03",
+        "at": 174
+      }
+    ],
+    "hit": [
+      {
+        "tick": 42,
+        "move": "XB02",
+        "damage": 27
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 113
+  },
+  {
+    "variant": "B",
+    "basis": "lock",
+    "reaction": 24,
+    "delay": 15,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB02",
+        "at": 18
+      },
+      {
+        "child": "XB03",
+        "at": 174
+      }
+    ],
+    "hit": [
+      {
+        "tick": 42,
+        "move": "XB02",
+        "damage": 27
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 113
+  },
+  {
+    "variant": "B",
+    "basis": "lock",
+    "reaction": 24,
+    "delay": 30,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB02",
+        "at": 18
+      },
+      {
+        "child": "XB03",
+        "at": 174
+      }
+    ],
+    "hit": [
+      {
+        "tick": 42,
+        "move": "XB02",
+        "damage": 27
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 113
+  },
+  {
+    "variant": "C",
+    "basis": "lock",
+    "reaction": 0,
+    "delay": 0,
+    "idle": true,
+    "cues": [
+      {
+        "child": "XB05",
+        "at": 18
+      },
+      {
+        "child": "XB06",
+        "at": 222
+      }
+    ],
+    "hit": [
+      {
+        "tick": 84,
+        "move": "XB05",
+        "damage": 38
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 102
+  },
+  {
+    "variant": "C",
+    "basis": "first",
+    "reaction": 15,
+    "delay": 0,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB05",
+        "at": 0
+      },
+      {
+        "child": "XB06",
+        "at": 180
+      }
+    ],
+    "hit": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "variant": "C",
+    "basis": "first",
+    "reaction": 15,
+    "delay": 15,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB05",
+        "at": 0
+      },
+      {
+        "child": "XB06",
+        "at": 180
+      }
+    ],
+    "hit": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "variant": "C",
+    "basis": "first",
+    "reaction": 15,
+    "delay": 30,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB05",
+        "at": 0
+      },
+      {
+        "child": "XB06",
+        "at": 180
+      }
+    ],
+    "hit": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "variant": "C",
+    "basis": "first",
+    "reaction": 24,
+    "delay": 0,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB05",
+        "at": 0
+      },
+      {
+        "child": "XB06",
+        "at": 180
+      }
+    ],
+    "hit": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "variant": "C",
+    "basis": "first",
+    "reaction": 24,
+    "delay": 15,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB05",
+        "at": 0
+      },
+      {
+        "child": "XB06",
+        "at": 180
+      }
+    ],
+    "hit": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "variant": "C",
+    "basis": "first",
+    "reaction": 24,
+    "delay": 30,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB05",
+        "at": 0
+      },
+      {
+        "child": "XB06",
+        "at": 180
+      }
+    ],
+    "hit": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "variant": "C",
+    "basis": "lock",
+    "reaction": 15,
+    "delay": 0,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB05",
+        "at": 18
+      },
+      {
+        "child": "XB06",
+        "at": 222
+      }
+    ],
+    "hit": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "variant": "C",
+    "basis": "lock",
+    "reaction": 15,
+    "delay": 15,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB05",
+        "at": 18
+      },
+      {
+        "child": "XB06",
+        "at": 222
+      }
+    ],
+    "hit": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "variant": "C",
+    "basis": "lock",
+    "reaction": 15,
+    "delay": 30,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB05",
+        "at": 18
+      },
+      {
+        "child": "XB06",
+        "at": 222
+      }
+    ],
+    "hit": [
+      {
+        "tick": 84,
+        "move": "XB05",
+        "damage": 38
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 102
+  },
+  {
+    "variant": "C",
+    "basis": "lock",
+    "reaction": 24,
+    "delay": 0,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB05",
+        "at": 18
+      },
+      {
+        "child": "XB06",
+        "at": 222
+      }
+    ],
+    "hit": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "variant": "C",
+    "basis": "lock",
+    "reaction": 24,
+    "delay": 15,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB05",
+        "at": 18
+      },
+      {
+        "child": "XB06",
+        "at": 222
+      }
+    ],
+    "hit": [
+      {
+        "tick": 84,
+        "move": "XB05",
+        "damage": 38
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 102
+  },
+  {
+    "variant": "C",
+    "basis": "lock",
+    "reaction": 24,
+    "delay": 30,
+    "idle": false,
+    "cues": [
+      {
+        "child": "XB05",
+        "at": 18
+      },
+      {
+        "child": "XB06",
+        "at": 222
+      }
+    ],
+    "hit": [
+      {
+        "tick": 84,
+        "move": "XB05",
+        "damage": 38
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 102
+  }
+]

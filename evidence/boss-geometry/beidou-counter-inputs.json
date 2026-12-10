@@ -1,0 +1,424 @@
+[
+  {
+    "policy": "idle",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 98,
+    "reaction": 0,
+    "delay": 0,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": [
+      {
+        "tick": 50,
+        "before": 140,
+        "after": 98
+      }
+    ]
+  },
+  {
+    "policy": "withhold",
+    "move": "quiet",
+    "hp_before": 140,
+    "hp_after": 140,
+    "reaction": 15,
+    "delay": 0,
+    "tell_to_impact": 71,
+    "range": [
+      333.09999999999934,
+      509.09999999999934
+    ],
+    "damage": []
+  },
+  {
+    "policy": "withhold",
+    "move": "quiet",
+    "hp_before": 140,
+    "hp_after": 140,
+    "reaction": 15,
+    "delay": 15,
+    "tell_to_impact": 71,
+    "range": [
+      333.09999999999934,
+      509.09999999999934
+    ],
+    "damage": []
+  },
+  {
+    "policy": "withhold",
+    "move": "quiet",
+    "hp_before": 140,
+    "hp_after": 140,
+    "reaction": 15,
+    "delay": 30,
+    "tell_to_impact": 71,
+    "range": [
+      333.09999999999934,
+      509.09999999999934
+    ],
+    "damage": []
+  },
+  {
+    "policy": "withhold",
+    "move": "quiet",
+    "hp_before": 140,
+    "hp_after": 140,
+    "reaction": 24,
+    "delay": 0,
+    "tell_to_impact": 71,
+    "range": [
+      333.09999999999934,
+      509.09999999999934
+    ],
+    "damage": []
+  },
+  {
+    "policy": "withhold",
+    "move": "quiet",
+    "hp_before": 140,
+    "hp_after": 140,
+    "reaction": 24,
+    "delay": 15,
+    "tell_to_impact": 71,
+    "range": [
+      333.09999999999934,
+      509.09999999999934
+    ],
+    "damage": []
+  },
+  {
+    "policy": "withhold",
+    "move": "quiet",
+    "hp_before": 140,
+    "hp_after": 105,
+    "reaction": 24,
+    "delay": 30,
+    "tell_to_impact": 71,
+    "range": [
+      333.09999999999934,
+      509.09999999999934
+    ],
+    "damage": [
+      {
+        "tick": 71,
+        "before": 140,
+        "after": 105
+      }
+    ]
+  },
+  {
+    "policy": "walk",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 98,
+    "reaction": 15,
+    "delay": 0,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": [
+      {
+        "tick": 50,
+        "before": 140,
+        "after": 98
+      }
+    ]
+  },
+  {
+    "policy": "walk",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 98,
+    "reaction": 15,
+    "delay": 15,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": [
+      {
+        "tick": 50,
+        "before": 140,
+        "after": 98
+      }
+    ]
+  },
+  {
+    "policy": "walk",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 98,
+    "reaction": 15,
+    "delay": 30,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": [
+      {
+        "tick": 50,
+        "before": 140,
+        "after": 98
+      }
+    ]
+  },
+  {
+    "policy": "walk",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 98,
+    "reaction": 24,
+    "delay": 0,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": [
+      {
+        "tick": 50,
+        "before": 140,
+        "after": 98
+      }
+    ]
+  },
+  {
+    "policy": "walk",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 98,
+    "reaction": 24,
+    "delay": 15,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": [
+      {
+        "tick": 50,
+        "before": 140,
+        "after": 98
+      }
+    ]
+  },
+  {
+    "policy": "walk",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 98,
+    "reaction": 24,
+    "delay": 30,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": [
+      {
+        "tick": 50,
+        "before": 140,
+        "after": 98
+      }
+    ]
+  },
+  {
+    "policy": "jump",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 140,
+    "reaction": 15,
+    "delay": 0,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": []
+  },
+  {
+    "policy": "jump",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 140,
+    "reaction": 15,
+    "delay": 15,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": []
+  },
+  {
+    "policy": "jump",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 98,
+    "reaction": 15,
+    "delay": 30,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": [
+      {
+        "tick": 50,
+        "before": 140,
+        "after": 98
+      }
+    ]
+  },
+  {
+    "policy": "jump",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 140,
+    "reaction": 24,
+    "delay": 0,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": []
+  },
+  {
+    "policy": "jump",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 98,
+    "reaction": 24,
+    "delay": 15,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": [
+      {
+        "tick": 50,
+        "before": 140,
+        "after": 98
+      }
+    ]
+  },
+  {
+    "policy": "jump",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 98,
+    "reaction": 24,
+    "delay": 30,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": [
+      {
+        "tick": 50,
+        "before": 140,
+        "after": 98
+      }
+    ]
+  },
+  {
+    "policy": "dodge",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 140,
+    "reaction": 15,
+    "delay": 0,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": []
+  },
+  {
+    "policy": "dodge",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 140,
+    "reaction": 15,
+    "delay": 15,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": []
+  },
+  {
+    "policy": "dodge",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 140,
+    "reaction": 15,
+    "delay": 30,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": []
+  },
+  {
+    "policy": "dodge",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 140,
+    "reaction": 24,
+    "delay": 0,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": []
+  },
+  {
+    "policy": "dodge",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 140,
+    "reaction": 24,
+    "delay": 15,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": []
+  },
+  {
+    "policy": "dodge",
+    "move": "baited",
+    "hp_before": 140,
+    "hp_after": 98,
+    "reaction": 24,
+    "delay": 30,
+    "tell_to_impact": 50,
+    "range": [
+      291.09999999999934,
+      551.0999999999993
+    ],
+    "damage": [
+      {
+        "tick": 50,
+        "before": 140,
+        "after": 98
+      }
+    ]
+  }
+]

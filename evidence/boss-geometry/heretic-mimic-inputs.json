@@ -1,0 +1,1526 @@
+[
+  {
+    "card": "WH15",
+    "reaction": 0,
+    "delay": 0,
+    "policy": "idle",
+    "decisions": [
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 121
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 265
+      }
+    ],
+    "damage": [
+      {
+        "tick": 143,
+        "before": 140,
+        "after": 99
+      },
+      {
+        "tick": 287,
+        "before": 99,
+        "after": 58
+      }
+    ],
+    "hp": 58
+  },
+  {
+    "card": "WH15",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 124
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 268
+      }
+    ],
+    "damage": [
+      {
+        "tick": 143,
+        "before": 140,
+        "after": 99
+      },
+      {
+        "tick": 287,
+        "before": 99,
+        "after": 58
+      }
+    ],
+    "hp": 58
+  },
+  {
+    "card": "WH15",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 139
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 283
+      }
+    ],
+    "damage": [
+      {
+        "tick": 143,
+        "before": 140,
+        "after": 99
+      },
+      {
+        "tick": 287,
+        "before": 99,
+        "after": 58
+      }
+    ],
+    "hp": 58
+  },
+  {
+    "card": "WH15",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 154
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 298
+      }
+    ],
+    "damage": [
+      {
+        "tick": 143,
+        "before": 140,
+        "after": 99
+      },
+      {
+        "tick": 287,
+        "before": 99,
+        "after": 58
+      }
+    ],
+    "hp": 58
+  },
+  {
+    "card": "WH15",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 133
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 277
+      }
+    ],
+    "damage": [
+      {
+        "tick": 143,
+        "before": 140,
+        "after": 99
+      },
+      {
+        "tick": 287,
+        "before": 99,
+        "after": 58
+      }
+    ],
+    "hp": 58
+  },
+  {
+    "card": "WH15",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 148
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 292
+      }
+    ],
+    "damage": [
+      {
+        "tick": 143,
+        "before": 140,
+        "after": 99
+      },
+      {
+        "tick": 287,
+        "before": 99,
+        "after": 58
+      }
+    ],
+    "hp": 58
+  },
+  {
+    "card": "WH15",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 163
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 307
+      }
+    ],
+    "damage": [
+      {
+        "tick": 143,
+        "before": 140,
+        "after": 99
+      },
+      {
+        "tick": 287,
+        "before": 99,
+        "after": 58
+      }
+    ],
+    "hp": 58
+  },
+  {
+    "card": "WH15",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 124
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 268
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH15",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 139
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 283
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH15",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 154
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 298
+      }
+    ],
+    "damage": [
+      {
+        "tick": 143,
+        "before": 140,
+        "after": 99
+      },
+      {
+        "tick": 287,
+        "before": 99,
+        "after": 58
+      }
+    ],
+    "hp": 58
+  },
+  {
+    "card": "WH15",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 133
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 277
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH15",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 148
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 292
+      }
+    ],
+    "damage": [
+      {
+        "tick": 143,
+        "before": 140,
+        "after": 99
+      },
+      {
+        "tick": 287,
+        "before": 99,
+        "after": 58
+      }
+    ],
+    "hp": 58
+  },
+  {
+    "card": "WH15",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 163
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 307
+      }
+    ],
+    "damage": [
+      {
+        "tick": 143,
+        "before": 140,
+        "after": 99
+      },
+      {
+        "tick": 287,
+        "before": 99,
+        "after": 58
+      }
+    ],
+    "hp": 58
+  },
+  {
+    "card": "WH15",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 60,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      },
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 124
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 301
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH15",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 60,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      },
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 139
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 301
+      }
+    ],
+    "damage": [
+      {
+        "tick": 126,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH15",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 60,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      },
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 154
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 301
+      }
+    ],
+    "damage": [
+      {
+        "tick": 131,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH15",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 60,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      },
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 133
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 301
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH15",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 60,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      },
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 148
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 301
+      }
+    ],
+    "damage": [
+      {
+        "tick": 129,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH15",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 60,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      },
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 163
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 307
+      }
+    ],
+    "damage": [
+      {
+        "tick": 134,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH16",
+    "reaction": 0,
+    "delay": 0,
+    "policy": "idle",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "visible_floor_band",
+        "dest": 471.84
+      },
+      {
+        "cue": 167,
+        "kind": "visible_floor_band",
+        "dest": 471.84
+      },
+      {
+        "cue": 331,
+        "kind": "two_visible_projectile_positions",
+        "command": 331
+      }
+    ],
+    "damage": [
+      {
+        "tick": 120,
+        "before": 140,
+        "after": 99
+      },
+      {
+        "tick": 252,
+        "before": 99,
+        "after": 58
+      },
+      {
+        "tick": 340,
+        "before": 58,
+        "after": 17
+      }
+    ],
+    "hp": 17
+  },
+  {
+    "card": "WH16",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "visible_floor_band",
+        "dest": 471.84
+      },
+      {
+        "cue": 167,
+        "kind": "visible_floor_band",
+        "dest": null
+      }
+    ],
+    "damage": [
+      {
+        "tick": 330,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH16",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "visible_floor_band",
+        "dest": 471.84
+      },
+      {
+        "cue": 167,
+        "kind": "visible_floor_band",
+        "dest": null
+      }
+    ],
+    "damage": [
+      {
+        "tick": 330,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH16",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "visible_floor_band",
+        "dest": 471.84
+      },
+      {
+        "cue": 167,
+        "kind": "visible_floor_band",
+        "dest": null
+      }
+    ],
+    "damage": [
+      {
+        "tick": 330,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH16",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "visible_floor_band",
+        "dest": 471.84
+      },
+      {
+        "cue": 167,
+        "kind": "visible_floor_band",
+        "dest": null
+      }
+    ],
+    "damage": [
+      {
+        "tick": 330,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH16",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "visible_floor_band",
+        "dest": 471.84
+      },
+      {
+        "cue": 167,
+        "kind": "visible_floor_band",
+        "dest": null
+      }
+    ],
+    "damage": [
+      {
+        "tick": 330,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH16",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "visible_floor_band",
+        "dest": 471.84
+      },
+      {
+        "cue": 167,
+        "kind": "visible_floor_band",
+        "dest": null
+      }
+    ],
+    "damage": [
+      {
+        "tick": 330,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH16",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "visible_floor_band",
+        "dest": 471.84
+      },
+      {
+        "cue": 167,
+        "kind": "visible_floor_band",
+        "dest": null
+      }
+    ],
+    "damage": [
+      {
+        "tick": 330,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH16",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "visible_floor_band",
+        "dest": 471.84
+      },
+      {
+        "cue": 167,
+        "kind": "visible_floor_band",
+        "dest": null
+      }
+    ],
+    "damage": [
+      {
+        "tick": 330,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH16",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "visible_floor_band",
+        "dest": 471.84
+      },
+      {
+        "cue": 167,
+        "kind": "visible_floor_band",
+        "dest": null
+      }
+    ],
+    "damage": [
+      {
+        "tick": 330,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH16",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "visible_floor_band",
+        "dest": 471.84
+      },
+      {
+        "cue": 167,
+        "kind": "visible_floor_band",
+        "dest": null
+      }
+    ],
+    "damage": [
+      {
+        "tick": 330,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH16",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "visible_floor_band",
+        "dest": 471.84
+      },
+      {
+        "cue": 167,
+        "kind": "visible_floor_band",
+        "dest": null
+      }
+    ],
+    "damage": [
+      {
+        "tick": 330,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH16",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "visible_floor_band",
+        "dest": 471.84
+      },
+      {
+        "cue": 167,
+        "kind": "visible_floor_band",
+        "dest": null
+      }
+    ],
+    "damage": [
+      {
+        "tick": 330,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH16",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      },
+      {
+        "cue": 331,
+        "kind": "two_visible_projectile_positions",
+        "command": 350
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH16",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      },
+      {
+        "cue": 331,
+        "kind": "two_visible_projectile_positions",
+        "command": 361
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH16",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      },
+      {
+        "cue": 331,
+        "kind": "two_visible_projectile_positions",
+        "command": 376
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH16",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      },
+      {
+        "cue": 331,
+        "kind": "two_visible_projectile_positions",
+        "command": 355
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH16",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      },
+      {
+        "cue": 331,
+        "kind": "two_visible_projectile_positions",
+        "command": 370
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH16",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 35,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      },
+      {
+        "cue": 331,
+        "kind": "two_visible_projectile_positions",
+        "command": 385
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH17",
+    "reaction": 0,
+    "delay": 0,
+    "policy": "idle",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "visible_floor_band",
+        "dest": 473.6
+      }
+    ],
+    "damage": [
+      {
+        "tick": 180,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH17",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "visible_floor_band",
+        "dest": 473.6
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH17",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "visible_floor_band",
+        "dest": 473.6
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH17",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "visible_floor_band",
+        "dest": 473.6
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH17",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "visible_floor_band",
+        "dest": 473.6
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH17",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "visible_floor_band",
+        "dest": 473.6
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH17",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "walk",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "visible_floor_band",
+        "dest": 473.6
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH17",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "visible_floor_band",
+        "dest": 473.6
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH17",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "visible_floor_band",
+        "dest": 473.6
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH17",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "visible_floor_band",
+        "dest": 473.6
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH17",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "visible_floor_band",
+        "dest": 473.6
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH17",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "visible_floor_band",
+        "dest": 473.6
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH17",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "walk_jump",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "visible_floor_band",
+        "dest": 473.6
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH17",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      }
+    ],
+    "damage": [
+      {
+        "tick": 180,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH17",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      }
+    ],
+    "damage": [
+      {
+        "tick": 180,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH17",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      }
+    ],
+    "damage": [
+      {
+        "tick": 180,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH17",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      }
+    ],
+    "damage": [
+      {
+        "tick": 180,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH17",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      }
+    ],
+    "damage": [
+      {
+        "tick": 180,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH17",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "upper_ledge",
+    "decisions": [
+      {
+        "cue": 95,
+        "kind": "first_band_to_upper_ledge",
+        "dest": 216.0
+      }
+    ],
+    "damage": [
+      {
+        "tick": 180,
+        "before": 140,
+        "after": 99
+      }
+    ],
+    "hp": 99
+  },
+  {
+    "card": "WH15",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "forecast_jump",
+    "decisions": [
+      {
+        "cue": 60,
+        "kind": "fixed_lane_practiced_jump",
+        "command": 120
+      },
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 124
+      },
+      {
+        "cue": 204,
+        "kind": "fixed_lane_practiced_jump",
+        "command": 264
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 268
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH15",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "forecast_jump",
+    "decisions": [
+      {
+        "cue": 60,
+        "kind": "fixed_lane_practiced_jump",
+        "command": 120
+      },
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 139
+      },
+      {
+        "cue": 204,
+        "kind": "fixed_lane_practiced_jump",
+        "command": 264
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 283
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH15",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "forecast_jump",
+    "decisions": [
+      {
+        "cue": 60,
+        "kind": "fixed_lane_practiced_jump",
+        "command": 120
+      },
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 154
+      },
+      {
+        "cue": 204,
+        "kind": "fixed_lane_practiced_jump",
+        "command": 264
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 298
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH15",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "forecast_jump",
+    "decisions": [
+      {
+        "cue": 60,
+        "kind": "fixed_lane_practiced_jump",
+        "command": 120
+      },
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 133
+      },
+      {
+        "cue": 204,
+        "kind": "fixed_lane_practiced_jump",
+        "command": 264
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 277
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH15",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "forecast_jump",
+    "decisions": [
+      {
+        "cue": 60,
+        "kind": "fixed_lane_practiced_jump",
+        "command": 120
+      },
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 148
+      },
+      {
+        "cue": 204,
+        "kind": "fixed_lane_practiced_jump",
+        "command": 264
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 292
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  },
+  {
+    "card": "WH15",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "forecast_jump",
+    "decisions": [
+      {
+        "cue": 60,
+        "kind": "fixed_lane_practiced_jump",
+        "command": 120
+      },
+      {
+        "cue": 109,
+        "kind": "two_visible_projectile_positions",
+        "command": 163
+      },
+      {
+        "cue": 204,
+        "kind": "fixed_lane_practiced_jump",
+        "command": 264
+      },
+      {
+        "cue": 253,
+        "kind": "two_visible_projectile_positions",
+        "command": 307
+      }
+    ],
+    "damage": [],
+    "hp": 140
+  }
+]

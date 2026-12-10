@@ -1,0 +1,1580 @@
+[
+  {
+    "move": "CP03",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "first",
+    "reaction": 0,
+    "latency": 0,
+    "cue": 0,
+    "lock": 24,
+    "active": [
+      81,
+      87
+    ],
+    "idle": true,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 81,
+        "damage": 55,
+        "x": 606.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 24,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 81,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP03",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 0,
+    "cue": 0,
+    "lock": 24,
+    "active": [
+      81,
+      87
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 24,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 637.5,
+        "direction": -1
+      },
+      {
+        "tick": 81,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 637.5,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP03",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 15,
+    "cue": 0,
+    "lock": 24,
+    "active": [
+      81,
+      87
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 24,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 81,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP03",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 30,
+    "cue": 0,
+    "lock": 24,
+    "active": [
+      81,
+      87
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 24,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 81,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP03",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 0,
+    "cue": 0,
+    "lock": 24,
+    "active": [
+      81,
+      87
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 24,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 81,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP03",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 15,
+    "cue": 0,
+    "lock": 24,
+    "active": [
+      81,
+      87
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 24,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 81,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP03",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 30,
+    "cue": 0,
+    "lock": 24,
+    "active": [
+      81,
+      87
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 24,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 81,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP03",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 0,
+    "cue": 24,
+    "lock": 24,
+    "active": [
+      81,
+      87
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 24,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 81,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP03",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 15,
+    "cue": 24,
+    "lock": 24,
+    "active": [
+      81,
+      87
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 24,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 81,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP03",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 30,
+    "cue": 24,
+    "lock": 24,
+    "active": [
+      81,
+      87
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 24,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 81,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP03",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 0,
+    "cue": 24,
+    "lock": 24,
+    "active": [
+      81,
+      87
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 24,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 81,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP03",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 15,
+    "cue": 24,
+    "lock": 24,
+    "active": [
+      81,
+      87
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 24,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 81,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP03",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 30,
+    "cue": 24,
+    "lock": 24,
+    "active": [
+      81,
+      87
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 24,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      },
+      {
+        "tick": 81,
+        "hint": "走路の終点に出る一閃をかわす",
+        "landing": 606.0,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "first",
+    "reaction": 0,
+    "latency": 0,
+    "cue": 0,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": true,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 168,
+        "damage": 55,
+        "x": 606.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 0,
+    "cue": 0,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 168,
+        "damage": 55,
+        "x": 739.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": 1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 15,
+    "cue": 0,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 168,
+        "damage": 55,
+        "x": 739.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": 1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 30,
+    "cue": 0,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 168,
+        "damage": 55,
+        "x": 739.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": 1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 0,
+    "cue": 0,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 168,
+        "damage": 55,
+        "x": 739.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": 1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 15,
+    "cue": 0,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 168,
+        "damage": 55,
+        "x": 739.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": 1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 30,
+    "cue": 0,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 168,
+        "damage": 55,
+        "x": 739.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": 1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 0,
+    "cue": 120,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 15,
+    "cue": 120,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 168,
+        "damage": 55,
+        "x": 669.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 30,
+    "cue": 120,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 168,
+        "damage": 55,
+        "x": 616.5
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 0,
+    "cue": 120,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 15,
+    "cue": 120,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 168,
+        "damage": 55,
+        "x": 637.5
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "cross",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 30,
+    "cue": 120,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 168,
+        "damage": 55,
+        "x": 606.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "retreat",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 0,
+    "cue": 0,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "retreat",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 15,
+    "cue": 0,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "retreat",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 30,
+    "cue": 0,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "retreat",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 0,
+    "cue": 0,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "retreat",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 15,
+    "cue": 0,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "retreat",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 30,
+    "cue": 0,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "retreat",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 0,
+    "cue": 120,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "retreat",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 15,
+    "cue": 120,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 168,
+        "damage": 55,
+        "x": 543.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "retreat",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 30,
+    "cue": 120,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 168,
+        "damage": 55,
+        "x": 595.5
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "retreat",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 0,
+    "cue": 120,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "retreat",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 15,
+    "cue": 120,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 168,
+        "damage": 55,
+        "x": 574.5
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "move": "CP08",
+    "mode": "extreme",
+    "route": "retreat",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 30,
+    "cue": 120,
+    "lock": 120,
+    "active": [
+      168,
+      174
+    ],
+    "idle": false,
+    "cast_damage": 55,
+    "hits": [
+      {
+        "tick": 168,
+        "damage": 55,
+        "x": 606.0
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 85,
+    "snapshots": [
+      {
+        "tick": 0,
+        "hint": "構え。肩を引いたあとに反撃が来る",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 120,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      },
+      {
+        "tick": 168,
+        "hint": "反撃の範囲から離れる",
+        "landing": 686,
+        "direction": -1
+      }
+    ]
+  }
+]

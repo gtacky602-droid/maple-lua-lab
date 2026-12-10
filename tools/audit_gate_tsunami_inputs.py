@@ -2,7 +2,7 @@
 import json
 from audit_boss_reaction_routes import C,LEVELS,ROOT,step
 
-def run(reaction,delay,idle):
+def run(reaction,delay,idle,key='WT17'):
     s=C.new(12)
     C.action(s,'story_start')
     C.grantExp(s,LEVELS[111]['maple_reference_total_exp_to_reach'],'quest')
@@ -13,10 +13,10 @@ def run(reaction,delay,idle):
     s.actors[2].hp=0
     a.x,a.y,a.ground,a.inv=200,480,True,0
     w.king.hp,w.queen.hp,w.stage,w.rest,w.cast=100,100,'royal',0,None
-    w.index=list(spec.royalOrder.values()).index('WT17')+1
+    w.index=list(spec.royalOrder.values()).index(key)+1
     step(s)
     c=w.cast
-    assert c.key=='WT17' and C.frame(s,'rect','standard').weeklyBoss.gate.canFrost
+    assert c.key==key and C.frame(s,'rect','standard').weeklyBoss.gate.canFrost
     hp=a.hp
     freeze=[]
     charge_at=None
@@ -47,6 +47,9 @@ def run(reaction,delay,idle):
 
 if __name__=='__main__':
     rows=[run(0,0,True),*(run(r,d,False) for r in (15,24) for d in (0,15,30))]
+    early=[run(0,0,True,'WT16'),*(run(r,d,False,'WT16') for r in (15,24) for d in (0,15,30))]
+    assert early[0]['hp_after']==50 and all(r['collision'] and r['hp_after']==140 for r in early[1:])
+    (ROOT/'evidence/boss-geometry/gate-wt16-inputs.json').write_text(json.dumps(early,indent=2)+'\n',encoding='utf8')
     print([(r['collision'],r['freeze'],r['hp_after'],r['damage']) for r in rows])
     assert rows[0]['hp_before']-rows[0]['hp_after']==90
     assert all(r['collision'] and r['hp_before']==r['hp_after'] for r in rows[1:])
