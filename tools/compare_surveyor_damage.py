@@ -22,7 +22,12 @@ def hurt_values(record, moves, feedback, scale):
         possible={math.floor(scale * card['damage'])}
         if card.get('feedback'):
             possible.add(math.floor(scale*(card['damage']+feedback)))
-        assert event['amount'] in possible,(ident,event,possible)
+        if event['amount'] not in possible:
+            # Beidou's guard halves a hit and her thunder shield (18% of max HP) absorbs part of one.
+            # Only the controlled companion may show such a smaller, non-zero value.
+            assert event['actor']==2 and 0<event['amount']<max(possible),(ident,event,possible)
+            by_move[ident+'/beidou-mitigated'][event['amount']]+=1
+            continue
         by_move[ident][event['amount']]+=1
     return by_move
 
