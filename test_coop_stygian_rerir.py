@@ -116,10 +116,19 @@ def play(url):
             watch(key, 1007)
             for party in (s, t):
                 party.actors[1].inv = 0
+            def final_areas(party):
+                return [z for z in view(party)['areas'] if z.get('final')]
+
+            for party in (s, t):
+                warnings = final_areas(party)
+                assert len(warnings) == (0 if party is winner else 1)
+                assert not any(z['active'] for z in warnings)
             before = [party.actors[1].hp for party in (s, t)]
             watch(key, 1008)
             for i, party in enumerate((s, t)):
                 frame = view(party)
+                assert len(final_areas(party)) == (0 if party is winner else 1)
+                assert all(z['active'] for z in final_areas(party))
                 assert bool(frame.get('protected')) == (party is winner)
                 assert frame['trialResult'] == {
                     'protected': party is winner, 'damage': before[i] - party.actors[1].hp,
@@ -129,6 +138,8 @@ def play(url):
                 else:
                     assert party.actors[1].hp < before[i]
                 party.actors[1].inv = 400
+            watch(key, 1009)
+            assert not any(final_areas(party) for party in (s,t))
             watch(key, 1080)
             assert not boss.invulnerable
             return c
