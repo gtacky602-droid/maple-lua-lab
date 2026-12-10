@@ -1,0 +1,4929 @@
+{
+  "build": "569e8e54b7b2c0c20b8767664c7a293037cadf54",
+  "channel": "headless-chrome-fetch-api-frame",
+  "seeds": [
+    1103,
+    1104,
+    1105,
+    1106,
+    1107
+  ],
+  "timeoutSeconds": 420,
+  "ticksPerSecond": 60,
+  "outcomesByBoss": {
+    "boss-29010101": {
+      "legacy": {
+        "wins": 72,
+        "losses": 18,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.1,
+        "lastObservedHurtInLosses": {
+          "WD05": 18
+        }
+      },
+      "field": {
+        "wins": 69,
+        "losses": 21,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.1,
+        "lastObservedHurtInLosses": {
+          "WD05": 19,
+          "WD06": 1,
+          "WD02": 1
+        }
+      }
+    },
+    "boss-29050101": {
+      "legacy": {
+        "wins": 84,
+        "losses": 6,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.85,
+        "lastObservedHurtInLosses": {
+          "temperature:pyro": 6
+        }
+      },
+      "field": {
+        "wins": 84,
+        "losses": 6,
+        "timeouts": 0,
+        "medianWinningSeconds": 14.55,
+        "lastObservedHurtInLosses": {
+          "temperature:pyro": 4,
+          "WS10": 2
+        }
+      }
+    }
+  },
+  "cells": [
+    {
+      "boss": "boss-29010101",
+      "skill": "novice",
+      "gear": "early",
+      "party": "solo",
+      "legacy": {
+        "wins": 0,
+        "losses": 5,
+        "timeouts": 0,
+        "medianWinningSeconds": null,
+        "lastObservedHurtInLosses": {
+          "WD05": 5
+        },
+        "artifactLevel": 54,
+        "rarity": 3,
+        "heroAtk": 82,
+        "heroMaxHp": 318
+      },
+      "field": {
+        "wins": 0,
+        "losses": 5,
+        "timeouts": 0,
+        "medianWinningSeconds": null,
+        "lastObservedHurtInLosses": {
+          "WD05": 5
+        },
+        "artifactLevel": 21,
+        "rarity": 3,
+        "heroAtk": 44,
+        "heroMaxHp": 173
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "novice",
+      "gear": "early",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.6,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 3,
+        "heroAtk": 82,
+        "heroMaxHp": 318
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 14.6,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 21,
+        "rarity": 3,
+        "heroAtk": 44,
+        "heroMaxHp": 173
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "novice",
+      "gear": "current",
+      "party": "solo",
+      "legacy": {
+        "wins": 0,
+        "losses": 5,
+        "timeouts": 0,
+        "medianWinningSeconds": null,
+        "lastObservedHurtInLosses": {
+          "WD05": 5
+        },
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 0,
+        "losses": 5,
+        "timeouts": 0,
+        "medianWinningSeconds": null,
+        "lastObservedHurtInLosses": {
+          "WD05": 5
+        },
+        "artifactLevel": 21,
+        "rarity": 4,
+        "heroAtk": 56,
+        "heroMaxHp": 180
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "novice",
+      "gear": "current",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.1,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.3,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 21,
+        "rarity": 4,
+        "heroAtk": 56,
+        "heroMaxHp": 180
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "novice",
+      "gear": "advanced",
+      "party": "solo",
+      "legacy": {
+        "wins": 0,
+        "losses": 5,
+        "timeouts": 0,
+        "medianWinningSeconds": null,
+        "lastObservedHurtInLosses": {
+          "WD05": 5
+        },
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 0,
+        "losses": 5,
+        "timeouts": 0,
+        "medianWinningSeconds": null,
+        "lastObservedHurtInLosses": {
+          "WD05": 5
+        },
+        "artifactLevel": 33,
+        "rarity": 4,
+        "heroAtk": 76,
+        "heroMaxHp": 216
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "novice",
+      "gear": "advanced",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.1,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.6,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 33,
+        "rarity": 4,
+        "heroAtk": 76,
+        "heroMaxHp": 216
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "regular",
+      "gear": "early",
+      "party": "solo",
+      "legacy": {
+        "wins": 4,
+        "losses": 1,
+        "timeouts": 0,
+        "medianWinningSeconds": 42.0,
+        "lastObservedHurtInLosses": {
+          "WD05": 1
+        },
+        "artifactLevel": 54,
+        "rarity": 3,
+        "heroAtk": 82,
+        "heroMaxHp": 318
+      },
+      "field": {
+        "wins": 2,
+        "losses": 3,
+        "timeouts": 0,
+        "medianWinningSeconds": 33.8,
+        "lastObservedHurtInLosses": {
+          "WD05": 2,
+          "WD06": 1
+        },
+        "artifactLevel": 21,
+        "rarity": 3,
+        "heroAtk": 44,
+        "heroMaxHp": 173
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "regular",
+      "gear": "early",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.4,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 3,
+        "heroAtk": 82,
+        "heroMaxHp": 318
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 14.0,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 21,
+        "rarity": 3,
+        "heroAtk": 44,
+        "heroMaxHp": 173
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "regular",
+      "gear": "current",
+      "party": "solo",
+      "legacy": {
+        "wins": 4,
+        "losses": 1,
+        "timeouts": 0,
+        "medianWinningSeconds": 41.6,
+        "lastObservedHurtInLosses": {
+          "WD05": 1
+        },
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 3,
+        "losses": 2,
+        "timeouts": 0,
+        "medianWinningSeconds": 34.4,
+        "lastObservedHurtInLosses": {
+          "WD05": 2
+        },
+        "artifactLevel": 21,
+        "rarity": 4,
+        "heroAtk": 56,
+        "heroMaxHp": 180
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "regular",
+      "gear": "current",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.0,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.3,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 21,
+        "rarity": 4,
+        "heroAtk": 56,
+        "heroMaxHp": 180
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "regular",
+      "gear": "advanced",
+      "party": "solo",
+      "legacy": {
+        "wins": 4,
+        "losses": 1,
+        "timeouts": 0,
+        "medianWinningSeconds": 41.6,
+        "lastObservedHurtInLosses": {
+          "WD05": 1
+        },
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 4,
+        "losses": 1,
+        "timeouts": 0,
+        "medianWinningSeconds": 42.2,
+        "lastObservedHurtInLosses": {
+          "WD02": 1
+        },
+        "artifactLevel": 33,
+        "rarity": 4,
+        "heroAtk": 76,
+        "heroMaxHp": 216
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "regular",
+      "gear": "advanced",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.0,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.5,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 33,
+        "rarity": 4,
+        "heroAtk": 76,
+        "heroMaxHp": 216
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "expert",
+      "gear": "early",
+      "party": "solo",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.6,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 3,
+        "heroAtk": 82,
+        "heroMaxHp": 318
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.8,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 21,
+        "rarity": 3,
+        "heroAtk": 44,
+        "heroMaxHp": 173
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "expert",
+      "gear": "early",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 11.8,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 3,
+        "heroAtk": 82,
+        "heroMaxHp": 318
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.4,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 21,
+        "rarity": 3,
+        "heroAtk": 44,
+        "heroMaxHp": 173
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "expert",
+      "gear": "current",
+      "party": "solo",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.0,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.0,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 21,
+        "rarity": 4,
+        "heroAtk": 56,
+        "heroMaxHp": 180
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "expert",
+      "gear": "current",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 11.8,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.0,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 21,
+        "rarity": 4,
+        "heroAtk": 56,
+        "heroMaxHp": 180
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "expert",
+      "gear": "advanced",
+      "party": "solo",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.0,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.7,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 33,
+        "rarity": 4,
+        "heroAtk": 76,
+        "heroMaxHp": 216
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "skill": "expert",
+      "gear": "advanced",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 11.8,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 11.9,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 33,
+        "rarity": 4,
+        "heroAtk": 76,
+        "heroMaxHp": 216
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "novice",
+      "gear": "early",
+      "party": "solo",
+      "legacy": {
+        "wins": 3,
+        "losses": 2,
+        "timeouts": 0,
+        "medianWinningSeconds": 36.2,
+        "lastObservedHurtInLosses": {
+          "temperature:pyro": 2
+        },
+        "artifactLevel": 54,
+        "rarity": 3,
+        "heroAtk": 82,
+        "heroMaxHp": 318
+      },
+      "field": {
+        "wins": 3,
+        "losses": 2,
+        "timeouts": 0,
+        "medianWinningSeconds": 37.9,
+        "lastObservedHurtInLosses": {
+          "temperature:pyro": 2
+        },
+        "artifactLevel": 33,
+        "rarity": 3,
+        "heroAtk": 58,
+        "heroMaxHp": 199
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "novice",
+      "gear": "early",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 15.8,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 3,
+        "heroAtk": 82,
+        "heroMaxHp": 318
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 16.5,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 33,
+        "rarity": 3,
+        "heroAtk": 58,
+        "heroMaxHp": 199
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "novice",
+      "gear": "current",
+      "party": "solo",
+      "legacy": {
+        "wins": 3,
+        "losses": 2,
+        "timeouts": 0,
+        "medianWinningSeconds": 18.8,
+        "lastObservedHurtInLosses": {
+          "temperature:pyro": 2
+        },
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 3,
+        "losses": 2,
+        "timeouts": 0,
+        "medianWinningSeconds": 18.8,
+        "lastObservedHurtInLosses": {
+          "WS10": 2
+        },
+        "artifactLevel": 40,
+        "rarity": 4,
+        "heroAtk": 99,
+        "heroMaxHp": 254
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "novice",
+      "gear": "current",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 14.7,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 14.7,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 40,
+        "rarity": 4,
+        "heroAtk": 99,
+        "heroMaxHp": 254
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "novice",
+      "gear": "advanced",
+      "party": "solo",
+      "legacy": {
+        "wins": 3,
+        "losses": 2,
+        "timeouts": 0,
+        "medianWinningSeconds": 18.8,
+        "lastObservedHurtInLosses": {
+          "temperature:pyro": 2
+        },
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 3,
+        "losses": 2,
+        "timeouts": 0,
+        "medianWinningSeconds": 18.8,
+        "lastObservedHurtInLosses": {
+          "temperature:pyro": 2
+        },
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "novice",
+      "gear": "advanced",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 14.7,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 14.7,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "regular",
+      "gear": "early",
+      "party": "solo",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 17.1,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 3,
+        "heroAtk": 82,
+        "heroMaxHp": 318
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 24.3,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 33,
+        "rarity": 3,
+        "heroAtk": 58,
+        "heroMaxHp": 199
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "regular",
+      "gear": "early",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.7,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 3,
+        "heroAtk": 82,
+        "heroMaxHp": 318
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 14.4,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 33,
+        "rarity": 3,
+        "heroAtk": 58,
+        "heroMaxHp": 199
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "regular",
+      "gear": "current",
+      "party": "solo",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 15.2,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 16.4,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 40,
+        "rarity": 4,
+        "heroAtk": 99,
+        "heroMaxHp": 254
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "regular",
+      "gear": "current",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.1,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.4,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 40,
+        "rarity": 4,
+        "heroAtk": 99,
+        "heroMaxHp": 254
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "regular",
+      "gear": "advanced",
+      "party": "solo",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 15.2,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 15.2,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "regular",
+      "gear": "advanced",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.1,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.1,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "expert",
+      "gear": "early",
+      "party": "solo",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.7,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 3,
+        "heroAtk": 82,
+        "heroMaxHp": 318
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 14.8,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 33,
+        "rarity": 3,
+        "heroAtk": 58,
+        "heroMaxHp": 199
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "expert",
+      "gear": "early",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.0,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 3,
+        "heroAtk": 82,
+        "heroMaxHp": 318
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.6,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 33,
+        "rarity": 3,
+        "heroAtk": 58,
+        "heroMaxHp": 199
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "expert",
+      "gear": "current",
+      "party": "solo",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.0,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.3,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 40,
+        "rarity": 4,
+        "heroAtk": 99,
+        "heroMaxHp": 254
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "expert",
+      "gear": "current",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 11.6,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 11.8,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 40,
+        "rarity": 4,
+        "heroAtk": 99,
+        "heroMaxHp": 254
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "expert",
+      "gear": "advanced",
+      "party": "solo",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.0,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.0,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "skill": "expert",
+      "gear": "advanced",
+      "party": "amber",
+      "legacy": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 11.6,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      },
+      "field": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 11.6,
+        "lastObservedHurtInLosses": {},
+        "artifactLevel": 54,
+        "rarity": 4,
+        "heroAtk": 109,
+        "heroMaxHp": 374
+      }
+    }
+  ],
+  "pairColumns": [
+    "boss",
+    "skill",
+    "gear",
+    "party",
+    "seed",
+    "legacy",
+    "field"
+  ],
+  "endColumns": [
+    "outcome",
+    "elapsedTicks",
+    "heroHp",
+    "allyHp",
+    "bossHp"
+  ],
+  "pairs": [
+    [
+      "boss-29010101",
+      "novice",
+      "early",
+      "solo",
+      1103,
+      [
+        "loss",
+        6360,
+        318,
+        140,
+        600
+      ],
+      [
+        "loss",
+        3912,
+        173,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "early",
+      "solo",
+      1104,
+      [
+        "loss",
+        6360,
+        318,
+        140,
+        600
+      ],
+      [
+        "loss",
+        3912,
+        173,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "early",
+      "solo",
+      1105,
+      [
+        "loss",
+        6360,
+        318,
+        140,
+        600
+      ],
+      [
+        "loss",
+        3912,
+        173,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "early",
+      "solo",
+      1106,
+      [
+        "loss",
+        6360,
+        318,
+        140,
+        600
+      ],
+      [
+        "loss",
+        3912,
+        173,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "early",
+      "solo",
+      1107,
+      [
+        "loss",
+        6360,
+        318,
+        140,
+        600
+      ],
+      [
+        "loss",
+        3912,
+        173,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "early",
+      "amber",
+      1103,
+      [
+        "win",
+        756,
+        298,
+        310,
+        0
+      ],
+      [
+        "win",
+        876,
+        153,
+        154,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "early",
+      "amber",
+      1104,
+      [
+        "win",
+        756,
+        298,
+        310,
+        0
+      ],
+      [
+        "win",
+        882,
+        153,
+        154,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "early",
+      "amber",
+      1105,
+      [
+        "win",
+        756,
+        298,
+        310,
+        0
+      ],
+      [
+        "win",
+        882,
+        153,
+        154,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "early",
+      "amber",
+      1106,
+      [
+        "win",
+        726,
+        298,
+        310,
+        0
+      ],
+      [
+        "win",
+        834,
+        153,
+        154,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "early",
+      "amber",
+      1107,
+      [
+        "win",
+        726,
+        298,
+        310,
+        0
+      ],
+      [
+        "win",
+        834,
+        153,
+        154,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "current",
+      "solo",
+      1103,
+      [
+        "loss",
+        7512,
+        374,
+        140,
+        600
+      ],
+      [
+        "loss",
+        3912,
+        180,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "current",
+      "solo",
+      1104,
+      [
+        "loss",
+        7512,
+        374,
+        140,
+        600
+      ],
+      [
+        "loss",
+        3912,
+        180,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "current",
+      "solo",
+      1105,
+      [
+        "loss",
+        7512,
+        374,
+        140,
+        600
+      ],
+      [
+        "loss",
+        3912,
+        180,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "current",
+      "solo",
+      1106,
+      [
+        "loss",
+        7512,
+        374,
+        140,
+        600
+      ],
+      [
+        "loss",
+        3912,
+        180,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "current",
+      "solo",
+      1107,
+      [
+        "loss",
+        7512,
+        374,
+        140,
+        600
+      ],
+      [
+        "loss",
+        3912,
+        180,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "current",
+      "amber",
+      1103,
+      [
+        "win",
+        726,
+        354,
+        370,
+        0
+      ],
+      [
+        "win",
+        798,
+        160,
+        161,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "current",
+      "amber",
+      1104,
+      [
+        "win",
+        726,
+        354,
+        370,
+        0
+      ],
+      [
+        "win",
+        834,
+        160,
+        161,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "current",
+      "amber",
+      1105,
+      [
+        "win",
+        726,
+        354,
+        370,
+        0
+      ],
+      [
+        "win",
+        834,
+        160,
+        161,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "current",
+      "amber",
+      1106,
+      [
+        "win",
+        720,
+        354,
+        370,
+        0
+      ],
+      [
+        "win",
+        792,
+        160,
+        161,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "current",
+      "amber",
+      1107,
+      [
+        "win",
+        720,
+        354,
+        370,
+        0
+      ],
+      [
+        "win",
+        792,
+        160,
+        161,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "advanced",
+      "solo",
+      1103,
+      [
+        "loss",
+        7512,
+        374,
+        140,
+        600
+      ],
+      [
+        "loss",
+        4920,
+        216,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "advanced",
+      "solo",
+      1104,
+      [
+        "loss",
+        7512,
+        374,
+        140,
+        600
+      ],
+      [
+        "loss",
+        4920,
+        216,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "advanced",
+      "solo",
+      1105,
+      [
+        "loss",
+        7512,
+        374,
+        140,
+        600
+      ],
+      [
+        "loss",
+        4920,
+        216,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "advanced",
+      "solo",
+      1106,
+      [
+        "loss",
+        7512,
+        374,
+        140,
+        600
+      ],
+      [
+        "loss",
+        4920,
+        216,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "advanced",
+      "solo",
+      1107,
+      [
+        "loss",
+        7512,
+        374,
+        140,
+        600
+      ],
+      [
+        "loss",
+        4920,
+        216,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "advanced",
+      "amber",
+      1103,
+      [
+        "win",
+        726,
+        354,
+        370,
+        0
+      ],
+      [
+        "win",
+        756,
+        196,
+        199,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "advanced",
+      "amber",
+      1104,
+      [
+        "win",
+        726,
+        354,
+        370,
+        0
+      ],
+      [
+        "win",
+        756,
+        196,
+        199,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "advanced",
+      "amber",
+      1105,
+      [
+        "win",
+        726,
+        354,
+        370,
+        0
+      ],
+      [
+        "win",
+        756,
+        196,
+        199,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "advanced",
+      "amber",
+      1106,
+      [
+        "win",
+        720,
+        354,
+        370,
+        0
+      ],
+      [
+        "win",
+        726,
+        196,
+        199,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "novice",
+      "advanced",
+      "amber",
+      1107,
+      [
+        "win",
+        720,
+        354,
+        370,
+        0
+      ],
+      [
+        "win",
+        750,
+        196,
+        199,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "early",
+      "solo",
+      1103,
+      [
+        "win",
+        1884,
+        238,
+        0,
+        0
+      ],
+      [
+        "win",
+        1956,
+        93,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "early",
+      "solo",
+      1104,
+      [
+        "win",
+        2004,
+        238,
+        0,
+        0
+      ],
+      [
+        "win",
+        2100,
+        93,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "early",
+      "solo",
+      1105,
+      [
+        "win",
+        3036,
+        130,
+        0,
+        0
+      ],
+      [
+        "loss",
+        2832,
+        173,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "early",
+      "solo",
+      1106,
+      [
+        "loss",
+        4776,
+        318,
+        140,
+        600
+      ],
+      [
+        "loss",
+        2646,
+        173,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "early",
+      "solo",
+      1107,
+      [
+        "win",
+        3108,
+        140,
+        0,
+        0
+      ],
+      [
+        "loss",
+        2868,
+        173,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "early",
+      "amber",
+      1103,
+      [
+        "win",
+        744,
+        298,
+        266,
+        0
+      ],
+      [
+        "win",
+        834,
+        153,
+        110,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "early",
+      "amber",
+      1104,
+      [
+        "win",
+        756,
+        298,
+        266,
+        0
+      ],
+      [
+        "win",
+        882,
+        153,
+        110,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "early",
+      "amber",
+      1105,
+      [
+        "win",
+        738,
+        298,
+        266,
+        0
+      ],
+      [
+        "win",
+        864,
+        153,
+        110,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "early",
+      "amber",
+      1106,
+      [
+        "win",
+        708,
+        298,
+        266,
+        0
+      ],
+      [
+        "win",
+        816,
+        153,
+        110,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "early",
+      "amber",
+      1107,
+      [
+        "win",
+        756,
+        298,
+        266,
+        0
+      ],
+      [
+        "win",
+        840,
+        153,
+        110,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "current",
+      "solo",
+      1103,
+      [
+        "win",
+        1878,
+        294,
+        0,
+        0
+      ],
+      [
+        "win",
+        1920,
+        100,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "current",
+      "solo",
+      1104,
+      [
+        "win",
+        1992,
+        294,
+        0,
+        0
+      ],
+      [
+        "win",
+        2064,
+        100,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "current",
+      "solo",
+      1105,
+      [
+        "win",
+        3000,
+        186,
+        0,
+        0
+      ],
+      [
+        "loss",
+        2904,
+        180,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "current",
+      "solo",
+      1106,
+      [
+        "loss",
+        5136,
+        374,
+        140,
+        600
+      ],
+      [
+        "loss",
+        2742,
+        180,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "current",
+      "solo",
+      1107,
+      [
+        "win",
+        3084,
+        196,
+        0,
+        0
+      ],
+      [
+        "win",
+        3144,
+        2,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "current",
+      "amber",
+      1103,
+      [
+        "win",
+        720,
+        354,
+        326,
+        0
+      ],
+      [
+        "win",
+        792,
+        160,
+        117,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "current",
+      "amber",
+      1104,
+      [
+        "win",
+        726,
+        354,
+        326,
+        0
+      ],
+      [
+        "win",
+        834,
+        160,
+        117,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "current",
+      "amber",
+      1105,
+      [
+        "win",
+        708,
+        354,
+        326,
+        0
+      ],
+      [
+        "win",
+        816,
+        160,
+        117,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "current",
+      "amber",
+      1106,
+      [
+        "win",
+        702,
+        354,
+        326,
+        0
+      ],
+      [
+        "win",
+        774,
+        160,
+        117,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "current",
+      "amber",
+      1107,
+      [
+        "win",
+        732,
+        354,
+        326,
+        0
+      ],
+      [
+        "win",
+        798,
+        160,
+        117,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "advanced",
+      "solo",
+      1103,
+      [
+        "win",
+        1878,
+        294,
+        0,
+        0
+      ],
+      [
+        "win",
+        1914,
+        136,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "advanced",
+      "solo",
+      1104,
+      [
+        "win",
+        1992,
+        294,
+        0,
+        0
+      ],
+      [
+        "win",
+        2028,
+        136,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "advanced",
+      "solo",
+      1105,
+      [
+        "win",
+        3000,
+        186,
+        0,
+        0
+      ],
+      [
+        "win",
+        3036,
+        28,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "advanced",
+      "solo",
+      1106,
+      [
+        "loss",
+        5136,
+        374,
+        140,
+        600
+      ],
+      [
+        "loss",
+        2856,
+        216,
+        140,
+        600
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "advanced",
+      "solo",
+      1107,
+      [
+        "win",
+        3084,
+        196,
+        0,
+        0
+      ],
+      [
+        "win",
+        3108,
+        38,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "advanced",
+      "amber",
+      1103,
+      [
+        "win",
+        720,
+        354,
+        326,
+        0
+      ],
+      [
+        "win",
+        750,
+        196,
+        155,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "advanced",
+      "amber",
+      1104,
+      [
+        "win",
+        726,
+        354,
+        326,
+        0
+      ],
+      [
+        "win",
+        756,
+        196,
+        155,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "advanced",
+      "amber",
+      1105,
+      [
+        "win",
+        708,
+        354,
+        326,
+        0
+      ],
+      [
+        "win",
+        738,
+        196,
+        155,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "advanced",
+      "amber",
+      1106,
+      [
+        "win",
+        702,
+        354,
+        326,
+        0
+      ],
+      [
+        "win",
+        708,
+        196,
+        155,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "regular",
+      "advanced",
+      "amber",
+      1107,
+      [
+        "win",
+        732,
+        354,
+        326,
+        0
+      ],
+      [
+        "win",
+        756,
+        196,
+        155,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "early",
+      "solo",
+      1103,
+      [
+        "win",
+        732,
+        298,
+        0,
+        0
+      ],
+      [
+        "win",
+        792,
+        153,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "early",
+      "solo",
+      1104,
+      [
+        "win",
+        768,
+        298,
+        0,
+        0
+      ],
+      [
+        "win",
+        834,
+        153,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "early",
+      "solo",
+      1105,
+      [
+        "win",
+        714,
+        298,
+        0,
+        0
+      ],
+      [
+        "win",
+        786,
+        153,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "early",
+      "solo",
+      1106,
+      [
+        "win",
+        756,
+        298,
+        0,
+        0
+      ],
+      [
+        "win",
+        858,
+        153,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "early",
+      "solo",
+      1107,
+      [
+        "win",
+        756,
+        298,
+        0,
+        0
+      ],
+      [
+        "win",
+        828,
+        153,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "early",
+      "amber",
+      1103,
+      [
+        "win",
+        708,
+        298,
+        298,
+        0
+      ],
+      [
+        "win",
+        720,
+        153,
+        142,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "early",
+      "amber",
+      1104,
+      [
+        "win",
+        714,
+        298,
+        298,
+        0
+      ],
+      [
+        "win",
+        756,
+        153,
+        142,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "early",
+      "amber",
+      1105,
+      [
+        "win",
+        708,
+        298,
+        298,
+        0
+      ],
+      [
+        "win",
+        720,
+        153,
+        142,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "early",
+      "amber",
+      1106,
+      [
+        "win",
+        702,
+        298,
+        298,
+        0
+      ],
+      [
+        "win",
+        744,
+        153,
+        142,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "early",
+      "amber",
+      1107,
+      [
+        "win",
+        714,
+        298,
+        298,
+        0
+      ],
+      [
+        "win",
+        744,
+        153,
+        142,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "current",
+      "solo",
+      1103,
+      [
+        "win",
+        720,
+        354,
+        0,
+        0
+      ],
+      [
+        "win",
+        780,
+        160,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "current",
+      "solo",
+      1104,
+      [
+        "win",
+        756,
+        354,
+        0,
+        0
+      ],
+      [
+        "win",
+        816,
+        160,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "current",
+      "solo",
+      1105,
+      [
+        "win",
+        708,
+        354,
+        0,
+        0
+      ],
+      [
+        "win",
+        756,
+        160,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "current",
+      "solo",
+      1106,
+      [
+        "win",
+        696,
+        354,
+        0,
+        0
+      ],
+      [
+        "win",
+        828,
+        160,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "current",
+      "solo",
+      1107,
+      [
+        "win",
+        744,
+        354,
+        0,
+        0
+      ],
+      [
+        "win",
+        780,
+        160,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "current",
+      "amber",
+      1103,
+      [
+        "win",
+        708,
+        354,
+        358,
+        0
+      ],
+      [
+        "win",
+        720,
+        160,
+        149,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "current",
+      "amber",
+      1104,
+      [
+        "win",
+        708,
+        354,
+        358,
+        0
+      ],
+      [
+        "win",
+        726,
+        160,
+        149,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "current",
+      "amber",
+      1105,
+      [
+        "win",
+        702,
+        354,
+        358,
+        0
+      ],
+      [
+        "win",
+        714,
+        160,
+        149,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "current",
+      "amber",
+      1106,
+      [
+        "win",
+        696,
+        354,
+        358,
+        0
+      ],
+      [
+        "win",
+        714,
+        160,
+        149,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "current",
+      "amber",
+      1107,
+      [
+        "win",
+        708,
+        354,
+        358,
+        0
+      ],
+      [
+        "win",
+        720,
+        160,
+        149,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "advanced",
+      "solo",
+      1103,
+      [
+        "win",
+        720,
+        354,
+        0,
+        0
+      ],
+      [
+        "win",
+        750,
+        196,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "advanced",
+      "solo",
+      1104,
+      [
+        "win",
+        756,
+        354,
+        0,
+        0
+      ],
+      [
+        "win",
+        768,
+        196,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "advanced",
+      "solo",
+      1105,
+      [
+        "win",
+        708,
+        354,
+        0,
+        0
+      ],
+      [
+        "win",
+        720,
+        196,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "advanced",
+      "solo",
+      1106,
+      [
+        "win",
+        696,
+        354,
+        0,
+        0
+      ],
+      [
+        "win",
+        768,
+        196,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "advanced",
+      "solo",
+      1107,
+      [
+        "win",
+        744,
+        354,
+        0,
+        0
+      ],
+      [
+        "win",
+        762,
+        196,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "advanced",
+      "amber",
+      1103,
+      [
+        "win",
+        708,
+        354,
+        358,
+        0
+      ],
+      [
+        "win",
+        714,
+        196,
+        187,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "advanced",
+      "amber",
+      1104,
+      [
+        "win",
+        708,
+        354,
+        358,
+        0
+      ],
+      [
+        "win",
+        714,
+        196,
+        187,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "advanced",
+      "amber",
+      1105,
+      [
+        "win",
+        702,
+        354,
+        358,
+        0
+      ],
+      [
+        "win",
+        708,
+        196,
+        187,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "advanced",
+      "amber",
+      1106,
+      [
+        "win",
+        696,
+        354,
+        358,
+        0
+      ],
+      [
+        "win",
+        702,
+        196,
+        187,
+        0
+      ]
+    ],
+    [
+      "boss-29010101",
+      "expert",
+      "advanced",
+      "amber",
+      1107,
+      [
+        "win",
+        708,
+        354,
+        358,
+        0
+      ],
+      [
+        "win",
+        714,
+        196,
+        187,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "early",
+      "solo",
+      1103,
+      [
+        "win",
+        2166,
+        268,
+        0,
+        0
+      ],
+      [
+        "win",
+        2238,
+        143,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "early",
+      "solo",
+      1104,
+      [
+        "win",
+        2172,
+        268,
+        0,
+        0
+      ],
+      [
+        "win",
+        2280,
+        129,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "early",
+      "solo",
+      1105,
+      [
+        "win",
+        2172,
+        268,
+        0,
+        0
+      ],
+      [
+        "win",
+        2274,
+        129,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "early",
+      "solo",
+      1106,
+      [
+        "loss",
+        4806,
+        318,
+        140,
+        800
+      ],
+      [
+        "loss",
+        3348,
+        199,
+        140,
+        800
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "early",
+      "solo",
+      1107,
+      [
+        "loss",
+        4806,
+        318,
+        140,
+        800
+      ],
+      [
+        "loss",
+        3348,
+        199,
+        140,
+        800
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "early",
+      "amber",
+      1103,
+      [
+        "win",
+        882,
+        310,
+        334,
+        0
+      ],
+      [
+        "win",
+        978,
+        191,
+        206,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "early",
+      "amber",
+      1104,
+      [
+        "win",
+        954,
+        310,
+        334,
+        0
+      ],
+      [
+        "win",
+        996,
+        191,
+        206,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "early",
+      "amber",
+      1105,
+      [
+        "win",
+        948,
+        310,
+        334,
+        0
+      ],
+      [
+        "win",
+        990,
+        191,
+        206,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "early",
+      "amber",
+      1106,
+      [
+        "win",
+        948,
+        310,
+        334,
+        0
+      ],
+      [
+        "win",
+        1032,
+        177,
+        206,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "early",
+      "amber",
+      1107,
+      [
+        "win",
+        882,
+        310,
+        334,
+        0
+      ],
+      [
+        "win",
+        990,
+        177,
+        206,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "current",
+      "solo",
+      1103,
+      [
+        "win",
+        1122,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        1128,
+        246,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "current",
+      "solo",
+      1104,
+      [
+        "win",
+        1128,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        1158,
+        246,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "current",
+      "solo",
+      1105,
+      [
+        "win",
+        1128,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        1128,
+        246,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "current",
+      "solo",
+      1106,
+      [
+        "loss",
+        5436,
+        374,
+        140,
+        800
+      ],
+      [
+        "loss",
+        3876,
+        254,
+        140,
+        800
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "current",
+      "solo",
+      1107,
+      [
+        "loss",
+        5436,
+        374,
+        140,
+        800
+      ],
+      [
+        "loss",
+        3876,
+        254,
+        140,
+        800
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "current",
+      "amber",
+      1103,
+      [
+        "win",
+        858,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        882,
+        246,
+        265,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "current",
+      "amber",
+      1104,
+      [
+        "win",
+        882,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        882,
+        246,
+        265,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "current",
+      "amber",
+      1105,
+      [
+        "win",
+        882,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        882,
+        246,
+        265,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "current",
+      "amber",
+      1106,
+      [
+        "win",
+        846,
+        374,
+        402,
+        0
+      ],
+      [
+        "win",
+        882,
+        246,
+        265,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "current",
+      "amber",
+      1107,
+      [
+        "win",
+        882,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        882,
+        246,
+        265,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "advanced",
+      "solo",
+      1103,
+      [
+        "win",
+        1122,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        1122,
+        366,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "advanced",
+      "solo",
+      1104,
+      [
+        "win",
+        1128,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        1128,
+        366,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "advanced",
+      "solo",
+      1105,
+      [
+        "win",
+        1128,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        1128,
+        366,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "advanced",
+      "solo",
+      1106,
+      [
+        "loss",
+        5436,
+        374,
+        140,
+        800
+      ],
+      [
+        "loss",
+        5436,
+        374,
+        140,
+        800
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "advanced",
+      "solo",
+      1107,
+      [
+        "loss",
+        5436,
+        374,
+        140,
+        800
+      ],
+      [
+        "loss",
+        5436,
+        374,
+        140,
+        800
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "advanced",
+      "amber",
+      1103,
+      [
+        "win",
+        858,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        858,
+        366,
+        394,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "advanced",
+      "amber",
+      1104,
+      [
+        "win",
+        882,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        882,
+        366,
+        394,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "advanced",
+      "amber",
+      1105,
+      [
+        "win",
+        882,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        882,
+        366,
+        394,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "advanced",
+      "amber",
+      1106,
+      [
+        "win",
+        846,
+        374,
+        402,
+        0
+      ],
+      [
+        "win",
+        846,
+        374,
+        402,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "novice",
+      "advanced",
+      "amber",
+      1107,
+      [
+        "win",
+        882,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        882,
+        366,
+        394,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "early",
+      "solo",
+      1103,
+      [
+        "win",
+        1086,
+        282,
+        0,
+        0
+      ],
+      [
+        "win",
+        1746,
+        121,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "early",
+      "solo",
+      1104,
+      [
+        "win",
+        1026,
+        282,
+        0,
+        0
+      ],
+      [
+        "win",
+        1458,
+        135,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "early",
+      "solo",
+      1105,
+      [
+        "win",
+        1026,
+        282,
+        0,
+        0
+      ],
+      [
+        "win",
+        1500,
+        130,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "early",
+      "solo",
+      1106,
+      [
+        "win",
+        1230,
+        282,
+        0,
+        0
+      ],
+      [
+        "win",
+        1122,
+        163,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "early",
+      "solo",
+      1107,
+      [
+        "win",
+        906,
+        310,
+        0,
+        0
+      ],
+      [
+        "win",
+        1014,
+        177,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "early",
+      "amber",
+      1103,
+      [
+        "win",
+        822,
+        310,
+        334,
+        0
+      ],
+      [
+        "win",
+        936,
+        177,
+        206,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "early",
+      "amber",
+      1104,
+      [
+        "win",
+        834,
+        310,
+        334,
+        0
+      ],
+      [
+        "win",
+        870,
+        191,
+        206,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "early",
+      "amber",
+      1105,
+      [
+        "win",
+        822,
+        310,
+        334,
+        0
+      ],
+      [
+        "win",
+        840,
+        191,
+        206,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "early",
+      "amber",
+      1106,
+      [
+        "win",
+        864,
+        296,
+        334,
+        0
+      ],
+      [
+        "win",
+        864,
+        191,
+        206,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "early",
+      "amber",
+      1107,
+      [
+        "win",
+        798,
+        310,
+        334,
+        0
+      ],
+      [
+        "win",
+        828,
+        191,
+        206,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "current",
+      "solo",
+      1103,
+      [
+        "win",
+        978,
+        352,
+        0,
+        0
+      ],
+      [
+        "win",
+        1050,
+        218,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "current",
+      "solo",
+      1104,
+      [
+        "win",
+        912,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        942,
+        232,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "current",
+      "solo",
+      1105,
+      [
+        "win",
+        912,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        912,
+        246,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "current",
+      "solo",
+      1106,
+      [
+        "win",
+        1164,
+        338,
+        0,
+        0
+      ],
+      [
+        "win",
+        1170,
+        218,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "current",
+      "solo",
+      1107,
+      [
+        "win",
+        876,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        984,
+        232,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "current",
+      "amber",
+      1103,
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        804,
+        246,
+        265,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "current",
+      "amber",
+      1104,
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        804,
+        246,
+        265,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "current",
+      "amber",
+      1105,
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        798,
+        246,
+        265,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "current",
+      "amber",
+      1106,
+      [
+        "win",
+        816,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        810,
+        246,
+        265,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "current",
+      "amber",
+      1107,
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        786,
+        246,
+        265,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "advanced",
+      "solo",
+      1103,
+      [
+        "win",
+        978,
+        352,
+        0,
+        0
+      ],
+      [
+        "win",
+        978,
+        352,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "advanced",
+      "solo",
+      1104,
+      [
+        "win",
+        912,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        912,
+        366,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "advanced",
+      "solo",
+      1105,
+      [
+        "win",
+        912,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        912,
+        366,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "advanced",
+      "solo",
+      1106,
+      [
+        "win",
+        1164,
+        338,
+        0,
+        0
+      ],
+      [
+        "win",
+        1164,
+        338,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "advanced",
+      "solo",
+      1107,
+      [
+        "win",
+        876,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        876,
+        366,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "advanced",
+      "amber",
+      1103,
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "advanced",
+      "amber",
+      1104,
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "advanced",
+      "amber",
+      1105,
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "advanced",
+      "amber",
+      1106,
+      [
+        "win",
+        816,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        816,
+        366,
+        394,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "regular",
+      "advanced",
+      "amber",
+      1107,
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "early",
+      "solo",
+      1103,
+      [
+        "win",
+        822,
+        296,
+        0,
+        0
+      ],
+      [
+        "win",
+        894,
+        177,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "early",
+      "solo",
+      1104,
+      [
+        "win",
+        894,
+        296,
+        0,
+        0
+      ],
+      [
+        "win",
+        942,
+        163,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "early",
+      "solo",
+      1105,
+      [
+        "win",
+        828,
+        296,
+        0,
+        0
+      ],
+      [
+        "win",
+        888,
+        177,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "early",
+      "solo",
+      1106,
+      [
+        "win",
+        786,
+        310,
+        0,
+        0
+      ],
+      [
+        "win",
+        834,
+        177,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "early",
+      "solo",
+      1107,
+      [
+        "win",
+        792,
+        310,
+        0,
+        0
+      ],
+      [
+        "win",
+        882,
+        177,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "early",
+      "amber",
+      1103,
+      [
+        "win",
+        720,
+        310,
+        334,
+        0
+      ],
+      [
+        "win",
+        768,
+        191,
+        206,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "early",
+      "amber",
+      1104,
+      [
+        "win",
+        744,
+        310,
+        334,
+        0
+      ],
+      [
+        "win",
+        762,
+        191,
+        206,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "early",
+      "amber",
+      1105,
+      [
+        "win",
+        720,
+        310,
+        334,
+        0
+      ],
+      [
+        "win",
+        756,
+        191,
+        206,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "early",
+      "amber",
+      1106,
+      [
+        "win",
+        714,
+        310,
+        334,
+        0
+      ],
+      [
+        "win",
+        744,
+        191,
+        206,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "early",
+      "amber",
+      1107,
+      [
+        "win",
+        714,
+        310,
+        334,
+        0
+      ],
+      [
+        "win",
+        750,
+        191,
+        206,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "current",
+      "solo",
+      1103,
+      [
+        "win",
+        810,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        810,
+        246,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "current",
+      "solo",
+      1104,
+      [
+        "win",
+        798,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        798,
+        246,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "current",
+      "solo",
+      1105,
+      [
+        "win",
+        780,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        786,
+        246,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "current",
+      "solo",
+      1106,
+      [
+        "win",
+        756,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        756,
+        246,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "current",
+      "solo",
+      1107,
+      [
+        "win",
+        774,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        804,
+        246,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "current",
+      "amber",
+      1103,
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        708,
+        246,
+        265,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "current",
+      "amber",
+      1104,
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        708,
+        246,
+        265,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "current",
+      "amber",
+      1105,
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        708,
+        246,
+        265,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "current",
+      "amber",
+      1106,
+      [
+        "win",
+        702,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        702,
+        246,
+        265,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "current",
+      "amber",
+      1107,
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        696,
+        246,
+        265,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "advanced",
+      "solo",
+      1103,
+      [
+        "win",
+        810,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        810,
+        366,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "advanced",
+      "solo",
+      1104,
+      [
+        "win",
+        798,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        798,
+        366,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "advanced",
+      "solo",
+      1105,
+      [
+        "win",
+        780,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        780,
+        366,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "advanced",
+      "solo",
+      1106,
+      [
+        "win",
+        756,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        756,
+        366,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "advanced",
+      "solo",
+      1107,
+      [
+        "win",
+        774,
+        366,
+        0,
+        0
+      ],
+      [
+        "win",
+        774,
+        366,
+        0,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "advanced",
+      "amber",
+      1103,
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "advanced",
+      "amber",
+      1104,
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "advanced",
+      "amber",
+      1105,
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "advanced",
+      "amber",
+      1106,
+      [
+        "win",
+        702,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        702,
+        366,
+        394,
+        0
+      ]
+    ],
+    [
+      "boss-29050101",
+      "expert",
+      "advanced",
+      "amber",
+      1107,
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ]
+    ]
+  ],
+  "sourceSha256": [
+    [
+      "legacy-novice\\attempts.ndjson",
+      "66129c3e6901cd10d4250d97db4cad3c998257d4afbe43bbe76a7e9efc83ceb8"
+    ],
+    [
+      "legacy-regular\\attempts.ndjson",
+      "24e63923df41df9117e6fa06f38299c6e63e3ac7317a54860c5eeefb79e6ae8d"
+    ],
+    [
+      "legacy-expert\\attempts.ndjson",
+      "17bbde204826e4d9b1ca289aacc8bfe53e1ae76a7fe30989b843f234e5391a19"
+    ],
+    [
+      "field-novice\\attempts.ndjson",
+      "2c26cc49b19c1ba40d854d1e2c11483f9cc10f82341d48422fd4e27d20f9560d"
+    ],
+    [
+      "field-regular\\attempts.ndjson",
+      "6f4af815b0e2a4bde7efd26953daeb33529d533152595ddbe4772356e58a4b04"
+    ],
+    [
+      "field-expert\\attempts.ndjson",
+      "8e4d52bcd10431622d2e79011857f09c89ae1c6726467f790cd6ae8b005fba2e"
+    ]
+  ]
+}
