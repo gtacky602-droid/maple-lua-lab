@@ -615,9 +615,9 @@ return function(C)
     local age=c.t-o.start
     local x=o.drawX or o.x
     if o.kind=='wave' then
+     for _,sign in ipairs({-1,1}) do fill(objectBand(c,o,age,sign),color,.66) end
      for _,sign in ipairs({-1,1}) do
       local band=objectBand(c,o,age,sign)
-      fill(band,color,.66)
       stompTip(rect,sign>0 and band.hi or band.lo,band.y,sign,c.element)
      end
     elseif o.kind=='fissure' then
