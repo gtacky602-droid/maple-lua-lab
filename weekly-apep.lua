@@ -90,7 +90,9 @@ return function(C,D)
  function controller.interact(s,w,spec,key)
   if w.stage=='failed' and key=='encounter_interact' and not s.auto and player(s).hp>0 then
    phase(s,w,spec,'defense','WP06')
-  elseif w.stage=='defense' then D.interact(s,w,key) end
+   return true
+  elseif w.stage=='defense' then return D.interact(s,w,key) end
+  return false,'condition_unmet'
  end
  function controller.leaveCoop(s,w)
   if w.defense then w.defense.wallOrders[s]=nil end

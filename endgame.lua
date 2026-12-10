@@ -276,7 +276,10 @@ return function(C,abyss,weekly,matches,controllers)
    if key=='endgame_exit' and not s.paused then leave(s)
    elseif key=='encounter_interact' and not s.paused and run.match and run.status=='fighting' then
     local controller=controllers[run.match]
-    if controller.interact then controller.interact(s,run) end
+    C.encounterInput(s,run.match,run,false,key,function()
+     if not controller.interact then return false,'no_interaction' end
+     return controller.interact(s,run)
+    end)
    elseif (key=='endgame_next' or key=='story_nearby_portal') and not s.paused and run.kind=='abyss' and run.status=='between' then
     run.room=run.room+1;openRoom(s,run)
    elseif (key=='pause' and not run.shared) or ((run.status=='fighting' or run.status=='between')

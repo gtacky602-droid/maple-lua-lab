@@ -116,17 +116,18 @@ return function(C,G,M,render)
  function D.interact(s,run)
   local c=run.cast
   local a=s.actors[s.active]
-  if run.phase~='fog' or not c or c.lamp or s.auto or a.hp<=0 then return end
+  if run.phase~='fog' or not c or c.lamp or s.auto or a.hp<=0 then return false,'condition_unmet' end
   if c.t<84 or c.t>=132 then
    if run.shared then run.lampAttempt={cast=c.serial,tick=c.t}
    else c.tryAt=c.t end
    M.log(s,run,c,'lamp-early',a.id,0)
-   return
+   return false,'outside_window'
   end
   run.fog.ward=run.fog.ward-1
   c.lamp={at=c.t,owner=s.coopMember and s.coopMember.id or 1,stop=c.t+(run.fog.ward==0 and 192 or 102)}
   if run.shared then run.mechanicContribution=true end
   M.log(s,run,c,'lamp',a.id,run.fog.ward)
+  return true
  end
  local function nextAttack(s,run)
   local spec=run.spec
