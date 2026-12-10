@@ -61,7 +61,7 @@ def body_pixels(sheet, box, motes):
     return body, colors
 
 
-def sample_pose(sheet, bounds, motes):
+def sample_pose(sheet, bounds, motes, profiles=PROFILES, display_box=(0, 0, 159, 149)):
     body, colors = body_pixels(sheet, bounds, motes)
     left, top = min(x for x, _ in body), min(y for _, y in body)
     right, bottom = max(x for x, _ in body) + 1, max(y for _, y in body) + 1
@@ -69,7 +69,7 @@ def sample_pose(sheet, bounds, motes):
     feet = [x for x, y in body if y >= floor]
     anchor = ((min(feet) + max(feet) + 1) / 2 - left) / (right - left)
     poses = {}
-    for name, (width, height, limit) in PROFILES.items():
+    for name, (width, height, limit) in profiles.items():
         points = [
             (int(left + (x + 0.5) * (right - left) / width),
              int(top + (y + 0.5) * (bottom - top) / height))
@@ -94,7 +94,7 @@ def sample_pose(sheet, bounds, motes):
             "data": base64.b64encode(compact).decode("ascii"),
         }
         assert any(plane[-width:]) and max(plane) <= len(keys)
-    return {"anchorX": anchor, "box": [0, 0, 159, 149], "profile": poses, "sheetRegion": list(bounds)}
+    return {"anchorX": anchor, "box": list(display_box), "profile": poses, "sheetRegion": list(bounds)}
 
 
 def main():

@@ -1,0 +1,113 @@
+{
+  "standard": {
+    "stage": "MAPLE_R444",
+    "baseStage": "MAPLE_R443",
+    "sourceCommit": "af6df12a7d641795b7f7f3f667042e3d8e949acc",
+    "loadTier": "high",
+    "sha256": "b3bb12aa35595f8094420296f1e3c73356252a73f5a135e6661857d211fa181d",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleArt023",
+      "MapleInit004",
+      "MapleLogic001"
+    ],
+    "sheet": "千化け大灯籠 キャラクター設定資料.png",
+    "sheetSha256": "12a1873aab28a3843cbfb9709d94948eaee80d05ac071c47c069c843bada458f"
+  },
+  "fixture": {
+    "stage": "R444_LANTERN_ART",
+    "sourceCommit": "af6df12a7d641795b7f7f3f667042e3d8e949acc",
+    "loadTier": "high",
+    "sha256": "a395f30de394b324bb68e03893ea54a2df644c3f26f0caeab99f73b45a797856",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleView"
+    ],
+    "seededCheckpoint": "0c7abedd07771bb3d9f845bb6a8601b86c16b3270a89e1da5c32a3309ebd59a5"
+  },
+  "evidenceRoot": "outputs/maple-native-r444-lantern-sheet/evidence",
+  "packed": {
+    "file": "lantern-packed-poses.json",
+    "sha256": "0ba971e3e0263e79e1757bfa27e119d1593c9a47fa40214ecff5e987a9eb9ce2",
+    "poses": 6,
+    "qualityGrids": 3,
+    "groundY": 480,
+    "battleStateMatches": true,
+    "checkpointMatches": true
+  },
+  "regressions": {
+    "field": {
+      "file": "MAPLE_R444/field-regression/summary.json",
+      "sha256": "bec78433289cf22a7578cbb1df68f561399974660bd7c817682c58b09f0f4f0d",
+      "passed": 50
+    },
+    "weekly": {
+      "file": "MAPLE_R444/weekly-regression/summary.json",
+      "sha256": "1fbdf5eb31dba54d66503d9ad85acd0803832bab6d6f4cb4884e23d53b13f9b4",
+      "passed": 16
+    },
+    "ordinary": {
+      "file": "MAPLE_R444/ordinary-regression.json",
+      "sha256": "d1a75090d451420d851a8576696770f3b8324f3e8a444e6c57cf8d45eb7bfd24",
+      "passed": 175
+    }
+  },
+  "native": {
+    "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+    "frames": [
+      {
+        "file": "427-contest-real-revealed.png",
+        "sha256": "92d8da4a8953a50d272f4aecf5bbb6aaf8d18f30aa7c96a7150e8ff4eac1fce2",
+        "observation": "Earlier native R426 final lantern round before the art change"
+      },
+      {
+        "file": "962-r444-stage-grid.png",
+        "sha256": "ac67a74ef871c03d9f784696bfbb212c58088e57f87fc7c55052d3b3f2d45001",
+        "observation": "Exact private editor stage name"
+      },
+      {
+        "file": "965-r444-high-4000.png",
+        "sha256": "94a7b31d6f58517ec6826e111e193c0e66b609638e91e1a6beb3322d9f615538",
+        "observation": "High load 4000/4000"
+      },
+      {
+        "file": "971-r444-solo-preflight.png",
+        "sha256": "f226232a51c6aecbe1c20a010e24f72ba30110168cb8478c3633e4e753170b27",
+        "observation": "Solo test settings and player 1 before starting"
+      },
+      {
+        "file": "978-r444-lantern-shell-start.png",
+        "sha256": "f2387d01798e94864fe403b3d3a7ee2d05b1ef1f2d3b2b55b52463a82573e55a",
+        "observation": "Shell round: 1/5, boss 46/46, player 140/140."
+      },
+      {
+        "file": "979-r444-lantern-shell-close.png",
+        "sha256": "39aa8195647cb8ddcc0dd3030ddefc8d64faf39cc99b3f7d21b50f3446dbe70f",
+        "observation": "The three reflections are visible at 2/5. The right-hand reflection shows the inherited tail clue."
+      },
+      {
+        "file": "981-r444-false-reflection.png",
+        "sha256": "bc6d701c0845867eab7d73cb2ceafe073d6713dbe4d7bd4897f74d99b325c59e",
+        "observation": "The middle choice leaves the objective at 2/5 and produces the wrong-answer feedback, player 140/140."
+      },
+      {
+        "file": "1000-r444-final-transition-00.png",
+        "sha256": "735db83fa89c103cd651760b5de5f0fd2b316f5773fae0e3892565ac9310cc4a",
+        "observation": "The right choice advances to 3/5. Amber light from the cracks and the curled tail are visible, boss 28/28 and player 140/140."
+      },
+      {
+        "file": "1000-r444-final-transition-14.png",
+        "sha256": "ed3984ba93986818b32c7637abc69a26896b4e895f7e58edee4e19ba8eafbf32",
+        "observation": "The flame goes dim as the lantern settles at 4/5, player 140/140."
+      }
+    ],
+    "contactSheet": "1000-r444-final-contact.png",
+    "nativeComparison": {
+      "file": "lantern-native-comparison.png",
+      "sha256": "6c132f2852ab2cbb5ccbbc23b86fce3418618fa8fffbb57493f3e09245df6a18"
+    },
+    "packedOnly": [
+      "Closed-shell warning and both sway frames were individually verified on the packed runtime; the native screenshots specifically recorded the upright shell, puzzle, cracked final and settled phase."
+    ]
+  }
+}
