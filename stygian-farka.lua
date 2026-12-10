@@ -71,7 +71,7 @@ return function(C,G,M,view)
    c.child=M.begin(s,r,'FK03',c.serial)
    r.nextChain=c.variant=='A' and 'B' or 'A'
   else c.child=M.begin(s,r,key,c.serial) end
-  if key=='FK01' and r.slashPreview then
+  if r.slashPreview and key==r.slashPreview.key then
    local preview=r.slashPreview
    c.child.x,c.child.y,c.child.dir=preview.x,preview.y,preview.dir
    c.child.fixedFacing=true
@@ -102,7 +102,8 @@ return function(C,G,M,view)
   -- Reserve the existing rest approach and its facing before showing the five slashes.
   -- FK06 is a non-attacking stance. The other preceding moves have long recoveries.
   if r.pendingStage and canShift(r) then r.slashPreview=nil end
-  if not r.slashPreview and not canShift(r) and spec.orders[r.stage][r.index]=='FK01' then
+  local nextKey=spec.orders[r.stage][r.index]
+  if not r.slashPreview and not canShift(r) and (nextKey=='FK01' or nextKey=='FK04') then
    local rest=r.rules.rest
    local wait
    if r.phase=='enter' or r.phase=='phase' then
@@ -111,7 +112,7 @@ return function(C,G,M,view)
     wait=r.cast.card.total_ticks-r.cast.t+rest+1
    elseif r.phase=='ready' then rest=r.rest;wait=rest+1 end
    if wait and wait<=68 then
-    local preview=M.begin(s,r,'FK01',r.serial+1)
+    local preview=M.begin(s,r,nextKey,r.serial+1)
     local gap=(r.target or s.actors[s.active]).x-b.x
     local steps=math.min(rest,math.max(0,math.ceil((math.abs(gap)-106)/2.1)))
     preview.x=G.clamp(spec,b.x+preview.dir*steps*2.1,32)
@@ -129,8 +130,19 @@ return function(C,G,M,view)
   local c=r.cast
   if c then
    c.t=c.t+1
+   if c.second=='FK04' and c.t==spec.timing.chainAt-42 then
+    local previous=b.dir
+    c.crossPreview=M.begin(s,r,'FK04',c.serial)
+    c.crossPreview.chain=true
+    b.dir=previous
+   end
    if c.second and c.t==spec.timing.chainAt then
     c.child=M.begin(s,r,c.second,c.serial,spec.timing.chainAt)
+    if c.crossPreview then
+     c.child.dir,c.child.fixedFacing=c.crossPreview.dir,true
+     b.dir=c.child.dir
+     c.crossPreview=nil
+    end
    end
    c.child.t=c.t-c.child.offset
    M.tick(s,r,c.child)

@@ -52,6 +52,7 @@ return function(C,G)
    motion=r.spec.motion[key],lock=d.lock_ticks[1] or 18,
    damage=math.floor((r.spec.damage[key] or 0)*r.rules.damageScale+.5)}
   aim(s,r,c)
+  if key=='FK04' then c.fixedFacing=true end
   if c.offset>0 then log(s,r,c,'child',nil,nil,c.offset) end
   return c
  end
