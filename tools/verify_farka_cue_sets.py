@@ -17,3 +17,7 @@ for current,trial,compiled in zip(standard,p2,packed,strict=True):
         assert current[k]==trial[k]
 assert min(r["spare"] for r in standard if r["walk"] and r["delay"]==30 and r["reaction"]==24)==10
 print("50 stationary pre/post controls; 300 escapes each for standard, P2 and packed module; minimum 10 ticks.")
+if (folder/"r510.json").exists():
+    assert rows("parent-r509")==old
+    assert rows("r510")==standard
+    print("R509 and R510 full readback matches all 50 and 350 corresponding Web trials.")

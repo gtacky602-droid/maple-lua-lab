@@ -13,3 +13,15 @@
 [標準](standard.json)、[P2](p2.json)、[以前の標準版の対照](old.json)、[収録モジュールの仮適用](packed-smoke.json)。予告・入力・初撃・安全圏到達を各ケースのコマ単位で収録。Web VMの編成はLv42で、これらの試験は床上の移動と技単体を測る。通し戦や人の勝率、原神実機での描画は別途確認する。
 
 再現コマンドは `python tools/audit_farka_opening.py <出力JSON>`。P2は `--p2-root <実験ツリー> --proposal <Sol提案JSON>`、以前の対照は `--old-ref ae7a758c`。収録モジュールの確認は `--packed-module <MapleLogic013.lua>`。4種類の結果は `python tools/verify_farka_cue_sets.py evidence/farka-opening-cue` で比較できる。
+
+## R510収録版
+
+実際のGILを負荷要求レベル「高」で書き出して57本を読み戻した。変更はMapleLogic013の1本。R509の静止50件とR510の350件を収録Luaから走らせ、Webの同じ座標・入力の結果と照合した。[親R509](parent-r509.json)・[R510全350経路](r510.json)・[GILと各スクリプトのSHA-256](MAPLE_R510-build.json)。
+
+初稿の前景では半透明指定の塗りが不透明になり、旅人を隠した。採用したr2は予告の内側を空け、床側に明るい目盛りを付けている。下の画像は収録Luaから描き出した30・31・99・147コマ目。予告中は人物と足場が見え、初撃時には実際に当たる部分が点灯する。
+
+![五連撃の予告が出る前後と初撃](r510-foreground.png)
+
+収録版の検査は `python tools/audit_farka_opening.py <出力JSON> --gil <MAPLE_R510.gil> --image <比較画像.png>`。原神ソロでの見た目と入力遅延は未確認。
+
+収録Luaの回帰は[フィールド50](field.json)・[週ボス16](weekly.json)・[通常敵7地点175コマ](ordinary.json)が通過した。
