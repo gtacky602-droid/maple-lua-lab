@@ -1,0 +1,73 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-ongoing-beta-playtest",
+  "previous": "native-r454-continuous-inazuma-crossing.json",
+  "checkpoint": "稲妻メイン1",
+  "solo": true,
+  "report": {
+    "quest": "その灯籠、今、動きました？",
+    "reported": true,
+    "level": 42,
+    "expPercent": 58.89,
+    "nextQuestCount": "0/5"
+  },
+  "frames": [
+    {
+      "file": "r454-beta-ina-m1-accept.png",
+      "sha256": "3b523fbaffee51684c313f3ee96b71a67fb0cb9593bfc0da5f4cf607b8244a52",
+      "judgment": "r454-beta-ina-m1-accept-judgment.json",
+      "judgmentSha256": "de1bdc9176af6bd183bc895fbd26832d9280b28ae06abf3dd95d5a68a5dad6ec",
+      "observed": "離島で「その灯籠、今、動きました？」を受注、0/6。"
+    },
+    {
+      "file": "r454-beta-ina-m1-leaf-inspect.png",
+      "sha256": "788e57c37e26ddde8ca4e54bc69f9feb5434ac2f00a5763d0371a54a6ab1d1da",
+      "judgment": "r454-beta-ina-m1-leaf-inspect-judgment.json",
+      "judgmentSha256": "2c5cc2c316585a6c20d70b2b0b716c4f0d098f7710c5173117263def7bb47b38",
+      "observed": "依頼2/6。"
+    },
+    {
+      "file": "r454-beta-ina-m1-clearing.png",
+      "sha256": "0896e8de9bb93ac77c08506c1f859f9cba3b4eab6d1a388a8a85f334f0bb67bb",
+      "judgment": "r454-beta-ina-m1-clearing-judgment.json",
+      "judgmentSha256": "d2ec17bc112ebf7fa139e0da3312461c8f114086b1eb115647ba717529d18aa1",
+      "observed": "三つ灯籠の広場、4/6。"
+    },
+    {
+      "file": "r454-beta-ina-m1-middle-check.png",
+      "sha256": "62ad652d4564fdaaee6f1c4c9f2dc4cadafc0b9053e2e8c696ee50eb5e69d3d3",
+      "judgment": "r454-beta-ina-m1-middle-check-judgment.json",
+      "judgmentSha256": "1999aa4996fa06b905e401674d584316c6d87a42e9471e28dfda07f2854f6b13",
+      "observed": "依頼5/6。"
+    },
+    {
+      "file": "r454-beta-ina-m1-invitation.png",
+      "sha256": "f2c161e51f65b1e166047d84a0f43b9ab87d29dc889c945d60a081150491f9c8",
+      "judgment": "r454-beta-ina-m1-invitation-judgment.json",
+      "judgmentSha256": "2084a0cb937e6ef5f4f2362e192493f30e3fd3d09b20d4ae7b3775f8f312bf52",
+      "observed": "依頼6/6。Lv40・EXP23.17%。"
+    },
+    {
+      "file": "r454-beta-ina-m1-ret-port.png",
+      "sha256": "8ba28694fc805f93182758b01295965b2b80166c2ae8d612903b48dc5b9565fe",
+      "judgment": "r454-beta-ina-m1-ret-port-judgment.json",
+      "judgmentSha256": "4224e01f1312a17919b2f303d1825e59098458b264cdd086e099ef61de386ce7",
+      "observed": "離島の波止場に戻り6/6の依頼を確認。"
+    },
+    {
+      "file": "r454-beta-ina-m1-reported.png",
+      "sha256": "cb68d61cd1d8ffb0d023b3e24b0f9bfa8d2b0e4962e1ac8450527ccb221c32cf",
+      "judgment": "r454-beta-ina-m1-reported-judgment.json",
+      "judgmentSha256": "8a6b23900c31d7af7e0ce8b8a4c745a5e514eaeb81f0c898eea9b89927bb3c02",
+      "observed": "依頼達成。Lv42・EXP58.89%、HP140/140。"
+    },
+    {
+      "file": "r454-beta-ina-m2-accept.png",
+      "sha256": "7a745f72f567bd4a661b690cba03209b185aeb92370c022acac4fce4bf038b8a",
+      "judgment": "r454-beta-ina-m2-accept-judgment.json",
+      "judgmentSha256": "088e344ac338af05c2e9e7ad905c78a480db1e5f2a81c14a9bdebda6f4f4b409",
+      "observed": "次のメイン依頼を受注。0/5、Lv42・EXP58.89%、HP140/140。"
+    }
+  ]
+}
