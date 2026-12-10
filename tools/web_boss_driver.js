@@ -1,10 +1,15 @@
-async ({bossId,kind,node,entity,skill,gear,party,seed,sid,maxTicks,readMechanics=false,compactFrames=false}) => {
+async ({bossId,kind,node,entity,skill,gear,party,seed,sid,maxTicks,readMechanics=false,compactFrames=false,eventTrace=false}) => {
   // Decisions use the same observations that the browser receives. No writes to Lua during a fight.
   let revision = "", seq = 0, elapsedTicks = 0, lastHurt = null, previous = null;
   let move = "unidentified", phase = "", outcome = null, roll = seed, targetX = null;
   let actions = [], input = {}, snapshot = null, lastBossHp = null, start = null, initialReturns = null;
   const moves = {}, casts = {}, phases = [], outgoing = {}, outgoingHits = {}, hurtEvents = [], mechanicInputs = [];
   let lastObjective = null;
+  const parityFrames=[], damageEvents=[], terminalEvents=[];
+  async function sha256(value){
+    const hash=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(JSON.stringify(value)));
+    return [...new Uint8Array(hash)].map(byte=>byte.toString(16).padStart(2,"0")).join("");
+  }
   const reactions = {novice:36, regular:18, expert:6};
   const dodgeChance = {novice:0.18, regular:0.6, expert:0.92};
   const random = () => {roll = (roll * 48271) % 2147483647; return roll / 2147483647};
@@ -109,7 +114,8 @@ async ({bossId,kind,node,entity,skill,gear,party,seed,sid,maxTicks,readMechanics
       seq=Math.max(0,...Object.values(f.events??[]).map(e=>e.seq));
       snapshot = {node, level:f.progression.level,heroHp:a.hp,allyHp:ally.hp,bossHp:v.hp??f.boss?.hp,keys:Object.keys(v),bossKeys:Object.keys(f.boss??{})};
     }
-    const current = v.child || v.card || v.move || v.attack?.id || v.gate?.card || "unidentified";
+    const current = v.child || v.card || v.move || v.attack?.id || v.gate?.card || v.knave?.card ||
+      v.primal?.card || v.falseMoon?.card || v.heretic?.card || "unidentified";
     const nextPhase = String(v.phase??"");
     if (phase!==nextPhase||move!==current){
       phases.push([elapsedTicks,current,nextPhase]);
@@ -117,12 +123,19 @@ async ({bossId,kind,node,entity,skill,gear,party,seed,sid,maxTicks,readMechanics
     // Six-tick sampling cannot distinguish source cards that switch inside this interval.
     const attribution = previous && previous.move!==current ? "transition-unattributed" : current;
     const m=metric(attribution); m.ticks+=steps;
-    for (const e of Object.values(f.events??[])){
+    const events=Object.values(f.events??{}).filter(e=>e.seq>seq);
+    if(eventTrace) parityFrames.push([elapsedTicks,a.hp,ally.hp,v.hp??f.boss?.hp??null,current,nextPhase,
+      v.childTick??v.tick??v.moveTick??null,a.x,ally.x]);
+    for (const e of events){
       if(e.seq<=seq) continue;
       seq=e.seq;
+      if(eventTrace && /authority_lethal|verdict-safe|:failed|:wipe|:down|^return$/.test(e.kind)) terminalEvents.push(e);
       if(e.kind==="hurt"){
         m.hurtCount++;m.hurtDamage+=e.value;
         lastHurt={actor:e.actor,source:e.target,amount:e.value,t:e.t,observedMove:attribution};
+        const linked=events.filter(q=>q.t===e.t && q.actor===e.actor && q.target===e.target && q.value===e.value
+          && /:(hit|impact|damage)$/.test(q.kind) && /(?:^|:)[A-Z]{2}[0-9]{2}(?=:|$)/.test(q.kind));
+        if(linked.length===1) lastHurt.confirmedEncounterEvent=linked[0].kind;
         hurtEvents.push(lastHurt);
       }else if(e.kind.startsWith("cast:")){
         const key=e.actor+"/"+e.kind.slice(5);
@@ -133,6 +146,8 @@ async ({bossId,kind,node,entity,skill,gear,party,seed,sid,maxTicks,readMechanics
         const bucket=e.actor+"/"+(e.skill??"unattributed")+"/"+e.target;
         outgoing[bucket]=(outgoing[bucket]??0)+e.value;
         outgoingHits[bucket]=(outgoingHits[bucket]??0)+1;
+        if(eventTrace) damageEvents.push({seq:e.seq,at:e.t,actor:e.actor,skill:e.skill??null,target:e.target,
+          amount:e.value,element:e.element,critical:e.critical,observedBossMove:attribution});
       }
     }
     phase=nextPhase;move=current;
@@ -145,7 +160,9 @@ async ({bossId,kind,node,entity,skill,gear,party,seed,sid,maxTicks,readMechanics
     else if(elapsedTicks>=maxTicks) outcome="timeout";
     if(outcome){
       return {bossId,kind,skill,gear,party,seed,elapsedTicks,outcome,deathCause:outcome==="loss"?(v.lastDown?{reason:"encounter-down",details:v.lastDown,observedMove:current}:v.apep?.failed?{reason:"apep-heart-defense-failed"}:a.hp<=0 && lastHurt?.actor===1 && f.t-lastHurt.t<0.12?lastHurt:{reason:"encounter-failed",lastObservedHurt:lastHurt}):null,
-        simulatedSeconds:f.t-start,actorHp:[a.hp,ally.hp],bossHp:lastBossHp,opening:snapshot,moves,phases,casts,outgoing,outgoingHits,hurtEvents,mechanicInputs};
+        simulatedSeconds:f.t-start,actorHp:[a.hp,ally.hp],bossHp:lastBossHp,opening:snapshot,moves,phases,casts,outgoing,outgoingHits,hurtEvents,mechanicInputs,
+        ...(eventTrace ? {comparedFrames:parityFrames.length,hpMoveTraceSha256:await sha256(parityFrames),
+          damageEvents,terminalEvents}: {})};
     }
     previous={move:current,x:f.boss?.x??v.x};
     if(elapsedTicks%reactions[skill]===0) plan(f,v,a); else actions=[];

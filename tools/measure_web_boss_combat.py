@@ -10,14 +10,17 @@ import subprocess
 import sys
 import threading
 
-ROOT = Path(__file__).resolve().parents[1]
+HARNESS_ROOT = Path(__file__).resolve().parents[1]
+runtime_options = argparse.ArgumentParser(add_help=False)
+runtime_options.add_argument("--game-root",type=Path,default=HARNESS_ROOT)
+ROOT = runtime_options.parse_known_args()[0].game_root.resolve()
 sys.path.insert(0, str(ROOT))
 from experience import LEVELS
 from runtime import native
 from server import Handler, LabServer, LOCK, SESSIONS
 from playwright.sync_api import sync_playwright
 
-OUT = ROOT / "evidence/web-boss-combat"
+OUT = HARNESS_ROOT / "evidence/web-boss-combat"
 SKILLS = ("novice", "regular", "expert")
 GEAR = ("early", "current", "advanced")
 PARTIES = ("solo", "amber")
@@ -117,6 +120,8 @@ def dump(path, data):
 
 def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument("--game-root",type=Path,default=ROOT)
+    parser.add_argument("--event-trace",action="store_true")
     parser.add_argument("--boss", action="append")
     parser.add_argument("--skill", choices=SKILLS, action="append")
     parser.add_argument("--gear", choices=GEAR, action="append")
@@ -138,7 +143,7 @@ def main():
     cases = roster()
     dump(args.output / "scope.json", [dict(case, skill=skill, gear=gear, party=party)
          for case, skill, gear, party in itertools.product(cases, SKILLS, GEAR, PARTIES)])
-    script = (ROOT / "tools/web_boss_driver.js").read_text(encoding="utf-8")
+    script = (HARNESS_ROOT / "tools/web_boss_driver.js").read_text(encoding="utf-8")
     fingerprint = hashlib.sha256((Path(__file__).read_bytes() + script.encode("utf-8") + bytes([args.read_mechanics,args.arm_companion]))).hexdigest()
     with LabServer(("127.0.0.1", args.port), Quiet, daily_path=":memory:", ranking_path=":memory:") as server, sync_playwright() as pw:
         threading.Thread(target=server.serve_forever, daemon=True).start()
@@ -193,7 +198,7 @@ def main():
                 sid = page.evaluate("async () => (await (await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session")
                 try:
                     settings = setup(sid, case, gear, party, seed, args.arm_companion)
-                    row = page.evaluate(script, dict(**case, compactFrames=args.compact_frames, skill=skill, gear=gear, party=party, readMechanics=args.read_mechanics, seed=seed, sid=sid, maxTicks=args.seconds*60))
+                    row = page.evaluate(script, dict(**case, eventTrace=args.event_trace, compactFrames=args.compact_frames, skill=skill, gear=gear, party=party, readMechanics=args.read_mechanics, seed=seed, sid=sid, maxTicks=args.seconds*60))
                     row.update(seedScheme=args.seed_scheme,encoding="projection-v1" if args.compact_frames else "full-response",policy="mechanic-aware" if args.read_mechanics else "baseline",harnessHash=fingerprint,build=BUILD, mode=case["mode"],setup=settings, maxTicks=args.seconds*60, channel="headless-chrome-fetch-api-frame")
                     with attempts.open("a",encoding="utf-8") as f:
                         f.write(json.dumps(row, ensure_ascii=False)+"\n")
