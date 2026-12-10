@@ -15,12 +15,13 @@ SPECIAL={
 'primal_fire':{'WG15':'catastrophe','WG05':'wave','WG14':'wave'},
 'rerir':{'RR09':'collapse','RR13':'collapse'}}
 MEASURED={
+'knave':'WK01 WK02 WK05 WK06 WK10 WK14 WK15 WK18',
 'dvalin':'WD01 WD05 WD06','andrius':'WA10','surveyor':'TS01 TS02 TS07','childe':'WC05 WC10',
 'azhdaha':'WZ02 WZ04 WZ04.infused WZ05 WZ05.cryo WZ05.electro WZ09',
 'signora':'WS06 WS07 WS14',
 'raiden':'WR14 WR15','apep':'WP12 WP16 WP17','shouki':'WN15 WN16','narwhal':'WV05 WV07 WV11',
 'primal_fire':'WG14 WG15','game_before_gate':'WT16 WT17','false_moon':'WM02 WM03 WM04 WM05 WM06 WM07 WM08 WM09 WM10 WM12','heretic':'WH13 WH15 WH16 WH17 WH18',
-'capitano':'CP01 CP02 CP03 CP04 CP05 CP06 CP07 CP08 CP09','ronova':'RN04 RN05 RN06 RN07 RN08 RN11 RN12','xbalanque':'XB05 XB06 XB07 XB07-A XB07-B XB07-C XB08','farka':'FK07','rerir':'RR09 RR13',
+'capitano':'CP01 CP02 CP03 CP04 CP05 CP06 CP07 CP08 CP09','ronova':'RN04 RN05 RN06 RN07 RN08 RN11 RN12','xbalanque':'XB01 XB02 XB03 XB04 XB05 XB06 XB07 XB07-A XB07-B XB07-C XB08','farka':'FK07','rerir':'RR09 RR13',
 'wanderer':'WD06','beidou':'baited quiet'}
 PROTECTED={'ronova':{'RN05','RN06','RN08'}}
 ESCAPE={'RN05':'確定した線の外へ移動','RN06':'魂の捜索','RN08':'魂の捜索と門の通過'}
