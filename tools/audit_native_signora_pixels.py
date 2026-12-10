@@ -20,6 +20,18 @@ def instrument(source):
     insert("f.draws[#f.draws+1]={kind='rect',x=x-s.camera,y=y,w=al,h=X,color=S",
         "if role then table.insert(role,{x,y,al,X}) end\nf.draws[#f.draws+1]={kind='rect',x=x-s.camera,y=y,w=al,h=X,color=S")
     insert('do local b=by.shape','do local b=by.shape\nrole=by.active and f._damage or f._warning')
+    if "J(b.hi-2,b.y-b.h,2,b.h,color)" in section:
+        # Check the rectangle actually drawn on each edge, then rasterize its enclosed area.
+        # The player can see through the middle of the native stroke-only warning.
+        insert("J(b.hi-2,b.y-b.h,2,b.h,color)", """J(b.hi-2,b.y-b.h,2,b.h,color)
+local top,bottom,left,right=table.unpack(role,#role-3,#role)
+assert(top[1]==left[1] and bottom[1]==left[1] and top[3]==bottom[3])
+assert(top[2]==left[2] and top[2]==right[2] and left[4]==right[4])
+assert(right[1]+right[3]==left[1]+top[3] and bottom[2]+bottom[4]==top[2]+left[4])
+assert(top[4]==2 and bottom[4]==2 and left[3]==2 and right[3]==2)
+role[#role+1]={left[1],top[2],top[3],left[4]}""")
+        # The separate particle/route layer conveys direction and is not a contact area.
+        insert("if c.id=='WS07' then for _,warn in ipairs(ao(c,true))", "role=nil\nif c.id=='WS07' then for _,warn in ipairs(ao(c,true))")
     insert("if c.id=='WS04'and c.t>=117","role=nil\nif c.id=='WS04'and c.t>=117")
     insert('local x,y=p.drawX or p.x,p.drawY or p.y','local x,y=p.drawX or p.x,p.drawY or p.y\nrole=f._damage')
     insert("if c.id=='WS14'and e.underground then","role=nil\nif c.id=='WS14'and e.underground then\nrole=c.twister and f._damage")
