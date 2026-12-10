@@ -1,11 +1,17 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 165,
-  "remainingMoves": 132,
+  "measuredMoves": 167,
+  "remainingMoves": 130,
   "groups": [
     {
       "source": "results.json",
       "cases": 212
+    },
+    {
+      "boss": "weekly/signora",
+      "source": "signora-cocoon/results.json",
+      "packed": "signora-cocoon/stage.json",
+      "cases": 4
     },
     {
       "boss": "stygian/rerir",
@@ -160,8 +166,10 @@
         "WS03",
         "WS04",
         "WS05",
+        "WS05.pyro",
         "WS06",
         "WS07",
+        "WS09",
         "WS10",
         "WS10.long",
         "WS11",
@@ -170,10 +178,7 @@
         "WS13.giant",
         "WS14"
       ],
-      "remaining": [
-        "WS05.pyro",
-        "WS09"
-      ]
+      "remaining": []
     },
     "weekly/raiden": {
       "measured": [

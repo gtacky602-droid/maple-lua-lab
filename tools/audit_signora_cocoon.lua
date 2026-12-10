@@ -38,7 +38,7 @@ return function(C, controller)
   end
   return {warning=mark,active=active,teleport=teleport,move=f.weeklyBoss.move,phase=f.weeklyBoss.signoraStage}
  end
- local function frames(key,side)
+ local function frames(key,side,visit)
   local s,w,spec,a=arena(side)
   if key=='WS05.pyro' then
    w.stage,w.primary.hp='pyro',spec.pyroHp
@@ -66,6 +66,7 @@ return function(C, controller)
    local row=picture(s,w,spec)
    row.tick=t;row.hp=a.hp;row.bossInvulnerable=w.primary.invulnerable
    rows[#rows+1]=row
+   if visit then visit(t,s) end
   end
   return rows,initial
  end
@@ -97,5 +98,22 @@ return function(C, controller)
   end
   return {side=side,offset=offset,reaction=reaction,delay=delay,hits=hits,finishX=a.x}
  end
- return frames,contact,route
+ local function changingSide(side)
+  local s,w,spec,a=arena(side)
+  openSeal(s,w,a)
+  local observations={}
+  for t=1,666 do
+   local cycle=t%360
+   -- Cross the middle once before the lock and once immediately afterwards.
+   local flip=cycle>=234 and cycle<=240
+   a.x=480+110*(flip and -side or side)
+   advance(s,w,spec)
+   if cycle>=226 and cycle<=307 then
+    local f=picture(s,w,spec)
+    observations[#observations+1]={t,f.warning,f.active}
+   end
+  end
+  return observations
+ end
+ return frames,contact,route,changingSide
 end

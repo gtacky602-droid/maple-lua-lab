@@ -75,12 +75,22 @@ def overlay(path, hit, warning, active):
 
 def measure(lua, core, controller, output):
     fns=lua.execute((ROOT/'tools/audit_signora_cocoon.lua').read_bytes())
-    frames,contact,route=fns(core,controller)
+    frames,contact,route,changing_side=fns(core,controller)
     output.mkdir(parents=True,exist_ok=True)
     result={'cases':{},'routes':[],'contacts':{},'source':'Controller draw commands and actual actor HP at 60 Hz'}
     for side,label in [(-1,'L'),(1,'R')]:
         shape,ticks,edges=check_controls(contact,side)
         result['contacts'][label]={'shape':shape,'active':intervals(ticks),'edgeHpLoss':edges}
+        moving=[]
+        for t,warning,active in native(changing_side(side)):
+            rects=warning or active
+            center=None
+            if rects:
+                center=(min(r[0] for r in rects)+max(r[0]+r[2] for r in rects))/2
+                half=side if (t%360)<234 else -side
+                assert center==(383 if half<0 else 577), (side,t,center)
+            moving.append([t,center,'active' if active else 'warning' if warning else None])
+        result['contacts'][label]['trackingAndSecondPulse']=moving
         for key in ['WS05.pyro','WS09','WS08']:
             rows,origin_hp=frames(key,side)
             data=fields(rows)
