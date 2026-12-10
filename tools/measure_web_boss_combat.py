@@ -1,5 +1,6 @@
 """Measure actual loopback Web frames. Run from the lab root; see the evidence README."""
 import argparse
+from collections import deque
 import hashlib
 from functools import cache
 import itertools
@@ -16,7 +17,7 @@ runtime_options.add_argument("--game-root",type=Path,default=HARNESS_ROOT)
 ROOT = runtime_options.parse_known_args()[0].game_root.resolve()
 sys.path.insert(0, str(ROOT))
 from experience import LEVELS
-from runtime import native
+from runtime import native, runtime
 from server import Handler, LabServer, LOCK, SESSIONS
 from playwright.sync_api import sync_playwright
 
@@ -45,29 +46,87 @@ def roster():
 
 
 @cache
-def reachable_artifact(level, gear):
-    # A zero-delta roll is available for every ordinary field drop.
-    candidates=[]
-    for node, group in content("enemy-spawns.json")["nodes"].items():
+def gear_route_planner():
+    lua, core = runtime()
+    nodes = {node["id"]: node for node in content("story-graph.json")["nodes"]}
+    arenas = {case["node"] for case in roster()}
+    return lua, core, nodes, arenas
+
+
+@cache
+def open_field_paths(level):
+    lua, core, nodes, arenas = gear_route_planner()
+    state = core.new(12)
+    core.action(state, "story_start")
+    core.grantExp(state, LEVELS[level - 1]["maple_reference_total_exp_to_reach"], "quest")
+    start = state.story.node
+    paths = {start: ()}
+    queue = deque([start])
+    while queue:
+        node_id = queue.popleft()
+        for edge in nodes[node_id].get("exits", []):
+            target = edge["to"]
+            if target in paths or target in arenas or nodes[target].get("hiddenGroup"):
+                continue
+            if core.atlasGateRestriction(state, node_id, lua.table_from(edge, recursive=True), level, True):
+                continue
+            paths[target] = paths[node_id] + (target,)
+            queue.append(target)
+    return paths
+
+
+@cache
+def ordinary_gear_sources(legacy):
+    nodes = {node["id"]: node for node in content("story-graph.json")["nodes"]}
+    candidates = []
+    for node_id, group in content("enemy-spawns.json")["nodes"].items():
+        node = nodes[node_id]
         for enemy in group:
-            source=enemy.get("level")
-            if source and enemy.get("expRole")=="normal":
-                candidates.append((source,node,enemy["id"]))
+            level = enemy.get("level")
+            role = enemy.get("expRole")
+            if legacy:
+                if level and role == "normal":
+                    candidates.append((level, node_id, enemy["id"], 0))
+                continue
+            if node.get("hiddenGroup") or node.get("questField") or node.get("clearedBy") or node.get("barrier"):
+                continue
+            if enemy.get("dailyElite") or enemy.get("questPhase") or enemy.get("cargo"):
+                continue
+            design = enemy.get("designSpawn", "")
+            imported = design.startswith("PLAN8-") and design.endswith("-ordinary")
+            unnamed_field_mob = node.get("huntKind") == "field" and not enemy.get("name")
+            if role == "normal" or (not role and (imported or unnamed_field_mob)):
+                candidates.append((level or node["level"], node_id, enemy["id"], node["level"]))
+    return candidates
+
+
+@cache
+def reachable_artifact(level, gear, legacy=False):
+    # Level and rarity here represent one possible zero-delta drop.
+    candidates = ordinary_gear_sources(legacy)
     desired=max(1,level+{"early":-30,"current":-20,"advanced":-10}[gear])
-    source,node,enemy=min(candidates,key=lambda rec:(abs(rec[0]-desired),rec))
+    if legacy:
+        source,node,enemy,_=min(candidates,key=lambda rec:(abs(rec[0]-desired),rec))
+    else:
+        paths = open_field_paths(level)
+        candidates = [row for row in candidates if max(row[0], row[3]) <= level and row[1] in paths]
+        source,node,enemy,_=min(candidates,key=lambda rec:(abs(rec[0]-desired),len(paths[rec[1]]),rec))
     ranks=(3,4) if source<40 else (3,4,5) if source<160 else (4,5)
     rank=ranks[0] if gear=="early" else ranks[-1] if gear=="advanced" else ranks[len(ranks)//2]
-    return min(220,source+20),rank,dict(node=node,enemyId=enemy,sourceLevel=source,dropDelta=0)
+    receipt = dict(node=node,enemyId=enemy,sourceLevel=source,dropDelta=0)
+    if not legacy:
+        receipt["gateRoute"] = list(paths[node])
+    return min(220,source+20),rank,receipt
 
 
-def setup(sid, case, gear, party, seed, arm_companion=False):
+def setup(sid, case, gear, party, seed, arm_companion=False, legacy_gear=False):
     with LOCK:
         env = SESSIONS[sid]
         s, core, lua = env["state"], env["core"], env["lua"]
         core.action(s, "story_start")
         level = case["level"]
         core.grantExp(s, LEVELS[level - 1]["maple_reference_total_exp_to_reach"], "quest")
-        item_level,rank,source=reachable_artifact(level,gear)
+        item_level,rank,source=reachable_artifact(level,gear,legacy_gear)
         owners=(1,2) if arm_companion and party=="amber" else (1,)
         for owner in owners:
             s.active=owner
@@ -133,6 +192,8 @@ def main():
     parser.add_argument("--kind",choices=("weekly","stygian"))
     parser.add_argument("--port", type=int, default=8967)
     parser.add_argument("--arm-companion",action="store_true")
+    parser.add_argument("--legacy-gear-sources",action="store_true",
+                        help="Reproduce the original explicit-role-only equipment pool for paired controls.")
     parser.add_argument("--compact-frames",action="store_true")
     parser.add_argument("--read-mechanics",action="store_true")
     parser.add_argument("--collect-moths",action="store_true",help="Use the crimson moth route during the Signora cocoon benchmark.")
@@ -159,7 +220,9 @@ def main():
     dump(args.output / "scope.json", [dict(case, skill=skill, gear=gear, party=party)
          for case, skill, gear, party in itertools.product(cases, SKILLS, GEAR, PARTIES)])
     script = (HARNESS_ROOT / "tools/web_boss_driver.js").read_text(encoding="utf-8")
-    fingerprint = hashlib.sha256((Path(__file__).read_bytes() + script.encode("utf-8") + bytes([args.read_mechanics,args.arm_companion,args.collect_moths])+json.dumps([args.xbalanque_mode,timing]).encode())).hexdigest()
+    flags = bytes([args.read_mechanics, args.arm_companion, args.collect_moths, args.legacy_gear_sources])
+    timing_options = json.dumps([args.xbalanque_mode, timing]).encode()
+    fingerprint = hashlib.sha256(Path(__file__).read_bytes() + script.encode("utf-8") + flags + timing_options).hexdigest()
     with LabServer(("127.0.0.1", args.port), Quiet, daily_path=":memory:", ranking_path=":memory:") as server, sync_playwright() as pw:
         threading.Thread(target=server.serve_forever, daemon=True).start()
         browser = pw.chromium.launch(channel="chrome", headless=True, args=["--disable-gpu"])
@@ -179,7 +242,7 @@ def main():
                     live_page.goto(f"http://127.0.0.1:{server.server_port}/")
                     live_page.wait_for_function("window.lab?.frame", timeout=60000)
                     live=live_page.evaluate("window.lab.frame.session")
-                    setup(live,first,"current","solo",args.seed)
+                    setup(live,first,"current","solo",args.seed,args.arm_companion,args.legacy_gear_sources)
                     live_page.wait_for_function("node=>window.lab.frame.story?.node===node",arg=first["node"])
                     live_page.keyboard.down("d")
                     live_page.wait_for_timeout(180)
@@ -212,9 +275,10 @@ def main():
                     continue
                 sid = page.evaluate("async () => (await (await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session")
                 try:
-                    settings = setup(sid, case, gear, party, seed, args.arm_companion)
+                    settings = setup(sid, case, gear, party, seed, args.arm_companion,args.legacy_gear_sources)
                     row = page.evaluate(script, dict(**case, timingProfile=timing, collectMoths=args.collect_moths, eventTrace=args.event_trace, compactFrames=args.compact_frames, skill=skill, gear=gear, party=party, readMechanics=args.read_mechanics, seed=seed, sid=sid, maxTicks=args.seconds*60))
-                    row.update(collectMoths=args.collect_moths, seedScheme=args.seed_scheme,encoding="projection-v1" if args.compact_frames else "full-response",policy="mechanic-aware" if args.read_mechanics else "baseline",harnessHash=fingerprint,build=BUILD, mode=case["mode"],setup=settings, maxTicks=args.seconds*60, channel="headless-chrome-fetch-api-frame")
+                    row.update(gearSources="explicit-role-legacy" if args.legacy_gear_sources else "ordinary-fields-v2",
+                               collectMoths=args.collect_moths, seedScheme=args.seed_scheme,encoding="projection-v1" if args.compact_frames else "full-response",policy="mechanic-aware" if args.read_mechanics else "baseline",harnessHash=fingerprint,build=BUILD, mode=case["mode"],setup=settings, maxTicks=args.seconds*60, channel="headless-chrome-fetch-api-frame")
                     with attempts.open("a",encoding="utf-8") as f:
                         f.write(json.dumps(row, ensure_ascii=False)+"\n")
                     print(case["bossId"],skill,gear,party,row["outcome"],row["elapsedTicks"],flush=True)
