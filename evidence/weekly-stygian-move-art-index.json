@@ -3512,7 +3512,7 @@
       "candidateMoveIds": [
         "WA10"
       ],
-      "remaining": "既存の頭・たてがみの3パルスを確認。R456で順11の床風紋を確認。"
+      "remaining": "R514で3回の咆哮の床風紋と、左右・中央の色を収録Luaで確認。原神ソロは未確認。"
     }
   },
   {
@@ -3756,6 +3756,13 @@
           "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e",
           "order": 15
         },
+        "supplementalEffectSheets": [
+          {
+            "file": "雷エフェクト素材集 双掌の雷震と直線突き（順25・26）.png",
+            "sha256": "06d44ce16d96d7cef4d60ece0e677b20434b1246ba084c0b03762d85721508d3",
+            "order": 26
+          }
+        ],
         "locks": [
           54
         ],
@@ -4043,6 +4050,13 @@
           "sha256": "b9ea15e5c68ae61e913753422b2775f1b71bb243c2876da9d3c79deb6acb5743",
           "order": 13
         },
+        "supplementalEffectSheets": [
+          {
+            "file": "雷エフェクト素材集 双掌の雷震と直線突き（順25・26）.png",
+            "sha256": "06d44ce16d96d7cef4d60ece0e677b20434b1246ba084c0b03762d85721508d3",
+            "order": 25
+          }
+        ],
         "locks": [
           36
         ],
