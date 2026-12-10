@@ -1,0 +1,73 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "precedingCheckpoint": "native-r454-continuous-mondstadt-checkpoint.json",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "quest": "mond-return-box-quest",
+  "report": {
+    "level": 17,
+    "expPercent": 12.96,
+    "hp": [
+      140,
+      140
+    ]
+  },
+  "threats": "追跡開始4/7と停止6/7を撮影。途中の5/7と各スライムの最期は個別未確認。",
+  "frames": [
+    {
+      "file": "1254-r454-s2-accepted.png",
+      "sha256": "81af5a7a795e194d6c2fb89abc983774e3c9b712ca81a51b8717afef0798e2da",
+      "observed": "依頼を受注"
+    },
+    {
+      "file": "1258-r454-s2-lisa-dialogue.png",
+      "sha256": "cf99238536e957d400eef49fe17ed5a7f4622842bc7c4b2fd82bed5df8ddeea7",
+      "observed": "返却台から開始し、1/7"
+    },
+    {
+      "file": "1262-r454-s2-bookmark-collected.png",
+      "sha256": "40a6776357324adb88e87cbba0b5fd77dd9d4d9525c6f41606e1ed8836137b43",
+      "observed": "しおりを拾い、2/7"
+    },
+    {
+      "file": "1265-r454-s2-mud-inspected.png",
+      "sha256": "94cac74f09570b745a455824d0739d3cf64df571e2b6269b61a5bff717d64234",
+      "observed": "足跡を調べ、3/7"
+    },
+    {
+      "file": "1267-r454-s2-bent-grass-inspected.png",
+      "sha256": "2a81c615fa9afd355115a92ff73566ad5b670ddb8bba213f39a8d1143fba6ca7",
+      "observed": "倒れた草を調べ、返却箱の追跡を開始。4/7"
+    },
+    {
+      "file": "1268b-r454-s2-chase-observed.png",
+      "sha256": "7d76e37242458acbcccfa6cfa69c7b68592c821f7b8bc0ef8c3da5959751e335",
+      "observed": "箱が止まり、返却箱から本を回収する案内。6/7"
+    },
+    {
+      "file": "1269-r454-s2-book-retrieved.png",
+      "sha256": "e94b63b40e5b84a4aaa75018700e73a3d5ff853f3ea1dbaa7cbc83382d4a786b",
+      "observed": "本を回収し、7/7"
+    },
+    {
+      "file": "1275-r454-s2-town-return.png",
+      "sha256": "f96aff22200e847b45018694cfdbf5b9796130e3072e584fdcbbb3ec6b2afb6d",
+      "observed": "帰りの門を通り、モンド・城門広場"
+    },
+    {
+      "file": "1277-r454-s2-reported.png",
+      "sha256": "1cfcb41a1893ac8b3874ca3dcbc49a79e3a78400023c508093290fcd74019f06",
+      "observed": "リサに報告。依頼達成、Lv17・EXP12.96%・HP140/140"
+    },
+    {
+      "file": "1279-r454-s3-accepted.png",
+      "sha256": "d45c08d080a9c9ee1ddb9849512b09a5aa62ea5ad5e00aec872b457dfafb9c52",
+      "observed": "次の依頼「大当たりは、帰り道」を受注。0/4"
+    },
+    {
+      "file": "1280-r454-s3-field.png",
+      "sha256": "d488e22b301820845b33435818b8c46227655644c8eeda5160d55cc64c2fbb1d",
+      "observed": "進行の保存を受け付けました"
+    }
+  ]
+}
