@@ -93,4 +93,3 @@ for pose in ['cracked','settled']:
  record[pose]={'iterations':attempts,'sourceComparison':metrics}
 (a.output/'lantern-h48.json').write_text(json.dumps(out,separators=(',',':'))+'\n',encoding='utf8')
 (a.output/'repairs.json').write_text(json.dumps(record,indent=2)+'\n',encoding='utf8')
-
