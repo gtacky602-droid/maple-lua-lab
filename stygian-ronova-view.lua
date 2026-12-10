@@ -201,6 +201,17 @@ return function(C,G,M)
  local function objectives(rect,s,r,c,p,v)
   if p.waived then return end
   local floor=r.spec.arena.floor
+  -- RN06's verdict (first tick of its window) and RN12's timeout damage test only the
+  -- owner's state, not a position: tint the whole field on exactly those ticks.
+  if c.key=='RN06' and not p.done or c.key=='RN12' and not p.arrived then
+   local w=c.data.active_windows[1]
+   local last=c.key=='RN06' and w[1] or w[2]-1
+   if c.key=='RN06' and c.t>=660 and c.t<w[1] then verdictFloor(rect,r.spec,nil,c.t) end
+   if c.t>=w[1] and c.t<=last then
+    rect(0,0,960,floor,pink,.12,true)
+    rect(0,floor-8,960,4,pink)
+   end
+  end
   local starts={RN03=78,RN06=60,RN08=252}
   local ends={RN03=606,RN06=660,RN08=612}
   local start=starts[c.key]
