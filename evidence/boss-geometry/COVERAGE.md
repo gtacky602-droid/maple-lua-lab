@@ -166,3 +166,4 @@ R466から負荷要求レベル「高」で書き出したR467のLua57本を読�
 
 最も遅い入力は54コマで、XB01・XB02・XB03はこの開始位置で入力到着前に初撃を受ける。XB04は背後を選ぶと全12件を回避できた。次の調整候補は前3技。複合技XB07の子技としても使われるため、単体技の予告を変更する際は連鎖の入力検査も必要になる。[各操作と命中コマ・位置・ダメージ](xbalanque-close-inputs.json)
 R471のシュバランケは左右の単発と連係20ケースで再計測。旧版・新版の遅延6条件と全戦結果を保存した。[収録Lua](../native-xbalanque-warnings-r471.json)・[重ね描き](xbalanque-r471/geometry/results.json)・[Web通し](xbalanque-r471/web-summary.json)。
+R473の測潮機関士TS04・TS05は左右4ケース810コマで攻撃色と判定が一致。予兆の実測は86・89コマ。左右36地点で歩行・通常回避の遅延6条件を確認した。[通常入力の比較](../native-surveyor-pendulum-r473.json)・[重ね描き](surveyor-pendulum/geometry/results.json)。

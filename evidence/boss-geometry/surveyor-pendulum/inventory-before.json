@@ -1,0 +1,780 @@
+{
+ "revision": "d494291e",
+ "selection": "Existing rank_band <=2, hard down, or documented base damage >=15; null lead means unmeasured.",
+ "weekly": {
+  "dvalin": [
+   {
+    "move": "WD02",
+    "rank_band": 4,
+    "damage": 20,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WD07",
+    "rank_band": 4,
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WD04",
+    "rank_band": 4,
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "andrius": [
+   {
+    "move": "WA04",
+    "rank_band": 4,
+    "damage": 25,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA03",
+    "rank_band": 4,
+    "damage": 24,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA05",
+    "rank_band": 4,
+    "damage": 22,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA01",
+    "rank_band": 4,
+    "damage": 20,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA06",
+    "rank_band": 4,
+    "damage": 20,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA07",
+    "rank_band": 4,
+    "damage": 20,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA02",
+    "rank_band": 4,
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA08",
+    "rank_band": 4,
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA09",
+    "rank_band": 4,
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WA11",
+    "rank_band": 4,
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "surveyor": [
+   {
+    "move": "TS04",
+    "rank_band": 4,
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 47
+   },
+   {
+    "move": "TS05",
+    "rank_band": 4,
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 47
+   },
+   {
+    "move": "TS06",
+    "rank_band": 4,
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 53
+   },
+   {
+    "move": "TS09",
+    "rank_band": 4,
+    "damage": 21,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 59
+   },
+   {
+    "move": "TS03",
+    "rank_band": 4,
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 63
+   },
+   {
+    "move": "TS08",
+    "rank_band": 4,
+    "damage": 20,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 67
+   }
+  ],
+  "loom": [
+   {
+    "move": "LW04",
+    "rank_band": 4,
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   },
+   {
+    "move": "LW02",
+    "rank_band": 4,
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   },
+   {
+    "move": "LW03",
+    "rank_band": 4,
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   },
+   {
+    "move": "LW01",
+    "rank_band": 4,
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   }
+  ],
+  "childe": [
+   {
+    "move": "WC06",
+    "rank_band": 4,
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WC11",
+    "rank_band": 4,
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WC12",
+    "rank_band": 4,
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WC08",
+    "rank_band": 4,
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WC09",
+    "rank_band": 4,
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "azhdaha": [
+   {
+    "move": "WZ12",
+    "rank_band": 4,
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   },
+   {
+    "move": "WZ12.cryo",
+    "rank_band": 4,
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   },
+   {
+    "move": "WZ06",
+    "rank_band": 4,
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 101
+   },
+   {
+    "move": "WZ03",
+    "rank_band": 4,
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 107
+   },
+   {
+    "move": "WZ07",
+    "rank_band": 4,
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 131
+   }
+  ],
+  "signora": [
+   {
+    "move": "WS12",
+    "rank_band": 4,
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 119
+   },
+   {
+    "move": "WS11",
+    "rank_band": 4,
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "raiden": [
+   {
+    "move": "WR11",
+    "rank_band": 4,
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WR11.sweep",
+    "rank_band": 4,
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WR13",
+    "rank_band": 4,
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WR05",
+    "rank_band": 4,
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WR05.triple",
+    "rank_band": 4,
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WR10",
+    "rank_band": 4,
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WR02",
+    "rank_band": 4,
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WR07",
+    "rank_band": 4,
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "shouki": [
+   {
+    "move": "WN05",
+    "rank_band": 4,
+    "damage": 20,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WN09",
+    "rank_band": 4,
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WN12",
+    "rank_band": 4,
+    "damage": 18,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WN13",
+    "rank_band": 4,
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WN01",
+    "rank_band": 4,
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WN04",
+    "rank_band": 4,
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WN11",
+    "rank_band": 4,
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "apep": [
+   {
+    "move": "WP15",
+    "rank_band": 4,
+    "damage": 20,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WP01_PRIME",
+    "rank_band": 4,
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WP02_SHORT",
+    "rank_band": 4,
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WP03",
+    "rank_band": 4,
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WP04",
+    "rank_band": 4,
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WP01",
+    "rank_band": 4,
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WP02",
+    "rank_band": 4,
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WP14",
+    "rank_band": 4,
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "narwhal": [
+   {
+    "move": "WV02",
+    "rank_band": 4,
+    "damage": 23,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV12.vishap",
+    "rank_band": 4,
+    "damage": 21,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV01",
+    "rank_band": 4,
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV03",
+    "rank_band": 4,
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV04.constellation",
+    "rank_band": 4,
+    "damage": 19,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV04",
+    "rank_band": 4,
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV09",
+    "rank_band": 4,
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV10",
+    "rank_band": 4,
+    "damage": 17,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV08",
+    "rank_band": 4,
+    "damage": 16,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WV12.jellyfish",
+    "rank_band": 4,
+    "damage": 15,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "knave": [
+   {
+    "move": "WK16",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WK04",
+    "rank_band": 4,
+    "damage": 27,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WK13",
+    "rank_band": 4,
+    "damage": 27,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WK12",
+    "rank_band": 4,
+    "damage": 23,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "primal_fire": [
+   {
+    "move": "WG02",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG03",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG04",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG07",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG08",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG09",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG10",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG11",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG13",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WG05",
+    "rank_band": 4,
+    "damage": 26,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "game_before_gate": [
+   {
+    "move": "WT01",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT02",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT04",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT05",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT07",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT08",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT10",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT11",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT12",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT13",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT14",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WT15",
+    "rank_band": 4,
+    "damage": 31,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "false_moon": [
+   {
+    "move": "WM15",
+    "rank_band": 4,
+    "damage": 38,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   },
+   {
+    "move": "WM13",
+    "rank_band": 4,
+    "damage": 28,
+    "hard_down": false,
+    "measured_cue_lead_ticks": null
+   }
+  ],
+  "heretic": [
+   {
+    "move": "WH02",
+    "rank_band": 4,
+    "damage": 33,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 48
+   },
+   {
+    "move": "WH03",
+    "rank_band": 4,
+    "damage": 33,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 48
+   },
+   {
+    "move": "WH09",
+    "rank_band": 4,
+    "damage": 33,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 48
+   },
+   {
+    "move": "WH07",
+    "rank_band": 4,
+    "damage": 35,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 54
+   },
+   {
+    "move": "WH08",
+    "rank_band": 4,
+    "damage": 35,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   },
+   {
+    "move": "WH12",
+    "rank_band": 4,
+    "damage": 35,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 60
+   },
+   {
+    "move": "WH04",
+    "rank_band": 4,
+    "damage": 35,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 85
+   },
+   {
+    "move": "WH05",
+    "rank_band": 4,
+    "damage": 35,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 85
+   },
+   {
+    "move": "WH06",
+    "rank_band": 4,
+    "damage": 35,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 85
+   },
+   {
+    "move": "WH11",
+    "rank_band": 4,
+    "damage": 35,
+    "hard_down": false,
+    "measured_cue_lead_ticks": 85
+   }
+  ]
+ }
+}

@@ -515,36 +515,6 @@
     "geometry": true
   },
   {
-    "encounter": "weekly/surveyor",
-    "move": "TS04",
-    "title": "振り子払い",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": null,
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 18,
-    "damage_key": "moves.TS04.damage",
-    "authored_first_active": null,
-    "measured_cue_lead_ticks": 47,
-    "input_coverage": "unmeasured_input",
-    "geometry": true
-  },
-  {
-    "encounter": "weekly/surveyor",
-    "move": "TS05",
-    "title": "二連振り子",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": null,
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 17,
-    "damage_key": "moves.TS05.damage",
-    "authored_first_active": null,
-    "measured_cue_lead_ticks": 47,
-    "input_coverage": "unmeasured_input",
-    "geometry": true
-  },
-  {
     "encounter": "stygian/capitano",
     "move": "CP08",
     "title": "黒鋼の構え",
@@ -1472,6 +1442,36 @@
     "authored_first_active": 108,
     "measured_cue_lead_ticks": 85,
     "input_coverage": "unmeasured_input",
+    "geometry": true
+  },
+  {
+    "encounter": "weekly/surveyor",
+    "move": "TS04",
+    "title": "振り子払い",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": null,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 18,
+    "damage_key": "moves.TS04.damage",
+    "authored_first_active": null,
+    "measured_cue_lead_ticks": 86,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
+    "encounter": "weekly/surveyor",
+    "move": "TS05",
+    "title": "二連振り子",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": null,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 17,
+    "damage_key": "moves.TS05.damage",
+    "authored_first_active": null,
+    "measured_cue_lead_ticks": 89,
+    "input_coverage": "six_input_conditions",
     "geometry": true
   },
   {
