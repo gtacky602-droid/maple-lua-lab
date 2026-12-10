@@ -2,6 +2,7 @@
 import json
 from copy import deepcopy
 
+from quest_entry_test_support import check_entry
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 
@@ -18,12 +19,7 @@ seed = validate_save(native(core.checkpoint(s)))
 
 
 def check_wharf_entry(expected):
-    core.action(s,'world_map_focus:'+wharf)
-    selected=core.frame(s).worldMap.selected
-    assert selected.id==wharf and selected.fieldEnemyCount==4
-    assert selected.entryEnemyCount==sum(expected.values())
-    assert native(selected.entrySpecies)==expected
-    core.action(s,'world_map_close')
+    check_entry(core, s, wharf, expected)
 
 
 def step(**keys):
