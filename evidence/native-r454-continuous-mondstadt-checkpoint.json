@@ -1,0 +1,156 @@
+{
+  "stage": "MAPLE_R454",
+  "loadTier": "high",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "highOnDevice": {
+    "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1143-r454-road-lv1-high.png",
+    "sha256": "63307bc47a944cbf28c628d66e1a8f99005d2b5c38ead48863465a93ca0f2b16"
+  },
+  "newSolo": {
+    "level": 1,
+    "expPercent": 0,
+    "hp": [
+      140,
+      140
+    ],
+    "image": {
+      "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1145-r454-fresh-solo-level-one.png",
+      "sha256": "9cdb4a19faa1c24bc9deedb08ab74bd6c019c7b98ae61b073e90abeae439d601"
+    }
+  },
+  "main": [
+    {
+      "quest": "amber-join",
+      "accepted": {
+        "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1147-r454-fresh-delivery-accepted.png",
+        "sha256": "33164d6d602a94ce8821be5c1c28c5f8d33630a9d25145d1de78bdca9d26ce41"
+      },
+      "fulfilled": {
+        "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1168-r454-delivery-final-enemy.png",
+        "sha256": "de6bd3360d901d73378bf45dddb7d457d0c50020af5a5837754bddc4ac99b927"
+      },
+      "reported": {
+        "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1172-r454-delivery-reported.png",
+        "sha256": "f9448542a45c1ddf4565c385fd3d38ad2e86bd804081aaa09107c88de65a6b32"
+      },
+      "levelAfterReport": 4,
+      "expAfterReportPercent": 82.61
+    },
+    {
+      "quest": "mond-old-trail",
+      "accepted": {
+        "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1176-r454-old-road-quest-tracked.png",
+        "sha256": "d0d3dc251d13eea86c4a2c93621296a816340f8a8a534122fcabb0543a617e46"
+      },
+      "fulfilled": {
+        "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1188-r454-m2-guard-result.png",
+        "sha256": "512c7bf868be5e110e8b3985d041592d6feaeb84d629d07576b1ef676a88d3bf"
+      },
+      "reported": {
+        "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1194-r454-m2-report-completed.png",
+        "sha256": "86b57d641c609a116ae2cc58aa6979debc7c271e31e0d615e398998aeca98358"
+      },
+      "levelAfterReport": 9,
+      "expAfterReportPercent": 54.35
+    },
+    {
+      "quest": "mond-watchtower-clear",
+      "accepted": {
+        "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1198-r454-m3-accepted.png",
+        "sha256": "a5390ee588d56d6a513b581b5f2cf9db1e250425b976d519a2a425a95b4553b2"
+      },
+      "fulfilled": {
+        "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1210-r454-m3-chief-combat-range.png",
+        "sha256": "65be20cd7f86fb4adbd2e7a079194e301691aa66a07b66500f12c28a7d0dc492"
+      },
+      "reported": {
+        "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1223-r454-m3-chief-reported.png",
+        "sha256": "9998446971c0beb49e3a1caf35ce3a4551f028e00b9c406b2b26520eada5c6c5"
+      },
+      "levelAfterReport": 16,
+      "expAfterReportPercent": 95.08
+    }
+  ],
+  "amberSelected": {
+    "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1173-r454-amber-selected.png",
+    "sha256": "f9448542a45c1ddf4565c385fd3d38ad2e86bd804081aaa09107c88de65a6b32"
+  },
+  "chapterBoss": {
+    "initialHp": [
+      45,
+      45
+    ],
+    "initialCharacterHp": [
+      105,
+      140
+    ],
+    "initial": {
+      "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1209-r454-m3-chief-approach.png",
+      "sha256": "5ba999cf980d5a7711ca26b7f33eb03c4615d6a24a5fd12b838188aae19223de"
+    },
+    "defeated": {
+      "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1210-r454-m3-chief-combat-range.png",
+      "sha256": "65be20cd7f86fb4adbd2e7a079194e301691aa66a07b66500f12c28a7d0dc492"
+    },
+    "returnThroughRestoredRoad": {
+      "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1218-r454-m3-restored-road.png",
+      "sha256": "be8576ca3a83ded52c2768f5e18a0931634ec91c8aab929d98688a5d8e099ff2"
+    }
+  },
+  "lastFrame": {
+    "where": "モンド・城門広場",
+    "level": 16,
+    "expPercent": 99.16,
+    "hp": [
+      140,
+      140
+    ]
+  },
+  "pendingInSameSave": [
+    "モンドの通常サブ残り4本",
+    "Lv20と璃月の国境",
+    "璃月・稲妻・スメール",
+    "Lv80到達",
+    "同一進行の途中保存と復元"
+  ],
+  "side": [
+    {
+      "quest": "mond-rest-stop",
+      "accepted": {
+        "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1227-r454-s1-rest-stop-accepted.png",
+        "sha256": "dc972ca1de516f031de68c4973ae0f21c41aec8b24077d7214681ea4abb70d87"
+      },
+      "fulfilled": {
+        "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1243-r454-s1-chair-placed.png",
+        "sha256": "43c2c9d038aeea2089c76e32d3413bbe6ca65073fb0e882ccbf146eb42071406"
+      },
+      "reported": {
+        "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1252-r454-s1-reported.png",
+        "sha256": "8ed223b11bfa58e22b746d2f02e27a9efde1381ad3e7a275da0f8a222d0696b0"
+      },
+      "tea": {
+        "before": {
+          "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1244-r454-s1-tea-ready.png",
+          "sha256": "7fdc6078805102853b921438cce19ed434e71ac2ac4634eec886a8c8662587cf"
+        },
+        "after": {
+          "file": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo/1245-r454-s1-restored-hp-tea.png",
+          "sha256": "0ed9218620c93d3611be31c95f26e3d2d282c94f6e448c9d6f837d1a0c822266"
+        },
+        "hpBefore": [
+          112,
+          140
+        ],
+        "hpAfter": [
+          140,
+          140
+        ],
+        "action": "Z by the tea table"
+      }
+    }
+  ],
+  "stageReadbackRegression": {
+    "file": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-native-r454-canopy-protected\\evidence\\RESULTS.json",
+    "sha256": "1ed4a9f18ae43e95ba7caf971ff2176f8d1199a66cbd9a53d7d486134d518cd5"
+  }
+}
