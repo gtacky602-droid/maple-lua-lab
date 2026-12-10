@@ -45,6 +45,12 @@ def play(url):
         def view(party):
             return native(core.frame(party, 'sprite').endgameRun)
 
+        def assert_mark(party, expected):
+            frame = core.frame(party, 'sprite')
+            ink = [d for d in frame.draws.values() if d.rerirMark]
+            assert len(ink) == (14 if expected else 0)
+            assert bool(frame.endgameRun.protectionMark) == expected
+
         def begin_fight():
             for party in (s, t):
                 party.actors[2].hp = 0
@@ -97,6 +103,7 @@ def play(url):
 
         def burst(key, winner=None, *, verify_individual_claim=False):
             c = watch(key, 120)
+            for party in (s,t): assert_mark(party, False)
             if verify_individual_claim:
                 assert winner is s
                 collect(s, c.pickups[1])
@@ -129,6 +136,7 @@ def play(url):
                 frame = view(party)
                 assert len(final_areas(party)) == (0 if party is winner else 1)
                 assert all(z['active'] for z in final_areas(party))
+                assert_mark(party, party is winner)
                 assert bool(frame.get('protected')) == (party is winner)
                 assert frame['trialResult'] == {
                     'protected': party is winner, 'damage': before[i] - party.actors[1].hp,
@@ -140,6 +148,10 @@ def play(url):
                 party.actors[1].inv = 400
             watch(key, 1009)
             assert not any(final_areas(party) for party in (s,t))
+            watch(key, 1019)
+            for party in (s,t): assert_mark(party, party is winner)
+            watch(key, 1020)
+            for party in (s,t): assert_mark(party, False)
             watch(key, 1080)
             assert not boss.invulnerable
             return c
