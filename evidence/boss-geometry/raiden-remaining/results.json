@@ -1,0 +1,986 @@
+{
+  "cases": {
+    "WR01-L": {
+      "frames": 240,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          60,
+          65
+        ],
+        [
+          96,
+          101
+        ],
+        [
+          138,
+          143
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          60,
+          65
+        ],
+        [
+          96,
+          101
+        ],
+        [
+          138,
+          143
+        ]
+      ],
+      "warningPeriods": [
+        [
+          0,
+          137
+        ]
+      ],
+      "firstWarning": 0,
+      "timingErrorFrames": 0,
+      "worstFrame": 60,
+      "overlay": "WR01-L-f60.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0
+    },
+    "WR02-L": {
+      "frames": 300,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          120,
+          131
+        ],
+        [
+          192,
+          197
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          120,
+          131
+        ],
+        [
+          192,
+          197
+        ]
+      ],
+      "warningPeriods": [
+        [
+          0,
+          191
+        ]
+      ],
+      "firstWarning": 0,
+      "timingErrorFrames": 0,
+      "worstFrame": 120,
+      "overlay": "WR02-L-f120.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0
+    },
+    "WR03-L": {
+      "frames": 222,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          60,
+          65
+        ],
+        [
+          84,
+          89
+        ],
+        [
+          126,
+          131
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          60,
+          65
+        ],
+        [
+          84,
+          89
+        ],
+        [
+          126,
+          131
+        ]
+      ],
+      "warningPeriods": [
+        [
+          0,
+          125
+        ]
+      ],
+      "firstWarning": 0,
+      "timingErrorFrames": 0,
+      "worstFrame": 60,
+      "overlay": "WR03-L-f60.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0
+    },
+    "WR04-L": {
+      "frames": 312,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          90,
+          101
+        ],
+        [
+          174,
+          185
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          90,
+          101
+        ],
+        [
+          174,
+          185
+        ]
+      ],
+      "warningPeriods": [
+        [
+          0,
+          89
+        ],
+        [
+          108,
+          173
+        ]
+      ],
+      "firstWarning": 0,
+      "timingErrorFrames": 0,
+      "worstFrame": 90,
+      "overlay": "WR04-L-f90.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0
+    },
+    "WR06-L": {
+      "frames": 540,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          180,
+          185
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          180,
+          185
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "warningPeriods": [
+        [
+          120,
+          179
+        ],
+        [
+          240,
+          299
+        ]
+      ],
+      "firstWarning": 120,
+      "timingErrorFrames": 0,
+      "worstFrame": 180,
+      "overlay": "WR06-L-f180.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0
+    },
+    "WR06-L-wrong150": {
+      "frames": 540,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          180,
+          185
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          180,
+          185
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "warningPeriods": [
+        [
+          120,
+          179
+        ],
+        [
+          240,
+          299
+        ]
+      ],
+      "firstWarning": 120,
+      "timingErrorFrames": 0,
+      "worstFrame": 180,
+      "overlay": "WR06-L-wrong150-f180.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0,
+      "branch": {
+        "choice": "wrong",
+        "atTick": 150
+      }
+    },
+    "WR06-L-correct150": {
+      "frames": 270,
+      "noHit": true,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [
+        [
+          120,
+          149
+        ]
+      ],
+      "firstWarning": 120,
+      "timingErrorFrames": 0,
+      "overlay": null,
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0,
+      "branch": {
+        "choice": "correct",
+        "atTick": 150
+      }
+    },
+    "WR06-L-correct250": {
+      "frames": 370,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          180,
+          185
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          180,
+          185
+        ]
+      ],
+      "warningPeriods": [
+        [
+          120,
+          179
+        ],
+        [
+          240,
+          249
+        ]
+      ],
+      "firstWarning": 120,
+      "timingErrorFrames": 0,
+      "worstFrame": 180,
+      "overlay": "WR06-L-correct250-f180.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0,
+      "branch": {
+        "choice": "correct",
+        "atTick": 250
+      }
+    },
+    "WR07-L": {
+      "frames": 360,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          120,
+          131
+        ],
+        [
+          228,
+          239
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          120,
+          131
+        ],
+        [
+          228,
+          239
+        ]
+      ],
+      "warningPeriods": [
+        [
+          0,
+          227
+        ]
+      ],
+      "firstWarning": 0,
+      "timingErrorFrames": 0,
+      "worstFrame": 120,
+      "overlay": "WR07-L-f120.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0
+    },
+    "WR09-L": {
+      "frames": 180,
+      "presentationOnly": true,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "areaCalls": 0,
+      "dealCalls": 0,
+      "warningPeriods": [],
+      "overlay": null
+    },
+    "WR14-L-charged": {
+      "frames": 720,
+      "presentationOnly": true,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "areaCalls": 0,
+      "dealCalls": 0,
+      "warningPeriods": [],
+      "overlay": null,
+      "branch": {
+        "flowerCharged": true,
+        "chargedAtWR14Tick": 60
+      }
+    },
+    "WR15-L-charged": {
+      "frames": 240,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          60,
+          60
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          60,
+          60
+        ]
+      ],
+      "warningPeriods": [
+        [
+          0,
+          59
+        ]
+      ],
+      "firstWarning": 0,
+      "timingErrorFrames": 0,
+      "worstFrame": 60,
+      "overlay": "WR15-L-charged-f60.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 1.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 66,
+      "branch": {
+        "flowerCharged": true,
+        "chargedAtWR14Tick": 60
+      }
+    },
+    "WR16-L": {
+      "frames": 576,
+      "presentationOnly": true,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "areaCalls": 0,
+      "dealCalls": 0,
+      "warningPeriods": [],
+      "overlay": null
+    },
+    "WR17-L": {
+      "frames": 180,
+      "presentationOnly": true,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "areaCalls": 0,
+      "dealCalls": 0,
+      "warningPeriods": [],
+      "overlay": null
+    },
+    "WR14-L-uncharged": {
+      "frames": 720,
+      "presentationOnly": true,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "areaCalls": 0,
+      "dealCalls": 0,
+      "warningPeriods": [],
+      "overlay": null,
+      "branch": {
+        "flowerCharged": false,
+        "chargedAtWR14Tick": null
+      }
+    },
+    "WR15-L-uncharged": {
+      "frames": 240,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          60,
+          60
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          60,
+          60
+        ]
+      ],
+      "warningPeriods": [
+        [
+          0,
+          59
+        ]
+      ],
+      "firstWarning": 0,
+      "timingErrorFrames": 0,
+      "worstFrame": 60,
+      "overlay": "WR15-L-uncharged-f60.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0,
+      "branch": {
+        "flowerCharged": false,
+        "chargedAtWR14Tick": null
+      }
+    },
+    "WR01-R": {
+      "frames": 240,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          60,
+          65
+        ],
+        [
+          96,
+          101
+        ],
+        [
+          138,
+          143
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          60,
+          65
+        ],
+        [
+          96,
+          101
+        ],
+        [
+          138,
+          143
+        ]
+      ],
+      "warningPeriods": [
+        [
+          0,
+          137
+        ]
+      ],
+      "firstWarning": 0,
+      "timingErrorFrames": 0,
+      "worstFrame": 60,
+      "overlay": "WR01-R-f60.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0
+    },
+    "WR02-R": {
+      "frames": 300,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          120,
+          131
+        ],
+        [
+          192,
+          197
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          120,
+          131
+        ],
+        [
+          192,
+          197
+        ]
+      ],
+      "warningPeriods": [
+        [
+          0,
+          191
+        ]
+      ],
+      "firstWarning": 0,
+      "timingErrorFrames": 0,
+      "worstFrame": 120,
+      "overlay": "WR02-R-f120.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0
+    },
+    "WR03-R": {
+      "frames": 222,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          60,
+          65
+        ],
+        [
+          84,
+          89
+        ],
+        [
+          126,
+          131
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          60,
+          65
+        ],
+        [
+          84,
+          89
+        ],
+        [
+          126,
+          131
+        ]
+      ],
+      "warningPeriods": [
+        [
+          0,
+          125
+        ]
+      ],
+      "firstWarning": 0,
+      "timingErrorFrames": 0,
+      "worstFrame": 60,
+      "overlay": "WR03-R-f60.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0
+    },
+    "WR04-R": {
+      "frames": 312,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          90,
+          101
+        ],
+        [
+          174,
+          185
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          90,
+          101
+        ],
+        [
+          174,
+          185
+        ]
+      ],
+      "warningPeriods": [
+        [
+          0,
+          89
+        ],
+        [
+          108,
+          173
+        ]
+      ],
+      "firstWarning": 0,
+      "timingErrorFrames": 0,
+      "worstFrame": 90,
+      "overlay": "WR04-R-f90.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0
+    },
+    "WR06-R": {
+      "frames": 540,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          180,
+          185
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          180,
+          185
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "warningPeriods": [
+        [
+          120,
+          179
+        ],
+        [
+          240,
+          299
+        ]
+      ],
+      "firstWarning": 120,
+      "timingErrorFrames": 0,
+      "worstFrame": 180,
+      "overlay": "WR06-R-f180.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0
+    },
+    "WR06-R-wrong150": {
+      "frames": 540,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          180,
+          185
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          180,
+          185
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "warningPeriods": [
+        [
+          120,
+          179
+        ],
+        [
+          240,
+          299
+        ]
+      ],
+      "firstWarning": 120,
+      "timingErrorFrames": 0,
+      "worstFrame": 180,
+      "overlay": "WR06-R-wrong150-f180.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0,
+      "branch": {
+        "choice": "wrong",
+        "atTick": 150
+      }
+    },
+    "WR06-R-correct150": {
+      "frames": 270,
+      "noHit": true,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [
+        [
+          120,
+          149
+        ]
+      ],
+      "firstWarning": 120,
+      "timingErrorFrames": 0,
+      "overlay": null,
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0,
+      "branch": {
+        "choice": "correct",
+        "atTick": 150
+      }
+    },
+    "WR06-R-correct250": {
+      "frames": 370,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          180,
+          185
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          180,
+          185
+        ]
+      ],
+      "warningPeriods": [
+        [
+          120,
+          179
+        ],
+        [
+          240,
+          249
+        ]
+      ],
+      "firstWarning": 120,
+      "timingErrorFrames": 0,
+      "worstFrame": 180,
+      "overlay": "WR06-R-correct250-f180.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0,
+      "branch": {
+        "choice": "correct",
+        "atTick": 250
+      }
+    },
+    "WR07-R": {
+      "frames": 360,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          120,
+          131
+        ],
+        [
+          228,
+          239
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          120,
+          131
+        ],
+        [
+          228,
+          239
+        ]
+      ],
+      "warningPeriods": [
+        [
+          0,
+          227
+        ]
+      ],
+      "firstWarning": 0,
+      "timingErrorFrames": 0,
+      "worstFrame": 120,
+      "overlay": "WR07-R-f120.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0
+    },
+    "WR09-R": {
+      "frames": 180,
+      "presentationOnly": true,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "areaCalls": 0,
+      "dealCalls": 0,
+      "warningPeriods": [],
+      "overlay": null
+    },
+    "WR14-R-charged": {
+      "frames": 720,
+      "presentationOnly": true,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "areaCalls": 0,
+      "dealCalls": 0,
+      "warningPeriods": [],
+      "overlay": null,
+      "branch": {
+        "flowerCharged": true,
+        "chargedAtWR14Tick": 60
+      }
+    },
+    "WR15-R-charged": {
+      "frames": 240,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          60,
+          60
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          60,
+          60
+        ]
+      ],
+      "warningPeriods": [
+        [
+          0,
+          59
+        ]
+      ],
+      "firstWarning": 0,
+      "timingErrorFrames": 0,
+      "worstFrame": 60,
+      "overlay": "WR15-R-charged-f60.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 1.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 66,
+      "branch": {
+        "flowerCharged": true,
+        "chargedAtWR14Tick": 60
+      }
+    },
+    "WR16-R": {
+      "frames": 576,
+      "presentationOnly": true,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "areaCalls": 0,
+      "dealCalls": 0,
+      "warningPeriods": [],
+      "overlay": null
+    },
+    "WR17-R": {
+      "frames": 180,
+      "presentationOnly": true,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "areaCalls": 0,
+      "dealCalls": 0,
+      "warningPeriods": [],
+      "overlay": null
+    },
+    "WR14-R-uncharged": {
+      "frames": 720,
+      "presentationOnly": true,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "areaCalls": 0,
+      "dealCalls": 0,
+      "warningPeriods": [],
+      "overlay": null,
+      "branch": {
+        "flowerCharged": false,
+        "chargedAtWR14Tick": null
+      }
+    },
+    "WR15-R-uncharged": {
+      "frames": 240,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          60,
+          60
+        ]
+      ],
+      "activeDrawingPeriods": [
+        [
+          60,
+          60
+        ]
+      ],
+      "warningPeriods": [
+        [
+          0,
+          59
+        ]
+      ],
+      "firstWarning": 0,
+      "timingErrorFrames": 0,
+      "worstFrame": 60,
+      "overlay": "WR15-R-uncharged-f60.png",
+      "maxUnderPx": 0.0,
+      "maxOverPx": 0.0,
+      "maxUnderAreaPx": 0,
+      "maxOverAreaPx": 0,
+      "branch": {
+        "flowerCharged": false,
+        "chargedAtWR14Tick": null
+      }
+    }
+  }
+}
