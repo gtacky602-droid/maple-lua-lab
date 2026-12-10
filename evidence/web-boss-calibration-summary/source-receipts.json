@@ -1,0 +1,175 @@
+{
+  "rawArchiveCommit": "c5b91b92",
+  "baselineDuplicateTests": [
+    {
+      "case": [
+        "farka",
+        "expert",
+        "advanced",
+        "solo"
+      ],
+      "seed": 1103,
+      "agrees": true
+    },
+    {
+      "case": [
+        "farka",
+        "expert",
+        "advanced",
+        "amber"
+      ],
+      "seed": 1103,
+      "agrees": true
+    },
+    {
+      "case": [
+        "beidou",
+        "expert",
+        "advanced",
+        "solo"
+      ],
+      "seed": 1103,
+      "agrees": true
+    },
+    {
+      "case": [
+        "beidou",
+        "expert",
+        "advanced",
+        "amber"
+      ],
+      "seed": 1103,
+      "agrees": true
+    },
+    {
+      "case": [
+        "wanderer",
+        "expert",
+        "advanced",
+        "solo"
+      ],
+      "seed": 1103,
+      "agrees": true
+    },
+    {
+      "case": [
+        "wanderer",
+        "expert",
+        "advanced",
+        "amber"
+      ],
+      "seed": 1103,
+      "agrees": true
+    },
+    {
+      "case": [
+        "capitano",
+        "expert",
+        "advanced",
+        "solo"
+      ],
+      "seed": 1103,
+      "agrees": true
+    },
+    {
+      "case": [
+        "capitano",
+        "expert",
+        "advanced",
+        "amber"
+      ],
+      "seed": 1103,
+      "agrees": true
+    },
+    {
+      "case": [
+        "xbalanque",
+        "expert",
+        "advanced",
+        "solo"
+      ],
+      "seed": 1103,
+      "agrees": true
+    },
+    {
+      "case": [
+        "xbalanque",
+        "expert",
+        "advanced",
+        "amber"
+      ],
+      "seed": 1103,
+      "agrees": true
+    },
+    {
+      "case": [
+        "rerir",
+        "expert",
+        "advanced",
+        "solo"
+      ],
+      "seed": 1103,
+      "agrees": true
+    },
+    {
+      "case": [
+        "rerir",
+        "expert",
+        "advanced",
+        "amber"
+      ],
+      "seed": 1103,
+      "agrees": true
+    },
+    {
+      "case": [
+        "ronova",
+        "expert",
+        "advanced",
+        "solo"
+      ],
+      "seed": 1103,
+      "agrees": true
+    },
+    {
+      "case": [
+        "ronova",
+        "expert",
+        "advanced",
+        "amber"
+      ],
+      "seed": 1103,
+      "agrees": true
+    }
+  ],
+  "countedAsPrimaryTrials": false,
+  "primaryDuplicateCount": 0,
+  "primaryUniqueTrials": 2070,
+  "sha256": [
+    {
+      "file": "evidence/web-boss-equipped-matrix/weekly/attempts.ndjson",
+      "gitBlobSha256": "124fc2b5d1e5c49eb68dd68c60ee7cd5165ec0c4b614f0437ee8845ad9d72293",
+      "localFileSha256": "3a4b0d0c605731eb588f814dcb7fb1d4734acd33f0a8f4860fc58f530719083a"
+    },
+    {
+      "file": "evidence/web-boss-equipped-matrix/stygian/attempts.ndjson",
+      "gitBlobSha256": "6c41123192598ddb28eb0f63c983bb785f54b12609c790924533d54942b6ebe7",
+      "localFileSha256": "7782ec906cc8dee647fa251bfca20ec3f59f1eb7620f3b09bf7d14c50b546c71"
+    },
+    {
+      "file": "evidence/web-boss-calibration/mixed-seed-extreme/attempts.ndjson",
+      "gitBlobSha256": "9ee1240f174b74f8bffaa7d8e33f7a093c4b64f9cc71f840c63016c720405bef",
+      "localFileSha256": "9298212a1a42d6b0de078450b4dc3c2e74d1fb0f71dae7f11176049760887156"
+    },
+    {
+      "file": "evidence/web-boss-calibration/signora-moths/attempts.ndjson",
+      "gitBlobSha256": "d7415255c9d06df07e1e1504f3240ee1cf433949c968acd3ef983093611075e2",
+      "localFileSha256": "4cd567bb560c9e9c9e9249931728bb6d4fda36e15be18a21bc986f8f09cedb96"
+    },
+    {
+      "file": "evidence/web-boss-calibration/signora-moths-control/attempts.ndjson",
+      "gitBlobSha256": "16093896e37a3e8f9a6ef696720d35bd056f049becdf31d83ee9ab4f4220c935",
+      "localFileSha256": "c31efc29999b292b8bbe2b9da487a2ba2c25837dc0f393f610f5dd4cff640450"
+    }
+  ]
+}

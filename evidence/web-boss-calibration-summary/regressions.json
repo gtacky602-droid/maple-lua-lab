@@ -1,0 +1,41 @@
+{
+  "build": "78d12556",
+  "tests": [
+    {
+      "command": "verify.py",
+      "status": "pass",
+      "seconds": 9.11,
+      "logSha256": "c3198cca05ac25f6d83e6882d1d270506b6867e3ebc79a438a266f8e5f01b6ad"
+    },
+    {
+      "command": "test_encounters.py",
+      "status": "pass",
+      "seconds": 15.222,
+      "logSha256": "4f3ab71d24a39f6d1fa6b57d748e2dcb6c2ddcbdcbb2c4399f8784dfc25d7d20"
+    },
+    {
+      "command": "test_weekly_difficulty_rewards.py",
+      "status": "pass",
+      "seconds": 5.239,
+      "logSha256": "8ad93dbd8f82881480e0e65e96fe12191dd088d63a8de9126343405ed4e7a155"
+    },
+    {
+      "command": "test_coop_stygian_mode_launches.py",
+      "status": "pass",
+      "seconds": 134.765,
+      "logSha256": "d155ae3bd3039fd997d6207e17487723e5891da5b27ee563be5fac1d78edabdf"
+    },
+    {
+      "command": "test_encounters.mjs",
+      "status": "pass",
+      "seconds": 9.67,
+      "logSha256": "5d4d5ee59f0ad9ca2d2355198897251304c5f9e966b8dc08122f1e2b1d02f5f7"
+    },
+    {
+      "command": "test_artifacts.mjs",
+      "status": "pass",
+      "seconds": 16.958,
+      "logSha256": "d22bc0609034d58cf084fcdf01f5ff52613341228d6246f185fe1ec0cfa3b3a5"
+    }
+  ]
+}

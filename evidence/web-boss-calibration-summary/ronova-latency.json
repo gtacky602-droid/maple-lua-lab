@@ -1,0 +1,157 @@
+{
+  "column": {
+    "Before": {
+      "folder": "rn05-baseline",
+      "lockTick": 84,
+      "active": [
+        132,
+        138
+      ],
+      "survivingByQueueAndReaction": {
+        "0": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "15": [
+          3,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "30": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "totalSurvived": 43,
+      "verifiedCases": 90,
+      "trialFileSha256": "7c99aac6103c993e4411be1f8e79b9481dbba8db2a03f9a56fe2bf52c0c9ac67"
+    },
+    "After": {
+      "folder": "rn05-lock42",
+      "lockTick": 42,
+      "active": [
+        132,
+        138
+      ],
+      "survivingByQueueAndReaction": {
+        "0": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "15": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "30": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "totalSurvived": 90,
+      "verifiedCases": 90,
+      "trialFileSha256": "ccf08ba58a3a2cfb3365c9a04fd4f01e4d2a30c2c96d64a920abe6eab172e01d"
+    },
+    "paired": {
+      "improved": 47,
+      "regressed": 0
+    }
+  },
+  "shadowAndGate": {
+    "RN06": {
+      "trials": 90,
+      "survived": 90,
+      "byLag": {
+        "0": 30,
+        "15": 30,
+        "30": 30
+      },
+      "lastSecondShadowObserved": 390,
+      "minTicksRemainingInPickupWindow": 270,
+      "finalGateLastCommandDelivered": null,
+      "signalTypes": [
+        "observed-early-recovery"
+      ]
+    },
+    "RN08": {
+      "trials": 90,
+      "survived": 90,
+      "byLag": {
+        "0": 30,
+        "15": 30,
+        "30": 30
+      },
+      "lastSecondShadowObserved": 582,
+      "minTicksRemainingInPickupWindow": 30,
+      "finalGateLastCommandDelivered": 666,
+      "signalTypes": [
+        "stygian:ronova:RN08:verdict-safe"
+      ]
+    }
+  },
+  "codeRevision": "68f870542fee3d9659422ecc3790bcb7bf82149a",
+  "reactions": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "lags": [
+    0,
+    15,
+    30
+  ],
+  "startsPerCase": 3
+}

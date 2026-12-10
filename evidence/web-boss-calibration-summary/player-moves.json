@@ -1,0 +1,53 @@
+{
+  "actors": {
+    "1": "旅人",
+    "2": "アンバー"
+  },
+  "keyLegend": [
+    "catalogId",
+    "displayName"
+  ],
+  "source": "content/skill-catalog.json, story.lua skillAliases",
+  "skills": {
+    "1": {
+      "normal": [
+        null,
+        "通常攻撃"
+      ],
+      "skill1": [
+        "SK01",
+        "旋風斬り"
+      ],
+      "skill2": [
+        "SK02",
+        "竜巻"
+      ],
+      "reaction:swirl": [
+        null,
+        "拡散"
+      ]
+    },
+    "2": {
+      "normal": [
+        "amber_0",
+        "通常射撃"
+      ],
+      "skill1": [
+        "amber_1",
+        "火矢"
+      ],
+      "skill2": [
+        "amber_2",
+        "ウサギ伯爵"
+      ],
+      "skill3": [
+        "amber_3",
+        "跳躍射撃"
+      ],
+      "skill4": [
+        "amber_4",
+        "矢の雨"
+      ]
+    }
+  }
+}
