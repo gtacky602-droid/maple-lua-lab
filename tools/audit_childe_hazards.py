@@ -4,33 +4,10 @@ import hashlib
 import json
 import subprocess
 from pathlib import Path
-from audit_boss_geometry import ROOT,compare,overlay,read,rectangles
+from audit_boss_geometry import ROOT,read
+from audit_hazard_intervals import measure
 from audit_packed_roar import load_engine
 from runtime import runtime
-
-def span(periods,t):
-    if periods and periods[-1][1]==t-1:periods[-1][1]=t
-    else:periods.append([t,t])
-
-def measure(replay,out,name):
-    t=0;active=[];warnings=[];hit_ticks=[];failed=[];worst=-1;worst_tick=None
-    while True:
-        frame=replay(t)
-        if not frame:break
-        hits,draw,warning,total=frame
-        h,d=rectangles(hits),rectangles(draw)
-        if len(warning):span(warnings,t)
-        if h:span(hit_ticks,t)
-        if h or d:
-            m=compare(h,d)
-            error=m['invisible_area_px']+m['visual_only_area_px']
-            if error or bool(h)!=bool(d):failed.append(t)
-            active.append([t,m['invisible_area_px'],m['visual_only_area_px'],m['invisible_max_distance_px'],m['visual_only_max_distance_px']])
-            if error>worst:
-                worst=error;worst_tick=t;worst_rects=h,d
-        t+=1
-    if worst_tick is not None:overlay(out/(name+'.png'),*worst_rects)
-    return {'ticks':t,'warnings':warnings,'hits':hit_ticks,'failedTicks':failed,'activeFrames':active,'overlayTick':worst_tick}
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('out',type=Path);p.add_argument('--packed',type=Path);p.add_argument('--overlay',type=Path)
