@@ -1,0 +1,93 @@
+{
+  "baseline-mask": {
+    "canopy": {
+      "rectangles": [
+        3055,
+        2503,
+        2780,
+        2648,
+        2794,
+        3083
+      ],
+      "worstProjectedLockChanges": 22,
+      "totalProjectedLockChanges": 243,
+      "numSamplesWithLockChange": 39,
+      "maxChange": 0.046469,
+      "maxP95": 0.0,
+      "maxP99": 11.8525,
+      "maxDelta": 67.5384
+    },
+    "lantern": {
+      "rectangles": [
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200
+      ],
+      "worstProjectedLockChanges": 19,
+      "totalProjectedLockChanges": 166,
+      "numSamplesWithLockChange": 24,
+      "maxChange": 0.155363,
+      "maxP95": 3.9485,
+      "maxP99": 6.4698,
+      "maxDelta": 44.9196
+    }
+  },
+  "halo-1": {
+    "canopy": {
+      "rectangles": [
+        3071,
+        2519,
+        2789,
+        2668,
+        2817,
+        3108
+      ],
+      "worstProjectedLockChanges": 4,
+      "totalProjectedLockChanges": 6,
+      "numSamplesWithLockChange": 2,
+      "maxChange": 0.046105,
+      "maxP95": 0.0,
+      "maxP99": 11.8525,
+      "maxDelta": 66.3948
+    },
+    "lantern": {
+      "rectangles": [
+        1199,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200
+      ],
+      "worstProjectedLockChanges": 6,
+      "totalProjectedLockChanges": 28,
+      "numSamplesWithLockChange": 8,
+      "maxChange": 0.151866,
+      "maxP95": 4.8888,
+      "maxP99": 6.8807,
+      "maxDelta": 44.9196
+    }
+  },
+  "halo-2": {
+    "lantern": {
+      "rectangles": [
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200
+      ],
+      "worstProjectedLockChanges": 4,
+      "totalProjectedLockChanges": 8,
+      "numSamplesWithLockChange": 3,
+      "maxChange": 0.149488,
+      "maxP95": 6.6413,
+      "maxP99": 11.4654,
+      "maxDelta": 44.9196
+    }
+  }
+}
