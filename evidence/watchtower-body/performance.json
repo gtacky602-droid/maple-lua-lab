@@ -1,0 +1,30 @@
+{
+  "stationary": {
+    "original": {
+      "trials": 288,
+      "medianMs": 19.0,
+      "meanMs": 22.0382,
+      "p95Ms": 31.0
+    },
+    "cache": {
+      "trials": 288,
+      "medianMs": 14.0,
+      "meanMs": 17.4271,
+      "p95Ms": 25.0
+    }
+  },
+  "moving": {
+    "original": {
+      "trials": 288,
+      "medianMs": 17.0,
+      "meanMs": 18.6597,
+      "p95Ms": 20.0
+    },
+    "cache": {
+      "trials": 288,
+      "medianMs": 15.0,
+      "meanMs": 16.4618,
+      "p95Ms": 18.0
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "frames": 1100,
+  "poses": {
+    "idleFresh": {
+      "frames": 144,
+      "bodyRectangles": 2455,
+      "minimumWidth": 640,
+      "maxFitted": 5115,
+      "uiWrites": 298305
+    },
+    "idleWorn": {
+      "frames": 140,
+      "bodyRectangles": 2455,
+      "minimumWidth": 640,
+      "maxFitted": 5096,
+      "uiWrites": 198166
+    },
+    "brace": {
+      "frames": 136,
+      "bodyRectangles": 2259,
+      "minimumWidth": 640,
+      "maxFitted": 4805,
+      "uiWrites": 193549
+    },
+    "raise": {
+      "frames": 136,
+      "bodyRectangles": 2291,
+      "minimumWidth": 640,
+      "maxFitted": 4900,
+      "uiWrites": 187842
+    },
+    "swingFresh": {
+      "frames": 136,
+      "bodyRectangles": 2522,
+      "minimumWidth": 640,
+      "maxFitted": 5080,
+      "uiWrites": 303822
+    },
+    "swingWorn": {
+      "frames": 136,
+      "bodyRectangles": 2522,
+      "minimumWidth": 640,
+      "maxFitted": 5094,
+      "uiWrites": 220697
+    },
+    "staggerFresh": {
+      "frames": 136,
+      "bodyRectangles": 2429,
+      "minimumWidth": 640,
+      "maxFitted": 4874,
+      "uiWrites": 210252
+    },
+    "staggerWorn": {
+      "frames": 136,
+      "bodyRectangles": 2429,
+      "minimumWidth": 640,
+      "maxFitted": 4888,
+      "uiWrites": 148958
+    }
+  },
+  "warmRowCopies": {
+    "idleFresh": [
+      138,
+      138
+    ],
+    "idleWorn": [
+      138,
+      138
+    ],
+    "brace": [
+      155,
+      157
+    ],
+    "raise": [
+      157,
+      159
+    ],
+    "swingFresh": [
+      166,
+      169
+    ],
+    "swingWorn": [
+      166,
+      169
+    ],
+    "staggerFresh": [
+      130,
+      133
+    ],
+    "staggerWorn": [
+      130,
+      133
+    ]
+  },
+  "projectionCases": 560,
+  "projectionComparisons": 1680,
+  "cpuWallSeconds": 123.173,
+  "pixelRunDiffs": 0,
+  "uiWriteDiffs": 0
+}
