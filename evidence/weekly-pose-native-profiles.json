@@ -1,0 +1,494 @@
+{
+  "WA10": {
+    "R452": [
+      {
+        "tick": 96,
+        "hp": 140,
+        "width": 512,
+        "count": 5173,
+        "full640": 7726,
+        "headroom": 331
+      },
+      {
+        "tick": 108,
+        "hp": 128,
+        "width": 512,
+        "count": 5165,
+        "full640": 7700,
+        "headroom": 339
+      },
+      {
+        "tick": 138,
+        "hp": 128,
+        "width": 512,
+        "count": 5165,
+        "full640": 7700,
+        "headroom": 339
+      },
+      {
+        "tick": 168,
+        "hp": 116,
+        "width": 512,
+        "count": 5165,
+        "full640": 7700,
+        "headroom": 339
+      }
+    ],
+    "full": [
+      {
+        "tick": 96,
+        "hp": 140,
+        "width": 512,
+        "count": 5228,
+        "full640": 7822,
+        "headroom": 276,
+        "changedPixelsVsFull": 0,
+        "pixelsWithRGBErrorOver32": 0
+      },
+      {
+        "tick": 108,
+        "hp": 128,
+        "width": 512,
+        "count": 5394,
+        "full640": 8100,
+        "headroom": 110,
+        "changedPixelsVsFull": 0,
+        "pixelsWithRGBErrorOver32": 0
+      },
+      {
+        "tick": 138,
+        "hp": 128,
+        "width": 512,
+        "count": 5394,
+        "full640": 8100,
+        "headroom": 110,
+        "changedPixelsVsFull": 0,
+        "pixelsWithRGBErrorOver32": 0
+      },
+      {
+        "tick": 168,
+        "hp": 116,
+        "width": 512,
+        "count": 5394,
+        "full640": 8100,
+        "headroom": 110,
+        "changedPixelsVsFull": 0,
+        "pixelsWithRGBErrorOver32": 0
+      }
+    ],
+    "light": [
+      {
+        "tick": 96,
+        "hp": 140,
+        "width": 640,
+        "count": 4664,
+        "full640": 4664,
+        "headroom": 840,
+        "changedPixelsVsFull": 10077,
+        "pixelsWithRGBErrorOver32": 3787
+      },
+      {
+        "tick": 108,
+        "hp": 128,
+        "width": 640,
+        "count": 4727,
+        "full640": 4727,
+        "headroom": 777,
+        "changedPixelsVsFull": 10348,
+        "pixelsWithRGBErrorOver32": 3966
+      },
+      {
+        "tick": 138,
+        "hp": 128,
+        "width": 640,
+        "count": 4727,
+        "full640": 4727,
+        "headroom": 777,
+        "changedPixelsVsFull": 10348,
+        "pixelsWithRGBErrorOver32": 3966
+      },
+      {
+        "tick": 168,
+        "hp": 116,
+        "width": 640,
+        "count": 4727,
+        "full640": 4727,
+        "headroom": 777,
+        "changedPixelsVsFull": 10348,
+        "pixelsWithRGBErrorOver32": 3966
+      }
+    ],
+    "light-coarse": [
+      {
+        "tick": 96,
+        "hp": 140,
+        "width": 640,
+        "count": 4665,
+        "full640": 4665,
+        "headroom": 839,
+        "changedPixelsVsFull": 10388,
+        "pixelsWithRGBErrorOver32": 5087
+      },
+      {
+        "tick": 108,
+        "hp": 128,
+        "width": 640,
+        "count": 4720,
+        "full640": 4720,
+        "headroom": 784,
+        "changedPixelsVsFull": 10854,
+        "pixelsWithRGBErrorOver32": 5963
+      },
+      {
+        "tick": 138,
+        "hp": 128,
+        "width": 640,
+        "count": 4720,
+        "full640": 4720,
+        "headroom": 784,
+        "changedPixelsVsFull": 10854,
+        "pixelsWithRGBErrorOver32": 5963
+      },
+      {
+        "tick": 168,
+        "hp": 116,
+        "width": 640,
+        "count": 4720,
+        "full640": 4720,
+        "headroom": 784,
+        "changedPixelsVsFull": 10854,
+        "pixelsWithRGBErrorOver32": 5963
+      }
+    ],
+    "light-parts": [
+      {
+        "tick": 96,
+        "hp": 140,
+        "width": 640,
+        "count": 4664,
+        "full640": 4664,
+        "headroom": 840,
+        "changedPixelsVsFull": 10077,
+        "pixelsWithRGBErrorOver32": 3787
+      },
+      {
+        "tick": 108,
+        "hp": 128,
+        "width": 640,
+        "count": 4727,
+        "full640": 4727,
+        "headroom": 777,
+        "changedPixelsVsFull": 10348,
+        "pixelsWithRGBErrorOver32": 3966
+      },
+      {
+        "tick": 138,
+        "hp": 128,
+        "width": 640,
+        "count": 4727,
+        "full640": 4727,
+        "headroom": 777,
+        "changedPixelsVsFull": 10348,
+        "pixelsWithRGBErrorOver32": 3966
+      },
+      {
+        "tick": 168,
+        "hp": 116,
+        "width": 640,
+        "count": 4727,
+        "full640": 4727,
+        "headroom": 777,
+        "changedPixelsVsFull": 10348,
+        "pixelsWithRGBErrorOver32": 3966
+      }
+    ],
+    "protected": [
+      {
+        "tick": 96,
+        "hp": 140,
+        "width": 640,
+        "count": 4664,
+        "full640": 4664,
+        "headroom": 840,
+        "changedPixelsVsFull": 10077,
+        "pixelsWithRGBErrorOver32": 3787
+      },
+      {
+        "tick": 108,
+        "hp": 128,
+        "width": 640,
+        "count": 4727,
+        "full640": 4727,
+        "headroom": 777,
+        "changedPixelsVsFull": 10348,
+        "pixelsWithRGBErrorOver32": 3966
+      },
+      {
+        "tick": 138,
+        "hp": 128,
+        "width": 640,
+        "count": 4727,
+        "full640": 4727,
+        "headroom": 777,
+        "changedPixelsVsFull": 10348,
+        "pixelsWithRGBErrorOver32": 3966
+      },
+      {
+        "tick": 168,
+        "hp": 116,
+        "width": 640,
+        "count": 4727,
+        "full640": 4727,
+        "headroom": 777,
+        "changedPixelsVsFull": 10348,
+        "pixelsWithRGBErrorOver32": 3966
+      }
+    ]
+  },
+  "WD03": {
+    "R452": [
+      {
+        "tick": 75,
+        "hp": 140,
+        "width": 432,
+        "count": 5338,
+        "full640": 10565,
+        "headroom": 166
+      },
+      {
+        "tick": 90,
+        "hp": 140,
+        "width": 432,
+        "count": 5349,
+        "full640": 10543,
+        "headroom": 155
+      },
+      {
+        "tick": 130,
+        "hp": 140,
+        "width": 432,
+        "count": 5354,
+        "full640": 10553,
+        "headroom": 150
+      },
+      {
+        "tick": 180,
+        "hp": 116,
+        "width": 432,
+        "count": 5385,
+        "full640": 10583,
+        "headroom": 119
+      }
+    ],
+    "full": [
+      {
+        "tick": 75,
+        "hp": 140,
+        "width": 432,
+        "count": 5486,
+        "full640": 10805,
+        "headroom": 18,
+        "changedPixelsVsFull": 0,
+        "pixelsWithRGBErrorOver32": 0
+      },
+      {
+        "tick": 90,
+        "hp": 140,
+        "width": 432,
+        "count": 5239,
+        "full640": 10575,
+        "headroom": 265,
+        "changedPixelsVsFull": 0,
+        "pixelsWithRGBErrorOver32": 0
+      },
+      {
+        "tick": 130,
+        "hp": 140,
+        "width": 432,
+        "count": 5265,
+        "full640": 10347,
+        "headroom": 239,
+        "changedPixelsVsFull": 0,
+        "pixelsWithRGBErrorOver32": 0
+      },
+      {
+        "tick": 180,
+        "hp": 116,
+        "width": 432,
+        "count": 5217,
+        "full640": 10220,
+        "headroom": 287,
+        "changedPixelsVsFull": 0,
+        "pixelsWithRGBErrorOver32": 0
+      }
+    ],
+    "light": [
+      {
+        "tick": 75,
+        "hp": 140,
+        "width": 464,
+        "count": 5393,
+        "full640": 7415,
+        "headroom": 111,
+        "changedPixelsVsFull": 10714,
+        "pixelsWithRGBErrorOver32": 4089
+      },
+      {
+        "tick": 90,
+        "hp": 140,
+        "width": 464,
+        "count": 5299,
+        "full640": 7285,
+        "headroom": 205,
+        "changedPixelsVsFull": 10570,
+        "pixelsWithRGBErrorOver32": 4031
+      },
+      {
+        "tick": 130,
+        "hp": 140,
+        "width": 464,
+        "count": 5277,
+        "full640": 7252,
+        "headroom": 227,
+        "changedPixelsVsFull": 10227,
+        "pixelsWithRGBErrorOver32": 3860
+      },
+      {
+        "tick": 180,
+        "hp": 116,
+        "width": 464,
+        "count": 5204,
+        "full640": 7145,
+        "headroom": 300,
+        "changedPixelsVsFull": 10057,
+        "pixelsWithRGBErrorOver32": 3790
+      }
+    ],
+    "light-coarse": [
+      {
+        "tick": 75,
+        "hp": 140,
+        "width": 464,
+        "count": 5388,
+        "full640": 7394,
+        "headroom": 116,
+        "changedPixelsVsFull": 10939,
+        "pixelsWithRGBErrorOver32": 5179
+      },
+      {
+        "tick": 90,
+        "hp": 140,
+        "width": 464,
+        "count": 5284,
+        "full640": 7254,
+        "headroom": 220,
+        "changedPixelsVsFull": 10576,
+        "pixelsWithRGBErrorOver32": 4256
+      },
+      {
+        "tick": 130,
+        "hp": 140,
+        "width": 464,
+        "count": 5267,
+        "full640": 7249,
+        "headroom": 237,
+        "changedPixelsVsFull": 10434,
+        "pixelsWithRGBErrorOver32": 5139
+      },
+      {
+        "tick": 180,
+        "hp": 116,
+        "width": 464,
+        "count": 5188,
+        "full640": 7146,
+        "headroom": 316,
+        "changedPixelsVsFull": 10262,
+        "pixelsWithRGBErrorOver32": 5058
+      }
+    ],
+    "light-parts": [
+      {
+        "tick": 75,
+        "hp": 140,
+        "width": 512,
+        "count": 5473,
+        "full640": 5822,
+        "headroom": 31,
+        "changedPixelsVsFull": 16071,
+        "pixelsWithRGBErrorOver32": 6237
+      },
+      {
+        "tick": 90,
+        "hp": 140,
+        "width": 512,
+        "count": 5403,
+        "full640": 5802,
+        "headroom": 101,
+        "changedPixelsVsFull": 15509,
+        "pixelsWithRGBErrorOver32": 6084
+      },
+      {
+        "tick": 130,
+        "hp": 140,
+        "width": 512,
+        "count": 5396,
+        "full640": 5799,
+        "headroom": 108,
+        "changedPixelsVsFull": 15131,
+        "pixelsWithRGBErrorOver32": 5935
+      },
+      {
+        "tick": 180,
+        "hp": 116,
+        "width": 512,
+        "count": 5304,
+        "full640": 5693,
+        "headroom": 200,
+        "changedPixelsVsFull": 14846,
+        "pixelsWithRGBErrorOver32": 5788
+      }
+    ],
+    "protected": [
+      {
+        "tick": 75,
+        "hp": 140,
+        "width": 640,
+        "count": 5056,
+        "full640": 5056,
+        "headroom": 448,
+        "changedPixelsVsFull": 16079,
+        "pixelsWithRGBErrorOver32": 6299
+      },
+      {
+        "tick": 90,
+        "hp": 140,
+        "width": 640,
+        "count": 5043,
+        "full640": 5043,
+        "headroom": 461,
+        "changedPixelsVsFull": 15520,
+        "pixelsWithRGBErrorOver32": 6163
+      },
+      {
+        "tick": 130,
+        "hp": 140,
+        "width": 640,
+        "count": 5044,
+        "full640": 5044,
+        "headroom": 460,
+        "changedPixelsVsFull": 15144,
+        "pixelsWithRGBErrorOver32": 6019
+      },
+      {
+        "tick": 180,
+        "hp": 116,
+        "width": 640,
+        "count": 4941,
+        "full640": 4941,
+        "headroom": 563,
+        "changedPixelsVsFull": 14859,
+        "pixelsWithRGBErrorOver32": 5873
+      }
+    ]
+  }
+}

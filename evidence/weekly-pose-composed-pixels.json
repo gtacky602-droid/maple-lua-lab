@@ -1,0 +1,103 @@
+{
+  "WA10": [
+    {
+      "tick": 96,
+      "tiles": 36,
+      "oldFallbackDifferentPixels": 13523,
+      "oracleDifferentPixels": 0,
+      "full640": 7822,
+      "fitWidth": 512,
+      "fitCount": 5228,
+      "headroom": 276,
+      "hp": 140,
+      "sha256": "10fe5d3c27aa8e3b63d888310ba29539d7fc01923c31318f01585028dbf317fa"
+    },
+    {
+      "tick": 108,
+      "tiles": 36,
+      "oldFallbackDifferentPixels": 13692,
+      "oracleDifferentPixels": 0,
+      "full640": 8100,
+      "fitWidth": 512,
+      "fitCount": 5394,
+      "headroom": 110,
+      "hp": 128,
+      "sha256": "afc4360b9ec04c7860c46e0499db38b3c0fba3883cafbd2380e83fed8ca20809"
+    },
+    {
+      "tick": 138,
+      "tiles": 36,
+      "oldFallbackDifferentPixels": 13692,
+      "oracleDifferentPixels": 0,
+      "full640": 8100,
+      "fitWidth": 512,
+      "fitCount": 5394,
+      "headroom": 110,
+      "hp": 128,
+      "sha256": "afc4360b9ec04c7860c46e0499db38b3c0fba3883cafbd2380e83fed8ca20809"
+    },
+    {
+      "tick": 168,
+      "tiles": 36,
+      "oldFallbackDifferentPixels": 13692,
+      "oracleDifferentPixels": 0,
+      "full640": 8100,
+      "fitWidth": 512,
+      "fitCount": 5394,
+      "headroom": 110,
+      "hp": 116,
+      "sha256": "afc4360b9ec04c7860c46e0499db38b3c0fba3883cafbd2380e83fed8ca20809"
+    }
+  ],
+  "WD03": [
+    {
+      "tick": 75,
+      "tiles": 24,
+      "oldFallbackDifferentPixels": 15092,
+      "oracleDifferentPixels": 0,
+      "full640": 10805,
+      "fitWidth": 432,
+      "fitCount": 5486,
+      "headroom": 18,
+      "hp": 140,
+      "sha256": "946a32dbbc411d846fe8fef4a0a1ea759929938233e8826904ed1fd8e025573d"
+    },
+    {
+      "tick": 90,
+      "tiles": 24,
+      "oldFallbackDifferentPixels": 14729,
+      "oracleDifferentPixels": 0,
+      "full640": 10575,
+      "fitWidth": 432,
+      "fitCount": 5239,
+      "headroom": 265,
+      "hp": 140,
+      "sha256": "363dfa5114a7556d06494f324b7e262dfd709ecb875bc7cd4b10593d8fe1a04d"
+    },
+    {
+      "tick": 130,
+      "tiles": 24,
+      "oldFallbackDifferentPixels": 14306,
+      "oracleDifferentPixels": 0,
+      "full640": 10347,
+      "fitWidth": 432,
+      "fitCount": 5265,
+      "headroom": 239,
+      "hp": 140,
+      "sha256": "75faa66c8d7d371f2874b4ff78de4cb4b7945b1583ebbf0328153786b5de6416"
+    },
+    {
+      "tick": 180,
+      "tiles": 24,
+      "oldFallbackDifferentPixels": 14124,
+      "oracleDifferentPixels": 0,
+      "full640": 10220,
+      "fitWidth": 432,
+      "fitCount": 5217,
+      "headroom": 287,
+      "hp": 116,
+      "sha256": "27791d0dac45b857d5df3294e6f703b2395306b3c7e7555c0dbad2aab745e8f9"
+    }
+  ],
+  "baselineGilSha256": "a2c151dcf8a50f05d0aa717d558f971953486872b35d7931ed3db2d05d715657"
+}

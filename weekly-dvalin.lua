@@ -376,7 +376,23 @@ return function(C)
    end
   end
   if pose=='hover' then bodyY=bodyY+math.floor(3*math.sin(w.visualTime*3)+.5) end
-  if pose=='glide' or pose=='down' or pose=='hover' and w.visualTime>0 then
+  local inhale,exhale,sweep=0,0,0
+  if pose=='breath-body' then
+   local t=c.tick
+   inhale=ease((t-42)/36)*(1-ease((t-81)/12))
+   exhale=ease((t-84)/12)*(1-ease((t-232)/25))
+   sweep=ease((t-90)/144)
+  end
+  if inhale+exhale>0 then
+   local function breathe(u,v)
+    local above=1-v
+    local wing=ease((u-.32)/.50)*above
+    local neck=(1-ease((u-.15)/.43))*above
+    return (9*inhale-7*exhale)*wing+(7*inhale-12*exhale)*neck,
+     (-16*inhale+11*exhale)*wing+(-7*inhale+8*exhale)*neck
+   end
+   C.drawBossPose(layer,C.dvalinWeeklyArt[pose],bodyX,bodyY,bodyH,mode,profile,breathe,nil,3,flip)
+  elseif pose=='glide' or pose=='down' or pose=='hover' and w.visualTime>0 then
    local beat=math.sin(w.visualTime*(pose=='glide' and 9 or 6))
    local function flightPose(u,v)
     local wing=pose=='hover' and math.abs(2*u-1)^2 or math.max(0,2*u-.6)^2*.5
@@ -401,7 +417,12 @@ return function(C)
     local coil=ease((impactAge+26)/26)*(1-ease((impactAge+7)/7))
     local reach=ease((impactAge+5)/10)*(1-ease((impactAge-5)/19))
     local headX=center+(flip and 1 or -1)*(25-12*coil+22*reach)
-    C.drawDvalinWeeklyArt(layer,headX,430-9*coil+12*reach,'head',115,mode,profile,flip)
+    local headY=430-9*coil+12*reach
+    if m.kind=='breath' then
+     headX=headX+(flip and 1 or -1)*(-7*inhale+exhale*(15-25*sweep))
+     headY=headY-7*inhale+exhale*(6+6*sweep)
+    end
+    C.drawDvalinWeeklyArt(layer,headX,headY,'head',115,mode,profile,flip)
    end
    if expose(w) then
     C.drawDvalinWeeklyArt(foreground,w.crystalX,spec.crystalY,'crystal',spec.crystalHeight,mode,profile,false)

@@ -297,6 +297,22 @@ return function(C)
  local function wolfPose(c)
   if not c then return end
   local t,kind=c.tick,c.move.kind
+  if kind=='roar' then
+   -- Lift the muzzle before the howl. Each damaging pulse pushes the mane back.
+   local inhale=ease((t-52)/34)*(1-ease((t-169)/23))
+   local pulse=0
+   for _,at in ipairs(roarPulses) do
+    pulse=math.max(pulse,ease((t-at+5)/5)*(1-ease((t-at)/14)))
+   end
+   if inhale+pulse==0 then return end
+   return function(u,v)
+    local above=1-v
+    local head=1-ease((u-.14)/.43)
+    local mane=1-ease(math.abs(u-.40)/.26)
+    return (8*inhale*head+14*pulse*mane)*above,
+     -(14*inhale*head+11*pulse*mane)*above
+   end
+  end
   if kind=='swipe' then
    local age=t-60
    local wind=ease((age+48)/27)*(1-ease((age+19)/18))
