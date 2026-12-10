@@ -89,7 +89,7 @@ return function(C,G)
     local key=r.parties and a or a.id
     if not seen[key] and G.bodyContact(area,a) then
      seen[key]=true
-     local damage=C.damageActor(party,a,c.damage,r.boss,true,true)
+     local damage=C.damageActor(party,a,c.damage,r.boss,true,true,c.key)
      local chainHits=r.cast.chainHits
      if chainHits then
       local hits=chainHits[a] or {}

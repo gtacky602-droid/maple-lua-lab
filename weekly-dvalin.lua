@@ -182,7 +182,7 @@ return function(C)
   return x-38,x+38,390,480
  end
  local function area(s,w,seen,left,right,top,damage,bottom)
-  C.hitFieldArea(s,{id=w.primary.id,owner=w.primary,y=bottom or 480,damageElement='anemo'},seen,left,right,top,damage,bottom)
+  C.hitFieldArea(s,{id=w.primary.id,owner=w.primary,damageSkill=w.cast.move.id,y=bottom or 480,damageElement='anemo'},seen,left,right,top,damage,bottom)
  end
  local function projectile(s,w,c,index,spawn,impact,x,damage)
   local t=c.tick
@@ -200,7 +200,7 @@ return function(C)
     local u=length>0 and clamp(((a.x-p.x)*dx+(centerY-p.y)*dy)/length,0,1) or 0
     local px,py=p.x+u*dx,p.y+u*dy
     if math.abs(px-a.x)<20 and py>a.y-62 and py<a.y+12 then
-     p.seen[key]=true;C.damageActor(s.actorOwners and s.actorOwners[a] or s,a,damage,{id=w.primary.id,x=px,y=py+30,damageElement='anemo'},true,true)
+     p.seen[key]=true;C.damageActor(s.actorOwners and s.actorOwners[a] or s,a,damage,{id=w.primary.id,x=px,y=py+30,damageElement='anemo'},true,true,c.move.id)
     end
    end
   end
@@ -217,7 +217,7 @@ return function(C)
    local key=actorKey(s,a)
    if a.hp>0 and a.ground and math.abs(a.y-spec.floorY)<4 and a.x>=p.x and a.x<=p.x+p.w
     and s.t+1e-8>=(h.hits[key] or 0) then
-    h.hits[key]=s.t+1;C.damageActor(s.actorOwners and s.actorOwners[a] or s,a,spec.floorDamage,{id=w.primary.id,damageElement='anemo'},false,true)
+    h.hits[key]=s.t+1;C.damageActor(s.actorOwners and s.actorOwners[a] or s,a,spec.floorDamage,{id=w.primary.id,damageElement='anemo'},false,true,h.sourceSkill)
    end
   end
  end
@@ -231,7 +231,7 @@ return function(C)
   local c=w.cast;local m,t=c.move,c.tick
   if m.kind=='dive' and t>=diveStart and t<diveEnd then
    local q=(t-diveStart)/(diveEnd-diveStart);local x=c.dir<0 and c.right-(c.right-c.left)*q or c.left+(c.right-c.left)*q
-   C.hitFieldCapsule(s,{id=w.primary.id,owner=w.primary,damageElement='anemo'},c.seen[1],x-18,x+18,450,28,m.damage)
+   C.hitFieldCapsule(s,{id=w.primary.id,owner=w.primary,damageSkill=w.cast.move.id,damageElement='anemo'},c.seen[1],x-18,x+18,450,28,m.damage)
   elseif m.kind=='bite' and t>=90 and t<102 then area(s,w,c.seen[1],c.biteLeft,c.biteRight,410,m.damage)
   elseif m.kind=='breath' and t>=90 and t<234 then
    local q=(t-90)/144;local x=c.dir<0 and c.right-(c.right-c.left)*q or c.left+(c.right-c.left)*q
@@ -249,7 +249,7 @@ return function(C)
   elseif m.kind=='bolts' and c.targets then
    for i=1,4 do projectile(s,w,c,i,i<=2 and 72 or 108,i<=2 and 132 or 168,c.targets[(i-1)%2+1],m.damage) end
   elseif m.kind=='floor' and t==180 then
-   w.hazard={zone=c.zone,warning=0,remaining=600,hits={}}
+   w.hazard={sourceSkill=m.id,zone=c.zone,warning=0,remaining=600,hits={}}
   elseif m.kind=='giant' and t>=180 and t<192 then area(s,w,c.seen[1],c.left,c.right,390,m.damage)
   elseif m.kind=='rain' and c.points then
    for i,time in ipairs({120,150,180}) do if t>=time and t<time+12 then area(s,w,c.seen[i],c.points[i]-25,c.points[i]+25,390,m.damage) end end
@@ -269,7 +269,7 @@ return function(C)
     local _,p=zone(s,a.x);a.x=clamp(a.x,p.x+22,p.x+p.w-22);a.y=p.y;a.vy=0;a.ground=true
     w.falls=w.falls+1
     w.crossings[a]=nil
-    if not w.waitUntil then C.damageActor(s,a,spec.fallDamage,{id=w.primary.id,damageElement='anemo'},false,true)end
+    if not w.waitUntil then C.damageActor(s,a,spec.fallDamage,{id=w.primary.id,damageElement='anemo'},false,true,'fall')end
    end
   end
  end

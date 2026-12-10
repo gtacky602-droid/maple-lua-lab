@@ -36,10 +36,10 @@ return function(C)
   end
   return used
  end
- function C.damageActor(s,a,amount,source,blockable,telegraphed)
+ function C.damageActor(s,a,amount,source,blockable,telegraphed,skill)
   local r=match(s)
   if r and r.protected>0 then return 0 end
-  local damage=previousDamage(s,a,amount,source,blockable,telegraphed)
+  local damage=previousDamage(s,a,amount,source,blockable,telegraphed,skill)
   if r and damage>0 and r.aid and r.aid.by==a.id then
    r.aid=nil
    A.log(s,r,'aid-interrupted',a.id)

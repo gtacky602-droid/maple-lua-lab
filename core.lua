@@ -25,7 +25,7 @@ local function number(s,e,n,color)
  if #s.numbers>=80 then table.remove(s.numbers,1) end
  s.numbers[#s.numbers+1]={x=e.x+(s.hits%5)*8,y=e.y-45-(s.hits%4)*15,text=tostring(n),life=.8,color=color}
 end
-function C.damageActor(s,a,amount,source,blockable,telegraphed)
+function C.damageActor(s,a,amount,source,blockable,telegraphed,skill)
  if s.paused or a.hp<=0 or a.inv>0 or amount<=0 then return 0 end
  local damage=math.max(0,math.floor(amount));local wall=s.rockWall
  if C.mitigateDamage then damage=C.mitigateDamage(s,a,damage,source,blockable,telegraphed) end
@@ -46,7 +46,7 @@ function C.damageActor(s,a,amount,source,blockable,telegraphed)
  a.hp=math.max(0,a.hp-damage);a.inv=.6
  if damage>0 and C.interruptChannel then C.interruptChannel(s,a) end
  if damage>0 then
-  event(s,'hurt',a.id,source and source.id or 0,damage)
+  event(s,'hurt',a.id,source and source.id or 0,damage,skill or (source and source.damageSkill))
   if source and source.damageElement then s.events[#s.events].element=source.damageElement end
  end
  return damage

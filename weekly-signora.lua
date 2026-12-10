@@ -134,7 +134,7 @@ return function(C)
   if hit[a] then return end
   hit[a]=true
   local party=s.actorOwners and s.actorOwners[a] or s
-  local actual=C.damageActor(party,a,amount,{id=w.primary.id,x=w.primary.x,y=w.primary.y,damageElement=element},true,true)
+  local actual=C.damageActor(party,a,amount,{id=w.primary.id,x=w.primary.x,y=w.primary.y,damageElement=element},true,true,c.id)
   if actual<=0 then return end
   log(party,w,c.id..':hit',a.id,index)
   if raises and a.id==party.active then
@@ -198,7 +198,7 @@ return function(C)
    if w.clock>=(record.lastFloor[other] or 0) and not (other==a and device) then
     for _,f in ipairs(w.floors) do if covered(other,f) then
      record.lastFloor[other]=w.clock+conf.hazardInterval
-     if C.damageActor(party,other,conf.floorDamage,{id=w.primary.id,damageElement=element},false,false)>0 then
+     if C.damageActor(party,other,conf.floorDamage,{id=w.primary.id,damageElement=element},false,false,'floor:'..element)>0 then
       if other.id==party.active then cause(w,record,'floor') end
       log(party,w,'floor-damage',other.id)
      end
@@ -210,7 +210,7 @@ return function(C)
   elseif not record.nextExtreme then record.nextExtreme=w.clock+conf.hazardInterval
   elseif w.clock>=record.nextExtreme then
    record.nextExtreme=w.clock+conf.hazardInterval
-   if C.damageActor(party,a,conf.envDamage,{id=w.primary.id,damageElement=element},false,false)>0 then
+   if C.damageActor(party,a,conf.envDamage,{id=w.primary.id,damageElement=element},false,false,'temperature:'..element)>0 then
     cause(w,record,'overload');log(party,w,'temperature-damage',a.id)
    end
   end

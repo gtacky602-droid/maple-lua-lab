@@ -87,7 +87,7 @@ return function(C)
    elseif w.clock>=mark.next then
     mark.next=mark.next+spec.markPeriod
     if party then
-     C.damageActor(party,a,spec.markDamage,{id=w.primary.id,damageElement=mark.element},false,false)
+     C.damageActor(party,a,spec.markDamage,{id=w.primary.id,damageElement=mark.element},false,false,mark.id and mark.id..':mark')
      event(party,w,'mark-tick:'..mark.element,a.id)
     end
    end
@@ -101,12 +101,12 @@ return function(C)
   hit[a]=true
   local party=owner(s,a)
   local protected=shield(party,a)
-  local damage=C.damageActor(party,a,amount,{id=w.primary.id,x=w.primary.x,y=w.primary.y,damageElement=c.element},true,true)
+  local damage=C.damageActor(party,a,amount,{id=w.primary.id,x=w.primary.x,y=w.primary.y,damageElement=c.element},true,true,c.id)
   if damage>0 then
    c.count[a]=(c.count[a] or 0)+1
    event(party,w,c.id..':hit:'..c.element,a.id,group)
    if primary and a.hp>0 and w.primary.hp>0 and not protected and c.element~='geo' then
-    w.marks[a]={element=c.element,expiry=w.clock+spec.markTicks,next=w.clock+spec.markPeriod}
+    w.marks[a]={id=c.id,element=c.element,expiry=w.clock+spec.markTicks,next=w.clock+spec.markPeriod}
     event(party,w,'mark:'..c.element,a.id)
    end
   end

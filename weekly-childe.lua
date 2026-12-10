@@ -195,7 +195,7 @@ return function(C)
   if hit[a] then return end
   hit[a]=true
   local party=owner(s,a)
-  local damage=C.damageActor(party,a,amount,{id=w.primary.id,x=w.primary.x,damageElement=element},true,true)
+  local damage=C.damageActor(party,a,amount,{id=w.primary.id,x=w.primary.x,damageElement=element},true,true,c.id)
   if c.id=='WC10' then
    c.dropDamage=c.dropDamage or {}
    c.dropDamage[a]=damage

@@ -132,10 +132,10 @@ return function(C)
   end
  end
  local function area(s,w,seen,left,right,top,damage,bottom,element)
-  C.hitFieldArea(s,{id=w.primary.id,owner=w.primary,y=bottom or 480,damageElement=element or 'cryo'},seen,left,right,top,damage,bottom)
+  C.hitFieldArea(s,{id=w.primary.id,owner=w.primary,damageSkill=w.cast.move.id,y=bottom or 480,damageElement=element or 'cryo'},seen,left,right,top,damage,bottom)
  end
  local function capsule(s,w,seen,oldx,newx,y,radius,damage,element)
-  C.hitFieldCapsule(s,{id=w.primary.id,owner=w.primary,damageElement=element or 'cryo'},seen,oldx,newx,y,radius,damage)
+  C.hitFieldCapsule(s,{id=w.primary.id,owner=w.primary,damageSkill=w.cast.move.id,damageElement=element or 'cryo'},seen,oldx,newx,y,radius,damage)
  end
  local function bolt(s,w,c,index,spawn,ending,y,damage,element,targets)
   local t=c.tick
@@ -159,7 +159,7 @@ return function(C)
     if math.abs(x-a.x)<p.radius+10 and cy+p.radius>a.y-50 and cy-p.radius<a.y then
      p.seen[key]=true
      local before=a.hp
-     C.damageActor(s.actorOwners and s.actorOwners[a] or s,a,damage,{id=w.primary.id,x=x,y=cy+30,damageElement=element},true,true)
+     C.damageActor(s.actorOwners and s.actorOwners[a] or s,a,damage,{id=w.primary.id,x=x,y=cy+30,damageElement=element},true,true,c.move.id)
      if a.hp<before then c.counts[key]=(c.counts[key] or 0)+1 end
     end
    end
@@ -175,7 +175,7 @@ return function(C)
      local key=actorKey(s,a)
      if a.hp>0 and a.ground and math.abs(a.y-spec.floorY)<3 and a.x>=h.left and a.x<=h.right
       and s.t+1e-8>=(h.hits[key] or 0) then
-      h.hits[key]=s.t+1;C.damageActor(s.actorOwners and s.actorOwners[a] or s,a,spec.floorDamage,{id=w.primary.id,damageElement='cryo'},false,true)
+      h.hits[key]=s.t+1;C.damageActor(s.actorOwners and s.actorOwners[a] or s,a,spec.floorDamage,{id=w.primary.id,damageElement='cryo'},false,true,h.sourceSkill)
      end
     end
     h.remaining=h.remaining-1
@@ -214,7 +214,7 @@ return function(C)
    for i,spawn in ipairs({96,186,276})do bolt(s,w,c,i,spawn,spawn+60,i==2 and 355 or 452,m.damage,'anemo')end
   elseif m.kind=='rain' then
    if t==132 then
-    w.hazards={{left=40,right=92.8,remaining=360,hits={}},{left=867.2,right=920,remaining=360,hits={}}}
+    w.hazards={{left=40,right=92.8,sourceSkill=m.id,remaining=360,hits={}},{left=867.2,right=920,sourceSkill=m.id,remaining=360,hits={}}}
    end
    for i,at in ipairs({132,168,204})do if t>=at and t<at+12 then
     area(s,w,c.seen[i],c.points[i]-25,c.points[i]+25,c.floorY-110,m.damage,c.floorY)
@@ -234,7 +234,7 @@ return function(C)
  function wolf.afterStep(s,w,spec)
   for _,a in ipairs(s.actors)do if a.hp>0 and a.y>560 then
    a.x=clamp(a.x,60,900);a.y=spec.floorY;a.vy=0;a.ground=true;w.falls=w.falls+1
-   if not w.waitUntil then C.damageActor(s,a,spec.fallDamage,{id=w.primary.id,damageElement='cryo'},false,true)end
+   if not w.waitUntil then C.damageActor(s,a,spec.fallDamage,{id=w.primary.id,damageElement='cryo'},false,true,'fall')end
   end end
  end
  local function upper(s,a,spec)

@@ -40,7 +40,7 @@ return function(C)
  end
  function M.hurt(s,w,spec,key,a,n,source)
   local party=s.actorOwners and s.actorOwners[a] or s
-  local damage=C.damageActor(party,a,n,source or w.primary,true,true)
+  local damage=C.damageActor(party,a,n,source or w.primary,true,true,key)
   if damage>0 then C.combatEvent(party,'false-moon:'..key..':hit',a.id,w.primary.id,damage) end
   return damage
  end

@@ -164,7 +164,7 @@ return function(C)
  end
  local function strike(s,w,spec,e,a,n)
   if present(s,a) and near(a.x,e.x,76) and a.y>=spec.floorY-76 then
-   C.damageActor(owner(s,a),a,n,{id=e.id,x=e.x,y=e.y,damageElement='dendro'},true,true)
+   C.damageActor(owner(s,a),a,n,{id=e.id,x=e.x,y=e.y,damageElement='dendro'},true,true,'defense:'..e.role..':contact')
   end
  end
  local function startCast(s,w,spec,d,e,a)
@@ -305,7 +305,7 @@ return function(C)
    local done=d.t>=p.expires
    local a=not done and sporeTarget(s,p)
    if a then
-    C.damageActor(owner(s,a),a,p.damage,{id=p.e.id,x=p.x,y=p.y,damageElement='dendro'},true,true);done=true
+    C.damageActor(owner(s,a),a,p.damage,{id=p.e.id,x=p.x,y=p.y,damageElement='dendro'},true,true,'defense:'..p.e.role..':projectile');done=true
    elseif not done and not p.actor and near(p.x,spec.center,16) and near(p.y,spec.floorY-25,20) then
     heartHit(s,w,spec,d,p.e,spec.defense.heartHit);done=true
    end

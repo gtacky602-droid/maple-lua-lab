@@ -30,7 +30,7 @@ return function(C)
      if M.inside(a,z) then
       seen[a]=true
       local party=s.actorOwners and s.actorOwners[a] or s
-      local dealt=C.damageActor(party,a,amount,source or c.body,true,true)
+      local dealt=C.damageActor(party,a,amount,source or c.body,true,true,c.key)
       if outcomes then outcomes[a]=dealt end
       if dealt>0 then C.combatEvent(party,'gate:'..c.key..':hurt',a.id,w.primary.id,dealt) end
       break

@@ -223,7 +223,7 @@ return function(C)
    d.debt=math.min(d.debt,a.maxhp*spec.debt.cap)
    if d.debt>0 and not frozen and w.debtClock>=d.nextDrain then
     d.nextDrain=w.debtClock+spec.debt.drainEvery
-    C.damageActor(actorParty(s,a),a,math.max(1,a.maxhp*spec.debt.drain),w.primary,false,false)
+    C.damageActor(actorParty(s,a),a,math.max(1,a.maxhp*spec.debt.drain),w.primary,false,false,'debt:drain')
     if a.hp<=0 then d.debt=0;d.feather=nil;d.nextDrain=nil end
    end
   end
@@ -283,7 +283,7 @@ return function(C)
  end
  local function damage(s,w,spec,c,a)
   local party=actorParty(s,a)
-  local actual=C.damageActor(party,a,spec.damage[c.key] or spec.baseDamage,w.primary,true,true)
+  local actual=C.damageActor(party,a,spec.damage[c.key] or spec.baseDamage,w.primary,true,true,c.key)
   if actual<=0 then return end
   local state=controls(w,party)
   if state.hold and state.hold.actor==a then state.hold=nil;state.held=false end

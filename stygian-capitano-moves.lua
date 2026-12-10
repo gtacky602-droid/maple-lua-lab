@@ -6,7 +6,7 @@ return function(C,G)
  M.clamp,M.drawShape=G.clamp,G.drawShape
  local function hit(s,run,c,a,group)
   local b=run.boss
-  local damage=C.damageActor(s,a,c.damage,b,true,true)
+  local damage=C.damageActor(s,a,c.damage,b,true,true,c.key)
   if c.finaleDamage then
    local hits=c.finaleDamage[group] or {};c.finaleDamage[group]=hits
    hits[a]=damage

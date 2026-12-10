@@ -277,7 +277,7 @@ return function(C,configs,controllers)
   return true
  end
 
- function C.hitFieldArea(s,source,seen,left,right,top,damage,bottom,onDamage)
+ function C.hitFieldArea(s,source,seen,left,right,top,damage,bottom,onDamage,skill)
   bottom=bottom or source.y
   local owner=source.owner or source
   for _,a in ipairs(s.actors) do
@@ -286,7 +286,7 @@ return function(C,configs,controllers)
    if a.hp>0 and not seen[key] and inFieldArea(a,left,right,top,bottom) then
     seen[key]=true
     local party,before=s.actorOwners and s.actorOwners[a] or s,a.hp
-    C.damageActor(party,a,damage,source,false,true)
+    C.damageActor(party,a,damage,source,false,true,skill)
     if onDamage and a.hp>0 and a.hp<before then onDamage(party,a) end
    end
   end
