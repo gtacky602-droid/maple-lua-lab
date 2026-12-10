@@ -19,6 +19,26 @@ return function(C)
   end
  end
  local function box(x,r,y,h) return {lo=x-r,hi=x+r,y=y,h=h} end
+ local function pressureCenter(a,center)
+  return a and a.x<center and 383 or 577
+ end
+ local function pressureBounds(x,y)
+  return {lo=x-31,hi=x+31,y=y,h=99}
+ end
+ local function drawSealPressure(rect,a,spec,seal,tick)
+  local pressure=seal.pressure
+  if not pressure and tick<seal.nextPressure-12 then return end
+  local x=pressure and pressure.x or pressureCenter(a,spec.center)
+  local b=pressureBounds(x,spec.floorY)
+  local active=pressure and tick>=pressure.active
+  local color=active and '#f68053' or '#ffdf83'
+  local top,width=b.y-b.h,b.hi-b.lo
+  local stroke=active and 4 or 2
+  rect(b.lo,top,width,stroke,color)
+  rect(b.lo,b.y-stroke,width,stroke,color)
+  rect(b.lo,top+stroke,stroke,b.h-2*stroke,color)
+  rect(b.hi-stroke,top+stroke,stroke,b.h-2*stroke,color)
+ end
  local function standing(a,shape)
   return a.hp>0 and a.x+9>=shape.lo and a.x-9<=shape.hi
     and a.y<=shape.y+6 and a.y>shape.y-shape.h
@@ -280,13 +300,13 @@ return function(C)
   end
   if t>=seal.nextPressure then
    seal.nextPressure=t+conf.pressureInterval
-   local x=a and a.x<spec.center and 383 or 577
+   local x=pressureCenter(a,spec.center)
    seal.pressure={x=x,active=t+60,hit={},id='WS08'}
   end
   local p=seal.pressure
   if p and t>=p.active then
    if t>=p.active+6 then seal.pressure=nil
-   else area(s,w,spec,p,1,box(p.x,31,spec.floorY,99),conf.pressureDamage,'cryo',false) end
+   else area(s,w,spec,p,1,pressureBounds(p.x,spec.floorY),conf.pressureDamage,'cryo',false) end
   end
  end
 
@@ -637,7 +657,7 @@ return function(C)
      rect(m.x-13,y-6,9,12,'#ffd98b');rect(m.x+5,y-6,9,12,'#ffd98b')
      rect(m.x-3,y-4,6,8,'#fff5cb')
     end
-    if seal.pressure then rect(seal.pressure.x-31,spec.floorY-6,62,6,'#ffe8ae') end
+    drawSealPressure(rect,actor(s),spec,seal,t)
    end
   elseif not e.underground then
    C.drawTallerHumanArt(f,C.signoraWeeklyArt[element],e.x-s.camera,e.y,e.drawHeight,

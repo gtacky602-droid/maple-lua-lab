@@ -61,7 +61,38 @@ def raster(rects):
     return mask
 
 
+def enclosed_region(ink):
+    """Include enclosed clear pixels, preserving all space connected to the exterior."""
+    if not ink.any():
+        return ink.copy()
+    ys, xs = np.where(ink)
+    x1, x2 = xs.min(), xs.max() + 1
+    y1, y2 = ys.min(), ys.max() + 1
+    # fromarray shares a read-only buffer; PIL's floodfill catches and omits a
+    # failed assignment there. Make it writable and verify the outside seed.
+    crop = Image.fromarray(np.pad(ink[y1:y2, x1:x2].astype("uint8") * 255, 1)).copy()
+    ImageDraw.floodfill(crop, (0, 0), 128)
+    assert crop.getpixel((0, 0)) == 128
+    region = ink.copy()
+    region[y1:y2, x1:x2] = np.asarray(crop)[1:-1, 1:-1] != 128
+    return region
+
+
+def check_enclosure_controls():
+    ink = np.zeros((12, 17), dtype=bool)
+    ink[2:10, 3] = ink[2:10, 13] = True
+    ink[2, 3:14] = ink[9, 3:14] = True
+    assert enclosed_region(ink).sum() == 8 * 11
+    ink[2, 7] = False
+    assert np.array_equal(enclosed_region(ink), ink)
+    ink[:] = False
+    ink[2, 4] = ink[8, 11] = True
+    assert np.array_equal(enclosed_region(ink), ink)
+    assert not enclosed_region(np.zeros_like(ink)).any()
+
+
 def run(src, vm, core, out, packed):
+    check_enclosure_controls()
     apply = vm.execute(hook(src, packed))
     # A private context keeps probe controller closures out of live game dispatcher.
     private = vm.eval("function(C)return setmetatable({},{__index=C}) end")(core)
@@ -102,17 +133,7 @@ def run(src, vm, core, out, packed):
                 hit_rects = [[l, u, r - l, b - u] for _, l, u, r, b in refs]
                 ref = raster(hit_rects)
                 vis = raster(active_rects)
-                # Only a closed outline communicates a filled attack region.
-                # Flood from outside the visible shape so open slashes stay open.
-                if vis.any():
-                    ys, xs = np.where(vis)
-                    x1, x2 = xs.min(), xs.max() + 1
-                    y1, y2 = ys.min(), ys.max() + 1
-                    outline = Image.fromarray(
-                        np.pad(vis[y1:y2, x1:x2].astype("uint8") * 255, 1)
-                    )
-                    ImageDraw.floodfill(outline, (0, 0), 128)
-                    vis[y1:y2, x1:x2] = np.asarray(outline)[1:-1, 1:-1] != 128
+                vis = enclosed_region(vis)
                 under = int((ref & ~vis).sum())
                 over = int((vis & ~ref).sum())
                 bad_frames += bool(under or over)

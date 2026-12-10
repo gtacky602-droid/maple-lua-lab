@@ -1,0 +1,2263 @@
+{
+  "cases": {
+    "WS05.pyro-L": {
+      "frames": 187,
+      "firstTick": 0,
+      "lastTick": 186,
+      "warning": [],
+      "activeDraw": [],
+      "missingActivePixels": [],
+      "outsideActivePixels": [],
+      "maxMissingUsingEitherColor": 0,
+      "failedTicks": [],
+      "hpStart": 1000,
+      "hpEnd": 1000,
+      "destinationMarker": [
+        [
+          0,
+          101
+        ]
+      ],
+      "traceSha256": "83dc3b53d34cd5bb6d72a14f211a684c27c42d0b192933024f7c0d391c1fb496"
+    },
+    "WS09-L": {
+      "frames": 181,
+      "firstTick": 0,
+      "lastTick": 180,
+      "warning": [],
+      "activeDraw": [],
+      "missingActivePixels": [],
+      "outsideActivePixels": [],
+      "maxMissingUsingEitherColor": 0,
+      "failedTicks": [],
+      "hpStart": 1000,
+      "hpEnd": 1000,
+      "destinationMarker": [],
+      "traceSha256": "c54ff5529a5a216c138442f7369c75699d0ac116094047c2bb82d63b89449d4b"
+    },
+    "WS08-L": {
+      "frames": 311,
+      "firstTick": 0,
+      "lastTick": 310,
+      "warning": [
+        [
+          228,
+          299
+        ]
+      ],
+      "activeDraw": [
+        [
+          300,
+          305
+        ]
+      ],
+      "missingActivePixels": [],
+      "outsideActivePixels": [],
+      "maxMissingUsingEitherColor": 0,
+      "failedTicks": [],
+      "hpStart": 1000,
+      "hpEnd": 992,
+      "destinationMarker": [],
+      "warningToFirstHitTicks": 72,
+      "traceSha256": "31979c1b7e7dbeb9ca3a85ae0c213e82e1b2bbb0d9477879b3fe1aa2b132b987"
+    },
+    "WS05.pyro-R": {
+      "frames": 187,
+      "firstTick": 0,
+      "lastTick": 186,
+      "warning": [],
+      "activeDraw": [],
+      "missingActivePixels": [],
+      "outsideActivePixels": [],
+      "maxMissingUsingEitherColor": 0,
+      "failedTicks": [],
+      "hpStart": 1000,
+      "hpEnd": 1000,
+      "destinationMarker": [
+        [
+          0,
+          101
+        ]
+      ],
+      "traceSha256": "83dc3b53d34cd5bb6d72a14f211a684c27c42d0b192933024f7c0d391c1fb496"
+    },
+    "WS09-R": {
+      "frames": 181,
+      "firstTick": 0,
+      "lastTick": 180,
+      "warning": [],
+      "activeDraw": [],
+      "missingActivePixels": [],
+      "outsideActivePixels": [],
+      "maxMissingUsingEitherColor": 0,
+      "failedTicks": [],
+      "hpStart": 1000,
+      "hpEnd": 1000,
+      "destinationMarker": [],
+      "traceSha256": "c54ff5529a5a216c138442f7369c75699d0ac116094047c2bb82d63b89449d4b"
+    },
+    "WS08-R": {
+      "frames": 311,
+      "firstTick": 0,
+      "lastTick": 310,
+      "warning": [
+        [
+          228,
+          299
+        ]
+      ],
+      "activeDraw": [
+        [
+          300,
+          305
+        ]
+      ],
+      "missingActivePixels": [],
+      "outsideActivePixels": [],
+      "maxMissingUsingEitherColor": 0,
+      "failedTicks": [],
+      "hpStart": 1000,
+      "hpEnd": 992,
+      "destinationMarker": [],
+      "warningToFirstHitTicks": 72,
+      "traceSha256": "ce5899505a8ac4722437ec8e8efd978bfec2ec4faa2a6b9760bc11c55ac71137"
+    }
+  },
+  "routes": [
+    {
+      "finishX": 358.0,
+      "reaction": -1,
+      "hits": [
+        [
+          300,
+          8,
+          358.0,
+          480
+        ]
+      ],
+      "side": -1,
+      "offset": -25,
+      "delay": 0
+    },
+    {
+      "finishX": 123.5,
+      "reaction": 15,
+      "hits": {},
+      "side": -1,
+      "offset": -25,
+      "delay": 0
+    },
+    {
+      "finishX": 176.0,
+      "reaction": 15,
+      "hits": {},
+      "side": -1,
+      "offset": -25,
+      "delay": 15
+    },
+    {
+      "finishX": 228.5,
+      "reaction": 15,
+      "hits": {},
+      "side": -1,
+      "offset": -25,
+      "delay": 30
+    },
+    {
+      "finishX": 155.0,
+      "reaction": 24,
+      "hits": {},
+      "side": -1,
+      "offset": -25,
+      "delay": 0
+    },
+    {
+      "finishX": 207.5,
+      "reaction": 24,
+      "hits": {},
+      "side": -1,
+      "offset": -25,
+      "delay": 15
+    },
+    {
+      "finishX": 260.0,
+      "reaction": 24,
+      "hits": {},
+      "side": -1,
+      "offset": -25,
+      "delay": 30
+    },
+    {
+      "finishX": 383.0,
+      "reaction": -1,
+      "hits": [
+        [
+          300,
+          8,
+          383.0,
+          480
+        ]
+      ],
+      "side": -1,
+      "offset": 0,
+      "delay": 0
+    },
+    {
+      "finishX": 148.5,
+      "reaction": 15,
+      "hits": {},
+      "side": -1,
+      "offset": 0,
+      "delay": 0
+    },
+    {
+      "finishX": 201.0,
+      "reaction": 15,
+      "hits": {},
+      "side": -1,
+      "offset": 0,
+      "delay": 15
+    },
+    {
+      "finishX": 253.5,
+      "reaction": 15,
+      "hits": {},
+      "side": -1,
+      "offset": 0,
+      "delay": 30
+    },
+    {
+      "finishX": 180.0,
+      "reaction": 24,
+      "hits": {},
+      "side": -1,
+      "offset": 0,
+      "delay": 0
+    },
+    {
+      "finishX": 232.5,
+      "reaction": 24,
+      "hits": {},
+      "side": -1,
+      "offset": 0,
+      "delay": 15
+    },
+    {
+      "finishX": 285.0,
+      "reaction": 24,
+      "hits": {},
+      "side": -1,
+      "offset": 0,
+      "delay": 30
+    },
+    {
+      "finishX": 408.0,
+      "reaction": -1,
+      "hits": [
+        [
+          300,
+          8,
+          408.0,
+          480
+        ]
+      ],
+      "side": -1,
+      "offset": 25,
+      "delay": 0
+    },
+    {
+      "finishX": 642.5,
+      "reaction": 15,
+      "hits": {},
+      "side": -1,
+      "offset": 25,
+      "delay": 0
+    },
+    {
+      "finishX": 590.0,
+      "reaction": 15,
+      "hits": {},
+      "side": -1,
+      "offset": 25,
+      "delay": 15
+    },
+    {
+      "finishX": 537.5,
+      "reaction": 15,
+      "hits": {},
+      "side": -1,
+      "offset": 25,
+      "delay": 30
+    },
+    {
+      "finishX": 611.0,
+      "reaction": 24,
+      "hits": {},
+      "side": -1,
+      "offset": 25,
+      "delay": 0
+    },
+    {
+      "finishX": 558.5,
+      "reaction": 24,
+      "hits": {},
+      "side": -1,
+      "offset": 25,
+      "delay": 15
+    },
+    {
+      "finishX": 506.0,
+      "reaction": 24,
+      "hits": {},
+      "side": -1,
+      "offset": 25,
+      "delay": 30
+    },
+    {
+      "finishX": 552.0,
+      "reaction": -1,
+      "hits": [
+        [
+          300,
+          8,
+          552.0,
+          480
+        ]
+      ],
+      "side": 1,
+      "offset": -25,
+      "delay": 0
+    },
+    {
+      "finishX": 317.5,
+      "reaction": 15,
+      "hits": {},
+      "side": 1,
+      "offset": -25,
+      "delay": 0
+    },
+    {
+      "finishX": 370.0,
+      "reaction": 15,
+      "hits": {},
+      "side": 1,
+      "offset": -25,
+      "delay": 15
+    },
+    {
+      "finishX": 422.5,
+      "reaction": 15,
+      "hits": {},
+      "side": 1,
+      "offset": -25,
+      "delay": 30
+    },
+    {
+      "finishX": 349.0,
+      "reaction": 24,
+      "hits": {},
+      "side": 1,
+      "offset": -25,
+      "delay": 0
+    },
+    {
+      "finishX": 401.5,
+      "reaction": 24,
+      "hits": {},
+      "side": 1,
+      "offset": -25,
+      "delay": 15
+    },
+    {
+      "finishX": 454.0,
+      "reaction": 24,
+      "hits": {},
+      "side": 1,
+      "offset": -25,
+      "delay": 30
+    },
+    {
+      "finishX": 577.0,
+      "reaction": -1,
+      "hits": [
+        [
+          300,
+          8,
+          577.0,
+          480
+        ]
+      ],
+      "side": 1,
+      "offset": 0,
+      "delay": 0
+    },
+    {
+      "finishX": 811.5,
+      "reaction": 15,
+      "hits": {},
+      "side": 1,
+      "offset": 0,
+      "delay": 0
+    },
+    {
+      "finishX": 759.0,
+      "reaction": 15,
+      "hits": {},
+      "side": 1,
+      "offset": 0,
+      "delay": 15
+    },
+    {
+      "finishX": 706.5,
+      "reaction": 15,
+      "hits": {},
+      "side": 1,
+      "offset": 0,
+      "delay": 30
+    },
+    {
+      "finishX": 780.0,
+      "reaction": 24,
+      "hits": {},
+      "side": 1,
+      "offset": 0,
+      "delay": 0
+    },
+    {
+      "finishX": 727.5,
+      "reaction": 24,
+      "hits": {},
+      "side": 1,
+      "offset": 0,
+      "delay": 15
+    },
+    {
+      "finishX": 675.0,
+      "reaction": 24,
+      "hits": {},
+      "side": 1,
+      "offset": 0,
+      "delay": 30
+    },
+    {
+      "finishX": 602.0,
+      "reaction": -1,
+      "hits": [
+        [
+          300,
+          8,
+          602.0,
+          480
+        ]
+      ],
+      "side": 1,
+      "offset": 25,
+      "delay": 0
+    },
+    {
+      "finishX": 836.5,
+      "reaction": 15,
+      "hits": {},
+      "side": 1,
+      "offset": 25,
+      "delay": 0
+    },
+    {
+      "finishX": 784.0,
+      "reaction": 15,
+      "hits": {},
+      "side": 1,
+      "offset": 25,
+      "delay": 15
+    },
+    {
+      "finishX": 731.5,
+      "reaction": 15,
+      "hits": {},
+      "side": 1,
+      "offset": 25,
+      "delay": 30
+    },
+    {
+      "finishX": 805.0,
+      "reaction": 24,
+      "hits": {},
+      "side": 1,
+      "offset": 25,
+      "delay": 0
+    },
+    {
+      "finishX": 752.5,
+      "reaction": 24,
+      "hits": {},
+      "side": 1,
+      "offset": 25,
+      "delay": 15
+    },
+    {
+      "finishX": 700.0,
+      "reaction": 24,
+      "hits": {},
+      "side": 1,
+      "offset": 25,
+      "delay": 30
+    }
+  ],
+  "contacts": {
+    "L": {
+      "shape": [
+        [
+          352,
+          381,
+          62,
+          99
+        ]
+      ],
+      "active": [
+        [
+          300,
+          305
+        ]
+      ],
+      "edgeHpLoss": {
+        "300/-40/382": 8,
+        "300/40/486": 8,
+        "300/-40.01/480": 0,
+        "300/40.01/480": 0,
+        "300/0/381": 0,
+        "300/0/381.01": 8,
+        "300/0/486.01": 0,
+        "301/-40/382": 8,
+        "301/40/486": 8,
+        "301/-40.01/480": 0,
+        "301/40.01/480": 0,
+        "301/0/381": 0,
+        "301/0/381.01": 8,
+        "301/0/486.01": 0,
+        "302/-40/382": 8,
+        "302/40/486": 8,
+        "302/-40.01/480": 0,
+        "302/40.01/480": 0,
+        "302/0/381": 0,
+        "302/0/381.01": 8,
+        "302/0/486.01": 0,
+        "303/-40/382": 8,
+        "303/40/486": 8,
+        "303/-40.01/480": 0,
+        "303/40.01/480": 0,
+        "303/0/381": 0,
+        "303/0/381.01": 8,
+        "303/0/486.01": 0,
+        "304/-40/382": 8,
+        "304/40/486": 8,
+        "304/-40.01/480": 0,
+        "304/40.01/480": 0,
+        "304/0/381": 0,
+        "304/0/381.01": 8,
+        "304/0/486.01": 0,
+        "305/-40/382": 8,
+        "305/40/486": 8,
+        "305/-40.01/480": 0,
+        "305/40.01/480": 0,
+        "305/0/381": 0,
+        "305/0/381.01": 8,
+        "305/0/486.01": 0
+      },
+      "trackingAndSecondPulse": [
+        [
+          226,
+          null,
+          null
+        ],
+        [
+          227,
+          null,
+          null
+        ],
+        [
+          228,
+          383.0,
+          "warning"
+        ],
+        [
+          229,
+          383.0,
+          "warning"
+        ],
+        [
+          230,
+          383.0,
+          "warning"
+        ],
+        [
+          231,
+          383.0,
+          "warning"
+        ],
+        [
+          232,
+          383.0,
+          "warning"
+        ],
+        [
+          233,
+          383.0,
+          "warning"
+        ],
+        [
+          234,
+          577.0,
+          "warning"
+        ],
+        [
+          235,
+          577.0,
+          "warning"
+        ],
+        [
+          236,
+          577.0,
+          "warning"
+        ],
+        [
+          237,
+          577.0,
+          "warning"
+        ],
+        [
+          238,
+          577.0,
+          "warning"
+        ],
+        [
+          239,
+          577.0,
+          "warning"
+        ],
+        [
+          240,
+          577.0,
+          "warning"
+        ],
+        [
+          241,
+          577.0,
+          "warning"
+        ],
+        [
+          242,
+          577.0,
+          "warning"
+        ],
+        [
+          243,
+          577.0,
+          "warning"
+        ],
+        [
+          244,
+          577.0,
+          "warning"
+        ],
+        [
+          245,
+          577.0,
+          "warning"
+        ],
+        [
+          246,
+          577.0,
+          "warning"
+        ],
+        [
+          247,
+          577.0,
+          "warning"
+        ],
+        [
+          248,
+          577.0,
+          "warning"
+        ],
+        [
+          249,
+          577.0,
+          "warning"
+        ],
+        [
+          250,
+          577.0,
+          "warning"
+        ],
+        [
+          251,
+          577.0,
+          "warning"
+        ],
+        [
+          252,
+          577.0,
+          "warning"
+        ],
+        [
+          253,
+          577.0,
+          "warning"
+        ],
+        [
+          254,
+          577.0,
+          "warning"
+        ],
+        [
+          255,
+          577.0,
+          "warning"
+        ],
+        [
+          256,
+          577.0,
+          "warning"
+        ],
+        [
+          257,
+          577.0,
+          "warning"
+        ],
+        [
+          258,
+          577.0,
+          "warning"
+        ],
+        [
+          259,
+          577.0,
+          "warning"
+        ],
+        [
+          260,
+          577.0,
+          "warning"
+        ],
+        [
+          261,
+          577.0,
+          "warning"
+        ],
+        [
+          262,
+          577.0,
+          "warning"
+        ],
+        [
+          263,
+          577.0,
+          "warning"
+        ],
+        [
+          264,
+          577.0,
+          "warning"
+        ],
+        [
+          265,
+          577.0,
+          "warning"
+        ],
+        [
+          266,
+          577.0,
+          "warning"
+        ],
+        [
+          267,
+          577.0,
+          "warning"
+        ],
+        [
+          268,
+          577.0,
+          "warning"
+        ],
+        [
+          269,
+          577.0,
+          "warning"
+        ],
+        [
+          270,
+          577.0,
+          "warning"
+        ],
+        [
+          271,
+          577.0,
+          "warning"
+        ],
+        [
+          272,
+          577.0,
+          "warning"
+        ],
+        [
+          273,
+          577.0,
+          "warning"
+        ],
+        [
+          274,
+          577.0,
+          "warning"
+        ],
+        [
+          275,
+          577.0,
+          "warning"
+        ],
+        [
+          276,
+          577.0,
+          "warning"
+        ],
+        [
+          277,
+          577.0,
+          "warning"
+        ],
+        [
+          278,
+          577.0,
+          "warning"
+        ],
+        [
+          279,
+          577.0,
+          "warning"
+        ],
+        [
+          280,
+          577.0,
+          "warning"
+        ],
+        [
+          281,
+          577.0,
+          "warning"
+        ],
+        [
+          282,
+          577.0,
+          "warning"
+        ],
+        [
+          283,
+          577.0,
+          "warning"
+        ],
+        [
+          284,
+          577.0,
+          "warning"
+        ],
+        [
+          285,
+          577.0,
+          "warning"
+        ],
+        [
+          286,
+          577.0,
+          "warning"
+        ],
+        [
+          287,
+          577.0,
+          "warning"
+        ],
+        [
+          288,
+          577.0,
+          "warning"
+        ],
+        [
+          289,
+          577.0,
+          "warning"
+        ],
+        [
+          290,
+          577.0,
+          "warning"
+        ],
+        [
+          291,
+          577.0,
+          "warning"
+        ],
+        [
+          292,
+          577.0,
+          "warning"
+        ],
+        [
+          293,
+          577.0,
+          "warning"
+        ],
+        [
+          294,
+          577.0,
+          "warning"
+        ],
+        [
+          295,
+          577.0,
+          "warning"
+        ],
+        [
+          296,
+          577.0,
+          "warning"
+        ],
+        [
+          297,
+          577.0,
+          "warning"
+        ],
+        [
+          298,
+          577.0,
+          "warning"
+        ],
+        [
+          299,
+          577.0,
+          "warning"
+        ],
+        [
+          300,
+          577.0,
+          "active"
+        ],
+        [
+          301,
+          577.0,
+          "active"
+        ],
+        [
+          302,
+          577.0,
+          "active"
+        ],
+        [
+          303,
+          577.0,
+          "active"
+        ],
+        [
+          304,
+          577.0,
+          "active"
+        ],
+        [
+          305,
+          577.0,
+          "active"
+        ],
+        [
+          306,
+          null,
+          null
+        ],
+        [
+          307,
+          null,
+          null
+        ],
+        [
+          586,
+          null,
+          null
+        ],
+        [
+          587,
+          null,
+          null
+        ],
+        [
+          588,
+          383.0,
+          "warning"
+        ],
+        [
+          589,
+          383.0,
+          "warning"
+        ],
+        [
+          590,
+          383.0,
+          "warning"
+        ],
+        [
+          591,
+          383.0,
+          "warning"
+        ],
+        [
+          592,
+          383.0,
+          "warning"
+        ],
+        [
+          593,
+          383.0,
+          "warning"
+        ],
+        [
+          594,
+          577.0,
+          "warning"
+        ],
+        [
+          595,
+          577.0,
+          "warning"
+        ],
+        [
+          596,
+          577.0,
+          "warning"
+        ],
+        [
+          597,
+          577.0,
+          "warning"
+        ],
+        [
+          598,
+          577.0,
+          "warning"
+        ],
+        [
+          599,
+          577.0,
+          "warning"
+        ],
+        [
+          600,
+          577.0,
+          "warning"
+        ],
+        [
+          601,
+          577.0,
+          "warning"
+        ],
+        [
+          602,
+          577.0,
+          "warning"
+        ],
+        [
+          603,
+          577.0,
+          "warning"
+        ],
+        [
+          604,
+          577.0,
+          "warning"
+        ],
+        [
+          605,
+          577.0,
+          "warning"
+        ],
+        [
+          606,
+          577.0,
+          "warning"
+        ],
+        [
+          607,
+          577.0,
+          "warning"
+        ],
+        [
+          608,
+          577.0,
+          "warning"
+        ],
+        [
+          609,
+          577.0,
+          "warning"
+        ],
+        [
+          610,
+          577.0,
+          "warning"
+        ],
+        [
+          611,
+          577.0,
+          "warning"
+        ],
+        [
+          612,
+          577.0,
+          "warning"
+        ],
+        [
+          613,
+          577.0,
+          "warning"
+        ],
+        [
+          614,
+          577.0,
+          "warning"
+        ],
+        [
+          615,
+          577.0,
+          "warning"
+        ],
+        [
+          616,
+          577.0,
+          "warning"
+        ],
+        [
+          617,
+          577.0,
+          "warning"
+        ],
+        [
+          618,
+          577.0,
+          "warning"
+        ],
+        [
+          619,
+          577.0,
+          "warning"
+        ],
+        [
+          620,
+          577.0,
+          "warning"
+        ],
+        [
+          621,
+          577.0,
+          "warning"
+        ],
+        [
+          622,
+          577.0,
+          "warning"
+        ],
+        [
+          623,
+          577.0,
+          "warning"
+        ],
+        [
+          624,
+          577.0,
+          "warning"
+        ],
+        [
+          625,
+          577.0,
+          "warning"
+        ],
+        [
+          626,
+          577.0,
+          "warning"
+        ],
+        [
+          627,
+          577.0,
+          "warning"
+        ],
+        [
+          628,
+          577.0,
+          "warning"
+        ],
+        [
+          629,
+          577.0,
+          "warning"
+        ],
+        [
+          630,
+          577.0,
+          "warning"
+        ],
+        [
+          631,
+          577.0,
+          "warning"
+        ],
+        [
+          632,
+          577.0,
+          "warning"
+        ],
+        [
+          633,
+          577.0,
+          "warning"
+        ],
+        [
+          634,
+          577.0,
+          "warning"
+        ],
+        [
+          635,
+          577.0,
+          "warning"
+        ],
+        [
+          636,
+          577.0,
+          "warning"
+        ],
+        [
+          637,
+          577.0,
+          "warning"
+        ],
+        [
+          638,
+          577.0,
+          "warning"
+        ],
+        [
+          639,
+          577.0,
+          "warning"
+        ],
+        [
+          640,
+          577.0,
+          "warning"
+        ],
+        [
+          641,
+          577.0,
+          "warning"
+        ],
+        [
+          642,
+          577.0,
+          "warning"
+        ],
+        [
+          643,
+          577.0,
+          "warning"
+        ],
+        [
+          644,
+          577.0,
+          "warning"
+        ],
+        [
+          645,
+          577.0,
+          "warning"
+        ],
+        [
+          646,
+          577.0,
+          "warning"
+        ],
+        [
+          647,
+          577.0,
+          "warning"
+        ],
+        [
+          648,
+          577.0,
+          "warning"
+        ],
+        [
+          649,
+          577.0,
+          "warning"
+        ],
+        [
+          650,
+          577.0,
+          "warning"
+        ],
+        [
+          651,
+          577.0,
+          "warning"
+        ],
+        [
+          652,
+          577.0,
+          "warning"
+        ],
+        [
+          653,
+          577.0,
+          "warning"
+        ],
+        [
+          654,
+          577.0,
+          "warning"
+        ],
+        [
+          655,
+          577.0,
+          "warning"
+        ],
+        [
+          656,
+          577.0,
+          "warning"
+        ],
+        [
+          657,
+          577.0,
+          "warning"
+        ],
+        [
+          658,
+          577.0,
+          "warning"
+        ],
+        [
+          659,
+          577.0,
+          "warning"
+        ],
+        [
+          660,
+          577.0,
+          "active"
+        ],
+        [
+          661,
+          577.0,
+          "active"
+        ],
+        [
+          662,
+          577.0,
+          "active"
+        ],
+        [
+          663,
+          577.0,
+          "active"
+        ],
+        [
+          664,
+          577.0,
+          "active"
+        ],
+        [
+          665,
+          577.0,
+          "active"
+        ],
+        [
+          666,
+          null,
+          null
+        ]
+      ]
+    },
+    "R": {
+      "shape": [
+        [
+          546,
+          381,
+          62,
+          99
+        ]
+      ],
+      "active": [
+        [
+          300,
+          305
+        ]
+      ],
+      "edgeHpLoss": {
+        "300/-40/382": 8,
+        "300/40/486": 8,
+        "300/-40.01/480": 0,
+        "300/40.01/480": 0,
+        "300/0/381": 0,
+        "300/0/381.01": 8,
+        "300/0/486.01": 0,
+        "301/-40/382": 8,
+        "301/40/486": 8,
+        "301/-40.01/480": 0,
+        "301/40.01/480": 0,
+        "301/0/381": 0,
+        "301/0/381.01": 8,
+        "301/0/486.01": 0,
+        "302/-40/382": 8,
+        "302/40/486": 8,
+        "302/-40.01/480": 0,
+        "302/40.01/480": 0,
+        "302/0/381": 0,
+        "302/0/381.01": 8,
+        "302/0/486.01": 0,
+        "303/-40/382": 8,
+        "303/40/486": 8,
+        "303/-40.01/480": 0,
+        "303/40.01/480": 0,
+        "303/0/381": 0,
+        "303/0/381.01": 8,
+        "303/0/486.01": 0,
+        "304/-40/382": 8,
+        "304/40/486": 8,
+        "304/-40.01/480": 0,
+        "304/40.01/480": 0,
+        "304/0/381": 0,
+        "304/0/381.01": 8,
+        "304/0/486.01": 0,
+        "305/-40/382": 8,
+        "305/40/486": 8,
+        "305/-40.01/480": 0,
+        "305/40.01/480": 0,
+        "305/0/381": 0,
+        "305/0/381.01": 8,
+        "305/0/486.01": 0
+      },
+      "trackingAndSecondPulse": [
+        [
+          226,
+          null,
+          null
+        ],
+        [
+          227,
+          null,
+          null
+        ],
+        [
+          228,
+          577.0,
+          "warning"
+        ],
+        [
+          229,
+          577.0,
+          "warning"
+        ],
+        [
+          230,
+          577.0,
+          "warning"
+        ],
+        [
+          231,
+          577.0,
+          "warning"
+        ],
+        [
+          232,
+          577.0,
+          "warning"
+        ],
+        [
+          233,
+          577.0,
+          "warning"
+        ],
+        [
+          234,
+          383.0,
+          "warning"
+        ],
+        [
+          235,
+          383.0,
+          "warning"
+        ],
+        [
+          236,
+          383.0,
+          "warning"
+        ],
+        [
+          237,
+          383.0,
+          "warning"
+        ],
+        [
+          238,
+          383.0,
+          "warning"
+        ],
+        [
+          239,
+          383.0,
+          "warning"
+        ],
+        [
+          240,
+          383.0,
+          "warning"
+        ],
+        [
+          241,
+          383.0,
+          "warning"
+        ],
+        [
+          242,
+          383.0,
+          "warning"
+        ],
+        [
+          243,
+          383.0,
+          "warning"
+        ],
+        [
+          244,
+          383.0,
+          "warning"
+        ],
+        [
+          245,
+          383.0,
+          "warning"
+        ],
+        [
+          246,
+          383.0,
+          "warning"
+        ],
+        [
+          247,
+          383.0,
+          "warning"
+        ],
+        [
+          248,
+          383.0,
+          "warning"
+        ],
+        [
+          249,
+          383.0,
+          "warning"
+        ],
+        [
+          250,
+          383.0,
+          "warning"
+        ],
+        [
+          251,
+          383.0,
+          "warning"
+        ],
+        [
+          252,
+          383.0,
+          "warning"
+        ],
+        [
+          253,
+          383.0,
+          "warning"
+        ],
+        [
+          254,
+          383.0,
+          "warning"
+        ],
+        [
+          255,
+          383.0,
+          "warning"
+        ],
+        [
+          256,
+          383.0,
+          "warning"
+        ],
+        [
+          257,
+          383.0,
+          "warning"
+        ],
+        [
+          258,
+          383.0,
+          "warning"
+        ],
+        [
+          259,
+          383.0,
+          "warning"
+        ],
+        [
+          260,
+          383.0,
+          "warning"
+        ],
+        [
+          261,
+          383.0,
+          "warning"
+        ],
+        [
+          262,
+          383.0,
+          "warning"
+        ],
+        [
+          263,
+          383.0,
+          "warning"
+        ],
+        [
+          264,
+          383.0,
+          "warning"
+        ],
+        [
+          265,
+          383.0,
+          "warning"
+        ],
+        [
+          266,
+          383.0,
+          "warning"
+        ],
+        [
+          267,
+          383.0,
+          "warning"
+        ],
+        [
+          268,
+          383.0,
+          "warning"
+        ],
+        [
+          269,
+          383.0,
+          "warning"
+        ],
+        [
+          270,
+          383.0,
+          "warning"
+        ],
+        [
+          271,
+          383.0,
+          "warning"
+        ],
+        [
+          272,
+          383.0,
+          "warning"
+        ],
+        [
+          273,
+          383.0,
+          "warning"
+        ],
+        [
+          274,
+          383.0,
+          "warning"
+        ],
+        [
+          275,
+          383.0,
+          "warning"
+        ],
+        [
+          276,
+          383.0,
+          "warning"
+        ],
+        [
+          277,
+          383.0,
+          "warning"
+        ],
+        [
+          278,
+          383.0,
+          "warning"
+        ],
+        [
+          279,
+          383.0,
+          "warning"
+        ],
+        [
+          280,
+          383.0,
+          "warning"
+        ],
+        [
+          281,
+          383.0,
+          "warning"
+        ],
+        [
+          282,
+          383.0,
+          "warning"
+        ],
+        [
+          283,
+          383.0,
+          "warning"
+        ],
+        [
+          284,
+          383.0,
+          "warning"
+        ],
+        [
+          285,
+          383.0,
+          "warning"
+        ],
+        [
+          286,
+          383.0,
+          "warning"
+        ],
+        [
+          287,
+          383.0,
+          "warning"
+        ],
+        [
+          288,
+          383.0,
+          "warning"
+        ],
+        [
+          289,
+          383.0,
+          "warning"
+        ],
+        [
+          290,
+          383.0,
+          "warning"
+        ],
+        [
+          291,
+          383.0,
+          "warning"
+        ],
+        [
+          292,
+          383.0,
+          "warning"
+        ],
+        [
+          293,
+          383.0,
+          "warning"
+        ],
+        [
+          294,
+          383.0,
+          "warning"
+        ],
+        [
+          295,
+          383.0,
+          "warning"
+        ],
+        [
+          296,
+          383.0,
+          "warning"
+        ],
+        [
+          297,
+          383.0,
+          "warning"
+        ],
+        [
+          298,
+          383.0,
+          "warning"
+        ],
+        [
+          299,
+          383.0,
+          "warning"
+        ],
+        [
+          300,
+          383.0,
+          "active"
+        ],
+        [
+          301,
+          383.0,
+          "active"
+        ],
+        [
+          302,
+          383.0,
+          "active"
+        ],
+        [
+          303,
+          383.0,
+          "active"
+        ],
+        [
+          304,
+          383.0,
+          "active"
+        ],
+        [
+          305,
+          383.0,
+          "active"
+        ],
+        [
+          306,
+          null,
+          null
+        ],
+        [
+          307,
+          null,
+          null
+        ],
+        [
+          586,
+          null,
+          null
+        ],
+        [
+          587,
+          null,
+          null
+        ],
+        [
+          588,
+          577.0,
+          "warning"
+        ],
+        [
+          589,
+          577.0,
+          "warning"
+        ],
+        [
+          590,
+          577.0,
+          "warning"
+        ],
+        [
+          591,
+          577.0,
+          "warning"
+        ],
+        [
+          592,
+          577.0,
+          "warning"
+        ],
+        [
+          593,
+          577.0,
+          "warning"
+        ],
+        [
+          594,
+          383.0,
+          "warning"
+        ],
+        [
+          595,
+          383.0,
+          "warning"
+        ],
+        [
+          596,
+          383.0,
+          "warning"
+        ],
+        [
+          597,
+          383.0,
+          "warning"
+        ],
+        [
+          598,
+          383.0,
+          "warning"
+        ],
+        [
+          599,
+          383.0,
+          "warning"
+        ],
+        [
+          600,
+          383.0,
+          "warning"
+        ],
+        [
+          601,
+          383.0,
+          "warning"
+        ],
+        [
+          602,
+          383.0,
+          "warning"
+        ],
+        [
+          603,
+          383.0,
+          "warning"
+        ],
+        [
+          604,
+          383.0,
+          "warning"
+        ],
+        [
+          605,
+          383.0,
+          "warning"
+        ],
+        [
+          606,
+          383.0,
+          "warning"
+        ],
+        [
+          607,
+          383.0,
+          "warning"
+        ],
+        [
+          608,
+          383.0,
+          "warning"
+        ],
+        [
+          609,
+          383.0,
+          "warning"
+        ],
+        [
+          610,
+          383.0,
+          "warning"
+        ],
+        [
+          611,
+          383.0,
+          "warning"
+        ],
+        [
+          612,
+          383.0,
+          "warning"
+        ],
+        [
+          613,
+          383.0,
+          "warning"
+        ],
+        [
+          614,
+          383.0,
+          "warning"
+        ],
+        [
+          615,
+          383.0,
+          "warning"
+        ],
+        [
+          616,
+          383.0,
+          "warning"
+        ],
+        [
+          617,
+          383.0,
+          "warning"
+        ],
+        [
+          618,
+          383.0,
+          "warning"
+        ],
+        [
+          619,
+          383.0,
+          "warning"
+        ],
+        [
+          620,
+          383.0,
+          "warning"
+        ],
+        [
+          621,
+          383.0,
+          "warning"
+        ],
+        [
+          622,
+          383.0,
+          "warning"
+        ],
+        [
+          623,
+          383.0,
+          "warning"
+        ],
+        [
+          624,
+          383.0,
+          "warning"
+        ],
+        [
+          625,
+          383.0,
+          "warning"
+        ],
+        [
+          626,
+          383.0,
+          "warning"
+        ],
+        [
+          627,
+          383.0,
+          "warning"
+        ],
+        [
+          628,
+          383.0,
+          "warning"
+        ],
+        [
+          629,
+          383.0,
+          "warning"
+        ],
+        [
+          630,
+          383.0,
+          "warning"
+        ],
+        [
+          631,
+          383.0,
+          "warning"
+        ],
+        [
+          632,
+          383.0,
+          "warning"
+        ],
+        [
+          633,
+          383.0,
+          "warning"
+        ],
+        [
+          634,
+          383.0,
+          "warning"
+        ],
+        [
+          635,
+          383.0,
+          "warning"
+        ],
+        [
+          636,
+          383.0,
+          "warning"
+        ],
+        [
+          637,
+          383.0,
+          "warning"
+        ],
+        [
+          638,
+          383.0,
+          "warning"
+        ],
+        [
+          639,
+          383.0,
+          "warning"
+        ],
+        [
+          640,
+          383.0,
+          "warning"
+        ],
+        [
+          641,
+          383.0,
+          "warning"
+        ],
+        [
+          642,
+          383.0,
+          "warning"
+        ],
+        [
+          643,
+          383.0,
+          "warning"
+        ],
+        [
+          644,
+          383.0,
+          "warning"
+        ],
+        [
+          645,
+          383.0,
+          "warning"
+        ],
+        [
+          646,
+          383.0,
+          "warning"
+        ],
+        [
+          647,
+          383.0,
+          "warning"
+        ],
+        [
+          648,
+          383.0,
+          "warning"
+        ],
+        [
+          649,
+          383.0,
+          "warning"
+        ],
+        [
+          650,
+          383.0,
+          "warning"
+        ],
+        [
+          651,
+          383.0,
+          "warning"
+        ],
+        [
+          652,
+          383.0,
+          "warning"
+        ],
+        [
+          653,
+          383.0,
+          "warning"
+        ],
+        [
+          654,
+          383.0,
+          "warning"
+        ],
+        [
+          655,
+          383.0,
+          "warning"
+        ],
+        [
+          656,
+          383.0,
+          "warning"
+        ],
+        [
+          657,
+          383.0,
+          "warning"
+        ],
+        [
+          658,
+          383.0,
+          "warning"
+        ],
+        [
+          659,
+          383.0,
+          "warning"
+        ],
+        [
+          660,
+          383.0,
+          "active"
+        ],
+        [
+          661,
+          383.0,
+          "active"
+        ],
+        [
+          662,
+          383.0,
+          "active"
+        ],
+        [
+          663,
+          383.0,
+          "active"
+        ],
+        [
+          664,
+          383.0,
+          "active"
+        ],
+        [
+          665,
+          383.0,
+          "active"
+        ],
+        [
+          666,
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "source": "Controller draw commands and actual actor HP at 60 Hz"
+}
