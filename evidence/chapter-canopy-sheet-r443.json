@@ -1,0 +1,103 @@
+{
+  "standard": {
+    "stage": "MAPLE_R443",
+    "baseStage": "MAPLE_R442",
+    "sourceCommit": "3223c905040fafec552e9e4f384bce7b439efc43",
+    "loadTier": "high",
+    "sha256": "4210612dca5f91ffe0722aca979225feb307d6f67b32689e60aedca65263af09",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleArt023",
+      "MapleInit004",
+      "MapleLogic008",
+      "MapleLogic009"
+    ],
+    "sheet": "枝傘の大キノコン設定資料集.png",
+    "sheetSha256": "f64653f65d388f3444d52a792aaa65aa7ec423623cd6a34321d4b12aa5c064a2"
+  },
+  "fixture": {
+    "stage": "R443_CANOPY_ART",
+    "loadTier": "high",
+    "sha256": "4d698c72a7bd0da12cf30bb9e58276da04d7fe372216980627b4bfe2dcbceced",
+    "readbackScripts": 57,
+    "changedFromStandard": [
+      "MapleView"
+    ],
+    "start": "R415 chapter opening checkpoint"
+  },
+  "evidenceRoot": "outputs/maple-native-r443-canopy-sheet/evidence",
+  "regressions": {
+    "field": {
+      "file": "MAPLE_R443/field-regression/summary.json",
+      "sha256": "bec78433289cf22a7578cbb1df68f561399974660bd7c817682c58b09f0f4f0d",
+      "passed": 50
+    },
+    "weekly": {
+      "file": "MAPLE_R443/weekly-regression/summary.json",
+      "sha256": "1fbdf5eb31dba54d66503d9ad85acd0803832bab6d6f4cb4884e23d53b13f9b4",
+      "passed": 16
+    },
+    "ordinary": {
+      "file": "MAPLE_R443/ordinary-regression.json",
+      "sha256": "d1a75090d451420d851a8576696770f3b8324f3e8a444e6c57cf8d45eb7bfd24",
+      "passed": 175
+    }
+  },
+  "packed": {
+    "file": "canopy-packed-poses.json",
+    "sha256": "f276523d34d5cae08358d4a39fcf15efe1218886298d021af8e727740ef0e4f6",
+    "variants": 6,
+    "qualityProfiles": 4,
+    "displayedMotes": 4,
+    "groundY": 480,
+    "bossMaxHp": 375,
+    "fieldBossStateMatchesBaselineExceptUnrelatedSampleMarker": true
+  },
+  "native": {
+    "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+    "captureCountInPoseSequence": 32,
+    "contactSheet": "945-r443-contact.png",
+    "screenEvidence": [
+      {
+        "file": "769-main3-canopy-start.png",
+        "sha256": "5e1e519bfc02b3130d686c9fa8ad9ce3087ca0ee8ecf09e3f4e8038cb892750a",
+        "observation": "Earlier R426 ordinary solo at the same boss, prior sprite"
+      },
+      {
+        "file": "932-r443-high-4000-visible.png",
+        "sha256": "09ec9b9700f81c6477c4cd76f62acbc7ae41c14b78d7c8949efaf541ba9a443c",
+        "observation": "R443 fixture stage settings visibly show high and 4000/4000"
+      },
+      {
+        "file": "938-r443-ready-solo.png",
+        "sha256": "e9ddeb9f990a8c329b80fca2f199da6419decf2ca0997ede744ad23980e69cc5",
+        "observation": "Private solo ready screen"
+      },
+      {
+        "file": "944-r443-canopy-approach-2.png",
+        "sha256": "66a5b780496396f65ef2e143207dc81de7e90276688126883f2c2812d050882d",
+        "observation": "At x=604, grounded pose, weak opening prompt, boss 375/375 and player 98/140."
+      },
+      {
+        "file": "945-r443-canopy-cycle-08.png",
+        "sha256": "845b8a43181608b0d23ba76e9c955f7d4dc5672d7b026c1679603fb77df1fa54",
+        "observation": "Grounded body with nearly horizontal cap, boss 252/375 and player 98/140."
+      },
+      {
+        "file": "945-r443-canopy-cycle-11.png",
+        "sha256": "fe1593a77758bb151f5ae33ee430ce4b12b5de33c6b940684717e4449d7ed1b4",
+        "observation": "Tucked airborne body, boss 244/375 and player 98/140."
+      },
+      {
+        "file": "945-r443-canopy-cycle-23.png",
+        "sha256": "b1436b51f7fd20b0a7fd4ab47a70ca3f75d0515651b03789ac7b405ca2588efc",
+        "observation": "Tilted grounded body with the spore warning, boss 218/375 and player 98/140."
+      }
+    ],
+    "outstanding": [
+      "Distinguish all four motes individually in native capture.",
+      "Recheck remaining chapter and weekly bosses on their respective candidate stages.",
+      "Continuous standard solo Lv1–80."
+    ]
+  }
+}
