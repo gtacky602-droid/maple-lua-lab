@@ -1,0 +1,279 @@
+{
+  "hp": 137000,
+  "seeds": [
+    1654097995,
+    1038779131,
+    1232398555,
+    2020635984
+  ],
+  "groups": [
+    {
+      "group": "legacy6",
+      "reactionTicks": null,
+      "deliveryTicks": null,
+      "outcomes": {
+        "win": 4
+      },
+      "seconds": [
+        316.9,
+        333.9,
+        333.7,
+        316.9
+      ],
+      "medianSeconds": 325.3,
+      "remainingBossHp": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "receivedHits": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "receivedByMove": {
+        "TS03": 4
+      },
+      "lastHits": {}
+    },
+    {
+      "group": "r0-d0",
+      "reactionTicks": 0,
+      "deliveryTicks": 0,
+      "outcomes": {
+        "win": 4
+      },
+      "seconds": [
+        361.55,
+        362.65,
+        361.6,
+        361.45
+      ],
+      "medianSeconds": 361.575,
+      "remainingBossHp": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "receivedHits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "receivedByMove": {},
+      "lastHits": {}
+    },
+    {
+      "group": "r15-d0",
+      "reactionTicks": 15,
+      "deliveryTicks": 0,
+      "outcomes": {
+        "loss": 4
+      },
+      "seconds": [
+        309.1,
+        309.1,
+        576.4,
+        309.1
+      ],
+      "medianSeconds": 309.1,
+      "remainingBossHp": [
+        32414,
+        32884,
+        39767,
+        32610
+      ],
+      "receivedHits": [
+        17,
+        17,
+        17,
+        17
+      ],
+      "receivedByMove": {
+        "TS03": 24,
+        "TS02": 5,
+        "TS01": 4,
+        "TS07": 31,
+        "TS09": 4
+      },
+      "lastHits": {
+        "TS07": 4
+      }
+    },
+    {
+      "group": "r15-d15",
+      "reactionTicks": 15,
+      "deliveryTicks": 15,
+      "outcomes": {
+        "loss": 4
+      },
+      "seconds": [
+        107.5,
+        104.85,
+        104.85,
+        104.85
+      ],
+      "medianSeconds": 104.85,
+      "remainingBossHp": [
+        110053,
+        110222,
+        110134,
+        110450
+      ],
+      "receivedHits": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "receivedByMove": {
+        "TS03": 55,
+        "TS01": 13,
+        "TS02": 4
+      },
+      "lastHits": {
+        "TS01": 1,
+        "TS03": 3
+      }
+    },
+    {
+      "group": "r15-d30",
+      "reactionTicks": 15,
+      "deliveryTicks": 30,
+      "outcomes": {
+        "loss": 4
+      },
+      "seconds": [
+        142.6,
+        142.6,
+        142.6,
+        142.6
+      ],
+      "medianSeconds": 142.6,
+      "remainingBossHp": [
+        114577,
+        114489,
+        114577,
+        114577
+      ],
+      "receivedHits": [
+        17,
+        17,
+        17,
+        17
+      ],
+      "receivedByMove": {
+        "TS03": 68
+      },
+      "lastHits": {
+        "TS03": 4
+      }
+    },
+    {
+      "group": "r24-d0",
+      "reactionTicks": 24,
+      "deliveryTicks": 0,
+      "outcomes": {
+        "loss": 4
+      },
+      "seconds": [
+        115.05,
+        115.05,
+        115.05,
+        115.05
+      ],
+      "medianSeconds": 115.05,
+      "remainingBossHp": [
+        112220,
+        112150,
+        112212,
+        112150
+      ],
+      "receivedHits": [
+        17,
+        17,
+        17,
+        17
+      ],
+      "receivedByMove": {
+        "TS03": 56,
+        "TS02": 8,
+        "TS01": 4
+      },
+      "lastHits": {
+        "TS01": 4
+      }
+    },
+    {
+      "group": "r24-d15",
+      "reactionTicks": 24,
+      "deliveryTicks": 15,
+      "outcomes": {
+        "loss": 4
+      },
+      "seconds": [
+        130.15,
+        130.15,
+        130.15,
+        130.15
+      ],
+      "medianSeconds": 130.15,
+      "remainingBossHp": [
+        113422,
+        113342,
+        113422,
+        113360
+      ],
+      "receivedHits": [
+        17,
+        17,
+        17,
+        17
+      ],
+      "receivedByMove": {
+        "TS03": 56,
+        "TS01": 12
+      },
+      "lastHits": {
+        "TS01": 4
+      }
+    },
+    {
+      "group": "r24-d30",
+      "reactionTicks": 24,
+      "deliveryTicks": 30,
+      "outcomes": {
+        "loss": 4
+      },
+      "seconds": [
+        135.05,
+        135.05,
+        135.05,
+        135.05
+      ],
+      "medianSeconds": 135.05,
+      "remainingBossHp": [
+        120579,
+        120579,
+        120579,
+        120579
+      ],
+      "receivedHits": [
+        17,
+        17,
+        17,
+        17
+      ],
+      "receivedByMove": {
+        "TS03": 68
+      },
+      "lastHits": {
+        "TS03": 4
+      }
+    }
+  ]
+}

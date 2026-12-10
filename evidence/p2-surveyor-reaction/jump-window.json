@@ -1,0 +1,806 @@
+{
+  "TS03": {
+    "stand": {
+      "damage": 18,
+      "lastUnsafe": 85,
+      "first": 1,
+      "finish": 84,
+      "impact": 64
+    },
+    "validJump": [
+      28,
+      60
+    ],
+    "delays": [
+      {
+        "reaction": 15,
+        "lag": 0,
+        "firstInput": 16,
+        "permitted": [
+          28,
+          60
+        ],
+        "marginTicks": 44
+      },
+      {
+        "reaction": 15,
+        "lag": 15,
+        "firstInput": 31,
+        "permitted": [
+          31,
+          60
+        ],
+        "marginTicks": 29
+      },
+      {
+        "reaction": 15,
+        "lag": 30,
+        "firstInput": 46,
+        "permitted": [
+          46,
+          60
+        ],
+        "marginTicks": 14
+      },
+      {
+        "reaction": 24,
+        "lag": 0,
+        "firstInput": 25,
+        "permitted": [
+          28,
+          60
+        ],
+        "marginTicks": 35
+      },
+      {
+        "reaction": 24,
+        "lag": 15,
+        "firstInput": 40,
+        "permitted": [
+          40,
+          60
+        ],
+        "marginTicks": 20
+      },
+      {
+        "reaction": 24,
+        "lag": 30,
+        "firstInput": 55,
+        "permitted": [
+          55,
+          60
+        ],
+        "marginTicks": 5
+      }
+    ],
+    "inputs": [
+      {
+        "send": 1,
+        "damage": 18,
+        "tookOff": 2
+      },
+      {
+        "send": 2,
+        "damage": 18,
+        "tookOff": 3
+      },
+      {
+        "send": 3,
+        "damage": 18,
+        "tookOff": 4
+      },
+      {
+        "send": 4,
+        "damage": 18,
+        "tookOff": 5
+      },
+      {
+        "send": 5,
+        "damage": 18,
+        "tookOff": 6
+      },
+      {
+        "send": 6,
+        "damage": 18,
+        "tookOff": 7
+      },
+      {
+        "send": 7,
+        "damage": 18,
+        "tookOff": 8
+      },
+      {
+        "send": 8,
+        "damage": 18,
+        "tookOff": 9
+      },
+      {
+        "send": 9,
+        "damage": 18,
+        "tookOff": 10
+      },
+      {
+        "send": 10,
+        "damage": 18,
+        "tookOff": 11
+      },
+      {
+        "send": 11,
+        "damage": 18,
+        "tookOff": 12
+      },
+      {
+        "send": 12,
+        "damage": 18,
+        "tookOff": 13
+      },
+      {
+        "send": 13,
+        "damage": 18,
+        "tookOff": 14
+      },
+      {
+        "send": 14,
+        "damage": 18,
+        "tookOff": 15
+      },
+      {
+        "send": 15,
+        "damage": 18,
+        "tookOff": 16
+      },
+      {
+        "send": 16,
+        "damage": 18,
+        "tookOff": 17
+      },
+      {
+        "send": 17,
+        "damage": 18,
+        "tookOff": 18
+      },
+      {
+        "send": 18,
+        "damage": 18,
+        "tookOff": 19
+      },
+      {
+        "send": 19,
+        "damage": 18,
+        "tookOff": 20
+      },
+      {
+        "send": 20,
+        "damage": 18,
+        "tookOff": 21
+      },
+      {
+        "send": 21,
+        "damage": 18,
+        "tookOff": 22
+      },
+      {
+        "send": 22,
+        "damage": 18,
+        "tookOff": 23
+      },
+      {
+        "send": 23,
+        "damage": 18,
+        "tookOff": 24
+      },
+      {
+        "send": 24,
+        "damage": 18,
+        "tookOff": 25
+      },
+      {
+        "send": 25,
+        "damage": 18,
+        "tookOff": 26
+      },
+      {
+        "send": 26,
+        "damage": 18,
+        "tookOff": 27
+      },
+      {
+        "send": 27,
+        "damage": 18,
+        "tookOff": 28
+      },
+      {
+        "send": 28,
+        "damage": 0,
+        "tookOff": 29
+      },
+      {
+        "send": 29,
+        "damage": 0,
+        "tookOff": 30
+      },
+      {
+        "send": 30,
+        "damage": 0,
+        "tookOff": 31
+      },
+      {
+        "send": 31,
+        "damage": 0,
+        "tookOff": 32
+      },
+      {
+        "send": 32,
+        "damage": 0,
+        "tookOff": 33
+      },
+      {
+        "send": 33,
+        "damage": 0,
+        "tookOff": 34
+      },
+      {
+        "send": 34,
+        "damage": 0,
+        "tookOff": 35
+      },
+      {
+        "send": 35,
+        "damage": 0,
+        "tookOff": 36
+      },
+      {
+        "send": 36,
+        "damage": 0,
+        "tookOff": 37
+      },
+      {
+        "send": 37,
+        "damage": 0,
+        "tookOff": 38
+      },
+      {
+        "send": 38,
+        "damage": 0,
+        "tookOff": 39
+      },
+      {
+        "send": 39,
+        "damage": 0,
+        "tookOff": 40
+      },
+      {
+        "send": 40,
+        "damage": 0,
+        "tookOff": 41
+      },
+      {
+        "send": 41,
+        "damage": 0,
+        "tookOff": 42
+      },
+      {
+        "send": 42,
+        "damage": 0,
+        "tookOff": 43
+      },
+      {
+        "send": 43,
+        "damage": 0,
+        "tookOff": 44
+      },
+      {
+        "send": 44,
+        "damage": 0,
+        "tookOff": 45
+      },
+      {
+        "send": 45,
+        "damage": 0,
+        "tookOff": 46
+      },
+      {
+        "send": 46,
+        "damage": 0,
+        "tookOff": 47
+      },
+      {
+        "send": 47,
+        "damage": 0,
+        "tookOff": 48
+      },
+      {
+        "send": 48,
+        "damage": 0,
+        "tookOff": 49
+      },
+      {
+        "send": 49,
+        "damage": 0,
+        "tookOff": 50
+      },
+      {
+        "send": 50,
+        "damage": 0,
+        "tookOff": 51
+      },
+      {
+        "send": 51,
+        "damage": 0,
+        "tookOff": 52
+      },
+      {
+        "send": 52,
+        "damage": 0,
+        "tookOff": 53
+      },
+      {
+        "send": 53,
+        "damage": 0,
+        "tookOff": 54
+      },
+      {
+        "send": 54,
+        "damage": 0,
+        "tookOff": 55
+      },
+      {
+        "send": 55,
+        "damage": 0,
+        "tookOff": 56
+      },
+      {
+        "send": 56,
+        "damage": 0,
+        "tookOff": 57
+      },
+      {
+        "send": 57,
+        "damage": 0,
+        "tookOff": 58
+      },
+      {
+        "send": 58,
+        "damage": 0,
+        "tookOff": 59
+      },
+      {
+        "send": 59,
+        "damage": 0,
+        "tookOff": 60
+      },
+      {
+        "send": 60,
+        "damage": 0,
+        "tookOff": 61
+      },
+      {
+        "send": 61,
+        "damage": 18,
+        "tookOff": 62
+      },
+      {
+        "send": 62,
+        "damage": 18,
+        "tookOff": 63
+      },
+      {
+        "send": 63,
+        "damage": 18,
+        "tookOff": 64
+      },
+      {
+        "send": 64,
+        "damage": 18,
+        "tookOff": 65
+      }
+    ]
+  },
+  "TS07": {
+    "stand": {
+      "damage": 16,
+      "lastUnsafe": 81,
+      "first": 1,
+      "finish": 80,
+      "impact": 66
+    },
+    "validJump": [
+      24,
+      62
+    ],
+    "delays": [
+      {
+        "reaction": 15,
+        "lag": 0,
+        "firstInput": 16,
+        "permitted": [
+          24,
+          62
+        ],
+        "marginTicks": 46
+      },
+      {
+        "reaction": 15,
+        "lag": 15,
+        "firstInput": 31,
+        "permitted": [
+          31,
+          62
+        ],
+        "marginTicks": 31
+      },
+      {
+        "reaction": 15,
+        "lag": 30,
+        "firstInput": 46,
+        "permitted": [
+          46,
+          62
+        ],
+        "marginTicks": 16
+      },
+      {
+        "reaction": 24,
+        "lag": 0,
+        "firstInput": 25,
+        "permitted": [
+          25,
+          62
+        ],
+        "marginTicks": 37
+      },
+      {
+        "reaction": 24,
+        "lag": 15,
+        "firstInput": 40,
+        "permitted": [
+          40,
+          62
+        ],
+        "marginTicks": 22
+      },
+      {
+        "reaction": 24,
+        "lag": 30,
+        "firstInput": 55,
+        "permitted": [
+          55,
+          62
+        ],
+        "marginTicks": 7
+      }
+    ],
+    "inputs": [
+      {
+        "send": 1,
+        "damage": 16,
+        "tookOff": 2
+      },
+      {
+        "send": 2,
+        "damage": 16,
+        "tookOff": 3
+      },
+      {
+        "send": 3,
+        "damage": 16,
+        "tookOff": 4
+      },
+      {
+        "send": 4,
+        "damage": 16,
+        "tookOff": 5
+      },
+      {
+        "send": 5,
+        "damage": 16,
+        "tookOff": 6
+      },
+      {
+        "send": 6,
+        "damage": 16,
+        "tookOff": 7
+      },
+      {
+        "send": 7,
+        "damage": 16,
+        "tookOff": 8
+      },
+      {
+        "send": 8,
+        "damage": 16,
+        "tookOff": 9
+      },
+      {
+        "send": 9,
+        "damage": 16,
+        "tookOff": 10
+      },
+      {
+        "send": 10,
+        "damage": 16,
+        "tookOff": 11
+      },
+      {
+        "send": 11,
+        "damage": 16,
+        "tookOff": 12
+      },
+      {
+        "send": 12,
+        "damage": 16,
+        "tookOff": 13
+      },
+      {
+        "send": 13,
+        "damage": 16,
+        "tookOff": 14
+      },
+      {
+        "send": 14,
+        "damage": 16,
+        "tookOff": 15
+      },
+      {
+        "send": 15,
+        "damage": 16,
+        "tookOff": 16
+      },
+      {
+        "send": 16,
+        "damage": 16,
+        "tookOff": 17
+      },
+      {
+        "send": 17,
+        "damage": 16,
+        "tookOff": 18
+      },
+      {
+        "send": 18,
+        "damage": 16,
+        "tookOff": 19
+      },
+      {
+        "send": 19,
+        "damage": 16,
+        "tookOff": 20
+      },
+      {
+        "send": 20,
+        "damage": 16,
+        "tookOff": 21
+      },
+      {
+        "send": 21,
+        "damage": 16,
+        "tookOff": 22
+      },
+      {
+        "send": 22,
+        "damage": 16,
+        "tookOff": 23
+      },
+      {
+        "send": 23,
+        "damage": 16,
+        "tookOff": 24
+      },
+      {
+        "send": 24,
+        "damage": 0,
+        "tookOff": 25
+      },
+      {
+        "send": 25,
+        "damage": 0,
+        "tookOff": 26
+      },
+      {
+        "send": 26,
+        "damage": 0,
+        "tookOff": 27
+      },
+      {
+        "send": 27,
+        "damage": 0,
+        "tookOff": 28
+      },
+      {
+        "send": 28,
+        "damage": 0,
+        "tookOff": 29
+      },
+      {
+        "send": 29,
+        "damage": 0,
+        "tookOff": 30
+      },
+      {
+        "send": 30,
+        "damage": 0,
+        "tookOff": 31
+      },
+      {
+        "send": 31,
+        "damage": 0,
+        "tookOff": 32
+      },
+      {
+        "send": 32,
+        "damage": 0,
+        "tookOff": 33
+      },
+      {
+        "send": 33,
+        "damage": 0,
+        "tookOff": 34
+      },
+      {
+        "send": 34,
+        "damage": 0,
+        "tookOff": 35
+      },
+      {
+        "send": 35,
+        "damage": 0,
+        "tookOff": 36
+      },
+      {
+        "send": 36,
+        "damage": 0,
+        "tookOff": 37
+      },
+      {
+        "send": 37,
+        "damage": 0,
+        "tookOff": 38
+      },
+      {
+        "send": 38,
+        "damage": 0,
+        "tookOff": 39
+      },
+      {
+        "send": 39,
+        "damage": 0,
+        "tookOff": 40
+      },
+      {
+        "send": 40,
+        "damage": 0,
+        "tookOff": 41
+      },
+      {
+        "send": 41,
+        "damage": 0,
+        "tookOff": 42
+      },
+      {
+        "send": 42,
+        "damage": 0,
+        "tookOff": 43
+      },
+      {
+        "send": 43,
+        "damage": 0,
+        "tookOff": 44
+      },
+      {
+        "send": 44,
+        "damage": 0,
+        "tookOff": 45
+      },
+      {
+        "send": 45,
+        "damage": 0,
+        "tookOff": 46
+      },
+      {
+        "send": 46,
+        "damage": 0,
+        "tookOff": 47
+      },
+      {
+        "send": 47,
+        "damage": 0,
+        "tookOff": 48
+      },
+      {
+        "send": 48,
+        "damage": 0,
+        "tookOff": 49
+      },
+      {
+        "send": 49,
+        "damage": 0,
+        "tookOff": 50
+      },
+      {
+        "send": 50,
+        "damage": 0,
+        "tookOff": 51
+      },
+      {
+        "send": 51,
+        "damage": 0,
+        "tookOff": 52
+      },
+      {
+        "send": 52,
+        "damage": 0,
+        "tookOff": 53
+      },
+      {
+        "send": 53,
+        "damage": 0,
+        "tookOff": 54
+      },
+      {
+        "send": 54,
+        "damage": 0,
+        "tookOff": 55
+      },
+      {
+        "send": 55,
+        "damage": 0,
+        "tookOff": 56
+      },
+      {
+        "send": 56,
+        "damage": 0,
+        "tookOff": 57
+      },
+      {
+        "send": 57,
+        "damage": 0,
+        "tookOff": 58
+      },
+      {
+        "send": 58,
+        "damage": 0,
+        "tookOff": 59
+      },
+      {
+        "send": 59,
+        "damage": 0,
+        "tookOff": 60
+      },
+      {
+        "send": 60,
+        "damage": 0,
+        "tookOff": 61
+      },
+      {
+        "send": 61,
+        "damage": 0,
+        "tookOff": 62
+      },
+      {
+        "send": 62,
+        "damage": 0,
+        "tookOff": 63
+      },
+      {
+        "send": 63,
+        "damage": 16,
+        "tookOff": 64
+      },
+      {
+        "send": 64,
+        "damage": 16,
+        "tookOff": 65
+      },
+      {
+        "send": 65,
+        "damage": 16,
+        "tookOff": 66
+      },
+      {
+        "send": 66,
+        "damage": 16,
+        "tookOff": 67
+      }
+    ]
+  }
+}

@@ -185,6 +185,12 @@ def main():
                    help="Move from visible column outlines and clear the controlled actor's mark")
     p.add_argument("--surveyor-counter", action="store_true",
                    help="Use ready attacks while standing safely outside the measured column")
+    p.add_argument("--surveyor-pulse-cue", action="store_true",
+                   help="Time one ordinary jump from the first visible wide floor outline")
+    p.add_argument("--surveyor-reaction", type=int, choices=[0, 15, 24],
+                   help="Plan from the latest screen observation old enough for this reaction, in ticks")
+    p.add_argument("--surveyor-lag", type=int, choices=[0, 15, 30], default=0,
+                   help="Delay delivery of each held key or one-shot input by this many ticks")
     p.add_argument("--capture-surveyor", type=Path, help="Retain the three actual sprite frames for canvas replay")
     p.add_argument("--proposed-values", type=Path,
                    help="Sol's original proposed-values.json, needed for the separate surveyor experiment")
@@ -214,6 +220,11 @@ def main():
     args = p.parse_args()
     if args.surveyor_counter and not args.surveyor_probe:
         p.error("--surveyor-counter requires --surveyor-probe")
+    timed_surveyor = args.surveyor_reaction is not None or args.surveyor_lag != 0
+    if args.surveyor_pulse_cue and not timed_surveyor:
+        p.error("--surveyor-pulse-cue needs a reaction or delivery delay")
+    if timed_surveyor and not args.surveyor_counter:
+        p.error("Surveyor reaction/lag requires --surveyor-counter")
     if args.capture_surveyor and not args.surveyor_probe:
         p.error("--capture-surveyor requires --surveyor-probe")
     assert BUILD == "37dd35fd0c45cc352426ae9fc2fd3c92d741308a", (
@@ -326,6 +337,48 @@ def main():
       return;
     }
 """ + marker)
+    if timed_surveyor:
+        # All six requested reaction/lag combinations are multiples of three ticks.
+        # Keep the same observation interval in every delayed run, including lag zero.
+        step = "Math.min(timingProfile ? 3 : 6,maxTicks-elapsedTicks)"
+        assert script.count(step) == 1
+        script = script.replace(step, "Math.min(3,maxTicks-elapsedTicks)")
+        marker = "  let nextDecisionTick = 0;"
+        script = script.replace(marker, "  const screens = []; const visualSamples = [];\n" + marker)
+        hook = "    if (decisionTicks) {\n      if (elapsedTicks >= nextDecisionTick) {"
+        assert script.count(hook) == 1
+        script = script.replace(hook, """
+    screens.push({tick:elapsedTicks, frame:f, view:v});
+    while (screens.length > 1 && screens[1].tick <= elapsedTicks - reaction) screens.shift();
+""" + hook)
+        call = """        const controlled = a.hp<=0 && ally.hp>0 ? ally : a;
+        plan(f,v,controlled);"""
+        assert script.count(call) == 1
+        script = script.replace(call, """
+        const seen = screens[0];
+        if (seen.tick <= elapsedTicks - reaction) {
+          const [hero,partner] = seen.frame.actors;
+          const controlled = hero.hp <= 0 && partner.hp > 0 ? partner : hero;
+          const prev = lastObjective;
+          plan(seen.frame,seen.view,controlled);
+          if (prev !== lastObjective || !visualSamples.length) {
+            visualSamples.push([seen.tick,elapsedTicks,elapsedTicks+lag,seen.view.move ?? null,lastObjective]);
+          }
+        } else { input={}; actions=[]; }""")
+        result = "return {bossId,kind,skill,gear,party,seed,elapsedTicks,outcome,"
+        assert script.count(result) == 1
+        script = script.replace(result, "return {visualSamples,reaction,lag,bossId,kind,skill,gear,party,seed,elapsedTicks,outcome,")
+        if args.surveyor_pulse_cue:
+            cue = Path(__file__).with_name("p2_surveyor_pulse.js").read_text(encoding="utf8")
+            marker = "    if(timingProfile && bossId===\"xbalanque\"){"
+            assert script.count(marker) == 1
+            script = script.replace(marker, cue + "\n" + marker)
+            script = script.replace("const screens = [];", "let pulseCue=null; const pulseLog=[]; const screens=[];")
+            script = script.replace("return {visualSamples,reaction,lag", "return {pulseLog,visualSamples,reaction,lag")
+        transport = Path(__file__).with_name("andrius_delay_transport.js").read_text(encoding="utf-8-sig")
+        script = (f"async opts=>{{const lag={args.surveyor_lag},reaction={args.surveyor_reaction or 0};"
+                  + transport + ";const result=await (" + script
+                  + ")(opts);return {...result,deliveries,deliveredActions};}")
     if args.wolf_probe:
         assert args.boss == "andrius" and args.variant == "p2"
         wolf = (
