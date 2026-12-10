@@ -114,6 +114,18 @@ def main():
         if hasattr(f,'items') and f.draws is not None and f.actors is not None:
             env=next((e for e in bench.SESSIONS.values() if 'wolfProjection' in e),None)
             if env is not None:
+                if args.blade_snaps and args.swipe_display and args.blade_plan=='cuejump' and env.get('combinedCapture'):
+                    event=None
+                    if f.weeklyBoss:
+                        if f.weeklyBoss.move=='WA01' and f.weeklyBoss.tick==3:event='claw'
+                        if f.weeklyBoss.move=='WA08' and f.weeklyBoss.tick==96:event='jump'
+                        if f.weeklyBoss.hp==0:event='kill'
+                    if event is None and 'kill' not in env['wolfCaptured'] and f.events:
+                        recent=f.events[len(f.events)]
+                        if recent and recent.kind=='kill' and recent.target==29020101:event='kill'
+                    if event and event not in env['wolfCaptured']:
+                        blade.save_frame(raw_native(f),event,OUT/'combined-r521/captures')
+                        env['wolfCaptured'].add(event)
                 if args.swipe_display and env.get('wolfCapture') and f.weeklyBoss and f.weeklyBoss.move=='WA01' and f.weeklyBoss.tick in (3,36,60):
                     tag=args.swipe_display+'-'+str(f.weeklyBoss.tick)
                     if tag not in env['wolfCaptured']:
@@ -171,6 +183,7 @@ def main():
             if args.blade_snaps:
                 assert args.blade_lock==26 and (args.blade_plan=='cuejump' or args.swipe_display)
                 folder=swipe.OUT/('capture-'+args.swipe_display) if args.swipe_display else OUT/'blade-lock26/capture-replay'
+                if args.swipe_display and args.blade_plan=='cuejump':folder=OUT/'combined-r521/capture-replay'
                 dest=folder/(key+'.json.gz')
             if dest.exists():continue
             sid=page.evaluate("""async()=>(await(await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session""")
@@ -191,6 +204,7 @@ def main():
                     env['bladeLog']=blade_log
                     env['wolfCapture']=(args.hp,index)==(90100,1851)
                     env['wolfCaptured']=set()
+                    env['combinedCapture']=(args.hp,index)==(90100,1852)
                 env['wolfProjection']=env['lua'].eval("""function(f)
                   local marks={}
                   for _,d in ipairs(f.draws) do

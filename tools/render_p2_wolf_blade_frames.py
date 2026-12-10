@@ -33,7 +33,7 @@ def render(folder=None):
             image=folder/(path.name.split(".")[0]+".png")
             page.locator("#game,canvas").first.screenshot(path=str(image))
             page.close()
-            receipts.append(dict(frame=path.name,sha256=hashlib.sha256(raw).hexdigest(),png=image.name,t=f["t"],cast=f["weeklyBoss"].get("tick"),active=f["active"]))
+            receipts.append(dict(frame=path.name,sha256=hashlib.sha256(raw).hexdigest(),png=image.name,t=f["t"],cast=(f.get("weeklyBoss") or {}).get("tick"),active=f["active"]))
         browser.close()
         server.shutdown()
     (folder/"frames.json").write_text(json.dumps(receipts,indent=2)+"\n",encoding="utf8")

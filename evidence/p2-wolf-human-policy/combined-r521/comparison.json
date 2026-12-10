@@ -1,0 +1,4247 @@
+{
+  "development": [
+    {
+      "seed": 597440565,
+      "index": 1851,
+      "hp": 145700,
+      "reaction": 24,
+      "lag": 15,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA09",
+      "seconds": 335.7,
+      "bossRemaining": 36578,
+      "hpDirect": null,
+      "hits": {
+        "WA06": 1,
+        "WA07": 2,
+        "WA10": 2,
+        "WA09": 5,
+        "WA05": 3,
+        "WA02": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 90,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 10293,
+          "cast": 27,
+          "decided": 10317,
+          "delivered": 10332,
+          "keys": {
+            "attack": true,
+            "left": true,
+            "jump": true
+          },
+          "acts": [],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              550,
+              959
+            ],
+            "452": [
+              550,
+              959
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 15,
+        "blade": 5
+      },
+      "packets": 6714,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 159.53333333335243,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 168.6000000000263,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 185.3000000000396,
+          "source": "WA10",
+          "actor": 1,
+          "value": 40
+        },
+        {
+          "t": 207.3000000000571,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 220.00000000006722,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 242.73333333341864,
+          "source": "WA05",
+          "actor": 1,
+          "value": 74
+        },
+        {
+          "t": 242.83333333341872,
+          "source": "WA05",
+          "actor": 2,
+          "value": 13
+        },
+        {
+          "t": 257.5000000000945,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 262.70000000008974,
+          "source": "WA10",
+          "actor": 2,
+          "value": 40
+        },
+        {
+          "t": 271.60000000008165,
+          "source": "WA02",
+          "actor": 2,
+          "value": 64
+        },
+        {
+          "t": 296.86666666672534,
+          "source": "WA09",
+          "actor": 2,
+          "value": 27
+        },
+        {
+          "t": 320.13333333337084,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 334.98333333335734,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 335.6833333333567,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "element": "cryo",
+          "seq": 1565,
+          "kind": "hurt",
+          "value": 61,
+          "actor": 2,
+          "t": 335.6833333333567,
+          "skill": "WA09",
+          "target": 29020101
+        },
+        {
+          "seq": 1566,
+          "kind": "return",
+          "value": 0,
+          "actor": 0,
+          "t": 335.70000000002335,
+          "target": 0
+        }
+      ],
+      "nextFrame": {
+        "events": [],
+        "party": [
+          369,
+          342
+        ],
+        "time": 335.7500000000233,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "development/145700-regular-r24-l15-s1851.json.gz",
+      "previousClawOnly": {
+        "end": "loss",
+        "death": "WA08",
+        "seconds": 327.55,
+        "hits": {
+          "WA06": 1,
+          "WA07": 2,
+          "WA08": 3,
+          "WA10": 2,
+          "WA09": 3,
+          "WA05": 3,
+          "WA02": 1
+        }
+      },
+      "previousBladeOnly": {
+        "end": "loss",
+        "death": "WA07",
+        "seconds": 416.1,
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 1350701258,
+      "index": 1852,
+      "hp": 145700,
+      "reaction": 24,
+      "lag": 15,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA09",
+      "seconds": 335.7,
+      "bossRemaining": 36458,
+      "hpDirect": null,
+      "hits": {
+        "WA06": 1,
+        "WA07": 2,
+        "WA10": 2,
+        "WA09": 5,
+        "WA05": 3,
+        "WA02": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 90,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 10293,
+          "cast": 27,
+          "decided": 10317,
+          "delivered": 10332,
+          "keys": {
+            "attack": true,
+            "left": true,
+            "jump": true
+          },
+          "acts": [],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              550,
+              959
+            ],
+            "452": [
+              550,
+              959
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 15,
+        "blade": 5
+      },
+      "packets": 6714,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 159.53333333335243,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 168.6000000000263,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 185.3000000000396,
+          "source": "WA10",
+          "actor": 1,
+          "value": 40
+        },
+        {
+          "t": 207.3000000000571,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 220.00000000006722,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 242.73333333341864,
+          "source": "WA05",
+          "actor": 1,
+          "value": 74
+        },
+        {
+          "t": 242.83333333341872,
+          "source": "WA05",
+          "actor": 2,
+          "value": 13
+        },
+        {
+          "t": 257.5000000000945,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 262.70000000008974,
+          "source": "WA10",
+          "actor": 2,
+          "value": 40
+        },
+        {
+          "t": 271.60000000008165,
+          "source": "WA02",
+          "actor": 2,
+          "value": 64
+        },
+        {
+          "t": 296.86666666672534,
+          "source": "WA09",
+          "actor": 2,
+          "value": 27
+        },
+        {
+          "t": 320.13333333337084,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 334.98333333335734,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 335.6833333333567,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "target": 29020101,
+          "actor": 2,
+          "kind": "hurt",
+          "t": 335.6833333333567,
+          "skill": "WA09",
+          "value": 61,
+          "seq": 1565,
+          "element": "cryo"
+        },
+        {
+          "actor": 0,
+          "kind": "return",
+          "t": 335.70000000002335,
+          "value": 0,
+          "seq": 1566,
+          "target": 0
+        }
+      ],
+      "nextFrame": {
+        "events": [],
+        "party": [
+          369,
+          342
+        ],
+        "time": 335.7500000000233,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "development/145700-regular-r24-l15-s1852.json.gz",
+      "previousClawOnly": {
+        "end": "loss",
+        "death": "WA08",
+        "seconds": 327.55,
+        "hits": {
+          "WA06": 1,
+          "WA07": 2,
+          "WA08": 3,
+          "WA10": 2,
+          "WA09": 3,
+          "WA05": 3,
+          "WA02": 1
+        }
+      },
+      "previousBladeOnly": {
+        "end": "loss",
+        "death": "WA07",
+        "seconds": 418.7,
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 597440565,
+      "index": 1851,
+      "hp": 90100,
+      "reaction": 24,
+      "lag": 15,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA09",
+      "seconds": 275.3,
+      "bossRemaining": 10251,
+      "hpDirect": null,
+      "hits": {
+        "WA06": 1,
+        "WA07": 2,
+        "WA10": 2,
+        "WA09": 5,
+        "WA05": 3,
+        "WA02": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 90,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 6669,
+          "cast": 27,
+          "decided": 6693,
+          "delivered": 6708,
+          "keys": {
+            "attack": true,
+            "left": true,
+            "jump": true
+          },
+          "acts": [],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              550,
+              959
+            ],
+            "452": [
+              550,
+              959
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 11,
+        "blade": 5
+      },
+      "packets": 5506,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 99.13333333332899,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 108.19999999999514,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 124.8999999999942,
+          "source": "WA10",
+          "actor": 1,
+          "value": 40
+        },
+        {
+          "t": 146.90000000000904,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 159.60000000001915,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 182.33333333337058,
+          "source": "WA05",
+          "actor": 1,
+          "value": 74
+        },
+        {
+          "t": 182.43333333337065,
+          "source": "WA05",
+          "actor": 2,
+          "value": 13
+        },
+        {
+          "t": 197.100000000049,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 202.30000000005313,
+          "source": "WA10",
+          "actor": 2,
+          "value": 40
+        },
+        {
+          "t": 211.20000000006021,
+          "source": "WA02",
+          "actor": 2,
+          "value": 64
+        },
+        {
+          "t": 236.466666666747,
+          "source": "WA09",
+          "actor": 2,
+          "value": 27
+        },
+        {
+          "t": 259.7333333334258,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 274.58333333341227,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 275.28333333341163,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "target": 29020101,
+          "kind": "hurt",
+          "value": 61,
+          "seq": 1161,
+          "skill": "WA09",
+          "element": "cryo",
+          "t": 275.28333333341163,
+          "actor": 2
+        },
+        {
+          "target": 0,
+          "kind": "return",
+          "seq": 1162,
+          "value": 0,
+          "t": 275.3000000000783,
+          "actor": 0
+        }
+      ],
+      "nextFrame": {
+        "events": [],
+        "party": [
+          369,
+          342
+        ],
+        "time": 275.35000000007824,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "development/90100-regular-r24-l15-s1851.json.gz",
+      "previousClawOnly": {
+        "end": "loss",
+        "death": "WA08",
+        "seconds": 267.15,
+        "hits": {
+          "WA06": 1,
+          "WA07": 2,
+          "WA08": 3,
+          "WA10": 2,
+          "WA09": 3,
+          "WA05": 3,
+          "WA02": 1
+        }
+      },
+      "previousBladeOnly": {
+        "end": "loss",
+        "death": "WA07",
+        "seconds": 172.2,
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 1350701258,
+      "index": 1852,
+      "hp": 90100,
+      "reaction": 24,
+      "lag": 15,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "win",
+      "death": null,
+      "seconds": 281.8,
+      "bossRemaining": 0,
+      "hpDirect": 0,
+      "hits": {
+        "WA06": 1,
+        "WA07": 3,
+        "WA10": 2,
+        "WA05": 1,
+        "WA09": 3,
+        "WA02": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 90,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 6885,
+          "cast": 27,
+          "decided": 6909,
+          "delivered": 6924,
+          "keys": {
+            "attack": true,
+            "right": true,
+            "jump": true
+          },
+          "acts": [],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 11,
+        "blade": 5
+      },
+      "packets": 5636,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 102.44999999999547,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 111.79999999999494,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 128.4999999999944,
+          "source": "WA10",
+          "actor": 1,
+          "value": 40
+        },
+        {
+          "t": 150.5000000000119,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 185.93333333337344,
+          "source": "WA05",
+          "actor": 1,
+          "value": 74
+        },
+        {
+          "t": 201.30000000005234,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 205.900000000056,
+          "source": "WA10",
+          "actor": 1,
+          "value": 40
+        },
+        {
+          "t": 214.80000000006308,
+          "source": "WA02",
+          "actor": 1,
+          "value": 64
+        },
+        {
+          "t": 227.9000000000735,
+          "source": "WA07",
+          "actor": 2,
+          "value": 68
+        },
+        {
+          "t": 239.40000000008266,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 278.10000000007574,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "critical": false,
+          "t": 281.7833333334057,
+          "value": 50,
+          "reaction": false,
+          "seq": 1322,
+          "target": 29020101,
+          "actor": 2,
+          "kind": "hit",
+          "element": "physical",
+          "skill": "beidou:normal"
+        },
+        {
+          "seq": 1323,
+          "target": 29020101,
+          "actor": 2,
+          "t": 281.7833333334057,
+          "kind": "kill",
+          "value": 330
+        }
+      ],
+      "nextFrame": {
+        "events": [],
+        "party": [
+          0,
+          91
+        ],
+        "time": 281.8500000000723,
+        "location": "andrius-wolf-ring",
+        "returns": 0,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": false,
+      "path": "development/90100-regular-r24-l15-s1852.json.gz",
+      "previousClawOnly": {
+        "end": "loss",
+        "death": "WA08",
+        "seconds": 270.7,
+        "hits": {
+          "WA06": 1,
+          "WA07": 2,
+          "WA08": 3,
+          "WA10": 1,
+          "WA05": 3,
+          "WA09": 2,
+          "WA02": 1
+        }
+      },
+      "previousBladeOnly": {
+        "end": "loss",
+        "death": "WA07",
+        "seconds": 172.2,
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "holdout": [
+    {
+      "seed": 2015742738,
+      "index": 936501,
+      "hp": 145700,
+      "reaction": 24,
+      "lag": 0,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA09",
+      "seconds": 359.7,
+      "bossRemaining": 31495,
+      "hpDirect": 31495,
+      "hits": {
+        "WA04": 2,
+        "WA05": 1,
+        "WA06": 1,
+        "WA09": 7,
+        "WA11": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 75,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 9387,
+          "cast": 27,
+          "decided": 9411,
+          "delivered": 9411,
+          "keys": {
+            "attack": true,
+            "right": true,
+            "jump": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 15,
+        "blade": 6
+      },
+      "packets": 7194,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 11.066666666666796,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 14.10000000000028,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 144.1166666666735,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 165.00000000002345,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 165.60000000002393,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 174.48333333336433,
+          "source": "WA11",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 185.86666666670672,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 204.9000000000552,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 243.600000000086,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 282.3000000000719,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 321.0000000000367,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 359.7000000000015,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "seq": 1574,
+          "element": "cryo",
+          "skill": "WA09",
+          "value": 61,
+          "target": 29020101,
+          "t": 359.7000000000015,
+          "kind": "hurt",
+          "actor": 2
+        }
+      ],
+      "nextFrame": {
+        "events": [
+          {
+            "seq": 1575,
+            "value": 0,
+            "target": 0,
+            "t": 359.7166666666682,
+            "kind": "return",
+            "actor": 0
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 359.7500000000015,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/145700-regular-r24-l0-s936501.json.gz"
+    },
+    {
+      "seed": 1094226132,
+      "index": 936502,
+      "hp": 145700,
+      "reaction": 24,
+      "lag": 0,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA09",
+      "seconds": 359.7,
+      "bossRemaining": 31015,
+      "hpDirect": 31015,
+      "hits": {
+        "WA04": 2,
+        "WA05": 1,
+        "WA06": 1,
+        "WA09": 7,
+        "WA11": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 75,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 9387,
+          "cast": 27,
+          "decided": 9411,
+          "delivered": 9411,
+          "keys": {
+            "attack": true,
+            "right": true,
+            "jump": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 15,
+        "blade": 6
+      },
+      "packets": 7194,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 11.066666666666796,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 14.10000000000028,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 144.1166666666735,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 165.00000000002345,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 165.60000000002393,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 174.48333333336433,
+          "source": "WA11",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 185.86666666670672,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 204.9000000000552,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 243.600000000086,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 282.3000000000719,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 321.0000000000367,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 359.7000000000015,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "t": 359.7000000000015,
+          "element": "cryo",
+          "skill": "WA09",
+          "seq": 1574,
+          "target": 29020101,
+          "value": 61,
+          "actor": 2,
+          "kind": "hurt"
+        }
+      ],
+      "nextFrame": {
+        "events": [
+          {
+            "t": 359.7166666666682,
+            "seq": 1575,
+            "target": 0,
+            "value": 0,
+            "actor": 0,
+            "kind": "return"
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 359.7500000000015,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/145700-regular-r24-l0-s936502.json.gz"
+    },
+    {
+      "seed": 551517520,
+      "index": 936503,
+      "hp": 145700,
+      "reaction": 24,
+      "lag": 0,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA09",
+      "seconds": 359.7,
+      "bossRemaining": 31375,
+      "hpDirect": 31375,
+      "hits": {
+        "WA04": 2,
+        "WA05": 1,
+        "WA06": 1,
+        "WA09": 7,
+        "WA11": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 75,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 9387,
+          "cast": 27,
+          "decided": 9411,
+          "delivered": 9411,
+          "keys": {
+            "attack": true,
+            "right": true,
+            "jump": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 15,
+        "blade": 6
+      },
+      "packets": 7194,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 11.066666666666796,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 14.10000000000028,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 144.1166666666735,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 165.00000000002345,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 165.60000000002393,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 174.48333333336433,
+          "source": "WA11",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 185.86666666670672,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 204.9000000000552,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 243.600000000086,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 282.3000000000719,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 321.0000000000367,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 359.7000000000015,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "kind": "hurt",
+          "skill": "WA09",
+          "element": "cryo",
+          "value": 61,
+          "target": 29020101,
+          "t": 359.7000000000015,
+          "seq": 1574,
+          "actor": 2
+        }
+      ],
+      "nextFrame": {
+        "events": [
+          {
+            "kind": "return",
+            "value": 0,
+            "target": 0,
+            "t": 359.7166666666682,
+            "seq": 1575,
+            "actor": 0
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 359.7500000000015,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/145700-regular-r24-l0-s936503.json.gz"
+    },
+    {
+      "seed": 2015742738,
+      "index": 936501,
+      "hp": 145700,
+      "reaction": 24,
+      "lag": 15,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA09",
+      "seconds": 335.7,
+      "bossRemaining": 36338,
+      "hpDirect": null,
+      "hits": {
+        "WA06": 1,
+        "WA07": 2,
+        "WA10": 2,
+        "WA09": 5,
+        "WA05": 3,
+        "WA02": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 90,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 10293,
+          "cast": 27,
+          "decided": 10317,
+          "delivered": 10332,
+          "keys": {
+            "attack": true,
+            "left": true,
+            "jump": true
+          },
+          "acts": [],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              550,
+              959
+            ],
+            "452": [
+              550,
+              959
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 15,
+        "blade": 5
+      },
+      "packets": 6714,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 159.53333333335243,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 168.6000000000263,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 185.3000000000396,
+          "source": "WA10",
+          "actor": 1,
+          "value": 40
+        },
+        {
+          "t": 207.3000000000571,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 220.00000000006722,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 242.73333333341864,
+          "source": "WA05",
+          "actor": 1,
+          "value": 74
+        },
+        {
+          "t": 242.83333333341872,
+          "source": "WA05",
+          "actor": 2,
+          "value": 13
+        },
+        {
+          "t": 257.5000000000945,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 262.70000000008974,
+          "source": "WA10",
+          "actor": 2,
+          "value": 40
+        },
+        {
+          "t": 271.60000000008165,
+          "source": "WA02",
+          "actor": 2,
+          "value": 64
+        },
+        {
+          "t": 296.86666666672534,
+          "source": "WA09",
+          "actor": 2,
+          "value": 27
+        },
+        {
+          "t": 320.13333333337084,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 334.98333333335734,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 335.6833333333567,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "element": "cryo",
+          "kind": "hurt",
+          "value": 61,
+          "seq": 1565,
+          "skill": "WA09",
+          "target": 29020101,
+          "t": 335.6833333333567,
+          "actor": 2
+        },
+        {
+          "kind": "return",
+          "value": 0,
+          "seq": 1566,
+          "target": 0,
+          "t": 335.70000000002335,
+          "actor": 0
+        }
+      ],
+      "nextFrame": {
+        "events": [],
+        "party": [
+          369,
+          342
+        ],
+        "time": 335.7500000000233,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/145700-regular-r24-l15-s936501.json.gz"
+    },
+    {
+      "seed": 1094226132,
+      "index": 936502,
+      "hp": 145700,
+      "reaction": 24,
+      "lag": 15,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA09",
+      "seconds": 333.1,
+      "bossRemaining": 36414,
+      "hpDirect": null,
+      "hits": {
+        "WA06": 1,
+        "WA07": 2,
+        "WA10": 2,
+        "WA09": 5,
+        "WA05": 3,
+        "WA02": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 90,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 10137,
+          "cast": 27,
+          "decided": 10161,
+          "delivered": 10176,
+          "keys": {
+            "attack": true,
+            "left": true,
+            "jump": true
+          },
+          "acts": [],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              550,
+              959
+            ],
+            "452": [
+              550,
+              959
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 15,
+        "blade": 5
+      },
+      "packets": 6662,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 156.88333333335032,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 166.00000000002424,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 182.70000000003753,
+          "source": "WA10",
+          "actor": 1,
+          "value": 40
+        },
+        {
+          "t": 204.70000000005504,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 217.40000000006515,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 240.13333333341657,
+          "source": "WA05",
+          "actor": 1,
+          "value": 74
+        },
+        {
+          "t": 240.23333333341665,
+          "source": "WA05",
+          "actor": 2,
+          "value": 13
+        },
+        {
+          "t": 254.900000000095,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 260.1000000000921,
+          "source": "WA10",
+          "actor": 2,
+          "value": 40
+        },
+        {
+          "t": 269.000000000084,
+          "source": "WA02",
+          "actor": 2,
+          "value": 64
+        },
+        {
+          "t": 294.2666666667277,
+          "source": "WA09",
+          "actor": 2,
+          "value": 27
+        },
+        {
+          "t": 317.5333333333732,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 332.3833333333597,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 333.08333333335906,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "t": 333.08333333335906,
+          "skill": "WA09",
+          "seq": 1553,
+          "kind": "hurt",
+          "value": 61,
+          "target": 29020101,
+          "actor": 2,
+          "element": "cryo"
+        },
+        {
+          "seq": 1554,
+          "kind": "return",
+          "value": 0,
+          "target": 0,
+          "actor": 0,
+          "t": 333.1000000000257
+        }
+      ],
+      "nextFrame": {
+        "events": [],
+        "party": [
+          369,
+          342
+        ],
+        "time": 333.15000000002567,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/145700-regular-r24-l15-s936502.json.gz"
+    },
+    {
+      "seed": 551517520,
+      "index": 936503,
+      "hp": 145700,
+      "reaction": 24,
+      "lag": 15,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA09",
+      "seconds": 335.7,
+      "bossRemaining": 36218,
+      "hpDirect": null,
+      "hits": {
+        "WA06": 1,
+        "WA07": 2,
+        "WA10": 2,
+        "WA09": 5,
+        "WA05": 3,
+        "WA02": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 90,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 10293,
+          "cast": 27,
+          "decided": 10317,
+          "delivered": 10332,
+          "keys": {
+            "attack": true,
+            "left": true,
+            "jump": true
+          },
+          "acts": [],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              550,
+              959
+            ],
+            "452": [
+              550,
+              959
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 15,
+        "blade": 5
+      },
+      "packets": 6714,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 159.53333333335243,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 168.6000000000263,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 185.3000000000396,
+          "source": "WA10",
+          "actor": 1,
+          "value": 40
+        },
+        {
+          "t": 207.3000000000571,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 220.00000000006722,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 242.73333333341864,
+          "source": "WA05",
+          "actor": 1,
+          "value": 74
+        },
+        {
+          "t": 242.83333333341872,
+          "source": "WA05",
+          "actor": 2,
+          "value": 13
+        },
+        {
+          "t": 257.5000000000945,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 262.70000000008974,
+          "source": "WA10",
+          "actor": 2,
+          "value": 40
+        },
+        {
+          "t": 271.60000000008165,
+          "source": "WA02",
+          "actor": 2,
+          "value": 64
+        },
+        {
+          "t": 296.86666666672534,
+          "source": "WA09",
+          "actor": 2,
+          "value": 27
+        },
+        {
+          "t": 320.13333333337084,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 334.98333333335734,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 335.6833333333567,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "target": 29020101,
+          "element": "cryo",
+          "kind": "hurt",
+          "skill": "WA09",
+          "seq": 1565,
+          "t": 335.6833333333567,
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "target": 0,
+          "kind": "return",
+          "seq": 1566,
+          "t": 335.70000000002335,
+          "actor": 0,
+          "value": 0
+        }
+      ],
+      "nextFrame": {
+        "events": [],
+        "party": [
+          369,
+          342
+        ],
+        "time": 335.7500000000233,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/145700-regular-r24-l15-s936503.json.gz"
+    },
+    {
+      "seed": 2015742738,
+      "index": 936501,
+      "hp": 145700,
+      "reaction": 24,
+      "lag": 30,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA03",
+      "seconds": 54.4,
+      "bossRemaining": 138426,
+      "hpDirect": 138426,
+      "hits": {
+        "WA02": 3,
+        "WA03": 3,
+        "WA04": 1,
+        "WA01": 2,
+        "WA05": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 105,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        }
+      },
+      "cues": {
+        "claw": 4
+      },
+      "packets": 1088,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 4.383333333333323,
+          "source": "WA02",
+          "actor": 1,
+          "value": 64
+        },
+        {
+          "t": 8.299999999999992,
+          "source": "WA03",
+          "actor": 1,
+          "value": 81
+        },
+        {
+          "t": 21.050000000000086,
+          "source": "WA02",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 24.199999999999907,
+          "source": "WA03",
+          "actor": 1,
+          "value": 81
+        },
+        {
+          "t": 27.399999999999725,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 33.599999999999376,
+          "source": "WA01",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 46.183333333331994,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 48.69999999999852,
+          "source": "WA01",
+          "actor": 2,
+          "value": 68
+        },
+        {
+          "t": 51.199999999998376,
+          "source": "WA02",
+          "actor": 2,
+          "value": 64
+        },
+        {
+          "t": 54.399999999998194,
+          "source": "WA03",
+          "actor": 2,
+          "value": 81
+        }
+      ],
+      "terminalEvents": [
+        {
+          "target": 29020101,
+          "kind": "hurt",
+          "seq": 140,
+          "t": 54.399999999998194,
+          "skill": "WA03",
+          "element": "cryo",
+          "value": 81,
+          "actor": 2
+        }
+      ],
+      "nextFrame": {
+        "events": [
+          {
+            "target": 0,
+            "kind": "return",
+            "seq": 141,
+            "t": 54.41666666666486,
+            "value": 0,
+            "actor": 0
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 54.44999999999819,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/145700-regular-r24-l30-s936501.json.gz"
+    },
+    {
+      "seed": 1094226132,
+      "index": 936502,
+      "hp": 145700,
+      "reaction": 24,
+      "lag": 30,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA03",
+      "seconds": 54.4,
+      "bossRemaining": 138606,
+      "hpDirect": 138606,
+      "hits": {
+        "WA02": 3,
+        "WA03": 3,
+        "WA04": 1,
+        "WA01": 2,
+        "WA05": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 105,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        }
+      },
+      "cues": {
+        "claw": 4
+      },
+      "packets": 1088,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 4.383333333333323,
+          "source": "WA02",
+          "actor": 1,
+          "value": 64
+        },
+        {
+          "t": 8.299999999999992,
+          "source": "WA03",
+          "actor": 1,
+          "value": 81
+        },
+        {
+          "t": 21.050000000000086,
+          "source": "WA02",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 24.199999999999907,
+          "source": "WA03",
+          "actor": 1,
+          "value": 81
+        },
+        {
+          "t": 27.399999999999725,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 33.599999999999376,
+          "source": "WA01",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 46.183333333331994,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 48.69999999999852,
+          "source": "WA01",
+          "actor": 2,
+          "value": 68
+        },
+        {
+          "t": 51.199999999998376,
+          "source": "WA02",
+          "actor": 2,
+          "value": 64
+        },
+        {
+          "t": 54.399999999998194,
+          "source": "WA03",
+          "actor": 2,
+          "value": 81
+        }
+      ],
+      "terminalEvents": [
+        {
+          "actor": 2,
+          "skill": "WA03",
+          "seq": 140,
+          "element": "cryo",
+          "kind": "hurt",
+          "value": 81,
+          "t": 54.399999999998194,
+          "target": 29020101
+        }
+      ],
+      "nextFrame": {
+        "events": [
+          {
+            "actor": 0,
+            "seq": 141,
+            "kind": "return",
+            "value": 0,
+            "t": 54.41666666666486,
+            "target": 0
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 54.44999999999819,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/145700-regular-r24-l30-s936502.json.gz"
+    },
+    {
+      "seed": 551517520,
+      "index": 936503,
+      "hp": 145700,
+      "reaction": 24,
+      "lag": 30,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA03",
+      "seconds": 54.4,
+      "bossRemaining": 138426,
+      "hpDirect": 138426,
+      "hits": {
+        "WA02": 3,
+        "WA03": 3,
+        "WA04": 1,
+        "WA01": 2,
+        "WA05": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 105,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        }
+      },
+      "cues": {
+        "claw": 4
+      },
+      "packets": 1088,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 4.383333333333323,
+          "source": "WA02",
+          "actor": 1,
+          "value": 64
+        },
+        {
+          "t": 8.299999999999992,
+          "source": "WA03",
+          "actor": 1,
+          "value": 81
+        },
+        {
+          "t": 21.050000000000086,
+          "source": "WA02",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 24.199999999999907,
+          "source": "WA03",
+          "actor": 1,
+          "value": 81
+        },
+        {
+          "t": 27.399999999999725,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 33.599999999999376,
+          "source": "WA01",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 46.183333333331994,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 48.69999999999852,
+          "source": "WA01",
+          "actor": 2,
+          "value": 68
+        },
+        {
+          "t": 51.199999999998376,
+          "source": "WA02",
+          "actor": 2,
+          "value": 64
+        },
+        {
+          "t": 54.399999999998194,
+          "source": "WA03",
+          "actor": 2,
+          "value": 81
+        }
+      ],
+      "terminalEvents": [
+        {
+          "actor": 2,
+          "kind": "hurt",
+          "seq": 140,
+          "element": "cryo",
+          "target": 29020101,
+          "t": 54.399999999998194,
+          "value": 81,
+          "skill": "WA03"
+        }
+      ],
+      "nextFrame": {
+        "events": [
+          {
+            "actor": 0,
+            "kind": "return",
+            "seq": 141,
+            "target": 0,
+            "t": 54.41666666666486,
+            "value": 0
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 54.44999999999819,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/145700-regular-r24-l30-s936503.json.gz"
+    },
+    {
+      "seed": 2015742738,
+      "index": 936501,
+      "hp": 90100,
+      "reaction": 24,
+      "lag": 0,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA09",
+      "seconds": 270.8,
+      "bossRemaining": 9581,
+      "hpDirect": 9581,
+      "hits": {
+        "WA04": 2,
+        "WA05": 1,
+        "WA06": 1,
+        "WA08": 1,
+        "WA09": 6,
+        "WA11": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 75,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 6375,
+          "cast": 27,
+          "decided": 6399,
+          "delivered": 6399,
+          "keys": {
+            "attack": true,
+            "right": true,
+            "jump": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 10,
+        "blade": 5
+      },
+      "packets": 5416,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 11.066666666666796,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 14.10000000000028,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 93.91666666666262,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 110.46666666666168,
+          "source": "WA08",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 114.79999999999477,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 124.28333333332756,
+          "source": "WA11",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 135.66666666666677,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 154.70000000001525,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 154.85000000001537,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 193.40000000004605,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 232.10000000007685,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 270.8000000000824,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "t": 270.8000000000824,
+          "seq": 1131,
+          "actor": 2,
+          "kind": "hurt",
+          "skill": "WA09",
+          "value": 61,
+          "target": 29020101,
+          "element": "cryo"
+        }
+      ],
+      "nextFrame": {
+        "events": [
+          {
+            "t": 270.81666666674903,
+            "seq": 1132,
+            "kind": "return",
+            "value": 0,
+            "target": 0,
+            "actor": 0
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 270.85000000008233,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/90100-regular-r24-l0-s936501.json.gz"
+    },
+    {
+      "seed": 1094226132,
+      "index": 936502,
+      "hp": 90100,
+      "reaction": 24,
+      "lag": 0,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA09",
+      "seconds": 270.8,
+      "bossRemaining": 8981,
+      "hpDirect": 8981,
+      "hits": {
+        "WA04": 2,
+        "WA05": 1,
+        "WA06": 1,
+        "WA08": 1,
+        "WA09": 6,
+        "WA11": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 75,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 6375,
+          "cast": 27,
+          "decided": 6399,
+          "delivered": 6399,
+          "keys": {
+            "attack": true,
+            "right": true,
+            "jump": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 10,
+        "blade": 5
+      },
+      "packets": 5416,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 11.066666666666796,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 14.10000000000028,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 93.91666666666262,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 110.46666666666168,
+          "source": "WA08",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 114.79999999999477,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 124.28333333332756,
+          "source": "WA11",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 135.66666666666677,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 154.70000000001525,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 154.85000000001537,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 193.40000000004605,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 232.10000000007685,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 270.8000000000824,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "kind": "hurt",
+          "target": 29020101,
+          "actor": 2,
+          "seq": 1131,
+          "skill": "WA09",
+          "t": 270.8000000000824,
+          "value": 61,
+          "element": "cryo"
+        }
+      ],
+      "nextFrame": {
+        "events": [
+          {
+            "kind": "return",
+            "target": 0,
+            "actor": 0,
+            "seq": 1132,
+            "t": 270.81666666674903,
+            "value": 0
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 270.85000000008233,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/90100-regular-r24-l0-s936502.json.gz"
+    },
+    {
+      "seed": 551517520,
+      "index": 936503,
+      "hp": 90100,
+      "reaction": 24,
+      "lag": 0,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA09",
+      "seconds": 270.8,
+      "bossRemaining": 9221,
+      "hpDirect": 9221,
+      "hits": {
+        "WA04": 2,
+        "WA05": 1,
+        "WA06": 1,
+        "WA08": 1,
+        "WA09": 6,
+        "WA11": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 75,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 6375,
+          "cast": 27,
+          "decided": 6399,
+          "delivered": 6399,
+          "keys": {
+            "attack": true,
+            "right": true,
+            "jump": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 10,
+        "blade": 5
+      },
+      "packets": 5416,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 11.066666666666796,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 14.10000000000028,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 93.91666666666262,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 110.46666666666168,
+          "source": "WA08",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 114.79999999999477,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 124.28333333332756,
+          "source": "WA11",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 135.66666666666677,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 154.70000000001525,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 154.85000000001537,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 193.40000000004605,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 232.10000000007685,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 270.8000000000824,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "element": "cryo",
+          "t": 270.8000000000824,
+          "kind": "hurt",
+          "seq": 1131,
+          "target": 29020101,
+          "skill": "WA09",
+          "value": 61,
+          "actor": 2
+        }
+      ],
+      "nextFrame": {
+        "events": [
+          {
+            "t": 270.81666666674903,
+            "kind": "return",
+            "seq": 1132,
+            "target": 0,
+            "value": 0,
+            "actor": 0
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 270.85000000008233,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/90100-regular-r24-l0-s936503.json.gz"
+    },
+    {
+      "seed": 2015742738,
+      "index": 936501,
+      "hp": 90100,
+      "reaction": 24,
+      "lag": 15,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "win",
+      "death": null,
+      "seconds": 281.05,
+      "bossRemaining": 0,
+      "hpDirect": 0,
+      "hits": {
+        "WA06": 1,
+        "WA07": 3,
+        "WA10": 2,
+        "WA05": 1,
+        "WA09": 3,
+        "WA02": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 90,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 6885,
+          "cast": 27,
+          "decided": 6909,
+          "delivered": 6924,
+          "keys": {
+            "attack": true,
+            "right": true,
+            "jump": true
+          },
+          "acts": [],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 11,
+        "blade": 5
+      },
+      "packets": 5621,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 102.44999999999547,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 111.79999999999494,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 128.4999999999944,
+          "source": "WA10",
+          "actor": 1,
+          "value": 40
+        },
+        {
+          "t": 150.5000000000119,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 185.93333333337344,
+          "source": "WA05",
+          "actor": 1,
+          "value": 74
+        },
+        {
+          "t": 201.30000000005234,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 205.900000000056,
+          "source": "WA10",
+          "actor": 1,
+          "value": 40
+        },
+        {
+          "t": 214.80000000006308,
+          "source": "WA02",
+          "actor": 1,
+          "value": 64
+        },
+        {
+          "t": 227.9000000000735,
+          "source": "WA07",
+          "actor": 2,
+          "value": 68
+        },
+        {
+          "t": 239.40000000008266,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 278.10000000007574,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "actor": 2,
+          "skill": "beidou:normal",
+          "value": 63,
+          "critical": false,
+          "reaction": false,
+          "element": "physical",
+          "target": 29020101,
+          "seq": 1321,
+          "kind": "hit",
+          "t": 281.01666666673975
+        },
+        {
+          "actor": 2,
+          "kind": "kill",
+          "t": 281.01666666673975,
+          "seq": 1322,
+          "target": 29020101,
+          "value": 330
+        }
+      ],
+      "nextFrame": {
+        "events": [],
+        "party": [
+          0,
+          91
+        ],
+        "time": 281.100000000073,
+        "location": "andrius-wolf-ring",
+        "returns": 0,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": false,
+      "path": "holdout/90100-regular-r24-l15-s936501.json.gz"
+    },
+    {
+      "seed": 1094226132,
+      "index": 936502,
+      "hp": 90100,
+      "reaction": 24,
+      "lag": 15,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA09",
+      "seconds": 275.3,
+      "bossRemaining": 9711,
+      "hpDirect": null,
+      "hits": {
+        "WA06": 1,
+        "WA07": 2,
+        "WA10": 2,
+        "WA09": 5,
+        "WA05": 3,
+        "WA02": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 90,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 6669,
+          "cast": 27,
+          "decided": 6693,
+          "delivered": 6708,
+          "keys": {
+            "attack": true,
+            "left": true,
+            "jump": true
+          },
+          "acts": [],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              550,
+              959
+            ],
+            "452": [
+              550,
+              959
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 11,
+        "blade": 5
+      },
+      "packets": 5506,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 99.13333333332899,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 108.19999999999514,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 124.8999999999942,
+          "source": "WA10",
+          "actor": 1,
+          "value": 40
+        },
+        {
+          "t": 146.90000000000904,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 159.60000000001915,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 182.33333333337058,
+          "source": "WA05",
+          "actor": 1,
+          "value": 74
+        },
+        {
+          "t": 182.43333333337065,
+          "source": "WA05",
+          "actor": 2,
+          "value": 13
+        },
+        {
+          "t": 197.100000000049,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 202.30000000005313,
+          "source": "WA10",
+          "actor": 2,
+          "value": 40
+        },
+        {
+          "t": 211.20000000006021,
+          "source": "WA02",
+          "actor": 2,
+          "value": 64
+        },
+        {
+          "t": 236.466666666747,
+          "source": "WA09",
+          "actor": 2,
+          "value": 27
+        },
+        {
+          "t": 259.7333333334258,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 274.58333333341227,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 275.28333333341163,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "skill": "WA09",
+          "actor": 2,
+          "kind": "hurt",
+          "element": "cryo",
+          "target": 29020101,
+          "value": 61,
+          "t": 275.28333333341163,
+          "seq": 1161
+        },
+        {
+          "actor": 0,
+          "kind": "return",
+          "target": 0,
+          "value": 0,
+          "t": 275.3000000000783,
+          "seq": 1162
+        }
+      ],
+      "nextFrame": {
+        "events": [],
+        "party": [
+          369,
+          342
+        ],
+        "time": 275.35000000007824,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/90100-regular-r24-l15-s936502.json.gz"
+    },
+    {
+      "seed": 551517520,
+      "index": 936503,
+      "hp": 90100,
+      "reaction": 24,
+      "lag": 15,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA09",
+      "seconds": 275.3,
+      "bossRemaining": 9951,
+      "hpDirect": null,
+      "hits": {
+        "WA06": 1,
+        "WA07": 2,
+        "WA10": 2,
+        "WA09": 5,
+        "WA05": 3,
+        "WA02": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 90,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        },
+        "blade": {
+          "intent": "blade",
+          "seen": 6669,
+          "cast": 27,
+          "decided": 6693,
+          "delivered": 6708,
+          "keys": {
+            "attack": true,
+            "left": true,
+            "jump": true
+          },
+          "acts": [],
+          "actor": 1,
+          "shade": null,
+          "bands": {
+            "355": [
+              550,
+              959
+            ],
+            "452": [
+              550,
+              959
+            ]
+          },
+          "bounds": null
+        }
+      },
+      "cues": {
+        "claw": 11,
+        "blade": 5
+      },
+      "packets": 5506,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 99.13333333332899,
+          "source": "WA06",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 108.19999999999514,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 124.8999999999942,
+          "source": "WA10",
+          "actor": 1,
+          "value": 40
+        },
+        {
+          "t": 146.90000000000904,
+          "source": "WA07",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 159.60000000001915,
+          "source": "WA09",
+          "actor": 1,
+          "value": 61
+        },
+        {
+          "t": 182.33333333337058,
+          "source": "WA05",
+          "actor": 1,
+          "value": 74
+        },
+        {
+          "t": 182.43333333337065,
+          "source": "WA05",
+          "actor": 2,
+          "value": 13
+        },
+        {
+          "t": 197.100000000049,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 202.30000000005313,
+          "source": "WA10",
+          "actor": 2,
+          "value": 40
+        },
+        {
+          "t": 211.20000000006021,
+          "source": "WA02",
+          "actor": 2,
+          "value": 64
+        },
+        {
+          "t": 236.466666666747,
+          "source": "WA09",
+          "actor": 2,
+          "value": 27
+        },
+        {
+          "t": 259.7333333334258,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 274.58333333341227,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 275.28333333341163,
+          "source": "WA09",
+          "actor": 2,
+          "value": 61
+        }
+      ],
+      "terminalEvents": [
+        {
+          "seq": 1161,
+          "element": "cryo",
+          "t": 275.28333333341163,
+          "skill": "WA09",
+          "kind": "hurt",
+          "target": 29020101,
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "seq": 1162,
+          "t": 275.3000000000783,
+          "kind": "return",
+          "target": 0,
+          "actor": 0,
+          "value": 0
+        }
+      ],
+      "nextFrame": {
+        "events": [],
+        "party": [
+          369,
+          342
+        ],
+        "time": 275.35000000007824,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/90100-regular-r24-l15-s936503.json.gz"
+    },
+    {
+      "seed": 2015742738,
+      "index": 936501,
+      "hp": 90100,
+      "reaction": 24,
+      "lag": 30,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA03",
+      "seconds": 54.4,
+      "bossRemaining": 82826,
+      "hpDirect": 82826,
+      "hits": {
+        "WA02": 3,
+        "WA03": 3,
+        "WA04": 1,
+        "WA01": 2,
+        "WA05": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 105,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        }
+      },
+      "cues": {
+        "claw": 4
+      },
+      "packets": 1088,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 4.383333333333323,
+          "source": "WA02",
+          "actor": 1,
+          "value": 64
+        },
+        {
+          "t": 8.299999999999992,
+          "source": "WA03",
+          "actor": 1,
+          "value": 81
+        },
+        {
+          "t": 21.050000000000086,
+          "source": "WA02",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 24.199999999999907,
+          "source": "WA03",
+          "actor": 1,
+          "value": 81
+        },
+        {
+          "t": 27.399999999999725,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 33.599999999999376,
+          "source": "WA01",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 46.183333333331994,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 48.69999999999852,
+          "source": "WA01",
+          "actor": 2,
+          "value": 68
+        },
+        {
+          "t": 51.199999999998376,
+          "source": "WA02",
+          "actor": 2,
+          "value": 64
+        },
+        {
+          "t": 54.399999999998194,
+          "source": "WA03",
+          "actor": 2,
+          "value": 81
+        }
+      ],
+      "terminalEvents": [
+        {
+          "t": 54.399999999998194,
+          "element": "cryo",
+          "seq": 140,
+          "skill": "WA03",
+          "value": 81,
+          "target": 29020101,
+          "actor": 2,
+          "kind": "hurt"
+        }
+      ],
+      "nextFrame": {
+        "events": [
+          {
+            "t": 54.41666666666486,
+            "seq": 141,
+            "value": 0,
+            "target": 0,
+            "actor": 0,
+            "kind": "return"
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 54.44999999999819,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/90100-regular-r24-l30-s936501.json.gz"
+    },
+    {
+      "seed": 1094226132,
+      "index": 936502,
+      "hp": 90100,
+      "reaction": 24,
+      "lag": 30,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA03",
+      "seconds": 54.4,
+      "bossRemaining": 83006,
+      "hpDirect": 83006,
+      "hits": {
+        "WA02": 3,
+        "WA03": 3,
+        "WA04": 1,
+        "WA01": 2,
+        "WA05": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 105,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        }
+      },
+      "cues": {
+        "claw": 4
+      },
+      "packets": 1088,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 4.383333333333323,
+          "source": "WA02",
+          "actor": 1,
+          "value": 64
+        },
+        {
+          "t": 8.299999999999992,
+          "source": "WA03",
+          "actor": 1,
+          "value": 81
+        },
+        {
+          "t": 21.050000000000086,
+          "source": "WA02",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 24.199999999999907,
+          "source": "WA03",
+          "actor": 1,
+          "value": 81
+        },
+        {
+          "t": 27.399999999999725,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 33.599999999999376,
+          "source": "WA01",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 46.183333333331994,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 48.69999999999852,
+          "source": "WA01",
+          "actor": 2,
+          "value": 68
+        },
+        {
+          "t": 51.199999999998376,
+          "source": "WA02",
+          "actor": 2,
+          "value": 64
+        },
+        {
+          "t": 54.399999999998194,
+          "source": "WA03",
+          "actor": 2,
+          "value": 81
+        }
+      ],
+      "terminalEvents": [
+        {
+          "seq": 140,
+          "target": 29020101,
+          "actor": 2,
+          "skill": "WA03",
+          "kind": "hurt",
+          "element": "cryo",
+          "t": 54.399999999998194,
+          "value": 81
+        }
+      ],
+      "nextFrame": {
+        "events": [
+          {
+            "seq": 141,
+            "target": 0,
+            "actor": 0,
+            "kind": "return",
+            "t": 54.41666666666486,
+            "value": 0
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 54.44999999999819,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/90100-regular-r24-l30-s936502.json.gz"
+    },
+    {
+      "seed": 551517520,
+      "index": 936503,
+      "hp": 90100,
+      "reaction": 24,
+      "lag": 30,
+      "policy": "99a20246b90a64a28dfbd4a582d825c480600c8ea4c6a2f0e29f41f30f3554f4",
+      "end": "loss",
+      "death": "WA03",
+      "seconds": 54.4,
+      "bossRemaining": 82826,
+      "hpDirect": 82826,
+      "hits": {
+        "WA02": 3,
+        "WA03": 3,
+        "WA04": 1,
+        "WA01": 2,
+        "WA05": 1
+      },
+      "firstCues": {
+        "claw": {
+          "intent": "claw",
+          "seen": 51,
+          "cast": 3,
+          "decided": 75,
+          "delivered": 105,
+          "keys": {
+            "attack": true,
+            "jump": true,
+            "left": true
+          },
+          "acts": [
+            "jump"
+          ],
+          "actor": 1,
+          "shade": "#a0e9fb",
+          "bands": null,
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ]
+        }
+      },
+      "cues": {
+        "claw": 4
+      },
+      "packets": 1088,
+      "suppressed": {},
+      "opposite": 0,
+      "injuries": [
+        {
+          "t": 4.383333333333323,
+          "source": "WA02",
+          "actor": 1,
+          "value": 64
+        },
+        {
+          "t": 8.299999999999992,
+          "source": "WA03",
+          "actor": 1,
+          "value": 81
+        },
+        {
+          "t": 21.050000000000086,
+          "source": "WA02",
+          "actor": 2,
+          "value": 61
+        },
+        {
+          "t": 24.199999999999907,
+          "source": "WA03",
+          "actor": 1,
+          "value": 81
+        },
+        {
+          "t": 27.399999999999725,
+          "source": "WA04",
+          "actor": 1,
+          "value": 85
+        },
+        {
+          "t": 33.599999999999376,
+          "source": "WA01",
+          "actor": 1,
+          "value": 68
+        },
+        {
+          "t": 46.183333333331994,
+          "source": "WA05",
+          "actor": 2,
+          "value": 74
+        },
+        {
+          "t": 48.69999999999852,
+          "source": "WA01",
+          "actor": 2,
+          "value": 68
+        },
+        {
+          "t": 51.199999999998376,
+          "source": "WA02",
+          "actor": 2,
+          "value": 64
+        },
+        {
+          "t": 54.399999999998194,
+          "source": "WA03",
+          "actor": 2,
+          "value": 81
+        }
+      ],
+      "terminalEvents": [
+        {
+          "element": "cryo",
+          "value": 81,
+          "actor": 2,
+          "target": 29020101,
+          "seq": 140,
+          "skill": "WA03",
+          "t": 54.399999999998194,
+          "kind": "hurt"
+        }
+      ],
+      "nextFrame": {
+        "events": [
+          {
+            "value": 0,
+            "actor": 0,
+            "target": 0,
+            "seq": 141,
+            "t": 54.41666666666486,
+            "kind": "return"
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 54.44999999999819,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "overlap": 0,
+      "jumpDrop": 0,
+      "returned": true,
+      "path": "holdout/90100-regular-r24-l30-s936503.json.gz"
+    }
+  ],
+  "holdoutCells": [
+    {
+      "hp": 90100,
+      "lag": 0,
+      "wins": 0,
+      "losses": 3,
+      "censored": 0,
+      "reachedWA08": 3,
+      "wilson95Completed": [
+        0,
+        0.5614970356393196
+      ],
+      "meanWinningSeconds": null
+    },
+    {
+      "hp": 90100,
+      "lag": 15,
+      "wins": 1,
+      "losses": 2,
+      "censored": 0,
+      "reachedWA08": 3,
+      "wilson95Completed": [
+        0.06149194402093078,
+        0.7923404011921757
+      ],
+      "meanWinningSeconds": 281.05
+    },
+    {
+      "hp": 90100,
+      "lag": 30,
+      "wins": 0,
+      "losses": 3,
+      "censored": 0,
+      "reachedWA08": 0,
+      "wilson95Completed": [
+        0,
+        0.5614970356393196
+      ],
+      "meanWinningSeconds": null
+    },
+    {
+      "hp": 145700,
+      "lag": 0,
+      "wins": 0,
+      "losses": 3,
+      "censored": 0,
+      "reachedWA08": 3,
+      "wilson95Completed": [
+        0,
+        0.5614970356393196
+      ],
+      "meanWinningSeconds": null
+    },
+    {
+      "hp": 145700,
+      "lag": 15,
+      "wins": 0,
+      "losses": 3,
+      "censored": 0,
+      "reachedWA08": 3,
+      "wilson95Completed": [
+        0,
+        0.5614970356393196
+      ],
+      "meanWinningSeconds": null
+    },
+    {
+      "hp": 145700,
+      "lag": 30,
+      "wins": 0,
+      "losses": 3,
+      "censored": 0,
+      "reachedWA08": 0,
+      "wilson95Completed": [
+        0,
+        0.5614970356393196
+      ],
+      "meanWinningSeconds": null
+    }
+  ],
+  "holdoutIncomingPatterns": [
+    {
+      "hp": 90100,
+      "lag": 0,
+      "uniqueIncomingTimelines": 1,
+      "trials": 3
+    },
+    {
+      "hp": 90100,
+      "lag": 15,
+      "uniqueIncomingTimelines": 2,
+      "trials": 3
+    },
+    {
+      "hp": 90100,
+      "lag": 30,
+      "uniqueIncomingTimelines": 1,
+      "trials": 3
+    },
+    {
+      "hp": 145700,
+      "lag": 0,
+      "uniqueIncomingTimelines": 1,
+      "trials": 3
+    },
+    {
+      "hp": 145700,
+      "lag": 15,
+      "uniqueIncomingTimelines": 2,
+      "trials": 3
+    },
+    {
+      "hp": 145700,
+      "lag": 30,
+      "uniqueIncomingTimelines": 1,
+      "trials": 3
+    }
+  ]
+}
