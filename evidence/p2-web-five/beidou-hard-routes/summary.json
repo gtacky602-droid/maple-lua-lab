@@ -1,0 +1,105 @@
+{
+  "count": 600,
+  "start": [
+    [
+      570,
+      992
+    ],
+    [
+      235,
+      730
+    ]
+  ],
+  "moves": {
+    "baited": {
+      "leadTicks": 102,
+      "idleDamage": [
+        595,
+        595,
+        595,
+        595
+      ],
+      "unhurtAtMaxLag": {
+        "walk": 4,
+        "jump": 4,
+        "walkJump": 4,
+        "dodge": 4
+      }
+    },
+    "overhead": {
+      "leadTicks": 88,
+      "idleDamage": [
+        595,
+        595,
+        595,
+        595
+      ],
+      "unhurtAtMaxLag": {
+        "walk": 4,
+        "jump": 0,
+        "walkJump": 4,
+        "dodge": 4
+      }
+    },
+    "quiet": {
+      "leadTicks": 88,
+      "idleDamage": [
+        595,
+        595,
+        595,
+        595
+      ],
+      "unhurtAtMaxLag": {
+        "walk": 4,
+        "jump": 4,
+        "walkJump": 4,
+        "dodge": 4
+      }
+    },
+    "sweep": {
+      "leadTicks": 75,
+      "idleDamage": [
+        595,
+        595,
+        595,
+        595
+      ],
+      "unhurtAtMaxLag": {
+        "walk": 2,
+        "jump": 4,
+        "walkJump": 4,
+        "dodge": 4
+      }
+    },
+    "wakeBait": {
+      "leadTicks": 75,
+      "idleDamage": [
+        595,
+        595,
+        595,
+        595
+      ],
+      "unhurtAtMaxLag": {
+        "walk": 2,
+        "jump": 4,
+        "walkJump": 4,
+        "dodge": 4
+      }
+    },
+    "wakeOver": {
+      "leadTicks": 75,
+      "idleDamage": [
+        595,
+        595,
+        595,
+        595
+      ],
+      "unhurtAtMaxLag": {
+        "walk": 2,
+        "jump": 4,
+        "walkJump": 4,
+        "dodge": 4
+      }
+    }
+  }
+}
