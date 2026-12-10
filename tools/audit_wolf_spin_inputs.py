@@ -50,14 +50,17 @@ def warning(core,vm,origin,facing):
 
 def route(core,vm,origin,facing,x,seen,reaction,delay,use_dodge):
     state,wolf,actor=setup(core,vm,origin,facing,x)
-    options=[v for v in (seen['left']-17,seen['right']+17) if 20<=v<=940]
+    # A narrow wall recess still protects a ten-pixel half-width actor.
+    options=[max(20,seen['left']-17),min(940,seen['right']+17)]
+    options=[v for v in options if v+10<=seen['left'] or v-10>=seen['right']]
+    assert options
     dest=min(options,key=lambda v:abs(v-x)) if seen['left']-10<=x<=seen['right']+10 else x
     begin=seen['tick']+reaction+delay
     steps={k:vm.table_from(v) for k,v in [('wait',{}),('left',{'left':True}),('right',{'right':True})]}
     hits=[]
     for t in range(1,109):
         direction='wait'
-        if t>begin and abs(dest-actor.x)>4:
+        if t>begin and abs(dest-actor.x)>2:
             direction='left' if dest<actor.x else 'right'
         before=actor.hp
         if use_dodge and t==begin+2 and direction!='wait':

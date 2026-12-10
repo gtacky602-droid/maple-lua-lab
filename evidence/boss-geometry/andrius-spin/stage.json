@@ -1,0 +1,127 @@
+{
+  "geometry": {
+    "cases": 2,
+    "failedFrames": 0
+  },
+  "paths": {
+    "old": {
+      "210/-1": {
+        "trials": 96,
+        "walkSafe": 34,
+        "firstWarning": 24,
+        "safeConditions": 48
+      },
+      "210/1": {
+        "trials": 96,
+        "walkSafe": 34,
+        "firstWarning": 24,
+        "safeConditions": 48
+      },
+      "480/-1": {
+        "trials": 576,
+        "walkSafe": 244,
+        "firstWarning": 24,
+        "safeConditions": 288
+      },
+      "480/1": {
+        "trials": 576,
+        "walkSafe": 244,
+        "firstWarning": 24,
+        "safeConditions": 288
+      },
+      "750/-1": {
+        "trials": 96,
+        "walkSafe": 34,
+        "firstWarning": 24,
+        "safeConditions": 48
+      },
+      "750/1": {
+        "trials": 96,
+        "walkSafe": 32,
+        "firstWarning": 24,
+        "safeConditions": 48
+      }
+    },
+    "new": {
+      "210/-1": {
+        "trials": 96,
+        "walkSafe": 42,
+        "firstWarning": 1,
+        "safeConditions": 48
+      },
+      "210/1": {
+        "trials": 96,
+        "walkSafe": 42,
+        "firstWarning": 1,
+        "safeConditions": 48
+      },
+      "480/-1": {
+        "trials": 576,
+        "walkSafe": 277,
+        "firstWarning": 1,
+        "safeConditions": 288
+      },
+      "480/1": {
+        "trials": 576,
+        "walkSafe": 277,
+        "firstWarning": 1,
+        "safeConditions": 288
+      },
+      "750/-1": {
+        "trials": 96,
+        "walkSafe": 42,
+        "firstWarning": 1,
+        "safeConditions": 48
+      },
+      "750/1": {
+        "trials": 96,
+        "walkSafe": 42,
+        "firstWarning": 1,
+        "safeConditions": 48
+      }
+    },
+    "web": {
+      "210/-1": {
+        "trials": 96,
+        "walkSafe": 42,
+        "firstWarning": 1,
+        "safeConditions": 48
+      },
+      "210/1": {
+        "trials": 96,
+        "walkSafe": 42,
+        "firstWarning": 1,
+        "safeConditions": 48
+      },
+      "480/-1": {
+        "trials": 576,
+        "walkSafe": 277,
+        "firstWarning": 1,
+        "safeConditions": 288
+      },
+      "480/1": {
+        "trials": 576,
+        "walkSafe": 277,
+        "firstWarning": 1,
+        "safeConditions": 288
+      },
+      "750/-1": {
+        "trials": 96,
+        "walkSafe": 42,
+        "firstWarning": 1,
+        "safeConditions": 48
+      },
+      "750/1": {
+        "trials": 96,
+        "walkSafe": 42,
+        "firstWarning": 1,
+        "safeConditions": 48
+      }
+    }
+  },
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinary": 175
+  }
+}
