@@ -1,0 +1,110 @@
+{
+  "stage": "MAPLE_R476",
+  "stageSha256": "334a415cf437644f14b715af7f91b21b31c2561588803ebe27edf970118da10b",
+  "ticksPerCase": 323,
+  "gameplayTraceMatches": true,
+  "activeOverhangPx": 0,
+  "activeMissingExtentPx": 0,
+  "cases": {
+    "before-436-stand": {
+      "visibleActiveFrames": 0,
+      "finalExtentErrorAt640Px": null,
+      "firstCue": null,
+      "firstActive": null,
+      "minimumWidth": 640,
+      "maximumRects": 5066,
+      "initialHP": 140,
+      "finalHP": 116
+    },
+    "before-436-walk": {
+      "visibleActiveFrames": 0,
+      "finalExtentErrorAt640Px": null,
+      "firstCue": null,
+      "firstActive": null,
+      "minimumWidth": null,
+      "maximumRects": null,
+      "initialHP": 140,
+      "finalHP": 140
+    },
+    "before-524-stand": {
+      "visibleActiveFrames": 0,
+      "finalExtentErrorAt640Px": null,
+      "firstCue": null,
+      "firstActive": null,
+      "minimumWidth": 640,
+      "maximumRects": 5008,
+      "initialHP": 140,
+      "finalHP": 116
+    },
+    "before-524-walk": {
+      "visibleActiveFrames": 0,
+      "finalExtentErrorAt640Px": null,
+      "firstCue": null,
+      "firstActive": null,
+      "minimumWidth": null,
+      "maximumRects": null,
+      "initialHP": 140,
+      "finalHP": 140
+    },
+    "after-436-stand": {
+      "visibleActiveFrames": 144,
+      "finalExtentErrorAt640Px": 0.4889,
+      "firstCue": 48,
+      "firstActive": 90,
+      "minimumWidth": 640,
+      "maximumRects": 5055,
+      "initialHP": 140,
+      "finalHP": 116
+    },
+    "after-436-walk": {
+      "visibleActiveFrames": 0,
+      "finalExtentErrorAt640Px": null,
+      "firstCue": 48,
+      "firstActive": 90,
+      "minimumWidth": null,
+      "maximumRects": null,
+      "initialHP": 140,
+      "finalHP": 140
+    },
+    "after-524-stand": {
+      "visibleActiveFrames": 144,
+      "finalExtentErrorAt640Px": 0.4889,
+      "firstCue": 48,
+      "firstActive": 90,
+      "minimumWidth": 640,
+      "maximumRects": 4975,
+      "initialHP": 140,
+      "finalHP": 116
+    },
+    "after-524-walk": {
+      "visibleActiveFrames": 0,
+      "finalExtentErrorAt640Px": null,
+      "firstCue": 48,
+      "firstActive": 90,
+      "minimumWidth": null,
+      "maximumRects": null,
+      "initialHP": 140,
+      "finalHP": 140
+    },
+    "web-436": {
+      "visibleActiveFrames": 0,
+      "finalExtentErrorAt640Px": null,
+      "firstCue": 48,
+      "firstActive": 90,
+      "minimumWidth": null,
+      "maximumRects": null,
+      "initialHP": 140,
+      "finalHP": 116
+    },
+    "web-524": {
+      "visibleActiveFrames": 0,
+      "finalExtentErrorAt640Px": null,
+      "firstCue": 48,
+      "firstActive": 90,
+      "minimumWidth": null,
+      "maximumRects": null,
+      "initialHP": 140,
+      "finalHP": 116
+    }
+  }
+}
