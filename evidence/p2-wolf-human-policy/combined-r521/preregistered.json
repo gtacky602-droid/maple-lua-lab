@@ -1,0 +1,83 @@
+{
+  "development": [
+    1851,
+    1852
+  ],
+  "holdoutIndices": [
+    936501,
+    936502,
+    936503
+  ],
+  "holdoutSeeds": {
+    "936501": 2015742738,
+    "936502": 1094226132,
+    "936503": 551517520
+  },
+  "priorFilesScanned": 206,
+  "priorEvidenceGroups": [
+    "andrius-awakened-replay-20261128.json",
+    "andrius-comparison.png",
+    "andrius-gate-motion-browser.json",
+    "andrius-gate-motion-lua.json",
+    "andrius-map-comparison.png",
+    "andrius-reference-audit.json",
+    "andrius-wa10-body-comparison.json",
+    "andrius-wa10-body-comparison.png",
+    "andrius-weekly-4096.png",
+    "andrius-weekly-art-audit.json",
+    "andrius-weekly-awake-swipe.png",
+    "andrius-weekly-awake-tail.png",
+    "andrius-weekly-browser.json",
+    "andrius-weekly-comparison.png",
+    "andrius-weekly-howl.png",
+    "andrius-weekly-interlude.png",
+    "andrius-weekly-light.png",
+    "andrius-weekly-lua.json",
+    "andrius-weekly-normal.png",
+    "andrius-weekly-png.png",
+    "andrius-weekly-rain.png",
+    "andrius-weekly-regressions.json",
+    "coop-andrius-awakened.png",
+    "coop-andrius-browser.json",
+    "coop-andrius-lua-http.json",
+    "coop-andrius-upper-platforms.png",
+    "coop-nod-north-field-legends-homesick-wolf-warning.png",
+    "coop-wolflord-browser.json",
+    "coop-wolflord-serpent-lua-http.json",
+    "coop-wolflord-skull.png",
+    "earned-andrius-first-expert-browser.json",
+    "earned-andrius-rematch-browser.json",
+    "earned-andrius-rematch-frames-browser.json",
+    "earned-andrius-rematch-lua.json",
+    "mond-wolf-temple-comparison.png",
+    "nod-homesick-wolf-16colors.png",
+    "nod-homesick-wolf-png.png",
+    "p2-andrius-inputs",
+    "p2-andrius-late-cues",
+    "p2-andrius-model",
+    "p2-andrius-through-502",
+    "p2-wolf-human-policy",
+    "wolflord-comparison.png",
+    "wolflord-field-art-audit.json",
+    "wolflord-field-browser.json",
+    "wolflord-field-flight.png",
+    "wolflord-field-light.png",
+    "wolflord-field-lua.json",
+    "wolflord-field-png.png",
+    "wolflord-map-comparison.png",
+    "wolflord-reference-audit.json"
+  ],
+  "hp": [
+    90100,
+    145700
+  ],
+  "reactionTicks": 24,
+  "pairedInputLagTicks": [
+    0,
+    15,
+    30
+  ],
+  "gear": "P2 standard Lv24 Beidou/sw02+5",
+  "policy": "same painted WA01 and WA08 cuejump, deduplicate simultaneous identical action only",
+  "censorSeconds": 600
+}

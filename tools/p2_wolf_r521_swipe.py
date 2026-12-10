@@ -57,3 +57,24 @@ def instrument(driver):
   }
   if(end)return {afterEnd,terminalEvents:Object.values(f.events??{}),seed""")
     return driver
+
+def combined(driver):
+    """Trace visible intent and remove redundant same-packet action edges."""
+    driver=driver.replace(" const queue=", """ const inputCheck={packets:0,overlap:0,opposite:0,jumpDrop:0,repeated:{},cueDecisions:[]};
+ let lastIntent=null;
+ const queue=""")
+    anchor='  steer.push('
+    block="""  inputCheck.packets++;
+  const bladeVisible=!!(obs?.blade && (Object.keys(obs.blade.bands).length || obs.blade.shots.length));
+  const clawVisible=obs?.cue==="WA01-floor";
+  if(bladeVisible && clawVisible)inputCheck.overlap++;
+  if(keys.left && keys.right)inputCheck.opposite++;
+  if((keys.jump || acts.includes("jump")) && acts.includes("drop"))inputCheck.jumpDrop++;
+  for(const [i,k] of acts.entries())if(acts.indexOf(k)!==i)inputCheck.repeated[k]=(inputCheck.repeated[k]??0)+1;
+  acts=[...new Set(acts)];
+  const intent=bladeVisible?"blade":clawVisible?"claw":null;
+  if(intent && intent!==lastIntent)inputCheck.cueDecisions.push({intent,seen:obs.tick,cast:obs.castTick,decided:tick,delivered:tick+lag,keys:{...keys},acts:[...acts],actor:a.id,shade:obs.shade,bands:obs.blade?.bands,bounds:obs.bounds});
+  lastIntent=intent;
+"""
+    assert driver.count(anchor)==1
+    return driver.replace(anchor,block+anchor).replace("milestones,cues,usage,blades};","milestones,cues,usage,blades,inputCheck};")

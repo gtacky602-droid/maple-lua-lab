@@ -97,8 +97,9 @@ def main():
     if args.blade_lock==26 or args.blade_plan=='cuejump':
         driver=blade.terminal_guard(driver)
     if args.swipe_display:
-        assert args.blade_plan=='oneway' and args.blade_lock==26 and args.dash_display=='r518'
+        assert args.blade_plan in ('oneway','cuejump') and args.blade_lock==26 and args.dash_display=='r518'
         driver=swipe.instrument(driver)
+        if args.blade_plan=="cuejump":driver=swipe.combined(driver)
     original=p2_web_trial.read_proposals
     def sample(root):
         rows=deepcopy(original(root))
@@ -164,6 +165,9 @@ def main():
                 group='cuejump60' if args.blade_lock==60 else args.blade_plan
                 dest=OUT/'blade-lock26'/group/(key+'.json.gz')
             if args.swipe_display:dest=swipe.OUT/args.swipe_display/(key+'.json.gz')
+            if args.swipe_display and args.blade_plan=='cuejump':
+                cohort='development' if index in (1851,1852) else 'holdout'
+                dest=OUT/'combined-r521'/cohort/(key+'.json.gz')
             if args.blade_snaps:
                 assert args.blade_lock==26 and (args.blade_plan=='cuejump' or args.swipe_display)
                 folder=swipe.OUT/('capture-'+args.swipe_display) if args.swipe_display else OUT/'blade-lock26/capture-replay'
