@@ -92,6 +92,27 @@ for rule in spec['modes']:
     s,run,b,a=start(rule['level'],rule['id'])
     assert b.hp==rule['hp'] and b.level==rule['level'] and run.rules.limit==rule['limit']
 
+# P1 uses CP01-04. P2 adds CP05-08 to that pool, new cards first. P3 keeps the
+# same eight cards and adds CP09 through the finale rule checked below.
+pool={'CP0%d'%i for i in range(1,9)}
+assert spec['p1Order']==['CP01','CP02','CP03','CP04']
+assert len(spec['p3Order'])==8 and set(spec['p3Order'])==pool
+for rule in spec['modes']:
+    assert len(rule['p2Order'])==8 and set(rule['p2Order'])==pool
+    assert set(rule['p2Order'][:4])==pool-set(spec['p1Order'])
+s,run,b,a=start()
+c=to_p2(s,run,b,a)
+a.inv=99999
+moves,serial=[c.key],c.serial
+for _ in range(6000):
+    step(s,1)
+    if run.cast and serial!=run.cast.serial:
+        serial=run.cast.serial
+        moves.append(run.cast.key)
+        if len(moves)==9:
+            break
+assert run.stage==2 and moves==spec['modes'][0]['p2Order']+['CP05'],moves
+
 s,run,b,a=start()
 a.inv=100
 place(a,b.x-113)

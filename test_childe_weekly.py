@@ -213,6 +213,48 @@ assert c.aborted and c.cancelled and c.segments[1].aborted
 ticks(core,s,10)
 assert w.phase=='recovery' and not events(s,'childe:WC09:hit')
 
+# The cleanse line sits 0.25U (22px) from each wall, as on the boss card.
+assert spec.edge==22
+
+
+def lane_warnings(s):
+    return [d for d in core.frame(s,'sprite','legacy').draws.values() if d.kind=='rect' and d.color=='#c1ab91']
+
+
+# A first run the wall would cut below 1.2U is dropped at t0: no lane is drawn,
+# nothing hits, and the cast is only its 96-tick recovery.
+s,w,spec=arena()
+form(s,w,spec,2)
+w.primary.x=100
+c=move(s,w,spec,'WC09',40)
+hp=s.actors[1].hp
+assert c.cancelled and (c.recovery,c.total)==(0,96) and not lane_warnings(s)
+assert core.frame(s).weeklyBoss.label=='反撃の隙'
+for _ in range(95):
+    assert w.cast and w.cast.id=="WC09" and w.primary.x==100 and not lane_warnings(s)
+    ticks(core,s,1)
+ticks(core,s,1)
+assert w.cast is None and s.actors[1].hp==hp and not events(s,'childe:WC09:lock')
+
+# The second run starts where the first stopped at the wall. Its lane is never
+# shown from t96, and the t132 lock drops it into the 96-tick recovery.
+s,w,spec=arena()
+form(s,w,spec,2)
+w.primary.x=700
+c=move(s,w,spec,'WC09',900)
+s.actors[1].inv=100
+ticks(core,s,95)
+assert w.primary.x==866 and not c.cancelled and len(lane_warnings(s))==0
+for _ in range(36):
+    ticks(core,s,1)
+    assert not c.cancelled and c.segments[2].aborted and not lane_warnings(s)
+ticks(core,s,1)
+assert c.cancelled and (c.recovery,c.total)==(132,228) and not lane_warnings(s)
+ticks(core,s,95)
+assert w.cast and w.cast.id=="WC09" and not lane_warnings(s)
+ticks(core,s,1)
+assert w.cast is None
+
 s,w,spec=arena()
 form(s,w,spec,3)
 c=move(s,w,spec,'WC11',346)

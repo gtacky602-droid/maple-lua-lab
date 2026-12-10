@@ -478,7 +478,7 @@ return function(C)
   bed.move=w.shift and 'WC14' or c and c.id or nil
   bed.moveTick=w.shift and w.shift.tick or c and c.tick or nil
   bed.label=w.shift and (w.shift.timing.title..'・変身中') or c and
-   (c.cancelled and '落撃中止・反撃の隙' or c.tick>=c.recovery and '反撃の隙' or c.move.title) or '構え'
+   (c.cancelled and c.id=='WC10' and '落撃中止・反撃の隙' or c.tick>=c.recovery and '反撃の隙' or c.move.title) or '構え'
   local previewX
   if c and c.id=='WC10' then
    local tracking=c.tick<c.move.locks[1]

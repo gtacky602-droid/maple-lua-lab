@@ -84,7 +84,7 @@ return function(C)
   platforms(s,w,spec)
  end
  function dragon.cleanup(s,w,spec)
-  removeParts(s);w.projectiles={};w.hazard=nil;w.cast=nil
+  removeParts(s);w.projectiles={};w.hazard=nil;w.cast=nil;w.breakTail=nil
   for _,part in ipairs(w.parts)do part.underground=true end
   w.crossings=setmetatable({},{__mode='k'});w.stage=w.primary.hp<=0 and 'defeated' or 'flight'
   -- Story enter already installed the destination's platforms before calling cleanup.
