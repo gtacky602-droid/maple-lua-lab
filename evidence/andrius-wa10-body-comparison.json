@@ -1,0 +1,139 @@
+{
+  "rows": [
+    "static",
+    "animated"
+  ],
+  "pulseTicks": [
+    108,
+    138,
+    168
+  ],
+  "frames": [
+    {
+      "tick": 96,
+      "changedBodyPixels": 25571,
+      "baselineBounds": [
+        359,
+        283,
+        609,
+        480
+      ],
+      "animatedBounds": [
+        360,
+        269,
+        609,
+        480
+      ],
+      "playerHP": 140,
+      "nonBodyCommandHash": "6a20ada103161b728ceee34287fe8c3fc37e622a5ed8bf627263a61642e8015b"
+    },
+    {
+      "tick": 108,
+      "changedBodyPixels": 26928,
+      "baselineBounds": [
+        359,
+        283,
+        609,
+        480
+      ],
+      "animatedBounds": [
+        360,
+        269,
+        609,
+        480
+      ],
+      "playerHP": 128,
+      "nonBodyCommandHash": "1740d3977de723bac174b0bf4c762a448682f703dbba3d39af3edf08fb4312f8"
+    },
+    {
+      "tick": 121,
+      "changedBodyPixels": 25757,
+      "baselineBounds": [
+        359,
+        283,
+        609,
+        480
+      ],
+      "animatedBounds": [
+        360,
+        269,
+        609,
+        480
+      ],
+      "playerHP": 128,
+      "nonBodyCommandHash": "5b64e6b39b5444de164eaca7a5f0c36cb639de503ab33a0718312263be492d31"
+    },
+    {
+      "tick": 138,
+      "changedBodyPixels": 26928,
+      "baselineBounds": [
+        359,
+        283,
+        609,
+        480
+      ],
+      "animatedBounds": [
+        360,
+        269,
+        609,
+        480
+      ],
+      "playerHP": 128,
+      "nonBodyCommandHash": "a2774178acb315d7ccbde9d581f29bc536287d505d4cb8104175fc31300fe592"
+    },
+    {
+      "tick": 151,
+      "changedBodyPixels": 25757,
+      "baselineBounds": [
+        359,
+        283,
+        609,
+        480
+      ],
+      "animatedBounds": [
+        360,
+        269,
+        609,
+        480
+      ],
+      "playerHP": 128,
+      "nonBodyCommandHash": "4071b2cc8dcd52cda4be040291081e3df290cbcb9a1f420dc4124395fe13fbd1"
+    },
+    {
+      "tick": 168,
+      "changedBodyPixels": 26928,
+      "baselineBounds": [
+        359,
+        283,
+        609,
+        480
+      ],
+      "animatedBounds": [
+        360,
+        269,
+        609,
+        480
+      ],
+      "playerHP": 116,
+      "nonBodyCommandHash": "4213dae427055338de987664040b1f1cbd9f8d475b80f21b2e993e69008a10ed"
+    },
+    {
+      "tick": 192,
+      "changedBodyPixels": 0,
+      "baselineBounds": [
+        354,
+        300,
+        621,
+        480
+      ],
+      "animatedBounds": [
+        354,
+        300,
+        621,
+        480
+      ],
+      "playerHP": 116,
+      "nonBodyCommandHash": "ac97c6c6a48612d04ee14f4259506e4c479ab9610e6cc2879650dcb151f1eb43"
+    }
+  ]
+}
