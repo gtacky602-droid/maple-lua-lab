@@ -1,0 +1,2485 @@
+[
+  {
+    "hp": 145700,
+    "index": 1851,
+    "seed": 597440565,
+    "r518": {
+      "bossHPFromDamageEvents": 70677,
+      "result": "loss",
+      "rawResult": "loss",
+      "cause": "WA01",
+      "seconds": 400.55,
+      "bossHP": 70677,
+      "party": [
+        0,
+        0
+      ],
+      "rawParty": [
+        0,
+        0
+      ],
+      "returnInTerminal": false,
+      "returnAfterTerminal": true,
+      "observedEndEvents": [
+        {
+          "skill": "beidou:normal",
+          "target": 29020101,
+          "value": 73,
+          "t": 400.51666666663107,
+          "kind": "hit",
+          "critical": false,
+          "element": "physical",
+          "actor": 2,
+          "reaction": false,
+          "seq": 1050
+        },
+        {
+          "skill": "WA01",
+          "target": 29020101,
+          "actor": 2,
+          "element": "cryo",
+          "seq": 1051,
+          "value": 68,
+          "t": 400.54999999996437,
+          "kind": "hurt"
+        }
+      ],
+      "afterEnd": {
+        "events": [
+          {
+            "target": 0,
+            "actor": 0,
+            "seq": 1052,
+            "value": 0,
+            "t": 400.566666666631,
+            "kind": "return"
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 400.5999999999643,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "swipeCues": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "delivered": 123,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            304,
+            457
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 990,
+          "decided": 1014,
+          "delivered": 1029,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            240,
+            393
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 1896,
+          "decided": 1920,
+          "delivered": 1935,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 2802,
+          "decided": 2826,
+          "delivered": 2841,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 3708,
+          "decided": 3732,
+          "delivered": 3747,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 4614,
+          "decided": 4638,
+          "delivered": 4653,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 5520,
+          "decided": 5544,
+          "delivered": 5559,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 6426,
+          "decided": 6450,
+          "delivered": 6465,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 7332,
+          "decided": 7356,
+          "delivered": 7371,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 8238,
+          "decided": 8262,
+          "delivered": 8277,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 9144,
+          "decided": 9168,
+          "delivered": 9183,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 10050,
+          "decided": 10074,
+          "delivered": 10089,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 10956,
+          "decided": 10980,
+          "delivered": 10995,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 11862,
+          "decided": 11886,
+          "delivered": 11901,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 12768,
+          "decided": 12792,
+          "delivered": 12807,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 13674,
+          "decided": 13698,
+          "delivered": 13713,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 14580,
+          "decided": 14604,
+          "delivered": 14619,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 15486,
+          "decided": 15510,
+          "delivered": 15525,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 16392,
+          "decided": 16416,
+          "delivered": 16431,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 17298,
+          "decided": 17322,
+          "delivered": 17337,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 18204,
+          "decided": 18228,
+          "delivered": 18243,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 19110,
+          "decided": 19134,
+          "delivered": 19149,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 20016,
+          "decided": 20040,
+          "delivered": 20055,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 20922,
+          "decided": 20946,
+          "delivered": 20961,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 21828,
+          "decided": 21852,
+          "delivered": 21867,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 24006,
+          "decided": 24030,
+          "delivered": 24045,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            304,
+            457
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        }
+      ],
+      "hits": {
+        "WA01": 7,
+        "WA06": 1,
+        "WA07": 1,
+        "WA08": 1,
+        "WA09": 1,
+        "WA10": 1
+      },
+      "swipeByActor": {
+        "1": 6,
+        "2": 1
+      },
+      "bladeContacts": [
+        {
+          "x": 382.5,
+          "actor": 2,
+          "y": 480,
+          "time": 381.4999999999817,
+          "boltY": 452,
+          "hp": 206,
+          "boltX": 399.1666666666667,
+          "active": 2,
+          "cast": 96,
+          "remaining": 145,
+          "ground": true
+        }
+      ]
+    },
+    "r521": {
+      "bossHPFromDamageEvents": 37162,
+      "result": "loss",
+      "rawResult": "censored",
+      "cause": "WA08",
+      "seconds": 327.55,
+      "bossHP": null,
+      "party": [
+        0,
+        0
+      ],
+      "rawParty": [
+        369,
+        342
+      ],
+      "returnInTerminal": true,
+      "returnAfterTerminal": false,
+      "observedEndEvents": [
+        {
+          "seq": 1558,
+          "t": 327.51666666669746,
+          "kind": "hurt",
+          "skill": "WA08",
+          "element": "anemo",
+          "actor": 2,
+          "target": 29020101,
+          "value": 61
+        },
+        {
+          "seq": 1559,
+          "t": 327.5333333333641,
+          "kind": "return",
+          "actor": 0,
+          "target": 0,
+          "value": 0
+        }
+      ],
+      "afterEnd": {
+        "events": [],
+        "party": [
+          369,
+          342
+        ],
+        "time": 327.6000000000307,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "swipeCues": [
+        {
+          "seen": 51,
+          "decided": 75,
+          "delivered": 90,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 957,
+          "decided": 981,
+          "delivered": 996,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 1863,
+          "decided": 1887,
+          "delivered": 1902,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 2769,
+          "decided": 2793,
+          "delivered": 2808,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 3675,
+          "decided": 3699,
+          "delivered": 3714,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 4581,
+          "decided": 4605,
+          "delivered": 4620,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 5487,
+          "decided": 5511,
+          "delivered": 5526,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 6393,
+          "decided": 6417,
+          "delivered": 6432,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 7299,
+          "decided": 7323,
+          "delivered": 7338,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 8205,
+          "decided": 8229,
+          "delivered": 8244,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 9111,
+          "decided": 9135,
+          "delivered": 9150,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 11445,
+          "decided": 11469,
+          "delivered": 11484,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 13767,
+          "decided": 13791,
+          "delivered": 13806,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            40.5,
+            196.5,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 16089,
+          "decided": 16113,
+          "delivered": 16128,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            254,
+            410,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 18411,
+          "decided": 18435,
+          "delivered": 18450,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            673.5,
+            829.5,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        }
+      ],
+      "hits": {
+        "WA06": 1,
+        "WA07": 2,
+        "WA08": 3,
+        "WA10": 2,
+        "WA09": 3,
+        "WA05": 3,
+        "WA02": 1
+      },
+      "swipeByActor": {},
+      "bladeContacts": [
+        {
+          "actor": 1,
+          "boltX": 560.8333333333334,
+          "active": 1,
+          "ground": true,
+          "remaining": 172,
+          "time": 172.70000000002958,
+          "hp": 233,
+          "cast": 96,
+          "x": 580.0,
+          "boltY": 452,
+          "y": 480
+        },
+        {
+          "actor": 2,
+          "boltX": 360.0,
+          "active": 2,
+          "ground": true,
+          "remaining": 268,
+          "time": 250.10000000009117,
+          "hp": 329,
+          "cast": 96,
+          "x": 360.0,
+          "boltY": 452,
+          "y": 480
+        },
+        {
+          "actor": 2,
+          "boltX": 380.8333333333333,
+          "active": 2,
+          "ground": true,
+          "remaining": 0,
+          "time": 327.51666666669746,
+          "hp": 2,
+          "cast": 97,
+          "x": 363.5,
+          "boltY": 452,
+          "y": 480
+        }
+      ]
+    }
+  },
+  {
+    "hp": 145700,
+    "index": 1852,
+    "seed": 1350701258,
+    "r518": {
+      "bossHPFromDamageEvents": 70758,
+      "result": "loss",
+      "rawResult": "loss",
+      "cause": "WA01",
+      "seconds": 403.15,
+      "bossHP": 70758,
+      "party": [
+        0,
+        0
+      ],
+      "rawParty": [
+        0,
+        0
+      ],
+      "returnInTerminal": false,
+      "returnAfterTerminal": true,
+      "observedEndEvents": [
+        {
+          "actor": 2,
+          "t": 403.149999999962,
+          "kind": "hit",
+          "skill": "beidou:normal",
+          "reaction": false,
+          "target": 29020101,
+          "element": "physical",
+          "critical": false,
+          "value": 73,
+          "seq": 1053
+        },
+        {
+          "value": 68,
+          "seq": 1054,
+          "actor": 2,
+          "t": 403.149999999962,
+          "element": "cryo",
+          "target": 29020101,
+          "kind": "hurt",
+          "skill": "WA01"
+        }
+      ],
+      "afterEnd": {
+        "events": [
+          {
+            "seq": 1055,
+            "actor": 0,
+            "t": 403.16666666662866,
+            "value": 0,
+            "target": 0,
+            "kind": "return"
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 403.19999999996196,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "swipeCues": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "delivered": 123,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            304,
+            457
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 990,
+          "decided": 1014,
+          "delivered": 1029,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            240,
+            393
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 1896,
+          "decided": 1920,
+          "delivered": 1935,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 2802,
+          "decided": 2826,
+          "delivered": 2841,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 3708,
+          "decided": 3732,
+          "delivered": 3747,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 4614,
+          "decided": 4638,
+          "delivered": 4653,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 5520,
+          "decided": 5544,
+          "delivered": 5559,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 6426,
+          "decided": 6450,
+          "delivered": 6465,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 7332,
+          "decided": 7356,
+          "delivered": 7371,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 8238,
+          "decided": 8262,
+          "delivered": 8277,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 9144,
+          "decided": 9168,
+          "delivered": 9183,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 10050,
+          "decided": 10074,
+          "delivered": 10089,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 10956,
+          "decided": 10980,
+          "delivered": 10995,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 11862,
+          "decided": 11886,
+          "delivered": 11901,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 12768,
+          "decided": 12792,
+          "delivered": 12807,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 13674,
+          "decided": 13698,
+          "delivered": 13713,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 14580,
+          "decided": 14604,
+          "delivered": 14619,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 15486,
+          "decided": 15510,
+          "delivered": 15525,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 16392,
+          "decided": 16416,
+          "delivered": 16431,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 17298,
+          "decided": 17322,
+          "delivered": 17337,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 18204,
+          "decided": 18228,
+          "delivered": 18243,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 19110,
+          "decided": 19134,
+          "delivered": 19149,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 20016,
+          "decided": 20040,
+          "delivered": 20055,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 20922,
+          "decided": 20946,
+          "delivered": 20961,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 21828,
+          "decided": 21852,
+          "delivered": 21867,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 24162,
+          "decided": 24186,
+          "delivered": 24201,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            304,
+            457
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        }
+      ],
+      "hits": {
+        "WA01": 7,
+        "WA06": 1,
+        "WA07": 1,
+        "WA08": 1,
+        "WA09": 1,
+        "WA10": 1
+      },
+      "swipeByActor": {
+        "1": 6,
+        "2": 1
+      },
+      "bladeContacts": [
+        {
+          "time": 384.116666666646,
+          "actor": 2,
+          "hp": 206,
+          "y": 480,
+          "x": 375.5,
+          "boltX": 388.3333333333333,
+          "remaining": 145,
+          "ground": true,
+          "active": 2,
+          "cast": 97,
+          "boltY": 452
+        }
+      ]
+    },
+    "r521": {
+      "bossHPFromDamageEvents": 37042,
+      "result": "loss",
+      "rawResult": "censored",
+      "cause": "WA08",
+      "seconds": 327.55,
+      "bossHP": null,
+      "party": [
+        0,
+        0
+      ],
+      "rawParty": [
+        369,
+        342
+      ],
+      "returnInTerminal": true,
+      "returnAfterTerminal": false,
+      "observedEndEvents": [
+        {
+          "seq": 1558,
+          "element": "anemo",
+          "t": 327.51666666669746,
+          "skill": "WA08",
+          "target": 29020101,
+          "kind": "hurt",
+          "value": 61,
+          "actor": 2
+        },
+        {
+          "seq": 1559,
+          "t": 327.5333333333641,
+          "target": 0,
+          "kind": "return",
+          "value": 0,
+          "actor": 0
+        }
+      ],
+      "afterEnd": {
+        "events": [],
+        "party": [
+          369,
+          342
+        ],
+        "time": 327.6000000000307,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "swipeCues": [
+        {
+          "seen": 51,
+          "decided": 75,
+          "delivered": 90,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 957,
+          "decided": 981,
+          "delivered": 996,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 1863,
+          "decided": 1887,
+          "delivered": 1902,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 2769,
+          "decided": 2793,
+          "delivered": 2808,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 3675,
+          "decided": 3699,
+          "delivered": 3714,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 4581,
+          "decided": 4605,
+          "delivered": 4620,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 5487,
+          "decided": 5511,
+          "delivered": 5526,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 6393,
+          "decided": 6417,
+          "delivered": 6432,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 7299,
+          "decided": 7323,
+          "delivered": 7338,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 8205,
+          "decided": 8229,
+          "delivered": 8244,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 9111,
+          "decided": 9135,
+          "delivered": 9150,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 11445,
+          "decided": 11469,
+          "delivered": 11484,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 13767,
+          "decided": 13791,
+          "delivered": 13806,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            40.5,
+            196.5,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 16089,
+          "decided": 16113,
+          "delivered": 16128,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            254,
+            410,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 18411,
+          "decided": 18435,
+          "delivered": 18450,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            673.5,
+            829.5,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        }
+      ],
+      "hits": {
+        "WA06": 1,
+        "WA07": 2,
+        "WA08": 3,
+        "WA10": 2,
+        "WA09": 3,
+        "WA05": 3,
+        "WA02": 1
+      },
+      "swipeByActor": {},
+      "bladeContacts": [
+        {
+          "active": 1,
+          "boltX": 560.8333333333334,
+          "time": 172.70000000002958,
+          "boltY": 452,
+          "cast": 96,
+          "actor": 1,
+          "ground": true,
+          "hp": 233,
+          "y": 480,
+          "x": 580.0,
+          "remaining": 172
+        },
+        {
+          "active": 2,
+          "boltX": 360.0,
+          "time": 250.10000000009117,
+          "boltY": 452,
+          "cast": 96,
+          "actor": 2,
+          "ground": true,
+          "hp": 329,
+          "y": 480,
+          "x": 360.0,
+          "remaining": 268
+        },
+        {
+          "active": 2,
+          "boltX": 380.8333333333333,
+          "time": 327.51666666669746,
+          "boltY": 452,
+          "cast": 97,
+          "actor": 2,
+          "ground": true,
+          "hp": 2,
+          "y": 480,
+          "x": 363.5,
+          "remaining": 0
+        }
+      ]
+    }
+  },
+  {
+    "hp": 90100,
+    "index": 1851,
+    "seed": 597440565,
+    "r518": {
+      "bossHPFromDamageEvents": 42306,
+      "result": "loss",
+      "rawResult": "loss",
+      "cause": "WA01",
+      "seconds": 156.65,
+      "bossHP": 42306,
+      "party": [
+        0,
+        0
+      ],
+      "rawParty": [
+        0,
+        0
+      ],
+      "returnInTerminal": false,
+      "returnAfterTerminal": true,
+      "observedEndEvents": [
+        {
+          "value": 73,
+          "element": "physical",
+          "skill": "beidou:normal",
+          "target": 29020101,
+          "t": 156.6500000000168,
+          "seq": 677,
+          "reaction": false,
+          "kind": "hit",
+          "critical": false,
+          "actor": 2
+        },
+        {
+          "element": "cryo",
+          "target": 29020101,
+          "t": 156.6500000000168,
+          "seq": 678,
+          "value": 68,
+          "kind": "hurt",
+          "skill": "WA01",
+          "actor": 2
+        }
+      ],
+      "afterEnd": {
+        "events": [
+          {
+            "target": 0,
+            "t": 156.66666666668348,
+            "seq": 679,
+            "value": 0,
+            "kind": "return",
+            "actor": 0
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 156.70000000001684,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "swipeCues": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "delivered": 123,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            304,
+            457
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 990,
+          "decided": 1014,
+          "delivered": 1029,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            240,
+            393
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 1896,
+          "decided": 1920,
+          "delivered": 1935,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 2802,
+          "decided": 2826,
+          "delivered": 2841,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 3708,
+          "decided": 3732,
+          "delivered": 3747,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 4614,
+          "decided": 4638,
+          "delivered": 4653,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 5520,
+          "decided": 5544,
+          "delivered": 5559,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 6426,
+          "decided": 6450,
+          "delivered": 6465,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 9372,
+          "decided": 9396,
+          "delivered": 9411,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            304,
+            457
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        }
+      ],
+      "hits": {
+        "WA01": 7,
+        "WA06": 1,
+        "WA07": 1,
+        "WA08": 1,
+        "WA09": 1,
+        "WA10": 1
+      },
+      "swipeByActor": {
+        "1": 6,
+        "2": 1
+      },
+      "bladeContacts": [
+        {
+          "cast": 96,
+          "ground": true,
+          "active": 2,
+          "time": 137.60000000000164,
+          "boltX": 399.1666666666667,
+          "hp": 206,
+          "boltY": 452,
+          "remaining": 145,
+          "y": 480,
+          "x": 393.0,
+          "actor": 2
+        }
+      ]
+    },
+    "r521": {
+      "bossHPFromDamageEvents": 10762,
+      "result": "loss",
+      "rawResult": "censored",
+      "cause": "WA08",
+      "seconds": 267.15,
+      "bossHP": null,
+      "party": [
+        0,
+        0
+      ],
+      "rawParty": [
+        369,
+        342
+      ],
+      "returnInTerminal": true,
+      "returnAfterTerminal": false,
+      "observedEndEvents": [
+        {
+          "seq": 1155,
+          "kind": "hurt",
+          "skill": "WA08",
+          "element": "anemo",
+          "value": 61,
+          "target": 29020101,
+          "t": 267.1166666667524,
+          "actor": 2
+        },
+        {
+          "seq": 1156,
+          "kind": "return",
+          "value": 0,
+          "target": 0,
+          "t": 267.13333333341905,
+          "actor": 0
+        }
+      ],
+      "afterEnd": {
+        "events": [],
+        "party": [
+          369,
+          342
+        ],
+        "time": 267.20000000008565,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "swipeCues": [
+        {
+          "seen": 51,
+          "decided": 75,
+          "delivered": 90,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 957,
+          "decided": 981,
+          "delivered": 996,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 1863,
+          "decided": 1887,
+          "delivered": 1902,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 2769,
+          "decided": 2793,
+          "delivered": 2808,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 3675,
+          "decided": 3699,
+          "delivered": 3714,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 4581,
+          "decided": 4605,
+          "delivered": 4620,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 5487,
+          "decided": 5511,
+          "delivered": 5526,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 7821,
+          "decided": 7845,
+          "delivered": 7860,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 10143,
+          "decided": 10167,
+          "delivered": 10182,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            40.5,
+            196.5,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 12465,
+          "decided": 12489,
+          "delivered": 12504,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            254,
+            410,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 14787,
+          "decided": 14811,
+          "delivered": 14826,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            673.5,
+            829.5,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        }
+      ],
+      "hits": {
+        "WA06": 1,
+        "WA07": 2,
+        "WA08": 3,
+        "WA10": 2,
+        "WA09": 3,
+        "WA05": 3,
+        "WA02": 1
+      },
+      "swipeByActor": {},
+      "bladeContacts": [
+        {
+          "remaining": 172,
+          "time": 112.29999999999491,
+          "cast": 96,
+          "boltX": 560.8333333333334,
+          "actor": 1,
+          "active": 1,
+          "x": 580.0,
+          "y": 480,
+          "hp": 233,
+          "boltY": 452,
+          "ground": true
+        },
+        {
+          "remaining": 268,
+          "time": 189.7000000000431,
+          "cast": 96,
+          "boltX": 360.0,
+          "actor": 2,
+          "active": 2,
+          "x": 360.0,
+          "y": 480,
+          "hp": 329,
+          "boltY": 452,
+          "ground": true
+        },
+        {
+          "remaining": 0,
+          "time": 267.1166666667524,
+          "cast": 97,
+          "boltX": 380.8333333333333,
+          "actor": 2,
+          "active": 2,
+          "x": 363.5,
+          "y": 480,
+          "hp": 2,
+          "boltY": 452,
+          "ground": true
+        }
+      ]
+    }
+  },
+  {
+    "hp": 90100,
+    "index": 1852,
+    "seed": 1350701258,
+    "r518": {
+      "bossHPFromDamageEvents": 42606,
+      "result": "loss",
+      "rawResult": "loss",
+      "cause": "WA01",
+      "seconds": 156.65,
+      "bossHP": 42606,
+      "party": [
+        0,
+        0
+      ],
+      "rawParty": [
+        0,
+        0
+      ],
+      "returnInTerminal": false,
+      "returnAfterTerminal": true,
+      "observedEndEvents": [
+        {
+          "kind": "hit",
+          "reaction": false,
+          "element": "physical",
+          "t": 156.6500000000168,
+          "target": 29020101,
+          "value": 73,
+          "actor": 2,
+          "seq": 677,
+          "skill": "beidou:normal",
+          "critical": false
+        },
+        {
+          "t": 156.6500000000168,
+          "seq": 678,
+          "kind": "hurt",
+          "actor": 2,
+          "element": "cryo",
+          "value": 68,
+          "skill": "WA01",
+          "target": 29020101
+        }
+      ],
+      "afterEnd": {
+        "events": [
+          {
+            "t": 156.66666666668348,
+            "seq": 679,
+            "kind": "return",
+            "actor": 0,
+            "value": 0,
+            "target": 0
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 156.70000000001684,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "swipeCues": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "delivered": 123,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            304,
+            457
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 990,
+          "decided": 1014,
+          "delivered": 1029,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            240,
+            393
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 1896,
+          "decided": 1920,
+          "delivered": 1935,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 2802,
+          "decided": 2826,
+          "delivered": 2841,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 3708,
+          "decided": 3732,
+          "delivered": 3747,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 4614,
+          "decided": 4638,
+          "delivered": 4653,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 5520,
+          "decided": 5544,
+          "delivered": 5559,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            230,
+            383
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 6426,
+          "decided": 6450,
+          "delivered": 6465,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            187
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 9372,
+          "decided": 9396,
+          "delivered": 9411,
+          "castTick": 36,
+          "shade": "#74ddff",
+          "bounds": [
+            304,
+            457
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        }
+      ],
+      "hits": {
+        "WA01": 7,
+        "WA06": 1,
+        "WA07": 1,
+        "WA08": 1,
+        "WA09": 1,
+        "WA10": 1
+      },
+      "swipeByActor": {
+        "1": 6,
+        "2": 1
+      },
+      "bladeContacts": [
+        {
+          "cast": 96,
+          "active": 2,
+          "ground": true,
+          "time": 137.60000000000164,
+          "boltX": 399.1666666666667,
+          "hp": 206,
+          "actor": 2,
+          "x": 393.0,
+          "y": 480,
+          "remaining": 145,
+          "boltY": 452
+        }
+      ]
+    },
+    "r521": {
+      "bossHPFromDamageEvents": 10116,
+      "result": "loss",
+      "rawResult": "loss",
+      "cause": "WA08",
+      "seconds": 270.7,
+      "bossHP": 10116,
+      "party": [
+        0,
+        0
+      ],
+      "rawParty": [
+        0,
+        0
+      ],
+      "returnInTerminal": false,
+      "returnAfterTerminal": true,
+      "observedEndEvents": [
+        {
+          "kind": "hurt",
+          "value": 61,
+          "t": 270.70000000008247,
+          "skill": "WA08",
+          "seq": 1169,
+          "element": "anemo",
+          "actor": 2,
+          "target": 29020101
+        }
+      ],
+      "afterEnd": {
+        "events": [
+          {
+            "kind": "return",
+            "t": 270.7166666667491,
+            "seq": 1170,
+            "value": 0,
+            "actor": 0,
+            "target": 0
+          }
+        ],
+        "party": [
+          369,
+          342
+        ],
+        "time": 270.7500000000824,
+        "location": "mond-town",
+        "returns": 1,
+        "bossStatus": null
+      },
+      "swipeCues": [
+        {
+          "seen": 51,
+          "decided": 75,
+          "delivered": 90,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            304,
+            460,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 957,
+          "decided": 981,
+          "delivered": 996,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 1863,
+          "decided": 1887,
+          "delivered": 1902,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 2769,
+          "decided": 2793,
+          "delivered": 2808,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 3675,
+          "decided": 3699,
+          "delivered": 3714,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 4581,
+          "decided": 4605,
+          "delivered": 4620,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 5487,
+          "decided": 5511,
+          "delivered": 5526,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            230,
+            386,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 8037,
+          "decided": 8061,
+          "delivered": 8076,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            500,
+            656,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 10359,
+          "decided": 10383,
+          "delivered": 10398,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            764,
+            920,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 12681,
+          "decided": 12705,
+          "delivered": 12720,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            550,
+            706,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        },
+        {
+          "seen": 15003,
+          "decided": 15027,
+          "delivered": 15042,
+          "castTick": 3,
+          "shade": "#a0e9fb",
+          "bounds": [
+            738,
+            894,
+            410,
+            480
+          ],
+          "move": "WA01",
+          "cue": "WA01-floor"
+        }
+      ],
+      "hits": {
+        "WA06": 1,
+        "WA07": 2,
+        "WA08": 3,
+        "WA10": 1,
+        "WA05": 3,
+        "WA09": 2,
+        "WA02": 1
+      },
+      "swipeByActor": {},
+      "bladeContacts": [
+        {
+          "y": 480,
+          "boltX": 388.3333333333333,
+          "actor": 1,
+          "boltY": 452,
+          "x": 363.0,
+          "hp": 233,
+          "time": 115.91666666666137,
+          "ground": true,
+          "cast": 97,
+          "remaining": 172,
+          "active": 1
+        },
+        {
+          "y": 480,
+          "boltX": 600.0,
+          "actor": 2,
+          "boltY": 452,
+          "x": 599.5,
+          "hp": 329,
+          "time": 193.30000000004597,
+          "ground": true,
+          "cast": 96,
+          "remaining": 268,
+          "active": 2
+        },
+        {
+          "y": 480,
+          "boltX": 386.5,
+          "actor": 2,
+          "boltY": 452,
+          "x": 400.0,
+          "hp": 42,
+          "time": 270.70000000008247,
+          "ground": true,
+          "cast": 96,
+          "remaining": 0,
+          "active": 2
+        }
+      ]
+    }
+  }
+]

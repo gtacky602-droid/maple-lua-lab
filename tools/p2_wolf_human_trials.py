@@ -4,6 +4,7 @@ from contextlib import nullcontext
 import p2_wolf_r517_cue as spin
 import p2_wolf_r518_cue as dash
 import p2_wolf_blade_probe as blade
+import p2_wolf_r521_swipe as swipe
 import gzip
 import hashlib
 import json
@@ -48,11 +49,20 @@ class Display(bench.Quiet):
                     tiles=[d for d in result['draws'] if d.get('color')=='#74ddff' and d.get('h')==3 and d.get('w')<=9 and d.get('y')==476]
                     minimum=1 if visible['kind']=='WA04-floor' and self.server.wolf_dash_display!='r517-filter10' else 10
                     visible=dict(visible,shade='#74ddff',bounds=[min(d['x'] for d in tiles),max(d['x']+d['w'] for d in tiles)]) if len(tiles)>=minimum else None
+            swipe_option=getattr(self.server,'swipe_display',None)
+            if swipe_option and result['weeklyBoss'].get('move')=='WA01':
+                if swipe_option=='r521':
+                    visible=swipe.mark(result)
+                elif visible and visible['kind']=='WA01-floor':
+                    floor=[d for d in result['draws'] if d.get('color')=='#74ddff' and d.get('h')==3 and d['w']<=9 and d['y']==476]
+                    assert floor
+                    visible=dict(visible,shade='#74ddff',bounds=[min(d['x'] for d in floor),max(d['x']+d['w'] for d in floor)])
             result['weeklyBoss']['visible']=visible
         super().send_json(status,result,ranking_cookie,frame=frame)
 
 def main():
     p=argparse.ArgumentParser()
+    p.add_argument('--swipe-display',choices=('r518','r521'))
     p.add_argument("--blade-snaps",action="store_true")
     p.add_argument('--blade-lock',type=int,choices=(26,60),default=60)
     p.add_argument('--blade-plan',choices=('observe','retreat','oneway','cuejump','capture'))
@@ -86,6 +96,9 @@ def main():
     policy_before_guard=hashlib.sha256(driver.encode()).hexdigest()
     if args.blade_lock==26 or args.blade_plan=='cuejump':
         driver=blade.terminal_guard(driver)
+    if args.swipe_display:
+        assert args.blade_plan=='oneway' and args.blade_lock==26 and args.dash_display=='r518'
+        driver=swipe.instrument(driver)
     original=p2_web_trial.read_proposals
     def sample(root):
         rows=deepcopy(original(root))
@@ -100,6 +113,11 @@ def main():
         if hasattr(f,'items') and f.draws is not None and f.actors is not None:
             env=next((e for e in bench.SESSIONS.values() if 'wolfProjection' in e),None)
             if env is not None:
+                if args.swipe_display and env.get('wolfCapture') and f.weeklyBoss and f.weeklyBoss.move=='WA01' and f.weeklyBoss.tick in (3,36,60):
+                    tag=args.swipe_display+'-'+str(f.weeklyBoss.tick)
+                    if tag not in env['wolfCaptured']:
+                        blade.save_frame(raw_native(f),tag,swipe.OUT/'captures')
+                        env['wolfCaptured'].add(tag)
                 if args.blade_lock==26 and args.blade_plan in ('observe','cuejump') and env.get('wolfCapture') and f.weeklyBoss and f.weeklyBoss.move=='WA08' and f.weeklyBoss.tick in (27,69,96):
                     tag=args.blade_plan+'-'+str(f.weeklyBoss.tick)
                     if tag not in env['wolfCaptured']:
@@ -123,10 +141,13 @@ def main():
     art=spin.TemporaryArt(ROOT,OUT/'spin-display') if args.spin_display=='r517' else nullcontext()
     if args.dash_display:
         art=spin.TemporaryArt(ROOT,OUT/'dash-display'/'r517-source') if args.dash_display in ('r517','r517-filter10') else spin.TemporaryArt(ROOT,OUT/'dash-display',dash.overlay)
+    if args.swipe_display:
+        art=spin.TemporaryArt(ROOT,swipe.OUT/('source-'+args.swipe_display),swipe.overlay if args.swipe_display=='r521' else dash.overlay)
     with art,bench.LabServer(('127.0.0.1',0),Display,daily_path=':memory:',ranking_path=':memory:',p2_trial=True) as host,bench.sync_playwright() as pw:
         host.wolf_spin_display=args.spin_display or args.dash_display
         host.wolf_dash_display=args.dash_display
         host.blade_plan=args.blade_plan
+        host.swipe_display=args.swipe_display
         threading.Thread(target=host.serve_forever,daemon=True).start()
         browser=pw.chromium.launch(channel='chrome',headless=True,args=['--disable-gpu'])
         page=browser.new_page()
@@ -142,9 +163,11 @@ def main():
             if args.blade_lock==26 or args.blade_plan=='cuejump':
                 group='cuejump60' if args.blade_lock==60 else args.blade_plan
                 dest=OUT/'blade-lock26'/group/(key+'.json.gz')
+            if args.swipe_display:dest=swipe.OUT/args.swipe_display/(key+'.json.gz')
             if args.blade_snaps:
-                assert (args.blade_lock,args.blade_plan)==(26,'cuejump')
-                dest=OUT/'blade-lock26/capture-replay'/(key+'.json.gz')
+                assert args.blade_lock==26 and (args.blade_plan=='cuejump' or args.swipe_display)
+                folder=swipe.OUT/('capture-'+args.swipe_display) if args.swipe_display else OUT/'blade-lock26/capture-replay'
+                dest=folder/(key+'.json.gz')
             if dest.exists():continue
             sid=page.evaluate("""async()=>(await(await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session""")
             seed=1+int.from_bytes(hashlib.sha256(f'maple-boss-benchmark:{7244183+index}'.encode()).digest()[:8],'big')%2147483646
@@ -156,6 +179,7 @@ def main():
                     assert spec.moves.WA04.lock==42 and spec.moves.WA04.damage==25
                     if args.dash_display in ('r518','r518-walk'):spec.moves.WA04.lock=24
                 if args.blade_plan:
+                    if args.swipe_display:assert spec.moves.WA01.lock==36
                     move=spec.moves.WA08
                     assert (move.lock,move.total,move.damage)==(60,408,18)
                     move.lock=args.blade_lock
@@ -166,7 +190,7 @@ def main():
                 env['wolfProjection']=env['lua'].eval("""function(f)
                   local marks={}
                   for _,d in ipairs(f.draws) do
-                   if d.kind=='rect' and (d.h==3 and d.w<=9 or d.w==12 and d.h==48 or d.color=='#aff2ff' or d.color=='#ffe0ad' or (d.color=='#85e5ff' or d.color=='#ffe5bf') and (d.h==2 or d.w==2)) then marks[#marks+1]=d end
+                   if d.kind=='rect' and (d.h==3 and d.w<=9 or d.w==12 and d.h==48 or d.color=='#a0e9fb' or d.color=='#ffdfa1' or d.color=='#aff2ff' or d.color=='#ffe0ad' or (d.color=='#85e5ff' or d.color=='#ffe5bf') and (d.h==2 or d.w==2)) then marks[#marks+1]=d end
                   end
                   return {t=f.t,active=f.active,events=f.events,actors=f.actors,weeklyBoss=f.weeklyBoss,
                     story={node=f.story.node},progression={level=f.progression.level},returns=f.returns,
@@ -174,6 +198,7 @@ def main():
                 end""")
             row=page.evaluate(driver,dict(sid=sid,seed=seed,style=args.style,reaction=args.reaction,lag=args.lag,cap=args.cap))
             row.update(index=index,route=args.route,setup=setup,game=bench.BUILD,policySha256=hashlib.sha256(driver.encode()).hexdigest())
+            if args.swipe_display:row['swipeDisplay']=args.swipe_display
             if args.blade_plan:row.update(bladePlan=args.blade_plan,bladeLock=args.blade_lock,policyBeforeTerminalGuard=policy_before_guard,bladeHits=raw_native(blade_log))
             if args.spin_display:row['spinDisplay']=args.spin_display
             if args.dash_display:row['dashDisplay']=args.dash_display
