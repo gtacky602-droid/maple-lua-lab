@@ -1,0 +1,371 @@
+{
+  "originalCommit": "3f2245b1",
+  "recordSha256": "ffb428381826261bc131c2bcff179f9322210274bb0aedca415bf505b42abde9",
+  "fullContactSha256": "ebeed94280bbf696d29ad1242ff6a0d99efdbcee2e60030bbfa5c96b4511f0fa",
+  "fittedSeeds": [
+    1973,
+    3911,
+    9043
+  ],
+  "holdoutSeeds": [
+    12143,
+    18493
+  ],
+  "fitHorizonSeconds": 45,
+  "scope": "fixed positions, Lv16, traveler and Amber, SW01+4, no potions; 1000 model trials per cell",
+  "limitations": [
+    "Initial 45 seconds do not capture all later cooldowns.",
+    "Opening-only rates reuse active hazard after a KO. The second fit measures the successor separately on three training traces.",
+    "Expected landed output scales model damage pulses; it does not infer individual hitboxes."
+  ],
+  "results": [
+    {
+      "skill": "average",
+      "position": "close",
+      "parameters": {
+        "hit_chance": {
+          "active": 0.08555555555555557,
+          "ally": 0.0
+        },
+        "landed_output": [
+          0.9380685450164724,
+          0.7682202295287649
+        ],
+        "calibrationSecondsAlive": [
+          135.0,
+          135.0
+        ],
+        "bothAliveSeconds": 135.0,
+        "contactHits": [
+          3,
+          0
+        ],
+        "observedDps": [
+          282.6296296296296,
+          154.2074074074074
+        ],
+        "unadjustedDps": [
+          301.2888888888889,
+          200.73333333333332
+        ]
+      },
+      "model": {
+        "runs": 1000,
+        "win_rate": 0.68,
+        "win_time_mean": 244.78,
+        "win_time_p50": 198.72,
+        "win_time_p90": 341.72,
+        "time_mean": 257.78,
+        "hits_mean": 5.697,
+        "damage_mean": 381.7,
+        "potions_mean": 0.0,
+        "timeout_rate": 0.0,
+        "traveler_down_rate": 0.645,
+        "death_causes": {
+          "contact": 0.32
+        }
+      },
+      "switchHazard": {
+        "active": 0.1696969696969697,
+        "ally": 0.0,
+        "successor": 0.26779379645816626
+      },
+      "switchExposure": {
+        "beforeSwapSeconds": 272.25,
+        "afterSwapSeconds": 215.65099999999995,
+        "hits": [
+          12,
+          0,
+          15
+        ]
+      },
+      "modelWithSwitch": {
+        "runs": 1000,
+        "win_rate": 0.04,
+        "win_time_mean": 210.04,
+        "win_time_p50": 198.72,
+        "win_time_p90": 248.77,
+        "time_mean": 158.08,
+        "hits_mean": 8.798,
+        "damage_mean": 589.47,
+        "potions_mean": 0.0,
+        "timeout_rate": 0.0,
+        "traveler_down_rate": 0.977,
+        "death_causes": {
+          "contact": 0.96
+        }
+      },
+      "heldOut": [
+        {
+          "seed": 12143,
+          "outcome": "wipe",
+          "seconds": 122.817
+        },
+        {
+          "seed": 18493,
+          "outcome": "wipe",
+          "seconds": 119.017
+        }
+      ]
+    },
+    {
+      "skill": "average",
+      "position": "floor720",
+      "parameters": {
+        "hit_chance": {
+          "active": 0.0,
+          "ally": 0.0
+        },
+        "landed_output": [
+          0.6513005851403846,
+          0.7890328056385845
+        ],
+        "calibrationSecondsAlive": [
+          135.0,
+          135.0
+        ],
+        "bothAliveSeconds": 135.0,
+        "contactHits": [
+          0,
+          0
+        ],
+        "observedDps": [
+          196.22962962962964,
+          158.38518518518518
+        ],
+        "unadjustedDps": [
+          301.2888888888889,
+          200.73333333333332
+        ]
+      },
+      "model": {
+        "runs": 1000,
+        "win_rate": 1.0,
+        "win_time_mean": 245.15,
+        "win_time_p50": 245.15,
+        "win_time_p90": 245.15,
+        "time_mean": 245.15,
+        "hits_mean": 0.0,
+        "damage_mean": 0.0,
+        "potions_mean": 0.0,
+        "timeout_rate": 0.0,
+        "traveler_down_rate": 0.0,
+        "death_causes": {}
+      },
+      "switchHazard": {
+        "active": 0.014325865691598223,
+        "ally": 0.0,
+        "successor": 0.014325865691598223
+      },
+      "switchExposure": {
+        "beforeSwapSeconds": 806.2339999999999,
+        "afterSwapSeconds": 0.0,
+        "hits": [
+          3,
+          0,
+          0
+        ]
+      },
+      "modelWithSwitch": {
+        "runs": 1000,
+        "win_rate": 1.0,
+        "win_time_mean": 246.02,
+        "win_time_p50": 245.15,
+        "win_time_p90": 245.15,
+        "time_mean": 246.02,
+        "hits_mean": 0.928,
+        "damage_mean": 62.18,
+        "potions_mean": 0.0,
+        "timeout_rate": 0.0,
+        "traveler_down_rate": 0.011,
+        "death_causes": {}
+      },
+      "heldOut": [
+        {
+          "seed": 12143,
+          "outcome": "win",
+          "seconds": 222.833
+        },
+        {
+          "seed": 18493,
+          "outcome": "win",
+          "seconds": 267.45
+        }
+      ]
+    },
+    {
+      "skill": "beginner",
+      "position": "close",
+      "parameters": {
+        "hit_chance": {
+          "active": 0.3465,
+          "ally": 0.0
+        },
+        "landed_output": [
+          1.063898213541017,
+          0.7782944020074543
+        ],
+        "calibrationSecondsAlive": [
+          106.70009999999999,
+          135.0
+        ],
+        "bothAliveSeconds": 100.0,
+        "contactHits": [
+          9,
+          0
+        ],
+        "observedDps": [
+          268.575193462799,
+          156.22962962962964
+        ],
+        "unadjustedDps": [
+          252.44444444444446,
+          200.73333333333332
+        ]
+      },
+      "model": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "win_time_p50": null,
+        "win_time_p90": null,
+        "time_mean": 98.25,
+        "hits_mean": 9.0,
+        "damage_mean": 603.0,
+        "potions_mean": 0.0,
+        "timeout_rate": 0.0,
+        "traveler_down_rate": 1.0,
+        "death_causes": {
+          "contact": 1.0
+        }
+      },
+      "switchHazard": {
+        "active": 0.43319268635724334,
+        "ally": 0.0,
+        "successor": 0.4685560360565026
+      },
+      "switchExposure": {
+        "beforeSwapSeconds": 106.65,
+        "afterSwapSeconds": 123.251,
+        "hits": [
+          12,
+          0,
+          15
+        ]
+      },
+      "modelWithSwitch": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "win_time_p50": null,
+        "win_time_p90": null,
+        "time_mean": 75.78,
+        "hits_mean": 9.0,
+        "damage_mean": 603.0,
+        "potions_mean": 0.0,
+        "timeout_rate": 0.0,
+        "traveler_down_rate": 1.0,
+        "death_causes": {
+          "contact": 1.0
+        }
+      },
+      "heldOut": [
+        {
+          "seed": 12143,
+          "outcome": "wipe",
+          "seconds": 41.967
+        },
+        {
+          "seed": 18493,
+          "outcome": "wipe",
+          "seconds": 99.767
+        }
+      ]
+    },
+    {
+      "skill": "beginner",
+      "position": "floor720",
+      "parameters": {
+        "hit_chance": {
+          "active": 0.0,
+          "ally": 0.0
+        },
+        "landed_output": [
+          0.5939847417840375,
+          0.7769290379718808
+        ],
+        "calibrationSecondsAlive": [
+          135.0,
+          135.0
+        ],
+        "bothAliveSeconds": 135.0,
+        "contactHits": [
+          0,
+          0
+        ],
+        "observedDps": [
+          149.94814814814814,
+          155.95555555555555
+        ],
+        "unadjustedDps": [
+          252.44444444444446,
+          200.73333333333332
+        ]
+      },
+      "model": {
+        "runs": 1000,
+        "win_rate": 1.0,
+        "win_time_mean": 284.97,
+        "win_time_p50": 284.97,
+        "win_time_p90": 284.97,
+        "time_mean": 284.97,
+        "hits_mean": 0.0,
+        "damage_mean": 0.0,
+        "potions_mean": 0.0,
+        "timeout_rate": 0.0,
+        "traveler_down_rate": 0.0,
+        "death_causes": {}
+      },
+      "switchHazard": {
+        "active": 0.005179952909519004,
+        "ally": 0.0,
+        "successor": 0.005179952909519004
+      },
+      "switchExposure": {
+        "beforeSwapSeconds": 743.25,
+        "afterSwapSeconds": 0.0,
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      "modelWithSwitch": {
+        "runs": 1000,
+        "win_rate": 1.0,
+        "win_time_mean": 284.97,
+        "win_time_p50": 284.97,
+        "win_time_p90": 284.97,
+        "time_mean": 284.97,
+        "hits_mean": 0.388,
+        "damage_mean": 26.0,
+        "potions_mean": 0.0,
+        "timeout_rate": 0.0,
+        "traveler_down_rate": 0.0,
+        "death_causes": {}
+      },
+      "heldOut": [
+        {
+          "seed": 12143,
+          "outcome": "win",
+          "seconds": 298.017
+        },
+        {
+          "seed": 18493,
+          "outcome": "win",
+          "seconds": 273.717
+        }
+      ]
+    }
+  ]
+}
