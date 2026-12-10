@@ -23,10 +23,10 @@ def metric(records):
             'minMaxWinSeconds':[min(wins),max(wins)] if wins else None}
 
 
-def scan(root,hp,reactions):
+def scan(root,hp,reactions,lags=(0,15,30)):
     result={}
     for reaction in reactions:
-        for lag in (0,15,30):
+        for lag in lags:
             key=f'r{reaction}-d{lag}'
             rows=read(root/(key+'.jsonl.gz'))
             summary=[]
@@ -44,6 +44,8 @@ def scan(root,hp,reactions):
 
 def check_pair(old,new):
     for path in old.glob('*.jsonl.gz'):
+        if not (new/path.name).is_file():
+            continue
         for a,b in zip(read(path),read(new/path.name),strict=True):
             for key in ('seed','gameBuild','boss','skill','variant'):
                 assert a[key]==b[key],(key,a['seed'])
@@ -64,6 +66,10 @@ def main():
         calibration={r['seed'] for v in data[110000].values() for r in v['trials']}
         holdout={r['seed'] for v in data[80000].values() for r in v['trials']}
         assert calibration.isdisjoint(holdout)
+    if (d/'hp60000').is_dir():
+        lags=(0,15,30) if (d/'hp60000/r24-d30.jsonl.gz').exists() else (0,)
+        data[60000]=scan(d/'hp60000',60000,(15,24),lags)
+        check_pair(d/'hp80000',d/'hp60000')
     summary={hp:metric([r for v in groups.values() for r in v['trials']]) for hp,groups in data.items()}
     (d/'hp-comparison.json').write_text(json.dumps({'summary':summary,'conditions':data},indent=2,ensure_ascii=False)+'\n',encoding='utf8')
     print(summary)
