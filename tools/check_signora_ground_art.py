@@ -14,6 +14,7 @@ from runtime import native
 CAPTURE = """
 function(ctx,key,side,save,full)
  local rows={}
+ local windInk={['#542136']=true,['#8d3241']=true,['#c53e3b']=true,['#ed6142']=true,['#fc9f4b']=true,['#ffd56d']=true}
  local samples=key=='WS07' and {[90]=true,[102]=true,[150]=true,[210]=true} or
   {[82]=true,[120]=true,[128]=true,[239]=true,[240]=true,[248]=true}
  return function(t,s,c)
@@ -32,7 +33,7 @@ function(ctx,key,side,save,full)
    elseif d.kind=='rect' and ink=='#d78b62' then
     if d.w==16 then smoke=smoke+1 else route=route+1 end
    elseif d.kind=='rect' and ink=='#edba85' then route=route+1
-   elseif d.kind=='rect' and ink=='#ffcc8a' then
+   elseif d.kind=='rect' and windInk[ink] then
     rim=rim+1;minX=math.min(minX,d.x+s.camera);maxX=math.max(maxX,d.x+s.camera+d.w)
     assert(c.twister and math.abs(d.x+s.camera-c.twister)<=45 and d.x+s.camera+d.w<=c.twister+45)
     assert(d.y>=c.floor-111 and d.y+d.h<=c.floor)
@@ -116,7 +117,7 @@ def main():
                 if key=="WS07":
                     assert (row["ice"]>0)==(t<108 or 150<=t<222)
                 else:
-                    assert (row["rim"]==5)==(120<=t<144 or 240<=t<264)
+                    assert (row["rim"]>0)==(120<=t<144 or 240<=t<264)
                     assert (row["route"]==7)==(t<120 or 144<=t<240)
             if args.full_foreground:
                 assert all(r["wide"]==0 and r["count"]<=5504 for r in rows)
@@ -133,7 +134,7 @@ def main():
                 "minWidth":min(r["width"] for r in rows if "width" in r),
                 "framesWithIce":sum(r["ice"]>0 for r in rows),
                 "framesWithRoute":sum(r["route"]>0 for r in rows),
-                "framesWithSpinningRim":sum(r["rim"]>0 for r in rows),
+                "framesWithTornadoSprite":sum(r["rim"]>0 for r in rows),
                 "samples":[{"tick":n["tick"],"oldWidth":o["width"],"width":n["width"],
                             "oldRuns":o["count"],"runs":n["count"]}
                            for o,n in zip(old_rows,rows) if n["tick"] in new_images],
