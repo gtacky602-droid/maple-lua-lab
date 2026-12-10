@@ -168,3 +168,4 @@ R466から負荷要求レベル「高」で書き出したR467のLua57本を読�
 R471のシュバランケは左右の単発と連係20ケースで再計測。旧版・新版の遅延6条件と全戦結果を保存した。[収録Lua](../native-xbalanque-warnings-r471.json)・[重ね描き](xbalanque-r471/geometry/results.json)・[Web通し](xbalanque-r471/web-summary.json)。
 R473の測潮機関士TS04・TS05は左右4ケース810コマで攻撃色と判定が一致。予兆の実測は86・89コマ。左右36地点で歩行・通常回避の遅延6条件を確認した。[通常入力の比較](../native-surveyor-pendulum-r473.json)・[重ね描き](surveyor-pendulum/geometry/results.json)。
 R475の異端者WH02・WH03・WH09は左右6ケース2,160コマの発生・終了が一致し、判定のはみ出しが最大4px、表示側0px。遅延6条件と床45地点の通過経路を記録。[比較と未検査の週ボス技](heretic-first-projectiles/README.md)。
+R476のTS06は初撃・二発目ともに通常操作で回避可能。左右の空間と時間の検査は426コマ。[位置別結果](surveyor-columns/README.md)。
