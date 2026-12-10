@@ -1,0 +1,105 @@
+{
+  "stage": "R426_LIYUE_JOURNEY",
+  "scope": "Same native solo as Sumeru quests, normal map and portal controls after recruiting Wanderer.",
+  "playerLevel": 72,
+  "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "northBridge": {
+    "sites": [
+      "sumeru-hub",
+      "sites-sumeru-north-bridge",
+      "sum-wp-28745",
+      "sites-sumeru-north-bridge",
+      "sumeru-hub"
+    ],
+    "roundTrip": true,
+    "screenshots": [
+      {
+        "file": "885-detour-north-bridge-shelf.png",
+        "sha256": "f16fc6ce8af47806b6c2ac9fa93ff8f23d247acdbbcbddcf76c582ace1ce35ef"
+      },
+      {
+        "file": "886-detour-north-bridge.png",
+        "sha256": "6ef84853fe39bc7d5b02826a20ba3c85f4ae0f07083d09204cfc67266e2ecc9d"
+      },
+      {
+        "file": "887-detour-north-lookout.png",
+        "sha256": "1f0ad43b8a1634c01a9322278d6ecda9311d8ce953b4cdbc141ed4f08a81c257"
+      },
+      {
+        "file": "888-detour-north-bridge-return.png",
+        "sha256": "4d3510aa467f4f634400fabd5d5b15d688703b24c43b6453bae9a02170dcb0b2"
+      },
+      {
+        "file": "889-detour-north-hub-return.png",
+        "sha256": "b6d99560f4e14566706aa7b82268dbfc4e9d5b2932ef60145048d38e45706c64"
+      }
+    ]
+  },
+  "forestBridge": {
+    "sites": [
+      "sumeru-entry",
+      "sites-corridor-sumeru-bridge",
+      "sum-wp-28700",
+      "sites-corridor-sumeru-bridge",
+      "sumeru-entry"
+    ],
+    "roundTrip": true,
+    "screenshots": [
+      {
+        "file": "900-detour-sumeru-entrance.png",
+        "sha256": "392db8fa4818e279b633149ed5590817c67cb14122991afb631b49676d5b45fa"
+      },
+      {
+        "file": "901-detour-forest-bridge-shelf.png",
+        "sha256": "75aaf40f9ecc6dcb7faa7b1c70aaafb1b6e34c461852f2e6d387f9b6919d9043"
+      },
+      {
+        "file": "902-detour-forest-bridge.png",
+        "sha256": "2f1de3e789b7830dde44f2b5e22fdcb0a1597463fc766b2afe6fba2cfb7a2c34"
+      },
+      {
+        "file": "903-detour-northeast-forest.png",
+        "sha256": "983368a70579269fa6e10496862a8fc0d6c3a8001b64aadbee9035078565d738"
+      },
+      {
+        "file": "904-detour-forest-bridge-return.png",
+        "sha256": "15dfbb56f8a2a4b56038772a5cc387c6570669e0c05f005a646765b31418bf62"
+      },
+      {
+        "file": "905-detour-sumeru-entrance-return.png",
+        "sha256": "f97e8b8dac87a52a6141c917e79d70ac4e0eb3b2e79982f61c44b06501438018"
+      },
+      {
+        "file": "906-detour-back-at-hub.png",
+        "sha256": "94f9b0ad1a87252aab3a00bea6e0f2566b841aee1c551c378a62e88c8cceeb0c"
+      }
+    ]
+  },
+  "mapWarp": {
+    "destination": "sum-wp-28745",
+    "beforeVisit": "到達済みの拠点・ワープ地点か、登録済みの休憩場所を選んでください。",
+    "afterVisit": "スメールの森林・北岸の見晴らし台",
+    "screenshots": [
+      {
+        "file": "882-detour-unvisited-lookout-pin.png",
+        "sha256": "d7e762e5732c2d3db221aa22062b8a2c00416e352b52a9bb4ef47fc246f82cde"
+      },
+      {
+        "file": "883-detour-unvisited-warp-refused.png",
+        "sha256": "471de18ecb6863e2a708ee05fd4d9c3b4d606bce8d00c232b5cef7a23c877c4c"
+      },
+      {
+        "file": "884-detour-map-closed.png",
+        "sha256": "6793c0ccb129684141e3685a731f83b6b2d1683d3ebb48e83923da0da15a8956"
+      },
+      {
+        "file": "896-detour-visited-lookout-pin.png",
+        "sha256": "9cb5f64cd0ae30dcd63d7dd9ef0e988f80c56518ff2e3fb059b4ef548f93d6fc"
+      },
+      {
+        "file": "897-detour-visited-lookout-warp.png",
+        "sha256": "2624e9b76abbd7cf593a6f11eb26f853bfa8ce89e30c8ccedec38b3cc1866d5a"
+      }
+    ]
+  }
+}
