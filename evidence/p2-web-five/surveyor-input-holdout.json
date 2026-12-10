@@ -1,0 +1,40 @@
+{
+  "boss": "original-tide-surveyor",
+  "level": 30,
+  "weaponAndArtifacts": "same Lv30 standard traveler and Beidou as surveyor-timings",
+  "gameCommit": "37dd35fd0c45cc352426ae9fc2fd3c92d741308a",
+  "policyCommit": "ef1c8c08",
+  "trial": "P2 unmodified / --surveyor-probe --surveyor-counter",
+  "trainingSeedIndices": [
+    0,
+    1,
+    2
+  ],
+  "unseenSeedIndices": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91
+  ],
+  "decisionTicks": {
+    "regular": 21,
+    "expert": 12
+  },
+  "maxTicks": 36000,
+  "primary": [
+    "outcome",
+    "time on wins",
+    "HP remaining",
+    "credited final hit",
+    "observed hit count"
+  ],
+  "note": "Identical visible-body targeting and column/jump policy. Attack cadence differs. Seeds do not add independent human reaction mistakes."
+}
