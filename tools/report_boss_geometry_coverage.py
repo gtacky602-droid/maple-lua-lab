@@ -1,0 +1,79 @@
+"""Reconcile the common frame audit and independent boss-specific geometry audits."""
+import argparse
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1] / "evidence" / "boss-geometry"
+ADDITIONAL = {
+    "weekly/childe": ("childe-web/results.json", "childe-r472.json", "newFailed"),
+    "weekly/knave": ("knave-web/results.json", "knave-r474.json", "candidateFailedContactFrames"),
+    "stygian/wanderer": ("wanderer-web/results.json", "wanderer-r469.json", "candidateFailedFrames"),
+}
+
+
+def load(relative):
+    return json.loads((ROOT / relative).read_bytes())
+
+
+def report():
+    base = load("results.json")
+    if not all(cast["pass"] for cast in base["casts"]):
+        raise ValueError("The common frame audit contains failures")
+    cards = {boss: {key for key, passed in flags.items() if passed} for boss, flags in base["coverage"].items()}
+    groups = [{"source": "results.json", "cases": len(base["casts"])}]
+    for boss, (matrix_path, packed_path, failed_key) in ADDITIONAL.items():
+        rows = load(matrix_path)["cases"]
+        packed = load(packed_path)["geometry"]
+        if packed["cases"] != len(rows) or packed[failed_key] or any(item["failedTicks"] for item in rows.values()):
+            raise ValueError(f"{boss} has missing packed cases or geometry failures")
+        by_move = {}
+        for name in rows:
+            move, *variant = name.split("-")
+            by_move.setdefault(move, set()).update(part for part in variant if part in ("L", "R"))
+        if any(sides != {"L", "R"} for sides in by_move.values()):
+            raise ValueError(f"{boss} has a move without both facings")
+        if not by_move.keys() <= base["coverage"][boss].keys():
+            raise ValueError(f"{boss} has a move missing from the roster")
+        cards[boss].update(by_move)
+        groups.append({"boss": boss, "source": matrix_path, "packed": packed_path, "cases": len(rows)})
+    by_boss = {}
+    for boss, flags in base["coverage"].items():
+        by_boss[boss] = {"measured": sorted(cards[boss]), "remaining": sorted(set(flags)-cards[boss])}
+    measured = sum(len(moves) for moves in cards.values())
+    total = sum(len(flags) for flags in base["coverage"].values())
+    return {"totalMoves": total, "measuredMoves": measured, "remainingMoves": total-measured,
+            "groups": groups, "byBoss": by_boss}
+
+
+def check_table(result):
+    lines = (ROOT / "COVERAGE.md").read_text(encoding="utf8").splitlines()
+    text = f"計{result['totalMoves']}技のうち、{result['measuredMoves']}技を検査済み。残り{result['remainingMoves']}技。"
+    if not any(text in line for line in lines):
+        raise ValueError("The overall coverage statement in COVERAGE.md is stale")
+    found = set()
+    for line in lines:
+        if not line.startswith(("| weekly/", "| stygian/")):
+            continue
+        boss, total, _, remaining = [part.strip() for part in line.strip("|").split("|")]
+        row = result["byBoss"][boss]
+        printed = set() if remaining == "—" else set(remaining.split("、"))
+        if printed != set(row["remaining"]) or int(total) != len(row["measured"])+len(row["remaining"]):
+            raise ValueError(f"The Markdown row for {boss} differs from its measured move IDs")
+        found.add(boss)
+    if found != result["byBoss"].keys():
+        raise ValueError("The Markdown table has missing bosses")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="verify the committed index and Markdown")
+    args = parser.parse_args()
+    data = report()
+    index = ROOT / "move-coverage.json"
+    if args.check:
+        if load(index.name) != data:
+            parser.error(f"{index.name} needs regeneration")
+        check_table(data)
+    else:
+        index.write_text(json.dumps(data, ensure_ascii=False, indent=2)+"\n", encoding="utf8")
+    print(f"{data['measuredMoves']}/{data['totalMoves']} moves, {data['remainingMoves']} remaining")

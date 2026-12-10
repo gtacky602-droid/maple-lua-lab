@@ -35,6 +35,8 @@ def main():
     p.add_argument("--port", type=int, required=True)
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--seeds", type=int, default=5)
+    p.add_argument("--field-gear-sources", action="store_true",
+                   help="Use the field-verified loadouts instead of the original R471 timing-test loadouts.")
     p.add_argument("--tier-grid", action="store_true")
     p.add_argument("--grid-only", action="store_true")
     args = p.parse_args()
@@ -54,7 +56,7 @@ def main():
     out = args.output / "attempts.ndjson"
 
     def key(row):
-        return tuple(
+        return (row["mode"], row.get("gearSources", "explicit-role-legacy")) + tuple(
             row[k]
             for k in [
                 "build",
@@ -94,7 +96,7 @@ def main():
         )
         try:
             page = browser.new_page()
-            page.goto(f"http://127.0.0.1:{args.port}/")
+            page.goto(f"http://127.0.0.1:{server.server_port}/")
             page.wait_for_function("window.lab?.frame", timeout=60000)
             page.evaluate("window.requestAnimationFrame=()=>0")
             page.wait_for_timeout(450)
@@ -114,6 +116,7 @@ def main():
                     build=BUILD,
                     driver=driver_hash,
                     mode=args.mode,
+                    gearSources="ordinary-fields-v2" if args.field_gear_sources else "explicit-role-legacy",
                     level=level,
                     skill=skill,
                     gear=gear,
@@ -128,7 +131,7 @@ def main():
                     "async()=> (await(await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session"
                 )
                 try:
-                    init = setup(sid, case, gear, party, seed, True)
+                    init = setup(sid, case, gear, party, seed, True, legacy_gear=not args.field_gear_sources)
                     data = page.evaluate(
                         driver,
                         dict(
