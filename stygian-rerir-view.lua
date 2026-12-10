@@ -144,6 +144,18 @@ return function(C,G,M)
   flush(yMax+1)
   rect(math.floor(p.x)-2,math.floor(p.y)-1,4,2,'#fff0ce')
  end
+ local function finalTrialOutline(rect,c,entry,progress)
+  local impact=c.windows[entry.index].first
+  if progress.collected==3 or c.t>impact then return false end
+  local z=entry.shape
+  local edge=c.t==impact and 5 or 3
+  local color=c.t==impact and '#ff769f' or '#d8597b'
+  rect(z.left,z.top,z.right-z.left,edge,color)
+  rect(z.left,z.bottom-edge,z.right-z.left,edge,color)
+  rect(z.left,z.top+edge,edge,z.bottom-z.top-2*edge,color)
+  rect(z.right-edge,z.top+edge,edge,z.bottom-z.top-2*edge,color)
+  return true
+ end
  local function shots(rect,rays,shots,floor)
   for _,ray in ipairs(rays) do
    local ttl=ray.dy>0 and math.min(ray.life,(floor-ray.y)/ray.dy) or ray.life
@@ -182,6 +194,9 @@ return function(C,G,M)
    if progress.burstDamage then
     local actor=s.actors[s.active]
     v.trialResult={protected=progress.protected,damage=progress.burstDamage[actor.id] or 0}
+    if c.t<1020 then
+     v.hint=progress.protected and '光が三つそろい、衝撃を防いだ' or string.format('全域衝撃　%dダメージ',v.trialResult.damage)
+    end
    end
    if run.status=='fighting' then
     v.pickups={}
@@ -247,12 +262,9 @@ return function(C,G,M)
    if hints.road then rect(math.min(hints.road.from,hints.road.to),472,math.abs(hints.road.from-hints.road.to),3,pink,.8) end
    for _,entry in ipairs(hints.areas) do
     local z=entry.shape
+    local visible=true
     if entry.final then
-     for i=0,5 do
-      local edge=30+i*24
-      rect(edge,32,6,434,crimson,entry.active and .83 or .42,true)
-      rect(960-edge-6,32,6,434,crimson,entry.active and .83 or .42,true)
-     end
+     visible=finalTrialOutline(rect,c,entry,progress)
     else
      local draw=rect
      if not entry.active and (c.key=='RR01' or c.key=='RR06' or c.key=='RR10') then
@@ -263,7 +275,9 @@ return function(C,G,M)
      end
      G.drawShape(draw,z,entry.active and pink or crimson,entry.active,true)
     end
-    v.areas[#v.areas+1]={left=z.left,right=z.right,top=z.top,bottom=z.bottom,index=entry.index,active=entry.active,final=entry.final}
+    if visible then
+     v.areas[#v.areas+1]={left=z.left,right=z.right,top=z.top,bottom=z.bottom,index=entry.index,active=entry.active,final=entry.final}
+    end
    end
    if progress and run.status=='fighting' then pickups(rect,s,c,progress) end
    shots(rect,hints.rays,c.shots,spec.arena.floor)

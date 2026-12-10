@@ -5,6 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1] / "evidence" / "boss-geometry"
 ADDITIONAL = {
+    "stygian/beidou": ("beidou-duel/results.json", "beidou-duel/stage.json", "failedFrames"),
     "weekly/signora": ("signora-cocoon/results.json", "signora-cocoon/stage.json", "failedFrames"),
     "stygian/rerir": ("rerir-spikes/results.json", "rerir-spikes/stage.json", "failedFrames"),
     "weekly/raiden": ("raiden-arms/results.json", "raiden-arms/stage.json", "failedFrames"),
@@ -26,6 +27,7 @@ def report():
     cards = {boss: {key for key, passed in flags.items() if passed} for boss, flags in base["coverage"].items()}
     groups = [{"source": "results.json", "cases": len(base["casts"])}]
     groups_to_check = list(ADDITIONAL.items()) + [
+        ("stygian/rerir", ("rerir-trials/results.json", "rerir-trials/stage.json", "failedTicks")),
         ("weekly/raiden", ("raiden-post-waves/results.json", "raiden-post-waves/stage.json", "failedFrames")),
         ("weekly/raiden", ("raiden-eyes/results.json", "raiden-eyes/stage.json", "failedFrames")),
         ("weekly/shouki", ("shouki-remaining/results.json", "shouki-r483.json", "candidateFailed")),

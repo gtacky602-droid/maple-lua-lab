@@ -1,11 +1,17 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 168,
-  "remainingMoves": 129,
+  "measuredMoves": 175,
+  "remainingMoves": 122,
   "groups": [
     {
       "source": "results.json",
       "cases": 212
+    },
+    {
+      "boss": "stygian/beidou",
+      "source": "beidou-duel/results.json",
+      "packed": "beidou-duel/stage.json",
+      "cases": 44
     },
     {
       "boss": "weekly/signora",
@@ -48,6 +54,12 @@
       "source": "wanderer-web/results.json",
       "packed": "wanderer-r469.json",
       "cases": 16
+    },
+    {
+      "boss": "stygian/rerir",
+      "source": "rerir-trials/results.json",
+      "packed": "rerir-trials/stage.json",
+      "cases": 100
     },
     {
       "boss": "weekly/raiden",
@@ -404,14 +416,14 @@
       "remaining": []
     },
     "stygian/beidou": {
-      "measured": [],
-      "remaining": [
+      "measured": [
         "baited",
         "overhead",
         "quiet",
         "sweep",
         "wake"
-      ]
+      ],
+      "remaining": []
     },
     "stygian/wanderer": {
       "measured": [
@@ -461,14 +473,13 @@
         "RR06",
         "RR07",
         "RR08",
+        "RR09",
         "RR10",
         "RR11",
-        "RR12"
-      ],
-      "remaining": [
-        "RR09",
+        "RR12",
         "RR13"
-      ]
+      ],
+      "remaining": []
     },
     "stygian/ronova": {
       "measured": [

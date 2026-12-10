@@ -57,7 +57,7 @@ return function(C,G,maker,renderer,spec,key,variant,dir)
    local d=f.draws[i];ink[#ink+1]={d.x,d.y,d.w,d.h,d.rotation}
   end
   local sh=false
-  for _,entry in ipairs(observed.areas) do
+  for _,entry in ipairs(f.endgameRun.areas) do
    if entry.final and entry.active then sh=true end
   end
   local cue=#observed.rays>0 or #observed.areas>0 or observed.road~=nil
