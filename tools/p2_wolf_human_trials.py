@@ -5,6 +5,7 @@ import p2_wolf_r517_cue as spin
 import p2_wolf_r518_cue as dash
 import p2_wolf_blade_probe as blade
 import p2_wolf_r521_swipe as swipe
+import p2_wolf_landing as landing
 import gzip
 import hashlib
 import json
@@ -57,11 +58,15 @@ class Display(bench.Quiet):
                     floor=[d for d in result['draws'] if d.get('color')=='#74ddff' and d.get('h')==3 and d['w']<=9 and d['y']==476]
                     assert floor
                     visible=dict(visible,shade='#74ddff',bounds=[min(d['x'] for d in floor),max(d['x']+d['w'] for d in floor)])
+            if getattr(self.server,'leap_plan',None) and result['weeklyBoss'].get('move')=='WA03' and visible:
+                glyph=landing.mark(result)
+                if glyph:visible=dict(visible,**glyph)
             result['weeklyBoss']['visible']=visible
         super().send_json(status,result,ranking_cookie,frame=frame)
 
 def main():
     p=argparse.ArgumentParser()
+    p.add_argument('--leap-plan',choices=('observe',))
     p.add_argument('--swipe-display',choices=('r518','r521'))
     p.add_argument("--blade-snaps",action="store_true")
     p.add_argument('--blade-lock',type=int,choices=(26,60),default=60)
@@ -100,6 +105,10 @@ def main():
         assert args.blade_plan in ('oneway','cuejump') and args.blade_lock==26 and args.dash_display=='r518'
         driver=swipe.instrument(driver)
         if args.blade_plan=="cuejump":driver=swipe.combined(driver)
+    if args.leap_plan:
+        assert args.swipe_display=="r521" and args.blade_plan=="cuejump"
+        landing.source_receipt()
+        driver=landing.instrument(driver,args.leap_plan)
     original=p2_web_trial.read_proposals
     def sample(root):
         rows=deepcopy(original(root))
@@ -114,6 +123,11 @@ def main():
         if hasattr(f,'items') and f.draws is not None and f.actors is not None:
             env=next((e for e in bench.SESSIONS.values() if 'wolfProjection' in e),None)
             if env is not None:
+                if args.leap_plan and env.get('landingCapture') and f.weeklyBoss and f.weeklyBoss.move=='WA03' and f.weeklyBoss.tick in (48,102,105,108):
+                    prefix='final' if f.t>50 else 'first'
+                    tag=args.leap_plan+'-'+prefix+'-'+str(f.weeklyBoss.tick)
+                    if tag not in env['wolfCaptured']:
+                        blade.save_frame(raw_native(f),tag,landing.OUT/'captures');env['wolfCaptured'].add(tag)
                 if args.blade_snaps and args.swipe_display and args.blade_plan=='cuejump' and env.get('combinedCapture'):
                     event=None
                     if f.weeklyBoss:
@@ -161,6 +175,7 @@ def main():
         host.wolf_dash_display=args.dash_display
         host.blade_plan=args.blade_plan
         host.swipe_display=args.swipe_display
+        host.leap_plan=args.leap_plan
         threading.Thread(target=host.serve_forever,daemon=True).start()
         browser=pw.chromium.launch(channel='chrome',headless=True,args=['--disable-gpu'])
         page=browser.new_page()
@@ -185,6 +200,7 @@ def main():
                 folder=swipe.OUT/('capture-'+args.swipe_display) if args.swipe_display else OUT/'blade-lock26/capture-replay'
                 if args.swipe_display and args.blade_plan=='cuejump':folder=OUT/'combined-r521/capture-replay'
                 dest=folder/(key+'.json.gz')
+            if args.leap_plan:dest=landing.OUT/args.leap_plan/(key+'.json.gz')
             if dest.exists():continue
             sid=page.evaluate("""async()=>(await(await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session""")
             seed=1+int.from_bytes(hashlib.sha256(f'maple-boss-benchmark:{7244183+index}'.encode()).digest()[:8],'big')%2147483646
@@ -204,6 +220,9 @@ def main():
                     env['bladeLog']=blade_log
                     env['wolfCapture']=(args.hp,index)==(90100,1851)
                     env['wolfCaptured']=set()
+                    if args.leap_plan:
+                        leap_log=landing.attach(env)
+                        env['landingCapture']=(args.hp,index)==(90100,936501)
                     env['combinedCapture']=(args.hp,index)==(90100,1852)
                 env['wolfProjection']=env['lua'].eval("""function(f)
                   local marks={}
@@ -216,6 +235,7 @@ def main():
                 end""")
             row=page.evaluate(driver,dict(sid=sid,seed=seed,style=args.style,reaction=args.reaction,lag=args.lag,cap=args.cap))
             row.update(index=index,route=args.route,setup=setup,game=bench.BUILD,policySha256=hashlib.sha256(driver.encode()).hexdigest())
+            if args.leap_plan:row.update(leapPlan=args.leap_plan,leapContacts=raw_native(leap_log))
             if args.swipe_display:row['swipeDisplay']=args.swipe_display
             if args.blade_plan:row.update(bladePlan=args.blade_plan,bladeLock=args.blade_lock,policyBeforeTerminalGuard=policy_before_guard,bladeHits=raw_native(blade_log))
             if args.spin_display:row['spinDisplay']=args.spin_display

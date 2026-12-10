@@ -1,0 +1,1010 @@
+[
+  {
+    "file": "145700-regular-r24-l30-s936501.json.gz",
+    "end": "loss",
+    "cause": "WA03",
+    "seconds": 54.4,
+    "final": {
+      "after": [
+        {
+          "hp": 0,
+          "x": 307.0,
+          "y": 449.6666666666667,
+          "ground": false,
+          "dodgeCd": 0,
+          "dir": -1,
+          "inv": 0
+        },
+        {
+          "hp": 0,
+          "x": 475.5,
+          "y": 422.5833333333333,
+          "ground": false,
+          "dodgeCd": 0,
+          "dir": 1,
+          "inv": 0.6
+        }
+      ],
+      "facing": -1,
+      "footprint": [
+        415.5,
+        591.5,
+        400,
+        480
+      ],
+      "before": [
+        {
+          "hp": 0,
+          "x": 307.0,
+          "y": 449.6666666666667,
+          "ground": false,
+          "dodgeCd": 0,
+          "dir": -1,
+          "inv": 0
+        },
+        {
+          "hp": 75,
+          "x": 475.5,
+          "y": 422.5833333333333,
+          "ground": false,
+          "dodgeCd": 0,
+          "dir": 1,
+          "inv": 0
+        }
+      ],
+      "center": 503.5,
+      "time": 54.399999999998194,
+      "cast": 108,
+      "from": 478.5,
+      "active": 2
+    },
+    "actions": [
+      {
+        "time": 54.2999999999982,
+        "cast": 102,
+        "active": 2,
+        "key": "jump",
+        "after": [
+          {
+            "hp": 0,
+            "x": 307.0,
+            "y": 449.6666666666667,
+            "ground": false,
+            "dodgeCd": 0,
+            "dir": -1,
+            "inv": 0
+          },
+          {
+            "hp": 75,
+            "x": 454.5,
+            "y": 480,
+            "ground": true,
+            "dodgeCd": 0,
+            "dir": -1,
+            "inv": 0
+          }
+        ],
+        "before": [
+          {
+            "hp": 0,
+            "x": 307.0,
+            "y": 449.6666666666667,
+            "ground": false,
+            "dodgeCd": 0,
+            "dir": -1,
+            "inv": 0
+          },
+          {
+            "hp": 75,
+            "x": 454.5,
+            "y": 480,
+            "ground": true,
+            "dodgeCd": 0,
+            "dir": -1,
+            "inv": 0
+          }
+        ]
+      },
+      {
+        "time": 54.3499999999982,
+        "cast": 105,
+        "active": 2,
+        "key": "jump",
+        "after": [
+          {
+            "hp": 0,
+            "x": 307.0,
+            "y": 449.6666666666667,
+            "ground": false,
+            "dodgeCd": 0,
+            "dir": -1,
+            "inv": 0
+          },
+          {
+            "hp": 75,
+            "x": 465.0,
+            "y": 449.6666666666667,
+            "ground": false,
+            "dodgeCd": 0,
+            "dir": 1,
+            "inv": 0
+          }
+        ],
+        "before": [
+          {
+            "hp": 0,
+            "x": 307.0,
+            "y": 449.6666666666667,
+            "ground": false,
+            "dodgeCd": 0,
+            "dir": -1,
+            "inv": 0
+          },
+          {
+            "hp": 75,
+            "x": 465.0,
+            "y": 449.6666666666667,
+            "ground": false,
+            "dodgeCd": 0,
+            "dir": 1,
+            "inv": 0
+          }
+        ]
+      }
+    ],
+    "cue": {
+      "seen": 3204,
+      "decided": 3228,
+      "delivered": 3258,
+      "castTick": 48,
+      "shade": "#74ddff",
+      "bounds": [
+        415.5,
+        600.5
+      ],
+      "move": "WA03",
+      "cue": "WA03-floor"
+    },
+    "holdoutParity": true
+  },
+  {
+    "file": "145700-regular-r24-l30-s936502.json.gz",
+    "end": "loss",
+    "cause": "WA03",
+    "seconds": 54.4,
+    "final": {
+      "center": 503.5,
+      "facing": -1,
+      "active": 2,
+      "time": 54.399999999998194,
+      "from": 478.5,
+      "after": [
+        {
+          "inv": 0,
+          "dir": -1,
+          "dodgeCd": 0,
+          "y": 449.6666666666667,
+          "x": 307.0,
+          "ground": false,
+          "hp": 0
+        },
+        {
+          "inv": 0.6,
+          "dir": 1,
+          "dodgeCd": 0,
+          "y": 422.5833333333333,
+          "x": 475.5,
+          "ground": false,
+          "hp": 0
+        }
+      ],
+      "footprint": [
+        415.5,
+        591.5,
+        400,
+        480
+      ],
+      "cast": 108,
+      "before": [
+        {
+          "inv": 0,
+          "dir": -1,
+          "dodgeCd": 0,
+          "y": 449.6666666666667,
+          "x": 307.0,
+          "ground": false,
+          "hp": 0
+        },
+        {
+          "inv": 0,
+          "dir": 1,
+          "dodgeCd": 0,
+          "y": 422.5833333333333,
+          "x": 475.5,
+          "ground": false,
+          "hp": 75
+        }
+      ]
+    },
+    "actions": [
+      {
+        "time": 54.2999999999982,
+        "after": [
+          {
+            "inv": 0,
+            "dir": -1,
+            "dodgeCd": 0,
+            "y": 449.6666666666667,
+            "x": 307.0,
+            "ground": false,
+            "hp": 0
+          },
+          {
+            "inv": 0,
+            "dir": -1,
+            "dodgeCd": 0,
+            "y": 480,
+            "x": 454.5,
+            "ground": true,
+            "hp": 75
+          }
+        ],
+        "key": "jump",
+        "active": 2,
+        "cast": 102,
+        "before": [
+          {
+            "inv": 0,
+            "dir": -1,
+            "dodgeCd": 0,
+            "y": 449.6666666666667,
+            "x": 307.0,
+            "ground": false,
+            "hp": 0
+          },
+          {
+            "inv": 0,
+            "dir": -1,
+            "dodgeCd": 0,
+            "y": 480,
+            "x": 454.5,
+            "ground": true,
+            "hp": 75
+          }
+        ]
+      },
+      {
+        "time": 54.3499999999982,
+        "after": [
+          {
+            "inv": 0,
+            "dir": -1,
+            "dodgeCd": 0,
+            "y": 449.6666666666667,
+            "x": 307.0,
+            "ground": false,
+            "hp": 0
+          },
+          {
+            "inv": 0,
+            "dir": 1,
+            "dodgeCd": 0,
+            "y": 449.6666666666667,
+            "x": 465.0,
+            "ground": false,
+            "hp": 75
+          }
+        ],
+        "key": "jump",
+        "active": 2,
+        "cast": 105,
+        "before": [
+          {
+            "inv": 0,
+            "dir": -1,
+            "dodgeCd": 0,
+            "y": 449.6666666666667,
+            "x": 307.0,
+            "ground": false,
+            "hp": 0
+          },
+          {
+            "inv": 0,
+            "dir": 1,
+            "dodgeCd": 0,
+            "y": 449.6666666666667,
+            "x": 465.0,
+            "ground": false,
+            "hp": 75
+          }
+        ]
+      }
+    ],
+    "cue": {
+      "seen": 3204,
+      "decided": 3228,
+      "delivered": 3258,
+      "castTick": 48,
+      "shade": "#74ddff",
+      "bounds": [
+        415.5,
+        600.5
+      ],
+      "move": "WA03",
+      "cue": "WA03-floor"
+    },
+    "holdoutParity": true
+  },
+  {
+    "file": "145700-regular-r24-l30-s936503.json.gz",
+    "end": "loss",
+    "cause": "WA03",
+    "seconds": 54.4,
+    "final": {
+      "time": 54.399999999998194,
+      "from": 478.5,
+      "active": 2,
+      "facing": -1,
+      "before": [
+        {
+          "hp": 0,
+          "dodgeCd": 0,
+          "dir": -1,
+          "inv": 0,
+          "ground": false,
+          "x": 307.0,
+          "y": 449.6666666666667
+        },
+        {
+          "hp": 75,
+          "dodgeCd": 0,
+          "dir": 1,
+          "inv": 0,
+          "ground": false,
+          "x": 475.5,
+          "y": 422.5833333333333
+        }
+      ],
+      "cast": 108,
+      "footprint": [
+        415.5,
+        591.5,
+        400,
+        480
+      ],
+      "center": 503.5,
+      "after": [
+        {
+          "hp": 0,
+          "dodgeCd": 0,
+          "dir": -1,
+          "inv": 0,
+          "ground": false,
+          "x": 307.0,
+          "y": 449.6666666666667
+        },
+        {
+          "hp": 0,
+          "dodgeCd": 0,
+          "dir": 1,
+          "inv": 0.6,
+          "ground": false,
+          "x": 475.5,
+          "y": 422.5833333333333
+        }
+      ]
+    },
+    "actions": [
+      {
+        "time": 54.2999999999982,
+        "after": [
+          {
+            "hp": 0,
+            "dodgeCd": 0,
+            "dir": -1,
+            "inv": 0,
+            "ground": false,
+            "x": 307.0,
+            "y": 449.6666666666667
+          },
+          {
+            "hp": 75,
+            "dodgeCd": 0,
+            "dir": -1,
+            "inv": 0,
+            "ground": true,
+            "x": 454.5,
+            "y": 480
+          }
+        ],
+        "cast": 102,
+        "before": [
+          {
+            "hp": 0,
+            "dodgeCd": 0,
+            "dir": -1,
+            "inv": 0,
+            "ground": false,
+            "x": 307.0,
+            "y": 449.6666666666667
+          },
+          {
+            "hp": 75,
+            "dodgeCd": 0,
+            "dir": -1,
+            "inv": 0,
+            "ground": true,
+            "x": 454.5,
+            "y": 480
+          }
+        ],
+        "key": "jump",
+        "active": 2
+      },
+      {
+        "time": 54.3499999999982,
+        "after": [
+          {
+            "hp": 0,
+            "dodgeCd": 0,
+            "dir": -1,
+            "inv": 0,
+            "ground": false,
+            "x": 307.0,
+            "y": 449.6666666666667
+          },
+          {
+            "hp": 75,
+            "dodgeCd": 0,
+            "dir": 1,
+            "inv": 0,
+            "ground": false,
+            "x": 465.0,
+            "y": 449.6666666666667
+          }
+        ],
+        "cast": 105,
+        "before": [
+          {
+            "hp": 0,
+            "dodgeCd": 0,
+            "dir": -1,
+            "inv": 0,
+            "ground": false,
+            "x": 307.0,
+            "y": 449.6666666666667
+          },
+          {
+            "hp": 75,
+            "dodgeCd": 0,
+            "dir": 1,
+            "inv": 0,
+            "ground": false,
+            "x": 465.0,
+            "y": 449.6666666666667
+          }
+        ],
+        "key": "jump",
+        "active": 2
+      }
+    ],
+    "cue": {
+      "seen": 3204,
+      "decided": 3228,
+      "delivered": 3258,
+      "castTick": 48,
+      "shade": "#74ddff",
+      "bounds": [
+        415.5,
+        600.5
+      ],
+      "move": "WA03",
+      "cue": "WA03-floor"
+    },
+    "holdoutParity": true
+  },
+  {
+    "file": "90100-regular-r24-l30-s936501.json.gz",
+    "end": "loss",
+    "cause": "WA03",
+    "seconds": 54.4,
+    "final": {
+      "center": 503.5,
+      "before": [
+        {
+          "hp": 0,
+          "x": 307.0,
+          "dir": -1,
+          "inv": 0,
+          "y": 449.6666666666667,
+          "dodgeCd": 0,
+          "ground": false
+        },
+        {
+          "hp": 75,
+          "x": 475.5,
+          "dir": 1,
+          "inv": 0,
+          "y": 422.5833333333333,
+          "dodgeCd": 0,
+          "ground": false
+        }
+      ],
+      "active": 2,
+      "from": 478.5,
+      "footprint": [
+        415.5,
+        591.5,
+        400,
+        480
+      ],
+      "after": [
+        {
+          "hp": 0,
+          "x": 307.0,
+          "dir": -1,
+          "inv": 0,
+          "y": 449.6666666666667,
+          "dodgeCd": 0,
+          "ground": false
+        },
+        {
+          "hp": 0,
+          "x": 475.5,
+          "dir": 1,
+          "inv": 0.6,
+          "y": 422.5833333333333,
+          "dodgeCd": 0,
+          "ground": false
+        }
+      ],
+      "time": 54.399999999998194,
+      "facing": -1,
+      "cast": 108
+    },
+    "actions": [
+      {
+        "key": "jump",
+        "before": [
+          {
+            "hp": 0,
+            "x": 307.0,
+            "dir": -1,
+            "inv": 0,
+            "y": 449.6666666666667,
+            "dodgeCd": 0,
+            "ground": false
+          },
+          {
+            "hp": 75,
+            "x": 454.5,
+            "dir": -1,
+            "inv": 0,
+            "y": 480,
+            "dodgeCd": 0,
+            "ground": true
+          }
+        ],
+        "after": [
+          {
+            "hp": 0,
+            "x": 307.0,
+            "dir": -1,
+            "inv": 0,
+            "y": 449.6666666666667,
+            "dodgeCd": 0,
+            "ground": false
+          },
+          {
+            "hp": 75,
+            "x": 454.5,
+            "dir": -1,
+            "inv": 0,
+            "y": 480,
+            "dodgeCd": 0,
+            "ground": true
+          }
+        ],
+        "active": 2,
+        "time": 54.2999999999982,
+        "cast": 102
+      },
+      {
+        "key": "jump",
+        "before": [
+          {
+            "hp": 0,
+            "x": 307.0,
+            "dir": -1,
+            "inv": 0,
+            "y": 449.6666666666667,
+            "dodgeCd": 0,
+            "ground": false
+          },
+          {
+            "hp": 75,
+            "x": 465.0,
+            "dir": 1,
+            "inv": 0,
+            "y": 449.6666666666667,
+            "dodgeCd": 0,
+            "ground": false
+          }
+        ],
+        "after": [
+          {
+            "hp": 0,
+            "x": 307.0,
+            "dir": -1,
+            "inv": 0,
+            "y": 449.6666666666667,
+            "dodgeCd": 0,
+            "ground": false
+          },
+          {
+            "hp": 75,
+            "x": 465.0,
+            "dir": 1,
+            "inv": 0,
+            "y": 449.6666666666667,
+            "dodgeCd": 0,
+            "ground": false
+          }
+        ],
+        "active": 2,
+        "time": 54.3499999999982,
+        "cast": 105
+      }
+    ],
+    "cue": {
+      "seen": 3204,
+      "decided": 3228,
+      "delivered": 3258,
+      "castTick": 48,
+      "shade": "#74ddff",
+      "bounds": [
+        415.5,
+        600.5
+      ],
+      "move": "WA03",
+      "cue": "WA03-floor"
+    },
+    "holdoutParity": true
+  },
+  {
+    "file": "90100-regular-r24-l30-s936502.json.gz",
+    "end": "loss",
+    "cause": "WA03",
+    "seconds": 54.4,
+    "final": {
+      "active": 2,
+      "before": [
+        {
+          "ground": false,
+          "dir": -1,
+          "hp": 0,
+          "y": 449.6666666666667,
+          "inv": 0,
+          "dodgeCd": 0,
+          "x": 307.0
+        },
+        {
+          "ground": false,
+          "dir": 1,
+          "hp": 75,
+          "y": 422.5833333333333,
+          "inv": 0,
+          "dodgeCd": 0,
+          "x": 475.5
+        }
+      ],
+      "after": [
+        {
+          "ground": false,
+          "dir": -1,
+          "hp": 0,
+          "y": 449.6666666666667,
+          "inv": 0,
+          "dodgeCd": 0,
+          "x": 307.0
+        },
+        {
+          "ground": false,
+          "dir": 1,
+          "hp": 0,
+          "y": 422.5833333333333,
+          "inv": 0.6,
+          "dodgeCd": 0,
+          "x": 475.5
+        }
+      ],
+      "from": 478.5,
+      "facing": -1,
+      "time": 54.399999999998194,
+      "footprint": [
+        415.5,
+        591.5,
+        400,
+        480
+      ],
+      "center": 503.5,
+      "cast": 108
+    },
+    "actions": [
+      {
+        "active": 2,
+        "time": 54.2999999999982,
+        "key": "jump",
+        "after": [
+          {
+            "ground": false,
+            "dir": -1,
+            "hp": 0,
+            "y": 449.6666666666667,
+            "inv": 0,
+            "dodgeCd": 0,
+            "x": 307.0
+          },
+          {
+            "ground": true,
+            "dir": -1,
+            "hp": 75,
+            "y": 480,
+            "inv": 0,
+            "dodgeCd": 0,
+            "x": 454.5
+          }
+        ],
+        "cast": 102,
+        "before": [
+          {
+            "ground": false,
+            "dir": -1,
+            "hp": 0,
+            "y": 449.6666666666667,
+            "inv": 0,
+            "dodgeCd": 0,
+            "x": 307.0
+          },
+          {
+            "ground": true,
+            "dir": -1,
+            "hp": 75,
+            "y": 480,
+            "inv": 0,
+            "dodgeCd": 0,
+            "x": 454.5
+          }
+        ]
+      },
+      {
+        "active": 2,
+        "time": 54.3499999999982,
+        "key": "jump",
+        "after": [
+          {
+            "ground": false,
+            "dir": -1,
+            "hp": 0,
+            "y": 449.6666666666667,
+            "inv": 0,
+            "dodgeCd": 0,
+            "x": 307.0
+          },
+          {
+            "ground": false,
+            "dir": 1,
+            "hp": 75,
+            "y": 449.6666666666667,
+            "inv": 0,
+            "dodgeCd": 0,
+            "x": 465.0
+          }
+        ],
+        "cast": 105,
+        "before": [
+          {
+            "ground": false,
+            "dir": -1,
+            "hp": 0,
+            "y": 449.6666666666667,
+            "inv": 0,
+            "dodgeCd": 0,
+            "x": 307.0
+          },
+          {
+            "ground": false,
+            "dir": 1,
+            "hp": 75,
+            "y": 449.6666666666667,
+            "inv": 0,
+            "dodgeCd": 0,
+            "x": 465.0
+          }
+        ]
+      }
+    ],
+    "cue": {
+      "seen": 3204,
+      "decided": 3228,
+      "delivered": 3258,
+      "castTick": 48,
+      "shade": "#74ddff",
+      "bounds": [
+        415.5,
+        600.5
+      ],
+      "move": "WA03",
+      "cue": "WA03-floor"
+    },
+    "holdoutParity": true
+  },
+  {
+    "file": "90100-regular-r24-l30-s936503.json.gz",
+    "end": "loss",
+    "cause": "WA03",
+    "seconds": 54.4,
+    "final": {
+      "before": [
+        {
+          "hp": 0,
+          "x": 307.0,
+          "dir": -1,
+          "dodgeCd": 0,
+          "inv": 0,
+          "y": 449.6666666666667,
+          "ground": false
+        },
+        {
+          "hp": 75,
+          "x": 475.5,
+          "dir": 1,
+          "dodgeCd": 0,
+          "inv": 0,
+          "y": 422.5833333333333,
+          "ground": false
+        }
+      ],
+      "center": 503.5,
+      "time": 54.399999999998194,
+      "from": 478.5,
+      "facing": -1,
+      "footprint": [
+        415.5,
+        591.5,
+        400,
+        480
+      ],
+      "cast": 108,
+      "after": [
+        {
+          "hp": 0,
+          "x": 307.0,
+          "dir": -1,
+          "dodgeCd": 0,
+          "inv": 0,
+          "y": 449.6666666666667,
+          "ground": false
+        },
+        {
+          "hp": 0,
+          "x": 475.5,
+          "dir": 1,
+          "dodgeCd": 0,
+          "inv": 0.6,
+          "y": 422.5833333333333,
+          "ground": false
+        }
+      ],
+      "active": 2
+    },
+    "actions": [
+      {
+        "before": [
+          {
+            "hp": 0,
+            "x": 307.0,
+            "dir": -1,
+            "dodgeCd": 0,
+            "inv": 0,
+            "y": 449.6666666666667,
+            "ground": false
+          },
+          {
+            "hp": 75,
+            "x": 454.5,
+            "dir": -1,
+            "dodgeCd": 0,
+            "inv": 0,
+            "y": 480,
+            "ground": true
+          }
+        ],
+        "cast": 102,
+        "time": 54.2999999999982,
+        "after": [
+          {
+            "hp": 0,
+            "x": 307.0,
+            "dir": -1,
+            "dodgeCd": 0,
+            "inv": 0,
+            "y": 449.6666666666667,
+            "ground": false
+          },
+          {
+            "hp": 75,
+            "x": 454.5,
+            "dir": -1,
+            "dodgeCd": 0,
+            "inv": 0,
+            "y": 480,
+            "ground": true
+          }
+        ],
+        "active": 2,
+        "key": "jump"
+      },
+      {
+        "before": [
+          {
+            "hp": 0,
+            "x": 307.0,
+            "dir": -1,
+            "dodgeCd": 0,
+            "inv": 0,
+            "y": 449.6666666666667,
+            "ground": false
+          },
+          {
+            "hp": 75,
+            "x": 465.0,
+            "dir": 1,
+            "dodgeCd": 0,
+            "inv": 0,
+            "y": 449.6666666666667,
+            "ground": false
+          }
+        ],
+        "cast": 105,
+        "time": 54.3499999999982,
+        "after": [
+          {
+            "hp": 0,
+            "x": 307.0,
+            "dir": -1,
+            "dodgeCd": 0,
+            "inv": 0,
+            "y": 449.6666666666667,
+            "ground": false
+          },
+          {
+            "hp": 75,
+            "x": 465.0,
+            "dir": 1,
+            "dodgeCd": 0,
+            "inv": 0,
+            "y": 449.6666666666667,
+            "ground": false
+          }
+        ],
+        "active": 2,
+        "key": "jump"
+      }
+    ],
+    "cue": {
+      "seen": 3204,
+      "decided": 3228,
+      "delivered": 3258,
+      "castTick": 48,
+      "shade": "#74ddff",
+      "bounds": [
+        415.5,
+        600.5
+      ],
+      "move": "WA03",
+      "cue": "WA03-floor"
+    },
+    "holdoutParity": true
+  }
+]
