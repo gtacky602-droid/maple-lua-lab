@@ -1,9 +1,11 @@
-async ({bossId,kind,node,innerNode=null,entity,skill,gear,party,seed,sid,maxTicks,collectMoths=false,readMechanics=false,compactFrames=false,eventTrace=false,timingProfile=null}) => {
+async ({bossId,kind,node,innerNode=null,entity,skill,gear,party,seed,sid,maxTicks,collectMoths=false,readMechanics=false,compactFrames=false,eventTrace=false,timingProfile=null,decisionTicks=null}) => {
   // Decisions use the same observations that the browser receives. No writes to Lua during a fight.
   let revision = "", seq = 0, elapsedTicks = 0, lastHurt = null, previous = null;
   let move = "unidentified", phase = "", outcome = null, roll = seed, targetX = null;
   let actions = [], input = {}, snapshot = null, lastBossHp = null, start = null, initialReturns = null;
   let warning = null;
+  let nextDecisionTick = 0;
+  let partnerControlledSamples = 0;
   const responseLog = [];
   const moves = {}, casts = {}, phases = [], outgoing = {}, outgoingHits = {}, hurtEvents = [], mechanicInputs = [];
   let lastObjective = null;
@@ -172,15 +174,23 @@ async ({bossId,kind,node,innerNode=null,entity,skill,gear,party,seed,sid,maxTick
     else if(f.story.node!==node && !(f.story.node===innerNode && v.id===bossId)) outcome="departed";
     else if(party==="solo" && ally.hp>0) outcome="solo-ally-revived";
     else if(elapsedTicks>=maxTicks) outcome="timeout";
+    if (decisionTicks && a.hp<=0 && ally.hp>0) partnerControlledSamples++;
     if(outcome){
       return {bossId,kind,skill,gear,party,seed,elapsedTicks,outcome,deathCause:outcome==="loss"?(v.lastDown?{reason:"encounter-down",details:v.lastDown,observedMove:current}:v.apep?.failed?{reason:"apep-heart-defense-failed"}:a.hp<=0 && lastHurt?.actor===1 && f.t-lastHurt.t<0.12?lastHurt:{reason:"encounter-failed",lastObservedHurt:lastHurt}):null,
         ...(timingProfile ? {timingProfile,responseLog} : {}),
+        ...(decisionTicks ? {decisionTicks,partnerControlledSamples,terminalState:{status:v.status,remaining:v.remaining,phase:v.phase,returns:f.returns,initialReturns}} : {}),
         simulatedSeconds:f.t-start,actorHp:[a.hp,ally.hp],bossHp:lastBossHp,opening:snapshot,moves,phases,casts,outgoing,outgoingHits,hurtEvents,mechanicInputs,
         ...(eventTrace ? {comparedFrames:parityFrames.length,hpMoveTraceSha256:await sha256(parityFrames),
           damageEvents,terminalEvents}: {})};
     }
     previous={move:current,x:f.boss?.x??v.x};
-    if(elapsedTicks%reactions[skill]===0) plan(f,v,a); else actions=[];
+    if (decisionTicks) {
+      if (elapsedTicks >= nextDecisionTick) {
+        const controlled = a.hp<=0 && ally.hp>0 ? ally : a;
+        plan(f,v,controlled);
+        nextDecisionTick += decisionTicks;
+      } else actions=[];
+    } else if(elapsedTicks%reactions[skill]===0) plan(f,v,a); else actions=[];
     if(timingProfile && bossId==="xbalanque"){
       const child = v.child || v.card;
       const clock = v.childTick ?? v.tick;
