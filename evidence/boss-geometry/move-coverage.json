@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 215,
-  "remainingMoves": 82,
+  "measuredMoves": 233,
+  "remainingMoves": 64,
   "groups": [
     {
       "source": "results.json",
@@ -162,6 +162,12 @@
       "source": "ronova-remaining/results.json",
       "packed": "ronova-remaining/stage.json",
       "cases": 32
+    },
+    {
+      "boss": "weekly/apep",
+      "source": "apep-moves/results.json",
+      "packed": "apep-moves/stage.json",
+      "cases": 48
     }
   ],
   "byBoss": {
@@ -326,8 +332,7 @@
       "remaining": []
     },
     "weekly/apep": {
-      "measured": [],
-      "remaining": [
+      "measured": [
         "WP01",
         "WP01_PRIME",
         "WP02",
@@ -346,7 +351,8 @@
         "WP16",
         "WP17",
         "WP18"
-      ]
+      ],
+      "remaining": []
     },
     "weekly/narwhal": {
       "measured": [],

@@ -255,7 +255,7 @@ def cases(lab, legacy, outdir):
     totals = {'totalFrames': 0, 'activeFrames': 0}
 
     def record(name, ticks, spec, presentation=False):
-        rows = measure(lab, spec, ticks, legacy, None if legacy or presentation else outdir / f'{name}.png')
+        rows = measure(lab, spec, ticks, legacy, None if legacy or presentation or not name.endswith('-L') else outdir / f'{name}.png')
         totals['totalFrames'] += len(ticks)
         totals['activeFrames'] += sum(r['hit'] for r in rows)
         if presentation:
