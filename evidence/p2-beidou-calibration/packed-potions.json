@@ -1,0 +1,119 @@
+{
+  "gil_sha256": "95a1ba04ffc718660c155de326e15e0525a31de354a5c9f3722ec4ef76fdde51",
+  "checkpoint": "max-inventory-ground-native-lv80.json",
+  "checkpoint_sha256": "7fc0340db614c3462a4c294001025b3730272ebd3c550bcbb0f4b788268b1fb7",
+  "checks": [
+    {
+      "case": "restored checkpoint",
+      "active": 1,
+      "hp": [
+        1,
+        1
+      ],
+      "maxHP": [
+        140,
+        140
+      ],
+      "stock": [
+        12,
+        6
+      ]
+    },
+    {
+      "case": "small: traveler active",
+      "active": 1,
+      "hp": [
+        36,
+        1
+      ],
+      "maxHP": [
+        140,
+        140
+      ],
+      "stock": [
+        11,
+        6
+      ]
+    },
+    {
+      "case": "large: companion active",
+      "active": 2,
+      "hp": [
+        36,
+        71
+      ],
+      "maxHP": [
+        140,
+        140
+      ],
+      "stock": [
+        11,
+        5
+      ]
+    },
+    {
+      "case": "full HP: no consumption",
+      "active": 2,
+      "hp": [
+        36,
+        140
+      ],
+      "maxHP": [
+        140,
+        140
+      ],
+      "stock": [
+        11,
+        5
+      ]
+    },
+    {
+      "case": "down: no revival",
+      "active": 2,
+      "hp": [
+        36,
+        0
+      ],
+      "maxHP": [
+        140,
+        140
+      ],
+      "stock": [
+        11,
+        5
+      ]
+    },
+    {
+      "case": "paused: no consumption",
+      "active": 2,
+      "hp": [
+        36,
+        1
+      ],
+      "maxHP": [
+        140,
+        140
+      ],
+      "stock": [
+        11,
+        5
+      ]
+    },
+    {
+      "case": "restored empty small stock: no heal",
+      "active": 1,
+      "hp": [
+        1,
+        140
+      ],
+      "maxHP": [
+        140,
+        140
+      ],
+      "stock": [
+        0,
+        6
+      ]
+    }
+  ]
+}
