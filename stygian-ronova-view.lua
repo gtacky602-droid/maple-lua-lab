@@ -59,7 +59,7 @@ return function(C,G,M)
   if not c then return '間合いを取る' end
   if c.t>=c.recover then return string.format('反撃の隙 %.1f秒',(c.stop-c.t)/60) end
   if p.waived then return '復帰前の裁定から外れた' end
-  if c.key=='RN05' then return c.t<84 and '確定死の指名。線が固定されるまで見る' or '確定死の線が固定された。横へ離れる' end
+  if c.key=='RN05' then return c.t<c.data.lock_ticks[1] and '確定死の指名。線が固定されるまで見る' or '確定死の線が固定された。横へ離れる' end
   if c.key=='RN06' then
    return c.t<660 and '命の返還。影を二つ拾う' or '返還の受付終了。まもなく裁定'
   end
@@ -113,7 +113,7 @@ return function(C,G,M)
   for _,z in ipairs(M.hazards(r,c)) do
    local g=z.shape
    G.drawShape(rect,g,z.active and pink or z.judge and white or crimson,z.active,c.t>=(c.data.lock_ticks[1] or 0))
-   if z.judge and c.t>=84 then
+   if z.judge and c.t>=c.data.lock_ticks[1] then
     for y=g.top,g.bottom-10,20 do line(rect,g.left,y,g.right,y+10,pink,2,.77) end
    end
    v.areas[#v.areas+1]={left=g.left,right=g.right,top=g.top,bottom=g.bottom,active=z.active,judge=z.judge}
