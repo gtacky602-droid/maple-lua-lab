@@ -19,7 +19,7 @@ const cfg=wanderer
  : xbalanque
  ? {name:'xbalanque',hub:'natlan-hub',arena:'natlan-solar-court',entity:990004,hp:1780,mora:2530,card:'XB01',lock:12,hit:36}
  : capitano
- ? {name:'capitano',hub:'snezhnaya-hub',arena:'sne-stygian-frost-court',entity:990003,hp:2430,mora:4200,card:'CP01',lock:12,hit:36}
+ ? {name:'capitano',hub:'snezhnaya-hub',arena:'sne-stygian-frost-court',entity:990003,hp:2430,mora:4200,card:'CP01',lock:12,hit:75}
  : {name:'farka',hub:'mond-town',arena:'mond-stygian-dual-court',entity:990001,hp:670,mora:2400,card:'FK01',lock:24,hit:48};
 const key='maple-lua-lab.checkpoint.v1';
 const prefix=`evidence/coop-stygian-${cfg.name}`;

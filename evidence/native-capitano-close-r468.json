@@ -1,0 +1,138 @@
+{
+  "build": {
+    "stage": "MAPLE_R468",
+    "loadTier": "high",
+    "sha256": "a45c8b6bb78aad8378ea41195a10a240fd1bbc6d2378b1bec9dc7e814b610522",
+    "baseStage": "MAPLE_R467",
+    "baseSha256": "a3a657d16adf3b2e397100c52f54dc374c1450c1ee91c657bc7c00089f12f658",
+    "sourceCommit": "0933dc89a8058a1d61da8e88e780031efd7bfbb3",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleLogic012"
+    ]
+  },
+  "readbackHashesVerified": true,
+  "field": 50,
+  "weekly": 16,
+  "ordinaryFrames": 175,
+  "ordinaryLocations": 7,
+  "inputReplays": {
+    "walkNoDamage": 72,
+    "idleHit": 12,
+    "sha256": "fd68f3138f9fd50a18270fbb57c380a978dd13c084fd116f1dca9c719802c6ae"
+  },
+  "geometry": {
+    "cases": 4,
+    "frames": 790,
+    "activeFrames": 60,
+    "timingError": 0,
+    "thresholdPx": 8.0,
+    "worst": {
+      "invisible_area_px": 300,
+      "visual_only_area_px": 272,
+      "invisible_max_distance_px": 3.0,
+      "visual_only_max_distance_px": 3.606
+    },
+    "sha256": "ac85f186683ca975ae8bd5bf90dbcb398bb740829b9f1d69b4107a2dcf68ce72"
+  },
+  "compositor": [
+    {
+      "move": "CP01",
+      "offset": -80,
+      "samples": [
+        {
+          "tick": 0,
+          "hp": 140,
+          "foregroundRectangles": 1912,
+          "warningAreas": 2
+        },
+        {
+          "tick": 12,
+          "hp": 140,
+          "foregroundRectangles": 1912,
+          "warningAreas": 2
+        },
+        {
+          "tick": 75,
+          "hp": 104,
+          "foregroundRectangles": 1832,
+          "warningAreas": 2
+        }
+      ]
+    },
+    {
+      "move": "CP01",
+      "offset": 80,
+      "samples": [
+        {
+          "tick": 0,
+          "hp": 140,
+          "foregroundRectangles": 2303,
+          "warningAreas": 2
+        },
+        {
+          "tick": 12,
+          "hp": 140,
+          "foregroundRectangles": 2303,
+          "warningAreas": 2
+        },
+        {
+          "tick": 75,
+          "hp": 104,
+          "foregroundRectangles": 2023,
+          "warningAreas": 2
+        }
+      ]
+    },
+    {
+      "move": "CP02",
+      "offset": -80,
+      "samples": [
+        {
+          "tick": 0,
+          "hp": 140,
+          "foregroundRectangles": 1824,
+          "warningAreas": 3
+        },
+        {
+          "tick": 24,
+          "hp": 140,
+          "foregroundRectangles": 1824,
+          "warningAreas": 3
+        },
+        {
+          "tick": 75,
+          "hp": 95,
+          "foregroundRectangles": 1724,
+          "warningAreas": 3
+        }
+      ]
+    },
+    {
+      "move": "CP02",
+      "offset": 80,
+      "samples": [
+        {
+          "tick": 0,
+          "hp": 140,
+          "foregroundRectangles": 2209,
+          "warningAreas": 3
+        },
+        {
+          "tick": 24,
+          "hp": 140,
+          "foregroundRectangles": 2209,
+          "warningAreas": 3
+        },
+        {
+          "tick": 75,
+          "hp": 95,
+          "foregroundRectangles": 1896,
+          "warningAreas": 3
+        }
+      ]
+    }
+  ],
+  "artifactDirectory": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-native-r468-capitano-close",
+  "verifiedOnDevice": false
+}

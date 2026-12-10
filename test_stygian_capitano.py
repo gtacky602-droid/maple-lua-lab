@@ -105,15 +105,15 @@ assert not compare_frame(s).endgameRun.coat and len(log(s,'coat-off'))==1
 assert any(d.source=='capitano-ice-sword-source-v1.png' and d.rotation for d in compare_frame(s).draws.values())
 step(s,60)
 assert run.cast.key=='CP01' and run.cast.t==0
-step(s,60)
-assert [e.tick for e in log(s,'CP01:window')]==[36,54]
+step(s,99)
+assert [e.tick for e in log(s,'CP01:window')]==[75,93]
 c=card(s,run,'CP02')
 place(a,b.x-107)
 step(s,24)
 direction=c.dir
 place(a,b.x+100)
-step(s,105)
-assert c.dir==direction and [e.tick for e in log(s,'CP02:window')]==[51,75,123]
+step(s,129)
+assert c.dir==direction and [e.tick for e in log(s,'CP02:window')]==[75,99,147]
 assert not any(e.actor==1 for e in log(s,'CP02:contact'))
 
 c=card(s,run,'CP03')

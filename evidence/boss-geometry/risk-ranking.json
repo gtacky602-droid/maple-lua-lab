@@ -520,26 +520,6 @@
     "geometry": true
   },
   {
-    "encounter": "stygian/capitano",
-    "move": "CP01",
-    "title": "氷剣二連",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": {
-      "normal": 25,
-      "hard": 28,
-      "master": 32,
-      "extreme": 36
-    },
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 25,
-    "damage_key": "moves.CP01.damage",
-    "authored_first_active": 36,
-    "measured_cue_lead_ticks": 36,
-    "input_coverage": "unmeasured_input",
-    "geometry": true
-  },
-  {
     "encounter": "stygian/xbalanque",
     "move": "XB01",
     "title": "双焔拳",
@@ -750,26 +730,6 @@
     "geometry": true
   },
   {
-    "encounter": "stygian/capitano",
-    "move": "CP02",
-    "title": "黒鋼三連",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": {
-      "normal": 32,
-      "hard": 36,
-      "master": 40,
-      "extreme": 45
-    },
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 32,
-    "damage_key": "moves.CP02.damage",
-    "authored_first_active": 51,
-    "measured_cue_lead_ticks": 51,
-    "input_coverage": "unmeasured_input",
-    "geometry": true
-  },
-  {
     "encounter": "weekly/surveyor",
     "move": "TS06",
     "title": "左右の検査光",
@@ -816,7 +776,7 @@
     "damage_key": "moves.CP05.damage",
     "authored_first_active": 54,
     "measured_cue_lead_ticks": 54,
-    "input_coverage": "unmeasured_input",
+    "input_coverage": "six_input_conditions",
     "geometry": true
   },
   {
@@ -1200,6 +1160,26 @@
     "geometry": true
   },
   {
+    "encounter": "stygian/capitano",
+    "move": "CP02",
+    "title": "黒鋼三連",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": {
+      "normal": 32,
+      "hard": 36,
+      "master": 40,
+      "extreme": 45
+    },
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 32,
+    "damage_key": "moves.CP02.damage",
+    "authored_first_active": 75,
+    "measured_cue_lead_ticks": 75,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
     "encounter": "weekly/false_moon",
     "move": "WM02",
     "title": "三条の水光",
@@ -1211,7 +1191,7 @@
     "damage_key": "damage.base",
     "authored_first_active": 96,
     "measured_cue_lead_ticks": 75,
-    "input_coverage": "unmeasured_input",
+    "input_coverage": "six_input_conditions",
     "geometry": true
   },
   {
@@ -1226,7 +1206,7 @@
     "damage_key": "damage.base",
     "authored_first_active": 108,
     "measured_cue_lead_ticks": 75,
-    "input_coverage": "unmeasured_input",
+    "input_coverage": "six_input_conditions",
     "geometry": true
   },
   {
@@ -1241,7 +1221,7 @@
     "damage_key": "damage.base",
     "authored_first_active": 96,
     "measured_cue_lead_ticks": 75,
-    "input_coverage": "unmeasured_input",
+    "input_coverage": "six_input_conditions",
     "geometry": true
   },
   {
@@ -1256,7 +1236,7 @@
     "damage_key": "damage.base",
     "authored_first_active": 108,
     "measured_cue_lead_ticks": 75,
-    "input_coverage": "unmeasured_input",
+    "input_coverage": "six_input_conditions",
     "geometry": true
   },
   {
@@ -1271,7 +1251,7 @@
     "damage_key": "damage.base",
     "authored_first_active": 96,
     "measured_cue_lead_ticks": 75,
-    "input_coverage": "unmeasured_input",
+    "input_coverage": "six_input_conditions",
     "geometry": true
   },
   {
@@ -1286,7 +1266,27 @@
     "damage_key": "damage.base",
     "authored_first_active": 90,
     "measured_cue_lead_ticks": 75,
-    "input_coverage": "unmeasured_input",
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
+    "encounter": "stygian/capitano",
+    "move": "CP01",
+    "title": "氷剣二連",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": {
+      "normal": 25,
+      "hard": 28,
+      "master": 32,
+      "extreme": 36
+    },
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 25,
+    "damage_key": "moves.CP01.damage",
+    "authored_first_active": 75,
+    "measured_cue_lead_ticks": 75,
+    "input_coverage": "six_input_conditions",
     "geometry": true
   },
   {
