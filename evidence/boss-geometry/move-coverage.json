@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 182,
-  "remainingMoves": 115,
+  "measuredMoves": 183,
+  "remainingMoves": 114,
   "groups": [
     {
       "source": "results.json",
@@ -74,6 +74,12 @@
       "cases": 16
     },
     {
+      "boss": "weekly/andrius",
+      "source": "andrius-charge/results.json",
+      "packed": "andrius-charge/stage.json",
+      "cases": 2
+    },
+    {
       "boss": "weekly/game_before_gate",
       "source": "gate-ring-landings/results.json",
       "packed": "gate-ring-landings/stage.json",
@@ -121,6 +127,7 @@
     },
     "weekly/andrius": {
       "measured": [
+        "WA04",
         "WA05",
         "WA10"
       ],
@@ -128,7 +135,6 @@
         "WA01",
         "WA02",
         "WA03",
-        "WA04",
         "WA06",
         "WA07",
         "WA08",
