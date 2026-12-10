@@ -1,0 +1,379 @@
+{
+  "regular": {
+    "formalSha256": "4a0c16865312eb2ecb60068297dea1e622e2d70ab25ac77623ca3644cabeb761",
+    "formalCount": 30,
+    "sourceFingerprint": {
+      "artifacts.lua": "adcb80f45d174784b1130ada7bf9b3afa17cc072b546cb79c8cd4018f2b1a128",
+      "p2-web-combat.lua": "f14871994a3e89ef227a5e273f14cb59f8ed5d4a7b23d4f2d1eeb2826daca91c",
+      "p2_web_trial.py": "6b5c2894f8c664f4e1b13f50aeee71ad74114e2ba8e9b45ab2451a423850ab14",
+      "runtime.py": "1c34a5de7e696e32cf1ad3d94a1797cdf9134b5c300a3e49862886c9704a8f7c",
+      "server.py": "b24e1c7da907a11bd73d7b1d1f839d8448a660c0ef3f255c026a89bce109fa0a",
+      "evidence/p2-web-five/proposals.json": "fe619c3e3d880982d12d859eaff0364a58894d11f6526e3d3a0c2a82d9adb5a5",
+      "policy/web_boss_driver.js": "4ab186d0a4d83471731d42c21c0b0186c8f40ffcf7229c166743758a26982d68"
+    },
+    "groups": {
+      "fit": {
+        "seeds": [
+          222497079,
+          174980903,
+          701477353
+        ],
+        "allMatchFormal": true,
+        "frameCounts": {
+          "frames": 7362,
+          "targetable": 7362,
+          "playerInv1": 795,
+          "playerInv2": 903,
+          "heldAttack": 7362,
+          "locked1": 2850,
+          "manual1": 4068,
+          "locked2": 7329,
+          "manual2": 3291,
+          "alive1": 4068,
+          "swordReach": 3639,
+          "alive2": 7362
+        },
+        "pulses": {
+          "1/skill1": {
+            "pulses": 33,
+            "immune": 33
+          },
+          "1/normal": {
+            "pulses": 194,
+            "hpLost": 20074,
+            "damage": 163,
+            "noContact": 31
+          },
+          "1/skill2": {
+            "pulses": 48,
+            "immune": 48
+          },
+          "2/beidou:skill4": {
+            "pulses": 48,
+            "hpLost": 2100,
+            "damage": 30,
+            "noContact": 18
+          },
+          "2/beidou:normal": {
+            "pulses": 264,
+            "hpLost": 12264,
+            "damage": 168,
+            "noContact": 96
+          },
+          "2/beidou:skill2": {
+            "pulses": 36,
+            "hpLost": 2304,
+            "damage": 24,
+            "noContact": 12
+          }
+        },
+        "renderedFrameSamples": {
+          "WA05": {
+            "recovery": 72,
+            "visibleGroundCue": 54,
+            "samples": 186
+          },
+          "WA03": {
+            "recovery": 117,
+            "visibleGroundCue": 108,
+            "samples": 315
+          },
+          "WA02": {
+            "recovery": 90,
+            "visibleGroundCue": 54,
+            "samples": 225
+          },
+          "WA01": {
+            "recovery": 81,
+            "visibleGroundCue": 54,
+            "samples": 198
+          },
+          "WA04": {
+            "recovery": 84,
+            "visibleGroundCue": 90,
+            "samples": 240
+          },
+          "entry": {
+            "samples": 66
+          }
+        }
+      },
+      "evaluation": {
+        "seeds": [
+          815807859,
+          1372556325
+        ],
+        "allMatchFormal": true,
+        "frameCounts": {
+          "locked2": 4886,
+          "heldAttack": 4908,
+          "alive2": 4908,
+          "manual1": 2712,
+          "manual2": 2194,
+          "swordReach": 2426,
+          "frames": 4908,
+          "alive1": 2712,
+          "playerInv2": 602,
+          "playerInv1": 530,
+          "locked1": 1869,
+          "targetable": 4908
+        },
+        "pulses": {
+          "2/beidou:skill2": {
+            "noContact": 8,
+            "damage": 16,
+            "pulses": 24,
+            "hpLost": 1536
+          },
+          "1/normal": {
+            "noContact": 20,
+            "damage": 112,
+            "pulses": 132,
+            "hpLost": 14056
+          },
+          "1/skill1": {
+            "pulses": 18,
+            "immune": 15,
+            "noContact": 3
+          },
+          "2/beidou:normal": {
+            "noContact": 64,
+            "damage": 112,
+            "pulses": 176,
+            "hpLost": 8176
+          },
+          "2/beidou:skill4": {
+            "noContact": 12,
+            "damage": 20,
+            "pulses": 32,
+            "hpLost": 1400
+          },
+          "1/skill2": {
+            "pulses": 32,
+            "immune": 32
+          }
+        },
+        "renderedFrameSamples": {
+          "WA04": {
+            "visibleGroundCue": 60,
+            "recovery": 56,
+            "samples": 160
+          },
+          "entry": {
+            "samples": 44
+          },
+          "WA01": {
+            "visibleGroundCue": 36,
+            "recovery": 54,
+            "samples": 132
+          },
+          "WA03": {
+            "visibleGroundCue": 72,
+            "recovery": 78,
+            "samples": 210
+          },
+          "WA02": {
+            "visibleGroundCue": 36,
+            "recovery": 60,
+            "samples": 150
+          },
+          "WA05": {
+            "visibleGroundCue": 36,
+            "recovery": 48,
+            "samples": 124
+          }
+        }
+      }
+    }
+  },
+  "expert": {
+    "formalSha256": "2b1457c7d3dbc1ece88195986afa19b4e1400e8ad43976d79cb984341bbd0cef",
+    "formalCount": 30,
+    "sourceFingerprint": {
+      "artifacts.lua": "adcb80f45d174784b1130ada7bf9b3afa17cc072b546cb79c8cd4018f2b1a128",
+      "p2-web-combat.lua": "f14871994a3e89ef227a5e273f14cb59f8ed5d4a7b23d4f2d1eeb2826daca91c",
+      "p2_web_trial.py": "6b5c2894f8c664f4e1b13f50aeee71ad74114e2ba8e9b45ab2451a423850ab14",
+      "runtime.py": "1c34a5de7e696e32cf1ad3d94a1797cdf9134b5c300a3e49862886c9704a8f7c",
+      "server.py": "b24e1c7da907a11bd73d7b1d1f839d8448a660c0ef3f255c026a89bce109fa0a",
+      "evidence/p2-web-five/proposals.json": "fe619c3e3d880982d12d859eaff0364a58894d11f6526e3d3a0c2a82d9adb5a5",
+      "policy/web_boss_driver.js": "4ab186d0a4d83471731d42c21c0b0186c8f40ffcf7229c166743758a26982d68"
+    },
+    "groups": {
+      "fit": {
+        "seeds": [
+          222497079,
+          174980903,
+          701477353
+        ],
+        "allMatchFormal": true,
+        "frameCounts": {
+          "swordReach": 2889,
+          "manual2": 3903,
+          "playerInv2": 903,
+          "manual1": 4068,
+          "alive1": 4068,
+          "playerInv1": 795,
+          "targetable": 7974,
+          "locked1": 2887,
+          "locked2": 7941,
+          "heldAttack": 7974,
+          "alive2": 7974,
+          "frames": 7974
+        },
+        "pulses": {
+          "2/beidou:skill4": {
+            "noContact": 18,
+            "damage": 30,
+            "hpLost": 2100,
+            "pulses": 48
+          },
+          "1/normal": {
+            "noContact": 38,
+            "damage": 150,
+            "hpLost": 18420,
+            "pulses": 188
+          },
+          "1/skill1": {
+            "immune": 24,
+            "noContact": 15,
+            "pulses": 39
+          },
+          "2/beidou:skill2": {
+            "noContact": 12,
+            "damage": 24,
+            "hpLost": 2304,
+            "pulses": 36
+          },
+          "2/beidou:normal": {
+            "noContact": 120,
+            "damage": 168,
+            "hpLost": 12264,
+            "pulses": 288
+          },
+          "1/skill2": {
+            "immune": 26,
+            "noContact": 24,
+            "pulses": 50
+          }
+        },
+        "renderedFrameSamples": {
+          "WA03": {
+            "samples": 315,
+            "visibleGroundCue": 108,
+            "recovery": 117
+          },
+          "entry": {
+            "samples": 69
+          },
+          "WA02": {
+            "samples": 225,
+            "visibleGroundCue": 54,
+            "recovery": 90
+          },
+          "WA04": {
+            "samples": 297,
+            "visibleGroundCue": 99,
+            "recovery": 126
+          },
+          "WA05": {
+            "samples": 228,
+            "visibleGroundCue": 72,
+            "recovery": 72
+          },
+          "WA01": {
+            "samples": 198,
+            "visibleGroundCue": 54,
+            "recovery": 81
+          }
+        }
+      },
+      "evaluation": {
+        "seeds": [
+          815807859,
+          1372556325
+        ],
+        "allMatchFormal": true,
+        "frameCounts": {
+          "playerInv1": 530,
+          "swordReach": 1926,
+          "locked2": 5294,
+          "alive1": 2712,
+          "playerInv2": 602,
+          "manual2": 2602,
+          "manual1": 2712,
+          "frames": 5316,
+          "targetable": 5316,
+          "alive2": 5316,
+          "heldAttack": 5316,
+          "locked1": 1935
+        },
+        "pulses": {
+          "2/beidou:skill2": {
+            "hpLost": 1536,
+            "pulses": 24,
+            "damage": 16,
+            "noContact": 8
+          },
+          "1/normal": {
+            "hpLost": 11516,
+            "pulses": 126,
+            "damage": 92,
+            "noContact": 34
+          },
+          "1/skill2": {
+            "pulses": 37,
+            "noContact": 8,
+            "immune": 29
+          },
+          "2/beidou:normal": {
+            "hpLost": 8176,
+            "pulses": 192,
+            "damage": 112,
+            "noContact": 80
+          },
+          "1/skill1": {
+            "pulses": 24,
+            "noContact": 12,
+            "immune": 12
+          },
+          "2/beidou:skill4": {
+            "hpLost": 1400,
+            "pulses": 32,
+            "damage": 20,
+            "noContact": 12
+          }
+        },
+        "renderedFrameSamples": {
+          "WA03": {
+            "visibleGroundCue": 72,
+            "samples": 210,
+            "recovery": 78
+          },
+          "WA04": {
+            "visibleGroundCue": 66,
+            "samples": 198,
+            "recovery": 84
+          },
+          "WA02": {
+            "visibleGroundCue": 36,
+            "samples": 150,
+            "recovery": 60
+          },
+          "WA05": {
+            "visibleGroundCue": 48,
+            "samples": 152,
+            "recovery": 48
+          },
+          "WA01": {
+            "visibleGroundCue": 36,
+            "samples": 132,
+            "recovery": 54
+          },
+          "entry": {
+            "samples": 46
+          }
+        }
+      }
+    }
+  }
+}

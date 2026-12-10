@@ -1,0 +1,952 @@
+{
+  "policy": "approach at 42px on current side, retreat to 90px after seeing !, return at warning end",
+  "reactionMeanSeconds": 0.35,
+  "reactionStandardDeviation": 0.25,
+  "warningMissChance": 0.1,
+  "attackIdleChancePer12Ticks": 0.15,
+  "potions": 0,
+  "seeds": [
+    1973,
+    3911,
+    9043,
+    12143,
+    18493,
+    18590,
+    18687,
+    18784,
+    18881,
+    18978
+  ],
+  "rows": [
+    {
+      "contact": {
+        "travelerWithin": 7,
+        "combatFrames": 11849,
+        "releases": 59,
+        "inRangeFrames": 10697,
+        "travelerAlive": 52
+      },
+      "retreatCues": 53,
+      "retreatTicks": 1024,
+      "seed": 1973,
+      "skill": "average",
+      "position": "retreat",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "win",
+      "seconds": 227.75,
+      "bossHp": 0,
+      "active": 2,
+      "partyHp": [
+        0,
+        229
+      ],
+      "lowestHp": [
+        0,
+        211
+      ],
+      "damageToBoss": {
+        "1/skill2": 10032,
+        "2/normal": 22942,
+        "1/skill1": 12474,
+        "1/normal": 23532,
+        "2/skill1": 7872,
+        "1/reaction:swirl": 1360,
+        "2/skill3": 3492,
+        "2/skill2": 4896
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 67
+      },
+      "firstHits": [
+        [
+          5760,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          10383,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          11769,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          12000,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          13617,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 59,
+      "firstWarningTick": 173,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 56,
+        "skill1": 336
+      }
+    },
+    {
+      "contact": {
+        "travelerWithin": 6,
+        "combatFrames": 4682,
+        "releases": 52,
+        "inRangeFrames": 4239,
+        "travelerAlive": 21
+      },
+      "retreatCues": 41,
+      "retreatTicks": 943,
+      "seed": 3911,
+      "skill": "average",
+      "position": "retreat",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 199.867,
+      "bossHp": 36438,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2736,
+        "2/normal": 20516,
+        "1/skill1": 5103,
+        "1/normal": 9028,
+        "2/skill1": 6560,
+        "1/reaction:swirl": 480,
+        "2/skill3": 1455,
+        "2/skill2": 4284
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          2982,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3906,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          4137,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          4830,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          9219,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 52,
+      "firstWarningTick": 170,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 121,
+        "skill1": 281
+      }
+    },
+    {
+      "contact": {
+        "travelerWithin": 4,
+        "combatFrames": 3062,
+        "releases": 42,
+        "inRangeFrames": 2819,
+        "travelerAlive": 14
+      },
+      "retreatCues": 36,
+      "retreatTicks": 690,
+      "seed": 9043,
+      "skill": "average",
+      "position": "retreat",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 161.367,
+      "bossHp": 47192,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2394,
+        "2/normal": 16928,
+        "1/skill1": 4131,
+        "1/normal": 7400,
+        "2/skill1": 3690,
+        "1/reaction:swirl": 320,
+        "2/skill3": 873,
+        "2/skill2": 3672
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          1365,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2058,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2982,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          4368,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 42,
+      "firstWarningTick": 173,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 57,
+        "skill1": 290
+      }
+    },
+    {
+      "contact": {
+        "travelerWithin": 4,
+        "combatFrames": 1445,
+        "releases": 34,
+        "inRangeFrames": 1334,
+        "travelerAlive": 7
+      },
+      "retreatCues": 28,
+      "retreatTicks": 550,
+      "seed": 12143,
+      "skill": "average",
+      "position": "retreat",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 130.517,
+      "bossHp": 60041,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 912,
+        "2/normal": 13800,
+        "1/skill1": 1944,
+        "1/normal": 3108,
+        "2/skill1": 3936,
+        "1/reaction:swirl": 120,
+        "2/skill3": 291,
+        "2/skill2": 2448
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          438,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          900,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1362,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1593,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2055,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 34,
+      "firstWarningTick": 170,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 45,
+        "skill1": 176
+      }
+    },
+    {
+      "contact": {
+        "travelerWithin": 4,
+        "combatFrames": 3293,
+        "releases": 28,
+        "inRangeFrames": 2961,
+        "travelerAlive": 15
+      },
+      "retreatCues": 21,
+      "retreatTicks": 464,
+      "seed": 18493,
+      "skill": "average",
+      "position": "retreat",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 107.467,
+      "bossHp": 54493,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2679,
+        "1/skill1": 4374,
+        "2/normal": 10902,
+        "1/normal": 7548,
+        "2/skill1": 3280,
+        "1/reaction:swirl": 360,
+        "2/skill3": 873,
+        "2/skill2": 2091
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          210,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2058,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3444,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3675,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 28,
+      "firstWarningTick": 173,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 52,
+        "skill1": 137
+      }
+    },
+    {
+      "contact": {
+        "travelerWithin": 9,
+        "combatFrames": 9068,
+        "releases": 65,
+        "inRangeFrames": 8318,
+        "travelerAlive": 40
+      },
+      "retreatCues": 54,
+      "retreatTicks": 1066,
+      "seed": 18590,
+      "skill": "average",
+      "position": "retreat",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 249.917,
+      "bossHp": 11024,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 5871,
+        "2/normal": 25484,
+        "1/skill1": 8991,
+        "1/normal": 17612,
+        "2/skill1": 8200,
+        "1/reaction:swirl": 1000,
+        "2/skill3": 2910,
+        "2/skill2": 5508
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          2058,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          5061,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          9219,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          9681,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 65,
+      "firstWarningTick": 173,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 72,
+        "skill1": 357
+      }
+    },
+    {
+      "contact": {
+        "travelerWithin": 4,
+        "combatFrames": 1445,
+        "releases": 15,
+        "inRangeFrames": 1335,
+        "travelerAlive": 7
+      },
+      "retreatCues": 7,
+      "retreatTicks": 132,
+      "seed": 18687,
+      "skill": "average",
+      "position": "retreat",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 57.417,
+      "bossHp": 70756,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 1368,
+        "1/skill1": 2025,
+        "2/normal": 5888,
+        "1/normal": 2960,
+        "2/skill1": 1968,
+        "1/reaction:swirl": 120,
+        "2/skill3": 291,
+        "2/skill2": 1224
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          210,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          903,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1365,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          1596,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2058,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 15,
+      "firstWarningTick": 173,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 10,
+        "skill1": 58
+      }
+    },
+    {
+      "contact": {
+        "travelerWithin": 4,
+        "combatFrames": 3062,
+        "releases": 39,
+        "inRangeFrames": 2799,
+        "travelerAlive": 14
+      },
+      "retreatCues": 35,
+      "retreatTicks": 623,
+      "seed": 18784,
+      "skill": "average",
+      "position": "retreat",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 149.817,
+      "bossHp": 49233,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2280,
+        "1/normal": 6660,
+        "2/normal": 16192,
+        "1/skill1": 4374,
+        "2/skill1": 3608,
+        "1/reaction:swirl": 320,
+        "2/skill3": 873,
+        "2/skill2": 3060
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          672,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          903,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          2289,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          4137,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 39,
+      "firstWarningTick": 173,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 88,
+        "skill1": 277
+      }
+    },
+    {
+      "contact": {
+        "travelerWithin": 6,
+        "combatFrames": 4916,
+        "releases": 39,
+        "inRangeFrames": 4528,
+        "travelerAlive": 22
+      },
+      "retreatCues": 33,
+      "retreatTicks": 617,
+      "seed": 18881,
+      "skill": "average",
+      "position": "retreat",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 149.917,
+      "bossHp": 44140,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 3648,
+        "1/skill1": 5589,
+        "2/normal": 15548,
+        "1/normal": 9028,
+        "2/skill1": 4264,
+        "1/reaction:swirl": 480,
+        "2/skill3": 1455,
+        "2/skill2": 2448
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          210,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3219,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3450,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          5067,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          5298,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 39,
+      "firstWarningTick": 173,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 37,
+        "skill1": 213
+      }
+    },
+    {
+      "contact": {
+        "travelerWithin": 6,
+        "combatFrames": 4910,
+        "releases": 36,
+        "inRangeFrames": 4501,
+        "travelerAlive": 22
+      },
+      "retreatCues": 31,
+      "retreatTicks": 576,
+      "seed": 18978,
+      "skill": "average",
+      "position": "retreat",
+      "weaponTier": 4,
+      "party": "duo",
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ],
+      "result": "wipe",
+      "seconds": 138.267,
+      "bossHp": 44166,
+      "active": 2,
+      "partyHp": [
+        268,
+        278
+      ],
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 3648,
+        "1/normal": 10212,
+        "2/normal": 13892,
+        "1/skill1": 5346,
+        "2/skill1": 4592,
+        "1/reaction:swirl": 520,
+        "2/skill3": 1164,
+        "2/skill2": 3060
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "firstHits": [
+        [
+          3213,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          3444,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          4137,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          5061,
+          1,
+          "mond-watchtower-1",
+          67
+        ],
+        [
+          5523,
+          2,
+          "mond-watchtower-1",
+          67
+        ]
+      ],
+      "visibleWarnings": 36,
+      "firstWarningTick": 173,
+      "dodgePresses": 0,
+      "skillPresses": {
+        "skill2": 44,
+        "skill1": 162
+      }
+    }
+  ]
+}

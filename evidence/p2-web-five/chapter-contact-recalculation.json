@@ -1,0 +1,276 @@
+{
+  "modelRun": "beta-v1-9f4ba84e6978-seed20261210-r1000",
+  "modelSourceSha256": "e8fbc2291b34e26c86378f364cdc8a200c2c4c48c0c8c7ef73470352a80b814f",
+  "controlsSha256": "ebeed94280bbf696d29ad1242ff6a0d99efdbcee2e60030bbfa5c96b4511f0fa",
+  "change": "Replay the same 1000 model seeds. Compare default, contact opportunity 0/1, and time in range measured on the first three Web seeds by position. Occupancy is a proxy for opportunity, not the conditional probability of being hit after a warning. The final two Web seeds are held out.",
+  "model": [
+    {
+      "skill": "beginner",
+      "contact": "original",
+      "fraction": 0.85,
+      "runs": 1000,
+      "win_rate": 0.0,
+      "win_time_mean": null,
+      "win_time_p50": null,
+      "win_time_p90": null,
+      "time_mean": 60.49,
+      "hits_mean": 9.0,
+      "damage_mean": 603.0,
+      "potions_mean": 0.0,
+      "timeout_rate": 0.0,
+      "traveler_down_rate": 1.0,
+      "death_causes": {
+        "contact": 1.0
+      }
+    },
+    {
+      "skill": "beginner",
+      "contact": "out-of-reach",
+      "fraction": 0,
+      "runs": 1000,
+      "win_rate": 1.0,
+      "win_time_mean": 192.17,
+      "win_time_p50": 192.17,
+      "win_time_p90": 192.17,
+      "time_mean": 192.17,
+      "hits_mean": 0.0,
+      "damage_mean": 0.0,
+      "potions_mean": 0.0,
+      "timeout_rate": 0.0,
+      "traveler_down_rate": 0.0,
+      "death_causes": {}
+    },
+    {
+      "skill": "beginner",
+      "contact": "in-reach",
+      "fraction": 1,
+      "runs": 1000,
+      "win_rate": 0.0,
+      "win_time_mean": null,
+      "win_time_p50": null,
+      "win_time_p90": null,
+      "time_mean": 59.47,
+      "hits_mean": 9.0,
+      "damage_mean": 603.0,
+      "potions_mean": 0.0,
+      "timeout_rate": 0.0,
+      "traveler_down_rate": 1.0,
+      "death_causes": {
+        "contact": 1.0
+      }
+    },
+    {
+      "skill": "beginner",
+      "contact": "close-training-occupancy",
+      "fraction": 0.920866935483871,
+      "runs": 1000,
+      "win_rate": 0.0,
+      "win_time_mean": null,
+      "win_time_p50": null,
+      "win_time_p90": null,
+      "time_mean": 60.1,
+      "hits_mean": 9.0,
+      "damage_mean": 603.0,
+      "potions_mean": 0.0,
+      "timeout_rate": 0.0,
+      "traveler_down_rate": 1.0,
+      "death_causes": {
+        "contact": 1.0
+      }
+    },
+    {
+      "skill": "beginner",
+      "contact": "floor720-training-occupancy",
+      "fraction": 0.018440487517556975,
+      "runs": 1000,
+      "win_rate": 0.703,
+      "win_time_mean": 229.46,
+      "win_time_p50": 193.57,
+      "win_time_p90": 308.4,
+      "time_mean": 242.12,
+      "hits_mean": 5.518,
+      "damage_mean": 369.71,
+      "potions_mean": 0.0,
+      "timeout_rate": 0.0,
+      "traveler_down_rate": 0.631,
+      "death_causes": {
+        "contact": 0.297
+      }
+    },
+    {
+      "skill": "average",
+      "contact": "original",
+      "fraction": 0.55,
+      "runs": 1000,
+      "win_rate": 0.663,
+      "win_time_mean": 224.37,
+      "win_time_p50": 198.03,
+      "win_time_p90": 304.1,
+      "time_mean": 231.47,
+      "hits_mean": 5.973,
+      "damage_mean": 400.19,
+      "potions_mean": 0.0,
+      "timeout_rate": 0.0,
+      "traveler_down_rate": 0.718,
+      "death_causes": {
+        "contact": 0.337
+      }
+    },
+    {
+      "skill": "average",
+      "contact": "out-of-reach",
+      "fraction": 0,
+      "runs": 1000,
+      "win_rate": 1.0,
+      "win_time_mean": 173.22,
+      "win_time_p50": 173.22,
+      "win_time_p90": 173.22,
+      "time_mean": 173.22,
+      "hits_mean": 0.0,
+      "damage_mean": 0.0,
+      "potions_mean": 0.0,
+      "timeout_rate": 0.0,
+      "traveler_down_rate": 0.0,
+      "death_causes": {}
+    },
+    {
+      "skill": "average",
+      "contact": "in-reach",
+      "fraction": 1,
+      "runs": 1000,
+      "win_rate": 0.531,
+      "win_time_mean": 223.83,
+      "win_time_p50": 199.15,
+      "win_time_p90": 297.93,
+      "time_mean": 230.43,
+      "hits_mean": 6.691,
+      "damage_mean": 448.3,
+      "potions_mean": 0.0,
+      "timeout_rate": 0.0,
+      "traveler_down_rate": 0.784,
+      "death_causes": {
+        "contact": 0.469
+      }
+    },
+    {
+      "skill": "average",
+      "contact": "close-training-occupancy",
+      "fraction": 0.8767390620081839,
+      "runs": 1000,
+      "win_rate": 0.552,
+      "win_time_mean": 226.59,
+      "win_time_p50": 201.05,
+      "win_time_p90": 304.83,
+      "time_mean": 231.17,
+      "hits_mean": 6.605,
+      "damage_mean": 442.54,
+      "potions_mean": 0.0,
+      "timeout_rate": 0.0,
+      "traveler_down_rate": 0.782,
+      "death_causes": {
+        "contact": 0.448
+      }
+    },
+    {
+      "skill": "average",
+      "contact": "floor720-training-occupancy",
+      "fraction": 0.02888267456905547,
+      "runs": 1000,
+      "win_rate": 1.0,
+      "win_time_mean": 176.04,
+      "win_time_p50": 174.37,
+      "win_time_p90": 175.1,
+      "time_mean": 176.04,
+      "hits_mean": 1.075,
+      "damage_mean": 72.03,
+      "potions_mean": 0.0,
+      "timeout_rate": 0.0,
+      "traveler_down_rate": 0.023,
+      "death_causes": {}
+    }
+  ],
+  "web": {
+    "beginner/close": {
+      "trials": 5,
+      "wins": 0,
+      "meanWinSeconds": null,
+      "heldOutSeeds": [
+        12143,
+        18493
+      ],
+      "heldOutWins": 0,
+      "heldOutWinSeconds": [],
+      "meanHitsToTraveler": 4.0,
+      "statuses": [
+        "wipe",
+        "wipe",
+        "wipe",
+        "wipe",
+        "wipe"
+      ]
+    },
+    "beginner/floor720": {
+      "trials": 5,
+      "wins": 5,
+      "meanWinSeconds": 262.997,
+      "heldOutSeeds": [
+        12143,
+        18493
+      ],
+      "heldOutWins": 2,
+      "heldOutWinSeconds": [
+        298.017,
+        273.717
+      ],
+      "meanHitsToTraveler": 0.2,
+      "statuses": [
+        "win",
+        "win",
+        "win",
+        "win",
+        "win"
+      ]
+    },
+    "average/close": {
+      "trials": 5,
+      "wins": 0,
+      "meanWinSeconds": null,
+      "heldOutSeeds": [
+        12143,
+        18493
+      ],
+      "heldOutWins": 0,
+      "heldOutWinSeconds": [],
+      "meanHitsToTraveler": 4.0,
+      "statuses": [
+        "wipe",
+        "wipe",
+        "wipe",
+        "wipe",
+        "wipe"
+      ]
+    },
+    "average/floor720": {
+      "trials": 5,
+      "wins": 5,
+      "meanWinSeconds": 259.303,
+      "heldOutSeeds": [
+        12143,
+        18493
+      ],
+      "heldOutWins": 2,
+      "heldOutWinSeconds": [
+        222.833,
+        267.45
+      ],
+      "meanHitsToTraveler": 0.8,
+      "statuses": [
+        "win",
+        "win",
+        "win",
+        "win",
+        "win"
+      ]
+    }
+  }
+}

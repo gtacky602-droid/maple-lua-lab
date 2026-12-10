@@ -1,0 +1,68 @@
+{
+  "archives": {
+    "standard-andrius-regular.jsonl.gz": "7fdda83429fccbc96a9ed64e8954f39d0c2960643f33b4d30a45dc7999eec2cc",
+    "p2-andrius-regular.jsonl.gz": "4a0c16865312eb2ecb60068297dea1e622e2d70ab25ac77623ca3644cabeb761",
+    "standard-andrius-expert.jsonl.gz": "3a9e715dab11a6f9b928ec8e5864666abe37b0da7c928fcd4c5e8922f966ef75",
+    "p2-andrius-expert.jsonl.gz": "2b1457c7d3dbc1ece88195986afa19b4e1400e8ad43976d79cb984341bbd0cef",
+    "standard-beidou-hard-expert.jsonl.gz": "1d7ec2ac37ba74c321f615254c91da2c2023d9bc391658895abbab3a9a24ba5a",
+    "p2-beidou-hard-expert.jsonl.gz": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873"
+  },
+  "sources": {
+    "standard/andrius/regular": {
+      "artifacts.lua": "adcb80f45d174784b1130ada7bf9b3afa17cc072b546cb79c8cd4018f2b1a128",
+      "p2-web-combat.lua": "f14871994a3e89ef227a5e273f14cb59f8ed5d4a7b23d4f2d1eeb2826daca91c",
+      "p2_web_trial.py": "6b5c2894f8c664f4e1b13f50aeee71ad74114e2ba8e9b45ab2451a423850ab14",
+      "runtime.py": "1c34a5de7e696e32cf1ad3d94a1797cdf9134b5c300a3e49862886c9704a8f7c",
+      "server.py": "b24e1c7da907a11bd73d7b1d1f839d8448a660c0ef3f255c026a89bce109fa0a",
+      "evidence/p2-web-five/proposals.json": "fe619c3e3d880982d12d859eaff0364a58894d11f6526e3d3a0c2a82d9adb5a5",
+      "policy/web_boss_driver.js": "4ab186d0a4d83471731d42c21c0b0186c8f40ffcf7229c166743758a26982d68"
+    },
+    "p2/andrius/regular": {
+      "artifacts.lua": "adcb80f45d174784b1130ada7bf9b3afa17cc072b546cb79c8cd4018f2b1a128",
+      "p2-web-combat.lua": "f14871994a3e89ef227a5e273f14cb59f8ed5d4a7b23d4f2d1eeb2826daca91c",
+      "p2_web_trial.py": "6b5c2894f8c664f4e1b13f50aeee71ad74114e2ba8e9b45ab2451a423850ab14",
+      "runtime.py": "1c34a5de7e696e32cf1ad3d94a1797cdf9134b5c300a3e49862886c9704a8f7c",
+      "server.py": "b24e1c7da907a11bd73d7b1d1f839d8448a660c0ef3f255c026a89bce109fa0a",
+      "evidence/p2-web-five/proposals.json": "fe619c3e3d880982d12d859eaff0364a58894d11f6526e3d3a0c2a82d9adb5a5",
+      "policy/web_boss_driver.js": "4ab186d0a4d83471731d42c21c0b0186c8f40ffcf7229c166743758a26982d68"
+    },
+    "standard/andrius/expert": {
+      "artifacts.lua": "adcb80f45d174784b1130ada7bf9b3afa17cc072b546cb79c8cd4018f2b1a128",
+      "p2-web-combat.lua": "f14871994a3e89ef227a5e273f14cb59f8ed5d4a7b23d4f2d1eeb2826daca91c",
+      "p2_web_trial.py": "6b5c2894f8c664f4e1b13f50aeee71ad74114e2ba8e9b45ab2451a423850ab14",
+      "runtime.py": "1c34a5de7e696e32cf1ad3d94a1797cdf9134b5c300a3e49862886c9704a8f7c",
+      "server.py": "b24e1c7da907a11bd73d7b1d1f839d8448a660c0ef3f255c026a89bce109fa0a",
+      "evidence/p2-web-five/proposals.json": "fe619c3e3d880982d12d859eaff0364a58894d11f6526e3d3a0c2a82d9adb5a5",
+      "policy/web_boss_driver.js": "4ab186d0a4d83471731d42c21c0b0186c8f40ffcf7229c166743758a26982d68"
+    },
+    "p2/andrius/expert": {
+      "artifacts.lua": "adcb80f45d174784b1130ada7bf9b3afa17cc072b546cb79c8cd4018f2b1a128",
+      "p2-web-combat.lua": "f14871994a3e89ef227a5e273f14cb59f8ed5d4a7b23d4f2d1eeb2826daca91c",
+      "p2_web_trial.py": "6b5c2894f8c664f4e1b13f50aeee71ad74114e2ba8e9b45ab2451a423850ab14",
+      "runtime.py": "1c34a5de7e696e32cf1ad3d94a1797cdf9134b5c300a3e49862886c9704a8f7c",
+      "server.py": "b24e1c7da907a11bd73d7b1d1f839d8448a660c0ef3f255c026a89bce109fa0a",
+      "evidence/p2-web-five/proposals.json": "fe619c3e3d880982d12d859eaff0364a58894d11f6526e3d3a0c2a82d9adb5a5",
+      "policy/web_boss_driver.js": "4ab186d0a4d83471731d42c21c0b0186c8f40ffcf7229c166743758a26982d68"
+    },
+    "standard/beidou-hard/expert": {
+      "artifacts.lua": "adcb80f45d174784b1130ada7bf9b3afa17cc072b546cb79c8cd4018f2b1a128",
+      "p2-web-combat.lua": "f14871994a3e89ef227a5e273f14cb59f8ed5d4a7b23d4f2d1eeb2826daca91c",
+      "p2_web_trial.py": "6b5c2894f8c664f4e1b13f50aeee71ad74114e2ba8e9b45ab2451a423850ab14",
+      "runtime.py": "1c34a5de7e696e32cf1ad3d94a1797cdf9134b5c300a3e49862886c9704a8f7c",
+      "server.py": "b24e1c7da907a11bd73d7b1d1f839d8448a660c0ef3f255c026a89bce109fa0a",
+      "evidence/p2-web-five/proposals.json": "fe619c3e3d880982d12d859eaff0364a58894d11f6526e3d3a0c2a82d9adb5a5",
+      "policy/web_boss_driver.js": "4ab186d0a4d83471731d42c21c0b0186c8f40ffcf7229c166743758a26982d68"
+    },
+    "p2/beidou-hard/expert": {
+      "artifacts.lua": "adcb80f45d174784b1130ada7bf9b3afa17cc072b546cb79c8cd4018f2b1a128",
+      "p2-web-combat.lua": "f14871994a3e89ef227a5e273f14cb59f8ed5d4a7b23d4f2d1eeb2826daca91c",
+      "p2_web_trial.py": "6b5c2894f8c664f4e1b13f50aeee71ad74114e2ba8e9b45ab2451a423850ab14",
+      "runtime.py": "1c34a5de7e696e32cf1ad3d94a1797cdf9134b5c300a3e49862886c9704a8f7c",
+      "server.py": "b24e1c7da907a11bd73d7b1d1f839d8448a660c0ef3f255c026a89bce109fa0a",
+      "evidence/p2-web-five/proposals.json": "fe619c3e3d880982d12d859eaff0364a58894d11f6526e3d3a0c2a82d9adb5a5",
+      "policy/web_boss_driver.js": "4ab186d0a4d83471731d42c21c0b0186c8f40ffcf7229c166743758a26982d68"
+    }
+  },
+  "modelSha256": "7c6a8a37a906f8d96d603dff02a87cbf6d6d83d062db38f01e7e5c0f502b753b",
+  "proposalsSha256": "d112341ef8c105e62fd93a9c6ae1daac15cba5e620eb37acde96b6ae68de6f84"
+}

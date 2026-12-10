@@ -1,0 +1,229 @@
+{
+  "stage": "MAPLE_R499",
+  "sha256": "c5b2c584071ff334c6a0789f4ef76f5162ff51773c56efed678e095790aa2fbd",
+  "modules": 57,
+  "method": "Packed Lua with mocked engine and empty archive signal; fixture sets HP before each actual key press.",
+  "naturalStartingMaxHp": 140,
+  "freshStock": {
+    "small": 12,
+    "large": 6
+  },
+  "rows": [
+    {
+      "kind": "small",
+      "maxHp": 140,
+      "beforeHp": 1,
+      "afterHp": 36,
+      "stockBefore": 12,
+      "stockAfter": 11,
+      "key": "KeyboardCraftspersonKey41"
+    },
+    {
+      "kind": "small",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 37,
+      "stockBefore": 11,
+      "stockAfter": 10,
+      "key": "KeyboardCraftspersonKey41"
+    },
+    {
+      "kind": "small",
+      "maxHp": 141,
+      "beforeHp": 140,
+      "afterHp": 141,
+      "stockBefore": 10,
+      "stockAfter": 9,
+      "key": "KeyboardCraftspersonKey41"
+    },
+    {
+      "kind": "small",
+      "maxHp": 141,
+      "beforeHp": 141,
+      "afterHp": 141,
+      "stockBefore": 9,
+      "stockAfter": 9,
+      "key": "KeyboardCraftspersonKey41"
+    },
+    {
+      "kind": "small",
+      "maxHp": 141,
+      "beforeHp": 0,
+      "afterHp": 0,
+      "stockBefore": 9,
+      "stockAfter": 9,
+      "key": "KeyboardCraftspersonKey41"
+    },
+    {
+      "kind": "small",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 37,
+      "stockBefore": 9,
+      "stockAfter": 8,
+      "key": "KeyboardCraftspersonKey41"
+    },
+    {
+      "kind": "small",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 37,
+      "stockBefore": 8,
+      "stockAfter": 7,
+      "key": "KeyboardCraftspersonKey41"
+    },
+    {
+      "kind": "small",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 37,
+      "stockBefore": 7,
+      "stockAfter": 6,
+      "key": "KeyboardCraftspersonKey41"
+    },
+    {
+      "kind": "small",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 37,
+      "stockBefore": 6,
+      "stockAfter": 5,
+      "key": "KeyboardCraftspersonKey41"
+    },
+    {
+      "kind": "small",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 37,
+      "stockBefore": 5,
+      "stockAfter": 4,
+      "key": "KeyboardCraftspersonKey41"
+    },
+    {
+      "kind": "small",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 37,
+      "stockBefore": 4,
+      "stockAfter": 3,
+      "key": "KeyboardCraftspersonKey41"
+    },
+    {
+      "kind": "small",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 37,
+      "stockBefore": 3,
+      "stockAfter": 2,
+      "key": "KeyboardCraftspersonKey41"
+    },
+    {
+      "kind": "small",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 37,
+      "stockBefore": 2,
+      "stockAfter": 1,
+      "key": "KeyboardCraftspersonKey41"
+    },
+    {
+      "kind": "small",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 37,
+      "stockBefore": 1,
+      "stockAfter": 0,
+      "key": "KeyboardCraftspersonKey41"
+    },
+    {
+      "kind": "small",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 1,
+      "stockBefore": 0,
+      "stockAfter": 0,
+      "key": "KeyboardCraftspersonKey41"
+    },
+    {
+      "kind": "large",
+      "maxHp": 140,
+      "beforeHp": 1,
+      "afterHp": 71,
+      "stockBefore": 6,
+      "stockAfter": 5,
+      "key": "KeyboardCraftspersonKey40"
+    },
+    {
+      "kind": "large",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 72,
+      "stockBefore": 5,
+      "stockAfter": 4,
+      "key": "KeyboardCraftspersonKey40"
+    },
+    {
+      "kind": "large",
+      "maxHp": 141,
+      "beforeHp": 140,
+      "afterHp": 141,
+      "stockBefore": 4,
+      "stockAfter": 3,
+      "key": "KeyboardCraftspersonKey40"
+    },
+    {
+      "kind": "large",
+      "maxHp": 141,
+      "beforeHp": 141,
+      "afterHp": 141,
+      "stockBefore": 3,
+      "stockAfter": 3,
+      "key": "KeyboardCraftspersonKey40"
+    },
+    {
+      "kind": "large",
+      "maxHp": 141,
+      "beforeHp": 0,
+      "afterHp": 0,
+      "stockBefore": 3,
+      "stockAfter": 3,
+      "key": "KeyboardCraftspersonKey40"
+    },
+    {
+      "kind": "large",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 72,
+      "stockBefore": 3,
+      "stockAfter": 2,
+      "key": "KeyboardCraftspersonKey40"
+    },
+    {
+      "kind": "large",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 72,
+      "stockBefore": 2,
+      "stockAfter": 1,
+      "key": "KeyboardCraftspersonKey40"
+    },
+    {
+      "kind": "large",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 72,
+      "stockBefore": 1,
+      "stockAfter": 0,
+      "key": "KeyboardCraftspersonKey40"
+    },
+    {
+      "kind": "large",
+      "maxHp": 141,
+      "beforeHp": 1,
+      "afterHp": 1,
+      "stockBefore": 0,
+      "stockAfter": 0,
+      "key": "KeyboardCraftspersonKey40"
+    }
+  ]
+}

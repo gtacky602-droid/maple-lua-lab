@@ -1,0 +1,415 @@
+{
+  "source_sha256": "4869ef890042902b86c74983024078e74b615f2a5083c182c25d2c6b3d704162",
+  "predictions_sha256": "e7f3f4e34d5fab322bce92451d62311a016e94c15f20d3978ef3d5d298005b07",
+  "rows": [
+    {
+      "seed": 795092923,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 195953.3093349557,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1689.7038370280238
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 223236,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1538.133333333031
+      }
+    },
+    {
+      "seed": 568426711,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 184542.53956770268,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1753.0970024016517
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 186813,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1740.4833333329912
+      }
+    },
+    {
+      "seed": 408036125,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 166036.02061914754,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1855.9109965602913
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 184881,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1751.2166666663225
+      }
+    },
+    {
+      "seed": 517695649,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 183654.2454136662,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1758.0319699240765
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 202519,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1653.2277777774527
+      }
+    },
+    {
+      "seed": 1738164719,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 228564.2942731467,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1508.5316984825186
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 182094,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1766.6999999996526
+      }
+    },
+    {
+      "seed": 1954650419,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 210507.74433293223,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1608.845864817043
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 205511,
+        "hero_hp": 397,
+        "ally_hp": 0,
+        "dps": 1636.6055555552339
+      }
+    },
+    {
+      "seed": 761033298,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 198581.18356674488,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1675.1045357403061
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 184466,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1753.5222222218774
+      }
+    },
+    {
+      "seed": 590909611,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 166657.87478579514,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1852.4562511900272
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 199639,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1669.2277777774495
+      }
+    },
+    {
+      "seed": 765204607,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 154737.16326154477,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1918.6824263247513
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 182771,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1762.9388888885424
+      }
+    },
+    {
+      "seed": 1790157659,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 202658.5845213422,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1652.4523082147657
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 190071,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1722.3833333329947
+      }
+    },
+    {
+      "seed": 815807859,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 123719.9418361831,
+        "hero_hp": 992,
+        "ally_hp": 135,
+        "dps": 2091.000323132316
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 209190,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1616.1666666663489
+      }
+    },
+    {
+      "seed": 1372556325,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 195860.02705835205,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1690.2220718980443
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 211695,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1602.249999999685
+      }
+    },
+    {
+      "seed": 1381408533,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 218427.27436683077,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1564.8484757398292
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 212018,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1600.4555555552408
+      }
+    },
+    {
+      "seed": 1339142299,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 169876.46185387313,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1834.575211922927
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 189759,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1724.1166666663278
+      }
+    },
+    {
+      "seed": 1457625335,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 199817.56337625423,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1668.2357590208098
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 210779,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1607.338888888573
+      }
+    },
+    {
+      "seed": 1988581792,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 173053.78953293254,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1816.923391483708
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 188093,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1733.3722222218814
+      }
+    },
+    {
+      "seed": 1855947529,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 213095.17996282663,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1594.4712224287407
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 185326,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1748.7444444441007
+      }
+    },
+    {
+      "seed": 1356279887,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 136546.5860699864,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 2019.7411885000756
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 175518,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1803.2333333329789
+      }
+    },
+    {
+      "seed": 75012547,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 210365.96205632857,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1609.6335441315082
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 172815,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1818.2499999996426
+      }
+    },
+    {
+      "seed": 1610150207,
+      "predicted": {
+        "outcome": "timeout",
+        "seconds": 180.0,
+        "boss_hp": 122918.00411861064,
+        "hero_hp": 992,
+        "ally_hp": 135,
+        "dps": 2095.4555326743853
+      },
+      "observed": {
+        "outcome": "timeout",
+        "seconds": 180.00000000003539,
+        "boss_hp": 181291,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1771.161111110763
+      }
+    }
+  ],
+  "observed": {
+    "count": 20,
+    "outcomes": {
+      "timeout": 20
+    },
+    "seconds": 180.00000000003539,
+    "boss_hp": 193924.25,
+    "hero_hp": 962.25,
+    "ally_hp": 0,
+    "dps": 1700.9763888885545
+  },
+  "predicted": {
+    "count": 20,
+    "outcomes": {
+      "timeout": 20
+    },
+    "seconds": 180.0,
+    "boss_hp": 182778.6874954578,
+    "hero_hp": 992,
+    "ally_hp": 13.5,
+    "dps": 1762.89618058079
+  },
+  "mean_absolute_error": {
+    "seconds": 3.538502824085299e-11,
+    "boss_hp": 26135.48481255739,
+    "dps": 145.1971378476386,
+    "hero_hp": 29.75,
+    "ally_hp": 13.5
+  }
+}

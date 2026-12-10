@@ -1,0 +1,261 @@
+{
+  "baselineRun": "beta-v1-9f4ba84e6978-seed20261210-r1000",
+  "correctedFixture": "07087b7aaa6a",
+  "skill": "average",
+  "gear": "standard",
+  "party": "duo",
+  "potions": false,
+  "rows": [
+    {
+      "id": "boss|P2|chapter|inazuma-lantern-contest|average|standard|duo",
+      "name": "千化け大灯籠",
+      "level": 48,
+      "baseline": {
+        "runs": 1000,
+        "win_rate": 0.768,
+        "win_time_mean": 198.25,
+        "timeout_rate": 0.0,
+        "death_causes": {
+          "contact": 0.232
+        }
+      },
+      "corrected": {
+        "runs": 1000,
+        "win_rate": 0.768,
+        "win_time_mean": 198.25,
+        "timeout_rate": 0.0,
+        "death_causes": {
+          "contact": 0.232
+        }
+      }
+    },
+    {
+      "id": "boss|P2|chapter|original-canopy-fungus|average|standard|duo",
+      "name": "枝傘の大キノコン",
+      "level": 64,
+      "baseline": {
+        "runs": 1000,
+        "win_rate": 0.705,
+        "win_time_mean": 193.38,
+        "timeout_rate": 0.0,
+        "death_causes": {
+          "CF01": 0.19,
+          "CF02": 0.105
+        }
+      },
+      "corrected": {
+        "runs": 1000,
+        "win_rate": 0.705,
+        "win_time_mean": 193.38,
+        "timeout_rate": 0.0,
+        "death_causes": {
+          "CF01": 0.19,
+          "CF02": 0.105
+        }
+      }
+    },
+    {
+      "id": "boss|P2|weekly|boss-29050101|average|standard|duo",
+      "name": "淑女",
+      "level": 44,
+      "baseline": {
+        "runs": 1000,
+        "win_rate": 0.575,
+        "win_time_mean": 297.08,
+        "timeout_rate": 0.001,
+        "death_causes": {
+          "WS12": 0.045,
+          "WS10.long": 0.036,
+          "WS14": 0.033,
+          "WS13": 0.032
+        }
+      },
+      "corrected": {
+        "runs": 1000,
+        "win_rate": 0.581,
+        "win_time_mean": 296.68,
+        "timeout_rate": 0.001,
+        "death_causes": {
+          "WS12": 0.041,
+          "WS14": 0.037,
+          "WS10.long": 0.033,
+          "WS13.giant": 0.031
+        }
+      }
+    },
+    {
+      "id": "boss|P2|weekly|boss-29060201|average|standard|duo",
+      "name": "禍津御建鳴神命",
+      "level": 48,
+      "baseline": {
+        "runs": 1000,
+        "win_rate": 0.476,
+        "win_time_mean": 303.01,
+        "timeout_rate": 0.005,
+        "death_causes": {
+          "WR15": 0.069,
+          "WR11": 0.045,
+          "WR05.triple": 0.044,
+          "WR11.sweep": 0.044
+        }
+      },
+      "corrected": {
+        "runs": 1000,
+        "win_rate": 0.481,
+        "win_time_mean": 303.04,
+        "timeout_rate": 0.005,
+        "death_causes": {
+          "WR15": 0.069,
+          "WR11": 0.046,
+          "WR04": 0.043,
+          "WR05.triple": 0.043
+        }
+      }
+    },
+    {
+      "id": "boss|P2|weekly|boss-29070101|average|standard|duo",
+      "name": "正機の神",
+      "level": 64,
+      "baseline": {
+        "runs": 1000,
+        "win_rate": 0.533,
+        "win_time_mean": 303.43,
+        "timeout_rate": 0.004,
+        "death_causes": {
+          "WN16": 0.066,
+          "WN05": 0.055,
+          "WN04": 0.051,
+          "WN12": 0.048
+        }
+      },
+      "corrected": {
+        "runs": 1000,
+        "win_rate": 0.538,
+        "win_time_mean": 304.36,
+        "timeout_rate": 0.004,
+        "death_causes": {
+          "WN16": 0.067,
+          "WN05": 0.056,
+          "WN04": 0.051,
+          "WN12": 0.048
+        }
+      }
+    },
+    {
+      "id": "boss|P2|weekly|boss-29080101|average|standard|duo",
+      "name": "アペプのオアシス守護者",
+      "level": 68,
+      "baseline": {
+        "runs": 1000,
+        "win_rate": 0.478,
+        "win_time_mean": 295.39,
+        "timeout_rate": 0.001,
+        "death_causes": {
+          "WP17": 0.069,
+          "WP12": 0.063,
+          "WP03": 0.049,
+          "WP04": 0.046
+        }
+      },
+      "corrected": {
+        "runs": 1000,
+        "win_rate": 0.483,
+        "win_time_mean": 296.54,
+        "timeout_rate": 0.001,
+        "death_causes": {
+          "WP17": 0.068,
+          "WP12": 0.063,
+          "WP01_PRIME": 0.047,
+          "WP15": 0.045
+        }
+      }
+    },
+    {
+      "id": "boss|P2|stygian|beidou:hard|average|standard|duo",
+      "name": "北斗・反撃読み合い（ハード）",
+      "level": 58,
+      "baseline": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "timeout_rate": 0.01,
+        "death_causes": {
+          "sweep": 0.253,
+          "baited": 0.198,
+          "wake": 0.196,
+          "quiet": 0.175
+        }
+      },
+      "corrected": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "timeout_rate": 0.01,
+        "death_causes": {
+          "sweep": 0.253,
+          "baited": 0.198,
+          "wake": 0.196,
+          "quiet": 0.175
+        }
+      }
+    },
+    {
+      "id": "boss|P2|stygian|wanderer:normal|average|standard|duo",
+      "name": "放浪者・空中決闘（通常）",
+      "level": 66,
+      "baseline": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "timeout_rate": 0.039,
+        "death_causes": {
+          "WD01": 0.31,
+          "WD06": 0.185,
+          "WD05": 0.183,
+          "WD04": 0.099
+        }
+      },
+      "corrected": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "timeout_rate": 0.039,
+        "death_causes": {
+          "WD01": 0.31,
+          "WD06": 0.185,
+          "WD05": 0.183,
+          "WD04": 0.099
+        }
+      }
+    },
+    {
+      "id": "boss|P2|stygian|farka:hard|average|standard|duo",
+      "name": "ファルカ・二刀の鍛錬（ハード）",
+      "level": 42,
+      "baseline": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "timeout_rate": 0.015,
+        "death_causes": {
+          "FK03": 0.227,
+          "FK01": 0.204,
+          "FK05": 0.196,
+          "FK02": 0.188
+        }
+      },
+      "corrected": {
+        "runs": 1000,
+        "win_rate": 0.0,
+        "win_time_mean": null,
+        "timeout_rate": 0.015,
+        "death_causes": {
+          "FK03": 0.227,
+          "FK01": 0.204,
+          "FK05": 0.196,
+          "FK02": 0.188
+        }
+      }
+    }
+  ]
+}

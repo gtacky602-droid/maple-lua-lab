@@ -1,0 +1,2375 @@
+{
+  "frozenCases": {
+    "fixed-P2": [
+      86600,
+      67
+    ],
+    "hp-only": [
+      70000,
+      67
+    ],
+    "contact-only": [
+      86600,
+      45
+    ]
+  },
+  "seedList": [
+    1973,
+    3911,
+    9043,
+    12143,
+    18493,
+    18590,
+    18687,
+    18784,
+    18881,
+    18978
+  ],
+  "potionCount": 0,
+  "rows": [
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 1973,
+      "position": "retreat",
+      "result": "win",
+      "seconds": 227.75,
+      "bossHp": 0,
+      "lowestHp": [
+        0,
+        211
+      ],
+      "damageToBoss": {
+        "1/skill2": 10032,
+        "2/normal": 22942,
+        "1/skill1": 12474,
+        "1/normal": 23532,
+        "2/skill1": 7872,
+        "1/reaction:swirl": 1360,
+        "2/skill3": 3492,
+        "2/skill2": 4896
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 67
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 3911,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 199.867,
+      "bossHp": 36438,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2736,
+        "2/normal": 20516,
+        "1/skill1": 5103,
+        "1/normal": 9028,
+        "2/skill1": 6560,
+        "1/reaction:swirl": 480,
+        "2/skill3": 1455,
+        "2/skill2": 4284
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 9043,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 161.367,
+      "bossHp": 47192,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2394,
+        "2/normal": 16928,
+        "1/skill1": 4131,
+        "1/normal": 7400,
+        "2/skill1": 3690,
+        "1/reaction:swirl": 320,
+        "2/skill3": 873,
+        "2/skill2": 3672
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 12143,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 130.517,
+      "bossHp": 60041,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 912,
+        "2/normal": 13800,
+        "1/skill1": 1944,
+        "1/normal": 3108,
+        "2/skill1": 3936,
+        "1/reaction:swirl": 120,
+        "2/skill3": 291,
+        "2/skill2": 2448
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 18493,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 107.467,
+      "bossHp": 54493,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2679,
+        "1/skill1": 4374,
+        "2/normal": 10902,
+        "1/normal": 7548,
+        "2/skill1": 3280,
+        "1/reaction:swirl": 360,
+        "2/skill3": 873,
+        "2/skill2": 2091
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 18590,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 249.917,
+      "bossHp": 11024,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 5871,
+        "2/normal": 25484,
+        "1/skill1": 8991,
+        "1/normal": 17612,
+        "2/skill1": 8200,
+        "1/reaction:swirl": 1000,
+        "2/skill3": 2910,
+        "2/skill2": 5508
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 18687,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 57.417,
+      "bossHp": 70756,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 1368,
+        "1/skill1": 2025,
+        "2/normal": 5888,
+        "1/normal": 2960,
+        "2/skill1": 1968,
+        "1/reaction:swirl": 120,
+        "2/skill3": 291,
+        "2/skill2": 1224
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 18784,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 149.817,
+      "bossHp": 49233,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2280,
+        "1/normal": 6660,
+        "2/normal": 16192,
+        "1/skill1": 4374,
+        "2/skill1": 3608,
+        "1/reaction:swirl": 320,
+        "2/skill3": 873,
+        "2/skill2": 3060
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 18881,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 149.917,
+      "bossHp": 44140,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 3648,
+        "1/skill1": 5589,
+        "2/normal": 15548,
+        "1/normal": 9028,
+        "2/skill1": 4264,
+        "1/reaction:swirl": 480,
+        "2/skill3": 1455,
+        "2/skill2": 2448
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 18978,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 138.267,
+      "bossHp": 44166,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 3648,
+        "1/normal": 10212,
+        "2/normal": 13892,
+        "1/skill1": 5346,
+        "2/skill1": 4592,
+        "1/reaction:swirl": 520,
+        "2/skill3": 1164,
+        "2/skill2": 3060
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 1973,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 303.25,
+      "bossHp": 0,
+      "lowestHp": [
+        134,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 5928,
+        "1/normal": 16428,
+        "2/normal": 30285,
+        "1/skill1": 9720,
+        "2/skill1": 11480,
+        "1/reaction:swirl": 1080,
+        "2/skill3": 4947,
+        "2/skill2": 6732
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 134
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 3911,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 246.317,
+      "bossHp": 0,
+      "lowestHp": [
+        201,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8664,
+        "1/normal": 21608,
+        "2/normal": 24380,
+        "1/skill1": 12150,
+        "2/skill1": 9184,
+        "1/reaction:swirl": 1240,
+        "2/skill3": 4365,
+        "2/skill2": 5009
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 67
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 9043,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 256.667,
+      "bossHp": 0,
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8208,
+        "1/normal": 20868,
+        "2/normal": 25392,
+        "1/skill1": 10692,
+        "2/skill1": 10036,
+        "1/reaction:swirl": 1240,
+        "2/skill3": 4656,
+        "2/skill2": 5508
+      },
+      "receivedDamage": {},
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 12143,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 222.833,
+      "bossHp": 0,
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8664,
+        "1/normal": 23088,
+        "2/normal": 21797,
+        "1/skill1": 14094,
+        "2/skill1": 9184,
+        "1/reaction:swirl": 1160,
+        "2/skill3": 4074,
+        "2/skill2": 4539
+      },
+      "receivedDamage": {},
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 18493,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 267.45,
+      "bossHp": 0,
+      "lowestHp": [
+        201,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 7752,
+        "1/normal": 19536,
+        "2/normal": 26928,
+        "1/skill1": 10935,
+        "2/skill1": 10496,
+        "1/reaction:swirl": 1080,
+        "2/skill3": 4365,
+        "2/skill2": 5508
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 67
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 18590,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 223.783,
+      "bossHp": 0,
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8664,
+        "1/normal": 23363,
+        "2/normal": 22172,
+        "1/skill1": 13608,
+        "2/skill1": 8856,
+        "1/reaction:swirl": 1360,
+        "2/skill3": 3783,
+        "2/skill2": 4794
+      },
+      "receivedDamage": {},
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 18687,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 267.45,
+      "bossHp": 0,
+      "lowestHp": [
+        201,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 7296,
+        "1/skill1": 10692,
+        "2/normal": 26456,
+        "1/normal": 19684,
+        "2/skill1": 10496,
+        "1/reaction:swirl": 1200,
+        "2/skill3": 4656,
+        "2/skill2": 6120
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 67
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 18784,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 262.85,
+      "bossHp": 0,
+      "lowestHp": [
+        134,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 6840,
+        "1/normal": 19980,
+        "2/normal": 26036,
+        "1/skill1": 11640,
+        "2/skill1": 10168,
+        "1/reaction:swirl": 1160,
+        "2/skill3": 4656,
+        "2/skill2": 6120
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 134
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 18881,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 240.017,
+      "bossHp": 0,
+      "lowestHp": [
+        201,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 7752,
+        "1/normal": 22348,
+        "2/normal": 23984,
+        "1/skill1": 13122,
+        "2/skill1": 9184,
+        "1/reaction:swirl": 1240,
+        "2/skill3": 4074,
+        "2/skill2": 4896
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 67
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "fixed-P2",
+      "hp": 86600,
+      "contactDamage": 67,
+      "seed": 18978,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 220.417,
+      "bossHp": 0,
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8721,
+        "1/normal": 24272,
+        "2/normal": 21804,
+        "1/skill1": 13851,
+        "2/skill1": 8856,
+        "1/reaction:swirl": 1320,
+        "2/skill3": 3492,
+        "2/skill2": 4284
+      },
+      "receivedDamage": {},
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 1973,
+      "position": "retreat",
+      "result": "win",
+      "seconds": 172.983,
+      "bossHp": 0,
+      "lowestHp": [
+        201,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8664,
+        "2/normal": 17020,
+        "1/skill1": 10287,
+        "1/normal": 19509,
+        "2/skill1": 6232,
+        "1/reaction:swirl": 1160,
+        "2/skill3": 3201,
+        "2/skill2": 3927
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 67
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 3911,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 199.867,
+      "bossHp": 19838,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2736,
+        "2/normal": 20516,
+        "1/skill1": 5103,
+        "1/normal": 9028,
+        "2/skill1": 6560,
+        "1/reaction:swirl": 480,
+        "2/skill3": 1455,
+        "2/skill2": 4284
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 9043,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 161.367,
+      "bossHp": 30592,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2394,
+        "2/normal": 16928,
+        "1/skill1": 4131,
+        "1/normal": 7400,
+        "2/skill1": 3690,
+        "1/reaction:swirl": 320,
+        "2/skill3": 873,
+        "2/skill2": 3672
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 12143,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 130.517,
+      "bossHp": 43441,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 912,
+        "2/normal": 13800,
+        "1/skill1": 1944,
+        "1/normal": 3108,
+        "2/skill1": 3936,
+        "1/reaction:swirl": 120,
+        "2/skill3": 291,
+        "2/skill2": 2448
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 18493,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 107.467,
+      "bossHp": 37893,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2679,
+        "1/skill1": 4374,
+        "2/normal": 10902,
+        "1/normal": 7548,
+        "2/skill1": 3280,
+        "1/reaction:swirl": 360,
+        "2/skill3": 873,
+        "2/skill2": 2091
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 18590,
+      "position": "retreat",
+      "result": "win",
+      "seconds": 212.633,
+      "bossHp": 0,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 5871,
+        "2/normal": 21712,
+        "1/skill1": 8991,
+        "1/normal": 17612,
+        "2/skill1": 7008,
+        "1/reaction:swirl": 1000,
+        "2/skill3": 2910,
+        "2/skill2": 4896
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 268
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 18687,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 57.417,
+      "bossHp": 54156,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 1368,
+        "1/skill1": 2025,
+        "2/normal": 5888,
+        "1/normal": 2960,
+        "2/skill1": 1968,
+        "1/reaction:swirl": 120,
+        "2/skill3": 291,
+        "2/skill2": 1224
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 18784,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 149.817,
+      "bossHp": 32633,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 2280,
+        "1/normal": 6660,
+        "2/normal": 16192,
+        "1/skill1": 4374,
+        "2/skill1": 3608,
+        "1/reaction:swirl": 320,
+        "2/skill3": 873,
+        "2/skill2": 3060
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 18881,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 149.917,
+      "bossHp": 27540,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 3648,
+        "1/skill1": 5589,
+        "2/normal": 15548,
+        "1/normal": 9028,
+        "2/skill1": 4264,
+        "1/reaction:swirl": 480,
+        "2/skill3": 1455,
+        "2/skill2": 2448
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 18978,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 138.267,
+      "bossHp": 27566,
+      "lowestHp": [
+        0,
+        10
+      ],
+      "damageToBoss": {
+        "1/skill2": 3648,
+        "1/normal": 10212,
+        "2/normal": 13892,
+        "1/skill1": 5346,
+        "2/skill1": 4592,
+        "1/reaction:swirl": 520,
+        "2/skill3": 1164,
+        "2/skill2": 3060
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 268,
+        "2/mond-watchtower-1": 335
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 1973,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 253.0,
+      "bossHp": 0,
+      "lowestHp": [
+        134,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 4104,
+        "1/normal": 12728,
+        "2/normal": 25215,
+        "1/skill1": 8019,
+        "2/skill1": 9512,
+        "1/reaction:swirl": 840,
+        "2/skill3": 4074,
+        "2/skill2": 5508
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 134
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 3911,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 206.617,
+      "bossHp": 0,
+      "lowestHp": [
+        201,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 6840,
+        "1/normal": 16872,
+        "2/normal": 20332,
+        "1/skill1": 9234,
+        "2/skill1": 7872,
+        "1/reaction:swirl": 1000,
+        "2/skill3": 3566,
+        "2/skill2": 4284
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 67
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 9043,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 199.483,
+      "bossHp": 0,
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 6783,
+        "1/normal": 17242,
+        "2/normal": 19532,
+        "1/skill1": 9234,
+        "2/skill1": 7872,
+        "1/reaction:swirl": 1000,
+        "2/skill3": 3492,
+        "2/skill2": 4845
+      },
+      "receivedDamage": {},
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 12143,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 184.85,
+      "bossHp": 0,
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 7239,
+        "1/normal": 18082,
+        "2/normal": 18124,
+        "1/skill1": 11178,
+        "2/skill1": 7544,
+        "1/reaction:swirl": 960,
+        "2/skill3": 3201,
+        "2/skill2": 3672
+      },
+      "receivedDamage": {},
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 18493,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 196.983,
+      "bossHp": 0,
+      "lowestHp": [
+        201,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 6384,
+        "1/normal": 18204,
+        "2/normal": 19688,
+        "1/skill1": 9963,
+        "2/skill1": 7855,
+        "1/reaction:swirl": 880,
+        "2/skill3": 3201,
+        "2/skill2": 3825
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 67
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 18590,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 183.417,
+      "bossHp": 0,
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 7296,
+        "1/normal": 18944,
+        "2/normal": 18032,
+        "1/skill1": 10522,
+        "2/skill1": 7544,
+        "1/reaction:swirl": 1080,
+        "2/skill3": 2910,
+        "2/skill2": 3672
+      },
+      "receivedDamage": {},
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 18687,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 211.1,
+      "bossHp": 0,
+      "lowestHp": [
+        201,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 5928,
+        "1/skill1": 9072,
+        "2/normal": 20913,
+        "1/normal": 16576,
+        "2/skill1": 7872,
+        "1/reaction:swirl": 960,
+        "2/skill3": 3783,
+        "2/skill2": 4896
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 67
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 18784,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 204.317,
+      "bossHp": 0,
+      "lowestHp": [
+        134,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 5928,
+        "1/normal": 16872,
+        "2/normal": 20056,
+        "1/skill1": 9720,
+        "2/skill1": 7745,
+        "1/reaction:swirl": 1000,
+        "2/skill3": 3783,
+        "2/skill2": 4896
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 134
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 18881,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 178.067,
+      "bossHp": 0,
+      "lowestHp": [
+        201,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 6840,
+        "1/normal": 19610,
+        "2/normal": 17667,
+        "1/skill1": 11664,
+        "2/skill1": 6888,
+        "1/reaction:swirl": 1040,
+        "2/skill3": 2619,
+        "2/skill2": 3672
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 67
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "hp-only",
+      "hp": 70000,
+      "contactDamage": 67,
+      "seed": 18978,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 168.45,
+      "bossHp": 0,
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 7296,
+        "1/normal": 20492,
+        "2/normal": 16698,
+        "1/skill1": 11907,
+        "2/skill1": 6888,
+        "1/reaction:swirl": 1040,
+        "2/skill3": 2619,
+        "2/skill2": 3060
+      },
+      "receivedDamage": {},
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 1973,
+      "position": "retreat",
+      "result": "win",
+      "seconds": 211.883,
+      "bossHp": 0,
+      "lowestHp": [
+        88,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 10032,
+        "2/normal": 20884,
+        "1/skill1": 13446,
+        "1/normal": 24790,
+        "2/skill1": 7981,
+        "1/reaction:swirl": 1400,
+        "2/skill3": 3783,
+        "2/skill2": 4284
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 180
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 3911,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 234.55,
+      "bossHp": 9975,
+      "lowestHp": [
+        0,
+        8
+      ],
+      "damageToBoss": {
+        "1/skill2": 6726,
+        "2/normal": 23828,
+        "1/skill1": 10449,
+        "1/normal": 20128,
+        "2/skill1": 7872,
+        "1/reaction:swirl": 1040,
+        "2/skill3": 2910,
+        "2/skill2": 3672
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 270,
+        "2/mond-watchtower-1": 315
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 9043,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 207.567,
+      "bossHp": 31707,
+      "lowestHp": [
+        0,
+        8
+      ],
+      "damageToBoss": {
+        "1/skill2": 3990,
+        "2/normal": 21666,
+        "1/skill1": 6561,
+        "1/normal": 10804,
+        "2/skill1": 5904,
+        "1/reaction:swirl": 520,
+        "2/skill3": 1164,
+        "2/skill2": 4284
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 270,
+        "2/mond-watchtower-1": 315
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 12143,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 138.233,
+      "bossHp": 54994,
+      "lowestHp": [
+        0,
+        8
+      ],
+      "damageToBoss": {
+        "1/skill2": 1824,
+        "2/normal": 14352,
+        "1/skill1": 2916,
+        "1/normal": 4736,
+        "2/skill1": 3936,
+        "1/reaction:swirl": 200,
+        "2/skill3": 582,
+        "2/skill2": 3060
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 270,
+        "2/mond-watchtower-1": 315
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 18493,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 145.967,
+      "bossHp": 43684,
+      "lowestHp": [
+        0,
+        8
+      ],
+      "damageToBoss": {
+        "1/skill2": 3591,
+        "1/skill1": 5832,
+        "2/normal": 15088,
+        "1/normal": 9768,
+        "2/skill1": 4264,
+        "1/reaction:swirl": 440,
+        "2/skill3": 873,
+        "2/skill2": 3060
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 270,
+        "2/mond-watchtower-1": 315
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 18590,
+      "position": "retreat",
+      "result": "win",
+      "seconds": 278.8,
+      "bossHp": 0,
+      "lowestHp": [
+        0,
+        188
+      ],
+      "damageToBoss": {
+        "1/skill2": 7353,
+        "2/normal": 28704,
+        "1/skill1": 10449,
+        "1/normal": 21016,
+        "2/skill1": 8856,
+        "1/reaction:swirl": 1200,
+        "2/skill3": 3492,
+        "2/skill2": 5530
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 270,
+        "2/mond-watchtower-1": 90
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 18687,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 115.167,
+      "bossHp": 61577,
+      "lowestHp": [
+        0,
+        8
+      ],
+      "damageToBoss": {
+        "1/skill2": 1824,
+        "1/skill1": 2025,
+        "2/normal": 12420,
+        "1/normal": 3552,
+        "2/skill1": 2624,
+        "1/reaction:swirl": 160,
+        "2/skill3": 582,
+        "2/skill2": 1836
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 270,
+        "2/mond-watchtower-1": 315
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 18784,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 203.717,
+      "bossHp": 30909,
+      "lowestHp": [
+        0,
+        8
+      ],
+      "damageToBoss": {
+        "1/skill2": 4560,
+        "1/normal": 11248,
+        "2/normal": 21528,
+        "1/skill1": 6804,
+        "2/skill1": 5904,
+        "1/reaction:swirl": 520,
+        "2/skill3": 1455,
+        "2/skill2": 3672
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 270,
+        "2/mond-watchtower-1": 315
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 18881,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 223.067,
+      "bossHp": 22676,
+      "lowestHp": [
+        0,
+        8
+      ],
+      "damageToBoss": {
+        "1/skill2": 5016,
+        "1/skill1": 7776,
+        "2/normal": 23000,
+        "1/normal": 13912,
+        "2/skill1": 6888,
+        "1/reaction:swirl": 720,
+        "2/skill3": 2328,
+        "2/skill2": 4284
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 270,
+        "2/mond-watchtower-1": 315
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 18978,
+      "position": "retreat",
+      "result": "wipe",
+      "seconds": 188.317,
+      "bossHp": 29587,
+      "lowestHp": [
+        0,
+        8
+      ],
+      "damageToBoss": {
+        "1/skill2": 4560,
+        "1/normal": 13616,
+        "2/normal": 19320,
+        "1/skill1": 7533,
+        "2/skill1": 6232,
+        "1/reaction:swirl": 640,
+        "2/skill3": 1746,
+        "2/skill2": 3366
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 270,
+        "2/mond-watchtower-1": 315
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 1973,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 303.25,
+      "bossHp": 0,
+      "lowestHp": [
+        178,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 5928,
+        "1/normal": 16428,
+        "2/normal": 30285,
+        "1/skill1": 9720,
+        "2/skill1": 11480,
+        "1/reaction:swirl": 1080,
+        "2/skill3": 4947,
+        "2/skill2": 6732
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 90
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 3911,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 246.317,
+      "bossHp": 0,
+      "lowestHp": [
+        223,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8664,
+        "1/normal": 21608,
+        "2/normal": 24380,
+        "1/skill1": 12150,
+        "2/skill1": 9184,
+        "1/reaction:swirl": 1240,
+        "2/skill3": 4365,
+        "2/skill2": 5009
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 45
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 9043,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 256.667,
+      "bossHp": 0,
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8208,
+        "1/normal": 20868,
+        "2/normal": 25392,
+        "1/skill1": 10692,
+        "2/skill1": 10036,
+        "1/reaction:swirl": 1240,
+        "2/skill3": 4656,
+        "2/skill2": 5508
+      },
+      "receivedDamage": {},
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 12143,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 222.833,
+      "bossHp": 0,
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8664,
+        "1/normal": 23088,
+        "2/normal": 21797,
+        "1/skill1": 14094,
+        "2/skill1": 9184,
+        "1/reaction:swirl": 1160,
+        "2/skill3": 4074,
+        "2/skill2": 4539
+      },
+      "receivedDamage": {},
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 18493,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 267.45,
+      "bossHp": 0,
+      "lowestHp": [
+        223,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 7752,
+        "1/normal": 19536,
+        "2/normal": 26928,
+        "1/skill1": 10935,
+        "2/skill1": 10496,
+        "1/reaction:swirl": 1080,
+        "2/skill3": 4365,
+        "2/skill2": 5508
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 45
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 18590,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 223.783,
+      "bossHp": 0,
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8664,
+        "1/normal": 23363,
+        "2/normal": 22172,
+        "1/skill1": 13608,
+        "2/skill1": 8856,
+        "1/reaction:swirl": 1360,
+        "2/skill3": 3783,
+        "2/skill2": 4794
+      },
+      "receivedDamage": {},
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 18687,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 267.45,
+      "bossHp": 0,
+      "lowestHp": [
+        223,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 7296,
+        "1/skill1": 10692,
+        "2/normal": 26456,
+        "1/normal": 19684,
+        "2/skill1": 10496,
+        "1/reaction:swirl": 1200,
+        "2/skill3": 4656,
+        "2/skill2": 6120
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 45
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 18784,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 262.85,
+      "bossHp": 0,
+      "lowestHp": [
+        178,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 6840,
+        "1/normal": 19980,
+        "2/normal": 26036,
+        "1/skill1": 11640,
+        "2/skill1": 10168,
+        "1/reaction:swirl": 1160,
+        "2/skill3": 4656,
+        "2/skill2": 6120
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 90
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 18881,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 240.017,
+      "bossHp": 0,
+      "lowestHp": [
+        223,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 7752,
+        "1/normal": 22348,
+        "2/normal": 23984,
+        "1/skill1": 13122,
+        "2/skill1": 9184,
+        "1/reaction:swirl": 1240,
+        "2/skill3": 4074,
+        "2/skill2": 4896
+      },
+      "receivedDamage": {
+        "1/mond-watchtower-1": 45
+      },
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    },
+    {
+      "case": "contact-only",
+      "hp": 86600,
+      "contactDamage": 45,
+      "seed": 18978,
+      "position": "floor720",
+      "result": "win",
+      "seconds": 220.417,
+      "bossHp": 0,
+      "lowestHp": [
+        268,
+        278
+      ],
+      "damageToBoss": {
+        "1/skill2": 8721,
+        "1/normal": 24272,
+        "2/normal": 21804,
+        "1/skill1": 13851,
+        "2/skill1": 8856,
+        "1/reaction:swirl": 1320,
+        "2/skill3": 3492,
+        "2/skill2": 4284
+      },
+      "receivedDamage": {},
+      "startingStats": [
+        [
+          71,
+          268,
+          268
+        ],
+        [
+          51,
+          278,
+          278
+        ]
+      ]
+    }
+  ]
+}

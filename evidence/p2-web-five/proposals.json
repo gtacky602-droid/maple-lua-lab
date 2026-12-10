@@ -1,0 +1,218 @@
+{
+  "modelRun": "beta-v1-9f4ba84e6978-seed20261210-r1000",
+  "sourceCommit": "3f2245b12a9a89d4c28d157feaa320b0ca9de88a",
+  "ordinary": {
+    "sites-hunt-7092": {
+      "level": 13,
+      "file": "content/enemy-spawns.json",
+      "line": 426,
+      "placements_with_this_value": 324,
+      "current": {
+        "hp": 25,
+        "contactDamage": 14
+      },
+      "P1": {
+        "hp": 105,
+        "contactDamage": 16,
+        "ttk_average_standard_solo": 4.74,
+        "hits_to_die_standard": 9,
+        "hits_to_die_behind": 9,
+        "evidence": "ordinary|P1|L13|average|standard|solo"
+      },
+      "P2": {
+        "hp": 1130,
+        "contactDamage": 27,
+        "ttk_average_standard_solo": 4.77,
+        "hits_to_die_standard": 10,
+        "hits_to_die_behind": 10,
+        "evidence": "ordinary|P2|L13|average|standard|solo"
+      },
+      "current_evidence": "ordinary|current|L13|average|standard|solo"
+    },
+    "sites-hunt-7218": {
+      "level": 38,
+      "file": "content/enemy-spawns.json",
+      "line": 442,
+      "placements_with_this_value": 324,
+      "current": {
+        "hp": 32,
+        "contactDamage": 14
+      },
+      "P1": {
+        "hp": 4690,
+        "contactDamage": 23,
+        "ttk_average_standard_solo": 4.52,
+        "hits_to_die_standard": 28,
+        "hits_to_die_behind": 7,
+        "evidence": "ordinary|P1|L38|average|standard|solo"
+      },
+      "P2": {
+        "hp": 6140,
+        "contactDamage": 56,
+        "ttk_average_standard_solo": 4.51,
+        "hits_to_die_standard": 9,
+        "hits_to_die_behind": 8,
+        "evidence": "ordinary|P2|L38|average|standard|solo"
+      },
+      "current_evidence": "ordinary|current|L38|average|standard|solo"
+    }
+  },
+  "chapter": {
+    "id": "mond-watchtower-1",
+    "name": "街道の大親分",
+    "level_used": 16,
+    "file": "content/enemy-spawns.json",
+    "line": 2621,
+    "current": {
+      "hp": 45,
+      "win_rate": 1.0,
+      "win_time_mean": 1.05,
+      "evidence": "boss|current|chapter|mond-watchtower-1|average|standard|duo",
+      "contactDamage": 14
+    },
+    "P1": {
+      "hp": 6500,
+      "win_rate": 0.711,
+      "win_time_mean": 210.44,
+      "timeout_rate": 0.0,
+      "max_hit": 30,
+      "in_target_band": true,
+      "evidence": "boss|P1|chapter|mond-watchtower-1|average|standard|duo",
+      "contactDamage": 30
+    },
+    "P2": {
+      "hp": 86600,
+      "win_rate": 0.663,
+      "win_time_mean": 224.37,
+      "timeout_rate": 0.0,
+      "max_hit": 67,
+      "in_target_band": true,
+      "evidence": "boss|P2|chapter|mond-watchtower-1|average|standard|duo",
+      "contactDamage": 67
+    },
+    "reference_condition": "普通・標準・同行者あり"
+  },
+  "weekly": {
+    "id": "boss-29020101",
+    "name": "北風の王狼・アンドリアス",
+    "level_used": 24,
+    "file": "content/weekly-boss-spawns.json",
+    "line": 131,
+    "current": {
+      "hp": 900,
+      "win_rate": 1.0,
+      "win_time_mean": 1.41,
+      "evidence": "boss|current|weekly|boss-29020101|average|standard|duo",
+      "damage_scale": 1,
+      "max_hit": 25
+    },
+    "P1": {
+      "hp": 90100,
+      "win_rate": 0.474,
+      "win_time_mean": 273.53,
+      "timeout_rate": 0.0,
+      "max_hit": 80,
+      "in_target_band": true,
+      "evidence": "boss|P1|weekly|boss-29020101|average|standard|duo",
+      "damage_scale": 3.23,
+      "per_hit_cap": 169
+    },
+    "P2": {
+      "hp": 145700,
+      "win_rate": 0.514,
+      "win_time_mean": 292.24,
+      "timeout_rate": 0.003,
+      "max_hit": 85,
+      "in_target_band": true,
+      "evidence": "boss|P2|weekly|boss-29020101|average|standard|duo",
+      "damage_scale": 3.4,
+      "per_hit_cap": 166
+    },
+    "reference_condition": "普通・標準・同行者あり"
+  },
+  "stygian": {
+    "id": "beidou:hard",
+    "name": "北斗・反撃読み合い（ハード）",
+    "level_used": 58,
+    "file": "content/stygian-matches.json",
+    "line": 3,
+    "current": {
+      "hp": 1250,
+      "win_rate": 1.0,
+      "win_time_mean": 1.67,
+      "evidence": "boss|current|stygian|beidou:hard|skilled|ahead|duo",
+      "damage_scale": 1,
+      "max_hit": 48,
+      "limit_seconds": 180
+    },
+    "P1": {
+      "hp": 1502700,
+      "win_rate": 0.312,
+      "win_time_mean": 174.98,
+      "timeout_rate": 0.195,
+      "max_hit": 3610,
+      "in_target_band": true,
+      "evidence": "boss|P1|stygian|beidou:hard|skilled|ahead|duo",
+      "damage_scale": 400.0,
+      "per_hit_cap": 3610,
+      "note": "倍率が探索の上端に達した。全技のダメージを per_hit_cap にそろえる、という意味。",
+      "limit_seconds": 180
+    },
+    "P2": {
+      "hp": 500100,
+      "win_rate": 0.31,
+      "win_time_mean": 168.04,
+      "timeout_rate": 0.274,
+      "max_hit": 595,
+      "in_target_band": true,
+      "evidence": "boss|P2|stygian|beidou:hard|skilled|ahead|duo",
+      "damage_scale": 400.0,
+      "per_hit_cap": 595,
+      "note": "倍率が探索の上端に達した。全技のダメージを per_hit_cap にそろえる、という意味。",
+      "limit_seconds": 180
+    },
+    "reference_condition": "上手・先行・同行者あり"
+  },
+  "playerRules": [
+    {
+      "file": "artifacts.lua",
+      "line": 202,
+      "item": "旅人のATKにLv成長を足す",
+      "current": "(武器＋羽)×(1＋ATK%)。Lvでは増えない",
+      "proposed": "(武器＋4×Lv＋羽)×(1＋ATK%)",
+      "evidence": "beta-v1-9f4ba84e6978-seed20261210-r1000 gear_table"
+    },
+    {
+      "file": "artifacts.lua",
+      "line": 7,
+      "item": "羽のATK基準表の倍率",
+      "current": 1,
+      "proposed": 0.1,
+      "evidence": "beta-v1-9f4ba84e6978-seed20261210-r1000 gear_table"
+    },
+    {
+      "file": "artifacts.lua",
+      "line": 200,
+      "item": "最大HPにLv成長を足す",
+      "current": "(140＋花)×(1＋HP%)。Lvでは増えない",
+      "proposed": "(140＋8×Lv＋花)×(1＋HP%)",
+      "evidence": "beta-v1-9f4ba84e6978-seed20261210-r1000 gear_table"
+    },
+    {
+      "file": "artifacts.lua",
+      "line": 8,
+      "item": "花のHP基準表の倍率",
+      "current": 1,
+      "proposed": 0.05,
+      "evidence": "beta-v1-9f4ba84e6978-seed20261210-r1000 gear_table"
+    },
+    {
+      "file": "core.lua",
+      "line": 6,
+      "item": "同行者のATKのLv成長（旅人に対する割合）",
+      "current": 0,
+      "proposed": 0.75,
+      "evidence": "beta-v1-9f4ba84e6978-seed20261210-r1000 gear_table"
+    }
+  ]
+}

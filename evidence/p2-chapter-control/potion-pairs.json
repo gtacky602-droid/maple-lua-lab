@@ -1,0 +1,3105 @@
+{
+  "engine": "R499 packed MapleView keys and potion logic + P2 Web combat; diagnostic host",
+  "nativeSource": {
+    "stage": "MAPLE_R499",
+    "stageSha256": "c5b2c584071ff334c6a0789f4ef76f5162ff51773c56efed678e095790aa2fbd",
+    "modules": 57,
+    "viewSha256": "082b8ef033de2eda89862b5e4043a307354dc99e0dea512a01ffcdba87983dbb",
+    "fragmentSha256": [
+      "8af8556fb55d641bc25b55d3a16963a9c5ed37585cd6fafea28f689389404972",
+      "c5f8d9d91360d0bde6c7db69943c48c78a9162bce5fbfbf59e738d2ae6fa0818",
+      "70917020ed831ae5b1e0a039b17ca0f0acc542a023f2cafdedf984fd6c12d4af",
+      "d1532407a9f0e70d90c73bcaeef6d34d598c8a1754d2738c52c78267b8610050"
+    ],
+    "matchingPackedKeyObservations": 24
+  },
+  "policy": "Active living actor below 35%; small first, large after stock exhausted; look every 12 ticks, wait 24 ticks between accepted presses. No added attack lock.",
+  "rows": [
+    {
+      "seed": 1973,
+      "skill": "beginner",
+      "position": "close",
+      "control": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 4,
+            "releases": 21,
+            "travelerAlive": 7,
+            "inRangeFrames": 1336,
+            "combatFrames": 1445
+          },
+          "seed": 1973,
+          "skill": "beginner",
+          "position": "close",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "wipe",
+          "seconds": 80.467,
+          "bossHp": 67127,
+          "active": 2,
+          "partyHp": [
+            268,
+            278
+          ],
+          "lowestHp": [
+            0,
+            10
+          ],
+          "damageToBoss": {
+            "1/skill2": 1368,
+            "2/normal": 7728,
+            "1/normal": 3552,
+            "1/skill1": 2187,
+            "2/skill1": 2952,
+            "1/reaction:swirl": 120,
+            "2/skill3": 291,
+            "2/skill2": 1275
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "firstHits": [
+            [
+              669,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              900,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1362,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1593,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2286,
+              2,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 21,
+          "firstWarningTick": 170,
+          "dodgePresses": 12,
+          "skillPresses": {
+            "skill2": 38,
+            "skill1": 42
+          }
+        },
+        "consumed": {
+          "small": 0,
+          "large": 0
+        },
+        "inputs": []
+      },
+      "withPotions": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 26,
+            "releases": 49,
+            "travelerAlive": 49,
+            "inRangeFrames": 10394,
+            "combatFrames": 11274
+          },
+          "seed": 1973,
+          "skill": "beginner",
+          "position": "close",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "win",
+          "seconds": 190.4,
+          "bossHp": 0,
+          "active": 1,
+          "partyHp": [
+            146,
+            302
+          ],
+          "lowestHp": [
+            67,
+            278
+          ],
+          "damageToBoss": {
+            "1/skill2": 9576,
+            "2/normal": 18859,
+            "1/normal": 26640,
+            "1/skill1": 15795,
+            "2/skill1": 7216,
+            "1/reaction:swirl": 1320,
+            "2/skill3": 2910,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 1206
+          },
+          "firstHits": [
+            [
+              669,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              900,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1362,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1593,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2988,
+              1,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 49,
+          "firstWarningTick": 170,
+          "dodgePresses": 28,
+          "skillPresses": {
+            "skill2": 49,
+            "skill1": 162
+          }
+        },
+        "consumed": {
+          "small": 12,
+          "large": 2
+        },
+        "inputs": [
+          {
+            "tick": 1368,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 11
+          },
+          {
+            "tick": 1596,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 10
+          },
+          {
+            "tick": 3000,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 9
+          },
+          {
+            "tick": 3684,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 8
+          },
+          {
+            "tick": 4152,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 7
+          },
+          {
+            "tick": 4848,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 6
+          },
+          {
+            "tick": 5076,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 5
+          },
+          {
+            "tick": 5772,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 4
+          },
+          {
+            "tick": 6456,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 3
+          },
+          {
+            "tick": 6696,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 2
+          },
+          {
+            "tick": 7380,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 1
+          },
+          {
+            "tick": 8544,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 0
+          },
+          {
+            "tick": 9000,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 5
+          },
+          {
+            "tick": 10620,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 4
+          }
+        ]
+      }
+    },
+    {
+      "seed": 1973,
+      "skill": "average",
+      "position": "retreat",
+      "control": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 7,
+            "releases": 59,
+            "travelerAlive": 52,
+            "inRangeFrames": 10697,
+            "combatFrames": 11849
+          },
+          "retreatCues": 53,
+          "retreatTicks": 1024,
+          "seed": 1973,
+          "skill": "average",
+          "position": "retreat",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "win",
+          "seconds": 227.75,
+          "bossHp": 0,
+          "active": 2,
+          "partyHp": [
+            0,
+            229
+          ],
+          "lowestHp": [
+            0,
+            211
+          ],
+          "damageToBoss": {
+            "1/skill2": 10032,
+            "2/normal": 22942,
+            "1/skill1": 12474,
+            "1/normal": 23532,
+            "2/skill1": 7872,
+            "1/reaction:swirl": 1360,
+            "2/skill3": 3492,
+            "2/skill2": 4896
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 67
+          },
+          "firstHits": [
+            [
+              5760,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              10383,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              11769,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              12000,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              13617,
+              2,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 59,
+          "firstWarningTick": 173,
+          "dodgePresses": 0,
+          "skillPresses": {
+            "skill2": 56,
+            "skill1": 336
+          }
+        },
+        "consumed": {
+          "small": 0,
+          "large": 0
+        },
+        "inputs": []
+      },
+      "withPotions": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 7,
+            "releases": 55,
+            "travelerAlive": 55,
+            "inRangeFrames": 11369,
+            "combatFrames": 12560
+          },
+          "retreatCues": 50,
+          "retreatTicks": 984,
+          "seed": 1973,
+          "skill": "average",
+          "position": "retreat",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "win",
+          "seconds": 211.883,
+          "bossHp": 0,
+          "active": 1,
+          "partyHp": [
+            146,
+            302
+          ],
+          "lowestHp": [
+            67,
+            278
+          ],
+          "damageToBoss": {
+            "1/skill2": 10032,
+            "2/normal": 20884,
+            "1/skill1": 13446,
+            "1/normal": 24790,
+            "2/skill1": 7981,
+            "1/reaction:swirl": 1400,
+            "2/skill3": 3783,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268
+          },
+          "firstHits": [
+            [
+              5760,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              10383,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              11769,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              12000,
+              1,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 55,
+          "firstWarningTick": 173,
+          "dodgePresses": 0,
+          "skillPresses": {
+            "skill2": 48,
+            "skill1": 266
+          }
+        },
+        "consumed": {
+          "small": 2,
+          "large": 0
+        },
+        "inputs": [
+          {
+            "tick": 11772,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 11
+          },
+          {
+            "tick": 12012,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 10
+          }
+        ]
+      }
+    },
+    {
+      "seed": 3911,
+      "skill": "beginner",
+      "position": "close",
+      "control": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 5,
+            "releases": 21,
+            "travelerAlive": 11,
+            "inRangeFrames": 2159,
+            "combatFrames": 2369
+          },
+          "seed": 3911,
+          "skill": "beginner",
+          "position": "close",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "wipe",
+          "seconds": 80.517,
+          "bossHp": 62117,
+          "active": 2,
+          "partyHp": [
+            268,
+            278
+          ],
+          "lowestHp": [
+            0,
+            10
+          ],
+          "damageToBoss": {
+            "1/skill2": 2280,
+            "1/skill1": 3645,
+            "2/normal": 7728,
+            "1/normal": 5180,
+            "2/skill1": 2952,
+            "1/reaction:swirl": 280,
+            "2/skill3": 582,
+            "2/skill2": 1836
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "firstHits": [
+            [
+              672,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1365,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2058,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2520,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3213,
+              2,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 21,
+          "firstWarningTick": 173,
+          "dodgePresses": 11,
+          "skillPresses": {
+            "skill2": 9,
+            "skill1": 56
+          }
+        },
+        "consumed": {
+          "small": 0,
+          "large": 0
+        },
+        "inputs": []
+      },
+      "withPotions": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 27,
+            "releases": 49,
+            "travelerAlive": 49,
+            "inRangeFrames": 10615,
+            "combatFrames": 11314
+          },
+          "seed": 3911,
+          "skill": "beginner",
+          "position": "close",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "win",
+          "seconds": 191.117,
+          "bossHp": 0,
+          "active": 1,
+          "partyHp": [
+            219,
+            302
+          ],
+          "lowestHp": [
+            67,
+            278
+          ],
+          "damageToBoss": {
+            "1/skill2": 9348,
+            "1/skill1": 16524,
+            "2/normal": 19026,
+            "1/normal": 25604,
+            "2/skill1": 7544,
+            "1/reaction:swirl": 1360,
+            "2/skill3": 2910,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 1407
+          },
+          "firstHits": [
+            [
+              672,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1365,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2058,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2520,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3213,
+              1,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 49,
+          "firstWarningTick": 173,
+          "dodgePresses": 22,
+          "skillPresses": {
+            "skill2": 41,
+            "skill1": 159
+          }
+        },
+        "consumed": {
+          "small": 12,
+          "large": 4
+        },
+        "inputs": [
+          {
+            "tick": 2064,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 11
+          },
+          {
+            "tick": 2532,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 10
+          },
+          {
+            "tick": 3216,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 9
+          },
+          {
+            "tick": 3456,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 8
+          },
+          {
+            "tick": 4140,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 7
+          },
+          {
+            "tick": 4836,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 6
+          },
+          {
+            "tick": 5064,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 5
+          },
+          {
+            "tick": 5760,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 4
+          },
+          {
+            "tick": 6456,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 3
+          },
+          {
+            "tick": 6912,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 2
+          },
+          {
+            "tick": 7608,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 1
+          },
+          {
+            "tick": 7836,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 0
+          },
+          {
+            "tick": 8532,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 5
+          },
+          {
+            "tick": 9228,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 4
+          },
+          {
+            "tick": 9924,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 3
+          },
+          {
+            "tick": 10848,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 2
+          }
+        ]
+      }
+    },
+    {
+      "seed": 3911,
+      "skill": "average",
+      "position": "retreat",
+      "control": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 6,
+            "releases": 52,
+            "travelerAlive": 21,
+            "inRangeFrames": 4239,
+            "combatFrames": 4682
+          },
+          "retreatCues": 41,
+          "retreatTicks": 943,
+          "seed": 3911,
+          "skill": "average",
+          "position": "retreat",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "wipe",
+          "seconds": 199.867,
+          "bossHp": 36438,
+          "active": 2,
+          "partyHp": [
+            268,
+            278
+          ],
+          "lowestHp": [
+            0,
+            10
+          ],
+          "damageToBoss": {
+            "1/skill2": 2736,
+            "2/normal": 20516,
+            "1/skill1": 5103,
+            "1/normal": 9028,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 480,
+            "2/skill3": 1455,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "firstHits": [
+            [
+              2982,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3906,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              4137,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              4830,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              9219,
+              2,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 52,
+          "firstWarningTick": 170,
+          "dodgePresses": 0,
+          "skillPresses": {
+            "skill2": 121,
+            "skill1": 281
+          }
+        },
+        "consumed": {
+          "small": 0,
+          "large": 0
+        },
+        "inputs": []
+      },
+      "withPotions": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 12,
+            "releases": 54,
+            "travelerAlive": 54,
+            "inRangeFrames": 11210,
+            "combatFrames": 12357
+          },
+          "retreatCues": 43,
+          "retreatTicks": 973,
+          "seed": 3911,
+          "skill": "average",
+          "position": "retreat",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "win",
+          "seconds": 208.45,
+          "bossHp": 0,
+          "active": 1,
+          "partyHp": [
+            146,
+            302
+          ],
+          "lowestHp": [
+            67,
+            278
+          ],
+          "damageToBoss": {
+            "1/skill2": 8607,
+            "2/normal": 20608,
+            "1/skill1": 13851,
+            "1/normal": 26526,
+            "2/skill1": 7872,
+            "1/reaction:swirl": 1360,
+            "2/skill3": 3492,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 670
+          },
+          "firstHits": [
+            [
+              2982,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3906,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              4137,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              4830,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              9221,
+              1,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 54,
+          "firstWarningTick": 170,
+          "dodgePresses": 0,
+          "skillPresses": {
+            "skill2": 51,
+            "skill1": 240
+          }
+        },
+        "consumed": {
+          "small": 8,
+          "large": 0
+        },
+        "inputs": [
+          {
+            "tick": 4140,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 11
+          },
+          {
+            "tick": 4836,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 10
+          },
+          {
+            "tick": 9228,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 9
+          },
+          {
+            "tick": 9924,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 8
+          },
+          {
+            "tick": 10152,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 7
+          },
+          {
+            "tick": 11076,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 6
+          },
+          {
+            "tick": 12000,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 5
+          },
+          {
+            "tick": 12456,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 4
+          }
+        ]
+      }
+    },
+    {
+      "seed": 9043,
+      "skill": "beginner",
+      "position": "close",
+      "control": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 6,
+            "releases": 18,
+            "travelerAlive": 10,
+            "inRangeFrames": 1986,
+            "combatFrames": 2138
+          },
+          "seed": 9043,
+          "skill": "beginner",
+          "position": "close",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "wipe",
+          "seconds": 68.917,
+          "bossHp": 65409,
+          "active": 2,
+          "partyHp": [
+            268,
+            278
+          ],
+          "lowestHp": [
+            0,
+            10
+          ],
+          "damageToBoss": {
+            "1/skill2": 2166,
+            "2/normal": 6716,
+            "1/skill1": 3159,
+            "1/normal": 4440,
+            "2/skill1": 2624,
+            "1/reaction:swirl": 280,
+            "2/skill3": 582,
+            "2/skill2": 1224
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "firstHits": [
+            [
+              438,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1362,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1593,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2286,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2748,
+              2,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 18,
+          "firstWarningTick": 170,
+          "dodgePresses": 7,
+          "skillPresses": {
+            "skill2": 9,
+            "skill1": 54
+          }
+        },
+        "consumed": {
+          "small": 0,
+          "large": 0
+        },
+        "inputs": []
+      },
+      "withPotions": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 26,
+            "releases": 50,
+            "travelerAlive": 50,
+            "inRangeFrames": 10632,
+            "combatFrames": 11415
+          },
+          "seed": 9043,
+          "skill": "beginner",
+          "position": "close",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "win",
+          "seconds": 192.75,
+          "bossHp": 0,
+          "active": 1,
+          "partyHp": [
+            219,
+            302
+          ],
+          "lowestHp": [
+            67,
+            278
+          ],
+          "damageToBoss": {
+            "1/skill2": 9120,
+            "2/normal": 19504,
+            "1/skill1": 17010,
+            "1/normal": 25845,
+            "2/skill1": 6888,
+            "1/reaction:swirl": 1360,
+            "2/skill3": 3201,
+            "2/skill2": 3672
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 1407
+          },
+          "firstHits": [
+            [
+              438,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1362,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1593,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2286,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2979,
+              1,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 50,
+          "firstWarningTick": 170,
+          "dodgePresses": 24,
+          "skillPresses": {
+            "skill2": 41,
+            "skill1": 156
+          }
+        },
+        "consumed": {
+          "small": 12,
+          "large": 4
+        },
+        "inputs": [
+          {
+            "tick": 1596,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 11
+          },
+          {
+            "tick": 2292,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 10
+          },
+          {
+            "tick": 2988,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 9
+          },
+          {
+            "tick": 3444,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 8
+          },
+          {
+            "tick": 3684,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 7
+          },
+          {
+            "tick": 4140,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 6
+          },
+          {
+            "tick": 4368,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 5
+          },
+          {
+            "tick": 5532,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 4
+          },
+          {
+            "tick": 5760,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 3
+          },
+          {
+            "tick": 6684,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 2
+          },
+          {
+            "tick": 7140,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 1
+          },
+          {
+            "tick": 7380,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 0
+          },
+          {
+            "tick": 7608,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 5
+          },
+          {
+            "tick": 8988,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 4
+          },
+          {
+            "tick": 10152,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 3
+          },
+          {
+            "tick": 10836,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 2
+          }
+        ]
+      }
+    },
+    {
+      "seed": 9043,
+      "skill": "average",
+      "position": "retreat",
+      "control": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 4,
+            "releases": 42,
+            "travelerAlive": 14,
+            "inRangeFrames": 2819,
+            "combatFrames": 3062
+          },
+          "retreatCues": 36,
+          "retreatTicks": 690,
+          "seed": 9043,
+          "skill": "average",
+          "position": "retreat",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "wipe",
+          "seconds": 161.367,
+          "bossHp": 47192,
+          "active": 2,
+          "partyHp": [
+            268,
+            278
+          ],
+          "lowestHp": [
+            0,
+            10
+          ],
+          "damageToBoss": {
+            "1/skill2": 2394,
+            "2/normal": 16928,
+            "1/skill1": 4131,
+            "1/normal": 7400,
+            "2/skill1": 3690,
+            "1/reaction:swirl": 320,
+            "2/skill3": 873,
+            "2/skill2": 3672
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "firstHits": [
+            [
+              1365,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2058,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2982,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3213,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              4368,
+              2,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 42,
+          "firstWarningTick": 173,
+          "dodgePresses": 0,
+          "skillPresses": {
+            "skill2": 57,
+            "skill1": 290
+          }
+        },
+        "consumed": {
+          "small": 0,
+          "large": 0
+        },
+        "inputs": []
+      },
+      "withPotions": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 14,
+            "releases": 55,
+            "travelerAlive": 55,
+            "inRangeFrames": 11569,
+            "combatFrames": 12623
+          },
+          "retreatCues": 45,
+          "retreatTicks": 911,
+          "seed": 9043,
+          "skill": "average",
+          "position": "retreat",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "win",
+          "seconds": 212.933,
+          "bossHp": 0,
+          "active": 1,
+          "partyHp": [
+            146,
+            302
+          ],
+          "lowestHp": [
+            67,
+            278
+          ],
+          "damageToBoss": {
+            "1/skill2": 8208,
+            "2/normal": 20976,
+            "1/skill1": 14737,
+            "1/normal": 25012,
+            "2/skill1": 8200,
+            "1/reaction:swirl": 1400,
+            "2/skill3": 3783,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 670
+          },
+          "firstHits": [
+            [
+              1365,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2058,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2982,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3213,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              4368,
+              1,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 55,
+          "firstWarningTick": 173,
+          "dodgePresses": 0,
+          "skillPresses": {
+            "skill2": 55,
+            "skill1": 243
+          }
+        },
+        "consumed": {
+          "small": 8,
+          "large": 0
+        },
+        "inputs": [
+          {
+            "tick": 2988,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 11
+          },
+          {
+            "tick": 3216,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 10
+          },
+          {
+            "tick": 4380,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 9
+          },
+          {
+            "tick": 4836,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 8
+          },
+          {
+            "tick": 5532,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 7
+          },
+          {
+            "tick": 10152,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 6
+          },
+          {
+            "tick": 11304,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 5
+          },
+          {
+            "tick": 12456,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 4
+          }
+        ]
+      }
+    },
+    {
+      "seed": 12143,
+      "skill": "beginner",
+      "position": "close",
+      "control": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 5,
+            "releases": 11,
+            "travelerAlive": 6,
+            "inRangeFrames": 1128,
+            "combatFrames": 1214
+          },
+          "seed": 12143,
+          "skill": "beginner",
+          "position": "close",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "wipe",
+          "seconds": 41.967,
+          "bossHp": 74799,
+          "active": 2,
+          "partyHp": [
+            268,
+            278
+          ],
+          "lowestHp": [
+            0,
+            10
+          ],
+          "damageToBoss": {
+            "1/skill2": 912,
+            "1/normal": 2516,
+            "2/normal": 4094,
+            "1/skill1": 1944,
+            "2/skill1": 1312,
+            "1/reaction:swirl": 120,
+            "2/skill3": 291,
+            "2/skill2": 612
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "firstHits": [
+            [
+              207,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              438,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              900,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1362,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1593,
+              2,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 11,
+          "firstWarningTick": 170,
+          "dodgePresses": 2,
+          "skillPresses": {
+            "skill2": 9,
+            "skill1": 56
+          }
+        },
+        "consumed": {
+          "small": 0,
+          "large": 0
+        },
+        "inputs": []
+      },
+      "withPotions": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 27,
+            "releases": 49,
+            "travelerAlive": 49,
+            "inRangeFrames": 10455,
+            "combatFrames": 11227
+          },
+          "seed": 12143,
+          "skill": "beginner",
+          "position": "close",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "win",
+          "seconds": 189.617,
+          "bossHp": 0,
+          "active": 1,
+          "partyHp": [
+            146,
+            302
+          ],
+          "lowestHp": [
+            67,
+            278
+          ],
+          "damageToBoss": {
+            "1/skill2": 9576,
+            "1/normal": 25918,
+            "2/normal": 18722,
+            "1/skill1": 15795,
+            "2/skill1": 7544,
+            "1/reaction:swirl": 1560,
+            "2/skill3": 3201,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 1340
+          },
+          "firstHits": [
+            [
+              207,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              438,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              900,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1362,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1593,
+              1,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 49,
+          "firstWarningTick": 170,
+          "dodgePresses": 23,
+          "skillPresses": {
+            "skill2": 30,
+            "skill1": 166
+          }
+        },
+        "consumed": {
+          "small": 12,
+          "large": 3
+        },
+        "inputs": [
+          {
+            "tick": 912,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 11
+          },
+          {
+            "tick": 1368,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 10
+          },
+          {
+            "tick": 1596,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 9
+          },
+          {
+            "tick": 2064,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 8
+          },
+          {
+            "tick": 2292,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 7
+          },
+          {
+            "tick": 2532,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 6
+          },
+          {
+            "tick": 3684,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 5
+          },
+          {
+            "tick": 4140,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 4
+          },
+          {
+            "tick": 5064,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 3
+          },
+          {
+            "tick": 5760,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 2
+          },
+          {
+            "tick": 6456,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 1
+          },
+          {
+            "tick": 6684,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 0
+          },
+          {
+            "tick": 8304,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 5
+          },
+          {
+            "tick": 9456,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 4
+          },
+          {
+            "tick": 10152,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 3
+          }
+        ]
+      }
+    },
+    {
+      "seed": 12143,
+      "skill": "average",
+      "position": "retreat",
+      "control": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 4,
+            "releases": 34,
+            "travelerAlive": 7,
+            "inRangeFrames": 1334,
+            "combatFrames": 1445
+          },
+          "retreatCues": 28,
+          "retreatTicks": 550,
+          "seed": 12143,
+          "skill": "average",
+          "position": "retreat",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "wipe",
+          "seconds": 130.517,
+          "bossHp": 60041,
+          "active": 2,
+          "partyHp": [
+            268,
+            278
+          ],
+          "lowestHp": [
+            0,
+            10
+          ],
+          "damageToBoss": {
+            "1/skill2": 912,
+            "2/normal": 13800,
+            "1/skill1": 1944,
+            "1/normal": 3108,
+            "2/skill1": 3936,
+            "1/reaction:swirl": 120,
+            "2/skill3": 291,
+            "2/skill2": 2448
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "firstHits": [
+            [
+              438,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              900,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1362,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1593,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2055,
+              2,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 34,
+          "firstWarningTick": 170,
+          "dodgePresses": 0,
+          "skillPresses": {
+            "skill2": 45,
+            "skill1": 176
+          }
+        },
+        "consumed": {
+          "small": 0,
+          "large": 0
+        },
+        "inputs": []
+      },
+      "withPotions": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 18,
+            "releases": 54,
+            "travelerAlive": 54,
+            "inRangeFrames": 11532,
+            "combatFrames": 12465
+          },
+          "retreatCues": 42,
+          "retreatTicks": 800,
+          "seed": 12143,
+          "skill": "average",
+          "position": "retreat",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "win",
+          "seconds": 210.25,
+          "bossHp": 0,
+          "active": 1,
+          "partyHp": [
+            219,
+            302
+          ],
+          "lowestHp": [
+            67,
+            278
+          ],
+          "damageToBoss": {
+            "1/skill2": 8607,
+            "2/normal": 20792,
+            "1/skill1": 15301,
+            "1/normal": 25012,
+            "2/skill1": 7872,
+            "1/reaction:swirl": 1240,
+            "2/skill3": 3492,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 1139
+          },
+          "firstHits": [
+            [
+              438,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              900,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1362,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              1593,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2056,
+              1,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 54,
+          "firstWarningTick": 170,
+          "dodgePresses": 0,
+          "skillPresses": {
+            "skill2": 46,
+            "skill1": 233
+          }
+        },
+        "consumed": {
+          "small": 12,
+          "large": 2
+        },
+        "inputs": [
+          {
+            "tick": 1368,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 11
+          },
+          {
+            "tick": 1596,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 10
+          },
+          {
+            "tick": 2064,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 9
+          },
+          {
+            "tick": 2292,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 8
+          },
+          {
+            "tick": 2988,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 7
+          },
+          {
+            "tick": 3444,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 6
+          },
+          {
+            "tick": 3912,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 5
+          },
+          {
+            "tick": 4836,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 4
+          },
+          {
+            "tick": 5760,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 3
+          },
+          {
+            "tick": 7836,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 2
+          },
+          {
+            "tick": 8304,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 1
+          },
+          {
+            "tick": 8532,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 0
+          },
+          {
+            "tick": 9456,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 5
+          },
+          {
+            "tick": 10836,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 4
+          }
+        ]
+      }
+    },
+    {
+      "seed": 18493,
+      "skill": "beginner",
+      "position": "close",
+      "control": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 4,
+            "releases": 26,
+            "travelerAlive": 14,
+            "inRangeFrames": 2741,
+            "combatFrames": 3062
+          },
+          "seed": 18493,
+          "skill": "beginner",
+          "position": "close",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "wipe",
+          "seconds": 99.767,
+          "bossHp": 56591,
+          "active": 2,
+          "partyHp": [
+            268,
+            278
+          ],
+          "lowestHp": [
+            0,
+            10
+          ],
+          "damageToBoss": {
+            "1/skill2": 2280,
+            "1/skill1": 4860,
+            "2/normal": 9798,
+            "1/normal": 6660,
+            "2/skill1": 3280,
+            "1/reaction:swirl": 320,
+            "2/skill3": 873,
+            "2/skill2": 1938
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "firstHits": [
+            [
+              210,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              441,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2058,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3213,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3444,
+              2,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 26,
+          "firstWarningTick": 173,
+          "dodgePresses": 17,
+          "skillPresses": {
+            "skill2": 18,
+            "skill1": 86
+          }
+        },
+        "consumed": {
+          "small": 0,
+          "large": 0
+        },
+        "inputs": []
+      },
+      "withPotions": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 20,
+            "releases": 49,
+            "travelerAlive": 49,
+            "inRangeFrames": 10444,
+            "combatFrames": 11351
+          },
+          "seed": 18493,
+          "skill": "beginner",
+          "position": "close",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "win",
+          "seconds": 191.733,
+          "bossHp": 0,
+          "active": 1,
+          "partyHp": [
+            219,
+            302
+          ],
+          "lowestHp": [
+            67,
+            278
+          ],
+          "damageToBoss": {
+            "1/skill2": 9348,
+            "1/skill1": 17142,
+            "2/normal": 18952,
+            "1/normal": 25752,
+            "2/skill1": 7544,
+            "1/reaction:swirl": 1280,
+            "2/skill3": 2910,
+            "2/skill2": 3672
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 1139
+          },
+          "firstHits": [
+            [
+              210,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              441,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2058,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3213,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3444,
+              1,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 50,
+          "firstWarningTick": 173,
+          "dodgePresses": 29,
+          "skillPresses": {
+            "skill2": 43,
+            "skill1": 159
+          }
+        },
+        "consumed": {
+          "small": 12,
+          "large": 2
+        },
+        "inputs": [
+          {
+            "tick": 2064,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 11
+          },
+          {
+            "tick": 3216,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 10
+          },
+          {
+            "tick": 3456,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 9
+          },
+          {
+            "tick": 3684,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 8
+          },
+          {
+            "tick": 4380,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 7
+          },
+          {
+            "tick": 5064,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 6
+          },
+          {
+            "tick": 6456,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 5
+          },
+          {
+            "tick": 6696,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 4
+          },
+          {
+            "tick": 7152,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 3
+          },
+          {
+            "tick": 7620,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 2
+          },
+          {
+            "tick": 7848,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 1
+          },
+          {
+            "tick": 9000,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 0
+          },
+          {
+            "tick": 9468,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 5
+          },
+          {
+            "tick": 11316,
+            "actor": 1,
+            "kind": "large",
+            "beforeHp": 67,
+            "afterHp": 201,
+            "maxHp": 268,
+            "remaining": 4
+          }
+        ]
+      }
+    },
+    {
+      "seed": 18493,
+      "skill": "average",
+      "position": "retreat",
+      "control": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 4,
+            "releases": 28,
+            "travelerAlive": 15,
+            "inRangeFrames": 2961,
+            "combatFrames": 3293
+          },
+          "retreatCues": 21,
+          "retreatTicks": 464,
+          "seed": 18493,
+          "skill": "average",
+          "position": "retreat",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "wipe",
+          "seconds": 107.467,
+          "bossHp": 54493,
+          "active": 2,
+          "partyHp": [
+            268,
+            278
+          ],
+          "lowestHp": [
+            0,
+            10
+          ],
+          "damageToBoss": {
+            "1/skill2": 2679,
+            "1/skill1": 4374,
+            "2/normal": 10902,
+            "1/normal": 7548,
+            "2/skill1": 3280,
+            "1/reaction:swirl": 360,
+            "2/skill3": 873,
+            "2/skill2": 2091
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "firstHits": [
+            [
+              210,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2058,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3213,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3444,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3675,
+              2,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 28,
+          "firstWarningTick": 173,
+          "dodgePresses": 0,
+          "skillPresses": {
+            "skill2": 52,
+            "skill1": 137
+          }
+        },
+        "consumed": {
+          "small": 0,
+          "large": 0
+        },
+        "inputs": []
+      },
+      "withPotions": {
+        "combat": {
+          "contact": {
+            "travelerWithin": 16,
+            "releases": 52,
+            "travelerAlive": 52,
+            "inRangeFrames": 11122,
+            "combatFrames": 12062
+          },
+          "retreatCues": 42,
+          "retreatTicks": 814,
+          "seed": 18493,
+          "skill": "average",
+          "position": "retreat",
+          "weaponTier": 4,
+          "party": "duo",
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "result": "win",
+          "seconds": 203.583,
+          "bossHp": 0,
+          "active": 1,
+          "partyHp": [
+            146,
+            302
+          ],
+          "lowestHp": [
+            67,
+            278
+          ],
+          "damageToBoss": {
+            "1/skill2": 9063,
+            "1/skill1": 14094,
+            "2/normal": 20240,
+            "1/normal": 26774,
+            "2/skill1": 7544,
+            "1/reaction:swirl": 1400,
+            "2/skill3": 3201,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 871
+          },
+          "firstHits": [
+            [
+              210,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              2058,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3213,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3444,
+              1,
+              "mond-watchtower-1",
+              67
+            ],
+            [
+              3675,
+              1,
+              "mond-watchtower-1",
+              67
+            ]
+          ],
+          "visibleWarnings": 53,
+          "firstWarningTick": 173,
+          "dodgePresses": 0,
+          "skillPresses": {
+            "skill2": 42,
+            "skill1": 231
+          }
+        },
+        "consumed": {
+          "small": 11,
+          "large": 0
+        },
+        "inputs": [
+          {
+            "tick": 3216,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 11
+          },
+          {
+            "tick": 3456,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 10
+          },
+          {
+            "tick": 3684,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 9
+          },
+          {
+            "tick": 4380,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 8
+          },
+          {
+            "tick": 5064,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 7
+          },
+          {
+            "tick": 5988,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 6
+          },
+          {
+            "tick": 6456,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 5
+          },
+          {
+            "tick": 6684,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 4
+          },
+          {
+            "tick": 7152,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 3
+          },
+          {
+            "tick": 7836,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 2
+          },
+          {
+            "tick": 10152,
+            "actor": 1,
+            "kind": "small",
+            "beforeHp": 67,
+            "afterHp": 134,
+            "maxHp": 268,
+            "remaining": 1
+          }
+        ]
+      }
+    }
+  ]
+}

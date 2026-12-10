@@ -1,0 +1,265 @@
+{
+  "standard/andrius/regular": {
+    "outgoing": {
+      "1/normal": {
+        "damage": 27000,
+        "hits": 227,
+        "dps": 76.661
+      }
+    },
+    "incoming": {
+      "1/WA06": {
+        "hits": 84,
+        "damage": 1792
+      }
+    }
+  },
+  "p2/andrius/regular": {
+    "outgoing": {
+      "1/normal": {
+        "damage": 207862,
+        "hits": 1699,
+        "dps": 169.4067
+      },
+      "2/beidou:normal": {
+        "damage": 122640,
+        "hits": 1680,
+        "dps": 99.9511
+      },
+      "2/beidou:skill2": {
+        "damage": 23040,
+        "hits": 240,
+        "dps": 18.7775
+      },
+      "2/beidou:skill4": {
+        "damage": 21000,
+        "hits": 300,
+        "dps": 17.1149
+      }
+    },
+    "incoming": {
+      "1/WA01": {
+        "hits": 30,
+        "damage": 2040
+      },
+      "1/WA03": {
+        "hits": 60,
+        "damage": 4860
+      },
+      "1/WA04": {
+        "hits": 30,
+        "damage": 2550
+      },
+      "1/WA05": {
+        "hits": 30,
+        "damage": 2220
+      },
+      "2/WA01": {
+        "hits": 30,
+        "damage": 2040
+      },
+      "2/WA02": {
+        "hits": 30,
+        "damage": 1920
+      },
+      "2/WA03": {
+        "hits": 30,
+        "damage": 2430
+      },
+      "2/WA04": {
+        "hits": 60,
+        "damage": 3270
+      },
+      "2/WA05": {
+        "hits": 30,
+        "damage": 2220
+      }
+    }
+  },
+  "standard/andrius/expert": {
+    "outgoing": {
+      "1/normal": {
+        "damage": 27000,
+        "hits": 227,
+        "dps": 74.4828
+      }
+    },
+    "incoming": {
+      "1/WA06": {
+        "hits": 84,
+        "damage": 1792
+      }
+    }
+  },
+  "p2/andrius/expert": {
+    "outgoing": {
+      "1/normal": {
+        "damage": 174798,
+        "hits": 1431,
+        "dps": 131.526
+      },
+      "2/beidou:normal": {
+        "damage": 122640,
+        "hits": 1680,
+        "dps": 92.2799
+      },
+      "2/beidou:skill2": {
+        "damage": 23040,
+        "hits": 240,
+        "dps": 17.3363
+      },
+      "2/beidou:skill4": {
+        "damage": 21000,
+        "hits": 300,
+        "dps": 15.8014
+      }
+    },
+    "incoming": {
+      "1/WA01": {
+        "hits": 30,
+        "damage": 2040
+      },
+      "1/WA03": {
+        "hits": 60,
+        "damage": 4860
+      },
+      "1/WA04": {
+        "hits": 30,
+        "damage": 2550
+      },
+      "1/WA05": {
+        "hits": 30,
+        "damage": 2220
+      },
+      "2/WA01": {
+        "hits": 30,
+        "damage": 2040
+      },
+      "2/WA03": {
+        "hits": 30,
+        "damage": 2430
+      },
+      "2/WA04": {
+        "hits": 60,
+        "damage": 3270
+      },
+      "2/WA05": {
+        "hits": 60,
+        "damage": 4440
+      }
+    }
+  },
+  "standard/beidou-hard/expert": {
+    "outgoing": {
+      "1/normal": {
+        "damage": 11195,
+        "hits": 13,
+        "dps": 141.351
+      },
+      "1/reaction:swirl": {
+        "damage": 1572,
+        "hits": 7,
+        "dps": 19.8485
+      },
+      "1/skill1": {
+        "damage": 4545,
+        "hits": 5,
+        "dps": 57.3864
+      },
+      "1/skill2": {
+        "damage": 6493,
+        "hits": 9,
+        "dps": 81.9823
+      },
+      "2/ayaka:normal": {
+        "damage": 3033,
+        "hits": 19,
+        "dps": 38.2955
+      },
+      "2/ayaka:skill1": {
+        "damage": 10662,
+        "hits": 53,
+        "dps": 134.6212
+      }
+    },
+    "incoming": {
+      "1/baited": {
+        "hits": 3,
+        "damage": 144
+      }
+    }
+  },
+  "p2/beidou-hard/expert": {
+    "outgoing": {
+      "1/normal": {
+        "damage": 111851,
+        "hits": 265,
+        "dps": 261.7622
+      },
+      "1/reaction:swirl": {
+        "damage": 3453,
+        "hits": 24,
+        "dps": 8.081
+      },
+      "1/skill1": {
+        "damage": 21050,
+        "hits": 52,
+        "dps": 49.2628
+      },
+      "1/skill2": {
+        "damage": 24708,
+        "hits": 95,
+        "dps": 57.8235
+      },
+      "2/ayaka:normal": {
+        "damage": 151752,
+        "hits": 1112,
+        "dps": 355.1416
+      },
+      "2/ayaka:skill1": {
+        "damage": 9579,
+        "hits": 69,
+        "dps": 22.4175
+      },
+      "2/ayaka:skill2": {
+        "damage": 4475,
+        "hits": 12,
+        "dps": 10.4727
+      }
+    },
+    "incoming": {
+      "1/baited": {
+        "hits": 24,
+        "damage": 14280
+      },
+      "1/quiet": {
+        "hits": 1,
+        "damage": 595
+      },
+      "1/sweep": {
+        "hits": 6,
+        "damage": 3570
+      },
+      "1/wake": {
+        "hits": 29,
+        "damage": 17255
+      },
+      "2/baited": {
+        "hits": 14,
+        "damage": 8330
+      },
+      "2/overhead": {
+        "hits": 3,
+        "damage": 1785
+      },
+      "2/sweep": {
+        "hits": 17,
+        "damage": 10115
+      },
+      "2/wake": {
+        "hits": 26,
+        "damage": 15470
+      }
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "13": {
+    "model": {
+      "runs": 1000,
+      "win_rate": 1.0,
+      "win_time_mean": 4.77,
+      "win_time_p50": 4.7,
+      "win_time_p90": 5.13,
+      "time_mean": 4.77,
+      "hits_mean": 0.106,
+      "damage_mean": 2.86,
+      "potions_mean": 0.0,
+      "timeout_rate": 0.0,
+      "traveler_down_rate": 0.0,
+      "death_causes": {},
+      "id": "ordinary|P2|L13|average|standard|solo",
+      "scenario": "P2",
+      "level": 13,
+      "skill": "average",
+      "gear": "standard",
+      "party": "solo",
+      "enemy_hp": 1130,
+      "enemy_damage": 27,
+      "traveler_atk": 58,
+      "traveler_hp": 244,
+      "companion_atk": null,
+      "hits_to_die": 10,
+      "kills_per_life": 85.3
+    },
+    "browser": {
+      "runs": 30,
+      "kills": 30,
+      "timeouts": 0,
+      "t_mean": 4.287777777777778,
+      "t_median": 4.15,
+      "t_p90": 4.8166666666666655,
+      "first_hit_s": 0.016666666666666666,
+      "cast_to_kill": 4.271111111111112,
+      "hit_to_kill": 4.271111111111112,
+      "attack_fraction": 0.7825861622181912,
+      "lock_fraction": 0.7346462814200571,
+      "move_fraction": 0.3373931070225447,
+      "ground_fraction": 1.0,
+      "damage_taken": 7.2,
+      "hits_taken": 0.26666666666666666,
+      "dodge_inputs": 22,
+      "casts": {
+        "skill2": 30,
+        "skill1": 52,
+        "normal": 133
+      },
+      "pulses": {
+        "skill2": {
+          "total": 240,
+          "hits": 240,
+          "elsewhere": 0,
+          "damage": 11040
+        },
+        "skill1": {
+          "total": 156,
+          "hits": 156,
+          "elsewhere": 0,
+          "damage": 10296
+        },
+        "normal": {
+          "total": 244,
+          "hits": 234,
+          "elsewhere": 0,
+          "damage": 12564
+        }
+      }
+    },
+    "calibration": {
+      "training_first_15_factor": 0.8942464477055673,
+      "heldout_last_15_mean": 4.3100000000000005,
+      "adjusted_mean": 4.265555555555555,
+      "heldout_error_seconds": -0.044444444444445175
+    }
+  },
+  "38": {
+    "model": {
+      "runs": 1000,
+      "win_rate": 1.0,
+      "win_time_mean": 4.51,
+      "win_time_p50": 4.43,
+      "win_time_p90": 4.9,
+      "time_mean": 4.51,
+      "hits_mean": 0.113,
+      "damage_mean": 6.33,
+      "potions_mean": 0.0,
+      "timeout_rate": 0.0,
+      "traveler_down_rate": 0.0,
+      "death_causes": {},
+      "id": "ordinary|P2|L38|average|standard|solo",
+      "scenario": "P2",
+      "level": 38,
+      "skill": "average",
+      "gear": "standard",
+      "party": "solo",
+      "enemy_hp": 6140,
+      "enemy_damage": 56,
+      "traveler_atk": 189,
+      "traveler_hp": 504,
+      "companion_atk": null,
+      "hits_to_die": 9,
+      "kills_per_life": 79.6
+    },
+    "browser": {
+      "runs": 30,
+      "kills": 30,
+      "timeouts": 0,
+      "t_mean": 5.161666666666667,
+      "t_median": 5.316666666666666,
+      "t_p90": 5.916666666666666,
+      "first_hit_s": 0.016666666666666666,
+      "cast_to_kill": 5.1450000000000005,
+      "hit_to_kill": 5.1450000000000005,
+      "attack_fraction": 0.786029490905177,
+      "lock_fraction": 0.751264664729308,
+      "move_fraction": 0.28027123022279626,
+      "ground_fraction": 1.0,
+      "damage_taken": 14.933333333333334,
+      "hits_taken": 0.26666666666666666,
+      "dodge_inputs": 22,
+      "casts": {
+        "skill2": 30,
+        "SK29": 30,
+        "normal": 155,
+        "SK07": 22,
+        "SK05": 22
+      },
+      "pulses": {
+        "skill2": {
+          "total": 240,
+          "hits": 240,
+          "elsewhere": 0,
+          "damage": 38088
+        },
+        "SK29": {
+          "total": 240,
+          "hits": 240,
+          "elsewhere": 0,
+          "damage": 60135
+        },
+        "normal": {
+          "total": 299,
+          "hits": 289,
+          "elsewhere": 10,
+          "damage": 56089
+        },
+        "SK07": {
+          "total": 110,
+          "hits": 52,
+          "elsewhere": 0,
+          "damage": 15203
+        },
+        "SK05": {
+          "total": 44,
+          "hits": 44,
+          "elsewhere": 0,
+          "damage": 14685
+        }
+      }
+    },
+    "calibration": {
+      "training_first_15_factor": 1.1579206701157922,
+      "heldout_last_15_mean": 5.101111111111111,
+      "adjusted_mean": 5.222222222222223,
+      "heldout_error_seconds": 0.12111111111111228
+    }
+  }
+}
