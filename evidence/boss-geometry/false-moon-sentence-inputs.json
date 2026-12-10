@@ -1,0 +1,1414 @@
+[
+  {
+    "move": "WM09",
+    "basis": "rule",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "follow",
+    "violation": false,
+    "ring": null,
+    "lock": null,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "rule",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "follow",
+    "violation": false,
+    "ring": null,
+    "lock": null,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "rule",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "follow",
+    "violation": false,
+    "ring": null,
+    "lock": null,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "rule",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "follow",
+    "violation": false,
+    "ring": null,
+    "lock": null,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "rule",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "follow",
+    "violation": false,
+    "ring": null,
+    "lock": null,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "rule",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "follow",
+    "violation": false,
+    "ring": null,
+    "lock": null,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 0,
+    "delay": 0,
+    "policy": "idle",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 448.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 366.25
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 422.5833333333333
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 458.5,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 398.75
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM09",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "rule",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "follow",
+    "violation": false,
+    "ring": null,
+    "lock": null,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "rule",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "follow",
+    "violation": false,
+    "ring": null,
+    "lock": null,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "rule",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "follow",
+    "violation": false,
+    "ring": null,
+    "lock": null,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "rule",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "follow",
+    "violation": false,
+    "ring": null,
+    "lock": null,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "rule",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "follow",
+    "violation": false,
+    "ring": null,
+    "lock": null,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "rule",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "follow",
+    "violation": false,
+    "ring": null,
+    "lock": null,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 0,
+    "delay": 0,
+    "policy": "idle",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 448.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 366.25
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 422.5833333333333
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "first_ring",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 458.5,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "walk",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 398.75
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "jump",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 0,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 15,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 15,
+    "delay": 30,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 0,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 15,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  },
+  {
+    "move": "WM10",
+    "basis": "fixed",
+    "reaction": 24,
+    "delay": 30,
+    "policy": "dodge",
+    "violation": true,
+    "ring": 420,
+    "lock": 456,
+    "damage": [
+      {
+        "tick": 480,
+        "hp": 72,
+        "x": 427.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 72
+  }
+]

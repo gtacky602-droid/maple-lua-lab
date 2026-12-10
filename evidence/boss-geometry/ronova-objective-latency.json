@@ -1,0 +1,4257 @@
+{
+  "mode": "extreme",
+  "stationary": {
+    "RN06": 708,
+    "RN08": 840
+  },
+  "routes": [
+    {
+      "card": "RN06",
+      "start": 48,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 75,
+          "arrived": 117,
+          "x": 195.0
+        },
+        {
+          "seen": 117,
+          "ready": 132,
+          "arrived": 288,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 48,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 90,
+          "arrived": 132,
+          "x": 195.0
+        },
+        {
+          "seen": 132,
+          "ready": 162,
+          "arrived": 318,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 48,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 105,
+          "arrived": 147,
+          "x": 195.0
+        },
+        {
+          "seen": 147,
+          "ready": 192,
+          "arrived": 348,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 48,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 84,
+          "arrived": 126,
+          "x": 195.0
+        },
+        {
+          "seen": 126,
+          "ready": 150,
+          "arrived": 306,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 48,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 99,
+          "arrived": 141,
+          "x": 195.0
+        },
+        {
+          "seen": 141,
+          "ready": 180,
+          "arrived": 336,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 48,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 114,
+          "arrived": 156,
+          "x": 195.0
+        },
+        {
+          "seen": 156,
+          "ready": 210,
+          "arrived": 366,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 48,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 75,
+          "arrived": 117,
+          "x": 195.0
+        },
+        {
+          "seen": 117,
+          "ready": 132,
+          "arrived": 288,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 48,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 90,
+          "arrived": 132,
+          "x": 195.0
+        },
+        {
+          "seen": 132,
+          "ready": 162,
+          "arrived": 318,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 48,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 105,
+          "arrived": 147,
+          "x": 195.0
+        },
+        {
+          "seen": 147,
+          "ready": 192,
+          "arrived": 348,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 48,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 84,
+          "arrived": 126,
+          "x": 195.0
+        },
+        {
+          "seen": 126,
+          "ready": 150,
+          "arrived": 306,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 48,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 99,
+          "arrived": 141,
+          "x": 195.0
+        },
+        {
+          "seen": 141,
+          "ready": 180,
+          "arrived": 336,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 48,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 114,
+          "arrived": 156,
+          "x": 195.0
+        },
+        {
+          "seen": 156,
+          "ready": 210,
+          "arrived": 366,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 206,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 75,
+          "arrived": 228,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 206,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 90,
+          "arrived": 243,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 206,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 105,
+          "arrived": 258,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 206,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 84,
+          "arrived": 237,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 206,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 99,
+          "arrived": 252,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 206,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 114,
+          "arrived": 267,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 206,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 75,
+          "arrived": 228,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 206,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 90,
+          "arrived": 243,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 206,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 105,
+          "arrived": 258,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 206,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 84,
+          "arrived": 237,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 206,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 99,
+          "arrived": 252,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 206,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 114,
+          "arrived": 267,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 370,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 75,
+          "arrived": 119,
+          "x": 216.0
+        },
+        {
+          "seen": 119,
+          "ready": 134,
+          "arrived": 284,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 370,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 90,
+          "arrived": 134,
+          "x": 216.0
+        },
+        {
+          "seen": 134,
+          "ready": 164,
+          "arrived": 314,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 370,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 105,
+          "arrived": 149,
+          "x": 216.0
+        },
+        {
+          "seen": 149,
+          "ready": 194,
+          "arrived": 344,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 370,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 84,
+          "arrived": 128,
+          "x": 216.0
+        },
+        {
+          "seen": 128,
+          "ready": 152,
+          "arrived": 302,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 370,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 99,
+          "arrived": 143,
+          "x": 216.0
+        },
+        {
+          "seen": 143,
+          "ready": 182,
+          "arrived": 332,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 370,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 114,
+          "arrived": 158,
+          "x": 216.0
+        },
+        {
+          "seen": 158,
+          "ready": 212,
+          "arrived": 362,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 370,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 75,
+          "arrived": 119,
+          "x": 216.0
+        },
+        {
+          "seen": 119,
+          "ready": 134,
+          "arrived": 284,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 370,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 90,
+          "arrived": 134,
+          "x": 216.0
+        },
+        {
+          "seen": 134,
+          "ready": 164,
+          "arrived": 314,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 370,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 105,
+          "arrived": 149,
+          "x": 216.0
+        },
+        {
+          "seen": 149,
+          "ready": 194,
+          "arrived": 344,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 370,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 84,
+          "arrived": 128,
+          "x": 216.0
+        },
+        {
+          "seen": 128,
+          "ready": 152,
+          "arrived": 302,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 370,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 99,
+          "arrived": 143,
+          "x": 216.0
+        },
+        {
+          "seen": 143,
+          "ready": 182,
+          "arrived": 332,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 370,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 114,
+          "arrived": 158,
+          "x": 216.0
+        },
+        {
+          "seen": 158,
+          "ready": 212,
+          "arrived": 362,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 480,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 75,
+          "arrived": 150,
+          "x": 217.5
+        },
+        {
+          "seen": 150,
+          "ready": 165,
+          "arrived": 315,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 480,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 90,
+          "arrived": 165,
+          "x": 217.5
+        },
+        {
+          "seen": 165,
+          "ready": 195,
+          "arrived": 345,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 480,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 105,
+          "arrived": 180,
+          "x": 217.5
+        },
+        {
+          "seen": 180,
+          "ready": 225,
+          "arrived": 375,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 480,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 84,
+          "arrived": 159,
+          "x": 217.5
+        },
+        {
+          "seen": 159,
+          "ready": 183,
+          "arrived": 333,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 480,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 99,
+          "arrived": 174,
+          "x": 217.5
+        },
+        {
+          "seen": 174,
+          "ready": 213,
+          "arrived": 363,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 480,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 114,
+          "arrived": 189,
+          "x": 217.5
+        },
+        {
+          "seen": 189,
+          "ready": 243,
+          "arrived": 393,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 98
+    },
+    {
+      "card": "RN06",
+      "start": 480,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 75,
+          "arrived": 150,
+          "x": 217.5
+        },
+        {
+          "seen": 150,
+          "ready": 165,
+          "arrived": 315,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 480,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 90,
+          "arrived": 165,
+          "x": 217.5
+        },
+        {
+          "seen": 165,
+          "ready": 195,
+          "arrived": 345,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 480,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 105,
+          "arrived": 180,
+          "x": 217.5
+        },
+        {
+          "seen": 180,
+          "ready": 225,
+          "arrived": 375,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 480,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 84,
+          "arrived": 159,
+          "x": 217.5
+        },
+        {
+          "seen": 159,
+          "ready": 183,
+          "arrived": 333,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 480,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 99,
+          "arrived": 174,
+          "x": 217.5
+        },
+        {
+          "seen": 174,
+          "ready": 213,
+          "arrived": 363,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 480,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 114,
+          "arrived": 189,
+          "x": 217.5
+        },
+        {
+          "seen": 189,
+          "ready": 243,
+          "arrived": 393,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 98
+    },
+    {
+      "card": "RN06",
+      "start": 595,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 75,
+          "arrived": 117,
+          "x": 742.0
+        },
+        {
+          "seen": 117,
+          "ready": 132,
+          "arrived": 282,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 595,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 90,
+          "arrived": 132,
+          "x": 742.0
+        },
+        {
+          "seen": 132,
+          "ready": 162,
+          "arrived": 312,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 595,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 105,
+          "arrived": 147,
+          "x": 742.0
+        },
+        {
+          "seen": 147,
+          "ready": 192,
+          "arrived": 342,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 595,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 84,
+          "arrived": 126,
+          "x": 742.0
+        },
+        {
+          "seen": 126,
+          "ready": 150,
+          "arrived": 300,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 595,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 99,
+          "arrived": 141,
+          "x": 742.0
+        },
+        {
+          "seen": 141,
+          "ready": 180,
+          "arrived": 330,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 595,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 114,
+          "arrived": 156,
+          "x": 742.0
+        },
+        {
+          "seen": 156,
+          "ready": 210,
+          "arrived": 360,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 595,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 75,
+          "arrived": 117,
+          "x": 742.0
+        },
+        {
+          "seen": 117,
+          "ready": 132,
+          "arrived": 282,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 595,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 90,
+          "arrived": 132,
+          "x": 742.0
+        },
+        {
+          "seen": 132,
+          "ready": 162,
+          "arrived": 312,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 595,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 105,
+          "arrived": 147,
+          "x": 742.0
+        },
+        {
+          "seen": 147,
+          "ready": 192,
+          "arrived": 342,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 595,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 84,
+          "arrived": 126,
+          "x": 742.0
+        },
+        {
+          "seen": 126,
+          "ready": 150,
+          "arrived": 300,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 595,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 99,
+          "arrived": 141,
+          "x": 742.0
+        },
+        {
+          "seen": 141,
+          "ready": 180,
+          "arrived": 330,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 595,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 114,
+          "arrived": 156,
+          "x": 742.0
+        },
+        {
+          "seen": 156,
+          "ready": 210,
+          "arrived": 360,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 754,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 75,
+          "arrived": 228,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 754,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 90,
+          "arrived": 243,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 754,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 105,
+          "arrived": 258,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 754,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 84,
+          "arrived": 237,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 754,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 99,
+          "arrived": 252,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 754,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 114,
+          "arrived": 267,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 754,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 75,
+          "arrived": 228,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 754,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 90,
+          "arrived": 243,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 754,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 105,
+          "arrived": 258,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 754,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 84,
+          "arrived": 237,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 754,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 99,
+          "arrived": 252,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 754,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 114,
+          "arrived": 267,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 912,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 75,
+          "arrived": 117,
+          "x": 765.0
+        },
+        {
+          "seen": 117,
+          "ready": 132,
+          "arrived": 288,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 912,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 90,
+          "arrived": 132,
+          "x": 765.0
+        },
+        {
+          "seen": 132,
+          "ready": 162,
+          "arrived": 318,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 912,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 105,
+          "arrived": 147,
+          "x": 765.0
+        },
+        {
+          "seen": 147,
+          "ready": 192,
+          "arrived": 348,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 912,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 84,
+          "arrived": 126,
+          "x": 765.0
+        },
+        {
+          "seen": 126,
+          "ready": 150,
+          "arrived": 306,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 912,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 99,
+          "arrived": 141,
+          "x": 765.0
+        },
+        {
+          "seen": 141,
+          "ready": 180,
+          "arrived": 336,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 912,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 114,
+          "arrived": 156,
+          "x": 765.0
+        },
+        {
+          "seen": 156,
+          "ready": 210,
+          "arrived": 366,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 912,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 75,
+          "arrived": 117,
+          "x": 765.0
+        },
+        {
+          "seen": 117,
+          "ready": 132,
+          "arrived": 288,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 912,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 90,
+          "arrived": 132,
+          "x": 765.0
+        },
+        {
+          "seen": 132,
+          "ready": 162,
+          "arrived": 318,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 912,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 105,
+          "arrived": 147,
+          "x": 765.0
+        },
+        {
+          "seen": 147,
+          "ready": 192,
+          "arrived": 348,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 912,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 84,
+          "arrived": 126,
+          "x": 765.0
+        },
+        {
+          "seen": 126,
+          "ready": 150,
+          "arrived": 306,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 912,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 99,
+          "arrived": 141,
+          "x": 765.0
+        },
+        {
+          "seen": 141,
+          "ready": 180,
+          "arrived": 336,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN06",
+      "start": 912,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 60,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 60,
+          "ready": 114,
+          "arrived": 156,
+          "x": 765.0
+        },
+        {
+          "seen": 156,
+          "ready": 210,
+          "arrived": 366,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": null,
+      "judgment": 708,
+      "down_ticks": [],
+      "hp_after": 56
+    },
+    {
+      "card": "RN08",
+      "start": 48,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 267,
+          "arrived": 309,
+          "x": 195.0
+        },
+        {
+          "seen": 309,
+          "ready": 324,
+          "arrived": 480,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 627,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 48,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 282,
+          "arrived": 324,
+          "x": 195.0
+        },
+        {
+          "seen": 324,
+          "ready": 354,
+          "arrived": 510,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 642,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 48,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 297,
+          "arrived": 339,
+          "x": 195.0
+        },
+        {
+          "seen": 339,
+          "ready": 384,
+          "arrived": 540,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 657,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 48,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 276,
+          "arrived": 318,
+          "x": 195.0
+        },
+        {
+          "seen": 318,
+          "ready": 342,
+          "arrived": 498,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 636,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 48,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 291,
+          "arrived": 333,
+          "x": 195.0
+        },
+        {
+          "seen": 333,
+          "ready": 372,
+          "arrived": 528,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 651,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 48,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 306,
+          "arrived": 348,
+          "x": 195.0
+        },
+        {
+          "seen": 348,
+          "ready": 402,
+          "arrived": 558,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 666,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 48,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 267,
+          "arrived": 309,
+          "x": 195.0
+        },
+        {
+          "seen": 309,
+          "ready": 324,
+          "arrived": 480,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 627,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 48,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 282,
+          "arrived": 324,
+          "x": 195.0
+        },
+        {
+          "seen": 324,
+          "ready": 354,
+          "arrived": 510,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 642,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 48,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 297,
+          "arrived": 339,
+          "x": 195.0
+        },
+        {
+          "seen": 339,
+          "ready": 384,
+          "arrived": 540,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 657,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 48,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 276,
+          "arrived": 318,
+          "x": 195.0
+        },
+        {
+          "seen": 318,
+          "ready": 342,
+          "arrived": 498,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 636,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 48,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 291,
+          "arrived": 333,
+          "x": 195.0
+        },
+        {
+          "seen": 333,
+          "ready": 372,
+          "arrived": 528,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 651,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 48,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 306,
+          "arrived": 348,
+          "x": 195.0
+        },
+        {
+          "seen": 348,
+          "ready": 402,
+          "arrived": 558,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 666,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 267,
+          "arrived": 420,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": 627,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 282,
+          "arrived": 435,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": 642,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 297,
+          "arrived": 450,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": 657,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 276,
+          "arrived": 429,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": 636,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 291,
+          "arrived": 444,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": 651,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 306,
+          "arrived": 459,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": 666,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 267,
+          "arrived": 420,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": 627,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 282,
+          "arrived": 435,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": 642,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 297,
+          "arrived": 450,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": 657,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 276,
+          "arrived": 429,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": 636,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 291,
+          "arrived": 444,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": 651,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 306,
+          "arrived": 459,
+          "x": 741.5
+        }
+      ],
+      "gate_arrival": 666,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 370,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 267,
+          "arrived": 311,
+          "x": 216.0
+        },
+        {
+          "seen": 311,
+          "ready": 326,
+          "arrived": 476,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 627,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 370,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 282,
+          "arrived": 326,
+          "x": 216.0
+        },
+        {
+          "seen": 326,
+          "ready": 356,
+          "arrived": 506,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 642,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 370,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 297,
+          "arrived": 341,
+          "x": 216.0
+        },
+        {
+          "seen": 341,
+          "ready": 386,
+          "arrived": 536,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 657,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 370,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 276,
+          "arrived": 320,
+          "x": 216.0
+        },
+        {
+          "seen": 320,
+          "ready": 344,
+          "arrived": 494,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 636,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 370,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 291,
+          "arrived": 335,
+          "x": 216.0
+        },
+        {
+          "seen": 335,
+          "ready": 374,
+          "arrived": 524,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 651,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 370,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 306,
+          "arrived": 350,
+          "x": 216.0
+        },
+        {
+          "seen": 350,
+          "ready": 404,
+          "arrived": 554,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 666,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 370,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 267,
+          "arrived": 311,
+          "x": 216.0
+        },
+        {
+          "seen": 311,
+          "ready": 326,
+          "arrived": 476,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 627,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 370,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 282,
+          "arrived": 326,
+          "x": 216.0
+        },
+        {
+          "seen": 326,
+          "ready": 356,
+          "arrived": 506,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 642,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 370,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 297,
+          "arrived": 341,
+          "x": 216.0
+        },
+        {
+          "seen": 341,
+          "ready": 386,
+          "arrived": 536,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 657,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 370,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 276,
+          "arrived": 320,
+          "x": 216.0
+        },
+        {
+          "seen": 320,
+          "ready": 344,
+          "arrived": 494,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 636,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 370,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 291,
+          "arrived": 335,
+          "x": 216.0
+        },
+        {
+          "seen": 335,
+          "ready": 374,
+          "arrived": 524,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 651,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 370,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 306,
+          "arrived": 350,
+          "x": 216.0
+        },
+        {
+          "seen": 350,
+          "ready": 404,
+          "arrived": 554,
+          "x": 741.0
+        }
+      ],
+      "gate_arrival": 666,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 267,
+          "arrived": 342,
+          "x": 217.5
+        },
+        {
+          "seen": 342,
+          "ready": 357,
+          "arrived": 507,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": 627,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 282,
+          "arrived": 357,
+          "x": 217.5
+        },
+        {
+          "seen": 357,
+          "ready": 387,
+          "arrived": 537,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": 642,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 297,
+          "arrived": 372,
+          "x": 217.5
+        },
+        {
+          "seen": 372,
+          "ready": 417,
+          "arrived": 567,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": 657,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 276,
+          "arrived": 351,
+          "x": 217.5
+        },
+        {
+          "seen": 351,
+          "ready": 375,
+          "arrived": 525,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": 636,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 291,
+          "arrived": 366,
+          "x": 217.5
+        },
+        {
+          "seen": 366,
+          "ready": 405,
+          "arrived": 555,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": 651,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 306,
+          "arrived": 381,
+          "x": 217.5
+        },
+        {
+          "seen": 381,
+          "ready": 435,
+          "arrived": 585,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": 666,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 267,
+          "arrived": 342,
+          "x": 217.5
+        },
+        {
+          "seen": 342,
+          "ready": 357,
+          "arrived": 507,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": 627,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 282,
+          "arrived": 357,
+          "x": 217.5
+        },
+        {
+          "seen": 357,
+          "ready": 387,
+          "arrived": 537,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": 642,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 297,
+          "arrived": 372,
+          "x": 217.5
+        },
+        {
+          "seen": 372,
+          "ready": 417,
+          "arrived": 567,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": 657,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 276,
+          "arrived": 351,
+          "x": 217.5
+        },
+        {
+          "seen": 351,
+          "ready": 375,
+          "arrived": 525,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": 636,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 291,
+          "arrived": 366,
+          "x": 217.5
+        },
+        {
+          "seen": 366,
+          "ready": 405,
+          "arrived": 555,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": 651,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 306,
+          "arrived": 381,
+          "x": 217.5
+        },
+        {
+          "seen": 381,
+          "ready": 435,
+          "arrived": 585,
+          "x": 742.5
+        }
+      ],
+      "gate_arrival": 666,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 595,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 267,
+          "arrived": 309,
+          "x": 742.0
+        },
+        {
+          "seen": 309,
+          "ready": 324,
+          "arrived": 474,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": 627,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 595,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 282,
+          "arrived": 324,
+          "x": 742.0
+        },
+        {
+          "seen": 324,
+          "ready": 354,
+          "arrived": 504,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": 642,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 595,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 297,
+          "arrived": 339,
+          "x": 742.0
+        },
+        {
+          "seen": 339,
+          "ready": 384,
+          "arrived": 534,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": 657,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 595,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 276,
+          "arrived": 318,
+          "x": 742.0
+        },
+        {
+          "seen": 318,
+          "ready": 342,
+          "arrived": 492,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": 636,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 595,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 291,
+          "arrived": 333,
+          "x": 742.0
+        },
+        {
+          "seen": 333,
+          "ready": 372,
+          "arrived": 522,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": 651,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 595,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 306,
+          "arrived": 348,
+          "x": 742.0
+        },
+        {
+          "seen": 348,
+          "ready": 402,
+          "arrived": 552,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": 666,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 595,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 267,
+          "arrived": 309,
+          "x": 742.0
+        },
+        {
+          "seen": 309,
+          "ready": 324,
+          "arrived": 474,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": 627,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 595,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 282,
+          "arrived": 324,
+          "x": 742.0
+        },
+        {
+          "seen": 324,
+          "ready": 354,
+          "arrived": 504,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": 642,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 595,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 297,
+          "arrived": 339,
+          "x": 742.0
+        },
+        {
+          "seen": 339,
+          "ready": 384,
+          "arrived": 534,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": 657,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 595,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 276,
+          "arrived": 318,
+          "x": 742.0
+        },
+        {
+          "seen": 318,
+          "ready": 342,
+          "arrived": 492,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": 636,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 595,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 291,
+          "arrived": 333,
+          "x": 742.0
+        },
+        {
+          "seen": 333,
+          "ready": 372,
+          "arrived": 522,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": 651,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 595,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 306,
+          "arrived": 348,
+          "x": 742.0
+        },
+        {
+          "seen": 348,
+          "ready": 402,
+          "arrived": 552,
+          "x": 217.0
+        }
+      ],
+      "gate_arrival": 666,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 140
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 267,
+          "arrived": 420,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": 627,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 282,
+          "arrived": 435,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": 642,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 297,
+          "arrived": 450,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": 657,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 276,
+          "arrived": 429,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": 636,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 291,
+          "arrived": 444,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": 651,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 306,
+          "arrived": 459,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": 666,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 267,
+          "arrived": 420,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": 627,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 282,
+          "arrived": 435,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": 642,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 297,
+          "arrived": 450,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": 657,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 276,
+          "arrived": 429,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": 636,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 291,
+          "arrived": 444,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": 651,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 306,
+          "arrived": 459,
+          "x": 218.5
+        }
+      ],
+      "gate_arrival": 666,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 912,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 267,
+          "arrived": 309,
+          "x": 765.0
+        },
+        {
+          "seen": 309,
+          "ready": 324,
+          "arrived": 480,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": 627,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 912,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 282,
+          "arrived": 324,
+          "x": 765.0
+        },
+        {
+          "seen": 324,
+          "ready": 354,
+          "arrived": 510,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": 642,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 912,
+      "actor": "player",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 297,
+          "arrived": 339,
+          "x": 765.0
+        },
+        {
+          "seen": 339,
+          "ready": 384,
+          "arrived": 540,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": 657,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 912,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 276,
+          "arrived": 318,
+          "x": 765.0
+        },
+        {
+          "seen": 318,
+          "ready": 342,
+          "arrived": 498,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": 636,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 912,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 291,
+          "arrived": 333,
+          "x": 765.0
+        },
+        {
+          "seen": 333,
+          "ready": 372,
+          "arrived": 528,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": 651,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 912,
+      "actor": "player",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 306,
+          "arrived": 348,
+          "x": 765.0
+        },
+        {
+          "seen": 348,
+          "ready": 402,
+          "arrived": 558,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": 666,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 912,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 267,
+          "arrived": 309,
+          "x": 765.0
+        },
+        {
+          "seen": 309,
+          "ready": 324,
+          "arrived": 480,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": 627,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 912,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 282,
+          "arrived": 324,
+          "x": 765.0
+        },
+        {
+          "seen": 324,
+          "ready": 354,
+          "arrived": 510,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": 642,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 912,
+      "actor": "companion",
+      "reaction": 15,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 297,
+          "arrived": 339,
+          "x": 765.0
+        },
+        {
+          "seen": 339,
+          "ready": 384,
+          "arrived": 540,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": 657,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 912,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 0,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 276,
+          "arrived": 318,
+          "x": 765.0
+        },
+        {
+          "seen": 318,
+          "ready": 342,
+          "arrived": 498,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": 636,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 912,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 15,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 291,
+          "arrived": 333,
+          "x": 765.0
+        },
+        {
+          "seen": 333,
+          "ready": 372,
+          "arrived": 528,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": 651,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    },
+    {
+      "card": "RN08",
+      "start": 912,
+      "actor": "companion",
+      "reaction": 24,
+      "delay": 30,
+      "first_shadow": 252,
+      "collected": 2,
+      "decisions": [
+        {
+          "seen": 252,
+          "ready": 306,
+          "arrived": 348,
+          "x": 765.0
+        },
+        {
+          "seen": 348,
+          "ready": 402,
+          "arrived": 558,
+          "x": 219.0
+        }
+      ],
+      "gate_arrival": 666,
+      "judgment": 840,
+      "down_ticks": [],
+      "hp_after": 103
+    }
+  ]
+}
