@@ -62,6 +62,9 @@ return function(ctx,loadModule,up,s,a,b,spec,key,dir)
    local dst
    if d.kind=='rect' and d.h==3 and (d.color=='#ff875c' or d.color=='#ffecb1') then
     assert(previous and (previous.color=='#51394e' or previous.color=='#ff875c' or previous.color=='#ffe3a8'))
+    if key=='WS07' or key=='WS14' then
+     assert(previous.opacity==(d.color=='#ff875c' and .38 or .19))
+    end
     dst=d.color=='#ff875c' and frame.damage or frame.warning
     dst[#dst+1]={previous.x,previous.y,previous.w,previous.h}
    elseif d.kind=='rect' and ((d.color=='#9bd9f3' or d.color=='#ff864d') and (d.h==10 or d.h==d.w and d.h>=34) or
