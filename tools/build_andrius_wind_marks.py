@@ -68,4 +68,3 @@ if __name__=='__main__':
     anchor=' function wolf.observe('
     assert s.count(anchor)==1
     a.lua.write_text(s.replace(anchor,build(a.sheet)+'\n'+anchor),encoding='utf8')
-
