@@ -570,21 +570,6 @@
     "geometry": true
   },
   {
-    "encounter": "weekly/heretic",
-    "move": "WH07",
-    "title": "氷壁の圧迫",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": null,
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 35,
-    "damage_key": "damage.base",
-    "authored_first_active": 144,
-    "measured_cue_lead_ticks": 54,
-    "input_coverage": "unmeasured_input",
-    "geometry": true
-  },
-  {
     "encounter": "stygian/capitano",
     "move": "CP05",
     "title": "凍氷斬波",
@@ -802,6 +787,21 @@
     "authored_first_active": 144,
     "measured_cue_lead_ticks": 60,
     "input_coverage": "unmeasured_input",
+    "geometry": true
+  },
+  {
+    "encounter": "weekly/heretic",
+    "move": "WH07",
+    "title": "氷壁の圧迫",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": null,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 35,
+    "damage_key": "damage.base",
+    "authored_first_active": 144,
+    "measured_cue_lead_ticks": 61,
+    "input_coverage": "six_input_conditions",
     "geometry": true
   },
   {
