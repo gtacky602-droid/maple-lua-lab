@@ -48,6 +48,25 @@ return function(C)
   end
   for _,h in ipairs(w.hazards) do C.shareFieldHits({h.hits},actors) end
  end
+ -- Spin warning and contact share the facing fixed at the beginning of the cast.
+ local function spinBounds(c)
+  return c.origin-(c.dir>0 and 114.4 or 176),c.origin+(c.dir>0 and 176 or 114.4)
+ end
+ local function drawSpinZone(layer,c,floor,camera,paint)
+  if c.move.kind~='spin' or c.tick<1 or c.tick>=108 then return end
+  local left,right=spinBounds(c)
+  left,right=math.max(0,left)-camera,math.min(960,right)-camera
+  local top=floor-120
+  local color=c.tick<84 and '#85e5ff' or '#ffe5bf'
+  paint(layer,left,top,right-left,2,color)
+  paint(layer,left,floor-2,right-left,2,color)
+  paint(layer,left,top,2,floor-top,color)
+  paint(layer,right-2,top,2,floor-top,color)
+  -- A dashed floor marker remains readable behind foreground bodies.
+  for x=left+4,right-4,16 do
+   paint(layer,x,floor-6,math.min(6,right-x),3,color)
+  end
+ end
  local function start(s,w,spec,id)
   if not id then
    local order=w.stage=='P2' and spec.rotation or spec.opening
@@ -80,7 +99,7 @@ return function(C)
    c.dir=c.finish>=c.origin and 1 or -1;e.dir=c.dir
    c.left,c.right=math.min(c.origin,c.finish)-45,math.max(c.origin,c.finish)+45
   elseif m=='spin' then
-   c.left,c.right=c.origin-(c.dir>0 and 114.4 or 176),c.origin+(c.dir>0 and 176 or 114.4)
+   c.left,c.right=spinBounds(c)
   elseif m=='wave' or m=='blades' then
    c.startX=c.origin+c.dir*70;c.finishX=c.startX+c.dir*650
   elseif m=='rain' then
@@ -407,7 +426,8 @@ return function(C)
   C.drawAndriusWeeklyArt(layer,e.x-s.camera,e.y,variant..'-'..pose,height,mode,profile,e.dir>0,nil,wolfPose(c))
   if c then
    local m,t=c.move.kind,c.tick
-   local tellEnd=({swipe=72,tail=84,spin=108,leap=120,dash=108})[m]
+   drawSpinZone(layer,c,spec.floorY,s.camera,rect)
+   local tellEnd=({swipe=72,tail=84,leap=120,dash=108})[m]
    if c.left and tellEnd and t<tellEnd then
     line(layer,c.left,c.right,476,ice)
    end

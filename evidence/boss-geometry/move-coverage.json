@@ -1,11 +1,17 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 181,
-  "remainingMoves": 116,
+  "measuredMoves": 182,
+  "remainingMoves": 115,
   "groups": [
     {
       "source": "results.json",
       "cases": 212
+    },
+    {
+      "boss": "weekly/andrius",
+      "source": "andrius-spin/results.json",
+      "packed": "andrius-spin/stage.json",
+      "cases": 2
     },
     {
       "boss": "weekly/primal_fire",
@@ -115,6 +121,7 @@
     },
     "weekly/andrius": {
       "measured": [
+        "WA05",
         "WA10"
       ],
       "remaining": [
@@ -122,7 +129,6 @@
         "WA02",
         "WA03",
         "WA04",
-        "WA05",
         "WA06",
         "WA07",
         "WA08",
