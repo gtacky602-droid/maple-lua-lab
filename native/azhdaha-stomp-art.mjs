@@ -20,6 +20,18 @@ export function installAzhdahaStompArt(source,canonical) {
     assert.equal(source.split(anchor).length,2,anchor);
     source=source.replace(anchor,()=>value);
   }
-  return source;
+  // The older packed-only infused-edge painter follows the body and the new active fronts.
+  // Keep its existing tell, and let only the active shapes above paint during contact.
+  const oldStart="  if c and c.variant=='WZ04.infused' then";
+  const oldEnd="  if c and c.id=='WZ05' and w.form==3";
+  for(const anchor of [oldStart,oldEnd]) assert.equal(source.split(anchor).length,2);
+  const i=source.indexOf(oldStart), j=source.indexOf(oldEnd,i);
+  assert(i>=0 && j>i);
+  const old=source.slice(i,j);
+  const loop="for _,ah in ipairs(aH(c,spec))do local b=ah.shape";
+  assert.equal(old.split(loop).length,2);
+  assert(old.endsWith("   end\n  end\n"));
+  const tell=old.replace(loop,loop+"\n    if not ah.now then").replace(/   end\n  end\n$/,"    end\n   end\n  end\n");
+  return source.slice(0,i)+tell+source.slice(j);
 }
 
