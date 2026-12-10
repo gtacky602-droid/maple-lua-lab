@@ -1,0 +1,83 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "previous": "native-r454-continuous-liyue-crossing.json",
+  "quest": "liyue-market-delivery",
+  "nextQuest": "liyue-caravan-search",
+  "report": {
+    "level": 22,
+    "expPercent": 68.17,
+    "health": [
+      162,
+      162
+    ]
+  },
+  "frames": [
+    {
+      "file": "1426-r454-liyue-main-one-accept.png",
+      "sha256": "4c4e042f1a6edd4b3910f08f724cc56962ba270827e9e87e89bbe5831292fd67",
+      "observed": "璃月港で刻晴の依頼を受注、0/3。中央の行先は港外の仮置き場"
+    },
+    {
+      "file": "1428-r454-stall-pot-gate.png",
+      "sha256": "6e7446b4b841679a562cfcb04e8a3517fc4f949cb75785dc48a8f9722f5aadc5",
+      "observed": "料理屋の注文は「大きな鍋を待っている。」"
+    },
+    {
+      "file": "1429-r454-liyue-pot-delivered.png",
+      "sha256": "54047629d7dc90288b862149e181208586f65ee852af79fb7afb0aa455821ea6",
+      "observed": "鍋を届けて1/3"
+    },
+    {
+      "file": "1430-r454-stall-bowl-gate.png",
+      "sha256": "78619e7a8fc2f9f461356ff6e60368c0370ab415897b3bf7be8757fd9d455440",
+      "observed": "器の店の注文は「茶を出す器が届く予定。」、1/3"
+    },
+    {
+      "file": "1431-r454-liyue-bowl-delivered.png",
+      "sha256": "c4b3402fb185d4e5695f52fcbe00b3c379b48e3b8770f543800e94ad5f5267b8",
+      "observed": "器を届けて2/3。次の目的地は港外の仮置き場"
+    },
+    {
+      "file": "1432-r454-liyue-yard-gate.png",
+      "sha256": "3988fea4949480f3c86986fa03d043981967617bcd85e655514b43d36fca59d6",
+      "observed": "港外の仮置き場に到着。HP162/162、Lv20"
+    },
+    {
+      "file": "1433-r454-loading-guard-gate.png",
+      "sha256": "a3281ff0669f2d1388db528b89f09cc355335e96b6aeb00cc1359611aea0ac93",
+      "observed": "見張りの場所で通常攻撃後、案内は「車輪の荷箱 Zで回収」"
+    },
+    {
+      "file": "1436-r454-yard-high-jump.png",
+      "sha256": "bf0853ddbea1da16f3d9b31c984de5cf7d237853182618a054e12c10b6358f23",
+      "observed": "荷箱の足場の高さに到達。ミニマップの目印から約x733、y380"
+    },
+    {
+      "file": "1437-r454-cargo-on-platform.png",
+      "sha256": "3d77377987bfd2212bbbddc3c243440e8a000f411759927b680dce20edc6e713",
+      "observed": "荷箱のそばでZを押すと回収表示が消えた。配達数2/3、中央は受注時と同じ刻晴の台詞"
+    },
+    {
+      "file": "1439b-r454-repair-cart-gate.png",
+      "sha256": "4b6b477fb576f9134ddfaef56687f442d42d62567d810ba8583a014250809146",
+      "observed": "港の荷車の修理屋は替えの車輪を要求、2/3"
+    },
+    {
+      "file": "1440-r454-wheel-delivered.png",
+      "sha256": "a98bff52c04cd2f3a8cd0d9cfc645ee9085caaec0db4971d5066360492d08cfd",
+      "observed": "車輪の納品後3/3、中央に報告の案内"
+    },
+    {
+      "file": "1442-r454-liyue-first-reported.png",
+      "sha256": "6668556888bd6d582b7fff49ca0212544365ddd7e45794c973457cccbdff3554",
+      "observed": "璃月港で報告、依頼達成。Lv22・EXP68.17%・HP162/162"
+    },
+    {
+      "file": "1444-r454-liyue-main-two-accept.png",
+      "sha256": "88f1aacb88f3baacbc68247f2fdabedebcb8469f42c2b38e7d3e58de0333df62",
+      "observed": "次の「山道に消えた商隊」を受注して0/3。中央の行先は石切り場の詰所"
+    }
+  ]
+}
