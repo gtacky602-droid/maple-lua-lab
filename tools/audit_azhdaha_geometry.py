@@ -29,6 +29,8 @@ def instrument(src):
     if 'local active=not fire or age==1 or age==91' in src:
         add('local active=not fire or age==1 or age==91','f._azRole=active and f._azDamage or f._azWarning')
         add('    elseif o.kind==\'impact\' then\n     if age==0 then', 'f._azRole=f._azDamage')
+    if '   if activeRear then' in src:
+        add('   if activeRear then', 'f._azRole=f._azDamage')
     # Reset the capture before the tail, seams and artist's motion commands.
     anchor='  if w.tailing then\n   local x,y=e.x,e.y'
     src=src.replace(anchor,'  f._azRole=nil\n'+anchor)

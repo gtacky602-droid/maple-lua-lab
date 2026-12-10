@@ -475,6 +475,38 @@ return function(C)
   end
  end
 
+ local function stompPose(c)
+  if not c or c.id~='WZ02' then return end
+  local lift=0
+  for _,window in ipairs(c.move.windows) do
+   local age=c.t-window[1]
+   if age>=-35 and age<0 then
+    lift=math.min(1,(age+35)/19,-age/7)
+   end
+  end
+  return function(u,v)
+   local foreleg=math.max(0,1-math.abs(u-.12)/.17)*math.min(1,math.max(0,(v-.55)/.28))
+   return -5*lift*foreleg,-40*lift*foreleg
+  end
+ end
+
+ local function stompTip(rect,x,y,dir,element)
+  local function tip(dx,dy,w,h,color)
+   rect(x+(dir>0 and dx or -dx-w),y+dy,w,h,color)
+  end
+  if element=='pyro' then
+   tip(-15,-11,12,8,'#ff923e');tip(-10,-18,7,8,'#ffd470');tip(-4,-24,4,9,'#fff0a4')
+  elseif element=='hydro' then
+   tip(-18,-12,15,7,'#54c9ec');tip(-12,-17,12,6,'#b6eeff');tip(-5,-13,5,5,'#e4fbff')
+  elseif element=='electro' then
+   tip(-8,-28,6,10,'#e5b4ff');tip(-13,-19,9,5,'#f8dcff');tip(-15,-15,5,9,'#be7cf3')
+  elseif element=='cryo' then
+   tip(-9,-27,4,6,'#dff9ff');tip(-12,-21,10,10,'#9edcff');tip(-16,-11,16,6,'#67baed')
+  else
+   tip(-19,-7,9,3,'#e0a34a');tip(-12,-10,7,4,'#ffe398');tip(-6,-13,5,4,'#fff3bd')
+  end
+ end
+
  local function strikePose(c)
   if not c or (c.id~='WZ01' and c.id~='WZ03') then return end
   local age=c.t-c.move.windows[1][1]
@@ -542,10 +574,14 @@ return function(C)
     rect(center-48,c.floor-4,96,3,'#7bdabe')
     text(center,c.floor-18,refuge.ticks>0 and '次の安全帯' or '安全帯','#bcf8dc')
    end
+   local activeRear
    for _,warn in ipairs(warns(c,spec)) do local b=warn.shape
     if warn.now and c.id=='WZ06' then b=movingBodyBand(c,e.x) end
     rect(b.lo,b.y-b.h,b.hi-b.lo,b.h,warn.now and '#ff885e' or '#fff0b6',warn.now and .38 or .19)
     rect(b.lo+2,b.y-6,b.hi-b.lo-4,4,warn.now and '#ff885e' or '#fff0b6')
+    if c.id=='WZ04' and warn.now then
+     activeRear=b
+    end
     if c.id=='WZ12' and c.element=='electro' then
      rect((b.lo+b.hi)/2-3,b.y-b.h,6,b.h,warn.now and '#d4b2fa' or '#7f5698')
     end
@@ -553,6 +589,10 @@ return function(C)
      local left=b.lo<s.camera
      text(s.camera+(left and 37 or 920),407,left and '‹ 危険' or '危険 ›','#ffdfaf')
     end
+   end
+   if activeRear then
+    stompTip(rect,activeRear.lo,activeRear.y,-1,c.element)
+    stompTip(rect,activeRear.hi,activeRear.y,1,c.element)
    end
    if c.id=='WZ02' and c.t<264 then
     local left=c.t<84 and 3 or c.t<174 and 2 or 1
@@ -576,6 +616,10 @@ return function(C)
     local x=o.drawX or o.x
     if o.kind=='wave' then
      for _,sign in ipairs({-1,1}) do fill(objectBand(c,o,age,sign),color,.66) end
+     for _,sign in ipairs({-1,1}) do
+      local band=objectBand(c,o,age,sign)
+      stompTip(rect,sign>0 and band.hi or band.lo,band.y,sign,c.element)
+     end
     elseif o.kind=='fissure' then
      fill(objectBand(c,o,age),color,.66)
     elseif o.kind=='fire' or o.kind=='ice' then
@@ -629,7 +673,7 @@ return function(C)
    local breath=not c and math.floor(2*math.sin(w.clock/20)+.5) or 0
    local height=e.drawHeight*3.34+breath
    local layer={draws=f.draws,rectBatches=f.rectBatches,clipToViewport=spec.openingPose.clipToViewport}
-   local pose=absorptionPose(c) or strikePose(c)
+   local pose=absorptionPose(c) or strikePose(c) or stompPose(c)
    if pose then
     C.drawBossPose(layer,art,e.x-s.camera,e.y,height,mode,profile,pose,nil,6,flip)
    else
