@@ -1,0 +1,630 @@
+{
+  "stage": "R498_BOSS_SOLO_CAPTURE_QA",
+  "sha256": "0c90ec88c072b3ecfd54ce32597effbb04df6ff9373a9d13137ec632a1da7aae",
+  "environment": "embedded Lua + mock native events/compositor, local runtime",
+  "nativeClientObserved": false,
+  "distinct": 23,
+  "cases": [
+    {
+      "number": 1,
+      "id": "boss-29010101",
+      "node": "dvalin-sky-arena",
+      "kind": "weekly",
+      "level": 20,
+      "mode": "standard",
+      "name": "空を裂く魔龍・トワリン",
+      "move": "WD01",
+      "label": "低空急襲",
+      "firstMoveTick": 37,
+      "hp": [
+        140,
+        140
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 352,
+      "foregroundRectangles": 5221
+    },
+    {
+      "number": 2,
+      "id": "boss-29020101",
+      "node": "andrius-wolf-ring",
+      "kind": "weekly",
+      "level": 24,
+      "mode": "standard",
+      "name": "北風の王狼・アンドリアス",
+      "move": "WA01",
+      "label": "前脚の薙ぎ",
+      "firstMoveTick": 49,
+      "hp": [
+        140,
+        140
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 544,
+      "foregroundRectangles": 5487
+    },
+    {
+      "number": 3,
+      "id": "original-tide-surveyor",
+      "node": "tide-calibration-hall",
+      "kind": "weekly",
+      "level": 30,
+      "mode": "standard",
+      "name": "測潮機関士",
+      "move": "TS01",
+      "label": "測距パルス",
+      "firstMoveTick": 49,
+      "hp": [
+        140,
+        140
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 2725
+    },
+    {
+      "number": 4,
+      "id": "original-twin-shuttle-loom",
+      "node": "buried-weaving-room",
+      "kind": "weekly",
+      "level": 34,
+      "mode": "standard",
+      "name": "双杼織機",
+      "move": "LW01",
+      "label": "左右の送り糸",
+      "firstMoveTick": 43,
+      "hp": [
+        140,
+        140
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 576,
+      "foregroundRectangles": 5504
+    },
+    {
+      "number": 5,
+      "id": "boss-29030101",
+      "node": "childe-golden-house-arena",
+      "kind": "weekly",
+      "level": 28,
+      "mode": "standard",
+      "name": "「公子」",
+      "move": "WC01",
+      "label": "水弓の四連射",
+      "firstMoveTick": 42,
+      "hp": [
+        140,
+        140
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 1710
+    },
+    {
+      "number": 6,
+      "id": "boss-29040101",
+      "node": "azhdaha-dragon-seal-arena",
+      "kind": "weekly",
+      "level": 32,
+      "mode": "standard",
+      "name": "若陀龍王",
+      "move": "WZ01",
+      "label": "岩顎の地裂",
+      "firstMoveTick": 48,
+      "hp": [
+        140,
+        140
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 176,
+      "foregroundRectangles": 5187
+    },
+    {
+      "number": 7,
+      "id": "boss-29050101",
+      "node": "signora-ten-shrine-arena",
+      "kind": "weekly",
+      "level": 44,
+      "mode": "standard",
+      "name": "淑女",
+      "move": "WS01",
+      "label": "霜天の落片",
+      "firstMoveTick": 42,
+      "hp": [
+        140,
+        140
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 2082
+    },
+    {
+      "number": 8,
+      "id": "boss-29060201",
+      "node": "raiden-thunder-echo-arena",
+      "kind": "weekly",
+      "level": 48,
+      "mode": "standard",
+      "name": "禍津御建鳴神命",
+      "move": "WR01",
+      "label": "薙刀の三連",
+      "firstMoveTick": 42,
+      "hp": [
+        140,
+        140
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 2300
+    },
+    {
+      "number": 9,
+      "id": "boss-29070101",
+      "node": "shouki-godmaking-arena",
+      "kind": "weekly",
+      "level": 64,
+      "mode": "standard",
+      "name": "正機の神",
+      "move": "WN01",
+      "label": "炎氷の巨腕",
+      "firstMoveTick": 42,
+      "hp": [
+        140,
+        140
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 2738
+    },
+    {
+      "number": 10,
+      "id": "boss-29080101",
+      "node": "apep-oasis-heart-arena",
+      "kind": "weekly",
+      "level": 68,
+      "mode": "standard",
+      "name": "アペプのオアシス守護者",
+      "move": "WP01",
+      "label": "長躯の薙ぎ",
+      "firstMoveTick": 42,
+      "hp": [
+        140,
+        140
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 352,
+      "foregroundRectangles": 5161
+    },
+    {
+      "number": 11,
+      "id": "boss-29090101",
+      "node": "narwhal-star-sea",
+      "kind": "weekly",
+      "level": 84,
+      "mode": "standard",
+      "name": "呑星の鯨",
+      "move": "WV01",
+      "label": "星海の飛び出し",
+      "firstMoveTick": 42,
+      "hp": [
+        140,
+        140
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 496,
+      "foregroundRectangles": 5399
+    },
+    {
+      "number": 12,
+      "id": "boss-29091001",
+      "node": "knave-crimson-court",
+      "kind": "weekly",
+      "level": 88,
+      "mode": "standard",
+      "name": "召使",
+      "move": "WK01",
+      "label": "予兆",
+      "firstMoveTick": 123,
+      "hp": [
+        140,
+        140
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 2122
+    },
+    {
+      "number": 13,
+      "id": "boss-29091101",
+      "node": "primal-fire-sundered-forge",
+      "kind": "weekly",
+      "level": 104,
+      "mode": "standard",
+      "name": "蝕まれし源焔の主",
+      "move": "WG01",
+      "label": "紫焔の四珠 ｜ 予兆",
+      "firstMoveTick": 49,
+      "hp": [
+        140,
+        140
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 432,
+      "foregroundRectangles": 3818
+    },
+    {
+      "number": 14,
+      "id": "boss-29122000",
+      "node": "mond-gate-chess-court",
+      "kind": "weekly",
+      "level": 112,
+      "mode": "standard",
+      "name": "扉に通ずる対局",
+      "move": "WT03",
+      "label": "奇手・三兵の盾",
+      "firstMoveTick": 25,
+      "hp": [
+        140,
+        140
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 943
+    },
+    {
+      "number": 15,
+      "id": "boss-29130201",
+      "node": "nod-false-moon-court",
+      "kind": "weekly",
+      "level": 132,
+      "mode": "standard",
+      "name": "「博士」・偽月の異端者",
+      "move": "WM09",
+      "label": "禁令・停止",
+      "firstMoveTick": 37,
+      "hp": [
+        7134,
+        7134
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 2777
+    },
+    {
+      "number": 16,
+      "id": "boss-29150101",
+      "node": "sumeru-heretic-lattice",
+      "kind": "weekly",
+      "level": 144,
+      "mode": "standard",
+      "name": "ドットーレ・左道の真諦者",
+      "move": "WH01",
+      "label": "座標の折返し",
+      "firstMoveTick": 37,
+      "hp": [
+        7134,
+        7134
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 3219
+    },
+    {
+      "number": 17,
+      "id": "beidou",
+      "node": "liyue-stygian-deck",
+      "kind": "stygian",
+      "level": 165,
+      "mode": "extreme",
+      "name": "北斗・反撃読み合い",
+      "move": "guard",
+      "label": "構え中。攻撃を止めて待つと、反撃の隙が長くなる",
+      "firstMoveTick": 163,
+      "hp": [
+        7134,
+        7134
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 2962
+    },
+    {
+      "number": 18,
+      "id": "capitano",
+      "node": "sne-stygian-frost-court",
+      "kind": "stygian",
+      "level": 195,
+      "mode": "extreme",
+      "name": "隊長・凍天の演武",
+      "move": "CP01",
+      "label": "正面の攻撃範囲から離れる",
+      "firstMoveTick": 120,
+      "hp": [
+        7134,
+        7134
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 2631
+    },
+    {
+      "number": 19,
+      "id": "xbalanque",
+      "node": "natlan-solar-court",
+      "kind": "stygian",
+      "level": 188,
+      "mode": "extreme",
+      "name": "シュバランケ・烈日の手合わせ",
+      "move": "XB01",
+      "label": "前方の二打。間合いの外へ",
+      "firstMoveTick": 120,
+      "hp": [
+        7134,
+        7134
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 1513
+    },
+    {
+      "number": 20,
+      "id": "rerir",
+      "node": "nod-stygian-hunt",
+      "kind": "stygian",
+      "level": 193,
+      "mode": "extreme",
+      "name": "レリル・霧と月の狩場",
+      "move": "RR01",
+      "label": "狩人の六連",
+      "firstMoveTick": 85,
+      "hp": [
+        7134,
+        7134
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 3108
+    },
+    {
+      "number": 21,
+      "id": "ronova",
+      "node": "sne-stygian-last-gate",
+      "kind": "stygian",
+      "level": 200,
+      "mode": "extreme",
+      "name": "死の執政・ロノヴァ",
+      "move": "RN01",
+      "label": "紅羽散華",
+      "firstMoveTick": 92,
+      "hp": [
+        120802,
+        120802
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 5293
+    },
+    {
+      "number": 22,
+      "id": "wanderer",
+      "node": "sumeru-stygian-windcourt",
+      "kind": "stygian",
+      "level": 157,
+      "mode": "extreme",
+      "name": "放浪者・空中決闘",
+      "move": "WD01",
+      "label": "低・中・低。足元の線を見て跳ぶ",
+      "firstMoveTick": 84,
+      "hp": [
+        7134,
+        7134
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 2014
+    },
+    {
+      "number": 23,
+      "id": "farka",
+      "node": "mond-stygian-dual-court",
+      "kind": "stygian",
+      "level": 152,
+      "mode": "extreme",
+      "name": "ファルカ・二刀の鍛錬",
+      "move": "FK01",
+      "label": "五連撃。背後か剣の届かない位置へ",
+      "firstMoveTick": 92,
+      "hp": [
+        7134,
+        7134
+      ],
+      "relativeJumpY": [
+        -10.472,
+        -20.583,
+        -30.333,
+        -39.722,
+        -48.75,
+        -57.417
+      ],
+      "firstVerticalTick": 1,
+      "renderWidth": 640,
+      "foregroundRectangles": 3013
+    }
+  ]
+}
