@@ -13,6 +13,7 @@ parser.add_argument("--p2-root",type=Path)
 parser.add_argument("--proposal",type=Path)
 parser.add_argument("--packed-module",type=Path)
 parser.add_argument("--old-ref")
+parser.add_argument("--gil",type=Path)
 args=parser.parse_args()
 root=Path(__file__).resolve().parents[1]
 game=(args.p2_root or root).resolve()
@@ -39,7 +40,12 @@ def candidate(path,*a,**kw):
         path=root/path.name
     return read(path,*a,**kw)
 with patch.object(Path,"read_text",candidate) if args.p2_root or args.packed_module or args.old_ref else nullcontext():
-    lua,core=runtime(p2_trial=True) if args.p2_root else runtime()
+    if args.gil:
+        from audit_capitano_close_timing import packed_runtime
+        ctx,lua=packed_runtime(args.gil,args.gil.parent,args.gil.stem)
+        core=ctx.C
+    else:
+        lua,core=runtime(p2_trial=True) if args.p2_root else runtime()
 keys=[lua.table(),lua.table(left=True),lua.table(right=True)]
 def step(s,d=0):
     core.step(s,1/60,keys[d])
