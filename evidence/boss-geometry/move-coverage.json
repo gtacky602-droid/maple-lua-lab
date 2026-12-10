@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 281,
-  "remainingMoves": 16,
+  "measuredMoves": 297,
+  "remainingMoves": 0,
   "groups": [
     {
       "source": "results.json",
@@ -191,6 +191,12 @@
       "boss": "weekly/raiden",
       "source": "raiden-remaining/results.json",
       "packed": "raiden-remaining/stage.json",
+      "cases": 32
+    },
+    {
+      "boss": "weekly/game_before_gate",
+      "source": "gate-remaining/results.json",
+      "packed": "gate-remaining/stage.json",
       "cases": 32
     }
   ],
@@ -442,28 +448,27 @@
     "weekly/game_before_gate": {
       "measured": [
         "WT01",
-        "WT08",
-        "WT13",
-        "WT15"
-      ],
-      "remaining": [
         "WT02",
         "WT03",
         "WT04",
         "WT05",
         "WT06",
         "WT07",
+        "WT08",
         "WT09",
         "WT10",
         "WT11",
         "WT12",
+        "WT13",
         "WT14",
+        "WT15",
         "WT16",
         "WT17",
         "WT18",
         "WT19",
         "WT20"
-      ]
+      ],
+      "remaining": []
     },
     "weekly/false_moon": {
       "measured": [

@@ -422,6 +422,7 @@ return function(C,M)
   end
   local c=w.cast
   c.t=c.t+1
+  c.activeZones={}
   w.phase=c.move.recovery and c.t>=c.move.recovery and 'recover' or 'warning'
   if c.key=='WT03' then pawnTick(s,w,spec,c);return end
   if c.key=='WT19' then
@@ -833,10 +834,20 @@ return function(C,M)
      end
     end
    end
-   for _,p in ipairs(c.shots) do rect(p.x-9,p.y-6,18,12,p.color);rect(p.x-5,p.y-6,6,5,'#fff6e8') end
+   for _,p in ipairs(c.shots) do
+    local px=p.drawX or p.x
+    rect(px-9,p.y-6,18,12,p.color);rect(px-5,p.y-6,6,5,'#fff6e8')
+   end
    if c.whirl and c.t>=96 and c.t<300 then
     rect(c.whirl-49,y-6,98,5,M.water,.78)
     for i=-4,4 do rect(c.whirl+i*10,y-13+math.abs(i),5,4,M.water,.69) end
+   end
+  end
+  if not framedLandings[c.key] and c.activeZones then
+   for _,z in ipairs(c.activeZones) do
+    local left,right=math.max(0,z.lo),math.min(960,z.hi)
+    local top,bottom=math.max(0,z.y-z.h),math.min(540,z.y+5)
+    if right>left and bottom>top then rect(left,top,right-left,bottom-top,'#ff7a5244') end
    end
   end
  end

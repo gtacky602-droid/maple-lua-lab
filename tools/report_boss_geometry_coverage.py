@@ -50,6 +50,7 @@ def report():
         ("stygian/ronova", ("ronova-remaining/results.json", "ronova-remaining/stage.json", "failedFrames")),
         ("weekly/apep", ("apep-moves/results.json", "apep-moves/stage.json", "failedFrames")),
         ("weekly/raiden", ("raiden-remaining/results.json", "raiden-remaining/stage.json", "failedFrames")),
+        ("weekly/game_before_gate", ("gate-remaining/results.json", "gate-remaining/stage.json", "failedFrames")),
     ]
     for boss, (matrix_path, packed_path, failed_key) in groups_to_check:
         rows = load(matrix_path)["cases"]

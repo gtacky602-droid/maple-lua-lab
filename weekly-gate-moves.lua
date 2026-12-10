@@ -24,6 +24,10 @@ return function(C)
   return actor,owner
  end
  function M.damage(s,w,spec,c,zones,seen,amount,source,outcomes)
+  if c then
+   c.activeZones=c.activeZones or {}
+   for _,z in ipairs(zones) do c.activeZones[#c.activeZones+1]=z end
+  end
   for _,a in ipairs(s.actors) do
    if not seen[a] then
     for _,z in ipairs(zones) do
@@ -123,6 +127,7 @@ return function(C)
    local p=c.shots[i]
    if t>=p.untilTick or p.x<spec.board.left or p.x>spec.board.right then table.remove(c.shots,i)
    else
+    p.drawX=p.x
     local z=ring(p.x,21,p.y+58,34,p.color)
     M.damage(s,w,spec,c,{z},p.seen,spec.damage.projectile)
     p.x=p.x+p.dx
