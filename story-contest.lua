@@ -212,7 +212,7 @@ return function(C)
     if i==spec.answer then emit('tail',x,480,1) end
    end
   elseif stage==0 or stage==1 or stage==3 then
-   local scale=stage==3 and 1.4 or 1.65
+   local scale=stage==3 and 1.59 or 1.72
    emit('lantern',bossX,480,scale)
    if stage==3 then emit('split',bossX,480,scale) end
   end
