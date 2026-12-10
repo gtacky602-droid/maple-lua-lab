@@ -72,7 +72,10 @@ class SurveyorFrame(Quiet):
     """Retain the bounds of the machine sprite the player sees on the Web canvas."""
 
     def send_json(self, status, result, ranking_cookie=None, *, frame=False):
-        if frame and result.get("weeklyBoss", {}).get("id") == "original-tide-surveyor":
+        if frame and (result.get("weeklyBoss") or {}).get("id") == "original-tide-surveyor":
+            if getattr(self.server, "surveyor_capture_dir", None):
+                from render_surveyor_web_samples import save
+                save(self.server.surveyor_capture_dir, result)
             tiles = [d for d in result["draws"] if d.get("source") == "tide-surveyor-source-v1.png"]
             if tiles:
                 bounds = []
@@ -182,6 +185,7 @@ def main():
                    help="Move from visible column outlines and clear the controlled actor's mark")
     p.add_argument("--surveyor-counter", action="store_true",
                    help="Use ready attacks while standing safely outside the measured column")
+    p.add_argument("--capture-surveyor", type=Path, help="Retain the three actual sprite frames for canvas replay")
     p.add_argument("--proposed-values", type=Path,
                    help="Sol's original proposed-values.json, needed for the separate surveyor experiment")
     p.add_argument(
@@ -200,7 +204,7 @@ def main():
     p.add_argument(
         "--diagnostic-hp",
         type=int,
-        help="Test a Beidou HP value in this isolated Python process",
+        help="Test a single boss HP value with the selected input policy in this process",
     )
     p.add_argument(
         "--wolf-probe",
@@ -210,6 +214,8 @@ def main():
     args = p.parse_args()
     if args.surveyor_counter and not args.surveyor_probe:
         p.error("--surveyor-counter requires --surveyor-probe")
+    if args.capture_surveyor and not args.surveyor_probe:
+        p.error("--capture-surveyor requires --surveyor-probe")
     assert BUILD == "37dd35fd0c45cc352426ae9fc2fd3c92d741308a", (
         "P2 game revision",
         BUILD,
@@ -232,23 +238,24 @@ def main():
 
         p2_web_trial.read_proposals = surveyor_trial
     if args.diagnostic_hp is not None:
-        assert (
-            args.variant == "p2"
-            and args.boss == "beidou-hard"
-            and args.beidou_probe == "wait-walk"
-        )
-        assert 0 < args.diagnostic_hp <= 500100
+        if args.variant != "p2":
+            p.error("--diagnostic-hp requires --variant p2")
+        if args.boss == "tide-surveyor" and args.surveyor_counter:
+            section, source_id = "weekly", case["boss"]
+        elif args.boss == "beidou-hard" and args.beidou_probe == "wait-walk":
+            section, source_id = "stygian", "beidou:hard"
+        else:
+            p.error("--diagnostic-hp requires the Surveyor counter or Beidou wait-walk policy")
+        parent_hp = case["expected"]["p2"][-1]
+        assert 0 < args.diagnostic_hp <= parent_hp
         import p2_web_trial
 
         read_source = p2_web_trial.read_proposals
 
         def trial_row(root):
-            rows = read_source(root)
-            assert (
-                rows["stygian"]["id"] == "beidou:hard"
-                and rows["stygian"]["P2"]["hp"] == 500100
-            )
-            rows["stygian"]["P2"]["hp"] = args.diagnostic_hp
+            rows = deepcopy(read_source(root))
+            assert (rows[section]["id"], rows[section]["P2"]["hp"]) == (source_id, parent_hp)
+            rows[section]["P2"]["hp"] = args.diagnostic_hp
             return rows
 
         p2_web_trial.read_proposals = trial_row
@@ -387,7 +394,8 @@ def main():
             "      return {beidouSamples,bossId,kind,skill,gear,party,seed,elapsedTicks,outcome,",
         )
     if args.diagnostic_hp is not None:
-        fingerprints["diagnostic/beidou-hp"] = str(args.diagnostic_hp)
+        key = "diagnostic/beidou-hp" if args.boss == "beidou-hard" else "diagnostic/surveyor-hp"
+        fingerprints[key] = str(args.diagnostic_hp)
     fingerprints["policy/web_boss_driver.js"] = hashlib.sha256(
         script.encode()
     ).hexdigest()
@@ -415,6 +423,7 @@ def main():
         ) as host,
         sync_playwright() as pw,
     ):
+        host.surveyor_capture_dir = args.capture_surveyor
         threading.Thread(target=host.serve_forever, daemon=True).start()
         browser = pw.chromium.launch(
             channel="chrome", headless=True, args=["--disable-gpu"]

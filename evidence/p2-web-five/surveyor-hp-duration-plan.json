@@ -1,0 +1,40 @@
+{
+  "type": "single-factor duration sensitivity, not an adoption threshold",
+  "boss": "original-tide-surveyor",
+  "parentHp": 233200,
+  "trainingSeedIndices": [
+    0,
+    1,
+    2
+  ],
+  "trainingRegularWinSeconds": [
+    512.4,
+    559.9,
+    511.7
+  ],
+  "formula": "round(parentHp * 300 / median(trainingRegularWinSeconds) / 1000) * 1000",
+  "candidateHp": 137000,
+  "unchanged": [
+    "attack scales",
+    "per-hit cap",
+    "all move timings",
+    "gear",
+    "companion",
+    "both frozen input policies"
+  ],
+  "pairedSeedIndices": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91
+  ],
+  "note": "The original HP arm is already running. It is a paired sensitivity analysis. The twelve seeds are not a blind validation of overall model fit."
+}
