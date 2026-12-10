@@ -453,6 +453,35 @@ return function(C)
    return lean*raised+turn*(u-.5)*raised,dip*math.min(1,(1-v)*1.62)
   end
  end
+ -- The armored sprite faces right. Its sword hand is on the lower left,
+ -- while the open palms and crystal arm fan out on the right.
+ local function giantArmPose(c)
+  if not c or c.downUntil then return end
+  local id=c.id
+  if id~='WR10' and id~='WR11' and id~='WR13' and id~='WR15' then return end
+  local function ramp(n) local u=math.max(0,math.min(1,n));return u*u*(3-2*u) end
+  local wind,stroke,settle,index=0,0,0,1
+  for i,window in ipairs(c.move.windows) do
+   local age=c.t-window[1]
+   if age<0 then wind=ramp(1+age/(i==1 and 48 or 24));break end
+   index=i
+   stroke=1-ramp(age/16)
+   settle=ramp(age/9)*(1-ramp((age-8)/26))
+  end
+  if wind+stroke+settle<.005 then return end
+  local returning=id=='WR10' and index==2
+  local reach=id=='WR11' and 23 or id=='WR15' and 25 or 19
+  local dx=(returning and -1 or 1)*(-9*wind+reach*stroke+5*settle)
+  local dy=-14*wind+(id=='WR11' and 3 or 15)*stroke+6*settle
+  return function(u,v)
+   local left=ramp((.52-u)/.31)
+   local right=ramp((u-.54)/.32)
+   local anchor=1-ramp((v-.69)/.23)
+   local sword=left*ramp((v-.20)/.33)*anchor
+   local palms=right*ramp(v/.18)*anchor
+   return sword*dx+palms*(7*wind-8*stroke),sword*dy+palms*(-11*wind+6*stroke)
+  end
+ end
  function controller.observe(f,s,w,spec,mode,profile)
   local b,e,c,stage=f.weeklyBoss,w.primary,w.cast,w.stage
   local gestures={switch='持ち替え',awaken='悪曜の顕現',collapse='悪曜装甲の崩壊',repair='修復と再始動'}
@@ -519,7 +548,7 @@ return function(C)
    local fading=stage=='collapse' and ease((t-18)/30) or 1
    if armor or fading<1 then
     local h=166+(not c and math.floor(2*math.sin(w.clock/20)+.5) or 0)
-    local pose=stance(14*wind-31*hit+11*settle,12*wind-11*hit+62*falling,10*hit-21*falling)
+    local pose=giantArmPose(c) or stance(14*wind-31*hit+11*settle,12*wind-11*hit+62*falling,10*hit-21*falling)
     local alpha=not armor and 1-fading or nil
     local art=C.raidenWeeklyArt.armored
     if pose then C.drawBossPose(f,art,e.x-s.camera,e.y,h,mode,profile,pose,alpha,5,e.dir>0)
