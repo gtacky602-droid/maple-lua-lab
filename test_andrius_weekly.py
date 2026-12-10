@@ -42,7 +42,7 @@ assert strike(s,b,'fusion',damageElements=lua.table_from(['anemo','cryo']))==0
 
 # Locked active half-open boundaries, including the rear-facing tail.
 windows={}
-for id,lock,first,end in [('WA01',36,60,72),('WA02',48,72,84),('WA03',48,108,120),('WA04',24,84,108),('WA05',24,84,108)]:
+for id,lock,first,end in [('WA01',36,60,72),('WA02',48,72,84),('WA03',18,108,120),('WA04',24,84,108),('WA05',24,84,108)]:
  s,w,b,a=make();move(s,w,id);c=until(s,w,id,lock)
  fixed=c.left,c.right,c.dir;spot(a,900);until(s,w,id,first-1);hp=a.hp
  ticks(s,end-first+1);assert a.hp==hp and (c.left,c.right,c.dir)==fixed
@@ -52,7 +52,7 @@ for id,lock,first,end in [('WA01',36,60,72),('WA02',48,72,84),('WA03',48,108,120
  windows[id]=hp-a.hp
  if id=='WA02':assert b.dir==-1 and c.left>c.origin
 
-s,w,b,a=make();move(s,w,'WA03');c=until(s,w,'WA03',48);landing=c.center
+s,w,b,a=make();move(s,w,'WA03');c=until(s,w,'WA03',18);landing=c.center
 spot(a,850);until(s,w,'WA03',90);assert abs(b.y-(480-158.4))<1e-6 and b.x!=c.origin
 until(s,w,'WA03',120);assert b.x==landing and b.y==480
 

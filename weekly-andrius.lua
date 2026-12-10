@@ -57,6 +57,8 @@ return function(C)
   return math.min(near,far),math.max(near,far)
  end
  local swipeTop=410
+ -- Landing warning and contact share the footprint fixed when the leap locks.
+ local leapTop=400
  local function drawMeleeZone(layer,c,floor,camera,paint)
   local kind,t=c.move.kind,c.tick
   local left,right,top,color
@@ -66,6 +68,9 @@ return function(C)
   elseif kind=='swipe' and t>=1 and t<72 then
    left,right=swipeBounds(c)
    top,color=swipeTop,t<60 and '#a0e9fb' or '#ffdfa1'
+  elseif kind=='leap' and c.left and t<120 then
+   left,right=c.left,c.right
+   top,color=leapTop,t<108 and '#93e2f6' or '#ffdcb0'
   else return end
   left,right=math.max(0,left)-camera,math.min(960,right)-camera
   paint(layer,left,top,right-left,2,color)
@@ -284,7 +289,7 @@ return function(C)
     end
    end
    if c.variant=='ranged' then for i=1,3 do bolt(s,w,c,i,90,144,420+(i-1)*24,m.rangedDamage,'cryo',c.targets)end end
-  elseif m.kind=='leap' and t>=108 and t<120 then area(s,w,c.seen[1],c.left,c.right,400,m.damage)
+  elseif m.kind=='leap' and t>=108 and t<120 then area(s,w,c.seen[1],c.left,c.right,leapTop,m.damage)
   elseif m.kind=='dash' and t>=84 and t<108 then
    c.dashFrom,c.dashTo=c.lastX or c.origin,e.x
    capsule(s,w,c.seen[1],c.dashFrom,c.dashTo,442,38,m.damage);c.lastX=e.x
@@ -499,7 +504,7 @@ return function(C)
    local m,t=c.move.kind,c.tick
    drawChargeZone(layer,c,s.camera,rect)
    drawMeleeZone(layer,c,spec.floorY,s.camera,rect)
-   local tellEnd=({tail=84,leap=120})[m]
+   local tellEnd=({tail=84})[m]
    if c.left and tellEnd and t<tellEnd then
     line(layer,c.left,c.right,476,ice)
    end
