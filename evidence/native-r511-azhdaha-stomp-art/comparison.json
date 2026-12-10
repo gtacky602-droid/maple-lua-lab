@@ -1,0 +1,71 @@
+{
+  "frames": 3792,
+  "webGeometryCases": 12,
+  "changedCombatFrames": 0,
+  "tipMismatchFrames": 0,
+  "tipActiveFrames": 768,
+  "maxTipRectangles": 6,
+  "floor": [
+    480
+  ],
+  "bothEndsVisibleFrames": 768,
+  "cost": {
+    "before": {
+      "WZ02": {
+        "widthHistogram": {
+          "176": 2232
+        },
+        "peakRectangles": 5202
+      },
+      "WZ04": {
+        "widthHistogram": {
+          "176": 1560
+        },
+        "peakRectangles": 5197
+      }
+    },
+    "after": {
+      "WZ02": {
+        "widthHistogram": {
+          "640": 2232
+        },
+        "peakRectangles": 4796
+      },
+      "WZ04": {
+        "widthHistogram": {
+          "640": 1560
+        },
+        "peakRectangles": 4801
+      }
+    }
+  },
+  "tipColorPixelsInRightDetail": {
+    "WZ02@2.pyro.electro": {
+      "#ff923e": 96,
+      "#ffd470": 46,
+      "#fff0a4": 36
+    },
+    "WZ02@2.hydro.cryo": {
+      "#54c9ec": 93,
+      "#b6eeff": 60,
+      "#e4fbff": 24
+    },
+    "WZ04.infused@3.pyro.electro": {
+      "#e5b4ff": 54,
+      "#f8dcff": 51,
+      "#be7cf3": 36
+    },
+    "WZ04.infused@3.hydro.cryo": {
+      "#dff9ff": 24,
+      "#9edcff": 100,
+      "#67baed": 102
+    }
+  },
+  "forefootBottomY": {
+    "50": 471,
+    "72": 449,
+    "83": 470,
+    "84": 473
+  },
+  "combatHash": "3098bd1f319cc3c78a9cff3db08d5a31966b0c1c8b58721901859fe2edd9386e"
+}
