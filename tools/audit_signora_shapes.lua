@@ -60,11 +60,11 @@ return function(ctx,loadModule,up,s,a,b,spec,key,dir)
   local previous
   for _,d in ipairs(f.draws) do
    local dst
-   if d.kind=='rect' and (d.color=='#ff875c' or d.color=='#ffecb1') then
-    assert(previous and previous.color=='#51394e')
+   if d.kind=='rect' and d.h==3 and (d.color=='#ff875c' or d.color=='#ffecb1') then
+    assert(previous and (previous.color=='#51394e' or previous.color=='#ff875c' or previous.color=='#ffe3a8'))
     dst=d.color=='#ff875c' and frame.damage or frame.warning
     dst[#dst+1]={previous.x,previous.y,previous.w,previous.h}
-   elseif d.kind=='rect' and ((d.color=='#9bd9f3' or d.color=='#ff864d') and d.h==10 or
+   elseif d.kind=='rect' and ((d.color=='#9bd9f3' or d.color=='#ff864d') and (d.h==10 or d.h==d.w and d.h>=34) or
       (d.color=='#e9faff' or d.color=='#fff0ad') and d.h==6 and key~='WS05') then
     frame.damage[#frame.damage+1]={d.x,d.y,d.w,d.h}
    elseif d.kind=='rect' and key=='WS14' and cast.twister and (d.color=='#f9a66a' or d.color=='#ec684d') then
