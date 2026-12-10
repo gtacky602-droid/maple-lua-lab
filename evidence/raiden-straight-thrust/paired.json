@@ -1,0 +1,127 @@
+{
+  "WR11-365": {
+    "frames": 288,
+    "hpChanges": [
+      [
+        108,
+        122
+      ]
+    ],
+    "minWidth": 640,
+    "maxForeground": 4648,
+    "phases": {
+      "warning": {
+        "ticks": [
+          0,
+          107
+        ],
+        "minimumVisiblePixels": [
+          87,
+          560,
+          168
+        ]
+      },
+      "flash": {
+        "ticks": [
+          108,
+          116
+        ],
+        "minimumVisiblePixels": [
+          198,
+          918,
+          184
+        ]
+      },
+      "remnant": {
+        "ticks": [
+          117,
+          119
+        ],
+        "minimumVisiblePixels": [
+          120,
+          384,
+          60
+        ]
+      }
+    }
+  },
+  "WR11-595": {
+    "frames": 288,
+    "hpChanges": [
+      [
+        108,
+        122
+      ]
+    ],
+    "minWidth": 640,
+    "maxForeground": 4607,
+    "phases": {
+      "warning": {
+        "ticks": [
+          0,
+          107
+        ],
+        "minimumVisiblePixels": [
+          157,
+          671,
+          162
+        ]
+      },
+      "flash": {
+        "ticks": [
+          108,
+          116
+        ],
+        "minimumVisiblePixels": [
+          134,
+          669,
+          182
+        ]
+      },
+      "remnant": {
+        "ticks": [
+          117,
+          119
+        ],
+        "minimumVisiblePixels": [
+          83,
+          209,
+          53
+        ]
+      }
+    }
+  },
+  "WR11.sweep-365": {
+    "frames": 348,
+    "hpChanges": [
+      [
+        120,
+        122
+      ],
+      [
+        210,
+        104
+      ]
+    ],
+    "minWidth": 640,
+    "maxForeground": 4704,
+    "phases": {}
+  },
+  "WR11.sweep-595": {
+    "frames": 348,
+    "hpChanges": [
+      [
+        120,
+        122
+      ],
+      [
+        210,
+        104
+      ]
+    ],
+    "minWidth": 640,
+    "maxForeground": 4700,
+    "phases": {}
+  },
+  "traceSHA256": "afc769f19025a7b05653a41b88962b480df31f6fb719281c2f018f022f9880bf"
+}
