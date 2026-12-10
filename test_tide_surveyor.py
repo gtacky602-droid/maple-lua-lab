@@ -65,7 +65,7 @@ state, slot, hero = trial()
 cast = until(state,slot,'TS01',1)
 left,right = cast.zones[1].left,cast.zones[1].right
 spot(hero,600)
-until(state,slot,'TS01',53)
+until(state,slot,'TS01',59)
 assert hero.hp==140 and (cast.zones[1].left,cast.zones[1].right)==(left,right)
 info=core.frame(state,'sprite','legacy').weeklyBoss
 assert info.zones[1].left==left and info.zones[1].right==right and not info.zones[1].active
@@ -74,12 +74,12 @@ assert hero.hp==140 and slot.marks[hero] is None
 
 # An invulnerable player does not receive a mark, and cleanses are actor-specific and grounded.
 state,slot,hero=trial()
-until(state,slot,'TS01',53)
+until(state,slot,'TS01',59)
 hero.inv=1
 ticks(state,13)
 assert hero.hp==140 and slot.marks[hero] is None
 state,slot,hero=trial()
-until(state,slot,'TS01',54)
+until(state,slot,'TS01',60)
 assert hero.hp==128 and slot.marks[hero]>state.t
 spot(hero,160,374)
 ticks(state)

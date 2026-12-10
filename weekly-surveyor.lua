@@ -67,7 +67,7 @@ return function(C)
   end
 
   if move.id=='TS01' then
-   stripe(cross,50,54,66)
+   stripe(cross,50,move.warning,move.recover)
   elseif move.id=='TS02' then
    stripe(cross,80,66,78)
   elseif move.id=='TS03' then

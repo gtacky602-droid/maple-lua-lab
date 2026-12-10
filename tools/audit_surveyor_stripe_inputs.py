@@ -41,4 +41,7 @@ if __name__=='__main__':
         ('idle',0,0),*((route,r,d) for route in ('walk','jump','dodge') for r in (15,24) for d in (0,15,30))]]
     assert all(row['hits'] for row in rows if row['route']=='idle')
     print([(m,k,sum(not row['hits'] for row in rows if row['move']==m and row['route']==k)) for m in ('TS01','TS02') for k in ('walk','jump','dodge')])
-    (ROOT/'evidence/boss-geometry/surveyor-stripe-inputs.json').write_text(json.dumps(rows,indent=2)+'\n',encoding='utf8')
+    from argparse import ArgumentParser
+    parser=ArgumentParser()
+    parser.add_argument('--out',default=ROOT/'evidence/boss-geometry/surveyor-stripe-inputs.json',type=type(ROOT))
+    parser.parse_args().out.write_text(json.dumps(rows,indent=2)+'\n',encoding='utf8')
