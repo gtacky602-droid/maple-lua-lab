@@ -1,0 +1,97 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-ongoing-beta-playtest",
+  "previous": "native-r454-continuous-liyue-cart-road.json",
+  "checkpoint": "璃月から稲妻へ",
+  "solo": true,
+  "report": {
+    "sourceManifest": {
+      "file": "R454-LV40-SHA.json",
+      "sha256": "4ec48204e9338717d9bfcd8c12481f4422f3a79f1396fe247f534167eba97bb0",
+      "imageJudgmentPairs": 187
+    },
+    "patrolReports": 10,
+    "level": 40,
+    "expPercent": 2.61
+  },
+  "frames": [
+    {
+      "file": "r454-beta-01.png",
+      "sha256": "326634b58eea76c8ec8255d1efebe3505b542c429449bd17fa3009567aeed2da",
+      "judgment": "r454-beta-01-judgment.json",
+      "judgmentSha256": "c2abaf3c0704ed9a88c5c8cdd37e3f2f521dec17eb0f3f3c1ec4c651a88e25e1",
+      "observed": "璃月・港の広場。Lv38・EXP49.86%。"
+    },
+    {
+      "file": "r454-beta-patrol-accept.png",
+      "sha256": "2f0d88370c8bd0aa9f4545c5cd87d67ceca62186998935a82d35b17c61dc31d7",
+      "judgment": "r454-beta-patrol-accept-judgment.json",
+      "judgmentSha256": "28966cb247db8cc4158d6a7fe9fefd315d11d5c6af1c276b9995224dbf9cb543",
+      "observed": "岩間の巡回依頼を受注。"
+    },
+    {
+      "file": "r454-beta-patrol-1-return.png",
+      "sha256": "783a203e4de31161a22a5656591351a55be95301f419a8fb9f95f593b6f4950d",
+      "judgment": "r454-beta-patrol-1-return-judgment.json",
+      "judgmentSha256": "9e350dab09681be738a5ef73259bd96b066e7454f8c4b01e034d7eadf1a7fef5",
+      "observed": "巡回依頼16/16。"
+    },
+    {
+      "file": "r454-beta-patrol-1-reward.png",
+      "sha256": "ba10fe13a1d2e753d9cdfff7c1bc84492b6ecbe853afd287a4e8705154c2543b",
+      "judgment": "r454-beta-patrol-1-reward-judgment.json",
+      "judgmentSha256": "8192147234c9626e41a117e4ecd1ccad6490f2f9d1990cf899ab84eb0b33c2e5",
+      "observed": "璃月港で報告。"
+    },
+    {
+      "file": "r454-beta-lv39.png",
+      "sha256": "76ff9e7d371d8752f5904407d7c039fce3c3753798ca33c20def049b5ed151ec",
+      "judgment": "r454-beta-lv39-judgment.json",
+      "judgmentSha256": "a8fc34e6699838304c715367af7b99ce06253b2f4d2451f4fafc81cd421a7b36",
+      "observed": "Lv39・EXP1.96%。"
+    },
+    {
+      "file": "r454-beta-loop10-menu.png",
+      "sha256": "ac1a51b5921f43b0f258fa302e3b27a76355b4dbbcd3a9f57a6d93898df2ee19",
+      "judgment": "r454-beta-loop10-menu-judgment.json",
+      "judgmentSha256": "bb0e3a374eb4ca37a2d5f0df5c2ed6d47b73addfd1836d50b6caf57ec9034388",
+      "observed": "10回目の報告前。Lv39・EXP89.15%。"
+    },
+    {
+      "file": "r454-beta-loop10-reward.png",
+      "sha256": "d8ac7e40aee8434319689e4e361907ae98c5c9191a6764863c43f03d35b442e6",
+      "judgment": "r454-beta-loop10-reward-judgment.json",
+      "judgmentSha256": "2340e9112af482459e0e87d926b07c8a969ab995075086312fd3192575ad5ce9",
+      "observed": "報告後Lv40・EXP2.61%。"
+    },
+    {
+      "file": "r454-beta-ferry-quay.png",
+      "sha256": "57bb85e433965188db9701b0e9dad47ea491f00b9105e7f0030508ba0e4e112f",
+      "judgment": "r454-beta-ferry-quay-judgment.json",
+      "judgmentSha256": "48c6124ec9a06be143d82c2efb7c596e84bec83cfa7137253e88648930ba3393",
+      "observed": "璃月港の船着き場で稲妻行きに乗船できる。"
+    },
+    {
+      "file": "r454-beta-ferry-board-2.png",
+      "sha256": "8a2106a3bd0627187d82319fc8a4d62f41b401cbd3fa7e7069785156ea17b41c",
+      "judgment": "r454-beta-ferry-board-2-judgment.json",
+      "judgmentSha256": "1fb3766b3b2e35b66d5cf8617e9412411a20a89326146677655a4bdd24a48020",
+      "observed": "船の甲板。離島の波止場まであと21秒。"
+    },
+    {
+      "file": "r454-beta-ferry-landing-gate.png",
+      "sha256": "6c751a0bf60ef8d5526b32d8efbe19f8d8f7209dc537ca88fefe117a857f7647",
+      "judgment": "r454-beta-ferry-landing-gate-judgment.json",
+      "judgmentSha256": "cde2b49f77c4c8eb66a3bba485b026374cb71bb6e9c664c9b11efd8302480988",
+      "observed": "着岸した甲板で下船できる。"
+    },
+    {
+      "file": "r454-beta-ritou.png",
+      "sha256": "c3c06dce79f01c66e23c8ca5bccc19b6ecff49665e81323da6133d26914b4723",
+      "judgment": "r454-beta-ritou-judgment.json",
+      "judgmentSha256": "d82e262bcddc570c0194e799a6b9381c43cae2827c31f3d03c3bf2eb398e93a6",
+      "observed": "稲妻・離島の波止場。Lv40・EXP2.61%、HP140/140。"
+    }
+  ]
+}
