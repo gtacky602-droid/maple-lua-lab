@@ -452,6 +452,13 @@ return function(C,M)
   rect(z.lo,z.y-z.h,2,z.h,z.color,alpha);rect(z.hi-2,z.y-z.h,2,z.h,z.color,alpha)
   if active then rect(z.lo,z.y-z.h,z.hi-z.lo,2,z.color,.9) end
  end
+ -- WM13 pulse rings: the same zones stepRift tests, outlined during the tell and
+ -- closed (top rail) on the pulse tick itself.
+ local function riftPulse(rect,spec,active)
+  for _,u in ipairs(spec.rift.pointsU) do
+   box(rect,M.ring(M.x(spec,u),.55*spec.board.unit,spec.floorY,64,M.moon),active)
+  end
+ end
  local labels={outer='外界',entering='異界へ移動中',inner='異界',returning='外界へ帰還'}
  local ease=C.stygianEase
  local function moonPose(c)
@@ -522,6 +529,11 @@ return function(C,M)
    end
   end
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws);f.draws=back.draws
+  if not c and w.lastRift==w.clock then
+   -- WM13 expired on this tick; stepRift fired its last pulse before the cast ended.
+   local m=spec.moves.WM13;local p=m.damage_pulses
+   if m.total>=p.first_tick and (m.total-p.first_tick)%p.period_ticks==0 then riftPulse(painter(f,s),spec,true) end
+  end
   if not c then return end
   local rect=painter(f,s);local a=active(s)
   local ballot=c.votes and c or c.entry
@@ -611,6 +623,7 @@ return function(C,M)
     local x=M.x(spec,u)
     rect(x-42,y-6,84,5,M.moon,nextAt-c.t<=p.tell_ticks and .95 or .42)
    end
+   if nextAt-c.t<=p.tell_ticks then riftPulse(rect,spec,nextAt==c.t) end
   elseif c.key=='WM15' then
    v.canUse=not voteActor(s,c) and riftNear(spec,a,spec.rift.exitX);v.seconds=math.ceil((c.move.total-c.t)/60)
    rect(spec.rift.exitX-18,y-84,36,84,'#3f3d69');rect(spec.rift.exitX-13,y-77,26,74,M.ice,.67)
