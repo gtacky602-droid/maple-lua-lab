@@ -44,7 +44,7 @@ def setup(core, lua, earned, seed, tier, party, native):
     return s, boss
 
 
-def trial(core, lua, earned, seed, tier, party, skill, native, position):
+def trial(core, lua, earned, seed, tier, party, skill, native, position, opening=None):
     s, boss = setup(core, lua, earned, seed, tier, party, native)
     metrics = lua.table_from(
         {
@@ -78,7 +78,16 @@ def trial(core, lua, earned, seed, tier, party, skill, native, position):
     traces = []
     attack = True
     resume_attack = 0
+    if opening:
+        s.p2OpeningHp = lua.table_from(
+            {"loss": [0, 0], "ko": [False, False]}, recursive=True
+        )
     for tick in range(36000):
+        observe = opening and tick < 2700
+        if observe:
+            opening.before(tick, s, boss)
+        elif opening and tick == 2700:
+            s.p2OpeningHp = None
         h = s.actors[s.active]
         if tick >= next_decision:
             next_decision = tick + 12
@@ -116,8 +125,8 @@ def trial(core, lua, earned, seed, tier, party, skill, native, position):
         core.step(
             s, 1 / 60, buttons[(direction if tick >= resume_attack else 0, attack)]
         )
+        new = []
         if s.seq > seen:
-            new = []
             for i in range(len(s.events), 0, -1):
                 ev = s.events[i]
                 if ev.seq <= seen:
@@ -133,6 +142,8 @@ def trial(core, lua, earned, seed, tier, party, skill, native, position):
                     incoming[f"{int(ev.actor)}/{source}"] += ev.value
                     if len(traces) < 5:
                         traces.append([tick, ev.actor, source, ev.value])
+        if observe:
+            opening.after(tick, s, boss, reversed(new))
         lowest = [min(lowest[i], s.actors[i + 1].hp) for i in (0, 1)]
         if boss.hp <= 0 or s.story.quests[QUEST].count >= 1:
             result = "win"

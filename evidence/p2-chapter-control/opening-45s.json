@@ -1,0 +1,5148 @@
+{
+  "tickRate": 60,
+  "clock": "entered mond-watchtower, before movement",
+  "setup": "+4 SW01, Amber AI, no potions",
+  "fullFightMatchesOriginal": 20,
+  "rows": [
+    {
+      "seed": 1973,
+      "split": "fit",
+      "skill": "beginner",
+      "position": "close",
+      "encounterEnd": "wipe",
+      "encounterSeconds": 80.467,
+      "knockoutTickInOpening": [
+        1594,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            752,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85572,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85572,
+          "dealtToChief": [
+            1374,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 83410,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83410,
+          "dealtToChief": [
+            1722,
+            552
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 81136,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 81136,
+          "dealtToChief": [
+            1215,
+            1125
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            134,
+            278
+          ],
+          "bossHpEnd": 78796,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 78796,
+          "dealtToChief": [
+            1625,
+            742
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            67,
+            278
+          ],
+          "bossHpEnd": 76429,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 76429,
+          "dealtToChief": [
+            539,
+            1256
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            94,
+            300
+          ],
+          "hpEnd": [
+            0,
+            278
+          ],
+          "bossHpEnd": 74634,
+          "aliveSeconds": [
+            1.5667,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 74634,
+          "dealtToChief": [
+            0,
+            696
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            0,
+            300
+          ],
+          "hpEnd": [
+            0,
+            278
+          ],
+          "bossHpEnd": 73938,
+          "aliveSeconds": [
+            0.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 73938,
+          "dealtToChief": [
+            0,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            67
+          ],
+          "aliveTicks": [
+            0,
+            300
+          ],
+          "hpEnd": [
+            0,
+            211
+          ],
+          "bossHpEnd": 73386,
+          "aliveSeconds": [
+            0.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 73386,
+          "dealtToChief": [
+            0,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            0,
+            300
+          ],
+          "hpEnd": [
+            0,
+            211
+          ],
+          "bossHpEnd": 72598,
+          "aliveSeconds": [
+            0.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 1973,
+      "split": "fit",
+      "skill": "beginner",
+      "position": "floor720",
+      "encounterEnd": "win",
+      "encounterSeconds": 234.017,
+      "knockoutTickInOpening": [
+        null,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            995,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85329,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85329,
+          "dealtToChief": [
+            1226,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 83315,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83315,
+          "dealtToChief": [
+            1722,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 81041,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 81041,
+          "dealtToChief": [
+            1266,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 78650,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 78650,
+          "dealtToChief": [
+            496,
+            742
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 77412,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 77412,
+          "dealtToChief": [
+            0,
+            1072
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 76340,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 76340,
+          "dealtToChief": [
+            0,
+            1079
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 75261,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 75261,
+          "dealtToChief": [
+            0,
+            880
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 74381,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 74381,
+          "dealtToChief": [
+            97,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 73732,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 1973,
+      "split": "fit",
+      "skill": "average",
+      "position": "close",
+      "encounterEnd": "wipe",
+      "encounterSeconds": 176.767,
+      "knockoutTickInOpening": [
+        null,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            995,
+            276
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 85329,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85329,
+          "dealtToChief": [
+            1374,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 83167,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83167,
+          "dealtToChief": [
+            1627,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 80988,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 80988,
+          "dealtToChief": [
+            1346,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 78517,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 78517,
+          "dealtToChief": [
+            1494,
+            598
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 76425,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 76425,
+          "dealtToChief": [
+            1870,
+            1216
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 73339,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 73339,
+          "dealtToChief": [
+            930,
+            1079
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 71330,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 71330,
+          "dealtToChief": [
+            1722,
+            644
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 68964,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 68964,
+          "dealtToChief": [
+            1116,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 67296,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 1973,
+      "split": "fit",
+      "skill": "average",
+      "position": "floor720",
+      "encounterEnd": "win",
+      "encounterSeconds": 303.25,
+      "knockoutTickInOpening": [
+        null,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            995,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85329,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85329,
+          "dealtToChief": [
+            1374,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 83167,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83167,
+          "dealtToChief": [
+            1870,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 80745,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 80745,
+          "dealtToChief": [
+            296,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 79324,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 79324,
+          "dealtToChief": [
+            0,
+            690
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 78634,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 78634,
+          "dealtToChief": [
+            0,
+            1216
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 77418,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 77418,
+          "dealtToChief": [
+            1306,
+            1079
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 75033,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 75033,
+          "dealtToChief": [
+            0,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 74481,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 74481,
+          "dealtToChief": [
+            0,
+            880
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 73601,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 3911,
+      "split": "fit",
+      "skill": "beginner",
+      "position": "close",
+      "encounterEnd": "wipe",
+      "encounterSeconds": 80.517,
+      "knockoutTickInOpening": [
+        2521,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            995,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85329,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85329,
+          "dealtToChief": [
+            930,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 83611,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83611,
+          "dealtToChief": [
+            1574,
+            552
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 81485,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 81485,
+          "dealtToChief": [
+            1308,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 79052,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 79052,
+          "dealtToChief": [
+            1585,
+            690
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            134,
+            278
+          ],
+          "bossHpEnd": 76777,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 76777,
+          "dealtToChief": [
+            1466,
+            1216
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            134,
+            278
+          ],
+          "bossHpEnd": 74095,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 74095,
+          "dealtToChief": [
+            1374,
+            1079
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            67,
+            278
+          ],
+          "bossHpEnd": 71642,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 71642,
+          "dealtToChief": [
+            1574,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            67,
+            278
+          ],
+          "bossHpEnd": 69516,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 69516,
+          "dealtToChief": [
+            579,
+            880
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            121,
+            300
+          ],
+          "hpEnd": [
+            0,
+            278
+          ],
+          "bossHpEnd": 68057,
+          "aliveSeconds": [
+            2.0167,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 3911,
+      "split": "fit",
+      "skill": "beginner",
+      "position": "floor720",
+      "encounterEnd": "win",
+      "encounterSeconds": 247.433,
+      "knockoutTickInOpening": [
+        null,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            995,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85329,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85329,
+          "dealtToChief": [
+            1374,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 83167,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83167,
+          "dealtToChief": [
+            1574,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 81041,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 81041,
+          "dealtToChief": [
+            296,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 79620,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 79620,
+          "dealtToChief": [
+            0,
+            690
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 78930,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 78930,
+          "dealtToChief": [
+            0,
+            1216
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 77714,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 77714,
+          "dealtToChief": [
+            1118,
+            1079
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 75517,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 75517,
+          "dealtToChief": [
+            0,
+            644
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 74873,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 74873,
+          "dealtToChief": [
+            0,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 74321,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 3911,
+      "split": "fit",
+      "skill": "average",
+      "position": "close",
+      "encounterEnd": "wipe",
+      "encounterSeconds": 172.867,
+      "knockoutTickInOpening": [
+        null,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            847,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85477,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85477,
+          "dealtToChief": [
+            1374,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 83315,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83315,
+          "dealtToChief": [
+            1414,
+            552
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 81349,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 81349,
+          "dealtToChief": [
+            1399,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 78825,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 78825,
+          "dealtToChief": [
+            1561,
+            834
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 76430,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 76430,
+          "dealtToChief": [
+            1600,
+            1072
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 73758,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 73758,
+          "dealtToChief": [
+            1266,
+            1079
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 71413,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 71413,
+          "dealtToChief": [
+            1682,
+            880
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 68851,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 68851,
+          "dealtToChief": [
+            1561,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 66738,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 3911,
+      "split": "fit",
+      "skill": "average",
+      "position": "floor720",
+      "encounterEnd": "win",
+      "encounterSeconds": 246.317,
+      "knockoutTickInOpening": [
+        null,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            995,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85329,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85329,
+          "dealtToChief": [
+            1522,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 83019,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83019,
+          "dealtToChief": [
+            1641,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 80826,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 80826,
+          "dealtToChief": [
+            377,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 79324,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 79324,
+          "dealtToChief": [
+            1722,
+            742
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 76860,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 76860,
+          "dealtToChief": [
+            1591,
+            1072
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 74197,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 74197,
+          "dealtToChief": [
+            1773,
+            1079
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 71345,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 71345,
+          "dealtToChief": [
+            1477,
+            880
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 68988,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 68988,
+          "dealtToChief": [
+            1619,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 66817,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 9043,
+      "split": "fit",
+      "skill": "beginner",
+      "position": "close",
+      "encounterEnd": "wipe",
+      "encounterSeconds": 68.917,
+      "knockoutTickInOpening": [
+        2287,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            699,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85625,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85625,
+          "dealtToChief": [
+            1374,
+            788
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 83463,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83463,
+          "dealtToChief": [
+            1426,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 81485,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 81485,
+          "dealtToChief": [
+            1215,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 79145,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 79145,
+          "dealtToChief": [
+            1625,
+            834
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            134,
+            278
+          ],
+          "bossHpEnd": 76686,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 76686,
+          "dealtToChief": [
+            1557,
+            1072
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            67,
+            278
+          ],
+          "bossHpEnd": 74057,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 74057,
+          "dealtToChief": [
+            1080,
+            1079
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            67,
+            278
+          ],
+          "bossHpEnd": 71898,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 71898,
+          "dealtToChief": [
+            1069,
+            880
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            187,
+            300
+          ],
+          "hpEnd": [
+            0,
+            278
+          ],
+          "bossHpEnd": 69949,
+          "aliveSeconds": [
+            3.1167,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 69949,
+          "dealtToChief": [
+            0,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            0,
+            300
+          ],
+          "hpEnd": [
+            0,
+            278
+          ],
+          "bossHpEnd": 69397,
+          "aliveSeconds": [
+            0.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 9043,
+      "split": "fit",
+      "skill": "beginner",
+      "position": "floor720",
+      "encounterEnd": "win",
+      "encounterSeconds": 261.8,
+      "knockoutTickInOpening": [
+        null,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            847,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85477,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85477,
+          "dealtToChief": [
+            1226,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 83463,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83463,
+          "dealtToChief": [
+            1426,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 81485,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 81485,
+          "dealtToChief": [
+            1374,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 78986,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 78986,
+          "dealtToChief": [
+            1574,
+            742
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 76670,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 76670,
+          "dealtToChief": [
+            1257,
+            1072
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 74341,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 74341,
+          "dealtToChief": [
+            1380,
+            1079
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 71882,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 71882,
+          "dealtToChief": [
+            0,
+            880
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 71002,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 71002,
+          "dealtToChief": [
+            0,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 70450,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 9043,
+      "split": "fit",
+      "skill": "average",
+      "position": "close",
+      "encounterEnd": "wipe",
+      "encounterSeconds": 138.267,
+      "knockoutTickInOpening": [
+        null,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            847,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85477,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85477,
+          "dealtToChief": [
+            1226,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 83463,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83463,
+          "dealtToChief": [
+            1722,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 81189,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 81189,
+          "dealtToChief": [
+            1511,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 78553,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 78553,
+          "dealtToChief": [
+            1733,
+            598
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 76222,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 76222,
+          "dealtToChief": [
+            1762,
+            1216
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 73244,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 73244,
+          "dealtToChief": [
+            1266,
+            1079
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 70899,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 70899,
+          "dealtToChief": [
+            1534,
+            644
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 68721,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 68721,
+          "dealtToChief": [
+            1376,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 66793,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 9043,
+      "split": "fit",
+      "skill": "average",
+      "position": "floor720",
+      "encounterEnd": "win",
+      "encounterSeconds": 256.667,
+      "knockoutTickInOpening": [
+        null,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            1143,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85181,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85181,
+          "dealtToChief": [
+            1374,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 83019,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83019,
+          "dealtToChief": [
+            1722,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 80745,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 80745,
+          "dealtToChief": [
+            444,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 79176,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 79176,
+          "dealtToChief": [
+            0,
+            690
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 78486,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 78486,
+          "dealtToChief": [
+            0,
+            1216
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 77270,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 77270,
+          "dealtToChief": [
+            283,
+            1079
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 75908,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 75908,
+          "dealtToChief": [
+            1682,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 73674,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 73674,
+          "dealtToChief": [
+            1285,
+            880
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 71509,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 12143,
+      "split": "heldOut",
+      "skill": "beginner",
+      "position": "close",
+      "encounterEnd": "wipe",
+      "encounterSeconds": 41.967,
+      "knockoutTickInOpening": [
+        1363,
+        2518
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            995,
+            276
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 85329,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85329,
+          "dealtToChief": [
+            1226,
+            788
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            134,
+            278
+          ],
+          "bossHpEnd": 83315,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83315,
+          "dealtToChief": [
+            1118,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            134,
+            278
+          ],
+          "bossHpEnd": 81645,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 81645,
+          "dealtToChief": [
+            1086,
+            1125
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            67,
+            278
+          ],
+          "bossHpEnd": 79434,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 79434,
+          "dealtToChief": [
+            1067,
+            598
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            163,
+            300
+          ],
+          "hpEnd": [
+            0,
+            278
+          ],
+          "bossHpEnd": 77769,
+          "aliveSeconds": [
+            2.7167,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 77769,
+          "dealtToChief": [
+            0,
+            1308
+          ],
+          "actualHpLost": [
+            0,
+            67
+          ],
+          "aliveTicks": [
+            0,
+            300
+          ],
+          "hpEnd": [
+            0,
+            211
+          ],
+          "bossHpEnd": 76461,
+          "aliveSeconds": [
+            0.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 76461,
+          "dealtToChief": [
+            0,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            134
+          ],
+          "aliveTicks": [
+            0,
+            300
+          ],
+          "hpEnd": [
+            0,
+            77
+          ],
+          "bossHpEnd": 75909,
+          "aliveSeconds": [
+            0.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 75909,
+          "dealtToChief": [
+            0,
+            880
+          ],
+          "actualHpLost": [
+            0,
+            67
+          ],
+          "aliveTicks": [
+            0,
+            300
+          ],
+          "hpEnd": [
+            0,
+            10
+          ],
+          "bossHpEnd": 75029,
+          "aliveSeconds": [
+            0.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2518,
+          "bossHpStart": 75029,
+          "dealtToChief": [
+            0,
+            230
+          ],
+          "actualHpLost": [
+            0,
+            10
+          ],
+          "aliveTicks": [
+            0,
+            118
+          ],
+          "hpEnd": [
+            0,
+            0
+          ],
+          "bossHpEnd": 74799,
+          "aliveSeconds": [
+            0.0,
+            1.9667
+          ],
+          "observedSeconds": 1.9667
+        }
+      ]
+    },
+    {
+      "seed": 12143,
+      "split": "heldOut",
+      "skill": "beginner",
+      "position": "floor720",
+      "encounterEnd": "win",
+      "encounterSeconds": 298.017,
+      "knockoutTickInOpening": [
+        null,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            995,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85329,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85329,
+          "dealtToChief": [
+            1226,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 83315,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83315,
+          "dealtToChief": [
+            1426,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 81337,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 81337,
+          "dealtToChief": [
+            1414,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 78798,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 78798,
+          "dealtToChief": [
+            0,
+            834
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 77964,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 77964,
+          "dealtToChief": [
+            0,
+            1072
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 76892,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 76892,
+          "dealtToChief": [
+            0,
+            1079
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 75813,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 75813,
+          "dealtToChief": [
+            1574,
+            598
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 73641,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 73641,
+          "dealtToChief": [
+            1522,
+            598
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 71521,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 12143,
+      "split": "heldOut",
+      "skill": "average",
+      "position": "close",
+      "encounterEnd": "wipe",
+      "encounterSeconds": 122.817,
+      "knockoutTickInOpening": [
+        2056,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            847,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85477,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85477,
+          "dealtToChief": [
+            1522,
+            788
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 83167,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83167,
+          "dealtToChief": [
+            1574,
+            552
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            134,
+            278
+          ],
+          "bossHpEnd": 81041,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 81041,
+          "dealtToChief": [
+            1086,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            134,
+            278
+          ],
+          "bossHpEnd": 78830,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 78830,
+          "dealtToChief": [
+            1659,
+            742
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            134,
+            278
+          ],
+          "bossHpEnd": 76429,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 76429,
+          "dealtToChief": [
+            1762,
+            1072
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            67,
+            278
+          ],
+          "bossHpEnd": 73595,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 73595,
+          "dealtToChief": [
+            1118,
+            1079
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            256,
+            300
+          ],
+          "hpEnd": [
+            0,
+            278
+          ],
+          "bossHpEnd": 71398,
+          "aliveSeconds": [
+            4.2667,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 71398,
+          "dealtToChief": [
+            0,
+            880
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            0,
+            300
+          ],
+          "hpEnd": [
+            0,
+            278
+          ],
+          "bossHpEnd": 70518,
+          "aliveSeconds": [
+            0.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 70518,
+          "dealtToChief": [
+            0,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            0,
+            300
+          ],
+          "hpEnd": [
+            0,
+            278
+          ],
+          "bossHpEnd": 69966,
+          "aliveSeconds": [
+            0.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 12143,
+      "split": "heldOut",
+      "skill": "average",
+      "position": "floor720",
+      "encounterEnd": "win",
+      "encounterSeconds": 222.833,
+      "knockoutTickInOpening": [
+        null,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            995,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85329,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85329,
+          "dealtToChief": [
+            1522,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 83019,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83019,
+          "dealtToChief": [
+            1641,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 80826,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 80826,
+          "dealtToChief": [
+            377,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 79324,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 79324,
+          "dealtToChief": [
+            1722,
+            742
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 76860,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 76860,
+          "dealtToChief": [
+            1477,
+            1072
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 74311,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 74311,
+          "dealtToChief": [
+            1847,
+            1079
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 71385,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 71385,
+          "dealtToChief": [
+            1574,
+            880
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 68931,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 68931,
+          "dealtToChief": [
+            1414,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 66965,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 18493,
+      "split": "heldOut",
+      "skill": "beginner",
+      "position": "close",
+      "encounterEnd": "wipe",
+      "encounterSeconds": 99.767,
+      "knockoutTickInOpening": [
+        null,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            847,
+            276
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 85477,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85477,
+          "dealtToChief": [
+            1374,
+            788
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            134,
+            278
+          ],
+          "bossHpEnd": 83315,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83315,
+          "dealtToChief": [
+            1588,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            134,
+            278
+          ],
+          "bossHpEnd": 81175,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 81175,
+          "dealtToChief": [
+            808,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            134,
+            278
+          ],
+          "bossHpEnd": 79242,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 79242,
+          "dealtToChief": [
+            1426,
+            690
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            134,
+            278
+          ],
+          "bossHpEnd": 77126,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 77126,
+          "dealtToChief": [
+            1648,
+            1216
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            134,
+            278
+          ],
+          "bossHpEnd": 74262,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 74262,
+          "dealtToChief": [
+            1380,
+            1079
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            67,
+            278
+          ],
+          "bossHpEnd": 71803,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 71803,
+          "dealtToChief": [
+            1078,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            67,
+            278
+          ],
+          "bossHpEnd": 70173,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 70173,
+          "dealtToChief": [
+            1414,
+            880
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            67,
+            278
+          ],
+          "bossHpEnd": 67879,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 18493,
+      "split": "heldOut",
+      "skill": "beginner",
+      "position": "floor720",
+      "encounterEnd": "win",
+      "encounterSeconds": 273.717,
+      "knockoutTickInOpening": [
+        null,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            847,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85477,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85477,
+          "dealtToChief": [
+            1374,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 83315,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83315,
+          "dealtToChief": [
+            1722,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 81041,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 81041,
+          "dealtToChief": [
+            148,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 79768,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 79768,
+          "dealtToChief": [
+            1118,
+            690
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 77960,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 77960,
+          "dealtToChief": [
+            1722,
+            1216
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 75022,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 75022,
+          "dealtToChief": [
+            1226,
+            1079
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 72717,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 72717,
+          "dealtToChief": [
+            0,
+            644
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 72073,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 72073,
+          "dealtToChief": [
+            0,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 71521,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 18493,
+      "split": "heldOut",
+      "skill": "average",
+      "position": "close",
+      "encounterEnd": "wipe",
+      "encounterSeconds": 119.017,
+      "knockoutTickInOpening": [
+        null,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            847,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85477,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85477,
+          "dealtToChief": [
+            1374,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 83315,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83315,
+          "dealtToChief": [
+            1361,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 81402,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 81402,
+          "dealtToChief": [
+            1177,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 79100,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 79100,
+          "dealtToChief": [
+            1568,
+            598
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 76934,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 76934,
+          "dealtToChief": [
+            1762,
+            1216
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 73956,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 73956,
+          "dealtToChief": [
+            1266,
+            1079
+          ],
+          "actualHpLost": [
+            67,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 71611,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 71611,
+          "dealtToChief": [
+            1682,
+            644
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 69285,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 69285,
+          "dealtToChief": [
+            1059,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            201,
+            278
+          ],
+          "bossHpEnd": 67674,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    },
+    {
+      "seed": 18493,
+      "split": "heldOut",
+      "skill": "average",
+      "position": "floor720",
+      "encounterEnd": "win",
+      "encounterSeconds": 267.45,
+      "knockoutTickInOpening": [
+        null,
+        null
+      ],
+      "windows": [
+        {
+          "startTick": 0,
+          "endTick": 300,
+          "bossHpStart": 86600,
+          "dealtToChief": [
+            995,
+            276
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 85329,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 300,
+          "endTick": 600,
+          "bossHpStart": 85329,
+          "dealtToChief": [
+            1374,
+            788
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 83167,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 600,
+          "endTick": 900,
+          "bossHpStart": 83167,
+          "dealtToChief": [
+            1722,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 80893,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 900,
+          "endTick": 1200,
+          "bossHpStart": 80893,
+          "dealtToChief": [
+            148,
+            1125
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 79620,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1200,
+          "endTick": 1500,
+          "bossHpStart": 79620,
+          "dealtToChief": [
+            1266,
+            690
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 77664,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1500,
+          "endTick": 1800,
+          "bossHpStart": 77664,
+          "dealtToChief": [
+            1870,
+            1216
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 74578,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 1800,
+          "endTick": 2100,
+          "bossHpStart": 74578,
+          "dealtToChief": [
+            296,
+            1079
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 73203,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2100,
+          "endTick": 2400,
+          "bossHpStart": 73203,
+          "dealtToChief": [
+            1722,
+            644
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 70837,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        },
+        {
+          "startTick": 2400,
+          "endTick": 2700,
+          "bossHpStart": 70837,
+          "dealtToChief": [
+            1154,
+            552
+          ],
+          "actualHpLost": [
+            0,
+            0
+          ],
+          "aliveTicks": [
+            300,
+            300
+          ],
+          "hpEnd": [
+            268,
+            278
+          ],
+          "bossHpEnd": 69131,
+          "aliveSeconds": [
+            5.0,
+            5.0
+          ],
+          "observedSeconds": 5.0
+        }
+      ]
+    }
+  ]
+}
