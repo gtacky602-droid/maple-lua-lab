@@ -21,12 +21,15 @@ def main():
     fixture=vm.eval(FIXTURE)
     spec=next(v for v in ctx.refs[547].values() if v.controller=='azhdaha')
     collect=vm.eval("""function(f,colors)
-      local tips={};local body={}
+      local tips={};local body={};local active={}
       for _,d in ipairs(f.draws) do
        if d.kind=='rect' and colors[d.color] then tips[#tips+1]={d.x,d.y,d.w,d.h,d.color} end
+       if d.kind=='rect' and (d.signoraTint==.66 or (d.color=='#ff885e' and d.signoraTint==.38)) then
+        active[#active+1]={d.x,d.y,d.w,d.h}
+       end
        if d.source=='azhdaha-idle-source-v1.png' then body[#body+1]={d.x,d.y,d.w,d.h} end
       end
-      return tips,body
+      return tips,body,active
     end""")
     colors=vm.table_from({c:True for c in COLORS})
     state=[];frames=[];samples=[];costs=[]
@@ -37,9 +40,9 @@ def main():
                 if tick:ctx.C.step(s,1/60,vm.table())
                 assert tick==c.t
                 f=ctx.C.frame(s,'sprite','h64c32')
-                tips,body=collect(f,colors)
+                tips,body,active=collect(f,colors)
                 state.append([k,side,tick,c.dir,c.element,c.floor,c.zone,w.primary.x,w.primary.y,w.primary.hp,s.actors[1].x,s.actors[1].hp])
-                frames.append([k,side,tick,native(tips),len(body)])
+                frames.append([k,side,tick,native(tips),len(body),native(active)])
                 sample=tick in ([50,72,83,84,90,101,118,170,174,264] if k.startswith('WZ02') else [50,89,90,101,102,126,174])
                 if sample or a.all_fit:
                     ctx.cold(); runs,width=ctx.fit(f,5504)
