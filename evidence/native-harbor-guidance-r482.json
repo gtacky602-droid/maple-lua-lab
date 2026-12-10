@@ -1,0 +1,414 @@
+{
+  "stage": {
+    "stage": "MAPLE_R482",
+    "loadTier": "high",
+    "sha256": "f9435e8999418bf1bc294e2d1cb545021182a0d8402e5c34ca8c07fac41a8bf3",
+    "baseStage": "MAPLE_R481",
+    "baseSha256": "9dd952dd4978078699e81ac9d6b442733d605c1cd5f63f75ee84811f37e71efa",
+    "sourceCommit": "36850bd52553364a83b44dd49ebc5e46a755b397",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleView"
+    ]
+  },
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinary": {
+      "areas": 7,
+      "matchingFrames": 175
+    }
+  },
+  "r454Screenshots": {
+    "1426-r454-liyue-main-one-accept.png": "4c4e042f1a6edd4b3910f08f724cc56962ba270827e9e87e89bbe5831292fd67",
+    "1429-r454-liyue-pot-delivered.png": "54047629d7dc90288b862149e181208586f65ee852af79fb7afb0aa455821ea6",
+    "1437-r454-cargo-on-platform.png": "3d77377987bfd2212bbbddc3c243440e8a000f411759927b680dce20edc6e713",
+    "1444-r454-liyue-main-two-accept.png": "88f1aacb88f3baacbc68247f2fdabedebcb8469f42c2b38e7d3e58de0333df62",
+    "1445-r454-caravan-begin.png": "fa96c3593e60ac521d29a657d775bcc353a42e4239a17314b18ac61381e5f91f"
+  },
+  "r482NativeSoloObserved": false,
+  "noticeSamplesPerStage": 28,
+  "r481EqualsR480": true,
+  "deliveryOrdersViaZPerStage": 6,
+  "baseline": {
+    "delivery accepted": {
+      "notice": "目的地「璃月・港外の仮置き場」　Vで地図、門のそばで進む",
+      "nearby": "Z　料理屋で荷札を選ぶ",
+      "action": "travel",
+      "target": "liyue-loading-yard"
+    },
+    "pot delivered": {
+      "notice": "目的地「璃月・港外の仮置き場」　Vで地図、門のそばで進む",
+      "nearby": "Z　器の店で荷札を選ぶ",
+      "action": "travel",
+      "target": "liyue-loading-yard"
+    },
+    "only wheel missing": {
+      "notice": "目的地「璃月・港外の仮置き場」　Vで地図、門のそばで進む",
+      "nearby": "璃月・港の荷車道　｜　必要レベル 20",
+      "action": "travel",
+      "target": "liyue-loading-yard"
+    },
+    "yard guard": {
+      "notice": "刻晴「山海市の荷揚げが始まったわ。荷札を見て三軒に届けて。車輪の箱は港外の仮置き場にあるわ。」",
+      "nearby": null,
+      "action": "objective",
+      "target": null
+    },
+    "wheel on platform": {
+      "notice": "刻晴「山海市の荷揚げが始まったわ。荷札を見て三軒に届けて。車輪の箱は港外の仮置き場にあるわ。」",
+      "nearby": null,
+      "action": "objective",
+      "target": null
+    },
+    "wheel picked up": {
+      "notice": "刻晴「山海市の荷揚げが始まったわ。荷札を見て三軒に届けて。車輪の箱は港外の仮置き場にあるわ。」",
+      "nearby": null,
+      "action": "objective",
+      "target": null
+    },
+    "return to repair shop": {
+      "notice": "目的地「璃月・港外の仮置き場」　Vで地図、門のそばで進む",
+      "nearby": "Z　荷車の修理屋で荷札を選ぶ",
+      "action": "travel",
+      "target": "liyue-loading-yard"
+    },
+    "delivery report": {
+      "notice": "発動／移動で報告",
+      "nearby": "璃月・港の荷車道　｜　必要レベル 20",
+      "action": "report",
+      "target": null
+    },
+    "all three carried": {
+      "notice": "目的地「璃月・港外の仮置き場」　Vで地図、門のそばで進む",
+      "nearby": "Z　荷車の修理屋で荷札を選ぶ",
+      "action": "travel",
+      "target": "liyue-loading-yard"
+    },
+    "wheel delivered first": {
+      "notice": "目的地「璃月・港外の仮置き場」　Vで地図、門のそばで進む",
+      "nearby": "Z　料理屋で荷札を選ぶ",
+      "action": "travel",
+      "target": "liyue-loading-yard"
+    },
+    "collect wheel in order pot-vessel-wheel": {
+      "notice": "刻晴「山海市の荷揚げが始まったわ。荷札を見て三軒に届けて。車輪の箱は港外の仮置き場にあるわ。」",
+      "nearby": null,
+      "action": "objective",
+      "target": null
+    },
+    "collect wheel in order pot-wheel-vessel": {
+      "notice": "刻晴「山海市の荷揚げが始まったわ。荷札を見て三軒に届けて。車輪の箱は港外の仮置き場にあるわ。」",
+      "nearby": null,
+      "action": "objective",
+      "target": null
+    },
+    "collect wheel in order vessel-pot-wheel": {
+      "notice": "刻晴「山海市の荷揚げが始まったわ。荷札を見て三軒に届けて。車輪の箱は港外の仮置き場にあるわ。」",
+      "nearby": null,
+      "action": "objective",
+      "target": null
+    },
+    "collect wheel in order vessel-wheel-pot": {
+      "notice": "刻晴「山海市の荷揚げが始まったわ。荷札を見て三軒に届けて。車輪の箱は港外の仮置き場にあるわ。」",
+      "nearby": null,
+      "action": "objective",
+      "target": null
+    },
+    "collect wheel in order wheel-pot-vessel": {
+      "notice": "刻晴「山海市の荷揚げが始まったわ。荷札を見て三軒に届けて。車輪の箱は港外の仮置き場にあるわ。」",
+      "nearby": null,
+      "action": "objective",
+      "target": null
+    },
+    "collect wheel in order wheel-vessel-pot": {
+      "notice": "刻晴「山海市の荷揚げが始まったわ。荷札を見て三軒に届けて。車輪の箱は港外の仮置き場にあるわ。」",
+      "nearby": null,
+      "action": "objective",
+      "target": null
+    },
+    "caravan accepted": {
+      "notice": "目的地「璃月・石切り場の詰所」　Vで地図、門のそばで進む",
+      "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。",
+      "action": "travel",
+      "target": "liyue-quarry-post"
+    },
+    "find cart-ruts": {
+      "notice": "目的地「璃月・石切り場の詰所」　Vで地図、門のそばで進む",
+      "nearby": null,
+      "action": "travel",
+      "target": "liyue-quarry-post"
+    },
+    "found cart-ruts": {
+      "notice": "目的地「璃月・石切り場の詰所」　Vで地図、門のそばで進む",
+      "nearby": null,
+      "action": "travel",
+      "target": "liyue-quarry-post"
+    },
+    "harbor after cart-ruts": {
+      "notice": "目的地「璃月・石切り場の詰所」　Vで地図、門のそばで進む",
+      "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。",
+      "action": "travel",
+      "target": "liyue-quarry-post"
+    },
+    "find rest-tag": {
+      "notice": "目的地「璃月・石切り場の詰所」　Vで地図、門のそばで進む",
+      "nearby": null,
+      "action": "travel",
+      "target": "liyue-quarry-post"
+    },
+    "found rest-tag": {
+      "notice": "目的地「璃月・石切り場の詰所」　Vで地図、門のそばで進む",
+      "nearby": null,
+      "action": "travel",
+      "target": "liyue-quarry-post"
+    },
+    "harbor after rest-tag": {
+      "notice": "目的地「璃月・石切り場の詰所」　Vで地図、門のそばで進む",
+      "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。",
+      "action": "travel",
+      "target": "liyue-quarry-post"
+    },
+    "meet caravan": {
+      "notice": "北斗「川沿いか山腹の桟道で、商隊の手がかりを探そう。どっちも石切り場へ続いてる。」",
+      "nearby": null,
+      "action": "objective",
+      "target": null
+    },
+    "guard remains": {
+      "notice": "北斗「川沿いか山腹の桟道で、商隊の手がかりを探そう。どっちも石切り場へ続いてる。」",
+      "nearby": null,
+      "action": "objective",
+      "target": null
+    },
+    "return by lift": {
+      "notice": "目的地「璃月・港の広場」　Vで地図、門のそばで進む",
+      "nearby": null,
+      "action": "travel",
+      "target": "liyue-harbor"
+    },
+    "caravan report": {
+      "notice": "発動／移動で報告",
+      "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。",
+      "action": "report",
+      "target": null
+    },
+    "caravan complete": {
+      "notice": "達成済み　北斗「人は全員戻った。あとは下層へ流された荷車だ。奥の扉から、何か音がしたね。」",
+      "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。",
+      "action": "done",
+      "target": null
+    }
+  },
+  "candidate": {
+    "delivery accepted": {
+      "notice": "鍋→料理屋、器→器の店。店先でZを押して荷札を選ぶ。",
+      "nearby": "Z　料理屋で荷札を選ぶ",
+      "action": "objective",
+      "target": null
+    },
+    "pot delivered": {
+      "notice": "器→器の店。店先でZを押して荷札を選ぶ。",
+      "nearby": "Z　器の店で荷札を選ぶ",
+      "action": "objective",
+      "target": null
+    },
+    "only wheel missing": {
+      "notice": "港外の仮置き場で車輪の荷箱を回収。　目的地「璃月・港外の仮置き場」",
+      "nearby": "璃月・港の荷車道　｜　必要レベル 20",
+      "action": "travel",
+      "target": "liyue-loading-yard"
+    },
+    "yard guard": {
+      "notice": "仮置き場の見張りを倒して、足場の車輪の荷箱を回収。",
+      "nearby": null,
+      "action": "objective",
+      "target": null
+    },
+    "wheel on platform": {
+      "notice": "足場に上り、車輪の荷箱のそばでZを押して回収。",
+      "nearby": "Z　車輪の荷箱を回収する",
+      "action": "objective",
+      "target": null
+    },
+    "wheel picked up": {
+      "notice": "港へ戻る。車輪→荷車の修理屋。店先でZを押して荷札を選ぶ。　目的地「璃月・港の広場」",
+      "nearby": null,
+      "action": "travel",
+      "target": "liyue-harbor"
+    },
+    "return to repair shop": {
+      "notice": "車輪→荷車の修理屋。店先でZを押して荷札を選ぶ。",
+      "nearby": "Z　荷車の修理屋で荷札を選ぶ",
+      "action": "objective",
+      "target": null
+    },
+    "delivery report": {
+      "notice": "発動／移動で報告",
+      "nearby": "璃月・港の荷車道　｜　必要レベル 20",
+      "action": "report",
+      "target": null
+    },
+    "all three carried": {
+      "notice": "鍋→料理屋、器→器の店、車輪→荷車の修理屋。店先でZを押して荷札を選ぶ。",
+      "nearby": "Z　荷車の修理屋で荷札を選ぶ",
+      "action": "objective",
+      "target": null
+    },
+    "wheel delivered first": {
+      "notice": "鍋→料理屋、器→器の店。店先でZを押して荷札を選ぶ。",
+      "nearby": "Z　料理屋で荷札を選ぶ",
+      "action": "objective",
+      "target": null
+    },
+    "collect wheel in order pot-vessel-wheel": {
+      "notice": "足場に上り、車輪の荷箱のそばでZを押して回収。",
+      "nearby": "Z　車輪の荷箱を回収する",
+      "action": "objective",
+      "target": null
+    },
+    "collect wheel in order pot-wheel-vessel": {
+      "notice": "足場に上り、車輪の荷箱のそばでZを押して回収。",
+      "nearby": "Z　車輪の荷箱を回収する",
+      "action": "objective",
+      "target": null
+    },
+    "collect wheel in order vessel-pot-wheel": {
+      "notice": "足場に上り、車輪の荷箱のそばでZを押して回収。",
+      "nearby": "Z　車輪の荷箱を回収する",
+      "action": "objective",
+      "target": null
+    },
+    "collect wheel in order vessel-wheel-pot": {
+      "notice": "足場に上り、車輪の荷箱のそばでZを押して回収。",
+      "nearby": "Z　車輪の荷箱を回収する",
+      "action": "objective",
+      "target": null
+    },
+    "collect wheel in order wheel-pot-vessel": {
+      "notice": "足場に上り、車輪の荷箱のそばでZを押して回収。",
+      "nearby": "Z　車輪の荷箱を回収する",
+      "action": "objective",
+      "target": null
+    },
+    "collect wheel in order wheel-vessel-pot": {
+      "notice": "足場に上り、車輪の荷箱のそばでZを押して回収。",
+      "nearby": "Z　車輪の荷箱を回収する",
+      "action": "objective",
+      "target": null
+    },
+    "caravan accepted": {
+      "notice": "川沿いの荷車跡か、山腹の桟道の荷札を調べる。どちらか一方で進める。",
+      "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。",
+      "action": "objective",
+      "target": null
+    },
+    "find cart-ruts": {
+      "notice": "荷車跡のそばでZを押して調べる。",
+      "nearby": "Z　荷車跡を調べる",
+      "action": "objective",
+      "target": null
+    },
+    "found cart-ruts": {
+      "notice": "道の奥から石切り場の詰所へ。待機中の商隊と話す。",
+      "nearby": null,
+      "action": "objective",
+      "target": null
+    },
+    "harbor after cart-ruts": {
+      "notice": "川沿いか山腹の桟道を通って詰所へ。待機中の商隊と話す。",
+      "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。",
+      "action": "objective",
+      "target": null
+    },
+    "find rest-tag": {
+      "notice": "休憩の石に置かれた荷札のそばでZを押して調べる。",
+      "nearby": "Z　休憩の石に置かれた荷札を調べる",
+      "action": "objective",
+      "target": null
+    },
+    "found rest-tag": {
+      "notice": "道の奥から石切り場の詰所へ。待機中の商隊と話す。",
+      "nearby": null,
+      "action": "objective",
+      "target": null
+    },
+    "harbor after rest-tag": {
+      "notice": "川沿いか山腹の桟道を通って詰所へ。待機中の商隊と話す。",
+      "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。",
+      "action": "objective",
+      "target": null
+    },
+    "meet caravan": {
+      "notice": "詰所の商隊のそばでZを押して話す。",
+      "nearby": "Z　詰所の商隊と話す",
+      "action": "objective",
+      "target": null
+    },
+    "guard remains": {
+      "notice": "詰所の奥の見張りを倒し、商人の退路を開く。",
+      "nearby": null,
+      "action": "objective",
+      "target": null
+    },
+    "return by lift": {
+      "notice": "詰所の奥の昇降台で港へ戻り、北斗に報告。　目的地「璃月・港の広場」",
+      "nearby": null,
+      "action": "travel",
+      "target": "liyue-harbor"
+    },
+    "caravan report": {
+      "notice": "発動／移動で報告",
+      "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。",
+      "action": "report",
+      "target": null
+    },
+    "caravan complete": {
+      "notice": "達成済み　北斗「人は全員戻った。あとは下層へ流された荷車だ。奥の扉から、何か音がしたね。」",
+      "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。",
+      "action": "done",
+      "target": null
+    }
+  },
+  "ordinaryControls": {
+    "M01": {
+      "level_gate": true,
+      "arrival_without_previous_chapter": true,
+      "wrong_and_remote_delivery_rejected": true,
+      "stocked_three_stalls": true,
+      "guarded_recovery_with_jump": true,
+      "beidou_quest_available_at_acceptance": true,
+      "existing_quest_and_gear_kept": true,
+      "partial_and_complete_restore": true,
+      "reward": {
+        "xp": 10929,
+        "mora": 300
+      },
+      "invalid_cargo_saves_rejected": 4
+    },
+    "M02": {
+      "routes": [
+        {
+          "branch": "liyue-river-trail",
+          "clue": "cart-ruts",
+          "ordinary_combat": true,
+          "rescue_restored": true
+        },
+        {
+          "branch": "liyue-cliff-planks",
+          "clue": "rest-tag",
+          "ordinary_combat": true,
+          "rescue_restored": true
+        }
+      ],
+      "M01_prerequisite": true,
+      "lifts_roundtrip": true,
+      "timing_pause_and_no_movement": true,
+      "partial_save": true,
+      "one_time_reward": {
+        "xp": 35235,
+        "mora": 380
+      }
+    }
+  }
+}
