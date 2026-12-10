@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 210,
-  "remainingMoves": 87,
+  "measuredMoves": 215,
+  "remainingMoves": 82,
   "groups": [
     {
       "source": "results.json",
@@ -156,6 +156,12 @@
       "source": "andrius-remaining/results.json",
       "packed": "andrius-remaining/stage.json",
       "cases": 20
+    },
+    {
+      "boss": "stygian/ronova",
+      "source": "ronova-remaining/results.json",
+      "packed": "ronova-remaining/stage.json",
+      "cases": 32
     }
   ],
   "byBoss": {
@@ -561,20 +567,19 @@
     "stygian/ronova": {
       "measured": [
         "RN01",
-        "RN04",
-        "RN05",
-        "RN07",
-        "RN08",
-        "RN10",
-        "RN11"
-      ],
-      "remaining": [
         "RN02",
         "RN03",
+        "RN04",
+        "RN05",
         "RN06",
+        "RN07",
+        "RN08",
         "RN09",
+        "RN10",
+        "RN11",
         "RN12"
-      ]
+      ],
+      "remaining": []
     }
   }
 }
