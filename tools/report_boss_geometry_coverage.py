@@ -46,6 +46,7 @@ def report():
         ("weekly/heretic", ("heretic-remaining/results.json", "heretic-remaining/stage.json", "failedFrames")),
         ("weekly/false_moon", ("false-moon-remaining/results.json", "false-moon-remaining/stage.json", "failedFrames")),
         ("weekly/andrius", ("andrius-remaining/results.json", "andrius-remaining/stage.json", "failedFrames")),
+        ("weekly/dvalin", ("dvalin-remaining/results.json", "dvalin-remaining/stage.json", "failedFrames")),
         ("stygian/ronova", ("ronova-remaining/results.json", "ronova-remaining/stage.json", "failedFrames")),
         ("weekly/apep", ("apep-moves/results.json", "apep-moves/stage.json", "failedFrames")),
         ("weekly/raiden", ("raiden-remaining/results.json", "raiden-remaining/stage.json", "failedFrames")),
