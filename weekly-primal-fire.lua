@@ -3,6 +3,10 @@ return function(C)
  local previousAvoid=C.aiAvoidTarget
  local U=88
  local ember,violet,pale='#ffc17d','#bd9aff','#f5eaff'
+ -- Attack colour: drawn only on ticks that test a hit, around exactly the tested area.
+ local strikeColor='#ffb27a'
+ -- Display only: the ground patches tickGround tested on the latest tick.
+ local testedGround=setmetatable({},{__mode='k'})
  local cleanse={WG06=true,WG09=true,WG14=true,WG16=true}
  local trials={WG05=true,WG06=true,WG14=true,WG16=true}
  local ordinary={WG01=true,WG02=true,WG03=true,WG04=true,WG07=true,WG10=true,WG11=true,WG12=true,WG13=true}
@@ -179,6 +183,7 @@ return function(C)
  end
  local function tickGround(s,w,spec)
   for i=#w.ground,1,-1 do if w.clock>=w.ground[i].expires then table.remove(w.ground,i) end end
+  testedGround[w]={table.unpack(w.ground)}
   for _,a in ipairs(s.actors) do
    local d=state(w,a)
    if w.clock>=d.floorAt+spec.ground.gap then
@@ -339,6 +344,7 @@ return function(C)
    if c.t>=p.last or p.x<w.left or p.x>spec.arena.right then table.remove(c.shots,i)
    else
     local z=ring(p.x,p.r,p.y+.57*U+p.r,2*p.r,p.color);z.erosion=p.erosion
+    p.tx,p.ty=p.x,p.y
     strike(s,w,spec,{z},p.seen,spec.damage.orb,c.key)
     p.x=p.x+p.dx;p.y=p.y+(p.dy or 0)
    end
@@ -421,7 +427,7 @@ return function(C)
   w.left,w.cuts,w.cutAt,w.normalCount=spec.arena.left,0,0,0
   w.form,w.index,w.rest=1,1,spec.noticeTicks
   w.cutPending=false;w.contactTick=nil;w.objects={};w.ground={};w.part=nil
-  w.actors=weakKeys()
+  w.actors=weakKeys();testedGround[w]=nil
   locate(w,spec,spec.center);targetable(w,true)
   w.primary.onCastContact=function(state,cast,_,mult,color,element) return contact(state,w,cast,mult,color,element) end
  end
@@ -435,7 +441,7 @@ return function(C)
   for _,a in ipairs(s.actors) do a.grapple=nil end
  end
  function controller.cleanup(s,w)
-  dropObjects(s,w);w.ground={};w.contactTick=nil;w.cast=nil;w.actors=weakKeys()
+  dropObjects(s,w);w.ground={};w.contactTick=nil;w.cast=nil;w.actors=weakKeys();testedGround[w]=nil
   if w.part then remove(s,w.part);w.part=nil end
   remove(s,w.primary)
  end
@@ -706,12 +712,16 @@ return function(C)
    rect(edge,spec.floorY-172,2,172,pale,.8)
    rect(nextLedge.x,nextLedge.y,nextLedge.w,3,pale,.62)
   end
-  for _,g in ipairs(w.ground) do
-   rect(g.lo,g.y-10,g.hi-g.lo,10,g.color==violet and '#613da0' or '#a74c34',.76)
+  -- The patch is the tested area: feet within lo..hi and up to g.h above the floor, on the
+  -- ticks tickGround tested it (not the tick it is laid, still the tick a new card clears it).
+  for _,g in ipairs(testedGround[w] or {}) do
+   rect(g.lo,g.y-g.h,g.hi-g.lo,g.h,g.color==violet and '#613da0' or '#a74c34',.76)
    for x=g.lo+3,g.hi-5,10 do
     if g.color==violet then rect(x,g.y-13,4,2,violet);rect(x+2,g.y-15,2,2,violet)
     else rect(x,g.y-13,3,5,ember) end
    end
+  end
+  for _,g in ipairs(w.ground) do
    v.ground[#v.ground+1]={lo=g.lo,hi=g.hi,kind=g.color==violet and 'violet' or 'fire',remaining=g.expires-w.clock}
   end
   for _,a in ipairs(s.actors) do
@@ -753,9 +763,13 @@ return function(C)
    v.objects[#v.objects+1]={kind=o.kind,id=o.id,x=o.x,units=o.hp,max=o.maxhp}
   end
   for _,p in ipairs(c.shots) do
+   -- Drawn where tickShots tested it this tick. The test compares the feet with a zone .57U
+   -- below the orb, so around the orb it is the body centre within +-r (and 4 px lower).
+   local x,y=p.tx or p.x,p.ty or p.y
    local tailDir=p.dx>=0 and -1 or 1
-   rect(p.x+tailDir*(p.r+12),p.y-3,14,6,p.color,.45)
-   rect(p.x-p.r,p.y-7,2*p.r,14,p.color);rect(p.x-6,p.y-5,12,10,pale)
+   rect(x-p.r,y-p.r,2*p.r,2*p.r+4,strikeColor,.42)
+   rect(x+tailDir*(p.r+12),y-3,14,6,p.color,.45)
+   rect(x-p.r,y-7,2*p.r,14,p.color);rect(x-6,y-5,12,10,pale)
   end
   if c.key=='WG07' and c.t>=120 and c.t<204 then
    local closing=c.t>=186
