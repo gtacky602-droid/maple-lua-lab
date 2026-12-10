@@ -21,6 +21,14 @@
 
 火袋の周囲が洞穴の明暗とどう重なるか、動かした時の読みやすさは原神実機で未確認。GILはすべて比較専用で、今回の制作・読戻し・描画はオフラインで行った。
 
+## 洞穴の影と光で6姿勢を見比べる
+
+比較用GIL（BASE・LAMP・HALO）から収録モジュールを取り出し、SHA-256を照合してから描画した。3列は左から現行・1,200矩形・周囲2pxも保護した1,200矩形。上段と下段に、稲妻の海蝕洞で使う背景プレビューの影と光を配置した。背景の位置と足元を揃え、描画幅640、倍率1.4、左右反転なしで比較している。
+
+[待機と決勝姿を並べた画像](lantern-cave-idle-final.png) · [6姿勢を順に見る](lantern-cave-poses.webp) · [姿勢別の測定結果](cave-pose-results.json)
+
+6姿勢×背景2か所の外周延べ9,188画素について、ドットと背後の色の差をΔE00で測った。両候補とも、現行との変化は測定精度0.001以内だった。胴体内部の色の違いは上の全身差分で確認できる。6姿勢の切り替えは各1.2秒の比較表示で、原神ソロの戦闘時の明暗や実際の技の速度は別途確認する。
+
 ## 再現
 
 GIL比較の入力は/maple-native-r454-canopy-protected/R454_CANOPY_PROTECTED.gil（プロジェクトのoutputs以下）。保存先には、同じファイル名がまだない新規フォルダを指定する。既存のGILは上書きしない。
@@ -28,4 +36,5 @@ GIL比較の入力は/maple-native-r454-canopy-protected/R454_CANOPY_PROTECTED.g
 ```powershell
 node tools/compare_chapter_h48_gil.mjs C:/Users/tacky/Documents/genshin C:/Users/tacky/Documents/genshin/outputs/maple-h48-gil-comparison
 python tools/compare_h48_firebox.py C:/Users/tacky/Documents/genshin/outputs/maple-native-r454-canopy-protected/R454_CANOPY_PROTECTED.gil evidence/chapter-h48-budget evidence/chapter-h48-gil
+python tools/compare_lantern_cave_poses.py C:/Users/tacky/Documents/genshin C:/Users/tacky/Documents/genshin/outputs/maple-h48-gil-comparison evidence/chapter-h48-gil
 ```
