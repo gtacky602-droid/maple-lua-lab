@@ -544,6 +544,19 @@ return function(C)
    line(x+offset-3,top+4+i*19,6,19)
   end
  end
+ local function drawWaveReach(f,s,p,y)
+  local left=math.max(0,p.drawX-24)-s.camera
+  local right=math.min(960,p.drawX+24)-s.camera
+  local width=right-left
+  if width<=0 then return end
+  local edge=math.min(width,2)
+  local top=y-54
+  local function line(x1,y1,w,h)
+   f.draws[#f.draws+1]={kind='rect',x=x1,y=y1,w=w,h=h,color='#dfbfff'}
+  end
+  line(left,top,width,2);line(left,y+4,width,2)
+  line(left,top,edge,60);line(right-edge,top,edge,60)
+ end
  function controller.observe(f,s,w,spec,mode,profile)
   local b,e,c,stage=f.weeklyBoss,w.primary,w.cast,w.stage
   local gestures={switch='持ち替え',awaken='悪曜の顕現',collapse='悪曜装甲の崩壊',repair='修復と再始動'}
@@ -594,13 +607,14 @@ return function(C)
    for i,x in ipairs(c.posts) do
     local pulse=c.move.launches[i]-c.t
     local last=c.move.launches[4]-c.t
-    local armed=pulse>=0 and pulse<=36 or last>=0 and last<=36
+    local armed=pulse>=0 and pulse<=60 or last>=0 and last<=60
     rect(x-9,y-67,18,63,dark);rect(x-4,y-70,8,48,armed and pale or purple)
     if armed then edge(x-36,y-3,72,pale) end
    end
   end
   if c then
    for _,p in ipairs(c.waves) do
+    drawWaveReach(f,s,p,y)
     rect(p.drawX-24,y-9,48,8,dark);rect(p.drawX-12,y-36,24,5,purple);rect(p.drawX-5,y-51,10,15,pale)
    end
   end

@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 167,
-  "remainingMoves": 130,
+  "measuredMoves": 168,
+  "remainingMoves": 129,
   "groups": [
     {
       "source": "results.json",
@@ -48,6 +48,12 @@
       "source": "wanderer-web/results.json",
       "packed": "wanderer-r469.json",
       "cases": 16
+    },
+    {
+      "boss": "weekly/raiden",
+      "source": "raiden-post-waves/results.json",
+      "packed": "raiden-post-waves/stage.json",
+      "cases": 2
     },
     {
       "boss": "weekly/raiden",
@@ -187,6 +193,7 @@
         "WR10",
         "WR11",
         "WR11.sweep",
+        "WR12",
         "WR13"
       ],
       "remaining": [
@@ -197,7 +204,6 @@
         "WR06",
         "WR07",
         "WR09",
-        "WR12",
         "WR14",
         "WR15",
         "WR16",
