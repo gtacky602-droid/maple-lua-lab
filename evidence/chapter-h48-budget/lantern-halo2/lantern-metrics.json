@@ -1,0 +1,728 @@
+{
+  "idle": {
+    "selected": "runs-8.99-0.0",
+    "lockedPixels": 1279,
+    "original": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 168,
+      "rectanglesBefore": 1288,
+      "rectanglesAfter": 1200,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "shipped": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 168,
+      "rectanglesBefore": 1288,
+      "rectanglesAfter": 1200,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "variants": {
+      "shipped": [
+        1288,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "d3-p8-e0.35": [
+        1265,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "d5-p6-e0.55": [
+        1164,
+        0.0,
+        2.5474,
+        0.0,
+        2.5474
+      ],
+      "d7-p5-e0.9": [
+        1074,
+        0.0,
+        4.9424,
+        0.0,
+        4.9424
+      ],
+      "d8.7-p6-e1.2": [
+        1044,
+        0.0,
+        5.5741,
+        0.0,
+        5.5741
+      ],
+      "d8.7-p3-e2": [
+        1023,
+        0.0,
+        6.1845,
+        0.0,
+        6.1845
+      ],
+      "d8.7-p2-e3": [
+        981,
+        0.0,
+        6.7599,
+        0.0,
+        6.7599
+      ],
+      "d8.7-p1-e5": [
+        954,
+        0.0,
+        8.8118,
+        0.0,
+        8.8118
+      ],
+      "runs-8.99-0.0": [
+        1200,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "runs-13.0-0.04": [
+        1200,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "runs-16.0-0.047": [
+        1200,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "fold": {
+    "selected": "runs-8.99-0.0",
+    "lockedPixels": 1017,
+    "original": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 3.4275,
+      "changedCanvasPixels": 612,
+      "rectanglesBefore": 1512,
+      "rectanglesAfter": 1200,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "shipped": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 3.4275,
+      "changedCanvasPixels": 612,
+      "rectanglesBefore": 1512,
+      "rectanglesAfter": 1200,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "variants": {
+      "shipped": [
+        1512,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "d3-p8-e0.35": [
+        1337,
+        0.0,
+        2.6759,
+        0.0,
+        2.6759
+      ],
+      "d5-p6-e0.55": [
+        1232,
+        0.0,
+        2.9725,
+        0.0,
+        2.9725
+      ],
+      "d7-p5-e0.9": [
+        1081,
+        0.0,
+        5.4235,
+        0.0,
+        5.4235
+      ],
+      "d8.7-p6-e1.2": [
+        1021,
+        0.0,
+        5.7932,
+        0.0,
+        5.7932
+      ],
+      "d8.7-p3-e2": [
+        976,
+        0.0,
+        6.8434,
+        0.0,
+        6.8434
+      ],
+      "d8.7-p2-e3": [
+        919,
+        0.0,
+        8.5,
+        0.0,
+        8.5
+      ],
+      "d8.7-p1-e5": [
+        902,
+        0.0,
+        9.4643,
+        0.0,
+        9.4643
+      ],
+      "runs-8.99-0.0": [
+        1200,
+        0.0,
+        3.4275,
+        0.0,
+        3.4275
+      ],
+      "runs-13.0-0.04": [
+        1200,
+        0.0,
+        3.4275,
+        0.0,
+        3.4275
+      ],
+      "runs-16.0-0.047": [
+        1200,
+        0.0,
+        3.4275,
+        0.0,
+        3.4275
+      ]
+    }
+  },
+  "swayLeft": {
+    "selected": "runs-8.99-0.0",
+    "lockedPixels": 1538,
+    "original": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 3.4542,
+      "changedCanvasPixels": 306,
+      "rectanglesBefore": 1326,
+      "rectanglesAfter": 1200,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "shipped": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 3.4542,
+      "changedCanvasPixels": 306,
+      "rectanglesBefore": 1326,
+      "rectanglesAfter": 1200,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "variants": {
+      "shipped": [
+        1326,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "d3-p8-e0.35": [
+        1295,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "d5-p6-e0.55": [
+        1223,
+        0.0,
+        2.4619,
+        0.0,
+        2.4619
+      ],
+      "d7-p5-e0.9": [
+        1159,
+        0.0,
+        4.6322,
+        0.0,
+        4.6322
+      ],
+      "d8.7-p6-e1.2": [
+        1117,
+        0.0,
+        5.7343,
+        0.0,
+        5.7343
+      ],
+      "d8.7-p3-e2": [
+        1096,
+        0.0,
+        5.7343,
+        0.0,
+        5.7343
+      ],
+      "d8.7-p2-e3": [
+        1063,
+        0.0,
+        6.7932,
+        0.0,
+        6.7932
+      ],
+      "d8.7-p1-e5": [
+        1052,
+        0.0,
+        7.2541,
+        0.0,
+        7.2541
+      ],
+      "runs-8.99-0.0": [
+        1200,
+        0.0,
+        3.4542,
+        0.0,
+        3.4542
+      ],
+      "runs-13.0-0.04": [
+        1200,
+        0.0,
+        3.4542,
+        0.0,
+        3.4542
+      ],
+      "runs-16.0-0.047": [
+        1200,
+        0.0,
+        3.4542,
+        0.0,
+        3.4542
+      ]
+    }
+  },
+  "swayRight": {
+    "selected": "runs-16.0-0.047",
+    "lockedPixels": 1606,
+    "original": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 6.1621,
+      "changedCanvasPixels": 540,
+      "rectanglesBefore": 1482,
+      "rectanglesAfter": 1200,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "shipped": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 6.1621,
+      "changedCanvasPixels": 540,
+      "rectanglesBefore": 1482,
+      "rectanglesAfter": 1200,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "variants": {
+      "shipped": [
+        1482,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "d3-p8-e0.35": [
+        1430,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "d5-p6-e0.55": [
+        1358,
+        0.0,
+        2.4573,
+        0.0,
+        2.4573
+      ],
+      "d7-p5-e0.9": [
+        1286,
+        0.0,
+        3.8055,
+        0.0,
+        3.8055
+      ],
+      "d8.7-p6-e1.2": [
+        1226,
+        0.0,
+        5.9967,
+        0.0,
+        5.9967
+      ],
+      "d8.7-p3-e2": [
+        1198,
+        0.0,
+        7.1487,
+        0.0,
+        7.1487
+      ],
+      "d8.7-p2-e3": [
+        1159,
+        0.0,
+        7.3051,
+        0.0,
+        7.3051
+      ],
+      "d8.7-p1-e5": [
+        1122,
+        0.0,
+        8.8333,
+        0.0,
+        8.8333
+      ],
+      "runs-8.99-0.0": [
+        1221,
+        0.0,
+        5.1478,
+        0.0,
+        5.1478
+      ],
+      "runs-13.0-0.04": [
+        1200,
+        0.0,
+        6.2495,
+        0.0,
+        6.2495
+      ],
+      "runs-16.0-0.047": [
+        1200,
+        0.0,
+        6.1621,
+        0.0,
+        6.1621
+      ]
+    }
+  },
+  "cracked": {
+    "selected": "runs-13.0-0.04",
+    "lockedPixels": 1464,
+    "original": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 6.4698,
+      "changedCanvasPixels": 456,
+      "rectanglesBefore": 1445,
+      "rectanglesAfter": 1200,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "shipped": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 6.4698,
+      "changedCanvasPixels": 456,
+      "rectanglesBefore": 1445,
+      "rectanglesAfter": 1200,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "variants": {
+      "shipped": [
+        1445,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "d3-p8-e0.35": [
+        1433,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "d5-p6-e0.55": [
+        1344,
+        0.0,
+        2.9921,
+        0.0,
+        2.9921
+      ],
+      "d7-p5-e0.9": [
+        1296,
+        0.0,
+        3.6126,
+        0.0,
+        3.6126
+      ],
+      "d8.7-p6-e1.2": [
+        1257,
+        0.0,
+        5.7763,
+        0.0,
+        5.7763
+      ],
+      "d8.7-p3-e2": [
+        1226,
+        0.0,
+        6.1272,
+        0.0,
+        6.1272
+      ],
+      "d8.7-p2-e3": [
+        1192,
+        0.0,
+        6.8807,
+        0.0,
+        6.8807
+      ],
+      "d8.7-p1-e5": [
+        1151,
+        0.0,
+        9.6948,
+        0.0,
+        9.6948
+      ],
+      "runs-8.99-0.0": [
+        1246,
+        0.0,
+        4.2609,
+        0.0,
+        4.2609
+      ],
+      "runs-13.0-0.04": [
+        1200,
+        0.0,
+        6.4698,
+        0.0,
+        6.4698
+      ],
+      "runs-16.0-0.047": [
+        1200,
+        0.0,
+        6.6413,
+        0.0,
+        6.6413
+      ]
+    }
+  },
+  "settled": {
+    "selected": "runs-8.99-0.0",
+    "lockedPixels": 1015,
+    "original": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 116,
+      "rectanglesBefore": 1260,
+      "rectanglesAfter": 1200,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "shipped": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 116,
+      "rectanglesBefore": 1260,
+      "rectanglesAfter": 1200,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "variants": {
+      "shipped": [
+        1260,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "d3-p8-e0.35": [
+        1240,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "d5-p6-e0.55": [
+        1153,
+        0.0,
+        3.3334,
+        0.0,
+        3.3334
+      ],
+      "d7-p5-e0.9": [
+        1070,
+        0.0,
+        5.3489,
+        0.0,
+        5.3489
+      ],
+      "d8.7-p6-e1.2": [
+        1032,
+        0.0,
+        5.9025,
+        0.0,
+        5.9025
+      ],
+      "d8.7-p3-e2": [
+        1001,
+        0.0,
+        6.3483,
+        0.0,
+        6.3483
+      ],
+      "d8.7-p2-e3": [
+        962,
+        0.0,
+        8.1113,
+        0.0,
+        8.1113
+      ],
+      "d8.7-p1-e5": [
+        937,
+        0.0,
+        10.3543,
+        0.0,
+        10.3543
+      ],
+      "runs-8.99-0.0": [
+        1200,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "runs-13.0-0.04": [
+        1200,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "runs-16.0-0.047": [
+        1200,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,2034 @@
+{
+  "stage": "R454_CANOPY_PROTECTED.gil",
+  "sha256": "0d16d4f68e793845b4342b161aa60cc9dfad350e24f28c6b57b98d0a76f24eb7",
+  "isolated": {
+    "lantern": {
+      "idle": {
+        "candidateOverpaintRectangles": 886,
+        "exactArtRectangles": 940,
+        "shippedRectangles": 1288,
+        "indexedRectangles": 1200,
+        "samples": [
+          {
+            "scale": 1.0,
+            "width": 624,
+            "flip": false,
+            "projectedLockedPixels": 1064,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 174,
+              "unionPixels": 3824,
+              "changedFraction": 0.045502,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 3.5108,
+              "maxDeltaE": 3.9944
+            },
+            "exactOverpaint": {
+              "changedPixels": 56,
+              "unionPixels": 3824,
+              "changedFraction": 0.014644,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 11.3364,
+              "maxDeltaE": 57.454
+            },
+            "candidateOverpaint": {
+              "changedPixels": 229,
+              "unionPixels": 3824,
+              "changedFraction": 0.059885,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 2.5474,
+              "p99": 11.3364,
+              "maxDeltaE": 57.454
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 624,
+            "flip": true,
+            "projectedLockedPixels": 1022,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 179,
+              "unionPixels": 3800,
+              "changedFraction": 0.047105,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 3.5108,
+              "maxDeltaE": 3.9944
+            },
+            "exactOverpaint": {
+              "changedPixels": 62,
+              "unionPixels": 3800,
+              "changedFraction": 0.016316,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 11.3484,
+              "maxDeltaE": 57.454
+            },
+            "candidateOverpaint": {
+              "changedPixels": 240,
+              "unionPixels": 3800,
+              "changedFraction": 0.063158,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 2.5474,
+              "p99": 11.3484,
+              "maxDeltaE": 57.454
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 640,
+            "flip": false,
+            "projectedLockedPixels": 1068,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 171,
+              "unionPixels": 3748,
+              "changedFraction": 0.045624,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 3.8744,
+              "maxDeltaE": 3.9944
+            },
+            "exactOverpaint": {
+              "changedPixels": 125,
+              "unionPixels": 3748,
+              "changedFraction": 0.033351,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 18.9194,
+              "maxDeltaE": 62.7263
+            },
+            "candidateOverpaint": {
+              "changedPixels": 288,
+              "unionPixels": 3748,
+              "changedFraction": 0.076841,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.4697,
+              "p99": 18.9194,
+              "maxDeltaE": 62.7263
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 640,
+            "flip": true,
+            "projectedLockedPixels": 1065,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 194,
+              "unionPixels": 3772,
+              "changedFraction": 0.051432,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 2.5474,
+              "p99": 3.8744,
+              "maxDeltaE": 6.1845
+            },
+            "exactOverpaint": {
+              "changedPixels": 102,
+              "unionPixels": 3772,
+              "changedFraction": 0.027041,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 19.5448,
+              "maxDeltaE": 62.7263
+            },
+            "candidateOverpaint": {
+              "changedPixels": 287,
+              "unionPixels": 3772,
+              "changedFraction": 0.076087,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.4214,
+              "p99": 19.8679,
+              "maxDeltaE": 62.7263
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 624,
+            "flip": false,
+            "projectedLockedPixels": 1969,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 330,
+              "unionPixels": 7509,
+              "changedFraction": 0.043947,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 3.5108,
+              "maxDeltaE": 10.8061
+            },
+            "exactOverpaint": {
+              "changedPixels": 163,
+              "unionPixels": 7509,
+              "changedFraction": 0.021707,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 7.9456,
+              "maxDeltaE": 42.7786
+            },
+            "candidateOverpaint": {
+              "changedPixels": 493,
+              "unionPixels": 7509,
+              "changedFraction": 0.065655,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.4214,
+              "p99": 7.9456,
+              "maxDeltaE": 42.7786
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 624,
+            "flip": true,
+            "projectedLockedPixels": 1927,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 352,
+              "unionPixels": 7475,
+              "changedFraction": 0.04709,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 3.6053,
+              "maxDeltaE": 10.8061
+            },
+            "exactOverpaint": {
+              "changedPixels": 150,
+              "unionPixels": 7475,
+              "changedFraction": 0.020067,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 7.9456,
+              "maxDeltaE": 42.7786
+            },
+            "candidateOverpaint": {
+              "changedPixels": 500,
+              "unionPixels": 7475,
+              "changedFraction": 0.06689,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.4214,
+              "p99": 7.9456,
+              "maxDeltaE": 42.7786
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 640,
+            "flip": false,
+            "projectedLockedPixels": 2083,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 330,
+              "unionPixels": 7469,
+              "changedFraction": 0.044183,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 3.5108,
+              "maxDeltaE": 3.9944
+            },
+            "exactOverpaint": {
+              "changedPixels": 137,
+              "unionPixels": 7469,
+              "changedFraction": 0.018342,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 12.5277,
+              "maxDeltaE": 61.1827
+            },
+            "candidateOverpaint": {
+              "changedPixels": 441,
+              "unionPixels": 7469,
+              "changedFraction": 0.059044,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 2.5474,
+              "p99": 12.5277,
+              "maxDeltaE": 61.1827
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 640,
+            "flip": true,
+            "projectedLockedPixels": 2085,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 316,
+              "unionPixels": 7464,
+              "changedFraction": 0.042337,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 3.5108,
+              "maxDeltaE": 3.9944
+            },
+            "exactOverpaint": {
+              "changedPixels": 217,
+              "unionPixels": 7464,
+              "changedFraction": 0.029073,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 16.3133,
+              "maxDeltaE": 61.1827
+            },
+            "candidateOverpaint": {
+              "changedPixels": 512,
+              "unionPixels": 7464,
+              "changedFraction": 0.068596,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.4214,
+              "p99": 16.3133,
+              "maxDeltaE": 61.1827
+            }
+          }
+        ]
+      },
+      "fold": {
+        "candidateOverpaintRectangles": 896,
+        "exactArtRectangles": 1082,
+        "shippedRectangles": 1512,
+        "indexedRectangles": 1200,
+        "samples": [
+          {
+            "scale": 1.0,
+            "width": 624,
+            "flip": false,
+            "projectedLockedPixels": 615,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 657,
+              "unionPixels": 4395,
+              "changedFraction": 0.149488,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.6511,
+              "p99": 5.4235,
+              "maxDeltaE": 14.9146
+            },
+            "exactOverpaint": {
+              "changedPixels": 100,
+              "unionPixels": 4395,
+              "changedFraction": 0.022753,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 6.7578,
+              "maxDeltaE": 30.7495
+            },
+            "candidateOverpaint": {
+              "changedPixels": 725,
+              "unionPixels": 4395,
+              "changedFraction": 0.16496,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.1683,
+              "p99": 6.859,
+              "maxDeltaE": 30.7495
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 624,
+            "flip": true,
+            "projectedLockedPixels": 613,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 630,
+              "unionPixels": 4388,
+              "changedFraction": 0.143573,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.6511,
+              "p99": 5.296,
+              "maxDeltaE": 5.7566
+            },
+            "exactOverpaint": {
+              "changedPixels": 86,
+              "unionPixels": 4388,
+              "changedFraction": 0.019599,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 5.6247,
+              "maxDeltaE": 30.7495
+            },
+            "candidateOverpaint": {
+              "changedPixels": 690,
+              "unionPixels": 4388,
+              "changedFraction": 0.157247,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.1683,
+              "p99": 5.7342,
+              "maxDeltaE": 30.7495
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 640,
+            "flip": false,
+            "projectedLockedPixels": 691,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 643,
+              "unionPixels": 4313,
+              "changedFraction": 0.149084,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.6511,
+              "p99": 5.6247,
+              "maxDeltaE": 16.1328
+            },
+            "exactOverpaint": {
+              "changedPixels": 138,
+              "unionPixels": 4313,
+              "changedFraction": 0.031996,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 24.7109,
+              "maxDeltaE": 56.0632
+            },
+            "candidateOverpaint": {
+              "changedPixels": 738,
+              "unionPixels": 4313,
+              "changedFraction": 0.171111,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.7395,
+              "p99": 17.8671,
+              "maxDeltaE": 63.3658
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 640,
+            "flip": true,
+            "projectedLockedPixels": 681,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 636,
+              "unionPixels": 4319,
+              "changedFraction": 0.147256,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.4275,
+              "p99": 5.4235,
+              "maxDeltaE": 32.5521
+            },
+            "exactOverpaint": {
+              "changedPixels": 130,
+              "unionPixels": 4319,
+              "changedFraction": 0.0301,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 15.2435,
+              "maxDeltaE": 61.0994
+            },
+            "candidateOverpaint": {
+              "changedPixels": 745,
+              "unionPixels": 4319,
+              "changedFraction": 0.172494,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.2863,
+              "p99": 17.2593,
+              "maxDeltaE": 61.0994
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 624,
+            "flip": false,
+            "projectedLockedPixels": 1241,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 1198,
+              "unionPixels": 8602,
+              "changedFraction": 0.13927,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.6511,
+              "p99": 5.4235,
+              "maxDeltaE": 11.3255
+            },
+            "exactOverpaint": {
+              "changedPixels": 128,
+              "unionPixels": 8602,
+              "changedFraction": 0.01488,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 4.7539,
+              "maxDeltaE": 61.0994
+            },
+            "candidateOverpaint": {
+              "changedPixels": 1300,
+              "unionPixels": 8602,
+              "changedFraction": 0.151128,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.932,
+              "p99": 5.7566,
+              "maxDeltaE": 61.0994
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 624,
+            "flip": true,
+            "projectedLockedPixels": 1222,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 1187,
+              "unionPixels": 8603,
+              "changedFraction": 0.137975,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.6511,
+              "p99": 5.4036,
+              "maxDeltaE": 11.3255
+            },
+            "exactOverpaint": {
+              "changedPixels": 112,
+              "unionPixels": 8603,
+              "changedFraction": 0.013019,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 4.2863,
+              "maxDeltaE": 61.0994
+            },
+            "candidateOverpaint": {
+              "changedPixels": 1268,
+              "unionPixels": 8603,
+              "changedFraction": 0.14739,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.8344,
+              "p99": 5.7342,
+              "maxDeltaE": 61.0994
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 640,
+            "flip": false,
+            "projectedLockedPixels": 1183,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 1220,
+              "unionPixels": 8522,
+              "changedFraction": 0.143159,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.6511,
+              "p99": 5.4235,
+              "maxDeltaE": 18.8649
+            },
+            "exactOverpaint": {
+              "changedPixels": 232,
+              "unionPixels": 8522,
+              "changedFraction": 0.027224,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 14.2719,
+              "maxDeltaE": 68.1151
+            },
+            "candidateOverpaint": {
+              "changedPixels": 1383,
+              "unionPixels": 8522,
+              "changedFraction": 0.162286,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.1683,
+              "p99": 9.0897,
+              "maxDeltaE": 68.1151
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 640,
+            "flip": true,
+            "projectedLockedPixels": 1172,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 1233,
+              "unionPixels": 8501,
+              "changedFraction": 0.145042,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.6511,
+              "p99": 5.6177,
+              "maxDeltaE": 29.6629
+            },
+            "exactOverpaint": {
+              "changedPixels": 266,
+              "unionPixels": 8501,
+              "changedFraction": 0.03129,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 18.0807,
+              "maxDeltaE": 68.1151
+            },
+            "candidateOverpaint": {
+              "changedPixels": 1399,
+              "unionPixels": 8501,
+              "changedFraction": 0.164569,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.7395,
+              "p99": 16.2883,
+              "maxDeltaE": 68.1151
+            }
+          }
+        ]
+      },
+      "swayLeft": {
+        "candidateOverpaintRectangles": 907,
+        "exactArtRectangles": 994,
+        "shippedRectangles": 1326,
+        "indexedRectangles": 1200,
+        "samples": [
+          {
+            "scale": 1.0,
+            "width": 624,
+            "flip": false,
+            "projectedLockedPixels": 1396,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 302,
+              "unionPixels": 4073,
+              "changedFraction": 0.074147,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.4542,
+              "p99": 5.5783,
+              "maxDeltaE": 11.6549
+            },
+            "exactOverpaint": {
+              "changedPixels": 80,
+              "unionPixels": 4073,
+              "changedFraction": 0.019642,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 26.5806,
+              "maxDeltaE": 60.9515
+            },
+            "candidateOverpaint": {
+              "changedPixels": 372,
+              "unionPixels": 4073,
+              "changedFraction": 0.091333,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.622,
+              "p99": 25.3255,
+              "maxDeltaE": 60.9515
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 624,
+            "flip": true,
+            "projectedLockedPixels": 1365,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 288,
+              "unionPixels": 4031,
+              "changedFraction": 0.071446,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.4542,
+              "p99": 5.5783,
+              "maxDeltaE": 5.8952
+            },
+            "exactOverpaint": {
+              "changedPixels": 86,
+              "unionPixels": 4031,
+              "changedFraction": 0.021335,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 33.7989,
+              "maxDeltaE": 61.0818
+            },
+            "candidateOverpaint": {
+              "changedPixels": 368,
+              "unionPixels": 4031,
+              "changedFraction": 0.091292,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.6322,
+              "p99": 30.5729,
+              "maxDeltaE": 61.0818
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 640,
+            "flip": false,
+            "projectedLockedPixels": 1447,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 328,
+              "unionPixels": 4011,
+              "changedFraction": 0.081775,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.1922,
+              "p99": 5.5783,
+              "maxDeltaE": 37.7461
+            },
+            "exactOverpaint": {
+              "changedPixels": 108,
+              "unionPixels": 4011,
+              "changedFraction": 0.026926,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 9.4222,
+              "maxDeltaE": 47.6064
+            },
+            "candidateOverpaint": {
+              "changedPixels": 402,
+              "unionPixels": 4011,
+              "changedFraction": 0.100224,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.6322,
+              "p99": 9.4222,
+              "maxDeltaE": 47.6064
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 640,
+            "flip": true,
+            "projectedLockedPixels": 1417,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 332,
+              "unionPixels": 3997,
+              "changedFraction": 0.083062,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.1922,
+              "p99": 5.7343,
+              "maxDeltaE": 18.7974
+            },
+            "exactOverpaint": {
+              "changedPixels": 94,
+              "unionPixels": 3997,
+              "changedFraction": 0.023518,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 13.1468,
+              "maxDeltaE": 49.2396
+            },
+            "candidateOverpaint": {
+              "changedPixels": 410,
+              "unionPixels": 3997,
+              "changedFraction": 0.102577,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.622,
+              "p99": 11.1881,
+              "maxDeltaE": 49.2396
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 624,
+            "flip": false,
+            "projectedLockedPixels": 2593,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 554,
+              "unionPixels": 7865,
+              "changedFraction": 0.070439,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.4542,
+              "p99": 5.5783,
+              "maxDeltaE": 5.8952
+            },
+            "exactOverpaint": {
+              "changedPixels": 101,
+              "unionPixels": 7865,
+              "changedFraction": 0.012842,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 4.1922,
+              "maxDeltaE": 61.0818
+            },
+            "candidateOverpaint": {
+              "changedPixels": 649,
+              "unionPixels": 7865,
+              "changedFraction": 0.082517,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.1922,
+              "p99": 6.6473,
+              "maxDeltaE": 61.0818
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 624,
+            "flip": true,
+            "projectedLockedPixels": 2590,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 577,
+              "unionPixels": 7922,
+              "changedFraction": 0.072835,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.4542,
+              "p99": 5.5783,
+              "maxDeltaE": 5.8952
+            },
+            "exactOverpaint": {
+              "changedPixels": 117,
+              "unionPixels": 7922,
+              "changedFraction": 0.014769,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 7.1594,
+              "maxDeltaE": 61.0818
+            },
+            "candidateOverpaint": {
+              "changedPixels": 685,
+              "unionPixels": 7922,
+              "changedFraction": 0.086468,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.1922,
+              "p99": 7.1594,
+              "maxDeltaE": 61.0818
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 640,
+            "flip": false,
+            "projectedLockedPixels": 2693,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 565,
+              "unionPixels": 7858,
+              "changedFraction": 0.071901,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.4542,
+              "p99": 5.5783,
+              "maxDeltaE": 6.9752
+            },
+            "exactOverpaint": {
+              "changedPixels": 165,
+              "unionPixels": 7858,
+              "changedFraction": 0.020998,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 14.0124,
+              "maxDeltaE": 49.2396
+            },
+            "candidateOverpaint": {
+              "changedPixels": 687,
+              "unionPixels": 7858,
+              "changedFraction": 0.087427,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.1922,
+              "p99": 12.5943,
+              "maxDeltaE": 49.2396
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 640,
+            "flip": true,
+            "projectedLockedPixels": 2652,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 566,
+              "unionPixels": 7849,
+              "changedFraction": 0.072111,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.4542,
+              "p99": 5.5783,
+              "maxDeltaE": 18.7974
+            },
+            "exactOverpaint": {
+              "changedPixels": 224,
+              "unionPixels": 7849,
+              "changedFraction": 0.028539,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 18.0892,
+              "maxDeltaE": 51.2028
+            },
+            "candidateOverpaint": {
+              "changedPixels": 754,
+              "unionPixels": 7849,
+              "changedFraction": 0.096063,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 4.6322,
+              "p99": 17.9062,
+              "maxDeltaE": 51.2028
+            }
+          }
+        ]
+      },
+      "swayRight": {
+        "candidateOverpaintRectangles": 932,
+        "exactArtRectangles": 1109,
+        "shippedRectangles": 1482,
+        "indexedRectangles": 1200,
+        "samples": [
+          {
+            "scale": 1.0,
+            "width": 624,
+            "flip": false,
+            "projectedLockedPixels": 1429,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 523,
+              "unionPixels": 4319,
+              "changedFraction": 0.121093,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.1621,
+              "p99": 11.3665,
+              "maxDeltaE": 15.4167
+            },
+            "exactOverpaint": {
+              "changedPixels": 49,
+              "unionPixels": 4319,
+              "changedFraction": 0.011345,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 4.028,
+              "maxDeltaE": 49.949
+            },
+            "candidateOverpaint": {
+              "changedPixels": 557,
+              "unionPixels": 4319,
+              "changedFraction": 0.128965,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.5674,
+              "p99": 11.4654,
+              "maxDeltaE": 49.949
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 624,
+            "flip": true,
+            "projectedLockedPixels": 1429,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 508,
+              "unionPixels": 4343,
+              "changedFraction": 0.11697,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.1455,
+              "p99": 9.2006,
+              "maxDeltaE": 15.4167
+            },
+            "exactOverpaint": {
+              "changedPixels": 32,
+              "unionPixels": 4343,
+              "changedFraction": 0.007368,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "maxDeltaE": 56.0446
+            },
+            "candidateOverpaint": {
+              "changedPixels": 538,
+              "unionPixels": 4343,
+              "changedFraction": 0.123878,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.2407,
+              "p99": 11.4654,
+              "maxDeltaE": 56.0446
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 640,
+            "flip": false,
+            "projectedLockedPixels": 1424,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 553,
+              "unionPixels": 4253,
+              "changedFraction": 0.130026,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.2495,
+              "p99": 8.9073,
+              "maxDeltaE": 15.4167
+            },
+            "exactOverpaint": {
+              "changedPixels": 51,
+              "unionPixels": 4253,
+              "changedFraction": 0.011992,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 3.8055,
+              "maxDeltaE": 50.8269
+            },
+            "candidateOverpaint": {
+              "changedPixels": 596,
+              "unionPixels": 4253,
+              "changedFraction": 0.140136,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.5674,
+              "p99": 11.4654,
+              "maxDeltaE": 50.8269
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 640,
+            "flip": true,
+            "projectedLockedPixels": 1474,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 546,
+              "unionPixels": 4264,
+              "changedFraction": 0.128049,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.1621,
+              "p99": 11.4654,
+              "maxDeltaE": 18.2219
+            },
+            "exactOverpaint": {
+              "changedPixels": 135,
+              "unionPixels": 4264,
+              "changedFraction": 0.03166,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 18.2219,
+              "maxDeltaE": 58.1195
+            },
+            "candidateOverpaint": {
+              "changedPixels": 651,
+              "unionPixels": 4264,
+              "changedFraction": 0.152674,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 7.2453,
+              "p99": 17.3157,
+              "maxDeltaE": 53.4166
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 624,
+            "flip": false,
+            "projectedLockedPixels": 2954,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 1010,
+              "unionPixels": 8529,
+              "changedFraction": 0.11842,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.2495,
+              "p99": 8.9073,
+              "maxDeltaE": 15.4167
+            },
+            "exactOverpaint": {
+              "changedPixels": 150,
+              "unionPixels": 8529,
+              "changedFraction": 0.017587,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 15.3912,
+              "maxDeltaE": 41.8425
+            },
+            "candidateOverpaint": {
+              "changedPixels": 1126,
+              "unionPixels": 8529,
+              "changedFraction": 0.13202,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 7.1424,
+              "p99": 15.4167,
+              "maxDeltaE": 41.8425
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 624,
+            "flip": true,
+            "projectedLockedPixels": 2952,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 1008,
+              "unionPixels": 8520,
+              "changedFraction": 0.11831,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.1621,
+              "p99": 8.9073,
+              "maxDeltaE": 15.4167
+            },
+            "exactOverpaint": {
+              "changedPixels": 117,
+              "unionPixels": 8520,
+              "changedFraction": 0.013732,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 6.7547,
+              "maxDeltaE": 45.053
+            },
+            "candidateOverpaint": {
+              "changedPixels": 1090,
+              "unionPixels": 8520,
+              "changedFraction": 0.127934,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.8732,
+              "p99": 11.4654,
+              "maxDeltaE": 41.8425
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 640,
+            "flip": false,
+            "projectedLockedPixels": 2750,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 1032,
+              "unionPixels": 8370,
+              "changedFraction": 0.123297,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.1621,
+              "p99": 8.9073,
+              "maxDeltaE": 15.4167
+            },
+            "exactOverpaint": {
+              "changedPixels": 207,
+              "unionPixels": 8370,
+              "changedFraction": 0.024731,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 15.4167,
+              "maxDeltaE": 61.5108
+            },
+            "candidateOverpaint": {
+              "changedPixels": 1177,
+              "unionPixels": 8370,
+              "changedFraction": 0.140621,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 7.1487,
+              "p99": 15.4167,
+              "maxDeltaE": 61.5108
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 640,
+            "flip": true,
+            "projectedLockedPixels": 2744,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 1082,
+              "unionPixels": 8370,
+              "changedFraction": 0.129271,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.1621,
+              "p99": 8.9073,
+              "maxDeltaE": 15.4167
+            },
+            "exactOverpaint": {
+              "changedPixels": 167,
+              "unionPixels": 8370,
+              "changedFraction": 0.019952,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 11.4654,
+              "maxDeltaE": 61.5108
+            },
+            "candidateOverpaint": {
+              "changedPixels": 1220,
+              "unionPixels": 8370,
+              "changedFraction": 0.145759,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 7.1487,
+              "p99": 15.4167,
+              "maxDeltaE": 61.5108
+            }
+          }
+        ]
+      },
+      "cracked": {
+        "candidateOverpaintRectangles": 943,
+        "exactArtRectangles": 1095,
+        "shippedRectangles": 1445,
+        "indexedRectangles": 1200,
+        "samples": [
+          {
+            "scale": 1.0,
+            "width": 624,
+            "flip": false,
+            "projectedLockedPixels": 1186,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 441,
+              "unionPixels": 3973,
+              "changedFraction": 0.110999,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.2836,
+              "p99": 9.9715,
+              "maxDeltaE": 29.105
+            },
+            "exactOverpaint": {
+              "changedPixels": 89,
+              "unionPixels": 3973,
+              "changedFraction": 0.022401,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 14.4122,
+              "maxDeltaE": 63.169
+            },
+            "candidateOverpaint": {
+              "changedPixels": 519,
+              "unionPixels": 3973,
+              "changedFraction": 0.130632,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.6995,
+              "p99": 14.1315,
+              "maxDeltaE": 63.169
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 624,
+            "flip": true,
+            "projectedLockedPixels": 1239,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 423,
+              "unionPixels": 3977,
+              "changedFraction": 0.106362,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.153,
+              "p99": 10.2911,
+              "maxDeltaE": 29.105
+            },
+            "exactOverpaint": {
+              "changedPixels": 108,
+              "unionPixels": 3977,
+              "changedFraction": 0.027156,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 16.3744,
+              "maxDeltaE": 63.169
+            },
+            "candidateOverpaint": {
+              "changedPixels": 517,
+              "unionPixels": 3977,
+              "changedFraction": 0.129997,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.8807,
+              "p99": 14.8082,
+              "maxDeltaE": 63.169
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 640,
+            "flip": false,
+            "projectedLockedPixels": 1173,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 479,
+              "unionPixels": 3892,
+              "changedFraction": 0.123073,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.6413,
+              "p99": 10.6105,
+              "maxDeltaE": 12.8342
+            },
+            "exactOverpaint": {
+              "changedPixels": 86,
+              "unionPixels": 3892,
+              "changedFraction": 0.022097,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 16.4553,
+              "maxDeltaE": 63.8187
+            },
+            "candidateOverpaint": {
+              "changedPixels": 555,
+              "unionPixels": 3892,
+              "changedFraction": 0.1426,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 7.2407,
+              "p99": 16.4553,
+              "maxDeltaE": 63.8187
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 640,
+            "flip": true,
+            "projectedLockedPixels": 1188,
+            "changedAtProjectedLock": 4,
+            "indexed": {
+              "changedPixels": 483,
+              "unionPixels": 3934,
+              "changedFraction": 0.122776,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.3592,
+              "p99": 11.3113,
+              "maxDeltaE": 16.4553
+            },
+            "exactOverpaint": {
+              "changedPixels": 162,
+              "unionPixels": 3934,
+              "changedFraction": 0.041179,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 32.8073,
+              "maxDeltaE": 63.169
+            },
+            "candidateOverpaint": {
+              "changedPixels": 626,
+              "unionPixels": 3934,
+              "changedFraction": 0.159126,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 9.6473,
+              "p99": 34.3454,
+              "maxDeltaE": 63.169
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 624,
+            "flip": false,
+            "projectedLockedPixels": 2261,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 909,
+              "unionPixels": 7746,
+              "changedFraction": 0.117351,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.6413,
+              "p99": 10.2911,
+              "maxDeltaE": 13.9328
+            },
+            "exactOverpaint": {
+              "changedPixels": 123,
+              "unionPixels": 7746,
+              "changedFraction": 0.015879,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 6.6456,
+              "maxDeltaE": 68.0973
+            },
+            "candidateOverpaint": {
+              "changedPixels": 1003,
+              "unionPixels": 7746,
+              "changedFraction": 0.129486,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.8807,
+              "p99": 12.2233,
+              "maxDeltaE": 68.0973
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 624,
+            "flip": true,
+            "projectedLockedPixels": 2338,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 901,
+              "unionPixels": 7790,
+              "changedFraction": 0.115661,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.6413,
+              "p99": 10.3179,
+              "maxDeltaE": 19.7363
+            },
+            "exactOverpaint": {
+              "changedPixels": 107,
+              "unionPixels": 7790,
+              "changedFraction": 0.013736,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 3.6126,
+              "maxDeltaE": 62.8663
+            },
+            "candidateOverpaint": {
+              "changedPixels": 979,
+              "unionPixels": 7790,
+              "changedFraction": 0.125674,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.7043,
+              "p99": 11.829,
+              "maxDeltaE": 62.8663
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 640,
+            "flip": false,
+            "projectedLockedPixels": 2264,
+            "changedAtProjectedLock": 2,
+            "indexed": {
+              "changedPixels": 890,
+              "unionPixels": 7710,
+              "changedFraction": 0.115435,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.6413,
+              "p99": 10.3179,
+              "maxDeltaE": 12.8342
+            },
+            "exactOverpaint": {
+              "changedPixels": 192,
+              "unionPixels": 7710,
+              "changedFraction": 0.024903,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 27.518,
+              "maxDeltaE": 59.2359
+            },
+            "candidateOverpaint": {
+              "changedPixels": 1031,
+              "unionPixels": 7710,
+              "changedFraction": 0.133722,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 8.1347,
+              "p99": 23.6136,
+              "maxDeltaE": 59.2359
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 640,
+            "flip": true,
+            "projectedLockedPixels": 2288,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 879,
+              "unionPixels": 7713,
+              "changedFraction": 0.113963,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 6.6413,
+              "p99": 10.9953,
+              "maxDeltaE": 23.6452
+            },
+            "exactOverpaint": {
+              "changedPixels": 167,
+              "unionPixels": 7713,
+              "changedFraction": 0.021652,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 15.5369,
+              "maxDeltaE": 63.169
+            },
+            "candidateOverpaint": {
+              "changedPixels": 1030,
+              "unionPixels": 7713,
+              "changedFraction": 0.133541,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 8.0161,
+              "p99": 22.8172,
+              "maxDeltaE": 63.169
+            }
+          }
+        ]
+      },
+      "settled": {
+        "candidateOverpaintRectangles": 933,
+        "exactArtRectangles": 975,
+        "shippedRectangles": 1260,
+        "indexedRectangles": 1200,
+        "samples": [
+          {
+            "scale": 1.0,
+            "width": 624,
+            "flip": false,
+            "projectedLockedPixels": 801,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 119,
+              "unionPixels": 3133,
+              "changedFraction": 0.037983,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 4.9437,
+              "maxDeltaE": 4.9437
+            },
+            "exactOverpaint": {
+              "changedPixels": 82,
+              "unionPixels": 3133,
+              "changedFraction": 0.026173,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 10.3279,
+              "maxDeltaE": 49.3908
+            },
+            "candidateOverpaint": {
+              "changedPixels": 211,
+              "unionPixels": 3133,
+              "changedFraction": 0.067348,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.3334,
+              "p99": 11.0566,
+              "maxDeltaE": 49.3908
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 624,
+            "flip": true,
+            "projectedLockedPixels": 798,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 105,
+              "unionPixels": 3134,
+              "changedFraction": 0.033504,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 4.9437,
+              "maxDeltaE": 4.9437
+            },
+            "exactOverpaint": {
+              "changedPixels": 76,
+              "unionPixels": 3134,
+              "changedFraction": 0.02425,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 18.0375,
+              "maxDeltaE": 49.3908
+            },
+            "candidateOverpaint": {
+              "changedPixels": 181,
+              "unionPixels": 3134,
+              "changedFraction": 0.057754,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 2.5031,
+              "p99": 18.0375,
+              "maxDeltaE": 49.3908
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 640,
+            "flip": false,
+            "projectedLockedPixels": 780,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 137,
+              "unionPixels": 3057,
+              "changedFraction": 0.044815,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 4.9437,
+              "maxDeltaE": 4.9437
+            },
+            "exactOverpaint": {
+              "changedPixels": 74,
+              "unionPixels": 3057,
+              "changedFraction": 0.024207,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 12.7317,
+              "maxDeltaE": 51.0395
+            },
+            "candidateOverpaint": {
+              "changedPixels": 211,
+              "unionPixels": 3057,
+              "changedFraction": 0.069022,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 3.3334,
+              "p99": 12.3527,
+              "maxDeltaE": 51.0395
+            }
+          },
+          {
+            "scale": 1.0,
+            "width": 640,
+            "flip": true,
+            "projectedLockedPixels": 768,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 119,
+              "unionPixels": 3062,
+              "changedFraction": 0.038863,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 4.9437,
+              "maxDeltaE": 44.9196
+            },
+            "exactOverpaint": {
+              "changedPixels": 78,
+              "unionPixels": 3062,
+              "changedFraction": 0.025474,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 14.5691,
+              "maxDeltaE": 60.0401
+            },
+            "candidateOverpaint": {
+              "changedPixels": 193,
+              "unionPixels": 3062,
+              "changedFraction": 0.063031,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 2.8362,
+              "p99": 17.8928,
+              "maxDeltaE": 60.0401
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 624,
+            "flip": false,
+            "projectedLockedPixels": 1548,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 227,
+              "unionPixels": 6107,
+              "changedFraction": 0.03717,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 4.9437,
+              "maxDeltaE": 11.3684
+            },
+            "exactOverpaint": {
+              "changedPixels": 94,
+              "unionPixels": 6107,
+              "changedFraction": 0.015392,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 10.0894,
+              "maxDeltaE": 51.524
+            },
+            "candidateOverpaint": {
+              "changedPixels": 320,
+              "unionPixels": 6107,
+              "changedFraction": 0.052399,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 2.5031,
+              "p99": 10.5454,
+              "maxDeltaE": 51.524
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 624,
+            "flip": true,
+            "projectedLockedPixels": 1536,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 216,
+              "unionPixels": 6112,
+              "changedFraction": 0.03534,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 4.9437,
+              "maxDeltaE": 11.3684
+            },
+            "exactOverpaint": {
+              "changedPixels": 92,
+              "unionPixels": 6112,
+              "changedFraction": 0.015052,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 12.7358,
+              "maxDeltaE": 51.524
+            },
+            "candidateOverpaint": {
+              "changedPixels": 305,
+              "unionPixels": 6112,
+              "changedFraction": 0.049902,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 13.051,
+              "maxDeltaE": 51.524
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 640,
+            "flip": false,
+            "projectedLockedPixels": 1496,
+            "changedAtProjectedLock": 2,
+            "indexed": {
+              "changedPixels": 205,
+              "unionPixels": 5984,
+              "changedFraction": 0.034258,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 4.9437,
+              "maxDeltaE": 5.3489
+            },
+            "exactOverpaint": {
+              "changedPixels": 159,
+              "unionPixels": 5984,
+              "changedFraction": 0.026571,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 9.1421,
+              "maxDeltaE": 41.5594
+            },
+            "candidateOverpaint": {
+              "changedPixels": 332,
+              "unionPixels": 5984,
+              "changedFraction": 0.055481,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 2.5031,
+              "p99": 7.7707,
+              "maxDeltaE": 41.5594
+            }
+          },
+          {
+            "scale": 1.4,
+            "width": 640,
+            "flip": true,
+            "projectedLockedPixels": 1481,
+            "changedAtProjectedLock": 0,
+            "indexed": {
+              "changedPixels": 205,
+              "unionPixels": 6006,
+              "changedFraction": 0.034133,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 4.9437,
+              "maxDeltaE": 14.4499
+            },
+            "exactOverpaint": {
+              "changedPixels": 177,
+              "unionPixels": 6006,
+              "changedFraction": 0.029471,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 19.7332,
+              "maxDeltaE": 52.1831
+            },
+            "candidateOverpaint": {
+              "changedPixels": 366,
+              "unionPixels": 6006,
+              "changedFraction": 0.060939,
+              "iou": 1.0,
+              "groundPx": 0,
+              "median": 0.0,
+              "p95": 2.8362,
+              "p99": 19.3813,
+              "maxDeltaE": 52.1831
+            }
+          }
+        ]
+      }
+    }
+  },
+  "scenes": [
+    {
+      "case": "LanternShell",
+      "shipped": {
+        "pose": "swayRight",
+        "rawBody": 1482,
+        "width": 640,
+        "foreground": 3389,
+        "at640": 3389
+      },
+      "candidate": {
+        "pose": "swayRight",
+        "rawBody": 1200,
+        "width": 640,
+        "foreground": 3111,
+        "at640": 3111
+      },
+      "fullFrame640": {
+        "changedPixels": 1623,
+        "unionPixels": 77291,
+        "changedFraction": 0.020999,
+        "iou": 1.0,
+        "groundPx": 0,
+        "median": 0.0,
+        "p95": 0.0,
+        "p99": 5.9967,
+        "maxDeltaE": 15.4167
+      }
+    },
+    {
+      "case": "LanternFinal",
+      "shipped": {
+        "pose": "cracked",
+        "rawBody": 1445,
+        "width": 640,
+        "foreground": 3399,
+        "at640": 3399
+      },
+      "candidate": {
+        "pose": "cracked",
+        "rawBody": 1200,
+        "width": 640,
+        "foreground": 3174,
+        "at640": 3174
+      },
+      "fullFrame640": {
+        "changedPixels": 1109,
+        "unionPixels": 77348,
+        "changedFraction": 0.014338,
+        "iou": 1.0,
+        "groundPx": 0,
+        "median": 0.0,
+        "p95": 0.0,
+        "p99": 4.0741,
+        "maxDeltaE": 23.6452
+      }
+    }
+  ]
+}

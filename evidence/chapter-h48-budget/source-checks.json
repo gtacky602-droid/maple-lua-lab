@@ -1,0 +1,62 @@
+{
+  "canopy": {
+    "sourceSha256": "cb9d41a986bcb557b8d97f33abbf0a5586fcdca1fa2c1f71cc9bba4efd4ffdfb",
+    "candidateSha256": "02a62a624e0039f4641cac91148740e6be18822ecc2737b58c2bacdd5e68b28b",
+    "poses": {
+      "idle": [
+        1241,
+        3055
+      ],
+      "sporeWarning": [
+        1115,
+        2503
+      ],
+      "sporeRelease": [
+        1034,
+        2780
+      ],
+      "jump": [
+        1037,
+        2648
+      ],
+      "landing": [
+        1126,
+        2794
+      ],
+      "recover": [
+        1247,
+        3083
+      ]
+    }
+  },
+  "lantern": {
+    "sourceSha256": "fbd829ab7fb4406e281b6c132baf2c090e4b1e98c45430867536d411c8c14157",
+    "candidateSha256": "eef5d85cd767f09ae193fb5631996bed081634489a4dbc3a0e25863fa0592353",
+    "poses": {
+      "idle": [
+        602,
+        1200
+      ],
+      "fold": [
+        368,
+        1200
+      ],
+      "swayLeft": [
+        768,
+        1200
+      ],
+      "swayRight": [
+        824,
+        1200
+      ],
+      "cracked": [
+        665,
+        1200
+      ],
+      "settled": [
+        448,
+        1200
+      ]
+    }
+  }
+}
