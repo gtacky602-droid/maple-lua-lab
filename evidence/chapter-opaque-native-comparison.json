@@ -1,0 +1,136 @@
+{
+  "stage": "R451_RECT_LOSSLESS",
+  "baseStage": "R450_RECT_AUDIT",
+  "loadTier": "high",
+  "readbackScripts": 57,
+  "sha256": "5631bcc75b7d386992c960a6e0058a04b495eb28a37cc7411656196520244a2c",
+  "sourceSha256": "e42b897de561f09aece1afaff9760f1b1f2ffd2f79c46219b7eceac093cffd2c",
+  "gilBytesBefore": 21559286,
+  "gilBytesAfter": 21716683,
+  "sourceGridIdentical": true,
+  "nativeIdentical": false,
+  "promoted": false,
+  "foregroundCapacity": 5504,
+  "captures": [
+    {
+      "boss": "canopy",
+      "pose": "idle",
+      "profile": "h48c32",
+      "sourceRectangles": [
+        4754,
+        3536
+      ],
+      "foreground": [
+        5471,
+        5464
+      ],
+      "freeForeground": [
+        33,
+        40
+      ],
+      "rasterWidth": 624,
+      "background": 4096,
+      "screenFiles": [
+        {
+          "name": "1079-r450-audit-canopy-5.png",
+          "sha256": "67a6e77f6dd86fba62cac1b6d8042793333bc5790f88c5d7df4c57d5d4c0aa2c"
+        },
+        {
+          "name": "1092-r451-canopy-actual.png",
+          "sha256": "9fe6528b6cf74088ed9e3b308518bcf9496eaef695de3a1eab32e2cd02d03aca"
+        }
+      ],
+      "crop": [
+        1230,
+        640,
+        1670,
+        960
+      ],
+      "differentPixels": 1716,
+      "cropPixels": 140800,
+      "differentPercent": 1.2188,
+      "largestChannelDifference": 206,
+      "comparison": "canopy-idle-comparison.png"
+    },
+    {
+      "boss": "lantern",
+      "pose": "swayRight",
+      "profile": "h48c32",
+      "sourceRectangles": [
+        1482,
+        1109
+      ],
+      "foreground": [
+        3389,
+        3395
+      ],
+      "freeForeground": [
+        2115,
+        2109
+      ],
+      "rasterWidth": 640,
+      "background": 4608,
+      "screenFiles": [
+        {
+          "name": "1080-r450-audit-lantern-shell.png",
+          "sha256": "d806c48b754658705ed6b8f9b78f27f74b716af79ffa7ea5340c9c5527f6ab40"
+        },
+        {
+          "name": "1095-r451-lantern-shell.png",
+          "sha256": "2fedbb46a6673a04a8f2997cbb959ae125e4585e6a742ffa25d9c0328716373a"
+        }
+      ],
+      "crop": [
+        1070,
+        642,
+        1380,
+        958
+      ],
+      "differentPixels": 819,
+      "cropPixels": 97960,
+      "differentPercent": 0.8361,
+      "largestChannelDifference": 145,
+      "comparison": "lantern-swayRight-comparison.png"
+    },
+    {
+      "boss": "lantern",
+      "pose": "cracked",
+      "profile": "h48c32",
+      "sourceRectangles": [
+        1445,
+        1095
+      ],
+      "foreground": [
+        3399,
+        3400
+      ],
+      "freeForeground": [
+        2105,
+        2104
+      ],
+      "rasterWidth": 640,
+      "background": 4608,
+      "screenFiles": [
+        {
+          "name": "1081-r450-audit-lantern-final.png",
+          "sha256": "c9e54325ca1905f4f152248f50484232f8893a0d50f6f32c13fc6f673556663e"
+        },
+        {
+          "name": "1096-r451-lantern-final.png",
+          "sha256": "4b34b01dce910a0fe75d2cd1ab98820ddcd67bdd42000fc87c3302a145bd56b9"
+        }
+      ],
+      "crop": [
+        485,
+        668,
+        755,
+        958
+      ],
+      "differentPixels": 657,
+      "cropPixels": 78300,
+      "differentPercent": 0.8391,
+      "largestChannelDifference": 175,
+      "comparison": "lantern-cracked-comparison.png"
+    }
+  ]
+}
