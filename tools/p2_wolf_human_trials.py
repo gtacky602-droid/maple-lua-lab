@@ -3,6 +3,7 @@ import argparse
 from contextlib import nullcontext
 import p2_wolf_r517_cue as spin
 import p2_wolf_r518_cue as dash
+import p2_wolf_blade_probe as blade
 import gzip
 import hashlib
 import json
@@ -37,6 +38,8 @@ def cue(result):
 class Display(bench.Quiet):
     def send_json(self,status,result,ranking_cookie=None,*,frame=False):
         if frame and result.get('weeklyBoss'):
+            if getattr(self.server,'blade_plan',None) and result['weeklyBoss'].get('move')=='WA08':
+                result['weeklyBoss']['blade']=blade.observe(result)
             visible=cue(result)
             if getattr(self.server,'wolf_spin_display',None):
                 rim=spin.mark(result) or (dash.mark(result) if getattr(self.server,'wolf_dash_display',None) else None)
@@ -50,6 +53,7 @@ class Display(bench.Quiet):
 
 def main():
     p=argparse.ArgumentParser()
+    p.add_argument('--blade-plan',choices=('observe','retreat','oneway','capture'))
     p.add_argument('--dash-display',choices=('r517','shape42','r518','r518-walk','r517-filter10'),help='Compare the earlier line and the drawn swept capsule at frozen/standard lock')
     p.add_argument('--spin-display',choices=('baseline','r517'),help='Measure the first actual old/new WA05 drawing in a separate diagnostic series')
     p.add_argument('--verify-projection',action='store_true',help='Store a matching-seed replay separately for comparison with the original full-frame conversion')
@@ -73,6 +77,9 @@ def main():
         driver=driver.replace(anchor,branch+anchor)
     if args.spin_display or args.dash_display:driver=spin.instrument(driver)
     if args.dash_display=='r518-walk':driver=dash.walk_policy(driver)
+    if args.blade_plan:
+        assert args.dash_display=="r518"
+        driver=blade.instrument(driver,args.blade_plan)
     original=p2_web_trial.read_proposals
     def sample(root):
         rows=deepcopy(original(root))
@@ -87,6 +94,15 @@ def main():
         if hasattr(f,'items') and f.draws is not None and f.actors is not None:
             env=next((e for e in bench.SESSIONS.values() if 'wolfProjection' in e),None)
             if env is not None:
+                if args.blade_plan in ('observe','capture') and env.get('wolfCapture') and f.weeklyBoss and f.weeklyBoss.move=='WA08' and f.weeklyBoss.tick in (60,102,195,282):
+                    tag='WA08-'+str(f.weeklyBoss.tick)
+                    if tag not in env['wolfCaptured']:
+                        blade.save_frame(raw_native(f),tag)
+                        env['wolfCaptured'].add(tag)
+                if args.blade_plan=='capture' and env.get('wolfCapture') and len(env['bladeLog'])>env.get('savedBladeHits',0):
+                    hit=env['bladeLog'][len(env['bladeLog'])]
+                    blade.save_frame(raw_native(f),'hit-'+str(hit.cast))
+                    env['savedBladeHits']=len(env['bladeLog'])
                 f=env['wolfProjection'](f)
         return raw_native(f)
     server.native=project
@@ -99,6 +115,7 @@ def main():
     with art,bench.LabServer(('127.0.0.1',0),Display,daily_path=':memory:',ranking_path=':memory:',p2_trial=True) as host,bench.sync_playwright() as pw:
         host.wolf_spin_display=args.spin_display or args.dash_display
         host.wolf_dash_display=args.dash_display
+        host.blade_plan=args.blade_plan
         threading.Thread(target=host.serve_forever,daemon=True).start()
         browser=pw.chromium.launch(channel='chrome',headless=True,args=['--disable-gpu'])
         page=browser.new_page()
@@ -110,6 +127,7 @@ def main():
             dest=OUT/('projection-parity' if args.verify_projection else 'trials')/(key+'.json.gz')
             if args.spin_display:dest=OUT/'spin-display'/args.spin_display/(key+'.json.gz')
             if args.dash_display:dest=OUT/'dash-display'/{'r517':'r517-control','r517-filter10':'r517'}.get(args.dash_display,args.dash_display)/(key+'.json.gz')
+            if args.blade_plan:dest=blade.OUT/args.blade_plan/(key+'.json.gz')
             if dest.exists():continue
             sid=page.evaluate("""async()=>(await(await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session""")
             seed=1+int.from_bytes(hashlib.sha256(f'maple-boss-benchmark:{7244183+index}'.encode()).digest()[:8],'big')%2147483646
@@ -120,17 +138,23 @@ def main():
                     _,spec=env['core'].currentWeeklyBoss(env['state'])
                     assert spec.moves.WA04.lock==42 and spec.moves.WA04.damage==25
                     if args.dash_display in ('r518','r518-walk'):spec.moves.WA04.lock=24
+                if args.blade_plan:
+                    blade_log=blade.attach(env)
+                    env['bladeLog']=blade_log
+                    env['wolfCapture']=(args.hp,index)==(90100,1851)
+                    env['wolfCaptured']=set()
                 env['wolfProjection']=env['lua'].eval("""function(f)
                   local marks={}
                   for _,d in ipairs(f.draws) do
                    if d.kind=='rect' and (d.h==3 and d.w<=9 or d.w==12 and d.h==48 or d.color=='#aff2ff' or d.color=='#ffe0ad' or (d.color=='#85e5ff' or d.color=='#ffe5bf') and (d.h==2 or d.w==2)) then marks[#marks+1]=d end
                   end
-                  return {t=f.t,events=f.events,actors=f.actors,weeklyBoss=f.weeklyBoss,
+                  return {t=f.t,active=f.active,events=f.events,actors=f.actors,weeklyBoss=f.weeklyBoss,
                     story={node=f.story.node},progression={level=f.progression.level},returns=f.returns,
                     draws=marks,commands=f.commands or 0}
                 end""")
             row=page.evaluate(driver,dict(sid=sid,seed=seed,style=args.style,reaction=args.reaction,lag=args.lag,cap=args.cap))
             row.update(index=index,route=args.route,setup=setup,game=bench.BUILD,policySha256=hashlib.sha256(driver.encode()).hexdigest())
+            if args.blade_plan:row.update(bladePlan=args.blade_plan,bladeHits=raw_native(blade_log))
             if args.spin_display:row['spinDisplay']=args.spin_display
             if args.dash_display:row['dashDisplay']=args.dash_display
             dest.parent.mkdir(parents=True,exist_ok=True)

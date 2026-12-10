@@ -1,0 +1,4095 @@
+[
+  {
+    "name": "145700-regular-r24-l15-s1851.json.gz",
+    "plan": "observe",
+    "hp": 145700,
+    "index": 1851,
+    "end": "loss",
+    "seconds": 421.7,
+    "cause": "WA08",
+    "bossHP": 69217,
+    "party": [
+      0,
+      0
+    ],
+    "hits": [
+      {
+        "x": 382.5,
+        "y": 480,
+        "cast": 96,
+        "boltY": 452,
+        "boltX": 399.1666666666667,
+        "time": 381.4999999999817,
+        "ground": true,
+        "hp": 206,
+        "remaining": 145,
+        "actor": 2,
+        "active": 2,
+        "stageTick": 22890,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -3,
+        "observation": {
+          "bands": {
+            "355": [
+              -240,
+              409
+            ],
+            "452": [
+              -240,
+              409
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 40,
+            "toTick": 42,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              193.5,
+              361.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 43,
+            "toTick": 45,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              204,
+              367.3833333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 46,
+            "toTick": 48,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              214.5,
+              376.05,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 49,
+            "toTick": 51,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              387.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 52,
+            "toTick": 54,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              403.1333333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 55,
+            "toTick": 57,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              246,
+              421.55,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 82,
+            "toTick": 84,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              340.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              351,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              361.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              372,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              382.5,
+              480,
+              true,
+              145
+            ]
+          }
+        ]
+      },
+      {
+        "x": 120.0,
+        "y": 398.75,
+        "cast": 186,
+        "boltY": 355,
+        "boltX": 129.16666666666666,
+        "time": 421.69999999994513,
+        "ground": false,
+        "hp": 16,
+        "remaining": 0,
+        "actor": 2,
+        "active": 2,
+        "stageTick": 25302,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": 87,
+        "observation": {
+          "bands": {
+            "355": [
+              -510,
+              139
+            ],
+            "452": [
+              -510,
+              139
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "high",
+        "pulse": 2,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 136,
+            "toTick": 138,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              141,
+              361.96666666666664,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 172,
+            "toTick": 174,
+            "keys": {
+              "attack": true,
+              "jump": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              162,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 175,
+            "toTick": 177,
+            "keys": {
+              "attack": true,
+              "jump": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              151.5,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 178,
+            "toTick": 180,
+            "keys": {
+              "attack": true,
+              "jump": true,
+              "left": true
+            },
+            "actions": [
+              "jump"
+            ],
+            "pose": [
+              141,
+              449.6666666666667,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 181,
+            "toTick": 183,
+            "keys": {
+              "attack": true,
+              "jump": true,
+              "left": true
+            },
+            "actions": [
+              "jump"
+            ],
+            "pose": [
+              130.5,
+              422.5833333333333,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 184,
+            "toTick": 186,
+            "keys": {
+              "attack": true,
+              "jump": true,
+              "left": true
+            },
+            "actions": [
+              "jump"
+            ],
+            "pose": [
+              120,
+              398.75,
+              false,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "wa04": 0,
+    "wa05": 0
+  },
+  {
+    "name": "145700-regular-r24-l15-s1851.json.gz",
+    "plan": "retreat",
+    "hp": 145700,
+    "index": 1851,
+    "end": "loss",
+    "seconds": 420.2,
+    "cause": "WA08",
+    "bossHP": 68268,
+    "party": [
+      0,
+      0
+    ],
+    "hits": [
+      {
+        "active": 2,
+        "y": 480,
+        "remaining": 145,
+        "time": 381.4999999999817,
+        "boltX": 399.1666666666667,
+        "actor": 2,
+        "x": 382.5,
+        "cast": 96,
+        "hp": 206,
+        "ground": true,
+        "boltY": 452,
+        "stageTick": 22890,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -3,
+        "observation": {
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 40,
+            "toTick": 42,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              193.5,
+              361.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 43,
+            "toTick": 45,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              204,
+              367.3833333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 46,
+            "toTick": 48,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              214.5,
+              376.05,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 49,
+            "toTick": 51,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              387.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 52,
+            "toTick": 54,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              403.1333333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 55,
+            "toTick": 57,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              246,
+              421.55,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 82,
+            "toTick": 84,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              340.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              351,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              361.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              372,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              382.5,
+              480,
+              true,
+              145
+            ]
+          }
+        ]
+      },
+      {
+        "active": 2,
+        "y": 480,
+        "remaining": 0,
+        "time": 420.1999999999465,
+        "boltX": 159.0,
+        "actor": 2,
+        "x": 183.0,
+        "cast": 96,
+        "hp": 9,
+        "ground": true,
+        "boltY": 452,
+        "stageTick": 25212,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -3,
+        "observation": {
+          "bands": {
+            "355": [
+              5,
+              158
+            ],
+            "452": [
+              5,
+              158
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 82,
+            "toTick": 84,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              204,
+              480,
+              true,
+              9
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              193.5,
+              480,
+              true,
+              9
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              183,
+              480,
+              true,
+              9
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              193.5,
+              480,
+              true,
+              9
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              183,
+              480,
+              true,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "wa04": 0,
+    "wa05": 0
+  },
+  {
+    "name": "145700-regular-r24-l15-s1851.json.gz",
+    "plan": "oneway",
+    "hp": 145700,
+    "index": 1851,
+    "end": "loss",
+    "seconds": 400.55,
+    "cause": "WA01",
+    "bossHP": 70677,
+    "party": [
+      0,
+      0
+    ],
+    "hits": [
+      {
+        "ground": true,
+        "hp": 206,
+        "boltY": 452,
+        "active": 2,
+        "time": 381.4999999999817,
+        "y": 480,
+        "x": 382.5,
+        "cast": 96,
+        "boltX": 399.1666666666667,
+        "remaining": 145,
+        "actor": 2,
+        "stageTick": 22890,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -3,
+        "observation": {
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 40,
+            "toTick": 42,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              193.5,
+              361.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 43,
+            "toTick": 45,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              204,
+              367.3833333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 46,
+            "toTick": 48,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              214.5,
+              376.05,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 49,
+            "toTick": 51,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              387.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 52,
+            "toTick": 54,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              403.1333333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 55,
+            "toTick": 57,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              246,
+              421.55,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 82,
+            "toTick": 84,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              340.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              351,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              361.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              372,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              382.5,
+              480,
+              true,
+              145
+            ]
+          }
+        ]
+      }
+    ],
+    "wa04": 0,
+    "wa05": 0
+  },
+  {
+    "name": "145700-regular-r24-l15-s1852.json.gz",
+    "plan": "observe",
+    "hp": 145700,
+    "index": 1852,
+    "end": "loss",
+    "seconds": 422.8,
+    "cause": "WA08",
+    "bossHP": 69152,
+    "party": [
+      0,
+      0
+    ],
+    "hits": [
+      {
+        "y": 480,
+        "x": 375.5,
+        "active": 2,
+        "remaining": 145,
+        "hp": 206,
+        "boltY": 452,
+        "cast": 97,
+        "boltX": 388.3333333333333,
+        "ground": true,
+        "actor": 2,
+        "time": 384.116666666646,
+        "stageTick": 23047,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -2,
+        "observation": {
+          "bands": {
+            "355": [
+              -240,
+              409
+            ],
+            "452": [
+              -240,
+              409
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 40,
+            "toTick": 42,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              183,
+              361.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 43,
+            "toTick": 45,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              193.5,
+              367.3833333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 46,
+            "toTick": 48,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              204,
+              376.05,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 49,
+            "toTick": 51,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              214.5,
+              387.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 52,
+            "toTick": 54,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              403.1333333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 55,
+            "toTick": 57,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              421.55,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              340.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              351,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              361.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              372,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 97,
+            "toTick": 99,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              382.5,
+              480,
+              true,
+              145
+            ]
+          }
+        ]
+      },
+      {
+        "y": 480,
+        "x": 151.5,
+        "active": 2,
+        "remaining": 0,
+        "hp": 16,
+        "boltY": 452,
+        "cast": 96,
+        "boltX": 148.5,
+        "ground": true,
+        "actor": 2,
+        "time": 422.79999999994413,
+        "stageTick": 25368,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -3,
+        "observation": {
+          "bands": {
+            "355": [
+              -501.5,
+              147.5
+            ],
+            "452": [
+              -501.5,
+              147.5
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 82,
+            "toTick": 84,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              172.5,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              183,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              172.5,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              162,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              151.5,
+              480,
+              true,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "wa04": 0,
+    "wa05": 0
+  },
+  {
+    "name": "145700-regular-r24-l15-s1852.json.gz",
+    "plan": "retreat",
+    "hp": 145700,
+    "index": 1852,
+    "end": "loss",
+    "seconds": 418.7,
+    "cause": "WA07",
+    "bossHP": 69298,
+    "party": [
+      0,
+      0
+    ],
+    "hits": [
+      {
+        "active": 2,
+        "cast": 97,
+        "hp": 206,
+        "ground": true,
+        "time": 384.116666666646,
+        "y": 480,
+        "boltX": 388.3333333333333,
+        "x": 375.5,
+        "boltY": 452,
+        "remaining": 145,
+        "actor": 2,
+        "stageTick": 23047,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -2,
+        "observation": {
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 40,
+            "toTick": 42,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              183,
+              361.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 43,
+            "toTick": 45,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              193.5,
+              367.3833333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 46,
+            "toTick": 48,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              204,
+              376.05,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 49,
+            "toTick": 51,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              214.5,
+              387.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 52,
+            "toTick": 54,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              403.1333333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 55,
+            "toTick": 57,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              421.55,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              340.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              351,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              361.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              372,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 97,
+            "toTick": 99,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              382.5,
+              480,
+              true,
+              145
+            ]
+          }
+        ]
+      }
+    ],
+    "wa04": 0,
+    "wa05": 0
+  },
+  {
+    "name": "145700-regular-r24-l15-s1852.json.gz",
+    "plan": "oneway",
+    "hp": 145700,
+    "index": 1852,
+    "end": "loss",
+    "seconds": 403.15,
+    "cause": "WA01",
+    "bossHP": 70758,
+    "party": [
+      0,
+      0
+    ],
+    "hits": [
+      {
+        "y": 480,
+        "time": 384.116666666646,
+        "boltX": 388.3333333333333,
+        "cast": 97,
+        "boltY": 452,
+        "hp": 206,
+        "ground": true,
+        "active": 2,
+        "remaining": 145,
+        "x": 375.5,
+        "actor": 2,
+        "stageTick": 23047,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -2,
+        "observation": {
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 40,
+            "toTick": 42,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              183,
+              361.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 43,
+            "toTick": 45,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              193.5,
+              367.3833333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 46,
+            "toTick": 48,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              204,
+              376.05,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 49,
+            "toTick": 51,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              214.5,
+              387.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 52,
+            "toTick": 54,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              403.1333333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 55,
+            "toTick": 57,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              421.55,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              340.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              351,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              361.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              372,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 97,
+            "toTick": 99,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              382.5,
+              480,
+              true,
+              145
+            ]
+          }
+        ]
+      }
+    ],
+    "wa04": 0,
+    "wa05": 0
+  },
+  {
+    "name": "90100-regular-r24-l15-s1851.json.gz",
+    "plan": "observe",
+    "hp": 90100,
+    "index": 1851,
+    "end": "loss",
+    "seconds": 177.8,
+    "cause": "WA08",
+    "bossHP": 41138,
+    "party": [
+      0,
+      0
+    ],
+    "hits": [
+      {
+        "boltX": 399.1666666666667,
+        "hp": 206,
+        "active": 2,
+        "actor": 2,
+        "ground": true,
+        "remaining": 145,
+        "time": 137.60000000000164,
+        "boltY": 452,
+        "cast": 96,
+        "y": 480,
+        "x": 393.0,
+        "stageTick": 8256,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -3,
+        "observation": {
+          "bands": {
+            "355": [
+              -240,
+              409
+            ],
+            "452": [
+              -240,
+              409
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 40,
+            "toTick": 42,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              204,
+              361.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 43,
+            "toTick": 45,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              214.5,
+              367.3833333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 46,
+            "toTick": 48,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              376.05,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 49,
+            "toTick": 51,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              387.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 52,
+            "toTick": 54,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              246,
+              403.1333333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 55,
+            "toTick": 57,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              256.5,
+              421.55,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 82,
+            "toTick": 84,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              351,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              361.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              372,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              382.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              393,
+              480,
+              true,
+              145
+            ]
+          }
+        ]
+      },
+      {
+        "boltX": 129.16666666666666,
+        "hp": 16,
+        "active": 2,
+        "actor": 2,
+        "ground": false,
+        "remaining": 0,
+        "time": 177.80000000003363,
+        "boltY": 355,
+        "cast": 186,
+        "y": 398.75,
+        "x": 120.0,
+        "stageTick": 10668,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": 87,
+        "observation": {
+          "bands": {
+            "355": [
+              -510,
+              139
+            ],
+            "452": [
+              -510,
+              139
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "high",
+        "pulse": 2,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 136,
+            "toTick": 138,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              141,
+              361.96666666666664,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 172,
+            "toTick": 174,
+            "keys": {
+              "attack": true,
+              "jump": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              162,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 175,
+            "toTick": 177,
+            "keys": {
+              "attack": true,
+              "jump": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              151.5,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 178,
+            "toTick": 180,
+            "keys": {
+              "attack": true,
+              "jump": true,
+              "left": true
+            },
+            "actions": [
+              "jump"
+            ],
+            "pose": [
+              141,
+              449.6666666666667,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 181,
+            "toTick": 183,
+            "keys": {
+              "attack": true,
+              "jump": true,
+              "left": true
+            },
+            "actions": [
+              "jump"
+            ],
+            "pose": [
+              130.5,
+              422.5833333333333,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 184,
+            "toTick": 186,
+            "keys": {
+              "attack": true,
+              "jump": true,
+              "left": true
+            },
+            "actions": [
+              "jump"
+            ],
+            "pose": [
+              120,
+              398.75,
+              false,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "wa04": 0,
+    "wa05": 0
+  },
+  {
+    "name": "90100-regular-r24-l15-s1851.json.gz",
+    "plan": "retreat",
+    "hp": 90100,
+    "index": 1851,
+    "end": "loss",
+    "seconds": 179.3,
+    "cause": "WA08",
+    "bossHP": 39532,
+    "party": [
+      0,
+      0
+    ],
+    "hits": [
+      {
+        "hp": 206,
+        "ground": true,
+        "time": 137.60000000000164,
+        "boltY": 452,
+        "actor": 2,
+        "x": 393.0,
+        "remaining": 145,
+        "cast": 96,
+        "boltX": 399.1666666666667,
+        "y": 480,
+        "active": 2,
+        "stageTick": 8256,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -3,
+        "observation": {
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 40,
+            "toTick": 42,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              204,
+              361.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 43,
+            "toTick": 45,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              214.5,
+              367.3833333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 46,
+            "toTick": 48,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              376.05,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 49,
+            "toTick": 51,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              387.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 52,
+            "toTick": 54,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              246,
+              403.1333333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 55,
+            "toTick": 57,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              256.5,
+              421.55,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 82,
+            "toTick": 84,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              351,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              361.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              372,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              382.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              393,
+              480,
+              true,
+              145
+            ]
+          }
+        ]
+      },
+      {
+        "hp": 77,
+        "ground": true,
+        "time": 176.30000000003244,
+        "boltY": 452,
+        "actor": 2,
+        "x": 151.5,
+        "remaining": 16,
+        "cast": 96,
+        "boltX": 148.5,
+        "y": 480,
+        "active": 2,
+        "stageTick": 10578,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -3,
+        "observation": {
+          "bands": {
+            "355": [
+              0,
+              147.5
+            ],
+            "452": [
+              0,
+              147.5
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 82,
+            "toTick": 84,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              172.5,
+              480,
+              true,
+              77
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              183,
+              480,
+              true,
+              77
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              172.5,
+              480,
+              true,
+              77
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              162,
+              480,
+              true,
+              77
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              151.5,
+              480,
+              true,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "hp": 16,
+        "ground": true,
+        "time": 179.30000000003483,
+        "boltY": 452,
+        "actor": 2,
+        "x": 172.5,
+        "remaining": 0,
+        "cast": 276,
+        "boltX": 148.5,
+        "y": 480,
+        "active": 2,
+        "stageTick": 10758,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": 177,
+        "observation": {
+          "bands": {
+            "355": [
+              0,
+              147.5
+            ],
+            "452": [
+              0,
+              147.5
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 3,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 148,
+            "toTick": 150,
+            "keys": {
+              "attack": true,
+              "left": true,
+              "jump": true
+            },
+            "actions": [
+              "jump"
+            ],
+            "pose": [
+              151.5,
+              360.8333333333333,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 184,
+            "toTick": 186,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              361.96666666666664,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 187,
+            "toTick": 189,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              367.3833333333333,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 190,
+            "toTick": 192,
+            "keys": {
+              "attack": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              376.05,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 193,
+            "toTick": 195,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              387.96666666666664,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 196,
+            "toTick": 198,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              214.5,
+              403.1333333333333,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 199,
+            "toTick": 201,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              204,
+              421.55,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 262,
+            "toTick": 264,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              214.5,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 265,
+            "toTick": 267,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              204,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 268,
+            "toTick": 270,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              193.5,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 271,
+            "toTick": 273,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              183,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 274,
+            "toTick": 276,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              172.5,
+              480,
+              true,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "wa04": 0,
+    "wa05": 0
+  },
+  {
+    "name": "90100-regular-r24-l15-s1851.json.gz",
+    "plan": "oneway",
+    "hp": 90100,
+    "index": 1851,
+    "end": "loss",
+    "seconds": 156.65,
+    "cause": "WA01",
+    "bossHP": 42306,
+    "party": [
+      0,
+      0
+    ],
+    "hits": [
+      {
+        "active": 2,
+        "time": 137.60000000000164,
+        "boltX": 399.1666666666667,
+        "cast": 96,
+        "boltY": 452,
+        "y": 480,
+        "remaining": 145,
+        "actor": 2,
+        "x": 393.0,
+        "ground": true,
+        "hp": 206,
+        "stageTick": 8256,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -3,
+        "observation": {
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 40,
+            "toTick": 42,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              204,
+              361.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 43,
+            "toTick": 45,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              214.5,
+              367.3833333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 46,
+            "toTick": 48,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              376.05,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 49,
+            "toTick": 51,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              387.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 52,
+            "toTick": 54,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              246,
+              403.1333333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 55,
+            "toTick": 57,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              256.5,
+              421.55,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 82,
+            "toTick": 84,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              351,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              361.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              372,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              382.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              393,
+              480,
+              true,
+              145
+            ]
+          }
+        ]
+      }
+    ],
+    "wa04": 0,
+    "wa05": 0
+  },
+  {
+    "name": "90100-regular-r24-l15-s1852.json.gz",
+    "plan": "observe",
+    "hp": 90100,
+    "index": 1852,
+    "end": "loss",
+    "seconds": 177.8,
+    "cause": "WA08",
+    "bossHP": 41438,
+    "party": [
+      0,
+      0
+    ],
+    "hits": [
+      {
+        "cast": 96,
+        "x": 393.0,
+        "time": 137.60000000000164,
+        "boltX": 399.1666666666667,
+        "actor": 2,
+        "ground": true,
+        "hp": 206,
+        "remaining": 145,
+        "y": 480,
+        "active": 2,
+        "boltY": 452,
+        "stageTick": 8256,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -3,
+        "observation": {
+          "bands": {
+            "355": [
+              -240,
+              409
+            ],
+            "452": [
+              -240,
+              409
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 40,
+            "toTick": 42,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              204,
+              361.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 43,
+            "toTick": 45,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              214.5,
+              367.3833333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 46,
+            "toTick": 48,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              376.05,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 49,
+            "toTick": 51,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              387.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 52,
+            "toTick": 54,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              246,
+              403.1333333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 55,
+            "toTick": 57,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              256.5,
+              421.55,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 82,
+            "toTick": 84,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              351,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              361.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              372,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              382.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              393,
+              480,
+              true,
+              145
+            ]
+          }
+        ]
+      },
+      {
+        "cast": 186,
+        "x": 120.0,
+        "time": 177.80000000003363,
+        "boltX": 129.16666666666666,
+        "actor": 2,
+        "ground": false,
+        "hp": 16,
+        "remaining": 0,
+        "y": 398.75,
+        "active": 2,
+        "boltY": 355,
+        "stageTick": 10668,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": 87,
+        "observation": {
+          "bands": {
+            "355": [
+              -510,
+              139
+            ],
+            "452": [
+              -510,
+              139
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "high",
+        "pulse": 2,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 136,
+            "toTick": 138,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              141,
+              361.96666666666664,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 172,
+            "toTick": 174,
+            "keys": {
+              "attack": true,
+              "jump": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              162,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 175,
+            "toTick": 177,
+            "keys": {
+              "attack": true,
+              "jump": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              151.5,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 178,
+            "toTick": 180,
+            "keys": {
+              "attack": true,
+              "jump": true,
+              "left": true
+            },
+            "actions": [
+              "jump"
+            ],
+            "pose": [
+              141,
+              449.6666666666667,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 181,
+            "toTick": 183,
+            "keys": {
+              "attack": true,
+              "jump": true,
+              "left": true
+            },
+            "actions": [
+              "jump"
+            ],
+            "pose": [
+              130.5,
+              422.5833333333333,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 184,
+            "toTick": 186,
+            "keys": {
+              "attack": true,
+              "jump": true,
+              "left": true
+            },
+            "actions": [
+              "jump"
+            ],
+            "pose": [
+              120,
+              398.75,
+              false,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "wa04": 0,
+    "wa05": 0
+  },
+  {
+    "name": "90100-regular-r24-l15-s1852.json.gz",
+    "plan": "retreat",
+    "hp": 90100,
+    "index": 1852,
+    "end": "loss",
+    "seconds": 179.3,
+    "cause": "WA08",
+    "bossHP": 39832,
+    "party": [
+      0,
+      0
+    ],
+    "hits": [
+      {
+        "active": 2,
+        "ground": true,
+        "boltX": 399.1666666666667,
+        "time": 137.60000000000164,
+        "boltY": 452,
+        "cast": 96,
+        "x": 393.0,
+        "actor": 2,
+        "y": 480,
+        "hp": 206,
+        "remaining": 145,
+        "stageTick": 8256,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -3,
+        "observation": {
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 40,
+            "toTick": 42,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              204,
+              361.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 43,
+            "toTick": 45,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              214.5,
+              367.3833333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 46,
+            "toTick": 48,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              376.05,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 49,
+            "toTick": 51,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              387.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 52,
+            "toTick": 54,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              246,
+              403.1333333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 55,
+            "toTick": 57,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              256.5,
+              421.55,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 82,
+            "toTick": 84,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              351,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              361.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              372,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              382.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              393,
+              480,
+              true,
+              145
+            ]
+          }
+        ]
+      },
+      {
+        "active": 2,
+        "ground": true,
+        "boltX": 148.5,
+        "time": 176.30000000003244,
+        "boltY": 452,
+        "cast": 96,
+        "x": 151.5,
+        "actor": 2,
+        "y": 480,
+        "hp": 77,
+        "remaining": 16,
+        "stageTick": 10578,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -3,
+        "observation": {
+          "bands": {
+            "355": [
+              0,
+              147.5
+            ],
+            "452": [
+              0,
+              147.5
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 82,
+            "toTick": 84,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              172.5,
+              480,
+              true,
+              77
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              183,
+              480,
+              true,
+              77
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              172.5,
+              480,
+              true,
+              77
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              162,
+              480,
+              true,
+              77
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              151.5,
+              480,
+              true,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "active": 2,
+        "ground": true,
+        "boltX": 148.5,
+        "time": 179.30000000003483,
+        "boltY": 452,
+        "cast": 276,
+        "x": 172.5,
+        "actor": 2,
+        "y": 480,
+        "hp": 16,
+        "remaining": 0,
+        "stageTick": 10758,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": 177,
+        "observation": {
+          "bands": {
+            "355": [
+              0,
+              147.5
+            ],
+            "452": [
+              0,
+              147.5
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 3,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 148,
+            "toTick": 150,
+            "keys": {
+              "attack": true,
+              "left": true,
+              "jump": true
+            },
+            "actions": [
+              "jump"
+            ],
+            "pose": [
+              151.5,
+              360.8333333333333,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 184,
+            "toTick": 186,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              361.96666666666664,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 187,
+            "toTick": 189,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              367.3833333333333,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 190,
+            "toTick": 192,
+            "keys": {
+              "attack": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              376.05,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 193,
+            "toTick": 195,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              387.96666666666664,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 196,
+            "toTick": 198,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              214.5,
+              403.1333333333333,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 199,
+            "toTick": 201,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              204,
+              421.55,
+              false,
+              16
+            ]
+          },
+          {
+            "fromTick": 262,
+            "toTick": 264,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              214.5,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 265,
+            "toTick": 267,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              204,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 268,
+            "toTick": 270,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              193.5,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 271,
+            "toTick": 273,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              183,
+              480,
+              true,
+              16
+            ]
+          },
+          {
+            "fromTick": 274,
+            "toTick": 276,
+            "keys": {
+              "attack": true,
+              "left": true
+            },
+            "actions": [],
+            "pose": [
+              172.5,
+              480,
+              true,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "wa04": 0,
+    "wa05": 0
+  },
+  {
+    "name": "90100-regular-r24-l15-s1852.json.gz",
+    "plan": "oneway",
+    "hp": 90100,
+    "index": 1852,
+    "end": "loss",
+    "seconds": 156.65,
+    "cause": "WA01",
+    "bossHP": 42606,
+    "party": [
+      0,
+      0
+    ],
+    "hits": [
+      {
+        "remaining": 145,
+        "actor": 2,
+        "cast": 96,
+        "active": 2,
+        "time": 137.60000000000164,
+        "x": 393.0,
+        "y": 480,
+        "boltX": 399.1666666666667,
+        "hp": 206,
+        "ground": true,
+        "boltY": 452,
+        "stageTick": 8256,
+        "firstMark": 60,
+        "earliestArrival": 99,
+        "margin": -3,
+        "observation": {
+          "bands": {
+            "355": [
+              0,
+              409
+            ],
+            "452": [
+              0,
+              409
+            ]
+          },
+          "shots": [],
+          "active": 2
+        },
+        "lane": "low",
+        "pulse": 1,
+        "controlled": true,
+        "inputs": [
+          {
+            "fromTick": 40,
+            "toTick": 42,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              204,
+              361.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 43,
+            "toTick": 45,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              214.5,
+              367.3833333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 46,
+            "toTick": 48,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              225,
+              376.05,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 49,
+            "toTick": 51,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              235.5,
+              387.96666666666664,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 52,
+            "toTick": 54,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              246,
+              403.1333333333333,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 55,
+            "toTick": 57,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [
+              "drop"
+            ],
+            "pose": [
+              256.5,
+              421.55,
+              false,
+              206
+            ]
+          },
+          {
+            "fromTick": 82,
+            "toTick": 84,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              351,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 85,
+            "toTick": 87,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              361.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 88,
+            "toTick": 90,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              372,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 91,
+            "toTick": 93,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              382.5,
+              480,
+              true,
+              206
+            ]
+          },
+          {
+            "fromTick": 94,
+            "toTick": 96,
+            "keys": {
+              "attack": true,
+              "right": true
+            },
+            "actions": [],
+            "pose": [
+              393,
+              480,
+              true,
+              145
+            ]
+          }
+        ]
+      }
+    ],
+    "wa04": 0,
+    "wa05": 0
+  }
+]
