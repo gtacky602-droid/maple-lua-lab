@@ -52,12 +52,22 @@ return function(C)
  local function spinBounds(c)
   return c.origin-(c.dir>0 and 114.4 or 176),c.origin+(c.dir>0 and 176 or 114.4)
  end
- local function drawSpinZone(layer,c,floor,camera,paint)
-  if c.move.kind~='spin' or c.tick<1 or c.tick>=108 then return end
-  local left,right=spinBounds(c)
+ local function swipeBounds(c)
+  local near,far=c.origin+c.dir*20,c.origin+c.dir*176
+  return math.min(near,far),math.max(near,far)
+ end
+ local swipeTop=410
+ local function drawMeleeZone(layer,c,floor,camera,paint)
+  local kind,t=c.move.kind,c.tick
+  local left,right,top,color
+  if kind=='spin' and t>=1 and t<108 then
+   left,right=spinBounds(c)
+   top,color=floor-120,t<84 and '#85e5ff' or '#ffe5bf'
+  elseif kind=='swipe' and t>=1 and t<72 then
+   left,right=swipeBounds(c)
+   top,color=swipeTop,t<60 and '#a0e9fb' or '#ffdfa1'
+  else return end
   left,right=math.max(0,left)-camera,math.min(960,right)-camera
-  local top=floor-120
-  local color=c.tick<84 and '#85e5ff' or '#ffe5bf'
   paint(layer,left,top,right-left,2,color)
   paint(layer,left,floor-2,right-left,2,color)
   paint(layer,left,top,2,floor-top,color)
@@ -127,7 +137,7 @@ return function(C)
   local e=w.primary;local a=target(s);local x=a and a.x or spec.center
   local m=c.move.kind
   c.center=c.origin
-  if m=='swipe' then c.left,c.right=math.min(c.origin+c.dir*20,c.origin+c.dir*176),math.max(c.origin+c.dir*20,c.origin+c.dir*176)
+  if m=='swipe' then c.left,c.right=swipeBounds(c)
   elseif m=='tail' then
    c.left,c.right=math.min(c.origin-c.dir*20,c.origin-c.dir*145),math.max(c.origin-c.dir*20,c.origin-c.dir*145)
    c.targets={clamp(x-35,40,920),clamp(x,40,920),clamp(x+35,40,920)}
@@ -245,7 +255,7 @@ return function(C)
   if w.phase~='combat' or not w.cast then return end
   local c=w.cast;local m,t=c.move,c.tick;local e=w.primary
   if not w.transitioned and e.hp<=e.maxhp*.5 then w.transitionPending=true end
-  if m.kind=='swipe' and t>=60 and t<72 then area(s,w,c.seen[1],c.left,c.right,410,m.damage)
+  if m.kind=='swipe' and t>=60 and t<72 then area(s,w,c.seen[1],c.left,c.right,swipeTop,m.damage)
   elseif m.kind=='tail' then
    if t>=72 and t<84 then
     local before={};for i,a in ipairs(s.actors)do before[i]=a.hp end
@@ -468,8 +478,8 @@ return function(C)
   if c then
    local m,t=c.move.kind,c.tick
    drawChargeZone(layer,c,s.camera,rect)
-   drawSpinZone(layer,c,spec.floorY,s.camera,rect)
-   local tellEnd=({swipe=72,tail=84,leap=120})[m]
+   drawMeleeZone(layer,c,spec.floorY,s.camera,rect)
+   local tellEnd=({tail=84,leap=120})[m]
    if c.left and tellEnd and t<tellEnd then
     line(layer,c.left,c.right,476,ice)
    end
