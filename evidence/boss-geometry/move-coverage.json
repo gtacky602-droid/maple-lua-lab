@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 189,
-  "remainingMoves": 108,
+  "measuredMoves": 195,
+  "remainingMoves": 102,
   "groups": [
     {
       "source": "results.json",
@@ -138,6 +138,12 @@
       "source": "shouki-remaining/results.json",
       "packed": "shouki-r483.json",
       "cases": 44
+    },
+    {
+      "boss": "weekly/heretic",
+      "source": "heretic-remaining/results.json",
+      "packed": "heretic-remaining/stage.json",
+      "cases": 20
     }
   ],
   "byBoss": {
@@ -441,6 +447,7 @@
     },
     "weekly/heretic": {
       "measured": [
+        "WH01",
         "WH02",
         "WH03",
         "WH04",
@@ -449,21 +456,19 @@
         "WH07",
         "WH08",
         "WH09",
+        "WH10",
         "WH11",
         "WH12",
+        "WH13",
+        "WH14",
         "WH15",
         "WH16",
         "WH17",
-        "WH18"
-      ],
-      "remaining": [
-        "WH01",
-        "WH10",
-        "WH13",
-        "WH14",
+        "WH18",
         "WH19",
         "WH20"
-      ]
+      ],
+      "remaining": []
     },
     "stygian/farka": {
       "measured": [
