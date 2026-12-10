@@ -1,0 +1,794 @@
+{
+  "policyCommit": "92a08b29",
+  "policySha256": "3b7e52ad3a1918b7af6848427696e42dea7c717206eda012149a12c9a2518bb7",
+  "rawSha256": "dd717eef5f7fc3e47be3e0456a64fa6f8d5cd9799f3f42bee6d3c8617c9e11ec",
+  "developmentSeedIndices": [
+    0,
+    20
+  ],
+  "earlierFormalIndices": [
+    0,
+    29
+  ],
+  "holdoutRange": [
+    30,
+    59
+  ],
+  "pairedIndices": [
+    30,
+    31,
+    32
+  ],
+  "primary": {
+    "n": 30,
+    "wins": 30,
+    "winFraction": 1.0,
+    "wilson95": [
+      0.8864866068260312,
+      1.0
+    ],
+    "winMeanSeconds95T": [
+      292.21223737544693,
+      292.7344292912198
+    ],
+    "allMeanSeconds95T": [
+      292.21223737544693,
+      292.7344292912198
+    ],
+    "outcomes": {
+      "win": 30
+    },
+    "winSeconds": {
+      "min": 291.5,
+      "median": 292.4,
+      "mean": 292.47333333333336,
+      "max": 294.1
+    },
+    "dpsMean": 498.1678232195455,
+    "distinctFinishTicks": [
+      17490,
+      17496,
+      17502,
+      17508,
+      17538,
+      17544,
+      17574,
+      17580,
+      17586,
+      17592,
+      17610,
+      17646
+    ],
+    "distinctWinDps": [
+      495.40972,
+      496.42249,
+      496.93042,
+      497.09997,
+      497.26962,
+      497.4394,
+      498.29001,
+      498.46049,
+      499.3146,
+      499.48577,
+      499.65706,
+      499.82847
+    ],
+    "distinctTimeline10sPositionAndPartyHp": 1,
+    "distinctIncomingPatterns": 1,
+    "milestones": {
+      "75": {
+        "reached": 30,
+        "seconds": [
+          65.5,
+          65.6,
+          65.7,
+          65.8,
+          66.1,
+          66.2,
+          66.6,
+          66.7,
+          66.8
+        ]
+      },
+      "50": {
+        "reached": 30,
+        "seconds": [
+          122.6,
+          122.8,
+          123.1,
+          123.2,
+          123.6,
+          123.7,
+          123.8,
+          124.3,
+          124.4,
+          124.5
+        ]
+      },
+      "25": {
+        "reached": 30,
+        "seconds": [
+          227.0,
+          227.2,
+          227.5,
+          227.6,
+          228.0,
+          228.1,
+          228.2,
+          228.7,
+          228.8,
+          228.9,
+          229.4
+        ]
+      }
+    }
+  },
+  "paired": {
+    "0": {
+      "n": 3,
+      "wins": 3,
+      "winFraction": 1.0,
+      "wilson95": [
+        0.4385029682449546,
+        1.0
+      ],
+      "winMeanSeconds95T": [
+        291.939469454,
+        293.660530546
+      ],
+      "allMeanSeconds95T": [
+        291.939469454,
+        293.660530546
+      ],
+      "outcomes": {
+        "win": 3
+      },
+      "winSeconds": {
+        "min": 292.4,
+        "median": 293.0,
+        "mean": 292.8,
+        "max": 293.0
+      },
+      "dpsMean": 497.60975427554945,
+      "distinctFinishTicks": [
+        17544,
+        17580
+      ],
+      "distinctWinDps": [
+        497.26962,
+        498.29001
+      ],
+      "distinctTimeline10sPositionAndPartyHp": 1,
+      "distinctIncomingPatterns": 1,
+      "milestones": {
+        "75": {
+          "reached": 3,
+          "seconds": [
+            66.2
+          ]
+        },
+        "50": {
+          "reached": 3,
+          "seconds": [
+            123.7,
+            124.4
+          ]
+        },
+        "25": {
+          "reached": 3,
+          "seconds": [
+            228.7,
+            228.8
+          ]
+        }
+      }
+    },
+    "15": {
+      "n": 3,
+      "wins": 3,
+      "winFraction": 1.0,
+      "wilson95": [
+        0.4385029682449546,
+        1.0
+      ],
+      "winMeanSeconds95T": [
+        520.0385852106666,
+        524.6280814559999
+      ],
+      "allMeanSeconds95T": [
+        520.0385852106666,
+        524.6280814559999
+      ],
+      "outcomes": {
+        "win": 3
+      },
+      "winSeconds": {
+        "min": 521.8,
+        "median": 521.8,
+        "mean": 522.3333333333333,
+        "max": 523.4
+      },
+      "dpsMean": 278.9412319592307,
+      "distinctFinishTicks": [
+        31308,
+        31404
+      ],
+      "distinctWinDps": [
+        278.37218,
+        279.22576
+      ],
+      "distinctTimeline10sPositionAndPartyHp": 1,
+      "distinctIncomingPatterns": 1,
+      "milestones": {
+        "75": {
+          "reached": 3,
+          "seconds": [
+            66.3
+          ]
+        },
+        "50": {
+          "reached": 3,
+          "seconds": [
+            123.6,
+            124.4
+          ]
+        },
+        "25": {
+          "reached": 3,
+          "seconds": [
+            249.4,
+            250.1,
+            250.5
+          ]
+        }
+      }
+    },
+    "30": {
+      "n": 3,
+      "wins": 0,
+      "winFraction": 0.0,
+      "wilson95": [
+        0.0,
+        0.5614970317550454
+      ],
+      "winMeanSeconds95T": null,
+      "allMeanSeconds95T": [
+        205.7,
+        205.7
+      ],
+      "outcomes": {
+        "loss": 3
+      },
+      "winSeconds": null,
+      "dpsMean": 364.7107438016529,
+      "distinctFinishTicks": [
+        12342
+      ],
+      "distinctWinDps": [],
+      "distinctTimeline10sPositionAndPartyHp": 1,
+      "distinctIncomingPatterns": 1,
+      "milestones": {
+        "75": {
+          "reached": 3,
+          "seconds": [
+            66.1
+          ]
+        },
+        "50": {
+          "reached": 3,
+          "seconds": [
+            123.6,
+            124.3
+          ]
+        },
+        "25": {
+          "reached": 0,
+          "seconds": []
+        }
+      }
+    }
+  },
+  "trials": [
+    {
+      "index": 30,
+      "seed": 8744478,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 293.0,
+      "bossHp": 0,
+      "dps": 497.26962457337885,
+      "milestoneTicks": {
+        "25": 13728,
+        "50": 7422,
+        "75": 3972
+      }
+    },
+    {
+      "index": 31,
+      "seed": 374218914,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 292.4,
+      "bossHp": 0,
+      "dps": 498.2900136798906,
+      "milestoneTicks": {
+        "25": 13722,
+        "50": 7422,
+        "75": 3972
+      }
+    },
+    {
+      "index": 32,
+      "seed": 1790789301,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 293.0,
+      "bossHp": 0,
+      "dps": 497.26962457337885,
+      "milestoneTicks": {
+        "25": 13722,
+        "50": 7464,
+        "75": 3972
+      }
+    },
+    {
+      "index": 33,
+      "seed": 616744890,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 292.3,
+      "bossHp": 0,
+      "dps": 498.46048580225795,
+      "milestoneTicks": {
+        "25": 13686,
+        "50": 7392,
+        "75": 3930
+      }
+    },
+    {
+      "index": 34,
+      "seed": 790288126,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 293.2,
+      "bossHp": 0,
+      "dps": 496.9304229195089,
+      "milestoneTicks": {
+        "25": 13734,
+        "50": 7422,
+        "75": 3972
+      }
+    },
+    {
+      "index": 35,
+      "seed": 1593938444,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 292.3,
+      "bossHp": 0,
+      "dps": 498.46048580225795,
+      "milestoneTicks": {
+        "25": 13686,
+        "50": 7422,
+        "75": 3966
+      }
+    },
+    {
+      "index": 36,
+      "seed": 1077816218,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 291.7,
+      "bossHp": 0,
+      "dps": 499.48577305450806,
+      "milestoneTicks": {
+        "25": 13632,
+        "50": 7356,
+        "75": 3966
+      }
+    },
+    {
+      "index": 37,
+      "seed": 1282965049,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 292.9,
+      "bossHp": 0,
+      "dps": 497.4393991123251,
+      "milestoneTicks": {
+        "25": 13692,
+        "50": 7416,
+        "75": 3942
+      }
+    },
+    {
+      "index": 38,
+      "seed": 1028919834,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 292.9,
+      "bossHp": 0,
+      "dps": 497.4393991123251,
+      "milestoneTicks": {
+        "25": 13686,
+        "50": 7422,
+        "75": 3972
+      }
+    },
+    {
+      "index": 39,
+      "seed": 149495721,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 292.4,
+      "bossHp": 0,
+      "dps": 498.2900136798906,
+      "milestoneTicks": {
+        "25": 13686,
+        "50": 7392,
+        "75": 3996
+      }
+    },
+    {
+      "index": 40,
+      "seed": 803270252,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 291.8,
+      "bossHp": 0,
+      "dps": 499.3145990404386,
+      "milestoneTicks": {
+        "25": 13656,
+        "50": 7464,
+        "75": 3996
+      }
+    },
+    {
+      "index": 41,
+      "seed": 1060290627,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 292.4,
+      "bossHp": 0,
+      "dps": 498.2900136798906,
+      "milestoneTicks": {
+        "25": 13692,
+        "50": 7422,
+        "75": 3948
+      }
+    },
+    {
+      "index": 42,
+      "seed": 397141902,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 293.1,
+      "bossHp": 0,
+      "dps": 497.0999658819515,
+      "milestoneTicks": {
+        "25": 13728,
+        "50": 7428,
+        "75": 3972
+      }
+    },
+    {
+      "index": 43,
+      "seed": 1530630970,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 291.5,
+      "bossHp": 0,
+      "dps": 499.8284734133791,
+      "milestoneTicks": {
+        "25": 13650,
+        "50": 7392,
+        "75": 3936
+      }
+    },
+    {
+      "index": 44,
+      "seed": 929273639,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 291.7,
+      "bossHp": 0,
+      "dps": 499.48577305450806,
+      "milestoneTicks": {
+        "25": 13728,
+        "50": 7458,
+        "75": 4002
+      }
+    },
+    {
+      "index": 45,
+      "seed": 1688738821,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 293.5,
+      "bossHp": 0,
+      "dps": 496.4224872231687,
+      "milestoneTicks": {
+        "25": 13734,
+        "50": 7422,
+        "75": 4002
+      }
+    },
+    {
+      "index": 46,
+      "seed": 2006714196,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 294.1,
+      "bossHp": 0,
+      "dps": 495.409724583475,
+      "milestoneTicks": {
+        "25": 13734,
+        "50": 7464,
+        "75": 4008
+      }
+    },
+    {
+      "index": 47,
+      "seed": 1397874894,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 292.3,
+      "bossHp": 0,
+      "dps": 498.46048580225795,
+      "milestoneTicks": {
+        "25": 13686,
+        "50": 7386,
+        "75": 3942
+      }
+    },
+    {
+      "index": 48,
+      "seed": 577934359,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 292.3,
+      "bossHp": 0,
+      "dps": 498.46048580225795,
+      "milestoneTicks": {
+        "25": 13686,
+        "50": 7386,
+        "75": 3936
+      }
+    },
+    {
+      "index": 49,
+      "seed": 1851889400,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 294.1,
+      "bossHp": 0,
+      "dps": 495.409724583475,
+      "milestoneTicks": {
+        "25": 13764,
+        "50": 7458,
+        "75": 3972
+      }
+    },
+    {
+      "index": 50,
+      "seed": 321570501,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 291.5,
+      "bossHp": 0,
+      "dps": 499.8284734133791,
+      "milestoneTicks": {
+        "25": 13620,
+        "50": 7368,
+        "75": 3942
+      }
+    },
+    {
+      "index": 51,
+      "seed": 2046899013,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 291.7,
+      "bossHp": 0,
+      "dps": 499.48577305450806,
+      "milestoneTicks": {
+        "25": 13686,
+        "50": 7392,
+        "75": 3936
+      }
+    },
+    {
+      "index": 52,
+      "seed": 1879128359,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 292.4,
+      "bossHp": 0,
+      "dps": 498.2900136798906,
+      "milestoneTicks": {
+        "25": 13686,
+        "50": 7392,
+        "75": 3966
+      }
+    },
+    {
+      "index": 53,
+      "seed": 351308915,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 292.3,
+      "bossHp": 0,
+      "dps": 498.46048580225795,
+      "milestoneTicks": {
+        "25": 13686,
+        "50": 7392,
+        "75": 3972
+      }
+    },
+    {
+      "index": 54,
+      "seed": 538253906,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 291.6,
+      "bossHp": 0,
+      "dps": 499.65706447187927,
+      "milestoneTicks": {
+        "25": 13680,
+        "50": 7422,
+        "75": 3966
+      }
+    },
+    {
+      "index": 55,
+      "seed": 159057376,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 292.3,
+      "bossHp": 0,
+      "dps": 498.46048580225795,
+      "milestoneTicks": {
+        "25": 13680,
+        "50": 7428,
+        "75": 3942
+      }
+    },
+    {
+      "index": 56,
+      "seed": 770180901,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 292.4,
+      "bossHp": 0,
+      "dps": 498.2900136798906,
+      "milestoneTicks": {
+        "25": 13722,
+        "50": 7470,
+        "75": 3996
+      }
+    },
+    {
+      "index": 57,
+      "seed": 74790735,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 293.0,
+      "bossHp": 0,
+      "dps": 497.26962457337885,
+      "milestoneTicks": {
+        "25": 13722,
+        "50": 7422,
+        "75": 3972
+      }
+    },
+    {
+      "index": 58,
+      "seed": 1690657932,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 292.4,
+      "bossHp": 0,
+      "dps": 498.2900136798906,
+      "milestoneTicks": {
+        "25": 13722,
+        "50": 7464,
+        "75": 4008
+      }
+    },
+    {
+      "index": 59,
+      "seed": 1972528566,
+      "delayTicks": 0,
+      "outcome": "win",
+      "seconds": 291.7,
+      "bossHp": 0,
+      "dps": 499.48577305450806,
+      "milestoneTicks": {
+        "25": 13650,
+        "50": 7416,
+        "75": 3948
+      }
+    },
+    {
+      "index": 30,
+      "seed": 8744478,
+      "delayTicks": 15,
+      "outcome": "win",
+      "seconds": 523.4,
+      "bossHp": 0,
+      "dps": 278.37218188765763,
+      "milestoneTicks": {
+        "25": 15030,
+        "50": 7416,
+        "75": 3978
+      }
+    },
+    {
+      "index": 31,
+      "seed": 374218914,
+      "delayTicks": 15,
+      "outcome": "win",
+      "seconds": 521.8,
+      "bossHp": 0,
+      "dps": 279.22575699501726,
+      "milestoneTicks": {
+        "25": 14964,
+        "50": 7416,
+        "75": 3978
+      }
+    },
+    {
+      "index": 32,
+      "seed": 1790789301,
+      "delayTicks": 15,
+      "outcome": "win",
+      "seconds": 521.8,
+      "bossHp": 0,
+      "dps": 279.22575699501726,
+      "milestoneTicks": {
+        "25": 15006,
+        "50": 7464,
+        "75": 3978
+      }
+    },
+    {
+      "index": 30,
+      "seed": 8744478,
+      "delayTicks": 30,
+      "outcome": "loss",
+      "seconds": 205.7,
+      "bossHp": 70539,
+      "dps": 365.39134662129317,
+      "milestoneTicks": {
+        "50": 7416,
+        "75": 3966
+      }
+    },
+    {
+      "index": 31,
+      "seed": 374218914,
+      "delayTicks": 30,
+      "outcome": "loss",
+      "seconds": 205.7,
+      "bossHp": 70599,
+      "dps": 365.0996596985902,
+      "milestoneTicks": {
+        "50": 7416,
+        "75": 3966
+      }
+    },
+    {
+      "index": 32,
+      "seed": 1790789301,
+      "delayTicks": 30,
+      "outcome": "loss",
+      "seconds": 205.7,
+      "bossHp": 70899,
+      "dps": 363.64122508507535,
+      "milestoneTicks": {
+        "50": 7458,
+        "75": 3966
+      }
+    }
+  ]
+}
