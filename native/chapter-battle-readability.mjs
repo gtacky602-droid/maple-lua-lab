@@ -36,11 +36,16 @@ export function installAmberArrowCue(source, canonical) {
     " queueAmberArrow(s,a.x,a.y,a.dir,ts[1],color)",
     "elseif key=='SK10'then",
   ].join('\n'));
+  const generic="elseif key~='SK12'and key~='SK07'and key~='SK15'then";
+  source=replaceOnce(source,generic,"elseif key~='SK12'and key~='SK07'and key~='SK15'and not(key=='skill3' and amberChapterCue(s,a.id)) then");
+  const placement='s.decoys=s.decoys or{};s.decoys[#s.decoys+1]={x=g.x,y=a.y,life=4,owner=a.id,id=-1,inv=0}';
+  source=replaceOnce(source,placement,placement
+    +"\nif amberChapterCue(s,a.id) then s.effects[#s.effects+1]={x=g.x,y=a.y-20,life=.16,amberDecoyCue=true,color=color} end");
   const draw='local function aA(aQ,e,ag)';
   const arrow=section(canonical,'local function drawAmberArrow','local function drawSeedTrail');
   source=replaceOnce(source,draw,arrow+draw);
   const kind='elseif e.seedTrail then aA(aQ,e,s.camera)';
-  return replaceOnce(source,kind,'elseif e.amberArrow then drawAmberArrow(aQ,e,s.camera)\n'+kind);
+  return replaceOnce(source,kind,'elseif e.amberDecoyCue then drawAmberDecoyCue(aQ,e,s.camera)\nelseif e.amberArrow then drawAmberArrow(aQ,e,s.camera)\n'+kind);
 }
 
 export function outlineBattleText(uiSection, controlIds, wire) {
