@@ -1,0 +1,584 @@
+{
+  "stygian/beidou": {
+    "skills": {
+      "1/normal": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      }
+    },
+    "incoming": {},
+    "deaths": [
+      [],
+      []
+    ]
+  },
+  "stygian/rerir": {
+    "skills": {
+      "1/normal": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/normal": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      }
+    },
+    "incoming": {},
+    "deaths": [
+      [],
+      []
+    ]
+  },
+  "weekly/boss-29010101": {
+    "skills": {
+      "1/normal": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/reaction:swirl": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/normal": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      }
+    },
+    "incoming": {
+      "1/skill/WD02": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WD05": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WD06": {
+        "damage": 0,
+        "hits": 0
+      },
+      "2/skill/WD01": {
+        "damage": 0,
+        "hits": 0
+      },
+      "2/skill/WD02": {
+        "damage": 0,
+        "hits": 0
+      },
+      "2/skill/WD04": {
+        "damage": 0,
+        "hits": 0
+      }
+    },
+    "deaths": [
+      [
+        {
+          "lastHurtActor": 1,
+          "lastHurtSkill": "WD05",
+          "reason": "encounter-failed",
+          "count": 6
+        }
+      ],
+      [
+        {
+          "lastHurtActor": 1,
+          "lastHurtSkill": "WD05",
+          "reason": "encounter-failed",
+          "count": 6
+        }
+      ]
+    ]
+  },
+  "weekly/boss-29040101": {
+    "skills": {
+      "1/normal": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/reaction:swirl": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/normal": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      }
+    },
+    "incoming": {
+      "1/skill/WZ09": {
+        "damage": 0,
+        "hits": 0
+      }
+    },
+    "deaths": [
+      [],
+      []
+    ]
+  },
+  "weekly/boss-29050101": {
+    "skills": {
+      "1/normal": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/reaction:swirl": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      }
+    },
+    "incoming": {
+      "1/skill/WS08": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WS10": {
+        "damage": 0,
+        "hits": 0
+      },
+      "2/skill/WS08": {
+        "damage": 0,
+        "hits": 0
+      }
+    },
+    "deaths": [
+      [],
+      []
+    ]
+  },
+  "weekly/boss-29060201": {
+    "skills": {
+      "1/normal": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/reaction:swirl": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      }
+    },
+    "incoming": {
+      "1/skill/WR01": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WR02": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WR03": {
+        "damage": 0,
+        "hits": 0
+      }
+    },
+    "deaths": [
+      [],
+      []
+    ]
+  },
+  "weekly/boss-29070101": {
+    "skills": {
+      "1/normal": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/reaction:swirl": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      }
+    },
+    "incoming": {
+      "1/skill/WN09": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WN11": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WN13": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WN16": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WN18:floor": {
+        "damage": 0,
+        "hits": 0
+      },
+      "2/skill/WN13": {
+        "damage": 0,
+        "hits": 0
+      },
+      "2/skill/WN16": {
+        "damage": 0,
+        "hits": 0
+      },
+      "2/skill/WN18:floor": {
+        "damage": 0,
+        "hits": 0
+      }
+    },
+    "deaths": [
+      [],
+      []
+    ]
+  },
+  "weekly/boss-29091001": {
+    "skills": {
+      "1/normal": {
+        "damage": 0.0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/reaction:swirl": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill1": {
+        "damage": 0.0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill2": {
+        "damage": 0.0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill1": {
+        "damage": 0.0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill2": {
+        "damage": 0.0,
+        "hits": 0,
+        "dps": 0.0
+      }
+    },
+    "incoming": {
+      "1/skill/WK01": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WK03": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WK12": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WK13": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WK14": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WK15": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WK16": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/WK18": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/debt:drain": {
+        "damage": 0,
+        "hits": 0
+      }
+    },
+    "deaths": [
+      [],
+      []
+    ]
+  },
+  "weekly/boss-29122000": {
+    "skills": {
+      "1/normal": {
+        "damage": 2775,
+        "hits": 2,
+        "dps": 0.573
+      },
+      "1/skill1": {
+        "damage": 1100,
+        "hits": 1,
+        "dps": 0.263
+      },
+      "1/skill2": {
+        "damage": -3875,
+        "hits": -3,
+        "dps": -1.268
+      },
+      "2/normal": {
+        "damage": 0,
+        "hits": 0,
+        "dps": -0.015
+      },
+      "2/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": -0.021
+      },
+      "2/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": -0.032
+      }
+    },
+    "incoming": {
+      "1/skill/WT01": {
+        "damage": -62,
+        "hits": -2
+      },
+      "1/skill/WT03": {
+        "damage": 0,
+        "hits": 0
+      },
+      "2/skill/WT03": {
+        "damage": 0,
+        "hits": 0
+      }
+    },
+    "deaths": [
+      [],
+      []
+    ]
+  },
+  "weekly/boss-29150101": {
+    "skills": {
+      "1/normal": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      }
+    },
+    "incoming": {},
+    "deaths": [
+      [],
+      []
+    ]
+  },
+  "weekly/original-tide-surveyor": {
+    "skills": {
+      "1/reaction:swirl": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "1/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill1": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      },
+      "2/skill2": {
+        "damage": 0,
+        "hits": 0,
+        "dps": 0.0
+      }
+    },
+    "incoming": {
+      "1/skill/TS01": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/TS02": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/TS03": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/TS07": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/TS08": {
+        "damage": 0,
+        "hits": 0
+      },
+      "1/skill/TS09": {
+        "damage": 0,
+        "hits": 0
+      }
+    },
+    "deaths": [
+      [],
+      []
+    ]
+  }
+}
