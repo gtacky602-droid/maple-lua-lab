@@ -33,4 +33,3 @@ if __name__=='__main__':
     start,end=' -- Impact marks data start',' -- Impact marks data end'
     assert src.count(start)==src.count(end)==1
     target.write_text(src[:src.index(start)]+start+'\n'+data([a,b])+'\n'+src[src.index(end):],encoding='utf8')
-
