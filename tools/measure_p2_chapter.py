@@ -23,7 +23,7 @@ def write(path, data):
     )
 
 
-def setup(core, lua, earned, seed, tier, party, native):
+def setup(core, lua, earned, seed, tier, party, native, expected_chief=(86600, 67)):
     data = deepcopy(earned)
     # The earned Lv16 save had completed this boss. Reopen just its objective
     # to replay the original encounter, with all five original placements.
@@ -40,7 +40,7 @@ def setup(core, lua, earned, seed, tier, party, native):
     if party == "solo":
         s.actors[2].hp = 0
     boss = next(e for e in s.enemies.values() if e.spawnId == BOSS)
-    assert (boss.maxhp, boss.contactDamage, boss.y) == (86600, 67, 480)
+    assert (boss.maxhp, boss.contactDamage) == expected_chief and boss.y == 480
     return s, boss
 
 
@@ -56,8 +56,9 @@ def trial(
     position,
     opening=None,
     potions=None,
+    expected_chief=(86600, 67),
 ):
-    s, boss = setup(core, lua, earned, seed, tier, party, native)
+    s, boss = setup(core, lua, earned, seed, tier, party, native, expected_chief)
     metrics = lua.table_from(
         {
             "releases": 0,
