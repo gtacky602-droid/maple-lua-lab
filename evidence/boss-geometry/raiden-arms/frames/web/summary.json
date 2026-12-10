@@ -1,0 +1,178 @@
+{
+  "WR10-left": {
+    "frames": 300,
+    "activeFrames": 24,
+    "failedFrames": 0,
+    "maxMissingPx": 0,
+    "maxExtraPx": 0,
+    "starts": [
+      [
+        96,
+        108
+      ],
+      [
+        174,
+        186
+      ]
+    ],
+    "firstVisible": [
+      0,
+      0
+    ],
+    "traceSHA256": "232c53f6cca8da5e71c416439d10d7135d7cf52c50d3f180aade1c55e4083587"
+  },
+  "WR10-right": {
+    "frames": 300,
+    "activeFrames": 24,
+    "failedFrames": 0,
+    "maxMissingPx": 0,
+    "maxExtraPx": 0,
+    "starts": [
+      [
+        96,
+        108
+      ],
+      [
+        174,
+        186
+      ]
+    ],
+    "firstVisible": [
+      0,
+      0
+    ],
+    "traceSHA256": "4c38719c83a5ebe2cdc84747f77eea7de6ec516b76e6b6aa883c33da05ad449f"
+  },
+  "WR11-left": {
+    "frames": 288,
+    "activeFrames": 12,
+    "failedFrames": 0,
+    "maxMissingPx": 0,
+    "maxExtraPx": 0,
+    "starts": [
+      [
+        108,
+        120
+      ]
+    ],
+    "firstVisible": [
+      0
+    ],
+    "traceSHA256": "91592b12b73c39d7403f5ec60a6372653a47c56afa842373e898915d72bbf5ef"
+  },
+  "WR11-right": {
+    "frames": 288,
+    "activeFrames": 12,
+    "failedFrames": 0,
+    "maxMissingPx": 0,
+    "maxExtraPx": 0,
+    "starts": [
+      [
+        108,
+        120
+      ]
+    ],
+    "firstVisible": [
+      0
+    ],
+    "traceSHA256": "15a05e3803a407e7926ee48dfea96bd4f7b7c2985ce0f0fe9aaa8884b580403c"
+  },
+  "WR11.sweep-left": {
+    "frames": 348,
+    "activeFrames": 24,
+    "failedFrames": 0,
+    "maxMissingPx": 0,
+    "maxExtraPx": 0,
+    "starts": [
+      [
+        120,
+        132
+      ],
+      [
+        210,
+        222
+      ]
+    ],
+    "firstVisible": [
+      0,
+      0
+    ],
+    "traceSHA256": "18e38500ada3c03b21952e611a52047fa713f4406bf3d8f17814fb05eb8104bc"
+  },
+  "WR11.sweep-right": {
+    "frames": 348,
+    "activeFrames": 24,
+    "failedFrames": 0,
+    "maxMissingPx": 0,
+    "maxExtraPx": 0,
+    "starts": [
+      [
+        120,
+        132
+      ],
+      [
+        210,
+        222
+      ]
+    ],
+    "firstVisible": [
+      0,
+      0
+    ],
+    "traceSHA256": "e7660dc08f974db6b0fafb6e192c2a3fb86d167a9cb3b7190b29239b311a384a"
+  },
+  "WR13-left": {
+    "frames": 360,
+    "activeFrames": 24,
+    "failedFrames": 0,
+    "maxMissingPx": 0,
+    "maxExtraPx": 0,
+    "starts": [
+      [
+        96,
+        102
+      ],
+      [
+        138,
+        144
+      ],
+      [
+        240,
+        252
+      ]
+    ],
+    "firstVisible": [
+      0,
+      0,
+      180
+    ],
+    "traceSHA256": "c49f001f462c7dd45e4f37855bd162111e2f98c21e20b2df9a61c41d057fa4ca"
+  },
+  "WR13-right": {
+    "frames": 360,
+    "activeFrames": 24,
+    "failedFrames": 0,
+    "maxMissingPx": 0,
+    "maxExtraPx": 0,
+    "starts": [
+      [
+        96,
+        102
+      ],
+      [
+        138,
+        144
+      ],
+      [
+        240,
+        252
+      ]
+    ],
+    "firstVisible": [
+      0,
+      0,
+      180
+    ],
+    "traceSHA256": "1828838acefeca0156bdb271a462291e18b0d0c83690a23304e58ab3cdd5d25d"
+  }
+}

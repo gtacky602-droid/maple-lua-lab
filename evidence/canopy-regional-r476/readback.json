@@ -1,0 +1,154 @@
+{
+  "454": {
+    "poses": {
+      "idle": {
+        "alphaZero": 5905,
+        "encodedRects": 2362,
+        "rgbaSha256": "003ecebd6dac67114a715dcc71dae31888549ccc579c4dd14db12b590a59e903"
+      },
+      "sporeWarning": {
+        "alphaZero": 5009,
+        "encodedRects": 1841,
+        "rgbaSha256": "eaf7257fa3dad738241a60c59224e1986b454148645d3f69b567cd132c6cbe69"
+      },
+      "sporeRelease": {
+        "alphaZero": 5734,
+        "encodedRects": 2050,
+        "rgbaSha256": "0d4f303f402b91114935cb753dc46f744d9d03df575712589fc9a5a882ed214d"
+      },
+      "jump": {
+        "alphaZero": 4548,
+        "encodedRects": 1974,
+        "rgbaSha256": "d2de3a8b4fb463e5d9df54096c861c64644a6d4454bbe512bf30ca2eb81832bd"
+      },
+      "landing": {
+        "alphaZero": 4184,
+        "encodedRects": 2155,
+        "rgbaSha256": "21543095e33bfcf7a9bf3cef96d843494191426bdbf41493dea24ed1658c7810"
+      },
+      "recover": {
+        "alphaZero": 3724,
+        "encodedRects": 2254,
+        "rgbaSha256": "e5454cbb2f82dacf448272a8948af99927045fd1a5949e24c5ad4673008a7550"
+      }
+    },
+    "container": {
+      "base": "MAPLE_R454.gil",
+      "baseSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+      "baseBytes": 21553190,
+      "baseErrors": [],
+      "variants": [
+        {
+          "name": "H48_COMPARE_BASE",
+          "applyCanopy": false,
+          "lantern": "shipped",
+          "sha256": "1bc2835a328e34f7e8f909d25ce53c84501aa587d0320363303ebf167c095b7e",
+          "gilBytes": 21553196,
+          "deltaVsControl": 0,
+          "deltaVsOriginal": 6,
+          "loadTier": "high",
+          "readbackCount": 57,
+          "changedScripts": [],
+          "changedPoseRecords": 0,
+          "luaSourceBytes": 413232,
+          "luaDeltaBytes": 0,
+          "luaSha256": "645aab805402642e208315ee15e11c22df1b4d89dbf2c9bb659cae101d48fba7"
+        },
+        {
+          "name": "H48_COMPARE_BRCH",
+          "applyCanopy": true,
+          "lantern": "shipped",
+          "sha256": "df67bc4e548ddc85ea4b4be199b848a09b57f4fc837ea206905fdcc10e42a5a3",
+          "gilBytes": 21577525,
+          "deltaVsControl": 24329,
+          "deltaVsOriginal": 24335,
+          "loadTier": "high",
+          "readbackCount": 57,
+          "changedScripts": [
+            "MapleArt023"
+          ],
+          "changedPoseRecords": 6,
+          "luaSourceBytes": 437561,
+          "luaDeltaBytes": 24329,
+          "luaSha256": "e367104ae73949a62ea70583d5e376ecde8c8a95d0a92f57f6512fe30067e8cb"
+        }
+      ]
+    }
+  },
+  "476": {
+    "poses": {
+      "idle": {
+        "alphaZero": 5905,
+        "encodedRects": 2362,
+        "rgbaSha256": "003ecebd6dac67114a715dcc71dae31888549ccc579c4dd14db12b590a59e903"
+      },
+      "sporeWarning": {
+        "alphaZero": 5009,
+        "encodedRects": 1841,
+        "rgbaSha256": "eaf7257fa3dad738241a60c59224e1986b454148645d3f69b567cd132c6cbe69"
+      },
+      "sporeRelease": {
+        "alphaZero": 5734,
+        "encodedRects": 2050,
+        "rgbaSha256": "0d4f303f402b91114935cb753dc46f744d9d03df575712589fc9a5a882ed214d"
+      },
+      "jump": {
+        "alphaZero": 4548,
+        "encodedRects": 1974,
+        "rgbaSha256": "d2de3a8b4fb463e5d9df54096c861c64644a6d4454bbe512bf30ca2eb81832bd"
+      },
+      "landing": {
+        "alphaZero": 4184,
+        "encodedRects": 2155,
+        "rgbaSha256": "21543095e33bfcf7a9bf3cef96d843494191426bdbf41493dea24ed1658c7810"
+      },
+      "recover": {
+        "alphaZero": 3724,
+        "encodedRects": 2254,
+        "rgbaSha256": "e5454cbb2f82dacf448272a8948af99927045fd1a5949e24c5ad4673008a7550"
+      }
+    },
+    "container": {
+      "base": "MAPLE_R476.gil",
+      "baseSha256": "334a415cf437644f14b715af7f91b21b31c2561588803ebe27edf970118da10b",
+      "baseBytes": 21595547,
+      "baseErrors": [],
+      "variants": [
+        {
+          "name": "H48_COMPARE_BASE",
+          "applyCanopy": false,
+          "lantern": "shipped",
+          "sha256": "40084fb45b51c9814e4db84ff62cded891487fe92ded0abb92e2ad6d29f4a17a",
+          "gilBytes": 21595553,
+          "deltaVsControl": 0,
+          "deltaVsOriginal": 6,
+          "loadTier": "high",
+          "readbackCount": 57,
+          "changedScripts": [],
+          "changedPoseRecords": 0,
+          "luaSourceBytes": 433613,
+          "luaDeltaBytes": 0,
+          "luaSha256": "3bd54c6ca6a0df3166e2be98785adfe1f7f61bc1fdece704379f26f88ddb1e4e"
+        },
+        {
+          "name": "H48_COMPARE_BRCH",
+          "applyCanopy": true,
+          "lantern": "shipped",
+          "sha256": "e2a85eb7bdcca055bc869fb25784a8716dd2670f67919ce091e77ddb41f3bd03",
+          "gilBytes": 21619882,
+          "deltaVsControl": 24329,
+          "deltaVsOriginal": 24335,
+          "loadTier": "high",
+          "readbackCount": 57,
+          "changedScripts": [
+            "MapleArt023"
+          ],
+          "changedPoseRecords": 6,
+          "luaSourceBytes": 457942,
+          "luaDeltaBytes": 24329,
+          "luaSha256": "70481aa2229fde0e5c55647fd72c7f130980ea6d0357f1021a4cf7658b6e4bec"
+        }
+      ]
+    }
+  }
+}

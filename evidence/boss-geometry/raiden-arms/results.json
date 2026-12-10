@@ -1,0 +1,156 @@
+{
+  "cases": {
+    "WR10-L": {
+      "frames": 300,
+      "activeFrames": 24,
+      "windows": [
+        [
+          96,
+          108
+        ],
+        [
+          174,
+          186
+        ]
+      ],
+      "firstVisible": [
+        0,
+        0
+      ],
+      "failedTicks": []
+    },
+    "WR10-R": {
+      "frames": 300,
+      "activeFrames": 24,
+      "windows": [
+        [
+          96,
+          108
+        ],
+        [
+          174,
+          186
+        ]
+      ],
+      "firstVisible": [
+        0,
+        0
+      ],
+      "failedTicks": []
+    },
+    "WR11-L": {
+      "frames": 288,
+      "activeFrames": 12,
+      "windows": [
+        [
+          108,
+          120
+        ]
+      ],
+      "firstVisible": [
+        0
+      ],
+      "failedTicks": []
+    },
+    "WR11-R": {
+      "frames": 288,
+      "activeFrames": 12,
+      "windows": [
+        [
+          108,
+          120
+        ]
+      ],
+      "firstVisible": [
+        0
+      ],
+      "failedTicks": []
+    },
+    "WR11.sweep-L": {
+      "frames": 348,
+      "activeFrames": 24,
+      "windows": [
+        [
+          120,
+          132
+        ],
+        [
+          210,
+          222
+        ]
+      ],
+      "firstVisible": [
+        0,
+        0
+      ],
+      "failedTicks": []
+    },
+    "WR11.sweep-R": {
+      "frames": 348,
+      "activeFrames": 24,
+      "windows": [
+        [
+          120,
+          132
+        ],
+        [
+          210,
+          222
+        ]
+      ],
+      "firstVisible": [
+        0,
+        0
+      ],
+      "failedTicks": []
+    },
+    "WR13-L": {
+      "frames": 360,
+      "activeFrames": 24,
+      "windows": [
+        [
+          96,
+          102
+        ],
+        [
+          138,
+          144
+        ],
+        [
+          240,
+          252
+        ]
+      ],
+      "firstVisible": [
+        0,
+        0,
+        180
+      ],
+      "failedTicks": []
+    },
+    "WR13-R": {
+      "frames": 360,
+      "activeFrames": 24,
+      "windows": [
+        [
+          96,
+          102
+        ],
+        [
+          138,
+          144
+        ],
+        [
+          240,
+          252
+        ]
+      ],
+      "firstVisible": [
+        0,
+        0,
+        180
+      ],
+      "failedTicks": []
+    }
+  }
+}

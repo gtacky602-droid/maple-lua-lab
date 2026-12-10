@@ -1,0 +1,350 @@
+{
+  "idle": {
+    "selected": {
+      "candidate": 1,
+      "method": "packed",
+      "runs": 2362
+    },
+    "repairs": 224,
+    "original": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 8.981,
+      "changedCanvasPixels": 5056,
+      "rectanglesBefore": 4754,
+      "rectanglesAfter": 2890,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "shipped": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 8.5609,
+      "changedCanvasPixels": 1509,
+      "rectanglesBefore": 3193,
+      "rectanglesAfter": 2890,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "viewCount": 14,
+    "minimumIou": 1.0,
+    "worst": {
+      "locked": 0,
+      "groundPx": 0,
+      "p95": 8.8927,
+      "median": 0.0,
+      "p99": 22.2748,
+      "maxDeltaE": 76.1862,
+      "changedPixels": 3658,
+      "changedFraction": 0.134998
+    }
+  },
+  "sporeWarning": {
+    "selected": {
+      "candidate": 1,
+      "method": "packed",
+      "runs": 1841
+    },
+    "repairs": 130,
+    "original": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 8.9784,
+      "changedCanvasPixels": 6870,
+      "rectanglesBefore": 4478,
+      "rectanglesAfter": 2278,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "shipped": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 8.0551,
+      "changedCanvasPixels": 2335,
+      "rectanglesBefore": 2717,
+      "rectanglesAfter": 2278,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "viewCount": 9,
+    "minimumIou": 1.0,
+    "worst": {
+      "locked": 0,
+      "groundPx": 0,
+      "p95": 8.3643,
+      "median": 0.0,
+      "p99": 19.2391,
+      "maxDeltaE": 81.6651,
+      "changedPixels": 5499,
+      "changedFraction": 0.165963
+    }
+  },
+  "sporeRelease": {
+    "selected": {
+      "candidate": 1,
+      "method": "packed",
+      "runs": 2050
+    },
+    "repairs": 124,
+    "original": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 8.9364,
+      "changedCanvasPixels": 5234,
+      "rectanglesBefore": 4568,
+      "rectanglesAfter": 2580,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "shipped": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 7.1723,
+      "changedCanvasPixels": 1398,
+      "rectanglesBefore": 2926,
+      "rectanglesAfter": 2580,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "viewCount": 9,
+    "minimumIou": 1.0,
+    "worst": {
+      "locked": 0,
+      "groundPx": 0,
+      "p95": 8.5137,
+      "median": 0.0,
+      "p99": 21.4076,
+      "maxDeltaE": 81.3523,
+      "changedPixels": 3471,
+      "changedFraction": 0.116782
+    }
+  },
+  "jump": {
+    "selected": {
+      "candidate": 1,
+      "method": "packed",
+      "runs": 1974
+    },
+    "repairs": 168,
+    "original": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 8.9424,
+      "changedCanvasPixels": 7196,
+      "rectanglesBefore": 4836,
+      "rectanglesAfter": 2413,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "shipped": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 7.7779,
+      "changedCanvasPixels": 2626,
+      "rectanglesBefore": 2844,
+      "rectanglesAfter": 2413,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "viewCount": 36,
+    "minimumIou": 1.0,
+    "worst": {
+      "locked": 0,
+      "groundPx": 0,
+      "p95": 8.556,
+      "median": 0.0,
+      "p99": 18.7144,
+      "maxDeltaE": 69.2982,
+      "changedPixels": 6381,
+      "changedFraction": 0.18482
+    }
+  },
+  "landing": {
+    "selected": {
+      "candidate": 0,
+      "method": "packed",
+      "runs": 2155
+    },
+    "repairs": 129,
+    "original": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 8.95,
+      "changedCanvasPixels": 6197,
+      "rectanglesBefore": 5097,
+      "rectanglesAfter": 2579,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "shipped": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 6.5992,
+      "changedCanvasPixels": 1607,
+      "rectanglesBefore": 3018,
+      "rectanglesAfter": 2579,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "viewCount": 9,
+    "minimumIou": 1.0,
+    "worst": {
+      "locked": 0,
+      "groundPx": 0,
+      "p95": 8.2938,
+      "median": 0.0,
+      "p99": 19.9065,
+      "maxDeltaE": 92.5319,
+      "changedPixels": 4183,
+      "changedFraction": 0.116734
+    }
+  },
+  "recover": {
+    "selected": {
+      "candidate": 1,
+      "method": "packed",
+      "runs": 2254
+    },
+    "repairs": 138,
+    "original": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 8.9405,
+      "changedCanvasPixels": 6167,
+      "rectanglesBefore": 5086,
+      "rectanglesAfter": 2882,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "shipped": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 7.5191,
+      "changedCanvasPixels": 1817,
+      "rectanglesBefore": 3302,
+      "rectanglesAfter": 2882,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "viewCount": 9,
+    "minimumIou": 1.0,
+    "worst": {
+      "locked": 0,
+      "groundPx": 0,
+      "p95": 8.5231,
+      "median": 0.0,
+      "p99": 19.4767,
+      "maxDeltaE": 77.0582,
+      "changedPixels": 4366,
+      "changedFraction": 0.120321
+    }
+  }
+}

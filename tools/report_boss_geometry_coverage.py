@@ -5,6 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1] / "evidence" / "boss-geometry"
 ADDITIONAL = {
+    "weekly/raiden": ("raiden-arms/results.json", "raiden-arms/stage.json", "failedFrames"),
     "weekly/childe": ("childe-web/results.json", "childe-r472.json", "newFailed"),
     "weekly/shouki": ("shouki-arm-web/results.json", "shouki-r481.json", "candidateFailed"),
     "weekly/knave": ("knave-web/results.json", "knave-r474.json", "candidateFailedContactFrames"),
@@ -22,7 +23,10 @@ def report():
         raise ValueError("The common frame audit contains failures")
     cards = {boss: {key for key, passed in flags.items() if passed} for boss, flags in base["coverage"].items()}
     groups = [{"source": "results.json", "cases": len(base["casts"])}]
-    for boss, (matrix_path, packed_path, failed_key) in ADDITIONAL.items():
+    groups_to_check = list(ADDITIONAL.items()) + [
+        ("weekly/shouki", ("shouki-remaining/results.json", "shouki-r483.json", "candidateFailed")),
+    ]
+    for boss, (matrix_path, packed_path, failed_key) in groups_to_check:
         rows = load(matrix_path)["cases"]
         packed = load(packed_path)["geometry"]
         if packed["cases"] != len(rows) or packed[failed_key] or any(item["failedTicks"] for item in rows.values()):

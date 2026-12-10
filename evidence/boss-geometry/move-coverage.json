@@ -1,11 +1,17 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 134,
-  "remainingMoves": 163,
+  "measuredMoves": 152,
+  "remainingMoves": 145,
   "groups": [
     {
       "source": "results.json",
       "cases": 212
+    },
+    {
+      "boss": "weekly/raiden",
+      "source": "raiden-arms/results.json",
+      "packed": "raiden-arms/stage.json",
+      "cases": 8
     },
     {
       "boss": "weekly/childe",
@@ -30,6 +36,12 @@
       "source": "wanderer-web/results.json",
       "packed": "wanderer-r469.json",
       "cases": 16
+    },
+    {
+      "boss": "weekly/shouki",
+      "source": "shouki-remaining/results.json",
+      "packed": "shouki-r483.json",
+      "cases": 44
     }
   ],
   "byBoss": {
@@ -152,7 +164,12 @@
       ]
     },
     "weekly/raiden": {
-      "measured": [],
+      "measured": [
+        "WR10",
+        "WR11",
+        "WR11.sweep",
+        "WR13"
+      ],
       "remaining": [
         "WR01",
         "WR02",
@@ -163,11 +180,7 @@
         "WR06",
         "WR07",
         "WR09",
-        "WR10",
-        "WR11",
-        "WR11.sweep",
         "WR12",
-        "WR13",
         "WR14",
         "WR15",
         "WR16",
@@ -176,10 +189,8 @@
     },
     "weekly/shouki": {
       "measured": [
-        "WN02"
-      ],
-      "remaining": [
         "WN01",
+        "WN02",
         "WN03",
         "WN04",
         "WN05",
@@ -193,7 +204,8 @@
         "WN14",
         "WN16",
         "WN17"
-      ]
+      ],
+      "remaining": []
     },
     "weekly/apep": {
       "measured": [],
