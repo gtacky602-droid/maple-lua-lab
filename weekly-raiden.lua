@@ -482,6 +482,98 @@ return function(C)
    return sword*dx+palms*(7*wind-8*stroke),sword*dy+palms*(-11*wind+6*stroke)
   end
  end
+ local thrustParts={
+  right_warning={
+   {'..............', '...31112......', '..21213.......', '.212212.......', '.1244212222222', '.2123223333333', '..114322222223', '..211211233333', '...33333......', '..............'},
+   {'............', '............', '............', '............', '222222222212', '3...........', '222222222222', '33333.......', '............', '............'},
+   {'..............', '..............', '..............', '........22....', '222222222322..', '.....333244313', '2211111124323.', '........223...', '..............', '..............'},
+  },
+  right_flash={
+   {'................', '................', '.....222112.....', '...312212.......', '..213421........', '.213432111111112', '.113332333333333', '..22432.........', '.212222332322333', '..21243321111112', '..21222213......', '..2222223.......', '................', '................', '................'},
+   {'............', '............', '............', '............', '.33333333333', '211111111112', '............', '............', '.33333333333', '211111111112', '............', '............', '............', '............', '............'},
+   {'..................', '.......31.........', '.......213........', '......3231........', '.3...313422.......', '3111112443112.....', '..22234444432123..', '.3123444444432123.', '32221234442112....', '322222134223......', '......2231........', '.......122........', '.......21.........', '........3.........', '..................'},
+  },
+  right_remnant={
+   {'.....333......', '...32222......', '..22223.......', '.2333223......', '.2234322222223', '..223423333323', '..2233322.....', '..3222223.....', '..............', '..............'},
+   {'.........', '.........', '.........', '.........', '33333332.', '33333332.', '.........', '.........', '.........', '.........'},
+   {'........', '........', '........', '.233....', '.34333..', '.24333..', '.23.....', '........', '........', '........'},
+  },
+  left_warning={
+   {'..............', '...21113......', '..21213.......', '.212213.......', '.1344212222223', '.311322.......', '..113322222222', '..2111112.....', '..............', '..............'},
+   {'............', '............', '............', '............', '222222222112', '............', '222222222222', '............', '............', '............'},
+   {'..............', '..............', '..............', '........223...', '3222222214323.', '..3.3333244423', '3222222224323.', '........223...', '..............', '..............'},
+  },
+  left_flash={
+   {'................', '................', '.....332223.....', '....111112......', '...12321........', '.21243122333333.', '3123432111111112', '.212332.........', '.223332.........', '.211332221111112', '..21333312333333', '..1111112.......', '................', '................', '................'},
+   {'............', '............', '............', '............', '............', '222222222222', '333333333333', '............', '............', '322222222222', '32222223333.', '............', '............', '............', '............'},
+   {'..................', '........2.........', '.......313........', '.......121........', '......32413.......', '322222134312......', '322212344432123...', '.2124444444443212.', '..22234444432122..', '2111111343112.....', '......22422.......', '.......131........', '.......212........', '........1.........', '..................'},
+  },
+  left_remnant={
+   {'..............', '....2222......', '...2222.......', '.22232........', '3233322333333.', '.2223323333333', '..223333232223', '..2222222.....', '...33333......', '..............'},
+   {'.........', '.........', '.........', '.........', '.3333333.', '333333333', '323333323', '.........', '.........', '.........'},
+   {'........', '........', '........', '.3......', '.2333...', '.344323.', '.23333..', '.23.....', '........', '........'},
+  },
+ }
+ local thrustColors={
+  warning={'#655389','#9475ba','#bca6df','#ded3f4'},
+  flash={'#6928a4','#a14fe0','#d99fff','#fff6ff'},
+  remnant={'#76568d','#9e77b9','#bb99d1','#dbc5ea'}
+ }
+ -- Build draw runs once. The three parts share a baseline in the source sheet.
+ for _,parts in pairs(thrustParts) do
+  for i,rows in ipairs(parts) do
+   local part={w=#rows[1],h=#rows,runs={}}
+   local previous={}
+   for y,row in ipairs(rows) do
+    local x,current=1,{}
+    while x<=#row do
+     local first=x
+     local color=row:sub(x,x)
+     repeat x=x+1 until x>#row or row:sub(x,x)~=color
+     if color~='.' then
+      local key=first..':'..x..':'..color
+      local run=previous[key]
+      if run then run[4]=run[4]+1
+      else
+       run={first-1,y-1,x-first,1,tonumber(color)}
+       part.runs[#part.runs+1]=run
+      end
+      current[key]=run
+     end
+    end
+    previous=current
+   end
+   parts[i]=part
+  end
+ end
+ local function drawStraightThrust(paint,c,at,left,right,top,bottom)
+  local window=c.move.windows[1]
+  local phase=c.t<at and 'warning' or c.t>=window[2]-3 and 'remnant' or 'flash'
+  local facing=c.dir>0 and 'right' or 'left'
+  local parts,colors=thrustParts[facing..'_'..phase],thrustColors[phase]
+  local span=right-left-8
+  if span<=0 then return end
+  local height=math.min(bottom-top-6,phase=='flash' and 38 or 26)
+  local y=(top+bottom-height)/2
+  local function stamp(part,offset,width)
+   for _,r in ipairs(part.runs) do
+    local lo=offset+r[1]*width/part.w
+    local hi=offset+(r[1]+r[3])*width/part.w
+    local x=c.dir>0 and left+4+lo or right-4-hi
+    paint(x,y+r[2]*height/part.h,hi-lo,r[4]*height/part.h,colors[r[5]],1)
+   end
+  end
+  local root=math.min(28,span*.2)
+  local tip=math.min(phase=='flash' and 39 or 26,span*.25)
+  stamp(parts[1],0,root)
+  local shaft=span-root-tip
+  if phase=='remnant' then
+   for i=0,3 do stamp(parts[2],root+shaft*i/4,shaft*.14) end
+  else
+   stamp(parts[2],root,shaft)
+  end
+  stamp(parts[3],span-tip,tip)
+ end
  local function drawArmReach(f,s,c,b,at)
   if c.id~='WR10' and c.id~='WR11' and c.id~='WR13' then return end
   local active=c.t>=at
@@ -497,6 +589,10 @@ return function(C)
   paint(left,top,2,bottom-top,ink,alpha)
   paint(right-2,top,2,bottom-top,ink,alpha)
   paint(left,bottom-2,right-left,2,ink,alpha)
+  if c.key=='WR11' then
+   drawStraightThrust(paint,c,at,left,right,top,bottom)
+   return
+  end
   -- Keep the center open; the packed foreground raster does not alpha-blend.
   -- The sword tip, backstroke and impact column stay inside the marked reach.
   if not active then return end
@@ -512,7 +608,7 @@ return function(C)
    for i=0,8 do
     local u=(i+.5)/9
     local stride=(right-left-8)/9
-    local rise=c.key=='WR11' and .50 or .24+.43*math.sin(math.pi*u)
+    local rise=.24+.43*math.sin(math.pi*u)
     if c.id=='WR13' or c.key=='WR11.sweep' then rise=.20+.57*u end
     if at~=c.move.windows[1][1] then rise=1-rise end
     local x=c.dir>0 and left+4+i*stride or right-4-(i+1)*stride
