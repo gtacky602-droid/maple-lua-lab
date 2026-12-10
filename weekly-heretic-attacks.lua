@@ -67,6 +67,10 @@ return function(C)
    local pivot=M.point(spec,a.x,(c.key=='WH08' and 2.4 or 3.65)*U)
    c.points={}
    for j,u in ipairs(offsets) do c.points[j]=pivot+u*U end
+  elseif c.key=='WH15' then
+   c.mimicLanes=c.mimicLanes or {}
+   local fromLeft=a.x>=spec.center
+   c.mimicLanes[i]={x=M.x(spec,fromLeft and 1.8 or 8.2),dir=fromLeft and 1 or -1}
   end
   e.dir=c.dir
  end
@@ -110,8 +114,10 @@ return function(C)
    local d=math.max(1,math.sqrt(dx*dx+dy*dy))
    p.vx,p.vy=dx/d*speed,dy/d*speed
   elseif c.key=='WH15' then
-   p.vx=(i==1 and 1 or -1)*speed
-   p.x=i==1 and M.x(spec,1.8) or M.x(spec,8.2)
+   local lane=c.mimicLanes and c.mimicLanes[i]
+   local dir=lane and lane.dir or (i==1 and 1 or -1)
+   p.vx=dir*speed
+   p.x=lane and lane.x or (i==1 and M.x(spec,1.8) or M.x(spec,8.2))
    p.y=y-16;p.w,p.h=23,16;p.kind=i==1 and 'king' or 'queen'
    p.color=i==1 and '#f3d394' or '#e0b6ff'
   elseif c.key=='WH16' then
@@ -180,8 +186,10 @@ return function(C)
    for i,t in ipairs(shots.spawn_ticks) do
     if c.t>=t-(c.move.shotWarningTicks or 48) and c.t<t and (i==1 or c.t>=shots.spawn_ticks[i-1]) then
      if key=='WH15' then
-      local x=M.x(spec,i==1 and 1.8 or 8.2)
-      out[#out+1]=zone(x,x+(i==1 and 4 or -4)*U,y,.45*U,i==1 and '#f3d394' or '#e0b6ff')
+      local lane=c.mimicLanes and c.mimicLanes[i]
+      local x=lane and lane.x or M.x(spec,i==1 and 1.8 or 8.2)
+      local dir=lane and lane.dir or (i==1 and 1 or -1)
+      out[#out+1]=zone(x,x+dir*4*U,y,.45*U,i==1 and '#f3d394' or '#e0b6ff')
      elseif key~='WH03' then
       out[#out+1]=front(spec,c,0,4.8,key=='WH02' and 1.25*U or .54*U,key=='WH09' and M.ice or M.fire)
      elseif c.arrival then

@@ -49,7 +49,9 @@ return function(C,M)
    w.trialId=w.trialId+1
    c.chant=c.move.chant_count;c.wallIndex=0;c.pushedAt=weakKeys()
    c.nextChild=c.move.spawn_tick
-   ground(e,spec,M.x(spec,spec.trial.bodyU));e.dir=-1
+   local flip=w.trialId%2==0
+   local bodyU=flip and (10-spec.trial.bodyU) or spec.trial.bodyU
+   ground(e,spec,M.x(spec,bodyU));e.dir=flip and 1 or -1
   elseif key=='WH19' then
    w.stage='p2';w.phase='stagger'
    ground(e,spec,spec.center)

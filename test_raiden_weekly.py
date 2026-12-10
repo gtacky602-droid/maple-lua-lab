@@ -133,18 +133,22 @@ assert hp==s.actors[1].hp and not events(s,'WR05:hit')
 s,w,spec=arena()
 c=move(s,w,spec,'WR06')
 ticks(core,s,126)
-assert core.frame(s,'rect','h32c16').weeklyBoss.targets[1].clue=='╳'
+targets=core.frame(s,'rect','h32c16').weeklyBoss.targets
+assert targets[c.correct].clue=='╳'
+assert sum(1 for t in targets.values() if t.clue=='╳')==1
 shadows=[d for d in core.frame(s,'sprite').draws.values() if d.opacity==.58]
 assert len(shadows)==4 and all(d.tint is None for d in shadows)
 a=s.actors[1]
-place(a,365)
-cast=lua.table_from({'id':1,'playerInputAt':s.t,'atk':300,'x':365,'y':480,'dir':1,'range':750,
+xs=[144,365,595,816]
+wrong_idx=1 if c.correct!=1 else 2
+place(a,xs[wrong_idx-1])
+cast=lua.table_from({'id':1,'playerInputAt':s.t,'atk':300,'x':xs[wrong_idx-1],'y':480,'dir':1,'range':750,
                      'radial':True,'limit':12,'mult':1,'gain':0,'color':'#fff','element':'physical'})
 core.resolveCast(s,cast)
 assert len([e for e in w.objects.values() if e.hp>0])==3 and not c.downUntil
 core.resolveCast(s,cast)
 assert len(events(s,'WR06:choice'))==1 and w.primary.invulnerable
-attack(s,144,100)
+attack(s,xs[c.correct-1])
 assert c.downUntil==c.t+120 and not w.primary.invulnerable
 
 s,w,spec=arena()

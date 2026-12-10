@@ -171,7 +171,10 @@ return function(C)
   return best
  end
  local function shades(s,w,spec,c)
-  c.correct=(w.shadeIndex or 0)%4+1;w.shadeIndex=c.correct
+  local prev=w.shadeIndex or 0
+  local pick=(math.floor(w.clock*7+w.primary.hp*3+(s.hits or 0)*11))%4+1
+  if pick==prev then pick=pick%4+1 end
+  c.correct=pick;w.shadeIndex=c.correct
   c.choices=weakKeys()
   for i,x in ipairs({144,365,595,816}) do
    spawnObject(s,w,spec,c,'shade',x,i,
@@ -765,6 +768,12 @@ return function(C)
     local normal=C.raidenWeeklyArt.normal
     C.drawTallerHumanArt(f,normal,obj.x-s.camera,y,106,mode,profile,obj.x>480,.58,w.clock/60)
     if c.t>=spec.objects.shadeClue then
+     if c.t<spec.objects.shadeClue+30 then
+      for k=-2,2 do
+       rect(obj.x+k*8-2,y-64-k*8,5,5,pale)
+       if obj.index==c.correct then rect(obj.x+k*8-2,y-64+k*8,5,5,pale) end
+      end
+     end
      label(obj.x,y-118,obj.index==c.correct and '╳' or '／',pale)
     end
     if shade==obj then edge(obj.x-33,y-3,66,'#ffe7a1') end
