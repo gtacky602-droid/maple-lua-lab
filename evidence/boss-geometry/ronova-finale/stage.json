@@ -1,0 +1,18 @@
+{
+  "geometry": {
+    "cases": 17,
+    "failedFrames": 0,
+    "frames": 19520,
+    "lateStrikeBefore": 75
+  },
+  "shadowSamples": 36,
+  "gateSamples": 72,
+  "latencyPairs": 24,
+  "openingActiveFrames": 135,
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinaryAreas": 7,
+    "ordinaryFrames": 175
+  }
+}
