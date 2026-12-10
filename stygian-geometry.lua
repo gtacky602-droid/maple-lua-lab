@@ -91,12 +91,16 @@ local G={}
   end
   for y=top,base-1,6 do
    local lx,hx
+   local h=math.min(6,base-y)
+   local mid=y+h/2
    for x=lo,hi,4 do
-    if includes(z,x,y) then lx=lx or x;hx=x end
+    if includes(z,x,mid) then lx=lx or x;hx=x end
    end
-   if lx and hx>lx then
-    rect(lx,y,hx-lx,6,color,active and .25 or .09,true)
-    rect(lx,y,2,6,color,.7);rect(hx,y,2,6,color,.7)
+   if lx then
+    local left,right=math.max(lo,lx-2),math.min(hi,hx+2)
+    local edge=math.min(2,right-left)
+    rect(left,y,right-left,h,color,active and .25 or .09,true)
+    rect(left,y,edge,h,color,.7);rect(right-edge,y,edge,h,color,.7)
    end
   end
  end

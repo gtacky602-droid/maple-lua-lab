@@ -1,0 +1,181 @@
+[
+  {
+    "idle": true,
+    "reaction": 0,
+    "delay": 0,
+    "first_target": 60,
+    "destroyed": [],
+    "terminal_confirmed": null,
+    "stage": "failure",
+    "hp_before": 140,
+    "hp_after": 68
+  },
+  {
+    "idle": false,
+    "reaction": 15,
+    "delay": 0,
+    "first_target": 60,
+    "destroyed": [
+      [
+        184,
+        1
+      ],
+      [
+        350,
+        2
+      ],
+      [
+        532,
+        3
+      ],
+      [
+        698,
+        4
+      ]
+    ],
+    "terminal_confirmed": 698,
+    "stage": "collapse",
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "idle": false,
+    "reaction": 15,
+    "delay": 15,
+    "first_target": 60,
+    "destroyed": [
+      [
+        199,
+        1
+      ],
+      [
+        365,
+        2
+      ],
+      [
+        547,
+        3
+      ],
+      [
+        713,
+        4
+      ]
+    ],
+    "terminal_confirmed": 713,
+    "stage": "collapse",
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "idle": false,
+    "reaction": 15,
+    "delay": 30,
+    "first_target": 60,
+    "destroyed": [
+      [
+        214,
+        1
+      ],
+      [
+        380,
+        2
+      ],
+      [
+        562,
+        3
+      ],
+      [
+        728,
+        4
+      ]
+    ],
+    "terminal_confirmed": 728,
+    "stage": "collapse",
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "idle": false,
+    "reaction": 24,
+    "delay": 0,
+    "first_target": 60,
+    "destroyed": [
+      [
+        193,
+        1
+      ],
+      [
+        359,
+        2
+      ],
+      [
+        541,
+        3
+      ],
+      [
+        707,
+        4
+      ]
+    ],
+    "terminal_confirmed": 707,
+    "stage": "collapse",
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "idle": false,
+    "reaction": 24,
+    "delay": 15,
+    "first_target": 60,
+    "destroyed": [
+      [
+        208,
+        1
+      ],
+      [
+        374,
+        2
+      ],
+      [
+        556,
+        3
+      ],
+      [
+        722,
+        4
+      ]
+    ],
+    "terminal_confirmed": 722,
+    "stage": "collapse",
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "idle": false,
+    "reaction": 24,
+    "delay": 30,
+    "first_target": 60,
+    "destroyed": [
+      [
+        223,
+        1
+      ],
+      [
+        389,
+        2
+      ],
+      [
+        571,
+        3
+      ],
+      [
+        737,
+        4
+      ]
+    ],
+    "terminal_confirmed": 737,
+    "stage": "collapse",
+    "hp_before": 140,
+    "hp_after": 140
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "stage": "MAPLE_R449",
+    "readback": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-native-r449-watchtower-sheet\\work\\MAPLE_R449\\work\\readback",
+    "source_lock": 84,
+    "stage_sha256": "fe8611e503b95167ebbede4ba932cf8e55ed26a7b2f192f7b6c488fadaf64c11",
+    "casts": [
+      {
+        "facing": -1,
+        "effective_lock": 84,
+        "hit": 132,
+        "passed": true
+      },
+      {
+        "facing": 1,
+        "effective_lock": 84,
+        "hit": 132,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "stage": "MAPLE_R452",
+    "readback": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-native-r452-ronova-latency\\work\\MAPLE_R452\\work\\readback",
+    "source_lock": 84,
+    "stage_sha256": "755052f7f484d5ebb69307f99bd7b2b3fb133fec0ba84478a57ef01da87cdcc9",
+    "casts": [
+      {
+        "facing": -1,
+        "effective_lock": 42,
+        "hit": 132,
+        "passed": true
+      },
+      {
+        "facing": 1,
+        "effective_lock": 42,
+        "hit": 132,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "stage": "MAPLE_R455",
+    "readback": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-native-r455-boss-geometry\\work\\MAPLE_R455\\work\\readback",
+    "source_lock": 84,
+    "stage_sha256": "f6c6ac157065be048b58ea635d45fbebde0a9ec84401766e520c5b638e63bcae",
+    "casts": [
+      {
+        "facing": -1,
+        "effective_lock": 42,
+        "hit": 132,
+        "passed": true
+      },
+      {
+        "facing": 1,
+        "effective_lock": 42,
+        "hit": 132,
+        "passed": true
+      }
+    ]
+  }
+]

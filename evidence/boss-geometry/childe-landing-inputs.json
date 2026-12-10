@@ -1,0 +1,317 @@
+[
+  {
+    "card": "WC05",
+    "idle": true,
+    "reaction": 0,
+    "delay": 0,
+    "cue": 72,
+    "lock": 72,
+    "early_lamp": false,
+    "cancelled": false,
+    "cleansed": null,
+    "hp_before": 140,
+    "hp_after": 114,
+    "damage": [
+      {
+        "tick": 204,
+        "before": 140,
+        "after": 114,
+        "x": 280.0
+      }
+    ]
+  },
+  {
+    "card": "WC05",
+    "idle": false,
+    "reaction": 15,
+    "delay": 0,
+    "cue": 72,
+    "lock": 72,
+    "early_lamp": false,
+    "cancelled": false,
+    "cleansed": null,
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "card": "WC05",
+    "idle": false,
+    "reaction": 15,
+    "delay": 15,
+    "cue": 72,
+    "lock": 72,
+    "early_lamp": false,
+    "cancelled": false,
+    "cleansed": null,
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "card": "WC05",
+    "idle": false,
+    "reaction": 15,
+    "delay": 30,
+    "cue": 72,
+    "lock": 72,
+    "early_lamp": false,
+    "cancelled": false,
+    "cleansed": null,
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "card": "WC05",
+    "idle": false,
+    "reaction": 24,
+    "delay": 0,
+    "cue": 72,
+    "lock": 72,
+    "early_lamp": false,
+    "cancelled": false,
+    "cleansed": null,
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "card": "WC05",
+    "idle": false,
+    "reaction": 24,
+    "delay": 15,
+    "cue": 72,
+    "lock": 72,
+    "early_lamp": false,
+    "cancelled": false,
+    "cleansed": null,
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "card": "WC05",
+    "idle": false,
+    "reaction": 24,
+    "delay": 30,
+    "cue": 72,
+    "lock": 72,
+    "early_lamp": false,
+    "cancelled": false,
+    "cleansed": null,
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "card": "WC10",
+    "idle": true,
+    "reaction": 0,
+    "delay": 0,
+    "cue": 84,
+    "lock": 84,
+    "early_lamp": false,
+    "cancelled": false,
+    "cleansed": null,
+    "hp_before": 140,
+    "hp_after": 114,
+    "damage": [
+      {
+        "tick": 144,
+        "before": 140,
+        "after": 114,
+        "x": 280.0
+      }
+    ]
+  },
+  {
+    "card": "WC10",
+    "idle": false,
+    "reaction": 15,
+    "delay": 0,
+    "cue": 84,
+    "lock": 84,
+    "early_lamp": false,
+    "cancelled": false,
+    "cleansed": "after",
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "card": "WC10",
+    "idle": false,
+    "reaction": 15,
+    "delay": 15,
+    "cue": 84,
+    "lock": 84,
+    "early_lamp": false,
+    "cancelled": false,
+    "cleansed": "after",
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "card": "WC10",
+    "idle": false,
+    "reaction": 15,
+    "delay": 30,
+    "cue": 84,
+    "lock": 84,
+    "early_lamp": false,
+    "cancelled": false,
+    "cleansed": "after",
+    "hp_before": 140,
+    "hp_after": 114,
+    "damage": [
+      {
+        "tick": 144,
+        "before": 140,
+        "after": 114,
+        "x": 227.5
+      }
+    ]
+  },
+  {
+    "card": "WC10",
+    "idle": false,
+    "reaction": 24,
+    "delay": 0,
+    "cue": 84,
+    "lock": 84,
+    "early_lamp": false,
+    "cancelled": false,
+    "cleansed": "after",
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "card": "WC10",
+    "idle": false,
+    "reaction": 24,
+    "delay": 15,
+    "cue": 84,
+    "lock": 84,
+    "early_lamp": false,
+    "cancelled": false,
+    "cleansed": "after",
+    "hp_before": 140,
+    "hp_after": 114,
+    "damage": [
+      {
+        "tick": 144,
+        "before": 140,
+        "after": 114,
+        "x": 206.5
+      }
+    ]
+  },
+  {
+    "card": "WC10",
+    "idle": false,
+    "reaction": 24,
+    "delay": 30,
+    "cue": 84,
+    "lock": 84,
+    "early_lamp": false,
+    "cancelled": false,
+    "cleansed": "after",
+    "hp_before": 140,
+    "hp_after": 114,
+    "damage": [
+      {
+        "tick": 144,
+        "before": 140,
+        "after": 114,
+        "x": 259.0
+      }
+    ]
+  },
+  {
+    "card": "WC10",
+    "idle": false,
+    "reaction": 15,
+    "delay": 0,
+    "cue": 0,
+    "lock": 84,
+    "early_lamp": true,
+    "cancelled": true,
+    "cleansed": "before",
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "card": "WC10",
+    "idle": false,
+    "reaction": 15,
+    "delay": 15,
+    "cue": 0,
+    "lock": 84,
+    "early_lamp": true,
+    "cancelled": false,
+    "cleansed": "after",
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "card": "WC10",
+    "idle": false,
+    "reaction": 15,
+    "delay": 30,
+    "cue": 0,
+    "lock": 84,
+    "early_lamp": true,
+    "cancelled": false,
+    "cleansed": "after",
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "card": "WC10",
+    "idle": false,
+    "reaction": 24,
+    "delay": 0,
+    "cue": 0,
+    "lock": 84,
+    "early_lamp": true,
+    "cancelled": false,
+    "cleansed": "after",
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "card": "WC10",
+    "idle": false,
+    "reaction": 24,
+    "delay": 15,
+    "cue": 0,
+    "lock": 84,
+    "early_lamp": true,
+    "cancelled": false,
+    "cleansed": "after",
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  },
+  {
+    "card": "WC10",
+    "idle": false,
+    "reaction": 24,
+    "delay": 30,
+    "cue": 0,
+    "lock": 84,
+    "early_lamp": true,
+    "cancelled": false,
+    "cleansed": "after",
+    "hp_before": 140,
+    "hp_after": 140,
+    "damage": []
+  }
+]

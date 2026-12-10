@@ -177,6 +177,10 @@ return function(C)
   else w.stage=guarded(w) and 'perch' or 'flight' end
   updateParts(w,spec)
  end
+ local function breathBounds(c)
+  local x=c.beamX or (c.dir<0 and c.right or c.left)
+  return x-38,x+38,390,480
+ end
  local function area(s,w,seen,left,right,top,damage,bottom)
   C.hitFieldArea(s,{id=w.primary.id,owner=w.primary,y=bottom or 480,damageElement='anemo'},seen,left,right,top,damage,bottom)
  end
@@ -238,7 +242,8 @@ return function(C)
     if c.lastBreath and s.t<(c.lastBreath[key] or 0) then seen[key]=true end
    end
    local hp={};for i,a in ipairs(s.actors)do hp[i]=a.hp end
-   area(s,w,seen,x-38,x+38,390,m.damage)
+   local left,right,top,bottom=breathBounds(c)
+   area(s,w,seen,left,right,top,m.damage,bottom)
    c.lastBreath=c.lastBreath or {}
    for i,a in ipairs(s.actors)do if a.hp<hp[i] then c.lastBreath[actorKey(s,a)]=s.t+.5 end end
   elseif m.kind=='bolts' and c.targets then
@@ -409,9 +414,9 @@ return function(C)
     elseif m.kind=='bite' and t<102 then
      for x=c.biteLeft,c.biteRight,16 do rect(layer,x,473,8,3,t>=90 and teal or pale)end
     elseif m.kind=='breath' and t<234 then
-     local x=c.beamX or (c.dir<0 and c.right or c.left)
-     rect(layer,x-38,390,76,90,t>=90 and teal..'44' or pale..'22')
-     rect(layer,x-38,474,76,3,teal)
+     local left,right,top,bottom=breathBounds(c)
+     rect(layer,left,top,right-left,bottom-top,t>=90 and teal..'44' or pale..'22')
+     rect(layer,left,bottom-6,right-left,3,teal)
     elseif m.kind=='giant' and t>=60 and t<192 then
      rect(layer,c.left,475,c.right-c.left,3,teal)
      if t>=120 then local q=clamp((t-120)/60,0,1);orb(layer,c.center,210+240*q,96,mode,profile)end

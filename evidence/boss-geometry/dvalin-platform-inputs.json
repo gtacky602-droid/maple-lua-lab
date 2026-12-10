@@ -1,0 +1,446 @@
+[
+  {
+    "card": "WD06",
+    "reaction": 0,
+    "delay": 0,
+    "idle": true,
+    "early_jump": false,
+    "lock": 60,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 112,
+    "events": [
+      {
+        "tick": 180,
+        "before": 140,
+        "after": 112,
+        "x": 436.0,
+        "feet": 480
+      }
+    ],
+    "end_x": 436.0,
+    "end_y": 480
+  },
+  {
+    "card": "WD06",
+    "reaction": 15,
+    "delay": 0,
+    "idle": false,
+    "early_jump": false,
+    "lock": 60,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 226.0,
+    "end_y": 480
+  },
+  {
+    "card": "WD06",
+    "reaction": 15,
+    "delay": 15,
+    "idle": false,
+    "early_jump": false,
+    "lock": 60,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 226.0,
+    "end_y": 480
+  },
+  {
+    "card": "WD06",
+    "reaction": 15,
+    "delay": 30,
+    "idle": false,
+    "early_jump": false,
+    "lock": 60,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 226.0,
+    "end_y": 480
+  },
+  {
+    "card": "WD06",
+    "reaction": 24,
+    "delay": 0,
+    "idle": false,
+    "early_jump": false,
+    "lock": 60,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 226.0,
+    "end_y": 480
+  },
+  {
+    "card": "WD06",
+    "reaction": 24,
+    "delay": 15,
+    "idle": false,
+    "early_jump": false,
+    "lock": 60,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 226.0,
+    "end_y": 480
+  },
+  {
+    "card": "WD06",
+    "reaction": 24,
+    "delay": 30,
+    "idle": false,
+    "early_jump": false,
+    "lock": 60,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 226.0,
+    "end_y": 431.2
+  },
+  {
+    "card": "WD06",
+    "reaction": 15,
+    "delay": 0,
+    "idle": false,
+    "early_jump": true,
+    "lock": 60,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 226.0,
+    "end_y": 480
+  },
+  {
+    "card": "WD06",
+    "reaction": 15,
+    "delay": 15,
+    "idle": false,
+    "early_jump": true,
+    "lock": 60,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 226.0,
+    "end_y": 480
+  },
+  {
+    "card": "WD06",
+    "reaction": 15,
+    "delay": 30,
+    "idle": false,
+    "early_jump": true,
+    "lock": 60,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 226.0,
+    "end_y": 480
+  },
+  {
+    "card": "WD06",
+    "reaction": 24,
+    "delay": 0,
+    "idle": false,
+    "early_jump": true,
+    "lock": 60,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 226.0,
+    "end_y": 480
+  },
+  {
+    "card": "WD06",
+    "reaction": 24,
+    "delay": 15,
+    "idle": false,
+    "early_jump": true,
+    "lock": 60,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 226.0,
+    "end_y": 480
+  },
+  {
+    "card": "WD06",
+    "reaction": 24,
+    "delay": 30,
+    "idle": false,
+    "early_jump": true,
+    "lock": 60,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 226.0,
+    "end_y": 480
+  },
+  {
+    "card": "WD01",
+    "reaction": 0,
+    "delay": 0,
+    "idle": true,
+    "early_jump": false,
+    "lock": 42,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 116,
+    "events": [
+      {
+        "tick": 81,
+        "before": 140,
+        "after": 116,
+        "x": 436.0,
+        "feet": 480
+      }
+    ],
+    "end_x": 436.0,
+    "end_y": 480
+  },
+  {
+    "card": "WD01",
+    "reaction": 15,
+    "delay": 0,
+    "idle": false,
+    "early_jump": false,
+    "lock": 42,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 226.0,
+    "end_y": 346.8
+  },
+  {
+    "card": "WD01",
+    "reaction": 15,
+    "delay": 15,
+    "idle": false,
+    "early_jump": false,
+    "lock": 42,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 116,
+    "events": [
+      {
+        "tick": 87,
+        "before": 140,
+        "after": 116,
+        "x": 383.5,
+        "feet": 480
+      }
+    ],
+    "end_x": 250.5,
+    "end_y": 325.1
+  },
+  {
+    "card": "WD01",
+    "reaction": 15,
+    "delay": 30,
+    "idle": false,
+    "early_jump": false,
+    "lock": 42,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 116,
+    "events": [
+      {
+        "tick": 81,
+        "before": 140,
+        "after": 116,
+        "x": 436.0,
+        "feet": 480
+      }
+    ],
+    "end_x": 303.0,
+    "end_y": 384.7
+  },
+  {
+    "card": "WD01",
+    "reaction": 24,
+    "delay": 0,
+    "idle": false,
+    "early_jump": false,
+    "lock": 42,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 116,
+    "events": [
+      {
+        "tick": 91,
+        "before": 140,
+        "after": 116,
+        "x": 348.5,
+        "feet": 480
+      }
+    ],
+    "end_x": 229.5,
+    "end_y": 324.0
+  },
+  {
+    "card": "WD01",
+    "reaction": 24,
+    "delay": 15,
+    "idle": false,
+    "early_jump": false,
+    "lock": 42,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 116,
+    "events": [
+      {
+        "tick": 81,
+        "before": 140,
+        "after": 116,
+        "x": 436.0,
+        "feet": 480
+      }
+    ],
+    "end_x": 282.0,
+    "end_y": 351.1
+  },
+  {
+    "card": "WD01",
+    "reaction": 24,
+    "delay": 30,
+    "idle": false,
+    "early_jump": false,
+    "lock": 42,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 116,
+    "events": [
+      {
+        "tick": 81,
+        "before": 140,
+        "after": 116,
+        "x": 436.0,
+        "feet": 480
+      }
+    ],
+    "end_x": 334.5,
+    "end_y": 459.4
+  },
+  {
+    "card": "WD01",
+    "reaction": 15,
+    "delay": 0,
+    "idle": false,
+    "early_jump": true,
+    "lock": 42,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 226.0,
+    "end_y": 480
+  },
+  {
+    "card": "WD01",
+    "reaction": 15,
+    "delay": 15,
+    "idle": false,
+    "early_jump": true,
+    "lock": 42,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 250.5,
+    "end_y": 422.6
+  },
+  {
+    "card": "WD01",
+    "reaction": 15,
+    "delay": 30,
+    "idle": false,
+    "early_jump": true,
+    "lock": 42,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 116,
+    "events": [
+      {
+        "tick": 81,
+        "before": 140,
+        "after": 116,
+        "x": 436.0,
+        "feet": 480
+      }
+    ],
+    "end_x": 303.0,
+    "end_y": 335.9
+  },
+  {
+    "card": "WD01",
+    "reaction": 24,
+    "delay": 0,
+    "idle": false,
+    "early_jump": true,
+    "lock": 42,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 140,
+    "events": [],
+    "end_x": 229.5,
+    "end_y": 480
+  },
+  {
+    "card": "WD01",
+    "reaction": 24,
+    "delay": 15,
+    "idle": false,
+    "early_jump": true,
+    "lock": 42,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 116,
+    "events": [
+      {
+        "tick": 81,
+        "before": 140,
+        "after": 116,
+        "x": 436.0,
+        "feet": 480
+      }
+    ],
+    "end_x": 282.0,
+    "end_y": 360.8
+  },
+  {
+    "card": "WD01",
+    "reaction": 24,
+    "delay": 30,
+    "idle": false,
+    "early_jump": true,
+    "lock": 42,
+    "start": 436,
+    "hp_before": 140,
+    "hp_after": 116,
+    "events": [
+      {
+        "tick": 81,
+        "before": 140,
+        "after": 116,
+        "x": 436.0,
+        "feet": 480
+      }
+    ],
+    "end_x": 334.5,
+    "end_y": 322.9
+  }
+]

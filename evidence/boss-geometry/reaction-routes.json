@@ -1,0 +1,9180 @@
+[
+  {
+    "move": "WA10",
+    "basis": "visible_fixed_bounds",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 0,
+    "input_delay_ticks": 0,
+    "idle_control": true,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 480.0,
+        "feet": 480
+      },
+      {
+        "tick": 168,
+        "hp_before": 128,
+        "hp_after": 116,
+        "x": 480.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        180,
+        480.0,
+        480,
+        116
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "visible_fixed_bounds",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 16,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        17,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "visible_fixed_bounds",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 31,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        32,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "visible_fixed_bounds",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 697.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 46,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        47,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        128
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "visible_fixed_bounds",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 25,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        26,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "visible_fixed_bounds",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 718.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 40,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        41,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        128
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "visible_fixed_bounds",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 665.5,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 55,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        56,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        128
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "visible_fixed_bounds",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 16,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        17,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "visible_fixed_bounds",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 31,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        32,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "visible_fixed_bounds",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 46,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        47,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "visible_fixed_bounds",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 25,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        26,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "visible_fixed_bounds",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 40,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        41,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "visible_fixed_bounds",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 55,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        56,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "formal_lock",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 0,
+    "input_delay_ticks": 0,
+    "idle_control": true,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 480.0,
+        "feet": 480
+      },
+      {
+        "tick": 168,
+        "hp_before": 128,
+        "hp_after": 116,
+        "x": 480.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [],
+    "positions": [
+      [
+        73,
+        480.0,
+        480,
+        140
+      ],
+      [
+        180,
+        480.0,
+        480,
+        116
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "formal_lock",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 553.5,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 72,
+        "group": 1,
+        "command_due": 87,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        73,
+        480.0,
+        480,
+        140
+      ],
+      [
+        88,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        128
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "formal_lock",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 501.0,
+        "feet": 480
+      },
+      {
+        "tick": 168,
+        "hp_before": 128,
+        "hp_after": 116,
+        "x": 711.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 72,
+        "group": 1,
+        "command_due": 102,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        73,
+        480.0,
+        480,
+        140
+      ],
+      [
+        103,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        116
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "formal_lock",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 480.0,
+        "feet": 480
+      },
+      {
+        "tick": 168,
+        "hp_before": 128,
+        "hp_after": 116,
+        "x": 658.5,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 72,
+        "group": 1,
+        "command_due": 117,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        73,
+        480.0,
+        480,
+        140
+      ],
+      [
+        118,
+        483.5,
+        480,
+        128
+      ],
+      [
+        180,
+        700.5,
+        480,
+        116
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "formal_lock",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 522.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 72,
+        "group": 1,
+        "command_due": 96,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        73,
+        480.0,
+        480,
+        140
+      ],
+      [
+        97,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        128
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "formal_lock",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 480.0,
+        "feet": 480
+      },
+      {
+        "tick": 168,
+        "hp_before": 128,
+        "hp_after": 116,
+        "x": 679.5,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 72,
+        "group": 1,
+        "command_due": 111,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        73,
+        480.0,
+        480,
+        140
+      ],
+      [
+        112,
+        483.5,
+        480,
+        128
+      ],
+      [
+        180,
+        721.5,
+        480,
+        116
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "formal_lock",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 480.0,
+        "feet": 480
+      },
+      {
+        "tick": 168,
+        "hp_before": 128,
+        "hp_after": 116,
+        "x": 627.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 72,
+        "group": 1,
+        "command_due": 126,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        73,
+        480.0,
+        480,
+        140
+      ],
+      [
+        127,
+        483.5,
+        480,
+        128
+      ],
+      [
+        180,
+        669.0,
+        480,
+        116
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "formal_lock",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 139,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 662.0,
+        "feet": 391.53
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 72,
+        "group": 1,
+        "command_due": 87,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        73,
+        480.0,
+        480,
+        140
+      ],
+      [
+        88,
+        483.5,
+        480,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        128
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "formal_lock",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 501.0,
+        "feet": 422.58
+      },
+      {
+        "tick": 168,
+        "hp_before": 128,
+        "hp_after": 116,
+        "x": 711.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 72,
+        "group": 1,
+        "command_due": 102,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        73,
+        480.0,
+        480,
+        140
+      ],
+      [
+        103,
+        483.5,
+        469.53,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        116
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "formal_lock",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 480.0,
+        "feet": 480
+      },
+      {
+        "tick": 168,
+        "hp_before": 128,
+        "hp_after": 116,
+        "x": 658.5,
+        "feet": 406.33
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 72,
+        "group": 1,
+        "command_due": 117,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        73,
+        480.0,
+        480,
+        140
+      ],
+      [
+        118,
+        483.5,
+        469.53,
+        128
+      ],
+      [
+        180,
+        700.5,
+        480,
+        116
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "formal_lock",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 145,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 651.5,
+        "feet": 391.53
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 72,
+        "group": 1,
+        "command_due": 96,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        73,
+        480.0,
+        480,
+        140
+      ],
+      [
+        97,
+        483.5,
+        469.53,
+        140
+      ],
+      [
+        180,
+        742.5,
+        480,
+        128
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "formal_lock",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 480.0,
+        "feet": 480
+      },
+      {
+        "tick": 168,
+        "hp_before": 128,
+        "hp_after": 116,
+        "x": 679.5,
+        "feet": 459.42
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 72,
+        "group": 1,
+        "command_due": 111,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        73,
+        480.0,
+        480,
+        140
+      ],
+      [
+        112,
+        483.5,
+        469.53,
+        128
+      ],
+      [
+        180,
+        721.5,
+        480,
+        116
+      ]
+    ]
+  },
+  {
+    "move": "WA10",
+    "basis": "formal_lock",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 72,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 128,
+        "x": 480.0,
+        "feet": 480
+      },
+      {
+        "tick": 175,
+        "hp_before": 128,
+        "hp_after": 116,
+        "x": 651.5,
+        "feet": 391.53
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 72,
+        "group": 1,
+        "command_due": 126,
+        "target_x": 742
+      }
+    ],
+    "positions": [
+      [
+        73,
+        480.0,
+        480,
+        140
+      ],
+      [
+        127,
+        483.5,
+        469.53,
+        128
+      ],
+      [
+        180,
+        669.0,
+        431.25,
+        116
+      ]
+    ]
+  },
+  {
+    "move": "CP09",
+    "basis": "lock_then_each_tell",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 48,
+    "reaction_ticks": 0,
+    "input_delay_ticks": 0,
+    "idle_control": true,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 138,
+        "hp_before": 140,
+        "hp_after": 87,
+        "x": 272.0,
+        "feet": 480
+      },
+      {
+        "tick": 210,
+        "hp_before": 87,
+        "hp_after": 34,
+        "x": 272.0,
+        "feet": 480
+      },
+      {
+        "tick": 348,
+        "hp_before": 34,
+        "hp_after": 0,
+        "x": 272.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [],
+    "positions": [
+      [
+        49,
+        272.0,
+        480,
+        140
+      ],
+      [
+        151,
+        272.0,
+        480,
+        87
+      ],
+      [
+        223,
+        272.0,
+        480,
+        34
+      ],
+      [
+        295,
+        272.0,
+        480,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "CP09",
+    "basis": "lock_then_each_tell",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 48,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 48,
+        "group": 1,
+        "command_due": 63,
+        "target_x": 241.6
+      },
+      {
+        "cue": 150,
+        "group": 2,
+        "command_due": 165,
+        "target_x": 136
+      },
+      {
+        "cue": 222,
+        "group": 3,
+        "command_due": 237,
+        "target_x": 135.5
+      },
+      {
+        "cue": 294,
+        "group": 4,
+        "command_due": 309,
+        "target_x": 135.5
+      }
+    ],
+    "positions": [
+      [
+        49,
+        272.0,
+        480,
+        140
+      ],
+      [
+        64,
+        268.5,
+        480,
+        140
+      ],
+      [
+        151,
+        240.5,
+        480,
+        140
+      ],
+      [
+        166,
+        237.0,
+        480,
+        140
+      ],
+      [
+        223,
+        135.5,
+        480,
+        140
+      ],
+      [
+        238,
+        135.5,
+        480,
+        140
+      ],
+      [
+        295,
+        135.5,
+        480,
+        140
+      ],
+      [
+        310,
+        135.5,
+        480,
+        140
+      ],
+      [
+        360,
+        135.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "CP09",
+    "basis": "lock_then_each_tell",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 48,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 48,
+        "group": 1,
+        "command_due": 78,
+        "target_x": 241.6
+      },
+      {
+        "cue": 150,
+        "group": 2,
+        "command_due": 180,
+        "target_x": 136
+      },
+      {
+        "cue": 222,
+        "group": 3,
+        "command_due": 252,
+        "target_x": 135.5
+      },
+      {
+        "cue": 294,
+        "group": 4,
+        "command_due": 324,
+        "target_x": 135.5
+      }
+    ],
+    "positions": [
+      [
+        49,
+        272.0,
+        480,
+        140
+      ],
+      [
+        79,
+        268.5,
+        480,
+        140
+      ],
+      [
+        151,
+        240.5,
+        480,
+        140
+      ],
+      [
+        181,
+        237.0,
+        480,
+        140
+      ],
+      [
+        223,
+        135.5,
+        480,
+        140
+      ],
+      [
+        253,
+        135.5,
+        480,
+        140
+      ],
+      [
+        295,
+        135.5,
+        480,
+        140
+      ],
+      [
+        325,
+        135.5,
+        480,
+        140
+      ],
+      [
+        360,
+        135.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "CP09",
+    "basis": "lock_then_each_tell",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 48,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 210,
+        "hp_before": 140,
+        "hp_after": 87,
+        "x": 188.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 48,
+        "group": 1,
+        "command_due": 93,
+        "target_x": 241.6
+      },
+      {
+        "cue": 150,
+        "group": 2,
+        "command_due": 195,
+        "target_x": 136
+      },
+      {
+        "cue": 222,
+        "group": 3,
+        "command_due": 267,
+        "target_x": 146.0
+      },
+      {
+        "cue": 294,
+        "group": 4,
+        "command_due": 339,
+        "target_x": 146.0
+      }
+    ],
+    "positions": [
+      [
+        49,
+        272.0,
+        480,
+        140
+      ],
+      [
+        94,
+        268.5,
+        480,
+        140
+      ],
+      [
+        151,
+        240.5,
+        480,
+        140
+      ],
+      [
+        196,
+        237.0,
+        480,
+        140
+      ],
+      [
+        223,
+        142.5,
+        480,
+        87
+      ],
+      [
+        268,
+        139.0,
+        480,
+        87
+      ],
+      [
+        295,
+        146.0,
+        480,
+        87
+      ],
+      [
+        340,
+        146.0,
+        480,
+        87
+      ],
+      [
+        360,
+        146.0,
+        480,
+        87
+      ]
+    ]
+  },
+  {
+    "move": "CP09",
+    "basis": "lock_then_each_tell",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 48,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 48,
+        "group": 1,
+        "command_due": 72,
+        "target_x": 241.6
+      },
+      {
+        "cue": 150,
+        "group": 2,
+        "command_due": 174,
+        "target_x": 136
+      },
+      {
+        "cue": 222,
+        "group": 3,
+        "command_due": 246,
+        "target_x": 135.5
+      },
+      {
+        "cue": 294,
+        "group": 4,
+        "command_due": 318,
+        "target_x": 135.5
+      }
+    ],
+    "positions": [
+      [
+        49,
+        272.0,
+        480,
+        140
+      ],
+      [
+        73,
+        268.5,
+        480,
+        140
+      ],
+      [
+        151,
+        240.5,
+        480,
+        140
+      ],
+      [
+        175,
+        237.0,
+        480,
+        140
+      ],
+      [
+        223,
+        135.5,
+        480,
+        140
+      ],
+      [
+        247,
+        135.5,
+        480,
+        140
+      ],
+      [
+        295,
+        135.5,
+        480,
+        140
+      ],
+      [
+        319,
+        135.5,
+        480,
+        140
+      ],
+      [
+        360,
+        135.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "CP09",
+    "basis": "lock_then_each_tell",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 48,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 210,
+        "hp_before": 140,
+        "hp_after": 87,
+        "x": 167.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 48,
+        "group": 1,
+        "command_due": 87,
+        "target_x": 241.6
+      },
+      {
+        "cue": 150,
+        "group": 2,
+        "command_due": 189,
+        "target_x": 136
+      },
+      {
+        "cue": 222,
+        "group": 3,
+        "command_due": 261,
+        "target_x": 135.5
+      },
+      {
+        "cue": 294,
+        "group": 4,
+        "command_due": 333,
+        "target_x": 135.5
+      }
+    ],
+    "positions": [
+      [
+        49,
+        272.0,
+        480,
+        140
+      ],
+      [
+        88,
+        268.5,
+        480,
+        140
+      ],
+      [
+        151,
+        240.5,
+        480,
+        140
+      ],
+      [
+        190,
+        237.0,
+        480,
+        140
+      ],
+      [
+        223,
+        135.5,
+        480,
+        87
+      ],
+      [
+        262,
+        135.5,
+        480,
+        87
+      ],
+      [
+        295,
+        135.5,
+        480,
+        87
+      ],
+      [
+        334,
+        135.5,
+        480,
+        87
+      ],
+      [
+        360,
+        135.5,
+        480,
+        87
+      ]
+    ]
+  },
+  {
+    "move": "CP09",
+    "basis": "lock_then_each_tell",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 48,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 210,
+        "hp_before": 140,
+        "hp_after": 87,
+        "x": 219.5,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 48,
+        "group": 1,
+        "command_due": 102,
+        "target_x": 241.6
+      },
+      {
+        "cue": 150,
+        "group": 2,
+        "command_due": 204,
+        "target_x": 136
+      },
+      {
+        "cue": 222,
+        "group": 3,
+        "command_due": 276,
+        "target_x": 177.5
+      },
+      {
+        "cue": 294,
+        "group": 4,
+        "command_due": 348,
+        "target_x": 177.5
+      }
+    ],
+    "positions": [
+      [
+        49,
+        272.0,
+        480,
+        140
+      ],
+      [
+        103,
+        268.5,
+        480,
+        140
+      ],
+      [
+        151,
+        240.5,
+        480,
+        140
+      ],
+      [
+        205,
+        237.0,
+        480,
+        140
+      ],
+      [
+        223,
+        174.0,
+        480,
+        87
+      ],
+      [
+        277,
+        139.0,
+        480,
+        87
+      ],
+      [
+        295,
+        177.5,
+        480,
+        87
+      ],
+      [
+        349,
+        177.5,
+        480,
+        87
+      ],
+      [
+        360,
+        177.5,
+        480,
+        87
+      ]
+    ]
+  },
+  {
+    "move": "CP09",
+    "basis": "lock_then_each_tell",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 48,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 48,
+        "group": 1,
+        "command_due": 63,
+        "target_x": 241.6
+      },
+      {
+        "cue": 150,
+        "group": 2,
+        "command_due": 165,
+        "target_x": 136
+      },
+      {
+        "cue": 222,
+        "group": 3,
+        "command_due": 237,
+        "target_x": 135.5
+      },
+      {
+        "cue": 294,
+        "group": 4,
+        "command_due": 309,
+        "target_x": 135.5
+      }
+    ],
+    "positions": [
+      [
+        49,
+        272.0,
+        480,
+        140
+      ],
+      [
+        64,
+        268.5,
+        480,
+        140
+      ],
+      [
+        151,
+        240.5,
+        480,
+        140
+      ],
+      [
+        166,
+        237.0,
+        480,
+        140
+      ],
+      [
+        223,
+        135.5,
+        323.28,
+        140
+      ],
+      [
+        238,
+        135.5,
+        339,
+        140
+      ],
+      [
+        295,
+        135.5,
+        339,
+        140
+      ],
+      [
+        310,
+        135.5,
+        339,
+        140
+      ],
+      [
+        360,
+        135.5,
+        339,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "CP09",
+    "basis": "lock_then_each_tell",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 48,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 48,
+        "group": 1,
+        "command_due": 78,
+        "target_x": 241.6
+      },
+      {
+        "cue": 150,
+        "group": 2,
+        "command_due": 180,
+        "target_x": 136
+      },
+      {
+        "cue": 222,
+        "group": 3,
+        "command_due": 252,
+        "target_x": 135.5
+      },
+      {
+        "cue": 294,
+        "group": 4,
+        "command_due": 324,
+        "target_x": 135.5
+      }
+    ],
+    "positions": [
+      [
+        49,
+        272.0,
+        480,
+        140
+      ],
+      [
+        79,
+        268.5,
+        480,
+        140
+      ],
+      [
+        151,
+        240.5,
+        480,
+        140
+      ],
+      [
+        181,
+        237.0,
+        480,
+        140
+      ],
+      [
+        223,
+        135.5,
+        323.28,
+        140
+      ],
+      [
+        253,
+        135.5,
+        339,
+        140
+      ],
+      [
+        295,
+        135.5,
+        339,
+        140
+      ],
+      [
+        325,
+        135.5,
+        339,
+        140
+      ],
+      [
+        360,
+        135.5,
+        339,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "CP09",
+    "basis": "lock_then_each_tell",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 48,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 48,
+        "group": 1,
+        "command_due": 93,
+        "target_x": 241.6
+      },
+      {
+        "cue": 150,
+        "group": 2,
+        "command_due": 195,
+        "target_x": 136
+      },
+      {
+        "cue": 222,
+        "group": 3,
+        "command_due": 267,
+        "target_x": 136
+      },
+      {
+        "cue": 294,
+        "group": 4,
+        "command_due": 339,
+        "target_x": 135.5
+      }
+    ],
+    "positions": [
+      [
+        49,
+        272.0,
+        480,
+        140
+      ],
+      [
+        94,
+        268.5,
+        480,
+        140
+      ],
+      [
+        151,
+        240.5,
+        480,
+        140
+      ],
+      [
+        196,
+        237.0,
+        469.53,
+        140
+      ],
+      [
+        223,
+        142.5,
+        323.28,
+        140
+      ],
+      [
+        268,
+        135.5,
+        339,
+        140
+      ],
+      [
+        295,
+        135.5,
+        339,
+        140
+      ],
+      [
+        340,
+        135.5,
+        339,
+        140
+      ],
+      [
+        360,
+        135.5,
+        339,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "CP09",
+    "basis": "lock_then_each_tell",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 48,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 48,
+        "group": 1,
+        "command_due": 72,
+        "target_x": 241.6
+      },
+      {
+        "cue": 150,
+        "group": 2,
+        "command_due": 174,
+        "target_x": 136
+      },
+      {
+        "cue": 222,
+        "group": 3,
+        "command_due": 246,
+        "target_x": 135.5
+      },
+      {
+        "cue": 294,
+        "group": 4,
+        "command_due": 318,
+        "target_x": 135.5
+      }
+    ],
+    "positions": [
+      [
+        49,
+        272.0,
+        480,
+        140
+      ],
+      [
+        73,
+        268.5,
+        480,
+        140
+      ],
+      [
+        151,
+        240.5,
+        480,
+        140
+      ],
+      [
+        175,
+        237.0,
+        480,
+        140
+      ],
+      [
+        223,
+        135.5,
+        323.28,
+        140
+      ],
+      [
+        247,
+        135.5,
+        339,
+        140
+      ],
+      [
+        295,
+        135.5,
+        339,
+        140
+      ],
+      [
+        319,
+        135.5,
+        339,
+        140
+      ],
+      [
+        360,
+        135.5,
+        339,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "CP09",
+    "basis": "lock_then_each_tell",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 48,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 48,
+        "group": 1,
+        "command_due": 87,
+        "target_x": 241.6
+      },
+      {
+        "cue": 150,
+        "group": 2,
+        "command_due": 189,
+        "target_x": 136
+      },
+      {
+        "cue": 222,
+        "group": 3,
+        "command_due": 261,
+        "target_x": 135.5
+      },
+      {
+        "cue": 294,
+        "group": 4,
+        "command_due": 333,
+        "target_x": 135.5
+      }
+    ],
+    "positions": [
+      [
+        49,
+        272.0,
+        480,
+        140
+      ],
+      [
+        88,
+        268.5,
+        480,
+        140
+      ],
+      [
+        151,
+        240.5,
+        480,
+        140
+      ],
+      [
+        190,
+        237.0,
+        480,
+        140
+      ],
+      [
+        223,
+        135.5,
+        323.28,
+        140
+      ],
+      [
+        262,
+        135.5,
+        339,
+        140
+      ],
+      [
+        295,
+        135.5,
+        339,
+        140
+      ],
+      [
+        334,
+        135.5,
+        339,
+        140
+      ],
+      [
+        360,
+        135.5,
+        339,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "CP09",
+    "basis": "lock_then_each_tell",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 48,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 48,
+        "group": 1,
+        "command_due": 102,
+        "target_x": 241.6
+      },
+      {
+        "cue": 150,
+        "group": 2,
+        "command_due": 204,
+        "target_x": 136
+      },
+      {
+        "cue": 222,
+        "group": 3,
+        "command_due": 276,
+        "target_x": 136
+      },
+      {
+        "cue": 294,
+        "group": 4,
+        "command_due": 348,
+        "target_x": 135.5
+      }
+    ],
+    "positions": [
+      [
+        49,
+        272.0,
+        480,
+        140
+      ],
+      [
+        103,
+        268.5,
+        480,
+        140
+      ],
+      [
+        151,
+        240.5,
+        480,
+        140
+      ],
+      [
+        205,
+        237.0,
+        469.53,
+        140
+      ],
+      [
+        223,
+        174.0,
+        342.78,
+        140
+      ],
+      [
+        277,
+        135.5,
+        339,
+        140
+      ],
+      [
+        295,
+        135.5,
+        339,
+        140
+      ],
+      [
+        349,
+        135.5,
+        339,
+        140
+      ],
+      [
+        360,
+        135.5,
+        339,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "RN11",
+    "basis": "formal_lock",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 24,
+    "reaction_ticks": 0,
+    "input_delay_ticks": 0,
+    "idle_control": true,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 108,
+        "hp_before": 140,
+        "hp_after": 108,
+        "x": 272.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [],
+    "positions": [
+      [
+        25,
+        272.0,
+        480,
+        140
+      ],
+      [
+        120,
+        272.0,
+        480,
+        108
+      ]
+    ]
+  },
+  {
+    "move": "RN11",
+    "basis": "formal_lock",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 24,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 24,
+        "group": 1,
+        "command_due": 39,
+        "target_x": 342.4
+      }
+    ],
+    "positions": [
+      [
+        25,
+        272.0,
+        480,
+        140
+      ],
+      [
+        40,
+        275.5,
+        480,
+        140
+      ],
+      [
+        120,
+        342.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "RN11",
+    "basis": "formal_lock",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 24,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 24,
+        "group": 1,
+        "command_due": 54,
+        "target_x": 342.4
+      }
+    ],
+    "positions": [
+      [
+        25,
+        272.0,
+        480,
+        140
+      ],
+      [
+        55,
+        275.5,
+        480,
+        140
+      ],
+      [
+        120,
+        342.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "RN11",
+    "basis": "formal_lock",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 24,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 24,
+        "group": 1,
+        "command_due": 69,
+        "target_x": 342.4
+      }
+    ],
+    "positions": [
+      [
+        25,
+        272.0,
+        480,
+        140
+      ],
+      [
+        70,
+        275.5,
+        480,
+        140
+      ],
+      [
+        120,
+        342.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "RN11",
+    "basis": "formal_lock",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 24,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 24,
+        "group": 1,
+        "command_due": 48,
+        "target_x": 342.4
+      }
+    ],
+    "positions": [
+      [
+        25,
+        272.0,
+        480,
+        140
+      ],
+      [
+        49,
+        275.5,
+        480,
+        140
+      ],
+      [
+        120,
+        342.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "RN11",
+    "basis": "formal_lock",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 24,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 24,
+        "group": 1,
+        "command_due": 63,
+        "target_x": 342.4
+      }
+    ],
+    "positions": [
+      [
+        25,
+        272.0,
+        480,
+        140
+      ],
+      [
+        64,
+        275.5,
+        480,
+        140
+      ],
+      [
+        120,
+        342.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "RN11",
+    "basis": "formal_lock",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 24,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 24,
+        "group": 1,
+        "command_due": 78,
+        "target_x": 342.4
+      }
+    ],
+    "positions": [
+      [
+        25,
+        272.0,
+        480,
+        140
+      ],
+      [
+        79,
+        275.5,
+        480,
+        140
+      ],
+      [
+        120,
+        342.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 0,
+    "input_delay_ticks": 0,
+    "idle_control": true,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 228,
+        "hp_before": 140,
+        "hp_after": 91,
+        "x": 270.0,
+        "feet": 480
+      },
+      {
+        "tick": 390,
+        "hp_before": 91,
+        "hp_after": 42,
+        "x": 270.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        331,
+        270.0,
+        480,
+        91
+      ],
+      [
+        402,
+        270.0,
+        480,
+        42
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 75,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 171,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 345,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        76,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        172,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        140
+      ],
+      [
+        346,
+        476.5,
+        480,
+        140
+      ],
+      [
+        402,
+        396.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 228,
+        "hp_before": 140,
+        "hp_after": 91,
+        "x": 417.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 90,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 186,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 360,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        91,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        187,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        91
+      ],
+      [
+        361,
+        476.5,
+        480,
+        91
+      ],
+      [
+        402,
+        396.0,
+        480,
+        91
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 228,
+        "hp_before": 140,
+        "hp_after": 91,
+        "x": 364.5,
+        "feet": 480
+      },
+      {
+        "tick": 390,
+        "hp_before": 91,
+        "hp_after": 42,
+        "x": 427.5,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 105,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 201,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 375,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        106,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        202,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        91
+      ],
+      [
+        376,
+        476.5,
+        480,
+        91
+      ],
+      [
+        402,
+        396.0,
+        480,
+        42
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 84,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 180,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 354,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        85,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        181,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        140
+      ],
+      [
+        355,
+        476.5,
+        480,
+        140
+      ],
+      [
+        402,
+        396.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 228,
+        "hp_before": 140,
+        "hp_after": 91,
+        "x": 385.5,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 99,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 195,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 369,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        100,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        196,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        91
+      ],
+      [
+        370,
+        476.5,
+        480,
+        91
+      ],
+      [
+        402,
+        396.0,
+        480,
+        91
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 228,
+        "hp_before": 140,
+        "hp_after": 91,
+        "x": 333.0,
+        "feet": 480
+      },
+      {
+        "tick": 390,
+        "hp_before": 91,
+        "hp_after": 42,
+        "x": 459.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 114,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 210,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 384,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        115,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        211,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        91
+      ],
+      [
+        385,
+        476.5,
+        480,
+        91
+      ],
+      [
+        402,
+        417.0,
+        480,
+        42
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 75,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 171,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 345,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        76,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        172,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        140
+      ],
+      [
+        346,
+        476.5,
+        480,
+        140
+      ],
+      [
+        402,
+        396.0,
+        322.92,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 90,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 186,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 360,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        91,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        187,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        140
+      ],
+      [
+        361,
+        476.5,
+        480,
+        140
+      ],
+      [
+        402,
+        396.0,
+        322.92,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 105,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 201,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 375,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        106,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        202,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        140
+      ],
+      [
+        376,
+        476.5,
+        469.53,
+        140
+      ],
+      [
+        402,
+        396.0,
+        324.0,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 84,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 180,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 354,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        85,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        181,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        140
+      ],
+      [
+        355,
+        476.5,
+        480,
+        140
+      ],
+      [
+        402,
+        396.0,
+        322.92,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 99,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 195,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 369,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        100,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        196,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        140
+      ],
+      [
+        370,
+        476.5,
+        480,
+        140
+      ],
+      [
+        402,
+        396.0,
+        322.92,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 390,
+        "hp_before": 140,
+        "hp_after": 91,
+        "x": 459.0,
+        "feet": 422.58
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 114,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 210,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 384,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        115,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        211,
+        273.5,
+        469.53,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        140
+      ],
+      [
+        385,
+        476.5,
+        469.53,
+        140
+      ],
+      [
+        402,
+        417.0,
+        346.75,
+        91
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk_jump_dodge",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 75,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 171,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 345,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        76,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        172,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        140
+      ],
+      [
+        346,
+        476.5,
+        480,
+        140
+      ],
+      [
+        402,
+        352.0,
+        322.92,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk_jump_dodge",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 90,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 186,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 360,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        91,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        187,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        140
+      ],
+      [
+        361,
+        476.5,
+        480,
+        140
+      ],
+      [
+        402,
+        352.0,
+        322.92,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk_jump_dodge",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 105,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 201,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 375,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        106,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        202,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        140
+      ],
+      [
+        376,
+        476.5,
+        469.53,
+        140
+      ],
+      [
+        402,
+        394.0,
+        324.0,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk_jump_dodge",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 84,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 180,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 354,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        85,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        181,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        140
+      ],
+      [
+        355,
+        476.5,
+        480,
+        140
+      ],
+      [
+        402,
+        352.0,
+        322.92,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk_jump_dodge",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 99,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 195,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 369,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        100,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        196,
+        273.5,
+        480,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        140
+      ],
+      [
+        370,
+        476.5,
+        480,
+        140
+      ],
+      [
+        402,
+        376.5,
+        322.92,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "XB08",
+    "basis": "lock_safe_lane_final_lock",
+    "policy": "walk_jump_dodge",
+    "first_visible_tick": 0,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 114,
+        "target_x": 270.0
+      },
+      {
+        "cue": 156,
+        "group": 2,
+        "command_due": 210,
+        "target_x": 480.0
+      },
+      {
+        "cue": 330,
+        "group": 4,
+        "command_due": 384,
+        "target_x": 394
+      }
+    ],
+    "positions": [
+      [
+        61,
+        270.0,
+        480,
+        140
+      ],
+      [
+        115,
+        270.0,
+        480,
+        140
+      ],
+      [
+        157,
+        270.0,
+        480,
+        140
+      ],
+      [
+        211,
+        273.5,
+        469.53,
+        140
+      ],
+      [
+        331,
+        480.0,
+        480,
+        140
+      ],
+      [
+        385,
+        476.5,
+        469.53,
+        140
+      ],
+      [
+        402,
+        394.0,
+        346.75,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "TS07",
+    "basis": "each_fixed_wave_visible",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 1,
+    "reaction_ticks": 0,
+    "input_delay_ticks": 0,
+    "idle_control": true,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 66,
+        "hp_before": 140,
+        "hp_after": 124,
+        "x": 480.0,
+        "feet": 480
+      },
+      {
+        "tick": 226,
+        "hp_before": 124,
+        "hp_after": 108,
+        "x": 480.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        81,
+        480.0,
+        480,
+        124
+      ],
+      [
+        161,
+        480.0,
+        480,
+        124
+      ],
+      [
+        240,
+        480.0,
+        480,
+        108
+      ]
+    ]
+  },
+  {
+    "move": "TS07",
+    "basis": "each_fixed_wave_visible",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 1,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 66,
+        "hp_before": 140,
+        "hp_after": 124,
+        "x": 655.0,
+        "feet": 480
+      },
+      {
+        "tick": 226,
+        "hp_before": 124,
+        "hp_after": 108,
+        "x": 882.5,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 16,
+        "target_x": 930
+      },
+      {
+        "cue": 80,
+        "group": 2,
+        "command_due": 95,
+        "target_x": 704.0
+      },
+      {
+        "cue": 160,
+        "group": 3,
+        "command_due": 175,
+        "target_x": 930
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        17,
+        483.5,
+        480,
+        140
+      ],
+      [
+        81,
+        707.5,
+        480,
+        124
+      ],
+      [
+        96,
+        753.0,
+        480,
+        124
+      ],
+      [
+        161,
+        704.0,
+        480,
+        124
+      ],
+      [
+        176,
+        707.5,
+        480,
+        124
+      ],
+      [
+        240,
+        928.0,
+        480,
+        108
+      ]
+    ]
+  },
+  {
+    "move": "TS07",
+    "basis": "each_fixed_wave_visible",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 1,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 66,
+        "hp_before": 140,
+        "hp_after": 124,
+        "x": 602.5,
+        "feet": 480
+      },
+      {
+        "tick": 226,
+        "hp_before": 124,
+        "hp_after": 108,
+        "x": 777.5,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 31,
+        "target_x": 930
+      },
+      {
+        "cue": 80,
+        "group": 2,
+        "command_due": 110,
+        "target_x": 651.5
+      },
+      {
+        "cue": 160,
+        "group": 3,
+        "command_due": 190,
+        "target_x": 930
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        32,
+        483.5,
+        480,
+        140
+      ],
+      [
+        81,
+        655.0,
+        480,
+        124
+      ],
+      [
+        111,
+        753.0,
+        480,
+        124
+      ],
+      [
+        161,
+        651.5,
+        480,
+        124
+      ],
+      [
+        191,
+        655.0,
+        480,
+        124
+      ],
+      [
+        240,
+        826.5,
+        480,
+        108
+      ]
+    ]
+  },
+  {
+    "move": "TS07",
+    "basis": "each_fixed_wave_visible",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 1,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 66,
+        "hp_before": 140,
+        "hp_after": 124,
+        "x": 550.0,
+        "feet": 480
+      },
+      {
+        "tick": 226,
+        "hp_before": 124,
+        "hp_after": 108,
+        "x": 672.5,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 46,
+        "target_x": 930
+      },
+      {
+        "cue": 80,
+        "group": 2,
+        "command_due": 125,
+        "target_x": 599.0
+      },
+      {
+        "cue": 160,
+        "group": 3,
+        "command_due": 205,
+        "target_x": 930
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        47,
+        483.5,
+        480,
+        140
+      ],
+      [
+        81,
+        602.5,
+        480,
+        124
+      ],
+      [
+        126,
+        753.0,
+        480,
+        124
+      ],
+      [
+        161,
+        630.5,
+        480,
+        124
+      ],
+      [
+        206,
+        602.5,
+        480,
+        124
+      ],
+      [
+        240,
+        721.5,
+        480,
+        108
+      ]
+    ]
+  },
+  {
+    "move": "TS07",
+    "basis": "each_fixed_wave_visible",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 1,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 66,
+        "hp_before": 140,
+        "hp_after": 124,
+        "x": 623.5,
+        "feet": 480
+      },
+      {
+        "tick": 226,
+        "hp_before": 124,
+        "hp_after": 108,
+        "x": 819.5,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 25,
+        "target_x": 930
+      },
+      {
+        "cue": 80,
+        "group": 2,
+        "command_due": 104,
+        "target_x": 672.5
+      },
+      {
+        "cue": 160,
+        "group": 3,
+        "command_due": 184,
+        "target_x": 930
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        26,
+        483.5,
+        480,
+        140
+      ],
+      [
+        81,
+        676.0,
+        480,
+        124
+      ],
+      [
+        105,
+        753.0,
+        480,
+        124
+      ],
+      [
+        161,
+        672.5,
+        480,
+        124
+      ],
+      [
+        185,
+        676.0,
+        480,
+        124
+      ],
+      [
+        240,
+        868.5,
+        480,
+        108
+      ]
+    ]
+  },
+  {
+    "move": "TS07",
+    "basis": "each_fixed_wave_visible",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 1,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 66,
+        "hp_before": 140,
+        "hp_after": 124,
+        "x": 571.0,
+        "feet": 480
+      },
+      {
+        "tick": 226,
+        "hp_before": 124,
+        "hp_after": 108,
+        "x": 714.5,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 40,
+        "target_x": 930
+      },
+      {
+        "cue": 80,
+        "group": 2,
+        "command_due": 119,
+        "target_x": 620.0
+      },
+      {
+        "cue": 160,
+        "group": 3,
+        "command_due": 199,
+        "target_x": 930
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        41,
+        483.5,
+        480,
+        140
+      ],
+      [
+        81,
+        623.5,
+        480,
+        124
+      ],
+      [
+        120,
+        753.0,
+        480,
+        124
+      ],
+      [
+        161,
+        620.0,
+        480,
+        124
+      ],
+      [
+        200,
+        623.5,
+        480,
+        124
+      ],
+      [
+        240,
+        763.5,
+        480,
+        108
+      ]
+    ]
+  },
+  {
+    "move": "TS07",
+    "basis": "each_fixed_wave_visible",
+    "policy": "walk",
+    "first_visible_tick": 1,
+    "lock_tick": 1,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 66,
+        "hp_before": 140,
+        "hp_after": 124,
+        "x": 518.5,
+        "feet": 480
+      },
+      {
+        "tick": 226,
+        "hp_before": 124,
+        "hp_after": 108,
+        "x": 609.5,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 55,
+        "target_x": 930
+      },
+      {
+        "cue": 80,
+        "group": 2,
+        "command_due": 134,
+        "target_x": 567.5
+      },
+      {
+        "cue": 160,
+        "group": 3,
+        "command_due": 214,
+        "target_x": 930
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        56,
+        483.5,
+        480,
+        140
+      ],
+      [
+        81,
+        571.0,
+        480,
+        124
+      ],
+      [
+        135,
+        753.0,
+        480,
+        124
+      ],
+      [
+        161,
+        662.0,
+        480,
+        124
+      ],
+      [
+        215,
+        571.0,
+        480,
+        124
+      ],
+      [
+        240,
+        658.5,
+        480,
+        108
+      ]
+    ]
+  },
+  {
+    "move": "TS07",
+    "basis": "each_fixed_wave_visible",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 1,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 16,
+        "target_x": 930
+      },
+      {
+        "cue": 80,
+        "group": 2,
+        "command_due": 95,
+        "target_x": 704.0
+      },
+      {
+        "cue": 160,
+        "group": 3,
+        "command_due": 175,
+        "target_x": 930
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        17,
+        483.5,
+        480,
+        140
+      ],
+      [
+        81,
+        707.5,
+        325.08,
+        140
+      ],
+      [
+        96,
+        753.0,
+        377.36,
+        140
+      ],
+      [
+        161,
+        704.0,
+        480,
+        140
+      ],
+      [
+        176,
+        707.5,
+        480,
+        140
+      ],
+      [
+        240,
+        928.0,
+        324.0,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "TS07",
+    "basis": "each_fixed_wave_visible",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 1,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 31,
+        "target_x": 930
+      },
+      {
+        "cue": 80,
+        "group": 2,
+        "command_due": 110,
+        "target_x": 651.5
+      },
+      {
+        "cue": 160,
+        "group": 3,
+        "command_due": 190,
+        "target_x": 930
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        32,
+        483.5,
+        480,
+        140
+      ],
+      [
+        81,
+        655.0,
+        325.08,
+        140
+      ],
+      [
+        111,
+        753.0,
+        377.36,
+        140
+      ],
+      [
+        161,
+        651.5,
+        480,
+        140
+      ],
+      [
+        191,
+        655.0,
+        480,
+        140
+      ],
+      [
+        240,
+        826.5,
+        324.0,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "TS07",
+    "basis": "each_fixed_wave_visible",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 1,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 46,
+        "target_x": 930
+      },
+      {
+        "cue": 80,
+        "group": 2,
+        "command_due": 125,
+        "target_x": 599.0
+      },
+      {
+        "cue": 160,
+        "group": 3,
+        "command_due": 205,
+        "target_x": 930
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        47,
+        483.5,
+        480,
+        140
+      ],
+      [
+        81,
+        602.5,
+        325.08,
+        140
+      ],
+      [
+        126,
+        753.0,
+        480,
+        140
+      ],
+      [
+        161,
+        630.5,
+        480,
+        140
+      ],
+      [
+        206,
+        602.5,
+        480,
+        140
+      ],
+      [
+        240,
+        721.5,
+        324.0,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "TS07",
+    "basis": "each_fixed_wave_visible",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 1,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 25,
+        "target_x": 930
+      },
+      {
+        "cue": 80,
+        "group": 2,
+        "command_due": 104,
+        "target_x": 672.5
+      },
+      {
+        "cue": 160,
+        "group": 3,
+        "command_due": 184,
+        "target_x": 930
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        26,
+        483.5,
+        480,
+        140
+      ],
+      [
+        81,
+        676.0,
+        325.08,
+        140
+      ],
+      [
+        105,
+        753.0,
+        377.36,
+        140
+      ],
+      [
+        161,
+        672.5,
+        480,
+        140
+      ],
+      [
+        185,
+        676.0,
+        480,
+        140
+      ],
+      [
+        240,
+        868.5,
+        324.0,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "TS07",
+    "basis": "each_fixed_wave_visible",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 1,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 40,
+        "target_x": 930
+      },
+      {
+        "cue": 80,
+        "group": 2,
+        "command_due": 119,
+        "target_x": 620.0
+      },
+      {
+        "cue": 160,
+        "group": 3,
+        "command_due": 199,
+        "target_x": 930
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        41,
+        483.5,
+        480,
+        140
+      ],
+      [
+        81,
+        623.5,
+        325.08,
+        140
+      ],
+      [
+        120,
+        753.0,
+        480,
+        140
+      ],
+      [
+        161,
+        620.0,
+        480,
+        140
+      ],
+      [
+        200,
+        623.5,
+        480,
+        140
+      ],
+      [
+        240,
+        763.5,
+        324.0,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "TS07",
+    "basis": "each_fixed_wave_visible",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 1,
+    "lock_tick": 1,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 1,
+        "group": 1,
+        "command_due": 55,
+        "target_x": 930
+      },
+      {
+        "cue": 80,
+        "group": 2,
+        "command_due": 134,
+        "target_x": 567.5
+      },
+      {
+        "cue": 160,
+        "group": 3,
+        "command_due": 214,
+        "target_x": 930
+      }
+    ],
+    "positions": [
+      [
+        2,
+        480.0,
+        480,
+        140
+      ],
+      [
+        56,
+        483.5,
+        469.53,
+        140
+      ],
+      [
+        81,
+        571.0,
+        325.08,
+        140
+      ],
+      [
+        135,
+        753.0,
+        480,
+        140
+      ],
+      [
+        161,
+        662.0,
+        480,
+        140
+      ],
+      [
+        215,
+        571.0,
+        469.53,
+        140
+      ],
+      [
+        240,
+        658.5,
+        325.08,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 0,
+    "input_delay_ticks": 0,
+    "idle_control": true,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 102,
+        "hp_before": 140,
+        "hp_after": 117,
+        "x": 278.0,
+        "feet": 480
+      },
+      {
+        "tick": 258,
+        "hp_before": 117,
+        "hp_after": 99,
+        "x": 278.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        223,
+        278.0,
+        480,
+        117
+      ],
+      [
+        276,
+        278.0,
+        480,
+        99
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 45,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 237,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        46,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        480,
+        140
+      ],
+      [
+        238,
+        194.0,
+        480,
+        140
+      ],
+      [
+        276,
+        127.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 60,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 252,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        61,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        480,
+        140
+      ],
+      [
+        253,
+        194.0,
+        480,
+        140
+      ],
+      [
+        276,
+        127.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 270,
+        "hp_before": 140,
+        "hp_after": 122,
+        "x": 187.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 75,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 267,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        76,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        480,
+        140
+      ],
+      [
+        268,
+        194.0,
+        480,
+        140
+      ],
+      [
+        276,
+        166.0,
+        480,
+        122
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 54,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 246,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        55,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        480,
+        140
+      ],
+      [
+        247,
+        194.0,
+        480,
+        140
+      ],
+      [
+        276,
+        127.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 270,
+        "hp_before": 140,
+        "hp_after": 122,
+        "x": 166.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 69,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 261,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        70,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        480,
+        140
+      ],
+      [
+        262,
+        194.0,
+        480,
+        140
+      ],
+      [
+        276,
+        145.0,
+        480,
+        122
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 102,
+        "hp_before": 140,
+        "hp_after": 117,
+        "x": 215.0,
+        "feet": 480
+      },
+      {
+        "tick": 270,
+        "hp_before": 117,
+        "hp_after": 99,
+        "x": 197.5,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 84,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 276,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        85,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        480,
+        117
+      ],
+      [
+        276,
+        197.5,
+        480,
+        99
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 45,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 237,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        46,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        371,
+        140
+      ],
+      [
+        238,
+        194.0,
+        371,
+        140
+      ],
+      [
+        276,
+        127.5,
+        371,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 258,
+        "hp_before": 140,
+        "hp_after": 122,
+        "x": 176.5,
+        "feet": 371
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 60,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 252,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        61,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        371,
+        140
+      ],
+      [
+        253,
+        194.0,
+        371,
+        140
+      ],
+      [
+        276,
+        127.5,
+        371,
+        122
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 258,
+        "hp_before": 140,
+        "hp_after": 122,
+        "x": 197.5,
+        "feet": 371
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 75,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 267,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        76,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        371,
+        140
+      ],
+      [
+        268,
+        194.0,
+        371,
+        122
+      ],
+      [
+        276,
+        166.0,
+        371,
+        122
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 258,
+        "hp_before": 140,
+        "hp_after": 122,
+        "x": 155.5,
+        "feet": 371
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 54,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 246,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        55,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        371,
+        140
+      ],
+      [
+        247,
+        194.0,
+        371,
+        140
+      ],
+      [
+        276,
+        127.5,
+        371,
+        122
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 258,
+        "hp_before": 140,
+        "hp_after": 122,
+        "x": 197.5,
+        "feet": 371
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 69,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 261,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        70,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        371,
+        140
+      ],
+      [
+        262,
+        194.0,
+        371,
+        122
+      ],
+      [
+        276,
+        145.0,
+        371,
+        122
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 258,
+        "hp_before": 140,
+        "hp_after": 122,
+        "x": 197.5,
+        "feet": 371
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 84,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 276,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        85,
+        274.5,
+        469.53,
+        140
+      ],
+      [
+        223,
+        197.5,
+        371,
+        140
+      ],
+      [
+        276,
+        197.5,
+        371,
+        122
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk_jump_dodge",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 45,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 237,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        46,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        371,
+        140
+      ],
+      [
+        238,
+        194.0,
+        371,
+        140
+      ],
+      [
+        276,
+        122.0,
+        479.33,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk_jump_dodge",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 60,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 252,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        61,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        371,
+        140
+      ],
+      [
+        253,
+        94.0,
+        371.36,
+        140
+      ],
+      [
+        276,
+        125.5,
+        479.33,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk_jump_dodge",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 258,
+        "hp_before": 140,
+        "hp_after": 122,
+        "x": 197.5,
+        "feet": 371
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 75,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 267,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        76,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        371,
+        140
+      ],
+      [
+        268,
+        94.0,
+        371.36,
+        122
+      ],
+      [
+        276,
+        122.0,
+        387.25,
+        122
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk_jump_dodge",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 54,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 246,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        55,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        371,
+        140
+      ],
+      [
+        247,
+        194.0,
+        371,
+        140
+      ],
+      [
+        276,
+        125.5,
+        479.33,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk_jump_dodge",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 258,
+        "hp_before": 140,
+        "hp_after": 122,
+        "x": 197.5,
+        "feet": 371
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 69,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 261,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        70,
+        274.5,
+        480,
+        140
+      ],
+      [
+        223,
+        197.5,
+        371,
+        140
+      ],
+      [
+        262,
+        94.0,
+        371.36,
+        122
+      ],
+      [
+        276,
+        125.5,
+        414.33,
+        122
+      ]
+    ]
+  },
+  {
+    "move": "FK07-A",
+    "basis": "child_direction_locks",
+    "policy": "walk_jump_dodge",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 258,
+        "hp_before": 140,
+        "hp_after": 122,
+        "x": 197.5,
+        "feet": 371
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 84,
+        "target_x": 198.8
+      },
+      {
+        "cue": 222,
+        "group": 2,
+        "command_due": 276,
+        "target_x": 125.76
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        85,
+        274.5,
+        469.53,
+        140
+      ],
+      [
+        223,
+        197.5,
+        371,
+        140
+      ],
+      [
+        276,
+        197.5,
+        371,
+        122
+      ]
+    ]
+  },
+  {
+    "move": "FK07-B",
+    "basis": "child_direction_locks",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 0,
+    "input_delay_ticks": 0,
+    "idle_control": true,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 102,
+        "hp_before": 140,
+        "hp_after": 117,
+        "x": 278.0,
+        "feet": 480
+      },
+      {
+        "tick": 309,
+        "hp_before": 117,
+        "hp_after": 92,
+        "x": 278.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        247,
+        278.0,
+        480,
+        117
+      ],
+      [
+        381,
+        278.0,
+        480,
+        92
+      ]
+    ]
+  },
+  {
+    "move": "FK07-B",
+    "basis": "child_direction_locks",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 45,
+        "target_x": 198.8
+      },
+      {
+        "cue": 246,
+        "group": 2,
+        "command_due": 261,
+        "target_x": 295.18
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        46,
+        274.5,
+        480,
+        140
+      ],
+      [
+        247,
+        197.5,
+        480,
+        140
+      ],
+      [
+        262,
+        201.0,
+        480,
+        140
+      ],
+      [
+        381,
+        295.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-B",
+    "basis": "child_direction_locks",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 60,
+        "target_x": 198.8
+      },
+      {
+        "cue": 246,
+        "group": 2,
+        "command_due": 276,
+        "target_x": 295.18
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        61,
+        274.5,
+        480,
+        140
+      ],
+      [
+        247,
+        197.5,
+        480,
+        140
+      ],
+      [
+        277,
+        201.0,
+        480,
+        140
+      ],
+      [
+        381,
+        295.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-B",
+    "basis": "child_direction_locks",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 309,
+        "hp_before": 140,
+        "hp_after": 115,
+        "x": 260.5,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 75,
+        "target_x": 198.8
+      },
+      {
+        "cue": 246,
+        "group": 2,
+        "command_due": 291,
+        "target_x": 295.18
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        76,
+        274.5,
+        480,
+        140
+      ],
+      [
+        247,
+        197.5,
+        480,
+        140
+      ],
+      [
+        292,
+        201.0,
+        480,
+        140
+      ],
+      [
+        381,
+        295.5,
+        480,
+        115
+      ]
+    ]
+  },
+  {
+    "move": "FK07-B",
+    "basis": "child_direction_locks",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 54,
+        "target_x": 198.8
+      },
+      {
+        "cue": 246,
+        "group": 2,
+        "command_due": 270,
+        "target_x": 295.18
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        55,
+        274.5,
+        480,
+        140
+      ],
+      [
+        247,
+        197.5,
+        480,
+        140
+      ],
+      [
+        271,
+        201.0,
+        480,
+        140
+      ],
+      [
+        381,
+        295.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-B",
+    "basis": "child_direction_locks",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 69,
+        "target_x": 198.8
+      },
+      {
+        "cue": 246,
+        "group": 2,
+        "command_due": 285,
+        "target_x": 295.18
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        70,
+        274.5,
+        480,
+        140
+      ],
+      [
+        247,
+        197.5,
+        480,
+        140
+      ],
+      [
+        286,
+        201.0,
+        480,
+        140
+      ],
+      [
+        381,
+        295.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-B",
+    "basis": "child_direction_locks",
+    "policy": "walk",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 102,
+        "hp_before": 140,
+        "hp_after": 117,
+        "x": 215.0,
+        "feet": 480
+      },
+      {
+        "tick": 309,
+        "hp_before": 117,
+        "hp_after": 92,
+        "x": 229.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 84,
+        "target_x": 198.8
+      },
+      {
+        "cue": 246,
+        "group": 2,
+        "command_due": 300,
+        "target_x": 295.18
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        85,
+        274.5,
+        480,
+        140
+      ],
+      [
+        247,
+        197.5,
+        480,
+        117
+      ],
+      [
+        301,
+        201.0,
+        480,
+        117
+      ],
+      [
+        381,
+        295.5,
+        480,
+        92
+      ]
+    ]
+  },
+  {
+    "move": "FK07-B",
+    "basis": "child_direction_locks",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 45,
+        "target_x": 198.8
+      },
+      {
+        "cue": 246,
+        "group": 2,
+        "command_due": 261,
+        "target_x": 295.18
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        46,
+        274.5,
+        480,
+        140
+      ],
+      [
+        247,
+        197.5,
+        371,
+        140
+      ],
+      [
+        262,
+        201.0,
+        371,
+        140
+      ],
+      [
+        381,
+        295.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-B",
+    "basis": "child_direction_locks",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 60,
+        "target_x": 198.8
+      },
+      {
+        "cue": 246,
+        "group": 2,
+        "command_due": 276,
+        "target_x": 295.18
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        61,
+        274.5,
+        480,
+        140
+      ],
+      [
+        247,
+        197.5,
+        371,
+        140
+      ],
+      [
+        277,
+        201.0,
+        371,
+        140
+      ],
+      [
+        381,
+        295.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-B",
+    "basis": "child_direction_locks",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 75,
+        "target_x": 198.8
+      },
+      {
+        "cue": 246,
+        "group": 2,
+        "command_due": 291,
+        "target_x": 295.18
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        76,
+        274.5,
+        480,
+        140
+      ],
+      [
+        247,
+        197.5,
+        371,
+        140
+      ],
+      [
+        292,
+        201.0,
+        360.53,
+        140
+      ],
+      [
+        381,
+        295.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-B",
+    "basis": "child_direction_locks",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 54,
+        "target_x": 198.8
+      },
+      {
+        "cue": 246,
+        "group": 2,
+        "command_due": 270,
+        "target_x": 295.18
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        55,
+        274.5,
+        480,
+        140
+      ],
+      [
+        247,
+        197.5,
+        371,
+        140
+      ],
+      [
+        271,
+        201.0,
+        371,
+        140
+      ],
+      [
+        381,
+        295.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-B",
+    "basis": "child_direction_locks",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 69,
+        "target_x": 198.8
+      },
+      {
+        "cue": 246,
+        "group": 2,
+        "command_due": 285,
+        "target_x": 295.18
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        70,
+        274.5,
+        480,
+        140
+      ],
+      [
+        247,
+        197.5,
+        371,
+        140
+      ],
+      [
+        286,
+        201.0,
+        371,
+        140
+      ],
+      [
+        381,
+        295.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "FK07-B",
+    "basis": "child_direction_locks",
+    "policy": "walk_and_jump",
+    "first_visible_tick": 0,
+    "lock_tick": 30,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 30,
+        "group": 1,
+        "command_due": 84,
+        "target_x": 198.8
+      },
+      {
+        "cue": 246,
+        "group": 2,
+        "command_due": 300,
+        "target_x": 295.18
+      }
+    ],
+    "positions": [
+      [
+        31,
+        278.0,
+        480,
+        140
+      ],
+      [
+        85,
+        274.5,
+        469.53,
+        140
+      ],
+      [
+        247,
+        197.5,
+        371,
+        140
+      ],
+      [
+        301,
+        201.0,
+        360.53,
+        140
+      ],
+      [
+        381,
+        295.5,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "instruction_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 0,
+    "input_delay_ticks": 0,
+    "idle_control": true,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 245.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [],
+    "positions": [
+      [
+        61,
+        245.0,
+        339,
+        140
+      ],
+      [
+        372,
+        245.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "instruction_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 75,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        61,
+        245.0,
+        339,
+        140
+      ],
+      [
+        76,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "instruction_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 90,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        61,
+        245.0,
+        339,
+        140
+      ],
+      [
+        91,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "instruction_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 120,
+        "hp_before": 140,
+        "hp_after": 108,
+        "x": 192.5,
+        "feet": 339
+      },
+      {
+        "tick": 360,
+        "hp_before": 108,
+        "hp_after": 2,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 105,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        61,
+        245.0,
+        339,
+        140
+      ],
+      [
+        106,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        2
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "instruction_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 84,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        61,
+        245.0,
+        339,
+        140
+      ],
+      [
+        85,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "instruction_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 99,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        61,
+        245.0,
+        339,
+        140
+      ],
+      [
+        100,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "instruction_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 122,
+        "hp_before": 140,
+        "hp_after": 108,
+        "x": 217.0,
+        "feet": 339
+      },
+      {
+        "tick": 360,
+        "hp_before": 108,
+        "hp_after": 2,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 114,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        61,
+        245.0,
+        339,
+        140
+      ],
+      [
+        115,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        2
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "instruction_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 75,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        61,
+        245.0,
+        339,
+        140
+      ],
+      [
+        76,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "instruction_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 90,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        61,
+        245.0,
+        339,
+        140
+      ],
+      [
+        91,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "instruction_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 120,
+        "hp_before": 140,
+        "hp_after": 108,
+        "x": 192.5,
+        "feet": 385.33
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 105,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        61,
+        245.0,
+        339,
+        140
+      ],
+      [
+        106,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        108
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "instruction_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 84,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        61,
+        245.0,
+        339,
+        140
+      ],
+      [
+        85,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "instruction_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 99,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        61,
+        245.0,
+        339,
+        140
+      ],
+      [
+        100,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "instruction_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 122,
+        "hp_before": 140,
+        "hp_after": 108,
+        "x": 217.0,
+        "feet": 355.0
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 60,
+        "group": 1,
+        "command_due": 114,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        61,
+        245.0,
+        339,
+        140
+      ],
+      [
+        115,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        108
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_floor",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 0,
+    "input_delay_ticks": 0,
+    "idle_control": true,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 245.0,
+        "feet": 480
+      }
+    ],
+    "decisions": [],
+    "positions": [
+      [
+        151,
+        245.0,
+        480,
+        140
+      ],
+      [
+        372,
+        245.0,
+        480,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_floor",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 165,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        480,
+        140
+      ],
+      [
+        166,
+        241.5,
+        480,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_floor",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 180,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        480,
+        140
+      ],
+      [
+        181,
+        241.5,
+        480,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_floor",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 195,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        480,
+        140
+      ],
+      [
+        196,
+        241.5,
+        480,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_floor",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 174,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        480,
+        140
+      ],
+      [
+        175,
+        241.5,
+        480,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_floor",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 189,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        480,
+        140
+      ],
+      [
+        190,
+        241.5,
+        480,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_floor",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 204,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        480,
+        140
+      ],
+      [
+        205,
+        241.5,
+        480,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 0,
+    "input_delay_ticks": 0,
+    "idle_control": true,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 245.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [],
+    "positions": [
+      [
+        151,
+        245.0,
+        339,
+        140
+      ],
+      [
+        372,
+        245.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 165,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        339,
+        140
+      ],
+      [
+        166,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 180,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        339,
+        140
+      ],
+      [
+        181,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 195,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        339,
+        140
+      ],
+      [
+        196,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 174,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        339,
+        140
+      ],
+      [
+        175,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 189,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        339,
+        140
+      ],
+      [
+        190,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 204,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        339,
+        140
+      ],
+      [
+        205,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 165,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        339,
+        140
+      ],
+      [
+        166,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 180,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        339,
+        140
+      ],
+      [
+        181,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 195,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        339,
+        140
+      ],
+      [
+        196,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 174,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        339,
+        140
+      ],
+      [
+        175,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 189,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        339,
+        140
+      ],
+      [
+        190,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "ward_opens_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 150,
+        "group": 1,
+        "command_due": 204,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        151,
+        245.0,
+        339,
+        140
+      ],
+      [
+        205,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "shock_telegraph_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 0,
+    "input_delay_ticks": 0,
+    "idle_control": true,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 245.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [],
+    "positions": [
+      [
+        286,
+        245.0,
+        339,
+        140
+      ],
+      [
+        372,
+        245.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "shock_telegraph_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 285,
+        "group": 1,
+        "command_due": 300,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        286,
+        245.0,
+        339,
+        140
+      ],
+      [
+        301,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "shock_telegraph_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 285,
+        "group": 1,
+        "command_due": 315,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        286,
+        245.0,
+        339,
+        140
+      ],
+      [
+        316,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "shock_telegraph_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 285,
+        "group": 1,
+        "command_due": 330,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        286,
+        245.0,
+        339,
+        140
+      ],
+      [
+        331,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "shock_telegraph_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 285,
+        "group": 1,
+        "command_due": 309,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        286,
+        245.0,
+        339,
+        140
+      ],
+      [
+        310,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "shock_telegraph_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 161.0,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 285,
+        "group": 1,
+        "command_due": 324,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        286,
+        245.0,
+        339,
+        140
+      ],
+      [
+        325,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "shock_telegraph_upper",
+    "policy": "walk",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 171.5,
+        "feet": 339
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 285,
+        "group": 1,
+        "command_due": 339,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        286,
+        245.0,
+        339,
+        140
+      ],
+      [
+        340,
+        241.5,
+        339,
+        140
+      ],
+      [
+        372,
+        161.0,
+        339,
+        34
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "shock_telegraph_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 285,
+        "group": 1,
+        "command_due": 300,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        286,
+        245.0,
+        339,
+        140
+      ],
+      [
+        301,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "shock_telegraph_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 285,
+        "group": 1,
+        "command_due": 315,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        286,
+        245.0,
+        339,
+        140
+      ],
+      [
+        316,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "shock_telegraph_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 15,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 285,
+        "group": 1,
+        "command_due": 330,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        286,
+        245.0,
+        339,
+        140
+      ],
+      [
+        331,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "shock_telegraph_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 0,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 285,
+        "group": 1,
+        "command_due": 309,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        286,
+        245.0,
+        339,
+        140
+      ],
+      [
+        310,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "shock_telegraph_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 15,
+    "idle_control": false,
+    "no_damage": true,
+    "damage": [],
+    "decisions": [
+      {
+        "cue": 285,
+        "group": 1,
+        "command_due": 324,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        286,
+        245.0,
+        339,
+        140
+      ],
+      [
+        325,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        140
+      ]
+    ]
+  },
+  {
+    "move": "WM08",
+    "basis": "shock_telegraph_upper",
+    "policy": "walk_and_drop",
+    "first_visible_tick": 60,
+    "lock_tick": 60,
+    "reaction_ticks": 24,
+    "input_delay_ticks": 30,
+    "idle_control": false,
+    "no_damage": false,
+    "damage": [
+      {
+        "tick": 360,
+        "hp_before": 140,
+        "hp_after": 34,
+        "x": 171.5,
+        "feet": 425.42
+      }
+    ],
+    "decisions": [
+      {
+        "cue": 285,
+        "group": 1,
+        "command_due": 339,
+        "target_x": 160.56
+      }
+    ],
+    "positions": [
+      [
+        286,
+        245.0,
+        339,
+        140
+      ],
+      [
+        340,
+        241.5,
+        342.36,
+        140
+      ],
+      [
+        372,
+        161.0,
+        480,
+        34
+      ]
+    ]
+  }
+]

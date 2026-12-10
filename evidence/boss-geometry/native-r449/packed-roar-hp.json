@@ -1,0 +1,152 @@
+{
+  "before": [
+    {
+      "case": "inside",
+      "x": 480,
+      "feet": 480,
+      "frames": 252,
+      "ticks": [
+        [
+          108,
+          140,
+          128
+        ],
+        [
+          168,
+          128,
+          116
+        ]
+      ],
+      "hp_trace_sha256": "41e30ff9a8c3f8c3366e543e4d56933096532aa47e1be96cda7c5445d732add6"
+    },
+    {
+      "case": "left-edge-overlap",
+      "x": 235,
+      "feet": 480,
+      "frames": 252,
+      "ticks": [
+        [
+          108,
+          140,
+          128
+        ],
+        [
+          168,
+          128,
+          116
+        ]
+      ],
+      "hp_trace_sha256": "41e30ff9a8c3f8c3366e543e4d56933096532aa47e1be96cda7c5445d732add6"
+    },
+    {
+      "case": "right-edge-overlap",
+      "x": 725,
+      "feet": 480,
+      "frames": 252,
+      "ticks": [
+        [
+          108,
+          140,
+          128
+        ],
+        [
+          168,
+          128,
+          116
+        ]
+      ],
+      "hp_trace_sha256": "41e30ff9a8c3f8c3366e543e4d56933096532aa47e1be96cda7c5445d732add6"
+    },
+    {
+      "case": "outside",
+      "x": 810,
+      "feet": 480,
+      "frames": 252,
+      "ticks": [],
+      "hp_trace_sha256": "01d367de3b3e63cc13cfc594f65427fcedf5030a4475218a251ee9d0ee87abb4"
+    },
+    {
+      "case": "upper-platform",
+      "x": 480,
+      "feet": 356.8,
+      "frames": 252,
+      "ticks": [],
+      "hp_trace_sha256": "01d367de3b3e63cc13cfc594f65427fcedf5030a4475218a251ee9d0ee87abb4"
+    }
+  ],
+  "after": [
+    {
+      "case": "inside",
+      "x": 480,
+      "feet": 480,
+      "frames": 252,
+      "ticks": [
+        [
+          108,
+          140,
+          128
+        ],
+        [
+          168,
+          128,
+          116
+        ]
+      ],
+      "hp_trace_sha256": "41e30ff9a8c3f8c3366e543e4d56933096532aa47e1be96cda7c5445d732add6"
+    },
+    {
+      "case": "left-edge-overlap",
+      "x": 235,
+      "feet": 480,
+      "frames": 252,
+      "ticks": [
+        [
+          108,
+          140,
+          128
+        ],
+        [
+          168,
+          128,
+          116
+        ]
+      ],
+      "hp_trace_sha256": "41e30ff9a8c3f8c3366e543e4d56933096532aa47e1be96cda7c5445d732add6"
+    },
+    {
+      "case": "right-edge-overlap",
+      "x": 725,
+      "feet": 480,
+      "frames": 252,
+      "ticks": [
+        [
+          108,
+          140,
+          128
+        ],
+        [
+          168,
+          128,
+          116
+        ]
+      ],
+      "hp_trace_sha256": "41e30ff9a8c3f8c3366e543e4d56933096532aa47e1be96cda7c5445d732add6"
+    },
+    {
+      "case": "outside",
+      "x": 810,
+      "feet": 480,
+      "frames": 252,
+      "ticks": [],
+      "hp_trace_sha256": "01d367de3b3e63cc13cfc594f65427fcedf5030a4475218a251ee9d0ee87abb4"
+    },
+    {
+      "case": "upper-platform",
+      "x": 480,
+      "feet": 356.8,
+      "frames": 252,
+      "ticks": [],
+      "hp_trace_sha256": "01d367de3b3e63cc13cfc594f65427fcedf5030a4475218a251ee9d0ee87abb4"
+    }
+  ]
+}

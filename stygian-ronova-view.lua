@@ -112,7 +112,22 @@ return function(C,G,M)
   v.areas={}
   for _,z in ipairs(M.hazards(r,c)) do
    local g=z.shape
-   G.drawShape(rect,g,z.active and pink or z.judge and white or crimson,z.active,c.t>=(c.data.lock_ticks[1] or 0))
+   local paint=rect
+   if c.key=='RN07' then
+    -- The curtain tests horizontal position at every height. Extend each wing
+    -- to the screen edge and ceiling without painting below the solid floor.
+    if g.left==r.spec.arena.left then g.left=0 else g.right=960 end
+    local lowerTop=g.top
+    g.top=0
+    paint=function(x,y,w,h,color,opacity,soft)
+     w=math.min(w,g.right-x)
+     if soft and y<lowerTop then
+      rect(x,y,w,lowerTop-y,color,z.active and .10 or .05,true)
+      rect(x,lowerTop,w,y+h-lowerTop,color,opacity,true)
+     else rect(x,y,w,h,color,opacity,soft) end
+    end
+   end
+   G.drawShape(paint,g,z.active and pink or z.judge and white or crimson,z.active,c.t>=(c.data.lock_ticks[1] or 0))
    if z.judge and c.t>=c.data.lock_ticks[1] then
     for y=g.top,g.bottom-10,20 do line(rect,g.left,y,g.right,y+10,pink,2,.77) end
    end
