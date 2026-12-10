@@ -1,0 +1,37 @@
+{
+  "geometry": {
+    "cases": 2,
+    "failedFrames": 0
+  },
+  "paths": {
+    "web": {
+      "conditions": 376,
+      "trials": 1880,
+      "safeWithAtLeastOneRoute": 376,
+      "safeByRoute": {
+        "walk": 335,
+        "walk-dodge": 352,
+        "early-dodge": 375,
+        "jump": 363,
+        "hold-jump": 363
+      }
+    },
+    "packed": {
+      "conditions": 376,
+      "trials": 1880,
+      "safeWithAtLeastOneRoute": 376,
+      "safeByRoute": {
+        "walk": 335,
+        "walk-dodge": 352,
+        "early-dodge": 375,
+        "jump": 363,
+        "hold-jump": 363
+      }
+    }
+  },
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinary": 175
+  }
+}
