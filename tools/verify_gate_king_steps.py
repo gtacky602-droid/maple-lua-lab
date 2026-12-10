@@ -83,6 +83,9 @@ def main(stage, work, evidence):
         and screen["width"] == 640
         and screen["maxRectangles"] <= 5504
     )
+    for i, t in enumerate((12, 72, 140), 1):
+        counts = screen["visibleDotPixels"][str(t)]
+        assert len(counts) == i and min(counts) > 0
     report = dict(
         stage={k: v for k, v in build.items() if k != "scriptHashes"},
         geometry=dict(cases=2, failedFrames=0, frames=600, contactProbes=60),

@@ -24,6 +24,7 @@ if __name__ == "__main__":
     s, w, spec, a = setup(480)
     c = w.cast
     worst = (0, 0)
+    visible_dots = {}
     for t in range(c.move.total):
         f = C.frame(s, "sprite", "h64c32")
         rs, width = ctx.fitForeground(f, 5504)
@@ -33,18 +34,39 @@ if __name__ == "__main__":
             pos = moments.index(t)
             x = (pos % 2) * 480
             y = (pos // 2) * 105
-            im = (
-                to_image(ctx.raster(f, 640, 360), 640)
-                .crop((0, 335, 960, 515))
-                .resize((480, 90))
-            )
+            full = to_image(ctx.raster(f, 640, 360), 640)
+            if t in (12, 72, 140):
+                dots = [
+                    d
+                    for d in f.draws.values()
+                    if d.kind == "rect" and d.color == "#fff3aa"
+                ]
+                counts = []
+                for dot in dots:
+                    x0, y0 = round(dot.x), round(dot.y)
+                    pixel_counts = full.crop(
+                        (x0 - 1, y0 - 1, x0 + 8, y0 + 7)
+                    ).getcolors()
+                    counts.append(
+                        dict((color, count) for count, color in pixel_counts).get(
+                            (255, 243, 170, 255), 0
+                        )
+                    )
+                visible_dots[t] = counts
+            im = full.crop((0, 335, 960, 515)).resize((480, 90))
             shot.paste(im.convert("RGB"), (x, y + 14))
             note.text((x + 3, y), f"{g.stem} / WT01 / tick {t}")
         engine.step(s)
     shot.save(args.out.with_suffix(".png"))
     args.out.write_text(
         json.dumps(
-            dict(frames=300, width=640, maxRectangles=worst[0], worstTick=worst[1]),
+            dict(
+                frames=300,
+                width=640,
+                maxRectangles=worst[0],
+                worstTick=worst[1],
+                visibleDotPixels=visible_dots,
+            ),
             indent=2,
         )
         + "\n"

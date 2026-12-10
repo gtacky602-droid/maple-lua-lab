@@ -34,7 +34,21 @@
     "frames": 300,
     "width": 640,
     "maxRectangles": 1012,
-    "worstTick": 213
+    "worstTick": 213,
+    "visibleDotPixels": {
+      "12": [
+        24
+      ],
+      "72": [
+        24,
+        24
+      ],
+      "140": [
+        30,
+        30,
+        30
+      ]
+    }
   },
   "field": 50,
   "weekly": 16,
