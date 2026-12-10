@@ -159,6 +159,57 @@ return function(C)
  local function label(draws,x,y,text,color,size)
   draws[#draws+1]={kind='text',x=x,y=y,text=text,color=color,size=size or 12}
  end
+ local function spoolWrap(draws,x,y,i)
+  local base=i==1 and '#c5b9a4' or '#9e323d'
+  local fiber=i==1 and '#fff0d7' or '#ea5960'
+  rect(draws,x-13,y-53,26,15,base)
+  for row=0,3 do rect(draws,x-12+row%2,y-52+row*3,24-row%2,2,fiber) end
+ end
+ local function threadCue(draws,move,area,tick)
+  local red,white='#dc424b','#f4e7ce'
+  local left,right=area.left+6,area.right-6
+  local width=right-left
+  local y=math.floor((area.top+area.bottom)/2)
+  local source=area.sourceIndex
+  if not source and move~='LW03' and move~='LW04' then return end
+  local live=tick>=area.at
+  local fade=live and tick>=area.untilTick-3
+  local crossing=not source and move=='LW04'
+  local paired=source==2 or move=='LW03'
+  local ink=paired and red or white
+  local function stitch(x,py,w,color)
+   rect(draws,x,py,w,3,color)
+  end
+  if not crossing then
+   if live and not fade then
+    stitch(left,y,width,ink)
+    if paired then stitch(left,y+5,width,ink) end
+   else
+    local count=math.max(4,math.floor(width/26))
+    for n=0,count-1 do
+     local x=left+n*width/count
+     stitch(x,y,fade and 5 or 9,ink)
+     if paired then stitch(x+2,y+5,fade and 3 or 6,ink) end
+    end
+   end
+   return
+  end
+  -- The two threads meet only inside the central return stitch.
+  local center=(left+right)/2
+  local slack=live and 2 or 4+4*math.min(1,(area.at-tick)/60)
+  for n=0,7 do
+   local x=left+n*width/8
+   local gap=math.floor(math.abs(n-3.5)*slack/3.5)
+   local length=live and not fade and width/8 or (fade and 5 or 9)
+   stitch(x,y+(n<4 and -gap or gap),length,white)
+   stitch(x,y+(n<4 and gap or -gap)+3,length,red)
+  end
+  rect(draws,center-5,y-3,10,9,'#8c303b')
+  rect(draws,center-3,y-2,4,7,white)
+  rect(draws,center+1,y,3,5,red)
+ end
+
+
  local ease=C.stygianEase
  local function bodyShape(info,spec,now,drive)
   local open=info.stage=='open'
@@ -184,6 +235,7 @@ return function(C)
   info.tick=cast and cast.tick
   info.label=slot.openUntil and '芯が露出' or cast and cast.move.name or '左右の杼を壊す'
 
+  local threadLayer={}
   local draws,old={},frame.draws
   local portalPrefix=#(frame.storyPortals or {})*4
   for i=1,portalPrefix do draws[#draws+1]=old[i] end
@@ -202,6 +254,7 @@ return function(C)
      rect(draws,area.left,area.top,area.right-area.left,area.bottom-area.top,active and '#fa839259' or '#ec8ba728')
      rect(draws,area.left,area.top,area.right-area.left,2,rose)
      rect(draws,area.left,area.bottom-3,area.right-area.left,3,rose)
+     threadCue(threadLayer,cast.move.id,area,cast.tick)
      info.zones[#info.zones+1]={left=area.left,right=area.right,top=area.top,bottom=area.bottom,
                               active=active,at=area.at}
     end
@@ -218,9 +271,11 @@ return function(C)
    local towardBody=i==1 and 1 or -1
    C.drawLoomArt(layer,part.x+24*towardBody*drive,part.y-6*math.abs(drive),
                broken and 'broken' or 'shuttle',mode,profile)
+   if not broken then spoolWrap(draws,part.x+24*towardBody*drive,part.y-6*math.abs(drive),i) end
    info.shuttles[i]={id=part.id,name=part.name,broken=broken,hp=part.hp,maxhp=part.maxhp,x=part.x,y=part.y}
    label(draws,part.x,part.y-84,part.name,broken and '#c3b2c4' or gold)
   end
+  for _,d in ipairs(threadLayer) do draws[#draws+1]=d end
   for i=portalPrefix+1,#old do draws[#draws+1]=old[i] end
   if slot.openUntil then
    label(draws,480,65,string.format('芯が露出  %.1f秒',info.openTicks/60),mint,14)
