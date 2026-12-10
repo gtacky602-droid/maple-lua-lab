@@ -1,0 +1,176 @@
+{
+  "stage": "R426_LIYUE_JOURNEY",
+  "scope": "Same native solo as the Inazuma to Sumeru ferry. Ordinary controller inputs in the Sumeru chapter. The R426 run originally started from the Liyue quest checkpoint.",
+  "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "completedReports": [
+    {
+      "questId": "sumeru-leaf-crossing",
+      "name": "地図には、道があるんだけど？",
+      "count": [
+        5,
+        5
+      ],
+      "confirmed": [
+        "通常受注",
+        "幹の地図台と樹液の操作盤",
+        "開通した葉の橋を渡る",
+        "対岸の護衛と地図台",
+        "樹陰の広場で報告"
+      ],
+      "screenshots": [
+        {
+          "file": "730-sumeru-main1-accepted.png",
+          "sha256": "49064cbb9fe346a44cc1e1233bfa0d5e9197ab2e8d03c41c34a92e99b4341d49"
+        },
+        {
+          "file": "732-main1-river-map.png",
+          "sha256": "acc7ec8a14eabcf4dd5853117d0065bb14ea3a0a873776a869213580411e74cc"
+        },
+        {
+          "file": "733-main1-roots-look-up.png",
+          "sha256": "a0a1bea89c9a1b9b0803ae7e2dfdd008b253f51629b69b3f28ebbb3cc9df3f13"
+        },
+        {
+          "file": "734-main1-open-leaf-bridge.png",
+          "sha256": "8be453cbb4bd3ad6aa748f42cc429aebf67a04bc55bfa122a47d41cabff8b916"
+        },
+        {
+          "file": "735-main1-to-bank.png",
+          "sha256": "fd56268b61cc7060d2f04f76ea472cfebe675c21d7f48b60f93de49ee2f8c59d"
+        },
+        {
+          "file": "738-main1-both-guards.png",
+          "sha256": "7c24b76900bf0dc5aa4c58eea3263e562fa1d11eeb1d3acdeb1b5856c7f46e43"
+        },
+        {
+          "file": "739-main1-bank-map-complete.png",
+          "sha256": "d2384388d9c827d739ed3f2771338d3384c45e79921c73b90cd49337ff1ab054"
+        },
+        {
+          "file": "741-main1-report.png",
+          "sha256": "0cd3b105c80c23e047d9dbb623ce639f02ef9b3cb984c51b63d8f3a100435929"
+        }
+      ]
+    },
+    {
+      "questId": "sumeru-forest-levels",
+      "name": "森の上にも、森がある",
+      "count": [
+        5,
+        5
+      ],
+      "confirmed": [
+        "通常受注",
+        "葉だけの確定で警告・進捗1/5",
+        "葉と羽根の確定で2/5",
+        "下の根道と上の枝道の記録",
+        "幹の中継所で点検",
+        "樹陰の広場で報告"
+      ],
+      "screenshots": [
+        {
+          "file": "742-main2-accepted.png",
+          "sha256": "5aafba461c730b1cfcf676eed12c48a1506b82b580c41c6b688d37847e098e26"
+        },
+        {
+          "file": "746-main2-airflow-wrong-rejected.png",
+          "sha256": "c97a6820bcd7e598a6a604e8fa0cdaaf2c57cb3d43f0c0c2a2113aa945f0b38c"
+        },
+        {
+          "file": "749-main2-airflow-committed.png",
+          "sha256": "671daaccd64c1e5d4dd7f2139c8d4e34122d10699c686f8e72e66f4546a4e972"
+        },
+        {
+          "file": "751-main2-record-root-stairs.png",
+          "sha256": "2f06316bda69c2c8d3b3d6cdc9fde112913e530388e71801854a7e236dd33c4e"
+        },
+        {
+          "file": "754-main2-record-branch-water.png",
+          "sha256": "83996a4cf7c550011ffe4ba95fd578a480a4e9f572b353ba1a89a1aeb6605b4c"
+        },
+        {
+          "file": "756-main2-station-lift-check.png",
+          "sha256": "606c6f7b7b2bcb873f51ef085f87a8202b0c4d8ef79be149449c75d6cb78065a"
+        },
+        {
+          "file": "758-main2-report.png",
+          "sha256": "2edeb87a9d5b33af3350874c9f3a537ce11a28df1f604b6cef21e461f38f8358"
+        }
+      ]
+    },
+    {
+      "questId": "sumeru-observatory-map",
+      "name": "空の観測所へ！",
+      "count": [
+        4,
+        4
+      ],
+      "confirmed": [
+        "通常受注",
+        "大枝の護衛3体",
+        "上段の門から枝傘の止まり台へ",
+        "枝傘の大キノコンの初戦と撃破",
+        "空の観測所の地図を記録",
+        "樹陰の広場で報告"
+      ],
+      "boss": {
+        "encounter": "original-canopy-fungus",
+        "name": "枝傘の大キノコン",
+        "hpDuringFight": [
+          263,
+          375
+        ],
+        "playerHpDuringFight": [
+          149,
+          162
+        ],
+        "questCountAfterDefeat": [
+          2,
+          4
+        ],
+        "playerHpAfterDefeat": [
+          136,
+          162
+        ]
+      },
+      "screenshots": [
+        {
+          "file": "759-main3-accepted.png",
+          "sha256": "3122f5fb36f0add7094aee19d08d246f3df64f68e7e863d3fe615b8e260430b5"
+        },
+        {
+          "file": "765-main3-guards-check.png",
+          "sha256": "b9c6f3f0d7934ec24f357c5cffceb5e6a50a5beb40deac631771dd253db35388"
+        },
+        {
+          "file": "768-main3-terrace-arrival.png",
+          "sha256": "b3f4d3a2efeb5431b2efa682c02443cade42f05fbc2330b8164b40b123421e91"
+        },
+        {
+          "file": "769-main3-canopy-start.png",
+          "sha256": "5e1e519bfc02b3130d686c9fa8ad9ce3087ca0ee8ecf09e3f4e8038cb892750a"
+        },
+        {
+          "file": "770-main3-canopy-before-finisher.png",
+          "sha256": "0347639de1bb2881fc63644a8b997d8cea07e5d9020c9a7a78a19203e87aaff9"
+        },
+        {
+          "file": "772-main3-sky-observatory.png",
+          "sha256": "e9f2c29e9d6cf5076c181bd29a782ecc20d89f688a1a2d86664cbffb13e021ed"
+        },
+        {
+          "file": "773-main3-record-height-map.png",
+          "sha256": "d439fa27ddd5130d276c8d33e7514285bb3f615d71315b95807c47c17523b5bf"
+        },
+        {
+          "file": "775-main3-reported.png",
+          "sha256": "9aef6023b50f8942f889f8663898a3b59a765783cf4c3163830b71e48863e28d"
+        }
+      ]
+    }
+  ],
+  "pendingInThisRun": [
+    "章ボス再戦報酬を再入場後に復元",
+    "新しい資料に基づく章ボスの外観"
+  ]
+}
