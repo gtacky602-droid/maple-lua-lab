@@ -1,0 +1,43 @@
+{
+  "stage": {
+    "stage": "MAPLE_R496",
+    "loadTier": "high",
+    "sha256": "b0ab1902a994ebf7923cde67f8a1c9dfa6b6c71efbb1d7efd6f71ef65843dc7e",
+    "baseStage": "MAPLE_R495",
+    "baseSha256": "f1b85f7beb3b6747a285c569f16906acc9d4dcff5afa1d11e424d6a144d9e5a6",
+    "sourceCommit": "f35374edc5b134394ca45d02b63a9c93d46dd066",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleLogic011"
+    ]
+  },
+  "geometry": {
+    "cases": 2,
+    "failedFrames": 0,
+    "frames": 600,
+    "contactProbes": 60
+  },
+  "inputs": {
+    "cells": {
+      "was": 27,
+      "now": 54,
+      "total": 54
+    },
+    "floor": {
+      "was": 0,
+      "now": 89,
+      "total": 89
+    }
+  },
+  "staticThreeHits": 9,
+  "foreground": {
+    "frames": 300,
+    "width": 640,
+    "maxRectangles": 1012,
+    "worstTick": 213
+  },
+  "field": 50,
+  "weekly": 16,
+  "ordinaryFrames": 175,
+  "nativeSoloObserved": false
+}

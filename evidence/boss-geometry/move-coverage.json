@@ -1,11 +1,17 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 173,
-  "remainingMoves": 124,
+  "measuredMoves": 174,
+  "remainingMoves": 123,
   "groups": [
     {
       "source": "results.json",
       "cases": 212
+    },
+    {
+      "boss": "weekly/game_before_gate",
+      "source": "gate-king-steps/results.json",
+      "packed": "gate-king-steps/stage.json",
+      "cases": 2
     },
     {
       "boss": "stygian/beidou",
@@ -323,9 +329,10 @@
       ]
     },
     "weekly/game_before_gate": {
-      "measured": [],
+      "measured": [
+        "WT01"
+      ],
       "remaining": [
-        "WT01",
         "WT02",
         "WT03",
         "WT04",
