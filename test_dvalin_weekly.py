@@ -30,7 +30,9 @@ def cast(s,target,**change):
 def strike(s,p,**change):C.resolveCast(s,cast(s,p,**change))
 def expose(s,w):
  move(s,w,'WD02');until(s,w,'WD02',120);strike(s,w.parts[1],atk=1000);ticks(s)
- assert w.cast.move.id=='WD08' and w.breaks==1
+ assert w.cast.move.id=='WD08' and w.breaks==1 and w.breakTail and w.breakTail.ticks==12
+ ticks(s,12)
+ assert w.breakTail is None
 
 # The real scheduler (rather than direct resolveCast only) must reduce shared guard once.
 s,w,b,a=make();move(s,w,'WD02');until(s,w,'WD02',120);spot(a,w.parts[2].x-50);a.dir=1

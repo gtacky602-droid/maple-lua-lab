@@ -227,7 +227,9 @@ return function(C)
   if w.guard<=0 and w.cast.move.kind~='exposure' then
    local tail={}
    for _,p in ipairs(w.projectiles) do tail[#tail+1]={x=p.x,y=p.y,r=p.r or 12} end
-   if w.cast.beamX then tail[#tail+1]={x=w.cast.beamX,y=440,r=22} end
+   for _,ball in pairs(w.cast.bolts or {}) do if not ball.ended then tail[#tail+1]={x=ball.x,y=ball.y,r=14} end end
+   if w.cast.beamX then tail[#tail+1]={x=w.cast.beamX,y=440,r=22}
+   elseif #tail==0 and w.cast.center then tail[#tail+1]={x=w.cast.center,y=430,r=18} end
    w.breakTail=#tail>0 and {ticks=12,items=tail} or nil
    w.projectiles={};w.breaks=w.breaks+1
    if w.hazard then w.hazard.warning=60 end

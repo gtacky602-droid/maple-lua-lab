@@ -160,6 +160,9 @@ return function(C)
    local goal=clamp(c.origin+c.dir*245,94,866)
    if math.abs(goal-c.origin)<106 then
     c.segments[lockIndex]={start=c.origin,finish=c.origin,aborted=true}
+    if not tracking then
+     c.aborted=true;c.cancelled=true;c.recovery=c.tick;c.total=c.tick+(c.move.total-c.move.recovery)
+    end
    else
     c.segments[lockIndex]={start=c.origin,finish=goal}
    end
@@ -241,7 +244,7 @@ return function(C)
   elseif id=='WC08' then
    return index==5 and box(c.finish,229,c.floor,106)
      or slash({floor=c.floor,origin=c.finish,dir=c.dir},index==4 and 194 or 141)
-  elseif id=='WC09' then local p=c.segments[index];return p and lane(c,p.start,p.finish)
+  elseif id=='WC09' then local p=c.segments[index];return p and not p.aborted and lane(c,p.start,p.finish) or nil
   elseif id=='WC10' then return box(previewX or c.land,158,c.floor,114)
   elseif id=='WC11' then return lane(c,c.origin,c.finish)
   elseif id=='WC12' then return index==1 and slash(c,194) or box(c.points[index-3],62,c.floor,132)

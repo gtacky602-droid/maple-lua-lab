@@ -204,6 +204,15 @@ assert c.segments[2].start==finish
 ticks(core,s,97)
 assert [e.value for e in events(s,'childe:WC09:lock')]==[1,2,3]
 
+# WC09 aborts a run and moves to recovery when corner clamping leaves less than 1.2U of lane.
+s,w,spec=arena()
+form(s,w,spec,2)
+w.primary.x=850
+c=move(s,w,spec,'WC09',900)
+assert c.aborted and c.cancelled and c.segments[1].aborted
+ticks(core,s,10)
+assert w.phase=='recovery' and not events(s,'childe:WC09:hit')
+
 s,w,spec=arena()
 form(s,w,spec,3)
 c=move(s,w,spec,'WC11',346)
