@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {installCanopyProtectedH48} from './native/canopy-protected-h48.mjs';
+const [native,baseFile,candidateFile,output]=process.argv.slice(2);
+assert(native&&baseFile&&candidateFile&&output,'pass MapleArt023.lua, base asset, candidate asset, output file');
+assert(!fs.existsSync(output),'use a fresh output file');
+const source=fs.readFileSync(native,'utf8').replaceAll('\r\n','\n');
+const base=JSON.parse(fs.readFileSync(baseFile)),candidate=JSON.parse(fs.readFileSync(candidateFile));
+const patched=installCanopyProtectedH48(source,base,candidate);
+assert.equal(source.split('\n').length,patched.split('\n').length);
+const lines=patched.split('\n');
+const changed=source.split('\n').map((line,i)=>line!==lines[i]);
+assert.equal(changed.filter(Boolean).length,6);
+assert.throws(()=>installCanopyProtectedH48(patched,base,candidate));
+const tampered=structuredClone(candidate);
+tampered.poses.idle.anchorX+=.01;
+assert.throws(()=>installCanopyProtectedH48(source,base,tampered));
+fs.writeFileSync(output,patched);

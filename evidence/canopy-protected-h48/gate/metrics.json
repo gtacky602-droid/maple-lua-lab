@@ -1,0 +1,435 @@
+{
+  "source": {
+    "file": "canopy-fungus-sheet-poses-v2.json",
+    "bytes": 104016,
+    "sha256": "2857fc4912bf0ce79094a915942385f5ed8a8d5d2fd7f6ded129a4a3906bc020"
+  },
+  "candidate": {
+    "file": "canopy-fungus-sheet-poses-v2.json",
+    "bytes": 97036,
+    "sha256": "cb9d41a986bcb557b8d97f33abbf0a5586fcdca1fa2c1f71cc9bba4efd4ffdfb"
+  },
+  "baselineGil": null,
+  "candidateGil": null,
+  "limits": {
+    "legacy": {
+      "iou": 1,
+      "anchor": 0,
+      "ground": 0,
+      "median": 0,
+      "p95": 0,
+      "rectangles": null
+    },
+    "h48c32": {
+      "iou": 0.96,
+      "anchor": 1,
+      "ground": 1,
+      "median": 3.5,
+      "p95": 9,
+      "rectangles": 1200
+    },
+    "h32c16": {
+      "iou": 0.93,
+      "anchor": 1,
+      "ground": 1,
+      "median": 5,
+      "p95": 12,
+      "rectangles": 600
+    }
+  },
+  "poses": {
+    "idle/legacy": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 0,
+      "rectanglesBefore": 7858,
+      "rectanglesAfter": 7858,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "idle/h48c32": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 8.9341,
+      "changedCanvasPixels": 4248,
+      "rectanglesBefore": 4754,
+      "rectanglesAfter": 3193,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "idle/h32c16": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 0,
+      "rectanglesBefore": 2020,
+      "rectanglesAfter": 2020,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "sporeWarning/legacy": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 0,
+      "rectanglesBefore": 4471,
+      "rectanglesAfter": 4471,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "sporeWarning/h48c32": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 8.8835,
+      "changedCanvasPixels": 5683,
+      "rectanglesBefore": 4478,
+      "rectanglesAfter": 2717,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "sporeWarning/h32c16": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 0,
+      "rectanglesBefore": 2312,
+      "rectanglesAfter": 2312,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "sporeRelease/legacy": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 0,
+      "rectanglesBefore": 4744,
+      "rectanglesAfter": 4744,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "sporeRelease/h48c32": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 8.5137,
+      "changedCanvasPixels": 4498,
+      "rectanglesBefore": 4568,
+      "rectanglesAfter": 2926,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "sporeRelease/h32c16": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 0,
+      "rectanglesBefore": 2157,
+      "rectanglesAfter": 2157,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "jump/legacy": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 0,
+      "rectanglesBefore": 4787,
+      "rectanglesAfter": 4787,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "jump/h48c32": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 8.8726,
+      "changedCanvasPixels": 6015,
+      "rectanglesBefore": 4836,
+      "rectanglesAfter": 2844,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "jump/h32c16": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 0,
+      "rectanglesBefore": 2392,
+      "rectanglesAfter": 2392,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "landing/legacy": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 0,
+      "rectanglesBefore": 5643,
+      "rectanglesAfter": 5643,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "landing/h48c32": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 8.7316,
+      "changedCanvasPixels": 5697,
+      "rectanglesBefore": 5097,
+      "rectanglesAfter": 3018,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "landing/h32c16": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 0,
+      "rectanglesBefore": 2453,
+      "rectanglesAfter": 2453,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "recover/legacy": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 0,
+      "rectanglesBefore": 5822,
+      "rectanglesAfter": 5822,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "recover/h48c32": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 8.5231,
+      "changedCanvasPixels": 5230,
+      "rectanglesBefore": 5086,
+      "rectanglesAfter": 3302,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    },
+    "recover/h32c16": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 0,
+      "rectanglesBefore": 2590,
+      "rectanglesAfter": 2590,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": false,
+        "size": true,
+        "countRegression": true
+      }
+    }
+  },
+  "failures": {
+    "idle/h48c32": [
+      "rectangles"
+    ],
+    "idle/h32c16": [
+      "rectangles"
+    ],
+    "sporeWarning/h48c32": [
+      "rectangles"
+    ],
+    "sporeWarning/h32c16": [
+      "rectangles"
+    ],
+    "sporeRelease/h48c32": [
+      "rectangles"
+    ],
+    "sporeRelease/h32c16": [
+      "rectangles"
+    ],
+    "jump/h48c32": [
+      "rectangles"
+    ],
+    "jump/h32c16": [
+      "rectangles"
+    ],
+    "landing/h48c32": [
+      "rectangles"
+    ],
+    "landing/h32c16": [
+      "rectangles"
+    ],
+    "recover/h48c32": [
+      "rectangles"
+    ],
+    "recover/h32c16": [
+      "rectangles"
+    ]
+  },
+  "comparison": {
+    "image": "comparison.png",
+    "columns": [
+      "baseline",
+      "candidate",
+      "pixel differences"
+    ],
+    "colors": {
+      "red": "missing",
+      "green": "extra",
+      "magenta": "color changed"
+    }
+  }
+}
