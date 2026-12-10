@@ -1,0 +1,2514 @@
+{
+  "gameCommit": "b0c7db06f8565988cd006d0df1fa57cb8f0a4aba",
+  "boss": "boss-29050101",
+  "harnessHashes": {
+    "control": [
+      "00f36c0851e9599b9f5f7ccc3cf94b958b752a6a2146e0c9a6ab0bf6278f4874"
+    ],
+    "mothRoute": [
+      "b7909e4b09bb1ecfdc5d2da584e44dfdf74331bf60ffb0f9d618524073a770f0"
+    ]
+  },
+  "ticksPerSecond": 60,
+  "attemptsPerArm": 90,
+  "timeoutSeconds": 420,
+  "control": {
+    "wins": 60,
+    "losses": 15,
+    "timeouts": 15,
+    "medianWinningSeconds": 72.8,
+    "lastObservedHurtInLosses": {
+      "temperature:cryo": 15
+    }
+  },
+  "mothRoute": {
+    "wins": 84,
+    "losses": 6,
+    "timeouts": 0,
+    "medianWinningSeconds": 13.85,
+    "lastObservedHurtInLosses": {
+      "temperature:pyro": 6
+    }
+  },
+  "transitions": {
+    "loss->loss": 6,
+    "loss->win": 9,
+    "timeout->win": 15,
+    "win->win": 60
+  },
+  "pairsWinningBoth": 60,
+  "medianSecondsSavedInPairedWins": 57.6,
+  "controlsMatchingPublishedOutcomeTicksAndHp": 90,
+  "cells": [
+    {
+      "skill": "novice",
+      "gear": "early",
+      "party": "solo",
+      "control": {
+        "wins": 0,
+        "losses": 5,
+        "timeouts": 0,
+        "medianWinningSeconds": null,
+        "lastObservedHurtInLosses": {
+          "temperature:cryo": 5
+        }
+      },
+      "mothRoute": {
+        "wins": 3,
+        "losses": 2,
+        "timeouts": 0,
+        "medianWinningSeconds": 36.2,
+        "lastObservedHurtInLosses": {
+          "temperature:pyro": 2
+        }
+      }
+    },
+    {
+      "skill": "novice",
+      "gear": "early",
+      "party": "amber",
+      "control": {
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 5,
+        "medianWinningSeconds": null,
+        "lastObservedHurtInLosses": {}
+      },
+      "mothRoute": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 15.8,
+        "lastObservedHurtInLosses": {}
+      }
+    },
+    {
+      "skill": "novice",
+      "gear": "current",
+      "party": "solo",
+      "control": {
+        "wins": 0,
+        "losses": 5,
+        "timeouts": 0,
+        "medianWinningSeconds": null,
+        "lastObservedHurtInLosses": {
+          "temperature:cryo": 5
+        }
+      },
+      "mothRoute": {
+        "wins": 3,
+        "losses": 2,
+        "timeouts": 0,
+        "medianWinningSeconds": 18.8,
+        "lastObservedHurtInLosses": {
+          "temperature:pyro": 2
+        }
+      }
+    },
+    {
+      "skill": "novice",
+      "gear": "current",
+      "party": "amber",
+      "control": {
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 5,
+        "medianWinningSeconds": null,
+        "lastObservedHurtInLosses": {}
+      },
+      "mothRoute": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 14.7,
+        "lastObservedHurtInLosses": {}
+      }
+    },
+    {
+      "skill": "novice",
+      "gear": "advanced",
+      "party": "solo",
+      "control": {
+        "wins": 0,
+        "losses": 5,
+        "timeouts": 0,
+        "medianWinningSeconds": null,
+        "lastObservedHurtInLosses": {
+          "temperature:cryo": 5
+        }
+      },
+      "mothRoute": {
+        "wins": 3,
+        "losses": 2,
+        "timeouts": 0,
+        "medianWinningSeconds": 18.8,
+        "lastObservedHurtInLosses": {
+          "temperature:pyro": 2
+        }
+      }
+    },
+    {
+      "skill": "novice",
+      "gear": "advanced",
+      "party": "amber",
+      "control": {
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 5,
+        "medianWinningSeconds": null,
+        "lastObservedHurtInLosses": {}
+      },
+      "mothRoute": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 14.7,
+        "lastObservedHurtInLosses": {}
+      }
+    },
+    {
+      "skill": "regular",
+      "gear": "early",
+      "party": "solo",
+      "control": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 81.2,
+        "lastObservedHurtInLosses": {}
+      },
+      "mothRoute": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 17.1,
+        "lastObservedHurtInLosses": {}
+      }
+    },
+    {
+      "skill": "regular",
+      "gear": "early",
+      "party": "amber",
+      "control": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 79.0,
+        "lastObservedHurtInLosses": {}
+      },
+      "mothRoute": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.7,
+        "lastObservedHurtInLosses": {}
+      }
+    },
+    {
+      "skill": "regular",
+      "gear": "current",
+      "party": "solo",
+      "control": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 80.0,
+        "lastObservedHurtInLosses": {}
+      },
+      "mothRoute": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 15.2,
+        "lastObservedHurtInLosses": {}
+      }
+    },
+    {
+      "skill": "regular",
+      "gear": "current",
+      "party": "amber",
+      "control": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 78.8,
+        "lastObservedHurtInLosses": {}
+      },
+      "mothRoute": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.1,
+        "lastObservedHurtInLosses": {}
+      }
+    },
+    {
+      "skill": "regular",
+      "gear": "advanced",
+      "party": "solo",
+      "control": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 80.0,
+        "lastObservedHurtInLosses": {}
+      },
+      "mothRoute": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 15.2,
+        "lastObservedHurtInLosses": {}
+      }
+    },
+    {
+      "skill": "regular",
+      "gear": "advanced",
+      "party": "amber",
+      "control": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 78.8,
+        "lastObservedHurtInLosses": {}
+      },
+      "mothRoute": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.1,
+        "lastObservedHurtInLosses": {}
+      }
+    },
+    {
+      "skill": "expert",
+      "gear": "early",
+      "party": "solo",
+      "control": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 66.6,
+        "lastObservedHurtInLosses": {}
+      },
+      "mothRoute": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.7,
+        "lastObservedHurtInLosses": {}
+      }
+    },
+    {
+      "skill": "expert",
+      "gear": "early",
+      "party": "amber",
+      "control": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 66.1,
+        "lastObservedHurtInLosses": {}
+      },
+      "mothRoute": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 12.0,
+        "lastObservedHurtInLosses": {}
+      }
+    },
+    {
+      "skill": "expert",
+      "gear": "current",
+      "party": "solo",
+      "control": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 66.5,
+        "lastObservedHurtInLosses": {}
+      },
+      "mothRoute": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.0,
+        "lastObservedHurtInLosses": {}
+      }
+    },
+    {
+      "skill": "expert",
+      "gear": "current",
+      "party": "amber",
+      "control": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 65.5,
+        "lastObservedHurtInLosses": {}
+      },
+      "mothRoute": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 11.6,
+        "lastObservedHurtInLosses": {}
+      }
+    },
+    {
+      "skill": "expert",
+      "gear": "advanced",
+      "party": "solo",
+      "control": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 66.5,
+        "lastObservedHurtInLosses": {}
+      },
+      "mothRoute": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 13.0,
+        "lastObservedHurtInLosses": {}
+      }
+    },
+    {
+      "skill": "expert",
+      "gear": "advanced",
+      "party": "amber",
+      "control": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 65.5,
+        "lastObservedHurtInLosses": {}
+      },
+      "mothRoute": {
+        "wins": 5,
+        "losses": 0,
+        "timeouts": 0,
+        "medianWinningSeconds": 11.6,
+        "lastObservedHurtInLosses": {}
+      }
+    }
+  ],
+  "pairColumns": [
+    "skill",
+    "gear",
+    "party",
+    "seed",
+    "control",
+    "mothRoute",
+    "collectHintTransitions",
+    "spendHintTransitions",
+    "matchesPublishedControl"
+  ],
+  "resultColumns": [
+    "outcome",
+    "elapsedTicks",
+    "heroHp",
+    "companionHp",
+    "bossHp"
+  ],
+  "pairs": [
+    [
+      "novice",
+      "early",
+      "solo",
+      1103,
+      [
+        "loss",
+        6018,
+        318,
+        140,
+        800
+      ],
+      [
+        "win",
+        2166,
+        268,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "early",
+      "solo",
+      1104,
+      [
+        "loss",
+        6018,
+        318,
+        140,
+        800
+      ],
+      [
+        "win",
+        2172,
+        268,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "early",
+      "solo",
+      1105,
+      [
+        "loss",
+        6018,
+        318,
+        140,
+        800
+      ],
+      [
+        "win",
+        2172,
+        268,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "early",
+      "solo",
+      1106,
+      [
+        "loss",
+        6822,
+        318,
+        140,
+        800
+      ],
+      [
+        "loss",
+        4806,
+        318,
+        140,
+        800
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "early",
+      "solo",
+      1107,
+      [
+        "loss",
+        6822,
+        318,
+        140,
+        800
+      ],
+      [
+        "loss",
+        4806,
+        318,
+        140,
+        800
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "early",
+      "amber",
+      1103,
+      [
+        "timeout",
+        25200,
+        0,
+        336,
+        800
+      ],
+      [
+        "win",
+        882,
+        310,
+        334,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "early",
+      "amber",
+      1104,
+      [
+        "timeout",
+        25200,
+        0,
+        336,
+        800
+      ],
+      [
+        "win",
+        954,
+        310,
+        334,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "early",
+      "amber",
+      1105,
+      [
+        "timeout",
+        25200,
+        0,
+        336,
+        800
+      ],
+      [
+        "win",
+        948,
+        310,
+        334,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "early",
+      "amber",
+      1106,
+      [
+        "timeout",
+        25200,
+        0,
+        336,
+        800
+      ],
+      [
+        "win",
+        948,
+        310,
+        334,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "early",
+      "amber",
+      1107,
+      [
+        "timeout",
+        25200,
+        0,
+        336,
+        800
+      ],
+      [
+        "win",
+        882,
+        310,
+        334,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "current",
+      "solo",
+      1103,
+      [
+        "loss",
+        7722,
+        374,
+        140,
+        800
+      ],
+      [
+        "win",
+        1122,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "current",
+      "solo",
+      1104,
+      [
+        "loss",
+        7722,
+        374,
+        140,
+        800
+      ],
+      [
+        "win",
+        1128,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "current",
+      "solo",
+      1105,
+      [
+        "loss",
+        7722,
+        374,
+        140,
+        800
+      ],
+      [
+        "win",
+        1128,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "current",
+      "solo",
+      1106,
+      [
+        "loss",
+        7722,
+        374,
+        140,
+        800
+      ],
+      [
+        "loss",
+        5436,
+        374,
+        140,
+        800
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "current",
+      "solo",
+      1107,
+      [
+        "loss",
+        7722,
+        374,
+        140,
+        800
+      ],
+      [
+        "loss",
+        5436,
+        374,
+        140,
+        800
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "current",
+      "amber",
+      1103,
+      [
+        "timeout",
+        25200,
+        0,
+        396,
+        800
+      ],
+      [
+        "win",
+        858,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "current",
+      "amber",
+      1104,
+      [
+        "timeout",
+        25200,
+        0,
+        396,
+        800
+      ],
+      [
+        "win",
+        882,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "current",
+      "amber",
+      1105,
+      [
+        "timeout",
+        25200,
+        0,
+        396,
+        800
+      ],
+      [
+        "win",
+        882,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "current",
+      "amber",
+      1106,
+      [
+        "timeout",
+        25200,
+        0,
+        396,
+        800
+      ],
+      [
+        "win",
+        846,
+        374,
+        402,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "current",
+      "amber",
+      1107,
+      [
+        "timeout",
+        25200,
+        0,
+        396,
+        800
+      ],
+      [
+        "win",
+        882,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "advanced",
+      "solo",
+      1103,
+      [
+        "loss",
+        7722,
+        374,
+        140,
+        800
+      ],
+      [
+        "win",
+        1122,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "advanced",
+      "solo",
+      1104,
+      [
+        "loss",
+        7722,
+        374,
+        140,
+        800
+      ],
+      [
+        "win",
+        1128,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "advanced",
+      "solo",
+      1105,
+      [
+        "loss",
+        7722,
+        374,
+        140,
+        800
+      ],
+      [
+        "win",
+        1128,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "advanced",
+      "solo",
+      1106,
+      [
+        "loss",
+        7722,
+        374,
+        140,
+        800
+      ],
+      [
+        "loss",
+        5436,
+        374,
+        140,
+        800
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "advanced",
+      "solo",
+      1107,
+      [
+        "loss",
+        7722,
+        374,
+        140,
+        800
+      ],
+      [
+        "loss",
+        5436,
+        374,
+        140,
+        800
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "advanced",
+      "amber",
+      1103,
+      [
+        "timeout",
+        25200,
+        0,
+        396,
+        800
+      ],
+      [
+        "win",
+        858,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "advanced",
+      "amber",
+      1104,
+      [
+        "timeout",
+        25200,
+        0,
+        396,
+        800
+      ],
+      [
+        "win",
+        882,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "advanced",
+      "amber",
+      1105,
+      [
+        "timeout",
+        25200,
+        0,
+        396,
+        800
+      ],
+      [
+        "win",
+        882,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "advanced",
+      "amber",
+      1106,
+      [
+        "timeout",
+        25200,
+        0,
+        396,
+        800
+      ],
+      [
+        "win",
+        846,
+        374,
+        402,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "novice",
+      "advanced",
+      "amber",
+      1107,
+      [
+        "timeout",
+        25200,
+        0,
+        396,
+        800
+      ],
+      [
+        "win",
+        882,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "early",
+      "solo",
+      1103,
+      [
+        "win",
+        4992,
+        130,
+        0,
+        0
+      ],
+      [
+        "win",
+        1086,
+        282,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "early",
+      "solo",
+      1104,
+      [
+        "win",
+        4872,
+        128,
+        0,
+        0
+      ],
+      [
+        "win",
+        1026,
+        282,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "early",
+      "solo",
+      1105,
+      [
+        "win",
+        4944,
+        136,
+        0,
+        0
+      ],
+      [
+        "win",
+        1026,
+        282,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "early",
+      "solo",
+      1106,
+      [
+        "win",
+        4836,
+        102,
+        0,
+        0
+      ],
+      [
+        "win",
+        1230,
+        282,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "early",
+      "solo",
+      1107,
+      [
+        "win",
+        4836,
+        102,
+        0,
+        0
+      ],
+      [
+        "win",
+        906,
+        310,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "early",
+      "amber",
+      1103,
+      [
+        "win",
+        4872,
+        150,
+        246,
+        0
+      ],
+      [
+        "win",
+        822,
+        310,
+        334,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "early",
+      "amber",
+      1104,
+      [
+        "win",
+        4728,
+        156,
+        246,
+        0
+      ],
+      [
+        "win",
+        834,
+        310,
+        334,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "early",
+      "amber",
+      1105,
+      [
+        "win",
+        4824,
+        150,
+        246,
+        0
+      ],
+      [
+        "win",
+        822,
+        310,
+        334,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "early",
+      "amber",
+      1106,
+      [
+        "win",
+        4740,
+        60,
+        246,
+        0
+      ],
+      [
+        "win",
+        864,
+        296,
+        334,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "early",
+      "amber",
+      1107,
+      [
+        "win",
+        4674,
+        66,
+        246,
+        0
+      ],
+      [
+        "win",
+        798,
+        310,
+        334,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "current",
+      "solo",
+      1103,
+      [
+        "win",
+        4944,
+        186,
+        0,
+        0
+      ],
+      [
+        "win",
+        978,
+        352,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "current",
+      "solo",
+      1104,
+      [
+        "win",
+        4800,
+        198,
+        0,
+        0
+      ],
+      [
+        "win",
+        912,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "current",
+      "solo",
+      1105,
+      [
+        "win",
+        4872,
+        192,
+        0,
+        0
+      ],
+      [
+        "win",
+        912,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "current",
+      "solo",
+      1106,
+      [
+        "win",
+        4776,
+        158,
+        0,
+        0
+      ],
+      [
+        "win",
+        1164,
+        338,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "current",
+      "solo",
+      1107,
+      [
+        "win",
+        4728,
+        158,
+        0,
+        0
+      ],
+      [
+        "win",
+        876,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "current",
+      "amber",
+      1103,
+      [
+        "win",
+        4866,
+        110,
+        306,
+        0
+      ],
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "current",
+      "amber",
+      1104,
+      [
+        "win",
+        4710,
+        116,
+        306,
+        0
+      ],
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "current",
+      "amber",
+      1105,
+      [
+        "win",
+        4800,
+        110,
+        306,
+        0
+      ],
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "current",
+      "amber",
+      1106,
+      [
+        "win",
+        4728,
+        212,
+        306,
+        0
+      ],
+      [
+        "win",
+        816,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "current",
+      "amber",
+      1107,
+      [
+        "win",
+        4668,
+        122,
+        306,
+        0
+      ],
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "advanced",
+      "solo",
+      1103,
+      [
+        "win",
+        4944,
+        186,
+        0,
+        0
+      ],
+      [
+        "win",
+        978,
+        352,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "advanced",
+      "solo",
+      1104,
+      [
+        "win",
+        4800,
+        198,
+        0,
+        0
+      ],
+      [
+        "win",
+        912,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "advanced",
+      "solo",
+      1105,
+      [
+        "win",
+        4872,
+        192,
+        0,
+        0
+      ],
+      [
+        "win",
+        912,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "advanced",
+      "solo",
+      1106,
+      [
+        "win",
+        4776,
+        158,
+        0,
+        0
+      ],
+      [
+        "win",
+        1164,
+        338,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "advanced",
+      "solo",
+      1107,
+      [
+        "win",
+        4728,
+        158,
+        0,
+        0
+      ],
+      [
+        "win",
+        876,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "advanced",
+      "amber",
+      1103,
+      [
+        "win",
+        4866,
+        110,
+        306,
+        0
+      ],
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "advanced",
+      "amber",
+      1104,
+      [
+        "win",
+        4710,
+        116,
+        306,
+        0
+      ],
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "advanced",
+      "amber",
+      1105,
+      [
+        "win",
+        4800,
+        110,
+        306,
+        0
+      ],
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "advanced",
+      "amber",
+      1106,
+      [
+        "win",
+        4728,
+        212,
+        306,
+        0
+      ],
+      [
+        "win",
+        816,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "regular",
+      "advanced",
+      "amber",
+      1107,
+      [
+        "win",
+        4668,
+        122,
+        306,
+        0
+      ],
+      [
+        "win",
+        786,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "early",
+      "solo",
+      1103,
+      [
+        "win",
+        3990,
+        210,
+        0,
+        0
+      ],
+      [
+        "win",
+        822,
+        296,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "early",
+      "solo",
+      1104,
+      [
+        "win",
+        3996,
+        210,
+        0,
+        0
+      ],
+      [
+        "win",
+        894,
+        296,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "early",
+      "solo",
+      1105,
+      [
+        "win",
+        4068,
+        190,
+        0,
+        0
+      ],
+      [
+        "win",
+        828,
+        296,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "early",
+      "solo",
+      1106,
+      [
+        "win",
+        3996,
+        204,
+        0,
+        0
+      ],
+      [
+        "win",
+        786,
+        310,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "early",
+      "solo",
+      1107,
+      [
+        "win",
+        4032,
+        204,
+        0,
+        0
+      ],
+      [
+        "win",
+        792,
+        310,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "early",
+      "amber",
+      1103,
+      [
+        "win",
+        3960,
+        210,
+        262,
+        0
+      ],
+      [
+        "win",
+        720,
+        310,
+        334,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "early",
+      "amber",
+      1104,
+      [
+        "win",
+        3978,
+        210,
+        262,
+        0
+      ],
+      [
+        "win",
+        744,
+        310,
+        334,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "early",
+      "amber",
+      1105,
+      [
+        "win",
+        4026,
+        204,
+        262,
+        0
+      ],
+      [
+        "win",
+        720,
+        310,
+        334,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "early",
+      "amber",
+      1106,
+      [
+        "win",
+        3954,
+        210,
+        262,
+        0
+      ],
+      [
+        "win",
+        714,
+        310,
+        334,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "early",
+      "amber",
+      1107,
+      [
+        "win",
+        3966,
+        210,
+        262,
+        0
+      ],
+      [
+        "win",
+        714,
+        310,
+        334,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "current",
+      "solo",
+      1103,
+      [
+        "win",
+        3966,
+        266,
+        0,
+        0
+      ],
+      [
+        "win",
+        810,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "current",
+      "solo",
+      1104,
+      [
+        "win",
+        3966,
+        266,
+        0,
+        0
+      ],
+      [
+        "win",
+        798,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "current",
+      "solo",
+      1105,
+      [
+        "win",
+        4032,
+        260,
+        0,
+        0
+      ],
+      [
+        "win",
+        780,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "current",
+      "solo",
+      1106,
+      [
+        "win",
+        3990,
+        260,
+        0,
+        0
+      ],
+      [
+        "win",
+        756,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "current",
+      "solo",
+      1107,
+      [
+        "win",
+        4032,
+        260,
+        0,
+        0
+      ],
+      [
+        "win",
+        774,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "current",
+      "amber",
+      1103,
+      [
+        "win",
+        3918,
+        266,
+        322,
+        0
+      ],
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "current",
+      "amber",
+      1104,
+      [
+        "win",
+        3924,
+        266,
+        322,
+        0
+      ],
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "current",
+      "amber",
+      1105,
+      [
+        "win",
+        3954,
+        266,
+        322,
+        0
+      ],
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "current",
+      "amber",
+      1106,
+      [
+        "win",
+        3930,
+        266,
+        322,
+        0
+      ],
+      [
+        "win",
+        702,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "current",
+      "amber",
+      1107,
+      [
+        "win",
+        3960,
+        266,
+        322,
+        0
+      ],
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "advanced",
+      "solo",
+      1103,
+      [
+        "win",
+        3966,
+        266,
+        0,
+        0
+      ],
+      [
+        "win",
+        810,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "advanced",
+      "solo",
+      1104,
+      [
+        "win",
+        3966,
+        266,
+        0,
+        0
+      ],
+      [
+        "win",
+        798,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "advanced",
+      "solo",
+      1105,
+      [
+        "win",
+        4032,
+        260,
+        0,
+        0
+      ],
+      [
+        "win",
+        780,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "advanced",
+      "solo",
+      1106,
+      [
+        "win",
+        3990,
+        260,
+        0,
+        0
+      ],
+      [
+        "win",
+        756,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "advanced",
+      "solo",
+      1107,
+      [
+        "win",
+        4032,
+        260,
+        0,
+        0
+      ],
+      [
+        "win",
+        774,
+        366,
+        0,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "advanced",
+      "amber",
+      1103,
+      [
+        "win",
+        3918,
+        266,
+        322,
+        0
+      ],
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "advanced",
+      "amber",
+      1104,
+      [
+        "win",
+        3924,
+        266,
+        322,
+        0
+      ],
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "advanced",
+      "amber",
+      1105,
+      [
+        "win",
+        3954,
+        266,
+        322,
+        0
+      ],
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "advanced",
+      "amber",
+      1106,
+      [
+        "win",
+        3930,
+        266,
+        322,
+        0
+      ],
+      [
+        "win",
+        702,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ],
+    [
+      "expert",
+      "advanced",
+      "amber",
+      1107,
+      [
+        "win",
+        3960,
+        266,
+        322,
+        0
+      ],
+      [
+        "win",
+        696,
+        366,
+        394,
+        0
+      ],
+      4,
+      4,
+      true
+    ]
+  ],
+  "sourceSha256": [
+    {
+      "path": "control-novice/attempts.ndjson",
+      "sha256": "b7063180d547ac2db9ee1b0c5329abe00ebc7beeb1565f60b7664b5a328ef921"
+    },
+    {
+      "path": "control-regular/attempts.ndjson",
+      "sha256": "1bf98831a24f702278c2a9dfc2f8a03c5ea61b64e7d19e71c6f94aa064c49124"
+    },
+    {
+      "path": "control-expert/attempts.ndjson",
+      "sha256": "15315ca48aa9291b889151e42f58a817260140644b5be6ceb1754e684e3a6e23"
+    },
+    {
+      "path": "novice/attempts.ndjson",
+      "sha256": "ab5284cb48e458d725a3fc67a14d7948b293f9534dd7836db4d8c34ed89b6361"
+    },
+    {
+      "path": "regular/attempts.ndjson",
+      "sha256": "893b7600237644c87ab2c3e817188dcd7a24d043fccab6f2ab4275fb8675d956"
+    },
+    {
+      "path": "expert/attempts.ndjson",
+      "sha256": "7e381324cf0cc06be39ce344ccf076ffe2e9173757a8df54924712842c7b17b5"
+    }
+  ]
+}
