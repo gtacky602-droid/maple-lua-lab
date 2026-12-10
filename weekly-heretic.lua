@@ -323,8 +323,11 @@ return function(C,M)
    end
   end
   for _,p in ipairs(c.shots) do
-   rect(p.x-p.w,p.y-p.h,2*p.w,2*p.h,p.color,.82)
-   border(rect,p.x-p.w,p.y-p.h,2*p.w,2*p.h,'#eefcff',.78)
+   local sweep=p.sweep
+   local x,y,width,height=p.x-p.w,p.y-p.h,2*p.w,2*p.h
+   if sweep then x,y,width,height=sweep.lo,sweep.y-sweep.h,sweep.hi-sweep.lo,sweep.h end
+   rect(x,y,width,height,p.color,.82)
+   border(rect,x,y,width,height,'#eefcff',.78)
    if p.kind=='king' or p.kind=='queen' then
     for i=-1,1 do rect(p.x+i*11-3,p.y-p.h-7-math.abs(i)*2,6,14,p.color) end
    elseif p.kind=='feather' or p.kind=='spark' then

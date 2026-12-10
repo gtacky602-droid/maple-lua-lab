@@ -155,8 +155,10 @@ return function(C)
     table.remove(c.shots,i)
    else
     w.phase='active'
-    impact(s,w,c,p.group,{zone(math.min(p.x,nx)-p.w,math.max(p.x,nx)+p.w,
-     math.max(p.y,ny)+p.h+78,math.abs(p.y-ny)+2*p.h+78,p.color)},
+    local sweep=zone(math.min(p.x,nx)-p.w,math.max(p.x,nx)+p.w,
+      math.max(p.y,ny)+p.h,math.abs(p.y-ny)+2*p.h,p.color)
+    p.sweep=sweep
+    impact(s,w,c,p.group,{zone(sweep.lo,sweep.hi,sweep.y+78,sweep.h+78,p.color)},
      (c.key=='WH15' or c.key=='WH16') and damage.mimic or damage.projectile)
     p.x,p.y=nx,ny
    end

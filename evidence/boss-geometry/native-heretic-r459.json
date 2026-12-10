@@ -1,0 +1,99 @@
+{
+  "stage": {
+    "stage": "MAPLE_R459",
+    "loadTier": "high",
+    "sha256": "4b5dc39d0dadd0b41fc8b3d04ac59d830ccc64fe9848645560a4837014d82b7b",
+    "baseSha256": "c75b92da5761335462cefb961180a296fd1cc020ddf614f30a214530b65e370c",
+    "readbackScripts": 57,
+    "sourceCommit": "218513bc89e3ae1f99cf2e0cf2a8cc9bb6686e01",
+    "changedScripts": [
+      "MapleLogic012"
+    ]
+  },
+  "geometry": {
+    "passed": 10,
+    "maxActiveBoundaryErrorPx": 4,
+    "timingErrorFrames": 0,
+    "detailSha256": "d8acc6bcb8daddc66683c6b7d0f8e3359148cb0802a918d828da35e9ee135aeb"
+  },
+  "invariance": {
+    "cases": 70,
+    "detailSha256": "02a4f9012f1b67820dff24cd475b80ec1bc8a96735f5f63fd78a82966edd1074"
+  },
+  "foreground": {
+    "limit": 5504,
+    "worst": 3228,
+    "casts": {
+      "WH02": {
+        "frames": 300,
+        "peak": [
+          154,
+          640,
+          2708,
+          2708,
+          43
+        ],
+        "minWidth": 640
+      },
+      "WH03": {
+        "frames": 360,
+        "peak": [
+          276,
+          640,
+          3228,
+          3228,
+          11
+        ],
+        "minWidth": 640
+      },
+      "WH09": {
+        "frames": 420,
+        "peak": [
+          277,
+          640,
+          3170,
+          3170,
+          37
+        ],
+        "minWidth": 640
+      },
+      "WH15": {
+        "frames": 540,
+        "peak": [
+          346,
+          640,
+          2666,
+          2666,
+          15
+        ],
+        "minWidth": 640
+      },
+      "WH16": {
+        "frames": 540,
+        "peak": [
+          343,
+          640,
+          2674,
+          2674,
+          25
+        ],
+        "minWidth": 640
+      }
+    },
+    "detailSha256": "96869f07e233a0e39ca4723107a5bfa3ee131204fe4f044fac359d6bb72908af"
+  },
+  "regressions": {
+    "field": {
+      "count": 50,
+      "sha256": "bec78433289cf22a7578cbb1df68f561399974660bd7c817682c58b09f0f4f0d"
+    },
+    "weekly": {
+      "count": 16,
+      "sha256": "1fbdf5eb31dba54d66503d9ad85acd0803832bab6d6f4cb4884e23d53b13f9b4"
+    },
+    "ordinary": {
+      "count": 175,
+      "sha256": "d1a75090d451420d851a8576696770f3b8324f3e8a444e6c57cf8d45eb7bfd24"
+    }
+  }
+}
