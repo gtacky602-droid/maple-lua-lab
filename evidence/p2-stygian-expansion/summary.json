@@ -1,0 +1,58 @@
+{
+  "allP2": {
+    "attempts": 415,
+    "wins": 11,
+    "losses": 399,
+    "gameTimeouts": 0,
+    "observationCensored": 5,
+    "unresolved": 0,
+    "decidedCells": 265
+  },
+  "modes": {
+    "beidou-hard": {
+      "level": 58,
+      "hp": 500100,
+      "cells": 18,
+      "defeats": 47,
+      "minSeconds": 5.0,
+      "medianSeconds": 13.4,
+      "maxSeconds": 23.8
+    },
+    "beidou-normal": {
+      "level": 30,
+      "hp": 208200,
+      "cells": 18,
+      "defeats": 18,
+      "minSeconds": 6.6,
+      "medianSeconds": 9.05,
+      "maxSeconds": 14.7
+    },
+    "farka-hard": {
+      "level": 42,
+      "hp": 259700,
+      "cells": 18,
+      "defeats": 18,
+      "minSeconds": 3.1,
+      "medianSeconds": 3.7,
+      "maxSeconds": 7.0
+    },
+    "farka-normal": {
+      "level": 12,
+      "hp": 83500,
+      "cells": 18,
+      "defeats": 18,
+      "minSeconds": 3.2,
+      "medianSeconds": 5.4,
+      "maxSeconds": 21.3
+    },
+    "wanderer-normal": {
+      "level": 66,
+      "hp": 876800,
+      "cells": 18,
+      "defeats": 18,
+      "minSeconds": 2.5,
+      "medianSeconds": 7.2,
+      "maxSeconds": 12.8
+    }
+  }
+}

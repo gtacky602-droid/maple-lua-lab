@@ -117,6 +117,15 @@
       "observationCensored": 0,
       "unresolved": 0
     },
+    "stygian-default/p2": {
+      "cells": 89,
+      "attempts": 89,
+      "wins": 0,
+      "losses": 89,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
     "surveyor-counter/p2": {
       "cells": 2,
       "attempts": 6,
@@ -146,8 +155,8 @@
     },
     "surveyor-hp137/p2": {
       "cells": 2,
-      "attempts": 8,
-      "wins": 8,
+      "attempts": 24,
+      "wins": 24,
       "losses": 0,
       "gameTimeouts": 0,
       "observationCensored": 0,
@@ -409,11 +418,11 @@
     },
     "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\hp137-surveyor-p2-expert.jsonl.gz": {
       "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\hp137-surveyor-p2-expert.jsonl.gz",
-      "sha256": "782ccc3d448eca4812063e3abdc029f9aad87778befc9cdf5d4921677d2cc48d"
+      "sha256": "1184e94fbe33c750a163e0bac0bd6d4368073a2ea60f1fff2abbf944f2c45182"
     },
     "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\hp137-surveyor-p2-regular.jsonl.gz": {
       "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\hp137-surveyor-p2-regular.jsonl.gz",
-      "sha256": "8b6e192fb795b0569e3aa7524251dd76935b01a960de70bb8b2cbb88513f6796"
+      "sha256": "ededc28563cdd35a763762ac1c0e89e67771adc33eac585d017dcf7c7b487196"
     },
     "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\located-surveyor-p2-expert.jsonl.gz": {
       "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\located-surveyor-p2-expert.jsonl.gz",
@@ -1134,6 +1143,362 @@
     "original-tide-surveyor/regular-standard-solo.json.gz": {
       "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\weekly-expansion\\original-tide-surveyor\\regular-standard-solo.json.gz",
       "sha256": "a3c6f07ebc128664d53da2b85993df2698510976c98d08eedf04190ad6ff2730"
+    },
+    "stygian/beidou-hard/expert-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\expert-ahead-solo.json.gz",
+      "sha256": "a78759bb8c629d5ed223005ec9d7375d5df8ce0685beaa99b45990e5ea0c44e1"
+    },
+    "stygian/beidou-hard/expert-behind-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\expert-behind-ayaka.json.gz",
+      "sha256": "e91cf0ef9e794e90c3246c3f0eb3000a7907331ec3bc51bb9360175857dfa644"
+    },
+    "stygian/beidou-hard/expert-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\expert-behind-solo.json.gz",
+      "sha256": "570c16e4ec360952f6644d47b74ceb3feaec22f343835e85e984fa1779c145e1"
+    },
+    "stygian/beidou-hard/expert-standard-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\expert-standard-ayaka.json.gz",
+      "sha256": "523d3ae38a9a27c3f50fc26d90753ca6124efbf4dfe9cca73ebda835671b4c77"
+    },
+    "stygian/beidou-hard/expert-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\expert-standard-solo.json.gz",
+      "sha256": "b3eb955c5acb7d06af73904db3d805698000c4163094d20c0728af36cf075658"
+    },
+    "stygian/beidou-hard/novice-ahead-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\novice-ahead-ayaka.json.gz",
+      "sha256": "ccd912afb361755899a6ead286ca828484dfab2bfb1a62146416211cd88eed39"
+    },
+    "stygian/beidou-hard/novice-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\novice-ahead-solo.json.gz",
+      "sha256": "7f72077ac09bcebc3a1c88bc1d2a83c8773885e82247b855c683dcb4b419818b"
+    },
+    "stygian/beidou-hard/novice-behind-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\novice-behind-ayaka.json.gz",
+      "sha256": "4b86b5408ab24e1d72fdd5f06aced6242957c2fa4da72044cc728f431ef3b0c5"
+    },
+    "stygian/beidou-hard/novice-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\novice-behind-solo.json.gz",
+      "sha256": "b885901f307ee9417938843dc6b16802da64372bdcba3ad2854c319ab61d7361"
+    },
+    "stygian/beidou-hard/novice-standard-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\novice-standard-ayaka.json.gz",
+      "sha256": "88a4f01565c14004e5bd166729956f3963f0a4f725c00cf794f36f13ab5e3e9f"
+    },
+    "stygian/beidou-hard/novice-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\novice-standard-solo.json.gz",
+      "sha256": "520819bbaa7b343c0cae4003424bea60e51d179589a95304a5f30c1c9a960216"
+    },
+    "stygian/beidou-hard/regular-ahead-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\regular-ahead-ayaka.json.gz",
+      "sha256": "506f0b0e0ca5fa9838bd996c65ecaaa4c4bce54cbfa48f6c988a840443002690"
+    },
+    "stygian/beidou-hard/regular-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\regular-ahead-solo.json.gz",
+      "sha256": "effcd7e1af22b282e3da4ef8bc3e2fdf92fd127161028c692b6138ef8313674d"
+    },
+    "stygian/beidou-hard/regular-behind-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\regular-behind-ayaka.json.gz",
+      "sha256": "cb1fb2f94aa3c373ec2dd7925bd1005d9c2ffd280e7bda676786259aa6ba001e"
+    },
+    "stygian/beidou-hard/regular-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\regular-behind-solo.json.gz",
+      "sha256": "7e9b7524241fd8a845d5e7b194641f3669115184ab7829326975890daa9f58d5"
+    },
+    "stygian/beidou-hard/regular-standard-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\regular-standard-ayaka.json.gz",
+      "sha256": "290bd4fc1cca9f58aa74c22c140947f7dc5ad94e0428f5df89339fa50048101d"
+    },
+    "stygian/beidou-hard/regular-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-hard\\regular-standard-solo.json.gz",
+      "sha256": "95a5f3200a4fe41e4e4f0708ff9987d5a94fe82ed49e6cc3e97b2695eaec190f"
+    },
+    "stygian/beidou-normal/expert-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\expert-ahead-beidou.json.gz",
+      "sha256": "fc40a575336e2e361b6f9788813971e78829852000870af8e1b82b45e6626416"
+    },
+    "stygian/beidou-normal/expert-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\expert-ahead-solo.json.gz",
+      "sha256": "c0cbadf564e2ea2ccf7124cd5bbe5d4ee07d7dacce7f5448008ff42cb385d6cd"
+    },
+    "stygian/beidou-normal/expert-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\expert-behind-beidou.json.gz",
+      "sha256": "8faca9ee151c0fea74b2a8eadf15e6b9f1e5ee4035043ce8d1153b877dc403dc"
+    },
+    "stygian/beidou-normal/expert-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\expert-behind-solo.json.gz",
+      "sha256": "13ed7e52f24f5baeae7925550bf2b37e9e0146f97c6b1da3b97002fb407ffca4"
+    },
+    "stygian/beidou-normal/expert-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\expert-standard-beidou.json.gz",
+      "sha256": "a63bfa34b9480eebee253816c2064e22e646b9a63a88daf27ca31b493023b9e8"
+    },
+    "stygian/beidou-normal/expert-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\expert-standard-solo.json.gz",
+      "sha256": "c1f40d8628582550b1a4c51cbc63e3cd9a9b3e1dda95de571c1d1f0079caaa5e"
+    },
+    "stygian/beidou-normal/novice-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\novice-ahead-beidou.json.gz",
+      "sha256": "8d2972bf2911e2237316a372264e1a6e05453898986efbc575952ea06ea9bd15"
+    },
+    "stygian/beidou-normal/novice-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\novice-ahead-solo.json.gz",
+      "sha256": "bbdd3e157a13126d8bff5b16acfa29f73b34f2f00fbdec5f50cb51790af5bb20"
+    },
+    "stygian/beidou-normal/novice-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\novice-behind-beidou.json.gz",
+      "sha256": "aabe543fbdec3063bed237200efa0fd44c94fef2598acb048d26815c2355707c"
+    },
+    "stygian/beidou-normal/novice-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\novice-behind-solo.json.gz",
+      "sha256": "90a0c0f4531e3619f6a96b9b9e96654d0c78ba6574174ac64d3306ea74d88018"
+    },
+    "stygian/beidou-normal/novice-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\novice-standard-beidou.json.gz",
+      "sha256": "1d9a5ff1a472d048ccb1bd6480f433336bf3cf590eb92b1383803d4fc7915344"
+    },
+    "stygian/beidou-normal/novice-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\novice-standard-solo.json.gz",
+      "sha256": "d9eee5b053c956cae7e4abbb1ec3d72fff2d0aa68977ee0325dd7c80f46ed457"
+    },
+    "stygian/beidou-normal/regular-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\regular-ahead-beidou.json.gz",
+      "sha256": "b7f82c4e743c32b17e4a26d95faa255e47861d17fbedf8044965e727dbe6411b"
+    },
+    "stygian/beidou-normal/regular-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\regular-ahead-solo.json.gz",
+      "sha256": "7a6befb1fb4938619fccb6a79408a860ca31ddefdbc4c94649f9576e04b40935"
+    },
+    "stygian/beidou-normal/regular-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\regular-behind-beidou.json.gz",
+      "sha256": "10310889bb013ff44653e4d95402e9e4835364e5ef54ee939cb36c14bdc0c30f"
+    },
+    "stygian/beidou-normal/regular-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\regular-behind-solo.json.gz",
+      "sha256": "60d98ae527c24efda3abb5cd11660255fb2d366bc137f3d8e98a974542834126"
+    },
+    "stygian/beidou-normal/regular-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\regular-standard-beidou.json.gz",
+      "sha256": "c9c14ffae6adc5ff4f5e7dcbd1eae66b33d64d5590cd0b6ad6aa617cad01a648"
+    },
+    "stygian/beidou-normal/regular-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\beidou-normal\\regular-standard-solo.json.gz",
+      "sha256": "24e31bfbe6d2197e71ae6cde88abfd4e3807a2105c49eab820bfd6f95aaabca9"
+    },
+    "stygian/farka-hard/expert-ahead-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\expert-ahead-ayaka.json.gz",
+      "sha256": "7919a9c5889fb42a8a12cd8020496d8cbfdfd20ea55291d4e3bb3167b5dd705e"
+    },
+    "stygian/farka-hard/expert-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\expert-ahead-solo.json.gz",
+      "sha256": "b72df438229c72d0876972c477752604e4d43cc7106318c937807a515820c40b"
+    },
+    "stygian/farka-hard/expert-behind-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\expert-behind-ayaka.json.gz",
+      "sha256": "b178ffd37788e0a0a3a86055545dc24c9e122dbb09aebd4cc364027790b46709"
+    },
+    "stygian/farka-hard/expert-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\expert-behind-solo.json.gz",
+      "sha256": "12cbd1a6cb8f166b1cacea1dd5eef396735bac4859034590d83db395c95d509c"
+    },
+    "stygian/farka-hard/expert-standard-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\expert-standard-ayaka.json.gz",
+      "sha256": "09e09a73b4f87dc9eeae5c87ffc158c488503c845ffdb47b9fa5b616639e5311"
+    },
+    "stygian/farka-hard/expert-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\expert-standard-solo.json.gz",
+      "sha256": "862a069607abbe151cec8d87e1f2e3937e5adde346c9b7928c0408832c561ecf"
+    },
+    "stygian/farka-hard/novice-ahead-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\novice-ahead-ayaka.json.gz",
+      "sha256": "93d919c846997d32f66f2c1cf86689ca93def37c71ef25f2f8980d29ff3dd392"
+    },
+    "stygian/farka-hard/novice-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\novice-ahead-solo.json.gz",
+      "sha256": "405ec76c8bcf53259eb93d46929b192419bc00092766c8396b867bc2020b4116"
+    },
+    "stygian/farka-hard/novice-behind-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\novice-behind-ayaka.json.gz",
+      "sha256": "a1a2213cb8fa382d86d903f19615f9579771a31bcb18304f2b6c1b70969fec89"
+    },
+    "stygian/farka-hard/novice-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\novice-behind-solo.json.gz",
+      "sha256": "4792ce111c190364238bfcac899abb13b95018af737aafd0a8505e03076a5cfb"
+    },
+    "stygian/farka-hard/novice-standard-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\novice-standard-ayaka.json.gz",
+      "sha256": "4465c825aba97610d82285f05353e25b10f480e348c9d4a03e94bf0db8d1dd93"
+    },
+    "stygian/farka-hard/novice-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\novice-standard-solo.json.gz",
+      "sha256": "a9df18ec664e29bb3237b6ca76f289990a374aa9291c6f7f6ad377cfb29f0af5"
+    },
+    "stygian/farka-hard/regular-ahead-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\regular-ahead-ayaka.json.gz",
+      "sha256": "60721a5e4d0b406646f75b5d9048797c1ed8ca84064de516908f3bc7e801ba86"
+    },
+    "stygian/farka-hard/regular-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\regular-ahead-solo.json.gz",
+      "sha256": "11e077b3f573f3a3025c4e3326386b6b83db38ad49f593bafc0ffa5f50d1c472"
+    },
+    "stygian/farka-hard/regular-behind-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\regular-behind-ayaka.json.gz",
+      "sha256": "797ffd2f21d283eb5905f58c972d835da88b7789cf535eb4ef47fc2d00c59e4c"
+    },
+    "stygian/farka-hard/regular-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\regular-behind-solo.json.gz",
+      "sha256": "99a9b2cb451e376351a4cedb7b7e946c39b33990b6bdfa85b5dd646e353ba1e2"
+    },
+    "stygian/farka-hard/regular-standard-ayaka.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\regular-standard-ayaka.json.gz",
+      "sha256": "12e900c5847a5149f80db7ddca77d4525649f4f5581a036943cea1f980d22466"
+    },
+    "stygian/farka-hard/regular-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-hard\\regular-standard-solo.json.gz",
+      "sha256": "28080774ce84f2d08ad9ad226742e6507f585d3a5e49530d304a60945cb08bb3"
+    },
+    "stygian/farka-normal/expert-ahead-amber.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\expert-ahead-amber.json.gz",
+      "sha256": "f72742cf9c13bb8e39ad21bc1c5d73a51a2284efb2bb29db31b724f974d45951"
+    },
+    "stygian/farka-normal/expert-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\expert-ahead-solo.json.gz",
+      "sha256": "0a5a336c9d6a6da274402faffac98441f1aa38abba57b2e0a574538de4056454"
+    },
+    "stygian/farka-normal/expert-behind-amber.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\expert-behind-amber.json.gz",
+      "sha256": "bdec520646cd3bedb884a39e29b744f785b858940615aae9fd2a4d423026922c"
+    },
+    "stygian/farka-normal/expert-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\expert-behind-solo.json.gz",
+      "sha256": "313617c233fac2f4569e757ed77b11bbdd3807b3fa915d622db53e6df59553e5"
+    },
+    "stygian/farka-normal/expert-standard-amber.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\expert-standard-amber.json.gz",
+      "sha256": "b656311c491adf9b350dcfb3c00e26f9bd0225632fc8136a3fc46483ccec4979"
+    },
+    "stygian/farka-normal/expert-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\expert-standard-solo.json.gz",
+      "sha256": "3b1d646cf1a43225cc7c1aa48a86644ab06641382ca8999b87639ede2d372d9c"
+    },
+    "stygian/farka-normal/novice-ahead-amber.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\novice-ahead-amber.json.gz",
+      "sha256": "9a48a195f8d78205e4b4bc986af1f8562d2090f5633319c3c5abdcbcd5790ec1"
+    },
+    "stygian/farka-normal/novice-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\novice-ahead-solo.json.gz",
+      "sha256": "421d903058ab5ff827f9d5d967683e11a24b680f08459f6fe7d7adf28f82a698"
+    },
+    "stygian/farka-normal/novice-behind-amber.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\novice-behind-amber.json.gz",
+      "sha256": "0c05ca76c5872af6d254e38ad1b08515ef521df617c1fce6c987259d8c2664f3"
+    },
+    "stygian/farka-normal/novice-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\novice-behind-solo.json.gz",
+      "sha256": "4565d445713caaf63f038bff06bf567b8903a8bf2fe9529bb2243890c66a4f80"
+    },
+    "stygian/farka-normal/novice-standard-amber.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\novice-standard-amber.json.gz",
+      "sha256": "cdfa691bc03364760c70c3361348f53c5ee253c6e6445a038719b854606740d0"
+    },
+    "stygian/farka-normal/novice-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\novice-standard-solo.json.gz",
+      "sha256": "7ed08e87c38fcbf46cd2ecb5fa3079d825cb2150e1c74b9df0895acd4716f916"
+    },
+    "stygian/farka-normal/regular-ahead-amber.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\regular-ahead-amber.json.gz",
+      "sha256": "8d07db9a7222c14007cf26c3af80413f12e5f8a0cbf2c28f29758ab8c05d899a"
+    },
+    "stygian/farka-normal/regular-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\regular-ahead-solo.json.gz",
+      "sha256": "8361766580b1b362091f0f44c13db74f8211ca9f4ac407aa0b4c4df8cf5fbb5d"
+    },
+    "stygian/farka-normal/regular-behind-amber.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\regular-behind-amber.json.gz",
+      "sha256": "29798c3ef6ad268b5ff1b1060d26efa1731d768b5becec2bf15ab4de27a51541"
+    },
+    "stygian/farka-normal/regular-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\regular-behind-solo.json.gz",
+      "sha256": "96dca83a3e0f0bd9adecf020b0e1ac32c165197957e2dcc3bfe86d8b1e875c70"
+    },
+    "stygian/farka-normal/regular-standard-amber.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\regular-standard-amber.json.gz",
+      "sha256": "3842b13b038d38cf7f7c9373aa653332570973f7a189055da2b13b609262de39"
+    },
+    "stygian/farka-normal/regular-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\farka-normal\\regular-standard-solo.json.gz",
+      "sha256": "905514de51841d7856a8f71692051484c3aa9e544fdebe6698acf0996c138689"
+    },
+    "stygian/wanderer-normal/expert-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\expert-ahead-solo.json.gz",
+      "sha256": "94a98d2b039344b2892b1ec986894530819003e791be3888e7323ecd18365ef5"
+    },
+    "stygian/wanderer-normal/expert-ahead-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\expert-ahead-wanderer.json.gz",
+      "sha256": "48856bbd794399e5be41ea8cdbe48859e1ad34c179f20b13ab03b167dd9cabc4"
+    },
+    "stygian/wanderer-normal/expert-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\expert-behind-solo.json.gz",
+      "sha256": "eb483774c3d2f4a9c63efe359085efb32514b62b21224dff5b8a666db7153a4b"
+    },
+    "stygian/wanderer-normal/expert-behind-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\expert-behind-wanderer.json.gz",
+      "sha256": "632cdddee6079cd76382dec3016f6a5f3374a10180eb6c4ef65477d52f6697ab"
+    },
+    "stygian/wanderer-normal/expert-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\expert-standard-solo.json.gz",
+      "sha256": "5875e44dec7675ee191bf1676679ae159228b9cc623ad8e1309e17582b3cb28d"
+    },
+    "stygian/wanderer-normal/expert-standard-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\expert-standard-wanderer.json.gz",
+      "sha256": "619f68cf663100ef1b8aa4c4f37f03a6a1d5ec715e1492b142da0912624c6def"
+    },
+    "stygian/wanderer-normal/novice-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\novice-ahead-solo.json.gz",
+      "sha256": "c1556b230768e5faa72e63e71ead6aa1994dd951b7300772e311d96fcf39e34e"
+    },
+    "stygian/wanderer-normal/novice-ahead-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\novice-ahead-wanderer.json.gz",
+      "sha256": "b82ca2eecfed7278eac0db5302c30f915d767291224ac08acae044c3c057bc29"
+    },
+    "stygian/wanderer-normal/novice-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\novice-behind-solo.json.gz",
+      "sha256": "62c1535f692f5fe7f22083ae841e3f404741cd200ed975e2ac2dde74605373e3"
+    },
+    "stygian/wanderer-normal/novice-behind-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\novice-behind-wanderer.json.gz",
+      "sha256": "63b4e6e4f7282ed52afbcdfbd203facce21c42755e5bb66d51231fc0222d4428"
+    },
+    "stygian/wanderer-normal/novice-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\novice-standard-solo.json.gz",
+      "sha256": "e6484cb82dcb85a4f30a09f1ac9a3f259fa5f3f52f74625b7a09931ba7f52fae"
+    },
+    "stygian/wanderer-normal/novice-standard-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\novice-standard-wanderer.json.gz",
+      "sha256": "3da3e35dc457a9325ce404a756a644b2b7a1a31cda57114f0425913530132157"
+    },
+    "stygian/wanderer-normal/regular-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\regular-ahead-solo.json.gz",
+      "sha256": "0ebd5872280a0b8851f3d1495ba3bb61ffe8e3fad761e61de600d467b81b2f0b"
+    },
+    "stygian/wanderer-normal/regular-ahead-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\regular-ahead-wanderer.json.gz",
+      "sha256": "35c7eca41ccece5556297135a472ba761f3fc74896c325eeb8b11e3ef356ff38"
+    },
+    "stygian/wanderer-normal/regular-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\regular-behind-solo.json.gz",
+      "sha256": "fbfc7d08f4bca2ce007f2dd06db8b3a3d13ac0b8acdbfe568502175f7d6cae3b"
+    },
+    "stygian/wanderer-normal/regular-behind-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\regular-behind-wanderer.json.gz",
+      "sha256": "5d5180bbcfa89e0ba5bffe8002e77303d7146e3676928620cf1436ceea35a2dd"
+    },
+    "stygian/wanderer-normal/regular-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\regular-standard-solo.json.gz",
+      "sha256": "e4feefce642f0a732490db8cbae2537f2dba2108404246408a0932e7e213cec8"
+    },
+    "stygian/wanderer-normal/regular-standard-wanderer.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\stygian-expansion\\wanderer-normal\\regular-standard-wanderer.json.gz",
+      "sha256": "22581a6988ecfca316b073eaddd1fa1e874516a860e9eaec12e5937d13668a2d"
     },
     "wolf-holdout": {
       "source": "evidence\\p2-andrius-inputs\\holdout\\trials.jsonl.gz",

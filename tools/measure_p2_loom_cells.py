@@ -16,6 +16,7 @@ p.add_argument("--party",choices=["solo","beidou","companion"],required=True)
 p.add_argument("--cap",type=int,default=600)
 p.add_argument("--boss",default="original-twin-shuttle-loom")
 p.add_argument("--reuse-formal",action="store_true")
+p.add_argument("--stygian-mode",choices=("normal","hard"))
 a=p.parse_args()
 root=a.game_root;sys.path[:0]=[str(root/"tools"),str(root),str(a.sol)]
 import measure_p2_boss_web as b
@@ -23,40 +24,49 @@ import p2_web_trial
 import simulate as sol
 identity=a.boss
 values=(a.sol/"proposed-values.json").read_bytes()
-proposal=next(row for row in json.loads(values)["weekly_bosses"] if row["id"]==identity)
-game=next(row for row in json.loads((root/"content/weekly-boss-spawns.json").read_bytes())["weeklyBosses"] if row["id"]==identity)
+layer="stygian" if a.stygian_mode else "weekly"
+proposal_id=f"{identity}:{a.stygian_mode}" if a.stygian_mode else identity
+proposal=next(row for row in json.loads(values)[layer+"_bosses"] if row["id"]==proposal_id)
+if a.stygian_mode:
+    match=json.loads((root/"content/stygian-matches.json").read_bytes())["matches"][identity]
+    game=next(x for x in match["modes"] if x["id"]==a.stygian_mode)
+else:
+    game=next(row for row in json.loads((root/"content/weekly-boss-spawns.json").read_bytes())["weeklyBosses"] if row["id"]==identity)
 level=proposal["level_used"]
 assert level==game["level"] and game["hp"]==proposal["current"]["hp"]
 source=p2_web_trial.read_proposals
 def override(r):
-    data=source(r); data["weekly"]=proposal; return data
+    data=source(r); data[layer]=proposal; return data
 p2_web_trial.read_proposals=override
 rules=json.loads((a.sol/"results.json").read_bytes())["p2_rules"]
 stats=sol.party_for(level,a.gear,"duo",rules)
 def items(gear):
     definition=sol.A["gear_tiers"][gear]
-    if definition.get("artifact_from_level") is None: return None
+    if definition.get("artifact_from_level") is None or level<definition["artifact_from_level"]: return None
     rarity=sol.pick(definition["rarity_by_level"],level)
     enhance=definition["enhance"]
     if enhance=="max": enhance=sol.FX["artifacts"]["caps"][str(rarity)]
     return level+definition["item_level_offset"],rarity,enhance,len(definition["slots"])
 ally=sol.pick(sol.A["companion_by_level"],level)
-quest=next(q for q in json.loads((root/"content/story-graph.json").read_bytes())["quests"] if q.get("join")==ally and q.get("starter"))
+weapons=json.loads((root/"content/weapon-settings.json").read_bytes())["items"]
+bound=next(w for w in weapons if w.get("bound")==ally)
+quest=next(q for q in json.loads((root/"content/story-graph.json").read_bytes())["quests"] if q["id"]==bound["quest"] and q.get("join")==ally)
 sol_flower=sol.FX["companions"][ally]["flower_hp"]
-game_flower=quest["starter"]["flower"]["hp"]
+game_flower=(bound.get("starterFlower") or quest["starter"]["flower"])["hp"]
 sol_ally_hp=stats[1]["maxhp"]
 if a.gear!="ahead":
     stats[1]["maxhp"]+=game_flower-sol_flower
 weapon=sol.pick(sol.A["sword_by_level"],level)
-weapons=json.loads((root/"content/weapon-settings.json").read_bytes())["items"]
 weapon_quest=next(w for w in weapons if w["id"]==weapon).get("quest",ally+"-join")
 party="solo" if a.party=="solo" else ally
-case=dict(boss=identity,level=level,ally=ally,mode="story",gear=a.gear,
+case=dict(boss=identity,level=level,ally=ally,starterQuest=quest["id"],allyWeapon=sol.FX["companions"][ally]["weapon"],limit=proposal["P2"].get("limit_seconds"),mode="story",gear=a.gear,
           weapon=weapon,weaponQuest=weapon_quest,
           upgrades=sol.A["gear_tiers"][a.gear]["weapon_tier"],allyUpgrades=5 if a.gear=="ahead" else 0,
           heroItems=items(a.gear),allyItems=items("standard") if a.gear=="ahead" else None,
           expected={"p2":[*[ [actor["atk"],actor["maxhp"]] for actor in stats],proposal["P2"]["hp"]]})
+if level<20 and a.gear=="standard": case["upgrades"]=min(5,level//4)
 entry=next(x for x in b.roster() if x["bossId"]==identity)
+if a.stygian_mode:entry.update(level=level,mode=a.stygian_mode)
 script=(root/"tools/web_boss_driver.js").read_text(encoding="utf8")
 anchor="    let holdInteract = false;"
 assert script.count(anchor)==1
@@ -78,6 +88,8 @@ with b.LabServer(("127.0.0.1",0),b.Quiet,daily_path=":memory:",ranking_path=":me
     for skill,decision in [("novice",36),("regular",21),("expert",12)]:
         if a.reuse_formal and identity in ("boss-29020101","original-tide-surveyor") and a.gear=="standard" and party==ally and skill in ("regular","expert"):
             continue
+        if a.reuse_formal and proposal_id=="beidou:hard" and a.gear=="ahead" and party==ally and skill=="expert":
+            continue
         file=a.out/f"{skill}-{a.gear}-{party}.json.gz"
         if file.exists(): continue
         seed=222497079
@@ -87,7 +99,11 @@ with b.LabServer(("127.0.0.1",0),b.Quiet,daily_path=":memory:",ranking_path=":me
                 session=b.SESSIONS[sid];state=session["state"]
                 session["core"].action(state,"story_start")
                 state.story.quests[quest["id"]]=session["lua"].table_from({"status":"complete","cycles":1,"count":4})
-            receipt=b.prepare(sid,case,entry,"p2",seed)
+            if a.stygian_mode:
+                from prepare_p2_stygian import prepare
+                receipt=prepare(b,sid,case,match,a.stygian_mode,seed,party)
+            else:
+                receipt=b.prepare(sid,case,entry,"p2",seed)
             receipt["starterAudit"]={"quest":quest["id"],"solFlowerHP":sol_flower,"gameFlowerHP":game_flower,"solAllyHP":sol_ally_hp,"gameAllyHP":receipt["actors"][1][1]}
             assert receipt["allyWeapon"]==sol.FX["companions"][ally]["weapon"]
             if a.party=="solo":

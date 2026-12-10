@@ -1,0 +1,4958 @@
+[
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/expert-ahead-solo.json.gz",
+    "sha256": "a78759bb8c629d5ed223005ec9d7375d5df8ce0685beaa99b45990e5ea0c44e1",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "solo",
+    "bossHp": 500100,
+    "endBossHp": 496958,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 175,
+      "phase": "strike",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 5.0,
+    "death": {
+      "actor": 1,
+      "source": 990002,
+      "amount": 595,
+      "t": 4.999999999999988,
+      "observedMove": "wake",
+      "sourceSkill": "wake"
+    },
+    "lastPhase": [
+      [
+        294,
+        "wake",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/expert-behind-ayaka.json.gz",
+    "sha256": "e91cf0ef9e794e90c3246c3f0eb3000a7907331ec3bc51bb9360175857dfa644",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 496178,
+    "endActorHp": [
+      604,
+      614
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.43333333333308,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.6,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.550000000000253,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        816,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/expert-behind-solo.json.gz",
+    "sha256": "570c16e4ec360952f6644d47b74ceb3feaec22f343835e85e984fa1779c145e1",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "expert",
+    "party": "solo",
+    "bossHp": 500100,
+    "endBossHp": 499134,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 175,
+      "phase": "strike",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 5.0,
+    "death": {
+      "actor": 1,
+      "source": 990002,
+      "amount": 595,
+      "t": 4.999999999999988,
+      "observedMove": "wake",
+      "sourceSkill": "wake"
+    },
+    "lastPhase": [
+      [
+        294,
+        "wake",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/expert-standard-ayaka.json.gz",
+    "sha256": "523d3ae38a9a27c3f50fc26d90753ca6124efbf4dfe9cca73ebda835671b4c77",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 495905,
+    "endActorHp": [
+      730,
+      614
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.43333333333308,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.6,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.550000000000253,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        816,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/expert-standard-solo.json.gz",
+    "sha256": "b3eb955c5acb7d06af73904db3d805698000c4163094d20c0728af36cf075658",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "expert",
+    "party": "solo",
+    "bossHp": 500100,
+    "endBossHp": 498876,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 175,
+      "phase": "strike",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 5.0,
+    "death": {
+      "actor": 1,
+      "source": 990002,
+      "amount": 595,
+      "t": 4.999999999999988,
+      "observedMove": "wake",
+      "sourceSkill": "wake"
+    },
+    "lastPhase": [
+      [
+        294,
+        "wake",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/novice-ahead-ayaka.json.gz",
+    "sha256": "ccd912afb361755899a6ead286ca828484dfab2bfb1a62146416211cd88eed39",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "novice",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 493084,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 167.1999999999998,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 12.8,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 12.783333333333548,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        768,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/novice-ahead-solo.json.gz",
+    "sha256": "7f72077ac09bcebc3a1c88bc1d2a83c8773885e82247b855c683dcb4b419818b",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "novice",
+    "party": "solo",
+    "bossHp": 500100,
+    "endBossHp": 497854,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 175.01666666666668,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 5.0,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990002,
+        "amount": 595,
+        "t": 4.966666666666654,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        300,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/novice-behind-ayaka.json.gz",
+    "sha256": "4b86b5408ab24e1d72fdd5f06aced6242957c2fa4da72044cc728f431ef3b0c5",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "novice",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 495872,
+    "endActorHp": [
+      604,
+      614
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 167.1999999999998,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 12.8,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 12.783333333333548,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        768,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/novice-behind-solo.json.gz",
+    "sha256": "b885901f307ee9417938843dc6b16802da64372bdcba3ad2854c319ab61d7361",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "novice",
+    "party": "solo",
+    "bossHp": 500100,
+    "endBossHp": 499476,
+    "endActorHp": [
+      604,
+      614
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 175.01666666666668,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 5.0,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990002,
+        "amount": 595,
+        "t": 4.966666666666654,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        300,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/novice-standard-ayaka.json.gz",
+    "sha256": "88a4f01565c14004e5bd166729956f3963f0a4f725c00cf794f36f13ab5e3e9f",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "novice",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 495704,
+    "endActorHp": [
+      730,
+      614
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 167.1999999999998,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 12.8,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 12.783333333333548,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        768,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/novice-standard-solo.json.gz",
+    "sha256": "520819bbaa7b343c0cae4003424bea60e51d179589a95304a5f30c1c9a960216",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "novice",
+    "party": "solo",
+    "bossHp": 500100,
+    "endBossHp": 499308,
+    "endActorHp": [
+      730,
+      614
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 175.01666666666668,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 5.0,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990002,
+        "amount": 595,
+        "t": 4.966666666666654,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        300,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/regular-ahead-ayaka.json.gz",
+    "sha256": "506f0b0e0ca5fa9838bd996c65ecaaa4c4bce54cbfa48f6c988a840443002690",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "regular",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 493088,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.49999999999974,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.5,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.483333333333583,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        810,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/regular-ahead-solo.json.gz",
+    "sha256": "effcd7e1af22b282e3da4ef8bc3e2fdf92fd127161028c692b6138ef8313674d",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "regular",
+    "party": "solo",
+    "bossHp": 500100,
+    "endBossHp": 498553,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 175.01666666666668,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 5.0,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990002,
+        "amount": 595,
+        "t": 4.966666666666654,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        300,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/regular-behind-ayaka.json.gz",
+    "sha256": "cb1fb2f94aa3c373ec2dd7925bd1005d9c2ffd280e7bda676786259aa6ba001e",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "regular",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 495617,
+    "endActorHp": [
+      604,
+      614
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.49999999999974,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.5,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.483333333333583,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        810,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/regular-behind-solo.json.gz",
+    "sha256": "7e9b7524241fd8a845d5e7b194641f3669115184ab7829326975890daa9f58d5",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "regular",
+    "party": "solo",
+    "bossHp": 500100,
+    "endBossHp": 499628,
+    "endActorHp": [
+      604,
+      614
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 175.01666666666668,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 5.0,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990002,
+        "amount": 595,
+        "t": 4.966666666666654,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        300,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/regular-standard-ayaka.json.gz",
+    "sha256": "290bd4fc1cca9f58aa74c22c140947f7dc5ad94e0428f5df89339fa50048101d",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "regular",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 495474,
+    "endActorHp": [
+      730,
+      614
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.49999999999974,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.5,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.483333333333583,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        810,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "beidou-hard/regular-standard-solo.json.gz",
+    "sha256": "95a5f3200a4fe41e4e4f0708ff9987d5a94fe82ed49e6cc3e97b2695eaec190f",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "regular",
+    "party": "solo",
+    "bossHp": 500100,
+    "endBossHp": 499500,
+    "endActorHp": [
+      730,
+      614
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 175.01666666666668,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 5.0,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990002,
+        "amount": 595,
+        "t": 4.966666666666654,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        300,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 493203,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.43333333333308,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.6,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.550000000000253,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        816,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 174980903,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 491154,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.4166666666664,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.6,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.56666666666692,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        816,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 701477353,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 484302,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.49999999999974,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.5,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.483333333333583,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        810,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 1468657405,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 492512,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.86666666666645,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.116666666666898,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        792,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 2015681892,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 491152,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 167.86666666666648,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 12.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 12.116666666666848,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        732,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 641488272,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 492479,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.4166666666664,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.6,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.56666666666692,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        816,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 703011062,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 493691,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 168.3166666666665,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 11.7,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 11.666666666666826,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        702,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 343830975,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 491188,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.61666666666642,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.4,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.36666666666691,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        804,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 1217525817,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 491550,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.61666666666642,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.4,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.36666666666691,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        804,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 857693891,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 491439,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 165.81666666666638,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 14.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 14.16666666666695,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        852,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 795092923,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 472128,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 162.94999999999968,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 17.1,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 17.033333333333648,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "overhead"
+      }
+    },
+    "lastPhase": [
+      [
+        1026,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 568426711,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 487663,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 165.73333333333304,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 14.3,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 14.250000000000288,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        858,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 408036125,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 491468,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.4166666666664,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.6,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.56666666666692,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        816,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 517695649,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 478699,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 163.74999999999963,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 16.3,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 16.233333333333693,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "overhead"
+      }
+    },
+    "lastPhase": [
+      [
+        978,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 1738164719,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 492966,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.4166666666664,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.6,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.56666666666692,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        816,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 1954650419,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 472208,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 156.21666666666673,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 23.8,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 23.766666666666598,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        1428,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 761033298,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 493326,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.61666666666642,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.4,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.36666666666691,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        804,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 590909611,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 489168,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 162.29999999999973,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 17.7,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 17.68333333333361,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        1062,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 765204607,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 494332,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 167.86666666666648,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 12.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 12.116666666666848,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        732,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 1790157659,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 490379,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 165.73333333333304,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 14.3,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 14.250000000000288,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        858,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 815807859,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 489720,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.4166666666664,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.6,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.56666666666692,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        816,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 1372556325,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 491468,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.43333333333308,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.6,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.550000000000253,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        816,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 1381408533,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 492426,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 168.3166666666665,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 11.7,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 11.666666666666826,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        702,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 1339142299,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 485261,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 165.73333333333304,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 14.3,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 14.250000000000288,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        858,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 1457625335,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 489062,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 162.09999999999974,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 17.9,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 17.8833333333336,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        1074,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 1988581792,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 492520,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 167.8999999999998,
+      "phase": "strike",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 12.1,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 12.10000000000018,
+        "observedMove": "baited",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        720,
+        "baited",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 1855947529,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 491741,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 167.86666666666648,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 12.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 12.116666666666848,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        732,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 1356279887,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 493018,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 166.61666666666642,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 13.4,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 13.36666666666691,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "wake"
+      }
+    },
+    "lastPhase": [
+      [
+        804,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 75012547,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 482557,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 162.43333333333305,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 17.6,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 17.550000000000285,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "overhead"
+      }
+    },
+    "lastPhase": [
+      [
+        1056,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "hard",
+    "file": "p2-beidou-hard-expert.jsonl.gz",
+    "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "seed": 1610150207,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 500100,
+    "endBossHp": 493352,
+    "endActorHp": [
+      992,
+      730
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 167.86666666666648,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 12.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 595,
+        "t": 12.116666666666848,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        732,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/expert-ahead-beidou.json.gz",
+    "sha256": "fc40a575336e2e361b6f9788813971e78829852000870af8e1b82b45e6626416",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "beidou",
+    "bossHp": 208200,
+    "endBossHp": 203569,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 168.59999999999985,
+      "phase": "strike",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 11.4,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 304,
+        "t": 11.400000000000146,
+        "observedMove": "baited",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        678,
+        "baited",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/expert-ahead-solo.json.gz",
+    "sha256": "c0cbadf564e2ea2ccf7124cd5bbe5d4ee07d7dacce7f5448008ff42cb385d6cd",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "solo",
+    "bossHp": 208200,
+    "endBossHp": 204823,
+    "endActorHp": [
+      508,
+      426
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 173.35000000000002,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 6.7,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990002,
+        "amount": 304,
+        "t": 6.633333333333315,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "sweep"
+      }
+    },
+    "lastPhase": [
+      [
+        402,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/expert-behind-beidou.json.gz",
+    "sha256": "8faca9ee151c0fea74b2a8eadf15e6b9f1e5ee4035043ce8d1153b877dc403dc",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "expert",
+    "party": "beidou",
+    "bossHp": 208200,
+    "endBossHp": 206249,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 168.59999999999985,
+      "phase": "strike",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 11.4,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 304,
+        "t": 11.400000000000146,
+        "observedMove": "baited",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        678,
+        "baited",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/expert-behind-solo.json.gz",
+    "sha256": "13ed7e52f24f5baeae7925550bf2b37e9e0146f97c6b1da3b97002fb407ffca4",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "expert",
+    "party": "solo",
+    "bossHp": 208200,
+    "endBossHp": 207082,
+    "endActorHp": [
+      380,
+      390
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 173.35000000000002,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 6.7,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990002,
+        "amount": 304,
+        "t": 6.633333333333315,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "sweep"
+      }
+    },
+    "lastPhase": [
+      [
+        402,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/expert-standard-beidou.json.gz",
+    "sha256": "a63bfa34b9480eebee253816c2064e22e646b9a63a88daf27ca31b493023b9e8",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "expert",
+    "party": "beidou",
+    "bossHp": 208200,
+    "endBossHp": 205973,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 168.59999999999985,
+      "phase": "strike",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 11.4,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 304,
+        "t": 11.400000000000146,
+        "observedMove": "baited",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        678,
+        "baited",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/expert-standard-solo.json.gz",
+    "sha256": "c1f40d8628582550b1a4c51cbc63e3cd9a9b3e1dda95de571c1d1f0079caaa5e",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "expert",
+    "party": "solo",
+    "bossHp": 208200,
+    "endBossHp": 206822,
+    "endActorHp": [
+      426,
+      390
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 173.35000000000002,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 6.7,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990002,
+        "amount": 304,
+        "t": 6.633333333333315,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "sweep"
+      }
+    },
+    "lastPhase": [
+      [
+        402,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/novice-ahead-beidou.json.gz",
+    "sha256": "8d2972bf2911e2237316a372264e1a6e05453898986efbc575952ea06ea9bd15",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "novice",
+    "party": "beidou",
+    "bossHp": 208200,
+    "endBossHp": 204307,
+    "endActorHp": [
+      508,
+      426
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 167.76666666666648,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 12.3,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 304,
+        "t": 12.216666666666853,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        738,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/novice-ahead-solo.json.gz",
+    "sha256": "bbdd3e157a13126d8bff5b16acfa29f73b34f2f00fbdec5f50cb51790af5bb20",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "novice",
+    "party": "solo",
+    "bossHp": 208200,
+    "endBossHp": 205502,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 173.4,
+      "phase": "strike",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 6.6,
+    "death": {
+      "actor": 1,
+      "source": 990002,
+      "amount": 304,
+      "t": 6.599999999999982,
+      "observedMove": "sweep",
+      "sourceSkill": "sweep"
+    },
+    "lastPhase": [
+      [
+        390,
+        "sweep",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/novice-behind-beidou.json.gz",
+    "sha256": "aabe543fbdec3063bed237200efa0fd44c94fef2598acb048d26815c2355707c",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "novice",
+    "party": "beidou",
+    "bossHp": 208200,
+    "endBossHp": 206455,
+    "endActorHp": [
+      380,
+      390
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 167.76666666666648,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 12.3,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 304,
+        "t": 12.216666666666853,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        738,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/novice-behind-solo.json.gz",
+    "sha256": "90a0c0f4531e3619f6a96b9b9e96654d0c78ba6574174ac64d3306ea74d88018",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "novice",
+    "party": "solo",
+    "bossHp": 208200,
+    "endBossHp": 207356,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 173.4,
+      "phase": "strike",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 6.6,
+    "death": {
+      "actor": 1,
+      "source": 990002,
+      "amount": 304,
+      "t": 6.599999999999982,
+      "observedMove": "sweep",
+      "sourceSkill": "sweep"
+    },
+    "lastPhase": [
+      [
+        390,
+        "sweep",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/novice-standard-beidou.json.gz",
+    "sha256": "1d9a5ff1a472d048ccb1bd6480f433336bf3cf590eb92b1383803d4fc7915344",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "novice",
+    "party": "beidou",
+    "bossHp": 208200,
+    "endBossHp": 206257,
+    "endActorHp": [
+      426,
+      390
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 167.76666666666648,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 12.3,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 304,
+        "t": 12.216666666666853,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "baited"
+      }
+    },
+    "lastPhase": [
+      [
+        738,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/novice-standard-solo.json.gz",
+    "sha256": "d9eee5b053c956cae7e4abbb1ec3d72fff2d0aa68977ee0325dd7c80f46ed457",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "novice",
+    "party": "solo",
+    "bossHp": 208200,
+    "endBossHp": 207158,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 173.4,
+      "phase": "strike",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 6.6,
+    "death": {
+      "actor": 1,
+      "source": 990002,
+      "amount": 304,
+      "t": 6.599999999999982,
+      "observedMove": "sweep",
+      "sourceSkill": "sweep"
+    },
+    "lastPhase": [
+      [
+        390,
+        "sweep",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/regular-ahead-beidou.json.gz",
+    "sha256": "b7f82c4e743c32b17e4a26d95faa255e47861d17fbedf8044965e727dbe6411b",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "regular",
+    "party": "beidou",
+    "bossHp": 208200,
+    "endBossHp": 203751,
+    "endActorHp": [
+      508,
+      426
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 165.34999999999968,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 14.7,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 304,
+        "t": 14.63333333333364,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "overhead"
+      }
+    },
+    "lastPhase": [
+      [
+        882,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/regular-ahead-solo.json.gz",
+    "sha256": "7a6befb1fb4938619fccb6a79408a860ca31ddefdbc4c94649f9576e04b40935",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "regular",
+    "party": "solo",
+    "bossHp": 208200,
+    "endBossHp": 205500,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 173.4,
+      "phase": "strike",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 6.6,
+    "death": {
+      "actor": 1,
+      "source": 990002,
+      "amount": 304,
+      "t": 6.599999999999982,
+      "observedMove": "sweep",
+      "sourceSkill": "sweep"
+    },
+    "lastPhase": [
+      [
+        390,
+        "sweep",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/regular-behind-beidou.json.gz",
+    "sha256": "10310889bb013ff44653e4d95402e9e4835364e5ef54ee939cb36c14bdc0c30f",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "regular",
+    "party": "beidou",
+    "bossHp": 208200,
+    "endBossHp": 205814,
+    "endActorHp": [
+      380,
+      390
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 165.34999999999968,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 14.7,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 304,
+        "t": 14.63333333333364,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "overhead"
+      }
+    },
+    "lastPhase": [
+      [
+        882,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/regular-behind-solo.json.gz",
+    "sha256": "60d98ae527c24efda3abb5cd11660255fb2d366bc137f3d8e98a974542834126",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "regular",
+    "party": "solo",
+    "bossHp": 208200,
+    "endBossHp": 207297,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 173.4,
+      "phase": "strike",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 6.6,
+    "death": {
+      "actor": 1,
+      "source": 990002,
+      "amount": 304,
+      "t": 6.599999999999982,
+      "observedMove": "sweep",
+      "sourceSkill": "sweep"
+    },
+    "lastPhase": [
+      [
+        390,
+        "sweep",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/regular-standard-beidou.json.gz",
+    "sha256": "c9c14ffae6adc5ff4f5e7dcbd1eae66b33d64d5590cd0b6ad6aa617cad01a648",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "regular",
+    "party": "beidou",
+    "bossHp": 208200,
+    "endBossHp": 205592,
+    "endActorHp": [
+      426,
+      390
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 165.34999999999968,
+      "phase": "strike",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 14.7,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990002,
+        "amount": 304,
+        "t": 14.63333333333364,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "overhead"
+      }
+    },
+    "lastPhase": [
+      [
+        882,
+        "unidentified",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "beidou",
+    "mode": "normal",
+    "file": "beidou-normal/regular-standard-solo.json.gz",
+    "sha256": "24e31bfbe6d2197e71ae6cde88abfd4e3807a2105c49eab820bfd6f95aaabca9",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "regular",
+    "party": "solo",
+    "bossHp": 208200,
+    "endBossHp": 207091,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 173.4,
+      "phase": "strike",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 6.6,
+    "death": {
+      "actor": 1,
+      "source": 990002,
+      "amount": 304,
+      "t": 6.599999999999982,
+      "observedMove": "sweep",
+      "sourceSkill": "sweep"
+    },
+    "lastPhase": [
+      [
+        390,
+        "sweep",
+        "strike"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/expert-ahead-ayaka.json.gz",
+    "sha256": "7919a9c5889fb42a8a12cd8020496d8cbfdfd20ea55291d4e3bb3167b5dd705e",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 259700,
+    "endBossHp": 248444,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 233.00000000000003,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.0,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 406,
+        "t": 6.9999999999999805,
+        "observedMove": "FK02",
+        "sourceSkill": "FK02"
+      }
+    },
+    "lastPhase": [
+      [
+        330,
+        "FK02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/expert-ahead-solo.json.gz",
+    "sha256": "b72df438229c72d0876972c477752604e4d43cc7106318c937807a515820c40b",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "solo",
+    "bossHp": 259700,
+    "endBossHp": 255655,
+    "endActorHp": [
+      677,
+      548
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.93333333333334,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.1,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 406,
+        "t": 3.049999999999994,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        186,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/expert-behind-ayaka.json.gz",
+    "sha256": "b178ffd37788e0a0a3a86055545dc24c9e122dbb09aebd4cc364027790b46709",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 259700,
+    "endBossHp": 252695,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 233.00000000000003,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.0,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 406,
+        "t": 6.9999999999999805,
+        "observedMove": "FK02",
+        "sourceSkill": "FK02"
+      }
+    },
+    "lastPhase": [
+      [
+        330,
+        "FK02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/expert-behind-solo.json.gz",
+    "sha256": "12cbd1a6cb8f166b1cacea1dd5eef396735bac4859034590d83db395c95d509c",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "expert",
+    "party": "solo",
+    "bossHp": 259700,
+    "endBossHp": 258410,
+    "endActorHp": [
+      476,
+      486
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.93333333333334,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.1,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 406,
+        "t": 3.049999999999994,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        186,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/expert-standard-ayaka.json.gz",
+    "sha256": "09e09a73b4f87dc9eeae5c87ffc158c488503c845ffdb47b9fa5b616639e5311",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "expert",
+    "party": "ayaka",
+    "bossHp": 259700,
+    "endBossHp": 252418,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 233.00000000000003,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.0,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 406,
+        "t": 6.9999999999999805,
+        "observedMove": "FK02",
+        "sourceSkill": "FK02"
+      }
+    },
+    "lastPhase": [
+      [
+        330,
+        "FK02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/expert-standard-solo.json.gz",
+    "sha256": "862a069607abbe151cec8d87e1f2e3937e5adde346c9b7928c0408832c561ecf",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "expert",
+    "party": "solo",
+    "bossHp": 259700,
+    "endBossHp": 258133,
+    "endActorHp": [
+      548,
+      486
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.93333333333334,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.1,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 406,
+        "t": 3.049999999999994,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        186,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/novice-ahead-ayaka.json.gz",
+    "sha256": "93d919c846997d32f66f2c1cf86689ca93def37c71ef25f2f8980d29ff3dd392",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "novice",
+    "party": "ayaka",
+    "bossHp": 259700,
+    "endBossHp": 252845,
+    "endActorHp": [
+      677,
+      548
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.13333333333335,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.9,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 406,
+        "t": 3.849999999999991,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        234,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/novice-ahead-solo.json.gz",
+    "sha256": "405ec76c8bcf53259eb93d46929b192419bc00092766c8396b867bc2020b4116",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "novice",
+    "party": "solo",
+    "bossHp": 259700,
+    "endBossHp": 257438,
+    "endActorHp": [
+      677,
+      548
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.53333333333333,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.5,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 406,
+        "t": 3.4499999999999926,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        210,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/novice-behind-ayaka.json.gz",
+    "sha256": "a1a2213cb8fa382d86d903f19615f9579771a31bcb18304f2b6c1b70969fec89",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "novice",
+    "party": "ayaka",
+    "bossHp": 259700,
+    "endBossHp": 255288,
+    "endActorHp": [
+      476,
+      486
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.13333333333335,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.9,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 406,
+        "t": 3.849999999999991,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        234,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/novice-behind-solo.json.gz",
+    "sha256": "4792ce111c190364238bfcac899abb13b95018af737aafd0a8505e03076a5cfb",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "novice",
+    "party": "solo",
+    "bossHp": 259700,
+    "endBossHp": 258972,
+    "endActorHp": [
+      476,
+      486
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.53333333333333,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.5,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 406,
+        "t": 3.4499999999999926,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        210,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/novice-standard-ayaka.json.gz",
+    "sha256": "4465c825aba97610d82285f05353e25b10f480e348c9d4a03e94bf0db8d1dd93",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "novice",
+    "party": "ayaka",
+    "bossHp": 259700,
+    "endBossHp": 255132,
+    "endActorHp": [
+      548,
+      486
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.13333333333335,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.9,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 406,
+        "t": 3.849999999999991,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        234,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/novice-standard-solo.json.gz",
+    "sha256": "a9df18ec664e29bb3237b6ca76f289990a374aa9291c6f7f6ad377cfb29f0af5",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "novice",
+    "party": "solo",
+    "bossHp": 259700,
+    "endBossHp": 258816,
+    "endActorHp": [
+      548,
+      486
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.53333333333333,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.5,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 406,
+        "t": 3.4499999999999926,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        210,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/regular-ahead-ayaka.json.gz",
+    "sha256": "60721a5e4d0b406646f75b5d9048797c1ed8ca84064de516908f3bc7e801ba86",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "regular",
+    "party": "ayaka",
+    "bossHp": 259700,
+    "endBossHp": 248369,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 233.00000000000003,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.0,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 406,
+        "t": 6.9999999999999805,
+        "observedMove": "FK02",
+        "sourceSkill": "FK02"
+      }
+    },
+    "lastPhase": [
+      [
+        330,
+        "FK02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/regular-ahead-solo.json.gz",
+    "sha256": "11e077b3f573f3a3025c4e3326386b6b83db38ad49f593bafc0ffa5f50d1c472",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "regular",
+    "party": "solo",
+    "bossHp": 259700,
+    "endBossHp": 255797,
+    "endActorHp": [
+      677,
+      548
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.93333333333334,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.1,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 406,
+        "t": 3.049999999999994,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        186,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/regular-behind-ayaka.json.gz",
+    "sha256": "797ffd2f21d283eb5905f58c972d835da88b7789cf535eb4ef47fc2d00c59e4c",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "regular",
+    "party": "ayaka",
+    "bossHp": 259700,
+    "endBossHp": 252622,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 233.00000000000003,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.0,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 406,
+        "t": 6.9999999999999805,
+        "observedMove": "FK02",
+        "sourceSkill": "FK02"
+      }
+    },
+    "lastPhase": [
+      [
+        330,
+        "FK02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/regular-behind-solo.json.gz",
+    "sha256": "99a9b2cb451e376351a4cedb7b7e946c39b33990b6bdfa85b5dd646e353ba1e2",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "regular",
+    "party": "solo",
+    "bossHp": 259700,
+    "endBossHp": 258436,
+    "endActorHp": [
+      476,
+      486
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.93333333333334,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.1,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 406,
+        "t": 3.049999999999994,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        186,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/regular-standard-ayaka.json.gz",
+    "sha256": "12e900c5847a5149f80db7ddca77d4525649f4f5581a036943cea1f980d22466",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "regular",
+    "party": "ayaka",
+    "bossHp": 259700,
+    "endBossHp": 252329,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 233.00000000000003,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.0,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 406,
+        "t": 6.9999999999999805,
+        "observedMove": "FK02",
+        "sourceSkill": "FK02"
+      }
+    },
+    "lastPhase": [
+      [
+        330,
+        "FK02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "hard",
+    "file": "farka-hard/regular-standard-solo.json.gz",
+    "sha256": "28080774ce84f2d08ad9ad226742e6507f585d3a5e49530d304a60945cb08bb3",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "regular",
+    "party": "solo",
+    "bossHp": 259700,
+    "endBossHp": 258164,
+    "endActorHp": [
+      548,
+      486
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.93333333333334,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.1,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 406,
+        "t": 3.049999999999994,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        186,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/expert-ahead-amber.json.gz",
+    "sha256": "f72742cf9c13bb8e39ad21bc1c5d73a51a2284efb2bb29db31b724f974d45951",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "amber",
+    "bossHp": 83500,
+    "endBossHp": 80528,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 232.8,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 178,
+        "t": 7.19999999999998,
+        "observedMove": "FK02",
+        "sourceSkill": "FK02"
+      }
+    },
+    "lastPhase": [
+      [
+        342,
+        "FK02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/expert-ahead-solo.json.gz",
+    "sha256": "0a5a336c9d6a6da274402faffac98441f1aa38abba57b2e0a574538de4056454",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "solo",
+    "bossHp": 83500,
+    "endBossHp": 82000,
+    "endActorHp": [
+      298,
+      246
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.83333333333334,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 178,
+        "t": 3.1499999999999937,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        192,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/expert-behind-amber.json.gz",
+    "sha256": "bdec520646cd3bedb884a39e29b744f785b858940615aae9fd2a4d423026922c",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "expert",
+    "party": "amber",
+    "bossHp": 83500,
+    "endBossHp": 81755,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 232.8,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 178,
+        "t": 7.19999999999998,
+        "observedMove": "FK02",
+        "sourceSkill": "FK02"
+      }
+    },
+    "lastPhase": [
+      [
+        342,
+        "FK02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/expert-behind-solo.json.gz",
+    "sha256": "313617c233fac2f4569e757ed77b11bbdd3807b3fa915d622db53e6df59553e5",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "expert",
+    "party": "solo",
+    "bossHp": 83500,
+    "endBossHp": 83117,
+    "endActorHp": [
+      236,
+      246
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.83333333333334,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 178,
+        "t": 3.1499999999999937,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        192,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/expert-standard-amber.json.gz",
+    "sha256": "b656311c491adf9b350dcfb3c00e26f9bd0225632fc8136a3fc46483ccec4979",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "expert",
+    "party": "amber",
+    "bossHp": 83500,
+    "endBossHp": 81741,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 232.8,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 178,
+        "t": 7.19999999999998,
+        "observedMove": "FK02",
+        "sourceSkill": "FK02"
+      }
+    },
+    "lastPhase": [
+      [
+        342,
+        "FK02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/expert-standard-solo.json.gz",
+    "sha256": "3b1d646cf1a43225cc7c1aa48a86644ab06641382ca8999b87639ede2d372d9c",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "expert",
+    "party": "solo",
+    "bossHp": 83500,
+    "endBossHp": 83103,
+    "endActorHp": [
+      236,
+      246
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.83333333333334,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 178,
+        "t": 3.1499999999999937,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        192,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/novice-ahead-amber.json.gz",
+    "sha256": "9a48a195f8d78205e4b4bc986af1f8562d2090f5633319c3c5abdcbcd5790ec1",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "novice",
+    "party": "amber",
+    "bossHp": 83500,
+    "endBossHp": 81189,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 232.8,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 178,
+        "t": 7.19999999999998,
+        "observedMove": "FK02",
+        "sourceSkill": "FK02"
+      }
+    },
+    "lastPhase": [
+      [
+        342,
+        "FK02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/novice-ahead-solo.json.gz",
+    "sha256": "421d903058ab5ff827f9d5d967683e11a24b680f08459f6fe7d7adf28f82a698",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "novice",
+    "party": "solo",
+    "bossHp": 83500,
+    "endBossHp": 82661,
+    "endActorHp": [
+      298,
+      246
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.43333333333334,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.6,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 178,
+        "t": 3.5499999999999923,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        216,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/novice-behind-amber.json.gz",
+    "sha256": "0c05ca76c5872af6d254e38ad1b08515ef521df617c1fce6c987259d8c2664f3",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "novice",
+    "party": "amber",
+    "bossHp": 83500,
+    "endBossHp": 81922,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 232.8,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 178,
+        "t": 7.19999999999998,
+        "observedMove": "FK02",
+        "sourceSkill": "FK02"
+      }
+    },
+    "lastPhase": [
+      [
+        342,
+        "FK02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/novice-behind-solo.json.gz",
+    "sha256": "4565d445713caaf63f038bff06bf567b8903a8bf2fe9529bb2243890c66a4f80",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "novice",
+    "party": "solo",
+    "bossHp": 83500,
+    "endBossHp": 83284,
+    "endActorHp": [
+      236,
+      246
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.43333333333334,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.6,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 178,
+        "t": 3.5499999999999923,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        216,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/novice-standard-amber.json.gz",
+    "sha256": "cdfa691bc03364760c70c3361348f53c5ee253c6e6445a038719b854606740d0",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "novice",
+    "party": "amber",
+    "bossHp": 83500,
+    "endBossHp": 81914,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 232.8,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 178,
+        "t": 7.19999999999998,
+        "observedMove": "FK02",
+        "sourceSkill": "FK02"
+      }
+    },
+    "lastPhase": [
+      [
+        342,
+        "FK02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/novice-standard-solo.json.gz",
+    "sha256": "7ed08e87c38fcbf46cd2ecb5fa3079d825cb2150e1c74b9df0895acd4716f916",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "novice",
+    "party": "solo",
+    "bossHp": 83500,
+    "endBossHp": 83276,
+    "endActorHp": [
+      236,
+      246
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.43333333333334,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.6,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 178,
+        "t": 3.5499999999999923,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        216,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/regular-ahead-amber.json.gz",
+    "sha256": "8d07db9a7222c14007cf26c3af80413f12e5f8a0cbf2c28f29758ab8c05d899a",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "regular",
+    "party": "amber",
+    "bossHp": 83500,
+    "endBossHp": 78932,
+    "endActorHp": [
+      298,
+      246
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 218.73333333333326,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 21.3,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 178,
+        "t": 21.250000000000075,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        1278,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/regular-ahead-solo.json.gz",
+    "sha256": "8361766580b1b362091f0f44c13db74f8211ca9f4ac407aa0b4c4df8cf5fbb5d",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "regular",
+    "party": "solo",
+    "bossHp": 83500,
+    "endBossHp": 81928,
+    "endActorHp": [
+      298,
+      246
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.83333333333334,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 178,
+        "t": 3.1499999999999937,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        192,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/regular-behind-amber.json.gz",
+    "sha256": "29798c3ef6ad268b5ff1b1060d26efa1731d768b5becec2bf15ab4de27a51541",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "regular",
+    "party": "amber",
+    "bossHp": 83500,
+    "endBossHp": 80361,
+    "endActorHp": [
+      236,
+      246
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 218.73333333333326,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 21.3,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 178,
+        "t": 21.250000000000075,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        1278,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/regular-behind-solo.json.gz",
+    "sha256": "96dca83a3e0f0bd9adecf020b0e1ac32c165197957e2dcc3bfe86d8b1e875c70",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "regular",
+    "party": "solo",
+    "bossHp": 83500,
+    "endBossHp": 83082,
+    "endActorHp": [
+      236,
+      246
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.83333333333334,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 178,
+        "t": 3.1499999999999937,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        192,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/regular-standard-amber.json.gz",
+    "sha256": "3842b13b038d38cf7f7c9373aa653332570973f7a189055da2b13b609262de39",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "regular",
+    "party": "amber",
+    "bossHp": 83500,
+    "endBossHp": 80346,
+    "endActorHp": [
+      236,
+      246
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 218.73333333333326,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 21.3,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990001,
+        "amount": 178,
+        "t": 21.250000000000075,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        1278,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "farka",
+    "mode": "normal",
+    "file": "farka-normal/regular-standard-solo.json.gz",
+    "sha256": "905514de51841d7856a8f71692051484c3aa9e544fdebe6698acf0996c138689",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "regular",
+    "party": "solo",
+    "bossHp": 83500,
+    "endBossHp": 83068,
+    "endActorHp": [
+      236,
+      246
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 236.83333333333334,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 3.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990001,
+        "amount": 178,
+        "t": 3.1499999999999937,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "FK01"
+      }
+    },
+    "lastPhase": [
+      [
+        192,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/expert-ahead-solo.json.gz",
+    "sha256": "94a98d2b039344b2892b1ec986894530819003e791be3888e7323ecd18365ef5",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "solo",
+    "bossHp": 876800,
+    "endBossHp": 867591,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 236.9,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 3.1,
+    "death": {
+      "actor": 1,
+      "source": 990007,
+      "amount": 814,
+      "t": 3.099999999999994,
+      "observedMove": "WD01",
+      "sourceSkill": "WD01"
+    },
+    "lastPhase": [
+      [
+        102,
+        "WD01",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/expert-ahead-wanderer.json.gz",
+    "sha256": "48856bbd794399e5be41ea8cdbe48859e1ad34c179f20b13ab03b167dd9cabc4",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "expert",
+    "party": "wanderer",
+    "bossHp": 876800,
+    "endBossHp": 849853,
+    "endActorHp": [
+      1357,
+      843
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 228.49999999999986,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 11.5,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990007,
+        "amount": 814,
+        "t": 11.483333333333483,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "WD01"
+      }
+    },
+    "lastPhase": [
+      [
+        690,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/expert-behind-solo.json.gz",
+    "sha256": "eb483774c3d2f4a9c63efe359085efb32514b62b21224dff5b8a666db7153a4b",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "expert",
+    "party": "solo",
+    "bossHp": 876800,
+    "endBossHp": 875024,
+    "endActorHp": [
+      668,
+      678
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 237.5,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 2.5,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990007,
+        "amount": 814,
+        "t": 2.4833333333333294,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "WD01"
+      }
+    },
+    "lastPhase": [
+      [
+        150,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/expert-behind-wanderer.json.gz",
+    "sha256": "632cdddee6079cd76382dec3016f6a5f3374a10180eb6c4ef65477d52f6697ab",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "expert",
+    "party": "wanderer",
+    "bossHp": 876800,
+    "endBossHp": 867133,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 232.8,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990007,
+        "amount": 814,
+        "t": 7.19999999999998,
+        "observedMove": "WD02",
+        "sourceSkill": "WD02"
+      }
+    },
+    "lastPhase": [
+      [
+        354,
+        "WD02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/expert-standard-solo.json.gz",
+    "sha256": "5875e44dec7675ee191bf1676679ae159228b9cc623ad8e1309e17582b3cb28d",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "expert",
+    "party": "solo",
+    "bossHp": 876800,
+    "endBossHp": 873754,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 236.9,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 3.1,
+    "death": {
+      "actor": 1,
+      "source": 990007,
+      "amount": 814,
+      "t": 3.099999999999994,
+      "observedMove": "WD01",
+      "sourceSkill": "WD01"
+    },
+    "lastPhase": [
+      [
+        102,
+        "WD01",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/expert-standard-wanderer.json.gz",
+    "sha256": "619f68cf663100ef1b8aa4c4f37f03a6a1d5ec715e1492b142da0912624c6def",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "expert",
+    "party": "wanderer",
+    "bossHp": 876800,
+    "endBossHp": 865863,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 232.8,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990007,
+        "amount": 814,
+        "t": 7.19999999999998,
+        "observedMove": "WD02",
+        "sourceSkill": "WD02"
+      }
+    },
+    "lastPhase": [
+      [
+        354,
+        "WD02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/novice-ahead-solo.json.gz",
+    "sha256": "c1556b230768e5faa72e63e71ead6aa1994dd951b7300772e311d96fcf39e34e",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "novice",
+    "party": "solo",
+    "bossHp": 876800,
+    "endBossHp": 871277,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 236.9,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 3.1,
+    "death": {
+      "actor": 1,
+      "source": 990007,
+      "amount": 814,
+      "t": 3.099999999999994,
+      "observedMove": "WD01",
+      "sourceSkill": "WD01"
+    },
+    "lastPhase": [
+      [
+        102,
+        "WD01",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/novice-ahead-wanderer.json.gz",
+    "sha256": "b82ca2eecfed7278eac0db5302c30f915d767291224ac08acae044c3c057bc29",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "novice",
+    "party": "wanderer",
+    "bossHp": 876800,
+    "endBossHp": 856642,
+    "endActorHp": [
+      1357,
+      843
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 228.49999999999986,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 11.5,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990007,
+        "amount": 814,
+        "t": 11.483333333333483,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "WD01"
+      }
+    },
+    "lastPhase": [
+      [
+        690,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/novice-behind-solo.json.gz",
+    "sha256": "62c1535f692f5fe7f22083ae841e3f404741cd200ed975e2ac2dde74605373e3",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "novice",
+    "party": "solo",
+    "bossHp": 876800,
+    "endBossHp": 875668,
+    "endActorHp": [
+      668,
+      678
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 237.5,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 2.5,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990007,
+        "amount": 814,
+        "t": 2.4833333333333294,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "WD01"
+      }
+    },
+    "lastPhase": [
+      [
+        150,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/novice-behind-wanderer.json.gz",
+    "sha256": "63b4e6e4f7282ed52afbcdfbd203facce21c42755e5bb66d51231fc0222d4428",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "novice",
+    "party": "wanderer",
+    "bossHp": 876800,
+    "endBossHp": 867777,
+    "endActorHp": [
+      668,
+      678
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 232.63333333333335,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 7.4,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990007,
+        "amount": 814,
+        "t": 7.349999999999979,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "WD02"
+      }
+    },
+    "lastPhase": [
+      [
+        444,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/novice-standard-solo.json.gz",
+    "sha256": "e6484cb82dcb85a4f30a09f1ac9a3f259fa5f3f52f74625b7a09931ba7f52fae",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "novice",
+    "party": "solo",
+    "bossHp": 876800,
+    "endBossHp": 874960,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 236.9,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 3.1,
+    "death": {
+      "actor": 1,
+      "source": 990007,
+      "amount": 814,
+      "t": 3.099999999999994,
+      "observedMove": "WD01",
+      "sourceSkill": "WD01"
+    },
+    "lastPhase": [
+      [
+        102,
+        "WD01",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/novice-standard-wanderer.json.gz",
+    "sha256": "3da3e35dc457a9325ce404a756a644b2b7a1a31cda57114f0425913530132157",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "novice",
+    "party": "wanderer",
+    "bossHp": 876800,
+    "endBossHp": 867864,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 232.8,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990007,
+        "amount": 814,
+        "t": 7.19999999999998,
+        "observedMove": "WD02",
+        "sourceSkill": "WD02"
+      }
+    },
+    "lastPhase": [
+      [
+        354,
+        "WD02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/regular-ahead-solo.json.gz",
+    "sha256": "0ebd5872280a0b8851f3d1495ba3bb61ffe8e3fad761e61de600d467b81b2f0b",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "regular",
+    "party": "solo",
+    "bossHp": 876800,
+    "endBossHp": 846304,
+    "endActorHp": [
+      1357,
+      843
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 228.49999999999986,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 11.5,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990007,
+        "amount": 814,
+        "t": 11.483333333333483,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "WD01"
+      }
+    },
+    "lastPhase": [
+      [
+        690,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/regular-ahead-wanderer.json.gz",
+    "sha256": "35c7eca41ccece5556297135a472ba761f3fc74896c325eeb8b11e3ef356ff38",
+    "seed": 222497079,
+    "gear": "ahead",
+    "skill": "regular",
+    "party": "wanderer",
+    "bossHp": 876800,
+    "endBossHp": 824108,
+    "endActorHp": [
+      1357,
+      843
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 227.26666666666645,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 12.8,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990007,
+        "amount": 814,
+        "t": 12.716666666666878,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "WD01"
+      }
+    },
+    "lastPhase": [
+      [
+        768,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/regular-behind-solo.json.gz",
+    "sha256": "fbfc7d08f4bca2ce007f2dd06db8b3a3d13ac0b8acdbfe568502175f7d6cae3b",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "regular",
+    "party": "solo",
+    "bossHp": 876800,
+    "endBossHp": 874741,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 236.8,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 3.2,
+    "death": {
+      "actor": 1,
+      "source": 990007,
+      "amount": 814,
+      "t": 3.1999999999999935,
+      "observedMove": "WD01",
+      "sourceSkill": "WD01"
+    },
+    "lastPhase": [
+      [
+        102,
+        "WD01",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/regular-behind-wanderer.json.gz",
+    "sha256": "5d5180bbcfa89e0ba5bffe8002e77303d7146e3676928620cf1436ceea35a2dd",
+    "seed": 222497079,
+    "gear": "behind",
+    "skill": "regular",
+    "party": "wanderer",
+    "bossHp": 876800,
+    "endBossHp": 866850,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 232.8,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 7.2,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990007,
+        "amount": 814,
+        "t": 7.19999999999998,
+        "observedMove": "WD02",
+        "sourceSkill": "WD02"
+      }
+    },
+    "lastPhase": [
+      [
+        354,
+        "WD02",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/regular-standard-solo.json.gz",
+    "sha256": "e4feefce642f0a732490db8cbae2537f2dba2108404246408a0932e7e213cec8",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "regular",
+    "party": "solo",
+    "bossHp": 876800,
+    "endBossHp": 866558,
+    "endActorHp": [
+      843,
+      678
+    ],
+    "terminal": {
+      "status": "failed",
+      "remaining": 228.49999999999986,
+      "phase": "cast",
+      "returns": 1,
+      "initialReturns": 0
+    },
+    "seconds": 11.5,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 990007,
+        "amount": 814,
+        "t": 11.483333333333483,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "WD01"
+      }
+    },
+    "lastPhase": [
+      [
+        690,
+        "unidentified",
+        "cast"
+      ]
+    ]
+  },
+  {
+    "boss": "wanderer",
+    "mode": "normal",
+    "file": "wanderer-normal/regular-standard-wanderer.json.gz",
+    "sha256": "22581a6988ecfca316b073eaddd1fa1e874516a860e9eaec12e5937d13668a2d",
+    "seed": 222497079,
+    "gear": "standard",
+    "skill": "regular",
+    "party": "wanderer",
+    "bossHp": 876800,
+    "endBossHp": 852412,
+    "endActorHp": [
+      0,
+      0
+    ],
+    "terminal": {
+      "status": "fighting",
+      "remaining": 227.8999999999998,
+      "phase": "cast",
+      "returns": 0,
+      "initialReturns": 0
+    },
+    "seconds": 12.1,
+    "death": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 2,
+        "source": 990007,
+        "amount": 814,
+        "t": 12.10000000000018,
+        "observedMove": "WD01",
+        "sourceSkill": "WD01"
+      }
+    },
+    "lastPhase": [
+      [
+        642,
+        "WD01",
+        "cast"
+      ]
+    ]
+  }
+]

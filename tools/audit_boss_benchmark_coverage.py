@@ -33,7 +33,7 @@ def mode(b): return "weekly" if ids[b][0]=="weekly" else "extreme"
 def add(cohort,variant,b,m,skill,gear,party,seed,end,seconds,source,cause=None,term=None):
     assert b in ids
     out={"win":"win","loss":"loss","timeout":"observation-censored","departed":"unresolved","solo-ally-revived":"unresolved"}[end]
-    if m!="weekly" and term and term.get("status")=="failed" and term.get("remaining") is not None and term["remaining"]<=0:
+    if m!="weekly" and term and term.get("status")=="failed" and term.get("remaining") is not None and term["remaining"]<=0 and term.get("returns",0)==term.get("initialReturns",0):
         out="game-timeout";cause=None
     if out!="loss":cause=None
     gear={"early":"behind","current":"standard","advanced":"ahead"}.get(gear,gear)
@@ -112,6 +112,19 @@ for file in sorted(expansion.glob("*/*.json.gz")):
     r=json.loads(gzip.decompress(raw))["result"]
     assert r["bossId"]==file.parent.name and ids[r["bossId"]][0]=="weekly"
     add("weekly-default","p2",r["bossId"],"weekly",r["skill"],r["gear"],r["party"],r["seed"],r["outcome"],r["simulatedSeconds"],src,emitted_cause(r),r["terminalState"])
+stygian=a.outputs/"maple-web-boss-coverage-audit/stygian-expansion"
+for file in sorted(stygian.glob("*/*.json.gz")):
+    raw=file.read_bytes()
+    record=json.loads(gzip.decompress(raw))
+    r,setup=record["result"],record["setup"]
+    boss,m=r["bossId"],setup["mode"]
+    assert (boss,m) in available and m in ("normal","hard")
+    assert file.parent.name==f"{boss}-{m}" and setup["level"]==available[boss,m]
+    proposal=next(row for row in values["stygian_bosses"] if row["id"]==f"{boss}:{m}")
+    assert setup["bossHp"]==r["opening"]["bossHp"]==proposal["P2"]["hp"]
+    src="stygian/"+file.parent.name+"/"+file.name
+    cite(src,file,raw)
+    add("stygian-default","p2",boss,m,r["skill"],r["gear"],r["party"],r["seed"],r["outcome"],r["simulatedSeconds"],src,emitted_cause(r),r["terminalState"])
 # Supplementary custom controllers have no calibrated novice/regular/expert category.
 def custom(r,label,src):
     add(label,"p2","boss-29020101","weekly","specialist","standard","beidou",r["seed"],r["end"],r["ticks"]/60,src)
@@ -143,7 +156,7 @@ for v in ["standard","p2"]:
     for (b,m),s,g,p in itertools.product(targets,["novice","regular","expert"],["behind","standard","ahead"],["solo","companion"]):
         eligible=[r for r in long if (r["variant"],r["boss"],r["mode"],r["skill"],r["gear"],r["party"])==(v,b,m,s,g,p)]
         # A single documented reference source per cell. Other measured controllers stay separate above.
-        preferred=["r496-paired","r473-mixed","r473-matrix","five-site-default"] if v=="standard" else ["loom-targeted","five-site-default","weekly-default"]
+        preferred=["r496-paired","r473-mixed","r473-matrix","five-site-default"] if v=="standard" else ["loom-targeted","five-site-default","weekly-default","stygian-default"]
         selected=next((r for co in preferred for r in eligible if r["cohort"]==co),None)
         key=(b,m);covered=key in available
         result.append(dict(variant=v,boss=b,name=ids[b][1],kind=ids[b][0],mode=m,level=available.get(key,levels[b]),p2ValuesAvailable=covered,skill=s,gear=g,party=p,
