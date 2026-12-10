@@ -1,0 +1,88 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "previous": "native-r454-continuous-liyue-books.json",
+  "quest": "liyue-stone-marks",
+  "nextQuest": "liyue-hauling-shortcut",
+  "report": {
+    "level": 36,
+    "expPercent": 75.97,
+    "health": [
+      140,
+      140
+    ]
+  },
+  "frames": [
+    {
+      "file": "1528-r454-stone-marks-accepted.png",
+      "sha256": "add82e0bcf691c0d0784760c407cff6450379fcc1f10ebc7a195b38a67387626",
+      "observed": "鍾離の依頼を港で受注し、0/5。"
+    },
+    {
+      "file": "1531-r454-river-carving-gate.png",
+      "sha256": "07d511c45342e3c6ec438d01a001feae8305cbab4346120d5073611eb224f2ea",
+      "observed": "川沿いの石の印を調べて1/5。"
+    },
+    {
+      "file": "1536-r454-tool-mark-gate.png",
+      "sha256": "ea8350ba85c611a483febb393cc23487b41be7391563cd4ea6bd8dcfa8d63a43",
+      "observed": "山腹の桟道で道具の印を調べて2/5。"
+    },
+    {
+      "file": "1539-r454-paving-mark-gate.png",
+      "sha256": "e97901ecce051aa2d629bdaf83471e97c55c223b66fca025f478439ccc4c8046",
+      "observed": "石切り場の石畳を調べて3/5。"
+    },
+    {
+      "file": "1542-r454-craftsmen-overlook-gate.png",
+      "sha256": "ad076f2407a461504495e3ed7b0ec2bb0c3949d9458c5e90b560611983868a7d",
+      "observed": "門から職人の展望所へ。"
+    },
+    {
+      "file": "1544-r454-inspect-wall-tiles.png",
+      "sha256": "df5748caec8e10d001a06ef1b726050ec0a6b54e767b51e9b4b7267926848197",
+      "observed": "壁画で最初の作業を選べる。"
+    },
+    {
+      "file": "1546-r454-mural-cut-stone.png",
+      "sha256": "f6e7ca9c6aa133843f622905be262be6d8207977d6536d1fc6cb1fca8ca8732c",
+      "observed": "切り出すを選んで壁画1/3。"
+    },
+    {
+      "file": "1548-r454-mural-carry-stone.png",
+      "sha256": "ced11eb9984516ca8348673f37963443cd022f0cd1111d9eae203bcf91489358",
+      "observed": "運ぶを選んで壁画2/3。"
+    },
+    {
+      "file": "1550-r454-mural-build-choice.png",
+      "sha256": "574b5aca06bbd5eac46e1f63add29684b93e480869eea5f21413e512150b346b",
+      "observed": "組み立てるを選択中。"
+    },
+    {
+      "file": "1551-r454-mural-complete.png",
+      "sha256": "97dee001beb75aa416f64252fc13bfa26c3b583284e60abd1cf49d2b1cd38713",
+      "observed": "3手目を決定して依頼4/5。"
+    },
+    {
+      "file": "1553-r454-overlook-model-gate.png",
+      "sha256": "5961bd3751c2048bcf45f2d36a6107ecf4963692592c64c515b24a29db12617e",
+      "observed": "模型のある上段で「Zで模型を拾う」。"
+    },
+    {
+      "file": "1554-r454-overlook-model-gate.png",
+      "sha256": "d441b109f8e6325a9a7d2dcb6e77240c9122ae61358cab24dad0d36648f4f50d",
+      "observed": "模型を回収して5/5。"
+    },
+    {
+      "file": "1559-r454-stones-report-menu.png",
+      "sha256": "6676b08c476ec19c31c3e4f92f6590761499daff619c4127557f3358a1d9cf25",
+      "observed": "港で5/5になった依頼を報告できる。"
+    },
+    {
+      "file": "1560-r454-stones-reported.png",
+      "sha256": "5ec7a4e86fd0eedefec6f501e50288dd0a74c4a024cc4c9012145bcaa23e0bbb",
+      "observed": "達成済み、Lv36・EXP75.97%・HP140/140。"
+    }
+  ]
+}

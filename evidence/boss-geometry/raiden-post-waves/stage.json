@@ -1,0 +1,100 @@
+{
+  "stage": {
+    "stage": "MAPLE_R492",
+    "loadTier": "high",
+    "sha256": "2e0c75a8fe91eb72084ee91c34c9c521a3fc688e4a99f51c8ce0832b3e5df9b6",
+    "baseStage": "MAPLE_R491",
+    "baseSha256": "ffb98c12e10bdf97233c8287e25e0ddfc717bb3b0a49f44496c8abe4a3efaf7a",
+    "sourceCommit": "7215fd6731d83f232bc9a9e7eef2784c718c0fdb",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleLogic010"
+    ]
+  },
+  "geometry": {
+    "cases": 2,
+    "failedFrames": 0,
+    "frames": 1200,
+    "frontsPerCast": 12,
+    "activeFramesPerCast": 347,
+    "oldFailedFramesPerFacing": 345
+  },
+  "controls": {
+    "six": {
+      "oldSafe": 73,
+      "newSafe": 90,
+      "cells": 90,
+      "trials": 195,
+      "stationaryHit": 15,
+      "startsWithoutUpper": [
+        20,
+        400,
+        480,
+        600,
+        940
+      ]
+    },
+    "floor": {
+      "oldSafe": 27,
+      "newSafe": 47,
+      "cells": 47,
+      "trials": 141,
+      "stationaryHit": 47,
+      "startsWithoutUpper": [
+        20,
+        40,
+        60,
+        80,
+        280,
+        360,
+        380,
+        400,
+        420,
+        440,
+        460,
+        480,
+        500,
+        520,
+        540,
+        560,
+        580,
+        600,
+        880,
+        900,
+        920,
+        940
+      ]
+    }
+  },
+  "foreground": {
+    "frames": 600,
+    "maxRectangles": 4397,
+    "worstTick": 599,
+    "minimumWidth": 640,
+    "closestJump": {
+      "113": {
+        "atImpactY": 414.278,
+        "damage": 0
+      },
+      "114": {
+        "atImpactY": 422.583,
+        "damage": 0
+      },
+      "115": {
+        "atImpactY": 431.25,
+        "damage": 12
+      },
+      "116": {
+        "atImpactY": 440.278,
+        "damage": 12
+      }
+    }
+  },
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinaryAreas": 7,
+    "ordinaryFrames": 175
+  },
+  "nativeSoloObserved": false
+}
