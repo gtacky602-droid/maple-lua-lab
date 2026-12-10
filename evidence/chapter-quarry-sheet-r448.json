@@ -1,0 +1,82 @@
+{
+  "native": {
+    "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+    "frames": [
+      {
+        "file": "58-keeper-overlook-2.png",
+        "sha256": "26baa87338e3b09eda4bb5ce23f781a6825a95e4c3a8fdc459e7db2d4c068b04",
+        "observation": "Earlier R426 native idle with two decorative shoulder lights."
+      },
+      {
+        "file": "1067-r448-quarry-high.png",
+        "sha256": "99443eaa072931dfc5581e2d491c1e73523beaee46c1947d524f2047013ef4ef",
+        "observation": "R448_QUARRY_ART high 4000/4000."
+      },
+      {
+        "file": "1070-r448-quarry-spawn.png",
+        "sha256": "af926ce0443494981a1586a4cfd8c64318ec90cae399493997493ada9c947bbc",
+        "observation": "Grounded stone keeper with two visibly separated green light windows, at 7/70. Player 140/140; objective 1/3."
+      },
+      {
+        "file": "1071-r448-quarry-outcome.png",
+        "sha256": "2ea7fe86011b24ca7c9405578498084d98840b05a21711f77d076c888fd2fa74",
+        "observation": "Guard no longer on the field and objective shows 2/3; player HP 140/140."
+      }
+    ],
+    "packedOnly": [
+      "Amber warning and strike lighting were each exercised in the packed Lua pose audit."
+    ]
+  },
+  "evidenceRoot": "outputs/maple-native-r448-quarry-keeper/evidence",
+  "archives": {
+    "MAPLE_R448": {
+      "loadTier": "high",
+      "sha256": "f5c808f7801f54a025888f1f79039e03f18c6d600767bf4a1504d960036f7c26",
+      "sourceCommit": "601e0265209893641367b3b5be8b3c91aebdbbc1",
+      "readbackScripts": 57,
+      "changedScripts": [
+        "MapleArt023",
+        "MapleInit004",
+        "MapleLogic005"
+      ]
+    },
+    "R448_QUARRY_ART": {
+      "loadTier": "high",
+      "sha256": "96e8ac8d2111cac9a60bcd34f6b12d874699fddf9f54f50df8a901bc1fd7ed10",
+      "sourceCommit": "601e0265209893641367b3b5be8b3c91aebdbbc1",
+      "readbackScripts": 57,
+      "changedScripts": [
+        "MapleView"
+      ]
+    }
+  },
+  "rebasedSource": "99d5fa64483820cd082e2171b398625343dcdce3",
+  "sourceComparison": "The five quarry source files match the build commit 601e0265 after rebasing onto PR #373.",
+  "packed": {
+    "file": "quarry-sheet-packed.json",
+    "sha256": "3ad0dd7cab2ab1b02b95f1ee17ea2d6c29f42b7fa8ecb2b141e54e6e289a4360",
+    "poses": 6,
+    "qualityAliases": 4,
+    "groundY": 480,
+    "maxHp": 70,
+    "independentLights": 2,
+    "collisionAndUnrelatedEnemyArtUnchanged": true
+  },
+  "regressions": {
+    "field": {
+      "file": "MAPLE_R448/field-regression/summary.json",
+      "sha256": "bec78433289cf22a7578cbb1df68f561399974660bd7c817682c58b09f0f4f0d",
+      "passed": 50
+    },
+    "weekly": {
+      "file": "MAPLE_R448/weekly-regression/summary.json",
+      "sha256": "1fbdf5eb31dba54d66503d9ad85acd0803832bab6d6f4cb4884e23d53b13f9b4",
+      "passed": 16
+    },
+    "ordinary": {
+      "file": "MAPLE_R448/ordinary-regression.json",
+      "sha256": "d1a75090d451420d851a8576696770f3b8324f3e8a444e6c57cf8d45eb7bfd24",
+      "passed": 175
+    }
+  }
+}
