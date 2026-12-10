@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 
 export function installSurveyorReactionWarning(source, bossDefinitions) {
   const boss = bossDefinitions.weeklyBosses.find(entry => entry.controller === 'surveyor');
-  const move = boss?.moves.find(entry => entry.id === 'TS01');
+  const move = boss?.moves.TS01;
   assert.deepEqual([move?.warning, move?.recover, move?.total], [60, 72, 136]);
 
   const makeCast = ' local function makeCast(state,slot,spec,move)\n';
