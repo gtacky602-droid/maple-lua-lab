@@ -20,14 +20,16 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--sol',type=Path,required=True)
     p.add_argument('--party',choices=('beidou','solo'),required=True);p.add_argument('--reaction',type=int,choices=(15,24),required=True)
     p.add_argument('--delay',type=int,choices=(0,15,30),required=True);p.add_argument('--seed',type=int,required=True)
-    p.add_argument('--hp',type=int,choices=(253600,228240,177520),default=253600);o=p.parse_args()
-    destination=OUT/'visible-walk'/str(o.hp)
+    p.add_argument('--hp',type=int,choices=(253600,228240,177520,140000),default=253600);o=p.parse_args()
+    full_grid = o.hp==140000
+    destination=OUT/('visible-grid' if full_grid else 'visible-walk')/str(o.hp)
     destination.mkdir(exist_ok=True,parents=True)
     name=f'{o.party}-r{o.reaction}-d{o.delay}-{o.seed}.json.gz'
     if (destination/name).exists():return
     if o.hp!=253600:
         same=json.loads(gzip.decompress((OUT/'visible-walk/253600'/name).read_bytes()))
-        assert same['result']['simulatedSeconds']>480,'HP candidate requires a paired baseline above eight minutes'
+        if not full_grid:
+            assert same['result']['simulatedSeconds']>480,'selected overtime cohort needs a paired baseline above eight minutes'
         if o.hp==177520:
             prior=json.loads(gzip.decompress((OUT/'visible-walk/228240'/name).read_bytes()))
             assert prior['result']['simulatedSeconds']>480,'second reduction requires first candidate above eight minutes'
