@@ -501,7 +501,7 @@ return function(C)
   elseif element=='electro' then
    tip(-8,-28,6,10,'#e5b4ff');tip(-13,-19,9,5,'#f8dcff');tip(-15,-15,5,9,'#be7cf3')
   elseif element=='cryo' then
-   tip(-9,-27,4,6,'#dff9ff');tip(-12,-21,10,10,'#9edcff');tip(-16,-11,17,6,'#67baed')
+   tip(-9,-27,4,6,'#dff9ff');tip(-12,-21,10,10,'#9edcff');tip(-16,-11,16,6,'#67baed')
   else
    tip(-19,-7,9,3,'#e0a34a');tip(-12,-10,7,4,'#ffe398');tip(-6,-13,5,4,'#fff3bd')
   end

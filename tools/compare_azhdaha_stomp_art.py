@@ -21,9 +21,7 @@ def main():
     for cast in web:
         assert cast['pass'] and not cast['failed_ticks']
         for row in cast['active_frames']:
-            assert row['invisible_area_px']==0
-            limit=1 if cast['move']=='WZ04.infused@3.hydro.cryo' else 0
-            assert row['visual_only_max_distance_px']<=limit and row['visual_only_area_px']<=12
+            assert row['invisible_area_px']==row['visual_only_area_px']==0
         active[cast['move'],cast['facing']]={tick for window in cast['hit_periods'] for tick in range(window['start'],window['end']+1)}
     ticks=read(a.after/'frames.json.gz')
     assert all(len(row[3])==(6 if row[2] in active[row[0],row[1]] else 0) for row in ticks)
