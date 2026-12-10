@@ -1,5 +1,1996 @@
 [
   {
+    "index": 1851,
+    "hp": 145700,
+    "style": "expert",
+    "reaction": 15,
+    "lag": 30,
+    "route": "retained",
+    "baseline": {
+      "end": "win",
+      "seconds": 418.85,
+      "hpRemaining": 0,
+      "party": [
+        247,
+        220
+      ],
+      "cause": null,
+      "hitsBySource": {
+        "WA08": 1,
+        "WA02": 1,
+        "WA09": 2
+      },
+      "spinHitsByActor": {},
+      "spinCues": [
+        {
+          "seen": 864,
+          "decided": 879,
+          "delivered": 909,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1770,
+          "decided": 1785,
+          "delivered": 1815,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2676,
+          "decided": 2691,
+          "delivered": 2721,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3582,
+          "decided": 3597,
+          "delivered": 3627,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 4488,
+          "decided": 4503,
+          "delivered": 4533,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 5394,
+          "decided": 5409,
+          "delivered": 5439,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 6300,
+          "decided": 6315,
+          "delivered": 6345,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 7206,
+          "decided": 7221,
+          "delivered": 7251,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 8112,
+          "decided": 8127,
+          "delivered": 8157,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 9018,
+          "decided": 9033,
+          "delivered": 9063,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 9924,
+          "decided": 9939,
+          "delivered": 9969,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 10830,
+          "decided": 10845,
+          "delivered": 10875,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 11736,
+          "decided": 11751,
+          "delivered": 11781,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 12642,
+          "decided": 12657,
+          "delivered": 12687,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 13548,
+          "decided": 13563,
+          "delivered": 13593,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 14454,
+          "decided": 14469,
+          "delivered": 14499,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 17742,
+          "decided": 17757,
+          "delivered": 17787,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 20064,
+          "decided": 20079,
+          "delivered": 20109,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 22386,
+          "decided": 22401,
+          "delivered": 22431,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 24708,
+          "decided": 24723,
+          "delivered": 24753,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 67149,
+        "2/beidou:skill4": 9030,
+        "2/beidou:skill2": 17472,
+        "2/beidou:normal": 52049
+      }
+    },
+    "r517": {
+      "end": "win",
+      "seconds": 418.85,
+      "hpRemaining": 0,
+      "party": [
+        247,
+        220
+      ],
+      "cause": null,
+      "hitsBySource": {
+        "WA08": 1,
+        "WA02": 1,
+        "WA09": 2
+      },
+      "spinHitsByActor": {},
+      "spinCues": [
+        {
+          "seen": 813,
+          "decided": 828,
+          "delivered": 858,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1719,
+          "decided": 1734,
+          "delivered": 1764,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2625,
+          "decided": 2640,
+          "delivered": 2670,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3531,
+          "decided": 3546,
+          "delivered": 3576,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 4437,
+          "decided": 4452,
+          "delivered": 4482,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 5343,
+          "decided": 5358,
+          "delivered": 5388,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 6249,
+          "decided": 6264,
+          "delivered": 6294,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 7155,
+          "decided": 7170,
+          "delivered": 7200,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 8061,
+          "decided": 8076,
+          "delivered": 8106,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 8967,
+          "decided": 8982,
+          "delivered": 9012,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 9873,
+          "decided": 9888,
+          "delivered": 9918,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 10779,
+          "decided": 10794,
+          "delivered": 10824,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 11685,
+          "decided": 11700,
+          "delivered": 11730,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 12591,
+          "decided": 12606,
+          "delivered": 12636,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 13497,
+          "decided": 13512,
+          "delivered": 13542,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 14403,
+          "decided": 14418,
+          "delivered": 14448,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 17691,
+          "decided": 17706,
+          "delivered": 17736,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 20013,
+          "decided": 20028,
+          "delivered": 20058,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 22335,
+          "decided": 22350,
+          "delivered": 22380,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 24657,
+          "decided": 24672,
+          "delivered": 24702,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 67149,
+        "2/beidou:skill4": 9030,
+        "2/beidou:skill2": 17472,
+        "2/beidou:normal": 52049
+      }
+    }
+  },
+  {
+    "index": 1851,
+    "hp": 145700,
+    "style": "expert",
+    "reaction": 15,
+    "lag": 30,
+    "route": "return",
+    "baseline": {
+      "end": "loss",
+      "seconds": 186.6,
+      "hpRemaining": 66186,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA09",
+      "hitsBySource": {
+        "WA04": 2,
+        "WA05": 3,
+        "WA07": 1,
+        "WA08": 2,
+        "WA10": 1,
+        "WA01": 1,
+        "WA09": 1
+      },
+      "spinHitsByActor": {
+        "1": 1,
+        "2": 2
+      },
+      "spinCues": [
+        {
+          "seen": 816,
+          "decided": 831,
+          "delivered": 861,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            37,
+            334
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1722,
+          "decided": 1737,
+          "delivered": 1767,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2628,
+          "decided": 2643,
+          "delivered": 2673,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3534,
+          "decided": 3549,
+          "delivered": 3579,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 4440,
+          "decided": 4455,
+          "delivered": 4485,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 5346,
+          "decided": 5361,
+          "delivered": 5391,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 6252,
+          "decided": 6267,
+          "delivered": 6297,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 7158,
+          "decided": 7173,
+          "delivered": 7203,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 10242,
+          "decided": 10257,
+          "delivered": 10287,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            42.5,
+            339.5
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 49882,
+        "2/beidou:normal": 20294,
+        "2/beidou:skill4": 3290,
+        "2/beidou:skill2": 6048
+      }
+    },
+    "r517": {
+      "end": "loss",
+      "seconds": 226.1,
+      "hpRemaining": 62080,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA09",
+      "hitsBySource": {
+        "WA04": 2,
+        "WA05": 1,
+        "WA07": 1,
+        "WA08": 2,
+        "WA10": 1,
+        "WA01": 1,
+        "WA09": 3
+      },
+      "spinHitsByActor": {
+        "2": 1
+      },
+      "spinCues": [
+        {
+          "seen": 765,
+          "decided": 780,
+          "delivered": 810,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            37,
+            327.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1671,
+          "decided": 1686,
+          "delivered": 1716,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2577,
+          "decided": 2592,
+          "delivered": 2622,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3483,
+          "decided": 3498,
+          "delivered": 3528,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 4389,
+          "decided": 4404,
+          "delivered": 4434,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 5295,
+          "decided": 5310,
+          "delivered": 5340,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 6201,
+          "decided": 6216,
+          "delivered": 6246,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 7107,
+          "decided": 7122,
+          "delivered": 7152,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 10239,
+          "decided": 10254,
+          "delivered": 10284,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            39,
+            329.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 12561,
+          "decided": 12576,
+          "delivered": 12606,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 50118,
+        "2/beidou:normal": 23360,
+        "2/beidou:skill4": 3710,
+        "2/beidou:skill2": 6432
+      }
+    }
+  },
+  {
+    "index": 1851,
+    "hp": 145700,
+    "style": "regular",
+    "reaction": 15,
+    "lag": 0,
+    "route": "return",
+    "baseline": {
+      "end": "loss",
+      "seconds": 250.6,
+      "hpRemaining": 53805,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA09",
+      "hitsBySource": {
+        "WA05": 4,
+        "WA08": 3,
+        "WA09": 4,
+        "WA11": 1
+      },
+      "spinHitsByActor": {
+        "1": 2,
+        "2": 2
+      },
+      "spinCues": [
+        {
+          "seen": 816,
+          "decided": 831,
+          "delivered": 831,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            37,
+            334
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1722,
+          "decided": 1737,
+          "delivered": 1737,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2628,
+          "decided": 2643,
+          "delivered": 2643,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3534,
+          "decided": 3549,
+          "delivered": 3549,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 4440,
+          "decided": 4455,
+          "delivered": 4455,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 5346,
+          "decided": 5361,
+          "delivered": 5361,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 6252,
+          "decided": 6267,
+          "delivered": 6267,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 7158,
+          "decided": 7173,
+          "delivered": 7173,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 8064,
+          "decided": 8079,
+          "delivered": 8079,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 11724,
+          "decided": 11739,
+          "delivered": 11739,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            37,
+            334
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 14046,
+          "decided": 14061,
+          "delivered": 14061,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 50000,
+        "2/beidou:normal": 29273,
+        "2/beidou:skill4": 4270,
+        "2/beidou:skill2": 8352
+      }
+    },
+    "r517": {
+      "end": "loss",
+      "seconds": 281.7,
+      "hpRemaining": 35965,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA09",
+      "hitsBySource": {
+        "WA05": 2,
+        "WA08": 4,
+        "WA09": 6,
+        "WA11": 2
+      },
+      "spinHitsByActor": {
+        "2": 2
+      },
+      "spinCues": [
+        {
+          "seen": 765,
+          "decided": 780,
+          "delivered": 780,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            37,
+            327.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1671,
+          "decided": 1686,
+          "delivered": 1686,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2577,
+          "decided": 2592,
+          "delivered": 2592,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3483,
+          "decided": 3498,
+          "delivered": 3498,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 4389,
+          "decided": 4404,
+          "delivered": 4404,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 5295,
+          "decided": 5310,
+          "delivered": 5310,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 6201,
+          "decided": 6216,
+          "delivered": 6216,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 7107,
+          "decided": 7122,
+          "delivered": 7122,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 8013,
+          "decided": 8028,
+          "delivered": 8028,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 11253,
+          "decided": 11268,
+          "delivered": 11268,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            37,
+            327.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 13575,
+          "decided": 13590,
+          "delivered": 13590,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 15897,
+          "decided": 15912,
+          "delivered": 15912,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 62690,
+        "2/beidou:normal": 33069,
+        "2/beidou:skill4": 4760,
+        "2/beidou:skill2": 9216
+      }
+    }
+  },
+  {
+    "index": 1851,
+    "hp": 145700,
+    "style": "regular",
+    "reaction": 15,
+    "lag": 15,
+    "route": "return",
+    "baseline": {
+      "end": "loss",
+      "seconds": 77.3,
+      "hpRemaining": 126338,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA01",
+      "hitsBySource": {
+        "WA05": 7,
+        "WA02": 1,
+        "WA01": 4
+      },
+      "spinHitsByActor": {
+        "1": 3,
+        "2": 4
+      },
+      "spinCues": [
+        {
+          "seen": 816,
+          "decided": 831,
+          "delivered": 846,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            37,
+            334
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1722,
+          "decided": 1737,
+          "delivered": 1752,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            315.6,
+            612.6
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2628,
+          "decided": 2643,
+          "delivered": 2658,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            477,
+            774
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3534,
+          "decided": 3549,
+          "delivered": 3564,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            635.6,
+            932.6
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 4440,
+          "decided": 4455,
+          "delivered": 4470,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            635.6,
+            932.6
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 10212,
+        "2/beidou:normal": 6424,
+        "2/beidou:skill4": 1190,
+        "2/beidou:skill2": 1536
+      }
+    },
+    "r517": {
+      "end": "loss",
+      "seconds": 89.6,
+      "hpRemaining": 116838,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA05",
+      "hitsBySource": {
+        "WA05": 7,
+        "WA01": 4,
+        "WA02": 2
+      },
+      "spinHitsByActor": {
+        "2": 6,
+        "1": 1
+      },
+      "spinCues": [
+        {
+          "seen": 765,
+          "decided": 780,
+          "delivered": 795,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            37,
+            327.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1671,
+          "decided": 1686,
+          "delivered": 1701,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            315.6,
+            606
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2577,
+          "decided": 2592,
+          "delivered": 2607,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            556.1,
+            846.5
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3483,
+          "decided": 3498,
+          "delivered": 3513,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            635.6,
+            926
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 4389,
+          "decided": 4404,
+          "delivered": 4419,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            413.6,
+            704
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 5295,
+          "decided": 5310,
+          "delivered": 5325,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            181.1,
+            471.5
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 17416,
+        "2/beidou:normal": 7008,
+        "2/beidou:skill4": 1750,
+        "2/beidou:skill2": 2688
+      }
+    }
+  },
+  {
+    "index": 1851,
+    "hp": 145700,
+    "style": "regular",
+    "reaction": 15,
+    "lag": 30,
+    "route": "return",
+    "baseline": {
+      "end": "loss",
+      "seconds": 64.7,
+      "hpRemaining": 131006,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA02",
+      "hitsBySource": {
+        "WA05": 4,
+        "WA02": 4,
+        "WA04": 3
+      },
+      "spinHitsByActor": {
+        "1": 2,
+        "2": 2
+      },
+      "spinCues": [
+        {
+          "seen": 816,
+          "decided": 831,
+          "delivered": 861,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            210.6,
+            507.6
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1722,
+          "decided": 1737,
+          "delivered": 1767,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            95.6,
+            392.6
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2628,
+          "decided": 2643,
+          "delivered": 2673,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            323,
+            620
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3534,
+          "decided": 3549,
+          "delivered": 3579,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            512,
+            809
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 7970,
+        "2/beidou:skill4": 700,
+        "2/beidou:normal": 5256,
+        "2/beidou:skill2": 768
+      }
+    },
+    "r517": {
+      "end": "loss",
+      "seconds": 92.4,
+      "hpRemaining": 127556,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA01",
+      "hitsBySource": {
+        "WA01": 4,
+        "WA04": 4,
+        "WA05": 2
+      },
+      "spinHitsByActor": {
+        "1": 1,
+        "2": 1
+      },
+      "spinCues": [
+        {
+          "seen": 765,
+          "decided": 780,
+          "delivered": 810,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            210.6,
+            501
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1671,
+          "decided": 1686,
+          "delivered": 1716,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2577,
+          "decided": 2592,
+          "delivered": 2622,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            305.5,
+            595.9
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3483,
+          "decided": 3498,
+          "delivered": 3528,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            196.6,
+            487
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 4389,
+          "decided": 4404,
+          "delivered": 4434,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            95.6,
+            386
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 5295,
+          "decided": 5310,
+          "delivered": 5340,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            306,
+            596.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 9858,
+        "2/beidou:skill4": 910,
+        "2/beidou:normal": 5840,
+        "2/beidou:skill2": 1536
+      }
+    }
+  },
+  {
+    "index": 1851,
+    "hp": 145700,
+    "style": "regular",
+    "reaction": 24,
+    "lag": 0,
+    "route": "return",
+    "baseline": {
+      "end": "loss",
+      "seconds": 223.0,
+      "hpRemaining": 58496,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA09",
+      "hitsBySource": {
+        "WA05": 3,
+        "WA06": 1,
+        "WA08": 2,
+        "WA09": 3,
+        "WA11": 2,
+        "WA01": 1
+      },
+      "spinHitsByActor": {
+        "1": 1,
+        "2": 2
+      },
+      "spinCues": [
+        {
+          "seen": 816,
+          "decided": 840,
+          "delivered": 840,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            37,
+            334
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1722,
+          "decided": 1746,
+          "delivered": 1746,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2628,
+          "decided": 2652,
+          "delivered": 2652,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3534,
+          "decided": 3558,
+          "delivered": 3558,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 4440,
+          "decided": 4464,
+          "delivered": 4464,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 5346,
+          "decided": 5370,
+          "delivered": 5370,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 6252,
+          "decided": 6276,
+          "delivered": 6276,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 7158,
+          "decided": 7182,
+          "delivered": 7182,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 10104,
+          "decided": 10128,
+          "delivered": 10128,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            46,
+            343
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 12426,
+          "decided": 12450,
+          "delivered": 12450,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            34,
+            331
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 52538,
+        "2/beidou:normal": 25258,
+        "2/beidou:skill4": 3360,
+        "2/beidou:skill2": 6048
+      }
+    },
+    "r517": {
+      "end": "loss",
+      "seconds": 274.2,
+      "hpRemaining": 42325,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA09",
+      "hitsBySource": {
+        "WA05": 2,
+        "WA06": 1,
+        "WA08": 1,
+        "WA09": 6,
+        "WA11": 1,
+        "WA01": 1
+      },
+      "spinHitsByActor": {
+        "2": 2
+      },
+      "spinCues": [
+        {
+          "seen": 765,
+          "decided": 789,
+          "delivered": 789,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            37,
+            327.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1671,
+          "decided": 1695,
+          "delivered": 1695,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2577,
+          "decided": 2601,
+          "delivered": 2601,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3483,
+          "decided": 3507,
+          "delivered": 3507,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 4389,
+          "decided": 4413,
+          "delivered": 4413,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 5295,
+          "decided": 5319,
+          "delivered": 5319,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 6201,
+          "decided": 6225,
+          "delivered": 6225,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 7107,
+          "decided": 7131,
+          "delivered": 7131,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 10767,
+          "decided": 10791,
+          "delivered": 10791,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            37,
+            327.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 13089,
+          "decided": 13113,
+          "delivered": 13113,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 15411,
+          "decided": 15435,
+          "delivered": 15435,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 59504,
+        "2/beidou:normal": 32193,
+        "2/beidou:skill4": 3710,
+        "2/beidou:skill2": 7968
+      }
+    }
+  },
+  {
     "index": 1850,
     "hp": 145700,
     "style": "regular",
@@ -20,6 +2011,10 @@
         "WA05": 4,
         "WA01": 2,
         "WA02": 1
+      },
+      "spinHitsByActor": {
+        "1": 2,
+        "2": 2
       },
       "spinCues": [
         {
@@ -99,6 +2094,7 @@
         "WA08": 1,
         "WA09": 1
       },
+      "spinHitsByActor": {},
       "spinCues": [
         {
           "seen": 765,
@@ -573,6 +2569,10 @@
         "WA01": 2,
         "WA02": 1
       },
+      "spinHitsByActor": {
+        "1": 2,
+        "2": 2
+      },
       "spinCues": [
         {
           "seen": 816,
@@ -652,6 +2652,7 @@
         "WA08": 1,
         "WA09": 1
       },
+      "spinHitsByActor": {},
       "spinCues": [
         {
           "seen": 765,
@@ -1105,6 +3106,732 @@
     }
   },
   {
+    "index": 1852,
+    "hp": 145700,
+    "style": "regular",
+    "reaction": 24,
+    "lag": 15,
+    "route": "return",
+    "baseline": {
+      "end": "loss",
+      "seconds": 59.4,
+      "hpRemaining": 129997,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA05",
+      "hitsBySource": {
+        "WA04": 3,
+        "WA05": 4,
+        "WA01": 2,
+        "WA02": 1
+      },
+      "spinHitsByActor": {
+        "1": 2,
+        "2": 2
+      },
+      "spinCues": [
+        {
+          "seen": 816,
+          "decided": 840,
+          "delivered": 855,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            105.6,
+            402.6
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1722,
+          "decided": 1746,
+          "delivered": 1761,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            95.6,
+            392.6
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2628,
+          "decided": 2652,
+          "delivered": 2667,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            262,
+            559
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3534,
+          "decided": 3558,
+          "delivered": 3573,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            167.1,
+            464.1
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 7262,
+        "2/beidou:skill4": 700,
+        "2/beidou:skill2": 1536,
+        "2/beidou:normal": 6205
+      }
+    },
+    "r517": {
+      "end": "loss",
+      "seconds": 563.0,
+      "hpRemaining": 69894,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA04",
+      "hitsBySource": {
+        "WA04": 3,
+        "WA01": 3,
+        "WA02": 1,
+        "WA06": 1,
+        "WA07": 1,
+        "WA08": 1,
+        "WA09": 1
+      },
+      "spinHitsByActor": {},
+      "spinCues": [
+        {
+          "seen": 765,
+          "decided": 789,
+          "delivered": 804,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            105.6,
+            396
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1671,
+          "decided": 1695,
+          "delivered": 1710,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            95.6,
+            386
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2577,
+          "decided": 2601,
+          "delivered": 2616,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            95.6,
+            386
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3483,
+          "decided": 3507,
+          "delivered": 3522,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 4389,
+          "decided": 4413,
+          "delivered": 4428,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 5295,
+          "decided": 5319,
+          "delivered": 5334,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 6201,
+          "decided": 6225,
+          "delivered": 6240,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 7107,
+          "decided": 7131,
+          "delivered": 7146,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 8013,
+          "decided": 8037,
+          "delivered": 8052,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 8919,
+          "decided": 8943,
+          "delivered": 8958,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 9825,
+          "decided": 9849,
+          "delivered": 9864,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 10731,
+          "decided": 10755,
+          "delivered": 10770,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 11637,
+          "decided": 11661,
+          "delivered": 11676,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 12543,
+          "decided": 12567,
+          "delivered": 12582,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 13449,
+          "decided": 13473,
+          "delivered": 13488,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 14355,
+          "decided": 14379,
+          "delivered": 14394,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 15261,
+          "decided": 15285,
+          "delivered": 15300,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 16167,
+          "decided": 16191,
+          "delivered": 16206,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 17073,
+          "decided": 17097,
+          "delivered": 17112,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 17979,
+          "decided": 18003,
+          "delivered": 18018,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 18885,
+          "decided": 18909,
+          "delivered": 18924,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 19791,
+          "decided": 19815,
+          "delivered": 19830,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 20697,
+          "decided": 20721,
+          "delivered": 20736,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 21603,
+          "decided": 21627,
+          "delivered": 21642,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 22509,
+          "decided": 22533,
+          "delivered": 22548,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 23415,
+          "decided": 23439,
+          "delivered": 23454,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 24321,
+          "decided": 24345,
+          "delivered": 24360,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 25227,
+          "decided": 25251,
+          "delivered": 25266,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 26133,
+          "decided": 26157,
+          "delivered": 26172,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 27039,
+          "decided": 27063,
+          "delivered": 27078,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 27945,
+          "decided": 27969,
+          "delivered": 27984,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 28851,
+          "decided": 28875,
+          "delivered": 28890,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 29757,
+          "decided": 29781,
+          "delivered": 29796,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 30663,
+          "decided": 30687,
+          "delivered": 30702,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 10922,
+        "2/beidou:skill4": 1260,
+        "2/beidou:skill2": 2304,
+        "2/beidou:normal": 61320
+      }
+    }
+  },
+  {
+    "index": 1851,
+    "hp": 145700,
+    "style": "regular",
+    "reaction": 24,
+    "lag": 30,
+    "route": "return",
+    "baseline": {
+      "end": "loss",
+      "seconds": 56.0,
+      "hpRemaining": 137432,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA04",
+      "hitsBySource": {
+        "WA03": 3,
+        "WA04": 3,
+        "WA05": 3,
+        "WA02": 2
+      },
+      "spinHitsByActor": {
+        "1": 1,
+        "2": 2
+      },
+      "spinCues": [
+        {
+          "seen": 816,
+          "decided": 840,
+          "delivered": 870,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            203.6,
+            500.6
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1722,
+          "decided": 1746,
+          "delivered": 1776,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            95.6,
+            392.6
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2628,
+          "decided": 2652,
+          "delivered": 2682,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            304,
+            601
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 3896,
+        "2/beidou:skill4": 630,
+        "2/beidou:normal": 3358,
+        "2/beidou:skill2": 384
+      }
+    },
+    "r517": {
+      "end": "loss",
+      "seconds": 79.8,
+      "hpRemaining": 130481,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA02",
+      "hitsBySource": {
+        "WA03": 1,
+        "WA04": 3,
+        "WA05": 1,
+        "WA01": 3,
+        "WA02": 2
+      },
+      "spinHitsByActor": {
+        "1": 1
+      },
+      "spinCues": [
+        {
+          "seen": 765,
+          "decided": 789,
+          "delivered": 819,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            203.6,
+            494
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1671,
+          "decided": 1695,
+          "delivered": 1725,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            95.6,
+            386
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2577,
+          "decided": 2601,
+          "delivered": 2631,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            319.5,
+            609.9
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3483,
+          "decided": 3507,
+          "delivered": 3537,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 4389,
+          "decided": 4413,
+          "delivered": 4443,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            300.5,
+            590.9
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 7202,
+        "2/beidou:skill4": 1190,
+        "2/beidou:normal": 6059,
+        "2/beidou:skill2": 768
+      }
+    }
+  },
+  {
     "index": 1851,
     "hp": 90100,
     "style": "regular",
@@ -1125,6 +3852,7 @@
         "WA02": 1,
         "WA09": 2
       },
+      "spinHitsByActor": {},
       "spinCues": [
         {
           "seen": 816,
@@ -1356,6 +4084,7 @@
         "WA02": 1,
         "WA09": 2
       },
+      "spinHitsByActor": {},
       "spinCues": [
         {
           "seen": 765,
@@ -1571,6 +4300,704 @@
         "2/beidou:skill4": 7280,
         "2/beidou:normal": 40661,
         "2/beidou:skill2": 13056
+      }
+    }
+  },
+  {
+    "index": 1851,
+    "hp": 90100,
+    "style": "regular",
+    "reaction": 24,
+    "lag": 15,
+    "route": "return",
+    "baseline": {
+      "end": "loss",
+      "seconds": 59.4,
+      "hpRemaining": 74457,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA05",
+      "hitsBySource": {
+        "WA04": 3,
+        "WA05": 4,
+        "WA01": 2,
+        "WA02": 1
+      },
+      "spinHitsByActor": {
+        "1": 2,
+        "2": 2
+      },
+      "spinCues": [
+        {
+          "seen": 816,
+          "decided": 840,
+          "delivered": 855,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            105.6,
+            402.6
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1722,
+          "decided": 1746,
+          "delivered": 1761,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            95.6,
+            392.6
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2628,
+          "decided": 2652,
+          "delivered": 2667,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            262,
+            559
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3534,
+          "decided": 3558,
+          "delivered": 3573,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            167.1,
+            464.1
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 7202,
+        "2/beidou:skill4": 700,
+        "2/beidou:skill2": 1536,
+        "2/beidou:normal": 6205
+      }
+    },
+    "r517": {
+      "end": "loss",
+      "seconds": 318.8,
+      "hpRemaining": 42519,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA04",
+      "hitsBySource": {
+        "WA04": 3,
+        "WA01": 3,
+        "WA02": 1,
+        "WA06": 1,
+        "WA08": 1,
+        "WA09": 1
+      },
+      "spinHitsByActor": {},
+      "spinCues": [
+        {
+          "seen": 765,
+          "decided": 789,
+          "delivered": 804,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            105.6,
+            396
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1671,
+          "decided": 1695,
+          "delivered": 1710,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            95.6,
+            386
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2577,
+          "decided": 2601,
+          "delivered": 2616,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            95.6,
+            386
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3483,
+          "decided": 3507,
+          "delivered": 3522,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 4389,
+          "decided": 4413,
+          "delivered": 4428,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 5295,
+          "decided": 5319,
+          "delivered": 5334,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 6201,
+          "decided": 6225,
+          "delivered": 6240,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 7107,
+          "decided": 7131,
+          "delivered": 7146,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 8013,
+          "decided": 8037,
+          "delivered": 8052,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 8919,
+          "decided": 8943,
+          "delivered": 8958,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 9825,
+          "decided": 9849,
+          "delivered": 9864,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 10731,
+          "decided": 10755,
+          "delivered": 10770,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 11637,
+          "decided": 11661,
+          "delivered": 11676,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 12543,
+          "decided": 12567,
+          "delivered": 12582,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 13449,
+          "decided": 13473,
+          "delivered": 13488,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 14355,
+          "decided": 14379,
+          "delivered": 14394,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 15261,
+          "decided": 15285,
+          "delivered": 15300,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 16167,
+          "decided": 16191,
+          "delivered": 16206,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 10802,
+        "2/beidou:skill4": 1260,
+        "2/beidou:skill2": 2304,
+        "2/beidou:normal": 33215
+      }
+    }
+  },
+  {
+    "index": 1852,
+    "hp": 90100,
+    "style": "regular",
+    "reaction": 24,
+    "lag": 15,
+    "route": "return",
+    "baseline": {
+      "end": "loss",
+      "seconds": 59.4,
+      "hpRemaining": 74397,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA05",
+      "hitsBySource": {
+        "WA04": 3,
+        "WA05": 4,
+        "WA01": 2,
+        "WA02": 1
+      },
+      "spinHitsByActor": {
+        "1": 2,
+        "2": 2
+      },
+      "spinCues": [
+        {
+          "seen": 816,
+          "decided": 840,
+          "delivered": 855,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            105.6,
+            402.6
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1722,
+          "decided": 1746,
+          "delivered": 1761,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            95.6,
+            392.6
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2628,
+          "decided": 2652,
+          "delivered": 2667,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            262,
+            559
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3534,
+          "decided": 3558,
+          "delivered": 3573,
+          "castTick": 54,
+          "shade": "#74ddff",
+          "bounds": [
+            167.1,
+            464.1
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 7262,
+        "2/beidou:skill4": 700,
+        "2/beidou:skill2": 1536,
+        "2/beidou:normal": 6205
+      }
+    },
+    "r517": {
+      "end": "loss",
+      "seconds": 316.5,
+      "hpRemaining": 42472,
+      "party": [
+        0,
+        0
+      ],
+      "cause": "WA04",
+      "hitsBySource": {
+        "WA04": 3,
+        "WA01": 3,
+        "WA02": 1,
+        "WA06": 1,
+        "WA08": 1,
+        "WA09": 1
+      },
+      "spinHitsByActor": {},
+      "spinCues": [
+        {
+          "seen": 765,
+          "decided": 789,
+          "delivered": 804,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            105.6,
+            396
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 1671,
+          "decided": 1695,
+          "delivered": 1710,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            95.6,
+            386
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 2577,
+          "decided": 2601,
+          "delivered": 2616,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            95.6,
+            386
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 3483,
+          "decided": 3507,
+          "delivered": 3522,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 4389,
+          "decided": 4413,
+          "delivered": 4428,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 5295,
+          "decided": 5319,
+          "delivered": 5334,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 6201,
+          "decided": 6225,
+          "delivered": 6240,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 7107,
+          "decided": 7131,
+          "delivered": 7146,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 8013,
+          "decided": 8037,
+          "delivered": 8052,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 8919,
+          "decided": 8943,
+          "delivered": 8958,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 9825,
+          "decided": 9849,
+          "delivered": 9864,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 10731,
+          "decided": 10755,
+          "delivered": 10770,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 11637,
+          "decided": 11661,
+          "delivered": 11676,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 12543,
+          "decided": 12567,
+          "delivered": 12582,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 13449,
+          "decided": 13473,
+          "delivered": 13488,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 14355,
+          "decided": 14379,
+          "delivered": 14394,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 15261,
+          "decided": 15285,
+          "delivered": 15300,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        },
+        {
+          "seen": 16167,
+          "decided": 16191,
+          "delivered": 16206,
+          "castTick": 3,
+          "shade": "#85e5ff",
+          "bounds": [
+            34,
+            324.4
+          ],
+          "move": "WA05",
+          "cue": "WA05-floor"
+        }
+      ],
+      "damage": {
+        "1/normal": 10922,
+        "2/beidou:skill4": 1260,
+        "2/beidou:skill2": 2304,
+        "2/beidou:normal": 33142
       }
     }
   }
