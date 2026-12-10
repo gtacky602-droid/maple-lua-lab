@@ -10,9 +10,18 @@ def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('base',type=Path);p.add_argument('overlay',type=Path);p.add_argument('evidence',type=Path)
+    p.add_argument('--shards',nargs='+',type=Path)
     args=p.parse_args()
     e=args.evidence
-    d=read(e/'results.json')
+    if args.shards:
+        d=dict(limit=5504,stride=1,moves={})
+        for shard in args.shards:
+            part=read(shard)
+            assert part['limit']==d['limit'] and part['stride']==d['stride']
+            assert not set(part['moves']).intersection(d['moves'])
+            d['moves'].update(part['moves'])
+    else:
+        d=read(e/'results.json')
     old=read(e/'baseline/geometry.json')['casts'];new=read(e/'aligned/geometry.json')['casts']
     assert len(d['moves'])==19 and d['stride']==1 and len(old)==len(new)==38
     assert all((a['move'],a['facing'],a['per_tick_hit_boxes_sha256'])==(b['move'],b['facing'],b['per_tick_hit_boxes_sha256']) for a,b in zip(old,new))
@@ -38,4 +47,6 @@ if __name__=='__main__':
         peak=max(x['max_after'] for x in v),min_remaining=d['limit']-max(x['max_after'] for x in v),
         min_width=min(x['min_width'] for x in v),width_downgrades=0,
         per_tick_hit_mask_equality_cases=len(new),geometry_active_frames=sum(len(c['active_frames']) for c in new))
+    if args.shards:
+        (e/'results.json').write_text(json.dumps(d,separators=(',',':'))+'\n',encoding='utf8')
     (e/'summary.json').write_text(json.dumps(out,indent=2)+'\n',encoding='utf8')
