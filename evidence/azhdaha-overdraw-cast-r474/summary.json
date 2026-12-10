@@ -1,0 +1,194 @@
+{
+  "paths": {
+    "-1/False": {
+      "baseStateSha256": "09cf7240a3dc450ea72fd99269ec9c4abb73d1ac29b33ceb8ef70dcc2c331a3e",
+      "candidatePreparationMs": {
+        "maximum": 294.0,
+        "median": 14.0,
+        "p95": 22.0,
+        "sum": 7520.0
+      },
+      "candidateWrites": {
+        "maximum": 18556.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "sum": 37076.0
+      },
+      "foreground": {
+        "maximum": 5499.0,
+        "median": 4639.0,
+        "p95": 5499.0,
+        "sum": 1968810.0
+      },
+      "frames": 408,
+      "nativeFitMs": {
+        "maximum": 394.0,
+        "median": 62.0,
+        "p95": 159.0,
+        "sum": 32408.0
+      },
+      "nativeWrites": {
+        "maximum": 21004.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "sum": 24104.0
+      },
+      "poses": {
+        "528/480/776.57050047214/587.84/false": 408
+      },
+      "routes": {
+        "base": 312,
+        "phase": 96
+      },
+      "sameResolutionPixelsChecked": 8460288,
+      "widths": {
+        "192": 408
+      }
+    },
+    "-1/True": {
+      "baseStateSha256": "102635b054b8a52a309dbf85a3f42905ffb377f59744bab1e0d15b1c55018861",
+      "candidatePreparationMs": {
+        "maximum": 240.0,
+        "median": 14.0,
+        "p95": 19.0,
+        "sum": 6638.0
+      },
+      "candidateWrites": {
+        "maximum": 18556.0,
+        "median": 0.0,
+        "p95": 547.55,
+        "sum": 87304.0
+      },
+      "foreground": {
+        "maximum": 5278.0,
+        "median": 4673.0,
+        "p95": 5264.0,
+        "sum": 1944282.0
+      },
+      "frames": 408,
+      "nativeFitMs": {
+        "maximum": 328.0,
+        "median": 56.0,
+        "p95": 144.3,
+        "sum": 29113.0
+      },
+      "nativeWrites": {
+        "maximum": 21004.0,
+        "median": 0.0,
+        "p95": 632.85,
+        "sum": 67009.0
+      },
+      "poses": {
+        "528/480/776.57050047214/587.84/false": 408
+      },
+      "routes": {
+        "base": 270,
+        "phase": 138
+      },
+      "sameResolutionPixelsChecked": 8460288,
+      "widths": {
+        "192": 408
+      }
+    },
+    "1/False": {
+      "baseStateSha256": "4b52b6be243ea752efd6951ba7f4950b73304bcc7bb5b0599fbe2b6d8a4996c9",
+      "candidatePreparationMs": {
+        "maximum": 340.0,
+        "median": 15.0,
+        "p95": 25.0,
+        "sum": 7897.0
+      },
+      "candidateWrites": {
+        "maximum": 18456.0,
+        "median": 0.0,
+        "p95": 11.7,
+        "sum": 48110.0
+      },
+      "foreground": {
+        "maximum": 5365.0,
+        "median": 4627.0,
+        "p95": 5365.0,
+        "sum": 1949453.0
+      },
+      "frames": 408,
+      "nativeFitMs": {
+        "maximum": 440.0,
+        "median": 64.0,
+        "p95": 168.3,
+        "sum": 33982.0
+      },
+      "nativeWrites": {
+        "maximum": 20932.0,
+        "median": 0.0,
+        "p95": 13.0,
+        "sum": 37250.0
+      },
+      "poses": {
+        "432/480/776.57050047214/587.84/true": 407,
+        "528/480/776.57050047214/587.84/true": 1
+      },
+      "routes": {
+        "base": 312,
+        "phase": 96
+      },
+      "sameResolutionPixelsChecked": 8460288,
+      "widths": {
+        "192": 408
+      }
+    },
+    "1/True": {
+      "baseStateSha256": "04e9d75d1eff1d68440c6249e4d459657e4dc0c7d294aa9ba90c2310ea9405bb",
+      "candidatePreparationMs": {
+        "maximum": 255.0,
+        "median": 16.0,
+        "p95": 31.0,
+        "sum": 7981.0
+      },
+      "candidateWrites": {
+        "maximum": 18456.0,
+        "median": 0.0,
+        "p95": 651.5,
+        "sum": 99078.0
+      },
+      "foreground": {
+        "maximum": 5427.0,
+        "median": 4681.0,
+        "p95": 5396.0,
+        "sum": 1956433.0
+      },
+      "frames": 408,
+      "nativeFitMs": {
+        "maximum": 682.0,
+        "median": 72.0,
+        "p95": 209.3,
+        "sum": 39530.0
+      },
+      "nativeWrites": {
+        "maximum": 20932.0,
+        "median": 0.0,
+        "p95": 608.05,
+        "sum": 73276.0
+      },
+      "poses": {
+        "432/480/776.57050047214/587.84/true": 407,
+        "528/480/776.57050047214/587.84/true": 1
+      },
+      "routes": {
+        "base": 312,
+        "phase": 96
+      },
+      "sameResolutionPixelsChecked": 8460288,
+      "widths": {
+        "192": 408
+      }
+    }
+  },
+  "poses": 22,
+  "viewportEdgeEquality": {
+    "1280x720": true,
+    "1366x768": false,
+    "1600x900": true,
+    "1920x1080": true,
+    "960x540": true
+  }
+}
