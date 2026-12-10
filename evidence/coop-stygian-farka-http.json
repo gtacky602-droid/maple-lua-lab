@@ -8,32 +8,117 @@
   "defeatedContributorRewarded": true,
   "idleObserverUnrewarded": true,
   "independentDifficulties": true,
+  "individualChainResults": true,
   "allDownReturnsThroughHub": true,
   "selectedSets": [
     {
       "xp": 1657,
-      "rank": 3,
-      "set": "黄金の劇団",
-      "first": true,
+      "firstArtifact": {
+        "setId": "troupe",
+        "chosen": false,
+        "bag": true,
+        "first": true,
+        "itemLv": 24,
+        "rarity": 5,
+        "slot": 1
+      },
+      "mora": 56925,
       "bag": true,
-      "mora": 2400
+      "first": true,
+      "artifacts": [
+        {
+          "setId": "troupe",
+          "bag": true,
+          "itemLv": 24,
+          "rarity": 5,
+          "slot": 2
+        },
+        {
+          "setId": "troupe",
+          "bag": true,
+          "itemLv": 24,
+          "rarity": 5,
+          "slot": 5
+        },
+        {
+          "setId": "troupe",
+          "chosen": false,
+          "bag": true,
+          "first": true,
+          "itemLv": 24,
+          "rarity": 5,
+          "slot": 1
+        }
+      ],
+      "rank": 5,
+      "set": "黄金の劇団"
     },
     {
       "xp": 1657,
-      "rank": 3,
-      "set": "剣闘士のフィナーレ",
-      "first": true,
+      "firstArtifact": {
+        "setId": "gladiator",
+        "chosen": false,
+        "bag": true,
+        "first": true,
+        "itemLv": 24,
+        "rarity": 5,
+        "slot": 1
+      },
+      "mora": 56925,
       "bag": true,
-      "mora": 2400
+      "first": true,
+      "artifacts": [
+        {
+          "setId": "gladiator",
+          "bag": true,
+          "itemLv": 24,
+          "rarity": 4,
+          "slot": 4
+        },
+        {
+          "setId": "gladiator",
+          "bag": true,
+          "itemLv": 24,
+          "rarity": 5,
+          "slot": 2
+        },
+        {
+          "setId": "gladiator",
+          "chosen": false,
+          "bag": true,
+          "first": true,
+          "itemLv": 24,
+          "rarity": 5,
+          "slot": 1
+        }
+      ],
+      "rank": 5,
+      "set": "剣闘士のフィナーレ"
     }
   ],
   "rematchReward": {
     "xp": 1620,
-    "rank": 3,
-    "set": "黄金の劇団",
-    "first": false,
+    "mora": 37950,
     "bag": true,
-    "mora": 1350
+    "first": false,
+    "artifacts": [
+      {
+        "setId": "troupe",
+        "bag": true,
+        "itemLv": 24,
+        "rarity": 5,
+        "slot": 3
+      },
+      {
+        "setId": "troupe",
+        "bag": true,
+        "itemLv": 24,
+        "rarity": 4,
+        "slot": 3
+      }
+    ],
+    "rank": 5,
+    "set": "黄金の劇団"
   },
   "savedClears": 2
 }

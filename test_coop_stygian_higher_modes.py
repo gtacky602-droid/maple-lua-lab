@@ -433,6 +433,7 @@ def check_clears(url, match, inputs, prepare=None, *, normal_only=False):
                 assert round_result['down'] > 0 and round_result['aid'] > 0, round_result
                 assert round_result['finalShadows'] >= 2 and round_result['finalVerdict'], round_result
             base_reward = [run.rules.xp, run.rules.mora]
+            drop_count = run.rules.artifacts.count
             first_bonus = [run.rules.firstXp, run.rules.firstMora]
             contributions = [member.state.endgameRun.skills.normal or 0 for member in room.members.values()]
             assert all(amount>0 for amount in contributions[:2]) and contributions[2:] == [0, 0], contributions
@@ -451,7 +452,14 @@ def check_clears(url, match, inputs, prepare=None, *, normal_only=False):
                 assert reward['first'] is first and [reward['xp'], reward['mora']] == expected
                 previous_clears = prior_record['clears'] if prior_record else 0
                 assert save['endgame']['stygian'][key]['clears'] == previous_clears + 1
-                assert reward['bag'] and len(new_items) == 1 and new_items[0]['setId'] == sets[index]
+                # Fixed drops per difficulty plus the first-clear pick, all in the member's own set.
+                granted = drop_count + (1 if first else 0)
+                held = [drop['item'] for drop in save['inventory'].get('ground', [])
+                        if drop['item']['id'] not in
+                        {old['item']['id'] for old in before[index]['inventory'].get('ground', [])}]
+                assert len(new_items) + len(held) == len(reward['artifacts']) == granted
+                assert bool(reward['bag']) is (not held)
+                assert all(item['setId'] == sets[index] for item in new_items + held)
                 rewards.append(reward['set'])
             else:
                 assert 'matchReward' not in clear['endgameRun']

@@ -1,6 +1,7 @@
 """Drive Beidou's shared guard, follow-up and settlement through the room API."""
 import json
 
+from experience import resolve_stygian_exp
 from runtime import ROOT, native
 from test_coop_local import Client, LOCK, SESSIONS, lab
 from test_coop_stygian_farka import fixture, open_arena, place, strike
@@ -136,7 +137,10 @@ def sequence(url, difficulty):
     paid = [client.frame(checkpoint=True) for client in (host, guest)]
     rewards = [f['endgameRun']['matchReward'] for f in paid]
     assert [r['set'] for r in rewards] == ['黄金の劇団', '剣闘士のフィナーレ']
-    assert all(r['first'] and r['mora'] == (1210 if difficulty == 'normal' else 2270) for r in rewards)
+    rank = next(mode for mode in resolve_stygian_exp(json.loads(
+        (ROOT / 'content/stygian-matches.json').read_bytes())['matches'])['beidou']['modes'] if mode['id'] == difficulty)
+    assert all(r['first'] and r['mora'] == rank['mora'] + rank['firstMora'] for r in rewards)
+    assert all(len(r['artifacts']) == rank['artifacts']['count'] + 1 for r in rewards)
     assert paid[1]['story']['quests'][QUEST]['count'] == 1 and QUEST not in paid[0]['story']['quests']
     key = 'beidou:' + difficulty
     for client, f in zip((host, guest), paid):

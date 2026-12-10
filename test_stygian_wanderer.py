@@ -2,7 +2,7 @@
 import json
 import math
 
-from experience import LEVELS
+from experience import LEVELS, first_clear_mora
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 
@@ -173,7 +173,7 @@ step(s,162)
 assert last.untilTick-last.t==150
 cast(s,b)
 step(s)
-assert r.status=='clear' and r.reward.first and r.reward.mora==8400
+assert r.status=='clear' and r.reward.first and r.reward.mora==first_clear_mora('wanderer','normal')
 assert s.story.quests[quest].count==1 and s.returns==0
 core.action(s,'endgame_exit')
 core.enterStoryNode(s,hub)

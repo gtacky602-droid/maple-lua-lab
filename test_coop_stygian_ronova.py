@@ -1,6 +1,7 @@
 """Check the shared Ronova timeline and each player's trial, return and rewards."""
 import json
 
+from experience import first_clear_mora
 from runtime import ROOT, native
 from test_coop_local import Client, LOCK, SESSIONS, lab
 from test_coop_stygian_farka import fixture, open_arena, place, strike
@@ -170,7 +171,7 @@ def trials(url):
     paid = [client.frame(checkpoint=True) for client in players[:2]]
     rewards = [p['endgameRun']['matchReward'] for p in paid]
     assert [r['set'] for r in rewards] == ['黄金の劇団', '剣闘士のフィナーレ']
-    assert all(r['first'] and r['mora'] == 54300 for r in rewards)
+    assert all(r['first'] and r['mora'] == first_clear_mora('ronova', 'normal') for r in rewards)
     assert paid[1]['story']['quests'][QUEST]['count'] == 1 and QUEST not in paid[0]['story']['quests']
     restored = [c.frame(restore=p['checkpoint']) for c, p in zip(players, paid)]
     assert all(p['endgame']['stygian'][KEY]['clears'] == 1 for p in restored)

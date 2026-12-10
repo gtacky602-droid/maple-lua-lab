@@ -127,7 +127,8 @@ try {
     await wait(() => window.lab.frame.weeklyBoss?.phase === 'respawn', undefined, 60000);
     const after = await frame();
     const reward = {xp:selected.xp + selected.firstXp, mora:selected.mora + selected.firstMora, first:true};
-    assert.deepEqual(after.weeklyBoss.reward, reward);
+    assert.deepEqual((({xp,mora,first})=>({xp,mora,first}))(after.weeklyBoss.reward),reward);
+  assert.equal(Object.keys(after.weeklyBoss.reward.artifacts).length,reward.first?3:2);
     assert.equal(after.progression.overflowXp - before.progression.overflowXp, reward.xp);
     assert.equal(after.mora - before.mora, reward.mora);
     assert.equal(after.endgame.weekly[expert].clears, 1);

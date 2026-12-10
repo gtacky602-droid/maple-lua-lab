@@ -180,7 +180,8 @@ async function play(){
  if(earned){
   firstReward={xp:rank.xp+rank.firstXp,mora:rank.mora+rank.firstMora,first:true};
   assert.equal(defeated.endgame.weekly[expert].clears,1);
-  assert.deepEqual(defeated.weeklyBoss.reward,firstReward);
+  assert.deepEqual((({xp,mora,first})=>({xp,mora,first}))(defeated.weeklyBoss.reward),firstReward);
+  assert.equal(Object.keys(defeated.weeklyBoss.reward.artifacts).length,firstReward.first?3:2);
   assert.equal(defeated.progression.overflowXp-before.progression.overflowXp,firstReward.xp);
   assert.equal(defeated.mora-before.mora,firstReward.mora);
  }else assert.equal(defeated.mora-before.mora,300);

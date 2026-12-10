@@ -51,6 +51,7 @@ try{
  assert.ok(await page.locator('#stygianStart').isDisabled());
  await page.locator('#stygianMode').selectOption('normal');
  await page.locator('#stygianSet').selectOption('troupe');
+ const firstClearPayout=(await page.evaluate(()=>window.lab.frame.stygianDesk)).modes.find(row=>row.id==='normal');
  await page.locator('#stygianStart').click();
  await wait(()=>window.lab.frame.endgameRun?.match==='rerir');
  await canvas.click();
@@ -188,7 +189,8 @@ try{
  assert.equal(victory.endgame.stygian['rerir:normal'].clears,1);
  assert.equal(victory.story.quests[quest].count,1);
  assert.equal(victory.returns,0);
- assert.equal(victory.endgameRun.matchReward.mora,22300);
+ assert.equal(victory.endgameRun.matchReward.mora,firstClearPayout.mora+firstClearPayout.firstMora);
+ assert.equal(Object.keys(victory.endgameRun.matchReward.artifacts).length,firstClearPayout.artifacts.count+1);
  await capture('clear');
  await page.getByRole('button',{name:'挑戦入口に戻る',exact:true}).click();
  await wait(()=>window.lab.frame.stygianDesk);

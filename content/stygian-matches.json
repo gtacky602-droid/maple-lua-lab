@@ -85,10 +85,7 @@
           "attackScale": 1,
           "reprise": false,
           "feint": false,
-          "mora": 780,
-          "firstMora": 430,
-          "itemLevel": 33,
-          "rarity": 3
+          "itemLevel": 33
         },
         {
           "id": "hard",
@@ -103,10 +100,7 @@
           "attackScale": 1.15,
           "reprise": true,
           "feint": false,
-          "mora": 1450,
-          "firstMora": 820,
-          "itemLevel": 58,
-          "rarity": 4
+          "itemLevel": 58
         },
         {
           "id": "master",
@@ -121,10 +115,7 @@
           "attackScale": 1.3,
           "reprise": true,
           "feint": true,
-          "mora": 2450,
-          "firstMora": 1370,
-          "itemLevel": 99,
-          "rarity": 4
+          "itemLevel": 99
         },
         {
           "id": "extreme",
@@ -139,10 +130,7 @@
           "attackScale": 1.45,
           "reprise": true,
           "feint": true,
-          "mora": 3900,
-          "firstMora": 2200,
-          "itemLevel": 166,
-          "rarity": 5
+          "itemLevel": 166
         }
       ]
     },
@@ -556,10 +544,7 @@
           "rest": 35,
           "attackScale": 1,
           "limit": 240,
-          "mora": 2750,
-          "firstMora": 1450,
           "itemLevel": 145,
-          "rarity": 4,
           "p2Order": [
             "CP05",
             "CP06",
@@ -579,10 +564,7 @@
           "rest": 26,
           "attackScale": 1.12,
           "limit": 255,
-          "mora": 3450,
-          "firstMora": 1950,
           "itemLevel": 159,
-          "rarity": 4,
           "p2Order": [
             "CP05",
             "CP07",
@@ -602,10 +584,7 @@
           "rest": 16,
           "attackScale": 1.26,
           "limit": 270,
-          "mora": 4700,
-          "firstMora": 2400,
           "itemLevel": 174,
-          "rarity": 5,
           "p2Order": [
             "CP05",
             "CP06",
@@ -625,10 +604,7 @@
           "rest": 9,
           "attackScale": 1.42,
           "limit": 300,
-          "mora": 6100,
-          "firstMora": 3100,
           "itemLevel": 191,
-          "rarity": 5,
           "p2Order": [
             "CP05",
             "CP07",
@@ -1058,10 +1034,7 @@
           "hp": 1780,
           "rest": 38,
           "attackScale": 1,
-          "mora": 1640,
-          "firstMora": 890,
           "itemLevel": 112,
-          "rarity": 4,
           "p2Order": [
             "XB04",
             "XB05",
@@ -1086,10 +1059,7 @@
           "hp": 2510,
           "rest": 30,
           "attackScale": 1.13,
-          "mora": 2310,
-          "firstMora": 1260,
           "itemLevel": 138,
-          "rarity": 4,
           "p2Order": [
             "XB04",
             "XB05",
@@ -1114,10 +1084,7 @@
           "hp": 3410,
           "rest": 19,
           "attackScale": 1.25,
-          "mora": 3600,
-          "firstMora": 2040,
           "itemLevel": 162,
-          "rarity": 5,
           "p2Order": [
             "XB05",
             "XB04",
@@ -1142,10 +1109,7 @@
           "hp": 4480,
           "rest": 11,
           "attackScale": 1.39,
-          "mora": 5180,
-          "firstMora": 2770,
           "itemLevel": 186,
-          "rarity": 5,
           "p2Order": [
             "XB05",
             "XB04",
@@ -1284,10 +1248,7 @@
           "secondHp": 2470,
           "damageScale": 1.0,
           "rest": 33,
-          "mora": 12500,
-          "firstMora": 9800,
-          "itemLevel": 142,
-          "rarity": 4
+          "itemLevel": 142
         },
         {
           "id": "hard",
@@ -1297,10 +1258,7 @@
           "secondHp": 3540,
           "damageScale": 1.15,
           "rest": 30,
-          "mora": 17300,
-          "firstMora": 13400,
-          "itemLevel": 168,
-          "rarity": 4
+          "itemLevel": 168
         },
         {
           "id": "master",
@@ -1310,10 +1268,7 @@
           "secondHp": 4960,
           "damageScale": 1.3,
           "rest": 27,
-          "mora": 25700,
-          "firstMora": 19700,
-          "itemLevel": 195,
-          "rarity": 5
+          "itemLevel": 195
         },
         {
           "id": "extreme",
@@ -1323,10 +1278,7 @@
           "secondHp": 6480,
           "damageScale": 1.46,
           "rest": 24,
-          "mora": 34800,
-          "firstMora": 26900,
-          "itemLevel": 200,
-          "rarity": 5
+          "itemLevel": 200
         }
       ]
     },
@@ -1461,10 +1413,7 @@
           "hp": 5460,
           "damageScale": 1,
           "rest": 38,
-          "mora": 29600,
-          "firstMora": 24700,
           "itemLevel": 185,
-          "rarity": 5,
           "extraCards": false
         },
         {
@@ -1474,10 +1423,7 @@
           "hp": 7340,
           "damageScale": 1.18,
           "rest": 33,
-          "mora": 43800,
-          "firstMora": 36800,
           "itemLevel": 199,
-          "rarity": 5,
           "extraCards": true
         },
         {
@@ -1487,10 +1433,7 @@
           "hp": 9610,
           "damageScale": 1.37,
           "rest": 29,
-          "mora": 62600,
-          "firstMora": 48000,
           "itemLevel": 200,
-          "rarity": 5,
           "extraCards": true
         },
         {
@@ -1500,10 +1443,7 @@
           "hp": 12300,
           "damageScale": 1.6,
           "rest": 25,
-          "mora": 85100,
-          "firstMora": 63200,
           "itemLevel": 200,
-          "rarity": 5,
           "extraCards": true
         }
       ]
@@ -1721,10 +1661,7 @@
           "hp": 1550,
           "damageScale": 1.0,
           "rest": 34,
-          "mora": 4800,
-          "firstMora": 3600,
-          "itemLevel": 85,
-          "rarity": 4
+          "itemLevel": 85
         },
         {
           "id": "hard",
@@ -1733,10 +1670,7 @@
           "hp": 2340,
           "damageScale": 1.14,
           "rest": 28,
-          "mora": 7900,
-          "firstMora": 6800,
-          "itemLevel": 111,
-          "rarity": 4
+          "itemLevel": 111
         },
         {
           "id": "master",
@@ -1745,10 +1679,7 @@
           "hp": 3380,
           "damageScale": 1.3,
           "rest": 25,
-          "mora": 12800,
-          "firstMora": 9800,
-          "itemLevel": 141,
-          "rarity": 5
+          "itemLevel": 141
         },
         {
           "id": "extreme",
@@ -1757,10 +1688,7 @@
           "hp": 4850,
           "damageScale": 1.47,
           "rest": 21,
-          "mora": 20500,
-          "firstMora": 18700,
-          "itemLevel": 177,
-          "rarity": 5
+          "itemLevel": 177
         }
       ]
     },
@@ -1856,10 +1784,7 @@
           "hp": 670,
           "damageScale": 1.0,
           "rest": 32,
-          "mora": 1350,
-          "firstMora": 1050,
           "itemLevel": 24,
-          "rarity": 3,
           "firstChain": "A"
         },
         {
@@ -1869,10 +1794,7 @@
           "hp": 1880,
           "damageScale": 1.15,
           "rest": 26,
-          "mora": 6400,
-          "firstMora": 4900,
           "itemLevel": 60,
-          "rarity": 4,
           "firstChain": "B"
         },
         {
@@ -1882,10 +1804,7 @@
           "hp": 3460,
           "damageScale": 1.31,
           "rest": 22,
-          "mora": 15500,
-          "firstMora": 10900,
           "itemLevel": 108,
-          "rarity": 5,
           "firstChain": "A"
         },
         {
@@ -1895,10 +1814,7 @@
           "hp": 5520,
           "damageScale": 1.46,
           "rest": 19,
-          "mora": 29000,
-          "firstMora": 22300,
           "itemLevel": 173,
-          "rarity": 5,
           "firstChain": "B"
         }
       ]

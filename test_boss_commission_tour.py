@@ -139,10 +139,13 @@ for q in cases:
         trip.restore()
         saved = trip.snapshot()
         assert saved['endgame']['stygian'][record_key]['clears'] == prior_clears + 1
-        rewards = saved['inventory']['items'] if reward.bag else [
-            drop['item'] for drop in saved['inventory']['ground'] if drop['zone'] == 'town']
-        awarded = next(item for item in rewards if item['id'] == reward_id)
-        assert awarded['setId'] == 'troupe' and awarded['rarity'] == reward.rank
+        rewards = saved['inventory']['items'] + [
+            drop['item'] for drop in saved['inventory'].get('ground', []) if drop['zone'] == 'town']
+        awarded = [item for item in rewards if item['id'] >= reward_id]
+        # Fixed count per difficulty plus the first-clear pick (BOSS_ARTIFACT_DROPS_V01).
+        assert len(awarded) == len(reward.artifacts) == mode.artifacts.count + (1 if reward.first else 0)
+        assert all(item['setId'] == 'troupe' for item in awarded)
+        assert max(item['rarity'] for item in awarded) == reward.rank
         first_clear = dict(record=record_key, first=bool(reward.first), clears=prior_clears + 1,
                            xp=reward.xp, mora=reward.mora, rewardInBag=bool(reward.bag), artifactId=reward_id)
     trip.warp(hub)

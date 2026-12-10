@@ -1,6 +1,7 @@
 """Verify locked targets, shared ice attacks, timers, and settlement in real rooms."""
 import json
 
+from experience import first_clear_mora, stygian_mode
 from runtime import ROOT, native
 from test_coop_local import Client, LOCK, SESSIONS, lab
 from test_coop_stygian_farka import fixture, open_arena, place, strike
@@ -100,7 +101,7 @@ def play(url):
     paid = [client.frame(checkpoint=True) for client in (host, guest)]
     rewards = [f['endgameRun']['matchReward'] for f in paid]
     assert [reward['set'] for reward in rewards] == ['黄金の劇団', '剣闘士のフィナーレ']
-    assert all(reward['mora'] == 4200 and reward['first'] for reward in rewards)
+    assert all(reward['mora'] == first_clear_mora('capitano', 'normal') and reward['first'] for reward in rewards)
     assert all(f['checkpoint']['endgame']['stygian']['capitano:normal']['clears'] == 1 for f in paid)
     assert paid[0]['story']['quests'][QUEST]['count'] == 1 and QUEST not in paid[1]['story']['quests']
     for client in (host, guest):
@@ -126,7 +127,7 @@ def play(url):
         assert late.status == 'failed'
     again = host.frame(checkpoint=True)
     prize = again['endgameRun']['matchReward']
-    assert not prize['first'] and prize['mora'] == 2750
+    assert not prize['first'] and prize['mora'] == stygian_mode('capitano', 'normal')['mora']
     timed_out = reserve.frame()
     assert timed_out['endgameRun']['remaining'] == 0 and 'matchReward' not in timed_out['endgameRun']
     restored = host.frame(restore=again['checkpoint'])

@@ -1,6 +1,7 @@
 """Check shared fireballs, split fire lanes, and the two target locks in the solar court."""
 import json
 
+from experience import first_clear_mora, stygian_mode
 from runtime import ROOT, native
 from test_coop_local import Client, LOCK, SESSIONS, lab
 from test_coop_stygian_farka import fixture, open_arena, place, strike
@@ -121,7 +122,7 @@ def play(url):
     paid = [client.frame(checkpoint=True) for client in (host, guest)]
     results = [data['endgameRun']['matchReward'] for data in paid]
     assert [result['set'] for result in results] == ['黄金の劇団', '剣闘士のフィナーレ']
-    assert all(result['first'] and result['mora'] == 2530 for result in results)
+    assert all(result['first'] and result['mora'] == first_clear_mora('xbalanque', 'normal') for result in results)
     assert all(data['checkpoint']['endgame']['stygian'][KEY]['clears'] == 1 for data in paid)
     assert QUEST not in paid[0]['story']['quests'] and paid[1]['story']['quests'][QUEST]['count'] == 1
     for client in (host, guest):
@@ -140,7 +141,7 @@ def play(url):
         until(lambda: run.status == 'clear')
     saved = host.frame(checkpoint=True)
     repeat = saved['endgameRun']['matchReward']
-    assert not repeat['first'] and repeat['mora'] == 1640
+    assert not repeat['first'] and repeat['mora'] == stygian_mode('xbalanque', 'normal')['mora']
     restored = host.frame(restore=saved['checkpoint'])
     assert restored['story']['node'] == HUB and restored['endgame']['stygian'][KEY]['clears'] == 2
     return dict(players=2, normalHP=1780, fireballsPerPlayer=counts, landingLockSlot=jumper,

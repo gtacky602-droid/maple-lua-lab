@@ -10,20 +10,88 @@
     "individualGuardDamage": true,
     "rewards": [
       {
-        "rank": 3,
+        "rank": 5,
+        "firstArtifact": {
+          "first": true,
+          "slot": 1,
+          "rarity": 5,
+          "bag": true,
+          "itemLv": 33,
+          "setId": "troupe",
+          "chosen": false
+        },
         "set": "黄金の劇団",
         "first": true,
         "xp": 16503,
+        "mora": 187200,
         "bag": true,
-        "mora": 1210
+        "artifacts": [
+          {
+            "slot": 1,
+            "bag": true,
+            "itemLv": 33,
+            "setId": "troupe",
+            "rarity": 5
+          },
+          {
+            "slot": 1,
+            "bag": true,
+            "itemLv": 33,
+            "setId": "troupe",
+            "rarity": 4
+          },
+          {
+            "first": true,
+            "slot": 1,
+            "rarity": 5,
+            "bag": true,
+            "itemLv": 33,
+            "setId": "troupe",
+            "chosen": false
+          }
+        ]
       },
       {
-        "rank": 3,
+        "rank": 5,
+        "firstArtifact": {
+          "first": true,
+          "slot": 1,
+          "rarity": 4,
+          "bag": true,
+          "itemLv": 33,
+          "setId": "gladiator",
+          "chosen": false
+        },
         "set": "剣闘士のフィナーレ",
         "first": true,
         "xp": 16503,
+        "mora": 187200,
         "bag": true,
-        "mora": 1210
+        "artifacts": [
+          {
+            "slot": 3,
+            "bag": true,
+            "itemLv": 33,
+            "setId": "gladiator",
+            "rarity": 5
+          },
+          {
+            "slot": 1,
+            "bag": true,
+            "itemLv": 33,
+            "setId": "gladiator",
+            "rarity": 5
+          },
+          {
+            "first": true,
+            "slot": 1,
+            "rarity": 4,
+            "bag": true,
+            "itemLv": 33,
+            "setId": "gladiator",
+            "chosen": false
+          }
+        ]
       }
     ],
     "savedClears": 1
@@ -41,20 +109,102 @@
     "individualGuardDamage": true,
     "rewards": [
       {
+        "firstArtifact": {
+          "first": true,
+          "setId": "troupe",
+          "chosen": false,
+          "bag": true,
+          "slot": 1,
+          "rarity": 5,
+          "itemLv": 58
+        },
         "set": "黄金の劇団",
+        "artifacts": [
+          {
+            "setId": "troupe",
+            "bag": true,
+            "slot": 4,
+            "rarity": 5,
+            "itemLv": 58
+          },
+          {
+            "setId": "troupe",
+            "bag": true,
+            "slot": 2,
+            "rarity": 5,
+            "itemLv": 58
+          },
+          {
+            "setId": "troupe",
+            "bag": true,
+            "slot": 1,
+            "rarity": 5,
+            "itemLv": 58
+          },
+          {
+            "first": true,
+            "setId": "troupe",
+            "chosen": false,
+            "bag": true,
+            "slot": 1,
+            "rarity": 5,
+            "itemLv": 58
+          }
+        ],
+        "mora": 637325,
+        "rank": 5,
         "xp": 166428,
-        "bag": true,
-        "mora": 2270,
-        "rank": 4,
-        "first": true
+        "first": true,
+        "bag": true
       },
       {
+        "firstArtifact": {
+          "first": true,
+          "setId": "gladiator",
+          "chosen": false,
+          "bag": true,
+          "slot": 1,
+          "rarity": 5,
+          "itemLv": 58
+        },
         "set": "剣闘士のフィナーレ",
+        "artifacts": [
+          {
+            "setId": "gladiator",
+            "bag": true,
+            "slot": 4,
+            "rarity": 5,
+            "itemLv": 58
+          },
+          {
+            "setId": "gladiator",
+            "bag": true,
+            "slot": 5,
+            "rarity": 4,
+            "itemLv": 58
+          },
+          {
+            "setId": "gladiator",
+            "bag": true,
+            "slot": 3,
+            "rarity": 5,
+            "itemLv": 58
+          },
+          {
+            "first": true,
+            "setId": "gladiator",
+            "chosen": false,
+            "bag": true,
+            "slot": 1,
+            "rarity": 5,
+            "itemLv": 58
+          }
+        ],
+        "mora": 637325,
+        "rank": 5,
         "xp": 166428,
-        "bag": true,
-        "mora": 2270,
-        "rank": 4,
-        "first": true
+        "first": true,
+        "bag": true
       }
     ],
     "savedClears": 1

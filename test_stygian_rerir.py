@@ -2,7 +2,7 @@
 import json
 import math
 
-from experience import LEVELS
+from experience import LEVELS, first_clear_mora
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 
@@ -232,7 +232,7 @@ assert run.cast is None and run.trials[2]=='done'
 cast(s,boss)
 step(s)
 assert run.status=='clear' and s.kills==1
-assert run.reward.first and run.reward.mora==22300 and s.story.quests[quest].count==1
+assert run.reward.first and run.reward.mora==first_clear_mora('rerir','normal') and s.story.quests[quest].count==1
 core.action(s,'endgame_exit')
 core.enterStoryNode(s,hub)
 core.action(s,'story_report:'+quest)

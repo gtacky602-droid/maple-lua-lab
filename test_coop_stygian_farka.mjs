@@ -11,16 +11,16 @@ const rerir=process.argv.includes('--rerir');
 const beidou=process.argv.includes('--beidou');
 const wanderer=process.argv.includes('--wanderer');
 const cfg=wanderer
- ? {name:'wanderer',hub:'sumeru-hub',arena:'sumeru-stygian-windcourt',entity:990007,hp:1550,mora:8400,card:'WD02',lock:30,hit:83}
+ ? {name:'wanderer',hub:'sumeru-hub',arena:'sumeru-stygian-windcourt',entity:990007,hp:1550,card:'WD02',lock:30,hit:83}
  : beidou
- ? {name:'beidou',hub:'liyue-harbor',arena:'liyue-stygian-deck',entity:990002,hp:1250,mora:2270,mode:'hard',card:'baited',lock:10,hit:41}
+ ? {name:'beidou',hub:'liyue-harbor',arena:'liyue-stygian-deck',entity:990002,hp:1250,mode:'hard',card:'baited',lock:10,hit:41}
  : rerir
- ? {name:'rerir',hub:'nod-town',arena:'nod-stygian-hunt',entity:990005,hp:2180,mora:22300,card:'RR01',lock:18,hit:42}
+ ? {name:'rerir',hub:'nod-town',arena:'nod-stygian-hunt',entity:990005,hp:2180,card:'RR01',lock:18,hit:42}
  : xbalanque
- ? {name:'xbalanque',hub:'natlan-hub',arena:'natlan-solar-court',entity:990004,hp:1780,mora:2530,card:'XB01',lock:12,hit:76}
+ ? {name:'xbalanque',hub:'natlan-hub',arena:'natlan-solar-court',entity:990004,hp:1780,card:'XB01',lock:12,hit:76}
  : capitano
- ? {name:'capitano',hub:'snezhnaya-hub',arena:'sne-stygian-frost-court',entity:990003,hp:2430,mora:4200,card:'CP01',lock:12,hit:75}
- : {name:'farka',hub:'mond-town',arena:'mond-stygian-dual-court',entity:990001,hp:670,mora:2400,card:'FK01',lock:24,hit:48};
+ ? {name:'capitano',hub:'snezhnaya-hub',arena:'sne-stygian-frost-court',entity:990003,hp:2430,card:'CP01',lock:12,hit:75}
+ : {name:'farka',hub:'mond-town',arena:'mond-stygian-dual-court',entity:990001,hp:670,card:'FK01',lock:24,hit:48};
 const key='maple-lua-lab.checkpoint.v1';
 const prefix=`evidence/coop-stygian-${cfg.name}`;
 const graph=JSON.parse(await fs.readFile('content/story-graph.json','utf8'));
@@ -197,6 +197,7 @@ try{
  await guest.locator('#coopCode').fill(code);
  await guest.locator('#coopJoin').click();
  await guest.waitForFunction(c=>window.lab.frame.coop.code===c,code);
+ const payout=(await frame(host)).stygianDesk.modes.find(row=>row.id===(cfg.mode||'normal'));
  await host.locator('#stygianStart').click();
  await host.waitForFunction(()=>window.lab.frame.endgameRun?.gathering>0);
  await guest.locator('#stygianStart').click();
@@ -273,7 +274,8 @@ try{
  assert.deepEqual(rewards.map(r=>r.set),['黄金の劇団','剣闘士のフィナーレ']);
  const matchKey=`${cfg.name}:${cfg.mode||'normal'}`;
  assert.ok(settled.every(f=>f.boss.hp===0&&f.endgame.stygian[matchKey].clears===1));
- assert.ok(rewards.every(reward=>reward.first&&reward.mora===cfg.mora));
+ assert.ok(rewards.every(reward=>reward.first&&reward.mora===payout.mora+payout.firstMora
+  &&Object.keys(reward.artifacts).length===payout.artifacts.count+1));
  const trails=await Promise.all(players.map(({page})=>page.evaluate(
   wanderer=>wanderer?window.wdTrail:window.coopStygianTrail,wanderer)));
  if(rerir){

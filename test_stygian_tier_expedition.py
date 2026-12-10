@@ -42,11 +42,14 @@ for key,spec in matches.items():
             continue
         trip.warp(spec['hub'])
         bag=trip.state.inventory
-        trip.act('artifact_recover')
-        for item in list(bag['items'].values()):
-            if item.id>=first_drop and item.owner==0 and not item.locked:
-                trip.act('artifact_sell:'+str(item.id))
-        trip.act('artifact_recover')
+        # A clear now holds up to 4 drops plus the first-clear pick, so empty the pickup list in rounds.
+        for _ in range(6):
+            trip.act('artifact_recover')
+            for item in list(bag['items'].values()):
+                if item.id>=first_drop and item.owner==0 and not item.locked:
+                    trip.act('artifact_sell:'+str(item.id))
+            if len(bag.ground)==0:
+                break
         assert len(bag.ground)==0
         trip.cross(spec['node'])
         mode=trip.frame().stygianDesk.modes[index]

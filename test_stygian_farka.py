@@ -2,7 +2,7 @@
 import json
 import math
 
-from experience import LEVELS
+from experience import LEVELS, first_clear_mora
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 
@@ -171,7 +171,7 @@ for variant in ('A','B'):
         step(s,normal.card.total_ticks)
 strike(s,b)
 step(s)
-assert r.status=='clear' and r.reward.mora==2400 and r.reward.first
+assert r.status=='clear' and r.reward.mora==first_clear_mora('farka','normal') and r.reward.first
 assert s.story.quests[quest].count==1 and s.returns==0
 f=core.frame(s,'sprite','legacy')
 assert sum(d.source=='farka-sword-source-v1.png' for d in f.draws.values())==2
