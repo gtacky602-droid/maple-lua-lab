@@ -1,0 +1,11 @@
+{
+  "encounter":"beidou:hard","policy":"expert wait-walk","gear":"ahead","level":58,"seconds":180,
+  "trainingSeedIndices":[30,31,32,33,34,35,36,37,38,39],
+  "validationSeedIndices":[260,261,262,263,264,265,266,267,268,269],
+  "parentHp":317300, "candidateHp":249000,
+  "derivation":"10 measured solo timeouts at 317300 HP. Total damage of ranks 3 and 4 was 250364 and 247867. Round their midpoint to the nearest 1000 to select a single shared HP.",
+  "pairedPrediction":{"solo":3,"duo":10,"n":10},
+  "predictionScope":"Same 10 seed indices as training, assuming no HP-triggered change to action sequence before lethal. Hard mode disables the low-HP feint. A different clear tick can truncate the trace.",
+  "holdoutPrediction":"For the 10 new seeds, solo wins fewer than duo. Win rate in either population is unknown.",
+  "controls":"Current tested values are 317300 and unchanged 180s guard/tell, weapons, skills, HP/attack, inputs. Compare damage to the boss entity, not other targets. No standard edition changes."
+}

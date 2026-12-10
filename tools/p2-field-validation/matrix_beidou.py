@@ -13,7 +13,9 @@ ROOT = Path(__file__).resolve().parents[2]
 PLAN = json.loads((ROOT / "evidence/p2-beidou-matrix/plan.json").read_bytes())
 
 
-def run(checkout, sol_dir, out, skill, gear, party, start, count, inspect_only):
+def run(checkout, sol_dir, out, skill, gear, party, start, count, inspect_only, hp=None):
+    hp = PLAN["hp"] if hp is None else hp
+    assert isinstance(hp, int) and hp > 0
     if out.exists():
         with gzip.open(out) as existing:
             for line in existing:
@@ -21,7 +23,7 @@ def run(checkout, sol_dir, out, skill, gear, party, start, count, inspect_only):
                 r = row["result"]
                 assert (
                     row["gameBuild"] == PLAN["stage"]
-                    and row["setup"]["bossHp"] == PLAN["hp"]
+                    and row["setup"]["bossHp"] == hp
                 )
                 assert (r["skill"], r["gear"], r["party"]) == (
                     skill,
@@ -57,7 +59,7 @@ def run(checkout, sol_dir, out, skill, gear, party, start, count, inspect_only):
         allyUpgrades=gs["allyWeapon"],
         heroItems=gs["hero"],
         allyItems=gs["ally"],
-        expected={"p2": [[a["atk"], a["maxhp"]] for a in actors] + [PLAN["hp"]]},
+        expected={"p2": [[a["atk"], a["maxhp"]] for a in actors] + [hp]},
     )
     # Web retains Ayaka's default +10 HP flower when an artifact flower is absent.
     web_expected = [dict(a) for a in expected]
@@ -91,11 +93,11 @@ def run(checkout, sol_dir, out, skill, gear, party, start, count, inspect_only):
     def apply(root):
         data=read(root)
         assert data['stygian']['id']=='beidou:hard' and data['stygian']['P2']['hp']==500100
-        data['stygian']['P2']['hp']=317300
+        data['stygian']['P2']['hp']=HP_TRIAL
         return data
     p2_web_trial.read_proposals=apply
 """
-        inject(anchor, override + anchor + "\n    case.update(" + repr(opts) + ")")
+        inject(anchor, override.replace("HP_TRIAL", str(hp)) + anchor + "\n    case.update(" + repr(opts) + ")")
         if party == "solo":
             anchor = '        core.action(s, "stygian_start:beidou:hard:troupe")'
             inject(anchor, "        s.actors[2].hp=0\n" + anchor)
@@ -164,6 +166,9 @@ def main():
     p.add_argument("gear", choices=PLAN["gear"])
     p.add_argument("party", choices=["solo", "duo"])
     p.add_argument("--independent", action="store_true")
+    p.add_argument("--hp", type=int, help="Override only the verified experimental boss HP")
+    p.add_argument("--seed-start", type=int)
+    p.add_argument("--seeds", type=int)
     p.add_argument("--inspect", action="store_true")
     a = p.parse_args()
     if a.independent:
@@ -173,7 +178,13 @@ def main():
         if a.independent
         else PLAN["grid_seed_indices"]
     )
-    run(a.game, a.sol, a.out, a.skill, a.gear, a.party, ids[0], len(ids), a.inspect)
+    if (a.seed_start is None) != (a.seeds is None):
+        p.error("Supply --seed-start and --seeds together")
+    if a.seed_start is not None:
+        if a.seed_start < 0 or a.seeds <= 0 or a.independent:
+            p.error("Use a nonnegative custom start and positive count without --independent")
+        ids = range(a.seed_start, a.seed_start + a.seeds)
+    run(a.game, a.sol, a.out, a.skill, a.gear, a.party, ids[0], len(ids), a.inspect, a.hp)
 
 
 if __name__ == "__main__":
