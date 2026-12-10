@@ -1,0 +1,1831 @@
+{
+  "wait-walk": {
+    "log": "wait-walk.gz",
+    "sha256": "4869ef890042902b86c74983024078e74b615f2a5083c182c25d2c6b3d704162",
+    "game": "37dd35fd0c45cc352426ae9fc2fd3c92d741308a",
+    "sources": {
+      "artifacts.lua": "adcb80f45d174784b1130ada7bf9b3afa17cc072b546cb79c8cd4018f2b1a128",
+      "p2-web-combat.lua": "f14871994a3e89ef227a5e273f14cb59f8ed5d4a7b23d4f2d1eeb2826daca91c",
+      "p2_web_trial.py": "6b5c2894f8c664f4e1b13f50aeee71ad74114e2ba8e9b45ab2451a423850ab14",
+      "runtime.py": "1c34a5de7e696e32cf1ad3d94a1797cdf9134b5c300a3e49862886c9704a8f7c",
+      "server.py": "b24e1c7da907a11bd73d7b1d1f839d8448a660c0ef3f255c026a89bce109fa0a",
+      "evidence/p2-web-five/proposals.json": "fe619c3e3d880982d12d859eaff0364a58894d11f6526e3d3a0c2a82d9adb5a5",
+      "policy/web_boss_driver.js": "4ebd1427da885ad989d6710398393d4ca3de4f69c10c8dff3158cb4957b7ab7a"
+    },
+    "rows": [
+      {
+        "seed": 222497079,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 182529,
+        "dealt": 317571,
+        "effectiveDps": 1764.283,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 174980903,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 186788,
+        "dealt": 313312,
+        "effectiveDps": 1740.622,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 701477353,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 192956,
+        "dealt": 307144,
+        "effectiveDps": 1706.356,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 98.983333333329,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1468657405,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 189946,
+        "dealt": 310154,
+        "effectiveDps": 1723.078,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 2015681892,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 183144,
+        "dealt": 316956,
+        "effectiveDps": 1760.867,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "tell",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 641488272,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 184241,
+        "dealt": 315859,
+        "effectiveDps": 1754.772,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 703011062,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 179325,
+        "dealt": 320775,
+        "effectiveDps": 1782.083,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "tell",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 343830975,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 184100,
+        "dealt": 316000,
+        "effectiveDps": 1755.556,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1217525817,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 179418,
+        "dealt": 320682,
+        "effectiveDps": 1781.567,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 98.983333333329,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 857693891,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 208520,
+        "dealt": 291580,
+        "effectiveDps": 1619.889,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 72.74999999999716,
+            "observedMove": "baited",
+            "sourceSkill": "baited"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "tell",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 795092923,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 223236,
+        "dealt": 276864,
+        "effectiveDps": 1538.133,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 71.74999999999721,
+            "observedMove": "quiet",
+            "sourceSkill": "quiet"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "tell",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 568426711,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 186813,
+        "dealt": 313287,
+        "effectiveDps": 1740.483,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 98.983333333329,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 408036125,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 184881,
+        "dealt": 315219,
+        "effectiveDps": 1751.217,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 78.69999999999682,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 517695649,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 202519,
+        "dealt": 297581,
+        "effectiveDps": 1653.228,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 72.74999999999716,
+            "observedMove": "baited",
+            "sourceSkill": "baited"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1738164719,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 182094,
+        "dealt": 318006,
+        "effectiveDps": 1766.7,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1954650419,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          397,
+          0
+        ],
+        "enemyRemaining": 205511,
+        "dealt": 294589,
+        "effectiveDps": 1636.606,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 167.5333333333588,
+            "observedMove": "sweep",
+            "sourceSkill": "sweep"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 761033298,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 184466,
+        "dealt": 315634,
+        "effectiveDps": 1753.522,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 98.983333333329,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 590909611,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 199639,
+        "dealt": 300461,
+        "effectiveDps": 1669.228,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 72.74999999999716,
+            "observedMove": "baited",
+            "sourceSkill": "baited"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 765204607,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 182771,
+        "dealt": 317329,
+        "effectiveDps": 1762.939,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "tell",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1790157659,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 190071,
+        "dealt": 310029,
+        "effectiveDps": 1722.383,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 815807859,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 209190,
+        "dealt": 290910,
+        "effectiveDps": 1616.167,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 72.74999999999716,
+            "observedMove": "baited",
+            "sourceSkill": "baited"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "guard",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1372556325,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 211695,
+        "dealt": 288405,
+        "effectiveDps": 1602.25,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 72.74999999999716,
+            "observedMove": "baited",
+            "sourceSkill": "baited"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "tell",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1381408533,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 212018,
+        "dealt": 288082,
+        "effectiveDps": 1600.456,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 77.48333333333022,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1339142299,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 189759,
+        "dealt": 310341,
+        "effectiveDps": 1724.117,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1457625335,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 210779,
+        "dealt": 289321,
+        "effectiveDps": 1607.339,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 72.74999999999716,
+            "observedMove": "baited",
+            "sourceSkill": "baited"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "guard",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1988581792,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 188093,
+        "dealt": 312007,
+        "effectiveDps": 1733.372,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 78.69999999999682,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1855947529,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 185326,
+        "dealt": 314774,
+        "effectiveDps": 1748.744,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 98.983333333329,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1356279887,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 175518,
+        "dealt": 324582,
+        "effectiveDps": 1803.233,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 98.983333333329,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 75012547,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 172815,
+        "dealt": 327285,
+        "effectiveDps": 1818.25,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 99.01666666666233,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1610150207,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 181291,
+        "dealt": 318809,
+        "effectiveDps": 1771.161,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      }
+    ],
+    "summary": {
+      "first10": {
+        "n": 10,
+        "wins": 0,
+        "wilson95": [
+          0.0,
+          27.75
+        ],
+        "medianSeconds": 180.0,
+        "meanDps": 1738.9073,
+        "medianRemaining": 184170.5,
+        "aliveTimeouts": 10
+      },
+      "last20": {
+        "n": 20,
+        "wins": 0,
+        "wilson95": [
+          0.0,
+          16.11
+        ],
+        "medianSeconds": 180.0,
+        "meanDps": 1700.9764,
+        "medianRemaining": 188926.0,
+        "aliveTimeouts": 20
+      },
+      "all": {
+        "n": 30,
+        "wins": 0,
+        "wilson95": [
+          0.0,
+          11.35
+        ],
+        "medianSeconds": 180.0,
+        "meanDps": 1713.6200333333334,
+        "medianRemaining": 186800.5,
+        "aliveTimeouts": 30
+      }
+    }
+  },
+  "hp317300": {
+    "log": "hp317300.gz",
+    "sha256": "4d44a6486f52a8999b36abfbf8fefd9895075441a0f3f6fed370035388280f46",
+    "game": "37dd35fd0c45cc352426ae9fc2fd3c92d741308a",
+    "sources": {
+      "artifacts.lua": "adcb80f45d174784b1130ada7bf9b3afa17cc072b546cb79c8cd4018f2b1a128",
+      "p2-web-combat.lua": "f14871994a3e89ef227a5e273f14cb59f8ed5d4a7b23d4f2d1eeb2826daca91c",
+      "p2_web_trial.py": "6b5c2894f8c664f4e1b13f50aeee71ad74114e2ba8e9b45ab2451a423850ab14",
+      "runtime.py": "1c34a5de7e696e32cf1ad3d94a1797cdf9134b5c300a3e49862886c9704a8f7c",
+      "server.py": "b24e1c7da907a11bd73d7b1d1f839d8448a660c0ef3f255c026a89bce109fa0a",
+      "evidence/p2-web-five/proposals.json": "fe619c3e3d880982d12d859eaff0364a58894d11f6526e3d3a0c2a82d9adb5a5",
+      "diagnostic/beidou-hp": "317300",
+      "policy/web_boss_driver.js": "4ebd1427da885ad989d6710398393d4ca3de4f69c10c8dff3158cb4957b7ab7a"
+    },
+    "rows": [
+      {
+        "seed": 222497079,
+        "won": true,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 0,
+        "dealt": 317300,
+        "effectiveDps": 1762.778,
+        "death": null,
+        "terminal": {
+          "status": "clear",
+          "remaining": 0.04999999996465476,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 174980903,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 3988,
+        "dealt": 313312,
+        "effectiveDps": 1740.622,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 701477353,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 10156,
+        "dealt": 307144,
+        "effectiveDps": 1706.356,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 98.983333333329,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1468657405,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 7146,
+        "dealt": 310154,
+        "effectiveDps": 1723.078,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 2015681892,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 344,
+        "dealt": 316956,
+        "effectiveDps": 1760.867,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "tell",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 641488272,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 1441,
+        "dealt": 315859,
+        "effectiveDps": 1754.772,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 703011062,
+        "won": true,
+        "seconds": 177.4,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 0,
+        "dealt": 317300,
+        "effectiveDps": 1788.613,
+        "death": null,
+        "terminal": {
+          "status": "clear",
+          "remaining": 2.666666666633404,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 343830975,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 1300,
+        "dealt": 316000,
+        "effectiveDps": 1755.556,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1217525817,
+        "won": true,
+        "seconds": 176.2,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 0,
+        "dealt": 317300,
+        "effectiveDps": 1800.795,
+        "death": null,
+        "terminal": {
+          "status": "clear",
+          "remaining": 3.8666666666343588,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 857693891,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 25720,
+        "dealt": 291580,
+        "effectiveDps": 1619.889,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 72.74999999999716,
+            "observedMove": "baited",
+            "sourceSkill": "baited"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "tell",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 795092923,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 40436,
+        "dealt": 276864,
+        "effectiveDps": 1538.133,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 71.74999999999721,
+            "observedMove": "quiet",
+            "sourceSkill": "quiet"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "tell",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 568426711,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 4013,
+        "dealt": 313287,
+        "effectiveDps": 1740.483,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 98.983333333329,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 408036125,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 2081,
+        "dealt": 315219,
+        "effectiveDps": 1751.217,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 78.69999999999682,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 517695649,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 19719,
+        "dealt": 297581,
+        "effectiveDps": 1653.228,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 72.74999999999716,
+            "observedMove": "baited",
+            "sourceSkill": "baited"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1738164719,
+        "won": true,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 0,
+        "dealt": 317300,
+        "effectiveDps": 1762.778,
+        "death": null,
+        "terminal": {
+          "status": "clear",
+          "remaining": 0.04999999996465476,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1954650419,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          397,
+          0
+        ],
+        "enemyRemaining": 22711,
+        "dealt": 294589,
+        "effectiveDps": 1636.606,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 1,
+            "source": 990002,
+            "amount": 595,
+            "t": 167.5333333333588,
+            "observedMove": "sweep",
+            "sourceSkill": "sweep"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 761033298,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 1666,
+        "dealt": 315634,
+        "effectiveDps": 1753.522,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 98.983333333329,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 590909611,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 16839,
+        "dealt": 300461,
+        "effectiveDps": 1669.228,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 72.74999999999716,
+            "observedMove": "baited",
+            "sourceSkill": "baited"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 765204607,
+        "won": true,
+        "seconds": 178.1,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 0,
+        "dealt": 317300,
+        "effectiveDps": 1781.583,
+        "death": null,
+        "terminal": {
+          "status": "clear",
+          "remaining": 1.899999999966127,
+          "phase": "tell",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1790157659,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 7271,
+        "dealt": 310029,
+        "effectiveDps": 1722.383,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 815807859,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 26390,
+        "dealt": 290910,
+        "effectiveDps": 1616.167,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 72.74999999999716,
+            "observedMove": "baited",
+            "sourceSkill": "baited"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "guard",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1372556325,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 28895,
+        "dealt": 288405,
+        "effectiveDps": 1602.25,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 72.74999999999716,
+            "observedMove": "baited",
+            "sourceSkill": "baited"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "tell",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1381408533,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 29218,
+        "dealt": 288082,
+        "effectiveDps": 1600.456,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 77.48333333333022,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1339142299,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 6959,
+        "dealt": 310341,
+        "effectiveDps": 1724.117,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 100.1999999999956,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1457625335,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 27979,
+        "dealt": 289321,
+        "effectiveDps": 1607.339,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 72.74999999999716,
+            "observedMove": "baited",
+            "sourceSkill": "baited"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "guard",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1988581792,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 5293,
+        "dealt": 312007,
+        "effectiveDps": 1733.372,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 78.69999999999682,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1855947529,
+        "won": false,
+        "seconds": 180.0,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 2526,
+        "dealt": 314774,
+        "effectiveDps": 1748.744,
+        "death": {
+          "reason": "encounter-failed",
+          "lastObservedHurt": {
+            "actor": 2,
+            "source": 990002,
+            "amount": 595,
+            "t": 98.983333333329,
+            "observedMove": "wake",
+            "sourceSkill": "wake"
+          }
+        },
+        "terminal": {
+          "status": "failed",
+          "remaining": 0,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1356279887,
+        "won": true,
+        "seconds": 174.6,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 0,
+        "dealt": 317300,
+        "effectiveDps": 1817.297,
+        "death": null,
+        "terminal": {
+          "status": "clear",
+          "remaining": 5.416666666635592,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 75012547,
+        "won": true,
+        "seconds": 169.8,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 0,
+        "dealt": 317300,
+        "effectiveDps": 1868.669,
+        "death": null,
+        "terminal": {
+          "status": "clear",
+          "remaining": 10.249999999972772,
+          "phase": "recover",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      },
+      {
+        "seed": 1610150207,
+        "won": true,
+        "seconds": 177.9,
+        "receivedPartyHP": [
+          992,
+          0
+        ],
+        "enemyRemaining": 0,
+        "dealt": 317300,
+        "effectiveDps": 1783.586,
+        "death": null,
+        "terminal": {
+          "status": "clear",
+          "remaining": 2.099999999966286,
+          "phase": "tell",
+          "returns": 0,
+          "initialReturns": 0
+        }
+      }
+    ],
+    "summary": {
+      "first10": {
+        "n": 10,
+        "wins": 3,
+        "wilson95": [
+          10.78,
+          60.32
+        ],
+        "medianSeconds": 180.0,
+        "meanDps": 1741.3326,
+        "medianRemaining": 1370.5,
+        "aliveTimeouts": 7
+      },
+      "last20": {
+        "n": 20,
+        "wins": 5,
+        "wilson95": [
+          11.19,
+          46.87
+        ],
+        "medianSeconds": 180.0,
+        "meanDps": 1705.5579,
+        "medianRemaining": 6126.0,
+        "aliveTimeouts": 15
+      },
+      "all": {
+        "n": 30,
+        "wins": 8,
+        "wilson95": [
+          14.18,
+          44.45
+        ],
+        "medianSeconds": 180.0,
+        "meanDps": 1717.4828,
+        "medianRemaining": 4000.5,
+        "aliveTimeouts": 22
+      }
+    }
+  }
+}

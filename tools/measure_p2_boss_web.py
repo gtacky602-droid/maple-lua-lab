@@ -5,6 +5,7 @@ import gzip
 import hashlib
 import json
 import threading
+from copy import deepcopy
 from pathlib import Path
 
 from measure_web_boss_combat import (
@@ -166,12 +167,44 @@ def main():
         choices=["stock", "wait-walk", "bait-jump"],
         help="Separate cue/input witness; never pool these seeds with the benchmark",
     )
+    p.add_argument(
+        "--diagnostic-hp",
+        type=int,
+        help="Test a Beidou HP value in this isolated Python process",
+    )
+    p.add_argument(
+        "--wolf-probe",
+        action="store_true",
+        help="Follow the observed pose and locked ice segment; P2 data stay unchanged",
+    )
     args = p.parse_args()
     assert BUILD == "37dd35fd0c45cc352426ae9fc2fd3c92d741308a", (
         "P2 game revision",
         BUILD,
     )
-    case = CASES[args.boss]
+    case = deepcopy(CASES[args.boss])
+    if args.diagnostic_hp is not None:
+        assert (
+            args.variant == "p2"
+            and args.boss == "beidou-hard"
+            and args.beidou_probe == "wait-walk"
+        )
+        assert 0 < args.diagnostic_hp <= 500100
+        import p2_web_trial
+
+        read_source = p2_web_trial.read_proposals
+
+        def trial_row(root):
+            rows = read_source(root)
+            assert (
+                rows["stygian"]["id"] == "beidou:hard"
+                and rows["stygian"]["P2"]["hp"] == 500100
+            )
+            rows["stygian"]["P2"]["hp"] = args.diagnostic_hp
+            return rows
+
+        p2_web_trial.read_proposals = trial_row
+        case["expected"]["p2"][-1] = args.diagnostic_hp
     entry = next(b for b in roster() if b["bossId"] == case["boss"])
     sources = [
         "artifacts.lua",
@@ -186,6 +219,33 @@ def main():
         for name in sources
     }
     script = (Path(__file__).with_name("web_boss_driver.js")).read_text(encoding="utf8")
+    if args.wolf_probe:
+        assert args.boss == "andrius" and args.variant == "p2"
+        wolf = (
+            Path(__file__)
+            .with_name("p2_wolf_motion_policy.js")
+            .read_text(encoding="utf8")
+        )
+        marker = "  let nextDecisionTick = 0;"
+        assert script.count(marker) == 1
+        script = script.replace(
+            marker,
+            "  const wolfProbe=" + wolf + ";let wolfCue=null,wolfSeen=0;\n" + marker,
+        )
+        marker = "    phase=nextPhase;move=current;"
+        assert script.count(marker) == 1
+        script = script.replace(
+            marker,
+            "    if(wolfCue!==v.move){wolfCue=v.move;wolfSeen=elapsedTicks;}\n"
+            + marker,
+        )
+        marker = '    if (readMechanics && bossId==="ronova") {'
+        assert script.count(marker) == 1
+        script = script.replace(
+            marker,
+            "    const plan=wolfProbe({boss,actor:a,interval:decisionTicks,tick:elapsedTicks,firstSeen:wolfSeen});if(plan){input=plan.input;actions=plan.actions;return;}\n"
+            + marker,
+        )
     if args.beidou_probe:
         assert args.boss == "beidou-hard"
 
@@ -226,6 +286,8 @@ def main():
             "      return {bossId,kind,skill,gear,party,seed,elapsedTicks,outcome,",
             "      return {beidouSamples,bossId,kind,skill,gear,party,seed,elapsedTicks,outcome,",
         )
+    if args.diagnostic_hp is not None:
+        fingerprints["diagnostic/beidou-hp"] = str(args.diagnostic_hp)
     fingerprints["policy/web_boss_driver.js"] = hashlib.sha256(
         script.encode()
     ).hexdigest()
