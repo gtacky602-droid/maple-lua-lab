@@ -1,0 +1,74 @@
+[
+  {
+    "move": "TS01",
+    "moveTick": 12,
+    "time": 1.0000000000000013,
+    "stage": 1,
+    "zones": [
+      {
+        "top": 330,
+        "left": 278.0,
+        "right": 378.0,
+        "active": false,
+        "bottom": 480
+      }
+    ],
+    "actor": {
+      "x": 370.0,
+      "y": 480,
+      "hp": 426,
+      "maxhp": 426
+    },
+    "bossHp": 232729,
+    "sourceSprites": 24,
+    "frameSha256": "56fc18d7e6b279dfe8b8679a5507463323ed94cbb90fe484402efcfb3aaa4773"
+  },
+  {
+    "move": "TS02",
+    "moveTick": 62,
+    "time": 4.099999999999991,
+    "stage": 1,
+    "zones": [
+      {
+        "top": 330,
+        "left": 360.0,
+        "right": 520.0,
+        "active": false,
+        "bottom": 480
+      }
+    ],
+    "actor": {
+      "x": 328.0,
+      "y": 480,
+      "hp": 426,
+      "maxhp": 426
+    },
+    "bossHp": 231423,
+    "sourceSprites": 24,
+    "frameSha256": "be281db0f5990e6dd857be966ef2f875e744a07447acd69500519ee92704a8a7"
+  },
+  {
+    "move": "TS03",
+    "moveTick": 66,
+    "time": 6.6999999999999815,
+    "stage": 1,
+    "zones": [
+      {
+        "top": 443,
+        "left": 75,
+        "right": 885,
+        "active": true,
+        "bottom": 480
+      }
+    ],
+    "actor": {
+      "x": 454.0,
+      "y": 346.75,
+      "hp": 426,
+      "maxhp": 426
+    },
+    "bossHp": 230581,
+    "sourceSprites": 23,
+    "frameSha256": "711c223dd7abd40b68df37ba71b202b9b233ebbbee08cdf6cdf6a3fc8a6b6a67"
+  }
+]

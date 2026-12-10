@@ -1,0 +1,303 @@
+{
+  "regular": {
+    "groups": {
+      "locked": {
+        "startingBossHp": 233200,
+        "wins": 0,
+        "runs": 3,
+        "meanWinSeconds": null,
+        "rangeWinSeconds": null,
+        "unhurtWins": 0,
+        "receivedHits": {
+          "TS03": 3
+        },
+        "observationCutoffs": 3
+      },
+      "counter": {
+        "startingBossHp": 233200,
+        "wins": 3,
+        "runs": 3,
+        "meanWinSeconds": 528.0,
+        "rangeWinSeconds": [
+          511.7,
+          559.9
+        ],
+        "unhurtWins": 0,
+        "receivedHits": {
+          "TS03": 3,
+          "TS06": 2
+        },
+        "observationCutoffs": 0
+      },
+      "holdout": {
+        "startingBossHp": 233200,
+        "wins": 12,
+        "runs": 12,
+        "meanWinSeconds": 528.958,
+        "rangeWinSeconds": [
+          507.1,
+          562.6
+        ],
+        "unhurtWins": 0,
+        "receivedHits": {
+          "TS03": 12,
+          "TS06": 8
+        },
+        "observationCutoffs": 0
+      },
+      "hp137": {
+        "startingBossHp": 137000,
+        "wins": 12,
+        "runs": 12,
+        "meanWinSeconds": 317.792,
+        "rangeWinSeconds": [
+          302.7,
+          333.7
+        ],
+        "unhurtWins": 0,
+        "receivedHits": {
+          "TS03": 12,
+          "TS07": 3
+        },
+        "observationCutoffs": 0
+      }
+    },
+    "files": {
+      "locked-surveyor-p2-regular.jsonl.gz": "e58b6260561a930da4894a9114637ac22bd36d3852915df6e51818ed2ef0bc95",
+      "counter-surveyor-p2-regular.jsonl.gz": "b302dc065ca22459f8934aa14f7ca3bea836b975cd6ce55660fa8e2f9f38fdb2",
+      "holdout-surveyor-p2-regular.jsonl.gz": "c7720300b1d089cc4197ec01d323b1f7dde778e5d41f9e69e4ecb74e1ef70c81",
+      "hp137-surveyor-p2-regular.jsonl.gz": "ededc28563cdd35a763762ac1c0e89e67771adc33eac585d017dcf7c7b487196"
+    },
+    "paired": [
+      {
+        "seed": 1760001191,
+        "parentTicks": 33600,
+        "candidateTicks": 20022,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 332722300,
+        "parentTicks": 33756,
+        "candidateTicks": 19920,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 2069761005,
+        "parentTicks": 30918,
+        "candidateTicks": 19050,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 1469606702,
+        "parentTicks": 33648,
+        "candidateTicks": 19932,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 201279464,
+        "parentTicks": 30426,
+        "candidateTicks": 18162,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 1695367406,
+        "parentTicks": 30744,
+        "candidateTicks": 19002,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 1872180554,
+        "parentTicks": 30954,
+        "candidateTicks": 19056,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 2092753978,
+        "parentTicks": 31050,
+        "candidateTicks": 19014,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 540124813,
+        "parentTicks": 30762,
+        "candidateTicks": 19008,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 1478380667,
+        "parentTicks": 30540,
+        "candidateTicks": 18276,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 74677172,
+        "parentTicks": 30864,
+        "candidateTicks": 18300,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 1513459094,
+        "parentTicks": 33588,
+        "candidateTicks": 19068,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      }
+    ]
+  },
+  "expert": {
+    "groups": {
+      "locked": {
+        "startingBossHp": 233200,
+        "wins": 0,
+        "runs": 3,
+        "meanWinSeconds": null,
+        "rangeWinSeconds": null,
+        "unhurtWins": 0,
+        "receivedHits": {},
+        "observationCutoffs": 3
+      },
+      "counter": {
+        "startingBossHp": 233200,
+        "wins": 3,
+        "runs": 3,
+        "meanWinSeconds": 399.433,
+        "rangeWinSeconds": [
+          397.5,
+          400.5
+        ],
+        "unhurtWins": 3,
+        "receivedHits": {},
+        "observationCutoffs": 0
+      },
+      "holdout": {
+        "startingBossHp": 233200,
+        "wins": 12,
+        "runs": 12,
+        "meanWinSeconds": 399.342,
+        "rangeWinSeconds": [
+          393.2,
+          403.9
+        ],
+        "unhurtWins": 12,
+        "receivedHits": {},
+        "observationCutoffs": 0
+      },
+      "hp137": {
+        "startingBossHp": 137000,
+        "wins": 12,
+        "runs": 12,
+        "meanWinSeconds": 232.933,
+        "rangeWinSeconds": [
+          231.4,
+          234.8
+        ],
+        "unhurtWins": 12,
+        "receivedHits": {},
+        "observationCutoffs": 0
+      }
+    },
+    "files": {
+      "locked-surveyor-p2-expert.jsonl.gz": "bd5b5d9683abbdb27b824a245e42d502ef63490b7b9ba2469c9ad5d42c74685e",
+      "counter-surveyor-p2-expert.jsonl.gz": "2483777d2c333b83ebe25132cd7d0e6b273b402e1069cf29c0f7e2bd28748234",
+      "holdout-surveyor-p2-expert.jsonl.gz": "881eb80eb765607f881cb2a0bc2b1a07e30c53778dcc97aa732b3d7c6a0c4eb7",
+      "hp137-surveyor-p2-expert.jsonl.gz": "1184e94fbe33c750a163e0bac0bd6d4368073a2ea60f1fff2abbf944f2c45182"
+    },
+    "paired": [
+      {
+        "seed": 1760001191,
+        "parentTicks": 23952,
+        "candidateTicks": 13932,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 332722300,
+        "parentTicks": 23976,
+        "candidateTicks": 13902,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 2069761005,
+        "parentTicks": 23952,
+        "candidateTicks": 13932,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 1469606702,
+        "parentTicks": 23958,
+        "candidateTicks": 13932,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 201279464,
+        "parentTicks": 23934,
+        "candidateTicks": 13974,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 1695367406,
+        "parentTicks": 24024,
+        "candidateTicks": 14016,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 1872180554,
+        "parentTicks": 24234,
+        "candidateTicks": 14088,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 2092753978,
+        "parentTicks": 23592,
+        "candidateTicks": 13884,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 540124813,
+        "parentTicks": 23952,
+        "candidateTicks": 14028,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 1478380667,
+        "parentTicks": 24018,
+        "candidateTicks": 14022,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 74677172,
+        "parentTicks": 24024,
+        "candidateTicks": 14052,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      },
+      {
+        "seed": 1513459094,
+        "parentTicks": 23910,
+        "candidateTicks": 13950,
+        "parentOutcome": "win",
+        "candidateOutcome": "win"
+      }
+    ]
+  }
+}
