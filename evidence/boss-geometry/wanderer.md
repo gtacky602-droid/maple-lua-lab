@@ -18,3 +18,5 @@
 [元版の全コマ](wanderer-web-baseline/results.json) · [候補の全コマ](wanderer-web/results.json) · [元版の逆巻く二段](wanderer-web-baseline/WD05-L.png) · [候補の逆巻く二段](wanderer-web/WD05-L.png)。白は両者一致、赤は命中だけ、青は描画だけ。JSONに各ケースの技別重ね画像がある。
 
 参照した放浪者の基本資料は「放浪者のSDキャラクター設定資料集.png」（SHA-256 6aa12cba0b0392d9cddc2c5aebdea762568e0f42db54b5e0ddd272dadf44d300）。既存の風輪・風標・門を使い、攻撃範囲に重なる色だけを修正した。原神実機での明暗や回避入力はこの検査の対象外。
+
+R466の収録元版と候補でも、左右両方・風標両分岐の6,772コマを再生した。全技の予告・命中・反撃開始の時刻と全画素指標が対応するWeb版と一致。MapleLogic013 のみに native/wanderer-hazard-fill.mjs の installWandererHazardFill を1回適用する。[R466のSHAと集計](wanderer-r466.json) · [読み戻し元の各コマ](wanderer-r466-baseline/results.json) · [適用候補の各コマ](wanderer-r466-candidate/results.json)
