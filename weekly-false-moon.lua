@@ -1,6 +1,7 @@
 return function(C,M)
  local controller={}
  local attack,onMotion,avoid=C.attack,C.onPlayerMotion,C.aiAvoidTarget
+ local onUnproven=C.onUnprovenMotion
  local rules={WM09=true,WM10=true}
  local scheduled={WM01=true,WM02=true,WM03=true,WM04=true,WM05=true,WM06=true,WM07=true,WM08=true}
  local function active(s) return s.actors[s.active] end
@@ -147,8 +148,21 @@ return function(C,M)
   record.violation={actor=a.id,kind=kind}
   ownLog(s,w,c.key..':violation:'..kind,a.id)
  end
+ -- ENCOUNTER_INTERACTION_V01: a rule never punishes input whose origin data is missing.
+ local function unsupported(s,w,c,record,a,kind,missing)
+  local noted=record.unsupported or {}
+  record.unsupported=noted
+  if noted[kind..missing] then return end
+  noted[kind..missing]=true
+  C.unsupportedProvenance(s,a,c.key..':'..kind,missing,w.primary.weeklyBoss,w.epoch)
+ end
  local function look(s,w,c,record,a,dir,at)
-  if not dir or not at or at<record.startedAt-1e-6 then return end
+  if not at then return end
+  if not dir then
+   if c.key=='WM10' and inRule(c,record,at) then unsupported(s,w,c,record,a,'facing','logicalFacing') end
+   return
+  end
+  if at<record.startedAt-1e-6 then return end
   record.logical=dir
   if c.key=='WM10' and inRule(c,record,at) and (c.ruleTarget-a.x)*dir>0 then breach(s,w,c,record,a,'facing') end
  end
@@ -160,6 +174,14 @@ return function(C,M)
   if not record or a.id~=s.active or s.auto then return end
   if c.key=='WM09' and inRule(c,record,at) then breach(s,w,c,record,a,kind)
   elseif c.key=='WM10' and kind=='walk' then look(s,w,c,record,a,dir,at) end
+ end
+ function C.onUnprovenMotion(s,a,kind)
+  if onUnproven then onUnproven(s,a,kind) end
+  local w=live(s)
+  local c=w and w.cast
+  local record=c and c.players and c.players[s]
+  if not record or a.id~=s.active or s.auto then return end
+  if c.key=='WM09' and inRule(c,record,s.t) then unsupported(s,w,c,record,a,kind,'acceptedTick') end
  end
  function C.attack(s,a,key)
   local w=live(s)
@@ -240,19 +262,24 @@ return function(C,M)
  end
  function controller.interact(s,w,spec,key)
   local c,a=w.cast,active(s)
-  if not c then return end
+  if not c then return false,'no_cast' end
   local ballot=c.votes and c or c.entry
   if key=='encounter_cancel' and ballot and ballot.votes[s] then
    ballot.votes[s]=nil;ballot.confirm=nil
-   log(s,w,ballot.key..':cancel',a.id);return
+   log(s,w,ballot.key..':cancel',a.id);return true
   end
-  if key~='encounter_interact' or s.auto or a.hp<=0 then return end
+  if key~='encounter_interact' then return false,'not_applicable' end
+  if s.auto then return false,'auto' end
+  if a.hp<=0 then return false,'actor_down' end
   if c.key=='WM13' and c.t>=spec.rift.enterTick and c.t+c.move.confirmation_ticks<c.move.total and
      not voteActor(s,c) and riftNear(spec,a,spec.rift.x) then
    c.votes[s]={actor=a,returns=s.returns};refreshConfirmation(s,w,c);log(s,w,'WM13:confirm',a.id)
+   return true
   elseif c.key=='WM15' and not voteActor(s,c) and riftNear(spec,a,spec.rift.exitX) then
    c.votes[s]={actor=a,returns=s.returns};log(s,w,'WM15:exit',a.id)
+   return true
   end
+  return false,'condition_unmet'
  end
  local function stepRift(s,w,spec,c)
   local m=c.move

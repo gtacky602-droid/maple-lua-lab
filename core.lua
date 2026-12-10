@@ -359,6 +359,64 @@ C.resolveCast=pulse
 function C.playerAttackAt(s,a)
  if not s.auto and a.id==s.active and s.growthAIActor~=a.id then return s.macroInputAt or s.t end
 end
+-- Input provenance and request records (docs/weekly-boss-v1/ENCOUNTER_INTERACTION_V01.md).
+-- Fields the runtime cannot supply stay false; they are never filled with guesses.
+C.inputOrigins={manual=true,manual_repeat=true,ai=true,forced=true,sync=true,auto_aim=true,animation=true}
+function C.playerInputOrigin(s,a)
+ if s.auto or a.id~=s.active or s.growthAIActor==a.id then return 'ai' end
+ return s.heldAttack and 'manual_repeat' or 'manual'
+end
+local function inputRecord(s,record)
+ local log=s.inputLog
+ if not log then log={};s.inputLog=log end
+ s.inputSeq=(s.inputSeq or 0)+1
+ record.seq,record.t=s.inputSeq,s.t
+ log[#log+1]=record
+ if #log>96 then table.remove(log,1) end
+ return record
+end
+-- Origin or root start is missing: record it and let the caller skip the penalty.
+function C.unsupportedProvenance(s,a,actionId,missing,trialId,sceneEpoch)
+ local record=inputRecord(s,{trialId=trialId or false,sceneEpoch=sceneEpoch or false,
+  realPlayerId=s.coopMember and s.coopMember.id or 1,actorId=a and a.id or false,actorGeneration=false,
+  requestId=false,token=false,actionId=actionId,targetId=false,origin=false,acceptedTick=false,
+  accepted=false,reason='unsupported_provenance',missing=missing})
+ event(s,'unsupported_provenance',record.actorId or 0,0,0,actionId)
+ local e=s.events[#s.events]
+ e.reason,e.missing,e.trialId=record.reason,missing,record.trialId
+ return record
+end
+-- Hosts that can identify one physical press call this instead of C.action; a resent id is ignored.
+function C.encounterRequest(s,key,requestId)
+ if type(requestId)~='string' and type(requestId)~='number' then error('requestId must be a string or number') end
+ s.encounterRequestId=requestId
+ local ok,message=pcall(C.action,s,key)
+ s.encounterRequestId=nil
+ if not ok then error(message,0) end
+end
+-- One press, one result. apply() returns true, or false and a reason.
+function C.encounterInput(s,trialId,generation,sceneEpoch,key,apply)
+ local a=s.actors[s.active]
+ local id=s.encounterRequestId
+ s.encounterRequestId=nil
+ local record={trialId=trialId,sceneEpoch=sceneEpoch or false,realPlayerId=s.coopMember and s.coopMember.id or 1,
+  actorId=a.id,actorGeneration=false,requestId=id or false,token=false,actionId=key,
+  targetId=key:match('^encounter_target:(.+)$') or false,origin=C.playerInputOrigin(s,a),
+  acceptedTick=math.floor(s.t*60+.5),accepted=false}
+ if id~=nil then
+  local seen=s.encounterRequests
+  if not seen or seen.trialId~=trialId or seen.generation~=generation then
+   seen={trialId=trialId,generation=generation,ids={},order={}};s.encounterRequests=seen
+  end
+  if seen.ids[id] then record.reason='duplicate_request';return inputRecord(s,record) end
+  seen.ids[id]=true;seen.order[#seen.order+1]=id
+  if #seen.order>96 then seen.ids[table.remove(seen.order,1)]=nil end
+ end
+ local ok,reason=apply()
+ record.accepted=ok==true
+ if not record.accepted then record.reason=reason or 'not_applicable' end
+ return inputRecord(s,record)
+end
 function C.attack(s,a,key)
  if a.id==2 and C.companionAttack then
   local first=#s.pending+1
@@ -400,7 +458,7 @@ function C.attack(s,a,key)
   s.effects[#s.effects+1]={x=a.x+a.dir*range/2,y=a.y-40,w=range,h=60,life=.3,color=color}
  end
  local cast={id=a.id,startedAt=s.t,atk=a.atk,elementBonus=a.elementBonus,x=a.x,y=a.y,dir=a.dir,range=range,limit=limit,mult=mult,color=color,
-  growthAI=s.growthAIActor==a.id or nil,playerInputAt=C.playerAttackAt(s,a),
+  growthAI=s.growthAIActor==a.id or nil,playerInputAt=C.playerAttackAt(s,a),inputOrigin=C.playerInputOrigin(s,a),
   key=key,isNormal=key=='normal',normalBonus=a.normalBonus,skillBonus=a.skillBonus,troupe4=a.troupe4,critRate=a.critRate,critDamageBonus=a.critDamageBonus,
   element=key=='normal' and 'physical' or (a.id==1 and 'anemo' or 'pyro'),
   remaining=hits,interval=interval,gain=key=='normal' and 2 or 5}
@@ -446,7 +504,13 @@ function C.attack(s,a,key)
  return true
 end
 local function reportMotion(s,a,kind,at,dir)
- if C.onPlayerMotion and at and not s.paused and a.hp>0 then C.onPlayerMotion(s,a,kind,at,dir) end
+ if s.paused or a.hp<=0 then return end
+ if at then
+  if C.onPlayerMotion then C.onPlayerMotion(s,a,kind,at,dir) end
+ elseif C.onUnprovenMotion and C.playerInputOrigin(s,a)~='ai' then
+  -- A manually controlled actor moved, but the input that caused it was not kept.
+  C.onUnprovenMotion(s,a,kind)
+ end
 end
 local function dropThrough(a)
  a.drop=.25
@@ -719,7 +783,7 @@ function C.step(s,dt,input)
     local patrol=not avoid and C.huntPatrolTarget and C.huntPatrolTarget(s,a)
     if patrol then move=patrol>a.x and 1 or -1 end
     if abs(leader.x-a.x)>650 or abs(leader.y-a.y)>200 then a.x=leader.x-45;a.y=leader.y;a.vy=0 end
-   elseif input.attack then C.attack(s,a,'normal') end
+   elseif input.attack then s.heldAttack=true;C.attack(s,a,'normal');s.heldAttack=nil end
    physics(s,a,dt,move,a.leap>0 or (manual and input.jump or not manual),manual)
   end
  end

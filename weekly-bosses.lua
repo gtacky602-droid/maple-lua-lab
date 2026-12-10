@@ -248,7 +248,14 @@ return function(C,configs,controllers)
    return
   end
   if key=='encounter_interact' or key=='encounter_confirm' or key=='encounter_cancel' or key:match('^encounter_target:') then
-   if slot and not s.paused and not slot.waitUntil and controller.interact then controller.interact(s,slot,spec,key) end
+   if slot then
+    C.encounterInput(s,spec.id,slot.generation,slot.epoch,key,function()
+     if s.paused then return false,'paused' end
+     if slot.waitUntil then return false,'respawn_wait' end
+     if not controller.interact then return false,'no_interaction' end
+     return controller.interact(s,slot,spec,key)
+    end)
+   end
    return
   end
   if slot and not s.paused and not slot.waitUntil and controller.beforeAction then controller.beforeAction(s,slot,key) end

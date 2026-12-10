@@ -127,12 +127,15 @@ return function(C)
  function D.interact(s,w,action)
   local d=w.defense
   local index=tonumber(action:match('^encounter_target:wall(%d)$') or '')
-  if not d or not index or s.auto or player(s).hp<=0 then return end
+  if not d or not index then return false,'not_applicable' end
+  if s.auto then return false,'auto' end
+  if player(s).hp<=0 then return false,'actor_down' end
   local e=nil
   for _,candidate in ipairs(d.walls) do if candidate.slot==index and live(candidate) then e=candidate;break end end
-  if not e then return end
+  if not e then return false,'target_invalid' end
   local order=d.wallOrders[s]
   d.wallOrders[s]=(not order or order.wall~=e) and {wall=e,at=s.t} or nil
+  return true
  end
  local function refreshLinks(d)
   for _,e in ipairs(d.units) do e.guard=nil;e.noAutoTarget=false end

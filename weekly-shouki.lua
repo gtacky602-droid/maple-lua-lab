@@ -383,37 +383,41 @@ return function(C)
  end
  function controller.interact(s,w,spec,key)
   local a=actor(s)
-  if a.hp<=0 or s.auto then return end
+  if a.hp<=0 then return false,'actor_down' end
+  if s.auto then return false,'auto' end
   local q=w.aim
   local owns=q and q.party==s and q.actor==a
   local option=key:match('^encounter_target:(%w+)$')
   if w.stage=='trial' and option and option:match('^pod[1-4]$') then
    local index=tonumber(option:sub(4))
    local selected=w.targets[index]
-   if not selected or selected.hp<=0 then return end
+   if not selected or selected.hp<=0 then return false,'target_invalid' end
    local assist=w.assists[s]
    w.assists[s]=(not assist or assist.index~=index) and {index=index,at=s.t} or nil
    ownEvent(s,w,'WN15:assist',a.id,w.assists[s] and index)
-   return
+   return true
   end
   if key=='encounter_cancel' then
-   if owns and not q.fired then releaseAim(w);ownEvent(s,w,'WN14:cancel',a.id) end
-   return
+   if owns and not q.fired then releaseAim(w);ownEvent(s,w,'WN14:cancel',a.id);return true end
+   return false,'condition_unmet'
   end
   if key=='encounter_interact' and w.stage=='p1' then
    local d=deviceNear(s,w,spec)
-   if d then device(s,w,spec,d) end
-   return
+   if d then device(s,w,spec,d);return true end
+   return false,'condition_unmet'
   end
   if key=='encounter_interact' and not q and canAim(w,spec) and w.charge==spec.charge.max then
    w.aim={owner=a.id,actor=a,party=s,slot=s.coopMember and s.coopMember.id,started=w.clock,target='core'}
    ownEvent(s,w,'WN14:reserve',a.id)
+   return true
   elseif owns and not q.confirmed then
-   if option=='left' or option=='core' or option=='right' then q.target=option
+   if option=='left' or option=='core' or option=='right' then q.target=option;return true
    elseif key=='encounter_confirm' and canAim(w,spec) then
     q.confirmed=true;q.tick=0;ownEvent(s,w,'WN14',a.id)
+    return true
    end
   end
+  return false,'condition_unmet'
  end
  local function aimPoint(w,spec,option)
   local box=C.shoukiWeeklyArt.upper.box

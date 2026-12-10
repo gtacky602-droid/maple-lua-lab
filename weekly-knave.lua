@@ -182,14 +182,18 @@ return function(C)
  end
  function controller.interact(s,w,spec,key)
   local a=actor(s)
-  if key~='encounter_interact' or s.auto or a.hp<=0 or w.primary.invulnerable then return end
+  if key~='encounter_interact' then return false,'not_applicable' end
+  if s.auto then return false,'auto' end
+  if a.hp<=0 then return false,'actor_down' end
+  if w.primary.invulnerable then return false,'target_invalid' end
   local d=ledger(w,a)
-  if not d.feather then return end
+  if not d.feather then return false,'resource_missing' end
   local state=controls(w,s);state.hold=nil;state.cancelHold=true
   local order={actor=a,enemyCast=w.cast,feather=d.feather}
   local first=#s.pending+1
   state.order=order
-  if C.attack(s,a,'normal') and not order.cast then
+  local used=C.attack(s,a,'normal')
+  if used and not order.cast then
    for i=first,#s.pending do
     local cast=s.pending[i]
     if cast.id==a.id and cast.isNormal and cast.playerInputAt and not cast.growthAI then
@@ -198,6 +202,8 @@ return function(C)
    end
   end
   state.order=nil
+  if used then return true end
+  return false,'attack_unavailable'
  end
  local function updateLamp(s,w,spec,frozen)
   local state=controls(w,s);local a=actor(s)

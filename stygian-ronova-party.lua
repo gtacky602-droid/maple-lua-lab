@@ -93,10 +93,11 @@ return function(C)
  function A.interact(s,r)
   local a,other=s.actors[s.active],s.actors[3-s.active]
   local range=r.spec.revive.aidRange
-  if r.aid or r.wipe or r.aidCooldown>0 or a.hp<=0 or other.hp>0 then return end
-  if math.abs(a.x-other.x)>range or math.abs(a.y-other.y)>48 then return end
+  if r.aid or r.wipe or r.aidCooldown>0 or a.hp<=0 or other.hp>0 then return false,'condition_unmet' end
+  if math.abs(a.x-other.x)>range or math.abs(a.y-other.y)>48 then return false,'out_of_range' end
   r.aid={by=a.id,to=other.id,x=a.x,y=a.y,finish=r.age+r.spec.revive.aidTime}
   A.log(s,r,'aid-start',a.id)
+  return true
  end
  function A.tickAid(s,r,age)
   r.aidCooldown=math.max(0,r.aidCooldown-1)
