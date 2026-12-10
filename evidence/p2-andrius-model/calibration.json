@@ -1,0 +1,775 @@
+{
+  "level": 24,
+  "sourceRotation": [
+    "WA01",
+    "WA02",
+    "WA03",
+    "WA04",
+    "WA05"
+  ],
+  "sourceResist": {
+    "physical": 0.1,
+    "pyro": 0.1,
+    "hydro": 0.1,
+    "electro": 0.1,
+    "dendro": 0.1,
+    "geo": 0.1,
+    "anemo": 1,
+    "cryo": 1
+  },
+  "sourceWolfHp": 145700,
+  "policies": {
+    "regular": {
+      "fitSeeds": [
+        222497079,
+        174980903,
+        701477353,
+        1468657405,
+        2015681892,
+        641488272,
+        703011062,
+        343830975,
+        1217525817,
+        857693891,
+        795092923,
+        568426711,
+        408036125,
+        517695649,
+        1738164719,
+        1954650419,
+        761033298,
+        590909611,
+        765204607,
+        1790157659
+      ],
+      "evaluationSeeds": [
+        815807859,
+        1372556325,
+        1381408533,
+        1339142299,
+        1457625335,
+        1988581792,
+        1855947529,
+        1356279887,
+        75012547,
+        1610150207
+      ],
+      "contactFit": {
+        "1/WA01": {
+          "n": 40,
+          "hits": 20,
+          "chance": 0.5,
+          "fallback": false,
+          "conditionalDamage": 68.0
+        },
+        "1/WA02": {
+          "n": 40,
+          "hits": 0,
+          "chance": 0.0,
+          "fallback": false,
+          "conditionalDamage": null
+        },
+        "1/WA03": {
+          "n": 40,
+          "hits": 40,
+          "chance": 1.0,
+          "fallback": false,
+          "conditionalDamage": 81.0
+        },
+        "1/WA04": {
+          "n": 20,
+          "hits": 20,
+          "chance": 1.0,
+          "fallback": false,
+          "conditionalDamage": 85.0
+        },
+        "1/WA05": {
+          "n": 20,
+          "hits": 20,
+          "chance": 1.0,
+          "fallback": false,
+          "conditionalDamage": 74.0
+        },
+        "2/WA01": {
+          "n": 0,
+          "hits": 0,
+          "chance": 1.0,
+          "fallback": true,
+          "conditionalDamage": null
+        },
+        "2/WA02": {
+          "n": 0,
+          "hits": 0,
+          "chance": 1.0,
+          "fallback": true,
+          "conditionalDamage": null
+        },
+        "2/WA03": {
+          "n": 0,
+          "hits": 0,
+          "chance": 1.0,
+          "fallback": true,
+          "conditionalDamage": null
+        },
+        "2/WA04": {
+          "n": 20,
+          "hits": 20,
+          "chance": 1.0,
+          "fallback": false,
+          "conditionalDamage": 24.0
+        },
+        "2/WA05": {
+          "n": 20,
+          "hits": 20,
+          "chance": 1.0,
+          "fallback": false,
+          "conditionalDamage": 74.0
+        }
+      },
+      "fitPrefixSeconds": {
+        "outgoing": 15,
+        "incoming": 30
+      },
+      "actorDamageScale": [
+        0.6170535939243422,
+        0.3898635477582846
+      ],
+      "fit15sDamageTotals": {
+        "observed": [
+          85718,
+          28000
+        ],
+        "model": [
+          138915.0,
+          71820.0
+        ]
+      },
+      "raw": {
+        "n": 10,
+        "wins": 6,
+        "winsMeanSeconds": 288.93055555555554,
+        "meanEndSeconds": 285.59,
+        "meanRemainingBossHp": 7000.7
+      },
+      "physicalWindowsOnly": {
+        "n": 10,
+        "wins": 0,
+        "winsMeanSeconds": null,
+        "meanEndSeconds": 182.77,
+        "meanRemainingBossHp": 63109.3
+      },
+      "calibrated": {
+        "n": 10,
+        "wins": 0,
+        "winsMeanSeconds": null,
+        "meanEndSeconds": 41.36,
+        "meanRemainingBossHp": 135845.66946603177
+      },
+      "observed": {
+        "n": 10,
+        "wins": 0,
+        "winsMeanSeconds": null,
+        "meanEndSeconds": 40.89999999999896,
+        "meanRemainingBossHp": 133225.6
+      },
+      "evaluation": [
+        {
+          "seed": 815807859,
+          "observed": {
+            "time": 40.89999999999896,
+            "win": false,
+            "remainingBossHp": 132998
+          },
+          "model": {
+            "output": [
+              6566.067292948932,
+              3725.53606237817
+            ],
+            "remainingBossHp": 135408.3966446738,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 12,
+            "damage": 798.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1372556325,
+          "observed": {
+            "time": 40.89999999999896,
+            "win": false,
+            "remainingBossHp": 133234
+          },
+          "model": {
+            "output": [
+              4935.194644206889,
+              3006.6276803118903
+            ],
+            "remainingBossHp": 137758.17767548183,
+            "win": false,
+            "time": 34.5,
+            "cause": "WA02",
+            "hits": 11,
+            "damage": 751.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1381408533,
+          "observed": {
+            "time": 40.89999999999896,
+            "win": false,
+            "remainingBossHp": 133590
+          },
+          "model": {
+            "output": [
+              7254.082050174575,
+              3782.4561403508797
+            ],
+            "remainingBossHp": 134663.46180947562,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 11,
+            "damage": 791.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1339142299,
+          "observed": {
+            "time": 40.89999999999896,
+            "win": false,
+            "remainingBossHp": 133120
+          },
+          "model": {
+            "output": [
+              7425.005895691618,
+              3782.4561403508797
+            ],
+            "remainingBossHp": 134492.53796395852,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 11,
+            "damage": 791.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1457625335,
+          "observed": {
+            "time": 40.89999999999896,
+            "win": false,
+            "remainingBossHp": 132706
+          },
+          "model": {
+            "output": [
+              4861.148212935967,
+              3006.6276803118903
+            ],
+            "remainingBossHp": 137832.22410675278,
+            "win": false,
+            "time": 34.5,
+            "cause": "WA02",
+            "hits": 11,
+            "damage": 751.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1988581792,
+          "observed": {
+            "time": 40.89999999999896,
+            "win": false,
+            "remainingBossHp": 133888
+          },
+          "model": {
+            "output": [
+              6640.113724219853,
+              3725.53606237817
+            ],
+            "remainingBossHp": 135334.35021340285,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 12,
+            "damage": 798.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1855947529,
+          "observed": {
+            "time": 40.89999999999896,
+            "win": false,
+            "remainingBossHp": 133416
+          },
+          "model": {
+            "output": [
+              6588.8982759241335,
+              3725.53606237817
+            ],
+            "remainingBossHp": 135385.5656616986,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 12,
+            "damage": 798.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1356279887,
+          "observed": {
+            "time": 40.89999999999896,
+            "win": false,
+            "remainingBossHp": 133240
+          },
+          "model": {
+            "output": [
+              6625.921491559593,
+              3725.53606237817
+            ],
+            "remainingBossHp": 135348.54244606313,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 12,
+            "damage": 798.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 75012547,
+          "observed": {
+            "time": 40.89999999999896,
+            "win": false,
+            "remainingBossHp": 133416
+          },
+          "model": {
+            "output": [
+              4906.81017888637,
+              3006.6276803118903
+            ],
+            "remainingBossHp": 137786.5621408024,
+            "win": false,
+            "time": 34.5,
+            "cause": "WA02",
+            "hits": 11,
+            "damage": 751.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1610150207,
+          "observed": {
+            "time": 40.89999999999896,
+            "win": false,
+            "remainingBossHp": 132648
+          },
+          "model": {
+            "output": [
+              7470.6678616420195,
+              3782.4561403508797
+            ],
+            "remainingBossHp": 134446.87599800812,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 11,
+            "damage": 791.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        }
+      ]
+    },
+    "expert": {
+      "fitSeeds": [
+        222497079,
+        174980903,
+        701477353,
+        1468657405,
+        2015681892,
+        641488272,
+        703011062,
+        343830975,
+        1217525817,
+        857693891,
+        795092923,
+        568426711,
+        408036125,
+        517695649,
+        1738164719,
+        1954650419,
+        761033298,
+        590909611,
+        765204607,
+        1790157659
+      ],
+      "evaluationSeeds": [
+        815807859,
+        1372556325,
+        1381408533,
+        1339142299,
+        1457625335,
+        1988581792,
+        1855947529,
+        1356279887,
+        75012547,
+        1610150207
+      ],
+      "contactFit": {
+        "1/WA01": {
+          "n": 40,
+          "hits": 20,
+          "chance": 0.5,
+          "fallback": false,
+          "conditionalDamage": 68.0
+        },
+        "1/WA02": {
+          "n": 40,
+          "hits": 0,
+          "chance": 0.0,
+          "fallback": false,
+          "conditionalDamage": null
+        },
+        "1/WA03": {
+          "n": 40,
+          "hits": 40,
+          "chance": 1.0,
+          "fallback": false,
+          "conditionalDamage": 81.0
+        },
+        "1/WA04": {
+          "n": 20,
+          "hits": 20,
+          "chance": 1.0,
+          "fallback": false,
+          "conditionalDamage": 85.0
+        },
+        "1/WA05": {
+          "n": 20,
+          "hits": 20,
+          "chance": 1.0,
+          "fallback": false,
+          "conditionalDamage": 74.0
+        },
+        "2/WA01": {
+          "n": 0,
+          "hits": 0,
+          "chance": 1.0,
+          "fallback": true,
+          "conditionalDamage": null
+        },
+        "2/WA02": {
+          "n": 0,
+          "hits": 0,
+          "chance": 1.0,
+          "fallback": true,
+          "conditionalDamage": null
+        },
+        "2/WA03": {
+          "n": 0,
+          "hits": 0,
+          "chance": 1.0,
+          "fallback": true,
+          "conditionalDamage": null
+        },
+        "2/WA04": {
+          "n": 20,
+          "hits": 20,
+          "chance": 1.0,
+          "fallback": false,
+          "conditionalDamage": 24.0
+        },
+        "2/WA05": {
+          "n": 20,
+          "hits": 20,
+          "chance": 1.0,
+          "fallback": false,
+          "conditionalDamage": 74.0
+        }
+      },
+      "fitPrefixSeconds": {
+        "outgoing": 15,
+        "incoming": 30
+      },
+      "actorDamageScale": [
+        0.5137910368249318,
+        0.3898635477582846
+      ],
+      "fit15sDamageTotals": {
+        "observed": [
+          77156,
+          28000
+        ],
+        "model": [
+          150170.0,
+          71820.0
+        ]
+      },
+      "raw": {
+        "n": 10,
+        "wins": 10,
+        "winsMeanSeconds": 262.83166666666665,
+        "meanEndSeconds": 262.83166666666665,
+        "meanRemainingBossHp": 0
+      },
+      "physicalWindowsOnly": {
+        "n": 10,
+        "wins": 9,
+        "winsMeanSeconds": 236.09259259259258,
+        "meanEndSeconds": 238.05333333333334,
+        "meanRemainingBossHp": 1813.1
+      },
+      "calibrated": {
+        "n": 10,
+        "wins": 0,
+        "winsMeanSeconds": null,
+        "meanEndSeconds": 43.32,
+        "meanRemainingBossHp": 135855.08994614976
+      },
+      "observed": {
+        "n": 10,
+        "wins": 0,
+        "winsMeanSeconds": null,
+        "meanEndSeconds": 44.29999999999877,
+        "meanRemainingBossHp": 134388.6
+      },
+      "evaluation": [
+        {
+          "seed": 815807859,
+          "observed": {
+            "time": 44.29999999999877,
+            "win": false,
+            "remainingBossHp": 134948
+          },
+          "model": {
+            "output": [
+              5752.91823932876,
+              3839.3762183235895
+            ],
+            "remainingBossHp": 136107.705542348,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 12,
+            "damage": 798.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1372556325,
+          "observed": {
+            "time": 44.29999999999877,
+            "win": false,
+            "remainingBossHp": 133824
+          },
+          "model": {
+            "output": [
+              6670.0352400612655,
+              3896.2962962962993
+            ],
+            "remainingBossHp": 135133.66846364283,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 11,
+            "damage": 791.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1381408533,
+          "observed": {
+            "time": 44.29999999999877,
+            "win": false,
+            "remainingBossHp": 134594
+          },
+          "model": {
+            "output": [
+              6527.715122860758,
+              3896.2962962962993
+            ],
+            "remainingBossHp": 135275.98858084335,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 11,
+            "damage": 791.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1339142299,
+          "observed": {
+            "time": 44.29999999999877,
+            "win": false,
+            "remainingBossHp": 134772
+          },
+          "model": {
+            "output": [
+              4443.264886462005,
+              3120.46783625731
+            ],
+            "remainingBossHp": 138136.26727728086,
+            "win": false,
+            "time": 34.5,
+            "cause": "WA02",
+            "hits": 11,
+            "damage": 751.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1457625335,
+          "observed": {
+            "time": 44.29999999999877,
+            "win": false,
+            "remainingBossHp": 133770
+          },
+          "model": {
+            "output": [
+              5660.435852700271,
+              3839.3762183235895
+            ],
+            "remainingBossHp": 136200.18792897652,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 12,
+            "damage": 798.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1988581792,
+          "observed": {
+            "time": 44.29999999999877,
+            "win": false,
+            "remainingBossHp": 134596
+          },
+          "model": {
+            "output": [
+              6793.345088899249,
+              3896.2962962962993
+            ],
+            "remainingBossHp": 135010.3586148048,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 11,
+            "damage": 791.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1855947529,
+          "observed": {
+            "time": 44.29999999999877,
+            "win": false,
+            "remainingBossHp": 134124
+          },
+          "model": {
+            "output": [
+              5783.745701538256,
+              3839.3762183235895
+            ],
+            "remainingBossHp": 136076.8780801385,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 12,
+            "damage": 798.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1356279887,
+          "observed": {
+            "time": 44.29999999999877,
+            "win": false,
+            "remainingBossHp": 134420
+          },
+          "model": {
+            "output": [
+              6646.400852367318,
+              3896.2962962962993
+            ],
+            "remainingBossHp": 135157.30285133683,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 11,
+            "damage": 791.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 75012547,
+          "observed": {
+            "time": 44.29999999999877,
+            "win": false,
+            "remainingBossHp": 135186
+          },
+          "model": {
+            "output": [
+              6477.87739228874,
+              3896.2962962962993
+            ],
+            "remainingBossHp": 135325.82631141535,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 11,
+            "damage": 791.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        },
+        {
+          "seed": 1610150207,
+          "observed": {
+            "time": 44.29999999999877,
+            "win": false,
+            "remainingBossHp": 133652
+          },
+          "model": {
+            "output": [
+              5733.907970966237,
+              3839.3762183235895
+            ],
+            "remainingBossHp": 136126.7158107105,
+            "win": false,
+            "time": 44.3,
+            "cause": "WA05",
+            "hits": 12,
+            "damage": 798.0,
+            "potions": 0,
+            "traveler_dead": true
+          }
+        }
+      ]
+    }
+  }
+}
