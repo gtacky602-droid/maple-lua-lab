@@ -47,6 +47,12 @@ return function(C,G,M)
    rect(x+w+dx-9,y0,9,3,crimson,.86)
   end
  end
+ local function verdictHint(result)
+  if result=='gate' then return '終告 4　門の中で裁定を免れた' end
+  if result=='avoided' then return '終告 4　裁定を回避した' end
+  if result=='down' then return '終告 4　裁定で仲間が倒れた' end
+  return '終告 4　この裁定は終了した'
+ end
  local function hint(r,c,p)
   if r.status=='clear' then return '最後の審問を終えた' end
   if r.status=='failed' or r.status=='spectate' then return '復活の灯を使い切った。観戦中' end
@@ -65,8 +71,10 @@ return function(C,G,M)
   end
   if c.key=='RN07' then return '左右の帳の間にある門へ移動する' end
   if c.key=='RN08' then
+   if c.t<840 and p.downGeneration~=r.generation then return '今回の裁定は対象外' end
    if c.t<240 then return '終告 1　羽の射線から離れる' end
    if c.t<612 then return '終告 2　門を開くために影を二つ拾う' end
+   if c.t>=840 then return verdictHint(p.finalVerdict) end
    return p.gateX and '終告 3　開いた門の中へ。外側に確定死の裁定' or '終告 3　門が開かなかった。裁定に備える'
   end
   if c.key=='RN12' then return p.arrived and '冥路の終端に到達した' or '冥路の通過印を左から順にたどり、右の門へ' end
@@ -176,6 +184,20 @@ return function(C,G,M)
    if c.t<72 then rect(c.endMark-4,floor-13,8,12,safe,.84) end
   end
  end
+ local function verdictFloor(rect,spec,gateX,tick)
+  local arena=spec.arena
+  local function mark(left,right)
+   if right<=left then return end
+   rect(left,arena.floor-4,right-left,4,'#d44862',.90)
+   if tick==840 then rect(left,arena.floor-8,right-left,4,'#ff91a8') end
+  end
+  local first,last=math.ceil(arena.left-.5),math.floor(arena.right-.5)+1
+  if gateX then
+   local radius=.7*arena.unit
+   mark(first,math.ceil(gateX-radius-.5))
+   mark(math.floor(gateX+radius-.5)+1,last)
+  else mark(first,last) end
+ end
  local function objectives(rect,s,r,c,p,v)
   if p.waived then return end
   local floor=r.spec.arena.floor
@@ -201,21 +223,15 @@ return function(C,G,M)
    end
   end
   if c.key=='RN08' then
-   v.beat=c.t<240 and 1 or c.t<612 and 2 or c.t<846 and 3 or 4
+   v.beat=c.t<240 and 1 or c.t<612 and 2 or c.t<840 and 3 or 4
    for i=1,4 do rect(435+i*17,49,11,6,i==v.beat and white or ink,.9) end
-   if p.gateX and c.t<846 then
+   local exempt=p.downGeneration~=r.generation and (c.t<840 or p.finalVerdict=='prior-down')
+   if not exempt and p.gateX and c.t<=840 then
     local w=.7*r.spec.arena.unit
     v.gate={x=p.gateX,width=w,inside=M.gate(s,r,c)}
     gate(rect,p.gateX,w,floor,true)
    end
-   if c.t>=612 and c.t<846 then
-    for x=52,912,23 do
-     if not p.gateX or math.abs(p.gateX-x)>.7*r.spec.arena.unit then
-      rect(x,floor-7,7,7,crimson,.78)
-      if c.t>=840 then rect(x,floor-162,7,155,crimson,.46,true) end
-     end
-    end
-   end
+   if not exempt and c.t>=612 and c.t<=840 then verdictFloor(rect,r.spec,p.gateX,c.t) end
   elseif c.key=='RN12' and c.t>=30 and c.t<c.recover then
    v.road={passed=p.passed,total=#r.spec.arena.road}
    local current=r.spec.arena.road[p.passed+1]

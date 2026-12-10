@@ -1,0 +1,74 @@
+{
+  "RN08-L": {
+    "failedTicks": 0,
+    "before": {
+      "ticks": 252,
+      "active": 72,
+      "missingPixels": 34245,
+      "extraPixels": 26183,
+      "failedTicks": 72,
+      "hiddenActiveTicks": 0,
+      "peakRects": 6
+    },
+    "after": {
+      "ticks": 252,
+      "active": 72,
+      "missingPixels": 0,
+      "extraPixels": 0,
+      "failedTicks": 0,
+      "hiddenActiveTicks": 0,
+      "peakRects": 50
+    },
+    "control": {
+      "y": 480,
+      "dir": -1,
+      "x": 485.0,
+      "hp0": 140,
+      "ticks": 252,
+      "hits": [
+        [
+          129,
+          103,
+          37
+        ]
+      ],
+      "hp": 103
+    }
+  },
+  "RN08-R": {
+    "failedTicks": 0,
+    "before": {
+      "ticks": 252,
+      "active": 63,
+      "missingPixels": 30022,
+      "extraPixels": 22711,
+      "failedTicks": 63,
+      "hiddenActiveTicks": 1,
+      "peakRects": 6
+    },
+    "after": {
+      "ticks": 252,
+      "active": 63,
+      "missingPixels": 0,
+      "extraPixels": 0,
+      "failedTicks": 0,
+      "hiddenActiveTicks": 0,
+      "peakRects": 50
+    },
+    "control": {
+      "y": 480,
+      "dir": 1,
+      "x": 665.0,
+      "hp0": 140,
+      "ticks": 252,
+      "hits": [
+        [
+          129,
+          103,
+          37
+        ]
+      ],
+      "hp": 103
+    }
+  }
+}
