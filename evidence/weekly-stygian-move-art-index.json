@@ -1,0 +1,7298 @@
+[
+  {
+    "encounter": "boss-29090101",
+    "controller": "narwhal",
+    "kind": "weekly",
+    "name": "呑星の鯨",
+    "sheet": "呑星の鯨・週次ボス設定資料.png",
+    "sheetSHA256": "9084e8ff9f5f4e2312bfd6614a572e25d5b6a8ee7d04c2a4f7d7b969e6f3acc3",
+    "luaSources": [
+      "weekly-narwhal.lua"
+    ],
+    "nodes": [
+      "narwhal-star-sea",
+      "narwhal-inner-echo"
+    ],
+    "moves": [
+      {
+        "move": "WV01",
+        "name": "星海の飛び出し",
+        "recordedViews": [],
+        "locks": [
+          54
+        ],
+        "windows": [
+          [
+            108,
+            120
+          ],
+          [
+            174,
+            186
+          ]
+        ]
+      },
+      {
+        "move": "WV02",
+        "name": "巨鯨の飛び込み",
+        "recordedViews": [
+          {
+            "node": "narwhal-star-sea",
+            "view": "breach",
+            "tick": 124,
+            "label": "巨鯨の飛び込み・高い位置"
+          },
+          {
+            "node": "narwhal-star-sea",
+            "view": "dive",
+            "tick": 154,
+            "label": "巨鯨の飛び込み・星海へ戻る"
+          },
+          {
+            "node": "narwhal-star-sea",
+            "view": "surfacing",
+            "tick": 102,
+            "label": "巨鯨の飛び込み・水面から浮上"
+          }
+        ],
+        "locks": [
+          72
+        ],
+        "windows": [
+          [
+            156,
+            168
+          ],
+          [
+            228,
+            240
+          ]
+        ]
+      },
+      {
+        "move": "WV03",
+        "name": "境界の遊泳",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            96,
+            126
+          ],
+          [
+            300,
+            312
+          ]
+        ]
+      },
+      {
+        "move": "WV04",
+        "name": "潮吹きと星座の雨",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            108,
+            114
+          ],
+          [
+            180,
+            186
+          ],
+          [
+            252,
+            258
+          ]
+        ]
+      },
+      {
+        "move": "WV04.constellation",
+        "name": "潮吹きと星座の雨",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            120,
+            126
+          ],
+          [
+            210,
+            216
+          ],
+          [
+            300,
+            306
+          ]
+        ]
+      },
+      {
+        "move": "WV05",
+        "name": "渦の眼",
+        "recordedViews": [
+          {
+            "node": "narwhal-star-sea",
+            "view": "vortex-eye",
+            "tick": 60,
+            "label": "渦の眼・攻撃の受付中"
+          }
+        ],
+        "locks": [
+          480
+        ],
+        "windows": [
+          [
+            510,
+            522
+          ]
+        ]
+      },
+      {
+        "move": "WV07",
+        "name": "呑噬・腹中への移行",
+        "recordedViews": [
+          {
+            "node": "narwhal-star-sea",
+            "view": "swallow",
+            "tick": 78,
+            "label": "下顎を開いて呑み込む"
+          },
+          {
+            "node": "narwhal-star-sea",
+            "view": "swallow-tell",
+            "tick": 20,
+            "label": "呑み込みの予備動作"
+          },
+          {
+            "node": "narwhal-inner-echo",
+            "view": "inner-entry",
+            "tick": 96,
+            "label": "星海から腹中へ移動"
+          }
+        ]
+      },
+      {
+        "move": "WV08",
+        "name": "幻影の三斬・遅裂",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            84,
+            90
+          ],
+          [
+            108,
+            114
+          ],
+          [
+            132,
+            138
+          ],
+          [
+            156,
+            162
+          ],
+          [
+            180,
+            186
+          ],
+          [
+            204,
+            210
+          ]
+        ]
+      },
+      {
+        "move": "WV09",
+        "name": "巨剣の往還",
+        "recordedViews": [],
+        "locks": [
+          54
+        ],
+        "launches": [
+          90
+        ]
+      },
+      {
+        "move": "WV10",
+        "name": "雷裂の三柱",
+        "recordedViews": [],
+        "locks": [
+          48,
+          108,
+          168
+        ],
+        "windows": [
+          [
+            108,
+            114
+          ],
+          [
+            168,
+            174
+          ],
+          [
+            228,
+            234
+          ]
+        ]
+      },
+      {
+        "move": "WV12",
+        "name": "幻形の襲来",
+        "recordedViews": [
+          {
+            "node": "narwhal-inner-echo",
+            "view": "phantom-charge",
+            "tick": 86,
+            "label": "核の受付終了後・獣の襲来"
+          },
+          {
+            "node": "narwhal-inner-echo",
+            "view": "phantom-recovery",
+            "tick": 384,
+            "label": "獣の襲来後の隙"
+          }
+        ],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            348,
+            354
+          ]
+        ],
+        "launches": [
+          84,
+          144,
+          204,
+          264
+        ]
+      },
+      {
+        "move": "WV12.vishap",
+        "name": "幻形の襲来",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            108,
+            120
+          ],
+          [
+            228,
+            240
+          ],
+          [
+            300,
+            306
+          ]
+        ]
+      },
+      {
+        "move": "WV12.jellyfish",
+        "name": "幻形の襲来",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            384,
+            390
+          ]
+        ],
+        "launches": [
+          90,
+          150,
+          210,
+          270
+        ]
+      },
+      {
+        "move": "WV14",
+        "name": "内部崩落・帰還",
+        "recordedViews": [
+          {
+            "node": "narwhal-star-sea",
+            "view": "return",
+            "tick": 96,
+            "label": "腹中から星海へ帰還"
+          },
+          {
+            "node": "narwhal-star-sea",
+            "view": "return-hit",
+            "tick": 120,
+            "label": "帰還時の損傷・鯨に440ダメージ"
+          }
+        ]
+      },
+      {
+        "move": "WV15",
+        "name": "巨鯨の衰弱",
+        "recordedViews": [
+          {
+            "node": "narwhal-star-sea",
+            "view": "exposure",
+            "tick": 60,
+            "label": "巨鯨の衰弱・10秒の反撃"
+          },
+          {
+            "node": "narwhal-star-sea",
+            "view": "rise",
+            "tick": 684,
+            "label": "衰弱を終え、尾を振る"
+          }
+        ]
+      }
+    ],
+    "otherRecordedStates": {
+      "outer": [
+        {
+          "node": "narwhal-star-sea",
+          "view": "star-sea-opening",
+          "tick": 0,
+          "label": "星海の開幕"
+        }
+      ],
+      "WV11": [
+        {
+          "node": "narwhal-inner-echo",
+          "view": "kernel-1",
+          "tick": 61,
+          "label": "幻形の核・通常攻撃1回命中"
+        },
+        {
+          "node": "narwhal-inner-echo",
+          "view": "kernel-2",
+          "tick": 98,
+          "label": "幻形の核・通常攻撃2回命中"
+        },
+        {
+          "node": "narwhal-inner-echo",
+          "view": "kernel-3",
+          "tick": 134,
+          "label": "幻形の核・通常攻撃3回命中"
+        },
+        {
+          "node": "narwhal-inner-echo",
+          "view": "kernel-missed",
+          "tick": 360,
+          "label": "幻形の核・受付終了"
+        },
+        {
+          "node": "narwhal-inner-echo",
+          "view": "kernel-open",
+          "tick": 60,
+          "label": "幻形の核・5秒の受付開始"
+        },
+        {
+          "node": "narwhal-inner-echo",
+          "view": "kernel-stop",
+          "tick": 170,
+          "label": "幻形の核・4回命中で中断"
+        }
+      ]
+    },
+    "bodyMotionReview": {
+      "candidateMoveIds": [],
+      "remaining": "WV01・02・04で飛び込み前の背、着水と残る波紋。"
+    }
+  },
+  {
+    "encounter": "boss-29040101",
+    "controller": "azhdaha",
+    "kind": "weekly",
+    "name": "若陀龍王",
+    "sheet": "若陀龍王キャラクター設定資料集.png",
+    "sheetSHA256": "f45507762c8995084bea2c9712689e14dd04400e42a769cf936f2e7b1f171935",
+    "luaSources": [
+      "weekly-azhdaha.lua"
+    ],
+    "nodes": [
+      "azhdaha-dragon-seal-arena"
+    ],
+    "moves": [
+      {
+        "move": "WZ01",
+        "name": "岩顎の地裂",
+        "recordedViews": [
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-cryo-fissure-settle",
+            "tick": 144,
+            "label": "炎＋氷・岩顎の地裂・反撃の隙"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-cryo-fissure-strike",
+            "tick": 75,
+            "label": "炎＋氷・岩顎の地裂・踏み込み"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-cryo-fissure-tell",
+            "tick": 59,
+            "label": "炎＋氷・岩顎の地裂・予告"
+          }
+        ],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            72,
+            78,
+            "damage"
+          ],
+          [
+            72,
+            73,
+            "spawn"
+          ]
+        ]
+      },
+      {
+        "move": "WZ02",
+        "name": "前脚の三震",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            84,
+            85,
+            "spawn"
+          ],
+          [
+            174,
+            175,
+            "spawn"
+          ],
+          [
+            264,
+            265,
+            "spawn"
+          ]
+        ]
+      },
+      {
+        "move": "WZ03",
+        "name": "巨体の横打ち",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            108,
+            120,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WZ04",
+        "name": "樹尾の叩き付け",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            90,
+            102,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WZ05",
+        "name": "樹尾の掃引",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            84,
+            102,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WZ06",
+        "name": "岩牙の突進",
+        "recordedViews": [],
+        "locks": [
+          54
+        ],
+        "windows": [
+          [
+            102,
+            138,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WZ07",
+        "name": "大地を砕く跳躍",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            132,
+            144,
+            "damage"
+          ],
+          [
+            204,
+            216,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WZ08",
+        "name": "潜地・落岩",
+        "recordedViews": [],
+        "locks": [
+          84,
+          156,
+          228,
+          282
+        ],
+        "windows": [
+          [
+            144,
+            150,
+            "damage"
+          ],
+          [
+            216,
+            222,
+            "damage"
+          ],
+          [
+            288,
+            294,
+            "damage"
+          ],
+          [
+            360,
+            372,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WZ09",
+        "name": "地脈吸収・連震",
+        "recordedViews": [
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-cryo-first-absorb",
+            "tick": 90,
+            "label": "水＋氷・最初の地脈吸収"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-cryo-second-absorb",
+            "tick": 90,
+            "label": "水＋氷・二度目の地脈吸収"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-electro-first-absorb",
+            "tick": 90,
+            "label": "水＋雷・最初の地脈吸収"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-electro-second-absorb",
+            "tick": 90,
+            "label": "水＋雷・二度目の地脈吸収"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-cryo-first-absorb",
+            "tick": 90,
+            "label": "炎＋氷・最初の地脈吸収"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-cryo-second-absorb",
+            "tick": 90,
+            "label": "炎＋氷・二度目の地脈吸収"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-electro-first-absorb",
+            "tick": 90,
+            "label": "炎＋雷・最初の地脈吸収"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-electro-second-absorb",
+            "tick": 90,
+            "label": "炎＋雷・二度目の地脈吸収"
+          }
+        ],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            90,
+            96,
+            "damage"
+          ],
+          [
+            132,
+            138,
+            "damage"
+          ],
+          [
+            174,
+            180,
+            "damage"
+          ],
+          [
+            216,
+            222,
+            "damage"
+          ],
+          [
+            258,
+            264,
+            "damage"
+          ],
+          [
+            348,
+            360,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WZ10",
+        "name": "地脈の咆哮",
+        "recordedViews": [
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-cryo-roar",
+            "tick": 134,
+            "label": "水＋氷・地脈の咆哮"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-electro-roar",
+            "tick": 134,
+            "label": "水＋雷・地脈の咆哮"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-cryo-roar",
+            "tick": 134,
+            "label": "炎＋氷・地脈の咆哮"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-electro-roar",
+            "tick": 134,
+            "label": "炎＋雷・地脈の咆哮"
+          }
+        ],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            132,
+            138,
+            "damage"
+          ],
+          [
+            204,
+            210,
+            "damage"
+          ],
+          [
+            276,
+            282,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WZ11",
+        "name": "元素結晶の射出",
+        "recordedViews": [
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-cryo-shards",
+            "tick": 94,
+            "label": "水＋氷・元素結晶の射出"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-electro-shards",
+            "tick": 94,
+            "label": "水＋雷・元素結晶の射出"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-cryo-shards",
+            "tick": 94,
+            "label": "炎＋氷・元素結晶の射出"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-electro-shards",
+            "tick": 94,
+            "label": "炎＋雷・元素結晶の射出"
+          }
+        ],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            90,
+            91,
+            "spawn"
+          ],
+          [
+            150,
+            151,
+            "spawn"
+          ],
+          [
+            210,
+            211,
+            "spawn"
+          ]
+        ]
+      },
+      {
+        "move": "WZ12",
+        "name": "樹尾の戦場",
+        "recordedViews": [
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-cryo-tail",
+            "tick": 181,
+            "label": "水＋氷・尾だけを露出する戦場"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-cryo-tail-recovery",
+            "tick": 564,
+            "label": "水＋氷・露出した尾への反撃"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-electro-lane-first",
+            "tick": 180,
+            "label": "水＋雷・雷の尾戦・一波目の安全帯"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-electro-lane-second",
+            "tick": 300,
+            "label": "水＋雷・雷の尾戦・二波目の安全帯"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-electro-lane-tell",
+            "tick": 60,
+            "label": "水＋雷・雷の尾戦・次の安全帯を予告"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-electro-lane-third",
+            "tick": 420,
+            "label": "水＋雷・雷の尾戦・三波目の安全帯"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-electro-tail",
+            "tick": 181,
+            "label": "水＋雷・尾だけを露出する戦場"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "hydro-electro-tail-recovery",
+            "tick": 564,
+            "label": "水＋雷・露出した尾への反撃"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-cryo-tail",
+            "tick": 181,
+            "label": "炎＋氷・尾だけを露出する戦場"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-cryo-tail-recovery",
+            "tick": 564,
+            "label": "炎＋氷・露出した尾への反撃"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-electro-lane-first",
+            "tick": 180,
+            "label": "炎＋雷・雷の尾戦・一波目の安全帯"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-electro-lane-second",
+            "tick": 300,
+            "label": "炎＋雷・雷の尾戦・二波目の安全帯"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-electro-lane-tell",
+            "tick": 60,
+            "label": "炎＋雷・雷の尾戦・次の安全帯を予告"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-electro-lane-third",
+            "tick": 420,
+            "label": "炎＋雷・雷の尾戦・三波目の安全帯"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-electro-tail",
+            "tick": 181,
+            "label": "炎＋雷・尾だけを露出する戦場"
+          },
+          {
+            "node": "azhdaha-dragon-seal-arena",
+            "view": "pyro-electro-tail-recovery",
+            "tick": 564,
+            "label": "炎＋雷・露出した尾への反撃"
+          }
+        ],
+        "locks": [
+          144,
+          264,
+          384
+        ],
+        "windows": [
+          [
+            180,
+            192,
+            "damage"
+          ],
+          [
+            300,
+            312,
+            "damage"
+          ],
+          [
+            420,
+            432,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WZ14",
+        "name": "元素鱗弾",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            90,
+            91,
+            "spawn"
+          ],
+          [
+            126,
+            127,
+            "spawn"
+          ]
+        ]
+      },
+      {
+        "move": "WZ04.infused",
+        "name": "樹尾の叩き付け",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            90,
+            102,
+            "damage"
+          ],
+          [
+            126,
+            132,
+            "damage"
+          ],
+          [
+            174,
+            180,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WZ05.electro",
+        "name": "樹尾の掃引",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            84,
+            102,
+            "damage"
+          ],
+          [
+            108,
+            180,
+            "hazard_contact_group"
+          ]
+        ]
+      },
+      {
+        "move": "WZ05.cryo",
+        "name": "樹尾の掃引",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            84,
+            102,
+            "damage"
+          ],
+          [
+            174,
+            180,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WZ10.hydro",
+        "name": "地脈の咆哮",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            108,
+            109,
+            "spawn"
+          ],
+          [
+            180,
+            181,
+            "spawn"
+          ]
+        ]
+      },
+      {
+        "move": "WZ11.cryo",
+        "name": "元素結晶の射出",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            90,
+            96,
+            "damage"
+          ],
+          [
+            132,
+            138,
+            "damage"
+          ],
+          [
+            174,
+            180,
+            "damage"
+          ],
+          [
+            216,
+            222,
+            "damage"
+          ],
+          [
+            258,
+            264,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WZ12.cryo",
+        "name": "樹尾の戦場",
+        "recordedViews": [],
+        "locks": [
+          144,
+          264,
+          384
+        ],
+        "windows": [
+          [
+            180,
+            186,
+            "damage"
+          ],
+          [
+            210,
+            216,
+            "damage"
+          ],
+          [
+            240,
+            246,
+            "damage"
+          ],
+          [
+            300,
+            306,
+            "damage"
+          ],
+          [
+            330,
+            336,
+            "damage"
+          ],
+          [
+            360,
+            366,
+            "damage"
+          ],
+          [
+            420,
+            426,
+            "damage"
+          ],
+          [
+            450,
+            456,
+            "damage"
+          ],
+          [
+            480,
+            486,
+            "damage"
+          ]
+        ]
+      }
+    ],
+    "otherRecordedStates": {},
+    "bodyMotionReview": {
+      "candidateMoveIds": [
+        "WZ09"
+      ],
+      "remaining": "R459からの試作で形態移行の角・前肩・樹尾を確認。WZ02・04の踏み／柱の対応が残る。"
+    }
+  },
+  {
+    "encounter": "boss-29030101",
+    "controller": "childe",
+    "kind": "weekly",
+    "name": "「公子」",
+    "sheet": "タルタリヤ二形態SD設定資料集.png",
+    "sheetSHA256": "6e1d10bada861c45e2b1ff9b79c53bf07679d5d5bf3fd15eb291cbf697fcec44",
+    "luaSources": [
+      "weekly-childe.lua"
+    ],
+    "nodes": [
+      "childe-golden-house-arena"
+    ],
+    "moves": [
+      {
+        "move": "WC01",
+        "name": "水弓の四連射",
+        "recordedViews": [
+          {
+            "node": "childe-golden-house-arena",
+            "view": "bow-1",
+            "tick": 60,
+            "label": "水弓の四連射・1射目"
+          },
+          {
+            "node": "childe-golden-house-arena",
+            "view": "bow-2",
+            "tick": 90,
+            "label": "水弓の四連射・2射目"
+          },
+          {
+            "node": "childe-golden-house-arena",
+            "view": "bow-3",
+            "tick": 120,
+            "label": "水弓の四連射・3射目"
+          },
+          {
+            "node": "childe-golden-house-arena",
+            "view": "bow-4",
+            "tick": 150,
+            "label": "水弓の四連射・4射目"
+          },
+          {
+            "node": "childe-golden-house-arena",
+            "view": "bow-tell",
+            "tick": 54,
+            "label": "水弓の四連射・溜め"
+          }
+        ],
+        "locks": [
+          36
+        ],
+        "windows": [
+          [
+            60,
+            61,
+            "spawn"
+          ],
+          [
+            90,
+            91,
+            "spawn"
+          ],
+          [
+            120,
+            121,
+            "spawn"
+          ],
+          [
+            150,
+            151,
+            "spawn"
+          ]
+        ]
+      },
+      {
+        "move": "WC02",
+        "name": "断流の追雨",
+        "recordedViews": [],
+        "locks": [
+          54
+        ],
+        "windows": [
+          [
+            90,
+            96,
+            "damage"
+          ],
+          [
+            138,
+            144,
+            "damage"
+          ],
+          [
+            186,
+            192,
+            "damage"
+          ],
+          [
+            234,
+            240,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WC03",
+        "name": "連なる波刃",
+        "recordedViews": [],
+        "locks": [
+          36
+        ],
+        "windows": [
+          [
+            60,
+            61,
+            "spawn"
+          ],
+          [
+            150,
+            151,
+            "spawn"
+          ],
+          [
+            240,
+            241,
+            "spawn"
+          ]
+        ]
+      },
+      {
+        "move": "WC04",
+        "name": "水刃の払い",
+        "recordedViews": [],
+        "locks": [
+          30
+        ],
+        "windows": [
+          [
+            54,
+            60,
+            "damage"
+          ],
+          [
+            90,
+            96,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WC05",
+        "name": "巨鯨の潮躍",
+        "recordedViews": [],
+        "locks": [
+          72
+        ],
+        "windows": [
+          [
+            120,
+            132,
+            "damage"
+          ],
+          [
+            204,
+            216,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WC06",
+        "name": "元素障壁・反撃",
+        "recordedViews": [],
+        "locks": [
+          156
+        ],
+        "windows": [
+          [
+            180,
+            186,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WC07",
+        "name": "雷刃二連",
+        "recordedViews": [
+          {
+            "node": "childe-golden-house-arena",
+            "view": "electro-mark",
+            "tick": 48,
+            "label": "雷断流が付く"
+          }
+        ],
+        "locks": [
+          24
+        ],
+        "windows": [
+          [
+            48,
+            54,
+            "damage"
+          ],
+          [
+            78,
+            84,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WC08",
+        "name": "雷歩・五連",
+        "recordedViews": [],
+        "locks": [
+          36
+        ],
+        "windows": [
+          [
+            90,
+            96,
+            "damage"
+          ],
+          [
+            120,
+            126,
+            "damage"
+          ],
+          [
+            150,
+            156,
+            "damage"
+          ],
+          [
+            192,
+            198,
+            "damage"
+          ],
+          [
+            228,
+            234,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WC09",
+        "name": "雷走連撃",
+        "recordedViews": [],
+        "locks": [
+          36,
+          132,
+          228
+        ],
+        "windows": [
+          [
+            72,
+            90,
+            "damage"
+          ],
+          [
+            168,
+            186,
+            "damage"
+          ],
+          [
+            264,
+            282,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WC10",
+        "name": "追雷落撃",
+        "recordedViews": [
+          {
+            "node": "childe-golden-house-arena",
+            "view": "early-cleanse",
+            "tick": 27,
+            "label": "位置固定前に金灯で解除"
+          },
+          {
+            "node": "childe-golden-house-arena",
+            "view": "early-counter",
+            "tick": 84,
+            "label": "追雷を中止させて反撃"
+          },
+          {
+            "node": "childe-golden-house-arena",
+            "view": "late-cleanse",
+            "tick": 111,
+            "label": "位置固定後に金灯で解除"
+          },
+          {
+            "node": "childe-golden-house-arena",
+            "view": "late-counter",
+            "tick": 174,
+            "label": "避けた後に反撃"
+          },
+          {
+            "node": "childe-golden-house-arena",
+            "view": "lightning-evaded",
+            "tick": 144,
+            "label": "固定位置への落撃・範囲外へ回避"
+          },
+          {
+            "node": "childe-golden-house-arena",
+            "view": "lightning-hit",
+            "tick": 144,
+            "label": "固定位置への落撃・被弾と印の再付与"
+          },
+          {
+            "node": "childe-golden-house-arena",
+            "view": "lightning-lock",
+            "tick": 84,
+            "label": "追雷の落下位置が固定"
+          },
+          {
+            "node": "childe-golden-house-arena",
+            "view": "lightning-tell",
+            "tick": 0,
+            "label": "追雷落撃・予告"
+          }
+        ],
+        "locks": [
+          84
+        ],
+        "windows": [
+          [
+            144,
+            156,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WC11",
+        "name": "魔装・輪刃往還",
+        "recordedViews": [],
+        "locks": [
+          36,
+          132
+        ],
+        "windows": [
+          [
+            72,
+            96,
+            "damage"
+          ],
+          [
+            168,
+            192,
+            "damage"
+          ]
+        ]
+      },
+      {
+        "move": "WC12",
+        "name": "魔装・水雷交奏",
+        "recordedViews": [],
+        "locks": [
+          36,
+          210
+        ],
+        "windows": [
+          [
+            60,
+            66,
+            "damage"
+          ],
+          [
+            96,
+            97,
+            "spawn"
+          ],
+          [
+            126,
+            127,
+            "spawn"
+          ],
+          [
+            240,
+            246,
+            "damage"
+          ],
+          [
+            276,
+            282,
+            "damage"
+          ],
+          [
+            312,
+            318,
+            "damage"
+          ],
+          [
+            348,
+            354,
+            "damage"
+          ]
+        ]
+      }
+    ],
+    "otherRecordedStates": {
+      "form": [
+        {
+          "node": "childe-golden-house-arena",
+          "view": "electro-charge",
+          "tick": 0,
+          "label": "邪眼解放・変身の始まり"
+        },
+        {
+          "node": "childe-golden-house-arena",
+          "view": "electro-form",
+          "tick": 120,
+          "label": "邪眼解放・雷形態"
+        },
+        {
+          "node": "childe-golden-house-arena",
+          "view": "foul-charge",
+          "tick": 0,
+          "label": "魔王武装・変身の始まり"
+        },
+        {
+          "node": "childe-golden-house-arena",
+          "view": "foul-form",
+          "tick": 180,
+          "label": "魔王武装・第三形態"
+        }
+      ]
+    },
+    "bodyMotionReview": {
+      "candidateMoveIds": [
+        "WC04"
+      ],
+      "remaining": "水刃の払いはR460の通常・近接回転分岐を確認。WC01の射撃準備とWC03の水刃発射を照合。"
+    }
+  },
+  {
+    "encounter": "boss-29080101",
+    "controller": "apep",
+    "kind": "weekly",
+    "name": "アペプのオアシス守護者",
+    "sheet": "緑源の守衛アペプ設定資料.png",
+    "sheetSHA256": "0491a37a20e31bbd8657a3319c10e40e2bfa44a21875a31f02513e27603b2bf7",
+    "luaSources": [
+      "weekly-apep-defense.lua",
+      "weekly-apep.lua"
+    ],
+    "nodes": [
+      "apep-oasis-heart-arena"
+    ],
+    "moves": [
+      {
+        "move": "WP01",
+        "name": "長躯の薙ぎ",
+        "recordedViews": [
+          {
+            "node": "apep-oasis-heart-arena",
+            "view": "dark-sweep",
+            "tick": 84,
+            "label": "長躯の薙ぎ・振り抜く"
+          },
+          {
+            "node": "apep-oasis-heart-arena",
+            "view": "dark-windup",
+            "tick": 60,
+            "label": "長躯の薙ぎ・首と胴で溜める"
+          }
+        ],
+        "locks": [
+          36
+        ],
+        "windows": [
+          [
+            84,
+            96
+          ]
+        ]
+      },
+      {
+        "move": "WP02",
+        "name": "前肢の四連",
+        "recordedViews": [],
+        "locks": [
+          36
+        ],
+        "windows": [
+          [
+            72,
+            78
+          ],
+          [
+            108,
+            114
+          ],
+          [
+            162,
+            168
+          ],
+          [
+            222,
+            234
+          ]
+        ]
+      },
+      {
+        "move": "WP03",
+        "name": "潜行・再臨",
+        "recordedViews": [],
+        "locks": [
+          72
+        ],
+        "windows": [
+          [
+            180,
+            192
+          ],
+          [
+            216,
+            222
+          ]
+        ]
+      },
+      {
+        "move": "WP04",
+        "name": "地中の四肢",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            120,
+            126
+          ],
+          [
+            180,
+            186
+          ],
+          [
+            240,
+            246
+          ],
+          [
+            300,
+            306
+          ]
+        ]
+      },
+      {
+        "move": "WP05",
+        "name": "心の露出",
+        "recordedViews": [
+          {
+            "node": "apep-oasis-heart-arena",
+            "view": "expose",
+            "tick": 1,
+            "label": "心が露出する"
+          }
+        ]
+      },
+      {
+        "move": "WP07",
+        "name": "基本増殖体・近接",
+        "recordedViews": [],
+        "locks": [
+          24
+        ],
+        "windows": [
+          [
+            60,
+            66
+          ]
+        ]
+      },
+      {
+        "move": "WP09",
+        "name": "捕食増殖体",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            90,
+            96
+          ],
+          [
+            126,
+            132
+          ],
+          [
+            162,
+            168
+          ],
+          [
+            198,
+            204
+          ]
+        ]
+      },
+      {
+        "move": "WP11",
+        "name": "障壁増殖体",
+        "recordedViews": [],
+        "locks": [
+          48
+        ]
+      },
+      {
+        "move": "WP12",
+        "name": "自爆増殖体",
+        "recordedViews": [],
+        "locks": [
+          36
+        ],
+        "windows": [
+          [
+            150,
+            162
+          ]
+        ]
+      },
+      {
+        "move": "WP13",
+        "name": "原初の蘇生",
+        "recordedViews": [
+          {
+            "node": "apep-oasis-heart-arena",
+            "view": "rebirth",
+            "tick": 0,
+            "label": "原初の蘇生"
+          }
+        ]
+      },
+      {
+        "move": "WP14",
+        "name": "螺旋の光雨",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "launches": [
+          90,
+          126,
+          162
+        ]
+      },
+      {
+        "move": "WP15",
+        "name": "三度の天撃",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            108,
+            114
+          ],
+          [
+            180,
+            186
+          ],
+          [
+            252,
+            258
+          ]
+        ]
+      },
+      {
+        "move": "WP16",
+        "name": "蘇生の保護",
+        "recordedViews": [
+          {
+            "node": "apep-oasis-heart-arena",
+            "view": "dome-prepare",
+            "tick": 0,
+            "label": "余波に備えてドームが現れる"
+          }
+        ]
+      },
+      {
+        "move": "WP17",
+        "name": "終末の余波",
+        "recordedViews": [
+          {
+            "node": "apep-oasis-heart-arena",
+            "view": "inside-before",
+            "tick": 539,
+            "label": "ドームの内側・最後の余波の直前"
+          },
+          {
+            "node": "apep-oasis-heart-arena",
+            "view": "inside-pulse",
+            "tick": 540,
+            "label": "ドームの内側・最後の余波を防ぐ"
+          },
+          {
+            "node": "apep-oasis-heart-arena",
+            "view": "outside-before",
+            "tick": 539,
+            "label": "ドームの外側・最後の余波の直前"
+          },
+          {
+            "node": "apep-oasis-heart-arena",
+            "view": "outside-pulse",
+            "tick": 540,
+            "label": "ドームの外側・最後の余波で被弾"
+          },
+          {
+            "node": "apep-oasis-heart-arena",
+            "view": "wave-one",
+            "tick": 240,
+            "label": "ドームで一波目を防ぐ"
+          },
+          {
+            "node": "apep-oasis-heart-arena",
+            "view": "wave-three",
+            "tick": 420,
+            "label": "ドームで三波目を防ぐ"
+          },
+          {
+            "node": "apep-oasis-heart-arena",
+            "view": "wave-two",
+            "tick": 330,
+            "label": "ドームで二波目を防ぐ"
+          }
+        ],
+        "windows": [
+          [
+            120,
+            126
+          ],
+          [
+            210,
+            216
+          ],
+          [
+            300,
+            306
+          ],
+          [
+            420,
+            432
+          ]
+        ]
+      },
+      {
+        "move": "WP18",
+        "name": "余波後の脱力",
+        "recordedViews": [
+          {
+            "node": "apep-oasis-heart-arena",
+            "view": "weak-opening",
+            "tick": 60,
+            "label": "余波後の脱力・8秒の攻撃機会"
+          },
+          {
+            "node": "apep-oasis-heart-arena",
+            "view": "weaken-start",
+            "tick": 0,
+            "label": "余波が止み、守護者が体を折り畳む"
+          }
+        ]
+      },
+      {
+        "move": "WP01_PRIME",
+        "name": "長躯の薙ぎ",
+        "recordedViews": [],
+        "locks": [
+          36
+        ],
+        "windows": [
+          [
+            84,
+            96
+          ],
+          [
+            144,
+            156
+          ]
+        ]
+      },
+      {
+        "move": "WP02_SHORT",
+        "name": "前肢の四連",
+        "recordedViews": [],
+        "locks": [
+          36
+        ],
+        "windows": [
+          [
+            72,
+            78
+          ],
+          [
+            108,
+            114
+          ]
+        ]
+      },
+      {
+        "move": "WP07_RANGED",
+        "name": "基本増殖体・近接",
+        "recordedViews": [],
+        "locks": [
+          30
+        ],
+        "launches": [
+          72
+        ]
+      }
+    ],
+    "otherRecordedStates": {
+      "dark": [
+        {
+          "node": "apep-oasis-heart-arena",
+          "view": "dark",
+          "tick": 0,
+          "label": "暗色の守護者"
+        }
+      ],
+      "WP06": [
+        {
+          "node": "apep-oasis-heart-arena",
+          "view": "defense",
+          "tick": 0,
+          "label": "心の防衛が始まる"
+        },
+        {
+          "node": "apep-oasis-heart-arena",
+          "view": "half-defense",
+          "tick": 414,
+          "label": "心の防衛・進行50%に到達"
+        },
+        {
+          "node": "apep-oasis-heart-arena",
+          "view": "proliferations",
+          "tick": 60,
+          "label": "増殖体が心に接近"
+        }
+      ],
+      "prime": [
+        {
+          "node": "apep-oasis-heart-arena",
+          "view": "prime",
+          "tick": 0,
+          "label": "緑の守護者"
+        }
+      ]
+    },
+    "bodyMotionReview": {
+      "candidateMoveIds": [],
+      "remaining": "WP03・04の出現位置と、頭部が地表へ出る時点。"
+    }
+  },
+  {
+    "encounter": "boss-29150101",
+    "controller": "heretic",
+    "kind": "weekly",
+    "name": "ドットーレ（左道の真諦者）",
+    "sheet": "左道の真諦者・ドット設定資料集.png",
+    "sheetSHA256": "ec53d9b3cdbb273c54200d04eee8bbdd13cce1b59c29276ca7c7578bad9c1e5e",
+    "luaSources": [
+      "weekly-heretic-attacks.lua",
+      "weekly-heretic.lua"
+    ],
+    "nodes": [
+      "sumeru-heretic-lattice"
+    ],
+    "moves": [
+      {
+        "move": "WH01",
+        "name": "座標の折返し",
+        "recordedViews": [
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "fold-echo",
+            "tick": 88,
+            "label": "座標の折返し・元の位置に残光"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "fold-step",
+            "tick": 72,
+            "label": "座標の折返し・転位"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "fold-tell",
+            "tick": 60,
+            "label": "座標の折返し・転位前の溜め"
+          }
+        ],
+        "locks": [
+          42
+        ]
+      },
+      {
+        "move": "WH02",
+        "name": "炎立方の散射",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "shots": [
+          {
+            "spawn_ticks": [
+              72,
+              108,
+              144
+            ],
+            "ttl_ticks": 90,
+            "count_per_spawn": 3,
+            "hit_cap_per_spawn": 1
+          }
+        ]
+      },
+      {
+        "move": "WH03",
+        "name": "空中の雷片",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "shots": [
+          {
+            "spawn_ticks": [
+              108,
+              168
+            ],
+            "ttl_ticks": 90
+          }
+        ]
+      },
+      {
+        "move": "WH04",
+        "name": "氷棘の扇",
+        "recordedViews": [],
+        "locks": [
+          54
+        ],
+        "windows": [
+          [
+            108,
+            120
+          ]
+        ]
+      },
+      {
+        "move": "WH05",
+        "name": "方形の雷震",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            144,
+            156
+          ]
+        ]
+      },
+      {
+        "move": "WH06",
+        "name": "雷波から氷へ",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            96,
+            102
+          ],
+          [
+            168,
+            174
+          ],
+          [
+            252,
+            258
+          ]
+        ]
+      },
+      {
+        "move": "WH07",
+        "name": "氷壁の圧迫",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            144,
+            240
+          ]
+        ]
+      },
+      {
+        "move": "WH08",
+        "name": "三つの氷環",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            120,
+            126
+          ],
+          [
+            210,
+            216
+          ],
+          [
+            300,
+            306
+          ]
+        ]
+      },
+      {
+        "move": "WH09",
+        "name": "位相の二波",
+        "recordedViews": [],
+        "locks": [
+          42,
+          204
+        ],
+        "shots": [
+          {
+            "spawn_ticks": [
+              96,
+              240
+            ],
+            "ttl_ticks": 90
+          }
+        ]
+      },
+      {
+        "move": "WH10",
+        "name": "光背の構築",
+        "recordedViews": [
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "halo",
+            "tick": 120,
+            "label": "第二形態・光背を構築"
+          }
+        ]
+      },
+      {
+        "move": "WH11",
+        "name": "三重の低潮",
+        "recordedViews": [
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "tide-1",
+            "tick": 108,
+            "label": "三重の低潮・1波目"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "tide-2",
+            "tick": 198,
+            "label": "三重の低潮・2波目"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "tide-3",
+            "tick": 288,
+            "label": "三重の低潮・3波目"
+          }
+        ],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            108,
+            114
+          ],
+          [
+            198,
+            204
+          ],
+          [
+            288,
+            294
+          ]
+        ]
+      },
+      {
+        "move": "WH12",
+        "name": "四点の座標攻撃",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            108,
+            114
+          ],
+          [
+            180,
+            186
+          ],
+          [
+            252,
+            258
+          ],
+          [
+            324,
+            330
+          ]
+        ]
+      },
+      {
+        "move": "WH13",
+        "name": "結合点と新世界の詠唱",
+        "recordedViews": [
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "anchor-1",
+            "tick": 229,
+            "label": "結合点・残り1回"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "anchor-2",
+            "tick": 193,
+            "label": "結合点・残り2回"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "anchor-break",
+            "tick": 265,
+            "label": "結合点を破壊、押し壁が消える"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "anchors",
+            "tick": 60,
+            "label": "詠唱開始・左右の結合点"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "chant-1",
+            "tick": 1093,
+            "label": "本体への命中・詠唱の残り1回"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "chant-12",
+            "tick": 697,
+            "label": "本体への命中・詠唱の残り12回"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "floor-crossing",
+            "tick": 234,
+            "label": "床側の穴を旅人が通る"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "floor-hole",
+            "tick": 150,
+            "label": "床側に穴がある最初の押し壁"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "upper-hole",
+            "tick": 510,
+            "label": "上段に穴がある押し壁"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "wall-push",
+            "tick": 586,
+            "label": "穴の外で押し壁に押される"
+          }
+        ]
+      },
+      {
+        "move": "WH14",
+        "name": "穴のある押し壁",
+        "recordedViews": [],
+        "locks": [
+          60
+        ]
+      },
+      {
+        "move": "WH15",
+        "name": "模倣・王と后",
+        "recordedViews": [],
+        "locks": [
+          60,
+          204
+        ],
+        "shots": [
+          {
+            "spawn_ticks": [
+              108,
+              252
+            ],
+            "ttl_ticks": 108
+          }
+        ]
+      },
+      {
+        "move": "WH16",
+        "name": "模倣・源焔の双剣",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            120,
+            132
+          ],
+          [
+            252,
+            264
+          ]
+        ],
+        "shots": [
+          {
+            "spawn_ticks": [
+              330
+            ],
+            "ttl_ticks": 96,
+            "count_per_spawn": 3,
+            "hit_cap_per_spawn": 1
+          }
+        ]
+      },
+      {
+        "move": "WH17",
+        "name": "模倣・夢想の刃",
+        "recordedViews": [],
+        "locks": [
+          90
+        ],
+        "windows": [
+          [
+            180,
+            192
+          ]
+        ]
+      },
+      {
+        "move": "WH18",
+        "name": "腐敗の衝撃・失敗側",
+        "recordedViews": [
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "closed-expired",
+            "tick": 0,
+            "label": "結合点を残した状態で時間切れ"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "closed-shock",
+            "tick": 180,
+            "label": "結合点を残した場合・腐敗の衝撃"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "open-expired",
+            "tick": 0,
+            "label": "結合点を壊した状態で時間切れ"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "open-shock",
+            "tick": 180,
+            "label": "結合点を壊した場合・腐敗の衝撃"
+          }
+        ],
+        "windows": [
+          [
+            180,
+            186
+          ]
+        ]
+      },
+      {
+        "move": "WH19",
+        "name": "詠唱崩れ・露出",
+        "recordedViews": [
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "chant-stop",
+            "tick": 0,
+            "label": "24回命中して詠唱を中断"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "exposure",
+            "tick": 60,
+            "label": "詠唱崩れ・12秒の反撃が始まる"
+          },
+          {
+            "node": "sumeru-heretic-lattice",
+            "view": "recovery",
+            "tick": 780,
+            "label": "12秒の反撃が終わる"
+          }
+        ]
+      },
+      {
+        "move": "WH20",
+        "name": "形態・模倣・終了管理",
+        "recordedViews": []
+      }
+    ],
+    "otherRecordedStates": {},
+    "bodyMotionReview": {
+      "candidateMoveIds": [],
+      "remaining": "R459の投射体変更後にWH01・02の本体の門・射出姿勢を照合。"
+    }
+  },
+  {
+    "encounter": "boss-29050101",
+    "controller": "signora",
+    "kind": "weekly",
+    "name": "「淑女」",
+    "sheet": "淑女シニョーラ 二形態設定資料集.png",
+    "sheetSHA256": "3a7c7e47df8a30a7a12ca8f65a6545ed28111bdbd90139220c1c99f1a1eb8991",
+    "luaSources": [
+      "weekly-signora.lua"
+    ],
+    "nodes": [
+      "signora-ten-shrine-arena"
+    ],
+    "moves": [
+      {
+        "move": "WS01",
+        "name": "霜天の落片",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            90,
+            96
+          ],
+          [
+            132,
+            138
+          ],
+          [
+            174,
+            180
+          ]
+        ],
+        "floors": [
+          174
+        ]
+      },
+      {
+        "move": "WS02",
+        "name": "氷槍の射列",
+        "recordedViews": [],
+        "locks": [
+          36
+        ],
+        "launches": [
+          60,
+          96,
+          132
+        ]
+      },
+      {
+        "move": "WS02.seeking",
+        "name": "氷槍の射列",
+        "recordedViews": [],
+        "locks": [
+          36,
+          72,
+          108,
+          144,
+          180
+        ],
+        "launches": [
+          60,
+          96,
+          132,
+          168,
+          204
+        ]
+      },
+      {
+        "move": "WS03",
+        "name": "三輪の霜花",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            120,
+            126
+          ],
+          [
+            156,
+            162
+          ],
+          [
+            192,
+            198
+          ]
+        ],
+        "floors": [
+          192
+        ]
+      },
+      {
+        "move": "WS04",
+        "name": "凍輪の往還",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "launches": [
+          84
+        ]
+      },
+      {
+        "move": "WS05",
+        "name": "霜影／炎影の転位",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            108,
+            114
+          ]
+        ]
+      },
+      {
+        "move": "WS05.pyro",
+        "name": "霜影／炎影の転位",
+        "recordedViews": [],
+        "locks": [
+          42
+        ]
+      },
+      {
+        "move": "WS06",
+        "name": "六槍の収束",
+        "recordedViews": [],
+        "locks": [
+          66
+        ],
+        "windows": [
+          [
+            96,
+            132
+          ]
+        ]
+      },
+      {
+        "move": "WS07",
+        "name": "刻まれる氷槍",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            102,
+            108
+          ],
+          [
+            210,
+            222
+          ]
+        ],
+        "floors": [
+          210
+        ]
+      },
+      {
+        "move": "WS09",
+        "name": "焔蝶の羽化",
+        "recordedViews": [
+          {
+            "node": "signora-ten-shrine-arena",
+            "view": "cocoon-break",
+            "tick": 45,
+            "label": "焔蝶の羽化・繭が割れる"
+          },
+          {
+            "node": "signora-ten-shrine-arena",
+            "view": "flame-rise",
+            "tick": 132,
+            "label": "焔蝶の羽化・炎形態が立ち上がる"
+          },
+          {
+            "node": "signora-ten-shrine-arena",
+            "view": "moth-4",
+            "tick": 1,
+            "label": "紅蓮蛾の一撃・4回目"
+          }
+        ]
+      },
+      {
+        "move": "WS10",
+        "name": "紅蓮の鞭",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            72,
+            80
+          ],
+          [
+            120,
+            128
+          ]
+        ]
+      },
+      {
+        "move": "WS10.long",
+        "name": "紅蓮の鞭",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            84,
+            92
+          ],
+          [
+            156,
+            162
+          ],
+          [
+            198,
+            204
+          ],
+          [
+            240,
+            246
+          ]
+        ],
+        "floors": [
+          198,
+          240
+        ]
+      },
+      {
+        "move": "WS11",
+        "name": "黒炎の転球",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "launches": [
+          90
+        ]
+      },
+      {
+        "move": "WS12",
+        "name": "焼尽の雨",
+        "recordedViews": [
+          {
+            "node": "signora-ten-shrine-arena",
+            "view": "frost-after",
+            "tick": 295,
+            "label": "放出後・火床1か所"
+          },
+          {
+            "node": "signora-ten-shrine-arena",
+            "view": "frost-hold",
+            "tick": 267,
+            "label": "霜眼・長押し50%"
+          },
+          {
+            "node": "signora-ten-shrine-arena",
+            "view": "frost-passive",
+            "tick": 295,
+            "label": "そばで冷却・火床2か所"
+          },
+          {
+            "node": "signora-ten-shrine-arena",
+            "view": "frost-release",
+            "tick": 282,
+            "label": "霜眼の放出・近くの火床を消去"
+          },
+          {
+            "node": "signora-ten-shrine-arena",
+            "view": "rain",
+            "tick": 181,
+            "label": "焼尽の雨・残る火床"
+          }
+        ],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            120,
+            126
+          ],
+          [
+            180,
+            186
+          ],
+          [
+            240,
+            246
+          ]
+        ],
+        "floors": [
+          120,
+          180,
+          240
+        ]
+      },
+      {
+        "move": "WS13",
+        "name": "焔蝶の群れ／巨蝶",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "launches": [
+          72,
+          96,
+          120
+        ]
+      },
+      {
+        "move": "WS13.giant",
+        "name": "焔蝶の群れ／巨蝶",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "launches": [
+          90
+        ]
+      },
+      {
+        "move": "WS14",
+        "name": "灰燼の竜巻",
+        "recordedViews": [
+          {
+            "node": "signora-ten-shrine-arena",
+            "view": "tornado",
+            "tick": 132,
+            "label": "灰燼の竜巻"
+          },
+          {
+            "node": "signora-ten-shrine-arena",
+            "view": "tornado-counter",
+            "tick": 420,
+            "label": "竜巻が止み、反撃できる"
+          }
+        ],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            120,
+            144
+          ],
+          [
+            240,
+            264
+          ],
+          [
+            360,
+            372
+          ]
+        ],
+        "launches": [
+          144,
+          264
+        ]
+      }
+    ],
+    "otherRecordedStates": {
+      "WS08": [
+        {
+          "node": "signora-ten-shrine-arena",
+          "view": "cocoon",
+          "tick": 1,
+          "label": "氷の繭が閉じる"
+        },
+        {
+          "node": "signora-ten-shrine-arena",
+          "view": "moth-1",
+          "tick": 141,
+          "label": "紅蓮蛾の一撃・1回目"
+        },
+        {
+          "node": "signora-ten-shrine-arena",
+          "view": "moth-2",
+          "tick": 234,
+          "label": "紅蓮蛾の一撃・2回目"
+        },
+        {
+          "node": "signora-ten-shrine-arena",
+          "view": "moth-3",
+          "tick": 327,
+          "label": "紅蓮蛾の一撃・3回目"
+        }
+      ],
+      "cryo": [
+        {
+          "node": "signora-ten-shrine-arena",
+          "view": "cryo",
+          "tick": 0,
+          "label": "淑女・氷形態"
+        }
+      ],
+      "pyro": [
+        {
+          "node": "signora-ten-shrine-arena",
+          "view": "pyro",
+          "tick": 0,
+          "label": "淑女・炎形態"
+        }
+      ]
+    },
+    "bodyMotionReview": {
+      "candidateMoveIds": [],
+      "remaining": "WS01・02の氷槍の着地点と炎形態の羽ばたき。"
+    }
+  },
+  {
+    "encounter": "boss-29091101",
+    "controller": "primal_fire",
+    "kind": "weekly",
+    "name": "蝕まれし源焔の主",
+    "sheet": "蝕まれし源焔の主 設定資料集.png",
+    "sheetSHA256": "025fefc76450dab7ff8fc28f5e299c9420c6528d7b3d198a419cc0d5d3bf91d4",
+    "luaSources": [
+      "weekly-primal-fire.lua"
+    ],
+    "nodes": [
+      "primal-fire-sundered-forge"
+    ],
+    "moves": [
+      {
+        "move": "WG01",
+        "name": "紫焔の四珠",
+        "recordedViews": [
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "purple-fire",
+            "tick": 90,
+            "label": "紫焔の四珠・紫の翼を開く"
+          },
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "purple-follow",
+            "tick": 132,
+            "label": "紫焔の四珠・翼が追従する"
+          },
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "purple-windup",
+            "tick": 50,
+            "label": "紫焔の四珠・紫の翼を引く"
+          }
+        ],
+        "locks": [
+          42
+        ],
+        "projectiles": [
+          {
+            "spawn_ticks": [
+              72,
+              102,
+              132,
+              162
+            ],
+            "ttl_ticks": 72
+          }
+        ]
+      },
+      {
+        "move": "WG02",
+        "name": "焔剣の落断",
+        "recordedViews": [
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "sword-strike",
+            "tick": 108,
+            "label": "焔剣の落断・振り下ろす"
+          },
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "sword-windup",
+            "tick": 84,
+            "label": "焔剣の落断・橙の翼を引く"
+          }
+        ],
+        "locks": [
+          54
+        ],
+        "windows": [
+          [
+            108,
+            120
+          ]
+        ]
+      },
+      {
+        "move": "WG03",
+        "name": "炎剣の二薙ぎ",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            84,
+            90
+          ],
+          [
+            144,
+            150
+          ]
+        ]
+      },
+      {
+        "move": "WG04",
+        "name": "追剣と影移り",
+        "recordedViews": [],
+        "locks": [
+          42,
+          180
+        ],
+        "windows": [
+          [
+            84,
+            90
+          ]
+        ]
+      },
+      {
+        "move": "WG05",
+        "name": "刺剣の障壁試練",
+        "recordedViews": [
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "barrier-expired",
+            "tick": 780,
+            "label": "刺剣の障壁が時間切れ"
+          },
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "barrier-open",
+            "tick": 60,
+            "label": "刺剣の障壁・12秒の受付開始"
+          },
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "barrier-orb",
+            "tick": 847,
+            "label": "時間切れの大玉が旅人に命中"
+          },
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "barrier-wave",
+            "tick": 180,
+            "label": "障壁・地を這う衝撃波"
+          }
+        ],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            180,
+            186
+          ],
+          [
+            360,
+            366
+          ],
+          [
+            540,
+            546
+          ]
+        ],
+        "projectiles": [
+          {
+            "spawn_ticks": [
+              840
+            ],
+            "ttl_ticks": 90
+          }
+        ]
+      },
+      {
+        "move": "WG06",
+        "name": "三体の擬態芽",
+        "recordedViews": [],
+        "projectiles": [
+          {
+            "relative_spawn_ticks": [
+              180,
+              360,
+              540
+            ],
+            "ttl_ticks": 72,
+            "max_sources": 3,
+            "cancel_on_resolve": true
+          }
+        ]
+      },
+      {
+        "move": "WG07",
+        "name": "深淵の掌",
+        "recordedViews": [],
+        "locks": [
+          72
+        ],
+        "windows": [
+          [
+            132,
+            144
+          ],
+          [
+            192,
+            198
+          ]
+        ]
+      },
+      {
+        "move": "WG08",
+        "name": "焔雨と第二の剣",
+        "recordedViews": [
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "double",
+            "tick": 300,
+            "label": "焔雨のあと双剣に切り替わる"
+          }
+        ],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            90,
+            96
+          ],
+          [
+            138,
+            144
+          ],
+          [
+            186,
+            192
+          ]
+        ]
+      },
+      {
+        "move": "WG09",
+        "name": "合剣・戦場の断裁",
+        "recordedViews": [
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "cut-1-after",
+            "tick": 216,
+            "label": "床切断・1回目の足場"
+          },
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "cut-1-before",
+            "tick": 156,
+            "label": "床切断・1回目の予告"
+          },
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "cut-2-after",
+            "tick": 216,
+            "label": "床切断・2回目の足場"
+          },
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "cut-2-before",
+            "tick": 156,
+            "label": "床切断・2回目の予告"
+          },
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "cut-3-after",
+            "tick": 216,
+            "label": "床切断・3回目の足場"
+          },
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "cut-3-before",
+            "tick": 156,
+            "label": "床切断・3回目の予告"
+          }
+        ],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            180,
+            192
+          ]
+        ]
+      },
+      {
+        "move": "WG10",
+        "name": "双剣の楔と吐息",
+        "recordedViews": [],
+        "locks": [
+          54,
+          192
+        ],
+        "windows": [
+          [
+            108,
+            120
+          ],
+          [
+            240,
+            276
+          ]
+        ]
+      },
+      {
+        "move": "WG11",
+        "name": "炎深淵の三連",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            84,
+            90
+          ],
+          [
+            138,
+            144
+          ],
+          [
+            204,
+            210
+          ]
+        ]
+      },
+      {
+        "move": "WG12",
+        "name": "深翼の散羽",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "projectiles": [
+          {
+            "spawn_ticks": [
+              84,
+              144
+            ],
+            "ttl_ticks": 90
+          }
+        ]
+      },
+      {
+        "move": "WG13",
+        "name": "剣舞・霧走・帰刃",
+        "recordedViews": [],
+        "locks": [
+          42,
+          180,
+          318
+        ],
+        "windows": [
+          [
+            84,
+            90
+          ],
+          [
+            210,
+            216
+          ],
+          [
+            270,
+            276
+          ],
+          [
+            354,
+            360
+          ]
+        ]
+      },
+      {
+        "move": "WG14",
+        "name": "三柱の虚界封鎖",
+        "recordedViews": [
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "three-pillars",
+            "tick": 60,
+            "label": "左・中央・右に三柱が出現"
+          }
+        ],
+        "windows": [
+          [
+            300,
+            306
+          ],
+          [
+            660,
+            666
+          ],
+          [
+            960,
+            966
+          ]
+        ]
+      },
+      {
+        "move": "WG15",
+        "name": "暗黒星の墜落",
+        "recordedViews": [],
+        "locks": [
+          90
+        ],
+        "windows": [
+          [
+            180,
+            192
+          ]
+        ]
+      },
+      {
+        "move": "WG16",
+        "name": "剣を呑む終焔",
+        "recordedViews": []
+      },
+      {
+        "move": "WG17",
+        "name": "虚界崩れ・露出",
+        "recordedViews": [
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "barrier-broken",
+            "tick": 0,
+            "label": "刺剣の障壁を破壊"
+          },
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "opening-counter",
+            "tick": 60,
+            "label": "翼が下がり、8秒の反撃が始まる"
+          },
+          {
+            "node": "primal-fire-sundered-forge",
+            "view": "opening-end",
+            "tick": 540,
+            "label": "反撃の終了・体勢を戻す"
+          }
+        ]
+      }
+    ],
+    "otherRecordedStates": {
+      "idle": [
+        {
+          "node": "primal-fire-sundered-forge",
+          "view": "opening",
+          "tick": 0,
+          "label": "炎剣の開幕・橙と紫の翼"
+        }
+      ]
+    },
+    "bodyMotionReview": {
+      "candidateMoveIds": [],
+      "remaining": "WG01・02の橙・紫の翼と飛翔体の独立した方向・発生時刻。"
+    }
+  },
+  {
+    "encounter": "boss-29020101",
+    "controller": "andrius",
+    "kind": "weekly",
+    "name": "北風の王狼、奔狼の領主",
+    "sheet": "アンドリアス北風の王狼 設定資料集.png",
+    "sheetSHA256": "e8b758071aa5a73165fd117bc54f384ece48a26778030426056a3f8bb1e7e95f",
+    "luaSources": [
+      "weekly-andrius.lua"
+    ],
+    "nodes": [
+      "andrius-wolf-ring"
+    ],
+    "moves": [
+      {
+        "move": "WA01",
+        "name": "前脚の薙ぎ",
+        "recordedViews": [],
+        "kind": "swipe",
+        "lock": 36
+      },
+      {
+        "move": "WA02",
+        "name": "尾の払い",
+        "recordedViews": [],
+        "kind": "tail",
+        "lock": 48
+      },
+      {
+        "move": "WA03",
+        "name": "氷輪への跳躍",
+        "recordedViews": [],
+        "kind": "leap",
+        "lock": 48
+      },
+      {
+        "move": "WA04",
+        "name": "霜路の突進",
+        "recordedViews": [],
+        "kind": "dash",
+        "lock": 42
+      },
+      {
+        "move": "WA05",
+        "name": "周身の旋爪",
+        "recordedViews": [],
+        "kind": "spin",
+        "lock": 54
+      },
+      {
+        "move": "WA06",
+        "name": "王狼の疾走試練",
+        "recordedViews": [],
+        "kind": "interlude",
+        "lock": 108
+      },
+      {
+        "move": "WA07",
+        "name": "凍土の波",
+        "recordedViews": [],
+        "kind": "wave",
+        "lock": 54
+      },
+      {
+        "move": "WA08",
+        "name": "北風の三刃",
+        "recordedViews": [],
+        "kind": "blades",
+        "lock": 60
+      },
+      {
+        "move": "WA09",
+        "name": "霜天の雨",
+        "recordedViews": [
+          {
+            "node": "andrius-wolf-ring",
+            "view": "ice-floor",
+            "tick": 133,
+            "label": "覚醒・氷柱と冷気床"
+          },
+          {
+            "node": "andrius-wolf-ring",
+            "view": "ice-tell",
+            "tick": 104,
+            "label": "覚醒・氷柱落下の予告"
+          }
+        ],
+        "kind": "rain",
+        "lock": 72
+      },
+      {
+        "move": "WA10",
+        "name": "北風の咆哮",
+        "recordedViews": [
+          {
+            "node": "andrius-wolf-ring",
+            "view": "roar-first",
+            "tick": 109,
+            "label": "北風の咆哮・一波目"
+          },
+          {
+            "node": "andrius-wolf-ring",
+            "view": "roar-second",
+            "tick": 139,
+            "label": "北風の咆哮・二波目"
+          },
+          {
+            "node": "andrius-wolf-ring",
+            "view": "roar-tell",
+            "tick": 45,
+            "label": "北風の咆哮・予告"
+          },
+          {
+            "node": "andrius-wolf-ring",
+            "view": "roar-third",
+            "tick": 169,
+            "label": "北風の咆哮・三波目"
+          }
+        ],
+        "effectSheet": {
+          "file": "アンドリアス 北風の咆哮エフェクト素材集（順11）.png",
+          "sha256": "f854e1ebbbabfef80d72e4880d3d0bc0f7ee6b64b6da88f64f9f8cf9390640a3"
+        },
+        "kind": "roar",
+        "lock": 72
+      },
+      {
+        "move": "WA11",
+        "name": "群狼の残影",
+        "recordedViews": [
+          {
+            "node": "andrius-wolf-ring",
+            "view": "phantom-hit",
+            "tick": 94,
+            "label": "氷影の疾走・接触"
+          },
+          {
+            "node": "andrius-wolf-ring",
+            "view": "phantom-run",
+            "tick": 81,
+            "label": "氷影の疾走"
+          },
+          {
+            "node": "andrius-wolf-ring",
+            "view": "phantom-tell",
+            "tick": 55,
+            "label": "氷影の疾走・予告"
+          }
+        ],
+        "kind": "phantom",
+        "lock": 36
+      }
+    ],
+    "otherRecordedStates": {},
+    "bodyMotionReview": {
+      "candidateMoveIds": [
+        "WA10"
+      ],
+      "remaining": "既存の頭・たてがみの3パルスを確認。残りは順11の床風紋。"
+    }
+  },
+  {
+    "encounter": "boss-29060201",
+    "controller": "raiden",
+    "kind": "weekly",
+    "name": "禍津御建鳴神命",
+    "sheet": "雷電将軍・週ボス設定資料集.png",
+    "sheetSHA256": "76ebd929618db3200ddcc6ffe0dddd6affffb42a4bdc5cc4ae16afd1c4df690b",
+    "luaSources": [
+      "weekly-raiden.lua"
+    ],
+    "nodes": [
+      "raiden-thunder-echo-arena"
+    ],
+    "moves": [
+      {
+        "move": "WR01",
+        "name": "薙刀の三連",
+        "recordedViews": [
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "naginata-1",
+            "tick": 60,
+            "label": "薙刀の三連・1段目"
+          },
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "naginata-2",
+            "tick": 96,
+            "label": "薙刀の三連・2段目"
+          },
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "naginata-3",
+            "tick": 138,
+            "label": "薙刀の三連・3段目"
+          }
+        ],
+        "locks": [
+          36
+        ],
+        "windows": [
+          [
+            60,
+            66
+          ],
+          [
+            96,
+            102
+          ],
+          [
+            138,
+            144
+          ]
+        ]
+      },
+      {
+        "move": "WR02",
+        "name": "薙刀跳躍・落雷",
+        "recordedViews": [],
+        "locks": [
+          54
+        ],
+        "windows": [
+          [
+            120,
+            132
+          ],
+          [
+            192,
+            198
+          ]
+        ]
+      },
+      {
+        "move": "WR03",
+        "name": "居合の三閃",
+        "recordedViews": [],
+        "locks": [
+          30
+        ],
+        "windows": [
+          [
+            60,
+            66
+          ],
+          [
+            84,
+            90
+          ],
+          [
+            126,
+            132
+          ]
+        ]
+      },
+      {
+        "move": "WR04",
+        "name": "雷歩の切り返し",
+        "recordedViews": [],
+        "locks": [
+          42,
+          132
+        ],
+        "windows": [
+          [
+            90,
+            102
+          ],
+          [
+            174,
+            186
+          ]
+        ]
+      },
+      {
+        "move": "WR05",
+        "name": "禍津の雷眼",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            360,
+            372
+          ]
+        ]
+      },
+      {
+        "move": "WR05.triple",
+        "name": "禍津の雷眼",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            360,
+            372
+          ]
+        ]
+      },
+      {
+        "move": "WR06",
+        "name": "残影の見破り",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            180,
+            186
+          ],
+          [
+            300,
+            306
+          ]
+        ]
+      },
+      {
+        "move": "WR07",
+        "name": "夢想の雷域",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            120,
+            132
+          ],
+          [
+            228,
+            240
+          ]
+        ]
+      },
+      {
+        "move": "WR09",
+        "name": "悪曜の顕現",
+        "recordedViews": [
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "armor-emerge",
+            "tick": 150,
+            "label": "悪曜の顕現・強化姿"
+          },
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "armor-transition",
+            "tick": 60,
+            "label": "悪曜の顕現・変身の途中"
+          }
+        ]
+      },
+      {
+        "move": "WR10",
+        "name": "魔腕の薙ぎ",
+        "recordedViews": [
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "arm-first",
+            "tick": 96,
+            "label": "魔腕の薙ぎ・一段目"
+          },
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "arm-second",
+            "tick": 174,
+            "label": "魔腕の薙ぎ・二段目"
+          }
+        ],
+        "effectSheet": {
+          "file": "雷電将軍・多腕攻撃素材シート（順15）.png",
+          "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e"
+        },
+        "locks": [
+          54
+        ],
+        "windows": [
+          [
+            96,
+            108
+          ],
+          [
+            174,
+            186
+          ]
+        ]
+      },
+      {
+        "move": "WR11",
+        "name": "雷槍の貫き／大薙ぎ",
+        "recordedViews": [],
+        "effectSheet": {
+          "file": "雷電将軍・多腕攻撃素材シート（順15）.png",
+          "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e"
+        },
+        "locks": [
+          54
+        ],
+        "windows": [
+          [
+            108,
+            120
+          ]
+        ]
+      },
+      {
+        "move": "WR11.sweep",
+        "name": "雷槍の貫き／大薙ぎ",
+        "recordedViews": [],
+        "effectSheet": {
+          "file": "雷電将軍・多腕攻撃素材シート（順15）.png",
+          "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e"
+        },
+        "locks": [
+          66
+        ],
+        "windows": [
+          [
+            120,
+            132
+          ],
+          [
+            210,
+            222
+          ]
+        ]
+      },
+      {
+        "move": "WR12",
+        "name": "三杭の雷波",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "launches": [
+          120,
+          210,
+          300,
+          390
+        ]
+      },
+      {
+        "move": "WR13",
+        "name": "天魔連斬",
+        "recordedViews": [],
+        "effectSheet": {
+          "file": "雷電将軍・多腕攻撃素材シート（順15）.png",
+          "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e"
+        },
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            96,
+            102
+          ],
+          [
+            138,
+            144
+          ],
+          [
+            240,
+            252
+          ]
+        ]
+      },
+      {
+        "move": "WR14",
+        "name": "追念の花蕊",
+        "recordedViews": [
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "flower-empty",
+            "tick": 360,
+            "label": "追念の花蕊・未充填"
+          },
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "flower-filled",
+            "tick": 360,
+            "label": "追念の花蕊・充填済み"
+          },
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "flower-open",
+            "tick": 75,
+            "label": "追念の花蕊が開く"
+          }
+        ],
+        "locks": [
+          60
+        ]
+      },
+      {
+        "move": "WR15",
+        "name": "終結の一太刀",
+        "recordedViews": [
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "empty-before",
+            "tick": 59,
+            "label": "未充填・大太刀の直前"
+          },
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "empty-slash",
+            "tick": 60,
+            "label": "未充填・花蕊のそばで被弾"
+          },
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "inside-before",
+            "tick": 59,
+            "label": "充填済み・保護域内で大太刀を待つ"
+          },
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "inside-slash",
+            "tick": 60,
+            "label": "充填済み・保護域内で防御"
+          },
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "outside-before",
+            "tick": 59,
+            "label": "充填済み・保護域外で大太刀を待つ"
+          },
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "outside-slash",
+            "tick": 60,
+            "label": "充填済み・保護域外で被弾"
+          }
+        ],
+        "effectSheet": {
+          "file": "雷電将軍・多腕攻撃素材シート（順15）.png",
+          "sha256": "96258fc9481c2cdb226c3f34829fda6be58c4c0d17a73776982cb36b743ec44e"
+        },
+        "locks": [
+          0
+        ],
+        "windows": [
+          [
+            60,
+            66
+          ]
+        ]
+      },
+      {
+        "move": "WR16",
+        "name": "悪曜装甲の崩壊",
+        "recordedViews": [
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "collapse",
+            "tick": 96,
+            "label": "装甲崩壊・反撃できる"
+          }
+        ]
+      },
+      {
+        "move": "WR17",
+        "name": "修復と再始動",
+        "recordedViews": [
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "normal-return",
+            "tick": 0,
+            "label": "通常姿に復帰"
+          },
+          {
+            "node": "raiden-thunder-echo-arena",
+            "view": "repair",
+            "tick": 120,
+            "label": "装甲修復"
+          }
+        ]
+      }
+    ],
+    "otherRecordedStates": {},
+    "bodyMotionReview": {
+      "candidateMoveIds": [
+        "WR10",
+        "WR11",
+        "WR11.sweep",
+        "WR13",
+        "WR15"
+      ],
+      "remaining": "順15の巨大形態で腕の動きを確認。斬線・雷柱と接触境界の全コマ照合は未完。"
+    }
+  },
+  {
+    "encounter": "boss-29070101",
+    "controller": "shouki",
+    "kind": "weekly",
+    "name": "「正機の神」",
+    "sheet": "正機の神・紫電ドットモーション設定資料.png",
+    "sheetSHA256": "ae6c762d832198e49ed26178bd0e62447e950e1d112f73a77aec8f1f485372fb",
+    "luaSources": [
+      "weekly-shouki.lua"
+    ],
+    "nodes": [
+      "shouki-godmaking-arena"
+    ],
+    "moves": [
+      {
+        "move": "WN01",
+        "name": "炎氷の巨腕",
+        "recordedViews": [
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "arm-1",
+            "tick": 90,
+            "label": "炎氷の巨腕・一段目"
+          },
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "arm-2",
+            "tick": 168,
+            "label": "炎氷の巨腕・二段目"
+          },
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "arm-before",
+            "tick": 66,
+            "label": "炎氷の巨腕・片腕を引く"
+          }
+        ],
+        "effectSheet": {
+          "file": "正機の神・巨腕攻撃素材集（順13）.png",
+          "sha256": "b9ea15e5c68ae61e913753422b2775f1b71bb243c2876da9d3c79deb6acb5743"
+        },
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            90,
+            102
+          ],
+          [
+            168,
+            180
+          ]
+        ],
+        "floors": [
+          180
+        ]
+      },
+      {
+        "move": "WN02",
+        "name": "双掌の雷震",
+        "recordedViews": [
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "palm-both",
+            "tick": 168,
+            "label": "双掌の雷震・両腕"
+          },
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "palm-left",
+            "tick": 72,
+            "label": "双掌の雷震・左腕"
+          },
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "palm-right",
+            "tick": 120,
+            "label": "双掌の雷震・右腕"
+          }
+        ],
+        "effectSheet": {
+          "file": "正機の神・巨腕攻撃素材集（順13）.png",
+          "sha256": "b9ea15e5c68ae61e913753422b2775f1b71bb243c2876da9d3c79deb6acb5743"
+        },
+        "locks": [
+          36
+        ],
+        "windows": [
+          [
+            72,
+            78
+          ],
+          [
+            120,
+            126
+          ],
+          [
+            168,
+            174
+          ]
+        ]
+      },
+      {
+        "move": "WN03",
+        "name": "風渦の送り",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "launches": [
+          90,
+          150
+        ]
+      },
+      {
+        "move": "WN04",
+        "name": "雷輪の照射",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            108,
+            144
+          ],
+          [
+            210,
+            246
+          ]
+        ]
+      },
+      {
+        "move": "WN05",
+        "name": "神核の奔流",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            150,
+            234
+          ]
+        ]
+      },
+      {
+        "move": "WN07",
+        "name": "過負荷停止",
+        "recordedViews": []
+      },
+      {
+        "move": "WN08",
+        "name": "全身起動",
+        "recordedViews": [
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "armor-rise",
+            "tick": 120,
+            "label": "装甲起動"
+          }
+        ]
+      },
+      {
+        "move": "WN09",
+        "name": "神機の踏砕",
+        "recordedViews": [
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "armor-shot",
+            "tick": 68,
+            "label": "新式ヴォイド端末・装甲への射撃"
+          }
+        ],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            102,
+            114
+          ],
+          [
+            192,
+            204
+          ]
+        ]
+      },
+      {
+        "move": "WN10",
+        "name": "雷球の五連",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "launches": [
+          84,
+          108,
+          132,
+          156,
+          180
+        ]
+      },
+      {
+        "move": "WN11",
+        "name": "三元素の散布",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            120,
+            126
+          ],
+          [
+            180,
+            186
+          ],
+          [
+            240,
+            246
+          ]
+        ],
+        "floors": [
+          120,
+          180
+        ]
+      },
+      {
+        "move": "WN12",
+        "name": "氷路の突進",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            108,
+            132
+          ]
+        ],
+        "floors": [
+          126
+        ]
+      },
+      {
+        "move": "WN13",
+        "name": "水雷の掃射",
+        "recordedViews": [
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "retry-counter",
+            "tick": 10,
+            "label": "戦闘再開後に本体へ反撃"
+          }
+        ],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            108,
+            168
+          ],
+          [
+            216,
+            276
+          ]
+        ]
+      },
+      {
+        "move": "WN14",
+        "name": "端末の照準射撃",
+        "recordedViews": [
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "core-aim",
+            "tick": 666,
+            "label": "胸部の弱点を照準"
+          },
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "retry-aim",
+            "tick": 757,
+            "label": "再試練・胸部を照準"
+          }
+        ],
+        "locks": [
+          36
+        ],
+        "launches": [
+          60
+        ]
+      },
+      {
+        "move": "WN16",
+        "name": "刹那生滅・失敗側",
+        "recordedViews": [
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "time-strike",
+            "tick": 180,
+            "label": "時間切れ・刹那生滅が命中"
+          },
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "trial-timeout",
+            "tick": 0,
+            "label": "滅度機が2基残り、試練の時間切れ"
+          }
+        ],
+        "windows": [
+          [
+            180,
+            186
+          ]
+        ]
+      },
+      {
+        "move": "WN17",
+        "name": "神機崩落・反撃",
+        "recordedViews": [
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "core-counter",
+            "tick": 117,
+            "label": "露出した本体へ反撃"
+          },
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "core-hit",
+            "tick": 0,
+            "label": "胸部への射撃が命中"
+          },
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "core-opening",
+            "tick": 60,
+            "label": "神機崩落・10秒の攻撃機会"
+          },
+          {
+            "node": "shouki-godmaking-arena",
+            "view": "retry-hit",
+            "tick": 0,
+            "label": "再試練・胸部への射撃が命中"
+          }
+        ]
+      }
+    ],
+    "otherRecordedStates": {
+      "p2": [
+        {
+          "node": "shouki-godmaking-arena",
+          "view": "armor",
+          "tick": 0,
+          "label": "装甲起動後の上半身"
+        },
+        {
+          "node": "shouki-godmaking-arena",
+          "view": "armor-depleted",
+          "tick": 0,
+          "label": "装甲0の状態で戦闘再開"
+        }
+      ],
+      "WN15": [
+        {
+          "node": "shouki-godmaking-arena",
+          "view": "core-flight",
+          "tick": 726,
+          "label": "胸部への弾が飛行中"
+        },
+        {
+          "node": "shouki-godmaking-arena",
+          "view": "pod-1",
+          "tick": 170,
+          "label": "滅度機・1基目を破壊"
+        },
+        {
+          "node": "shouki-godmaking-arena",
+          "view": "pod-2",
+          "tick": 314,
+          "label": "滅度機・2基目を破壊"
+        },
+        {
+          "node": "shouki-godmaking-arena",
+          "view": "pod-3",
+          "tick": 498,
+          "label": "滅度機・3基目を破壊"
+        },
+        {
+          "node": "shouki-godmaking-arena",
+          "view": "pod-4",
+          "tick": 665,
+          "label": "滅度機・4基目を破壊"
+        },
+        {
+          "node": "shouki-godmaking-arena",
+          "view": "pods",
+          "tick": 60,
+          "label": "滅度機の試練・4基が出現"
+        },
+        {
+          "node": "shouki-godmaking-arena",
+          "view": "retry-pods",
+          "tick": 60,
+          "label": "再試練・滅度機4基が出現"
+        },
+        {
+          "node": "shouki-godmaking-arena",
+          "view": "retry-pods-clear",
+          "tick": 756,
+          "label": "再試練・4基すべてを破壊"
+        }
+      ],
+      "p1": [
+        {
+          "node": "shouki-godmaking-arena",
+          "view": "torso",
+          "tick": 0,
+          "label": "くびれから上の開戦"
+        }
+      ]
+    },
+    "bodyMotionReview": {
+      "candidateMoveIds": [
+        "WN01",
+        "WN02"
+      ],
+      "remaining": "順13の巨腕はR458で確認。属性別の床煙と可動部の初回表示は実機未確認。"
+    }
+  },
+  {
+    "encounter": "boss-29010101",
+    "controller": "dvalin",
+    "kind": "weekly",
+    "name": "空を裂く魔龍",
+    "sheet": "トワリン風魔龍 設定資料シート.png",
+    "sheetSHA256": "2e91bb0844e6135299f08fe35b6ccd4b644e50c67664e540fbeba99f8059aac0",
+    "luaSources": [
+      "weekly-dvalin.lua"
+    ],
+    "nodes": [
+      "dvalin-sky-arena"
+    ],
+    "moves": [
+      {
+        "move": "WD01",
+        "name": "低空急襲",
+        "recordedViews": [
+          {
+            "node": "dvalin-sky-arena",
+            "view": "dive-rise",
+            "tick": 113,
+            "label": "突進から上昇"
+          },
+          {
+            "node": "dvalin-sky-arena",
+            "view": "dive-strike",
+            "tick": 84,
+            "label": "翼をしならせて突進"
+          },
+          {
+            "node": "dvalin-sky-arena",
+            "view": "dive-tell",
+            "tick": 52,
+            "label": "急降下へ向けて傾く"
+          }
+        ],
+        "kind": "dive",
+        "lock": 42
+      },
+      {
+        "move": "WD02",
+        "name": "首振りの牙",
+        "recordedViews": [
+          {
+            "node": "dvalin-sky-arena",
+            "view": "bite-strike",
+            "tick": 95,
+            "label": "噛みつき"
+          },
+          {
+            "node": "dvalin-sky-arena",
+            "view": "bite-tell",
+            "tick": 71,
+            "label": "前脚を残して首を引く"
+          }
+        ],
+        "kind": "bite",
+        "lock": 36
+      },
+      {
+        "move": "WD03",
+        "name": "蒼嵐の吐息",
+        "recordedViews": [],
+        "effectSheet": {
+          "file": "トワリン広域ブレス素材シート（順12）.png",
+          "sha256": "3c6ad4acaff1b10a9fb9a80e79251e7b38898f998d90453a07e665779b49cc81"
+        },
+        "kind": "breath",
+        "lock": 48
+      },
+      {
+        "move": "WD04",
+        "name": "連なる風弾",
+        "recordedViews": [],
+        "kind": "bolts",
+        "lock": 54
+      },
+      {
+        "move": "WD05",
+        "name": "終天の嵐",
+        "recordedViews": [],
+        "kind": "floor",
+        "lock": 60
+      },
+      {
+        "move": "WD06",
+        "name": "巨大風弾",
+        "recordedViews": [],
+        "kind": "giant",
+        "lock": 60
+      },
+      {
+        "move": "WD07",
+        "name": "嵐の降雨",
+        "recordedViews": [],
+        "kind": "rain",
+        "lock": 60
+      },
+      {
+        "move": "WD08",
+        "name": "首の結晶・露出",
+        "recordedViews": [
+          {
+            "node": "dvalin-sky-arena",
+            "view": "crystal-fall",
+            "tick": 20,
+            "label": "首を落としてダウン"
+          },
+          {
+            "node": "dvalin-sky-arena",
+            "view": "crystal-hit",
+            "tick": 43,
+            "label": "首の結晶に命中"
+          },
+          {
+            "node": "dvalin-sky-arena",
+            "view": "crystal-open",
+            "tick": 42,
+            "label": "結晶の露出・1回目"
+          },
+          {
+            "node": "dvalin-sky-arena",
+            "view": "crystal-rise",
+            "tick": 439,
+            "label": "首と翼を起こす"
+          },
+          {
+            "node": "dvalin-sky-arena",
+            "view": "crystal-step",
+            "tick": 14,
+            "label": "最初の踏み場に着地"
+          },
+          {
+            "node": "dvalin-sky-arena",
+            "view": "step-lower",
+            "tick": 500,
+            "label": "足元の床まで降下中"
+          }
+        ],
+        "kind": "exposure",
+        "lock": 0
+      }
+    ],
+    "otherRecordedStates": {
+      "idle": [
+        {
+          "node": "dvalin-sky-arena",
+          "view": "floor",
+          "tick": 0,
+          "label": "危険床と安全な足場"
+        }
+      ]
+    },
+    "bodyMotionReview": {
+      "candidateMoveIds": [
+        "WD03"
+      ],
+      "remaining": "既存の翼・首の吸気と吐き終わりを確認。残りは吐息の中継と床終端。"
+    }
+  },
+  {
+    "encounter": "boss-29130201",
+    "controller": "false_moon",
+    "kind": "weekly",
+    "name": "「博士」（偽月の異端者）",
+    "sheet": "偽月の異端者ドットーレ設定資料集.png",
+    "sheetSHA256": "a2188eaf515c7d3115af023ef435e9cb03fd81277c74dcd9423b531f6855427b",
+    "luaSources": [
+      "weekly-false-moon-attacks.lua",
+      "weekly-false-moon.lua"
+    ],
+    "nodes": [
+      "nod-false-moon-court",
+      "nod-false-moon-rift"
+    ],
+    "moves": [
+      {
+        "move": "WM01",
+        "name": "月輪の転位",
+        "recordedViews": [],
+        "locks": [
+          42
+        ]
+      },
+      {
+        "move": "WM02",
+        "name": "三条の水光",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            96,
+            108
+          ],
+          [
+            156,
+            168
+          ]
+        ]
+      },
+      {
+        "move": "WM03",
+        "name": "雷線と追雷",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            108,
+            120
+          ],
+          [
+            204,
+            210
+          ],
+          [
+            264,
+            270
+          ]
+        ]
+      },
+      {
+        "move": "WM04",
+        "name": "三月の近接連奏",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            96,
+            102
+          ],
+          [
+            168,
+            174
+          ],
+          [
+            252,
+            258
+          ],
+          [
+            336,
+            348
+          ]
+        ]
+      },
+      {
+        "move": "WM05",
+        "name": "古月の落柱",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            108,
+            114
+          ],
+          [
+            150,
+            156
+          ],
+          [
+            192,
+            198
+          ],
+          [
+            234,
+            240
+          ],
+          [
+            276,
+            282
+          ]
+        ]
+      },
+      {
+        "move": "WM06",
+        "name": "雨の逆行",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            96,
+            102
+          ],
+          [
+            156,
+            162
+          ],
+          [
+            216,
+            222
+          ],
+          [
+            396,
+            408
+          ]
+        ]
+      },
+      {
+        "move": "WM07",
+        "name": "月影の跳刃",
+        "recordedViews": [],
+        "locks": [
+          48,
+          276
+        ],
+        "windows": [
+          [
+            90,
+            96
+          ],
+          [
+            162,
+            168
+          ],
+          [
+            234,
+            240
+          ],
+          [
+            330,
+            342
+          ]
+        ]
+      },
+      {
+        "move": "WM08",
+        "name": "偽月の衝撃と遺骸",
+        "recordedViews": [
+          {
+            "node": "nod-false-moon-court",
+            "view": "ward-hit",
+            "tick": 360,
+            "label": "柱の保護範囲外で衝撃を受ける"
+          },
+          {
+            "node": "nod-false-moon-court",
+            "view": "ward-protected",
+            "tick": 360,
+            "label": "柱の青い枠の内側で衝撃を防ぐ"
+          },
+          {
+            "node": "nod-false-moon-court",
+            "view": "ward-tell",
+            "tick": 300,
+            "label": "偽月の衝撃・柱の保護を予告"
+          }
+        ],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            120,
+            126
+          ],
+          [
+            360,
+            372
+          ]
+        ]
+      },
+      {
+        "move": "WM09",
+        "name": "禁令・停止",
+        "recordedViews": []
+      },
+      {
+        "move": "WM10",
+        "name": "禁令・直視",
+        "recordedViews": []
+      },
+      {
+        "move": "WM11",
+        "name": "方位の錯乱・安定入力版",
+        "recordedViews": []
+      },
+      {
+        "move": "WM12",
+        "name": "禁令の罰",
+        "recordedViews": [],
+        "locks": [
+          36
+        ],
+        "windows": [
+          [
+            60,
+            66
+          ]
+        ]
+      },
+      {
+        "move": "WM13",
+        "name": "蝕月領域と入口",
+        "recordedViews": [
+          {
+            "node": "nod-false-moon-court",
+            "view": "rift-enter",
+            "tick": 120,
+            "label": "裂け目に入り、異界へ移る"
+          },
+          {
+            "node": "nod-false-moon-court",
+            "view": "rift-missed",
+            "tick": 810,
+            "label": "外界にとどまり、裂け目の受付が終了"
+          },
+          {
+            "node": "nod-false-moon-court",
+            "view": "rift-opens",
+            "tick": 120,
+            "label": "中央に裂け目が開く"
+          }
+        ]
+      },
+      {
+        "move": "WM14",
+        "name": "裂け目への移行",
+        "recordedViews": [
+          {
+            "node": "nod-false-moon-rift",
+            "view": "inner-entry",
+            "tick": 90,
+            "label": "異界に到着"
+          }
+        ]
+      },
+      {
+        "move": "WM15",
+        "name": "異界の三擬影",
+        "recordedViews": [
+          {
+            "node": "nod-false-moon-rift",
+            "view": "inner-exit",
+            "tick": 199,
+            "label": "擬影1体を倒し、右端の出口へ"
+          },
+          {
+            "node": "nod-false-moon-rift",
+            "view": "three-shadows",
+            "tick": 1,
+            "label": "異界に現れる三擬影"
+          }
+        ]
+      },
+      {
+        "move": "WM16",
+        "name": "異界崩落・帰還",
+        "recordedViews": [
+          {
+            "node": "nod-false-moon-court",
+            "view": "early-exposure",
+            "tick": 120,
+            "label": "早期帰還後も6秒間反撃できる"
+          },
+          {
+            "node": "nod-false-moon-court",
+            "view": "exposure",
+            "tick": 120,
+            "label": "異界崩落・6秒の反撃が始まる"
+          },
+          {
+            "node": "nod-false-moon-court",
+            "view": "recovery",
+            "tick": 480,
+            "label": "6秒の反撃が終わる"
+          },
+          {
+            "node": "nod-false-moon-court",
+            "view": "return",
+            "tick": 90,
+            "label": "擬影3体を倒して外界へ帰還"
+          },
+          {
+            "node": "nod-false-moon-court",
+            "view": "return-early",
+            "tick": 90,
+            "label": "擬影1体で早期帰還"
+          },
+          {
+            "node": "nod-false-moon-court",
+            "view": "return-one",
+            "tick": 96,
+            "label": "早期帰還の損傷・本体に136ダメージ"
+          },
+          {
+            "node": "nod-false-moon-court",
+            "view": "return-three",
+            "tick": 96,
+            "label": "帰還時の損傷・本体に408ダメージ"
+          }
+        ]
+      },
+      {
+        "move": "WM17",
+        "name": "偽月の回帰",
+        "recordedViews": [
+          {
+            "node": "nod-false-moon-court",
+            "view": "moon-reverse",
+            "tick": 54,
+            "label": "月輪が逆方向へ回る"
+          },
+          {
+            "node": "nod-false-moon-court",
+            "view": "rewind-before",
+            "tick": 119,
+            "label": "回帰による回復の直前"
+          },
+          {
+            "node": "nod-false-moon-court",
+            "view": "rewind-healed",
+            "tick": 120,
+            "label": "偽月の回帰・HPが340回復"
+          },
+          {
+            "node": "nod-false-moon-court",
+            "view": "rewind-start",
+            "tick": 0,
+            "label": "偽月の回帰が始まる"
+          }
+        ]
+      },
+      {
+        "move": "WM18",
+        "name": "禁令・場面・終了管理",
+        "recordedViews": []
+      }
+    ],
+    "otherRecordedStates": {},
+    "bodyMotionReview": {
+      "candidateMoveIds": [],
+      "remaining": "WM01・02の移動前後の月輪と、腕から残る斬線。"
+    }
+  },
+  {
+    "encounter": "boss-29122000",
+    "controller": "game_before_gate",
+    "kind": "weekly",
+    "name": "扉に通ずる対局",
+    "sheet": null,
+    "sheetSHA256": null,
+    "luaSources": [
+      "weekly-gate-moves.lua",
+      "weekly-gate.lua"
+    ],
+    "nodes": [
+      "mond-gate-chess-court"
+    ],
+    "moves": [
+      {
+        "move": "WT01",
+        "name": "駒王の三歩",
+        "recordedViews": [],
+        "locks": [
+          30,
+          90,
+          150
+        ],
+        "windows": [
+          [
+            72,
+            78
+          ],
+          [
+            132,
+            138
+          ],
+          [
+            204,
+            216
+          ]
+        ]
+      },
+      {
+        "move": "WT02",
+        "name": "城駒と跳馬",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            252,
+            258
+          ],
+          [
+            300,
+            306
+          ]
+        ],
+        "shots": [
+          {
+            "spawn_ticks": [
+              90,
+              150
+            ],
+            "ttl_ticks": 72
+          }
+        ]
+      },
+      {
+        "move": "WT03",
+        "name": "奇手・三兵の盾",
+        "recordedViews": []
+      },
+      {
+        "move": "WT04",
+        "name": "戦車の誘導突進",
+        "recordedViews": [],
+        "locks": [
+          72
+        ],
+        "windows": [
+          [
+            120,
+            156
+          ]
+        ]
+      },
+      {
+        "move": "WT05",
+        "name": "僧駒の斜雷",
+        "recordedViews": [],
+        "windows": [
+          [
+            90,
+            96
+          ],
+          [
+            132,
+            138
+          ],
+          [
+            174,
+            180
+          ]
+        ]
+      },
+      {
+        "move": "WT06",
+        "name": "女王駒の炎列",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "shots": [
+          {
+            "spawn_ticks": [
+              84,
+              114,
+              144
+            ],
+            "ttl_ticks": 72
+          }
+        ]
+      },
+      {
+        "move": "WT07",
+        "name": "双刃の回し駒",
+        "recordedViews": [],
+        "locks": [
+          36
+        ],
+        "windows": [
+          [
+            78,
+            84
+          ],
+          [
+            132,
+            138
+          ]
+        ]
+      },
+      {
+        "move": "WT08",
+        "name": "十字と斜めの盤面",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            120,
+            132
+          ],
+          [
+            228,
+            240
+          ]
+        ]
+      },
+      {
+        "move": "WT09",
+        "name": "盤を降りる王族",
+        "recordedViews": []
+      },
+      {
+        "move": "WT10",
+        "name": "王剣・体当り・旋斬",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            84,
+            90
+          ],
+          [
+            144,
+            150
+          ],
+          [
+            210,
+            222
+          ]
+        ]
+      },
+      {
+        "move": "WT11",
+        "name": "跳馬落剣と城列",
+        "recordedViews": [],
+        "locks": [
+          54,
+          174
+        ],
+        "windows": [
+          [
+            120,
+            132
+          ]
+        ],
+        "shots": [
+          {
+            "spawn_ticks": [
+              210,
+              246
+            ],
+            "ttl_ticks": 72
+          }
+        ]
+      },
+      {
+        "move": "WT12",
+        "name": "女王の雷槍と水馬",
+        "recordedViews": [],
+        "locks": [
+          42,
+          132
+        ],
+        "windows": [
+          [
+            90,
+            102
+          ],
+          [
+            186,
+            198
+          ]
+        ]
+      },
+      {
+        "move": "WT13",
+        "name": "水兵の内外環",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            108,
+            120
+          ],
+          [
+            198,
+            210
+          ]
+        ]
+      },
+      {
+        "move": "WT14",
+        "name": "水渦と火炎追走",
+        "recordedViews": [],
+        "locks": [
+          48,
+          180
+        ],
+        "windows": [
+          [
+            228,
+            288
+          ]
+        ]
+      },
+      {
+        "move": "WT15",
+        "name": "轟音の礼砲",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            150,
+            162
+          ],
+          [
+            228,
+            240
+          ]
+        ]
+      },
+      {
+        "move": "WT16",
+        "name": "キングのチェックメイト",
+        "recordedViews": []
+      },
+      {
+        "move": "WT17",
+        "name": "クイーンの津波と誘導",
+        "recordedViews": []
+      },
+      {
+        "move": "WT18",
+        "name": "王族の体勢崩し",
+        "recordedViews": []
+      },
+      {
+        "move": "WT19",
+        "name": "分け与える命",
+        "recordedViews": []
+      },
+      {
+        "move": "WT20",
+        "name": "対局・凍結・共有進行",
+        "recordedViews": []
+      }
+    ],
+    "otherRecordedStates": {},
+    "bodyMotionReview": {
+      "candidateMoveIds": [],
+      "remaining": "順14未着。WT01・02・04の踏み込み、直進、跳躍。"
+    }
+  },
+  {
+    "encounter": "boss-29091001",
+    "controller": "knave",
+    "kind": "weekly",
+    "name": "「召使」",
+    "sheet": "召使・二形態SDキャラクター設定資料.png",
+    "sheetSHA256": "7a64da2b0ad7ceae79abb8decbac17a3bc7a7da4ae95261f0d19647f8a82a575",
+    "luaSources": [
+      "weekly-knave.lua"
+    ],
+    "nodes": [
+      "knave-crimson-court"
+    ],
+    "moves": [
+      {
+        "move": "WK01",
+        "name": "鎌刃の二連",
+        "recordedViews": [
+          {
+            "node": "knave-crimson-court",
+            "view": "scythe-first",
+            "tick": 60,
+            "label": "鎌刃の二連・一段目"
+          },
+          {
+            "node": "knave-crimson-court",
+            "view": "scythe-second",
+            "tick": 102,
+            "label": "鎌刃の二連・二段目"
+          },
+          {
+            "node": "knave-crimson-court",
+            "view": "scythe-tell",
+            "tick": 46,
+            "label": "鎌刃の二連・鎌を引く"
+          }
+        ],
+        "locks": [
+          30
+        ],
+        "windows": [
+          [
+            60,
+            66
+          ],
+          [
+            102,
+            108
+          ]
+        ]
+      },
+      {
+        "move": "WK02",
+        "name": "鉤斬りと踏込",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            90,
+            96
+          ],
+          [
+            150,
+            156
+          ]
+        ]
+      },
+      {
+        "move": "WK03",
+        "name": "回転鎌の投射",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "projectiles": [
+          {
+            "spawn_ticks": [
+              90
+            ],
+            "ttl_ticks": 120,
+            "hit_cap": 1
+          }
+        ]
+      },
+      {
+        "move": "WK04",
+        "name": "紅影疾走",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            96,
+            108
+          ]
+        ]
+      },
+      {
+        "move": "WK05",
+        "name": "空中輪刈",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            138,
+            150
+          ],
+          [
+            198,
+            204
+          ]
+        ]
+      },
+      {
+        "move": "WK06",
+        "name": "横滑り・迎撃",
+        "recordedViews": [],
+        "locks": [
+          30
+        ],
+        "windows": [
+          [
+            120,
+            126
+          ]
+        ]
+      },
+      {
+        "move": "WK07",
+        "name": "血償の宣告",
+        "recordedViews": [
+          {
+            "node": "knave-crimson-court",
+            "view": "contract",
+            "tick": 120,
+            "label": "旅人に命の契約が付く"
+          }
+        ]
+      },
+      {
+        "move": "WK10",
+        "name": "赤宴・地紋",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            180,
+            192
+          ],
+          [
+            252,
+            264
+          ],
+          [
+            324,
+            336
+          ]
+        ]
+      },
+      {
+        "move": "WK11",
+        "name": "凶月の羽化",
+        "recordedViews": [
+          {
+            "node": "knave-crimson-court",
+            "view": "double",
+            "tick": 144,
+            "label": "凶月・双鎌"
+          },
+          {
+            "node": "knave-crimson-court",
+            "view": "transform-double",
+            "tick": 144,
+            "label": "凶月の羽化・双鎌が現れる"
+          },
+          {
+            "node": "knave-crimson-court",
+            "view": "transform-start",
+            "tick": 60,
+            "label": "凶月の羽化・片鎌から変身"
+          }
+        ]
+      },
+      {
+        "move": "WK12",
+        "name": "双鎌の六閃",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            84,
+            90
+          ],
+          [
+            120,
+            126
+          ],
+          [
+            156,
+            162
+          ],
+          [
+            216,
+            222
+          ],
+          [
+            252,
+            258
+          ],
+          [
+            300,
+            306
+          ]
+        ]
+      },
+      {
+        "move": "WK13",
+        "name": "双輪と刺脚",
+        "recordedViews": [],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            330,
+            336
+          ],
+          [
+            372,
+            378
+          ]
+        ],
+        "projectiles": [
+          {
+            "spawn_ticks": [
+              90,
+              150
+            ],
+            "ttl_ticks": 150,
+            "hit_cap": 1
+          }
+        ]
+      },
+      {
+        "move": "WK14",
+        "name": "赤宴・内外三巡",
+        "recordedViews": [
+          {
+            "node": "knave-crimson-court",
+            "view": "feather",
+            "tick": 123,
+            "label": "完済して羽印を取得"
+          },
+          {
+            "node": "knave-crimson-court",
+            "view": "repay",
+            "tick": 3,
+            "label": "返済灯・1回目の返済"
+          }
+        ],
+        "locks": [
+          72
+        ],
+        "windows": [
+          [
+            180,
+            192
+          ],
+          [
+            288,
+            300
+          ],
+          [
+            396,
+            408
+          ]
+        ]
+      },
+      {
+        "move": "WK15",
+        "name": "赤宴・前方奔流",
+        "recordedViews": [
+          {
+            "node": "knave-crimson-court",
+            "view": "feast-ended",
+            "tick": 247,
+            "label": "前方奔流が収まり、羽印を保持"
+          },
+          {
+            "node": "knave-crimson-court",
+            "view": "feast-first",
+            "tick": 180,
+            "label": "羽印を温存・前方奔流を範囲外から回避"
+          },
+          {
+            "node": "knave-crimson-court",
+            "view": "feast-interrupt-window",
+            "tick": 96,
+            "label": "羽印で赤宴を中断できる時間"
+          },
+          {
+            "node": "knave-crimson-court",
+            "view": "feast-second",
+            "tick": 240,
+            "label": "羽印を温存・前方奔流の二段目も回避"
+          },
+          {
+            "node": "knave-crimson-court",
+            "view": "feast-tell",
+            "tick": 0,
+            "label": "赤宴・前方奔流の予兆"
+          }
+        ],
+        "locks": [
+          60
+        ],
+        "windows": [
+          [
+            180,
+            186
+          ],
+          [
+            240,
+            246
+          ]
+        ]
+      },
+      {
+        "move": "WK16",
+        "name": "凶月の三射",
+        "recordedViews": [],
+        "locks": [
+          48
+        ],
+        "windows": [
+          [
+            90,
+            96
+          ],
+          [
+            162,
+            168
+          ],
+          [
+            234,
+            240
+          ]
+        ]
+      },
+      {
+        "move": "WK17",
+        "name": "断宴・反撃",
+        "recordedViews": [
+          {
+            "node": "knave-crimson-court",
+            "view": "feast-stopped",
+            "tick": 36,
+            "label": "羽印で赤宴を中断・3.6秒の反撃"
+          }
+        ]
+      },
+      {
+        "move": "WK18",
+        "name": "赤月降臨",
+        "recordedViews": [],
+        "locks": [
+          90,
+          270
+        ],
+        "windows": [
+          [
+            150,
+            156
+          ],
+          [
+            222,
+            228
+          ],
+          [
+            330,
+            342
+          ],
+          [
+            402,
+            414
+          ]
+        ]
+      }
+    ],
+    "otherRecordedStates": {
+      "idle": [
+        {
+          "node": "knave-crimson-court",
+          "view": "single",
+          "tick": 0,
+          "label": "片鎌の構え"
+        }
+      ]
+    },
+    "bodyMotionReview": {
+      "candidateMoveIds": [],
+      "remaining": "WK01・03の手持ちの鎌と投射中の鎌の分離。"
+    }
+  },
+  {
+    "encounter": "original-tide-surveyor",
+    "controller": "surveyor",
+    "kind": "weekly",
+    "name": "測潮機関士",
+    "sheet": null,
+    "sheetSHA256": null,
+    "luaSources": [
+      "weekly-surveyor.lua"
+    ],
+    "nodes": [
+      "tide-calibration-hall"
+    ],
+    "moves": [
+      {
+        "move": "TS01",
+        "name": "測距パルス",
+        "recordedViews": [],
+        "pose": "sight",
+        "warning": 60,
+        "mark": true
+      },
+      {
+        "move": "TS02",
+        "name": "反響パルス",
+        "recordedViews": [],
+        "pose": "sight",
+        "warning": 66
+      },
+      {
+        "move": "TS03",
+        "name": "床下の圧力波",
+        "recordedViews": [],
+        "pose": "meter",
+        "warning": 64
+      },
+      {
+        "move": "TS04",
+        "name": "振り子払い",
+        "recordedViews": [],
+        "pose": "swing",
+        "warning": 48
+      },
+      {
+        "move": "TS05",
+        "name": "二連振り子",
+        "recordedViews": [],
+        "pose": "swing",
+        "warning": 48
+      },
+      {
+        "move": "TS06",
+        "name": "左右の検査光",
+        "recordedViews": [],
+        "pose": "pendulum",
+        "warning": 54
+      },
+      {
+        "move": "TS07",
+        "name": "排水弁の三連波",
+        "recordedViews": [],
+        "pose": "stand",
+        "warning": 66
+      },
+      {
+        "move": "TS08",
+        "name": "水門整流",
+        "recordedViews": [],
+        "pose": "stand",
+        "warning": 68
+      },
+      {
+        "move": "TS09",
+        "name": "両側排水・中央噴流",
+        "recordedViews": [],
+        "pose": "stand",
+        "warning": 60
+      }
+    ],
+    "otherRecordedStates": {},
+    "bodyMotionReview": {
+      "candidateMoveIds": [],
+      "remaining": "順16未着。TS01・04の測距器、支点、水面パルス。"
+    }
+  },
+  {
+    "encounter": "original-twin-shuttle-loom",
+    "controller": "loom",
+    "kind": "weekly",
+    "name": "双杼織機",
+    "sheet": null,
+    "sheetSHA256": null,
+    "luaSources": [
+      "weekly-loom.lua"
+    ],
+    "nodes": [
+      "buried-weaving-room"
+    ],
+    "moves": [
+      {
+        "move": "LW01",
+        "name": "左右の送り糸",
+        "recordedViews": []
+      },
+      {
+        "move": "LW02",
+        "name": "かがり糸の柱",
+        "recordedViews": []
+      },
+      {
+        "move": "LW03",
+        "name": "床を走る横糸",
+        "recordedViews": []
+      },
+      {
+        "move": "LW04",
+        "name": "上糸・中央の返し縫い",
+        "recordedViews": []
+      }
+    ],
+    "otherRecordedStates": {},
+    "bodyMotionReview": {
+      "candidateMoveIds": [],
+      "remaining": "順17未着。LW01・03の左右の杼、横糸、支点。"
+    }
+  },
+  {
+    "encounter": "stygian-farka",
+    "controller": "farka",
+    "kind": "stygian",
+    "name": "ファルカ模擬戦",
+    "sheet": "ファルカ キャラクター設定資料シート.png",
+    "sheetSHA256": "dd59732b69a6e921b110a70a2a0340d83d428aad5603bcddc72600f9f2733bc5",
+    "luaSources": [
+      "stygian-farka-moves.lua",
+      "stygian-farka-view.lua",
+      "stygian-farka.lua"
+    ],
+    "nodes": [
+      "mond-stygian-dual-court"
+    ],
+    "moves": [
+      {
+        "move": "FK01",
+        "name": "二刀の通常連撃",
+        "recordedViews": []
+      },
+      {
+        "move": "FK02",
+        "name": "初回元素スキル／前方跳び斬り",
+        "recordedViews": []
+      },
+      {
+        "move": "FK03",
+        "name": "特殊E／跳躍・双剣突き立て",
+        "recordedViews": []
+      },
+      {
+        "move": "FK04",
+        "name": "特殊重撃／クロス切り上げ",
+        "recordedViews": []
+      },
+      {
+        "move": "FK05",
+        "name": "元素爆発／前進二連撃",
+        "recordedViews": []
+      },
+      {
+        "move": "FK06",
+        "name": "二刀の構え直し（非攻撃）",
+        "recordedViews": []
+      },
+      {
+        "move": "FK07",
+        "name": "終盤連係（新規判定を持たない親）",
+        "recordedViews": [
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "a-after-contact",
+            "tick": 288,
+            "label": "連係A・接触後の反撃"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "a-counter-1",
+            "tick": 114,
+            "label": "連係A・反撃1開始"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "a-counter-2",
+            "tick": 288,
+            "label": "連係A・反撃2開始"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "a-first-contact",
+            "tick": 258,
+            "label": "連係A・一撃目に接触"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "a-first-evade",
+            "tick": 258,
+            "label": "連係A・一撃目を回避"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "a-plunge-contact",
+            "tick": 102,
+            "label": "連係A・突き立てに接触"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "a-plunge-evade",
+            "tick": 102,
+            "label": "連係A・突き立てを回避"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "a-second-contact",
+            "tick": 270,
+            "label": "連係A・二撃目に接触"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "a-second-evade",
+            "tick": 270,
+            "label": "連係A・二撃目を回避"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "b-after-contact",
+            "tick": 384,
+            "label": "連係B・接触後の反撃"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "b-afterimage",
+            "tick": 296,
+            "label": "連係B・二連撃の残像"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "b-counter-1",
+            "tick": 114,
+            "label": "連係B・反撃1開始"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "b-counter-2",
+            "tick": 384,
+            "label": "連係B・反撃2開始"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "b-first-contact",
+            "tick": 309,
+            "label": "連係B・一撃目に接触"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "b-first-evade",
+            "tick": 309,
+            "label": "連係B・一撃目を回避"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "b-plunge-contact",
+            "tick": 102,
+            "label": "連係B・突き立てに接触"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "b-plunge-evade",
+            "tick": 102,
+            "label": "連係B・突き立てを回避"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "b-second-contact",
+            "tick": 375,
+            "label": "連係B・二撃目に接触"
+          },
+          {
+            "node": "mond-stygian-dual-court",
+            "view": "b-second-evade",
+            "tick": 375,
+            "label": "連係B・二撃目を回避"
+          }
+        ]
+      }
+    ],
+    "otherRecordedStates": {}
+  },
+  {
+    "encounter": "stygian-beidou",
+    "controller": "beidou",
+    "kind": "stygian",
+    "name": "北斗・反撃読み合い",
+    "sheet": "北斗 幽境ボス設定資料集.png",
+    "sheetSHA256": "0d939a06bd225abd766688107c599b9b74dba72a2ebaadd58147721fdeee1a88",
+    "luaSources": [
+      "stygian-beidou.lua"
+    ],
+    "nodes": [
+      "liyue-stygian-deck"
+    ],
+    "moves": [
+      {
+        "move": "sweep",
+        "name": "甲板すれすれの横薙ぎ",
+        "recordedViews": []
+      },
+      {
+        "move": "overhead",
+        "name": "踏み込みの振り下ろし",
+        "recordedViews": []
+      },
+      {
+        "move": "quiet",
+        "name": "見切りの一閃",
+        "recordedViews": [
+          {
+            "node": "liyue-stygian-deck",
+            "view": "quiet-evade",
+            "tick": 7,
+            "label": "見切りの一閃・範囲外へ回避"
+          },
+          {
+            "node": "liyue-stygian-deck",
+            "view": "quiet-hit",
+            "tick": 7,
+            "label": "見切りの一閃・被弾"
+          },
+          {
+            "node": "liyue-stygian-deck",
+            "view": "quiet-tell",
+            "tick": 0,
+            "label": "構えを待つ・見切りの一閃の予告"
+          }
+        ]
+      },
+      {
+        "move": "baited",
+        "name": "誘い返し",
+        "recordedViews": [
+          {
+            "node": "liyue-stygian-deck",
+            "view": "bait-evade",
+            "tick": 7,
+            "label": "誘い返し・範囲外へ回避"
+          },
+          {
+            "node": "liyue-stygian-deck",
+            "view": "bait-hit",
+            "tick": 7,
+            "label": "誘い返し・被弾"
+          },
+          {
+            "node": "liyue-stygian-deck",
+            "view": "bait-tell",
+            "tick": 0,
+            "label": "構えに打ち込む・誘い返しの予告"
+          }
+        ]
+      },
+      {
+        "move": "wake",
+        "name": "返し波",
+        "recordedViews": [
+          {
+            "node": "liyue-stygian-deck",
+            "view": "wake-hit",
+            "tick": 7,
+            "label": "返し波・床で被弾"
+          },
+          {
+            "node": "liyue-stygian-deck",
+            "view": "wake-jump",
+            "tick": 7,
+            "label": "返し波・ジャンプで回避"
+          },
+          {
+            "node": "liyue-stygian-deck",
+            "view": "wake-tell",
+            "tick": 0,
+            "label": "誘い返しに続く返し波の予告"
+          }
+        ]
+      }
+    ],
+    "otherRecordedStates": {
+      "recover": [
+        {
+          "node": "liyue-stygian-deck",
+          "view": "bait-recovery",
+          "tick": 0,
+          "label": "返し波の後に反撃"
+        },
+        {
+          "node": "liyue-stygian-deck",
+          "view": "quiet-recovery",
+          "tick": 0,
+          "label": "見切りの一閃の後に反撃"
+        }
+      ],
+      "guard": [
+        {
+          "node": "liyue-stygian-deck",
+          "view": "guard",
+          "tick": 0,
+          "label": "北斗・構え"
+        }
+      ]
+    }
+  },
+  {
+    "encounter": "stygian-wanderer",
+    "controller": "wanderer",
+    "kind": "stygian",
+    "name": "放浪者・空中決闘",
+    "sheet": "放浪者のSDキャラクター設定資料集.png",
+    "sheetSHA256": "6aa12cba0b0392d9cddc2c5aebdea762568e0f42db54b5e0ddd272dadf44d300",
+    "luaSources": [
+      "stygian-wanderer-moves.lua",
+      "stygian-wanderer-view.lua",
+      "stygian-wanderer.lua"
+    ],
+    "nodes": [
+      "sumeru-stygian-windcourt"
+    ],
+    "moves": [
+      {
+        "move": "WD01",
+        "name": "刻み風",
+        "recordedViews": [],
+        "lock": 22,
+        "windows": [
+          [
+            52,
+            59
+          ],
+          [
+            89,
+            96
+          ],
+          [
+            126,
+            134
+          ]
+        ]
+      },
+      {
+        "move": "WD02",
+        "name": "渡り風",
+        "recordedViews": [
+          {
+            "node": "sumeru-stygian-windcourt",
+            "view": "wind-afterimage",
+            "tick": 95,
+            "label": "渡り風の突進と残像"
+          }
+        ],
+        "lock": 30,
+        "windows": [
+          [
+            83,
+            124
+          ]
+        ]
+      },
+      {
+        "move": "WD03",
+        "name": "風標の結び",
+        "recordedViews": [
+          {
+            "node": "sumeru-stygian-windcourt",
+            "view": "platform-recovery",
+            "tick": 391,
+            "label": "風標を踏んで放浪者を中段に降ろす"
+          }
+        ],
+        "lock": 36,
+        "windows": [
+          [
+            429,
+            441
+          ]
+        ]
+      },
+      {
+        "move": "WD04",
+        "name": "一線落ち",
+        "recordedViews": [],
+        "lock": 46,
+        "windows": [
+          [
+            128,
+            138
+          ]
+        ]
+      },
+      {
+        "move": "WD05",
+        "name": "逆巻く二段",
+        "recordedViews": [],
+        "lock": 25,
+        "windows": [
+          [
+            64,
+            76
+          ],
+          [
+            140,
+            152
+          ]
+        ]
+      },
+      {
+        "move": "WD06",
+        "name": "四風の決着",
+        "recordedViews": [
+          {
+            "node": "sumeru-stygian-windcourt",
+            "view": "mark-one",
+            "tick": 331,
+            "label": "四風の決着・中段の風標を点灯"
+          },
+          {
+            "node": "sumeru-stygian-windcourt",
+            "view": "mark-two",
+            "tick": 406,
+            "label": "四風の決着・中央上段の風標を点灯"
+          },
+          {
+            "node": "sumeru-stygian-windcourt",
+            "view": "narrow-center-before",
+            "tick": 559,
+            "label": "幅112pxの門・中央で最後の風を待つ"
+          },
+          {
+            "node": "sumeru-stygian-windcourt",
+            "view": "narrow-center-result",
+            "tick": 574,
+            "label": "幅112pxの門・中央で最後の風を防ぐ"
+          },
+          {
+            "node": "sumeru-stygian-windcourt",
+            "view": "narrow-edge-before",
+            "tick": 559,
+            "label": "幅112pxの門・中心より右で最後の風を待つ"
+          },
+          {
+            "node": "sumeru-stygian-windcourt",
+            "view": "narrow-edge-result",
+            "tick": 574,
+            "label": "幅112pxの門・外側で最後の風を受ける"
+          },
+          {
+            "node": "sumeru-stygian-windcourt",
+            "view": "narrow-opening",
+            "tick": 438,
+            "label": "風標1つ・幅112pxの門が開く"
+          },
+          {
+            "node": "sumeru-stygian-windcourt",
+            "view": "narrow-recovery",
+            "tick": 600,
+            "label": "風標1つ・2.5秒の反撃が始まる"
+          },
+          {
+            "node": "sumeru-stygian-windcourt",
+            "view": "wide-edge-before",
+            "tick": 559,
+            "label": "幅160pxの門・中心より右で最後の風を待つ"
+          },
+          {
+            "node": "sumeru-stygian-windcourt",
+            "view": "wide-edge-result",
+            "tick": 574,
+            "label": "幅160pxの門・内側で最後の風を防ぐ"
+          },
+          {
+            "node": "sumeru-stygian-windcourt",
+            "view": "wide-opening",
+            "tick": 438,
+            "label": "風標2つ・幅160pxの門が開く"
+          },
+          {
+            "node": "sumeru-stygian-windcourt",
+            "view": "wide-recovery",
+            "tick": 600,
+            "label": "風標2つ・4秒の反撃が始まる"
+          }
+        ],
+        "lock": 40,
+        "windows": [
+          [
+            74,
+            86
+          ],
+          [
+            560,
+            574
+          ]
+        ]
+      }
+    ],
+    "otherRecordedStates": {}
+  },
+  {
+    "encounter": "stygian-capitano",
+    "controller": "capitano",
+    "kind": "stygian",
+    "name": "隊長",
+    "sheet": "隊長：氷の権威 設定資料集.png",
+    "sheetSHA256": "9e0f1f1efb7afa5e2b0e2d45bbede3e303729215d9e3aaa8e39a7764c4015385",
+    "luaSources": [
+      "stygian-capitano-moves.lua",
+      "stygian-capitano.lua"
+    ],
+    "nodes": [
+      "sne-stygian-frost-court"
+    ],
+    "moves": [
+      {
+        "move": "CP01",
+        "name": "氷剣二連",
+        "recordedViews": [],
+        "lock": 12,
+        "windows": [
+          [
+            36,
+            42
+          ],
+          [
+            54,
+            60
+          ]
+        ],
+        "shapes": [
+          {
+            "kind": "rect",
+            "origin": "body",
+            "u0": 0.1,
+            "u1": 1.5,
+            "v0": 0.15,
+            "v1": 1.1
+          },
+          {
+            "kind": "rect",
+            "origin": "body",
+            "u0": 0.1,
+            "u1": 1.5,
+            "v0": 0.15,
+            "v1": 1.1
+          }
+        ]
+      },
+      {
+        "move": "CP02",
+        "name": "黒鋼三連",
+        "recordedViews": [],
+        "lock": 24,
+        "windows": [
+          [
+            51,
+            57
+          ],
+          [
+            75,
+            81
+          ],
+          [
+            123,
+            129
+          ]
+        ],
+        "shapes": [
+          {
+            "kind": "rect",
+            "origin": "body",
+            "u0": 0.1,
+            "u1": 1.6,
+            "v0": 0.1,
+            "v1": 1.1
+          },
+          {
+            "kind": "capsule",
+            "origin": "body",
+            "u0": 0.1,
+            "u1": 1.65,
+            "v0": 0.2,
+            "v1": 1.65,
+            "radius": 0.16
+          },
+          {
+            "kind": "capsule",
+            "origin": "body",
+            "u0": 0.1,
+            "u1": 1.95,
+            "v0": 0.7,
+            "v1": 0.7,
+            "radius": 0.16
+          }
+        ]
+      },
+      {
+        "move": "CP03",
+        "name": "霜影疾走",
+        "recordedViews": [],
+        "lock": 24,
+        "windows": [
+          [
+            81,
+            87
+          ]
+        ],
+        "shapes": [
+          {
+            "kind": "rect",
+            "origin": "landing",
+            "u0": 0,
+            "u1": 1.8,
+            "v0": 0.15,
+            "v1": 1.2
+          }
+        ]
+      },
+      {
+        "move": "CP04",
+        "name": "氷剣衝撃",
+        "recordedViews": [],
+        "lock": 24,
+        "windows": [
+          [
+            66,
+            76
+          ]
+        ],
+        "shapes": [
+          {
+            "kind": "sector",
+            "origin": "body",
+            "v": 0.55,
+            "radius": 2.3,
+            "a0": -25,
+            "a1": 55
+          }
+        ]
+      },
+      {
+        "move": "CP05",
+        "name": "凍氷斬波",
+        "recordedViews": [],
+        "lock": 18,
+        "windows": [
+          [
+            54,
+            144
+          ]
+        ]
+      },
+      {
+        "move": "CP06",
+        "name": "氷晶刺列",
+        "recordedViews": [],
+        "lock": 30,
+        "windows": [
+          [
+            72,
+            84
+          ],
+          [
+            90,
+            102
+          ],
+          [
+            108,
+            120
+          ]
+        ]
+      },
+      {
+        "move": "CP07",
+        "name": "凛霜の剣壁",
+        "recordedViews": [],
+        "lock": 30,
+        "windows": [
+          [
+            102,
+            138
+          ]
+        ]
+      },
+      {
+        "move": "CP08",
+        "name": "黒鋼の構え",
+        "recordedViews": [],
+        "lock": 120,
+        "windows": [
+          [
+            168,
+            174
+          ]
+        ],
+        "shapes": [
+          {
+            "kind": "rect",
+            "origin": "body",
+            "u0": 0.1,
+            "u1": 1.7,
+            "v0": 0.1,
+            "v1": 1.2
+          }
+        ]
+      },
+      {
+        "move": "CP09",
+        "name": "終式・凍天一閃",
+        "recordedViews": [
+          {
+            "node": "sne-stygian-frost-court",
+            "view": "dash",
+            "tick": 127,
+            "label": "凍天の終式・氷剣を持って疾走"
+          },
+          {
+            "node": "sne-stygian-frost-court",
+            "view": "fan-evade",
+            "tick": 348,
+            "label": "最後の扇・範囲外で回避"
+          },
+          {
+            "node": "sne-stygian-frost-court",
+            "view": "fan-hit",
+            "tick": 348,
+            "label": "最後の扇・被弾"
+          },
+          {
+            "node": "sne-stygian-frost-court",
+            "view": "finale-lock",
+            "tick": 48,
+            "label": "凍天の終式・走路が固定"
+          },
+          {
+            "node": "sne-stygian-frost-court",
+            "view": "high-evade",
+            "tick": 282,
+            "label": "高い氷線・床で回避"
+          },
+          {
+            "node": "sne-stygian-frost-court",
+            "view": "high-hit",
+            "tick": 282,
+            "label": "高い氷線・被弾"
+          },
+          {
+            "node": "sne-stygian-frost-court",
+            "view": "low-evade",
+            "tick": 210,
+            "label": "低い氷線・ジャンプで回避"
+          },
+          {
+            "node": "sne-stygian-frost-court",
+            "view": "low-hit",
+            "tick": 210,
+            "label": "低い氷線・被弾"
+          },
+          {
+            "node": "sne-stygian-frost-court",
+            "view": "recovery",
+            "tick": 360,
+            "label": "凍天の終式を終え、4秒の反撃"
+          },
+          {
+            "node": "sne-stygian-frost-court",
+            "view": "slash-evade",
+            "tick": 138,
+            "label": "終点の一閃・範囲外で回避"
+          },
+          {
+            "node": "sne-stygian-frost-court",
+            "view": "slash-hit",
+            "tick": 138,
+            "label": "終点の一閃・被弾"
+          }
+        ],
+        "lock": 48,
+        "windows": [
+          [
+            138,
+            144
+          ],
+          [
+            210,
+            222
+          ],
+          [
+            282,
+            294
+          ],
+          [
+            348,
+            360
+          ]
+        ],
+        "shapes": [
+          {
+            "kind": "rect",
+            "origin": "landing",
+            "u0": 0,
+            "u1": 1.8,
+            "v0": 0.15,
+            "v1": 1.2
+          },
+          {
+            "kind": "rect",
+            "origin": "body",
+            "u0": 0,
+            "u1": 3,
+            "v0": 0,
+            "v1": 0.45
+          },
+          {
+            "kind": "rect",
+            "origin": "body",
+            "u0": 0,
+            "u1": 3,
+            "v0": 1.2,
+            "v1": 2
+          },
+          {
+            "kind": "sector",
+            "origin": "body",
+            "v": 0.6,
+            "radius": 2.2,
+            "a0": -35,
+            "a1": 50
+          }
+        ]
+      }
+    ],
+    "otherRecordedStates": {}
+  },
+  {
+    "encounter": "stygian-xbalanque",
+    "controller": "xbalanque",
+    "kind": "stygian",
+    "name": "シュバランケ",
+    "sheet": "シュバランケSDキャラクター設定資料集.png",
+    "sheetSHA256": "c13a22954dde3683af90c0801bea2f62b8639f501bc94b1ba45a1bfbd8282a44",
+    "luaSources": [
+      "stygian-xbalanque-moves.lua",
+      "stygian-xbalanque.lua"
+    ],
+    "nodes": [
+      "natlan-solar-court"
+    ],
+    "moves": [
+      {
+        "move": "XB01",
+        "name": "双焔拳",
+        "recordedViews": [],
+        "locks": [
+          12
+        ],
+        "windows": [
+          [
+            36,
+            42
+          ],
+          [
+            54,
+            60
+          ]
+        ],
+        "shapes": [
+          {
+            "kind": "rect",
+            "u0": 0.05,
+            "u1": 0.95,
+            "v0": 0.25,
+            "v1": 0.8
+          },
+          {
+            "kind": "rect",
+            "u0": 0.05,
+            "u1": 1.25,
+            "v0": 0.2,
+            "v1": 0.9
+          }
+        ]
+      },
+      {
+        "move": "XB02",
+        "name": "烈陽連拳",
+        "recordedViews": [],
+        "locks": [
+          18
+        ],
+        "windows": [
+          [
+            42,
+            48
+          ],
+          [
+            66,
+            72
+          ],
+          [
+            90,
+            96
+          ]
+        ],
+        "shapes": [
+          {
+            "kind": "rect",
+            "u0": 0.05,
+            "u1": 1.05,
+            "v0": 0.05,
+            "v1": 0.55
+          },
+          {
+            "kind": "rect",
+            "u0": 0.05,
+            "u1": 1.3,
+            "v0": 0.35,
+            "v1": 1.1
+          },
+          {
+            "kind": "capsule",
+            "u0": 0.1,
+            "u1": 1.15,
+            "v0": 0.1,
+            "v1": 1.45,
+            "radius": 0.2
+          }
+        ]
+      },
+      {
+        "move": "XB03",
+        "name": "灼光弾",
+        "recordedViews": [],
+        "locks": [
+          18
+        ],
+        "windows": [
+          [
+            48,
+            138
+          ],
+          [
+            72,
+            162
+          ],
+          [
+            96,
+            186
+          ]
+        ]
+      },
+      {
+        "move": "XB04",
+        "name": "熾光拳・放射",
+        "recordedViews": [],
+        "locks": [
+          30
+        ],
+        "windows": [
+          [
+            78,
+            120
+          ]
+        ],
+        "shapes": [
+          {
+            "kind": "rect",
+            "u0": 0.15,
+            "u1": 5,
+            "v0": 0.2,
+            "v1": 1
+          }
+        ]
+      },
+      {
+        "move": "XB05",
+        "name": "墜陽拳",
+        "recordedViews": [],
+        "locks": [
+          18
+        ],
+        "windows": [
+          [
+            84,
+            90
+          ]
+        ],
+        "shapes": [
+          {
+            "kind": "rect",
+            "u0": -1.1,
+            "u1": 1.1,
+            "v0": 0,
+            "v1": 0.6
+          }
+        ]
+      },
+      {
+        "move": "XB06",
+        "name": "太陽の拳",
+        "recordedViews": [],
+        "locks": [
+          42
+        ],
+        "windows": [
+          [
+            90,
+            102
+          ]
+        ],
+        "shapes": [
+          {
+            "kind": "rect",
+            "u0": 0.1,
+            "u1": 2.3,
+            "v0": 0.15,
+            "v1": 1.35
+          }
+        ]
+      },
+      {
+        "move": "XB07",
+        "name": "烈日連携",
+        "recordedViews": [
+          {
+            "node": "natlan-solar-court",
+            "view": "chain-a-1",
+            "tick": 0,
+            "label": "烈日連携A・1段目"
+          },
+          {
+            "node": "natlan-solar-court",
+            "view": "chain-a-2",
+            "tick": 108,
+            "label": "烈日連携A・2段目"
+          },
+          {
+            "node": "natlan-solar-court",
+            "view": "chain-b-1",
+            "tick": 0,
+            "label": "烈日連携B・1段目"
+          },
+          {
+            "node": "natlan-solar-court",
+            "view": "chain-b-2",
+            "tick": 156,
+            "label": "烈日連携B・2段目"
+          },
+          {
+            "node": "natlan-solar-court",
+            "view": "chain-c-1",
+            "tick": 0,
+            "label": "烈日連携C・1段目"
+          },
+          {
+            "node": "natlan-solar-court",
+            "view": "chain-c-2",
+            "tick": 180,
+            "label": "烈日連携C・2段目"
+          }
+        ],
+        "locks": [
+          12,
+          126
+        ],
+        "windows": [
+          [
+            36,
+            42
+          ],
+          [
+            54,
+            60
+          ],
+          [
+            150,
+            156
+          ],
+          [
+            174,
+            180
+          ],
+          [
+            198,
+            204
+          ]
+        ]
+      },
+      {
+        "move": "XB08",
+        "name": "烈日激突",
+        "recordedViews": [
+          {
+            "node": "natlan-solar-court",
+            "view": "clash-lock",
+            "tick": 60,
+            "label": "烈日激突・走路が固定"
+          },
+          {
+            "node": "natlan-solar-court",
+            "view": "dash-afterimage",
+            "tick": 127,
+            "label": "烈日激突・疾走中の残像"
+          },
+          {
+            "node": "natlan-solar-court",
+            "view": "left-evade",
+            "tick": 228,
+            "label": "左の火帯・中央の安全路で回避"
+          },
+          {
+            "node": "natlan-solar-court",
+            "view": "left-hit",
+            "tick": 228,
+            "label": "左の火帯・被弾"
+          },
+          {
+            "node": "natlan-solar-court",
+            "view": "punch-evade",
+            "tick": 144,
+            "label": "終点の拳・範囲外で回避"
+          },
+          {
+            "node": "natlan-solar-court",
+            "view": "punch-hit",
+            "tick": 144,
+            "label": "終点の拳・被弾"
+          },
+          {
+            "node": "natlan-solar-court",
+            "view": "recovery",
+            "tick": 420,
+            "label": "烈日激突を終え、3秒の反撃"
+          },
+          {
+            "node": "natlan-solar-court",
+            "view": "right-evade",
+            "tick": 300,
+            "label": "右の火帯・中央の安全路で回避"
+          },
+          {
+            "node": "natlan-solar-court",
+            "view": "right-hit",
+            "tick": 300,
+            "label": "右の火帯・被弾"
+          },
+          {
+            "node": "natlan-solar-court",
+            "view": "sun-evade",
+            "tick": 390,
+            "label": "締めの太陽拳・範囲外で回避"
+          },
+          {
+            "node": "natlan-solar-court",
+            "view": "sun-hit",
+            "tick": 390,
+            "label": "締めの太陽拳・被弾"
+          }
+        ],
+        "locks": [
+          60,
+          330
+        ],
+        "windows": [
+          [
+            144,
+            150
+          ],
+          [
+            228,
+            240
+          ],
+          [
+            300,
+            312
+          ],
+          [
+            390,
+            402
+          ]
+        ],
+        "shapes": [
+          {
+            "kind": "rect",
+            "u0": 0,
+            "u1": 1.3,
+            "v0": 0.1,
+            "v1": 1.1
+          },
+          {
+            "kind": "rect",
+            "u0": 0,
+            "u1": 4.2,
+            "v0": 0,
+            "v1": 0.5
+          },
+          {
+            "kind": "rect",
+            "u0": 5.8,
+            "u1": 10,
+            "v0": 0,
+            "v1": 0.5
+          },
+          {
+            "kind": "rect",
+            "u0": 0,
+            "u1": 4,
+            "v0": 0.15,
+            "v1": 1.1
+          }
+        ]
+      }
+    ],
+    "otherRecordedStates": {}
+  },
+  {
+    "encounter": "stygian-rerir",
+    "controller": "rerir",
+    "kind": "stygian",
+    "name": "レリル",
+    "sheet": "レリル 月の狩人 キャラクター設定資料.png",
+    "sheetSHA256": "44e4fd9256b82522295cd5f68a8f9a0fe94ad6fe97fd6704344a3be5874d1839",
+    "luaSources": [
+      "stygian-rerir-moves.lua",
+      "stygian-rerir-view.lua",
+      "stygian-rerir.lua"
+    ],
+    "nodes": [
+      "nod-stygian-hunt"
+    ],
+    "moves": [
+      {
+        "move": "RR01",
+        "name": "狩人の六連",
+        "recordedViews": []
+      },
+      {
+        "move": "RR02",
+        "name": "狩爪突進",
+        "recordedViews": []
+      },
+      {
+        "move": "RR03",
+        "name": "深淵の棘雨",
+        "recordedViews": []
+      },
+      {
+        "move": "RR04",
+        "name": "地殴・四黒球",
+        "recordedViews": []
+      },
+      {
+        "move": "RR05",
+        "name": "霧中の襲撃／灯の2回成功",
+        "recordedViews": [
+          {
+            "node": "nod-stygian-hunt",
+            "view": "fog-expose-first",
+            "tick": 96,
+            "label": "結界が弱まり、1.5秒間反撃できる"
+          },
+          {
+            "node": "nod-stygian-hunt",
+            "view": "fog-expose-second",
+            "tick": 96,
+            "label": "結界が消え、3秒間反撃できる"
+          },
+          {
+            "node": "nod-stygian-hunt",
+            "view": "lamp-early",
+            "tick": 43,
+            "label": "霧・早く灯を掲げると結界が残る"
+          },
+          {
+            "node": "nod-stygian-hunt",
+            "view": "lamp-first",
+            "tick": 84,
+            "label": "霧・赤い輪郭に合わせて灯を掲げる"
+          },
+          {
+            "node": "nod-stygian-hunt",
+            "view": "lamp-second",
+            "tick": 84,
+            "label": "霧・もう一度、赤い輪郭に合わせて灯を掲げる"
+          }
+        ]
+      },
+      {
+        "move": "RR06",
+        "name": "長槍の連撃",
+        "recordedViews": []
+      },
+      {
+        "move": "RR07",
+        "name": "旋槍追撃",
+        "recordedViews": []
+      },
+      {
+        "move": "RR08",
+        "name": "深淵交撃（A/B）",
+        "recordedViews": []
+      },
+      {
+        "move": "RR09",
+        "name": "天墜の予兆／第一回回収",
+        "recordedViews": [
+          {
+            "node": "nod-stygian-hunt",
+            "view": "trial-1-counter",
+            "tick": 1080,
+            "label": "第1試練・防いだ後の反撃"
+          },
+          {
+            "node": "nod-stygian-hunt",
+            "view": "trial-1-platform",
+            "tick": 290,
+            "label": "第1試練・中央の足場で光を回収"
+          },
+          {
+            "node": "nod-stygian-hunt",
+            "view": "trial-1-protected",
+            "tick": 1008,
+            "label": "第1試練・光3つで最終衝撃を防ぐ"
+          },
+          {
+            "node": "nod-stygian-hunt",
+            "view": "trial-1-short",
+            "tick": 1008,
+            "label": "第1試練・光2つで最終衝撃を受ける"
+          },
+          {
+            "node": "nod-stygian-hunt",
+            "view": "trial-1-short-counter",
+            "tick": 1080,
+            "label": "第1試練・被弾後の反撃"
+          }
+        ]
+      },
+      {
+        "move": "RR10",
+        "name": "狩衣の護り",
+        "recordedViews": []
+      },
+      {
+        "move": "RR11",
+        "name": "三重地殴",
+        "recordedViews": [
+          {
+            "node": "nod-stygian-hunt",
+            "view": "fog-end",
+            "tick": 0,
+            "label": "霧明け・三重地殴"
+          }
+        ]
+      },
+      {
+        "move": "RR12",
+        "name": "月光の祝福（非攻撃・場面演出）",
+        "recordedViews": []
+      },
+      {
+        "move": "RR13",
+        "name": "天墜の終告／第二回回収",
+        "recordedViews": [
+          {
+            "node": "nod-stygian-hunt",
+            "view": "trial-2-counter",
+            "tick": 1080,
+            "label": "第2試練・防いだ後の反撃"
+          },
+          {
+            "node": "nod-stygian-hunt",
+            "view": "trial-2-platform",
+            "tick": 200,
+            "label": "第2試練・中央の足場で光を回収"
+          },
+          {
+            "node": "nod-stygian-hunt",
+            "view": "trial-2-protected",
+            "tick": 1008,
+            "label": "第2試練・光3つで最終衝撃を防ぐ"
+          },
+          {
+            "node": "nod-stygian-hunt",
+            "view": "trial-2-short",
+            "tick": 1008,
+            "label": "第2試練・光2つで最終衝撃を受ける"
+          },
+          {
+            "node": "nod-stygian-hunt",
+            "view": "trial-2-short-counter",
+            "tick": 1080,
+            "label": "第2試練・被弾後の反撃"
+          }
+        ]
+      }
+    ],
+    "otherRecordedStates": {}
+  },
+  {
+    "encounter": "stygian-ronova",
+    "controller": "ronova",
+    "kind": "stygian",
+    "name": "ロノヴァ",
+    "sheet": "ロノヴァ・死の執政 設定資料集.png",
+    "sheetSHA256": "ce878cbf0a06a19f3fc987ce210932e70ca3e08afa78a2741888e15319df0a30",
+    "luaSources": [
+      "stygian-ronova-moves.lua",
+      "stygian-ronova-party.lua",
+      "stygian-ronova-view.lua",
+      "stygian-ronova.lua"
+    ],
+    "nodes": [
+      "sne-stygian-last-gate"
+    ],
+    "moves": [
+      {
+        "move": "RN01",
+        "name": "紅羽散華",
+        "recordedViews": []
+      },
+      {
+        "move": "RN02",
+        "name": "死の奔流",
+        "recordedViews": []
+      },
+      {
+        "move": "RN03",
+        "name": "命の分離",
+        "recordedViews": []
+      },
+      {
+        "move": "RN04",
+        "name": "紅眼の衝撃",
+        "recordedViews": []
+      },
+      {
+        "move": "RN05",
+        "name": "死の指名",
+        "recordedViews": []
+      },
+      {
+        "move": "RN06",
+        "name": "命の返還",
+        "recordedViews": []
+      },
+      {
+        "move": "RN07",
+        "name": "死の帳",
+        "recordedViews": []
+      },
+      {
+        "move": "RN08",
+        "name": "終告・死の裁定",
+        "recordedViews": [
+          {
+            "node": "sne-stygian-last-gate",
+            "view": "companion",
+            "tick": 840,
+            "label": "終告・一人が倒れ、相方に操作が移る"
+          },
+          {
+            "node": "sne-stygian-last-gate",
+            "view": "companion-outside",
+            "tick": 811,
+            "label": "次の終告・相方が安全門の外側に立つ"
+          },
+          {
+            "node": "sne-stygian-last-gate",
+            "view": "gate-inside",
+            "tick": 811,
+            "label": "終告・安全門の内側で裁定を待つ"
+          },
+          {
+            "node": "sne-stygian-last-gate",
+            "view": "gate-opens",
+            "tick": 612,
+            "label": "終告・安全門が開く"
+          },
+          {
+            "node": "sne-stygian-last-gate",
+            "view": "gate-outside",
+            "tick": 811,
+            "label": "終告・旅人が安全門の外側に立つ"
+          },
+          {
+            "node": "sne-stygian-last-gate",
+            "view": "gate-recovery",
+            "tick": 864,
+            "label": "終告の後、4.5秒の反撃が始まる"
+          },
+          {
+            "node": "sne-stygian-last-gate",
+            "view": "gate-safe",
+            "tick": 840,
+            "label": "終告・安全門で裁定をしのぐ"
+          },
+          {
+            "node": "sne-stygian-last-gate",
+            "view": "lamp-spent",
+            "tick": 840,
+            "label": "二人とも倒れ、復活の灯を1つ使う"
+          },
+          {
+            "node": "sne-stygian-last-gate",
+            "view": "returned",
+            "tick": 840,
+            "label": "2秒後、二人とも安全な床に復帰"
+          },
+          {
+            "node": "sne-stygian-last-gate",
+            "view": "shadow-one",
+            "tick": 255,
+            "label": "終告・死影を1つ回収"
+          },
+          {
+            "node": "sne-stygian-last-gate",
+            "view": "shadow-two",
+            "tick": 411,
+            "label": "終告・死影を2つ回収"
+          }
+        ]
+      },
+      {
+        "move": "RN09",
+        "name": "権能の揺らぎ（非攻撃）",
+        "recordedViews": []
+      },
+      {
+        "move": "RN10",
+        "name": "紅羽返翔",
+        "recordedViews": []
+      },
+      {
+        "move": "RN11",
+        "name": "落魂の針",
+        "recordedViews": []
+      },
+      {
+        "move": "RN12",
+        "name": "冥路の門",
+        "recordedViews": [
+          {
+            "node": "sne-stygian-last-gate",
+            "view": "road-end",
+            "tick": 270,
+            "label": "冥路・最後の灯に到達"
+          },
+          {
+            "node": "sne-stygian-last-gate",
+            "view": "road-entry",
+            "tick": 98,
+            "label": "冥路を進む"
+          },
+          {
+            "node": "sne-stygian-last-gate",
+            "view": "road-upper",
+            "tick": 168,
+            "label": "冥路・上段の足場に着地"
+          }
+        ]
+      }
+    ],
+    "otherRecordedStates": {}
+  }
+]
