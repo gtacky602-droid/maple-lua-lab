@@ -1,0 +1,613 @@
+{
+  "standard/andrius/regular": {
+    "n": 30,
+    "webWins": 30,
+    "webRate": 1.0,
+    "webWilson95": [
+      0.8865,
+      1
+    ],
+    "webOutcome": {
+      "win": 30
+    },
+    "webWinMeanSeconds": 11.74,
+    "webWinMedianSeconds": 12.1,
+    "webAllMedianSeconds": 12.1,
+    "webLastHitsOnLoss": {},
+    "webFinalBossHpMedian": 0.0,
+    "companionTookControlFights": 0,
+    "observedBossMoveFights": {
+      "WA01": 30,
+      "WA06": 28,
+      "WA07": 3,
+      "unidentified": 30
+    },
+    "setup": {
+      "level": 24,
+      "mode": "story",
+      "node": "andrius-wolf-ring",
+      "companion": "beidou",
+      "weapon": "SW02",
+      "allyWeapon": "START-BEIDOU",
+      "actors": [
+        [
+          132,
+          376
+        ],
+        [
+          3,
+          150
+        ]
+      ],
+      "bossHp": 900,
+      "weeklyDifficulty": null,
+      "artifacts": [
+        {
+          "setId": "gladiator",
+          "slot": 1,
+          "itemLv": 44,
+          "enhance": 4,
+          "rarity": 3,
+          "subpair": "hp_crit",
+          "owner": 1,
+          "id": 1
+        },
+        {
+          "setId": "troupe",
+          "slot": 2,
+          "itemLv": 44,
+          "enhance": 4,
+          "rarity": 3,
+          "subpair": "atk_crit",
+          "owner": 1,
+          "id": 2
+        }
+      ]
+    },
+    "model": {
+      "id": "boss|current|weekly|boss-29020101|average|standard|duo",
+      "runs": 1000,
+      "win_rate": 1.0,
+      "win_time_mean": 1.41,
+      "win_time_p50": 1.42,
+      "timeout_rate": 0.0,
+      "death_causes": {},
+      "max_hit": 25,
+      "limit": null,
+      "traveler_atk": 132,
+      "traveler_hp": 376,
+      "boss_hp": 900
+    }
+  },
+  "p2/andrius/regular": {
+    "n": 30,
+    "webWins": 0,
+    "webRate": 0.0,
+    "webWilson95": [
+      0,
+      0.1135
+    ],
+    "webOutcome": {
+      "loss": 30
+    },
+    "webWinMeanSeconds": null,
+    "webWinMedianSeconds": null,
+    "webAllMedianSeconds": 40.9,
+    "webLastHitsOnLoss": {
+      "WA04": 30
+    },
+    "webFinalBossHpMedian": 133206.0,
+    "companionTookControlFights": 30,
+    "observedBossMoveFights": {
+      "WA01": 30,
+      "WA02": 30,
+      "WA03": 30,
+      "WA04": 30,
+      "WA05": 30,
+      "unidentified": 30
+    },
+    "setup": {
+      "level": 24,
+      "mode": "story",
+      "node": "andrius-wolf-ring",
+      "companion": "beidou",
+      "weapon": "SW02",
+      "allyWeapon": "START-BEIDOU",
+      "actors": [
+        [
+          126,
+          369
+        ],
+        [
+          75,
+          342
+        ]
+      ],
+      "bossHp": 145700,
+      "weeklyDifficulty": null,
+      "artifacts": [
+        {
+          "itemLv": 44,
+          "subpair": "hp_crit",
+          "slot": 1,
+          "rarity": 3,
+          "owner": 1,
+          "enhance": 4,
+          "setId": "gladiator",
+          "id": 1
+        },
+        {
+          "itemLv": 44,
+          "subpair": "atk_crit",
+          "slot": 2,
+          "rarity": 3,
+          "owner": 1,
+          "enhance": 4,
+          "setId": "troupe",
+          "id": 2
+        }
+      ]
+    },
+    "model": {
+      "id": "boss|P2|weekly|boss-29020101|average|standard|duo",
+      "runs": 1000,
+      "win_rate": 0.514,
+      "win_time_mean": 292.24,
+      "win_time_p50": 273.12,
+      "timeout_rate": 0.003,
+      "death_causes": {
+        "WA05": 0.056,
+        "WA01": 0.055,
+        "WA04": 0.054,
+        "WA03": 0.054
+      },
+      "max_hit": 85,
+      "limit": null,
+      "traveler_atk": 126,
+      "traveler_hp": 369,
+      "boss_hp": 145700
+    }
+  },
+  "standard/andrius/expert": {
+    "n": 30,
+    "webWins": 30,
+    "webRate": 1.0,
+    "webWilson95": [
+      0.8865,
+      1
+    ],
+    "webOutcome": {
+      "win": 30
+    },
+    "webWinMeanSeconds": 12.083,
+    "webWinMedianSeconds": 12.5,
+    "webAllMedianSeconds": 12.5,
+    "webLastHitsOnLoss": {},
+    "webFinalBossHpMedian": 0.0,
+    "companionTookControlFights": 0,
+    "observedBossMoveFights": {
+      "WA01": 30,
+      "WA02": 2,
+      "WA06": 28,
+      "WA07": 3,
+      "unidentified": 30
+    },
+    "setup": {
+      "level": 24,
+      "mode": "story",
+      "node": "andrius-wolf-ring",
+      "companion": "beidou",
+      "weapon": "SW02",
+      "allyWeapon": "START-BEIDOU",
+      "actors": [
+        [
+          132,
+          376
+        ],
+        [
+          3,
+          150
+        ]
+      ],
+      "bossHp": 900,
+      "weeklyDifficulty": null,
+      "artifacts": [
+        {
+          "owner": 1,
+          "setId": "gladiator",
+          "id": 1,
+          "rarity": 3,
+          "itemLv": 44,
+          "subpair": "hp_crit",
+          "slot": 1,
+          "enhance": 4
+        },
+        {
+          "owner": 1,
+          "setId": "troupe",
+          "id": 2,
+          "rarity": 3,
+          "itemLv": 44,
+          "subpair": "atk_crit",
+          "slot": 2,
+          "enhance": 4
+        }
+      ]
+    },
+    "model": {
+      "id": "boss|current|weekly|boss-29020101|skilled|standard|duo",
+      "runs": 1000,
+      "win_rate": 1.0,
+      "win_time_mean": 1.41,
+      "win_time_p50": 1.42,
+      "timeout_rate": 0.0,
+      "death_causes": {},
+      "max_hit": 25,
+      "limit": null,
+      "traveler_atk": 132,
+      "traveler_hp": 376,
+      "boss_hp": 900
+    }
+  },
+  "p2/andrius/expert": {
+    "n": 30,
+    "webWins": 0,
+    "webRate": 0.0,
+    "webWilson95": [
+      0,
+      0.1135
+    ],
+    "webOutcome": {
+      "loss": 30
+    },
+    "webWinMeanSeconds": null,
+    "webWinMedianSeconds": null,
+    "webAllMedianSeconds": 44.3,
+    "webLastHitsOnLoss": {
+      "WA05": 30
+    },
+    "webFinalBossHpMedian": 134390.0,
+    "companionTookControlFights": 30,
+    "observedBossMoveFights": {
+      "WA01": 30,
+      "WA02": 30,
+      "WA03": 30,
+      "WA04": 30,
+      "WA05": 30,
+      "unidentified": 30
+    },
+    "setup": {
+      "level": 24,
+      "mode": "story",
+      "node": "andrius-wolf-ring",
+      "companion": "beidou",
+      "weapon": "SW02",
+      "allyWeapon": "START-BEIDOU",
+      "actors": [
+        [
+          126,
+          369
+        ],
+        [
+          75,
+          342
+        ]
+      ],
+      "bossHp": 145700,
+      "weeklyDifficulty": null,
+      "artifacts": [
+        {
+          "slot": 1,
+          "rarity": 3,
+          "enhance": 4,
+          "id": 1,
+          "owner": 1,
+          "itemLv": 44,
+          "subpair": "hp_crit",
+          "setId": "gladiator"
+        },
+        {
+          "slot": 2,
+          "rarity": 3,
+          "enhance": 4,
+          "id": 2,
+          "owner": 1,
+          "itemLv": 44,
+          "subpair": "atk_crit",
+          "setId": "troupe"
+        }
+      ]
+    },
+    "model": {
+      "id": "boss|P2|weekly|boss-29020101|skilled|standard|duo",
+      "runs": 1000,
+      "win_rate": 0.996,
+      "win_time_mean": 268.52,
+      "win_time_p50": 264.73,
+      "timeout_rate": 0.0,
+      "death_causes": {
+        "WA04": 0.002,
+        "WA08": 0.001,
+        "WA11": 0.001
+      },
+      "max_hit": 85,
+      "limit": null,
+      "traveler_atk": 126,
+      "traveler_hp": 369,
+      "boss_hp": 145700
+    }
+  },
+  "standard/beidou-hard/expert": {
+    "n": 30,
+    "webWins": 30,
+    "webRate": 1.0,
+    "webWilson95": [
+      0.8865,
+      1
+    ],
+    "webOutcome": {
+      "win": 30
+    },
+    "webWinMeanSeconds": 2.64,
+    "webWinMedianSeconds": 2.5,
+    "webAllMedianSeconds": 2.5,
+    "webLastHitsOnLoss": {},
+    "webFinalBossHpMedian": 0.0,
+    "companionTookControlFights": 0,
+    "observedBossMoveFights": {
+      "baited": 28,
+      "unidentified": 30
+    },
+    "setup": {
+      "level": 58,
+      "mode": "hard",
+      "node": "liyue-stygian-deck",
+      "companion": "ayaka",
+      "weapon": "SW03",
+      "allyWeapon": "START-AYAKA",
+      "actors": [
+        [
+          1801,
+          6018
+        ],
+        [
+          399,
+          1711
+        ]
+      ],
+      "bossHp": 1250,
+      "weeklyDifficulty": null,
+      "artifacts": [
+        {
+          "enhance": 16,
+          "rarity": 4,
+          "owner": 1,
+          "slot": 1,
+          "subpair": "hp_crit",
+          "setId": "gladiator",
+          "itemLv": 84,
+          "id": 1
+        },
+        {
+          "enhance": 16,
+          "rarity": 4,
+          "owner": 1,
+          "slot": 2,
+          "subpair": "atk_crit",
+          "setId": "gladiator",
+          "itemLv": 84,
+          "id": 2
+        },
+        {
+          "enhance": 16,
+          "rarity": 4,
+          "owner": 1,
+          "slot": 3,
+          "subpair": "hp_crit",
+          "setId": "gladiator",
+          "itemLv": 84,
+          "id": 3
+        },
+        {
+          "enhance": 16,
+          "rarity": 4,
+          "owner": 1,
+          "slot": 4,
+          "subpair": "atk_crit",
+          "setId": "gladiator",
+          "itemLv": 84,
+          "id": 4
+        },
+        {
+          "enhance": 16,
+          "rarity": 4,
+          "owner": 1,
+          "slot": 5,
+          "subpair": "atk_crit",
+          "setId": "gladiator",
+          "itemLv": 84,
+          "id": 5
+        },
+        {
+          "enhance": 4,
+          "rarity": 4,
+          "owner": 2,
+          "slot": 1,
+          "subpair": "hp_crit",
+          "setId": "gladiator",
+          "itemLv": 78,
+          "companionId": "ayaka",
+          "id": 6
+        },
+        {
+          "enhance": 4,
+          "rarity": 4,
+          "owner": 2,
+          "slot": 2,
+          "subpair": "atk_crit",
+          "setId": "troupe",
+          "itemLv": 78,
+          "companionId": "ayaka",
+          "id": 7
+        }
+      ]
+    },
+    "model": {
+      "id": "boss|current|stygian|beidou:hard|skilled|ahead|duo",
+      "runs": 1000,
+      "win_rate": 1.0,
+      "win_time_mean": 1.67,
+      "win_time_p50": 1.68,
+      "timeout_rate": 0.0,
+      "death_causes": {},
+      "max_hit": 48,
+      "limit": 180,
+      "traveler_atk": 1801,
+      "traveler_hp": 6018,
+      "boss_hp": 1250
+    }
+  },
+  "p2/beidou-hard/expert": {
+    "n": 30,
+    "webWins": 0,
+    "webRate": 0.0,
+    "webWilson95": [
+      0,
+      0.1135
+    ],
+    "webOutcome": {
+      "loss": 30
+    },
+    "webWinMeanSeconds": null,
+    "webWinMedianSeconds": null,
+    "webAllMedianSeconds": 13.6,
+    "webLastHitsOnLoss": {
+      "wake": 20,
+      "baited": 7,
+      "overhead": 3
+    },
+    "webFinalBossHpMedian": 491453.5,
+    "companionTookControlFights": 30,
+    "observedBossMoveFights": {
+      "baited": 30,
+      "overhead": 6,
+      "quiet": 2,
+      "sweep": 30,
+      "unidentified": 30,
+      "wake": 30
+    },
+    "setup": {
+      "level": 58,
+      "mode": "hard",
+      "node": "liyue-stygian-deck",
+      "companion": "ayaka",
+      "weapon": "SW03",
+      "allyWeapon": "START-AYAKA",
+      "actors": [
+        [
+          570,
+          992
+        ],
+        [
+          235,
+          730
+        ]
+      ],
+      "bossHp": 500100,
+      "weeklyDifficulty": null,
+      "artifacts": [
+        {
+          "setId": "gladiator",
+          "owner": 1,
+          "enhance": 16,
+          "subpair": "hp_crit",
+          "slot": 1,
+          "itemLv": 84,
+          "rarity": 4,
+          "id": 1
+        },
+        {
+          "setId": "gladiator",
+          "owner": 1,
+          "enhance": 16,
+          "subpair": "atk_crit",
+          "slot": 2,
+          "itemLv": 84,
+          "rarity": 4,
+          "id": 2
+        },
+        {
+          "setId": "gladiator",
+          "owner": 1,
+          "enhance": 16,
+          "subpair": "hp_crit",
+          "slot": 3,
+          "itemLv": 84,
+          "rarity": 4,
+          "id": 3
+        },
+        {
+          "setId": "gladiator",
+          "owner": 1,
+          "enhance": 16,
+          "subpair": "atk_crit",
+          "slot": 4,
+          "itemLv": 84,
+          "rarity": 4,
+          "id": 4
+        },
+        {
+          "setId": "gladiator",
+          "owner": 1,
+          "enhance": 16,
+          "subpair": "atk_crit",
+          "slot": 5,
+          "itemLv": 84,
+          "rarity": 4,
+          "id": 5
+        },
+        {
+          "setId": "gladiator",
+          "owner": 2,
+          "enhance": 4,
+          "subpair": "hp_crit",
+          "slot": 1,
+          "companionId": "ayaka",
+          "itemLv": 78,
+          "rarity": 4,
+          "id": 6
+        },
+        {
+          "setId": "troupe",
+          "owner": 2,
+          "enhance": 4,
+          "subpair": "atk_crit",
+          "slot": 2,
+          "companionId": "ayaka",
+          "itemLv": 78,
+          "rarity": 4,
+          "id": 7
+        }
+      ]
+    },
+    "model": {
+      "id": "boss|P2|stygian|beidou:hard|skilled|ahead|duo",
+      "runs": 1000,
+      "win_rate": 0.31,
+      "win_time_mean": 168.04,
+      "win_time_p50": 171.4,
+      "timeout_rate": 0.274,
+      "death_causes": {
+        "timeout": 0.274,
+        "sweep": 0.102,
+        "overhead": 0.095,
+        "quiet": 0.08
+      },
+      "max_hit": 595,
+      "limit": 180,
+      "traveler_atk": 570,
+      "traveler_hp": 992,
+      "boss_hp": 500100
+    }
+  }
+}

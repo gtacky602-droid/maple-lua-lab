@@ -1,0 +1,354 @@
+"""Measure two Sol P2 conditions with real Chrome requests to an isolated Web lab."""
+
+import argparse
+import gzip
+import hashlib
+import json
+import threading
+from pathlib import Path
+
+from measure_web_boss_combat import (
+    BUILD,
+    LEVELS,
+    LOCK,
+    SESSIONS,
+    LabServer,
+    Quiet,
+    native,
+    roster,
+    sync_playwright,
+)
+
+# Values from beta-v1-9f4ba84e6978-seed20261210-r1000, not derived from Web output.
+CASES = {
+    "andrius": {
+        "boss": "boss-29020101",
+        "level": 24,
+        "ally": "beidou",
+        "mode": "story",
+        "gear": "standard",
+        "weapon": "SW02",
+        "weaponQuest": "liyue-market-delivery",
+        "upgrades": 5,
+        "allyUpgrades": 0,
+        "limit": 600,
+        "heroItems": (44, 3, 4, 2),
+        "allyItems": None,
+        "expected": {
+            "standard": [[132, 376], [3, 150], 900],
+            "p2": [[126, 369], [75, 342], 145700],
+        },
+    },
+    "beidou-hard": {
+        "boss": "beidou",
+        "level": 58,
+        "ally": "ayaka",
+        "mode": "hard",
+        "gear": "ahead",
+        "weapon": "SW03",
+        "weaponQuest": "inazuma-moving-lantern",
+        "upgrades": 10,
+        "allyUpgrades": 5,
+        "limit": 180,
+        "heroItems": (84, 4, 16, 5),
+        "allyItems": (78, 4, 4, 2),
+        "expected": {
+            "standard": [[1801, 6018], [399, 1711], 1250],
+            "p2": [[570, 992], [235, 730], 500100],
+        },
+    },
+}
+
+
+def equip(s, core, lua, owner, items):
+    if not items:
+        return
+    ilvl, rarity, enhance, count = items
+    s.active = owner
+    subpairs = ["hp_crit", "atk_crit", "hp_crit", "atk_crit", "atk_crit"]
+    for slot in range(1, count + 1):
+        # Sol uses no set bonus for the two-piece rows. Use two different genuine sets.
+        set_id = "gladiator" if count == 5 or slot == 1 else "troupe"
+        settings = lua.table_from({"setId": set_id, "subpair": subpairs[slot - 1]})
+        ident = s.inventory.nextId
+        assert core.giveArtifact(s, slot, ilvl, rarity, settings)
+        for _ in range(enhance // 4):
+            core.action(s, f"artifact_upgrade:{ident}")
+        core.action(s, f"artifact_equip:{ident}")
+        item = s.inventory["items"][len(s.inventory["items"])]
+        assert item.owner == owner and item.enhance == enhance and item.id == ident
+    s.active = 1
+
+
+def prepare(sid, case, entry, variant, seed):
+    env = SESSIONS[sid]
+    s, lua, core = env["state"], env["lua"], env["core"]
+    core.action(s, "story_start")
+    core.grantExp(
+        s, LEVELS[case["level"] - 1]["maple_reference_total_exp_to_reach"], "quest"
+    )
+    assert s.progression.level == case["level"]
+    s.mora = 5_000_000
+    join = case["ally"] + "-join"
+    for q in [join, case["weaponQuest"]]:
+        s.story.quests[q] = lua.table_from(
+            {"status": "complete", "cycles": 1, "count": 4}
+        )
+    core.action(s, "story_select_joined:" + join)
+    assert s.companion == case["ally"], (s.companion, case["ally"])
+    weapon = case["weapon"]
+    core.action(s, "weapon_equip:traveler:" + weapon)
+    for ident, n in [
+        (weapon, case["upgrades"]),
+        (core.equippedWeapon(s, case["ally"]), case["allyUpgrades"]),
+    ]:
+        for _ in range(n):
+            core.action(s, "weapon_upgrade:" + ident)
+        assert (s.weapons.upgrades[ident] or 0) == n
+    assert core.equippedWeapon(s, "traveler") == weapon
+    equip(s, core, lua, 1, case["heroItems"])
+    equip(s, core, lua, 2, case["allyItems"])
+    for actor in (s.actors[1], s.actors[2]):
+        actor.hp = actor.maxhp
+    if entry["kind"] == "stygian":
+        core.enterStoryNode(s, "liyue-harbor")
+        core.action(s, "story_accept:stygian-beidou-commission")
+    core.enterStoryNode(s, entry["node"])
+    if entry["kind"] == "stygian":
+        core.action(s, "stygian_start:beidou:hard:troupe")
+        assert s.endgameRun.rules.id == "hard"
+    f = core.frame(s, "sprite", "foreground")
+    controller = f.weeklyBoss if entry["kind"] == "weekly" else f.endgameRun
+    boss_hp = controller.hp if entry["kind"] == "weekly" else s.endgameRun.boss.hp
+    stats = [[a.atk, a.maxhp] for a in [s.actors[1], s.actors[2]]]
+    result = {
+        "level": s.progression.level,
+        "mode": case["mode"],
+        "node": entry["node"],
+        "companion": s.companion,
+        "weapon": core.equippedWeapon(s, "traveler"),
+        "allyWeapon": core.equippedWeapon(s, case["ally"]),
+        "actors": stats,
+        "bossHp": boss_hp,
+        "weeklyDifficulty": controller.difficulty
+        if entry["kind"] == "weekly"
+        else None,
+        "artifacts": native(s.inventory["items"]),
+    }
+    assert [*stats, boss_hp] == case["expected"][variant], (
+        result,
+        case["expected"][variant],
+    )
+    s.inventory.combatRng = seed
+    return result
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--game-root", type=Path, required=True)
+    p.add_argument("--variant", choices=["standard", "p2"], required=True)
+    p.add_argument("--boss", choices=CASES, required=True)
+    p.add_argument("--skill", choices=["regular", "expert"], required=True)
+    p.add_argument("--seeds", type=int, default=30)
+    p.add_argument("--seed-start", type=int, default=0)
+    p.add_argument("--out", type=Path, required=True)
+    p.add_argument("--inspect", action="store_true")
+    p.add_argument(
+        "--yield-file",
+        type=Path,
+        help="Stop after a completed trial while the PC is busy",
+    )
+    p.add_argument(
+        "--with-ui", action="store_true", help="Use the full UI for a parity replay"
+    )
+    p.add_argument(
+        "--beidou-probe",
+        choices=["stock", "wait-walk", "bait-jump"],
+        help="Separate cue/input witness; never pool these seeds with the benchmark",
+    )
+    args = p.parse_args()
+    assert BUILD == "37dd35fd0c45cc352426ae9fc2fd3c92d741308a", (
+        "P2 game revision",
+        BUILD,
+    )
+    case = CASES[args.boss]
+    entry = next(b for b in roster() if b["bossId"] == case["boss"])
+    sources = [
+        "artifacts.lua",
+        "p2-web-combat.lua",
+        "p2_web_trial.py",
+        "runtime.py",
+        "server.py",
+        "evidence/p2-web-five/proposals.json",
+    ]
+    fingerprints = {
+        name: hashlib.sha256((args.game_root / name).read_bytes()).hexdigest()
+        for name in sources
+    }
+    script = (Path(__file__).with_name("web_boss_driver.js")).read_text(encoding="utf8")
+    if args.beidou_probe:
+        assert args.boss == "beidou-hard"
+
+        def inject(anchor, replacement):
+            nonlocal script
+            assert script.count(anchor) == 1, anchor
+            script = script.replace(anchor, replacement)
+
+        controller = (
+            Path(__file__).with_name("p2_beidou_probe.js").read_text(encoding="utf8")
+        )
+        inject(
+            "  let nextDecisionTick = 0;",
+            "  let firstSeen=0,cueKey=null; const beidouSamples=[]; const probe="
+            + controller
+            + ";\n  let nextDecisionTick = 0;",
+        )
+        anchor = '    if (readMechanics && bossId==="ronova") {'
+        extra = """    const proposal=probe({mode:MODE,phase:boss.phase,area:boss.area,card:boss.card,actor:a,
+      tick:boss.tick,firstSeen,elapsed:elapsedTicks,arena:{left:58,right:902},impact:{wake:75,sweep:75,quiet:88}});
+    if (proposal) {input=proposal.input;actions=proposal.actions;return;}
+"""
+        inject(anchor, extra.replace("MODE", json.dumps(args.beidou_probe)) + anchor)
+        anchor = "    phase=nextPhase;move=current;"
+        inject(
+            anchor,
+            """    if (nextPhase==='tell' && (phase!=='tell' || move!==current)) {firstSeen=elapsedTicks;cueKey=current;}
+    if (!['tell','strike'].includes(nextPhase)) cueKey=null;
+    if (elapsedTicks<=1800 || events.some(e=>e.kind==='hurt')) {
+      beidouSamples.push({tick:elapsedTicks,phase:nextPhase,card:current,moveTick:v.tick,
+        firstSeen:cueKey?firstSeen:null,area:v.area,bossX:f.boss?.x,actors:f.actors.map(x=>[x.x,x.y,x.dir,x.hp]),
+        input,actions,events:events.filter(e=>e.kind==='hurt' || e.kind==='return' || e.kind.startsWith('stygian:beidou:'))});
+    }
+"""
+            + anchor,
+        )
+        inject(
+            "      return {bossId,kind,skill,gear,party,seed,elapsedTicks,outcome,",
+            "      return {beidouSamples,bossId,kind,skill,gear,party,seed,elapsedTicks,outcome,",
+        )
+    fingerprints["policy/web_boss_driver.js"] = hashlib.sha256(
+        script.encode()
+    ).hexdigest()
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    completed = set()
+    if args.out.exists():
+        with gzip.open(args.out, "rt", encoding="utf8") as stream:
+            for line in stream:
+                row = json.loads(line)
+                assert (
+                    row["variant"] == args.variant
+                    and row["boss"] == args.boss
+                    and row["skill"] == args.skill
+                    and row["gameBuild"] == BUILD
+                    and row["sources"] == fingerprints
+                )
+                completed.add(row["seed"])
+    with (
+        LabServer(
+            ("127.0.0.1", 0),
+            Quiet,
+            daily_path=":memory:",
+            ranking_path=":memory:",
+            p2_trial=args.variant == "p2",
+        ) as host,
+        sync_playwright() as pw,
+    ):
+        threading.Thread(target=host.serve_forever, daemon=True).start()
+        browser = pw.chromium.launch(
+            channel="chrome", headless=True, args=["--disable-gpu"]
+        )
+        try:
+            page = browser.new_page()
+            origin = f"http://127.0.0.1:{host.server_port}"
+            if args.with_ui:
+                page.goto(origin + "/")
+                page.wait_for_function("window.lab?.frame")
+                page.evaluate("window.requestAnimationFrame = () => 0")
+                page.wait_for_timeout(450)
+            else:
+                # The server still computes and renders every Lua frame. Skip loading
+                # the client sprite atlas when the controller reads only API results.
+                page.route(
+                    "**/__input_controller__",
+                    lambda route: route.fulfill(
+                        status=200,
+                        content_type="text/html",
+                        body="<!doctype html><title>P2 input controller</title>",
+                    ),
+                )
+                page.goto(origin + "/__input_controller__")
+            for i in range(args.seed_start, args.seed_start + args.seeds):
+                seed = (
+                    1
+                    + int.from_bytes(
+                        hashlib.sha256(
+                            f"maple-boss-benchmark:{7244183 + i}".encode("ascii")
+                        ).digest()[:8],
+                        "big",
+                    )
+                    % 2147483646
+                )
+                if args.yield_file and args.yield_file.exists():
+                    return
+                if seed in completed:
+                    continue
+                sid = page.evaluate(
+                    "async()=> (await(await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session"
+                )
+                try:
+                    with LOCK:
+                        receipt = prepare(sid, case, entry, args.variant, seed)
+                    if args.inspect:
+                        print(json.dumps(receipt, ensure_ascii=False), flush=True)
+                        return
+                    opts = dict(
+                        **entry,
+                        skill=args.skill,
+                        gear=case["gear"],
+                        party=case["ally"],
+                        seed=seed,
+                        sid=sid,
+                        maxTicks=case["limit"] * 60,
+                        decisionTicks=21 if args.skill == "regular" else 12,
+                        eventTrace=True,
+                        readMechanics=True,
+                        collectMoths=True,
+                        compactFrames=True,
+                    )
+                    result = page.evaluate(script, opts)
+                    record = {
+                        "gameBuild": BUILD,
+                        "fullUiChrome": args.with_ui,
+                        "sources": fingerprints,
+                        "variant": args.variant,
+                        "boss": args.boss,
+                        "skill": args.skill,
+                        "seed": seed,
+                        "setup": receipt,
+                        "result": result,
+                    }
+                    with gzip.open(args.out, "at", encoding="utf8") as stream:
+                        stream.write(
+                            json.dumps(
+                                record, ensure_ascii=False, separators=(",", ":")
+                            )
+                            + "\n"
+                        )
+                    print(
+                        i,
+                        args.boss,
+                        args.skill,
+                        result["outcome"],
+                        result["elapsedTicks"] / 60,
+                        flush=True,
+                    )
+                finally:
+                    with LOCK:
+                        SESSIONS.pop(sid, None)
+        finally:
+            browser.close()
+            host.shutdown()
+
+
+if __name__ == "__main__":
+    main()

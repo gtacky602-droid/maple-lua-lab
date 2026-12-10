@@ -1,0 +1,3928 @@
+{
+  "stock": [
+    {
+      "seed": 222497079,
+      "endSeconds": 13.6,
+      "terminal": {
+        "status": "failed",
+        "remaining": 166.43333333333308,
+        "phase": "strike",
+        "returns": 1,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        730
+      ],
+      "bossHp": 493203,
+      "damage": 6897,
+      "allHits": {
+        "1/baited": 1,
+        "1/wake": 1,
+        "2/sweep": 1,
+        "2/wake": 1
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "baited",
+          "target": 1,
+          "amount": 595,
+          "firstObservedTick": 114,
+          "eventGameTick": 213,
+          "receivedWithinFrameEndingAt": 216,
+          "completeSixTickWindow": true,
+          "area": {
+            "ground": 480,
+            "right": 784.5,
+            "top": 362,
+            "left": 524.5
+          },
+          "afterActorsXYDirHP": [
+            [
+              623,
+              480,
+              -1,
+              397
+            ],
+            [
+              515.8333333333337,
+              480,
+              1,
+              730
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 114,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 120,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 126,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill1"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 132,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 138,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill2"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 144,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 150,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 156,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 162,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 168,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 174,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "light"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 180,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 186,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 192,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 198,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill2"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 204,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 210,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill2"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 216,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "wake",
+          "target": 1,
+          "amount": 595,
+          "firstObservedTick": 228,
+          "eventGameTick": 300,
+          "receivedWithinFrameEndingAt": 300,
+          "completeSixTickWindow": true,
+          "area": {
+            "ground": 480,
+            "right": 776.5,
+            "top": 426,
+            "left": 532.5
+          },
+          "afterActorsXYDirHP": [
+            [
+              649,
+              480,
+              -1,
+              0
+            ],
+            [
+              515.8333333333337,
+              480,
+              1,
+              730
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 228,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 234,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill1"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 240,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 246,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 252,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 258,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill1"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 264,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 270,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 276,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 282,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 288,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 294,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill2"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 300,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "sweep",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 396,
+          "eventGameTick": 471,
+          "receivedWithinFrameEndingAt": 474,
+          "completeSixTickWindow": true,
+          "area": {
+            "ground": 480,
+            "right": 720.5,
+            "top": 427,
+            "left": 454.5
+          },
+          "afterActorsXYDirHP": [
+            [
+              649,
+              480,
+              -1,
+              0
+            ],
+            [
+              659.3333333333337,
+              466.5833333333333,
+              -1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 396,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 402,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 408,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 414,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 420,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 426,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 432,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 438,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 444,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 450,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "light"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 456,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 462,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill1"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 468,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 474,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "jump",
+                  "skill4"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 174980903,
+      "endSeconds": 13.6,
+      "terminal": {
+        "status": "failed",
+        "remaining": 166.4166666666664,
+        "phase": "strike",
+        "returns": 1,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        730
+      ],
+      "bossHp": 491154,
+      "damage": 8946,
+      "allHits": {
+        "1/baited": 1,
+        "1/wake": 1,
+        "2/sweep": 1,
+        "2/wake": 1
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "baited",
+          "target": 1,
+          "amount": 595,
+          "firstObservedTick": 114,
+          "eventGameTick": 213,
+          "receivedWithinFrameEndingAt": 216,
+          "completeSixTickWindow": true,
+          "area": {
+            "right": 784.5,
+            "left": 524.5,
+            "ground": 480,
+            "top": 362
+          },
+          "afterActorsXYDirHP": [
+            [
+              623,
+              480,
+              -1,
+              397
+            ],
+            [
+              515.8333333333337,
+              480,
+              1,
+              730
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 114,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill1"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 120,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 126,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 132,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 138,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 144,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 150,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 156,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 162,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill2"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 168,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 174,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill1"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 180,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 186,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill2"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 192,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 198,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 204,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 210,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 216,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "wake",
+          "target": 1,
+          "amount": 595,
+          "firstObservedTick": 228,
+          "eventGameTick": 300,
+          "receivedWithinFrameEndingAt": 300,
+          "completeSixTickWindow": true,
+          "area": {
+            "right": 776.5,
+            "left": 532.5,
+            "ground": 480,
+            "top": 426
+          },
+          "afterActorsXYDirHP": [
+            [
+              665,
+              480,
+              1,
+              0
+            ],
+            [
+              515.8333333333337,
+              480,
+              1,
+              730
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 228,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 234,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 240,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 246,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 252,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 258,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 264,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 270,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                [
+                  "light"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 276,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 282,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                [
+                  "skill2"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 288,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 294,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                [
+                  "skill2"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 300,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "sweep",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 396,
+          "eventGameTick": 471,
+          "receivedWithinFrameEndingAt": 474,
+          "completeSixTickWindow": true,
+          "area": {
+            "right": 720.5,
+            "left": 454.5,
+            "ground": 480,
+            "top": 427
+          },
+          "afterActorsXYDirHP": [
+            [
+              665,
+              480,
+              1,
+              0
+            ],
+            [
+              659.3333333333337,
+              466.5833333333333,
+              -1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 396,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 402,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "light"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 408,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 414,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 420,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 426,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 432,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 438,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 444,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 450,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "light"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 456,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 462,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 468,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 474,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "jump",
+                  "skill1"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 701477353,
+      "endSeconds": 13.5,
+      "terminal": {
+        "status": "failed",
+        "remaining": 166.49999999999974,
+        "phase": "strike",
+        "returns": 1,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        730
+      ],
+      "bossHp": 484302,
+      "damage": 15798,
+      "allHits": {
+        "1/wake": 1,
+        "1/sweep": 1,
+        "2/baited": 1,
+        "2/wake": 1
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "wake",
+          "target": 1,
+          "amount": 595,
+          "firstObservedTick": 228,
+          "eventGameTick": 298,
+          "receivedWithinFrameEndingAt": 300,
+          "completeSixTickWindow": true,
+          "area": {
+            "left": 539.5,
+            "ground": 480,
+            "top": 426,
+            "right": 783.5
+          },
+          "afterActorsXYDirHP": [
+            [
+              765,
+              480,
+              1,
+              397
+            ],
+            [
+              522.8333333333337,
+              480,
+              1,
+              730
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 228,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 234,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 240,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 246,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "light"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 252,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 258,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill1"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 264,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 270,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 276,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 282,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 288,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 294,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 300,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "sweep",
+          "target": 1,
+          "amount": 595,
+          "firstObservedTick": 396,
+          "eventGameTick": 469,
+          "receivedWithinFrameEndingAt": 474,
+          "completeSixTickWindow": true,
+          "area": {
+            "left": 691.5,
+            "ground": 480,
+            "top": 427,
+            "right": 902
+          },
+          "afterActorsXYDirHP": [
+            [
+              761.5,
+              476.8611111111111,
+              -1,
+              0
+            ],
+            [
+              508.8333333333337,
+              480,
+              -1,
+              730
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 396,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 402,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill1"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 408,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 414,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill2"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 420,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 426,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "light"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 432,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 438,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 444,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 450,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill2"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 456,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 462,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill2"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 468,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 474,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "jump",
+                  "skill4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "baited",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 624,
+          "eventGameTick": 722,
+          "receivedWithinFrameEndingAt": 726,
+          "completeSixTickWindow": true,
+          "area": {
+            "left": 539.8333333333337,
+            "ground": 480,
+            "top": 362,
+            "right": 799.8333333333337
+          },
+          "afterActorsXYDirHP": [
+            [
+              761.5,
+              476.8611111111111,
+              -1,
+              0
+            ],
+            [
+              676.8333333333337,
+              466.5833333333333,
+              1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 624,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 630,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 636,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 642,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 648,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 654,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "light"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 660,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 666,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 672,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 678,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill1"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 684,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 690,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill1"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 696,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 702,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 708,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 714,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                [
+                  "skill1"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 720,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": true,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 726,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "jump",
+                  "skill3"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "wait-walk": [
+    {
+      "seed": 222497079,
+      "endSeconds": 180.0,
+      "terminal": {
+        "status": "failed",
+        "remaining": 0,
+        "phase": "recover",
+        "returns": 0,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        0
+      ],
+      "bossHp": 182529,
+      "damage": 317571,
+      "allHits": {
+        "2/wake": 2
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 3522,
+          "eventGameTick": 3592,
+          "receivedWithinFrameEndingAt": 3594,
+          "completeSixTickWindow": false,
+          "area": {
+            "ground": 480,
+            "right": 787,
+            "left": 543,
+            "top": 426
+          },
+          "afterActorsXYDirHP": [
+            [
+              497,
+              480,
+              -1,
+              992
+            ],
+            [
+              578.5000000000007,
+              480,
+              1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 3594,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 5940,
+          "eventGameTick": 6012,
+          "receivedWithinFrameEndingAt": 6012,
+          "completeSixTickWindow": false,
+          "area": {
+            "ground": 480,
+            "right": 902,
+            "left": 669,
+            "top": 426
+          },
+          "afterActorsXYDirHP": [
+            [
+              623,
+              480,
+              -1,
+              992
+            ],
+            [
+              869.5000000000011,
+              480,
+              1,
+              0
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 6012,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 174980903,
+      "endSeconds": 180.0,
+      "terminal": {
+        "status": "failed",
+        "remaining": 0,
+        "phase": "recover",
+        "returns": 0,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        0
+      ],
+      "bossHp": 186788,
+      "damage": 313312,
+      "allHits": {
+        "2/wake": 2
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 3522,
+          "eventGameTick": 3592,
+          "receivedWithinFrameEndingAt": 3594,
+          "completeSixTickWindow": false,
+          "area": {
+            "right": 787,
+            "left": 543,
+            "top": 426,
+            "ground": 480
+          },
+          "afterActorsXYDirHP": [
+            [
+              497,
+              480,
+              -1,
+              992
+            ],
+            [
+              578.5000000000007,
+              480,
+              1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 3594,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 5940,
+          "eventGameTick": 6012,
+          "receivedWithinFrameEndingAt": 6012,
+          "completeSixTickWindow": false,
+          "area": {
+            "right": 902,
+            "left": 669,
+            "top": 426,
+            "ground": 480
+          },
+          "afterActorsXYDirHP": [
+            [
+              623,
+              480,
+              -1,
+              992
+            ],
+            [
+              869.5000000000011,
+              480,
+              1,
+              0
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 6012,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 701477353,
+      "endSeconds": 180.0,
+      "terminal": {
+        "status": "failed",
+        "remaining": 0,
+        "phase": "recover",
+        "returns": 0,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        0
+      ],
+      "bossHp": 192956,
+      "damage": 307144,
+      "allHits": {
+        "2/wake": 2
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 4656,
+          "eventGameTick": 4729,
+          "receivedWithinFrameEndingAt": 4734,
+          "completeSixTickWindow": false,
+          "area": {
+            "ground": 480,
+            "right": 871,
+            "top": 426,
+            "left": 627
+          },
+          "afterActorsXYDirHP": [
+            [
+              581,
+              480,
+              -1,
+              992
+            ],
+            [
+              640.1666666666672,
+              480,
+              -1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 4734,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 5868,
+          "eventGameTick": 5939,
+          "receivedWithinFrameEndingAt": 5940,
+          "completeSixTickWindow": false,
+          "area": {
+            "ground": 480,
+            "right": 871,
+            "top": 426,
+            "left": 627
+          },
+          "afterActorsXYDirHP": [
+            [
+              581,
+              480,
+              -1,
+              992
+            ],
+            [
+              659.5000000000011,
+              480,
+              -1,
+              0
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 5940,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 1468657405,
+      "endSeconds": 180.0,
+      "terminal": {
+        "status": "failed",
+        "remaining": 0,
+        "phase": "recover",
+        "returns": 0,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        0
+      ],
+      "bossHp": 189946,
+      "damage": 310154,
+      "allHits": {
+        "2/wake": 2
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 3522,
+          "eventGameTick": 3592,
+          "receivedWithinFrameEndingAt": 3594,
+          "completeSixTickWindow": false,
+          "area": {
+            "top": 426,
+            "left": 543,
+            "right": 787,
+            "ground": 480
+          },
+          "afterActorsXYDirHP": [
+            [
+              497,
+              480,
+              -1,
+              992
+            ],
+            [
+              578.5000000000007,
+              480,
+              1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 3594,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 5940,
+          "eventGameTick": 6012,
+          "receivedWithinFrameEndingAt": 6012,
+          "completeSixTickWindow": false,
+          "area": {
+            "top": 426,
+            "left": 669,
+            "right": 902,
+            "ground": 480
+          },
+          "afterActorsXYDirHP": [
+            [
+              623,
+              480,
+              -1,
+              992
+            ],
+            [
+              869.5000000000011,
+              480,
+              1,
+              0
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 6012,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 2015681892,
+      "endSeconds": 180.0,
+      "terminal": {
+        "status": "failed",
+        "remaining": 0,
+        "phase": "tell",
+        "returns": 0,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        0
+      ],
+      "bossHp": 183144,
+      "damage": 316956,
+      "allHits": {
+        "2/wake": 2
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 3522,
+          "eventGameTick": 3592,
+          "receivedWithinFrameEndingAt": 3594,
+          "completeSixTickWindow": false,
+          "area": {
+            "right": 787,
+            "ground": 480,
+            "left": 543,
+            "top": 426
+          },
+          "afterActorsXYDirHP": [
+            [
+              497,
+              480,
+              -1,
+              992
+            ],
+            [
+              578.5000000000007,
+              480,
+              1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 3594,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 5940,
+          "eventGameTick": 6012,
+          "receivedWithinFrameEndingAt": 6012,
+          "completeSixTickWindow": false,
+          "area": {
+            "right": 902,
+            "ground": 480,
+            "left": 669,
+            "top": 426
+          },
+          "afterActorsXYDirHP": [
+            [
+              623,
+              480,
+              -1,
+              992
+            ],
+            [
+              869.5000000000011,
+              480,
+              1,
+              0
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 6012,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 641488272,
+      "endSeconds": 180.0,
+      "terminal": {
+        "status": "failed",
+        "remaining": 0,
+        "phase": "recover",
+        "returns": 0,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        0
+      ],
+      "bossHp": 184241,
+      "damage": 315859,
+      "allHits": {
+        "2/wake": 2
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 3522,
+          "eventGameTick": 3592,
+          "receivedWithinFrameEndingAt": 3594,
+          "completeSixTickWindow": false,
+          "area": {
+            "top": 426,
+            "left": 543,
+            "ground": 480,
+            "right": 787
+          },
+          "afterActorsXYDirHP": [
+            [
+              497,
+              480,
+              -1,
+              992
+            ],
+            [
+              578.5000000000007,
+              480,
+              1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 3594,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 5940,
+          "eventGameTick": 6012,
+          "receivedWithinFrameEndingAt": 6012,
+          "completeSixTickWindow": false,
+          "area": {
+            "top": 426,
+            "left": 669,
+            "ground": 480,
+            "right": 902
+          },
+          "afterActorsXYDirHP": [
+            [
+              623,
+              480,
+              -1,
+              992
+            ],
+            [
+              869.5000000000011,
+              480,
+              1,
+              0
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 6012,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 703011062,
+      "endSeconds": 180.0,
+      "terminal": {
+        "status": "failed",
+        "remaining": 0,
+        "phase": "tell",
+        "returns": 0,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        0
+      ],
+      "bossHp": 179325,
+      "damage": 320775,
+      "allHits": {
+        "2/wake": 2
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 3522,
+          "eventGameTick": 3592,
+          "receivedWithinFrameEndingAt": 3594,
+          "completeSixTickWindow": false,
+          "area": {
+            "left": 543,
+            "ground": 480,
+            "right": 787,
+            "top": 426
+          },
+          "afterActorsXYDirHP": [
+            [
+              497,
+              480,
+              -1,
+              992
+            ],
+            [
+              578.5000000000007,
+              480,
+              1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 3594,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 5940,
+          "eventGameTick": 6012,
+          "receivedWithinFrameEndingAt": 6012,
+          "completeSixTickWindow": false,
+          "area": {
+            "left": 669,
+            "ground": 480,
+            "right": 902,
+            "top": 426
+          },
+          "afterActorsXYDirHP": [
+            [
+              623,
+              480,
+              -1,
+              992
+            ],
+            [
+              869.5000000000011,
+              480,
+              1,
+              0
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 6012,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 343830975,
+      "endSeconds": 180.0,
+      "terminal": {
+        "status": "failed",
+        "remaining": 0,
+        "phase": "recover",
+        "returns": 0,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        0
+      ],
+      "bossHp": 184100,
+      "damage": 316000,
+      "allHits": {
+        "2/wake": 2
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 3522,
+          "eventGameTick": 3592,
+          "receivedWithinFrameEndingAt": 3594,
+          "completeSixTickWindow": false,
+          "area": {
+            "top": 426,
+            "right": 787,
+            "ground": 480,
+            "left": 543
+          },
+          "afterActorsXYDirHP": [
+            [
+              497,
+              480,
+              -1,
+              992
+            ],
+            [
+              578.5000000000007,
+              480,
+              1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 3594,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 5940,
+          "eventGameTick": 6012,
+          "receivedWithinFrameEndingAt": 6012,
+          "completeSixTickWindow": false,
+          "area": {
+            "top": 426,
+            "right": 902,
+            "ground": 480,
+            "left": 669
+          },
+          "afterActorsXYDirHP": [
+            [
+              623,
+              480,
+              -1,
+              992
+            ],
+            [
+              869.5000000000011,
+              480,
+              1,
+              0
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 6012,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 1217525817,
+      "endSeconds": 180.0,
+      "terminal": {
+        "status": "failed",
+        "remaining": 0,
+        "phase": "recover",
+        "returns": 0,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        0
+      ],
+      "bossHp": 179418,
+      "damage": 320682,
+      "allHits": {
+        "2/wake": 2
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 4656,
+          "eventGameTick": 4729,
+          "receivedWithinFrameEndingAt": 4734,
+          "completeSixTickWindow": false,
+          "area": {
+            "ground": 480,
+            "top": 426,
+            "right": 871,
+            "left": 627
+          },
+          "afterActorsXYDirHP": [
+            [
+              581,
+              480,
+              -1,
+              992
+            ],
+            [
+              640.1666666666672,
+              480,
+              -1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 4734,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 5868,
+          "eventGameTick": 5939,
+          "receivedWithinFrameEndingAt": 5940,
+          "completeSixTickWindow": false,
+          "area": {
+            "ground": 480,
+            "top": 426,
+            "right": 871,
+            "left": 627
+          },
+          "afterActorsXYDirHP": [
+            [
+              581,
+              480,
+              -1,
+              992
+            ],
+            [
+              659.5000000000011,
+              480,
+              -1,
+              0
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 5940,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 857693891,
+      "endSeconds": 180.0,
+      "terminal": {
+        "status": "failed",
+        "remaining": 0,
+        "phase": "tell",
+        "returns": 0,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        0
+      ],
+      "bossHp": 208520,
+      "damage": 291580,
+      "allHits": {
+        "2/wake": 1,
+        "2/baited": 1
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "wake",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 3522,
+          "eventGameTick": 3592,
+          "receivedWithinFrameEndingAt": 3594,
+          "completeSixTickWindow": false,
+          "area": {
+            "right": 787,
+            "ground": 480,
+            "top": 426,
+            "left": 543
+          },
+          "afterActorsXYDirHP": [
+            [
+              497,
+              480,
+              -1,
+              992
+            ],
+            [
+              578.5000000000007,
+              480,
+              1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 3594,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "baited",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 4266,
+          "eventGameTick": 4365,
+          "receivedWithinFrameEndingAt": 4368,
+          "completeSixTickWindow": false,
+          "area": {
+            "right": 805.5,
+            "ground": 480,
+            "top": 362,
+            "left": 545.5
+          },
+          "afterActorsXYDirHP": [
+            [
+              497,
+              480,
+              -1,
+              992
+            ],
+            [
+              610.5000000000011,
+              480,
+              -1,
+              0
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 4368,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bait-jump": [
+    {
+      "seed": 222497079,
+      "endSeconds": 36.9,
+      "terminal": {
+        "status": "failed",
+        "remaining": 143.16666666666748,
+        "phase": "strike",
+        "returns": 1,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        730
+      ],
+      "bossHp": 463100,
+      "damage": 37000,
+      "allHits": {
+        "1/sweep": 1,
+        "1/wake": 1,
+        "2/sweep": 1,
+        "2/wake": 1
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "sweep",
+          "target": 1,
+          "amount": 595,
+          "firstObservedTick": 396,
+          "eventGameTick": 471,
+          "receivedWithinFrameEndingAt": 474,
+          "completeSixTickWindow": true,
+          "area": {
+            "right": 902,
+            "left": 684.5,
+            "top": 427,
+            "ground": 480
+          },
+          "afterActorsXYDirHP": [
+            [
+              749,
+              480,
+              -1,
+              397
+            ],
+            [
+              515.8333333333337,
+              480,
+              1,
+              730
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 396,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 402,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                [
+                  "skill4"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 408,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 414,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 450,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                [
+                  "jump"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 456,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "wake",
+          "target": 1,
+          "amount": 595,
+          "firstObservedTick": 990,
+          "eventGameTick": 1063,
+          "receivedWithinFrameEndingAt": 1068,
+          "completeSixTickWindow": true,
+          "area": {
+            "right": 787,
+            "left": 543,
+            "top": 426,
+            "ground": 480
+          },
+          "afterActorsXYDirHP": [
+            [
+              623,
+              480,
+              1,
+              0
+            ],
+            [
+              796.0000000000016,
+              480,
+              -1,
+              730
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 990,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1002,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "light"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 1008,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1014,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1050,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                [
+                  "jump"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 1056,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "sweep",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 1512,
+          "eventGameTick": 1587,
+          "receivedWithinFrameEndingAt": 1590,
+          "completeSixTickWindow": true,
+          "area": {
+            "right": 724.0000000000016,
+            "left": 458.0000000000016,
+            "top": 427,
+            "ground": 480
+          },
+          "afterActorsXYDirHP": [
+            [
+              623,
+              480,
+              1,
+              0
+            ],
+            [
+              670.0000000000016,
+              480,
+              1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 1512,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1518,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                [
+                  "skill1"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 1524,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1530,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1566,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                [
+                  "jump"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 1572,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 174980903,
+      "endSeconds": 32.1,
+      "terminal": {
+        "status": "failed",
+        "remaining": 147.9166666666672,
+        "phase": "strike",
+        "returns": 1,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        730
+      ],
+      "bossHp": 468285,
+      "damage": 31815,
+      "allHits": {
+        "1/sweep": 1,
+        "1/wake": 1,
+        "2/sweep": 1,
+        "2/wake": 1
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "sweep",
+          "target": 1,
+          "amount": 595,
+          "firstObservedTick": 396,
+          "eventGameTick": 471,
+          "receivedWithinFrameEndingAt": 474,
+          "completeSixTickWindow": true,
+          "area": {
+            "right": 902,
+            "ground": 480,
+            "left": 684.5,
+            "top": 427
+          },
+          "afterActorsXYDirHP": [
+            [
+              749,
+              480,
+              -1,
+              397
+            ],
+            [
+              515.8333333333337,
+              480,
+              1,
+              730
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 396,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 402,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                [
+                  "skill2"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 408,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 414,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 450,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                [
+                  "jump"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 456,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "wake",
+          "target": 1,
+          "amount": 595,
+          "firstObservedTick": 990,
+          "eventGameTick": 1060,
+          "receivedWithinFrameEndingAt": 1062,
+          "completeSixTickWindow": true,
+          "area": {
+            "right": 787,
+            "ground": 480,
+            "left": 543,
+            "top": 426
+          },
+          "afterActorsXYDirHP": [
+            [
+              623,
+              480,
+              1,
+              0
+            ],
+            [
+              796.0000000000016,
+              480,
+              -1,
+              730
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 990,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1002,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 1008,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1014,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1038,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                [
+                  "jump"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 1044,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "sweep",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 1512,
+          "eventGameTick": 1587,
+          "receivedWithinFrameEndingAt": 1590,
+          "completeSixTickWindow": true,
+          "area": {
+            "right": 724.0000000000016,
+            "ground": 480,
+            "left": 458.0000000000016,
+            "top": 427
+          },
+          "afterActorsXYDirHP": [
+            [
+              623,
+              480,
+              1,
+              0
+            ],
+            [
+              670.0000000000016,
+              480,
+              1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 1512,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1518,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                [
+                  "skill3"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 1524,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1530,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1566,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                [
+                  "jump"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 1572,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 701477353,
+      "endSeconds": 36.1,
+      "terminal": {
+        "status": "failed",
+        "remaining": 143.91666666666742,
+        "phase": "strike",
+        "returns": 1,
+        "initialReturns": 0
+      },
+      "actors": [
+        992,
+        730
+      ],
+      "bossHp": 460321,
+      "damage": 39779,
+      "allHits": {
+        "1/sweep": 1,
+        "1/wake": 1,
+        "2/sweep": 1,
+        "2/wake": 1
+      },
+      "firstThreeReceived": [
+        {
+          "skill": "sweep",
+          "target": 1,
+          "amount": 595,
+          "firstObservedTick": 396,
+          "eventGameTick": 469,
+          "receivedWithinFrameEndingAt": 474,
+          "completeSixTickWindow": true,
+          "area": {
+            "left": 691.5,
+            "right": 902,
+            "top": 427,
+            "ground": 480
+          },
+          "afterActorsXYDirHP": [
+            [
+              749,
+              480,
+              -1,
+              397
+            ],
+            [
+              522.8333333333337,
+              480,
+              1,
+              730
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 396,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 402,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                [
+                  "light"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 408,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 414,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 450,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                [
+                  "jump"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 456,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "wake",
+          "target": 1,
+          "amount": 595,
+          "firstObservedTick": 978,
+          "eventGameTick": 1051,
+          "receivedWithinFrameEndingAt": 1056,
+          "completeSixTickWindow": true,
+          "area": {
+            "left": 543,
+            "right": 787,
+            "top": 426,
+            "ground": 480
+          },
+          "afterActorsXYDirHP": [
+            [
+              623,
+              480,
+              1,
+              0
+            ],
+            [
+              796.0000000000016,
+              480,
+              -1,
+              730
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 978,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 990,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                [
+                  "skill1"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 996,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": true
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1002,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1038,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                [
+                  "jump"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 1044,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "skill": "sweep",
+          "target": 2,
+          "amount": 595,
+          "firstObservedTick": 1476,
+          "eventGameTick": 1548,
+          "receivedWithinFrameEndingAt": 1548,
+          "completeSixTickWindow": true,
+          "area": {
+            "left": 458.0000000000016,
+            "right": 724.0000000000016,
+            "top": 427,
+            "ground": 480
+          },
+          "afterActorsXYDirHP": [
+            [
+              623,
+              480,
+              1,
+              0
+            ],
+            [
+              670.0000000000016,
+              480,
+              1,
+              135
+            ]
+          ],
+          "inputChanges": [
+            {
+              "tickEnding": 1476,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1482,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                [
+                  "light"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 1488,
+              "inputs": [
+                {
+                  "attack": true,
+                  "left": false,
+                  "right": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1494,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            },
+            {
+              "tickEnding": 1530,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                [
+                  "jump"
+                ]
+              ]
+            },
+            {
+              "tickEnding": 1536,
+              "inputs": [
+                {
+                  "attack": false
+                },
+                []
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
