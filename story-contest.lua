@@ -221,8 +221,8 @@ return function(C)
   elseif stage==0 or stage==1 or stage==3 then
    local scale=stage==3 and 1.4 or 1.65
    emit('lantern',bossX,480,scale)
-   emit('chiefTrim',bossX,480,scale)
    if stage==3 then emit('split',bossX,480,scale) end
+   emit('chiefTrim',bossX,480,scale)
   end
  end
 

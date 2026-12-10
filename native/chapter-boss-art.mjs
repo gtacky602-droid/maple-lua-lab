@@ -39,7 +39,8 @@ export function installQuarryKeeperLanterns(source, canonical) {
 export function installLanternChiefTrim(source, canonical) {
   const start = '  chiefTrim={';
   const motif = '  split={{';
-  const lantern = "   emit('lantern',bossX,480,scale)";
+  const lantern = "   emit('lantern',bossX,480,scale)\n"
+    + "   if stage==3 then emit('split',bossX,480,scale) end";
   const trim = "   emit('chiefTrim',bossX,480,scale)";
   const newline = source.includes('\r\n') ? '\r\n' : '\n';
   const lua = source.replaceAll('\r\n', '\n');
