@@ -15,6 +15,7 @@ SPECIAL={
 'primal_fire':{'WG15':'catastrophe','WG05':'wave','WG14':'wave'},
 'rerir':{'RR09':'collapse','RR13':'collapse'}}
 MEASURED={
+'knave':'WK01 WK02 WK05 WK06 WK10 WK14 WK15 WK18',
 'dvalin':'WD01 WD05 WD06','andrius':'WA10','surveyor':'TS01 TS02 TS07','childe':'WC05 WC10',
 'azhdaha':'WZ02 WZ04 WZ04.infused WZ05 WZ05.cryo WZ05.electro WZ09',
 'signora':'WS06 WS07 WS14',
