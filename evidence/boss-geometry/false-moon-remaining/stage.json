@@ -1,0 +1,16 @@
+{
+  "stage": {
+    "kind": "source-lua",
+    "sourceCommit": "3bf8beb2335c5d247501034e0a4cb00d26e8dddf",
+    "modules": [
+      "weekly-false-moon.lua",
+      "weekly-false-moon-attacks.lua"
+    ]
+  },
+  "geometry": {
+    "cases": 36,
+    "failedFrames": 0,
+    "totalFrames": 22518,
+    "activeFrames": 176
+  }
+}
