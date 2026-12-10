@@ -1,0 +1,74 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "previous": "native-r454-continuous-liyue-main1.json",
+  "quest": "liyue-caravan-search",
+  "nextQuest": "liyue-market-opening",
+  "route": "liyue-river-trail",
+  "report": {
+    "level": 27,
+    "expPercent": 1.4,
+    "health": [
+      162,
+      162
+    ]
+  },
+  "frames": [
+    {
+      "file": "1444-r454-liyue-main-two-accept.png",
+      "sha256": "88f1aacb88f3baacbc68247f2fdabedebcb8469f42c2b38e7d3e58de0333df62",
+      "observed": "璃月港で商隊の捜索を受注、0/3。中央は石切り場の詰所を指す"
+    },
+    {
+      "file": "1446-r454-harbor-river-gate.png",
+      "sha256": "d4c4e60461ef8c7c6c35849551740a026a57a1393d68b8b1a6108d0d91e7cee7",
+      "observed": "璃月・川沿いの荷運び道へ移動、Lv22・HP162/162"
+    },
+    {
+      "file": "1447b-r454-river-ruts-gate.png",
+      "sha256": "caf7948d51a765e1fb69ccfb8bbc57ff5616a09e47b818b75dd3e1d068325642",
+      "observed": "河岸の荷車跡を調べて1/3"
+    },
+    {
+      "file": "1448b-r454-quarry-gate-gate.png",
+      "sha256": "a5117e4b37652f699a48c317f72e47cf3f119482b6d84151c91ab729821bb489",
+      "observed": "川沿いの道から璃月・石切り場の詰所へ、HP134/162"
+    },
+    {
+      "file": "1449-r454-caravan-found-gate.png",
+      "sha256": "51b334f5d1d6c3b42a29bf7713d9d84deddb4b325ad149b013ec294df720c274",
+      "observed": "詰所で商隊と話し2/3。中央の台詞は引き続き手がかりを探すよう案内している"
+    },
+    {
+      "file": "1450-r454-post-guard-gate.png",
+      "sha256": "b34dcebb3a92653e4cd142c044b8eaebbb3db9fc9de37d3ed6e45c56f0e167c8",
+      "observed": "見張りの場所で通常攻撃後に3/3、帰港の案内"
+    },
+    {
+      "file": "1451-r454-caravan-hoist-gate.png",
+      "sha256": "d1d6fa20f397e63ad18db747b87268990da2315eb6a8847615eeee9d9db58529",
+      "observed": "詰所の昇降台を作動、行き先は璃月・港の広場"
+    },
+    {
+      "file": "1452-r454-caravan-harbor-arrival.png",
+      "sha256": "faaec454961dc9d99b4d3fc73677ee92b1e38f0a19ab35a032b9bafacb77780a",
+      "observed": "帰着後の現在地が璃月・港の広場、3/3・HP162/162"
+    },
+    {
+      "file": "1453-r454-caravan-report-menu.png",
+      "sha256": "3c7cda37776b055dd136b47dbff9316a8b95d70d84d8d0de5c9a832044d1556d",
+      "observed": "港で依頼3/3と「発動/移動で報告」"
+    },
+    {
+      "file": "1454-r454-caravan-reported.png",
+      "sha256": "fc5c83eef257b34b63e22b2dfe0977bec58442db11fa9dc78963fbb762e64b21",
+      "observed": "報告後は達成済み、Lv27・EXP1.40%・HP162/162"
+    },
+    {
+      "file": "1456-r454-market-opening-accept.png",
+      "sha256": "c39db403e6e3495265a7bcf83672b6eb4f9026a6ea1e13300f9e91ef5abf3dbd",
+      "observed": "続いて「開幕！ 山海の大市」を選んで受注操作。保管区画への案内"
+    }
+  ]
+}
