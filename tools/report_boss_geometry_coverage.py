@@ -25,6 +25,7 @@ def report():
     cards = {boss: {key for key, passed in flags.items() if passed} for boss, flags in base["coverage"].items()}
     groups = [{"source": "results.json", "cases": len(base["casts"])}]
     groups_to_check = list(ADDITIONAL.items()) + [
+        ("weekly/raiden", ("raiden-eyes/results.json", "raiden-eyes/stage.json", "failedFrames")),
         ("weekly/shouki", ("shouki-remaining/results.json", "shouki-r483.json", "candidateFailed")),
     ]
     for boss, (matrix_path, packed_path, failed_key) in groups_to_check:

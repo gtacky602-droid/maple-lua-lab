@@ -522,6 +522,28 @@ return function(C)
    end
   end
  end
+ local function drawEyeReach(f,s,c,x,y)
+  local window=c.move.windows[1]
+  if c.t>=window[2] then return end
+  local firing=c.t>=window[1]
+  local top,bottom=y-176,y+6
+  local left,right=x-88,x+88
+  local color=firing and '#f4d6ff' or '#bfa4ee'
+  local function line(x1,y1,w,h)
+   f.draws[#f.draws+1]={kind='rect',x=x1-s.camera,y=y1,w=w,h=h,color=color}
+  end
+  if not firing then
+   line(left,top,15,2);line(left,top,2,12)
+   line(right-15,top,15,2);line(right-2,top,2,12)
+   return
+  end
+  line(left,top,right-left,2);line(left,bottom-2,right-left,2)
+  line(left,top,2,bottom-top);line(right-2,top,2,bottom-top)
+  for i=0,7 do
+   local offset=i%4<2 and -5 or 5
+   line(x+offset-3,top+4+i*19,6,19)
+  end
+ end
  function controller.observe(f,s,w,spec,mode,profile)
   local b,e,c,stage=f.weeklyBoss,w.primary,w.cast,w.stage
   local gestures={switch='持ち替え',awaken='悪曜の顕現',collapse='悪曜装甲の崩壊',repair='修復と再始動'}
@@ -623,6 +645,7 @@ return function(C)
   for _,obj in ipairs(w.objects) do
    if obj.hp>0 and obj.kind=='eye' then
     b.targets[#b.targets+1]={kind='eye',x=obj.x,charges=obj.charges}
+    drawEyeReach(f,s,c,obj.x,y)
     edge(obj.x-88,y-4,176,pale);rect(obj.x-23,y-50,46,20,dark);rect(obj.x-9,y-46,18,12,purple)
     for i=1,obj.charges do rect(obj.x-23+i*9,y-58,6,6,pale) end
    elseif obj.hp>0 and obj.kind=='shade' then
