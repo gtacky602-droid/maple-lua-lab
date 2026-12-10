@@ -31,6 +31,7 @@ def report():
     cards = {boss: {key for key, passed in flags.items() if passed} for boss, flags in base["coverage"].items()}
     groups = [{"source": "results.json", "cases": len(base["casts"])}]
     groups_to_check = list(ADDITIONAL.items()) + [
+        ("weekly/andrius", ("andrius-leap/results.json", "andrius-leap/stage.json", "failedFrames")),
         ("weekly/andrius", ("andrius-wave/results.json", "andrius-wave/stage.json", "failedFrames")),
         ("weekly/andrius", ("andrius-swipe/results.json", "andrius-swipe/stage.json", "failedFrames")),
         ("stygian/ronova", ("ronova-finale/results.json", "ronova-finale/stage.json", "failedFrames")),

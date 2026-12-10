@@ -1,0 +1,576 @@
+{
+  "geometry": {
+    "cases": 4,
+    "failedFrames": 0,
+    "frames": 864,
+    "cueToFirstContact": {
+      "old": [
+        48,
+        108
+      ],
+      "packed": [
+        18,
+        108
+      ]
+    },
+    "contactMinusDisplayedTicks": 0
+  },
+  "routes": {
+    "old": {
+      "conditions": 366,
+      "safeAny": 366,
+      "safeByPolicy": {
+        "idle": 72,
+        "walk": 245,
+        "jump": 317,
+        "dodge": 366,
+        "platform": 251
+      },
+      "reportedOnly": {
+        "jumpNow": 282
+      },
+      "byDelay": {
+        "15+0": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            61,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            61,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        },
+        "15+15": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            61,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            59,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        },
+        "15+30": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            22,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            28,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        },
+        "24+0": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            61,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            61,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        },
+        "24+15": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            24,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            30,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        },
+        "24+30": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            16,
+            61
+          ],
+          "jump": [
+            12,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            12,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        }
+      }
+    },
+    "web": {
+      "conditions": 366,
+      "safeAny": 366,
+      "safeByPolicy": {
+        "idle": 72,
+        "walk": 366,
+        "jump": 366,
+        "dodge": 366,
+        "platform": 366
+      },
+      "reportedOnly": {
+        "jumpNow": 191
+      },
+      "byDelay": {
+        "15+0": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            61,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            61,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        },
+        "15+15": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            61,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            61,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        },
+        "15+30": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            61,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            61,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        },
+        "24+0": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            61,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            61,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        },
+        "24+15": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            61,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            61,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        },
+        "24+30": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            61,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            61,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        }
+      }
+    },
+    "packed": {
+      "conditions": 366,
+      "safeAny": 366,
+      "safeByPolicy": {
+        "idle": 72,
+        "walk": 366,
+        "jump": 366,
+        "dodge": 366,
+        "platform": 366
+      },
+      "reportedOnly": {
+        "jumpNow": 191
+      },
+      "byDelay": {
+        "15+0": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            61,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            61,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        },
+        "15+15": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            61,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            61,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        },
+        "15+30": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            61,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            61,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        },
+        "24+0": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            61,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            61,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        },
+        "24+15": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            61,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            61,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        },
+        "24+30": {
+          "idle": [
+            12,
+            61
+          ],
+          "walk": [
+            61,
+            61
+          ],
+          "jump": [
+            61,
+            61
+          ],
+          "dodge": [
+            61,
+            61
+          ],
+          "platform": [
+            61,
+            61
+          ],
+          "any": [
+            61,
+            61
+          ]
+        }
+      }
+    }
+  },
+  "edgeSamples": 24,
+  "relatedMoves": {
+    "casts": 18,
+    "frames": 4212
+  },
+  "rainSearch": {
+    "24+0": {
+      "starts": 79,
+      "idleHit": 79,
+      "walkOnSameSurface": 77,
+      "walkOffLedge": 2,
+      "jump": 0,
+      "walkPlusDodge": 0,
+      "noRouteFound": []
+    },
+    "24+15": {
+      "starts": 79,
+      "idleHit": 79,
+      "walkOnSameSurface": 77,
+      "walkOffLedge": 2,
+      "jump": 0,
+      "walkPlusDodge": 0,
+      "noRouteFound": []
+    },
+    "24+30": {
+      "starts": 79,
+      "idleHit": 79,
+      "walkOnSameSurface": 69,
+      "walkOffLedge": 4,
+      "jump": 0,
+      "walkPlusDodge": 6,
+      "noRouteFound": []
+    }
+  },
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinaryAreas": 7,
+    "ordinaryFrames": 175
+  }
+}
