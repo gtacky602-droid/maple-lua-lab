@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 
 const alphabet85 = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!#$%&()*+-;<=>?@^_`{|}~';
 
-function nativeBytes(raw) {
+export function nativeBytes(raw) {
   // The stage codec uses a leading tilde and reads a complete group of five digits.
   const bytes = Buffer.alloc(Math.ceil(raw.length / 4) * 4);
   raw.copy(bytes);

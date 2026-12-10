@@ -1,0 +1,167 @@
+{
+  "ticks": 1100,
+  "budget": 5504,
+  "revisionSHA256": "e42b897de561f09aece1afaff9760f1b1f2ffd2f79c46219b7eceac093cffd2c",
+  "candidateSHA256": "cb9d41a986bcb557b8d97f33abbf0a5586fcdca1fa2c1f71cc9bba4efd4ffdfb",
+  "patchedScriptSHA256": "bb9b3eb7d55ec0ad613801e8fb2069ed851bee82aa1f086b8c8637c10dcb67b4",
+  "samples": {
+    "baseline": {
+      "control": {
+        "Canopy": {
+          "pose": "idle",
+          "body": 4754,
+          "fit": 5471,
+          "width": 624,
+          "fixed640": 5664,
+          "pixelSHA256": "f44391a9a8761fb194ef1b4ac3cd986f5eb79052679a99366dfde192d52c2059"
+        },
+        "LanternShell": {
+          "pose": "swayRight",
+          "body": 1482,
+          "fit": 3389,
+          "width": 640,
+          "fixed640": 3389,
+          "pixelSHA256": "4a9e02ea6df504a7bc66031435982622e6ee4a1269abcf336a9497ab3359ca0c"
+        },
+        "LanternFinal": {
+          "pose": "cracked",
+          "body": 1445,
+          "fit": 3399,
+          "width": 640,
+          "fixed640": 3399,
+          "pixelSHA256": "2e21f16f6b56e2250dc6106e9be421ec852eae42b90b107127137adc03caef3f"
+        }
+      },
+      "worstFixed640": {
+        "idle": {
+          "tick": 34,
+          "fixed640": 5913,
+          "headroom640": -409,
+          "fit": 5350,
+          "width": 608,
+          "body": 4754
+        },
+        "sporeWarning": {
+          "tick": 76,
+          "fixed640": 5786,
+          "headroom640": -282,
+          "fit": 5478,
+          "width": 624,
+          "body": 4478
+        },
+        "sporeRelease": {
+          "tick": 117,
+          "fixed640": 5757,
+          "headroom640": -253,
+          "fit": 5198,
+          "width": 608,
+          "body": 4568
+        },
+        "recover": {
+          "tick": 198,
+          "fixed640": 6181,
+          "headroom640": -677,
+          "fit": 5385,
+          "width": 592,
+          "body": 5086
+        },
+        "jump": {
+          "tick": 401,
+          "fixed640": 6064,
+          "headroom640": -560,
+          "fit": 5428,
+          "width": 592,
+          "body": 4836
+        },
+        "landing": {
+          "tick": 426,
+          "fixed640": 6260,
+          "headroom640": -756,
+          "fit": 5398,
+          "width": 592,
+          "body": 5097
+        }
+      },
+      "semanticTrace": "d785aa1ee8a2a9ca86393e41fdc66fa3e0e5ae77c65999cb13cc78cc217a0150"
+    },
+    "candidate": {
+      "control": {
+        "Canopy": {
+          "pose": "idle",
+          "body": 3193,
+          "fit": 4536,
+          "width": 640,
+          "fixed640": 4536,
+          "pixelSHA256": "d30dc704ed91160fd0390645e03dff0f0d88774105363acc7499181e3be85ced"
+        },
+        "LanternShell": {
+          "pose": "swayRight",
+          "body": 1482,
+          "fit": 3389,
+          "width": 640,
+          "fixed640": 3389,
+          "pixelSHA256": "4a9e02ea6df504a7bc66031435982622e6ee4a1269abcf336a9497ab3359ca0c"
+        },
+        "LanternFinal": {
+          "pose": "cracked",
+          "body": 1445,
+          "fit": 3399,
+          "width": 640,
+          "fixed640": 3399,
+          "pixelSHA256": "2e21f16f6b56e2250dc6106e9be421ec852eae42b90b107127137adc03caef3f"
+        }
+      },
+      "worstFixed640": {
+        "idle": {
+          "tick": 28,
+          "fixed640": 4695,
+          "headroom640": 809,
+          "fit": 4695,
+          "width": 640,
+          "body": 3193
+        },
+        "sporeWarning": {
+          "tick": 76,
+          "fixed640": 4388,
+          "headroom640": 1116,
+          "fit": 4388,
+          "width": 640,
+          "body": 2717
+        },
+        "sporeRelease": {
+          "tick": 118,
+          "fixed640": 4534,
+          "headroom640": 970,
+          "fit": 4534,
+          "width": 640,
+          "body": 2926
+        },
+        "recover": {
+          "tick": 199,
+          "fixed640": 4808,
+          "headroom640": 696,
+          "fit": 4808,
+          "width": 640,
+          "body": 3302
+        },
+        "jump": {
+          "tick": 949,
+          "fixed640": 4525,
+          "headroom640": 979,
+          "fit": 4525,
+          "width": 640,
+          "body": 2844
+        },
+        "landing": {
+          "tick": 426,
+          "fixed640": 4680,
+          "headroom640": 824,
+          "fit": 4680,
+          "width": 640,
+          "body": 3018
+        }
+      },
+      "semanticTrace": "d785aa1ee8a2a9ca86393e41fdc66fa3e0e5ae77c65999cb13cc78cc217a0150"
+    }
+  }
+}

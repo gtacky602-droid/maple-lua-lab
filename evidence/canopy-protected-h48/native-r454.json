@@ -1,0 +1,112 @@
+{
+  "archives": {
+    "MAPLE_R454": {
+      "sha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+      "baseStage": "MAPLE_R452",
+      "baseSha256": "755052f7f484d5ebb69307f99bd7b2b3fb133fec0ba84478a57ef01da87cdcc9",
+      "loadTier": "high",
+      "readbackScripts": 57,
+      "changedScripts": [
+        "MapleArt023"
+      ],
+      "selectedAssetSha256": "cb9d41a986bcb557b8d97f33abbf0a5586fcdca1fa2c1f71cc9bba4efd4ffdfb",
+      "baseBytes": 21559740,
+      "candidateBytes": 21553190,
+      "sourceCommit": "5a93bb04f46dba8369132d60395a138d2fcdbe22"
+    },
+    "R454_CANOPY_PROTECTED": {
+      "sha256": "0d16d4f68e793845b4342b161aa60cc9dfad350e24f28c6b57b98d0a76f24eb7",
+      "baseStage": "R450_RECT_AUDIT",
+      "baseSha256": "e42b897de561f09aece1afaff9760f1b1f2ffd2f79c46219b7eceac093cffd2c",
+      "loadTier": "high",
+      "readbackScripts": 57,
+      "changedScripts": [
+        "MapleArt023"
+      ],
+      "selectedAssetSha256": "cb9d41a986bcb557b8d97f33abbf0a5586fcdca1fa2c1f71cc9bba4efd4ffdfb",
+      "baseBytes": 21559286,
+      "candidateBytes": 21552742,
+      "sourceCommit": "5a93bb04f46dba8369132d60395a138d2fcdbe22"
+    }
+  },
+  "regressions": {
+    "field": {
+      "file": "field-regression/summary.json",
+      "sha256": "bec78433289cf22a7578cbb1df68f561399974660bd7c817682c58b09f0f4f0d",
+      "passed": 50
+    },
+    "weekly": {
+      "file": "weekly-regression/summary.json",
+      "sha256": "1fbdf5eb31dba54d66503d9ad85acd0803832bab6d6f4cb4884e23d53b13f9b4",
+      "passed": 16
+    },
+    "ordinary": {
+      "file": "ordinary-regression.json",
+      "sha256": "d1a75090d451420d851a8576696770f3b8324f3e8a444e6c57cf8d45eb7bfd24",
+      "passed": 175
+    }
+  },
+  "readbackCompositorReceipt": "acceptance.json",
+  "nativeScreenRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "nativeCaptures": {
+    "settings": {
+      "file": "1130-r454-canopy-high.png",
+      "sha256": "f639efd12fc2c97160a6b87c7dbd59348d6990e9ae57842801fe3ef9843cedca",
+      "matchesReadbackCompositor": null,
+      "observed": {
+        "title": "R454_CANOPY_PROTECTED",
+        "tier": "high",
+        "used": 4000,
+        "limit": 4000
+      }
+    },
+    "Canopy": {
+      "file": "1134-r454-canopy-idle-live.png",
+      "sha256": "e51b906690ebc3ecedde3772c384a3bede9c3f16637eef63aa1ffa8743328e2f",
+      "matchesReadbackCompositor": true,
+      "observed": {
+        "body": 3193,
+        "fit": 4536,
+        "width": 640,
+        "capacity": 5504,
+        "background": 4608,
+        "bossHp": 375,
+        "bossMaxHp": 375,
+        "playerHp": 98,
+        "playerMaxHp": 140
+      }
+    },
+    "LanternShell": {
+      "file": "1135-r454-lantern-shell-control.png",
+      "sha256": "d806c48b754658705ed6b8f9b78f27f74b716af79ffa7ea5340c9c5527f6ab40",
+      "matchesReadbackCompositor": true,
+      "observed": {
+        "body": 1482,
+        "fit": 3389,
+        "width": 640,
+        "capacity": 5504,
+        "background": 4608,
+        "shell": 46,
+        "maxShell": 46,
+        "playerHp": 140,
+        "playerMaxHp": 140
+      }
+    },
+    "LanternFinal": {
+      "file": "1136-r454-lantern-final-control.png",
+      "sha256": "c9e54325ca1905f4f152248f50484232f8893a0d50f6f32c13fc6f673556663e",
+      "matchesReadbackCompositor": true,
+      "observed": {
+        "body": 1445,
+        "fit": 3399,
+        "width": 640,
+        "capacity": 5504,
+        "background": 4608,
+        "gauge": 28,
+        "maxGauge": 28,
+        "playerHp": 140,
+        "playerMaxHp": 140
+      }
+    }
+  }
+}
