@@ -30,3 +30,7 @@
 [Web元版・毎コマ](knave-web-baseline/results.json) · [Web候補・毎コマ](knave-web/results.json) · [WK14元版](knave-web-baseline/WK14-normal-R.png) · [WK14候補](knave-web/WK14-normal-R.png)。重ね描きの白は一致、赤は命中だけ、青は着色だけ。各ケースに1枚ずつ最大差のコマがある。直接攻撃のないケースには重ね画像がない。原神ソロの視認性と入力は未確認。
 
 R472収録Luaの元版と適用候補も、36ケースすべてで対応するWeb版と同じ値になった。通常の戦闘状態による最終合成ではWK03・WK10斜線・WK18の全命中コマと予告開始、計135コマで幅640を維持。候補の最大前景は3,781／5,504だった。比較はR472の元版を上、候補を下に配置している。[旧版の各コマ](knave-r472-baseline/results.json)・[候補の各コマ](knave-r472-candidate/results.json)・[最終合成とHP](knave-r472-compositor.json)・[画面比較](knave-r472-compositor.png)。ステージへは native/knave-hazard-geometry.mjs の installKnaveHazardGeometry(MapleLogic011) を1回適用する。
+
+## WK18 のt270 LOCK（2026-12-11）
+
+t270の2回目のLOCKは、これまで何もしない処理だった。いまはt90で決めた降下点をそのまま固定し、イベント `knave:WK18:lock` を記録する。画面ではt270から球と降下の範囲の上端両隅に白い短い印を付ける。範囲の形は変えていない。予告はt240から、判定は330–341で、表示と判定の時間差は0コマ。36ケース・12,312コマの毎コマ照合では、不可視・着色だけの面積がともに0px²だった。結果はWeb候補の [results.json](knave-web/results.json) と全ケース同じ値になった。[今回の結果](knave-wk18-lock/results.json) · [WK18右向き](knave-wk18-lock/WK18-normal-R.png)。`test_knave_weekly.py` では、t240の表示とt330の攻撃中の範囲が一致すること、t270以後に移動したプレイヤーへ降下点を追い直さないことを確かめている。
