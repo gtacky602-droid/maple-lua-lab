@@ -82,7 +82,7 @@ def run(C, lua, ctx, actor_x, dodge, budget, candidate):
                    'maximumRects':maximum if budget else None,'initialHP':trace[0][0],'finalHP':trace[-1][0]}, images
 
 
-def check(gil, output):
+def check(gil, output, installed=None):
     readback = gil.parent/'work'/gil.stem/'work/readback'
     output.mkdir(parents=True, exist_ok=True)
     board = Image.new('RGB',(1280, 408))
@@ -94,10 +94,10 @@ def check(gil, output):
         with tempfile.TemporaryDirectory() as folder:
             overlay = Path(folder)
             shutil.copyfile(readback/'MapleView.lua', overlay/'MapleView.lua')
-            if candidate:
+            if candidate and not installed:
                 module = readback/'MapleLogic009.lua'
                 (overlay/module.name).write_text(patch(module.read_text(encoding='utf8')), encoding='utf8')
-            ctx, lua, harness = instrument(gil, overlay)
+            ctx, lua, harness = instrument(installed if candidate and installed else gil, overlay)
             try:
                 for actor_x in (436, 524):
                     for dodge in (False, True):
@@ -124,6 +124,7 @@ def check(gil, output):
     zoom.save(output/'crop.png')
     board.save(output/'compare.png')
     data=dict(stage=gil.stem,stageSha256=hashlib.sha256(gil.read_bytes()).hexdigest(),ticksPerCase=323,
+              installedSha256=hashlib.sha256(installed.read_bytes()).hexdigest() if installed else None,
               gameplayTraceMatches=True,activeOverhangPx=0,activeMissingExtentPx=0,cases=scans)
     (output/'results.json').write_text(json.dumps(data,indent=2)+'\n',encoding='utf8')
 
@@ -132,5 +133,6 @@ if __name__ == '__main__':
     p=argparse.ArgumentParser()
     p.add_argument('gil',type=Path)
     p.add_argument('output',type=Path)
+    p.add_argument('--installed',type=Path,help='Compare an exported GIL to the parent, using its shipped logic')
     a=p.parse_args()
-    check(a.gil.resolve(),a.output)
+    check(a.gil.resolve(),a.output,a.installed and a.installed.resolve())
