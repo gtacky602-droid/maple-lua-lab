@@ -16,7 +16,7 @@ SPECIAL={
 'rerir':{'RR09':'collapse','RR13':'collapse'}}
 MEASURED={
 'knave':'WK01 WK02 WK05 WK06 WK10 WK14 WK15 WK18',
-'dvalin':'WD01 WD05 WD06','andrius':'WA10','surveyor':'TS01 TS02 TS07','childe':'WC05 WC10',
+'dvalin':'WD01 WD05 WD06','andrius':'WA10','surveyor':'TS01 TS02 TS04 TS05 TS07','childe':'WC05 WC10',
 'azhdaha':'WZ02 WZ04 WZ04.infused WZ05 WZ05.cryo WZ05.electro WZ09',
 'signora':'WS06 WS07 WS14',
 'raiden':'WR14 WR15','apep':'WP12 WP16 WP17','shouki':'WN15 WN16','narwhal':'WV05 WV07 WV11',
@@ -31,7 +31,7 @@ def build():
     matches=read(ROOT/'content/stygian-matches.json')['matches']
     weekly_by={b['controller']:b for b in weekly}
     geometry=read(E/'results.json')
-    refreshed=read(E/'capitano-close/geometry/results.json')['casts']+read(E/'xbalanque-r471/geometry/results.json')['casts']
+    refreshed=read(E/'capitano-close/geometry/results.json')['casts']+read(E/'xbalanque-r471/geometry/results.json')['casts']+read(E/'surveyor-pendulum/geometry/results.json')['casts']
     keys={r['move'] for r in refreshed}
     geometry['casts']=[r for r in geometry['casts'] if r['move'] not in keys]+refreshed
     cards={}

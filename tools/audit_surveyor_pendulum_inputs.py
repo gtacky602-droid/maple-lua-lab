@@ -10,7 +10,7 @@ from audit_boss_reaction_routes import C, LEVELS, ROOT, step
 CONDITIONS = [(r, d) for r in (15, 24) for d in (0, 15, 30)]
 
 
-def trial(move, offset, route, reaction, delay, first=None):
+def trial(move, offset, route, reaction, delay, first=None, capture=None):
     state = C.new(12)
     C.action(state, "story_start")
     C.grantExp(state, LEVELS[29]["maple_reference_total_exp_to_reach"], "quest")
@@ -62,6 +62,8 @@ def trial(move, offset, route, reaction, delay, first=None):
         direction = -1 if actor.x - zone.left < zone.right - actor.x else 1
         hits = []
         for tick in range(start, cast.move.recover):
+            if capture and tick in (start, start + reaction + delay, impact):
+                capture(state, move, tick, actor.hp)
             active = route != "idle" and tick >= start + reaction + delay
             # One frame sets the facing through standard directional movement before pressing dodge.
             if route == "dodge" and tick == start + reaction + delay + 1:
@@ -136,6 +138,34 @@ def verify_minimum(output):
     output.write_text(json.dumps(rows, separators=(",", ":")) + "\n", encoding="utf8")
 
 
+def capture_examples(ctx, output):
+    from PIL import Image, ImageDraw
+    from measure_canopy_native_cleanup import to_image
+
+    panel = Image.new("RGB", (3 * 400, 2 * 166), "#232735")
+    labels = ImageDraw.Draw(panel)
+    for j, (key, offset) in enumerate((("TS04", 88), ("TS05", 97.5))):
+        count = 0
+
+        def capture(state, move, tick, hp):
+            nonlocal count
+            frame = ctx.C.frame(state, "sprite", "h64c32")
+            image = to_image(ctx.raster(frame, 640, 360), 640)
+            x = round(
+                state.weeklySlots["original-tide-surveyor"].primary.x - state.camera
+            )
+            pic = image.crop((x - 140, 335, x + 260, 485)).convert("RGB")
+            panel.paste(pic, (count * 400, j * 166 + 16))
+            labels.text(
+                (count * 400 + 3, j * 166), f"{move}  t{tick}  HP {hp}", fill="white"
+            )
+            count += 1
+
+        trial(key, offset, "walk", 24, 30, capture=capture)
+        assert count == 3
+    panel.save(output)
+
+
 if __name__ == "__main__":
     p = ArgumentParser()
     p.add_argument("output", type=Path)
@@ -144,6 +174,7 @@ if __name__ == "__main__":
         "--packed", type=Path, help="Measure the byte-verified scripts in this stage"
     )
     p.add_argument("--minimum", action="store_true")
+    p.add_argument("--capture", action="store_true")
     args = p.parse_args()
     if args.packed:
         import audit_boss_reaction_routes as engine
@@ -152,7 +183,11 @@ if __name__ == "__main__":
         ctx, lua = packed_runtime(args.packed, args.packed.parent, args.packed.stem)
         C = engine.C = ctx.C
         engine.L, engine.empty = lua, lua.table()
-    if args.minimum:
+    if args.capture:
+        if not args.packed:
+            p.error("--capture requires --packed")
+        capture_examples(ctx, args.output)
+    elif args.minimum:
         verify_minimum(args.output)
     else:
         run(args.output, args.first)
