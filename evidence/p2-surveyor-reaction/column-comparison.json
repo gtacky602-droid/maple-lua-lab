@@ -1,0 +1,1033 @@
+[
+  {
+    "reaction": 15,
+    "lag": 0,
+    "samples": [
+      {
+        "seed": 1654097995,
+        "before": {
+          "end": "win",
+          "seconds": 314.15,
+          "bossHp": 0,
+          "actorHp": [
+            344,
+            390
+          ],
+          "hits": {
+            "TS02": 1,
+            "TS01": 1
+          }
+        },
+        "after": {
+          "end": "win",
+          "seconds": 352.95,
+          "bossHp": 0,
+          "actorHp": [
+            322,
+            390
+          ],
+          "hits": {
+            "TS04": 2
+          }
+        },
+        "visibleStripes": 40,
+        "dodgeInputs": 4
+      },
+      {
+        "seed": 1038779131,
+        "before": {
+          "end": "win",
+          "seconds": 317.35,
+          "bossHp": 0,
+          "actorHp": [
+            344,
+            390
+          ],
+          "hits": {
+            "TS02": 1,
+            "TS01": 1
+          }
+        },
+        "after": {
+          "end": "win",
+          "seconds": 355.75,
+          "bossHp": 0,
+          "actorHp": [
+            200,
+            390
+          ],
+          "hits": {
+            "TS04": 2,
+            "TS09": 2
+          }
+        },
+        "visibleStripes": 40,
+        "dodgeInputs": 4
+      },
+      {
+        "seed": 1232398555,
+        "before": {
+          "end": "win",
+          "seconds": 318.6,
+          "bossHp": 0,
+          "actorHp": [
+            142,
+            390
+          ],
+          "hits": {
+            "TS02": 2,
+            "TS01": 1,
+            "TS06": 2,
+            "TS09": 1
+          }
+        },
+        "after": {
+          "end": "win",
+          "seconds": 355.75,
+          "bossHp": 0,
+          "actorHp": [
+            200,
+            390
+          ],
+          "hits": {
+            "TS04": 2,
+            "TS09": 2
+          }
+        },
+        "visibleStripes": 40,
+        "dodgeInputs": 4
+      },
+      {
+        "seed": 2020635984,
+        "before": {
+          "end": "win",
+          "seconds": 315.0,
+          "bossHp": 0,
+          "actorHp": [
+            344,
+            390
+          ],
+          "hits": {
+            "TS02": 1,
+            "TS01": 1
+          }
+        },
+        "after": {
+          "end": "win",
+          "seconds": 354.5,
+          "bossHp": 0,
+          "actorHp": [
+            200,
+            390
+          ],
+          "hits": {
+            "TS04": 2,
+            "TS09": 2
+          }
+        },
+        "visibleStripes": 40,
+        "dodgeInputs": 4
+      }
+    ],
+    "before": {
+      "outcomes": {
+        "win": 4
+      },
+      "medianSecondsByOutcome": {
+        "win": 316.175
+      },
+      "hits": {
+        "TS02": 5,
+        "TS01": 4,
+        "TS06": 2,
+        "TS09": 1
+      }
+    },
+    "after": {
+      "outcomes": {
+        "win": 4
+      },
+      "medianSecondsByOutcome": {
+        "win": 355.125
+      },
+      "hits": {
+        "TS04": 8,
+        "TS09": 6
+      }
+    }
+  },
+  {
+    "reaction": 15,
+    "lag": 15,
+    "samples": [
+      {
+        "seed": 1654097995,
+        "before": {
+          "end": "loss",
+          "seconds": 462.9,
+          "bossHp": 58618,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS01": 1,
+            "TS02": 11,
+            "TS06": 5,
+            "TS04": 2
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 363.6,
+          "bossHp": 62020,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS06": 11,
+            "TS04": 5,
+            "TS05": 2
+          }
+        },
+        "visibleStripes": 43,
+        "dodgeInputs": 16
+      },
+      {
+        "seed": 1038779131,
+        "before": {
+          "end": "loss",
+          "seconds": 462.9,
+          "bossHp": 58638,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS01": 1,
+            "TS02": 11,
+            "TS06": 5,
+            "TS04": 2
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 363.6,
+          "bossHp": 62392,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS06": 11,
+            "TS04": 5,
+            "TS05": 2
+          }
+        },
+        "visibleStripes": 43,
+        "dodgeInputs": 16
+      },
+      {
+        "seed": 1232398555,
+        "before": {
+          "end": "loss",
+          "seconds": 529.8,
+          "bossHp": 55549,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS01": 1,
+            "TS02": 12,
+            "TS04": 4,
+            "TS06": 1
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 363.6,
+          "bossHp": 62482,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS06": 11,
+            "TS04": 5,
+            "TS05": 2
+          }
+        },
+        "visibleStripes": 43,
+        "dodgeInputs": 16
+      },
+      {
+        "seed": 2020635984,
+        "before": {
+          "end": "loss",
+          "seconds": 462.9,
+          "bossHp": 58664,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS01": 1,
+            "TS02": 11,
+            "TS06": 5,
+            "TS04": 2
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 363.6,
+          "bossHp": 62358,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS06": 11,
+            "TS04": 5,
+            "TS05": 2
+          }
+        },
+        "visibleStripes": 43,
+        "dodgeInputs": 16
+      }
+    ],
+    "before": {
+      "outcomes": {
+        "loss": 4
+      },
+      "medianSecondsByOutcome": {
+        "loss": 462.9
+      },
+      "hits": {
+        "TS01": 4,
+        "TS02": 45,
+        "TS06": 16,
+        "TS04": 10
+      }
+    },
+    "after": {
+      "outcomes": {
+        "loss": 4
+      },
+      "medianSecondsByOutcome": {
+        "loss": 363.6
+      },
+      "hits": {
+        "TS06": 44,
+        "TS04": 20,
+        "TS05": 8
+      }
+    }
+  },
+  {
+    "reaction": 15,
+    "lag": 30,
+    "samples": [
+      {
+        "seed": 1654097995,
+        "before": {
+          "end": "loss",
+          "seconds": 249.6,
+          "bossHp": 80705,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS05": 6,
+            "TS04": 7,
+            "TS06": 3,
+            "TS02": 1
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 262.85,
+          "bossHp": 86542,
+          "actorHp": [
+            0,
+            0
+          ],
+          "hits": {
+            "TS02": 2,
+            "TS05": 8,
+            "TS04": 6,
+            "TS06": 1
+          }
+        },
+        "visibleStripes": 54,
+        "dodgeInputs": 32
+      },
+      {
+        "seed": 1038779131,
+        "before": {
+          "end": "loss",
+          "seconds": 221.65,
+          "bossHp": 74883,
+          "actorHp": [
+            0,
+            0
+          ],
+          "hits": {
+            "TS05": 6,
+            "TS06": 2,
+            "TS02": 3,
+            "TS04": 6
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 262.85,
+          "bossHp": 86560,
+          "actorHp": [
+            0,
+            0
+          ],
+          "hits": {
+            "TS02": 2,
+            "TS05": 8,
+            "TS04": 6,
+            "TS06": 1
+          }
+        },
+        "visibleStripes": 54,
+        "dodgeInputs": 32
+      },
+      {
+        "seed": 1232398555,
+        "before": {
+          "end": "loss",
+          "seconds": 249.6,
+          "bossHp": 80865,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS05": 6,
+            "TS04": 7,
+            "TS06": 3,
+            "TS02": 1
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 262.85,
+          "bossHp": 86700,
+          "actorHp": [
+            0,
+            0
+          ],
+          "hits": {
+            "TS02": 2,
+            "TS05": 8,
+            "TS04": 6,
+            "TS06": 1
+          }
+        },
+        "visibleStripes": 54,
+        "dodgeInputs": 32
+      },
+      {
+        "seed": 2020635984,
+        "before": {
+          "end": "loss",
+          "seconds": 249.6,
+          "bossHp": 80617,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS05": 6,
+            "TS04": 7,
+            "TS06": 3,
+            "TS02": 1
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 262.85,
+          "bossHp": 86612,
+          "actorHp": [
+            0,
+            0
+          ],
+          "hits": {
+            "TS02": 2,
+            "TS05": 8,
+            "TS04": 6,
+            "TS06": 1
+          }
+        },
+        "visibleStripes": 54,
+        "dodgeInputs": 32
+      }
+    ],
+    "before": {
+      "outcomes": {
+        "loss": 4
+      },
+      "medianSecondsByOutcome": {
+        "loss": 249.6
+      },
+      "hits": {
+        "TS05": 24,
+        "TS04": 27,
+        "TS06": 11,
+        "TS02": 6
+      }
+    },
+    "after": {
+      "outcomes": {
+        "loss": 4
+      },
+      "medianSecondsByOutcome": {
+        "loss": 262.85
+      },
+      "hits": {
+        "TS02": 8,
+        "TS05": 32,
+        "TS04": 24,
+        "TS06": 4
+      }
+    }
+  },
+  {
+    "reaction": 24,
+    "lag": 0,
+    "samples": [
+      {
+        "seed": 1654097995,
+        "before": {
+          "end": "loss",
+          "seconds": 203.7,
+          "bossHp": 83880,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS02": 6,
+            "TS01": 4,
+            "TS05": 2,
+            "TS06": 7
+          }
+        },
+        "after": {
+          "end": "timeout",
+          "seconds": 600.0,
+          "bossHp": 23797,
+          "actorHp": [
+            0,
+            88
+          ],
+          "hits": {
+            "TS04": 4,
+            "TS06": 3,
+            "TS05": 1,
+            "TS09": 5,
+            "TS08": 1
+          }
+        },
+        "visibleStripes": 59,
+        "dodgeInputs": 12
+      },
+      {
+        "seed": 1038779131,
+        "before": {
+          "end": "loss",
+          "seconds": 203.7,
+          "bossHp": 83766,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS02": 6,
+            "TS01": 4,
+            "TS05": 2,
+            "TS06": 7
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 465.2,
+          "bossHp": 34913,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS04": 4,
+            "TS06": 3,
+            "TS05": 1,
+            "TS09": 7,
+            "TS08": 1
+          }
+        },
+        "visibleStripes": 49,
+        "dodgeInputs": 12
+      },
+      {
+        "seed": 1232398555,
+        "before": {
+          "end": "loss",
+          "seconds": 203.7,
+          "bossHp": 84076,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS02": 6,
+            "TS01": 4,
+            "TS05": 2,
+            "TS06": 7
+          }
+        },
+        "after": {
+          "end": "timeout",
+          "seconds": 600.0,
+          "bossHp": 29600,
+          "actorHp": [
+            0,
+            207
+          ],
+          "hits": {
+            "TS04": 4,
+            "TS06": 3,
+            "TS05": 1,
+            "TS09": 4
+          }
+        },
+        "visibleStripes": 58,
+        "dodgeInputs": 13
+      },
+      {
+        "seed": 2020635984,
+        "before": {
+          "end": "loss",
+          "seconds": 203.7,
+          "bossHp": 83916,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS02": 6,
+            "TS01": 4,
+            "TS05": 2,
+            "TS06": 7
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 465.2,
+          "bossHp": 34427,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS04": 4,
+            "TS06": 3,
+            "TS05": 1,
+            "TS09": 7,
+            "TS08": 1
+          }
+        },
+        "visibleStripes": 49,
+        "dodgeInputs": 12
+      }
+    ],
+    "before": {
+      "outcomes": {
+        "loss": 4
+      },
+      "medianSecondsByOutcome": {
+        "loss": 203.7
+      },
+      "hits": {
+        "TS02": 24,
+        "TS01": 16,
+        "TS05": 8,
+        "TS06": 28
+      }
+    },
+    "after": {
+      "outcomes": {
+        "timeout": 2,
+        "loss": 2
+      },
+      "medianSecondsByOutcome": {
+        "timeout": 600.0,
+        "loss": 465.2
+      },
+      "hits": {
+        "TS04": 16,
+        "TS06": 12,
+        "TS05": 4,
+        "TS09": 23,
+        "TS08": 3
+      }
+    }
+  },
+  {
+    "reaction": 24,
+    "lag": 15,
+    "samples": [
+      {
+        "seed": 1654097995,
+        "before": {
+          "end": "loss",
+          "seconds": 176.3,
+          "bossHp": 87214,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS01": 3,
+            "TS02": 2,
+            "TS04": 3,
+            "TS05": 9
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 183.05,
+          "bossHp": 84217,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS02": 1,
+            "TS04": 7,
+            "TS06": 6,
+            "TS05": 3
+          }
+        },
+        "visibleStripes": 29,
+        "dodgeInputs": 19
+      },
+      {
+        "seed": 1038779131,
+        "before": {
+          "end": "loss",
+          "seconds": 180.55,
+          "bossHp": 85372,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS01": 3,
+            "TS02": 6,
+            "TS04": 2,
+            "TS05": 5,
+            "TS06": 2
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 183.05,
+          "bossHp": 84299,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS02": 1,
+            "TS04": 7,
+            "TS06": 6,
+            "TS05": 3
+          }
+        },
+        "visibleStripes": 29,
+        "dodgeInputs": 19
+      },
+      {
+        "seed": 1232398555,
+        "before": {
+          "end": "loss",
+          "seconds": 176.3,
+          "bossHp": 87426,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS01": 3,
+            "TS02": 2,
+            "TS04": 3,
+            "TS05": 9
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 208.25,
+          "bossHp": 83106,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS02": 1,
+            "TS04": 6,
+            "TS05": 6,
+            "TS06": 4
+          }
+        },
+        "visibleStripes": 32,
+        "dodgeInputs": 22
+      },
+      {
+        "seed": 2020635984,
+        "before": {
+          "end": "loss",
+          "seconds": 180.55,
+          "bossHp": 85398,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS01": 3,
+            "TS02": 6,
+            "TS04": 2,
+            "TS05": 5,
+            "TS06": 2
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 183.05,
+          "bossHp": 84149,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS02": 1,
+            "TS04": 7,
+            "TS06": 6,
+            "TS05": 3
+          }
+        },
+        "visibleStripes": 29,
+        "dodgeInputs": 19
+      }
+    ],
+    "before": {
+      "outcomes": {
+        "loss": 4
+      },
+      "medianSecondsByOutcome": {
+        "loss": 178.425
+      },
+      "hits": {
+        "TS01": 12,
+        "TS02": 16,
+        "TS04": 10,
+        "TS05": 28,
+        "TS06": 4
+      }
+    },
+    "after": {
+      "outcomes": {
+        "loss": 4
+      },
+      "medianSecondsByOutcome": {
+        "loss": 183.05
+      },
+      "hits": {
+        "TS02": 4,
+        "TS04": 27,
+        "TS06": 22,
+        "TS05": 15
+      }
+    }
+  },
+  {
+    "reaction": 24,
+    "lag": 30,
+    "samples": [
+      {
+        "seed": 1654097995,
+        "before": {
+          "end": "loss",
+          "seconds": 259.4,
+          "bossHp": 79280,
+          "actorHp": [
+            0,
+            0
+          ],
+          "hits": {
+            "TS05": 8,
+            "TS04": 7,
+            "TS02": 1,
+            "TS06": 1
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 218.05,
+          "bossHp": 84550,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS02": 1,
+            "TS04": 8,
+            "TS05": 7,
+            "TS06": 1
+          }
+        },
+        "visibleStripes": 39,
+        "dodgeInputs": 23
+      },
+      {
+        "seed": 1038779131,
+        "before": {
+          "end": "loss",
+          "seconds": 259.4,
+          "bossHp": 79112,
+          "actorHp": [
+            0,
+            0
+          ],
+          "hits": {
+            "TS05": 8,
+            "TS04": 7,
+            "TS02": 1,
+            "TS06": 1
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 218.05,
+          "bossHp": 84568,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS02": 1,
+            "TS04": 8,
+            "TS05": 7,
+            "TS06": 1
+          }
+        },
+        "visibleStripes": 39,
+        "dodgeInputs": 23
+      },
+      {
+        "seed": 1232398555,
+        "before": {
+          "end": "loss",
+          "seconds": 259.4,
+          "bossHp": 79280,
+          "actorHp": [
+            0,
+            0
+          ],
+          "hits": {
+            "TS05": 8,
+            "TS04": 7,
+            "TS02": 1,
+            "TS06": 1
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 218.05,
+          "bossHp": 84904,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS02": 1,
+            "TS04": 8,
+            "TS05": 7,
+            "TS06": 1
+          }
+        },
+        "visibleStripes": 39,
+        "dodgeInputs": 23
+      },
+      {
+        "seed": 2020635984,
+        "before": {
+          "end": "loss",
+          "seconds": 259.4,
+          "bossHp": 79218,
+          "actorHp": [
+            0,
+            0
+          ],
+          "hits": {
+            "TS05": 8,
+            "TS04": 7,
+            "TS02": 1,
+            "TS06": 1
+          }
+        },
+        "after": {
+          "end": "loss",
+          "seconds": 218.05,
+          "bossHp": 84620,
+          "actorHp": [
+            426,
+            390
+          ],
+          "hits": {
+            "TS02": 1,
+            "TS04": 8,
+            "TS05": 7,
+            "TS06": 1
+          }
+        },
+        "visibleStripes": 39,
+        "dodgeInputs": 23
+      }
+    ],
+    "before": {
+      "outcomes": {
+        "loss": 4
+      },
+      "medianSecondsByOutcome": {
+        "loss": 259.4
+      },
+      "hits": {
+        "TS05": 32,
+        "TS04": 28,
+        "TS02": 4,
+        "TS06": 4
+      }
+    },
+    "after": {
+      "outcomes": {
+        "loss": 4
+      },
+      "medianSecondsByOutcome": {
+        "loss": 218.05
+      },
+      "hits": {
+        "TS02": 4,
+        "TS04": 32,
+        "TS05": 28,
+        "TS06": 4
+      }
+    }
+  }
+]

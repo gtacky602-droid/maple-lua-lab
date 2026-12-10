@@ -185,6 +185,8 @@ def main():
                    help="Move from visible column outlines and clear the controlled actor's mark")
     p.add_argument("--surveyor-counter", action="store_true",
                    help="Use ready attacks while standing safely outside the measured column")
+    p.add_argument("--surveyor-column-cue", action="store_true",
+                   help="Use the delayed amber column and normal dodge key for TS01 / TS02")
     p.add_argument("--surveyor-pulse-cue", action="store_true",
                    help="Time one ordinary jump from the first visible wide floor outline")
     p.add_argument("--surveyor-reaction", type=int, choices=[0, 15, 24],
@@ -223,6 +225,8 @@ def main():
     timed_surveyor = args.surveyor_reaction is not None or args.surveyor_lag != 0
     if args.surveyor_pulse_cue and not timed_surveyor:
         p.error("--surveyor-pulse-cue needs a reaction or delivery delay")
+    if args.surveyor_column_cue and not args.surveyor_pulse_cue:
+        p.error("--surveyor-column-cue requires --surveyor-pulse-cue for the paired comparison")
     if timed_surveyor and not args.surveyor_counter:
         p.error("Surveyor reaction/lag requires --surveyor-counter")
     if args.capture_surveyor and not args.surveyor_probe:
@@ -375,6 +379,15 @@ def main():
             script = script.replace(marker, cue + "\n" + marker)
             script = script.replace("const screens = [];", "let pulseCue=null; const pulseLog=[]; const screens=[];")
             script = script.replace("return {visualSamples,reaction,lag", "return {pulseLog,visualSamples,reaction,lag")
+        if args.surveyor_column_cue:
+            column = Path(__file__).with_name("p2_surveyor_column.js").read_text(encoding="utf8")
+            marker = '    if(timingProfile && bossId==="xbalanque"){'
+            assert script.count(marker) == 1
+            script = script.replace(marker, column + "\n" + marker)
+            marker = "  let nextDecisionTick = 0;"
+            assert script.count(marker) == 1
+            script = script.replace(marker, "  let columnCue=null; const columnLog=[];\n" + marker)
+            script = script.replace("return {pulseLog,visualSamples", "return {columnLog,pulseLog,visualSamples")
         transport = Path(__file__).with_name("andrius_delay_transport.js").read_text(encoding="utf-8-sig")
         script = (f"async opts=>{{const lag={args.surveyor_lag},reaction={args.surveyor_reaction or 0};"
                   + transport + ";const result=await (" + script
