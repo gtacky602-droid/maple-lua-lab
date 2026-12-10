@@ -96,6 +96,9 @@ return function(C, loadModule, packed)
   local a={hp=100,id=1,x=dir==-1 and 272 or 688,y=480,ground=true}
   local s={t=0,active=1,camera=0,actors={a},events={}}
   local b={x=dir==-1 and 686 or 274,y=480,id=2,dir=dir,hp=100,maxhp=100}
+  if key:sub(1,2)=='WS' then
+   return loadModule('tools/audit_signora_shapes')(ctx,loadModule,up,s,a,b,spec,key,dir)
+  end
   if key:sub(1,2)=='FK' then
    local fg=setmetatable({},{__index=G})
    local fm=loadModule('stygian-farka-moves')(ctx,fg)

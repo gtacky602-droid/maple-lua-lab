@@ -10,7 +10,7 @@
 | weekly/loom | 4 | LW01、LW02、LW03、LW04 | — |
 | weekly/childe | 12 | — | WC01、WC02、WC03、WC04、WC05、WC06、WC07、WC08、WC09、WC10、WC11、WC12 |
 | weekly/azhdaha | 19 | — | WZ01、WZ02、WZ03、WZ04、WZ04.infused、WZ05、WZ05.cryo、WZ05.electro、WZ06、WZ07、WZ08、WZ09、WZ10、WZ10.hydro、WZ11、WZ11.cryo、WZ12、WZ12.cryo、WZ14 |
-| weekly/signora | 17 | — | WS01、WS02、WS02.seeking、WS03、WS04、WS05、WS05.pyro、WS06、WS07、WS09、WS10、WS10.long、WS11、WS12、WS13、WS13.giant、WS14 |
+| weekly/signora | 17 | WS01、WS02、WS02.seeking、WS03、WS04、WS05、WS06、WS07、WS10、WS10.long、WS11、WS12、WS13、WS13.giant、WS14 | WS05.pyro、WS09 |
 | weekly/raiden | 18 | — | WR01、WR02、WR03、WR04、WR05、WR05.triple、WR06、WR07、WR09、WR10、WR11、WR11.sweep、WR12、WR13、WR14、WR15、WR16、WR17 |
 | weekly/shouki | 15 | — | WN01、WN02、WN03、WN04、WN05、WN07、WN08、WN09、WN10、WN11、WN12、WN13、WN14、WN16、WN17 |
 | weekly/apep | 18 | — | WP01、WP01_PRIME、WP02、WP02_SHORT、WP03、WP04、WP05、WP07、WP07_RANGED、WP09、WP11、WP12、WP13、WP14、WP15、WP16、WP17、WP18 |
@@ -88,3 +88,17 @@
 初出1tickから従来の命中54tickまでの猶予は53tick。中央に静止していると、反応24tick＋入力遅延30tickでは回避入力より先に12ダメージを受け、その後に測距印が付いた。新しい命中は60tick。計59tickを確保し、回避入力後に5tick残る。攻撃矩形・12tickの判定時間・64tickの回復・測距印の効果は同じ。1回の詠唱は計136tick（6tick増加）。
 
 [変更前](surveyor-stripe-inputs.json)と[変更後](surveyor-stripe-inputs-60ticks.json)でTS01中央の移動回避は5/6から6/6、歩行・移動ジャンプは3/6から4/6。TS02の結果は同じ。[左右・全コマの比較と重ね描き](surveyor-60ticks/results.json)で、矩形と判定は60〜71tickの全期間で一致した。単独戦の3段階と9技、印の解除、報告後の再戦・復元も通過した。
+
+### 淑女・初回計測
+
+[15種類の左右30ケース](signora-baseline/results.json)を9,540コマ計測。接触判定へ渡る実際の矩形を取得し、投射物は各コマで上下左右の境界の内外8点を本体の接触関数に通した。攻撃判定と攻撃色が点く時刻は全件一致。画素距離8px以内は0/30。床の5px帯は技の水平方向だけを示し、WS07では実際に当たる高さに対して最大130px不足。投射物の上下は12〜29px不足。WS14では竜巻の通過予定の道全体を攻撃色にするため、現在の判定から最大388px外側まで点灯した。
+
+変身WS09、転移のみのWS05.pyro、繭・装置・温度・残留床の環境ダメージはこの15技の攻撃判定に含めていない。床形状はプレイヤーの足で高さを照合し、左右9pxの体幅と床下6pxの接地許容を正規化した。投射物は足から8〜76px上の体を対象にする。色が変わる床予兆のない投射技は、予兆時間を未計測として保持した。
+
+[強力技の通常入力](signora-inputs.json)。床中央から反応15/24tick × 入力遅延0/15/30tickで横へ退避。WS06・WS07・WS14とも初出からの移動は6/6で無傷。方向・対象のロックを待った場合は0/6、3/6、5/6。静止対照は3技とも被弾した。
+
+### 淑女・攻撃中の描画の修正
+
+床の短い縁線を残し、その背景色を実際の攻撃矩形の高さに広げた。予兆は不透明度19%、命中中は38%。投射物は従来の中心の光を残し、外側を実際の接触半径の大きさにした。WS14は移動予定の道を予告し、攻撃中は現在の竜巻の位置に合わせて色を付ける。
+
+[同じ15種類を再計測](signora-aligned/results.json)し、30/30ケース・9,540コマで合格。実際に判定がある2,508コマの全矩形で差は0px、時間差0コマ。[変更前後のフレーム別照合](signora-aligned/command-counts.json)では、全コマの判定の位置・大きさ、ボスと環境の描画命令数が一致した。本体ドットは両側で同じように省略している。3技39試行の入力・HP記録は変更前後のSHA-256が一致（`f195980c89d4fb5b1a29fd7f55105f016c7cae75ba456da78d8e77ffac94a665`）。技能の時刻、装置・繭・週ボス撃破のLua回帰も通過した。高で書き出したR463の収録Luaでも再検した。原神ソロの見え方は最終確認に残る。 [R463の結果](signora-r463.json)

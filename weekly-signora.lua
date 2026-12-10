@@ -343,6 +343,10 @@ return function(C)
    return {lo=math.min(c.tornadoStart,c.tornadoEnd)-43,hi=math.max(c.tornadoStart,c.tornadoEnd)+43,y=c.floor,h=114}
   elseif id=='WS14' then return box(480,126,c.floor,134) end
  end
+ local function activeBand(c,i)
+  if c.id=='WS14' and i<3 then return box(c.twister,45,c.floor,111) end
+  return bands(c,i)
+ end
  local function launch(s,w,c,i)
   local id=c.id
   local p={index=i,x=c.origin+c.dir*23,y=c.floor-56,start=c.t,dir=c.dir,life=60,radius=18,speed=8.8}
@@ -406,13 +410,11 @@ return function(C)
   for i,win in ipairs(c.move.windows) do
    if t>=win[1] and t<win[2] then
     w.phase='active'
-    local geometry=bands(c,i)
     if id=='WS14' and i<3 then
      local q=(t-win[1]+1)/(win[2]-win[1])
      c.twister=mix(c.tornadoStart,c.tornadoEnd,i==1 and q or 1-q)
-     geometry=box(c.twister,45,c.floor,111)
     end
-    area(s,w,spec,c,i,geometry,c.move.damage,c.element,true)
+    area(s,w,spec,c,i,activeBand(c,i),c.move.damage,c.element,true)
     if w.primary.hp<=0 then return end
    end
   end
@@ -462,13 +464,14 @@ return function(C)
  end
  function controller.prepare(_,w,_,input) w.input=input end
 
- local function warnings(c)
+ local function warnings(c,visual)
   local shapes={}
   if c.t>=c.move.recovery then return shapes end
   for i,win in ipairs(c.move.windows) do
    local appears=c.id=='WS07' and i==2 and 150 or 0
    if c.t>=appears and c.t<win[2] then
-    shapes[#shapes+1]={shape=bands(c,i),at=win[1],active=c.t>=win[1]}
+    local active=c.t>=win[1]
+    shapes[#shapes+1]={shape=visual and active and activeBand(c,i) or bands(c,i),at=win[1],active=active}
    end
   end
   return shapes
@@ -571,8 +574,8 @@ return function(C)
    for i=1,2 do local m=seal.moths[i];if m then v.seal.moths[#v.seal.moths+1]={x=m.x,id=m.id} end end
   end
   if e.hp<=0 then return end
-  local function rect(x,y,width,height,color)
-   f.draws[#f.draws+1]={kind='rect',x=x-s.camera,y=y,w=width,h=height,color=color}
+  local function rect(x,y,width,height,color,opacity)
+   f.draws[#f.draws+1]={kind='rect',x=x-s.camera,y=y,w=width,h=height,color=color,opacity=opacity}
   end
   local function text(x,y,label,color)
    f.draws[#f.draws+1]={kind='text',x=x-s.camera,y=y,text=label,color=color,size=15}
@@ -592,21 +595,21 @@ return function(C)
    end
   end
   if c then
-   for _,warn in ipairs(warnings(c)) do local b=warn.shape
-    rect(b.lo,b.y-5,b.hi-b.lo,5,'#51394e')
+   for _,warn in ipairs(warnings(c,true)) do local b=warn.shape
+    rect(b.lo,b.y-b.h,b.hi-b.lo,b.h,warn.active and '#ff875c' or '#ffe3a8',warn.active and .38 or .19)
     rect(b.lo+2,b.y-4,b.hi-b.lo-4,3,warn.active and '#ff875c' or '#ffecb1')
    end
    if c.id=='WS04' and c.t>=117 and c.t<147 then text(c.origin+c.dir*205,c.floor-65,'↶ 折り返し','#e9faff') end
    if c.id=='WS05' and c.t<102 then rect(c.dest-38,c.floor-6,76,6,pale[element]) end
    for _,p in ipairs(c.projectiles) do
     local x,y=p.drawX or p.x,p.drawY or p.y
-    rect(x-p.radius,y-5,p.radius*2,10,colors[element])
+    rect(x-p.radius,y-p.radius,p.radius*2,p.radius*2,colors[element],.66)
     rect(x-math.floor(p.radius/2),y-10,p.radius,6,pale[element])
    end
    if c.id=='WS14' and e.underground then
     local x=c.twister or (c.t<144 and c.tornadoStart or c.t<264 and c.tornadoEnd or c.tornadoStart)
     for i=1,5 do
-     local offset=math.sin(c.t*.14+i)*26
+     local offset=math.sin(c.t*.14+i)*(c.twister and 7 or 26)
      rect(x-38+offset,c.floor-i*19,76,7,i%2==0 and '#f9a66a' or '#ec684d')
     end
    end

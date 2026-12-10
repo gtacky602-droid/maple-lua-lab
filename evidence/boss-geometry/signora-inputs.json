@@ -1,0 +1,657 @@
+[
+  {
+    "move": "WS06",
+    "basis": "first",
+    "reaction": 0,
+    "latency": 0,
+    "idle": true,
+    "first_floor_mark": 0,
+    "lock": 66,
+    "cue": 0,
+    "goal": 60,
+    "hits": [
+      {
+        "tick": 96,
+        "damage": 18,
+        "x": 480.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 122
+  },
+  {
+    "move": "WS06",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 0,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 66,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS06",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 15,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 66,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS06",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 30,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 66,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS06",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 0,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 66,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS06",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 15,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 66,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS06",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 30,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 66,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS06",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 0,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 66,
+    "cue": 66,
+    "goal": 60,
+    "hits": [
+      {
+        "tick": 96,
+        "damage": 18,
+        "x": 427.5,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 122
+  },
+  {
+    "move": "WS06",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 15,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 66,
+    "cue": 66,
+    "goal": 60,
+    "hits": [
+      {
+        "tick": 96,
+        "damage": 18,
+        "x": 480.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 122
+  },
+  {
+    "move": "WS06",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 30,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 66,
+    "cue": 66,
+    "goal": 60,
+    "hits": [
+      {
+        "tick": 96,
+        "damage": 18,
+        "x": 480.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 122
+  },
+  {
+    "move": "WS06",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 0,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 66,
+    "cue": 66,
+    "goal": 60,
+    "hits": [
+      {
+        "tick": 96,
+        "damage": 18,
+        "x": 459.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 122
+  },
+  {
+    "move": "WS06",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 15,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 66,
+    "cue": 66,
+    "goal": 60,
+    "hits": [
+      {
+        "tick": 96,
+        "damage": 18,
+        "x": 480.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 122
+  },
+  {
+    "move": "WS06",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 30,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 66,
+    "cue": 66,
+    "goal": 60,
+    "hits": [
+      {
+        "tick": 96,
+        "damage": 18,
+        "x": 480.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 122
+  },
+  {
+    "move": "WS07",
+    "basis": "first",
+    "reaction": 0,
+    "latency": 0,
+    "idle": true,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 0,
+    "goal": 60,
+    "hits": [
+      {
+        "tick": 102,
+        "damage": 15,
+        "x": 480.0,
+        "y": 480
+      },
+      {
+        "tick": 210,
+        "damage": 15,
+        "x": 480.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 110
+  },
+  {
+    "move": "WS07",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 0,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS07",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 15,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS07",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 30,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS07",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 0,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS07",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 15,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS07",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 30,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS07",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 0,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 60,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS07",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 15,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 60,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS07",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 30,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 60,
+    "goal": 60,
+    "hits": [
+      {
+        "tick": 102,
+        "damage": 15,
+        "x": 480.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 125
+  },
+  {
+    "move": "WS07",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 0,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 60,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS07",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 15,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 60,
+    "goal": 60,
+    "hits": [
+      {
+        "tick": 102,
+        "damage": 15,
+        "x": 469.5,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 125
+  },
+  {
+    "move": "WS07",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 30,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 60,
+    "goal": 60,
+    "hits": [
+      {
+        "tick": 102,
+        "damage": 15,
+        "x": 480.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 125
+  },
+  {
+    "move": "WS14",
+    "basis": "first",
+    "reaction": 0,
+    "latency": 0,
+    "idle": true,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 0,
+    "goal": 60,
+    "hits": [
+      {
+        "tick": 120,
+        "damage": 18,
+        "x": 480.0,
+        "y": 480
+      },
+      {
+        "tick": 258,
+        "damage": 18,
+        "x": 480.0,
+        "y": 480
+      },
+      {
+        "tick": 360,
+        "damage": 18,
+        "x": 480.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 86
+  },
+  {
+    "move": "WS14",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 0,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS14",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 15,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS14",
+    "basis": "first",
+    "reaction": 15,
+    "latency": 30,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS14",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 0,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS14",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 15,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS14",
+    "basis": "first",
+    "reaction": 24,
+    "latency": 30,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 0,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS14",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 0,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 60,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS14",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 15,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 60,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS14",
+    "basis": "lock",
+    "reaction": 15,
+    "latency": 30,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 60,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS14",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 0,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 60,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS14",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 15,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 60,
+    "goal": 60,
+    "hits": [],
+    "hp_before": 140,
+    "hp_after": 140
+  },
+  {
+    "move": "WS14",
+    "basis": "lock",
+    "reaction": 24,
+    "latency": 30,
+    "idle": false,
+    "first_floor_mark": 0,
+    "lock": 60,
+    "cue": 60,
+    "goal": 60,
+    "hits": [
+      {
+        "tick": 120,
+        "damage": 18,
+        "x": 459.0,
+        "y": 480
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 122
+  }
+]

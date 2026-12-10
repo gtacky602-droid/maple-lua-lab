@@ -1,0 +1,188 @@
+{
+  "compared": 9540,
+  "cases": [
+    {
+      "move": "WS01",
+      "facing": -1,
+      "compared": 300,
+      "maximum_commands": 16
+    },
+    {
+      "move": "WS01",
+      "facing": 1,
+      "compared": 300,
+      "maximum_commands": 16
+    },
+    {
+      "move": "WS02",
+      "facing": -1,
+      "compared": 270,
+      "maximum_commands": 14
+    },
+    {
+      "move": "WS02",
+      "facing": 1,
+      "compared": 270,
+      "maximum_commands": 14
+    },
+    {
+      "move": "WS02.seeking",
+      "facing": -1,
+      "compared": 342,
+      "maximum_commands": 14
+    },
+    {
+      "move": "WS02.seeking",
+      "facing": 1,
+      "compared": 342,
+      "maximum_commands": 14
+    },
+    {
+      "move": "WS03",
+      "facing": -1,
+      "compared": 300,
+      "maximum_commands": 16
+    },
+    {
+      "move": "WS03",
+      "facing": 1,
+      "compared": 300,
+      "maximum_commands": 16
+    },
+    {
+      "move": "WS04",
+      "facing": -1,
+      "compared": 300,
+      "maximum_commands": 13
+    },
+    {
+      "move": "WS04",
+      "facing": 1,
+      "compared": 300,
+      "maximum_commands": 13
+    },
+    {
+      "move": "WS05",
+      "facing": -1,
+      "compared": 210,
+      "maximum_commands": 13
+    },
+    {
+      "move": "WS05",
+      "facing": 1,
+      "compared": 210,
+      "maximum_commands": 13
+    },
+    {
+      "move": "WS06",
+      "facing": -1,
+      "compared": 270,
+      "maximum_commands": 12
+    },
+    {
+      "move": "WS06",
+      "facing": 1,
+      "compared": 270,
+      "maximum_commands": 12
+    },
+    {
+      "move": "WS07",
+      "facing": -1,
+      "compared": 330,
+      "maximum_commands": 14
+    },
+    {
+      "move": "WS07",
+      "facing": 1,
+      "compared": 330,
+      "maximum_commands": 14
+    },
+    {
+      "move": "WS10",
+      "facing": -1,
+      "compared": 252,
+      "maximum_commands": 14
+    },
+    {
+      "move": "WS10",
+      "facing": 1,
+      "compared": 252,
+      "maximum_commands": 14
+    },
+    {
+      "move": "WS10.long",
+      "facing": -1,
+      "compared": 396,
+      "maximum_commands": 18
+    },
+    {
+      "move": "WS10.long",
+      "facing": 1,
+      "compared": 396,
+      "maximum_commands": 18
+    },
+    {
+      "move": "WS11",
+      "facing": -1,
+      "compared": 300,
+      "maximum_commands": 12
+    },
+    {
+      "move": "WS11",
+      "facing": 1,
+      "compared": 300,
+      "maximum_commands": 12
+    },
+    {
+      "move": "WS12",
+      "facing": -1,
+      "compared": 360,
+      "maximum_commands": 16
+    },
+    {
+      "move": "WS12",
+      "facing": 1,
+      "compared": 360,
+      "maximum_commands": 18
+    },
+    {
+      "move": "WS13",
+      "facing": -1,
+      "compared": 300,
+      "maximum_commands": 16
+    },
+    {
+      "move": "WS13",
+      "facing": 1,
+      "compared": 300,
+      "maximum_commands": 16
+    },
+    {
+      "move": "WS13.giant",
+      "facing": -1,
+      "compared": 300,
+      "maximum_commands": 12
+    },
+    {
+      "move": "WS13.giant",
+      "facing": 1,
+      "compared": 300,
+      "maximum_commands": 12
+    },
+    {
+      "move": "WS14",
+      "facing": -1,
+      "compared": 540,
+      "maximum_commands": 23
+    },
+    {
+      "move": "WS14",
+      "facing": 1,
+      "compared": 540,
+      "maximum_commands": 23
+    }
+  ],
+  "identical_hit_rectangles": true,
+  "identical_command_count_every_frame": true,
+  "scope": "Signora boss and environment layer; character body drawing suppressed in both"
+}
