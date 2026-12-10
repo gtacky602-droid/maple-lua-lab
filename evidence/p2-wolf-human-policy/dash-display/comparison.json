@@ -1,0 +1,782 @@
+[
+  {
+    "variant": "r517-control",
+    "index": 1851,
+    "hp": 145700,
+    "seed": 597440565,
+    "result": "loss",
+    "seconds": 563.0,
+    "bossHP": 70014,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA04",
+    "hits": {
+      "WA04": 3,
+      "WA01": 3,
+      "WA02": 1,
+      "WA06": 1,
+      "WA07": 1,
+      "WA08": 1,
+      "WA09": 1
+    },
+    "first": {
+      "seen": 600,
+      "decided": 624,
+      "delivered": 639,
+      "castTick": 42,
+      "shade": "#74ddff",
+      "bounds": [
+        175,
+        488
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor"
+    },
+    "beforeFirstActive": 3,
+    "chargeCastsObserved": 35,
+    "damage": {
+      "1/normal": 10802,
+      "2/beidou:skill4": 1260,
+      "2/beidou:skill2": 2304,
+      "2/beidou:normal": 61320
+    },
+    "chargeHitsByActor": {
+      "1": 2,
+      "2": 1
+    },
+    "raw": "r517-control/145700-regular-r24-l15-s1851.json.gz"
+  },
+  {
+    "variant": "shape42",
+    "index": 1851,
+    "hp": 145700,
+    "seed": 597440565,
+    "result": "loss",
+    "seconds": 563.0,
+    "bossHP": 70014,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA04",
+    "hits": {
+      "WA04": 3,
+      "WA01": 3,
+      "WA02": 1,
+      "WA06": 1,
+      "WA07": 1,
+      "WA08": 1,
+      "WA09": 1
+    },
+    "first": {
+      "seen": 600,
+      "decided": 624,
+      "delivered": 639,
+      "castTick": 42,
+      "shade": "#aff2ff",
+      "bounds": [
+        191,
+        478,
+        404,
+        480
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor"
+    },
+    "beforeFirstActive": 3,
+    "chargeCastsObserved": 35,
+    "damage": {
+      "1/normal": 10802,
+      "2/beidou:skill4": 1260,
+      "2/beidou:skill2": 2304,
+      "2/beidou:normal": 61320
+    },
+    "chargeHitsByActor": {
+      "1": 2,
+      "2": 1
+    },
+    "raw": "shape42/145700-regular-r24-l15-s1851.json.gz"
+  },
+  {
+    "variant": "r518",
+    "index": 1851,
+    "hp": 145700,
+    "seed": 597440565,
+    "result": "loss",
+    "seconds": 421.7,
+    "bossHP": 69217,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA08",
+    "hits": {
+      "WA01": 7,
+      "WA06": 1,
+      "WA07": 1,
+      "WA08": 2,
+      "WA09": 1
+    },
+    "first": {
+      "seen": 582,
+      "decided": 606,
+      "delivered": 621,
+      "castTick": 24,
+      "shade": "#aff2ff",
+      "bounds": [
+        191,
+        478,
+        404,
+        480
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor"
+    },
+    "beforeFirstActive": 21,
+    "chargeCastsObserved": 25,
+    "damage": {
+      "1/normal": 23616,
+      "2/beidou:skill4": 2380,
+      "2/beidou:skill2": 3840,
+      "2/beidou:normal": 46647
+    },
+    "chargeHitsByActor": {},
+    "raw": "r518/145700-regular-r24-l15-s1851.json.gz"
+  },
+  {
+    "variant": "r518-walk",
+    "index": 1851,
+    "hp": 145700,
+    "seed": 597440565,
+    "result": "loss",
+    "seconds": 116.7,
+    "bossHP": 117308,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA04",
+    "hits": {
+      "WA01": 3,
+      "WA04": 7
+    },
+    "first": {
+      "seen": 582,
+      "decided": 606,
+      "delivered": 621,
+      "castTick": 24,
+      "shade": "#aff2ff",
+      "bounds": [
+        191,
+        478,
+        404,
+        480
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor",
+      "actor": 1,
+      "x": 506.5,
+      "y": 480,
+      "exit": 506.5
+    },
+    "beforeFirstActive": 21,
+    "chargeCastsObserved": 8,
+    "damage": {
+      "1/normal": 11688,
+      "2/beidou:skill4": 1260,
+      "2/beidou:skill2": 2304,
+      "2/beidou:normal": 13140
+    },
+    "chargeHitsByActor": {
+      "1": 2,
+      "2": 5
+    },
+    "raw": "r518-walk/145700-regular-r24-l15-s1851.json.gz"
+  },
+  {
+    "variant": "r517-control",
+    "index": 1852,
+    "hp": 145700,
+    "seed": 1350701258,
+    "result": "loss",
+    "seconds": 563.0,
+    "bossHP": 69894,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA04",
+    "hits": {
+      "WA04": 3,
+      "WA01": 3,
+      "WA02": 1,
+      "WA06": 1,
+      "WA07": 1,
+      "WA08": 1,
+      "WA09": 1
+    },
+    "first": {
+      "seen": 600,
+      "decided": 624,
+      "delivered": 639,
+      "castTick": 42,
+      "shade": "#74ddff",
+      "bounds": [
+        175,
+        488
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor"
+    },
+    "beforeFirstActive": 3,
+    "chargeCastsObserved": 35,
+    "damage": {
+      "1/normal": 10922,
+      "2/beidou:skill4": 1260,
+      "2/beidou:skill2": 2304,
+      "2/beidou:normal": 61320
+    },
+    "chargeHitsByActor": {
+      "1": 2,
+      "2": 1
+    },
+    "raw": "r517-control/145700-regular-r24-l15-s1852.json.gz"
+  },
+  {
+    "variant": "shape42",
+    "index": 1852,
+    "hp": 145700,
+    "seed": 1350701258,
+    "result": "loss",
+    "seconds": 563.0,
+    "bossHP": 69894,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA04",
+    "hits": {
+      "WA04": 3,
+      "WA01": 3,
+      "WA02": 1,
+      "WA06": 1,
+      "WA07": 1,
+      "WA08": 1,
+      "WA09": 1
+    },
+    "first": {
+      "seen": 600,
+      "decided": 624,
+      "delivered": 639,
+      "castTick": 42,
+      "shade": "#aff2ff",
+      "bounds": [
+        191,
+        478,
+        404,
+        480
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor"
+    },
+    "beforeFirstActive": 3,
+    "chargeCastsObserved": 35,
+    "damage": {
+      "1/normal": 10922,
+      "2/beidou:skill4": 1260,
+      "2/beidou:skill2": 2304,
+      "2/beidou:normal": 61320
+    },
+    "chargeHitsByActor": {
+      "1": 2,
+      "2": 1
+    },
+    "raw": "shape42/145700-regular-r24-l15-s1852.json.gz"
+  },
+  {
+    "variant": "r518",
+    "index": 1852,
+    "hp": 145700,
+    "seed": 1350701258,
+    "result": "loss",
+    "seconds": 422.8,
+    "bossHP": 69152,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA08",
+    "hits": {
+      "WA01": 6,
+      "WA06": 1,
+      "WA07": 2,
+      "WA08": 2,
+      "WA09": 1
+    },
+    "first": {
+      "seen": 582,
+      "decided": 606,
+      "delivered": 621,
+      "castTick": 24,
+      "shade": "#aff2ff",
+      "bounds": [
+        191,
+        478,
+        404,
+        480
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor"
+    },
+    "beforeFirstActive": 21,
+    "chargeCastsObserved": 25,
+    "damage": {
+      "1/normal": 23316,
+      "2/beidou:skill4": 2380,
+      "2/beidou:skill2": 3840,
+      "2/beidou:normal": 47012
+    },
+    "chargeHitsByActor": {},
+    "raw": "r518/145700-regular-r24-l15-s1852.json.gz"
+  },
+  {
+    "variant": "r518-walk",
+    "index": 1852,
+    "hp": 145700,
+    "seed": 1350701258,
+    "result": "loss",
+    "seconds": 116.7,
+    "bossHP": 117188,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA04",
+    "hits": {
+      "WA01": 3,
+      "WA04": 7
+    },
+    "first": {
+      "seen": 582,
+      "decided": 606,
+      "delivered": 621,
+      "castTick": 24,
+      "shade": "#aff2ff",
+      "bounds": [
+        191,
+        478,
+        404,
+        480
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor",
+      "actor": 1,
+      "x": 506.5,
+      "y": 480,
+      "exit": 506.5
+    },
+    "beforeFirstActive": 21,
+    "chargeCastsObserved": 8,
+    "damage": {
+      "1/normal": 11808,
+      "2/beidou:skill4": 1260,
+      "2/beidou:skill2": 2304,
+      "2/beidou:normal": 13140
+    },
+    "chargeHitsByActor": {
+      "1": 2,
+      "2": 5
+    },
+    "raw": "r518-walk/145700-regular-r24-l15-s1852.json.gz"
+  },
+  {
+    "variant": "r517-control",
+    "index": 1851,
+    "hp": 90100,
+    "seed": 597440565,
+    "result": "loss",
+    "seconds": 318.8,
+    "bossHP": 42519,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA04",
+    "hits": {
+      "WA04": 3,
+      "WA01": 3,
+      "WA02": 1,
+      "WA06": 1,
+      "WA08": 1,
+      "WA09": 1
+    },
+    "first": {
+      "seen": 600,
+      "decided": 624,
+      "delivered": 639,
+      "castTick": 42,
+      "shade": "#74ddff",
+      "bounds": [
+        175,
+        488
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor"
+    },
+    "beforeFirstActive": 3,
+    "chargeCastsObserved": 19,
+    "damage": {
+      "1/normal": 10802,
+      "2/beidou:skill4": 1260,
+      "2/beidou:skill2": 2304,
+      "2/beidou:normal": 33215
+    },
+    "chargeHitsByActor": {
+      "1": 2,
+      "2": 1
+    },
+    "raw": "r517-control/90100-regular-r24-l15-s1851.json.gz"
+  },
+  {
+    "variant": "shape42",
+    "index": 1851,
+    "hp": 90100,
+    "seed": 597440565,
+    "result": "loss",
+    "seconds": 318.8,
+    "bossHP": 42519,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA04",
+    "hits": {
+      "WA04": 3,
+      "WA01": 3,
+      "WA02": 1,
+      "WA06": 1,
+      "WA08": 1,
+      "WA09": 1
+    },
+    "first": {
+      "seen": 600,
+      "decided": 624,
+      "delivered": 639,
+      "castTick": 42,
+      "shade": "#aff2ff",
+      "bounds": [
+        191,
+        478,
+        404,
+        480
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor"
+    },
+    "beforeFirstActive": 3,
+    "chargeCastsObserved": 19,
+    "damage": {
+      "1/normal": 10802,
+      "2/beidou:skill4": 1260,
+      "2/beidou:skill2": 2304,
+      "2/beidou:normal": 33215
+    },
+    "chargeHitsByActor": {
+      "1": 2,
+      "2": 1
+    },
+    "raw": "shape42/90100-regular-r24-l15-s1851.json.gz"
+  },
+  {
+    "variant": "r518",
+    "index": 1851,
+    "hp": 90100,
+    "seed": 597440565,
+    "result": "loss",
+    "seconds": 177.8,
+    "bossHP": 41138,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA08",
+    "hits": {
+      "WA01": 7,
+      "WA06": 1,
+      "WA07": 1,
+      "WA08": 2,
+      "WA09": 1
+    },
+    "first": {
+      "seen": 582,
+      "decided": 606,
+      "delivered": 621,
+      "castTick": 24,
+      "shade": "#aff2ff",
+      "bounds": [
+        191,
+        478,
+        404,
+        480
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor"
+    },
+    "beforeFirstActive": 21,
+    "chargeCastsObserved": 9,
+    "damage": {
+      "1/normal": 23616,
+      "2/beidou:skill4": 2380,
+      "2/beidou:skill2": 3840,
+      "2/beidou:normal": 19126
+    },
+    "chargeHitsByActor": {},
+    "raw": "r518/90100-regular-r24-l15-s1851.json.gz"
+  },
+  {
+    "variant": "r518-walk",
+    "index": 1851,
+    "hp": 90100,
+    "seed": 597440565,
+    "result": "loss",
+    "seconds": 116.7,
+    "bossHP": 61708,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA04",
+    "hits": {
+      "WA01": 3,
+      "WA04": 7
+    },
+    "first": {
+      "seen": 582,
+      "decided": 606,
+      "delivered": 621,
+      "castTick": 24,
+      "shade": "#aff2ff",
+      "bounds": [
+        191,
+        478,
+        404,
+        480
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor",
+      "actor": 1,
+      "x": 506.5,
+      "y": 480,
+      "exit": 506.5
+    },
+    "beforeFirstActive": 21,
+    "chargeCastsObserved": 8,
+    "damage": {
+      "1/normal": 11688,
+      "2/beidou:skill4": 1260,
+      "2/beidou:skill2": 2304,
+      "2/beidou:normal": 13140
+    },
+    "chargeHitsByActor": {
+      "1": 2,
+      "2": 5
+    },
+    "raw": "r518-walk/90100-regular-r24-l15-s1851.json.gz"
+  },
+  {
+    "variant": "r517-control",
+    "index": 1852,
+    "hp": 90100,
+    "seed": 1350701258,
+    "result": "loss",
+    "seconds": 316.5,
+    "bossHP": 42472,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA04",
+    "hits": {
+      "WA04": 3,
+      "WA01": 3,
+      "WA02": 1,
+      "WA06": 1,
+      "WA08": 1,
+      "WA09": 1
+    },
+    "first": {
+      "seen": 600,
+      "decided": 624,
+      "delivered": 639,
+      "castTick": 42,
+      "shade": "#74ddff",
+      "bounds": [
+        175,
+        488
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor"
+    },
+    "beforeFirstActive": 3,
+    "chargeCastsObserved": 19,
+    "damage": {
+      "1/normal": 10922,
+      "2/beidou:skill4": 1260,
+      "2/beidou:skill2": 2304,
+      "2/beidou:normal": 33142
+    },
+    "chargeHitsByActor": {
+      "1": 2,
+      "2": 1
+    },
+    "raw": "r517-control/90100-regular-r24-l15-s1852.json.gz"
+  },
+  {
+    "variant": "shape42",
+    "index": 1852,
+    "hp": 90100,
+    "seed": 1350701258,
+    "result": "loss",
+    "seconds": 316.5,
+    "bossHP": 42472,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA04",
+    "hits": {
+      "WA04": 3,
+      "WA01": 3,
+      "WA02": 1,
+      "WA06": 1,
+      "WA08": 1,
+      "WA09": 1
+    },
+    "first": {
+      "seen": 600,
+      "decided": 624,
+      "delivered": 639,
+      "castTick": 42,
+      "shade": "#aff2ff",
+      "bounds": [
+        191,
+        478,
+        404,
+        480
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor"
+    },
+    "beforeFirstActive": 3,
+    "chargeCastsObserved": 19,
+    "damage": {
+      "1/normal": 10922,
+      "2/beidou:skill4": 1260,
+      "2/beidou:skill2": 2304,
+      "2/beidou:normal": 33142
+    },
+    "chargeHitsByActor": {
+      "1": 2,
+      "2": 1
+    },
+    "raw": "shape42/90100-regular-r24-l15-s1852.json.gz"
+  },
+  {
+    "variant": "r518",
+    "index": 1852,
+    "hp": 90100,
+    "seed": 1350701258,
+    "result": "loss",
+    "seconds": 177.8,
+    "bossHP": 41438,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA08",
+    "hits": {
+      "WA01": 7,
+      "WA06": 1,
+      "WA07": 1,
+      "WA08": 2,
+      "WA09": 1
+    },
+    "first": {
+      "seen": 582,
+      "decided": 606,
+      "delivered": 621,
+      "castTick": 24,
+      "shade": "#aff2ff",
+      "bounds": [
+        191,
+        478,
+        404,
+        480
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor"
+    },
+    "beforeFirstActive": 21,
+    "chargeCastsObserved": 9,
+    "damage": {
+      "1/normal": 23316,
+      "2/beidou:skill4": 2380,
+      "2/beidou:skill2": 3840,
+      "2/beidou:normal": 19126
+    },
+    "chargeHitsByActor": {},
+    "raw": "r518/90100-regular-r24-l15-s1852.json.gz"
+  },
+  {
+    "variant": "r518-walk",
+    "index": 1852,
+    "hp": 90100,
+    "seed": 1350701258,
+    "result": "loss",
+    "seconds": 116.7,
+    "bossHP": 61588,
+    "party": [
+      0,
+      0
+    ],
+    "cause": "WA04",
+    "hits": {
+      "WA01": 3,
+      "WA04": 7
+    },
+    "first": {
+      "seen": 582,
+      "decided": 606,
+      "delivered": 621,
+      "castTick": 24,
+      "shade": "#aff2ff",
+      "bounds": [
+        191,
+        478,
+        404,
+        480
+      ],
+      "move": "WA04",
+      "cue": "WA04-floor",
+      "actor": 1,
+      "x": 506.5,
+      "y": 480,
+      "exit": 506.5
+    },
+    "beforeFirstActive": 21,
+    "chargeCastsObserved": 8,
+    "damage": {
+      "1/normal": 11808,
+      "2/beidou:skill4": 1260,
+      "2/beidou:skill2": 2304,
+      "2/beidou:normal": 13140
+    },
+    "chargeHitsByActor": {
+      "1": 2,
+      "2": 5
+    },
+    "raw": "r518-walk/90100-regular-r24-l15-s1852.json.gz"
+  }
+]

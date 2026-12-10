@@ -2,6 +2,7 @@
 import argparse
 from contextlib import nullcontext
 import p2_wolf_r517_cue as spin
+import p2_wolf_r518_cue as dash
 import gzip
 import hashlib
 import json
@@ -38,16 +39,18 @@ class Display(bench.Quiet):
         if frame and result.get('weeklyBoss'):
             visible=cue(result)
             if getattr(self.server,'wolf_spin_display',None):
-                rim=spin.mark(result)
+                rim=spin.mark(result) or (dash.mark(result) if getattr(self.server,'wolf_dash_display',None) else None)
                 if rim:visible=rim
-                elif visible and visible['kind']=='WA05-floor':
+                elif visible and (visible['kind']=='WA05-floor' or getattr(self.server,'wolf_dash_display',None) and visible['kind']=='WA04-floor'):
                     tiles=[d for d in result['draws'] if d.get('color')=='#74ddff' and d.get('h')==3 and d.get('w')<=9 and d.get('y')==476]
-                    visible=dict(visible,shade='#74ddff',bounds=[min(d['x'] for d in tiles),max(d['x']+d['w'] for d in tiles)]) if len(tiles)>=10 else None
+                    minimum=1 if visible['kind']=='WA04-floor' and self.server.wolf_dash_display!='r517-filter10' else 10
+                    visible=dict(visible,shade='#74ddff',bounds=[min(d['x'] for d in tiles),max(d['x']+d['w'] for d in tiles)]) if len(tiles)>=minimum else None
             result['weeklyBoss']['visible']=visible
         super().send_json(status,result,ranking_cookie,frame=frame)
 
 def main():
     p=argparse.ArgumentParser()
+    p.add_argument('--dash-display',choices=('r517','shape42','r518','r518-walk','r517-filter10'),help='Compare the earlier line and the drawn swept capsule at frozen/standard lock')
     p.add_argument('--spin-display',choices=('baseline','r517'),help='Measure the first actual old/new WA05 drawing in a separate diagnostic series')
     p.add_argument('--verify-projection',action='store_true',help='Store a matching-seed replay separately for comparison with the original full-frame conversion')
     p.add_argument('--route',choices=('return','retained'),default='return')
@@ -68,7 +71,8 @@ def main():
   if(shelter.active){keys=shelter.keys;acts=shelter.acts;}
 """
         driver=driver.replace(anchor,branch+anchor)
-    if args.spin_display:driver=spin.instrument(driver)
+    if args.spin_display or args.dash_display:driver=spin.instrument(driver)
+    if args.dash_display=='r518-walk':driver=dash.walk_policy(driver)
     original=p2_web_trial.read_proposals
     def sample(root):
         rows=deepcopy(original(root))
@@ -90,8 +94,11 @@ def main():
     case['expected']['p2'][-1]=args.hp
     entry=next(e for e in bench.roster() if e['bossId']==case['boss'])
     art=spin.TemporaryArt(ROOT,OUT/'spin-display') if args.spin_display=='r517' else nullcontext()
+    if args.dash_display:
+        art=spin.TemporaryArt(ROOT,OUT/'dash-display'/'r517-source') if args.dash_display in ('r517','r517-filter10') else spin.TemporaryArt(ROOT,OUT/'dash-display',dash.overlay)
     with art,bench.LabServer(('127.0.0.1',0),Display,daily_path=':memory:',ranking_path=':memory:',p2_trial=True) as host,bench.sync_playwright() as pw:
-        host.wolf_spin_display=args.spin_display
+        host.wolf_spin_display=args.spin_display or args.dash_display
+        host.wolf_dash_display=args.dash_display
         threading.Thread(target=host.serve_forever,daemon=True).start()
         browser=pw.chromium.launch(channel='chrome',headless=True,args=['--disable-gpu'])
         page=browser.new_page()
@@ -102,16 +109,21 @@ def main():
             if args.route!='return':key+='-'+args.route
             dest=OUT/('projection-parity' if args.verify_projection else 'trials')/(key+'.json.gz')
             if args.spin_display:dest=OUT/'spin-display'/args.spin_display/(key+'.json.gz')
+            if args.dash_display:dest=OUT/'dash-display'/{'r517':'r517-control','r517-filter10':'r517'}.get(args.dash_display,args.dash_display)/(key+'.json.gz')
             if dest.exists():continue
             sid=page.evaluate("""async()=>(await(await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session""")
             seed=1+int.from_bytes(hashlib.sha256(f'maple-boss-benchmark:{7244183+index}'.encode()).digest()[:8],'big')%2147483646
             with bench.LOCK:
                 setup=bench.prepare(sid,case,entry,'p2',seed)
                 env=bench.SESSIONS[sid]
+                if args.dash_display:
+                    _,spec=env['core'].currentWeeklyBoss(env['state'])
+                    assert spec.moves.WA04.lock==42 and spec.moves.WA04.damage==25
+                    if args.dash_display in ('r518','r518-walk'):spec.moves.WA04.lock=24
                 env['wolfProjection']=env['lua'].eval("""function(f)
                   local marks={}
                   for _,d in ipairs(f.draws) do
-                   if d.kind=='rect' and (d.h==3 and d.w<=9 or d.w==12 and d.h==48 or (d.color=='#85e5ff' or d.color=='#ffe5bf') and (d.h==2 or d.w==2)) then marks[#marks+1]=d end
+                   if d.kind=='rect' and (d.h==3 and d.w<=9 or d.w==12 and d.h==48 or d.color=='#aff2ff' or d.color=='#ffe0ad' or (d.color=='#85e5ff' or d.color=='#ffe5bf') and (d.h==2 or d.w==2)) then marks[#marks+1]=d end
                   end
                   return {t=f.t,events=f.events,actors=f.actors,weeklyBoss=f.weeklyBoss,
                     story={node=f.story.node},progression={level=f.progression.level},returns=f.returns,
@@ -120,6 +132,7 @@ def main():
             row=page.evaluate(driver,dict(sid=sid,seed=seed,style=args.style,reaction=args.reaction,lag=args.lag,cap=args.cap))
             row.update(index=index,route=args.route,setup=setup,game=bench.BUILD,policySha256=hashlib.sha256(driver.encode()).hexdigest())
             if args.spin_display:row['spinDisplay']=args.spin_display
+            if args.dash_display:row['dashDisplay']=args.dash_display
             dest.parent.mkdir(parents=True,exist_ok=True)
             dest.write_bytes(gzip.compress(json.dumps(row,ensure_ascii=False,separators=(',',':')).encode(),mtime=0))
             print(key,row['end'],row['tick']/60,row['bossHP'],row['cause'],flush=True)

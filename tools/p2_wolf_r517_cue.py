@@ -43,12 +43,12 @@ def overlay(root,dest):
     return result
 
 class TemporaryArt:
-    def __init__(self,root,out):
-        self.root=root;self.out=out
+    def __init__(self,root,out,build=overlay):
+        self.root=root;self.out=out;self.build=build
     def __enter__(self):
         self.folder=TemporaryDirectory()
         copy=Path(self.folder.name)/'weekly-andrius.lua'
-        copy.write_text(overlay(self.root,self.out),encoding='utf8')
+        copy.write_text(self.build(self.root,self.out),encoding='utf8')
         read=Path.read_text
         source=(self.root/'weekly-andrius.lua').resolve()
         def use(file,*args,**kwargs):
