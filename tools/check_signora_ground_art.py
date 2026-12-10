@@ -39,14 +39,22 @@ function(ctx,key,side,save,full)
     assert(d.y>=c.floor-111 and d.y+d.h<=c.floor)
    end
   end
-  local width,count,wide,area,maxPanel
+  local width,count,wide,area,maxPanel,visible,icePixels
   if full or samples[t] then
    local draw; draw,width=ctx.fitForeground(f,5504);count=#draw
    -- Use the locked world coordinate; the same crop is used on the two versions.
    local x=key=='WS07' and c.points[1].x or (c.twister or (c.tornadoStart+c.tornadoEnd)/2)
-   wide,area,maxPanel=0,0,0
+   wide,area,maxPanel,visible,icePixels=0,0,0,{},0
    for _,run in ipairs(draw) do
     local rgb=string.sub(run[5],1,7)
+    if key=='WS14' and c.twister and windInk[rgb] then
+     local x0,x1=math.max(run[1],c.twister-s.camera-45),math.min(run[1]+run[3],c.twister-s.camera+45)
+     local y0,y1=math.max(run[2],c.floor-111),math.min(run[2]+run[4],c.floor)
+     local pixels=math.max(0,x1-x0)*math.max(0,y1-y0)*(width/960)^2
+     if pixels>0 then visible[rgb]=(visible[rgb] or 0)+pixels end
+    elseif key=='WS07' and (rgb=='#3377a7' or rgb=='#83bddd' or rgb=='#c6f5ff' or rgb=='#b3dbed') then
+     icePixels=icePixels+run[3]*run[4]*(width/960)^2
+    end
     if rgb=='#ffe3a8' or rgb=='#ff875c' then
      if run[3]>24 and run[4]>8 then wide=wide+1 end
      area=area+run[3]*run[4]
@@ -55,7 +63,7 @@ function(ctx,key,side,save,full)
    end
    if samples[t] then save(t,x-s.camera,draw,width) end
   end
-  rows[#rows+1]={tick=t,ice=ice,route=route,rim=rim,smoke=smoke,width=width,count=count,wide=wide,area=area,maxPanel=maxPanel}
+  rows[#rows+1]={tick=t,ice=ice,route=route,rim=rim,smoke=smoke,width=width,count=count,wide=wide,area=area,maxPanel=maxPanel,visible=visible,icePixels=icePixels}
  end,rows
 end
 """
@@ -122,12 +130,20 @@ def main():
             if args.full_foreground:
                 assert all(r["wide"]==0 and r["count"]<=5504 for r in rows)
                 assert any(r["wide"]>0 for r in old_rows)
+                if key=="WS07":
+                    assert all(r["icePixels"]>0 for r in rows if r["ice"]>0)
+                else:
+                    assert all(len(r["visible"])==6 for r in rows if r["rim"]>0)
             for t,image in new_images.items():
                 if side==1 or key=="WS14" and t in (120,240):
                     images.append((side,t,old_images[t],image))
             report[f"{key}/{side}"]={
                 "ticks":len(rows),"allHpAndDamageFramesMatch":True,
                 "foregroundFrames":sum("width" in r for r in rows),
+                "minimumVisibleIcePixels":min((round(r["icePixels"]) for r in rows if r.get("icePixels",0)>0 and r["ice"]>0),default=None),
+                "minimumVisiblePixelsPerTornadoColor":{
+                    shade:min(round(r["visible"][shade]) for r in rows if r["rim"] and "visible" in r)
+                    for shade in sorted({color for r in rows for color in (r.get("visible") or {})})},
                 "oldWidePanels":sum(r.get("wide",0) for r in old_rows),
                 "newWidePanels":sum(r.get("wide",0) for r in rows),
                 "peakRectangles":max(r["count"] for r in rows if "count" in r),
