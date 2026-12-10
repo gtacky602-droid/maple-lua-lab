@@ -81,6 +81,22 @@ def frame_report(ctx,lua,s,key,at):
             'hp':s.actors[1].hp,'sha256':hashlib.sha256(b.tobytes()).hexdigest()},snapshots[:2]
 
 
+def setup_boss(C,lua,boss,move):
+    row=next(x for x in json.loads((ROOT/'content/weekly-boss-spawns.json').read_text(encoding='utf8'))['weeklyBosses'] if x['controller']==boss)
+    s=C.new(12);C.action(s,'story_start')
+    C.grantExp(s,LEVELS[(24 if boss=='andrius' else 20)-1]['maple_reference_total_exp_to_reach'],'quest')
+    C.enterStoryNode(s,'mond-town');C.action(s,'story_accept:'+boss+'-weekly-commission')
+    C.enterStoryNode(s,row['node'])
+    w=s.weeklySlots[row['id']];w.phase='combat'
+    if boss=='andrius': w.awakened,w.transitioned,w.stage=True,True,'P2'
+    m=row['moves'][move]
+    w.cast=lua.table_from(dict(move=m,tick=0,origin=w.primary.x,originY=w.primary.y,dir=1,variant='melee',
+        total=m['total'],seen=[{},{},{}],counts={},bolts={}),recursive=True)
+    s.actors[2].hp=0
+    a1=s.actors[1];a1.x,a1.y,a1.ground,a1.inv=436,480,True,0
+    return s,w
+
+
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('gil',type=Path);p.add_argument('patched',type=Path);p.add_argument('out',type=Path)
@@ -90,18 +106,7 @@ if __name__=='__main__':
     canvas=Image.new('RGB',(960,600))
     rows={}
     for idx,(boss,move,ticks) in enumerate([('andrius','WA10',[96,108,138,168]),('dvalin','WD03',[75,90,130,180])]):
-        row=next(x for x in json.loads((ROOT/'content/weekly-boss-spawns.json').read_text(encoding='utf8'))['weeklyBosses'] if x['controller']==boss)
-        s=C.new(12);C.action(s,'story_start')
-        C.grantExp(s,LEVELS[(24 if boss=='andrius' else 20)-1]['maple_reference_total_exp_to_reach'],'quest')
-        C.enterStoryNode(s,'mond-town');C.action(s,'story_accept:'+boss+'-weekly-commission')
-        C.enterStoryNode(s,row['node'])
-        w=s.weeklySlots[row['id']];w.phase='combat'
-        if boss=='andrius': w.awakened,w.transitioned,w.stage=True,True,'P2'
-        m=row['moves'][move]
-        w.cast=lua.table_from(dict(move=m,tick=0,origin=w.primary.x,originY=w.primary.y,dir=1,variant='melee',
-            total=m['total'],seen=[{},{},{}],counts={},bolts={}),recursive=True)
-        s.actors[2].hp=0
-        a1=s.actors[1];a1.x,a1.y,a1.ground,a1.inv=436,480,True,0
+        s,w=setup_boss(C,lua,boss,move)
         rows[move]=[]
         for tick in ticks:
             while w.cast.tick<tick:C.step(s,1/60,lua.table())

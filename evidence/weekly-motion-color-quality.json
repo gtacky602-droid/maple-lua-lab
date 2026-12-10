@@ -1,0 +1,112 @@
+{
+  "source": {
+    "breath-body": {
+      "width": 103,
+      "height": 105,
+      "opaqueCells": 5489,
+      "changedInteriorCells": 704,
+      "changedProtectedCells": 0,
+      "alphaIoU": 1
+    },
+    "claw": {
+      "width": 39,
+      "height": 50,
+      "opaqueCells": 799,
+      "changedInteriorCells": 114,
+      "changedProtectedCells": 0,
+      "alphaIoU": 1
+    },
+    "head": {
+      "width": 53,
+      "height": 57,
+      "opaqueCells": 1607,
+      "changedInteriorCells": 0,
+      "changedProtectedCells": 0,
+      "alphaIoU": 1
+    }
+  },
+  "crops": {
+    "WA10": [
+      {
+        "tick": 96,
+        "crop": [
+          192,
+          170,
+          512,
+          335
+        ],
+        "visibleOrFloorPixels": 18319,
+        "changedPixels": 10077,
+        "medianDeltaE": 0.811,
+        "p95DeltaE": 33.348
+      },
+      {
+        "tick": 108,
+        "crop": [
+          192,
+          170,
+          512,
+          335
+        ],
+        "visibleOrFloorPixels": 18880,
+        "changedPixels": 10348,
+        "medianDeltaE": 0.811,
+        "p95DeltaE": 34.553
+      },
+      {
+        "tick": 180,
+        "crop": [
+          192,
+          170,
+          512,
+          335
+        ],
+        "visibleOrFloorPixels": 17344,
+        "changedPixels": 9471,
+        "medianDeltaE": 0.781,
+        "p95DeltaE": 36.83
+      }
+    ],
+    "WD03": [
+      {
+        "tick": 75,
+        "crop": [
+          180,
+          180,
+          500,
+          345
+        ],
+        "visibleOrFloorPixels": 27073,
+        "changedPixels": 16054,
+        "medianDeltaE": 1.872,
+        "p95DeltaE": 33.692
+      },
+      {
+        "tick": 90,
+        "crop": [
+          180,
+          180,
+          500,
+          345
+        ],
+        "visibleOrFloorPixels": 26697,
+        "changedPixels": 15520,
+        "medianDeltaE": 1.861,
+        "p95DeltaE": 33.427
+      },
+      {
+        "tick": 180,
+        "crop": [
+          180,
+          180,
+          500,
+          345
+        ],
+        "visibleOrFloorPixels": 26060,
+        "changedPixels": 14859,
+        "medianDeltaE": 1.6,
+        "p95DeltaE": 33.692
+      }
+    ]
+  }
+}
