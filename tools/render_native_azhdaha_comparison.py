@@ -34,11 +34,13 @@ def sample(base,overlay):
 
 if __name__=='__main__':
     p=ArgumentParser();p.add_argument('base',type=Path);p.add_argument('overlay',type=Path);p.add_argument('out',type=Path)
+    p.add_argument('--labels', nargs=2, metavar=('BEFORE', 'AFTER'),
+                   default=('R465 foreground', 'Candidate foreground'))
     a=p.parse_args()
     old,new=sample(a.base,a.base),sample(a.base,a.overlay)
     panel=Image.new('RGB',(976,4*306+27),'#192431');draw=ImageDraw.Draw(panel)
-    draw.text((6,6),'R465 foreground',fill='#f1e9d7')
-    draw.text((494,6),'Candidate foreground',fill='#f1e9d7')
+    draw.text((6,6),a.labels[0],fill='#f1e9d7')
+    draw.text((494,6),a.labels[1],fill='#f1e9d7')
     for i,(key,t) in enumerate(CASES):
         y=27+i*306
         draw.text((6,y),f'{key}  tick {t}',fill='#f1e9d7')
