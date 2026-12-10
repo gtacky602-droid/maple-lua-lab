@@ -513,9 +513,11 @@ return function(C)
      end
     end
    end
-   if c.key=='WK15' and c.t>=180 and c.t<300 then
+   if c.key=='WK15' and c.t>=180 and c.t<312 then
     local b=shapes(spec,c,1)[1]
-    rect(b.lo,b.y-b.height*.54,b.hi-b.lo,7,red,.56)
+    local fade=c.t>=300 and (1-(c.t-300)/12) or 1
+    rect(b.lo,b.y-b.height*.54,b.hi-b.lo,7,red,.56*fade)
+    rect(b.lo+6,b.y-b.height*.54+2,math.max(4,b.hi-b.lo-12),3,'#ffe6da',.72*fade)
    end
    for _,p in ipairs(c.shots) do
     local x=p.x-p.dx -- strike sampled this position before advancing the projectile

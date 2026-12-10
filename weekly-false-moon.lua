@@ -533,7 +533,23 @@ return function(C,M)
    v.warnings=M.warnings(w,spec,c)
    for _,z in ipairs(v.warnings) do box(rect,z,c.t>=z.at) end
   end
-  if c.key=='WM01' and c.arrival and c.t<72 then rect(c.arrival-38,y-7,76,4,M.water) end
+  if c.key=='WM01' and c.arrival and c.t<72 then
+   rect(c.arrival-38,y-7,76,4,M.water)
+   rect(c.arrival-24,y-14,48,2,'#f4f7ff',.82)
+   if not s.reducedMotion then
+    for i=1,2 do
+     local gx=e.x+(c.arrival-e.x)*(i*.33)
+     rect(gx-14,y-108,28,92,M.ice,i==1 and .22 or .12)
+    end
+   end
+  elseif c.key=='WM11' and c.t<330 then
+   local col=c.t<90 and M.gold or M.ice
+   rect(e.x-54,y-176,34,4,col,.85);rect(e.x-54,y-182,6,16,col,.85)
+   rect(e.x+20,y-176,34,4,col,.85);rect(e.x+48,y-182,6,16,col,.85)
+   if c.t>=90 then
+    for gx=120,840,120 do rect(gx,y-160,2,150,M.ice,.16) end
+   end
+  end
   if c.key=='WM08' then
    local opens,closes=table.unpack(c.move.protection)
    if c.t>=60 and c.t<closes then

@@ -778,6 +778,28 @@ return function(C,M)
      rect(z.lo,z.y-2,z.hi-z.lo,3,z.color,alpha);rect(z.lo,z.y-z.h,2,z.h,z.color,alpha);rect(z.hi-2,z.y-z.h,2,z.h,z.color,alpha)
     end
    end
+   if (c.key=='WT02' or c.key=='WT06' or c.key=='WT11') and c.move.shots then
+    local ox=(c.actor and c.actor.x) or (c.body and c.body.x) or k.x
+    local od=(c.dir or (c.body and c.body.dir) or 1)
+    for _,sh in ipairs(c.move.shots) do
+     for _,at in ipairs(sh.spawn_ticks or {}) do
+      if c.t<at and at-c.t<=42 then
+       for step=1,8 do
+        local rx=ox+od*(step*34)
+        if rx>=20 and rx<=940 then rect(rx-5,y-46,10,2,M.gold,.65) end
+       end
+       break
+      end
+     end
+    end
+   elseif c.key=='WT08' and c.move.windows then
+    for _,win in ipairs(c.move.windows) do
+     if c.t>=win[2] and c.t<win[2]+12 then
+      local fade=1-(c.t-win[2])/12
+      rect(q.x-54,y-18,108,8,M.water,.6*fade)
+     end
+    end
+   end
    for _,p in ipairs(c.shots) do rect(p.x-9,p.y-6,18,12,p.color);rect(p.x-5,p.y-6,6,5,'#fff6e8') end
    if c.whirl and c.t>=96 and c.t<300 then
     rect(c.whirl-49,y-6,98,5,M.water,.78)
