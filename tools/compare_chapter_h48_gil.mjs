@@ -6,7 +6,7 @@ import {pathToFileURL} from 'node:url';
 import {installCanopyProtectedH48} from '../native/canopy-protected-h48.mjs';
 import {nativeBytes} from '../native/chapter-sheet-profiles.mjs';
 
-const [project, output] = process.argv.slice(2).map(p=>path.resolve(p));
+const [project, output, canopyFile, layersFile] = process.argv.slice(2).map(p=>path.resolve(p));
 const lab=path.resolve(import.meta.dirname,'..');
 const inputs=path.join(lab,'evidence/chapter-h48-budget');
 const lib=path.join(project,'milimiliastra/projects/local-runtime-read-api-r6/workspace/upstream/miliastra-mcp/src');
@@ -47,11 +47,28 @@ function installLamp(text, candidate) {
 const fields=b=>wire.fields(wire.container(b)).filter(f=>f.id!==2 && f.id!==50);
 const report={base:path.basename(base),baseSha256:sha(original),baseBytes:original.length,baseErrors,variants:[]};
 fs.mkdirSync(output,{recursive:true});
-for(const [key,applyCanopy,applyLamp] of [['BASE',false,0],['BRCH',true,0],['LAMP',false,1],['HALO',false,2],['BOTH',true,1],['PAIR',true,2]]) {
+const variants=[['BASE',false,0],['BRCH',true,0],['LAMP',false,1],['HALO',false,2],['BOTH',true,1],['PAIR',true,2]];
+for(const [key,applyCanopy,applyLamp] of canopyFile ? variants.slice(0,2) : variants) {
   const name='H48_COMPARE_'+key, dest=path.join(output,name+'.gil');
   const eol=source.includes('\r\n')?'\r\n':'\n';
   let next=source.split(eol).join('\n');
-  if(applyCanopy) next=installCanopyProtectedH48(next,canopy,read(path.join(inputs,'canopy-h48.json')));
+  if(applyCanopy) {
+    const candidate=read(canopyFile??path.join(inputs,'canopy-h48.json'));
+    next=installCanopyProtectedH48(next,canopy,candidate);
+    if(layersFile) {
+      const layers=read(layersFile);
+      assert.deepEqual(Object.keys(layers).sort(),Object.keys(canopy.poses).sort());
+      for(const [pose,layer] of Object.entries(layers)) {
+        const row=candidate.poses[pose].profile.h48c32;
+        assert.deepEqual([row.width,row.height],[layer.width,layer.height]);
+        const from=[row.width,row.height,row.colors,'"'+nativeBytes(Buffer.from(row.data,'base64'))+'"'].join(',');
+        const to=[row.width,row.height,'"rect"','"'+nativeBytes(Buffer.from(layer.data,'base64'))+'"'].join(',');
+        assert.equal(next.split(from).length,2,pose);
+        next=next.replace(from,()=>to);
+      }
+      fs.writeFileSync(path.join(output,'MapleArt023.lua'),next,{flag:'wx'});
+    }
+  }
   if(applyLamp) next=installLamp(next,read(path.join(inputs,applyLamp===2?'lantern-halo2/lantern-h48.json':'lantern-h48.json')));
   next=next.split('\n').join(eol);
   const lines=next.split(eol);

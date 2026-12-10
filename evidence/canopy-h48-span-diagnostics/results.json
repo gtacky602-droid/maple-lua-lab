@@ -1,0 +1,464 @@
+{
+  "poses": {
+    "idle": {
+      "original": 4754,
+      "shipped": 3193,
+      "previous": 3055,
+      "indexed": 2890,
+      "guardedLayers": 2481,
+      "unguardedLayers": 2193,
+      "unguardedDisplayLockedMax": 73,
+      "assetP95OriginalAndShipped": [
+        8.981,
+        5.6484
+      ],
+      "protectedDisplayDifference": 0,
+      "displayP95Max": 7.5773,
+      "guardedZoomMinIOU": 1.0,
+      "strictTarget": 1200,
+      "budgetPassed": false
+    },
+    "sporeWarning": {
+      "original": 4478,
+      "shipped": 2717,
+      "previous": 2503,
+      "indexed": 2309,
+      "guardedLayers": 2069,
+      "unguardedLayers": 1778,
+      "unguardedDisplayLockedMax": 107,
+      "assetP95OriginalAndShipped": [
+        8.9784,
+        7.7589
+      ],
+      "protectedDisplayDifference": 0,
+      "displayP95Max": 8.0551,
+      "guardedZoomMinIOU": 1.0,
+      "strictTarget": 1200,
+      "budgetPassed": false
+    },
+    "sporeRelease": {
+      "original": 4568,
+      "shipped": 2926,
+      "previous": 2780,
+      "indexed": 2616,
+      "guardedLayers": 2267,
+      "unguardedLayers": 1971,
+      "unguardedDisplayLockedMax": 107,
+      "assetP95OriginalAndShipped": [
+        8.9364,
+        4.9677
+      ],
+      "protectedDisplayDifference": 0,
+      "displayP95Max": 6.8376,
+      "guardedZoomMinIOU": 1.0,
+      "strictTarget": 1200,
+      "budgetPassed": false
+    },
+    "jump": {
+      "original": 4836,
+      "shipped": 2844,
+      "previous": 2648,
+      "indexed": 2463,
+      "guardedLayers": 2166,
+      "unguardedLayers": 1887,
+      "unguardedDisplayLockedMax": 94,
+      "assetP95OriginalAndShipped": [
+        8.9336,
+        6.5665
+      ],
+      "protectedDisplayDifference": 0,
+      "displayP95Max": 7.8424,
+      "guardedZoomMinIOU": 1.0,
+      "strictTarget": 1200,
+      "budgetPassed": false
+    },
+    "landing": {
+      "original": 5097,
+      "shipped": 3018,
+      "previous": 2794,
+      "indexed": 2579,
+      "guardedLayers": 2284,
+      "unguardedLayers": 2026,
+      "unguardedDisplayLockedMax": 86,
+      "assetP95OriginalAndShipped": [
+        8.95,
+        6.5992
+      ],
+      "protectedDisplayDifference": 0,
+      "displayP95Max": 7.9464,
+      "guardedZoomMinIOU": 1.0,
+      "strictTarget": 1200,
+      "budgetPassed": false
+    },
+    "recover": {
+      "original": 5086,
+      "shipped": 3302,
+      "previous": 3083,
+      "indexed": 2907,
+      "guardedLayers": 2534,
+      "unguardedLayers": 2180,
+      "unguardedDisplayLockedMax": 94,
+      "assetP95OriginalAndShipped": [
+        8.9405,
+        6.4307
+      ],
+      "protectedDisplayDifference": 0,
+      "displayP95Max": 7.5191,
+      "guardedZoomMinIOU": 1.0,
+      "strictTarget": 1200,
+      "budgetPassed": false
+    }
+  },
+  "combat": {
+    "indexed": {
+      "baseline": {
+        "idle": {
+          "pose": "idle",
+          "body": 3193,
+          "fit": 4536,
+          "width": 640,
+          "fixed640": 4536,
+          "pixelSHA256": "d30dc704ed91160fd0390645e03dff0f0d88774105363acc7499181e3be85ced"
+        },
+        "poses": {
+          "idle": {
+            "tick": 28,
+            "fixed640": 4695,
+            "headroom640": 809,
+            "fit": 4695,
+            "width": 640,
+            "body": 3193
+          },
+          "sporeWarning": {
+            "tick": 76,
+            "fixed640": 4388,
+            "headroom640": 1116,
+            "fit": 4388,
+            "width": 640,
+            "body": 2717
+          },
+          "sporeRelease": {
+            "tick": 118,
+            "fixed640": 4534,
+            "headroom640": 970,
+            "fit": 4534,
+            "width": 640,
+            "body": 2926
+          },
+          "recover": {
+            "tick": 199,
+            "fixed640": 4808,
+            "headroom640": 696,
+            "fit": 4808,
+            "width": 640,
+            "body": 3302
+          },
+          "jump": {
+            "tick": 949,
+            "fixed640": 4525,
+            "headroom640": 979,
+            "fit": 4525,
+            "width": 640,
+            "body": 2844
+          },
+          "landing": {
+            "tick": 426,
+            "fixed640": 4680,
+            "headroom640": 824,
+            "fit": 4680,
+            "width": 640,
+            "body": 3018
+          }
+        },
+        "semanticTrace": "d785aa1ee8a2a9ca86393e41fdc66fa3e0e5ae77c65999cb13cc78cc217a0150"
+      },
+      "candidate": {
+        "idle": {
+          "pose": "idle",
+          "body": 2890,
+          "fit": 4296,
+          "width": 640,
+          "fixed640": 4296,
+          "pixelSHA256": "c36ac8c4018ad539f081acb05302440b9f4a80051c992757fcf31c8b9bbfa75d"
+        },
+        "poses": {
+          "idle": {
+            "tick": 28,
+            "fixed640": 4481,
+            "headroom640": 1023,
+            "fit": 4481,
+            "width": 640,
+            "body": 2890
+          },
+          "sporeWarning": {
+            "tick": 76,
+            "fixed640": 4078,
+            "headroom640": 1426,
+            "fit": 4078,
+            "width": 640,
+            "body": 2309
+          },
+          "sporeRelease": {
+            "tick": 118,
+            "fixed640": 4317,
+            "headroom640": 1187,
+            "fit": 4317,
+            "width": 640,
+            "body": 2616
+          },
+          "recover": {
+            "tick": 199,
+            "fixed640": 4515,
+            "headroom640": 989,
+            "fit": 4515,
+            "width": 640,
+            "body": 2907
+          },
+          "jump": {
+            "tick": 923,
+            "fixed640": 4224,
+            "headroom640": 1280,
+            "fit": 4224,
+            "width": 640,
+            "body": 2463
+          },
+          "landing": {
+            "tick": 426,
+            "fixed640": 4358,
+            "headroom640": 1146,
+            "fit": 4358,
+            "width": 640,
+            "body": 2579
+          }
+        },
+        "semanticTrace": "d785aa1ee8a2a9ca86393e41fdc66fa3e0e5ae77c65999cb13cc78cc217a0150"
+      }
+    },
+    "guardedLayers": {
+      "baseline": {
+        "idle": {
+          "pose": "idle",
+          "body": 3193,
+          "fit": 4536,
+          "width": 640,
+          "fixed640": 4536,
+          "pixelSHA256": "d30dc704ed91160fd0390645e03dff0f0d88774105363acc7499181e3be85ced"
+        },
+        "poses": {
+          "idle": {
+            "tick": 28,
+            "fixed640": 4695,
+            "headroom640": 809,
+            "fit": 4695,
+            "width": 640,
+            "body": 3193
+          },
+          "sporeWarning": {
+            "tick": 76,
+            "fixed640": 4388,
+            "headroom640": 1116,
+            "fit": 4388,
+            "width": 640,
+            "body": 2717
+          },
+          "sporeRelease": {
+            "tick": 118,
+            "fixed640": 4534,
+            "headroom640": 970,
+            "fit": 4534,
+            "width": 640,
+            "body": 2926
+          },
+          "recover": {
+            "tick": 199,
+            "fixed640": 4808,
+            "headroom640": 696,
+            "fit": 4808,
+            "width": 640,
+            "body": 3302
+          },
+          "jump": {
+            "tick": 949,
+            "fixed640": 4525,
+            "headroom640": 979,
+            "fit": 4525,
+            "width": 640,
+            "body": 2844
+          },
+          "landing": {
+            "tick": 426,
+            "fixed640": 4680,
+            "headroom640": 824,
+            "fit": 4680,
+            "width": 640,
+            "body": 3018
+          }
+        },
+        "semanticTrace": "d785aa1ee8a2a9ca86393e41fdc66fa3e0e5ae77c65999cb13cc78cc217a0150"
+      },
+      "candidate": {
+        "idle": {
+          "pose": "idle",
+          "body": 2481,
+          "fit": 4288,
+          "width": 640,
+          "fixed640": 4288,
+          "pixelSHA256": "d5b97d4182c1d50e75529f5ea83e6b1e205dea6c8a7b2fb6fbfce4d9c717da0b"
+        },
+        "poses": {
+          "idle": {
+            "tick": 28,
+            "fixed640": 4487,
+            "headroom640": 1017,
+            "fit": 4487,
+            "width": 640,
+            "body": 2481
+          },
+          "sporeWarning": {
+            "tick": 76,
+            "fixed640": 4073,
+            "headroom640": 1431,
+            "fit": 4073,
+            "width": 640,
+            "body": 2069
+          },
+          "sporeRelease": {
+            "tick": 118,
+            "fixed640": 4310,
+            "headroom640": 1194,
+            "fit": 4310,
+            "width": 640,
+            "body": 2267
+          },
+          "recover": {
+            "tick": 199,
+            "fixed640": 4504,
+            "headroom640": 1000,
+            "fit": 4504,
+            "width": 640,
+            "body": 2534
+          },
+          "jump": {
+            "tick": 923,
+            "fixed640": 4223,
+            "headroom640": 1281,
+            "fit": 4223,
+            "width": 640,
+            "body": 2166
+          },
+          "landing": {
+            "tick": 426,
+            "fixed640": 4378,
+            "headroom640": 1126,
+            "fit": 4378,
+            "width": 640,
+            "body": 2284
+          }
+        },
+        "semanticTrace": "d785aa1ee8a2a9ca86393e41fdc66fa3e0e5ae77c65999cb13cc78cc217a0150"
+      }
+    }
+  },
+  "gil": {
+    "indexed": {
+      "base": "R454_CANOPY_PROTECTED.gil",
+      "baseSha256": "0d16d4f68e793845b4342b161aa60cc9dfad350e24f28c6b57b98d0a76f24eb7",
+      "baseBytes": 21552742,
+      "baseErrors": [],
+      "variants": [
+        {
+          "name": "H48_COMPARE_BASE",
+          "applyCanopy": false,
+          "lantern": "shipped",
+          "sha256": "bee9c098ec231ee14d79e080693d21d62f28adae888c4e091b3e10cc26af0d0d",
+          "gilBytes": 21552737,
+          "deltaVsControl": 0,
+          "deltaVsOriginal": -5,
+          "loadTier": "high",
+          "readbackCount": 57,
+          "changedScripts": [],
+          "changedPoseRecords": 0,
+          "luaSourceBytes": 354319,
+          "luaDeltaBytes": 0,
+          "luaSha256": "bb9b3eb7d55ec0ad613801e8fb2069ed851bee82aa1f086b8c8637c10dcb67b4"
+        },
+        {
+          "name": "H48_COMPARE_BRCH",
+          "applyCanopy": true,
+          "lantern": "shipped",
+          "sha256": "ee2aac9af5f6fc97fecd87055505e56a980b260b1c2ee74e6debfec272690201",
+          "gilBytes": 21551202,
+          "deltaVsControl": -1535,
+          "deltaVsOriginal": -1540,
+          "loadTier": "high",
+          "readbackCount": 57,
+          "changedScripts": [
+            "MapleArt023"
+          ],
+          "changedPoseRecords": 6,
+          "luaSourceBytes": 352784,
+          "luaDeltaBytes": -1535,
+          "luaSha256": "dcda114ebde1d7a3bb060eaaa863eba22e236e18109fe84d39df17b0d1d61008"
+        }
+      ]
+    },
+    "guardedLayers": {
+      "base": "R454_CANOPY_PROTECTED.gil",
+      "baseSha256": "0d16d4f68e793845b4342b161aa60cc9dfad350e24f28c6b57b98d0a76f24eb7",
+      "baseBytes": 21552742,
+      "baseErrors": [],
+      "variants": [
+        {
+          "name": "H48_COMPARE_BASE",
+          "applyCanopy": false,
+          "lantern": "shipped",
+          "sha256": "bee9c098ec231ee14d79e080693d21d62f28adae888c4e091b3e10cc26af0d0d",
+          "gilBytes": 21552737,
+          "deltaVsControl": 0,
+          "deltaVsOriginal": -5,
+          "loadTier": "high",
+          "readbackCount": 57,
+          "changedScripts": [],
+          "changedPoseRecords": 0,
+          "luaSourceBytes": 354319,
+          "luaDeltaBytes": 0,
+          "luaSha256": "bb9b3eb7d55ec0ad613801e8fb2069ed851bee82aa1f086b8c8637c10dcb67b4"
+        },
+        {
+          "name": "H48_COMPARE_BRCH",
+          "applyCanopy": true,
+          "lantern": "shipped",
+          "sha256": "58cd36d78540bd44f29b6642d743be1c35b405232e9c8faa092f5c435fb7816f",
+          "gilBytes": 21587031,
+          "deltaVsControl": 34294,
+          "deltaVsOriginal": 34289,
+          "loadTier": "high",
+          "readbackCount": 57,
+          "changedScripts": [
+            "MapleArt023"
+          ],
+          "changedPoseRecords": 6,
+          "luaSourceBytes": 388613,
+          "luaDeltaBytes": 34294,
+          "luaSha256": "0b5e38e30a2a7ea4734b6a26940b018785512e8579443d9985bff7400d91354e"
+        }
+      ]
+    }
+  },
+  "quality": {
+    "bounds": {
+      "iou": 0.96,
+      "anchorPx": 1,
+      "groundPx": 1,
+      "medianDeltaE": 3.5,
+      "p95DeltaE": 9
+    },
+    "projectedProtectedAllowedDifference": 0,
+    "alphasEqual": true
+  },
+  "inputCandidateDigest": "02a62a624e0039f4641cac91148740e6be18822ecc2737b58c2bacdd5e68b28b",
+  "selectedBitmapDigest": "4ea0d16e433190ac690e2649411ab91cba249832f128e1dfa65f497c22056e03",
+  "layerFileDigest": "a247a498dc10a2449d20a895373bea6946976823b364bdea14c3a3db966f6b09",
+  "installedInStandard": false,
+  "seenInGenshin": false
+}
