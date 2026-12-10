@@ -231,7 +231,11 @@ return function(C)
  end
  local function lock(s,w,spec,c)
   local e=w.primary;local a=target(s,e)
-  if c.key=='WK18' and c.t==270 then return end -- The descent committed on the first lock.
+  if c.key=='WK18' and c.t==270 then
+   -- THE_KNAVE.md WK18: the descent point is fixed at t90 and shown with the six orbs from t240.
+   -- t270 locks that displayed group as-is; it never re-aims at the player's later safe spot.
+   c.landing=c.target;log(s,w,'WK18:lock',0,c.landing);return
+  end
   c.origin=e.x;c.dir=a.x>=e.x and 1 or -1;e.dir=c.dir
   c.target=clamp(a.x,168,792)
   c.dash=clamp(c.origin+c.dir*math.min(4*U,math.abs(a.x-c.origin)+45),120,840)
@@ -269,7 +273,7 @@ return function(C)
   elseif key=='WK15' then return {forward(c,x,4*U,y,1.2*U)}
   elseif key=='WK16' then return {band(80,880,y-15-(i-1)*55,46)}
   elseif key=='WK18' then
-   local target=c.target
+   local target=i>=3 and c.landing or c.target
    if i==1 or i==2 then return {around(clamp(target+(i==1 and -122 or 122),90,870),70,y,115)} end
    if i==4 then return {around(target,176,y,95)} end
    local boxes={around(target,116,y,130)}
@@ -398,6 +402,7 @@ return function(C)
    if c.t>=lead and c.t<win[2] then
     for _,b in ipairs(shapes(spec,c,i)) do
      b.at=win[1];out[#out+1]=b
+     if c.key=='WK18' and i==3 then b.lockAt=270 end
     end
    end
   end
@@ -448,7 +453,8 @@ return function(C)
   if c and c.variant then title=title..(c.variant=='circle' and '・円' or '・斜線') end
   local b={form=w.form,card=c and c.key,title=title,tick=c and c.t,actors=rows,active=a.id,x=e.x,nearLamp=lampAt(spec,a),
    hold=hold and math.max(0,hold.next-w.clock),window=window and c.t>=window[1] and c.t<window[2],
-   exposure=w.phase=='exposure' and 252-c.t,airborne=c and c.key=='WK18' and e.invulnerable}
+   exposure=w.phase=='exposure' and 252-c.t,airborne=c and c.key=='WK18' and e.invulnerable,
+   descentLock=c and c.key=='WK18' and c.landing or nil}
   local debt=ledger(w,a).debt
   if debt>0 then
    local lamps=spec.lamps
@@ -499,7 +505,11 @@ return function(C)
    if c.t>=z.at then fillHazard(z.lo,top,z.hi-z.lo,bottom-top) end
    rect(z.lo,bottom-3,z.hi-z.lo,3,red,opacity)
    rect(z.lo,top,2,bottom-top,red,opacity);rect(z.hi-2,top,2,bottom-top,red,opacity)
-   if c.t>=z.at then rect(z.lo,z.y-z.height,z.hi-z.lo,3,cream) end
+   if c.t>=z.at then rect(z.lo,z.y-z.height,z.hi-z.lo,3,cream)
+   elseif z.lockAt and c.t>=z.lockAt then
+    -- LOCK seal: short corner ticks only, so the area and its warning outline stay unchanged.
+    rect(z.lo,top,6,3,cream,.9);rect(z.hi-6,top,6,3,cream,.9)
+   end
   end
   if c then
    if c.key=='WK04' and c.t<96 then

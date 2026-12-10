@@ -210,6 +210,47 @@ for key in ('WK14', 'WK15', 'WK16', 'WK18'):
         assert a.hp == before  # Standing outside the locked attacks with debt cleared below.
     core.healActor(s, a, a.maxhp)
 
+# WK18: descent fixed at t90, orbs and descent shown from t240, LOCK at t270 without re-aiming.
+c = move(s, w, spec, 'WK18')
+a = s.actors[s.active]
+prior = len(events(s, 'WK18:lock'))
+place(a, 400)
+step(s, 90-c.t)
+assert c.t == 90 and c.target == 400
+place(a, 820)
+step(s, 239-c.t)
+
+
+def finale(k):
+    return [(z.lo, z.hi, z.y, z.height) for z in k.warnings.values() if z.at == 330]
+
+
+def seals(f):
+    return [d for d in f.draws.values() if d.color == '#ffe5dc' and d.opacity == .9 and d.w == 6 and d.h == 3]
+
+
+f = core.frame(s)
+assert c.t == 239 and not finale(f.weeklyBoss.knave)
+step(s, 1)
+f = core.frame(s)
+shown = finale(f.weeklyBoss.knave)
+assert c.t == 240 and len(shown) == 7 and min(z[0] for z in shown) == 400-183 and max(z[1] for z in shown) == 400+183
+assert f.weeklyBoss.knave.descentLock is None and not seals(f) and len(events(s, 'WK18:lock')) == prior
+step(s, 29)
+assert c.t == 269 and c.landing is None and not seals(core.frame(s))
+step(s, 1)
+f = core.frame(s)
+locked = events(s, 'WK18:lock')[prior:]
+assert c.t == 270 and c.landing == 400 and len(locked) == 1 and locked[0].value == 400
+assert f.weeklyBoss.knave.descentLock == 400 and finale(f.weeklyBoss.knave) == shown and len(seals(f)) == 14
+place(a, 250)  # A late move into the gap must not pull the descent after it.
+step(s, 60)
+f = core.frame(s)
+assert c.t == 330 and w.primary.x == 400 and finale(f.weeklyBoss.knave) == shown and not seals(f)
+place(a, 820)
+step(s, c.move.total-1-c.t)
+core.healActor(s, a, a.maxhp)
+
 s = start(False)
 assert core.giveArtifact(s, 1, 82, 3)
 action(s, 'artifact_equip:1')
