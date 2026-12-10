@@ -44,6 +44,7 @@ def report():
         ("weekly/heretic", ("heretic-remaining/results.json", "heretic-remaining/stage.json", "failedFrames")),
         ("weekly/false_moon", ("false-moon-remaining/results.json", "false-moon-remaining/stage.json", "failedFrames")),
         ("weekly/andrius", ("andrius-remaining/results.json", "andrius-remaining/stage.json", "failedFrames")),
+        ("stygian/ronova", ("ronova-remaining/results.json", "ronova-remaining/stage.json", "failedFrames")),
     ]
     for boss, (matrix_path, packed_path, failed_key) in groups_to_check:
         rows = load(matrix_path)["cases"]

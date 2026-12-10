@@ -144,12 +144,13 @@ return function(C,G,M)
     line(rect,edge,c.startY,edge-c.dir*26,c.startY-9,gold,4,.9)
    end
   end
-  for _,p in ipairs(c.shots) do
-   if p.kind=='wave' then
-    rect(p.x-p.radius,floor-27,p.radius*2,25,ink,.88)
-    rect(p.x-p.radius,floor-30,p.radius*2,4,pink,.97)
-    rect(p.x-p.radius,floor-7,p.radius*2,4,crimson)
-   end
+  -- RN02's wave: paint the box the hit test used on this tick (the sweep from the old
+  -- to the new position, .4U tall), including the tick on which it reaches a wall.
+  for _,g in ipairs(c.waveFrame or {}) do
+   local w=g.right-g.left
+   rect(g.left,g.top,w,g.bottom-g.top,ink,.88)
+   rect(g.left,g.top,w,4,pink,.97)
+   rect(g.left,g.bottom-4,w,4,crimson)
   end
   for _,segment in ipairs(c.boltFrame or {}) do drawBolt(rect,segment) end
   v.areas={}
@@ -201,6 +202,17 @@ return function(C,G,M)
  local function objectives(rect,s,r,c,p,v)
   if p.waived then return end
   local floor=r.spec.arena.floor
+  -- RN06's verdict (first tick of its window) and RN12's timeout damage test only the
+  -- owner's state, not a position: tint the whole field on exactly those ticks.
+  if c.key=='RN06' and not p.done or c.key=='RN12' and not p.arrived then
+   local w=c.data.active_windows[1]
+   local last=c.key=='RN06' and w[1] or w[2]-1
+   if c.key=='RN06' and c.t>=660 and c.t<w[1] then verdictFloor(rect,r.spec,nil,c.t) end
+   if c.t>=w[1] and c.t<=last then
+    rect(0,0,960,floor,pink,.12,true)
+    rect(0,floor-8,960,4,pink)
+   end
+  end
   local starts={RN03=78,RN06=60,RN08=252}
   local ends={RN03=606,RN06=660,RN08=612}
   local start=starts[c.key]
