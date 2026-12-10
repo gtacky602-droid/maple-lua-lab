@@ -34,7 +34,7 @@ return function(C)
  end
  function D.start(s,w,spec)
   local rule=spec.defense
-  local d={t=0,progress=rule.start,delta=0,units={},walls={},spores={},queue={},waves={},serial=0,
+  local d={t=0,progress=rule.start,delta=0,units={},walls={},spores={},queue={},waves={},serial=0,strikes={},
     wallOrders=setmetatable({},{__mode='k'}),
     lastWave=rule.first,lastBurst=rule.burstStart-rule.burstInterval,kills=0}
   w.defense=d
@@ -163,6 +163,9 @@ return function(C)
   log(s,w,'WP06:heart',0,e.id)
  end
  local function strike(s,w,spec,e,a,n)
+  -- Display only: the area tested on this tick, drawn in the attack colour by D.draw.
+  local d=w.defense
+  if d and present(s,a) then d.strikes[#d.strikes+1]={x=e.x,at=d.t} end
   if present(s,a) and near(a.x,e.x,76) and a.y>=spec.floorY-76 then
    C.damageActor(owner(s,a),a,n,{id=e.id,x=e.x,y=e.y,damageElement='dendro'},true,true,'defense:'..e.role..':contact')
   end
@@ -283,6 +286,7 @@ return function(C)
  function D.step(s,w,spec)
   local d=w.defense
   d.t=d.t+1
+  for i=#d.strikes,1,-1 do if d.strikes[i].at<d.t then table.remove(d.strikes,i) end end
   if d.t%spec.defense.passive==0 then d.delta=d.delta+1 end
   prune(d.units)
   for _,e in ipairs(d.walls) do if e.hp>0 and d.t>=e.expires then clearWall(s,d,e) end end
@@ -396,7 +400,20 @@ return function(C)
    label(e.x,top-9,'壁'..e.slot,'#d1ecb3')
    view.walls[#view.walls+1]={index=e.slot,hp=e.hp,x=e.x,selected=selected}
   end end
-  for _,p in ipairs(d.spores) do rect(p.x-6,p.y-6,12,12,'#dded8d') end
+  -- Attack colour: the strike area (+-76 px, 76 px tall) only on the tick it is tested, and the
+  -- spore's body-overlap box (|dx|<=15 less the 8 px body half width, 14 px above/below).
+  for _,hit in ipairs(d.strikes) do
+   if hit.at==d.t then
+    local l,top=hit.x-76,y-76
+    rect(l,top,152,3,'#ffb27a');rect(l,y-3,152,3,'#ffb27a')
+    rect(l,top,3,76,'#ffb27a');rect(l+149,top,3,76,'#ffb27a')
+   end
+  end
+  for _,p in ipairs(d.spores) do
+   -- Heart-bound spores only test heroes in co-op (sporeTarget).
+   if p.actor or s.actorOwners then rect(p.x-7,p.y-14,14,28,'#ffb27a',.42) end
+   rect(p.x-6,p.y-6,12,12,'#dded8d')
+  end
  end
  return D
 end
