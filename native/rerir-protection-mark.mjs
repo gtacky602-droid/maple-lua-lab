@@ -36,4 +36,3 @@ function C.rerirHUDAllows(x,y)
 end`);
   return {MapleLogic013:boss,MapleView:view};
 }
-

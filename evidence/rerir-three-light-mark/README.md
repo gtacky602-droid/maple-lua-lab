@@ -8,4 +8,3 @@ RR09・RR13で光を3個集めると、本人の操作キャラクターの脇�
 - R502 r2から負荷「高」で書き出し、Lua57本を読み戻した。差分は `MapleLogic013` と `MapleView`。フィールド50・週ボス16・通常敵7地点175コマが通った。原神実機と端末ごとのHUDは未確認。[書き出しとLuaハッシュ](build.json) · [フィールド](field.json) · [週ボス](weekly.json) · [通常敵](ordinary.json)
 
 再現には `python tools/audit_rerir_protection_mark.py` と `python tools/audit_packed_rerir_mark.py <R502.gil> <R503.gil>` を使う。ステージは genshin の `outputs/maple-native-r503-rerir-protection/MAPLE_R503.gil`。SHA-256は `3b72d04d34b416ca70293a1039d7891886d566e331b2f0440349ecd994547618`。
-

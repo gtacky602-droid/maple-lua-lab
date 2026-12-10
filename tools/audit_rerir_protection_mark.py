@@ -97,4 +97,3 @@ def main():
     output.save(OUT/'web.png')
     (OUT/'web.json').write_text(json.dumps(dict(trials=rows,layout=layout),indent=2)+'\n','utf8')
 if __name__=='__main__':main()
-

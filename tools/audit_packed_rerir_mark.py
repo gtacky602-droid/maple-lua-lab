@@ -91,4 +91,3 @@ def main():
     canv.save(out/'native.png');(out/'native.json').write_text(json.dumps(data,indent=2)+'\n','utf8')
     print('packed cases',len(data),'lit samples',len([d for d in data if d.get('litPixels')]))
 if __name__=='__main__':main()
-
