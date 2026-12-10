@@ -85,6 +85,7 @@ return function(C,G,A)
  end
  local function sampleShots(s,r,c)
   local arena=r.spec.arena
+  c.boltFrame=nil
   for i=#c.shots,1,-1 do
    local p=c.shots[i]
    if c.t>=p.expires then
@@ -104,6 +105,8 @@ return function(C,G,A)
       end
      end
     else
+     c.boltFrame=c.boltFrame or {}
+     c.boltFrame[#c.boltFrame+1]={p.x,p.y,nx,ny,p.radius}
      G.eachContact(s,r,p.seen,function(a,key)
       return (c.hits[key] or 0)<2 and G.boltContact(p.x,p.y,nx,ny,p.radius,a)
      end,function(party,a,key)
