@@ -23,6 +23,11 @@ def main():
     p.add_argument("p2_checkout", type=Path)
     p.add_argument("out", type=Path)
     p.add_argument("--policy", choices=["pursuit", "average"], default="average")
+    p.add_argument(
+        "--upper",
+        action="store_true",
+        help="Pursue the original first-platform spawn and probe from below",
+    )
     p.add_argument("--seeds", type=int, default=30)
     p.add_argument("--start", type=int, default=0)
     p.add_argument("--levels", type=int, nargs="+", default=[13, 38])
@@ -60,6 +65,7 @@ def main():
                             seed,
                             LEVELS[lv - 1]["maple_reference_total_exp_to_reach"],
                             vm.table_from(SKILLS[lv]),
+                            args.upper,
                         )
                         env.update(lua=vm, core=c, state=s)
                         samples[sid] = snap, finish
@@ -122,6 +128,8 @@ def main():
                     recovery = 0
                     prev_lock = 0
                     evades = 0
+                    captures = set()
+                    probe_at = None
                     for batch in range(550):
                         if s["dead"] or s["down"] or s["tick"] >= 2700:
                             break
@@ -180,11 +188,43 @@ def main():
                                 ):
                                     intended = j
                                     break
+                        if args.upper and (
+                            not s["landed"] or s["tick"] < s["landed"] + 42
+                        ):
+                            intended = None
                         if intended is not None:
                             page.keyboard.press(str(intended + 1))
                             skill_at = s["tick"] + 6
                         elif not delay and abs(dx) < 125 and abs(dy) < 85:
                             target.add("j")
+                        if args.upper and (
+                            probe_at is None or s["tick"] < probe_at + 42
+                        ):
+                            # Match horizontal distance before a ground-only normal attack.
+                            # Forgo macros while approaching and allow both pulses to finish.
+                            intended = None
+                            target = set()
+                            if abs(dx) > 55 or (s["dir"] != direction and abs(dx) > 5):
+                                target.add("ArrowRight" if dx > 0 else "ArrowLeft")
+                            elif probe_at is None:
+                                probe_at = s["tick"]
+                            if probe_at is not None and s["tick"] - probe_at < 6:
+                                target.add("j")
+                        elif args.upper and s["y"] > s["ey"] + 50 and s["ground"]:
+                            if "Space" in held:
+                                page.keyboard.up("Space")
+                                held.discard("Space")
+                            target.add("Space")
+                        if (
+                            args.upper
+                            and probe_at is not None
+                            and s["tick"] >= probe_at + 42
+                        ):
+                            if not s["landed"]:
+                                target.discard("j")
+                            elif s["tick"] < s["landed"] + 42:
+                                if abs(dx) <= 125 and s["dir"] == direction:
+                                    target.add("j")
                         for key in held - target:
                             page.keyboard.up(key)
                         for key in target - held:
@@ -192,6 +232,19 @@ def main():
                         held = target
                         page.evaluate("qaFrame()")
                         s = qa("state")
+                        if args.upper and n == args.start:
+                            phases = {
+                                "ground": probe_at is not None
+                                and s["tick"] >= probe_at + 12,
+                                "jump": s["y"] < s["ey"] - 15 and not s["ground"],
+                                "landed": s["landed"] > 0,
+                            }
+                            for phase, ready in phases.items():
+                                if ready and phase not in captures:
+                                    page.screenshot(
+                                        path=args.out / f"L{lv}-{phase}.png"
+                                    )
+                                    captures.add(phase)
                     result = qa("end")
                     for key in held:
                         page.keyboard.up(key)
@@ -202,6 +255,7 @@ def main():
                         if result.get("down")
                         else "timeout"
                     )
+                    result["groundProbeAt"] = probe_at
                     result["policy"] = args.policy
                     result["dodgeInputs"] = evades
                     result["driver"] = (

@@ -1,4 +1,4 @@
-return function(C,level,node,seed,xp,skillIDs)
+return function(C,level,node,seed,xp,skillIDs,upper)
  local s=C.new(12);C.action(s,'story_start');C.grantExp(s,xp,'quest')
  s.weapons={upgrades={},equipped={}}
  local sword=level==13 and 'SW01' or 'SW02'
@@ -21,12 +21,17 @@ return function(C,level,node,seed,xp,skillIDs)
  local target,dist
  local function score(e) return math.abs(a.x-e.x)+math.abs(a.y-e.y)*.7 end
  for _,e in ipairs(s.enemies) do
-  if e.maxhp==(level==13 and 1130 or 6140) and (not dist or score(e)<dist) then target,dist=e,score(e) end
+  if (not upper or e.spawnId==node..(level==13 and '-7' or '-2')) and e.maxhp==(level==13 and 1130 or 6140) and (not dist or score(e)<dist) then target,dist=e,score(e) end
  end
  assert(target,'target absent') 
  assert(a.atk==(level==13 and 58 or 189),'ATK '..a.atk)
  assert(a.maxhp==(level==13 and 244 or 504),'maxHP '..a.maxhp)
  assert(math.abs(a.critRate-(level==13 and 0 or .08))<.00001, 'crit mismatch')
+ local entryY=a.y
+ local placement={x=target.x,y=target.y,actorX=a.x,actorY=a.y,platforms=s.platforms}
+ if upper then assert(target.y<entryY,'upper target is not elevated') end
+ local airborne,landing,firstHitY
+ local reactions,team={},{}
  local tick,active,locked,ground,travel=0,0,0,0,0
  local castTick,contactTick,down=nil,nil,false
  local log,casts,pulses,taken,path={},{},{},{},{}
@@ -34,7 +39,7 @@ return function(C,level,node,seed,xp,skillIDs)
  local function snap()
   local cd={};for _,k in ipairs(skillIDs) do local key=k=='SK01' and 'skill1' or k=='SK02' and 'skill2' or k;cd[#cd+1]=a.cd[key] or 0 end
   local warning=0;for _,other in ipairs(s.enemies) do if other.hp>0 and math.abs(other.x-a.x)<125 and math.abs(other.y-a.y)<60 then warning=math.max(warning,other.warning or 0) end end
-  return {warning=warning,ncd=a.cd.normal or 0,tick=tick,x=a.x,y=a.y,dir=a.dir,hp=a.hp,ground=a.ground,lock=a.lock,cd=cd,ex=target.x,ey=target.y,ehp=target.hp,dead=target.hp<=0,down=down,atk=a.atk,maxhp=a.maxhp}
+  return {landed=landing or 0,warning=warning,ncd=a.cd.normal or 0,tick=tick,x=a.x,y=a.y,dir=a.dir,hp=a.hp,ground=a.ground,lock=a.lock,cd=cd,ex=target.x,ey=target.y,ehp=target.hp,dead=target.hp<=0,down=down,atk=a.atk,maxhp=a.maxhp}
  end
  -- Only observe production callbacks and their return values; no aim or contact substitution.
  local oldAttack,oldPulse,oldStep=C.attack,C.resolveCast,C.step
@@ -66,7 +71,20 @@ return function(C,level,node,seed,xp,skillIDs)
   if target.hp<=0 or a.hp<=0 then return oldStep(state,dt,input) end
   tick=tick+1
   local hp=a.hp;local lockedBefore=a.lock>0
+  local prev=state.seq
+  local before=target.hp
   local r=oldStep(state,dt,input)
+  if not airborne and not a.ground then airborne=tick end
+  if not landing and a.ground and math.abs(a.y-target.y)<2 then landing=tick end
+  if not firstHitY and before>target.hp then firstHitY=a.y end
+  for i=#s.events,1,-1 do
+   local evt=s.events[i]
+   if evt.seq<=prev then break end
+   if evt.kind=='hit' and evt.target==target.id then
+    team[evt.actor]=(team[evt.actor] or 0)+evt.value
+    if evt.reaction then reactions[#reactions+1]={tick,evt.reaction,evt.value} end
+   end
+  end
   if lockedBefore then locked=locked+1 end
   if input.attack or lockedBefore or s.macro then active=active+1 end
   if a.ground then ground=ground+1 end
@@ -78,8 +96,9 @@ return function(C,level,node,seed,xp,skillIDs)
   return r
  end
  return s,snap,function()
-  return {site=node,level=level,seed=seed,sword=sword,atk=a.atk,maxhp=a.maxhp,crit=a.critRate,skills=skillIDs,target=target.spawnId,enemy=target.kind,enemyHP=target.maxhp,elapsed=tick,kill=kill,firstCast=castTick,firstHit=contactTick,activeTicks=active,lockedTicks=locked,groundTicks=ground,travelTicks=travel,casts=casts,pulses=pulses,taken=taken,path=path,down=down}
+  return {entry=placement,airborne=airborne,landing=landing,firstHitY=firstHitY,reactions=reactions,team=team,site=node,level=level,seed=seed,sword=sword,atk=a.atk,maxhp=a.maxhp,crit=a.critRate,skills=skillIDs,target=target.spawnId,enemy=target.kind,enemyHP=target.maxhp,elapsed=tick,kill=kill,firstCast=castTick,firstHit=contactTick,activeTicks=active,lockedTicks=locked,groundTicks=ground,travelTicks=travel,casts=casts,pulses=pulses,taken=taken,path=path,down=down}
  end
 end
+
 
 
