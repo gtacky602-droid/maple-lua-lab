@@ -156,6 +156,7 @@ return function(C)
    local replay=s.contestReplay~=nil
    advance(s,q,state)
    if stage==3 then
+    s.contestSettledAt=s.t
     s.storyNotice=replay and '再戦はここまで。親分は笑ってお辞儀をしました。'
      or '化け力が尽き、親分は尻もち。笑い声とともに葉の幕が開きました。'
     local reward=q.contest.chapterReplayReward
@@ -217,6 +218,38 @@ return function(C)
   end
  end
 
+ local function lanternPose(s,stage,enemy,x)
+  if stage==3 then
+   local warning=enemy and math.max(0,enemy.warning) or 0
+   return 'cracked',1+.02*math.sin(s.t*5)-.07*warning/.65
+  elseif stage==1 then
+   if enemy and enemy.warning>0 then
+    return enemy.warning>.24 and 'fold' or 'swayRight',1
+   end
+   if enemy and enemy.cd>2.95 then return 'swayLeft',1 end
+  end
+  local sway=(s.t+x*.004)%2.8
+  if sway<.19 then return 'swayLeft',1 end
+  if sway<.38 then return 'swayRight',1 end
+  return 'idle',1
+ end
+
+ local function sheetLayer(f,s,boxes,mode)
+  local layer={draws=boxes}
+  if mode=='rect' and s.packRectArt then
+   f.rectBatches=f.rectBatches or {}
+   layer.rectIndex,layer.rectBatches={},f.rectBatches
+  end
+  return layer
+ end
+
+ local function drawSheetLantern(layer,x,y,scale,pose,stretch,profile)
+  local width,height=69*scale,86*scale
+  if x+width<0 or x-width>960 then return end
+  local quality=profile=='h64c32' and 'h48c32' or profile
+  C.drawFieldDisplayArt(layer,C.lanternSheetArt[pose],x,y,height*stretch,'rect',quality,false,nil,nil,nil,width)
+ end
+
  local function sign(boxes,x)
   rect(boxes,x+3,454,13,6,'#674452')
   rect(boxes,x+13,450,6,8,'#96675b')
@@ -236,9 +269,7 @@ return function(C)
   if x>=-65 and x<=1025 then
    if phase=='lantern' or phase=='sway' then
     local sway=phase=='sway' and math.sin(age*22)*3 or 0
-    for _,r in ipairs(contest.motifs.lantern) do
-     rect(boxes,x+r[1]+sway*(-r[2]/84),480+r[2],r[3],r[4],r[5])
-    end
+    drawSheetLantern(sheetLayer(f,s,boxes,mode),x,480,1,phase=='sway' and 'swayRight' or 'idle',1,profile)
     for _,r in ipairs(contest.motifs.tail) do rect(boxes,x+r[1]-.5*sway,479+r[2],r[3],r[4],r[5]) end
    else
     local t=math.min(1,(age-.45)/.85)
@@ -287,12 +318,24 @@ return function(C)
    end
   end
   local enemy=s.enemies[1]
+  local bossPose
+  local layer=sheetLayer(f,s,boxes,mode)
   contest.arrange(spec,stage,enemy and enemy.x or spec.bossX,gateX,function(key,wx,y,scale)
    local x=wx-c
-   for _,r in ipairs(contest.motifs[key]) do
-    rect(boxes,x+r[1]*scale,y+r[2]*scale,r[3]*scale,r[4]*scale,r[5])
+   if key=='lantern' then
+    local pose,stretch=lanternPose(s,stage,enemy,wx)
+    drawSheetLantern(layer,x,y,scale,pose,stretch,profile)
+    if stage~=2 then bossPose=pose end
+   elseif key~='split' then
+    for _,r in ipairs(contest.motifs[key]) do
+     rect(boxes,x+r[1]*scale,y+r[2]*scale,r[3]*scale,r[4]*scale,r[5])
+    end
    end
   end)
+  if stage>=4 and s.contestSettledAt and s.t-s.contestSettledAt<1.4 then
+   bossPose='settled'
+   drawSheetLantern(layer,spec.bossX-c,480,1.4,bossPose,.72,profile)
+  end
   local message=messages[stage] or (state.status=='complete' and '海への道は開いています。親分に再戦を申し込めます。'
    or '離島の綾華に勝負と岬のことを報告しましょう。')
   if stage==2 then
@@ -321,7 +364,7 @@ return function(C)
    C.drawDanukiArt({draws=boxes},spec.hostX-c,480,mode,profile)
    if stage~=0 then sign(boxes,1190-c) end
   end
-  f.storyContest={stage=stage,replay=s.contestReplay~=nil,message=message}
+  f.storyContest={stage=stage,replay=s.contestReplay~=nil,message=message,bossPose=bossPose}
  end
 
  return contest

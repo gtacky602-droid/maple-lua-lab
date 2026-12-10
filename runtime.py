@@ -118,6 +118,7 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
     construction = lua.execute((ROOT / 'story-construction.lua').read_text(encoding='utf-8'))(rail.drawCart)
     lantern = lua.execute((ROOT / 'story-lantern.lua').read_text(encoding='utf-8'))(core)
     forest = lua.execute((ROOT / 'story-forest.lua').read_text(encoding='utf-8'))(core)
+    core.lanternSheetArt=load_bitmap_poses(lua, ROOT/'assets/lantern-chapter-sheet-poses-v1.json')
     contest=lua.execute((ROOT / 'story-contest.lua').read_text(encoding='utf-8'))(core)
     sights = lua.execute((ROOT / 'story-sights.lua').read_text(encoding='utf-8'))(core)
     rest = lua.execute((ROOT / 'story-rest.lua').read_text(encoding='utf-8'))(core)
