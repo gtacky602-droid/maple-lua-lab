@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 233,
-  "remainingMoves": 64,
+  "measuredMoves": 248,
+  "remainingMoves": 49,
   "groups": [
     {
       "source": "results.json",
@@ -132,6 +132,12 @@
       "source": "raiden-eyes/results.json",
       "packed": "raiden-eyes/stage.json",
       "cases": 4
+    },
+    {
+      "boss": "weekly/narwhal",
+      "source": "narwhal-moves/results.json",
+      "packed": "narwhal-moves/stage.json",
+      "cases": 38
     },
     {
       "boss": "weekly/shouki",
@@ -355,8 +361,7 @@
       "remaining": []
     },
     "weekly/narwhal": {
-      "measured": [],
-      "remaining": [
+      "measured": [
         "WV01",
         "WV02",
         "WV03",
@@ -372,7 +377,8 @@
         "WV12.vishap",
         "WV14",
         "WV15"
-      ]
+      ],
+      "remaining": []
     },
     "weekly/knave": {
       "measured": [

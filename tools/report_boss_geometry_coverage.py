@@ -40,6 +40,7 @@ def report():
         ("stygian/rerir", ("rerir-trials/results.json", "rerir-trials/stage.json", "failedTicks")),
         ("weekly/raiden", ("raiden-post-waves/results.json", "raiden-post-waves/stage.json", "failedFrames")),
         ("weekly/raiden", ("raiden-eyes/results.json", "raiden-eyes/stage.json", "failedFrames")),
+        ("weekly/narwhal", ("narwhal-moves/results.json", "narwhal-moves/stage.json", "failedFrames")),
         ("weekly/shouki", ("shouki-remaining/results.json", "shouki-r483.json", "candidateFailed")),
         ("weekly/heretic", ("heretic-remaining/results.json", "heretic-remaining/stage.json", "failedFrames")),
         ("weekly/false_moon", ("false-moon-remaining/results.json", "false-moon-remaining/stage.json", "failedFrames")),
