@@ -1,0 +1,1084 @@
+{
+  "summary": {
+    "137000": {
+      "outcomes": {
+        "win": 4,
+        "loss": 18,
+        "timeout": 2
+      },
+      "winsOver480": 0,
+      "allRunningPast480": 2,
+      "medianWinSeconds": 355.12,
+      "minMaxWinSeconds": [
+        352.95,
+        355.75
+      ]
+    },
+    "110000": {
+      "outcomes": {
+        "win": 4,
+        "loss": 20
+      },
+      "winsOver480": 0,
+      "allRunningPast480": 0,
+      "medianWinSeconds": 275.35,
+      "minMaxWinSeconds": [
+        273.75,
+        275.55
+      ]
+    }
+  },
+  "conditions": {
+    "137000": {
+      "r15-d0": {
+        "trials": [
+          {
+            "seed": 1038779131,
+            "outcome": "win",
+            "seconds": 355.75,
+            "bossHp": 0,
+            "actorHp": [
+              200,
+              390
+            ],
+            "cause": null
+          },
+          {
+            "seed": 1232398555,
+            "outcome": "win",
+            "seconds": 355.75,
+            "bossHp": 0,
+            "actorHp": [
+              200,
+              390
+            ],
+            "cause": null
+          },
+          {
+            "seed": 1654097995,
+            "outcome": "win",
+            "seconds": 352.95,
+            "bossHp": 0,
+            "actorHp": [
+              322,
+              390
+            ],
+            "cause": null
+          },
+          {
+            "seed": 2020635984,
+            "outcome": "win",
+            "seconds": 354.5,
+            "bossHp": 0,
+            "actorHp": [
+              200,
+              390
+            ],
+            "cause": null
+          }
+        ],
+        "outcomes": {
+          "win": 4
+        },
+        "winsOver480": 0,
+        "allRunningPast480": 0,
+        "medianWinSeconds": 355.12,
+        "minMaxWinSeconds": [
+          352.95,
+          355.75
+        ]
+      },
+      "r15-d15": {
+        "trials": [
+          {
+            "seed": 1038779131,
+            "outcome": "loss",
+            "seconds": 363.6,
+            "bossHp": 62392,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 52,
+                "t": 363.5666666666647,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS04"
+              }
+            }
+          },
+          {
+            "seed": 1232398555,
+            "outcome": "loss",
+            "seconds": 363.6,
+            "bossHp": 62482,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 52,
+                "t": 363.5666666666647,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS04"
+              }
+            }
+          },
+          {
+            "seed": 1654097995,
+            "outcome": "loss",
+            "seconds": 363.6,
+            "bossHp": 62020,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 52,
+                "t": 363.5666666666647,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS04"
+              }
+            }
+          },
+          {
+            "seed": 2020635984,
+            "outcome": "loss",
+            "seconds": 363.6,
+            "bossHp": 62358,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 52,
+                "t": 363.5666666666647,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS04"
+              }
+            }
+          }
+        ],
+        "outcomes": {
+          "loss": 4
+        },
+        "winsOver480": 0,
+        "allRunningPast480": 0,
+        "medianWinSeconds": null,
+        "minMaxWinSeconds": null
+      },
+      "r15-d30": {
+        "trials": [
+          {
+            "seed": 1038779131,
+            "outcome": "loss",
+            "seconds": 262.85,
+            "bossHp": 86560,
+            "actorHp": [
+              0,
+              0
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 262.8500000000896,
+                "observedMove": "TS05",
+                "sourceSkill": "TS05"
+              }
+            }
+          },
+          {
+            "seed": 1232398555,
+            "outcome": "loss",
+            "seconds": 262.85,
+            "bossHp": 86700,
+            "actorHp": [
+              0,
+              0
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 262.8500000000896,
+                "observedMove": "TS05",
+                "sourceSkill": "TS05"
+              }
+            }
+          },
+          {
+            "seed": 1654097995,
+            "outcome": "loss",
+            "seconds": 262.85,
+            "bossHp": 86542,
+            "actorHp": [
+              0,
+              0
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 262.8500000000896,
+                "observedMove": "TS05",
+                "sourceSkill": "TS05"
+              }
+            }
+          },
+          {
+            "seed": 2020635984,
+            "outcome": "loss",
+            "seconds": 262.85,
+            "bossHp": 86612,
+            "actorHp": [
+              0,
+              0
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 262.8500000000896,
+                "observedMove": "TS05",
+                "sourceSkill": "TS05"
+              }
+            }
+          }
+        ],
+        "outcomes": {
+          "loss": 4
+        },
+        "winsOver480": 0,
+        "allRunningPast480": 0,
+        "medianWinSeconds": null,
+        "minMaxWinSeconds": null
+      },
+      "r24-d0": {
+        "trials": [
+          {
+            "seed": 1038779131,
+            "outcome": "loss",
+            "seconds": 465.2,
+            "bossHp": 34913,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 61,
+                "t": 465.16666666657227,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS09"
+              }
+            }
+          },
+          {
+            "seed": 1232398555,
+            "outcome": "timeout",
+            "seconds": 600.0,
+            "bossHp": 29600,
+            "actorHp": [
+              0,
+              207
+            ],
+            "cause": null
+          },
+          {
+            "seed": 1654097995,
+            "outcome": "timeout",
+            "seconds": 600.0,
+            "bossHp": 23797,
+            "actorHp": [
+              0,
+              88
+            ],
+            "cause": null
+          },
+          {
+            "seed": 2020635984,
+            "outcome": "loss",
+            "seconds": 465.2,
+            "bossHp": 34427,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 61,
+                "t": 465.16666666657227,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS09"
+              }
+            }
+          }
+        ],
+        "outcomes": {
+          "loss": 2,
+          "timeout": 2
+        },
+        "winsOver480": 0,
+        "allRunningPast480": 2,
+        "medianWinSeconds": null,
+        "minMaxWinSeconds": null
+      },
+      "r24-d15": {
+        "trials": [
+          {
+            "seed": 1038779131,
+            "outcome": "loss",
+            "seconds": 183.05,
+            "bossHp": 84299,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 47,
+                "t": 183.03333333337113,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS06"
+              }
+            }
+          },
+          {
+            "seed": 1232398555,
+            "outcome": "loss",
+            "seconds": 208.25,
+            "bossHp": 83106,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 208.2166666667245,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS05"
+              }
+            }
+          },
+          {
+            "seed": 1654097995,
+            "outcome": "loss",
+            "seconds": 183.05,
+            "bossHp": 84217,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 47,
+                "t": 183.03333333337113,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS06"
+              }
+            }
+          },
+          {
+            "seed": 2020635984,
+            "outcome": "loss",
+            "seconds": 183.05,
+            "bossHp": 84149,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 47,
+                "t": 183.03333333337113,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS06"
+              }
+            }
+          }
+        ],
+        "outcomes": {
+          "loss": 4
+        },
+        "winsOver480": 0,
+        "allRunningPast480": 0,
+        "medianWinSeconds": null,
+        "minMaxWinSeconds": null
+      },
+      "r24-d30": {
+        "trials": [
+          {
+            "seed": 1038779131,
+            "outcome": "loss",
+            "seconds": 218.05,
+            "bossHp": 84568,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 218.03333333339899,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS05"
+              }
+            }
+          },
+          {
+            "seed": 1232398555,
+            "outcome": "loss",
+            "seconds": 218.05,
+            "bossHp": 84904,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 218.03333333339899,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS05"
+              }
+            }
+          },
+          {
+            "seed": 1654097995,
+            "outcome": "loss",
+            "seconds": 218.05,
+            "bossHp": 84550,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 218.03333333339899,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS05"
+              }
+            }
+          },
+          {
+            "seed": 2020635984,
+            "outcome": "loss",
+            "seconds": 218.05,
+            "bossHp": 84620,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 218.03333333339899,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS05"
+              }
+            }
+          }
+        ],
+        "outcomes": {
+          "loss": 4
+        },
+        "winsOver480": 0,
+        "allRunningPast480": 0,
+        "medianWinSeconds": null,
+        "minMaxWinSeconds": null
+      }
+    },
+    "110000": {
+      "r15-d0": {
+        "trials": [
+          {
+            "seed": 1038779131,
+            "outcome": "win",
+            "seconds": 275.55,
+            "bossHp": 0,
+            "actorHp": [
+              313,
+              390
+            ],
+            "cause": null
+          },
+          {
+            "seed": 1232398555,
+            "outcome": "win",
+            "seconds": 275.55,
+            "bossHp": 0,
+            "actorHp": [
+              313,
+              390
+            ],
+            "cause": null
+          },
+          {
+            "seed": 1654097995,
+            "outcome": "win",
+            "seconds": 273.75,
+            "bossHp": 0,
+            "actorHp": [
+              313,
+              390
+            ],
+            "cause": null
+          },
+          {
+            "seed": 2020635984,
+            "outcome": "win",
+            "seconds": 275.15,
+            "bossHp": 0,
+            "actorHp": [
+              313,
+              390
+            ],
+            "cause": null
+          }
+        ],
+        "outcomes": {
+          "win": 4
+        },
+        "winsOver480": 0,
+        "allRunningPast480": 0,
+        "medianWinSeconds": 275.35,
+        "minMaxWinSeconds": [
+          273.75,
+          275.55
+        ]
+      },
+      "r15-d15": {
+        "trials": [
+          {
+            "seed": 1038779131,
+            "outcome": "loss",
+            "seconds": 339.95,
+            "bossHp": 32439,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 61,
+                "t": 339.93333333335283,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS09"
+              }
+            }
+          },
+          {
+            "seed": 1232398555,
+            "outcome": "loss",
+            "seconds": 339.95,
+            "bossHp": 32387,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 61,
+                "t": 339.93333333335283,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS09"
+              }
+            }
+          },
+          {
+            "seed": 1654097995,
+            "outcome": "loss",
+            "seconds": 367.3,
+            "bossHp": 29886,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 61,
+                "t": 367.28333333332796,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS09"
+              }
+            }
+          },
+          {
+            "seed": 2020635984,
+            "outcome": "loss",
+            "seconds": 339.95,
+            "bossHp": 32281,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 61,
+                "t": 339.93333333335283,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS09"
+              }
+            }
+          }
+        ],
+        "outcomes": {
+          "loss": 4
+        },
+        "winsOver480": 0,
+        "allRunningPast480": 0,
+        "medianWinSeconds": null,
+        "minMaxWinSeconds": null
+      },
+      "r15-d30": {
+        "trials": [
+          {
+            "seed": 1038779131,
+            "outcome": "loss",
+            "seconds": 231.5,
+            "bossHp": 68036,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 52,
+                "t": 231.466666666743,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS04"
+              }
+            }
+          },
+          {
+            "seed": 1232398555,
+            "outcome": "loss",
+            "seconds": 231.5,
+            "bossHp": 68256,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 52,
+                "t": 231.466666666743,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS04"
+              }
+            }
+          },
+          {
+            "seed": 1654097995,
+            "outcome": "loss",
+            "seconds": 231.5,
+            "bossHp": 68010,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 52,
+                "t": 231.466666666743,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS04"
+              }
+            }
+          },
+          {
+            "seed": 2020635984,
+            "outcome": "loss",
+            "seconds": 231.5,
+            "bossHp": 68088,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 52,
+                "t": 231.466666666743,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS04"
+              }
+            }
+          }
+        ],
+        "outcomes": {
+          "loss": 4
+        },
+        "winsOver480": 0,
+        "allRunningPast480": 0,
+        "medianWinSeconds": null,
+        "minMaxWinSeconds": null
+      },
+      "r24-d0": {
+        "trials": [
+          {
+            "seed": 1038779131,
+            "outcome": "loss",
+            "seconds": 179.3,
+            "bossHp": 64480,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 179.28333333336815,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS05"
+              }
+            }
+          },
+          {
+            "seed": 1232398555,
+            "outcome": "loss",
+            "seconds": 233.15,
+            "bossHp": 49323,
+            "actorHp": [
+              0,
+              0
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 233.15000000007768,
+                "observedMove": "TS05",
+                "sourceSkill": "TS05"
+              }
+            }
+          },
+          {
+            "seed": 1654097995,
+            "outcome": "loss",
+            "seconds": 179.3,
+            "bossHp": 64276,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 179.28333333336815,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS05"
+              }
+            }
+          },
+          {
+            "seed": 2020635984,
+            "outcome": "loss",
+            "seconds": 233.15,
+            "bossHp": 49199,
+            "actorHp": [
+              0,
+              0
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 233.15000000007768,
+                "observedMove": "TS05",
+                "sourceSkill": "TS05"
+              }
+            }
+          }
+        ],
+        "outcomes": {
+          "loss": 4
+        },
+        "winsOver480": 0,
+        "allRunningPast480": 0,
+        "medianWinSeconds": null,
+        "minMaxWinSeconds": null
+      },
+      "r24-d15": {
+        "trials": [
+          {
+            "seed": 1038779131,
+            "outcome": "loss",
+            "seconds": 169.0,
+            "bossHp": 61266,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 168.98333333335995,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS05"
+              }
+            }
+          },
+          {
+            "seed": 1232398555,
+            "outcome": "loss",
+            "seconds": 169.0,
+            "bossHp": 61160,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 168.98333333335995,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS05"
+              }
+            }
+          },
+          {
+            "seed": 1654097995,
+            "outcome": "loss",
+            "seconds": 169.0,
+            "bossHp": 61140,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 168.98333333335995,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS05"
+              }
+            }
+          },
+          {
+            "seed": 2020635984,
+            "outcome": "loss",
+            "seconds": 169.0,
+            "bossHp": 61098,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 49,
+                "t": 168.98333333335995,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS05"
+              }
+            }
+          }
+        ],
+        "outcomes": {
+          "loss": 4
+        },
+        "winsOver480": 0,
+        "allRunningPast480": 0,
+        "medianWinSeconds": null,
+        "minMaxWinSeconds": null
+      },
+      "r24-d30": {
+        "trials": [
+          {
+            "seed": 1038779131,
+            "outcome": "loss",
+            "seconds": 193.75,
+            "bossHp": 64823,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 52,
+                "t": 193.71666666671297,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS04"
+              }
+            }
+          },
+          {
+            "seed": 1232398555,
+            "outcome": "loss",
+            "seconds": 193.75,
+            "bossHp": 65107,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 52,
+                "t": 193.71666666671297,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS04"
+              }
+            }
+          },
+          {
+            "seed": 1654097995,
+            "outcome": "loss",
+            "seconds": 193.75,
+            "bossHp": 65017,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 52,
+                "t": 193.71666666671297,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS04"
+              }
+            }
+          },
+          {
+            "seed": 2020635984,
+            "outcome": "loss",
+            "seconds": 193.75,
+            "bossHp": 64903,
+            "actorHp": [
+              426,
+              390
+            ],
+            "cause": {
+              "reason": "encounter-failed",
+              "lastObservedHurt": {
+                "actor": 2,
+                "source": 99000001,
+                "amount": 52,
+                "t": 193.71666666671297,
+                "observedMove": "transition-unattributed",
+                "sourceSkill": "TS04"
+              }
+            }
+          }
+        ],
+        "outcomes": {
+          "loss": 4
+        },
+        "winsOver480": 0,
+        "allRunningPast480": 0,
+        "medianWinSeconds": null,
+        "minMaxWinSeconds": null
+      }
+    }
+  }
+}
