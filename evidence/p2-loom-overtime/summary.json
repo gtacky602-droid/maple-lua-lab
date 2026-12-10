@@ -1,0 +1,718 @@
+{
+  "frozenCommit": "b906e707644803b8a69d856048dd389f747485aa",
+  "original18": {
+    "win": 11,
+    "timeout": 5,
+    "loss": 2
+  },
+  "extended18": {
+    "win": 16,
+    "timeout": 0,
+    "loss": 2
+  },
+  "rows": [
+    {
+      "skill": "novice",
+      "gear": "ahead",
+      "party": "solo",
+      "seed": 222497079,
+      "capSeconds": 15000,
+      "originalFile": "evidence/boss-web-coverage/loom-trials/novice-ahead-solo.json.gz",
+      "originalSha256": "1d5af1e73b651fbfecde45b6324677071f1a1e1acc853c326b21f68a37bef854",
+      "extendedFile": "extended/novice-ahead-solo.json.gz",
+      "extendedSha256": "cc0602f26eb5c26d34b26684aa21d3e0b498c06b17c9e83690504923143eb89f",
+      "checkpoint": {
+        "ticks": 36000,
+        "hp": [
+          561,
+          0
+        ],
+        "remainingBossHP": 217790,
+        "frameHash": "1483d3e96bb2e50f122c5fb503a80e122bc3378d70c27c086704ce37bfc6768e",
+        "frames": 6001,
+        "hurtEvents": 0,
+        "outgoingEvents": 160,
+        "equalResultIncludingAllAttackAndHurtEvents": true,
+        "openingKeySetsSorted": true
+      },
+      "final": {
+        "outcome": "win",
+        "tick": 263964,
+        "seconds": 4399.400000020128,
+        "remainingBossHP": 0,
+        "actorHP": [
+          561,
+          0
+        ],
+        "terminal": {
+          "status": null,
+          "remaining": 59.95,
+          "phase": "respawn",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "deathCause": null,
+        "after600OutgoingEvents": 1016,
+        "after600HurtEvents": 0,
+        "after600DamageByTarget": {
+          "99000003": 6096,
+          "99000004": 6096,
+          "99000002": 217790
+        },
+        "after600CoreDamageByActor": {
+          "1": 217790
+        },
+        "finalOutgoingEvents": 1176,
+        "finalHurtEvents": 0
+      },
+      "observationIntervals": [
+        [
+          0,
+          253600,
+          561,
+          0,
+          0,
+          0
+        ],
+        [
+          36000,
+          217790,
+          561,
+          0,
+          160,
+          0
+        ],
+        [
+          72000,
+          183080,
+          561,
+          0,
+          320,
+          0
+        ],
+        [
+          108000,
+          150020,
+          561,
+          0,
+          480,
+          0
+        ],
+        [
+          144000,
+          113660,
+          561,
+          0,
+          640,
+          0
+        ],
+        [
+          180000,
+          79500,
+          561,
+          0,
+          800,
+          0
+        ],
+        [
+          216000,
+          45065,
+          561,
+          0,
+          960,
+          0
+        ],
+        [
+          252000,
+          11180,
+          561,
+          0,
+          1120,
+          0
+        ]
+      ]
+    },
+    {
+      "skill": "novice",
+      "gear": "behind",
+      "party": "beidou",
+      "seed": 222497079,
+      "capSeconds": 1200,
+      "originalFile": "evidence/boss-web-coverage/loom-trials/novice-behind-beidou.json.gz",
+      "originalSha256": "3f732601a6b35d20452d781ee07d280e887ce3f3ca588b6e14d3d7fe0787360f",
+      "extendedFile": "extended/novice-behind-beidou.json.gz",
+      "extendedSha256": "6824fb642e368d75d0cb9728da213f9bd3568caa82192655e9e0bb9b69849521",
+      "checkpoint": {
+        "ticks": 36000,
+        "hp": [
+          314,
+          422
+        ],
+        "remainingBossHP": 43787,
+        "frameHash": "84543ac26f24494a83b4be266d354ec0c9d2ce1cdcc336d7a60a817998a2a044",
+        "frames": 6001,
+        "hurtEvents": 2,
+        "outgoingEvents": 1803,
+        "equalResultIncludingAllAttackAndHurtEvents": true,
+        "openingKeySetsSorted": true
+      },
+      "final": {
+        "outcome": "win",
+        "tick": 43506,
+        "seconds": 725.0999999996692,
+        "remainingBossHP": 0,
+        "actorHP": [
+          265,
+          422
+        ],
+        "terminal": {
+          "status": null,
+          "remaining": 59.95,
+          "phase": "respawn",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "deathCause": null,
+        "after600OutgoingEvents": 375,
+        "after600HurtEvents": 1,
+        "after600DamageByTarget": {
+          "99000002": 43787,
+          "99000003": 192,
+          "99000004": 192
+        },
+        "after600CoreDamageByActor": {
+          "1": 2646,
+          "2": 41141
+        },
+        "finalOutgoingEvents": 2178,
+        "finalHurtEvents": 3
+      },
+      "observationIntervals": [
+        [
+          0,
+          253600,
+          412,
+          422,
+          0,
+          0
+        ],
+        [
+          36000,
+          43787,
+          314,
+          422,
+          1803,
+          2
+        ]
+      ]
+    },
+    {
+      "skill": "novice",
+      "gear": "behind",
+      "party": "solo",
+      "seed": 222497079,
+      "capSeconds": 15000,
+      "originalFile": "evidence/boss-web-coverage/loom-trials/novice-behind-solo.json.gz",
+      "originalSha256": "ffbfa434ca8536bcb21733e2a7f36c7e1011adb7175f77b1c64c113ca7e9f001",
+      "extendedFile": "extended/novice-behind-solo.json.gz",
+      "extendedSha256": "b1f08fc260a102df852cceefba245a528ef1a623afada175089f20edbff22366",
+      "checkpoint": {
+        "ticks": 36000,
+        "hp": [
+          412,
+          0
+        ],
+        "remainingBossHP": 241840,
+        "frameHash": "59d174784636790b44e014422fa93f41496320ffb3b69e5fb37f1465cb6c8918",
+        "frames": 6001,
+        "hurtEvents": 0,
+        "outgoingEvents": 160,
+        "equalResultIncludingAllAttackAndHurtEvents": true,
+        "openingKeySetsSorted": true
+      },
+      "final": {
+        "outcome": "win",
+        "tick": 776064,
+        "seconds": 12934.399999895928,
+        "remainingBossHP": 0,
+        "actorHP": [
+          412,
+          0
+        ],
+        "terminal": {
+          "status": null,
+          "remaining": 59.95,
+          "phase": "respawn",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "deathCause": null,
+        "after600OutgoingEvents": 3292,
+        "after600HurtEvents": 0,
+        "after600DamageByTarget": {
+          "99000003": 19752,
+          "99000004": 19752,
+          "99000002": 241840
+        },
+        "after600CoreDamageByActor": {
+          "1": 241840
+        },
+        "finalOutgoingEvents": 3452,
+        "finalHurtEvents": 0
+      },
+      "observationIntervals": [
+        [
+          0,
+          253600,
+          412,
+          0,
+          0,
+          0
+        ],
+        [
+          36000,
+          241840,
+          412,
+          0,
+          160,
+          0
+        ],
+        [
+          72000,
+          230080,
+          412,
+          0,
+          320,
+          0
+        ],
+        [
+          108000,
+          218320,
+          412,
+          0,
+          480,
+          0
+        ],
+        [
+          144000,
+          206560,
+          412,
+          0,
+          640,
+          0
+        ],
+        [
+          180000,
+          194800,
+          412,
+          0,
+          800,
+          0
+        ],
+        [
+          216000,
+          183040,
+          412,
+          0,
+          960,
+          0
+        ],
+        [
+          252000,
+          171280,
+          412,
+          0,
+          1120,
+          0
+        ],
+        [
+          288000,
+          159520,
+          412,
+          0,
+          1280,
+          0
+        ],
+        [
+          324000,
+          147760,
+          412,
+          0,
+          1440,
+          0
+        ],
+        [
+          360000,
+          136000,
+          412,
+          0,
+          1600,
+          0
+        ],
+        [
+          396000,
+          124240,
+          412,
+          0,
+          1760,
+          0
+        ],
+        [
+          432000,
+          112480,
+          412,
+          0,
+          1920,
+          0
+        ],
+        [
+          468000,
+          100720,
+          412,
+          0,
+          2080,
+          0
+        ],
+        [
+          504000,
+          88960,
+          412,
+          0,
+          2240,
+          0
+        ],
+        [
+          540000,
+          77200,
+          412,
+          0,
+          2400,
+          0
+        ],
+        [
+          576000,
+          65440,
+          412,
+          0,
+          2560,
+          0
+        ],
+        [
+          612000,
+          53680,
+          412,
+          0,
+          2720,
+          0
+        ],
+        [
+          648000,
+          41920,
+          412,
+          0,
+          2880,
+          0
+        ],
+        [
+          684000,
+          30160,
+          412,
+          0,
+          3040,
+          0
+        ],
+        [
+          720000,
+          18400,
+          412,
+          0,
+          3200,
+          0
+        ],
+        [
+          756000,
+          6640,
+          412,
+          0,
+          3360,
+          0
+        ]
+      ]
+    },
+    {
+      "skill": "novice",
+      "gear": "standard",
+      "party": "beidou",
+      "seed": 222497079,
+      "capSeconds": 1200,
+      "originalFile": "evidence/boss-web-coverage/loom-trials/novice-standard-beidou.json.gz",
+      "originalSha256": "a5a27efd8e53add1ec51254cb28b60abef3dacde055ec2d607e30588f493c012",
+      "extendedFile": "extended/novice-standard-beidou.json.gz",
+      "extendedSha256": "e13f2766d669cfd6a0bba03022ecedc3aa4ac0acaef3556d37b685863400c6b0",
+      "checkpoint": {
+        "ticks": 36000,
+        "hp": [
+          366,
+          422
+        ],
+        "remainingBossHP": 40649,
+        "frameHash": "5649674645260f3df55fa77f8cd8d00a9c5e89d0e176ff012b54baa2941e5bd8",
+        "frames": 6001,
+        "hurtEvents": 2,
+        "outgoingEvents": 1803,
+        "equalResultIncludingAllAttackAndHurtEvents": true,
+        "openingKeySetsSorted": true
+      },
+      "final": {
+        "outcome": "win",
+        "tick": 43002,
+        "seconds": 716.6999999996768,
+        "remainingBossHP": 0,
+        "actorHP": [
+          317,
+          422
+        ],
+        "terminal": {
+          "status": null,
+          "remaining": 59.95,
+          "phase": "respawn",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "deathCause": null,
+        "after600OutgoingEvents": 344,
+        "after600HurtEvents": 1,
+        "after600DamageByTarget": {
+          "99000002": 40649,
+          "99000003": 192,
+          "99000004": 192
+        },
+        "after600CoreDamageByActor": {
+          "1": 3204,
+          "2": 37445
+        },
+        "finalOutgoingEvents": 2147,
+        "finalHurtEvents": 3
+      },
+      "observationIntervals": [
+        [
+          0,
+          253600,
+          464,
+          422,
+          0,
+          0
+        ],
+        [
+          36000,
+          40649,
+          366,
+          422,
+          1803,
+          2
+        ]
+      ]
+    },
+    {
+      "skill": "novice",
+      "gear": "standard",
+      "party": "solo",
+      "seed": 222497079,
+      "capSeconds": 15000,
+      "originalFile": "evidence/boss-web-coverage/loom-trials/novice-standard-solo.json.gz",
+      "originalSha256": "82bf4e77cdf10d38a0abeb1d71d305aab4f587c2ad71250477b02791214793e5",
+      "extendedFile": "extended/novice-standard-solo.json.gz",
+      "extendedSha256": "888612c4380238686208255833b225cdc5420312a4f0ef0d358db7e7ccfdc1da",
+      "checkpoint": {
+        "ticks": 36000,
+        "hp": [
+          464,
+          0
+        ],
+        "remainingBossHP": 238292,
+        "frameHash": "b821e1a7ca6929d3e2e2a169a8e3152674385984cb5bdb82b3b1cb10a47d1c82",
+        "frames": 6001,
+        "hurtEvents": 0,
+        "outgoingEvents": 160,
+        "equalResultIncludingAllAttackAndHurtEvents": true,
+        "openingKeySetsSorted": true
+      },
+      "final": {
+        "outcome": "win",
+        "tick": 615858,
+        "seconds": 10264.299999934783,
+        "remainingBossHP": 0,
+        "actorHP": [
+          464,
+          0
+        ],
+        "terminal": {
+          "status": null,
+          "remaining": 59.916666666666664,
+          "phase": "respawn",
+          "returns": 0,
+          "initialReturns": 0
+        },
+        "deathCause": null,
+        "after600OutgoingEvents": 2579,
+        "after600HurtEvents": 0,
+        "after600DamageByTarget": {
+          "99000003": 15480,
+          "99000004": 15480,
+          "99000002": 238292
+        },
+        "after600CoreDamageByActor": {
+          "1": 238292
+        },
+        "finalOutgoingEvents": 2739,
+        "finalHurtEvents": 0
+      },
+      "observationIntervals": [
+        [
+          0,
+          253600,
+          464,
+          0,
+          0,
+          0
+        ],
+        [
+          36000,
+          238292,
+          464,
+          0,
+          160,
+          0
+        ],
+        [
+          72000,
+          223429,
+          464,
+          0,
+          320,
+          0
+        ],
+        [
+          108000,
+          208922,
+          464,
+          0,
+          480,
+          0
+        ],
+        [
+          144000,
+          193881,
+          464,
+          0,
+          640,
+          0
+        ],
+        [
+          180000,
+          179018,
+          464,
+          0,
+          800,
+          0
+        ],
+        [
+          216000,
+          164066,
+          464,
+          0,
+          960,
+          0
+        ],
+        [
+          252000,
+          149381,
+          464,
+          0,
+          1120,
+          0
+        ],
+        [
+          288000,
+          134518,
+          464,
+          0,
+          1280,
+          0
+        ],
+        [
+          324000,
+          119655,
+          464,
+          0,
+          1440,
+          0
+        ],
+        [
+          360000,
+          104792,
+          464,
+          0,
+          1600,
+          0
+        ],
+        [
+          396000,
+          89484,
+          464,
+          0,
+          1760,
+          0
+        ],
+        [
+          432000,
+          74888,
+          464,
+          0,
+          1920,
+          0
+        ],
+        [
+          468000,
+          60381,
+          464,
+          0,
+          2080,
+          0
+        ],
+        [
+          504000,
+          45785,
+          464,
+          0,
+          2240,
+          0
+        ],
+        [
+          540000,
+          31011,
+          464,
+          0,
+          2400,
+          0
+        ],
+        [
+          576000,
+          16504,
+          464,
+          0,
+          2560,
+          0
+        ],
+        [
+          612000,
+          1552,
+          464,
+          0,
+          2720,
+          0
+        ]
+      ]
+    }
+  ]
+}
