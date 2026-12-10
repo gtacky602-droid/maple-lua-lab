@@ -16,4 +16,3 @@
 **前景と回帰**　旅人と同行を両端に置き、予告開始・初回被弾・判定終了後の24場面で最終前景の画素を照合した。人物領域の欠けは旧版最大42px、初稿最大71px、R499は全場面0px。最小表示幅416、最大5,471/5,504枠。負荷「高」57本を読み戻し、フィールド50試験、週ボス16試験、通常敵7地点175コマを確認。原神の実機画面・入力は未確認。[最終前景の数値](R499/foreground.json)・[収録版のハッシュ](stage.json)・[回帰](regressions.json)
 
 測定は tools/audit_primal_trials.py、tools/audit_primal_trial_inputs.py、tools/render_primal_trials.py。tools/check_primal_trials.py でR498・R499のハッシュ、データと判定の対応、回帰を照合できる。
-
