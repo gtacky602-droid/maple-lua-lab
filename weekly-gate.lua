@@ -487,6 +487,77 @@ return function(C,M)
    f.draws[#f.draws+1]={kind='rect',x=x-s.camera,y=y,w=width,h=height,color=color,opacity=opacity}
   end
  end
+ local function stepBoots(rect,c,e,x,y)
+  if not c or c.key~='WT01' or c.body~=e then return end
+  for i,win in ipairs(c.move.windows) do
+   local age=c.t-win[1]
+   if c.points[i] and age>=-25 and age<23 then
+    local origin=i==1 and c.x or c.points[i-1]
+    local dir=c.points[i]<origin and -1 or c.points[i]>origin and 1 or c.dir
+    local swing=age<0 and math.sin(math.pi*(age+25)/25) or 0
+    local press=age>=0 and (1-age/23) or 0
+    local leading=54+math.floor(swing*(i==3 and 14 or 10)+press*8)
+    local rise=math.floor(swing*(i==3 and 22 or 16)+.5)
+    local function boot(side,reach,lift)
+     local function plate(offset,top,width,height,color)
+      local left=side>0 and offset or -offset-width
+      rect(x+left,y+top,width,height,color)
+     end
+     -- The hinge stays attached to the plinth; both soles end at or above its baseline.
+     plate(36,-13,10,9,'#753347')
+     plate(42,-13-lift,7,9+lift,'#753347')
+     plate(44,-14-lift,reach-44,7,'#934357')
+     plate(reach-7,-12-lift,9,10,'#753347')
+     plate(reach-8,-7-lift,17,7,'#693045')
+     plate(reach-6,-5-lift,13,3,'#d6a46c')
+    end
+    boot(-dir,49+math.floor(press*4),0)
+    boot(dir,leading,rise)
+    return
+   end
+  end
+ end
+ local function chessEscort(rect,c,w,spec)
+  if not c then return end
+  local gold=M.gold;local dark='#693045';local light='#d6a46c'
+  if c.key=='WT02' then
+   for _,p in ipairs(c.shots) do
+    local x,y,d=p.x,p.y,p.dx<0 and -1 or 1
+    rect(x-10,y-11,20,5,dark)
+    for i=-1,1 do rect(x+i*7-2,y-15,4,5,gold) end
+    rect(x-7,y-6,14,13,dark);rect(x-12,y+6,24,4,light)
+    rect(x+d*12-3,y-3,6,3,gold)
+   end
+   for i,win in ipairs(c.move.windows) do
+    local age=c.t-win[1]
+    if age>=-30 and age<win[2]-win[1] then
+     local z=M.shapes(w,spec,c,i)[1]
+     local u=math.min(1,(age+30)/30)
+     local goal=(z.lo+z.hi)/2
+     local d=goal<c.x and -1 or 1
+     local x=goal-d*37*(1-u)
+     local y=z.y-7-29*math.sin(math.pi*u)
+     rect(x-10,y-9,18,7,dark);rect(x+d*6-3,y-15,6,10,light)
+     rect(x+d*10-5,y-18,11,5,gold);rect(x+d*13-3,y-15,6,4,light)
+     rect(x+d*7-2,y-21,4,4,dark)
+     rect(x-9,y-3,5,4,dark);rect(x+4,y-3,5,4,dark)
+    end
+   end
+  elseif c.key=='WT03' and c.run then
+   local run=c.run
+   local age=c.t-run.start
+   if run.goal and age>=spec.charge.lock and age<spec.charge.active[2] and not run.hit then
+    local d=w.king.dir
+    local x=w.king.x+d*39;local y=w.king.y
+    rect(x-15,y-27,30,6,dark)
+    rect(x+d*12-4,y-32,8,7,light)
+    if run.goal~=run.origin then rect(x+d*16-3,y-31,6,3,gold) end
+    for _,n in ipairs({-9,9})do
+     rect(x+n-4,y-21,8,8,dark);rect(x+n-2,y-19,4,4,light)
+    end
+   end
+  end
+ end
  local function piece(rect,x,y,kind,land,compression)
   local pawn=kind=='pawn'
   local h=(pawn and 41 or kind=='king' and 127 or 141)-(compression or 0)
@@ -580,11 +651,13 @@ return function(C,M)
      else C.drawFieldDisplayArt(back,art,x-s.camera,e.y,height,mode,profile,flip,nil,nil,opacity) end
     else
      local px,py,compression=pieceStep(c,e)
+     stepBoots(backRect,c,e,px,py)
      piece(backRect,px,py,kind,w.phase=='active',compression)
     end
     v.bodies[#v.bodies+1]={kind=kind,x=x,hp=e.hp,max=e.maxhp,damageable=e.hp>0 and not e.invulnerable and not eSplit}
    end
   end
+  chessEscort(backRect,c,w,spec)
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws);f.draws=back.draws
   if not c then return end
   local rect=painter(f,s);local a=active(s);local y=spec.floorY
