@@ -1,0 +1,1530 @@
+{
+  "sol_published_1000": {
+    "count": 1000,
+    "outcomes": {
+      "wipe": 416,
+      "win": 310,
+      "timeout": 274
+    },
+    "seconds": 147.7296,
+    "boss_hp": 90197.616,
+    "hero_hp": 333.579,
+    "ally_hp": 11.32,
+    "dps": 2801.9017164338466
+  },
+  "sources": {
+    "p2-beidou-hard-expert.jsonl.gz": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873",
+    "wait-walk.gz": "4cd00952168df54c52baa2eb8a8e707830e28cd4301199f769ba772a4d8647fd",
+    "simulate.py": "e8fbc2291b34e26c86378f364cdc8a200c2c4c48c0c8c7ef73470352a80b814f",
+    "fixtures.json": "9f4ba84e697808589371314770a3ea482cb1929d811ea8adae6048fa0a23f397",
+    "results.json": "7c6a8a37a906f8d96d603dff02a87cbf6d6d83d062db38f01e7e5c0f502b753b"
+  },
+  "stock": {
+    "heldout_mean_absolute_error": {
+      "sol": {
+        "boss_hp": 436147.4,
+        "seconds": 144.31666666666644,
+        "dps": 2092.5729722938477,
+        "hero_hp": 489.46666666666664,
+        "ally_hp": 0
+      },
+      "adjusted": {
+        "boss_hp": 2986.402461449084,
+        "seconds": 1.7655555555556794,
+        "dps": 122.44560527615548,
+        "hero_hp": 0,
+        "ally_hp": 0
+      }
+    },
+    "training_seeds": [
+      222497079,
+      701477353,
+      2015681892,
+      703011062,
+      1217525817,
+      795092923,
+      408036125,
+      1738164719,
+      761033298,
+      765204607,
+      815807859,
+      1381408533,
+      1457625335,
+      1855947529,
+      75012547
+    ],
+    "heldout": [
+      {
+        "seed": 174980903,
+        "web": {
+          "outcome": "wipe",
+          "seconds": 13.583333333333588,
+          "boss_hp": 491154,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 658.6012269938527
+        },
+        "sol": {
+          "outcome": "wipe",
+          "seconds": 77.26666666666667,
+          "boss_hp": 274685,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 2917.3641069887835
+        },
+        "adjusted": {
+          "outcome": "wipe",
+          "seconds": 13.4,
+          "boss_hp": 491618.1026482341,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 632.9774143108872
+        }
+      },
+      {
+        "seed": 1468657405,
+        "web": {
+          "outcome": "wipe",
+          "seconds": 13.133333333333566,
+          "boss_hp": 492512,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 577.7664974619187
+        },
+        "sol": {
+          "outcome": "win",
+          "seconds": 158.71666666666667,
+          "boss_hp": 0,
+          "hero_hp": 397,
+          "ally_hp": 0,
+          "dps": 3150.8978263152367
+        },
+        "adjusted": {
+          "outcome": "wipe",
+          "seconds": 12.25,
+          "boss_hp": 492147.53764990304,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 649.1806000079151
+        }
+      },
+      {
+        "seed": 641488272,
+        "web": {
+          "outcome": "wipe",
+          "seconds": 13.583333333333588,
+          "boss_hp": 492479,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 561.0552147239158
+        },
+        "sol": {
+          "outcome": "win",
+          "seconds": 165.71666666666667,
+          "boss_hp": 0,
+          "hero_hp": 992,
+          "ally_hp": 0,
+          "dps": 3017.8014683697074
+        },
+        "adjusted": {
+          "outcome": "wipe",
+          "seconds": 12.15,
+          "boss_hp": 492147.53764990304,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 654.5236502137416
+        }
+      },
+      {
+        "seed": 343830975,
+        "web": {
+          "outcome": "wipe",
+          "seconds": 13.383333333333578,
+          "boss_hp": 491188,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 665.9028642590165
+        },
+        "sol": {
+          "outcome": "win",
+          "seconds": 162.08333333333334,
+          "boss_hp": 0,
+          "hero_hp": 397,
+          "ally_hp": 0,
+          "dps": 3085.4498714652955
+        },
+        "adjusted": {
+          "outcome": "wipe",
+          "seconds": 13.5,
+          "boss_hp": 491618.1026482341,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 628.2886927233992
+        }
+      },
+      {
+        "seed": 857693891,
+        "web": {
+          "outcome": "wipe",
+          "seconds": 14.183333333333618,
+          "boss_hp": 491439,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 610.6462984723731
+        },
+        "sol": {
+          "outcome": "timeout",
+          "seconds": 180,
+          "boss_hp": 16943,
+          "hero_hp": 397,
+          "ally_hp": 0,
+          "dps": 2684.2055555555557
+        },
+        "adjusted": {
+          "outcome": "wipe",
+          "seconds": 13.866666666666667,
+          "boss_hp": 491618.1026482341,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 611.6752897908093
+        }
+      },
+      {
+        "seed": 568426711,
+        "web": {
+          "outcome": "wipe",
+          "seconds": 14.266666666666955,
+          "boss_hp": 487663,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 871.7523364485805
+        },
+        "sol": {
+          "outcome": "win",
+          "seconds": 165.71666666666667,
+          "boss_hp": 0,
+          "hero_hp": 397,
+          "ally_hp": 0,
+          "dps": 3017.8014683697074
+        },
+        "adjusted": {
+          "outcome": "wipe",
+          "seconds": 13.416666666666666,
+          "boss_hp": 491618.1026482341,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 632.1911069639172
+        }
+      },
+      {
+        "seed": 517695649,
+        "web": {
+          "outcome": "wipe",
+          "seconds": 16.25000000000036,
+          "boss_hp": 478699,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 1316.9846153845863
+        },
+        "sol": {
+          "outcome": "timeout",
+          "seconds": 180,
+          "boss_hp": 24252,
+          "hero_hp": 992,
+          "ally_hp": 0,
+          "dps": 2643.6
+        },
+        "adjusted": {
+          "outcome": "wipe",
+          "seconds": 13.6,
+          "boss_hp": 491618.1026482341,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 623.6689229239624
+        }
+      },
+      {
+        "seed": 1954650419,
+        "web": {
+          "outcome": "wipe",
+          "seconds": 23.783333333333264,
+          "boss_hp": 472208,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 1172.754029432379
+        },
+        "sol": {
+          "outcome": "timeout",
+          "seconds": 180,
+          "boss_hp": 17162,
+          "hero_hp": 992,
+          "ally_hp": 0,
+          "dps": 2682.988888888889
+        },
+        "adjusted": {
+          "outcome": "wipe",
+          "seconds": 14.266666666666667,
+          "boss_hp": 483599.06133046874,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 1156.6078506680788
+        }
+      },
+      {
+        "seed": 590909611,
+        "web": {
+          "outcome": "wipe",
+          "seconds": 17.700000000000276,
+          "boss_hp": 489168,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 617.6271186440581
+        },
+        "sol": {
+          "outcome": "timeout",
+          "seconds": 180,
+          "boss_hp": 1072,
+          "hero_hp": 992,
+          "ally_hp": 0,
+          "dps": 2772.3777777777777
+        },
+        "adjusted": {
+          "outcome": "wipe",
+          "seconds": 13.6,
+          "boss_hp": 491618.1026482341,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 623.6689229239624
+        }
+      },
+      {
+        "seed": 1790157659,
+        "web": {
+          "outcome": "wipe",
+          "seconds": 14.266666666666955,
+          "boss_hp": 490379,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 681.3785046728834
+        },
+        "sol": {
+          "outcome": "wipe",
+          "seconds": 170.13333333333333,
+          "boss_hp": 196135,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 1786.6281347962383
+        },
+        "adjusted": {
+          "outcome": "wipe",
+          "seconds": 13.516666666666667,
+          "boss_hp": 491618.1026482341,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 627.5139841010522
+        }
+      },
+      {
+        "seed": 1372556325,
+        "web": {
+          "outcome": "wipe",
+          "seconds": 13.56666666666692,
+          "boss_hp": 491468,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 636.2653562653444
+        },
+        "sol": {
+          "outcome": "timeout",
+          "seconds": 180,
+          "boss_hp": 19686,
+          "hero_hp": 397,
+          "ally_hp": 0,
+          "dps": 2668.9666666666667
+        },
+        "adjusted": {
+          "outcome": "wipe",
+          "seconds": 12.15,
+          "boss_hp": 492147.53764990304,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 654.5236502137416
+        }
+      },
+      {
+        "seed": 1339142299,
+        "web": {
+          "outcome": "wipe",
+          "seconds": 14.266666666666955,
+          "boss_hp": 485261,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 1040.1168224298856
+        },
+        "sol": {
+          "outcome": "wipe",
+          "seconds": 117.06666666666666,
+          "boss_hp": 129562,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 3165.1879271070616
+        },
+        "adjusted": {
+          "outcome": "wipe",
+          "seconds": 13.5,
+          "boss_hp": 491618.1026482341,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 628.2886927233992
+        }
+      },
+      {
+        "seed": 1988581792,
+        "web": {
+          "outcome": "wipe",
+          "seconds": 12.10000000000018,
+          "boss_hp": 492520,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 626.4462809917262
+        },
+        "sol": {
+          "outcome": "win",
+          "seconds": 158.48333333333332,
+          "boss_hp": 0,
+          "hero_hp": 992,
+          "ally_hp": 0,
+          "dps": 3155.5368598170157
+        },
+        "adjusted": {
+          "outcome": "wipe",
+          "seconds": 13.8,
+          "boss_hp": 491618.1026482341,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 614.6302428815861
+        }
+      },
+      {
+        "seed": 1356279887,
+        "web": {
+          "outcome": "wipe",
+          "seconds": 13.383333333333578,
+          "boss_hp": 493018,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 529.1656288916466
+        },
+        "sol": {
+          "outcome": "win",
+          "seconds": 175.5,
+          "boss_hp": 0,
+          "hero_hp": 397,
+          "ally_hp": 0,
+          "dps": 2849.5726495726494
+        },
+        "adjusted": {
+          "outcome": "wipe",
+          "seconds": 13.7,
+          "boss_hp": 491618.1026482341,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 619.116595019408
+        }
+      },
+      {
+        "seed": 1610150207,
+        "web": {
+          "outcome": "wipe",
+          "seconds": 12.133333333333516,
+          "boss_hp": 493352,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 556.1538461538378
+        },
+        "sol": {
+          "outcome": "wipe",
+          "seconds": 133.65,
+          "boss_hp": 110800,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 2912.832023943135
+        },
+        "adjusted": {
+          "outcome": "wipe",
+          "seconds": 13.616666666666667,
+          "boss_hp": 491618.1026482341,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 622.9055582692207
+        }
+      }
+    ],
+    "fit": {
+      "observed_effective_dps_by_phase_and_living_role": {
+        "intro-1": 0,
+        "intro-2": 0,
+        "guard-1": 0,
+        "guard-2": 0,
+        "tell-1": 1126.697635135135,
+        "tell-2": 334.6378986866792,
+        "strike-1": 1114.344827586207,
+        "strike-2": 474.24857839155135,
+        "recover-1": 2868.0952380952385,
+        "recover-2": 777.3854961832061,
+        "approach-1": 0.0,
+        "approach-2": 0.0
+      },
+      "joint_hits": {
+        "('baited', (0, 1))": {
+          "(0,)": 13,
+          "()": 1
+        },
+        "('wake', (0, 1))": {
+          "(0,)": 13
+        },
+        "('sweep', (1,))": {
+          "(1,)": 10,
+          "()": 2
+        },
+        "('baited', (1,))": {
+          "()": 7,
+          "(1,)": 7
+        },
+        "('wake', (1,))": {
+          "(1,)": 11
+        },
+        "('sweep', (0, 1))": {
+          "(0,)": 3
+        },
+        "('quiet', (0, 1))": {
+          "()": 1,
+          "(0,)": 1
+        },
+        "('overhead', (1,))": {
+          "(1,)": 2,
+          "()": 1
+        }
+      },
+      "completed_guard_reply_and_ticks": [
+        [
+          "baited",
+          36
+        ],
+        [
+          "baited",
+          36
+        ],
+        [
+          "baited",
+          36
+        ],
+        [
+          "baited",
+          36
+        ],
+        [
+          "baited",
+          36
+        ],
+        [
+          "baited",
+          42
+        ],
+        [
+          "baited",
+          36
+        ],
+        [
+          "baited",
+          12
+        ],
+        [
+          "baited",
+          24
+        ],
+        [
+          "baited",
+          42
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "baited",
+          18
+        ],
+        [
+          "baited",
+          36
+        ],
+        [
+          "baited",
+          42
+        ],
+        [
+          "baited",
+          36
+        ],
+        [
+          "baited",
+          42
+        ],
+        [
+          "baited",
+          36
+        ],
+        [
+          "baited",
+          30
+        ],
+        [
+          "baited",
+          36
+        ],
+        [
+          "baited",
+          42
+        ],
+        [
+          "baited",
+          36
+        ],
+        [
+          "baited",
+          42
+        ],
+        [
+          "baited",
+          36
+        ],
+        [
+          "baited",
+          12
+        ],
+        [
+          "baited",
+          36
+        ],
+        [
+          "baited",
+          30
+        ],
+        [
+          "baited",
+          36
+        ],
+        [
+          "baited",
+          42
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "baited",
+          48
+        ]
+      ],
+      "approach_ticks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        1,
+        1,
+        6,
+        1,
+        1,
+        1,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        1,
+        1,
+        1,
+        6,
+        1,
+        1,
+        6,
+        1
+      ]
+    },
+    "training_web": {
+      "count": 15,
+      "outcomes": {
+        "wipe": 15
+      },
+      "seconds": 13.791111111111343,
+      "boss_hp": 489574.93333333335,
+      "hero_hp": 0,
+      "ally_hp": 0,
+      "dps": 740.7687360227
+    },
+    "summaries": {
+      "web": {
+        "count": 15,
+        "outcomes": {
+          "wipe": 15
+        },
+        "seconds": 14.638888888889127,
+        "boss_hp": 488833.86666666664,
+        "hero_hp": 0,
+        "ally_hp": 0,
+        "dps": 741.5077760817336
+      },
+      "sol": {
+        "count": 15,
+        "outcomes": {
+          "wipe": 4,
+          "win": 6,
+          "timeout": 5
+        },
+        "seconds": 158.95555555555555,
+        "boss_hp": 52686.46666666667,
+        "hero_hp": 489.46666666666664,
+        "ally_hp": 0,
+        "dps": 2834.080748375581
+      },
+      "adjusted": {
+        "count": 15,
+        "outcomes": {
+          "wipe": 15
+        },
+        "seconds": 13.355555555555556,
+        "boss_hp": 491189.3868940502,
+        "hero_hp": 0,
+        "ally_hp": 0,
+        "dps": 665.3174115823388
+      }
+    }
+  },
+  "wait-walk": {
+    "heldout_mean_absolute_error": {
+      "sol": {
+        "boss_hp": 167552.2,
+        "seconds": 31.243333333368717,
+        "dps": 1252.3604324059204,
+        "hero_hp": 555.4,
+        "ally_hp": 0
+      },
+      "adjusted": {
+        "boss_hp": 32596.35214440061,
+        "seconds": 3.538502824085299e-11,
+        "dps": 181.09084524673307,
+        "hero_hp": 0,
+        "ally_hp": 27
+      }
+    },
+    "training_seeds": [
+      222497079,
+      701477353,
+      2015681892,
+      703011062,
+      1217525817
+    ],
+    "heldout": [
+      {
+        "seed": 174980903,
+        "web": {
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "boss_hp": 186788,
+          "hero_hp": 992,
+          "ally_hp": 0,
+          "dps": 1740.62222222188
+        },
+        "sol": {
+          "outcome": "wipe",
+          "seconds": 77.26666666666667,
+          "boss_hp": 274685,
+          "hero_hp": 0,
+          "ally_hp": 0,
+          "dps": 2917.3641069887835
+        },
+        "adjusted": {
+          "outcome": "timeout",
+          "seconds": 180.0,
+          "boss_hp": 225297.24388411615,
+          "hero_hp": 992,
+          "ally_hp": 0,
+          "dps": 1526.6819784215768
+        }
+      },
+      {
+        "seed": 1468657405,
+        "web": {
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "boss_hp": 189946,
+          "hero_hp": 992,
+          "ally_hp": 0,
+          "dps": 1723.077777777439
+        },
+        "sol": {
+          "outcome": "win",
+          "seconds": 158.71666666666667,
+          "boss_hp": 0,
+          "hero_hp": 397,
+          "ally_hp": 0,
+          "dps": 3150.8978263152367
+        },
+        "adjusted": {
+          "outcome": "timeout",
+          "seconds": 180.0,
+          "boss_hp": 165726.66017989832,
+          "hero_hp": 992,
+          "ally_hp": 0,
+          "dps": 1857.6296656672316
+        }
+      },
+      {
+        "seed": 641488272,
+        "web": {
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "boss_hp": 184241,
+          "hero_hp": 992,
+          "ally_hp": 0,
+          "dps": 1754.7722222218772
+        },
+        "sol": {
+          "outcome": "win",
+          "seconds": 165.71666666666667,
+          "boss_hp": 0,
+          "hero_hp": 992,
+          "ally_hp": 0,
+          "dps": 3017.8014683697074
+        },
+        "adjusted": {
+          "outcome": "timeout",
+          "seconds": 180.0,
+          "boss_hp": 198892.67552453515,
+          "hero_hp": 992,
+          "ally_hp": 0,
+          "dps": 1673.3740248636936
+        }
+      },
+      {
+        "seed": 343830975,
+        "web": {
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "boss_hp": 184100,
+          "hero_hp": 992,
+          "ally_hp": 0,
+          "dps": 1755.5555555552105
+        },
+        "sol": {
+          "outcome": "win",
+          "seconds": 162.08333333333334,
+          "boss_hp": 0,
+          "hero_hp": 397,
+          "ally_hp": 0,
+          "dps": 3085.4498714652955
+        },
+        "adjusted": {
+          "outcome": "timeout",
+          "seconds": 180.0,
+          "boss_hp": 183181.02453516767,
+          "hero_hp": 992,
+          "ally_hp": 0,
+          "dps": 1760.660974804624
+        }
+      },
+      {
+        "seed": 857693891,
+        "web": {
+          "outcome": "timeout",
+          "seconds": 180.00000000003539,
+          "boss_hp": 208520,
+          "hero_hp": 992,
+          "ally_hp": 0,
+          "dps": 1619.8888888885704
+        },
+        "sol": {
+          "outcome": "timeout",
+          "seconds": 180,
+          "boss_hp": 16943,
+          "hero_hp": 397,
+          "ally_hp": 0,
+          "dps": 2684.2055555555557
+        },
+        "adjusted": {
+          "outcome": "timeout",
+          "seconds": 180.0,
+          "boss_hp": 123837.47397158227,
+          "hero_hp": 992,
+          "ally_hp": 135,
+          "dps": 2090.347366824543
+        }
+      }
+    ],
+    "fit": {
+      "observed_effective_dps_by_phase_and_living_role": {
+        "intro-1": 0,
+        "intro-2": 0,
+        "guard-1": 0,
+        "guard-2": 0,
+        "tell-1": 431.158599976897,
+        "tell-2": 555.9396462018731,
+        "strike-1": 114.09655172413835,
+        "strike-2": 567.4914675767922,
+        "recover-1": 2870.1450421940976,
+        "recover-2": 1172.264791464599,
+        "approach-1": 1815.483870967741,
+        "approach-2": 581.9999999999999
+      },
+      "joint_hits": {
+        "('quiet', (0, 1))": {
+          "()": 48
+        },
+        "('sweep', (0, 1))": {
+          "()": 25
+        },
+        "('overhead', (0, 1))": {
+          "()": 25
+        },
+        "('wake', (0, 1))": {
+          "()": 17,
+          "(1,)": 10
+        },
+        "('quiet', (0,))": {
+          "()": 37
+        },
+        "('sweep', (0,))": {
+          "()": 20
+        },
+        "('overhead', (0,))": {
+          "()": 20
+        },
+        "('wake', (0,))": {
+          "()": 21
+        },
+        "('baited', (0,))": {
+          "()": 3
+        },
+        "('baited', (0, 1))": {
+          "()": 2
+        }
+      },
+      "completed_guard_reply_and_ticks": [
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "baited",
+          6
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "baited",
+          6
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "baited",
+          6
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "baited",
+          6
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          108
+        ],
+        [
+          "quiet",
+          102
+        ]
+      ],
+      "approach_ticks": [
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "training_web": {
+      "count": 5,
+      "outcomes": {
+        "timeout": 5
+      },
+      "seconds": 180.00000000003539,
+      "boss_hp": 183474.4,
+      "hero_hp": 992,
+      "ally_hp": 0,
+      "dps": 1759.0311111107653
+    },
+    "summaries": {
+      "web": {
+        "count": 5,
+        "outcomes": {
+          "timeout": 5
+        },
+        "seconds": 180.00000000003539,
+        "boss_hp": 190719,
+        "hero_hp": 992,
+        "ally_hp": 0,
+        "dps": 1718.7833333329954
+      },
+      "sol": {
+        "count": 5,
+        "outcomes": {
+          "wipe": 1,
+          "win": 3,
+          "timeout": 1
+        },
+        "seconds": 148.75666666666666,
+        "boss_hp": 58325.6,
+        "hero_hp": 436.6,
+        "ally_hp": 0,
+        "dps": 2971.1437657389156
+      },
+      "adjusted": {
+        "count": 5,
+        "outcomes": {
+          "timeout": 5
+        },
+        "seconds": 180.0,
+        "boss_hp": 179387.0156190599,
+        "hero_hp": 992,
+        "ally_hp": 27,
+        "dps": 1781.7388021163338
+      }
+    }
+  }
+}
