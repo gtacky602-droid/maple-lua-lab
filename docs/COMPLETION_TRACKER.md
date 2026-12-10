@@ -43,7 +43,7 @@
 | 稲妻 Lv40–59 | 3／5 | 綾華 | 1戦 | 実機未確認 | [メイン3本と章ボスの原神記録](../evidence/native-inazuma-main-r426.json) · [通常サブ5本](../evidence/native-inazuma-sides-r426.json) · [設計](quest-v1/regions/03_INAZUMA.md) · [Web](../evidence/inazuma-browser-journey-20261129.json) |
 | スメール Lv60–80 | メイン3/3・サブ5/5確認 | 放浪者加入・操作確認 | 初戦・報告確認 | 実機未確認 | [サブ5本と放浪者の原神記録](../evidence/native-sumeru-sides-join-r426.json) · [メイン3本と章ボスの原神記録](../evidence/native-sumeru-main-r426.json) · [設計](quest-v1/regions/04_SUMERU.md) · [Web](../evidence/sumeru-browser-journey-20261129.json) |
 
-標準MAPLE_R454の原神ソロはLv1・EXP0から開始し、同じ進行でモンドのメイン3件と街道の大親分、通常サブの「休憩するための大仕事」を報告した。街道脇の休憩所の茶でHP112/140→140/140、城門広場でサブ1の報告後はLv16・EXP99.16%。モンドの残りの通常サブとLv20国境へ進む。 [連続プレイの撮影記録](../evidence/native-r454-continuous-mondstadt-checkpoint.json)
+標準MAPLE_R454の原神ソロはLv1・EXP0から開始し、同じ進行でモンドのメイン3件と街道の大親分、通常サブの「休憩するための大仕事」を報告した。街道脇の休憩所の茶でHP112/140→140/140、城門広場でサブ1の報告後はLv16・EXP99.16%。続く「返却箱の小さな逃亡者」は果樹道で本を回収し、城門広場で達成。報告後はLv17・EXP12.96%・HP140/140。「大当たりは、帰り道」を受注した。 [果樹道からリサへの報告まで](../evidence/native-r454-continuous-mondstadt-side2.json) [連続プレイの撮影記録](../evidence/native-r454-continuous-mondstadt-checkpoint.json)
 
 ## ボス外観
 
