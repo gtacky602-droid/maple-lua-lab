@@ -1,0 +1,39 @@
+{
+  "stage": {
+    "stage": "MAPLE_R470",
+    "loadTier": "high",
+    "sha256": "2765afb2b63c5ce7d72280628750d05238b17dfb1e9f7bd66bb36c2953efee6f",
+    "baseStage": "MAPLE_R469",
+    "baseSha256": "6185fd5e4944be82d60a473787800daa7d4fa42a9107fc8763e286030fe07d83",
+    "sourceCommit": "e1455c92b9fc2360aecfe41df0e233353b8b1091",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleLogic001",
+      "MapleView"
+    ]
+  },
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinary": {
+      "areas": [
+        "mond-hill",
+        "liyue-field",
+        "sumeru-field",
+        "fontaine-field",
+        "natlan-field",
+        "nod-field",
+        "snezhnaya-field"
+      ],
+      "matchingFrames": 175
+    }
+  },
+  "uiStatesEach": 18,
+  "nativeUiComparedAgainst": "MAPLE_R469",
+  "uiStatesFile": "native-cave-guidance-candidate.json",
+  "uiStatesEquivalentToCandidate": true,
+  "uiStatesSHA256": "4a8e2081003dd5d5a9acd0ea20c17424871c39dfc1e4bbc245121821b179845e",
+  "observedOriginalStage": "MAPLE_R454",
+  "r454Evidence": "native-r454-continuous-mondstadt-side3.json",
+  "fixedStageOnDevice": false
+}
