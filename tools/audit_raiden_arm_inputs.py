@@ -19,7 +19,7 @@ def setup(core, key, x):
     w, spec = core.currentWeeklyBoss(s)
     a = s.actors[1]
     s.actors[2].hp = 0
-    a.x, a.y, a.vy, a.ground = x, 480, 0, True
+    a.x, a.y, a.vy, a.ground, a.inv = x, 480, 0, True, 0
     w.stage, w.armor, w.armorTime, w.flowerCount, w.sinceFlower = (
         "armored",
         spec.armor.max,
@@ -62,9 +62,21 @@ def trial(key, x, r, d, route):
                     continue
                 known.add(mark)
                 if b.lo <= a.x <= b.hi:
-                    options = [v for v in (b.lo - 16, b.hi + 16) if 20 <= v <= 940]
+                    # A later, narrower sweep can be visible at the same time.
+                    # Stop outside all connected warnings instead of overwriting
+                    # the first dodge target with an interior point.
+                    left, right = b.lo, b.hi
+                    for other in sorted(warnings, key=lambda w: w.lo):
+                        if other.lo <= right and other.hi >= left:
+                            left, right = min(left, other.lo), max(right, other.hi)
+                    options = [v for v in (left - 16, right + 16) if 20 <= v <= 940]
                     target = min(options, key=lambda v: abs(a.x - v))
-                    issued[t + r + d] = (target, b.starts)
+                    issued[t + r + d] = (
+                        target,
+                        min(
+                            v.starts for v in warnings if v.lo <= right and v.hi >= left
+                        ),
+                    )
         if route != "idle" and t in issued:
             dest, start = issued[t]
             inputs.append([t, dest, start])
