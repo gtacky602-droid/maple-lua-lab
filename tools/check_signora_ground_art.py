@@ -4,8 +4,9 @@ import json
 from pathlib import Path
 
 from PIL import Image, ImageDraw
+import numpy as np
 from audit_native_signora import TRACE
-from measure_canopy_native_cleanup import to_image
+
 from runtime import native
 
 # The existing native battle replay also compares the actual damage geometry and projectiles.
@@ -44,7 +45,8 @@ function(ctx,key,side,save,full)
    local x=key=='WS07' and c.points[1].x or (c.twister or (c.tornadoStart+c.tornadoEnd)/2)
    wide,area,maxPanel=0,0,0
    for _,run in ipairs(draw) do
-    if run[5]=='#ffe3a8' or run[5]=='#ff875c' then
+    local rgb=string.sub(run[5],1,7)
+    if rgb=='#ffe3a8' or rgb=='#ff875c' then
      if run[3]>24 and run[4]>8 then wide=wide+1 end
      area=area+run[3]*run[4]
      maxPanel=math.max(maxPanel,run[3]*run[4])
@@ -56,6 +58,20 @@ function(ctx,key,side,save,full)
  end,rows
 end
 """
+
+def rgba_foreground(runs,width):
+    # MapleView.place uses Color.FromRGBA for nine-character colors. The compositor has
+    # already blended signoraTint against any previously drawn foreground pixels.
+    height=width*9//16
+    rgba=np.zeros((height,width,4),dtype=np.uint8)
+    for run in runs.values():
+        x,y,w,h,shade=(run[i] for i in range(1,6))
+        value=bytes.fromhex(shade[1:])
+        color=tuple(value) if len(value)==4 else (*value,255)
+        x0,x1=round(x*width/960),round((x+w)*width/960)
+        y0,y1=round(y*height/540),round((y+h)*height/540)
+        rgba[max(0,y0):min(height,y1),max(0,x0):min(width,x1)]=color
+    return Image.fromarray(rgba).resize((960,540),Image.Resampling.NEAREST)
 
 def collect(base, overlay, move, side, full):
     from audit_packed_roar import load_engine
@@ -71,7 +87,7 @@ def collect(base, overlay, move, side, full):
     frames={}
     def save(t,x,runs,width):
         span=108 if move=="WS07" else 220
-        crop=to_image(runs,width).crop((round(x)-span,348,round(x)+span,487))
+        crop=rgba_foreground(runs,width).crop((round(x)-span,348,round(x)+span,487))
         backdrop=Image.new("RGBA",crop.size,"#29243b")
         backdrop.alpha_composite(crop)
         frames[t]=backdrop.convert("RGB")
@@ -84,11 +100,12 @@ def main():
     parser.add_argument("base",type=Path)
     parser.add_argument("candidate",type=Path)
     parser.add_argument("out",type=Path)
+    parser.add_argument("--only",choices=["WS07","WS14"],nargs="+",default=["WS07","WS14"])
     parser.add_argument("--full-foreground",action="store_true")
     args=parser.parse_args()
     args.out.mkdir(parents=True,exist_ok=True)
     report={}
-    for key in ("WS07","WS14"):
+    for key in args.only:
         images=[]
         for side in (-1,1):
             old,old_rows,old_images=collect(args.base,args.base,key,side,args.full_foreground)

@@ -20,8 +20,8 @@ export function installSignoraFloorWind(source, canonical) {
   assert.ok(signature);
   section = replaceOnce(section, signature[0], art + signature[0]);
 
-  // The packed foreground compositor emits opaque runs, even for translucent Web fills.
-  // Keep the Web fill and substitute four edges only in the two packed floor effects.
+  // The packed palette carries alpha in the run color; an outlined cue also works
+  // in foreground previews that discard it. Preserve the Web canvas tint.
   const fill = "J(b.lo,b.y-b.h,b.hi-b.lo,b.h,by.active and '#ff875c' or '#ffe3a8',by.active and .38 or .19)";
   const outline = [
     "if c.id=='WS07' or c.id=='WS14' then",
