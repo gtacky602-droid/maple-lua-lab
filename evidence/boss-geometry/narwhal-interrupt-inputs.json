@@ -1,0 +1,536 @@
+[
+  {
+    "card": "WV05",
+    "first_object": 60,
+    "reaction": 0,
+    "delay": 0,
+    "idle": true,
+    "hp_before": 140,
+    "hp_after": 113,
+    "interrupted": false,
+    "object_hp": [
+      [
+        60,
+        8
+      ]
+    ],
+    "next_card": "WV05",
+    "swallow_transfer": null
+  },
+  {
+    "card": "WV05",
+    "first_object": 60,
+    "reaction": 15,
+    "delay": 0,
+    "idle": false,
+    "hp_before": 140,
+    "hp_after": 140,
+    "interrupted": true,
+    "object_hp": [
+      [
+        60,
+        8
+      ],
+      [
+        76,
+        7
+      ],
+      [
+        84,
+        6
+      ],
+      [
+        112,
+        5
+      ],
+      [
+        120,
+        4
+      ],
+      [
+        148,
+        3
+      ],
+      [
+        156,
+        2
+      ],
+      [
+        184,
+        1
+      ]
+    ],
+    "next_card": null,
+    "swallow_transfer": null
+  },
+  {
+    "card": "WV05",
+    "first_object": 60,
+    "reaction": 15,
+    "delay": 15,
+    "idle": false,
+    "hp_before": 140,
+    "hp_after": 140,
+    "interrupted": true,
+    "object_hp": [
+      [
+        60,
+        8
+      ],
+      [
+        91,
+        7
+      ],
+      [
+        99,
+        6
+      ],
+      [
+        127,
+        5
+      ],
+      [
+        135,
+        4
+      ],
+      [
+        163,
+        3
+      ],
+      [
+        171,
+        2
+      ],
+      [
+        199,
+        1
+      ]
+    ],
+    "next_card": null,
+    "swallow_transfer": null
+  },
+  {
+    "card": "WV05",
+    "first_object": 60,
+    "reaction": 15,
+    "delay": 30,
+    "idle": false,
+    "hp_before": 140,
+    "hp_after": 140,
+    "interrupted": true,
+    "object_hp": [
+      [
+        60,
+        8
+      ],
+      [
+        106,
+        7
+      ],
+      [
+        114,
+        6
+      ],
+      [
+        142,
+        5
+      ],
+      [
+        150,
+        4
+      ],
+      [
+        178,
+        3
+      ],
+      [
+        186,
+        2
+      ],
+      [
+        214,
+        1
+      ]
+    ],
+    "next_card": null,
+    "swallow_transfer": null
+  },
+  {
+    "card": "WV05",
+    "first_object": 60,
+    "reaction": 24,
+    "delay": 0,
+    "idle": false,
+    "hp_before": 140,
+    "hp_after": 140,
+    "interrupted": true,
+    "object_hp": [
+      [
+        60,
+        8
+      ],
+      [
+        85,
+        7
+      ],
+      [
+        93,
+        6
+      ],
+      [
+        121,
+        5
+      ],
+      [
+        129,
+        4
+      ],
+      [
+        157,
+        3
+      ],
+      [
+        165,
+        2
+      ],
+      [
+        193,
+        1
+      ]
+    ],
+    "next_card": null,
+    "swallow_transfer": null
+  },
+  {
+    "card": "WV05",
+    "first_object": 60,
+    "reaction": 24,
+    "delay": 15,
+    "idle": false,
+    "hp_before": 140,
+    "hp_after": 140,
+    "interrupted": true,
+    "object_hp": [
+      [
+        60,
+        8
+      ],
+      [
+        100,
+        7
+      ],
+      [
+        108,
+        6
+      ],
+      [
+        136,
+        5
+      ],
+      [
+        144,
+        4
+      ],
+      [
+        172,
+        3
+      ],
+      [
+        180,
+        2
+      ],
+      [
+        208,
+        1
+      ]
+    ],
+    "next_card": null,
+    "swallow_transfer": null
+  },
+  {
+    "card": "WV05",
+    "first_object": 60,
+    "reaction": 24,
+    "delay": 30,
+    "idle": false,
+    "hp_before": 140,
+    "hp_after": 140,
+    "interrupted": true,
+    "object_hp": [
+      [
+        60,
+        8
+      ],
+      [
+        115,
+        7
+      ],
+      [
+        123,
+        6
+      ],
+      [
+        151,
+        5
+      ],
+      [
+        159,
+        4
+      ],
+      [
+        187,
+        3
+      ],
+      [
+        195,
+        2
+      ],
+      [
+        223,
+        1
+      ]
+    ],
+    "next_card": null,
+    "swallow_transfer": null
+  },
+  {
+    "card": "WV11",
+    "first_object": 60,
+    "reaction": 0,
+    "delay": 0,
+    "idle": true,
+    "hp_before": 140,
+    "hp_after": 140,
+    "interrupted": false,
+    "object_hp": [
+      [
+        60,
+        4
+      ]
+    ],
+    "next_card": "WV12",
+    "swallow_transfer": [
+      {
+        "tick": 96,
+        "hp": 140,
+        "node": "narwhal-inner-echo"
+      }
+    ]
+  },
+  {
+    "card": "WV11",
+    "first_object": 60,
+    "reaction": 15,
+    "delay": 0,
+    "idle": false,
+    "hp_before": 140,
+    "hp_after": 140,
+    "interrupted": true,
+    "object_hp": [
+      [
+        60,
+        4
+      ],
+      [
+        78,
+        3
+      ],
+      [
+        114,
+        2
+      ],
+      [
+        150,
+        1
+      ]
+    ],
+    "next_card": null,
+    "swallow_transfer": [
+      {
+        "tick": 96,
+        "hp": 140,
+        "node": "narwhal-inner-echo"
+      }
+    ]
+  },
+  {
+    "card": "WV11",
+    "first_object": 60,
+    "reaction": 15,
+    "delay": 15,
+    "idle": false,
+    "hp_before": 140,
+    "hp_after": 140,
+    "interrupted": true,
+    "object_hp": [
+      [
+        60,
+        4
+      ],
+      [
+        93,
+        3
+      ],
+      [
+        129,
+        2
+      ],
+      [
+        165,
+        1
+      ]
+    ],
+    "next_card": null,
+    "swallow_transfer": [
+      {
+        "tick": 96,
+        "hp": 140,
+        "node": "narwhal-inner-echo"
+      }
+    ]
+  },
+  {
+    "card": "WV11",
+    "first_object": 60,
+    "reaction": 15,
+    "delay": 30,
+    "idle": false,
+    "hp_before": 140,
+    "hp_after": 140,
+    "interrupted": true,
+    "object_hp": [
+      [
+        60,
+        4
+      ],
+      [
+        108,
+        3
+      ],
+      [
+        144,
+        2
+      ],
+      [
+        180,
+        1
+      ]
+    ],
+    "next_card": null,
+    "swallow_transfer": [
+      {
+        "tick": 96,
+        "hp": 140,
+        "node": "narwhal-inner-echo"
+      }
+    ]
+  },
+  {
+    "card": "WV11",
+    "first_object": 60,
+    "reaction": 24,
+    "delay": 0,
+    "idle": false,
+    "hp_before": 140,
+    "hp_after": 140,
+    "interrupted": true,
+    "object_hp": [
+      [
+        60,
+        4
+      ],
+      [
+        87,
+        3
+      ],
+      [
+        123,
+        2
+      ],
+      [
+        159,
+        1
+      ]
+    ],
+    "next_card": null,
+    "swallow_transfer": [
+      {
+        "tick": 96,
+        "hp": 140,
+        "node": "narwhal-inner-echo"
+      }
+    ]
+  },
+  {
+    "card": "WV11",
+    "first_object": 60,
+    "reaction": 24,
+    "delay": 15,
+    "idle": false,
+    "hp_before": 140,
+    "hp_after": 140,
+    "interrupted": true,
+    "object_hp": [
+      [
+        60,
+        4
+      ],
+      [
+        102,
+        3
+      ],
+      [
+        138,
+        2
+      ],
+      [
+        174,
+        1
+      ]
+    ],
+    "next_card": null,
+    "swallow_transfer": [
+      {
+        "tick": 96,
+        "hp": 140,
+        "node": "narwhal-inner-echo"
+      }
+    ]
+  },
+  {
+    "card": "WV11",
+    "first_object": 60,
+    "reaction": 24,
+    "delay": 30,
+    "idle": false,
+    "hp_before": 140,
+    "hp_after": 140,
+    "interrupted": true,
+    "object_hp": [
+      [
+        60,
+        4
+      ],
+      [
+        117,
+        3
+      ],
+      [
+        153,
+        2
+      ],
+      [
+        189,
+        1
+      ]
+    ],
+    "next_card": null,
+    "swallow_transfer": [
+      {
+        "tick": 96,
+        "hp": 140,
+        "node": "narwhal-inner-echo"
+      }
+    ]
+  }
+]

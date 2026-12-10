@@ -1,0 +1,408 @@
+[
+  {
+    "move": "RR09",
+    "reaction": 0,
+    "delay": 0,
+    "idle": true,
+    "path_open": 120,
+    "takes": [],
+    "damage": [
+      {
+        "tick": 1008,
+        "before": 140,
+        "after": 84
+      }
+    ],
+    "protected": false,
+    "final_tick": 1008
+  },
+  {
+    "move": "RR09",
+    "reaction": 15,
+    "delay": 0,
+    "idle": false,
+    "path_open": 120,
+    "takes": [
+      {
+        "tick": 204,
+        "x": 238.5,
+        "feet": 480
+      },
+      {
+        "tick": 287,
+        "x": 480.0,
+        "feet": 351.1
+      },
+      {
+        "tick": 356,
+        "x": 721.5,
+        "feet": 480
+      }
+    ],
+    "damage": [],
+    "protected": true,
+    "final_tick": 1008
+  },
+  {
+    "move": "RR09",
+    "reaction": 15,
+    "delay": 15,
+    "idle": false,
+    "path_open": 120,
+    "takes": [
+      {
+        "tick": 219,
+        "x": 238.5,
+        "feet": 480
+      },
+      {
+        "tick": 302,
+        "x": 480.0,
+        "feet": 351.1
+      },
+      {
+        "tick": 371,
+        "x": 721.5,
+        "feet": 480
+      }
+    ],
+    "damage": [
+      {
+        "tick": 240,
+        "before": 140,
+        "after": 114
+      }
+    ],
+    "protected": true,
+    "final_tick": 1008
+  },
+  {
+    "move": "RR09",
+    "reaction": 15,
+    "delay": 30,
+    "idle": false,
+    "path_open": 120,
+    "takes": [
+      {
+        "tick": 234,
+        "x": 238.5,
+        "feet": 480
+      },
+      {
+        "tick": 317,
+        "x": 480.0,
+        "feet": 351.1
+      },
+      {
+        "tick": 386,
+        "x": 721.5,
+        "feet": 480
+      }
+    ],
+    "damage": [
+      {
+        "tick": 249,
+        "before": 140,
+        "after": 114
+      }
+    ],
+    "protected": true,
+    "final_tick": 1008
+  },
+  {
+    "move": "RR09",
+    "reaction": 24,
+    "delay": 0,
+    "idle": false,
+    "path_open": 120,
+    "takes": [
+      {
+        "tick": 213,
+        "x": 238.5,
+        "feet": 480
+      },
+      {
+        "tick": 296,
+        "x": 480.0,
+        "feet": 351.1
+      },
+      {
+        "tick": 365,
+        "x": 721.5,
+        "feet": 480
+      }
+    ],
+    "damage": [
+      {
+        "tick": 240,
+        "before": 140,
+        "after": 114
+      }
+    ],
+    "protected": true,
+    "final_tick": 1008
+  },
+  {
+    "move": "RR09",
+    "reaction": 24,
+    "delay": 15,
+    "idle": false,
+    "path_open": 120,
+    "takes": [
+      {
+        "tick": 228,
+        "x": 238.5,
+        "feet": 480
+      },
+      {
+        "tick": 311,
+        "x": 480.0,
+        "feet": 351.1
+      },
+      {
+        "tick": 380,
+        "x": 721.5,
+        "feet": 480
+      }
+    ],
+    "damage": [
+      {
+        "tick": 243,
+        "before": 140,
+        "after": 114
+      }
+    ],
+    "protected": true,
+    "final_tick": 1008
+  },
+  {
+    "move": "RR09",
+    "reaction": 24,
+    "delay": 30,
+    "idle": false,
+    "path_open": 120,
+    "takes": [
+      {
+        "tick": 243,
+        "x": 238.5,
+        "feet": 480
+      },
+      {
+        "tick": 326,
+        "x": 480.0,
+        "feet": 351.1
+      },
+      {
+        "tick": 395,
+        "x": 721.5,
+        "feet": 480
+      }
+    ],
+    "damage": [],
+    "protected": true,
+    "final_tick": 1008
+  },
+  {
+    "move": "RR13",
+    "reaction": 0,
+    "delay": 0,
+    "idle": true,
+    "path_open": 120,
+    "takes": [],
+    "damage": [
+      {
+        "tick": 1008,
+        "before": 140,
+        "after": 84
+      }
+    ],
+    "protected": false,
+    "final_tick": 1008
+  },
+  {
+    "move": "RR13",
+    "reaction": 15,
+    "delay": 0,
+    "idle": false,
+    "path_open": 120,
+    "takes": [
+      {
+        "tick": 204,
+        "x": 721.5,
+        "feet": 480
+      },
+      {
+        "tick": 287,
+        "x": 480.0,
+        "feet": 351.1
+      },
+      {
+        "tick": 356,
+        "x": 238.5,
+        "feet": 480
+      }
+    ],
+    "damage": [],
+    "protected": true,
+    "final_tick": 1008
+  },
+  {
+    "move": "RR13",
+    "reaction": 15,
+    "delay": 15,
+    "idle": false,
+    "path_open": 120,
+    "takes": [
+      {
+        "tick": 219,
+        "x": 721.5,
+        "feet": 480
+      },
+      {
+        "tick": 302,
+        "x": 480.0,
+        "feet": 351.1
+      },
+      {
+        "tick": 371,
+        "x": 238.5,
+        "feet": 480
+      }
+    ],
+    "damage": [
+      {
+        "tick": 252,
+        "before": 140,
+        "after": 112
+      }
+    ],
+    "protected": true,
+    "final_tick": 1008
+  },
+  {
+    "move": "RR13",
+    "reaction": 15,
+    "delay": 30,
+    "idle": false,
+    "path_open": 120,
+    "takes": [
+      {
+        "tick": 234,
+        "x": 721.5,
+        "feet": 480
+      },
+      {
+        "tick": 317,
+        "x": 480.0,
+        "feet": 351.1
+      },
+      {
+        "tick": 386,
+        "x": 238.5,
+        "feet": 480
+      }
+    ],
+    "damage": [
+      {
+        "tick": 252,
+        "before": 140,
+        "after": 112
+      }
+    ],
+    "protected": true,
+    "final_tick": 1008
+  },
+  {
+    "move": "RR13",
+    "reaction": 24,
+    "delay": 0,
+    "idle": false,
+    "path_open": 120,
+    "takes": [
+      {
+        "tick": 213,
+        "x": 721.5,
+        "feet": 480
+      },
+      {
+        "tick": 296,
+        "x": 480.0,
+        "feet": 351.1
+      },
+      {
+        "tick": 365,
+        "x": 238.5,
+        "feet": 480
+      }
+    ],
+    "damage": [],
+    "protected": true,
+    "final_tick": 1008
+  },
+  {
+    "move": "RR13",
+    "reaction": 24,
+    "delay": 15,
+    "idle": false,
+    "path_open": 120,
+    "takes": [
+      {
+        "tick": 228,
+        "x": 721.5,
+        "feet": 480
+      },
+      {
+        "tick": 311,
+        "x": 480.0,
+        "feet": 351.1
+      },
+      {
+        "tick": 380,
+        "x": 238.5,
+        "feet": 480
+      }
+    ],
+    "damage": [
+      {
+        "tick": 252,
+        "before": 140,
+        "after": 112
+      }
+    ],
+    "protected": true,
+    "final_tick": 1008
+  },
+  {
+    "move": "RR13",
+    "reaction": 24,
+    "delay": 30,
+    "idle": false,
+    "path_open": 120,
+    "takes": [
+      {
+        "tick": 243,
+        "x": 721.5,
+        "feet": 480
+      },
+      {
+        "tick": 326,
+        "x": 480.0,
+        "feet": 351.1
+      },
+      {
+        "tick": 395,
+        "x": 238.5,
+        "feet": 480
+      }
+    ],
+    "damage": [
+      {
+        "tick": 258,
+        "before": 140,
+        "after": 112
+      }
+    ],
+    "protected": true,
+    "final_tick": 1008
+  }
+]
