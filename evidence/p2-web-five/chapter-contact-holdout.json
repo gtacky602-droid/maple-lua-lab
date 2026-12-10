@@ -1,0 +1,3264 @@
+{
+  "fixedHp": 70000,
+  "position": "retreat",
+  "potions": 0,
+  "target": 0.7,
+  "trainingSeeds": [
+    1973,
+    3911,
+    9043,
+    12143,
+    18493,
+    18590,
+    18687,
+    18784,
+    18881,
+    18978
+  ],
+  "heldOutSeeds": [
+    274019,
+    281938,
+    289857,
+    297776,
+    305695,
+    313614,
+    321533,
+    329452,
+    337371,
+    345290,
+    353209,
+    361128,
+    369047,
+    376966,
+    384885,
+    392804,
+    400723,
+    408642,
+    416561,
+    424480,
+    432399,
+    440318,
+    448237,
+    456156,
+    464075,
+    471994,
+    479913,
+    487832,
+    495751,
+    503670
+  ],
+  "training": [
+    {
+      "contactDamage": 67,
+      "wins": 2,
+      "trials": 10,
+      "winTimeMean": 192.808,
+      "rows": [
+        {
+          "seed": 1973,
+          "result": "win",
+          "seconds": 172.983,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 8664,
+            "2/normal": 17020,
+            "1/skill1": 10287,
+            "1/normal": 19509,
+            "2/skill1": 6232,
+            "1/reaction:swirl": 1160,
+            "2/skill3": 3201,
+            "2/skill2": 3927
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 67
+          },
+          "retreatCues": 41,
+          "contact": {
+            "combatFrames": 10226,
+            "travelerAlive": 44,
+            "inRangeFrames": 9199,
+            "releases": 44,
+            "travelerWithin": 4
+          }
+        },
+        {
+          "seed": 3911,
+          "result": "wipe",
+          "seconds": 199.867,
+          "bossHp": 19838,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 2736,
+            "2/normal": 20516,
+            "1/skill1": 5103,
+            "1/normal": 9028,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 480,
+            "2/skill3": 1455,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "retreatCues": 41,
+          "contact": {
+            "combatFrames": 4682,
+            "travelerAlive": 21,
+            "inRangeFrames": 4239,
+            "releases": 52,
+            "travelerWithin": 6
+          }
+        },
+        {
+          "seed": 9043,
+          "result": "wipe",
+          "seconds": 161.367,
+          "bossHp": 30592,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 2394,
+            "2/normal": 16928,
+            "1/skill1": 4131,
+            "1/normal": 7400,
+            "2/skill1": 3690,
+            "1/reaction:swirl": 320,
+            "2/skill3": 873,
+            "2/skill2": 3672
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "retreatCues": 36,
+          "contact": {
+            "combatFrames": 3062,
+            "travelerAlive": 14,
+            "inRangeFrames": 2819,
+            "releases": 42,
+            "travelerWithin": 4
+          }
+        },
+        {
+          "seed": 12143,
+          "result": "wipe",
+          "seconds": 130.517,
+          "bossHp": 43441,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 912,
+            "2/normal": 13800,
+            "1/skill1": 1944,
+            "1/normal": 3108,
+            "2/skill1": 3936,
+            "1/reaction:swirl": 120,
+            "2/skill3": 291,
+            "2/skill2": 2448
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "retreatCues": 28,
+          "contact": {
+            "combatFrames": 1445,
+            "travelerAlive": 7,
+            "inRangeFrames": 1334,
+            "releases": 34,
+            "travelerWithin": 4
+          }
+        },
+        {
+          "seed": 18493,
+          "result": "wipe",
+          "seconds": 107.467,
+          "bossHp": 37893,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 2679,
+            "1/skill1": 4374,
+            "2/normal": 10902,
+            "1/normal": 7548,
+            "2/skill1": 3280,
+            "1/reaction:swirl": 360,
+            "2/skill3": 873,
+            "2/skill2": 2091
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "retreatCues": 21,
+          "contact": {
+            "combatFrames": 3293,
+            "travelerAlive": 15,
+            "inRangeFrames": 2961,
+            "releases": 28,
+            "travelerWithin": 4
+          }
+        },
+        {
+          "seed": 18590,
+          "result": "win",
+          "seconds": 212.633,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 5871,
+            "2/normal": 21712,
+            "1/skill1": 8991,
+            "1/normal": 17612,
+            "2/skill1": 7008,
+            "1/reaction:swirl": 1000,
+            "2/skill3": 2910,
+            "2/skill2": 4896
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 268
+          },
+          "retreatCues": 45,
+          "contact": {
+            "combatFrames": 9068,
+            "travelerAlive": 40,
+            "inRangeFrames": 8318,
+            "releases": 55,
+            "travelerWithin": 9
+          }
+        },
+        {
+          "seed": 18687,
+          "result": "wipe",
+          "seconds": 57.417,
+          "bossHp": 54156,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 1368,
+            "1/skill1": 2025,
+            "2/normal": 5888,
+            "1/normal": 2960,
+            "2/skill1": 1968,
+            "1/reaction:swirl": 120,
+            "2/skill3": 291,
+            "2/skill2": 1224
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "retreatCues": 7,
+          "contact": {
+            "combatFrames": 1445,
+            "travelerAlive": 7,
+            "inRangeFrames": 1335,
+            "releases": 15,
+            "travelerWithin": 4
+          }
+        },
+        {
+          "seed": 18784,
+          "result": "wipe",
+          "seconds": 149.817,
+          "bossHp": 32633,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 2280,
+            "1/normal": 6660,
+            "2/normal": 16192,
+            "1/skill1": 4374,
+            "2/skill1": 3608,
+            "1/reaction:swirl": 320,
+            "2/skill3": 873,
+            "2/skill2": 3060
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "retreatCues": 35,
+          "contact": {
+            "combatFrames": 3062,
+            "travelerAlive": 14,
+            "inRangeFrames": 2799,
+            "releases": 39,
+            "travelerWithin": 4
+          }
+        },
+        {
+          "seed": 18881,
+          "result": "wipe",
+          "seconds": 149.917,
+          "bossHp": 27540,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 3648,
+            "1/skill1": 5589,
+            "2/normal": 15548,
+            "1/normal": 9028,
+            "2/skill1": 4264,
+            "1/reaction:swirl": 480,
+            "2/skill3": 1455,
+            "2/skill2": 2448
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "retreatCues": 33,
+          "contact": {
+            "combatFrames": 4916,
+            "travelerAlive": 22,
+            "inRangeFrames": 4528,
+            "releases": 39,
+            "travelerWithin": 6
+          }
+        },
+        {
+          "seed": 18978,
+          "result": "wipe",
+          "seconds": 138.267,
+          "bossHp": 27566,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 3648,
+            "1/normal": 10212,
+            "2/normal": 13892,
+            "1/skill1": 5346,
+            "2/skill1": 4592,
+            "1/reaction:swirl": 520,
+            "2/skill3": 1164,
+            "2/skill2": 3060
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 268,
+            "2/mond-watchtower-1": 335
+          },
+          "retreatCues": 31,
+          "contact": {
+            "combatFrames": 4910,
+            "travelerAlive": 22,
+            "inRangeFrames": 4501,
+            "releases": 36,
+            "travelerWithin": 6
+          }
+        }
+      ]
+    },
+    {
+      "contactDamage": 45,
+      "wins": 3,
+      "trials": 10,
+      "winTimeMean": 177.85,
+      "rows": [
+        {
+          "seed": 1973,
+          "result": "win",
+          "seconds": 172.983,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 8664,
+            "2/normal": 17020,
+            "1/skill1": 10287,
+            "1/normal": 19509,
+            "2/skill1": 6232,
+            "1/reaction:swirl": 1160,
+            "2/skill3": 3201,
+            "2/skill2": 3927
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 45
+          },
+          "retreatCues": 41,
+          "contact": {
+            "combatFrames": 10226,
+            "travelerAlive": 44,
+            "inRangeFrames": 9199,
+            "releases": 44,
+            "travelerWithin": 4
+          }
+        },
+        {
+          "seed": 3911,
+          "result": "win",
+          "seconds": 186.467,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 6726,
+            "2/normal": 18617,
+            "1/skill1": 10449,
+            "1/normal": 20128,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 1040,
+            "2/skill3": 2910,
+            "2/skill2": 3570
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 270,
+            "2/mond-watchtower-1": 90
+          },
+          "retreatCues": 38,
+          "contact": {
+            "combatFrames": 9766,
+            "travelerAlive": 43,
+            "inRangeFrames": 8846,
+            "releases": 48,
+            "travelerWithin": 8
+          }
+        },
+        {
+          "seed": 9043,
+          "result": "wipe",
+          "seconds": 207.567,
+          "bossHp": 15107,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 3990,
+            "2/normal": 21666,
+            "1/skill1": 6561,
+            "1/normal": 10804,
+            "2/skill1": 5904,
+            "1/reaction:swirl": 520,
+            "2/skill3": 1164,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 270,
+            "2/mond-watchtower-1": 315
+          },
+          "retreatCues": 44,
+          "contact": {
+            "combatFrames": 4679,
+            "travelerAlive": 21,
+            "inRangeFrames": 4311,
+            "releases": 54,
+            "travelerWithin": 6
+          }
+        },
+        {
+          "seed": 12143,
+          "result": "wipe",
+          "seconds": 138.233,
+          "bossHp": 38394,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 1824,
+            "2/normal": 14352,
+            "1/skill1": 2916,
+            "1/normal": 4736,
+            "2/skill1": 3936,
+            "1/reaction:swirl": 200,
+            "2/skill3": 582,
+            "2/skill2": 3060
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 270,
+            "2/mond-watchtower-1": 315
+          },
+          "retreatCues": 28,
+          "contact": {
+            "combatFrames": 2139,
+            "travelerAlive": 10,
+            "inRangeFrames": 2000,
+            "releases": 36,
+            "travelerWithin": 6
+          }
+        },
+        {
+          "seed": 18493,
+          "result": "wipe",
+          "seconds": 145.967,
+          "bossHp": 27084,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 3591,
+            "1/skill1": 5832,
+            "2/normal": 15088,
+            "1/normal": 9768,
+            "2/skill1": 4264,
+            "1/reaction:swirl": 440,
+            "2/skill3": 873,
+            "2/skill2": 3060
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 270,
+            "2/mond-watchtower-1": 315
+          },
+          "retreatCues": 28,
+          "contact": {
+            "combatFrames": 4217,
+            "travelerAlive": 19,
+            "inRangeFrames": 3834,
+            "releases": 38,
+            "travelerWithin": 6
+          }
+        },
+        {
+          "seed": 18590,
+          "result": "win",
+          "seconds": 174.1,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7239,
+            "2/normal": 17227,
+            "1/skill1": 10206,
+            "1/normal": 20276,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 1160,
+            "2/skill3": 3201,
+            "2/skill2": 4131
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 180
+          },
+          "retreatCues": 38,
+          "contact": {
+            "combatFrames": 10293,
+            "travelerAlive": 45,
+            "inRangeFrames": 9423,
+            "releases": 45,
+            "travelerWithin": 10
+          }
+        },
+        {
+          "seed": 18687,
+          "result": "wipe",
+          "seconds": 115.167,
+          "bossHp": 44977,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 1824,
+            "1/skill1": 2025,
+            "2/normal": 12420,
+            "1/normal": 3552,
+            "2/skill1": 2624,
+            "1/reaction:swirl": 160,
+            "2/skill3": 582,
+            "2/skill2": 1836
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 270,
+            "2/mond-watchtower-1": 315
+          },
+          "retreatCues": 19,
+          "contact": {
+            "combatFrames": 2138,
+            "travelerAlive": 10,
+            "inRangeFrames": 1995,
+            "releases": 30,
+            "travelerWithin": 6
+          }
+        },
+        {
+          "seed": 18784,
+          "result": "wipe",
+          "seconds": 203.717,
+          "bossHp": 14309,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 4560,
+            "1/normal": 11248,
+            "2/normal": 21528,
+            "1/skill1": 6804,
+            "2/skill1": 5904,
+            "1/reaction:swirl": 520,
+            "2/skill3": 1455,
+            "2/skill2": 3672
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 270,
+            "2/mond-watchtower-1": 315
+          },
+          "retreatCues": 45,
+          "contact": {
+            "combatFrames": 5372,
+            "travelerAlive": 24,
+            "inRangeFrames": 4940,
+            "releases": 53,
+            "travelerWithin": 6
+          }
+        },
+        {
+          "seed": 18881,
+          "result": "wipe",
+          "seconds": 223.067,
+          "bossHp": 6076,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 5016,
+            "1/skill1": 7776,
+            "2/normal": 23000,
+            "1/normal": 13912,
+            "2/skill1": 6888,
+            "1/reaction:swirl": 720,
+            "2/skill3": 2328,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 270,
+            "2/mond-watchtower-1": 315
+          },
+          "retreatCues": 47,
+          "contact": {
+            "combatFrames": 7457,
+            "travelerAlive": 33,
+            "inRangeFrames": 6848,
+            "releases": 58,
+            "travelerWithin": 10
+          }
+        },
+        {
+          "seed": 18978,
+          "result": "wipe",
+          "seconds": 188.317,
+          "bossHp": 12987,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 4560,
+            "1/normal": 13616,
+            "2/normal": 19320,
+            "1/skill1": 7533,
+            "2/skill1": 6232,
+            "1/reaction:swirl": 640,
+            "2/skill3": 1746,
+            "2/skill2": 3366
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 270,
+            "2/mond-watchtower-1": 315
+          },
+          "retreatCues": 41,
+          "contact": {
+            "combatFrames": 6527,
+            "travelerAlive": 29,
+            "inRangeFrames": 6014,
+            "releases": 49,
+            "travelerWithin": 9
+          }
+        }
+      ]
+    },
+    {
+      "contactDamage": 33,
+      "wins": 7,
+      "trials": 10,
+      "winTimeMean": 175.92614285714285,
+      "rows": [
+        {
+          "seed": 1973,
+          "result": "win",
+          "seconds": 172.983,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 8664,
+            "2/normal": 17020,
+            "1/skill1": 10287,
+            "1/normal": 19509,
+            "2/skill1": 6232,
+            "1/reaction:swirl": 1160,
+            "2/skill3": 3201,
+            "2/skill2": 3927
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 33
+          },
+          "retreatCues": 41,
+          "contact": {
+            "combatFrames": 10226,
+            "travelerAlive": 44,
+            "inRangeFrames": 9199,
+            "releases": 44,
+            "travelerWithin": 4
+          }
+        },
+        {
+          "seed": 3911,
+          "result": "win",
+          "seconds": 172.3,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 6924,
+            "2/normal": 17020,
+            "1/skill1": 10935,
+            "1/normal": 21460,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 1080,
+            "2/skill3": 2910,
+            "2/skill2": 3111
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 231
+          },
+          "retreatCues": 35,
+          "contact": {
+            "combatFrames": 10188,
+            "travelerAlive": 44,
+            "inRangeFrames": 9266,
+            "releases": 44,
+            "travelerWithin": 9
+          }
+        },
+        {
+          "seed": 9043,
+          "result": "win",
+          "seconds": 169.383,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7296,
+            "2/normal": 16836,
+            "1/skill1": 12150,
+            "1/normal": 20356,
+            "2/skill1": 6232,
+            "1/reaction:swirl": 1160,
+            "2/skill3": 2910,
+            "2/skill2": 3060
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 264
+          },
+          "retreatCues": 37,
+          "contact": {
+            "combatFrames": 10010,
+            "travelerAlive": 44,
+            "inRangeFrames": 9177,
+            "releases": 44,
+            "travelerWithin": 11
+          }
+        },
+        {
+          "seed": 12143,
+          "result": "wipe",
+          "seconds": 180.583,
+          "bossHp": 27598,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 2280,
+            "2/normal": 19320,
+            "1/skill1": 4374,
+            "1/normal": 7252,
+            "2/skill1": 4592,
+            "1/reaction:swirl": 360,
+            "2/skill3": 1164,
+            "2/skill2": 3060
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 297,
+            "2/mond-watchtower-1": 297
+          },
+          "retreatCues": 35,
+          "contact": {
+            "combatFrames": 3756,
+            "travelerAlive": 17,
+            "inRangeFrames": 3500,
+            "releases": 47,
+            "travelerWithin": 9
+          }
+        },
+        {
+          "seed": 18493,
+          "result": "wipe",
+          "seconds": 242.217,
+          "bossHp": 3979,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 5415,
+            "1/skill1": 7776,
+            "2/normal": 25760,
+            "1/normal": 14208,
+            "2/skill1": 6232,
+            "1/reaction:swirl": 600,
+            "2/skill3": 1746,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 297,
+            "2/mond-watchtower-1": 297
+          },
+          "retreatCues": 49,
+          "contact": {
+            "combatFrames": 6296,
+            "travelerAlive": 28,
+            "inRangeFrames": 5738,
+            "releases": 63,
+            "travelerWithin": 9
+          }
+        },
+        {
+          "seed": 18590,
+          "result": "win",
+          "seconds": 174.1,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7239,
+            "2/normal": 17227,
+            "1/skill1": 10206,
+            "1/normal": 20276,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 1160,
+            "2/skill3": 3201,
+            "2/skill2": 4131
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 132
+          },
+          "retreatCues": 38,
+          "contact": {
+            "combatFrames": 10293,
+            "travelerAlive": 45,
+            "inRangeFrames": 9423,
+            "releases": 45,
+            "travelerWithin": 10
+          }
+        },
+        {
+          "seed": 18687,
+          "result": "wipe",
+          "seconds": 234.517,
+          "bossHp": 15617,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 3648,
+            "1/skill1": 4455,
+            "2/normal": 25070,
+            "1/normal": 8880,
+            "2/skill1": 5248,
+            "1/reaction:swirl": 440,
+            "2/skill3": 1746,
+            "2/skill2": 4896
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 297,
+            "2/mond-watchtower-1": 297
+          },
+          "retreatCues": 45,
+          "contact": {
+            "combatFrames": 5372,
+            "travelerAlive": 24,
+            "inRangeFrames": 5031,
+            "releases": 61,
+            "travelerWithin": 11
+          }
+        },
+        {
+          "seed": 18784,
+          "result": "win",
+          "seconds": 192.6,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7296,
+            "1/normal": 18648,
+            "2/normal": 19268,
+            "1/skill1": 10692,
+            "2/skill1": 7216,
+            "1/reaction:swirl": 880,
+            "2/skill3": 2328,
+            "2/skill2": 3672
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 297,
+            "2/mond-watchtower-1": 99
+          },
+          "retreatCues": 43,
+          "contact": {
+            "combatFrames": 8837,
+            "travelerAlive": 39,
+            "inRangeFrames": 8102,
+            "releases": 50,
+            "travelerWithin": 9
+          }
+        },
+        {
+          "seed": 18881,
+          "result": "win",
+          "seconds": 177.417,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7296,
+            "1/skill1": 10692,
+            "2/normal": 17342,
+            "1/normal": 19545,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 1080,
+            "2/skill3": 3201,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 231
+          },
+          "retreatCues": 40,
+          "contact": {
+            "combatFrames": 10492,
+            "travelerAlive": 46,
+            "inRangeFrames": 9619,
+            "releases": 46,
+            "travelerWithin": 11
+          }
+        },
+        {
+          "seed": 18978,
+          "result": "win",
+          "seconds": 172.7,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7695,
+            "1/normal": 20276,
+            "2/normal": 17020,
+            "1/skill1": 11178,
+            "2/skill1": 6888,
+            "1/reaction:swirl": 1040,
+            "2/skill3": 2619,
+            "2/skill2": 3284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 264
+          },
+          "retreatCues": 38,
+          "contact": {
+            "combatFrames": 10209,
+            "travelerAlive": 44,
+            "inRangeFrames": 9343,
+            "releases": 44,
+            "travelerWithin": 13
+          }
+        }
+      ]
+    },
+    {
+      "contactDamage": 22,
+      "wins": 10,
+      "trials": 10,
+      "winTimeMean": 185.2116,
+      "rows": [
+        {
+          "seed": 1973,
+          "result": "win",
+          "seconds": 172.983,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 8664,
+            "2/normal": 17020,
+            "1/skill1": 10287,
+            "1/normal": 19509,
+            "2/skill1": 6232,
+            "1/reaction:swirl": 1160,
+            "2/skill3": 3201,
+            "2/skill2": 3927
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 22
+          },
+          "retreatCues": 41,
+          "contact": {
+            "combatFrames": 10226,
+            "travelerAlive": 44,
+            "inRangeFrames": 9199,
+            "releases": 44,
+            "travelerWithin": 4
+          }
+        },
+        {
+          "seed": 3911,
+          "result": "win",
+          "seconds": 172.3,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 6924,
+            "2/normal": 17020,
+            "1/skill1": 10935,
+            "1/normal": 21460,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 1080,
+            "2/skill3": 2910,
+            "2/skill2": 3111
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 154
+          },
+          "retreatCues": 35,
+          "contact": {
+            "combatFrames": 10188,
+            "travelerAlive": 44,
+            "inRangeFrames": 9266,
+            "releases": 44,
+            "travelerWithin": 9
+          }
+        },
+        {
+          "seed": 9043,
+          "result": "win",
+          "seconds": 169.383,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7296,
+            "2/normal": 16836,
+            "1/skill1": 12150,
+            "1/normal": 20356,
+            "2/skill1": 6232,
+            "1/reaction:swirl": 1160,
+            "2/skill3": 2910,
+            "2/skill2": 3060
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 176
+          },
+          "retreatCues": 37,
+          "contact": {
+            "combatFrames": 10010,
+            "travelerAlive": 44,
+            "inRangeFrames": 9177,
+            "releases": 44,
+            "travelerWithin": 11
+          }
+        },
+        {
+          "seed": 12143,
+          "result": "win",
+          "seconds": 231.75,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 5871,
+            "2/normal": 23863,
+            "1/skill1": 9720,
+            "1/normal": 16428,
+            "2/skill1": 7216,
+            "1/reaction:swirl": 800,
+            "2/skill3": 2328,
+            "2/skill2": 3774
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 286,
+            "2/mond-watchtower-1": 110
+          },
+          "retreatCues": 48,
+          "contact": {
+            "combatFrames": 8145,
+            "travelerAlive": 36,
+            "inRangeFrames": 7537,
+            "releases": 60,
+            "travelerWithin": 13
+          }
+        },
+        {
+          "seed": 18493,
+          "result": "win",
+          "seconds": 165.783,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7239,
+            "1/skill1": 11664,
+            "2/normal": 16538,
+            "1/normal": 21608,
+            "2/skill1": 6232,
+            "1/reaction:swirl": 1040,
+            "2/skill3": 2619,
+            "2/skill2": 3060
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 264
+          },
+          "retreatCues": 33,
+          "contact": {
+            "combatFrames": 9794,
+            "travelerAlive": 43,
+            "inRangeFrames": 9031,
+            "releases": 43,
+            "travelerWithin": 14
+          }
+        },
+        {
+          "seed": 18590,
+          "result": "win",
+          "seconds": 174.1,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7239,
+            "2/normal": 17227,
+            "1/skill1": 10206,
+            "1/normal": 20276,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 1160,
+            "2/skill3": 3201,
+            "2/skill2": 4131
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 88
+          },
+          "retreatCues": 38,
+          "contact": {
+            "combatFrames": 10293,
+            "travelerAlive": 45,
+            "inRangeFrames": 9423,
+            "releases": 45,
+            "travelerWithin": 10
+          }
+        },
+        {
+          "seed": 18687,
+          "result": "win",
+          "seconds": 247.95,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 6384,
+            "1/skill1": 7047,
+            "2/normal": 25676,
+            "1/normal": 15836,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 880,
+            "2/skill3": 2619,
+            "2/skill2": 4998
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 286,
+            "2/mond-watchtower-1": 132
+          },
+          "retreatCues": 48,
+          "contact": {
+            "combatFrames": 8375,
+            "travelerAlive": 37,
+            "inRangeFrames": 7835,
+            "releases": 64,
+            "travelerWithin": 16
+          }
+        },
+        {
+          "seed": 18784,
+          "result": "win",
+          "seconds": 167.75,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7752,
+            "1/normal": 20794,
+            "2/normal": 16470,
+            "1/skill1": 11745,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 1000,
+            "2/skill3": 2619,
+            "2/skill2": 3060
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 220
+          },
+          "retreatCues": 37,
+          "contact": {
+            "combatFrames": 9912,
+            "travelerAlive": 43,
+            "inRangeFrames": 9115,
+            "releases": 43,
+            "travelerWithin": 11
+          }
+        },
+        {
+          "seed": 18881,
+          "result": "win",
+          "seconds": 177.417,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7296,
+            "1/skill1": 10692,
+            "2/normal": 17342,
+            "1/normal": 19545,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 1080,
+            "2/skill3": 3201,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 154
+          },
+          "retreatCues": 40,
+          "contact": {
+            "combatFrames": 10492,
+            "travelerAlive": 46,
+            "inRangeFrames": 9619,
+            "releases": 46,
+            "travelerWithin": 11
+          }
+        },
+        {
+          "seed": 18978,
+          "result": "win",
+          "seconds": 172.7,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7695,
+            "1/normal": 20276,
+            "2/normal": 17020,
+            "1/skill1": 11178,
+            "2/skill1": 6888,
+            "1/reaction:swirl": 1040,
+            "2/skill3": 2619,
+            "2/skill2": 3284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 176
+          },
+          "retreatCues": 38,
+          "contact": {
+            "combatFrames": 10209,
+            "travelerAlive": 44,
+            "inRangeFrames": 9343,
+            "releases": 44,
+            "travelerWithin": 13
+          }
+        }
+      ]
+    },
+    {
+      "contactDamage": 11,
+      "wins": 10,
+      "trials": 10,
+      "winTimeMean": 171.6983,
+      "rows": [
+        {
+          "seed": 1973,
+          "result": "win",
+          "seconds": 172.983,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 8664,
+            "2/normal": 17020,
+            "1/skill1": 10287,
+            "1/normal": 19509,
+            "2/skill1": 6232,
+            "1/reaction:swirl": 1160,
+            "2/skill3": 3201,
+            "2/skill2": 3927
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 11
+          },
+          "retreatCues": 41,
+          "contact": {
+            "combatFrames": 10226,
+            "travelerAlive": 44,
+            "inRangeFrames": 9199,
+            "releases": 44,
+            "travelerWithin": 4
+          }
+        },
+        {
+          "seed": 3911,
+          "result": "win",
+          "seconds": 172.3,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 6924,
+            "2/normal": 17020,
+            "1/skill1": 10935,
+            "1/normal": 21460,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 1080,
+            "2/skill3": 2910,
+            "2/skill2": 3111
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 77
+          },
+          "retreatCues": 35,
+          "contact": {
+            "combatFrames": 10188,
+            "travelerAlive": 44,
+            "inRangeFrames": 9266,
+            "releases": 44,
+            "travelerWithin": 9
+          }
+        },
+        {
+          "seed": 9043,
+          "result": "win",
+          "seconds": 169.383,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7296,
+            "2/normal": 16836,
+            "1/skill1": 12150,
+            "1/normal": 20356,
+            "2/skill1": 6232,
+            "1/reaction:swirl": 1160,
+            "2/skill3": 2910,
+            "2/skill2": 3060
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 88
+          },
+          "retreatCues": 37,
+          "contact": {
+            "combatFrames": 10010,
+            "travelerAlive": 44,
+            "inRangeFrames": 9177,
+            "releases": 44,
+            "travelerWithin": 11
+          }
+        },
+        {
+          "seed": 12143,
+          "result": "win",
+          "seconds": 168.517,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 6783,
+            "2/normal": 16722,
+            "1/skill1": 12393,
+            "1/normal": 20572,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 1000,
+            "2/skill3": 2910,
+            "2/skill2": 3060
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 165
+          },
+          "retreatCues": 35,
+          "contact": {
+            "combatFrames": 9961,
+            "travelerAlive": 43,
+            "inRangeFrames": 9227,
+            "releases": 43,
+            "travelerWithin": 15
+          }
+        },
+        {
+          "seed": 18493,
+          "result": "win",
+          "seconds": 165.783,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7239,
+            "1/skill1": 11664,
+            "2/normal": 16538,
+            "1/normal": 21608,
+            "2/skill1": 6232,
+            "1/reaction:swirl": 1040,
+            "2/skill3": 2619,
+            "2/skill2": 3060
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 132
+          },
+          "retreatCues": 33,
+          "contact": {
+            "combatFrames": 9794,
+            "travelerAlive": 43,
+            "inRangeFrames": 9031,
+            "releases": 43,
+            "travelerWithin": 14
+          }
+        },
+        {
+          "seed": 18590,
+          "result": "win",
+          "seconds": 174.1,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7239,
+            "2/normal": 17227,
+            "1/skill1": 10206,
+            "1/normal": 20276,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 1160,
+            "2/skill3": 3201,
+            "2/skill2": 4131
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 44
+          },
+          "retreatCues": 38,
+          "contact": {
+            "combatFrames": 10293,
+            "travelerAlive": 45,
+            "inRangeFrames": 9423,
+            "releases": 45,
+            "travelerWithin": 10
+          }
+        },
+        {
+          "seed": 18687,
+          "result": "win",
+          "seconds": 176.05,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 8208,
+            "1/skill1": 9234,
+            "2/normal": 17265,
+            "1/normal": 20128,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 1120,
+            "2/skill3": 3201,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 154
+          },
+          "retreatCues": 31,
+          "contact": {
+            "combatFrames": 10410,
+            "travelerAlive": 45,
+            "inRangeFrames": 9676,
+            "releases": 45,
+            "travelerWithin": 17
+          }
+        },
+        {
+          "seed": 18784,
+          "result": "win",
+          "seconds": 167.75,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7752,
+            "1/normal": 20794,
+            "2/normal": 16470,
+            "1/skill1": 11745,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 1000,
+            "2/skill3": 2619,
+            "2/skill2": 3060
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 110
+          },
+          "retreatCues": 37,
+          "contact": {
+            "combatFrames": 9912,
+            "travelerAlive": 43,
+            "inRangeFrames": 9115,
+            "releases": 43,
+            "travelerWithin": 11
+          }
+        },
+        {
+          "seed": 18881,
+          "result": "win",
+          "seconds": 177.417,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7296,
+            "1/skill1": 10692,
+            "2/normal": 17342,
+            "1/normal": 19545,
+            "2/skill1": 6560,
+            "1/reaction:swirl": 1080,
+            "2/skill3": 3201,
+            "2/skill2": 4284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 77
+          },
+          "retreatCues": 40,
+          "contact": {
+            "combatFrames": 10492,
+            "travelerAlive": 46,
+            "inRangeFrames": 9619,
+            "releases": 46,
+            "travelerWithin": 11
+          }
+        },
+        {
+          "seed": 18978,
+          "result": "win",
+          "seconds": 172.7,
+          "bossHp": 0,
+          "startingStats": [
+            [
+              71,
+              268,
+              268
+            ],
+            [
+              51,
+              278,
+              278
+            ]
+          ],
+          "damageToBoss": {
+            "1/skill2": 7695,
+            "1/normal": 20276,
+            "2/normal": 17020,
+            "1/skill1": 11178,
+            "2/skill1": 6888,
+            "1/reaction:swirl": 1040,
+            "2/skill3": 2619,
+            "2/skill2": 3284
+          },
+          "receivedDamage": {
+            "1/mond-watchtower-1": 88
+          },
+          "retreatCues": 38,
+          "contact": {
+            "combatFrames": 10209,
+            "travelerAlive": 44,
+            "inRangeFrames": 9343,
+            "releases": 44,
+            "travelerWithin": 13
+          }
+        }
+      ]
+    }
+  ],
+  "holdout": {
+    "contactDamage": 33,
+    "wins": 19,
+    "trials": 30,
+    "winTimeMean": 195.4552105263158,
+    "rows": [
+      {
+        "seed": 274019,
+        "result": "win",
+        "seconds": 244.633,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 5472,
+          "1/normal": 15984,
+          "2/normal": 25376,
+          "1/skill1": 8667,
+          "2/skill1": 6888,
+          "1/reaction:swirl": 680,
+          "2/skill3": 2037,
+          "2/skill2": 4896
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 99
+        },
+        "retreatCues": 55,
+        "contact": {
+          "combatFrames": 7457,
+          "travelerAlive": 33,
+          "inRangeFrames": 6947,
+          "releases": 63,
+          "travelerWithin": 11
+        }
+      },
+      {
+        "seed": 281938,
+        "result": "wipe",
+        "seconds": 203.767,
+        "bossHp": 5359,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 5016,
+          "2/normal": 20838,
+          "1/normal": 15984,
+          "1/skill1": 8262,
+          "2/skill1": 6888,
+          "1/reaction:swirl": 720,
+          "2/skill3": 2037,
+          "2/skill2": 4896
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 297
+        },
+        "retreatCues": 40,
+        "contact": {
+          "combatFrames": 7457,
+          "travelerAlive": 33,
+          "inRangeFrames": 6982,
+          "releases": 53,
+          "travelerWithin": 13
+        }
+      },
+      {
+        "seed": 289857,
+        "result": "win",
+        "seconds": 170.633,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 7467,
+          "2/normal": 17073,
+          "1/skill1": 11421,
+          "1/normal": 20720,
+          "2/skill1": 6560,
+          "1/reaction:swirl": 1080,
+          "2/skill3": 2619,
+          "2/skill2": 3060
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 231
+        },
+        "retreatCues": 37,
+        "contact": {
+          "combatFrames": 10085,
+          "travelerAlive": 44,
+          "inRangeFrames": 9230,
+          "releases": 44,
+          "travelerWithin": 10
+        }
+      },
+      {
+        "seed": 297776,
+        "result": "wipe",
+        "seconds": 192.167,
+        "bossHp": 16681,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 4560,
+          "1/normal": 11396,
+          "2/normal": 19688,
+          "1/skill1": 5589,
+          "2/skill1": 5576,
+          "1/reaction:swirl": 480,
+          "2/skill3": 1746,
+          "2/skill2": 4284
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 297
+        },
+        "retreatCues": 34,
+        "contact": {
+          "combatFrames": 5834,
+          "travelerAlive": 26,
+          "inRangeFrames": 5441,
+          "releases": 50,
+          "travelerWithin": 10
+        }
+      },
+      {
+        "seed": 305695,
+        "result": "win",
+        "seconds": 174.233,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 7467,
+          "2/normal": 17112,
+          "1/skill1": 10692,
+          "1/normal": 20868,
+          "2/skill1": 6712,
+          "1/reaction:swirl": 960,
+          "2/skill3": 2619,
+          "2/skill2": 3570
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297
+        },
+        "retreatCues": 33,
+        "contact": {
+          "combatFrames": 10223,
+          "travelerAlive": 45,
+          "inRangeFrames": 9422,
+          "releases": 45,
+          "travelerWithin": 14
+        }
+      },
+      {
+        "seed": 313614,
+        "result": "win",
+        "seconds": 262.567,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 5871,
+          "2/normal": 27809,
+          "1/skill1": 7614,
+          "1/normal": 14208,
+          "2/skill1": 7216,
+          "1/reaction:swirl": 640,
+          "2/skill3": 1746,
+          "2/skill2": 4896
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 231
+        },
+        "retreatCues": 53,
+        "contact": {
+          "combatFrames": 6758,
+          "travelerAlive": 30,
+          "inRangeFrames": 6285,
+          "releases": 68,
+          "travelerWithin": 12
+        }
+      },
+      {
+        "seed": 321533,
+        "result": "win",
+        "seconds": 167.417,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 7410,
+          "1/skill1": 11340,
+          "2/normal": 16560,
+          "1/normal": 21491,
+          "2/skill1": 6560,
+          "1/reaction:swirl": 960,
+          "2/skill3": 2619,
+          "2/skill2": 3060
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 264
+        },
+        "retreatCues": 37,
+        "contact": {
+          "combatFrames": 9892,
+          "travelerAlive": 43,
+          "inRangeFrames": 8982,
+          "releases": 43,
+          "travelerWithin": 10
+        }
+      },
+      {
+        "seed": 329452,
+        "result": "wipe",
+        "seconds": 230.667,
+        "bossHp": 6531,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 4560,
+          "1/normal": 13912,
+          "2/normal": 24104,
+          "1/skill1": 7047,
+          "2/skill1": 7216,
+          "1/reaction:swirl": 600,
+          "2/skill3": 1746,
+          "2/skill2": 4284
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 297
+        },
+        "retreatCues": 45,
+        "contact": {
+          "combatFrames": 6758,
+          "travelerAlive": 30,
+          "inRangeFrames": 6345,
+          "releases": 60,
+          "travelerWithin": 12
+        }
+      },
+      {
+        "seed": 337371,
+        "result": "win",
+        "seconds": 195.067,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 6726,
+          "1/normal": 18648,
+          "2/normal": 19791,
+          "1/skill1": 10449,
+          "2/skill1": 6232,
+          "1/reaction:swirl": 960,
+          "2/skill3": 2910,
+          "2/skill2": 4284
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 99
+        },
+        "retreatCues": 39,
+        "contact": {
+          "combatFrames": 8837,
+          "travelerAlive": 39,
+          "inRangeFrames": 8095,
+          "releases": 50,
+          "travelerWithin": 11
+        }
+      },
+      {
+        "seed": 345290,
+        "result": "win",
+        "seconds": 197.25,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 6840,
+          "1/normal": 18352,
+          "2/normal": 20055,
+          "1/skill1": 10287,
+          "2/skill1": 6232,
+          "1/reaction:swirl": 1040,
+          "2/skill3": 2910,
+          "2/skill2": 4284
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 132
+        },
+        "retreatCues": 46,
+        "contact": {
+          "combatFrames": 9073,
+          "travelerAlive": 40,
+          "inRangeFrames": 8306,
+          "releases": 51,
+          "travelerWithin": 9
+        }
+      },
+      {
+        "seed": 353209,
+        "result": "wipe",
+        "seconds": 223.067,
+        "bossHp": 109,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 6498,
+          "2/normal": 22816,
+          "1/skill1": 9720,
+          "1/normal": 16724,
+          "2/skill1": 7544,
+          "1/reaction:swirl": 880,
+          "2/skill3": 2037,
+          "2/skill2": 3672
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 297
+        },
+        "retreatCues": 42,
+        "contact": {
+          "combatFrames": 8150,
+          "travelerAlive": 36,
+          "inRangeFrames": 7520,
+          "releases": 58,
+          "travelerWithin": 10
+        }
+      },
+      {
+        "seed": 361128,
+        "result": "wipe",
+        "seconds": 153.667,
+        "bossHp": 22340,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 4503,
+          "1/normal": 11396,
+          "2/normal": 15732,
+          "1/skill1": 6318,
+          "2/skill1": 4920,
+          "1/reaction:swirl": 480,
+          "2/skill3": 1455,
+          "2/skill2": 2856
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 297
+        },
+        "retreatCues": 22,
+        "contact": {
+          "combatFrames": 5372,
+          "travelerAlive": 24,
+          "inRangeFrames": 5061,
+          "releases": 40,
+          "travelerWithin": 11
+        }
+      },
+      {
+        "seed": 369047,
+        "result": "wipe",
+        "seconds": 230.767,
+        "bossHp": 11299,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 4104,
+          "2/normal": 24242,
+          "1/normal": 10360,
+          "1/skill1": 6156,
+          "2/skill1": 6888,
+          "1/reaction:swirl": 600,
+          "2/skill3": 1455,
+          "2/skill2": 4896
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 297
+        },
+        "retreatCues": 47,
+        "contact": {
+          "combatFrames": 4916,
+          "travelerAlive": 22,
+          "inRangeFrames": 4571,
+          "releases": 60,
+          "travelerWithin": 10
+        }
+      },
+      {
+        "seed": 376966,
+        "result": "win",
+        "seconds": 170.583,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 7638,
+          "2/normal": 17066,
+          "1/skill1": 11421,
+          "1/normal": 20556,
+          "2/skill1": 6560,
+          "1/reaction:swirl": 1080,
+          "2/skill3": 2619,
+          "2/skill2": 3060
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 231
+        },
+        "retreatCues": 37,
+        "contact": {
+          "combatFrames": 10082,
+          "travelerAlive": 44,
+          "inRangeFrames": 9162,
+          "releases": 44,
+          "travelerWithin": 11
+        }
+      },
+      {
+        "seed": 384885,
+        "result": "wipe",
+        "seconds": 226.817,
+        "bossHp": 7341,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 4104,
+          "2/normal": 23414,
+          "1/skill1": 7533,
+          "1/normal": 13394,
+          "2/skill1": 7544,
+          "1/reaction:swirl": 640,
+          "2/skill3": 1746,
+          "2/skill2": 4284
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 297
+        },
+        "retreatCues": 46,
+        "contact": {
+          "combatFrames": 6296,
+          "travelerAlive": 28,
+          "inRangeFrames": 5854,
+          "releases": 59,
+          "travelerWithin": 10
+        }
+      },
+      {
+        "seed": 392804,
+        "result": "win",
+        "seconds": 201.65,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 7296,
+          "2/normal": 20186,
+          "1/skill1": 9477,
+          "1/normal": 17908,
+          "2/skill1": 6560,
+          "1/reaction:swirl": 920,
+          "2/skill3": 2910,
+          "2/skill2": 4743
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 132
+        },
+        "retreatCues": 41,
+        "contact": {
+          "combatFrames": 8837,
+          "travelerAlive": 39,
+          "inRangeFrames": 8144,
+          "releases": 52,
+          "travelerWithin": 12
+        }
+      },
+      {
+        "seed": 400723,
+        "result": "win",
+        "seconds": 191.3,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 7296,
+          "1/normal": 18944,
+          "2/normal": 19506,
+          "1/skill1": 10854,
+          "2/skill1": 6560,
+          "1/reaction:swirl": 840,
+          "2/skill3": 2328,
+          "2/skill2": 3672
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 99
+        },
+        "retreatCues": 37,
+        "contact": {
+          "combatFrames": 8843,
+          "travelerAlive": 39,
+          "inRangeFrames": 8162,
+          "releases": 49,
+          "travelerWithin": 11
+        }
+      },
+      {
+        "seed": 408642,
+        "result": "win",
+        "seconds": 221.983,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 6213,
+          "2/normal": 22679,
+          "1/normal": 18056,
+          "1/skill1": 8424,
+          "2/skill1": 7216,
+          "1/reaction:swirl": 800,
+          "2/skill3": 2328,
+          "2/skill2": 4284
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 198
+        },
+        "retreatCues": 41,
+        "contact": {
+          "combatFrames": 9299,
+          "travelerAlive": 41,
+          "inRangeFrames": 8581,
+          "releases": 57,
+          "travelerWithin": 14
+        }
+      },
+      {
+        "seed": 416561,
+        "result": "win",
+        "seconds": 169.983,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 7296,
+          "1/normal": 21107,
+          "2/normal": 16928,
+          "1/skill1": 10935,
+          "2/skill1": 6232,
+          "1/reaction:swirl": 920,
+          "2/skill3": 2910,
+          "2/skill2": 3672
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 264
+        },
+        "retreatCues": 36,
+        "contact": {
+          "combatFrames": 10046,
+          "travelerAlive": 44,
+          "inRangeFrames": 9142,
+          "releases": 44,
+          "travelerWithin": 9
+        }
+      },
+      {
+        "seed": 424480,
+        "result": "win",
+        "seconds": 170.55,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 7752,
+          "2/normal": 16756,
+          "1/skill1": 11259,
+          "1/normal": 20128,
+          "2/skill1": 6232,
+          "1/reaction:swirl": 1000,
+          "2/skill3": 3201,
+          "2/skill2": 3672
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 264
+        },
+        "retreatCues": 39,
+        "contact": {
+          "combatFrames": 10080,
+          "travelerAlive": 44,
+          "inRangeFrames": 9117,
+          "releases": 44,
+          "travelerWithin": 9
+        }
+      },
+      {
+        "seed": 432399,
+        "result": "win",
+        "seconds": 236.1,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 6213,
+          "2/normal": 24518,
+          "1/skill1": 8505,
+          "1/normal": 15540,
+          "2/skill1": 7544,
+          "1/reaction:swirl": 760,
+          "2/skill3": 2037,
+          "2/skill2": 4883
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 231
+        },
+        "retreatCues": 48,
+        "contact": {
+          "combatFrames": 7688,
+          "travelerAlive": 34,
+          "inRangeFrames": 6990,
+          "releases": 61,
+          "travelerWithin": 10
+        }
+      },
+      {
+        "seed": 440318,
+        "result": "win",
+        "seconds": 168.65,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 6840,
+          "1/skill1": 11178,
+          "2/normal": 16744,
+          "1/normal": 21508,
+          "2/skill1": 6560,
+          "1/reaction:swirl": 1200,
+          "2/skill3": 2910,
+          "2/skill2": 3060
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 198
+        },
+        "retreatCues": 36,
+        "contact": {
+          "combatFrames": 9966,
+          "travelerAlive": 43,
+          "inRangeFrames": 8956,
+          "releases": 43,
+          "travelerWithin": 8
+        }
+      },
+      {
+        "seed": 448237,
+        "result": "win",
+        "seconds": 175.267,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 7296,
+          "1/normal": 19240,
+          "2/normal": 17323,
+          "1/skill1": 11016,
+          "2/skill1": 6560,
+          "1/reaction:swirl": 1080,
+          "2/skill3": 3201,
+          "2/skill2": 4284
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 264
+        },
+        "retreatCues": 33,
+        "contact": {
+          "combatFrames": 10363,
+          "travelerAlive": 45,
+          "inRangeFrames": 9587,
+          "releases": 45,
+          "travelerWithin": 14
+        }
+      },
+      {
+        "seed": 456156,
+        "result": "win",
+        "seconds": 207.4,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 6384,
+          "2/normal": 21160,
+          "1/skill1": 10287,
+          "1/normal": 17760,
+          "2/skill1": 6506,
+          "1/reaction:swirl": 1000,
+          "2/skill3": 2619,
+          "2/skill2": 4284
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 165
+        },
+        "retreatCues": 41,
+        "contact": {
+          "combatFrames": 8837,
+          "travelerAlive": 39,
+          "inRangeFrames": 8243,
+          "releases": 53,
+          "travelerWithin": 13
+        }
+      },
+      {
+        "seed": 464075,
+        "result": "win",
+        "seconds": 212.833,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 6384,
+          "1/normal": 17908,
+          "2/normal": 21495,
+          "1/skill1": 10044,
+          "2/skill1": 6888,
+          "1/reaction:swirl": 960,
+          "2/skill3": 2037,
+          "2/skill2": 4284
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 132
+        },
+        "retreatCues": 44,
+        "contact": {
+          "combatFrames": 8376,
+          "travelerAlive": 37,
+          "inRangeFrames": 7819,
+          "releases": 55,
+          "travelerWithin": 12
+        }
+      },
+      {
+        "seed": 471994,
+        "result": "wipe",
+        "seconds": 257.617,
+        "bossHp": 6976,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 4047,
+          "1/normal": 11544,
+          "2/normal": 26588,
+          "1/skill1": 6399,
+          "2/skill1": 7954,
+          "1/reaction:swirl": 600,
+          "2/skill3": 1455,
+          "2/skill2": 4437
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 297
+        },
+        "retreatCues": 53,
+        "contact": {
+          "combatFrames": 4910,
+          "travelerAlive": 22,
+          "inRangeFrames": 4569,
+          "releases": 67,
+          "travelerWithin": 10
+        }
+      },
+      {
+        "seed": 479913,
+        "result": "wipe",
+        "seconds": 230.667,
+        "bossHp": 8075,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 4560,
+          "1/normal": 12728,
+          "2/normal": 23828,
+          "1/skill1": 7371,
+          "2/skill1": 6888,
+          "1/reaction:swirl": 520,
+          "2/skill3": 1746,
+          "2/skill2": 4284
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 297
+        },
+        "retreatCues": 44,
+        "contact": {
+          "combatFrames": 6296,
+          "travelerAlive": 28,
+          "inRangeFrames": 5788,
+          "releases": 60,
+          "travelerWithin": 11
+        }
+      },
+      {
+        "seed": 487832,
+        "result": "win",
+        "seconds": 175.55,
+        "bossHp": 0,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 7752,
+          "1/normal": 19980,
+          "2/normal": 17480,
+          "1/skill1": 10206,
+          "2/skill1": 6312,
+          "1/reaction:swirl": 1040,
+          "2/skill3": 3201,
+          "2/skill2": 4029
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297
+        },
+        "retreatCues": 35,
+        "contact": {
+          "combatFrames": 9998,
+          "travelerAlive": 44,
+          "inRangeFrames": 9262,
+          "releases": 45,
+          "travelerWithin": 13
+        }
+      },
+      {
+        "seed": 495751,
+        "result": "wipe",
+        "seconds": 203.817,
+        "bossHp": 17694,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 3648,
+          "2/normal": 21528,
+          "1/skill1": 5427,
+          "1/normal": 9620,
+          "2/skill1": 5904,
+          "1/reaction:swirl": 440,
+          "2/skill3": 1455,
+          "2/skill2": 4284
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 297
+        },
+        "retreatCues": 37,
+        "contact": {
+          "combatFrames": 5378,
+          "travelerAlive": 24,
+          "inRangeFrames": 5014,
+          "releases": 53,
+          "travelerWithin": 10
+        }
+      },
+      {
+        "seed": 503670,
+        "result": "wipe",
+        "seconds": 192.133,
+        "bossHp": 15069,
+        "startingStats": [
+          [
+            71,
+            268,
+            268
+          ],
+          [
+            51,
+            278,
+            278
+          ]
+        ],
+        "damageToBoss": {
+          "1/skill2": 4104,
+          "1/normal": 12284,
+          "2/normal": 19780,
+          "1/skill1": 6804,
+          "2/skill1": 6232,
+          "1/reaction:swirl": 600,
+          "2/skill3": 1455,
+          "2/skill2": 3672
+        },
+        "receivedDamage": {
+          "1/mond-watchtower-1": 297,
+          "2/mond-watchtower-1": 297
+        },
+        "retreatCues": 35,
+        "contact": {
+          "combatFrames": 5835,
+          "travelerAlive": 26,
+          "inRangeFrames": 5385,
+          "releases": 50,
+          "travelerWithin": 10
+        }
+      }
+    ]
+  }
+}
