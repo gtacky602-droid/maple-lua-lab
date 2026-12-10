@@ -18,6 +18,7 @@ return function(C,G)
  local function openTime(run,ticks)
   return math.floor(ticks*run.rules.openScale+.5)
  end
+ local extraTell={baited=54,quiet=22,overhead=22,sweep=9,wake=9}
  local function prepareAttack(s,run,spec,key,span,x,dialogue)
   local b,a=run.boss,run.target or s.actors[s.active]
   if key=='quiet' or key=='baited' then
@@ -41,7 +42,7 @@ return function(C,G)
    ground=spec.arena.floor,height=m.height,mark=mark,origin=b.x,targetSlot=slot,
    damage=math.floor(m.damage*run.rules.attackScale+.5),seen={}}
   b.line=dialogue
-  phase(b,'tell',span)
+  phase(b,'tell',span+extraTell[key])
   log(s,b,'tell:'..key,a.id)
  end
  local function invite(s,run,spec)
@@ -224,6 +225,17 @@ return function(C,G)
   rect(x,y,w,3,color);rect(x,y+h-3,w,3,color)
   rect(x,y,3,h,color);rect(x+w-3,y,3,h,color)
  end
+ local function paintArea(rect,edge,move,n,tick,timing,red,violet)
+   local width=move.hi-move.lo
+   local active=n=='strike' and tick>=timing.impactStart and tick<timing.impactEnd
+   if n~='strike' or tick<timing.impactEnd then
+    local hue=n=='feint' and '#b298be' or active and violet or red
+    edge(rect,move.lo,move.ground-move.height,width,move.height,hue)
+    for x=move.lo+4,move.hi-3,18 do
+     rect(x,move.ground-8,math.min(6,move.hi-x),4,hue)
+    end
+   end
+ end
  local function sword(rect,x,y,dir,stepX,stepY,glow)
   for i=0,9 do
    local x0,y0=x+dir*i*stepX,y+i*stepY
@@ -238,6 +250,8 @@ return function(C,G)
   local cleared=run.status=='clear'
   local hint=cleared and spec.dialogue.clear or hints[b.phase]
   if b.phase=='recover' and not cleared then hint=string.format('反撃のチャンス %.1f秒',(b.span-b.tick)/60) end
+  if b.phase=='tell' and b.move.key=='baited' then hint='誘い返し。赤い枠の近い端へ走る' end
+  if b.phase=='tell' and b.move.key=='overhead' then hint='高い振り下ろし。赤い枠の外へ走る' end
   if b.phase=='tell' and b.move.key=='sweep' then hint='低い横薙ぎ。ジャンプか足場へ' end
   if b.phase=='tell' and b.move.key=='wake' then hint='低い返し波。もう一度ジャンプ' end
   f.boss={name=spec.name,hp=b.hp,maxhp=b.maxhp,x=b.x,y=b.y,dir=b.dir,
@@ -284,22 +298,13 @@ return function(C,G)
    rect(b.x-50,b.y-133,100*(b.span-b.tick)/b.span,6,gold)
   end
   if n=='recover' then rect(b.x-33,b.y-3,66,4,green,.9) end
-  table.move(f.draws,1,#f.draws,#rear.draws+1,rear.draws);f.draws=rear.draws
-  rect=paint(f,s)
   local move=b.move
   if move then
    f.endgameRun.card,f.endgameRun.targetSlot=move.key,move.targetSlot
    f.endgameRun.area={left=move.lo,right=move.hi,top=move.ground-move.height,ground=move.ground}
-   local width=move.hi-move.lo
-   local hue=n=='feint' and '#b298be' or (n=='strike' and violet or red)
-   outline(rect,move.lo,move.ground-move.height,width,move.height,hue)
-   local active=n=='strike' and b.tick>=spec.timing.impactStart and b.tick<spec.timing.impactEnd
-   rect(move.lo,move.ground-move.height,width,move.height,hue,active and .39 or .10)
-   for x=move.lo+4,move.hi-3,18 do
-    rect(x,move.ground-8,6,4,hue)
-    if active then rect(x,move.ground-move.height+6+(math.floor(x)%19),12,4,'#f0ddff',.8) end
-   end
+   paintArea(rect,outline,move,n,b.tick,spec.timing,red,violet)
   end
+  table.move(f.draws,1,#f.draws,#rear.draws+1,rear.draws);f.draws=rear.draws
   f.commands=#f.draws
  end
  return D
