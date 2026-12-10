@@ -61,7 +61,7 @@ return function(C,G,M)
    local g=z.shape
    G.drawShape(rect,g,ink,false,true)
    if z.active then
-    rect(g.left+3,g.top+3,g.right-g.left-6,g.bottom-g.top-6,storm,.35,true)
+    rect(g.left,g.top,g.right-g.left,g.bottom-g.top,storm,.35)
     rect(g.left+3,g.bottom-6,g.right-g.left-6,3,bright,.91)
    end
    v.areas[#v.areas+1]={left=g.left,right=g.right,top=g.top,bottom=g.bottom,active=z.active,index=z.index}

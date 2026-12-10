@@ -24,7 +24,7 @@
 | weekly/heretic | 20 | WH02、WH03、WH04、WH05、WH06、WH07、WH08、WH09、WH11、WH12、WH15、WH16、WH17、WH18 | WH01、WH10、WH13、WH14、WH19、WH20 |
 | stygian/farka | 7 | FK01、FK02、FK03、FK04、FK05、FK06、FK07 | — |
 | stygian/beidou | 5 | — | baited、overhead、quiet、sweep、wake |
-| stygian/wanderer | 6 | — | WD01、WD02、WD03、WD04、WD05、WD06 |
+| stygian/wanderer | 6 | [WD01〜WD06、風標成功・失敗、左右](wanderer.md) | — |
 | stygian/capitano | 9 | CP01、CP02、CP03、CP04、CP05、CP06、CP07、CP08、CP09 | — |
 | stygian/xbalanque | 8 | XB01、XB02、XB03、XB04、XB05、XB06、XB07、XB08 | — |
 | stygian/rerir | 13 | — | RR01、RR02、RR03、RR04、RR05、RR06、RR07、RR08、RR09、RR10、RR11、RR12、RR13 |
