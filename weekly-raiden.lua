@@ -554,7 +554,8 @@ return function(C)
   local span=right-left-8
   if span<=0 then return end
   local height=math.min(bottom-top-6,phase=='flash' and 38 or 26)
-  local y=(top+bottom-height)/2
+  -- Keep the fading sparks above the giant's horizontal weapon.
+  local y=(top+bottom-height)/2-(phase=='remnant' and 8 or 0)
   local function stamp(part,offset,width)
    for _,r in ipairs(part.runs) do
     local lo=offset+r[1]*width/part.w
