@@ -51,6 +51,17 @@ Lv16の試験では、同じ装備と入力方針でも、接触圏に入り続�
 
 Solの感度試算は3個・最大HPの40%・HP35%未満で使用・1回0.4秒。Webの通常入力には小・大回復薬がないため、この80戦は薬0個で走らせた。R499では同じシミュレーション時刻でも押下と解放を繰り返すと再使用できる。薬入力の実機所要時間は未測定。
 
+## R499の薬入力を使った章ボス戦
+
+[同じ5シードでの薬なし・ありの比較](potion-pairs.json)には、R499収録Luaのキー入力とP2 Web戦闘を接続した診断ホストを使った。収録57本のハッシュ照合後、小・大のキー登録、押下・解放、在庫と回復処理の原文をP2のLua状態に接続した。エンジンの入力イベントとアーカイブ準備完了だけをホスト側で供給した。回復量・在庫判定の再実装はない。フル収録Luaで先に記録した24操作と同じ結果になり、KO・満タン・在庫切れ時の不消費も一致した。
+
+| 操作 | 薬なし | 薬あり | 薬ありの討伐時間 | 1戦の消費量 |
+|---|---:|---:|---:|---|
+| 初心者相当・密着 | 0勝5敗 | 5勝0敗 | 平均191.12秒 | 小12、大2〜4 |
+| 普通相当・予兆で歩いて退く | 1勝4敗 | 5勝0敗 | 平均209.42秒 | 小2〜12、大0〜2 |
+
+Lv16、初期剣+4、アンバー同行で実施した。薬なし10戦は元の記録に完全一致した。薬ありでは初期在庫の小12・大6を持ち、操作中の生存者がHP35%未満になったとき小を先に使用する。小が尽きたら大を使う。通常の入力判断は12コマごとで、薬入力同士は24コマ以上空けた。薬のキーだけを追加し、攻撃や移動を停止する処理は足していない。勝率を見て方策を変更していない。正式Web版の変更と原神実機での操作確認は今回の検証範囲外。
+
 ## 再現
 
 P2の試験ツリーと標準R499を用意し、このリポジトリのルートで実行する。
@@ -60,5 +71,6 @@ python tools/measure_p2_chapter.py <P2試験ツリー> evidence/p2-chapter-contr
 python tools/measure_p2_chapter_opening.py <P2試験ツリー> evidence/p2-chapter-control
 python tools/measure_p2_chapter_retreat.py <P2試験ツリー> evidence/p2-chapter-control/earned-lv16.json work/ordinary-retreat.json
 python tools/check_p2_chapter_browser.py http://127.0.0.1:8953/ evidence/p2-chapter-control/earned-lv16.json work/p2-browser
+python tools/measure_p2_chapter_potions.py <P2試験ツリー> <R499出力フォルダ>/MAPLE_R499.gil evidence/p2-chapter-control work/potion-pairs.json
 python tools/observe_native_potions.py <R499出力フォルダ>/MAPLE_R499.gil work/p2-potions.json
 ```
