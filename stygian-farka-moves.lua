@@ -102,7 +102,7 @@ return function(C,G)
   end
  end
  function M.tick(s,r,c)
-  if c.t<=c.lock then aim(s,r,c) end
+  if not c.fixedFacing and c.t<=c.lock then aim(s,r,c) end
   if c.t==c.lock and #c.card.lock_ticks>0 then log(s,r,c,'lock',nil,nil,c.destination or c.dir) end
   move(r,c)
   for i,w in ipairs(c.card.active_windows) do

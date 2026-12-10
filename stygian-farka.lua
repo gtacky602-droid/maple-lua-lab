@@ -71,6 +71,13 @@ return function(C,G,M,view)
    c.child=M.begin(s,r,'FK03',c.serial)
    r.nextChain=c.variant=='A' and 'B' or 'A'
   else c.child=M.begin(s,r,key,c.serial) end
+  if key=='FK01' and r.slashPreview then
+   local preview=r.slashPreview
+   c.child.x,c.child.y,c.child.dir=preview.x,preview.y,preview.dir
+   c.child.fixedFacing=true
+   r.boss.x,r.boss.dir=preview.x,preview.dir
+  end
+  r.slashPreview=nil
   r.cast,r.phase=c,'cast'
   event(s,r,key..(c.variant and ':'..c.variant or ''),c.serial)
  end
@@ -92,6 +99,26 @@ return function(C,G,M,view)
  local function tick(s,r,spec)
   r.age=r.age+1
   local b=r.boss
+  -- Reserve the existing rest approach and its facing before showing the five slashes.
+  -- FK06 is a non-attacking stance. The other preceding moves have long recoveries.
+  if r.pendingStage and canShift(r) then r.slashPreview=nil end
+  if not r.slashPreview and not canShift(r) and spec.orders[r.stage][r.index]=='FK01' then
+   local rest=r.rules.rest
+   local wait
+   if r.phase=='enter' or r.phase=='phase' then
+    wait=(r.phase=='enter' and spec.timing.enter or spec.timing.shift)-(r.age-r.phaseAt)+rest+1
+   elseif r.cast and (r.cast.key=='FK06' or r.cast.t>=r.cast.card.recovery[1]) then
+    wait=r.cast.card.total_ticks-r.cast.t+rest+1
+   elseif r.phase=='ready' then rest=r.rest;wait=rest+1 end
+   if wait and wait<=68 then
+    local preview=M.begin(s,r,'FK01',r.serial+1)
+    local gap=(r.target or s.actors[s.active]).x-b.x
+    local steps=math.min(rest,math.max(0,math.ceil((math.abs(gap)-106)/2.1)))
+    preview.x=G.clamp(spec,b.x+preview.dir*steps*2.1,32)
+    preview.y=spec.arena.floor
+    r.slashPreview=preview
+   end
+  end
   if r.phase=='enter' or r.phase=='phase' then
    if r.age-r.phaseAt>=(r.phase=='enter' and spec.timing.enter or spec.timing.shift) then
     r.phase,r.rest='ready',r.rules.rest
@@ -120,7 +147,11 @@ return function(C,G,M,view)
    b.y=math.min(spec.arena.floor,b.y+6)
    b.hitTop,b.hitBottom=b.y-139,b.y
    local gap=(r.target or s.actors[s.active]).x-b.x
-   if math.abs(gap)>106 then
+   if r.slashPreview then
+    local shift=r.slashPreview.x-b.x
+    b.x=b.x+math.max(-2.1,math.min(2.1,shift))
+    b.dir=r.slashPreview.dir
+   elseif math.abs(gap)>106 then
     b.dir=gap>0 and 1 or -1
     b.x=G.clamp(spec,b.x+b.dir*2.1,32)
    end
