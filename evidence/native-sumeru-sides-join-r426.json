@@ -1,0 +1,279 @@
+{
+  "stage": "R426_LIYUE_JOURNEY",
+  "scope": "Same native solo as the Sumeru main quests. Ordinary player controls. R426 started from the Liyue quest checkpoint.",
+  "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "completedReports": [
+    {
+      "questId": "sum-wanderer-observation",
+      "name": "上から見るだけじゃ、分からない",
+      "count": [
+        8,
+        8
+      ],
+      "confirmed": [
+        "三つの目印",
+        "幹の裏から洞穴へ",
+        "放浪者と地上のレバーで足場を作る",
+        "上段の標識で記録",
+        "樹陰の広場で報告"
+      ],
+      "screenshots": [
+        {
+          "file": "858-wanderer-accepted.png",
+          "sha256": "40ed3044ceda0b3cbb9d5022ae2e2198f326373ee467ffc6b257258de66b51b1"
+        },
+        {
+          "file": "861-wanderer-forked-root.png",
+          "sha256": "d9d0c0cc25fa4514e0a57837e53d4688db545b1ec23a4166a74aed4a2916ad2e"
+        },
+        {
+          "file": "862-wanderer-crescent-stone.png",
+          "sha256": "791813a642a15f14f2a94e65c94e4dc1a2d7b3710e19e0db810426f68f2105e9"
+        },
+        {
+          "file": "864-wanderer-gold-ring.png",
+          "sha256": "63126b186b45dd5d3262cc30b2103218efcd31a88fa41e6fd68f252cc8fdffc0"
+        },
+        {
+          "file": "866-wanderer-hollow.png",
+          "sha256": "3985d28d4d9b9a9acfdbd73df1c67062ed55380f89f6bd7801895954cc80e708"
+        },
+        {
+          "file": "869-wanderer-assist-cleared.png",
+          "sha256": "a6d99d61e2fa0afcbc34f01b39b34c0946adb9dbf1e40726f6ce4fd45f0025d5"
+        },
+        {
+          "file": "872-wanderer-survey-mark.png",
+          "sha256": "1ce33837acc87b6ce9c497973174537e0d60f9861a1778f9e44ecd91576b4f28"
+        },
+        {
+          "file": "874-wanderer-reported.png",
+          "sha256": "feb53dbb1878b8747c9dc2e9aac495eea5a1518841aee4f444839c7b5c5858a5"
+        }
+      ]
+    },
+    {
+      "questId": "sum-fungus-visitors",
+      "name": "観測器に、お客さん？",
+      "count": [
+        11,
+        11
+      ],
+      "confirmed": [
+        "草地・段丘・保管所の敵",
+        "観測器と標本袋の調査",
+        "足跡をたどって標本を棚に保管",
+        "観測器を調べ直して報告"
+      ],
+      "screenshots": [
+        {
+          "file": "836-visitors-accepted.png",
+          "sha256": "34b31daae42a8d4ff512d0945ae3a9ae99c88c9bb773c66f8cb38d3375158653"
+        },
+        {
+          "file": "839-visitors-meadow-clear.png",
+          "sha256": "5b3c053b95ff52eed77b98ceb9e9cab8d6445b97bc3bda429aa6610bfe6bab0c"
+        },
+        {
+          "file": "840-visitors-meadow-tones.png",
+          "sha256": "34fb54edcd98a24252a9cce965fa374d4f3bd5a19b85ccf297bea1cdaba13942"
+        },
+        {
+          "file": "845-visitors-terrace-guards.png",
+          "sha256": "e88f59dc3df3e000de77f0f5478bf42840711691ae0ef6e19a766ef0f9d1e5a1"
+        },
+        {
+          "file": "846-visitors-sample-bag.png",
+          "sha256": "1ea650999dcb3bf638fd77235101b0e0e4e40baa4caa2ed4c696000a95774d28"
+        },
+        {
+          "file": "850-visitors-store-clear.png",
+          "sha256": "36f930405c595b5876cb840cedbf0cd0a8c4a5668b9ad6f31d3aa7dd430ea8b4"
+        },
+        {
+          "file": "852-visitors-sound-before.png",
+          "sha256": "70388cf44ad33adf38ba4aa816b9a1fb4088b1a3e3a2adf25d145a672e239d50"
+        },
+        {
+          "file": "854-visitors-store-specimen.png",
+          "sha256": "7141738c68b460315fd66b6e8aa1dc9262331a4d5e72703e8aeb3ca5fa4446e6"
+        },
+        {
+          "file": "855-visitors-sound-after.png",
+          "sha256": "053ba29fb1c97ada60344eea436c305d9734a81a3bb712fad49a6c8a1647e238"
+        },
+        {
+          "file": "857-visitors-reported.png",
+          "sha256": "2268a25b5551a71e762a8a488a4351db279609d5d3002204468195d9218aeac2"
+        }
+      ]
+    },
+    {
+      "questId": "sum-collei-guide",
+      "name": "今日の案内役は、私！",
+      "count": [
+        6,
+        6
+      ],
+      "confirmed": [
+        "三つ石の誤答と青い色糸の正答",
+        "屋根付きの休憩所",
+        "増水と根の下の迂回路",
+        "集合所から広場へ報告"
+      ],
+      "screenshots": [
+        {
+          "file": "823-collei-accepted.png",
+          "sha256": "43ffd657207f0be1ae571fa8b0658424f83db576717d211b08158ecaf7bebded"
+        },
+        {
+          "file": "826-collei-high-stones.png",
+          "sha256": "d7591b832b70e3fcfafe46f610ecfe624a81f4dbfe198ebde0a69014fd8cefe6"
+        },
+        {
+          "file": "827-collei-blue-marker.png",
+          "sha256": "4c04aff7bbd0a9a4137f28a12b57b9595ae674040d18e02cc5f04b55372ea4b0"
+        },
+        {
+          "file": "828-collei-roof-shelter.png",
+          "sha256": "57065495316d576f180a5518617a6c3a365f7c8ff44e7e1f3d15ebe3b345c69b"
+        },
+        {
+          "file": "830-collei-water-sound.png",
+          "sha256": "fa173925f88cf121d7d52a5ac4c979ba036b9149b075ec7305cfd58a81f4bff9"
+        },
+        {
+          "file": "831-collei-detour.png",
+          "sha256": "507818de9189f34ef5df6d015f676c63245fcff4dd13509d1c560d28323a2ada"
+        },
+        {
+          "file": "833-collei-welcome-guests.png",
+          "sha256": "3bb45ffa102fcd83100cf1e65a6bf560dd0e418c85997ee0415db8d711ee7dcb"
+        },
+        {
+          "file": "835-collei-reported.png",
+          "sha256": "66a8337c51024fd27cc17f21e5d8963c5136c0c47fabdb1d2ae521abd37dd0c4"
+        }
+      ]
+    },
+    {
+      "questId": "sum-kaveh-model",
+      "name": "模型の中では、大冒険",
+      "count": [
+        2,
+        2
+      ],
+      "confirmed": [
+        "収納7/6と見学1/4から開始",
+        "壁沿いの棚と内開き窓",
+        "収納8/6と見学4/4で配置を確定",
+        "工房から広場へ報告"
+      ],
+      "screenshots": [
+        {
+          "file": "798-kaveh-accepted.png",
+          "sha256": "8120f24341b18205ece80550c370ed9edec68525258cacdf0530c6674971f26d"
+        },
+        {
+          "file": "802-kaveh-model-controls.png",
+          "sha256": "27ee2d374fcc3e0cfb54790667b26be8675f79b12451a3a7e475a0d1dcbfec0f"
+        },
+        {
+          "file": "806-kaveh-wall-shelf-set.png",
+          "sha256": "1663e9c985ce2dc1da598cd66007a96fe6f717b15a14550daedd2b84df01ff72"
+        },
+        {
+          "file": "813-kaveh-inward-window-set.png",
+          "sha256": "4ef453cb648c451ff781a8707664d62bc74346c4649cca45abdd4415e1dc5868"
+        },
+        {
+          "file": "816-kaveh-at-seat.png",
+          "sha256": "015ce7a36c9305d41f36096639a0bb704ce67a1390f15b761b311060ead0d2fd"
+        },
+        {
+          "file": "819-kaveh-model-confirmed.png",
+          "sha256": "14bd700f547394657b6c0b4f8c8f547a0b6701b58cef437a0640290c05b16e75"
+        },
+        {
+          "file": "822-kaveh-reported.png",
+          "sha256": "cd6645b33fda960aba03d4c8a63c9cfbd258188c16ef4e312feb4720cb665422"
+        }
+      ]
+    },
+    {
+      "questId": "sum-nahida-map",
+      "name": "教科書にない、大発見",
+      "count": [
+        2,
+        2
+      ],
+      "confirmed": [
+        "メインの探索で発見した葉の橋・根の階段・枝間水路を選択",
+        "三つの見つけ方を記録し0/3→3/3",
+        "広場で報告"
+      ],
+      "screenshots": [
+        {
+          "file": "777-nahida-accepted.png",
+          "sha256": "0085a0a8fd11c972f84a0277c745bc92e3a6143ccb848a3bfb11c5e193ea89a7"
+        },
+        {
+          "file": "779-nahida-discovery-open.png",
+          "sha256": "b40d5079492922298084c7bec5b1185356c34a0944cf3aa548f2471b1308ca4b"
+        },
+        {
+          "file": "782-nahida-leaf-recorded.png",
+          "sha256": "ea7f5c3d8fc8bb8822de06b2ff480a0a12e9c474c5f2eaca2dfa8b41769726aa"
+        },
+        {
+          "file": "787-nahida-root-recorded.png",
+          "sha256": "b9aa85c9cf29b7ec0fed5744d475f27eb813354e9ad1ced1e3c6068a07027ac7"
+        },
+        {
+          "file": "792-nahida-branch-recorded.png",
+          "sha256": "f1e1f63fe3926d3828f0d1eb961cd9f33ec32e0e444f37b594aca21442ecee1d"
+        },
+        {
+          "file": "796-nahida-discoveries-saved.png",
+          "sha256": "b7dde30867fb38a672da925d7fafc59fd52524adf786571a0c2079e4ab6f25b7"
+        },
+        {
+          "file": "797-nahida-reported.png",
+          "sha256": "1b27be67538fb00633f1b6610f2e17d949c722c54f36f058a1b40fca897c3e86"
+        }
+      ]
+    }
+  ],
+  "wanderer": {
+    "companionSelected": true,
+    "fSwapsToTravelerAndBack": true,
+    "movementWithWanderer": true,
+    "level": 72,
+    "expPercent": 19.29,
+    "hp": [
+      150,
+      150
+    ],
+    "screenshots": [
+      {
+        "file": "875-wanderer-companion-selected.png",
+        "sha256": "dab51e689d490b3c82628f3ce110536fd17d2ac0dfc4472a52fa43127a7f8ec5"
+      },
+      {
+        "file": "876-wanderer-control-toggle.png",
+        "sha256": "9d9a0a4fb7c6133a0a49bd846388c0b3e0f5028e8a853ad9901ea6b584f5bec6"
+      },
+      {
+        "file": "877-wanderer-direct-control.png",
+        "sha256": "467cf237b50a542bc92dbbb20cf7af47be97e8c27af6743613bf1a4d816de6ed"
+      },
+      {
+        "file": "878-wanderer-normal-walk-1.png",
+        "sha256": "d89eb0ba2cb95a6ac44a900a0705f96099d7adb2205b5c780747d79e1a912b7f"
+      }
+    ]
+  },
+  "notVerifiedHere": [
+    "Exact audio pitches of the instruments. The screenshots verify the objectives, not the audio."
+  ]
+}
