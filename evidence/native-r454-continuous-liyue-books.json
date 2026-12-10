@@ -1,0 +1,78 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "previous": "native-r454-continuous-liyue-cooking.json",
+  "quest": "liyue-book-rescue",
+  "nextQuest": "liyue-stone-marks",
+  "report": {
+    "level": 36,
+    "expPercent": 14.26,
+    "health": [
+      140,
+      140
+    ]
+  },
+  "frames": [
+    {
+      "file": "1510-r454-book-accepted.png",
+      "sha256": "81b9b20b083411349a1fa196722f38b19eb79bc732e9564d94f35d3e079f5229",
+      "observed": "港で行秋の依頼を0/4で開始。"
+    },
+    {
+      "file": "1512-r454-book-field-gate.png",
+      "sha256": "8a9e26a697eb7591d21ed0a2fc465fe8b99f93a4d734840b392dc3f125b17147",
+      "observed": "岩間の狩場に入場。"
+    },
+    {
+      "file": "1513-r454-proof-sheet-gate.png",
+      "sha256": "cd22d058d72c6e5de3e83c662e3fa5779058cd8936a8ca75a7fec0c1f99606b5",
+      "observed": "試し刷りを拾い1/4。"
+    },
+    {
+      "file": "1515-r454-arch-verified.png",
+      "sha256": "27a2542f3326c9d423713626c68fe3cb190eb4499b3c570013530945d3e6d238",
+      "observed": "上段の石門を調べて2/4。"
+    },
+    {
+      "file": "1516-r454-book-camp-gate.png",
+      "sha256": "cc6a10cb2f48186bed7951efbee401c5159baa30acd9b6d4a028bbde6954537d",
+      "observed": "石門裏の宝盗団の拠点に入場。依頼の敵が見える。"
+    },
+    {
+      "file": "1517-r454-camp-first-scout-gate.png",
+      "sha256": "49c20be351e0d282de4ecc3eec731bbd829518f3eafcca55d22e1818b791843b",
+      "observed": "見張りとの戦闘中は2/4。"
+    },
+    {
+      "file": "1519-r454-scout-platform-fight.png",
+      "sha256": "34649bd23ac0fc9031f4f4bbfaace00d36dc107dba77d91de6fa57a0c87c8b07",
+      "observed": "上段の敵を攻撃。2/4。"
+    },
+    {
+      "file": "1521-r454-camp-ground-scout-gate.png",
+      "sha256": "882789e2fa02a532ca1661162869ef5638aa6ddb68cf6effd9324752de38877e",
+      "observed": "地上の見張りとの戦闘後は3/4。HP98/140。"
+    },
+    {
+      "file": "1522-r454-take-printing-blocks-gate.png",
+      "sha256": "5749df9bb45ab5c5afbb5fdb7c44f1feccdd5b8118d745bbae65d8bfb8ac2737",
+      "observed": "新刊と版木の箱を回収し4/4。"
+    },
+    {
+      "file": "1524b-r454-book-return-port-gate.png",
+      "sha256": "b9868f8aaf7bd79375c4e453e5b2c634e9c1c85b0ded4bfc30f00555e1873051",
+      "observed": "岩間の狩場から港の広場に帰着。"
+    },
+    {
+      "file": "1525-r454-book-report-menu.png",
+      "sha256": "ccbaa71c1b2899a23e6185e3748f5d62593f50fef27fb6197a2b7b91822fb8c0",
+      "observed": "港で4/4の依頼を選択。"
+    },
+    {
+      "file": "1526-r454-printing-blocks-returned.png",
+      "sha256": "cf60b196cd96284f9e2cf69636cd8bb2a7f4d2f4674cede0a65ac63d841c7246",
+      "observed": "行秋への報告後に達成。Lv36・EXP14.26%・HP140/140。"
+    }
+  ]
+}
