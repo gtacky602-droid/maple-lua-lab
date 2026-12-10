@@ -46,4 +46,3 @@ def check(base,dest):
         dest.write_text(json.dumps(results,indent=2)+'\n',encoding='utf8')
 if __name__=='__main__':
     check(*map(Path,sys.argv[1:]))
-
