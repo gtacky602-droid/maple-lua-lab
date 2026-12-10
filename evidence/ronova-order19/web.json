@@ -1,0 +1,2759 @@
+{
+  "fullCases": {
+    "RN05-480-1-24-30-walk": {
+      "frames": 252,
+      "lastTick": 251,
+      "markTicks": [
+        0,
+        137
+      ],
+      "maxAddedRects": 7,
+      "atImpact": [
+        {
+          "found": 0,
+          "actor": 1,
+          "tick": 132,
+          "hp2": 140,
+          "hp1": 140
+        },
+        {
+          "found": 0,
+          "actor": 1,
+          "tick": 133,
+          "hp2": 140,
+          "hp1": 140
+        }
+      ],
+      "gate": null,
+      "summary": {
+        "found": 0,
+        "hp1": 140,
+        "impact": [
+          {
+            "found": 0,
+            "actor": 1,
+            "tick": 132,
+            "hp2": 140,
+            "hp1": 140
+          },
+          {
+            "found": 0,
+            "actor": 1,
+            "tick": 133,
+            "hp2": 140,
+            "hp1": 140
+          }
+        ],
+        "hp2": 140,
+        "terminalTick": 252,
+        "safeAt": 108,
+        "stop": 252,
+        "events": [
+          [
+            0,
+            "stygian:ronova:RN05:start",
+            null
+          ],
+          [
+            42,
+            "stygian:ronova:RN05:lock",
+            null
+          ],
+          [
+            132,
+            "stygian:ronova:RN05:window",
+            null
+          ]
+        ]
+      },
+      "unchangedExistingDraw": true
+    },
+    "RN05-480-1-24-30-idle": {
+      "frames": 252,
+      "lastTick": 251,
+      "markTicks": [
+        0,
+        137
+      ],
+      "maxAddedRects": 7,
+      "atImpact": [
+        {
+          "found": 0,
+          "actor": 2,
+          "tick": 132,
+          "hp2": 140,
+          "hp1": 0
+        },
+        {
+          "found": 0,
+          "actor": 2,
+          "tick": 133,
+          "hp2": 140,
+          "hp1": 0
+        }
+      ],
+      "gate": null,
+      "summary": {
+        "found": 0,
+        "hp1": 0,
+        "impact": [
+          {
+            "found": 0,
+            "actor": 2,
+            "tick": 132,
+            "hp2": 140,
+            "hp1": 0
+          },
+          {
+            "found": 0,
+            "actor": 2,
+            "tick": 133,
+            "hp2": 140,
+            "hp1": 0
+          }
+        ],
+        "hp2": 140,
+        "terminalTick": 252,
+        "stop": 252,
+        "events": [
+          [
+            0,
+            "stygian:ronova:RN05:start",
+            null
+          ],
+          [
+            42,
+            "stygian:ronova:RN05:lock",
+            null
+          ],
+          [
+            132,
+            "stygian:ronova:RN05:window",
+            null
+          ],
+          [
+            132,
+            "stygian:ronova:authority_lethal",
+            null
+          ]
+        ]
+      },
+      "unchangedExistingDraw": true
+    },
+    "RN05-480-1-24-30-tracking": {
+      "frames": 252,
+      "lastTick": 251,
+      "markTicks": [
+        0,
+        137
+      ],
+      "maxAddedRects": 7,
+      "atImpact": [
+        {
+          "found": 0,
+          "actor": 1,
+          "tick": 132,
+          "hp2": 140,
+          "hp1": 140
+        },
+        {
+          "found": 0,
+          "actor": 1,
+          "tick": 133,
+          "hp2": 140,
+          "hp1": 140
+        }
+      ],
+      "gate": null,
+      "summary": {
+        "found": 0,
+        "hp1": 140,
+        "impact": [
+          {
+            "found": 0,
+            "actor": 1,
+            "tick": 132,
+            "hp2": 140,
+            "hp1": 140
+          },
+          {
+            "found": 0,
+            "actor": 1,
+            "tick": 133,
+            "hp2": 140,
+            "hp1": 140
+          }
+        ],
+        "hp2": 140,
+        "terminalTick": 252,
+        "safeAt": 108,
+        "stop": 252,
+        "events": [
+          [
+            0,
+            "stygian:ronova:RN05:start",
+            null
+          ],
+          [
+            42,
+            "stygian:ronova:RN05:lock",
+            null
+          ],
+          [
+            132,
+            "stygian:ronova:RN05:window",
+            null
+          ]
+        ]
+      },
+      "unchangedExistingDraw": true
+    },
+    "RN08-480-1-24-30-walk": {
+      "frames": 1134,
+      "lastTick": 1133,
+      "markTicks": [],
+      "maxAddedRects": 0,
+      "atImpact": [
+        {
+          "gate": 736,
+          "found": 2,
+          "actor": 1,
+          "tick": 840,
+          "hp2": 103,
+          "hp1": 103
+        },
+        {
+          "gate": 736,
+          "found": 2,
+          "actor": 1,
+          "tick": 841,
+          "hp2": 103,
+          "hp1": 103
+        }
+      ],
+      "gate": 736,
+      "summary": {
+        "found": 2,
+        "hp1": 103,
+        "impact": [
+          {
+            "gate": 736,
+            "found": 2,
+            "actor": 1,
+            "tick": 840,
+            "hp2": 103,
+            "hp1": 103
+          },
+          {
+            "gate": 736,
+            "found": 2,
+            "actor": 1,
+            "tick": 841,
+            "hp2": 103,
+            "hp1": 103
+          }
+        ],
+        "gate": 736,
+        "verdict": "gate",
+        "hp2": 103,
+        "terminalTick": 1134,
+        "safeAt": 612,
+        "stop": 1134,
+        "events": [
+          [
+            0,
+            "stygian:ronova:RN08:start",
+            null
+          ],
+          [
+            60,
+            "stygian:ronova:RN08:lock",
+            null
+          ],
+          [
+            120,
+            "stygian:ronova:RN08:window",
+            null
+          ],
+          [
+            120,
+            "stygian:ronova:RN08:launch",
+            null
+          ],
+          [
+            240,
+            "stygian:ronova:life-loss",
+            null
+          ],
+          [
+            240,
+            "stygian:ronova:RN08:shadows",
+            null
+          ],
+          [
+            378,
+            "stygian:ronova:life-pickup",
+            null
+          ],
+          [
+            378,
+            "stygian:ronova:RN08:collected",
+            null
+          ],
+          [
+            576,
+            "stygian:ronova:life-pickup",
+            null
+          ],
+          [
+            576,
+            "stygian:ronova:RN08:collected",
+            null
+          ],
+          [
+            612,
+            "stygian:ronova:RN08:lock",
+            null
+          ],
+          [
+            612,
+            "stygian:ronova:RN08:gate",
+            null
+          ],
+          [
+            840,
+            "stygian:ronova:RN08:window",
+            null
+          ],
+          [
+            840,
+            "stygian:ronova:RN08:verdict-safe",
+            null
+          ],
+          [
+            864,
+            "stygian:ronova:RN09:pose",
+            null
+          ]
+        ]
+      },
+      "unchangedExistingDraw": true
+    },
+    "RN08-480-1-24-30-outside": {
+      "frames": 1134,
+      "lastTick": 1133,
+      "markTicks": [],
+      "maxAddedRects": 0,
+      "atImpact": [
+        {
+          "gate": 736,
+          "found": 2,
+          "actor": 2,
+          "tick": 840,
+          "hp2": 103,
+          "hp1": 0
+        },
+        {
+          "gate": 736,
+          "found": 2,
+          "actor": 2,
+          "tick": 841,
+          "hp2": 103,
+          "hp1": 0
+        }
+      ],
+      "gate": 736,
+      "summary": {
+        "found": 2,
+        "hp1": 0,
+        "impact": [
+          {
+            "gate": 736,
+            "found": 2,
+            "actor": 2,
+            "tick": 840,
+            "hp2": 103,
+            "hp1": 0
+          },
+          {
+            "gate": 736,
+            "found": 2,
+            "actor": 2,
+            "tick": 841,
+            "hp2": 103,
+            "hp1": 0
+          }
+        ],
+        "gate": 736,
+        "verdict": "down",
+        "hp2": 103,
+        "terminalTick": 1134,
+        "safeAt": 612,
+        "stop": 1134,
+        "events": [
+          [
+            0,
+            "stygian:ronova:RN08:start",
+            null
+          ],
+          [
+            60,
+            "stygian:ronova:RN08:lock",
+            null
+          ],
+          [
+            120,
+            "stygian:ronova:RN08:window",
+            null
+          ],
+          [
+            120,
+            "stygian:ronova:RN08:launch",
+            null
+          ],
+          [
+            240,
+            "stygian:ronova:life-loss",
+            null
+          ],
+          [
+            240,
+            "stygian:ronova:RN08:shadows",
+            null
+          ],
+          [
+            378,
+            "stygian:ronova:life-pickup",
+            null
+          ],
+          [
+            378,
+            "stygian:ronova:RN08:collected",
+            null
+          ],
+          [
+            576,
+            "stygian:ronova:life-pickup",
+            null
+          ],
+          [
+            576,
+            "stygian:ronova:RN08:collected",
+            null
+          ],
+          [
+            612,
+            "stygian:ronova:RN08:lock",
+            null
+          ],
+          [
+            612,
+            "stygian:ronova:RN08:gate",
+            null
+          ],
+          [
+            840,
+            "stygian:ronova:RN08:window",
+            null
+          ],
+          [
+            840,
+            "stygian:ronova:authority_lethal",
+            null
+          ],
+          [
+            864,
+            "stygian:ronova:RN09:pose",
+            null
+          ]
+        ]
+      },
+      "unchangedExistingDraw": true
+    },
+    "RN08-480-1-24-30-idle": {
+      "frames": 1134,
+      "lastTick": 1133,
+      "markTicks": [],
+      "maxAddedRects": 0,
+      "atImpact": [
+        {
+          "found": 0,
+          "actor": 2,
+          "tick": 840,
+          "hp2": 103,
+          "hp1": 0
+        },
+        {
+          "found": 0,
+          "actor": 2,
+          "tick": 841,
+          "hp2": 103,
+          "hp1": 0
+        }
+      ],
+      "gate": null,
+      "summary": {
+        "found": 0,
+        "hp1": 0,
+        "impact": [
+          {
+            "found": 0,
+            "actor": 2,
+            "tick": 840,
+            "hp2": 103,
+            "hp1": 0
+          },
+          {
+            "found": 0,
+            "actor": 2,
+            "tick": 841,
+            "hp2": 103,
+            "hp1": 0
+          }
+        ],
+        "verdict": "down",
+        "hp2": 103,
+        "terminalTick": 1134,
+        "stop": 1134,
+        "events": [
+          [
+            0,
+            "stygian:ronova:RN08:start",
+            null
+          ],
+          [
+            60,
+            "stygian:ronova:RN08:lock",
+            null
+          ],
+          [
+            120,
+            "stygian:ronova:RN08:window",
+            null
+          ],
+          [
+            120,
+            "stygian:ronova:RN08:launch",
+            null
+          ],
+          [
+            240,
+            "stygian:ronova:life-loss",
+            null
+          ],
+          [
+            240,
+            "stygian:ronova:RN08:shadows",
+            null
+          ],
+          [
+            612,
+            "stygian:ronova:RN08:lock",
+            null
+          ],
+          [
+            840,
+            "stygian:ronova:RN08:window",
+            null
+          ],
+          [
+            840,
+            "stygian:ronova:authority_lethal",
+            null
+          ],
+          [
+            864,
+            "stygian:ronova:RN09:pose",
+            null
+          ]
+        ]
+      },
+      "unchangedExistingDraw": true
+    },
+    "RN08-480-1-24-30-cross": {
+      "frames": 1134,
+      "lastTick": 1133,
+      "markTicks": [],
+      "maxAddedRects": 0,
+      "atImpact": [
+        {
+          "gate": 736,
+          "found": 2,
+          "actor": 1,
+          "tick": 840,
+          "hp2": 103,
+          "hp1": 103
+        },
+        {
+          "gate": 736,
+          "found": 2,
+          "actor": 1,
+          "tick": 841,
+          "hp2": 103,
+          "hp1": 103
+        }
+      ],
+      "gate": 736,
+      "summary": {
+        "found": 2,
+        "hp1": 103,
+        "impact": [
+          {
+            "gate": 736,
+            "found": 2,
+            "actor": 1,
+            "tick": 840,
+            "hp2": 103,
+            "hp1": 103
+          },
+          {
+            "gate": 736,
+            "found": 2,
+            "actor": 1,
+            "tick": 841,
+            "hp2": 103,
+            "hp1": 103
+          }
+        ],
+        "gate": 736,
+        "verdict": "gate",
+        "hp2": 103,
+        "terminalTick": 1134,
+        "safeAt": 612,
+        "stop": 1134,
+        "events": [
+          [
+            0,
+            "stygian:ronova:RN08:start",
+            null
+          ],
+          [
+            60,
+            "stygian:ronova:RN08:lock",
+            null
+          ],
+          [
+            120,
+            "stygian:ronova:RN08:window",
+            null
+          ],
+          [
+            120,
+            "stygian:ronova:RN08:launch",
+            null
+          ],
+          [
+            240,
+            "stygian:ronova:life-loss",
+            null
+          ],
+          [
+            240,
+            "stygian:ronova:RN08:shadows",
+            null
+          ],
+          [
+            378,
+            "stygian:ronova:life-pickup",
+            null
+          ],
+          [
+            378,
+            "stygian:ronova:RN08:collected",
+            null
+          ],
+          [
+            576,
+            "stygian:ronova:life-pickup",
+            null
+          ],
+          [
+            576,
+            "stygian:ronova:RN08:collected",
+            null
+          ],
+          [
+            612,
+            "stygian:ronova:RN08:lock",
+            null
+          ],
+          [
+            612,
+            "stygian:ronova:RN08:gate",
+            null
+          ],
+          [
+            840,
+            "stygian:ronova:RN08:window",
+            null
+          ],
+          [
+            840,
+            "stygian:ronova:RN08:verdict-safe",
+            null
+          ],
+          [
+            864,
+            "stygian:ronova:RN09:pose",
+            null
+          ]
+        ]
+      },
+      "unchangedExistingDraw": true
+    }
+  },
+  "latency": [
+    {
+      "card": "RN05",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 69,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 84,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 99,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 78,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 93,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 108,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 69,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 84,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 99,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 78,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 93,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 108,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 69,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 84,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 99,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 78,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 93,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 108,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 69,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 84,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 99,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 78,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 93,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 108,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 69,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 84,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 99,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 78,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 93,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 108,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 69,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 84,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 99,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 78,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 93,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN05",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 42,
+      "gateCue": null,
+      "policy": "walk",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        140,
+        140
+      ],
+      "verdictTick": 132,
+      "safeAt": 108,
+      "found": 0,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        103,
+        140
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        103,
+        140
+      ],
+      "verdictTick": 840,
+      "safeAt": 644,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        103,
+        140
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        103,
+        140
+      ],
+      "verdictTick": 840,
+      "safeAt": 659,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        103,
+        140
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        103,
+        140
+      ],
+      "verdictTick": 840,
+      "safeAt": 674,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        103,
+        140
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        103,
+        140
+      ],
+      "verdictTick": 840,
+      "safeAt": 653,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        103,
+        140
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        103,
+        140
+      ],
+      "verdictTick": 840,
+      "safeAt": 668,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        103,
+        140
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        103,
+        140
+      ],
+      "verdictTick": 840,
+      "safeAt": 683,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        140,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        140,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 644,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        140,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        140,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 659,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        140,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        140,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 674,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        140,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        140,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 653,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        140,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        140,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 668,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        140,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 206,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        140,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 683,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 645,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 660,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 654,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 662,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 645,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 660,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 654,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 662,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 480,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 644,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 659,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 674,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 653,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 668,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 1,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 683,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 15,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 644,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 30,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 659,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 15,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 45,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 674,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 0,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 24,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 653,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 15,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 39,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 668,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "walk",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 612,
+      "found": 2,
+      "authorityTicks": []
+    },
+    {
+      "card": "RN08",
+      "start": 754,
+      "side": 2,
+      "reactionTicks": 24,
+      "inputLatencyTicks": 30,
+      "firstCue": 252,
+      "gateCue": 612,
+      "policy": "cross",
+      "appliedAfterCue": 54,
+      "hpBeforeReturn": [
+        103,
+        103
+      ],
+      "verdictTick": 840,
+      "safeAt": 683,
+      "found": 2,
+      "authorityTicks": []
+    }
+  ]
+}
