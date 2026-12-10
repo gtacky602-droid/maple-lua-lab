@@ -62,7 +62,7 @@ def replay(gil,folder,board,row):
         if t in (60,72,81,102):
             k=[60,72,81,102].index(t);x=k*320;y=row*204
             board.paste(pixels(fitted,width).resize((320,180),Image.Resampling.NEAREST),(x,y+22))
-            ImageDraw.Draw(board).text((x+4,y+3),f'{["R462","WG01"][row]} / {t} / width {width}')
+            ImageDraw.Draw(board).text((x+4,y+3),f'{[gil.stem,"WG01"][row]} / {t} / width {width}')
             metric['snapshot'][t]=[[min(v[1] for v in g.values()),min(v[2] for v in g.values()),
               max(v[1]+v[3] for v in g.values()),max(v[2]+v[4] for v in g.values())] for g in wings.values()]
     metric['last']=t;metric['nonWingTrace']=trace.hexdigest()
