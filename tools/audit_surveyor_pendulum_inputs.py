@@ -104,6 +104,7 @@ def run(output, first=None):
                     20,
                     40,
                     80,
+                    danger / 2,
                     danger // 2,
                     (danger + 1) // 2,
                     120,
@@ -124,6 +125,17 @@ def run(output, first=None):
     )
 
 
+def verify_minimum(output):
+    rows = []
+    for key, threshold, center in (("TS04", 87, 88), ("TS05", 90, 97.5)):
+        for first in range(48, threshold + 1):
+            for sign in (-1, 1):
+                row = trial(key, sign * center, "walk", 24, 30, first)
+                assert bool(row["hits"]) == (first < threshold), row
+                rows.append(row)
+    output.write_text(json.dumps(rows, separators=(",", ":")) + "\n", encoding="utf8")
+
+
 if __name__ == "__main__":
     p = ArgumentParser()
     p.add_argument("output", type=Path)
@@ -131,6 +143,7 @@ if __name__ == "__main__":
     p.add_argument(
         "--packed", type=Path, help="Measure the byte-verified scripts in this stage"
     )
+    p.add_argument("--minimum", action="store_true")
     args = p.parse_args()
     if args.packed:
         import audit_boss_reaction_routes as engine
@@ -139,4 +152,7 @@ if __name__ == "__main__":
         ctx, lua = packed_runtime(args.packed, args.packed.parent, args.packed.stem)
         C = engine.C = ctx.C
         engine.L, engine.empty = lua, lua.table()
-    run(args.output, args.first)
+    if args.minimum:
+        verify_minimum(args.output)
+    else:
+        run(args.output, args.first)

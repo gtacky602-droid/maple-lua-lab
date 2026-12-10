@@ -6,7 +6,7 @@ export function installSurveyorPendulumWarning(source, definitions) {
   const anchor = " local function makeCast(state,slot,spec,move)\n";
   assert.equal(source.split(anchor).length, 2);
   const branches = [];
-  for (const [key, recover, total, expected] of [['TS04',62,134,87],['TS05',120,190,89]]) {
+  for (const [key, recover, total, expected] of [['TS04',62,134,87],['TS05',120,190,90]]) {
     const move = moves[key];
     const shift = expected - 48;
     assert.deepEqual([move.warning,move.recover,move.total], [expected,recover+shift,total+shift]);
