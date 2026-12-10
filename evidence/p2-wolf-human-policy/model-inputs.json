@@ -1,0 +1,112 @@
+{
+  "source": "3f2245b1",
+  "files": {
+    "fixtures.json": "9f4ba84e697808589371314770a3ea482cb1929d811ea8adae6048fa0a23f397",
+    "results.json": "7c6a8a37a906f8d96d603dff02a87cbf6d6d83d062db38f01e7e5c0f502b753b"
+  },
+  "tiers": {
+    "average": {
+      "label": "普通",
+      "reaction": 0.35,
+      "reaction_sigma": 0.25,
+      "lapse": 0.1,
+      "dodge_timing_sd": 0.1,
+      "idle": 0.15,
+      "skills_used": 4,
+      "contact_fraction": 0.55,
+      "hunt_overhead_factor": 1.25
+    },
+    "skilled": {
+      "label": "上手",
+      "reaction": 0.2,
+      "reaction_sigma": 0.25,
+      "lapse": 0.03,
+      "dodge_timing_sd": 0.06,
+      "idle": 0.05,
+      "skills_used": 8,
+      "contact_fraction": 0.25,
+      "hunt_overhead_factor": 1.0
+    }
+  },
+  "conditions": [
+    {
+      "runs": 1000,
+      "win_rate": 0.514,
+      "win_time_mean": 292.24,
+      "win_time_p50": 273.12,
+      "win_time_p90": 340.48,
+      "time_mean": 301.87,
+      "hits_mean": 6.891,
+      "damage_mean": 461.4,
+      "potions_mean": 0.0,
+      "timeout_rate": 0.003,
+      "traveler_down_rate": 0.606,
+      "death_causes": {
+        "WA05": 0.056,
+        "WA01": 0.055,
+        "WA04": 0.054,
+        "WA03": 0.054
+      },
+      "id": "boss|P2|weekly|boss-29020101|average|standard|duo",
+      "scenario": "P2",
+      "layer": "weekly",
+      "boss": "boss-29020101",
+      "name": "北風の王狼・アンドリアス",
+      "level": 24,
+      "skill": "average",
+      "gear": "standard",
+      "party": "duo",
+      "potions": false,
+      "boss_hp": 145700,
+      "limit": null,
+      "traveler_atk": 126,
+      "traveler_hp": 369,
+      "max_hit": 85,
+      "max_hit_share": 0.23
+    },
+    {
+      "runs": 1000,
+      "win_rate": 0.996,
+      "win_time_mean": 268.52,
+      "win_time_p50": 264.73,
+      "win_time_p90": 271.25,
+      "time_mean": 268.43,
+      "hits_mean": 1.848,
+      "damage_mean": 124.13,
+      "potions_mean": 0.0,
+      "timeout_rate": 0.0,
+      "traveler_down_rate": 0.012,
+      "death_causes": {
+        "WA04": 0.002,
+        "WA08": 0.001,
+        "WA11": 0.001
+      },
+      "id": "boss|P2|weekly|boss-29020101|skilled|standard|duo",
+      "scenario": "P2",
+      "layer": "weekly",
+      "boss": "boss-29020101",
+      "name": "北風の王狼・アンドリアス",
+      "level": 24,
+      "skill": "skilled",
+      "gear": "standard",
+      "party": "duo",
+      "potions": false,
+      "boss_hp": 145700,
+      "limit": null,
+      "traveler_atk": 126,
+      "traveler_hp": 369,
+      "max_hit": 85,
+      "max_hit_share": 0.23
+    }
+  ],
+  "player": {
+    "base_hp": 140,
+    "hurt_inv": 0.6,
+    "dodge_inv": 0.45,
+    "dodge_cd": 2,
+    "dodge_px": 100,
+    "walk_speed": 210,
+    "enemy_defense": 5,
+    "crit_base": 1.5
+  }
+}
