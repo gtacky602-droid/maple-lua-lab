@@ -15,6 +15,8 @@ parser.add_argument("--packed-module",type=Path)
 parser.add_argument("--old-ref")
 parser.add_argument("--gil",type=Path)
 parser.add_argument("--image",type=Path)
+parser.add_argument("--foreground-only", action="store_true",
+                    help="Write fitted foreground stats to out for an archived build (skip route tests)")
 args=parser.parse_args()
 root=Path(__file__).resolve().parents[1]
 game=(args.p2_root or root).resolve()
@@ -41,6 +43,8 @@ def candidate(path,*a,**kw):
         path=root/path.name
     return read(path,*a,**kw)
 with patch.object(Path,"read_text",candidate) if args.p2_root or args.packed_module or args.old_ref else nullcontext():
+    if (args.image or args.foreground_only) and not args.gil:
+        parser.error("--image and --foreground-only require --gil")
     if args.gil:
         from audit_capitano_close_timing import packed_runtime
         ctx,lua=packed_runtime(args.gil,args.gil.parent,args.gil.stem)
@@ -50,7 +54,7 @@ with patch.object(Path,"read_text",candidate) if args.p2_root or args.packed_mod
 keys=[lua.table(),lua.table(left=True),lua.table(right=True)]
 def step(s,d=0):
     core.step(s,1/60,keys[d])
-def route(x,bx,react,delay,walk,mode):
+def start_case(x, bx):
     s=core.new(12)
     core.action(s,"story_start")
     core.grantExp(s,LEVELS[41]["maple_reference_total_exp_to_reach"],"quest")
@@ -63,6 +67,54 @@ def route(x,bx,react,delay,walk,mode):
     a=s.actors[1]
     a.x=x
     r.boss.x=bx
+    return s, r, a
+
+def capture_foreground(s, a, tick, stats):
+    from PIL import Image,ImageDraw
+    from measure_canopy_native_cleanup import to_image
+    f=core.frame(s,"sprite","h48c32")
+    runs, width = ctx.fitForeground(f, 5504)
+    front = to_image(runs, width)
+    if stats is not None:
+        from collections import Counter
+        alpha_counts = Counter()
+        for index in range(1, len(runs) + 1):
+            color = runs[index][5]
+            alpha_counts[int(color[7:9], 16) if len(color) == 9 else 255] += 1
+        foot_x, foot_y = round(a.x - s.camera), round(a.y)
+        box = (foot_x - 13, foot_y - 37, foot_x + 14, foot_y)
+        actor = front.crop(box)
+        warning_pixels = sum(n for n, rgba in actor.getcolors(999) if rgba == (136, 89, 34, 255))
+        stats.append(dict(tick=tick, width=width, runs=len(runs), alphas=alpha_counts,
+                          actorBox=box, actorRegionColors=len(actor.getcolors(999)),
+                          solidWarningPixels=warning_pixels))
+    if args.image:
+        cropped = front.crop((270, 270, 720, 505))
+        sheet = Image.open(args.image).copy() if tick != 30 else Image.new("RGB", (900, 510), "#20212b")
+        x0 = 0 if tick in (30, 99) else 450
+        y0 = 0 if tick in (30, 31) else 255
+        sheet.paste(cropped, (x0, y0 + 20), cropped.getchannel("A"))
+        ImageDraw.Draw(sheet).text((x0 + 4, y0 + 2), f"{args.gil.stem} / tick {tick}", fill="white")
+        sheet.save(args.image)
+
+
+if args.image or args.foreground_only:
+    s, _, a = start_case(572, 618)
+    stats = [] if args.foreground_only else None
+    for tick in range(148):
+        if tick in (30, 31, 99, 147):
+            capture_foreground(s, a, tick, stats)
+        step(s)
+    if args.foreground_only:
+        from hashlib import sha256
+        result = {"gilSha256": sha256(args.gil.read_bytes()).hexdigest(), "frames": stats}
+        args.out.parent.mkdir(exist_ok=True, parents=True)
+        args.out.write_text(json.dumps(result, indent=2) + "\n", encoding="utf8")
+        sys.exit(0)
+
+
+def route(x,bx,react,delay,walk,mode):
+    s, r, a = start_case(x, bx)
     if mode=="repeat":
         # The previous FK06 is non-damaging; run its full motion and normal rest.
         r.phase,r.index,r.rest="ready",3,0
@@ -73,17 +125,6 @@ def route(x,bx,react,delay,walk,mode):
     hp=a.hp
     tick=0
     while tick<450:
-        if args.image and mode=="first" and x==572 and bx==618 and not walk and tick in (30,31,99,147):
-            from PIL import Image,ImageDraw
-            from measure_canopy_native_cleanup import to_image
-            f=core.frame(s,"sprite","h48c32")
-            cropped=to_image(ctx.raster(f,640,360),640).crop((270,270,720,505))
-            sheet=Image.open(args.image).copy() if tick!=30 else Image.new("RGB",(900,510),"#20212b")
-            x0=(0 if tick in (30,99) else 450)
-            y0=(0 if tick in (30,31) else 255)
-            sheet.paste(cropped,(x0,y0+20))
-            ImageDraw.Draw(sheet).text((x0+4,y0+2),f"{args.gil.stem} / tick {tick}",fill="white")
-            sheet.save(args.image)
         if not source and (r.slashPreview or (args.old_ref and r.cast and r.cast.key=="FK01")):
             v=core.frame(s,"sprite","h48c32").endgameRun
             g=v.slashPreview or v.areas[1]

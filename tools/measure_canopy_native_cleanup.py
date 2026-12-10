@@ -38,12 +38,19 @@ def startup(gil, patched=None):
 def to_image(runs,width):
     height=width*9//16
     data=np.zeros((height,width,4),np.uint8)
+    palette={}
     for i in range(1,len(runs)+1):
         r=runs[i];x,y,w,h=[r[j] for j in range(1,5)]
         x0,y0=round(x*width/960),round(y*height/540)
         x1,y1=round((x+w)*width/960),round((y+h)*height/540)
         if x1>x0 and y1>y0:
-            data[max(0,y0):min(height,y1),max(0,x0):min(width,x1)]=(*bytes.fromhex(r[5][1:7]),255)
+            color=r[5]
+            if color not in palette:
+                channels=bytes.fromhex(color[1:])
+                if len(channels) not in (3,4):
+                    raise ValueError(f"Unexpected foreground color {color!r}")
+                palette[color]=tuple(channels) if len(channels)==4 else (*channels,255)
+            data[max(0,y0):min(height,y1),max(0,x0):min(width,x1)]=palette[color]
     return Image.fromarray(data).resize((960,540),Image.Resampling.NEAREST)
 
 def capture(gil,asset):
