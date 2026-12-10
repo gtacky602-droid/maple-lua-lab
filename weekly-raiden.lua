@@ -701,6 +701,11 @@ return function(C)
   for _,hint in ipairs(warnings(spec,c)) do
    drawArmReach(f,s,c,hint.b,hint.at)
    edge(hint.b.lo,hint.b.y-4,hint.b.hi-hint.b.lo,c.t>=hint.at and purple or pale)
+   if c and (c.id=='WR01' or c.id=='WR02' or c.id=='WR03' or c.id=='WR04') and c.t>=hint.at then
+    local mid=(hint.b.lo+hint.b.hi)/2
+    rect(hint.b.lo+4,hint.b.y-hint.b.h*.58,math.max(8,hint.b.hi-hint.b.lo-8),6,purple,.78)
+    if c.t<hint.at+3 then rect(mid-28,hint.b.y-hint.b.h*.58+1,56,4,'#ffffff',.95) end
+   end
    b.warnings[#b.warnings+1]={lo=hint.b.lo,hi=hint.b.hi,y=hint.b.y,h=hint.b.h,starts=hint.at}
   end
   if c and c.posts and c.t<486 then

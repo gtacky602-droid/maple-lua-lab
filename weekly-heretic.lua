@@ -402,12 +402,21 @@ return function(C,M)
      (7*gather-12*hit+5*settle+21*fall)*above
    end
   end
-  if c and c.key=='WH01' and c.arrival and c.t>=72 and c.t<96 then
+  if c and c.key=='WH01' and c.arrival and c.t<72 then
+   border(rear,c.arrival-24,e.y-108,48,108,M.safe,.65)
+  elseif c and c.key=='WH01' and c.arrival and c.t>=72 and c.t<96 then
    local fade=1-ease((c.t-72)/24)
    for i=1,5 do
     local x=c.origin+(i%2==0 and 8 or -9)-3
     rear(x,e.y-34-i*17,6+i*3,3,M.ice,.64*fade)
    end
+  elseif c and c.key=='WH17' and c.t>=180 and c.t<204 then
+   local age=c.t-180
+   local fade=age<8 and 1 or (1-(age-8)/16)
+   local bx=c.origin+c.dir*24;local bw=c.dir*520
+   local lo,hi=math.min(bx,bx+bw),math.max(bx,bx+bw)
+   if age<2 then rear(lo,e.y-92,hi-lo,8,'#ffffff',.95) end
+   rear(lo,e.y-112,hi-lo,age<8 and 28 or 14,M.lightning,.72*fade)
   end
   C.drawTallerHumanArt(back,C.hereticWeeklyArt.idle,e.x-s.camera,e.y-hover,height,
    mode,profile,e.dir>0,opacity<1 and opacity or nil,w.clock/60,pose,4)

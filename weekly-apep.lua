@@ -439,6 +439,17 @@ return function(C,D)
    if on then rect((a.lo+a.hi)/2-8,a.y-a.h,16,a.h,stage=='dark' and '#b7a786' or mint,.70) end
    b.warnings[#b.warnings+1]={lo=a.lo,hi=a.hi,y=a.y,h=a.h,at=hint.at}
   end
+  if c and c.id=='WP14' and c.move and c.move.launches then
+   for _,at in ipairs(c.move.launches) do
+    if c.t<at and at-c.t<=36 then
+     for step=1,9 do
+      local rx=e.x+e.dir*(step*34)
+      if rx>=20 and rx<=940 then rect(rx-5,y-58,10,3,mint,.68) end
+     end
+     break
+    end
+   end
+  end
   if c then for _,p in ipairs(c.shots) do
    rect(p.x-10,p.y-4,16,7,mint);rect(p.x-3,p.y-8,8,16,gold)
   end end
