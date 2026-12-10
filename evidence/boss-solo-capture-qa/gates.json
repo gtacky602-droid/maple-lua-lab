@@ -1,0 +1,696 @@
+{
+  "boss-29010101": {
+    "recommended": {
+      "source": "mond-road",
+      "portal": "dvalin-sky-arena",
+      "level": 20,
+      "requestedLevel": 20,
+      "desk": "boss-29010101",
+      "entryModeLevel": 40,
+      "menuAvailable": false,
+      "storyPortalStarted": true,
+      "storyPortalNode": "dvalin-sky-arena",
+      "storyPortalNotice": null,
+      "started": false,
+      "resultNode": "mond-road",
+      "notice": "必要レベル 40 に達していません。"
+    },
+    "level80": {
+      "source": "mond-road",
+      "portal": "dvalin-sky-arena",
+      "level": 80,
+      "requestedLevel": 20,
+      "desk": "boss-29010101",
+      "entryModeLevel": 40,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "dvalin-sky-arena",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "dvalin-sky-arena",
+      "notice": null
+    }
+  },
+  "boss-29020101": {
+    "recommended": {
+      "source": "mond-road",
+      "portal": "andrius-wolf-ring",
+      "level": 24,
+      "requestedLevel": 24,
+      "desk": "boss-29020101",
+      "entryModeLevel": 40,
+      "menuAvailable": false,
+      "storyPortalStarted": true,
+      "storyPortalNode": "andrius-wolf-ring",
+      "storyPortalNotice": null,
+      "started": false,
+      "resultNode": "mond-road",
+      "notice": "必要レベル 40 に達していません。"
+    },
+    "level80": {
+      "source": "mond-road",
+      "portal": "andrius-wolf-ring",
+      "level": 80,
+      "requestedLevel": 24,
+      "desk": "boss-29020101",
+      "entryModeLevel": 40,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "andrius-wolf-ring",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "andrius-wolf-ring",
+      "notice": null
+    }
+  },
+  "original-tide-surveyor": {
+    "recommended": {
+      "source": "liyue-harbor",
+      "portal": "tide-calibration-hall",
+      "level": 30,
+      "requestedLevel": 30,
+      "desk": null,
+      "entryModeLevel": null,
+      "menuAvailable": false,
+      "storyPortalStarted": true,
+      "storyPortalNode": "tide-calibration-hall",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "tide-calibration-hall",
+      "notice": null
+    },
+    "level80": {
+      "source": "liyue-harbor",
+      "portal": "tide-calibration-hall",
+      "level": 80,
+      "requestedLevel": 30,
+      "desk": null,
+      "entryModeLevel": null,
+      "menuAvailable": false,
+      "storyPortalStarted": true,
+      "storyPortalNode": "tide-calibration-hall",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "tide-calibration-hall",
+      "notice": null
+    }
+  },
+  "original-twin-shuttle-loom": {
+    "recommended": {
+      "source": "liyue-harbor",
+      "portal": "buried-weaving-room",
+      "level": 34,
+      "requestedLevel": 34,
+      "desk": null,
+      "entryModeLevel": null,
+      "menuAvailable": false,
+      "storyPortalStarted": true,
+      "storyPortalNode": "buried-weaving-room",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "buried-weaving-room",
+      "notice": null
+    },
+    "level80": {
+      "source": "liyue-harbor",
+      "portal": "buried-weaving-room",
+      "level": 80,
+      "requestedLevel": 34,
+      "desk": null,
+      "entryModeLevel": null,
+      "menuAvailable": false,
+      "storyPortalStarted": true,
+      "storyPortalNode": "buried-weaving-room",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "buried-weaving-room",
+      "notice": null
+    }
+  },
+  "boss-29030101": {
+    "recommended": {
+      "source": "liyue-harbor",
+      "portal": "childe-golden-house-arena",
+      "level": 28,
+      "requestedLevel": 28,
+      "desk": "boss-29030101",
+      "entryModeLevel": 40,
+      "menuAvailable": false,
+      "storyPortalStarted": true,
+      "storyPortalNode": "childe-golden-house-arena",
+      "storyPortalNotice": null,
+      "started": false,
+      "resultNode": "liyue-harbor",
+      "notice": "必要レベル 40 に達していません。"
+    },
+    "level80": {
+      "source": "liyue-harbor",
+      "portal": "childe-golden-house-arena",
+      "level": 80,
+      "requestedLevel": 28,
+      "desk": "boss-29030101",
+      "entryModeLevel": 40,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "childe-golden-house-arena",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "childe-golden-house-arena",
+      "notice": null
+    }
+  },
+  "boss-29040101": {
+    "recommended": {
+      "source": "liyue-harbor",
+      "portal": "azhdaha-dragon-seal-arena",
+      "level": 32,
+      "requestedLevel": 32,
+      "desk": "boss-29040101",
+      "entryModeLevel": 40,
+      "menuAvailable": false,
+      "storyPortalStarted": true,
+      "storyPortalNode": "azhdaha-dragon-seal-arena",
+      "storyPortalNotice": null,
+      "started": false,
+      "resultNode": "liyue-harbor",
+      "notice": "必要レベル 40 に達していません。"
+    },
+    "level80": {
+      "source": "liyue-harbor",
+      "portal": "azhdaha-dragon-seal-arena",
+      "level": 80,
+      "requestedLevel": 32,
+      "desk": "boss-29040101",
+      "entryModeLevel": 40,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "azhdaha-dragon-seal-arena",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "azhdaha-dragon-seal-arena",
+      "notice": null
+    }
+  },
+  "boss-29050101": {
+    "recommended": {
+      "source": "inazuma-town",
+      "portal": "signora-ten-shrine-arena",
+      "level": 44,
+      "requestedLevel": 44,
+      "desk": "boss-29050101",
+      "entryModeLevel": 44,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "signora-ten-shrine-arena",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "signora-ten-shrine-arena",
+      "notice": null
+    },
+    "level80": {
+      "source": "inazuma-town",
+      "portal": "signora-ten-shrine-arena",
+      "level": 80,
+      "requestedLevel": 44,
+      "desk": "boss-29050101",
+      "entryModeLevel": 44,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "signora-ten-shrine-arena",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "signora-ten-shrine-arena",
+      "notice": null
+    }
+  },
+  "boss-29060201": {
+    "recommended": {
+      "source": "inazuma-town",
+      "portal": "raiden-thunder-echo-arena",
+      "level": 48,
+      "requestedLevel": 48,
+      "desk": "boss-29060201",
+      "entryModeLevel": 48,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "raiden-thunder-echo-arena",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "raiden-thunder-echo-arena",
+      "notice": null
+    },
+    "level80": {
+      "source": "inazuma-town",
+      "portal": "raiden-thunder-echo-arena",
+      "level": 80,
+      "requestedLevel": 48,
+      "desk": "boss-29060201",
+      "entryModeLevel": 48,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "raiden-thunder-echo-arena",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "raiden-thunder-echo-arena",
+      "notice": null
+    }
+  },
+  "boss-29070101": {
+    "recommended": {
+      "source": "sumeru-hub",
+      "portal": "shouki-godmaking-arena",
+      "level": 64,
+      "requestedLevel": 64,
+      "desk": "boss-29070101",
+      "entryModeLevel": 64,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "shouki-godmaking-arena",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "shouki-godmaking-arena",
+      "notice": null
+    },
+    "level80": {
+      "source": "sumeru-hub",
+      "portal": "shouki-godmaking-arena",
+      "level": 80,
+      "requestedLevel": 64,
+      "desk": "boss-29070101",
+      "entryModeLevel": 64,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "shouki-godmaking-arena",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "shouki-godmaking-arena",
+      "notice": null
+    }
+  },
+  "boss-29080101": {
+    "recommended": {
+      "source": "sumeru-hub",
+      "portal": "apep-oasis-heart-arena",
+      "level": 68,
+      "requestedLevel": 68,
+      "desk": "boss-29080101",
+      "entryModeLevel": 68,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "apep-oasis-heart-arena",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "apep-oasis-heart-arena",
+      "notice": null
+    },
+    "level80": {
+      "source": "sumeru-hub",
+      "portal": "apep-oasis-heart-arena",
+      "level": 80,
+      "requestedLevel": 68,
+      "desk": "boss-29080101",
+      "entryModeLevel": 68,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "apep-oasis-heart-arena",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "apep-oasis-heart-arena",
+      "notice": null
+    }
+  },
+  "boss-29090101": {
+    "recommended": {
+      "source": "fontaine-hub",
+      "portal": "narwhal-star-sea",
+      "level": 84,
+      "requestedLevel": 84,
+      "desk": "boss-29090101",
+      "entryModeLevel": 84,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "narwhal-star-sea",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "narwhal-star-sea",
+      "notice": null
+    },
+    "level80": {
+      "source": "fontaine-hub",
+      "portal": "narwhal-star-sea",
+      "level": 80,
+      "requestedLevel": 84,
+      "desk": "boss-29090101",
+      "entryModeLevel": 84,
+      "menuAvailable": false,
+      "storyPortalStarted": false,
+      "storyPortalNode": "fontaine-hub",
+      "storyPortalNotice": "必要レベル 84 に達していません。",
+      "started": false,
+      "resultNode": "fontaine-hub",
+      "notice": "必要レベル 84 に達していません。"
+    }
+  },
+  "boss-29091001": {
+    "recommended": {
+      "source": "fontaine-hub",
+      "portal": "knave-crimson-court",
+      "level": 88,
+      "requestedLevel": 88,
+      "desk": "boss-29091001",
+      "entryModeLevel": 88,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "knave-crimson-court",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "knave-crimson-court",
+      "notice": null
+    },
+    "level80": {
+      "source": "fontaine-hub",
+      "portal": "knave-crimson-court",
+      "level": 80,
+      "requestedLevel": 88,
+      "desk": "boss-29091001",
+      "entryModeLevel": 88,
+      "menuAvailable": false,
+      "storyPortalStarted": false,
+      "storyPortalNode": "fontaine-hub",
+      "storyPortalNotice": "必要レベル 88 に達していません。",
+      "started": false,
+      "resultNode": "fontaine-hub",
+      "notice": "必要レベル 88 に達していません。"
+    }
+  },
+  "boss-29091101": {
+    "recommended": {
+      "source": "natlan-hub",
+      "portal": "primal-fire-sundered-forge",
+      "level": 104,
+      "requestedLevel": 104,
+      "desk": "boss-29091101",
+      "entryModeLevel": 104,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "primal-fire-sundered-forge",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "primal-fire-sundered-forge",
+      "notice": null
+    },
+    "level80": {
+      "source": "natlan-hub",
+      "portal": "primal-fire-sundered-forge",
+      "level": 80,
+      "requestedLevel": 104,
+      "desk": "boss-29091101",
+      "entryModeLevel": 104,
+      "menuAvailable": false,
+      "storyPortalStarted": false,
+      "storyPortalNode": "natlan-hub",
+      "storyPortalNotice": "必要レベル 104 に達していません。",
+      "started": false,
+      "resultNode": "natlan-hub",
+      "notice": "必要レベル 104 に達していません。"
+    }
+  },
+  "boss-29122000": {
+    "recommended": {
+      "source": "mond-town",
+      "portal": "mond-gate-chess-court",
+      "level": 112,
+      "requestedLevel": 112,
+      "desk": "boss-29122000",
+      "entryModeLevel": 112,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "mond-gate-chess-court",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "mond-gate-chess-court",
+      "notice": null
+    },
+    "level80": {
+      "source": "mond-town",
+      "portal": "mond-gate-chess-court",
+      "level": 80,
+      "requestedLevel": 112,
+      "desk": "boss-29122000",
+      "entryModeLevel": 112,
+      "menuAvailable": false,
+      "storyPortalStarted": false,
+      "storyPortalNode": "mond-town",
+      "storyPortalNotice": "必要レベル 112 に達していません。",
+      "started": false,
+      "resultNode": "mond-town",
+      "notice": "必要レベル 112 に達していません。"
+    }
+  },
+  "boss-29130201": {
+    "recommended": {
+      "source": "nod-town",
+      "portal": "nod-false-moon-court",
+      "level": 132,
+      "requestedLevel": 132,
+      "desk": "boss-29130201",
+      "entryModeLevel": 132,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "nod-false-moon-court",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "nod-false-moon-court",
+      "notice": null
+    },
+    "level80": {
+      "source": "nod-town",
+      "portal": "nod-false-moon-court",
+      "level": 80,
+      "requestedLevel": 132,
+      "desk": "boss-29130201",
+      "entryModeLevel": 132,
+      "menuAvailable": false,
+      "storyPortalStarted": false,
+      "storyPortalNode": "nod-town",
+      "storyPortalNotice": "必要レベル 132 に達していません。",
+      "started": false,
+      "resultNode": "nod-town",
+      "notice": "必要レベル 132 に達していません。"
+    }
+  },
+  "boss-29150101": {
+    "recommended": {
+      "source": "sumeru-hub",
+      "portal": "sumeru-heretic-lattice",
+      "level": 144,
+      "requestedLevel": 144,
+      "desk": "boss-29150101",
+      "entryModeLevel": 144,
+      "menuAvailable": true,
+      "storyPortalStarted": true,
+      "storyPortalNode": "sumeru-heretic-lattice",
+      "storyPortalNotice": null,
+      "started": true,
+      "resultNode": "sumeru-heretic-lattice",
+      "notice": null
+    },
+    "level80": {
+      "source": "sumeru-hub",
+      "portal": "sumeru-heretic-lattice",
+      "level": 80,
+      "requestedLevel": 144,
+      "desk": "boss-29150101",
+      "entryModeLevel": 144,
+      "menuAvailable": false,
+      "storyPortalStarted": false,
+      "storyPortalNode": "sumeru-hub",
+      "storyPortalNotice": "必要レベル 144 に達していません。",
+      "started": false,
+      "resultNode": "sumeru-hub",
+      "notice": "必要レベル 144 に達していません。"
+    }
+  },
+  "beidou": {
+    "recommended": {
+      "source": "liyue-harbor",
+      "portal": "liyue-stygian-deck",
+      "level": 165,
+      "requestedLevel": 165,
+      "desk": "beidou",
+      "menuAvailable": true,
+      "entryModeLevel": 165,
+      "started": true,
+      "resultNode": "liyue-stygian-deck",
+      "notice": null
+    },
+    "level80": {
+      "source": "liyue-harbor",
+      "portal": "liyue-stygian-deck",
+      "level": 80,
+      "requestedLevel": 165,
+      "desk": "beidou",
+      "menuAvailable": false,
+      "entryModeLevel": 165,
+      "started": false,
+      "resultNode": "liyue-stygian-deck",
+      "notice": null
+    }
+  },
+  "capitano": {
+    "recommended": {
+      "source": "snezhnaya-hub",
+      "portal": "sne-stygian-frost-court",
+      "level": 195,
+      "requestedLevel": 195,
+      "desk": "capitano",
+      "menuAvailable": true,
+      "entryModeLevel": 195,
+      "started": true,
+      "resultNode": "sne-stygian-frost-court",
+      "notice": null
+    },
+    "level80": {
+      "source": "snezhnaya-hub",
+      "portal": "sne-stygian-frost-court",
+      "level": 80,
+      "requestedLevel": 195,
+      "desk": null,
+      "menuAvailable": false,
+      "entryModeLevel": null,
+      "started": false,
+      "resultNode": "snezhnaya-hub",
+      "notice": "必要レベル 144 に達していません。"
+    }
+  },
+  "xbalanque": {
+    "recommended": {
+      "source": "natlan-hub",
+      "portal": "natlan-solar-court",
+      "level": 188,
+      "requestedLevel": 188,
+      "desk": "xbalanque",
+      "menuAvailable": true,
+      "entryModeLevel": 188,
+      "started": true,
+      "resultNode": "natlan-solar-court",
+      "notice": null
+    },
+    "level80": {
+      "source": "natlan-hub",
+      "portal": "natlan-solar-court",
+      "level": 80,
+      "requestedLevel": 188,
+      "desk": null,
+      "menuAvailable": false,
+      "entryModeLevel": null,
+      "started": false,
+      "resultNode": "natlan-hub",
+      "notice": "必要レベル 112 に達していません。"
+    }
+  },
+  "rerir": {
+    "recommended": {
+      "source": "nod-town",
+      "portal": "nod-stygian-hunt",
+      "level": 193,
+      "requestedLevel": 193,
+      "desk": "rerir",
+      "menuAvailable": true,
+      "entryModeLevel": 193,
+      "started": true,
+      "resultNode": "nod-stygian-hunt",
+      "notice": null
+    },
+    "level80": {
+      "source": "nod-town",
+      "portal": "nod-stygian-hunt",
+      "level": 80,
+      "requestedLevel": 193,
+      "desk": null,
+      "menuAvailable": false,
+      "entryModeLevel": null,
+      "started": false,
+      "resultNode": "nod-town",
+      "notice": "必要レベル 124 に達していません。"
+    }
+  },
+  "ronova": {
+    "recommended": {
+      "source": "snezhnaya-hub",
+      "portal": "sne-stygian-last-gate",
+      "level": 200,
+      "requestedLevel": 200,
+      "desk": "ronova",
+      "menuAvailable": true,
+      "entryModeLevel": 200,
+      "started": true,
+      "resultNode": "sne-stygian-last-gate",
+      "notice": null
+    },
+    "level80": {
+      "source": "snezhnaya-hub",
+      "portal": "sne-stygian-last-gate",
+      "level": 80,
+      "requestedLevel": 200,
+      "desk": null,
+      "menuAvailable": false,
+      "entryModeLevel": null,
+      "started": false,
+      "resultNode": "snezhnaya-hub",
+      "notice": "必要レベル 164 に達していません。"
+    }
+  },
+  "wanderer": {
+    "recommended": {
+      "source": "sumeru-hub",
+      "portal": "sumeru-stygian-windcourt",
+      "level": 157,
+      "requestedLevel": 157,
+      "desk": "wanderer",
+      "menuAvailable": true,
+      "entryModeLevel": 157,
+      "started": true,
+      "resultNode": "sumeru-stygian-windcourt",
+      "notice": null
+    },
+    "level80": {
+      "source": "sumeru-hub",
+      "portal": "sumeru-stygian-windcourt",
+      "level": 80,
+      "requestedLevel": 157,
+      "desk": "wanderer",
+      "menuAvailable": false,
+      "entryModeLevel": 157,
+      "started": false,
+      "resultNode": "sumeru-stygian-windcourt",
+      "notice": null
+    }
+  },
+  "farka": {
+    "recommended": {
+      "source": "mond-town",
+      "portal": "mond-stygian-dual-court",
+      "level": 152,
+      "requestedLevel": 152,
+      "desk": "farka",
+      "menuAvailable": true,
+      "entryModeLevel": 152,
+      "started": true,
+      "resultNode": "mond-stygian-dual-court",
+      "notice": null
+    },
+    "level80": {
+      "source": "mond-town",
+      "portal": "mond-stygian-dual-court",
+      "level": 80,
+      "requestedLevel": 152,
+      "desk": "farka",
+      "menuAvailable": false,
+      "entryModeLevel": 152,
+      "started": false,
+      "resultNode": "mond-stygian-dual-court",
+      "notice": null
+    }
+  }
+}
