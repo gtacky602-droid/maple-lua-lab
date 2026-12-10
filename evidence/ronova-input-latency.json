@@ -1,0 +1,315 @@
+{
+  "sourceBaseline": {
+    "mode": "extreme",
+    "ticksPerSecond": 60,
+    "cardLocks": {
+      "RN05": [
+        84
+      ],
+      "RN06": [
+        30
+      ],
+      "RN08": [
+        60,
+        612
+      ]
+    },
+    "inputLatencyTicks": [
+      0,
+      15,
+      30
+    ],
+    "reactionTicks": [
+      15,
+      20,
+      24
+    ],
+    "summary": {
+      "RN05": {
+        "0": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 4
+        },
+        "15": {
+          "attempts": 42,
+          "successful": 10,
+          "minimumRemainingTicks": 5
+        },
+        "30": {
+          "attempts": 42,
+          "successful": 0,
+          "minimumRemainingTicks": null
+        }
+      },
+      "RN06": {
+        "0": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 399
+        },
+        "15": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 384
+        },
+        "30": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 369
+        }
+      },
+      "RN08": {
+        "0": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 204
+        },
+        "15": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 189
+        },
+        "30": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 174
+        }
+      }
+    },
+    "cases": 378,
+    "logFile": "ronova-before.json",
+    "logSha256": "27683ef82c68f7a4c54f9129ac2c248a46e9825ce65990e31d8e0379d0940ba5"
+  },
+  "sourceCandidate": {
+    "mode": "extreme",
+    "ticksPerSecond": 60,
+    "cardLocks": {
+      "RN05": [
+        42
+      ],
+      "RN06": [
+        30
+      ],
+      "RN08": [
+        60,
+        612
+      ]
+    },
+    "inputLatencyTicks": [
+      0,
+      15,
+      30
+    ],
+    "reactionTicks": [
+      15,
+      20,
+      24
+    ],
+    "summary": {
+      "RN05": {
+        "0": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 46
+        },
+        "15": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 31
+        },
+        "30": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 16
+        }
+      },
+      "RN06": {
+        "0": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 399
+        },
+        "15": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 384
+        },
+        "30": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 369
+        }
+      },
+      "RN08": {
+        "0": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 204
+        },
+        "15": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 189
+        },
+        "30": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 174
+        }
+      }
+    },
+    "cases": 378,
+    "logFile": "ronova-after.json",
+    "logSha256": "7be8d882dc82b65ba66daf5a0e7bbd3848ca7bb65ee7acefa0e3140f520fd190"
+  },
+  "nativeReadback": {
+    "mode": "extreme",
+    "ticksPerSecond": 60,
+    "cardLocks": {
+      "RN05": [
+        42
+      ],
+      "RN06": [
+        30
+      ],
+      "RN08": [
+        60,
+        612
+      ]
+    },
+    "inputLatencyTicks": [
+      0,
+      15,
+      30
+    ],
+    "reactionTicks": [
+      15,
+      20,
+      24
+    ],
+    "summary": {
+      "RN05": {
+        "0": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 46
+        },
+        "15": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 31
+        },
+        "30": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 16
+        }
+      },
+      "RN06": {
+        "0": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 399
+        },
+        "15": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 384
+        },
+        "30": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 369
+        }
+      },
+      "RN08": {
+        "0": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 204
+        },
+        "15": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 189
+        },
+        "30": {
+          "attempts": 42,
+          "successful": 42,
+          "minimumRemainingTicks": 174
+        }
+      }
+    },
+    "cases": 378,
+    "logFile": "R452_RONOVA_LATENCY-routes.json",
+    "logSha256": "4030be468fd38966213442a6dfe58a5c2119fd9eea3774e8a7b8c8860b88593f"
+  },
+  "nativeBuild": {
+    "stage": "R452_RONOVA_LATENCY",
+    "baseStage": "MAPLE_R449",
+    "baseSha256": "fe8611e503b95167ebbede4ba932cf8e55ed26a7b2f192f7b6c488fadaf64c11",
+    "sourceCommit": "68f870542fee3d9659422ecc3790bcb7bf82149a",
+    "sha256": "6ddf3e6e30cee4b566d4a445dadc865c925cd9b759ac88bcca0706e12d5302a9",
+    "loadTier": "high",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleLogic013"
+    ],
+    "lockTick": 42,
+    "impactTick": 132
+  },
+  "selectedCoopAndSoloRegressionPassed": true,
+  "independentWeb": {
+    "sourceCommit": "68f870542fee3d9659422ecc3790bcb7bf82149a",
+    "exactMeasuredRuntime": true,
+    "files": [
+      {
+        "path": "docs/stygian-motion-v1/MANIFEST.json",
+        "measuredSha256": "964c9ff226815eace80f768a61ea36c30d6727b53ddbcbbab71e86ea2cb15acc",
+        "checkoutSha256": "964c9ff226815eace80f768a61ea36c30d6727b53ddbcbbab71e86ea2cb15acc",
+        "commitBlobSha256": "964c9ff226815eace80f768a61ea36c30d6727b53ddbcbbab71e86ea2cb15acc",
+        "sameGitContent": true,
+        "sameMeasuredBytes": true
+      },
+      {
+        "path": "content/stygian-matches.json",
+        "measuredSha256": "1ec8e7e3a6631f975471286a103b90a0797118b4a0f5ba8d5a274d2f99478c89",
+        "checkoutSha256": "1ec8e7e3a6631f975471286a103b90a0797118b4a0f5ba8d5a274d2f99478c89",
+        "commitBlobSha256": "dc81bc9bb3e0003716914fdbbb56d3f836538b3947504bf1888c633e4fecd38e",
+        "sameGitContent": true,
+        "sameMeasuredBytes": true
+      },
+      {
+        "path": "stygian-ronova.lua",
+        "measuredSha256": "1777666fcd9e84fb0c86a8affbc15c35e224c0c0c4dcf8cf67e5e78467586fe6",
+        "checkoutSha256": "1777666fcd9e84fb0c86a8affbc15c35e224c0c0c4dcf8cf67e5e78467586fe6",
+        "commitBlobSha256": "dd0402f0a7d9e9c5042f3d04657753087798e2a3bc1661b42c53d7bdfe4ecfe3",
+        "sameGitContent": true,
+        "sameMeasuredBytes": true
+      },
+      {
+        "path": "stygian-ronova-moves.lua",
+        "measuredSha256": "ecaec5e64b1823775a5b331d523e9d2c597129f830d44a95e2fe136d4b8e623c",
+        "checkoutSha256": "ecaec5e64b1823775a5b331d523e9d2c597129f830d44a95e2fe136d4b8e623c",
+        "commitBlobSha256": "d8e725d4d5b682b88ef6723ed2e0ab551941451ae556a07b21661391927fc8e0",
+        "sameGitContent": true,
+        "sameMeasuredBytes": true
+      },
+      {
+        "path": "stygian-ronova-view.lua",
+        "measuredSha256": "39ed995928c42a74fa64ab6ee1ffeca605fb31379e86dc36d36e21cbbf16c698",
+        "checkoutSha256": "39ed995928c42a74fa64ab6ee1ffeca605fb31379e86dc36d36e21cbbf16c698",
+        "commitBlobSha256": "39ed995928c42a74fa64ab6ee1ffeca605fb31379e86dc36d36e21cbbf16c698",
+        "sameGitContent": true,
+        "sameMeasuredBytes": true
+      }
+    ],
+    "comparison": "rn05-comparison/rn05-latency-summary.json",
+    "trialCountPerBuild": 90,
+    "oldAlive": 43,
+    "newAlive": 90,
+    "improved": 47,
+    "regressed": 0
+  }
+}
