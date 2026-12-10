@@ -61,6 +61,11 @@ def measure(key, x, controller, vm, out):
     s, w, spec, a = setup(key, x)
     c = w.cast
     records = []
+    atlas = Image.new("P", (240 * 8, 52 * ((c.move.total + 7) // 8)))
+    palette = [13, 16, 28, 156, 138, 191, 82, 155, 251, 112, 226, 153, 240, 94, 48] + [
+        0
+    ] * 753
+    atlas.putpalette(palette)
     maxmiss = maxextra = 0
     bad = 0
     active = []
@@ -80,6 +85,9 @@ def measure(key, x, controller, vm, out):
             int(i): [list(r.values()) for r in entry.values()]
             for i, entry in vm.globals().probeDraw.items()
         }
+        pixels = np.zeros((208, 960), dtype="uint8")
+        for retained in rects.values():
+            pixels[raster(retained)[284:492]] = 1
         active_ids = sorted(vm.globals().probeActive.keys())
         failed = {v[0] for v in refs} != set(active_ids)
         if failed:
@@ -101,6 +109,10 @@ def measure(key, x, controller, vm, out):
                 maxmiss = max(maxmiss, miss)
                 maxextra = max(maxextra, extra)
                 failed |= bool(miss or extra)
+                subpixels = pixels[ty - 284 : by - 284, lx:rx]
+                subpixels[truth] = 2
+                subpixels[visible] = 4
+                subpixels[truth & visible] = 3
                 if t == 360:
                     local = np.zeros((by - ty, rx - lx, 3), dtype="uint8")
                     local[truth] = [80, 150, 255]
@@ -108,9 +120,15 @@ def measure(key, x, controller, vm, out):
                     local[visible & truth] = [112, 226, 153]
                     im.paste(Image.fromarray(local), (lx, ty))
             active.append(t)
+        tile = Image.fromarray(pixels).convert("P")
+        tile.putpalette(palette)
+        atlas.paste(
+            tile.resize((240, 52), Image.Resampling.NEAREST), (t % 8 * 240, t // 8 * 52)
+        )
         bad += failed
         records.append([t, refs, rects, active_ids])
     case = key + ("-L" if x < 480 else "-R")
+    atlas.save(out / (case + "-frames.png"), optimize=True)
     path = out / (case + ".json.gz")
     path.write_bytes(
         gzip.compress(json.dumps(records, separators=(",", ":")).encode(), mtime=0)
