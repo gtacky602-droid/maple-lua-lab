@@ -1,4 +1,6 @@
 """Summarize registered development and held-out seeds, including identical hit sequences."""
+import hashlib
+import subprocess
 import gzip
 import json
 import statistics
@@ -34,5 +36,26 @@ def summarize():
             firstCue=[{k:e[k] for k in ('seen','decided','move')} for e in rows[0]['cues'][:1]]))
     proposal=json.loads((ROOT/'evidence/p2-web-five/proposals.json').read_bytes())
     out=dict(modelRun=proposal['modelRun'],model=proposal['weekly'],rows=entries,realGame=False)
+    # The optimized conversion drops the story graph and draw calls the controller
+    # cannot read; a full-frame control is matched on every outcome and event.
+    proof=[]
+    for test in (OUT/'projection-parity').glob('*.gz'):
+        old=json.loads(gzip.decompress((OUT/'trials'/test.name).read_bytes()))
+        new=json.loads(gzip.decompress(test.read_bytes()))
+        fields=sorted(set(old)-{'game','policySha256','route'})
+        assert all(old[k]==new[k] for k in fields)
+        proof.append(dict(file=test.name,matchedFields=fields))
+    out['projectionParity']=proof
+    gameFiles=['weekly-andrius.lua','p2-web-combat.lua','p2_web_trial.py','content/weekly-boss-spawns.json','companions.lua','core.lua','p2-web-growth.lua','artifacts.lua','server.py']
+    builds={r['game'] for rows in groups.values() for r in rows}
+    pinned={}
+    for build in sorted(builds):
+        fileHashes={}
+        for file in gameFiles:
+            if not (ROOT/file).exists():continue
+            raw=subprocess.check_output(['git','show',f'{build}:{file}'],cwd=ROOT)
+            fileHashes[file]=hashlib.sha256(raw).hexdigest()
+        pinned[build]=fileHashes
+    out['pinnedGameSources']=pinned
     (OUT/'summary.json').write_text(json.dumps(out,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
 if __name__=='__main__':summarize()

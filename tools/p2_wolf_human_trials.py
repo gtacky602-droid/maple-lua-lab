@@ -39,6 +39,7 @@ class Display(bench.Quiet):
 
 def main():
     p=argparse.ArgumentParser()
+    p.add_argument('--verify-projection',action='store_true',help='Store a matching-seed replay separately for comparison with the original full-frame conversion')
     p.add_argument('--route',choices=('return','retained'),default='return')
     p.add_argument('--hp',type=int,default=145700)
     p.add_argument('--indices',nargs='+',type=int,required=True)
@@ -86,7 +87,7 @@ def main():
         for index in args.indices:
             key=f'{args.hp}-{args.style}-r{args.reaction}-l{args.lag}-s{index}'
             if args.route!='return':key+='-'+args.route
-            dest=OUT/'trials'/(key+'.json.gz')
+            dest=OUT/('projection-parity' if args.verify_projection else 'trials')/(key+'.json.gz')
             if dest.exists():continue
             sid=page.evaluate("""async()=>(await(await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session""")
             seed=1+int.from_bytes(hashlib.sha256(f'maple-boss-benchmark:{7244183+index}'.encode()).digest()[:8],'big')%2147483646

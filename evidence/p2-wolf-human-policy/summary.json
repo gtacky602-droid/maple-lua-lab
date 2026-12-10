@@ -1,0 +1,1085 @@
+{
+  "modelRun": "beta-v1-9f4ba84e6978-seed20261210-r1000",
+  "model": {
+    "id": "boss-29020101",
+    "name": "北風の王狼・アンドリアス",
+    "level_used": 24,
+    "file": "content/weekly-boss-spawns.json",
+    "line": 131,
+    "current": {
+      "hp": 900,
+      "win_rate": 1.0,
+      "win_time_mean": 1.41,
+      "evidence": "boss|current|weekly|boss-29020101|average|standard|duo",
+      "damage_scale": 1,
+      "max_hit": 25
+    },
+    "P1": {
+      "hp": 90100,
+      "win_rate": 0.474,
+      "win_time_mean": 273.53,
+      "timeout_rate": 0.0,
+      "max_hit": 80,
+      "in_target_band": true,
+      "evidence": "boss|P1|weekly|boss-29020101|average|standard|duo",
+      "damage_scale": 3.23,
+      "per_hit_cap": 169
+    },
+    "P2": {
+      "hp": 145700,
+      "win_rate": 0.514,
+      "win_time_mean": 292.24,
+      "timeout_rate": 0.003,
+      "max_hit": 85,
+      "in_target_band": true,
+      "evidence": "boss|P2|weekly|boss-29020101|average|standard|duo",
+      "damage_scale": 3.4,
+      "per_hit_cap": 166
+    },
+    "reference_condition": "普通・標準・同行者あり"
+  },
+  "rows": [
+    {
+      "route": "retained",
+      "bossHp": 90100,
+      "style": "expert",
+      "reaction": 15,
+      "inputLag": 30,
+      "cohort": "development",
+      "n": 1,
+      "seedIndices": [
+        1850
+      ],
+      "wins": 1,
+      "losses": 0,
+      "censored": 0,
+      "win95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "meanWinSeconds": 278.45,
+      "meanElapsed": 278.45,
+      "causes": {},
+      "meanRemaining": 0,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.9664212605494703,
+      "meanDps": 323.57694379601367,
+      "meanReceived": 0.8762794038427008,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 99,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "retained",
+      "bossHp": 145700,
+      "style": "expert",
+      "reaction": 15,
+      "inputLag": 30,
+      "cohort": "development",
+      "n": 1,
+      "seedIndices": [
+        1850
+      ],
+      "wins": 1,
+      "losses": 0,
+      "censored": 0,
+      "win95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "meanWinSeconds": 418.15,
+      "meanElapsed": 418.15,
+      "causes": {},
+      "meanRemaining": 0,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.9736936506038503,
+      "meanDps": 348.4395551835466,
+      "meanReceived": 0.5835226593327754,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 99,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "retained",
+      "bossHp": 145700,
+      "style": "expert",
+      "reaction": 15,
+      "inputLag": 30,
+      "cohort": "holdout",
+      "n": 1,
+      "seedIndices": [
+        1851
+      ],
+      "wins": 1,
+      "losses": 0,
+      "censored": 0,
+      "win95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "meanWinSeconds": 418.85,
+      "meanElapsed": 418.85,
+      "causes": {},
+      "meanRemaining": 0,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.9737376148979349,
+      "meanDps": 347.85722812462694,
+      "meanReceived": 0.5825474513549003,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 99,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "retained",
+      "bossHp": 145700,
+      "style": "regular",
+      "reaction": 24,
+      "inputLag": 15,
+      "cohort": "development",
+      "n": 1,
+      "seedIndices": [
+        1850
+      ],
+      "wins": 1,
+      "losses": 0,
+      "censored": 0,
+      "win95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "meanWinSeconds": 578.05,
+      "meanElapsed": 578.05,
+      "causes": {},
+      "meanRemaining": 0,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.9767321165989101,
+      "meanDps": 252.05432056050518,
+      "meanReceived": 1.1607992388201713,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "retained",
+      "bossHp": 145700,
+      "style": "regular",
+      "reaction": 24,
+      "inputLag": 15,
+      "cohort": "holdout",
+      "n": 1,
+      "seedIndices": [
+        1851
+      ],
+      "wins": 1,
+      "losses": 0,
+      "censored": 0,
+      "win95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "meanWinSeconds": 580.5,
+      "meanElapsed": 580.5,
+      "causes": {},
+      "meanRemaining": 0,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.9768303186907838,
+      "meanDps": 250.99052540913007,
+      "meanReceived": 1.1559000861326443,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 90100,
+      "style": "expert",
+      "reaction": 15,
+      "inputLag": 30,
+      "cohort": "development",
+      "n": 1,
+      "seedIndices": [
+        1850
+      ],
+      "wins": 0,
+      "losses": 1,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 141.3,
+      "causes": {
+        "WA09": 1
+      },
+      "meanRemaining": 38178,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.5980184005661713,
+      "meanDps": 367.45930644019813,
+      "meanReceived": 5.314932767162066,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 99,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 90100,
+      "style": "expert",
+      "reaction": 15,
+      "inputLag": 30,
+      "cohort": "holdout",
+      "n": 2,
+      "seedIndices": [
+        1851,
+        1852
+      ],
+      "wins": 0,
+      "losses": 2,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 142.60000000000002,
+      "causes": {
+        "WA09": 2
+      },
+      "meanRemaining": 37851,
+      "distinctDamageTraces": 2,
+      "shareOnUpper": 0.6016499230071997,
+      "meanDps": 366.40252454417947,
+      "meanReceived": 5.266479663394109,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 99,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 90100,
+      "style": "regular",
+      "reaction": 24,
+      "inputLag": 15,
+      "cohort": "development",
+      "n": 1,
+      "seedIndices": [
+        1850
+      ],
+      "wins": 0,
+      "losses": 1,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 59.4,
+      "causes": {
+        "WA05": 1
+      },
+      "meanRemaining": 74397,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.08501683501683502,
+      "meanDps": 264.36026936026934,
+      "meanReceived": 12.643097643097644,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 90100,
+      "style": "regular",
+      "reaction": 24,
+      "inputLag": 15,
+      "cohort": "holdout",
+      "n": 3,
+      "seedIndices": [
+        1851,
+        1852,
+        1853
+      ],
+      "wins": 0,
+      "losses": 3,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.5614970317550454
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 59.4,
+      "causes": {
+        "WA05": 3
+      },
+      "meanRemaining": 74417,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.08501683501683502,
+      "meanDps": 264.02356902356905,
+      "meanReceived": 12.643097643097644,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "expert",
+      "reaction": 15,
+      "inputLag": 30,
+      "cohort": "development",
+      "n": 1,
+      "seedIndices": [
+        1850
+      ],
+      "wins": 0,
+      "losses": 1,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 186.6,
+      "causes": {
+        "WA09": 1
+      },
+      "meanRemaining": 65766,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.6956055734190782,
+      "meanDps": 428.37084673097536,
+      "meanReceived": 4.02465166130761,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 99,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "expert",
+      "reaction": 15,
+      "inputLag": 30,
+      "cohort": "holdout",
+      "n": 1,
+      "seedIndices": [
+        1851
+      ],
+      "wins": 0,
+      "losses": 1,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 186.6,
+      "causes": {
+        "WA09": 1
+      },
+      "meanRemaining": 66186,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.6956055734190782,
+      "meanDps": 426.12004287245446,
+      "meanReceived": 4.02465166130761,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 99,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "expert",
+      "reaction": 24,
+      "inputLag": 0,
+      "cohort": "development",
+      "n": 1,
+      "seedIndices": [
+        1850
+      ],
+      "wins": 0,
+      "losses": 1,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 184.9,
+      "causes": {
+        "WA09": 1
+      },
+      "meanRemaining": 63564,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.6984856679286101,
+      "meanDps": 444.21849648458624,
+      "meanReceived": 4.245538128718226,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "expert",
+      "reaction": 24,
+      "inputLag": 0,
+      "cohort": "holdout",
+      "n": 2,
+      "seedIndices": [
+        1851,
+        1852
+      ],
+      "wins": 0,
+      "losses": 2,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 201.85000000000002,
+      "causes": {
+        "WA09": 1,
+        "WA08": 1
+      },
+      "meanRemaining": 62479,
+      "distinctDamageTraces": 2,
+      "shareOnUpper": 0.719443930856444,
+      "meanDps": 412.29130542482034,
+      "meanReceived": 3.889026504830319,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "expert",
+      "reaction": 24,
+      "inputLag": 15,
+      "cohort": "development",
+      "n": 1,
+      "seedIndices": [
+        1850
+      ],
+      "wins": 0,
+      "losses": 1,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 249.6,
+      "causes": {
+        "WA09": 1
+      },
+      "meanRemaining": 64667,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.7718349358974359,
+      "meanDps": 324.6514423076923,
+      "meanReceived": 3.12099358974359,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "expert",
+      "reaction": 24,
+      "inputLag": 30,
+      "cohort": "development",
+      "n": 1,
+      "seedIndices": [
+        1850
+      ],
+      "wins": 0,
+      "losses": 1,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 366.7,
+      "causes": {
+        "WA04": 1
+      },
+      "meanRemaining": 69187,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.8605126806653941,
+      "meanDps": 208.65284974093265,
+      "meanReceived": 2.1216253067902917,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "expert",
+      "reaction": 24,
+      "inputLag": 30,
+      "cohort": "holdout",
+      "n": 2,
+      "seedIndices": [
+        1851,
+        1852
+      ],
+      "wins": 0,
+      "losses": 2,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 366.7,
+      "causes": {
+        "WA04": 2
+      },
+      "meanRemaining": 69337,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.8605126806653941,
+      "meanDps": 208.24379601854378,
+      "meanReceived": 2.1216253067902917,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "regular",
+      "reaction": 15,
+      "inputLag": 0,
+      "cohort": "development",
+      "n": 1,
+      "seedIndices": [
+        1850
+      ],
+      "wins": 0,
+      "losses": 1,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 250.6,
+      "causes": {
+        "WA09": 1
+      },
+      "meanRemaining": 53385,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.7713487629688747,
+      "meanDps": 368.3758978451716,
+      "meanReceived": 3.128491620111732,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 99,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "regular",
+      "reaction": 15,
+      "inputLag": 0,
+      "cohort": "holdout",
+      "n": 2,
+      "seedIndices": [
+        1851,
+        1852
+      ],
+      "wins": 0,
+      "losses": 2,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 250.6,
+      "causes": {
+        "WA09": 2
+      },
+      "meanRemaining": 53775,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.7713487629688747,
+      "meanDps": 366.8196328810854,
+      "meanReceived": 3.128491620111732,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 99,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "regular",
+      "reaction": 15,
+      "inputLag": 15,
+      "cohort": "development",
+      "n": 1,
+      "seedIndices": [
+        1850
+      ],
+      "wins": 0,
+      "losses": 1,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 77.3,
+      "causes": {
+        "WA01": 1
+      },
+      "meanRemaining": 126158,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.1093143596377749,
+      "meanDps": 252.8072445019405,
+      "meanReceived": 10.258732212160414,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 99,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "regular",
+      "reaction": 15,
+      "inputLag": 15,
+      "cohort": "holdout",
+      "n": 2,
+      "seedIndices": [
+        1851,
+        1852
+      ],
+      "wins": 0,
+      "losses": 2,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 77.3,
+      "causes": {
+        "WA01": 2
+      },
+      "meanRemaining": 126308,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.1093143596377749,
+      "meanDps": 250.8667529107374,
+      "meanReceived": 10.258732212160414,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 99,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "regular",
+      "reaction": 15,
+      "inputLag": 30,
+      "cohort": "development",
+      "n": 1,
+      "seedIndices": [
+        1850
+      ],
+      "wins": 0,
+      "losses": 1,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 64.7,
+      "causes": {
+        "WA02": 1
+      },
+      "meanRemaining": 130946,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.09273570324574962,
+      "meanDps": 228.0370942812983,
+      "meanReceived": 12.472952086553322,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 99,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "regular",
+      "reaction": 15,
+      "inputLag": 30,
+      "cohort": "holdout",
+      "n": 2,
+      "seedIndices": [
+        1851,
+        1852
+      ],
+      "wins": 0,
+      "losses": 2,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 64.7,
+      "causes": {
+        "WA02": 2
+      },
+      "meanRemaining": 131006,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.09273570324574962,
+      "meanDps": 227.1097372488408,
+      "meanReceived": 12.472952086553322,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 99,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "regular",
+      "reaction": 24,
+      "inputLag": 0,
+      "cohort": "development",
+      "n": 1,
+      "seedIndices": [
+        1850
+      ],
+      "wins": 0,
+      "losses": 1,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 223.0,
+      "causes": {
+        "WA09": 1
+      },
+      "meanRemaining": 58016,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.7446188340807175,
+      "meanDps": 393.2017937219731,
+      "meanReceived": 3.5201793721973096,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "regular",
+      "reaction": 24,
+      "inputLag": 15,
+      "cohort": "development",
+      "n": 1,
+      "seedIndices": [
+        1850
+      ],
+      "wins": 0,
+      "losses": 1,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 59.4,
+      "causes": {
+        "WA05": 1
+      },
+      "meanRemaining": 129997,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.08501683501683502,
+      "meanDps": 264.36026936026934,
+      "meanReceived": 12.643097643097644,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "regular",
+      "reaction": 24,
+      "inputLag": 15,
+      "cohort": "holdout",
+      "n": 3,
+      "seedIndices": [
+        1851,
+        1852,
+        1853
+      ],
+      "wins": 0,
+      "losses": 3,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.5614970317550454
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 59.4,
+      "causes": {
+        "WA05": 3
+      },
+      "meanRemaining": 130017,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.08501683501683502,
+      "meanDps": 264.02356902356905,
+      "meanReceived": 12.643097643097644,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "regular",
+      "reaction": 24,
+      "inputLag": 30,
+      "cohort": "development",
+      "n": 1,
+      "seedIndices": [
+        1850
+      ],
+      "wins": 0,
+      "losses": 1,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 56.0,
+      "causes": {
+        "WA04": 1
+      },
+      "meanRemaining": 137312,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.08571428571428572,
+      "meanDps": 149.78571428571428,
+      "meanReceived": 14.053571428571429,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "move": "WA01"
+        }
+      ]
+    },
+    {
+      "route": "return",
+      "bossHp": 145700,
+      "style": "regular",
+      "reaction": 24,
+      "inputLag": 30,
+      "cohort": "holdout",
+      "n": 3,
+      "seedIndices": [
+        1851,
+        1852,
+        1853
+      ],
+      "wins": 0,
+      "losses": 3,
+      "censored": 0,
+      "win95": [
+        0.0,
+        0.5614970317550454
+      ],
+      "meanWinSeconds": null,
+      "meanElapsed": 56.0,
+      "causes": {
+        "WA04": 3
+      },
+      "meanRemaining": 137432,
+      "distinctDamageTraces": 1,
+      "shareOnUpper": 0.08571428571428572,
+      "meanDps": 147.64285714285714,
+      "meanReceived": 14.053571428571429,
+      "firstCue": [
+        {
+          "seen": 84,
+          "decided": 108,
+          "move": "WA01"
+        }
+      ]
+    }
+  ],
+  "realGame": false,
+  "projectionParity": [
+    {
+      "file": "145700-regular-r24-l15-s1850.json.gz",
+      "matchedFields": [
+        "bossHP",
+        "cause",
+        "cues",
+        "damage",
+        "end",
+        "first",
+        "index",
+        "lag",
+        "milestones",
+        "party",
+        "reaction",
+        "seed",
+        "setup",
+        "style",
+        "taken",
+        "tick",
+        "usage"
+      ]
+    }
+  ],
+  "pinnedGameSources": {
+    "1cac61dbdb02ba9fe54a792cecec925be31cb04d": {
+      "weekly-andrius.lua": "3a05a9b99a3487aac3328aaa933775edddafbfc327d15a0d692889949bbc0c4a",
+      "p2-web-combat.lua": "fcbde88001a14c619f010164fb978788ea6c7a4e45796ff54113a0cedd012c07",
+      "p2_web_trial.py": "c9a4bab968768a738fa229b730ea0d15b4ef1c2eec3555b6acf4ae03a767d7c0",
+      "content/weekly-boss-spawns.json": "990f58aad857faf4f9d68634215944f00e1e62b65e9f453c0e1f2ac022af706a",
+      "companions.lua": "c2a48c7f089046e57114a033d6fe176f3e16e876f776f4f03466c14b040afc8e",
+      "core.lua": "ea510e9bc7b7f3d17e0d44bf01a7a1fd0d908ab32c76afa2af6aed702f4d7001",
+      "artifacts.lua": "7b5dfa9c475141a428b709156af931e646b262655991256e003b0ff624198b00",
+      "server.py": "c8c9b5059b9236544ab6d52807f98018f95e46889fa6d1b5301a7fab94119d4f"
+    },
+    "b79b9ebcb712bc4a07829806ad3e6bd4507cbdaf": {
+      "weekly-andrius.lua": "3a05a9b99a3487aac3328aaa933775edddafbfc327d15a0d692889949bbc0c4a",
+      "p2-web-combat.lua": "fcbde88001a14c619f010164fb978788ea6c7a4e45796ff54113a0cedd012c07",
+      "p2_web_trial.py": "c9a4bab968768a738fa229b730ea0d15b4ef1c2eec3555b6acf4ae03a767d7c0",
+      "content/weekly-boss-spawns.json": "990f58aad857faf4f9d68634215944f00e1e62b65e9f453c0e1f2ac022af706a",
+      "companions.lua": "c2a48c7f089046e57114a033d6fe176f3e16e876f776f4f03466c14b040afc8e",
+      "core.lua": "ea510e9bc7b7f3d17e0d44bf01a7a1fd0d908ab32c76afa2af6aed702f4d7001",
+      "artifacts.lua": "7b5dfa9c475141a428b709156af931e646b262655991256e003b0ff624198b00",
+      "server.py": "c8c9b5059b9236544ab6d52807f98018f95e46889fa6d1b5301a7fab94119d4f"
+    },
+    "f8c217ec664d692a8d73fc00ec8768e877b9ac81": {
+      "weekly-andrius.lua": "3a05a9b99a3487aac3328aaa933775edddafbfc327d15a0d692889949bbc0c4a",
+      "p2-web-combat.lua": "fcbde88001a14c619f010164fb978788ea6c7a4e45796ff54113a0cedd012c07",
+      "p2_web_trial.py": "c9a4bab968768a738fa229b730ea0d15b4ef1c2eec3555b6acf4ae03a767d7c0",
+      "content/weekly-boss-spawns.json": "990f58aad857faf4f9d68634215944f00e1e62b65e9f453c0e1f2ac022af706a",
+      "companions.lua": "c2a48c7f089046e57114a033d6fe176f3e16e876f776f4f03466c14b040afc8e",
+      "core.lua": "ea510e9bc7b7f3d17e0d44bf01a7a1fd0d908ab32c76afa2af6aed702f4d7001",
+      "artifacts.lua": "7b5dfa9c475141a428b709156af931e646b262655991256e003b0ff624198b00",
+      "server.py": "c8c9b5059b9236544ab6d52807f98018f95e46889fa6d1b5301a7fab94119d4f"
+    },
+    "fa034641b99785b17964092b3f81971d661486f9": {
+      "weekly-andrius.lua": "3a05a9b99a3487aac3328aaa933775edddafbfc327d15a0d692889949bbc0c4a",
+      "p2-web-combat.lua": "fcbde88001a14c619f010164fb978788ea6c7a4e45796ff54113a0cedd012c07",
+      "p2_web_trial.py": "c9a4bab968768a738fa229b730ea0d15b4ef1c2eec3555b6acf4ae03a767d7c0",
+      "content/weekly-boss-spawns.json": "990f58aad857faf4f9d68634215944f00e1e62b65e9f453c0e1f2ac022af706a",
+      "companions.lua": "c2a48c7f089046e57114a033d6fe176f3e16e876f776f4f03466c14b040afc8e",
+      "core.lua": "ea510e9bc7b7f3d17e0d44bf01a7a1fd0d908ab32c76afa2af6aed702f4d7001",
+      "artifacts.lua": "7b5dfa9c475141a428b709156af931e646b262655991256e003b0ff624198b00",
+      "server.py": "c8c9b5059b9236544ab6d52807f98018f95e46889fa6d1b5301a7fab94119d4f"
+    }
+  }
+}
