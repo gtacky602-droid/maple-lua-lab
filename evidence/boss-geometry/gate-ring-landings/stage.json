@@ -1,0 +1,229 @@
+{
+  "stage": {
+    "stage": "MAPLE_R498",
+    "loadTier": "high",
+    "sha256": "1765da445329cc40c9b0728cfd13daa06664b24bf3e5a61ccc3230a0b95b89dd",
+    "baseStage": "MAPLE_R497",
+    "baseSha256": "6e39d86c2d2eec5529a6cc5105cba9058b75529f93eba164fd016e449e3fee05",
+    "sourceCommit": "36dc194af9af53dca6b29dd982f9bdd58fc4a917",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleLogic011"
+    ]
+  },
+  "geometry": {
+    "cases": 6,
+    "frames": 2040,
+    "failedFrames": 0
+  },
+  "moves": {
+    "WT08": {
+      "inputs": {
+        "cells": {
+          "old": 84,
+          "accepted": 84,
+          "total": 84,
+          "stationaryHit": 12,
+          "stationaryTrials": 14
+        },
+        "floor": {
+          "old": 89,
+          "accepted": 89,
+          "total": 89,
+          "stationaryHit": 89,
+          "stationaryTrials": 89
+        },
+        "isolatedLanes": {
+          "old": 48,
+          "accepted": 48,
+          "total": 48,
+          "stationaryHits": 8
+        }
+      },
+      "frames": 720,
+      "contactProbes": 80,
+      "foreground": {
+        "ticks": [
+          47,
+          48,
+          119,
+          120,
+          131,
+          132,
+          153,
+          154,
+          227,
+          228,
+          239,
+          240
+        ],
+        "widths": [
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640,
+          640
+        ],
+        "maxRectangles": 1017,
+        "visibleDotPixels": {
+          "48": [
+            30
+          ],
+          "154": [
+            36,
+            36,
+            36,
+            36,
+            36,
+            36
+          ]
+        }
+      }
+    },
+    "WT13": {
+      "inputs": {
+        "cells": {
+          "old": 81,
+          "accepted": 84,
+          "total": 84,
+          "stationaryHit": 5,
+          "stationaryTrials": 14
+        },
+        "floor": {
+          "old": 71,
+          "accepted": 89,
+          "total": 89,
+          "stationaryHit": 44,
+          "stationaryTrials": 89
+        },
+        "isolatedLanes": {
+          "old": 34,
+          "accepted": 36,
+          "total": 36,
+          "stationaryHits": 6
+        }
+      },
+      "frames": 600,
+      "contactProbes": 60,
+      "foreground": {
+        "ticks": [
+          40,
+          41,
+          107,
+          108,
+          119,
+          120,
+          123,
+          124,
+          197,
+          198,
+          209,
+          210
+        ],
+        "widths": [
+          496,
+          496,
+          496,
+          496,
+          496,
+          496,
+          496,
+          496,
+          496,
+          496,
+          496,
+          496
+        ],
+        "maxRectangles": 5378,
+        "visibleDotPixels": {
+          "41": [
+            30
+          ],
+          "124": [
+            36,
+            42,
+            42,
+            36
+          ]
+        }
+      }
+    },
+    "WT15": {
+      "inputs": {
+        "cells": {
+          "old": 84,
+          "accepted": 84,
+          "total": 84,
+          "stationaryHit": 12,
+          "stationaryTrials": 14
+        },
+        "floor": {
+          "old": 89,
+          "accepted": 89,
+          "total": 89,
+          "stationaryHit": 89,
+          "stationaryTrials": 89
+        },
+        "isolatedLanes": {
+          "old": 24,
+          "accepted": 24,
+          "total": 24,
+          "stationaryHits": 4
+        }
+      },
+      "frames": 720,
+      "contactProbes": 40,
+      "foreground": {
+        "ticks": [
+          75,
+          76,
+          149,
+          150,
+          153,
+          154,
+          161,
+          162,
+          227,
+          228,
+          239,
+          240
+        ],
+        "widths": [
+          496,
+          496,
+          496,
+          496,
+          496,
+          496,
+          496,
+          496,
+          496,
+          528,
+          528,
+          512
+        ],
+        "maxRectangles": 5443,
+        "visibleDotPixels": {
+          "76": [
+            36
+          ],
+          "154": [
+            36,
+            36
+          ]
+        }
+      }
+    }
+  },
+  "field": 50,
+  "weekly": 16,
+  "ordinaryFrames": 175,
+  "nativeSoloObserved": false
+}

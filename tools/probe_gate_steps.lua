@@ -1,5 +1,5 @@
 -- Locate the already-installed move controller without replacing any gameplay rule.
-return function(C)
+return function(C,key)
  local visited={}
  local function find(f)
   if type(f)~='function' or visited[f] then return end
@@ -18,7 +18,7 @@ return function(C)
  local damage=M.damage
  local events={}
  M.damage=function(s,w,spec,c,zones,...)
-  if c.key=='WT01' then
+  if c.key==(key or 'WT01') then
    for _,z in ipairs(zones) do events[#events+1]={z.lo,z.y-z.h,z.hi,z.y+5} end
   end
   return damage(s,w,spec,c,zones,...)

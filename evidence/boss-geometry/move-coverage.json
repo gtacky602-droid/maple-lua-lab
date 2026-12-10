@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 176,
-  "remainingMoves": 121,
+  "measuredMoves": 179,
+  "remainingMoves": 118,
   "groups": [
     {
       "source": "results.json",
@@ -60,6 +60,12 @@
       "source": "wanderer-web/results.json",
       "packed": "wanderer-r469.json",
       "cases": 16
+    },
+    {
+      "boss": "weekly/game_before_gate",
+      "source": "gate-ring-landings/results.json",
+      "packed": "gate-ring-landings/stage.json",
+      "cases": 6
     },
     {
       "boss": "stygian/rerir",
@@ -336,7 +342,10 @@
     },
     "weekly/game_before_gate": {
       "measured": [
-        "WT01"
+        "WT01",
+        "WT08",
+        "WT13",
+        "WT15"
       ],
       "remaining": [
         "WT02",
@@ -345,14 +354,11 @@
         "WT05",
         "WT06",
         "WT07",
-        "WT08",
         "WT09",
         "WT10",
         "WT11",
         "WT12",
-        "WT13",
         "WT14",
-        "WT15",
         "WT16",
         "WT17",
         "WT18",

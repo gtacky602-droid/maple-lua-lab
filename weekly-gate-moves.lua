@@ -133,7 +133,9 @@ return function(C)
   local result={}
   if not c then return result end
   for i,win in ipairs(c.move.windows) do
-   if (c.key~="WT01" or c.points[i]) and c.t>=math.max(0,win[1]-74) and c.t<win[2] then
+   local cue=math.max(0,win[1]-74)
+   if c.key=='WT08' or c.key=='WT13' or c.key=='WT15' then cue=math.max(cue,c.move.locks[1]) end
+   if (c.key~="WT01" or c.points[i]) and c.t>=cue and c.t<win[2] then
     for _,z in ipairs(M.shapes(w,spec,c,i)) do
      z.at=win[1];result[#result+1]=z
     end

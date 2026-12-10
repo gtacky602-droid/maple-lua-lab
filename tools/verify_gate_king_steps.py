@@ -13,11 +13,10 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def main(stage, work, evidence):
-    name = "MAPLE_R496"
+def verify_gate_stage(stage, name, parent):
     folder = stage / "evidence"
     build = read(folder / (name + "-build.json"))
-    assert build["stage"] == name and build["baseStage"] == "MAPLE_R495"
+    assert build["stage"] == name and build["baseStage"] == parent
     assert (
         build["changedScripts"] == ["MapleLogic011"]
         and build["loadTier"] == "high"
@@ -44,6 +43,12 @@ def main(stage, work, evidence):
         and len(ordinary["areas"]) == 7
         and not ordinary["differences"]
     )
+    return build
+
+
+def main(stage, work, evidence):
+    folder = stage / "evidence"
+    build = verify_gate_stage(stage, "MAPLE_R496", "MAPLE_R495")
     prev = read(work / "old-steps.json")
     assert prev == read(work / "old-web-steps.json")
     game = read(work / "r496-steps.json")
