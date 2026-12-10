@@ -1,0 +1,122 @@
+[
+  {
+    "file": "r15-d15/900/expert-ahead-ayaka.json.gz",
+    "seed": 958201778,
+    "ending": "game-timeout",
+    "seconds": 240.0,
+    "bossHp": 45943,
+    "lastHurt": {
+      "actor": 2,
+      "source": 990001,
+      "amount": 406,
+      "t": 21.9666666666667,
+      "observedMove": "FK01",
+      "sourceSkill": "FK01"
+    }
+  },
+  {
+    "file": "r15-d15/901/expert-ahead-ayaka.json.gz",
+    "seed": 248430797,
+    "ending": "game-timeout",
+    "seconds": 240.0,
+    "bossHp": 61971,
+    "lastHurt": {
+      "actor": 2,
+      "source": 990001,
+      "amount": 406,
+      "t": 21.9666666666667,
+      "observedMove": "FK01",
+      "sourceSkill": "FK01"
+    }
+  },
+  {
+    "file": "r15-d15/902/expert-ahead-ayaka.json.gz",
+    "seed": 597888758,
+    "ending": "game-timeout",
+    "seconds": 240.0,
+    "bossHp": 77910,
+    "lastHurt": {
+      "actor": 2,
+      "source": 990001,
+      "amount": 406,
+      "t": 21.9666666666667,
+      "observedMove": "FK01",
+      "sourceSkill": "FK01"
+    }
+  },
+  {
+    "file": "r15-d15/903/expert-ahead-ayaka.json.gz",
+    "seed": 2002930274,
+    "ending": "game-timeout",
+    "seconds": 240.0,
+    "bossHp": 70795,
+    "lastHurt": {
+      "actor": 2,
+      "source": 990001,
+      "amount": 406,
+      "t": 21.9666666666667,
+      "observedMove": "FK01",
+      "sourceSkill": "FK01"
+    }
+  },
+  {
+    "file": "r24-d30/900/expert-ahead-ayaka.json.gz",
+    "seed": 958201778,
+    "ending": "defeat",
+    "seconds": 147.7,
+    "bossHp": 54271,
+    "lastHurt": {
+      "actor": 2,
+      "source": 990001,
+      "amount": 406,
+      "t": 147.70000000000968,
+      "observedMove": "FK03",
+      "sourceSkill": "FK03"
+    }
+  },
+  {
+    "file": "r24-d30/901/expert-ahead-ayaka.json.gz",
+    "seed": 248430797,
+    "ending": "win",
+    "seconds": 182.1,
+    "bossHp": 0,
+    "lastHurt": {
+      "actor": 1,
+      "source": 990001,
+      "amount": 406,
+      "t": 72.06666666666386,
+      "observedMove": "FK03",
+      "sourceSkill": "FK03"
+    }
+  },
+  {
+    "file": "r24-d30/902/expert-ahead-ayaka.json.gz",
+    "seed": 597888758,
+    "ending": "win",
+    "seconds": 181.8,
+    "bossHp": 0,
+    "lastHurt": {
+      "actor": 1,
+      "source": 990001,
+      "amount": 406,
+      "t": 72.06666666666386,
+      "observedMove": "FK03",
+      "sourceSkill": "FK03"
+    }
+  },
+  {
+    "file": "r24-d30/903/expert-ahead-ayaka.json.gz",
+    "seed": 2002930274,
+    "ending": "defeat",
+    "seconds": 132.25,
+    "bossHp": 116604,
+    "lastHurt": {
+      "actor": 2,
+      "source": 990001,
+      "amount": 406,
+      "t": 132.2333333333307,
+      "observedMove": "transition-unattributed",
+      "sourceSkill": "FK03"
+    }
+  }
+]

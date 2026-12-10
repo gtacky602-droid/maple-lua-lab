@@ -19,13 +19,15 @@ p.add_argument("--boss",default="original-twin-shuttle-loom")
 p.add_argument("--reuse-formal",action="store_true")
 p.add_argument("--stygian-mode",choices=("normal","hard"))
 p.add_argument("--farka-cue",type=int,nargs=2,metavar=("REACTION","DELAY"))
-p.add_argument("--cue-policy",choices=("retreat","near-edge","control"),default="retreat")
-p.add_argument("--farka-display", choices=("frozen","r510"), help="Use the archived Farka drawing and enable pre-cast observation")
+p.add_argument("--cue-policy",choices=("retreat","near-edge","control","safe-edge"),default="retreat")
+p.add_argument("--farka-display", choices=("frozen","r510","r523"), help="Use the archived Farka drawing and enable pre-cast observation")
 p.add_argument("--cue-skill",choices=("regular","expert"),default="regular")
 p.add_argument("--farka-all-keys",action="store_true",help="Buffer normal attacks and movement as well as escape keys")
 p.add_argument("--sample-ticks",type=int,choices=(1,3),default=3)
 p.add_argument("--seed",type=int,default=222497079)
 a=p.parse_args()
+if a.cue_policy=="safe-edge" and not a.farka_all_keys:
+    p.error("--cue-policy safe-edge requires --farka-all-keys")
 if (a.farka_display or a.farka_all_keys or a.cue_skill!="regular") and not a.farka_cue:
     p.error("--farka-display and --cue-skill require --farka-cue")
 root=a.game_root;sys.path[:0]=[str(root/"tools"),str(root),str(a.sol)]
@@ -96,11 +98,14 @@ if a.farka_cue:
     const areas = forecast ? [v.slashPreview] : castAreas;
     const observedMove = forecast ? "FK01" : current;
 """).replace("warning.move !== current", "warning.move !== observedMove").replace("move:current, actor:body.id", "move:observedMove, forecast:Boolean(forecast), actor:body.id")
+    if a.farka_display=="r523" and not a.farka_all_keys:
+        controller=controller.replace("const forecast = v.slashPreview", "const outline = v.crossPreview ?? v.slashPreview; const forecast = outline")
+        controller=controller.replace("[v.slashPreview]","[outline]").replace('forecast ? "FK01"', 'forecast ? (v.crossPreview ? "FK04" : "FK01")')
     if a.farka_all_keys:
-        if not a.farka_display or a.cue_policy!="near-edge":
+        if not a.farka_display or a.cue_policy not in ("near-edge","safe-edge"):
             p.error("--farka-all-keys requires a recorded display and near-edge policy")
         from p2_farka_delayed_input import delayed_driver
-        script=delayed_driver(script,*a.farka_cue,interval={"regular":21,"expert":12}[a.cue_skill])
+        script=delayed_driver(script,*a.farka_cue,interval={"regular":21,"expert":12}[a.cue_skill], stop_at_edge=a.cue_policy=="safe-edge")
     else:
         script=script.replace(point, controller+"\n"+point)
 anchor="    let holdInteract = false;"

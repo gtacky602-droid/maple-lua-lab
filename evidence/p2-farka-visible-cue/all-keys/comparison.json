@@ -1,0 +1,2410 @@
+{
+  "r15-d15": [
+    {
+      "index": 900,
+      "seed": 958201778,
+      "matchedSeconds": 228.25,
+      "r510": {
+        "ending": "defeat",
+        "seconds": 228.25,
+        "bossHp": 1533,
+        "actorHp": [
+          677,
+          548
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 48,
+          "due": 63,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 288.5,
+          "direction": -1,
+          "delivered": 63,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 4224,
+            "decision": 4239,
+            "due": 4254,
+            "left": 313.55999999999983,
+            "right": 472.8399999999998,
+            "x": 457,
+            "direction": 1,
+            "delivered": 4254,
+            "firstActive": 4278
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 5181,
+            "decision": 5196,
+            "due": 5211,
+            "left": 376.55999999999983,
+            "right": 535.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 5211,
+            "firstActive": 5235
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 6138,
+            "decision": 6153,
+            "due": 6168,
+            "left": 376.55999999999983,
+            "right": 535.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 6168,
+            "firstActive": 6192
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 7095,
+            "decision": 7110,
+            "due": 7125,
+            "left": 376.55999999999983,
+            "right": 535.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 7125,
+            "firstActive": 7149
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 9459,
+            "decision": 9474,
+            "due": 9489,
+            "left": 356.96000000000004,
+            "right": 516.24,
+            "x": 492.5,
+            "direction": 1,
+            "delivered": 9489,
+            "firstActive": 9513
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 9714,
+            "decision": 9729,
+            "due": 9744,
+            "left": 374.56000000000006,
+            "right": 533.84,
+            "x": 429.5,
+            "direction": -1,
+            "delivered": 9744,
+            "firstActive": 9768
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 11544,
+            "decision": 11559,
+            "due": 11574,
+            "left": 328.96000000000004,
+            "right": 488.24,
+            "x": 461,
+            "direction": 1,
+            "delivered": 11574,
+            "firstActive": 11598
+          },
+          {
+            "identity": "FK04/2",
+            "move": "FK04",
+            "actor": 2,
+            "forecast": false,
+            "cue": 11610,
+            "decision": 11625,
+            "due": 11640,
+            "left": 333.36,
+            "right": 488.24,
+            "x": 252.99999999999991,
+            "direction": -1,
+            "delivered": 11640,
+            "firstActive": null
+          },
+          {
+            "identity": "FK04/2",
+            "move": "FK04",
+            "actor": 2,
+            "forecast": false,
+            "cue": 11799,
+            "decision": 11814,
+            "due": 11829,
+            "left": 346.56000000000006,
+            "right": 505.84000000000003,
+            "x": 347.4999999999999,
+            "direction": -1,
+            "delivered": 11829,
+            "firstActive": 11853
+          },
+          {
+            "identity": "FK04/2",
+            "move": "FK04",
+            "actor": 2,
+            "forecast": false,
+            "cue": 13629,
+            "decision": 13644,
+            "due": 13659,
+            "left": 328.96000000000004,
+            "right": 488.24,
+            "x": 461,
+            "direction": 1,
+            "delivered": 13659,
+            "firstActive": 13683
+          }
+        ],
+        "crossContacts": [
+          9524,
+          11609,
+          13694
+        ],
+        "receivedByMove": {
+          "FK01": 1,
+          "FK04": 3
+        },
+        "fatalContact": {
+          "actor": 2,
+          "source": 990001,
+          "amount": 406,
+          "t": 228.2333333334071,
+          "observedMove": "transition-unattributed",
+          "sourceSkill": "FK04"
+        },
+        "deliveredBatches": 4560,
+        "deliveredActions": 188,
+        "normalPlans": 574,
+        "planByActor": {
+          "1": 483,
+          "2": 91
+        },
+        "releases": 52,
+        "commonHurtCounts": {
+          "FK01": 1,
+          "FK04": 3
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 21140,
+          "2/ayaka:skill2": 31498,
+          "2/ayaka:skill1": 11718,
+          "2/ayaka:normal": 90475,
+          "1/normal": 69107,
+          "1/skill1": 7125,
+          "1/reaction:swirl": 2387,
+          "1/skill2": 24717
+        }
+      },
+      "r523": {
+        "ending": "game-timeout",
+        "seconds": 240.0,
+        "bossHp": 35752,
+        "actorHp": [
+          677,
+          0
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 48,
+          "due": 63,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 288.5,
+          "direction": -1,
+          "delivered": 63,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 4155,
+            "decision": 4170,
+            "due": 4185,
+            "left": 273.65999999999997,
+            "right": 432.93999999999994,
+            "x": 215.5,
+            "direction": -1,
+            "delivered": 4185,
+            "firstActive": 4278
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 5112,
+            "decision": 5127,
+            "due": 5142,
+            "left": 464.06000000000006,
+            "right": 623.34,
+            "x": 681.5,
+            "direction": 1,
+            "delivered": 5142,
+            "firstActive": 5235
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 6069,
+            "decision": 6084,
+            "due": 6099,
+            "left": 336.65999999999997,
+            "right": 495.93999999999994,
+            "x": 278.5,
+            "direction": -1,
+            "delivered": 6099,
+            "firstActive": 6192
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 7026,
+            "decision": 7041,
+            "due": 7056,
+            "left": 464.06000000000006,
+            "right": 623.34,
+            "x": 681.5,
+            "direction": 1,
+            "delivered": 7056,
+            "firstActive": 7149
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 7983,
+            "decision": 7998,
+            "due": 8013,
+            "left": 336.65999999999997,
+            "right": 495.93999999999994,
+            "x": 278.5,
+            "direction": -1,
+            "delivered": 8013,
+            "firstActive": 8106
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 10062,
+            "decision": 10077,
+            "due": 10092,
+            "left": 356.96000000000004,
+            "right": 516.24,
+            "x": 639.5,
+            "direction": 1,
+            "delivered": 10092,
+            "firstActive": 10158
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 10332,
+            "decision": 10347,
+            "due": 10362,
+            "left": 429.1600000000001,
+            "right": 588.44,
+            "x": 492.5,
+            "direction": -1,
+            "delivered": 10362,
+            "firstActive": 10413
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 12147,
+            "decision": 12162,
+            "due": 12177,
+            "left": 328.96000000000004,
+            "right": 488.24,
+            "x": 608,
+            "direction": 1,
+            "delivered": 12177,
+            "firstActive": 12243
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 12417,
+            "decision": 12432,
+            "due": 12447,
+            "left": 401.1600000000001,
+            "right": 560.44,
+            "x": 461,
+            "direction": -1,
+            "delivered": 12447,
+            "firstActive": 12498
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 14232,
+            "decision": 14247,
+            "due": 14262,
+            "left": 328.96000000000004,
+            "right": 488.24,
+            "x": 608,
+            "direction": 1,
+            "delivered": 14262,
+            "firstActive": 14328
+          }
+        ],
+        "crossContacts": [],
+        "receivedByMove": {
+          "FK01": 2
+        },
+        "fatalContact": null,
+        "deliveredBatches": 4795,
+        "deliveredActions": 145,
+        "normalPlans": 556,
+        "planByActor": {
+          "1": 556
+        },
+        "releases": 56,
+        "commonHurtCounts": {
+          "FK01": 2
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 20100,
+          "2/ayaka:skill2": 26754,
+          "2/ayaka:skill1": 10853,
+          "2/ayaka:normal": 67375,
+          "1/normal": 71023,
+          "1/skill1": 8550,
+          "1/reaction:swirl": 1519,
+          "1/skill2": 14461
+        }
+      }
+    },
+    {
+      "index": 901,
+      "seed": 248430797,
+      "matchedSeconds": 240.0,
+      "r510": {
+        "ending": "game-timeout",
+        "seconds": 240.0,
+        "bossHp": 75531,
+        "actorHp": [
+          677,
+          0
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 48,
+          "due": 63,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 288.5,
+          "direction": -1,
+          "delivered": 63,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 4455,
+            "decision": 4470,
+            "due": 4485,
+            "left": 303.05999999999983,
+            "right": 462.3399999999998,
+            "x": 446.5,
+            "direction": 1,
+            "delivered": 4485,
+            "firstActive": 4509
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 5412,
+            "decision": 5427,
+            "due": 5442,
+            "left": 376.55999999999983,
+            "right": 535.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 5442,
+            "firstActive": 5466
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 6369,
+            "decision": 6384,
+            "due": 6399,
+            "left": 376.55999999999983,
+            "right": 535.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 6399,
+            "firstActive": 6423
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 7326,
+            "decision": 7341,
+            "due": 7356,
+            "left": 376.55999999999983,
+            "right": 535.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 7356,
+            "firstActive": 7380
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 8283,
+            "decision": 8298,
+            "due": 8313,
+            "left": 376.55999999999983,
+            "right": 535.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 8313,
+            "firstActive": 8337
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 9240,
+            "decision": 9255,
+            "due": 9270,
+            "left": 376.55999999999983,
+            "right": 535.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 9270,
+            "firstActive": 9294
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 10197,
+            "decision": 10212,
+            "due": 10227,
+            "left": 376.55999999999983,
+            "right": 535.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 10227,
+            "firstActive": 10251
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 11154,
+            "decision": 11169,
+            "due": 11184,
+            "left": 376.55999999999983,
+            "right": 535.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 11184,
+            "firstActive": 11208
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 12111,
+            "decision": 12126,
+            "due": 12141,
+            "left": 376.55999999999983,
+            "right": 535.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 12141,
+            "firstActive": 12165
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 13068,
+            "decision": 13083,
+            "due": 13098,
+            "left": 376.55999999999983,
+            "right": 535.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 13098,
+            "firstActive": 13122
+          }
+        ],
+        "crossContacts": [],
+        "receivedByMove": {
+          "FK01": 2
+        },
+        "fatalContact": null,
+        "deliveredBatches": 4795,
+        "deliveredActions": 201,
+        "normalPlans": 603,
+        "planByActor": {
+          "1": 603
+        },
+        "releases": 57,
+        "commonHurtCounts": {
+          "FK01": 2
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 8896,
+          "2/ayaka:skill2": 12676,
+          "2/ayaka:skill1": 3937,
+          "2/ayaka:normal": 30016,
+          "1/normal": 89992,
+          "1/skill1": 12812,
+          "1/skill2": 25406,
+          "1/reaction:swirl": 434
+        }
+      },
+      "r523": {
+        "ending": "game-timeout",
+        "seconds": 240.0,
+        "bossHp": 106518,
+        "actorHp": [
+          677,
+          0
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 48,
+          "due": 63,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 288.5,
+          "direction": -1,
+          "delivered": 63,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 4386,
+            "decision": 4401,
+            "due": 4416,
+            "left": 263.15999999999997,
+            "right": 422.43999999999994,
+            "x": 205,
+            "direction": -1,
+            "delivered": 4416,
+            "firstActive": 4509
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 5343,
+            "decision": 5358,
+            "due": 5373,
+            "left": 464.06000000000006,
+            "right": 623.34,
+            "x": 681.5,
+            "direction": 1,
+            "delivered": 5373,
+            "firstActive": 5466
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 6300,
+            "decision": 6315,
+            "due": 6330,
+            "left": 336.65999999999997,
+            "right": 495.93999999999994,
+            "x": 278.5,
+            "direction": -1,
+            "delivered": 6330,
+            "firstActive": 6423
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 7257,
+            "decision": 7272,
+            "due": 7287,
+            "left": 464.06000000000006,
+            "right": 623.34,
+            "x": 681.5,
+            "direction": 1,
+            "delivered": 7287,
+            "firstActive": 7380
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 8214,
+            "decision": 8229,
+            "due": 8244,
+            "left": 336.65999999999997,
+            "right": 495.93999999999994,
+            "x": 278.5,
+            "direction": -1,
+            "delivered": 8244,
+            "firstActive": 8337
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 9171,
+            "decision": 9186,
+            "due": 9201,
+            "left": 464.06000000000006,
+            "right": 623.34,
+            "x": 681.5,
+            "direction": 1,
+            "delivered": 9201,
+            "firstActive": 9294
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 10128,
+            "decision": 10143,
+            "due": 10158,
+            "left": 336.65999999999997,
+            "right": 495.93999999999994,
+            "x": 278.5,
+            "direction": -1,
+            "delivered": 10158,
+            "firstActive": 10251
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 11085,
+            "decision": 11100,
+            "due": 11115,
+            "left": 464.06000000000006,
+            "right": 623.34,
+            "x": 681.5,
+            "direction": 1,
+            "delivered": 11115,
+            "firstActive": 11208
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 12042,
+            "decision": 12057,
+            "due": 12072,
+            "left": 336.65999999999997,
+            "right": 495.93999999999994,
+            "x": 278.5,
+            "direction": -1,
+            "delivered": 12072,
+            "firstActive": 12165
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 12999,
+            "decision": 13014,
+            "due": 13029,
+            "left": 464.06000000000006,
+            "right": 623.34,
+            "x": 681.5,
+            "direction": 1,
+            "delivered": 13029,
+            "firstActive": 13122
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 13956,
+            "decision": 13971,
+            "due": 13986,
+            "left": 336.65999999999997,
+            "right": 495.93999999999994,
+            "x": 278.5,
+            "direction": -1,
+            "delivered": 13986,
+            "firstActive": 14079
+          }
+        ],
+        "crossContacts": [],
+        "receivedByMove": {
+          "FK01": 2
+        },
+        "fatalContact": null,
+        "deliveredBatches": 4795,
+        "deliveredActions": 152,
+        "normalPlans": 529,
+        "planByActor": {
+          "1": 529
+        },
+        "releases": 58,
+        "commonHurtCounts": {
+          "FK01": 2
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 8896,
+          "2/ayaka:skill2": 12676,
+          "2/ayaka:skill1": 3937,
+          "2/ayaka:normal": 30016,
+          "1/normal": 77031,
+          "1/skill1": 6053,
+          "1/skill2": 14139,
+          "1/reaction:swirl": 434
+        }
+      }
+    },
+    {
+      "index": 902,
+      "seed": 597888758,
+      "matchedSeconds": 240.0,
+      "r510": {
+        "ending": "game-timeout",
+        "seconds": 240.0,
+        "bossHp": 91990,
+        "actorHp": [
+          677,
+          0
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 48,
+          "due": 63,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 288.5,
+          "direction": -1,
+          "delivered": 63,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 5310,
+            "decision": 5325,
+            "due": 5340,
+            "left": 219.5599999999998,
+            "right": 378.8399999999998,
+            "x": 356,
+            "direction": 1,
+            "delivered": 5340,
+            "firstActive": 5364
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 6267,
+            "decision": 6282,
+            "due": 6297,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 6297,
+            "firstActive": 6321
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 7224,
+            "decision": 7239,
+            "due": 7254,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 7254,
+            "firstActive": 7278
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 8181,
+            "decision": 8196,
+            "due": 8211,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 8211,
+            "firstActive": 8235
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 9138,
+            "decision": 9153,
+            "due": 9168,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 9168,
+            "firstActive": 9192
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 10095,
+            "decision": 10110,
+            "due": 10125,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 10125,
+            "firstActive": 10149
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 11052,
+            "decision": 11067,
+            "due": 11082,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 11082,
+            "firstActive": 11106
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 12009,
+            "decision": 12024,
+            "due": 12039,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 12039,
+            "firstActive": 12063
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 12966,
+            "decision": 12981,
+            "due": 12996,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 12996,
+            "firstActive": 13020
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 13923,
+            "decision": 13938,
+            "due": 13953,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 13953,
+            "firstActive": 13977
+          }
+        ],
+        "crossContacts": [],
+        "receivedByMove": {
+          "FK01": 2
+        },
+        "fatalContact": null,
+        "deliveredBatches": 4795,
+        "deliveredActions": 191,
+        "normalPlans": 594,
+        "planByActor": {
+          "1": 594
+        },
+        "releases": 58,
+        "commonHurtCounts": {
+          "FK01": 2
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 8432,
+          "2/ayaka:skill2": 12428,
+          "2/ayaka:skill1": 4034,
+          "2/ayaka:normal": 29876,
+          "1/normal": 90710,
+          "1/skill2": 12879,
+          "1/reaction:swirl": 217,
+          "1/skill1": 9134
+        }
+      },
+      "r523": {
+        "ending": "game-timeout",
+        "seconds": 240.0,
+        "bossHp": 110933,
+        "actorHp": [
+          677,
+          0
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 48,
+          "due": 63,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 288.5,
+          "direction": -1,
+          "delivered": 63,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 5244,
+            "decision": 5259,
+            "due": 5274,
+            "left": 179.65999999999994,
+            "right": 338.93999999999994,
+            "x": 125,
+            "direction": -1,
+            "delivered": 5274,
+            "firstActive": 5364
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 6201,
+            "decision": 6216,
+            "due": 6231,
+            "left": 127.15999999999994,
+            "right": 286.43999999999994,
+            "x": 114.5,
+            "direction": -1,
+            "delivered": 6231,
+            "firstActive": 6321
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 7158,
+            "decision": 7173,
+            "due": 7188,
+            "left": 383.56000000000006,
+            "right": 542.84,
+            "x": 597.5,
+            "direction": 1,
+            "delivered": 7188,
+            "firstActive": 7278
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 8115,
+            "decision": 8130,
+            "due": 8145,
+            "left": 343.65999999999997,
+            "right": 502.93999999999994,
+            "x": 289,
+            "direction": -1,
+            "delivered": 8145,
+            "firstActive": 8235
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 9072,
+            "decision": 9087,
+            "due": 9102,
+            "left": 457.06000000000006,
+            "right": 616.34,
+            "x": 671,
+            "direction": 1,
+            "delivered": 9102,
+            "firstActive": 9192
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 10029,
+            "decision": 10044,
+            "due": 10059,
+            "left": 343.65999999999997,
+            "right": 502.93999999999994,
+            "x": 289,
+            "direction": -1,
+            "delivered": 10059,
+            "firstActive": 10149
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 10986,
+            "decision": 11001,
+            "due": 11016,
+            "left": 457.06000000000006,
+            "right": 616.34,
+            "x": 671,
+            "direction": 1,
+            "delivered": 11016,
+            "firstActive": 11106
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 11943,
+            "decision": 11958,
+            "due": 11973,
+            "left": 343.65999999999997,
+            "right": 502.93999999999994,
+            "x": 289,
+            "direction": -1,
+            "delivered": 11973,
+            "firstActive": 12063
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 12900,
+            "decision": 12915,
+            "due": 12930,
+            "left": 457.06000000000006,
+            "right": 616.34,
+            "x": 671,
+            "direction": 1,
+            "delivered": 12930,
+            "firstActive": 13020
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 13857,
+            "decision": 13872,
+            "due": 13887,
+            "left": 343.65999999999997,
+            "right": 502.93999999999994,
+            "x": 289,
+            "direction": -1,
+            "delivered": 13887,
+            "firstActive": 13977
+          }
+        ],
+        "crossContacts": [],
+        "receivedByMove": {
+          "FK01": 2
+        },
+        "fatalContact": null,
+        "deliveredBatches": 4795,
+        "deliveredActions": 154,
+        "normalPlans": 534,
+        "planByActor": {
+          "1": 534
+        },
+        "releases": 58,
+        "commonHurtCounts": {
+          "FK01": 2
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 8432,
+          "2/ayaka:skill2": 12428,
+          "2/ayaka:skill1": 4034,
+          "2/ayaka:normal": 29876,
+          "1/normal": 84293,
+          "1/skill2": 6637,
+          "1/reaction:swirl": 217,
+          "1/skill1": 2850
+        }
+      }
+    },
+    {
+      "index": 903,
+      "seed": 2002930274,
+      "matchedSeconds": 240.0,
+      "r510": {
+        "ending": "game-timeout",
+        "seconds": 240.0,
+        "bossHp": 76956,
+        "actorHp": [
+          677,
+          0
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 48,
+          "due": 63,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 288.5,
+          "direction": -1,
+          "delivered": 63,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 4674,
+            "decision": 4689,
+            "due": 4704,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 4704,
+            "firstActive": 4728
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 5631,
+            "decision": 5646,
+            "due": 5661,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 5661,
+            "firstActive": 5685
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 6588,
+            "decision": 6603,
+            "due": 6618,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 6618,
+            "firstActive": 6642
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 7545,
+            "decision": 7560,
+            "due": 7575,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 7575,
+            "firstActive": 7599
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 8502,
+            "decision": 8517,
+            "due": 8532,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 8532,
+            "firstActive": 8556
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 9459,
+            "decision": 9474,
+            "due": 9489,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 9489,
+            "firstActive": 9513
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 10416,
+            "decision": 10431,
+            "due": 10446,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 10446,
+            "firstActive": 10470
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 11373,
+            "decision": 11388,
+            "due": 11403,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 11403,
+            "firstActive": 11427
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 12330,
+            "decision": 12345,
+            "due": 12360,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 12360,
+            "firstActive": 12384
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 13287,
+            "decision": 13302,
+            "due": 13317,
+            "left": 383.55999999999983,
+            "right": 542.8399999999998,
+            "x": 520,
+            "direction": 1,
+            "delivered": 13317,
+            "firstActive": 13341
+          }
+        ],
+        "crossContacts": [],
+        "receivedByMove": {
+          "FK01": 2
+        },
+        "fatalContact": null,
+        "deliveredBatches": 4795,
+        "deliveredActions": 205,
+        "normalPlans": 605,
+        "planByActor": {
+          "1": 605
+        },
+        "releases": 57,
+        "commonHurtCounts": {
+          "FK01": 2
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 8780,
+          "2/ayaka:skill2": 12056,
+          "2/ayaka:skill1": 4034,
+          "2/ayaka:normal": 29722,
+          "1/normal": 89736,
+          "1/skill2": 28834,
+          "1/reaction:swirl": 217,
+          "1/skill1": 9365
+        }
+      },
+      "r523": {
+        "ending": "game-timeout",
+        "seconds": 240.0,
+        "bossHp": 106052,
+        "actorHp": [
+          677,
+          0
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 48,
+          "due": 63,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 288.5,
+          "direction": -1,
+          "delivered": 63,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 4608,
+            "decision": 4623,
+            "due": 4638,
+            "left": 343.65999999999997,
+            "right": 502.93999999999994,
+            "x": 289,
+            "direction": -1,
+            "delivered": 4638,
+            "firstActive": 4728
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 5565,
+            "decision": 5580,
+            "due": 5595,
+            "left": 457.06000000000006,
+            "right": 616.34,
+            "x": 671,
+            "direction": 1,
+            "delivered": 5595,
+            "firstActive": 5685
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 6522,
+            "decision": 6537,
+            "due": 6552,
+            "left": 343.65999999999997,
+            "right": 502.93999999999994,
+            "x": 289,
+            "direction": -1,
+            "delivered": 6552,
+            "firstActive": 6642
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 7479,
+            "decision": 7494,
+            "due": 7509,
+            "left": 457.06000000000006,
+            "right": 616.34,
+            "x": 671,
+            "direction": 1,
+            "delivered": 7509,
+            "firstActive": 7599
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 8436,
+            "decision": 8451,
+            "due": 8466,
+            "left": 343.65999999999997,
+            "right": 502.93999999999994,
+            "x": 289,
+            "direction": -1,
+            "delivered": 8466,
+            "firstActive": 8556
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 9393,
+            "decision": 9408,
+            "due": 9423,
+            "left": 457.06000000000006,
+            "right": 616.34,
+            "x": 671,
+            "direction": 1,
+            "delivered": 9423,
+            "firstActive": 9513
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 10350,
+            "decision": 10365,
+            "due": 10380,
+            "left": 343.65999999999997,
+            "right": 502.93999999999994,
+            "x": 289,
+            "direction": -1,
+            "delivered": 10380,
+            "firstActive": 10470
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 11307,
+            "decision": 11322,
+            "due": 11337,
+            "left": 457.06000000000006,
+            "right": 616.34,
+            "x": 671,
+            "direction": 1,
+            "delivered": 11337,
+            "firstActive": 11427
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 12264,
+            "decision": 12279,
+            "due": 12294,
+            "left": 343.65999999999997,
+            "right": 502.93999999999994,
+            "x": 289,
+            "direction": -1,
+            "delivered": 12294,
+            "firstActive": 12384
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 13221,
+            "decision": 13236,
+            "due": 13251,
+            "left": 457.06000000000006,
+            "right": 616.34,
+            "x": 671,
+            "direction": 1,
+            "delivered": 13251,
+            "firstActive": 13341
+          },
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 14178,
+            "decision": 14193,
+            "due": 14208,
+            "left": 343.65999999999997,
+            "right": 502.93999999999994,
+            "x": 289,
+            "direction": -1,
+            "delivered": 14208,
+            "firstActive": 14298
+          }
+        ],
+        "crossContacts": [],
+        "receivedByMove": {
+          "FK01": 2
+        },
+        "fatalContact": null,
+        "deliveredBatches": 4795,
+        "deliveredActions": 144,
+        "normalPlans": 535,
+        "planByActor": {
+          "1": 535
+        },
+        "releases": 58,
+        "commonHurtCounts": {
+          "FK01": 2
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 8780,
+          "2/ayaka:skill2": 12056,
+          "2/ayaka:skill1": 4034,
+          "2/ayaka:normal": 29722,
+          "1/normal": 80677,
+          "1/skill2": 14959,
+          "1/reaction:swirl": 217,
+          "1/skill1": 3203
+        }
+      }
+    }
+  ],
+  "r24-d30": [
+    {
+      "index": 900,
+      "seed": 958201778,
+      "matchedSeconds": 87.95,
+      "r510": {
+        "ending": "defeat",
+        "seconds": 87.95,
+        "bossHp": 162379,
+        "actorHp": [
+          677,
+          548
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 57,
+          "due": 87,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 278,
+          "direction": -1,
+          "delivered": 87,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 5211,
+            "decision": 5235,
+            "due": 5265,
+            "left": 134.3599999999999,
+            "right": 293.6399999999999,
+            "x": 230,
+            "direction": 1,
+            "delivered": 5265,
+            "firstActive": 5265
+          }
+        ],
+        "crossContacts": [
+          5263,
+          5275
+        ],
+        "receivedByMove": {
+          "FK01": 1,
+          "FK02": 1,
+          "FK04": 2
+        },
+        "fatalContact": {
+          "actor": 2,
+          "source": 990001,
+          "amount": 406,
+          "t": 87.91666666666296,
+          "observedMove": "transition-unattributed",
+          "sourceSkill": "FK04"
+        },
+        "deliveredBatches": 1749,
+        "deliveredActions": 37,
+        "normalPlans": 208,
+        "planByActor": {
+          "1": 208
+        },
+        "releases": 19,
+        "commonHurtCounts": {
+          "FK01": 1,
+          "FK02": 1,
+          "FK04": 2
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 9357,
+          "2/ayaka:skill2": 14272,
+          "2/ayaka:skill1": 4802,
+          "2/ayaka:normal": 39193,
+          "1/normal": 29697
+        }
+      },
+      "r523": {
+        "ending": "defeat",
+        "seconds": 116.6,
+        "bossHp": 131297,
+        "actorHp": [
+          677,
+          548
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 57,
+          "due": 87,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 278,
+          "direction": -1,
+          "delivered": 87,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 5142,
+            "decision": 5166,
+            "due": 5196,
+            "left": 40,
+            "right": 74.64,
+            "x": 20,
+            "direction": -1,
+            "delivered": 5196,
+            "firstActive": 5265
+          },
+          {
+            "identity": "FK04/2",
+            "move": "FK04",
+            "actor": 2,
+            "forecast": true,
+            "cue": 6099,
+            "decision": 6123,
+            "due": 6153,
+            "left": 264.56,
+            "right": 423.84000000000003,
+            "x": 487.83333333333326,
+            "direction": 1,
+            "delivered": 6153,
+            "firstActive": 6222
+          }
+        ],
+        "crossContacts": [],
+        "receivedByMove": {
+          "FK01": 1,
+          "FK02": 1,
+          "FK03": 2
+        },
+        "fatalContact": {
+          "actor": 2,
+          "source": 990001,
+          "amount": 406,
+          "t": 116.56666666666133,
+          "observedMove": "transition-unattributed",
+          "sourceSkill": "FK03"
+        },
+        "deliveredBatches": 2322,
+        "deliveredActions": 67,
+        "normalPlans": 267,
+        "planByActor": {
+          "1": 232,
+          "2": 35
+        },
+        "releases": 26,
+        "commonHurtCounts": {
+          "FK01": 1,
+          "FK02": 1
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 9357,
+          "2/ayaka:skill2": 14272,
+          "2/ayaka:skill1": 4802,
+          "2/ayaka:normal": 39347,
+          "1/normal": 29466
+        }
+      }
+    },
+    {
+      "index": 901,
+      "seed": 248430797,
+      "matchedSeconds": 79.15,
+      "r510": {
+        "ending": "defeat",
+        "seconds": 79.15,
+        "bossHp": 163562,
+        "actorHp": [
+          677,
+          548
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 57,
+          "due": 87,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 278,
+          "direction": -1,
+          "delivered": 87,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/2",
+            "move": "FK04",
+            "actor": 2,
+            "forecast": false,
+            "cue": 4683,
+            "decision": 4707,
+            "due": 4737,
+            "left": 40,
+            "right": 171.64000000000004,
+            "x": 147.49999999999972,
+            "direction": 1,
+            "delivered": 4737,
+            "firstActive": 4737
+          }
+        ],
+        "crossContacts": [
+          4748
+        ],
+        "receivedByMove": {
+          "FK01": 1,
+          "FK02": 1,
+          "FK03": 1,
+          "FK04": 1
+        },
+        "fatalContact": {
+          "actor": 2,
+          "source": 990001,
+          "amount": 406,
+          "t": 79.13333333333013,
+          "observedMove": "transition-unattributed",
+          "sourceSkill": "FK04"
+        },
+        "deliveredBatches": 1573,
+        "deliveredActions": 36,
+        "normalPlans": 188,
+        "planByActor": {
+          "1": 177,
+          "2": 11
+        },
+        "releases": 17,
+        "commonHurtCounts": {
+          "FK01": 1,
+          "FK02": 1,
+          "FK03": 1,
+          "FK04": 1
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 9244,
+          "2/ayaka:skill2": 12674,
+          "2/ayaka:skill1": 3650,
+          "2/ayaka:normal": 36631,
+          "1/normal": 32514,
+          "1/skill1": 1425
+        }
+      },
+      "r523": {
+        "ending": "defeat",
+        "seconds": 91.85,
+        "bossHp": 159866,
+        "actorHp": [
+          677,
+          548
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 57,
+          "due": 87,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 278,
+          "direction": -1,
+          "delivered": 87,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/2",
+            "move": "FK04",
+            "actor": 2,
+            "forecast": true,
+            "cue": 4617,
+            "decision": 4641,
+            "due": 4671,
+            "left": 220.46,
+            "right": 379.74,
+            "x": 231.49999999999972,
+            "direction": -1,
+            "delivered": 4671,
+            "firstActive": 4737
+          }
+        ],
+        "crossContacts": [],
+        "receivedByMove": {
+          "FK01": 1,
+          "FK02": 1,
+          "FK03": 2
+        },
+        "fatalContact": {
+          "actor": 2,
+          "source": 990001,
+          "amount": 406,
+          "t": 91.8333333333294,
+          "observedMove": "transition-unattributed",
+          "sourceSkill": "FK03"
+        },
+        "deliveredBatches": 1827,
+        "deliveredActions": 49,
+        "normalPlans": 212,
+        "planByActor": {
+          "1": 177,
+          "2": 35
+        },
+        "releases": 20,
+        "commonHurtCounts": {
+          "FK01": 1,
+          "FK02": 1,
+          "FK03": 1
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 9244,
+          "2/ayaka:skill2": 12674,
+          "2/ayaka:skill1": 3650,
+          "2/ayaka:normal": 36169,
+          "1/normal": 32514,
+          "1/skill1": 1425
+        }
+      }
+    },
+    {
+      "index": 902,
+      "seed": 597888758,
+      "matchedSeconds": 113.05,
+      "r510": {
+        "ending": "defeat",
+        "seconds": 123.6,
+        "bossHp": 136935,
+        "actorHp": [
+          677,
+          548
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 57,
+          "due": 87,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 278,
+          "direction": -1,
+          "delivered": 87,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 4998,
+            "decision": 5022,
+            "due": 5052,
+            "left": 281.1599999999994,
+            "right": 440.4399999999994,
+            "x": 282.5,
+            "direction": -1,
+            "delivered": 5052,
+            "firstActive": 5052
+          },
+          {
+            "identity": "FK04/2",
+            "move": "FK04",
+            "actor": 2,
+            "forecast": false,
+            "cue": 5955,
+            "decision": 5979,
+            "due": 6009,
+            "left": 153.95999999999998,
+            "right": 313.24,
+            "x": 261.5,
+            "direction": 1,
+            "delivered": 6009,
+            "firstActive": 6009
+          },
+          {
+            "identity": "FK04/2",
+            "move": "FK04",
+            "actor": 2,
+            "forecast": false,
+            "cue": 6912,
+            "decision": 6936,
+            "due": 6966,
+            "left": 386.5600000000006,
+            "right": 545.8400000000006,
+            "x": 530.5,
+            "direction": 1,
+            "delivered": 6966,
+            "firstActive": 6966
+          }
+        ],
+        "crossContacts": [],
+        "receivedByMove": {
+          "FK01": 1,
+          "FK02": 2,
+          "FK03": 1
+        },
+        "fatalContact": {
+          "actor": 2,
+          "source": 990001,
+          "amount": 406,
+          "t": 123.56666666666094,
+          "observedMove": "transition-unattributed",
+          "sourceSkill": "FK02"
+        },
+        "deliveredBatches": 2462,
+        "deliveredActions": 62,
+        "normalPlans": 292,
+        "planByActor": {
+          "1": 228,
+          "2": 64
+        },
+        "releases": 28,
+        "commonHurtCounts": {
+          "FK01": 1,
+          "FK02": 1,
+          "FK03": 1
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 11552,
+          "2/ayaka:skill2": 16978,
+          "2/ayaka:skill1": 4513,
+          "2/ayaka:normal": 46081,
+          "1/normal": 42255
+        }
+      },
+      "r523": {
+        "ending": "defeat",
+        "seconds": 113.05,
+        "bossHp": 140473,
+        "actorHp": [
+          677,
+          548
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 57,
+          "due": 87,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 278,
+          "direction": -1,
+          "delivered": 87,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 4929,
+            "decision": 4953,
+            "due": 4983,
+            "left": 281.15999999999997,
+            "right": 440.43999999999994,
+            "x": 41,
+            "direction": -1,
+            "delivered": 4983,
+            "firstActive": 5052
+          },
+          {
+            "identity": "FK04/2",
+            "move": "FK04",
+            "actor": 2,
+            "forecast": true,
+            "cue": 5886,
+            "decision": 5910,
+            "due": 5940,
+            "left": 40,
+            "right": 109.33999999999999,
+            "x": 20,
+            "direction": -1,
+            "delivered": 5940,
+            "firstActive": 6009
+          }
+        ],
+        "crossContacts": [],
+        "receivedByMove": {
+          "FK01": 1,
+          "FK02": 1,
+          "FK03": 2
+        },
+        "fatalContact": {
+          "actor": 2,
+          "source": 990001,
+          "amount": 406,
+          "t": 113.01666666666154,
+          "observedMove": "transition-unattributed",
+          "sourceSkill": "FK03"
+        },
+        "deliveredBatches": 2251,
+        "deliveredActions": 64,
+        "normalPlans": 257,
+        "planByActor": {
+          "1": 222,
+          "2": 35
+        },
+        "releases": 25,
+        "commonHurtCounts": {
+          "FK01": 1,
+          "FK02": 1,
+          "FK03": 2
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 11552,
+          "2/ayaka:skill2": 17102,
+          "2/ayaka:skill1": 4513,
+          "2/ayaka:normal": 48083,
+          "1/normal": 37977
+        }
+      }
+    },
+    {
+      "index": 903,
+      "seed": 2002930274,
+      "matchedSeconds": 113.05,
+      "r510": {
+        "ending": "defeat",
+        "seconds": 123.6,
+        "bossHp": 136181,
+        "actorHp": [
+          677,
+          548
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 57,
+          "due": 87,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 278,
+          "direction": -1,
+          "delivered": 87,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": false,
+            "cue": 4998,
+            "decision": 5022,
+            "due": 5052,
+            "left": 281.1599999999994,
+            "right": 440.4399999999994,
+            "x": 282.5,
+            "direction": -1,
+            "delivered": 5052,
+            "firstActive": 5052
+          },
+          {
+            "identity": "FK04/2",
+            "move": "FK04",
+            "actor": 2,
+            "forecast": false,
+            "cue": 5955,
+            "decision": 5979,
+            "due": 6009,
+            "left": 153.95999999999998,
+            "right": 313.24,
+            "x": 261.5,
+            "direction": 1,
+            "delivered": 6009,
+            "firstActive": 6009
+          },
+          {
+            "identity": "FK04/2",
+            "move": "FK04",
+            "actor": 2,
+            "forecast": false,
+            "cue": 6912,
+            "decision": 6936,
+            "due": 6966,
+            "left": 386.5600000000006,
+            "right": 545.8400000000006,
+            "x": 530.5,
+            "direction": 1,
+            "delivered": 6966,
+            "firstActive": 6966
+          }
+        ],
+        "crossContacts": [],
+        "receivedByMove": {
+          "FK01": 1,
+          "FK02": 2,
+          "FK03": 1
+        },
+        "fatalContact": {
+          "actor": 2,
+          "source": 990001,
+          "amount": 406,
+          "t": 123.56666666666094,
+          "observedMove": "transition-unattributed",
+          "sourceSkill": "FK02"
+        },
+        "deliveredBatches": 2462,
+        "deliveredActions": 62,
+        "normalPlans": 292,
+        "planByActor": {
+          "1": 228,
+          "2": 64
+        },
+        "releases": 28,
+        "commonHurtCounts": {
+          "FK01": 1,
+          "FK02": 1,
+          "FK03": 1
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 11900,
+          "2/ayaka:skill2": 16854,
+          "2/ayaka:skill1": 4610,
+          "2/ayaka:normal": 47207,
+          "1/normal": 41562
+        }
+      },
+      "r523": {
+        "ending": "defeat",
+        "seconds": 113.05,
+        "bossHp": 138103,
+        "actorHp": [
+          677,
+          548
+        ],
+        "displayedFirstCue": {
+          "identity": "FK01/1",
+          "move": "FK01",
+          "actor": 1,
+          "forecast": true,
+          "cue": 33,
+          "decision": 57,
+          "due": 87,
+          "left": 374.19999999999993,
+          "right": 545.8000000000001,
+          "x": 278,
+          "direction": -1,
+          "delivered": 87,
+          "firstActive": 147
+        },
+        "crossControls": [
+          {
+            "identity": "FK04/1",
+            "move": "FK04",
+            "actor": 1,
+            "forecast": true,
+            "cue": 4929,
+            "decision": 4953,
+            "due": 4983,
+            "left": 281.15999999999997,
+            "right": 440.43999999999994,
+            "x": 41,
+            "direction": -1,
+            "delivered": 4983,
+            "firstActive": 5052
+          },
+          {
+            "identity": "FK04/2",
+            "move": "FK04",
+            "actor": 2,
+            "forecast": true,
+            "cue": 5886,
+            "decision": 5910,
+            "due": 5940,
+            "left": 40,
+            "right": 109.33999999999999,
+            "x": 20,
+            "direction": -1,
+            "delivered": 5940,
+            "firstActive": 6009
+          }
+        ],
+        "crossContacts": [],
+        "receivedByMove": {
+          "FK01": 1,
+          "FK02": 1,
+          "FK03": 2
+        },
+        "fatalContact": {
+          "actor": 2,
+          "source": 990001,
+          "amount": 406,
+          "t": 113.01666666666154,
+          "observedMove": "transition-unattributed",
+          "sourceSkill": "FK03"
+        },
+        "deliveredBatches": 2251,
+        "deliveredActions": 64,
+        "normalPlans": 257,
+        "planByActor": {
+          "1": 222,
+          "2": 35
+        },
+        "releases": 25,
+        "commonHurtCounts": {
+          "FK01": 1,
+          "FK02": 1,
+          "FK03": 2
+        },
+        "commonDamageBySkill": {
+          "2/ayaka:skill4": 11900,
+          "2/ayaka:skill2": 16978,
+          "2/ayaka:skill1": 4610,
+          "2/ayaka:normal": 49055,
+          "1/normal": 39054
+        }
+      }
+    }
+  ]
+}
