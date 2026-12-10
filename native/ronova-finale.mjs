@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+
+export function installRonovaFinale(source){
+  const web=readFileSync(new URL('../stygian-ronova-view.lua',import.meta.url),'utf8').replaceAll('\r\n','\n');
+  const helper=(start,end)=>web.slice(web.indexOf(' local function '+start+'('),web.indexOf(' local function '+end+'('));
+  const floor=helper('verdictFloor','objectives'),hint=helper('verdictHint','hint');
+  assert.ok(floor.startsWith(' local function verdictFloor(') && hint.startsWith(' local function verdictHint('));
+  const gate="if c.t>=612 and c.t<846 then\nfor x=52,912,23 do\nif not p.gateX or math.abs(p.gateX-x)>.7*r.spec.arena.unit then\nd(x,k-7,7,7,e,.78)\nif c.t>=840 then d(x,k-162,7,155,e,.46,true)end\nend\nend\nend";
+  for(const [old,newText] of [
+    ["local function ar(r,c,p)\nif r.status=='clear'then return'最後の審問を終えた'end",hint+floor+"local function ar(r,c,p)\nif r.status=='clear'then return'最後の審問を終えた'end"],
+    ["return p.gateX and'終告 3","if c.t>=840 then return verdictHint(p.finalVerdict) end\nreturn p.gateX and'終告 3"],
+    ["c.t<612 and 2 or c.t<846 and 3","c.t<612 and 2 or c.t<840 and 3"],
+    ["if p.gateX and c.t<846 then","if p.gateX and c.t<=840 then"],
+    [gate,"if c.t>=612 and c.t<=840 then verdictFloor(d,r.spec,p.gateX,c.t) end"]
+  ]){
+    assert.equal(source.split(old).length,2,old);
+    source=source.replace(old,()=>newText);
+  }
+  return source;
+}
