@@ -5,7 +5,7 @@ import hashlib
 import json
 from collections import Counter
 from pathlib import Path
-from PIL import Image,ImageDraw
+from PIL import Image,ImageColor,ImageDraw
 
 def read(path):
     return json.loads(gzip.decompress(path.read_bytes()))
@@ -52,12 +52,17 @@ def main():
     board.save(a.out/'stomp-comparison.png')
     detail=Image.new('RGB',(4*156,119),'#182331')
     caption=ImageDraw.Draw(detail)
+    tip_colors={}
     for i,(key,tick,label) in enumerate(chosen[2:]):
         trace=next(row for row in ticks if row[:3]==[key,-1,tick])
         edge=trace[3][-3:]
         x=min(r[0] for r in edge); y=min(r[1] for r in edge)
         im=Image.open(a.after/f'{key}--1-{tick}.png')
-        piece=im.crop((int(x)-10,int(y)-3,int(x)+38,int(y)+27)).resize((144,90),Image.Resampling.NEAREST)
+        crop=im.crop((int(x)-10,int(y)-3,int(x)+38,int(y)+27))
+        counts=Counter(crop.get_flattened_data())
+        tip_colors[key]={c:counts[ImageColor.getrgb(c)] for *_,c in edge}
+        assert sum(v>0 for v in tip_colors[key].values())>=2
+        piece=crop.resize((144,90),Image.Resampling.NEAREST)
         detail.paste(piece,(i*156+6,23));caption.text((i*156+6,5),label,fill='white')
     detail.save(a.out/'element-tips.png')
     def toe(tick):
@@ -65,7 +70,7 @@ def main():
         return max(y for y in range(399,479) for x in range(215,276) if image.getpixel((x,y))!=image.getpixel((8,420)))
     result={'frames':len(new),'webGeometryCases':len(web),'changedCombatFrames':0,'tipMismatchFrames':0,
             'tipActiveFrames':sum(bool(row[3]) for row in ticks),'maxTipRectangles':6,'floor':sorted({r[5] for r in new}),
-            'cost':costs,'forefootBottomY':{t:toe(t) for t in [50,72,83,84]},'combatHash':hashlib.sha256((a.after/'combat.json.gz').read_bytes()).hexdigest()}
+            'cost':costs,'tipColorPixelsInRightDetail':tip_colors,'forefootBottomY':{t:toe(t) for t in [50,72,83,84]},'combatHash':hashlib.sha256((a.after/'combat.json.gz').read_bytes()).hexdigest()}
     (a.out/'comparison.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf8')
     print(result)
 if __name__=='__main__':main()
