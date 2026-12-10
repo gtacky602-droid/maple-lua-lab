@@ -1,4 +1,4 @@
-return function(C, checkpoint, id, px, side, reaction, delay, route, cue)
+return function(C, checkpoint, id, px, side, reaction, delay, route, cue, sampleLag)
  local s=C.restore(checkpoint,16)
  local a=s.actors[1]
  C.enterStoryNode(s,'andrius-wolf-ring')
@@ -43,7 +43,7 @@ return function(C, checkpoint, id, px, side, reaction, delay, route, cue)
     first=t
     if cue=='title' then assert(C.frame(s,'sprite','foreground').weeklyBoss.label==c.move.title) end
    end
-   if first and t>=first+reaction+delay and route~='still' then
+   if first and t>=first+reaction+delay+(sampleLag or 0) and route~='still' then
     actionAt=actionAt or t
     if not ex then
      if c.left then ex=chooseDirection(c.left,c.right)
@@ -63,6 +63,6 @@ return function(C, checkpoint, id, px, side, reaction, delay, route, cue)
   if a.hp<hp and not firstDamage then firstDamage=w.cast and w.cast.tick;hurt=hp-a.hp end
  end
  assert(first and red and w.cast and w.cast.move.id==id)
- return {id=id,px=px,side=side,cue=cue,reaction=reaction,delay=delay,route=route,
+ return {id=id,px=px,side=side,cue=cue,sampleLag=sampleLag or 0,reaction=reaction,delay=delay,route=route,
          first=first,line=red,range=rect,actionAt=actionAt,evadeAt=evadeAt,firstDamage=firstDamage,damage=hurt or 0,before=startHP,after=a.hp}
 end
