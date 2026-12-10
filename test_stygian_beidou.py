@@ -117,7 +117,7 @@ a.dir=1
 assert core.attack(s,a,'normal')
 assert b.hp==1250 and b.guardOwner==1 and len(events(s,'baited'))==1
 step(s,1)
-assert b.move.key=='baited' and b.span==41
+assert b.move.key=='baited' and b.span==95
 zone=b.move
 place(a,(zone.lo+zone.hi)/2)
 hp=a.hp

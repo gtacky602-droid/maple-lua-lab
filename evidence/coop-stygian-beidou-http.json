@@ -7,22 +7,23 @@
     "hostGuestClockOffset": 120,
     "staleAIAttacksIgnored": true,
     "openingShared": true,
+    "individualGuardDamage": true,
     "rewards": [
       {
+        "rank": 3,
         "set": "黄金の劇団",
         "first": true,
-        "mora": 1210,
         "xp": 16503,
         "bag": true,
-        "rank": 3
+        "mora": 1210
       },
       {
+        "rank": 3,
         "set": "剣闘士のフィナーレ",
         "first": true,
-        "mora": 1210,
         "xp": 16503,
         "bag": true,
-        "rank": 3
+        "mora": 1210
       }
     ],
     "savedClears": 1
@@ -37,22 +38,23 @@
     "hostGuestClockOffset": 120,
     "staleAIAttacksIgnored": true,
     "openingShared": true,
+    "individualGuardDamage": true,
     "rewards": [
       {
-        "rank": 4,
         "set": "黄金の劇団",
-        "mora": 2270,
+        "xp": 166428,
         "bag": true,
-        "first": true,
-        "xp": 166428
+        "mora": 2270,
+        "rank": 4,
+        "first": true
       },
       {
-        "rank": 4,
         "set": "剣闘士のフィナーレ",
-        "mora": 2270,
+        "xp": 166428,
         "bag": true,
-        "first": true,
-        "xp": 166428
+        "mora": 2270,
+        "rank": 4,
+        "first": true
       }
     ],
     "savedClears": 1
