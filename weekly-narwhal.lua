@@ -2,6 +2,8 @@ return function(C)
  local controller={}
  local previousAvoid,canAttack=C.aiAvoidTarget,C.canAttack
  local blue,white,violet='#bfdff8','#eaf5ff','#bd9fea'
+ -- Attack colour: drawn only on ticks that test a hit, around exactly the tested area.
+ local strike='#ffb27a'
  local function clamp(x,lo,hi) return math.max(lo,math.min(hi,x)) end
  local function actor(s) return s.actors[s.active] end
  local function roomFor(s,w)
@@ -451,7 +453,8 @@ return function(C)
    elseif c.id=='WV12' and i==#c.move.windows then lead=win[1]-48 end
    if c.t>=lead and c.t<win[2] then
     if c.id=='WV01' and i==2 then
-     for _,dir in ipairs({-1,1}) do out[#out+1]={b=band(c.goal+dir*120,31,spec.floorY,96),at=win[1]} end
+     -- The middle (|dx|<89) is skipped by the hit test, so the two strips are 89..152 px from the goal.
+     for _,dir in ipairs({-1,1}) do out[#out+1]={b=band(c.goal+dir*120.5,31.5,spec.floorY,96),at=win[1]} end
     else out[#out+1]={b=shape(spec,c,i),at=win[1],delayed=c.id=='WV08' and i%2==0} end
    end
   end
@@ -571,7 +574,14 @@ return function(C)
    rect(z.lo,z.y-5,z.hi-z.lo,4,warn.at<=c.t and color or white)
    rect(z.lo,z.y-z.h,3,z.h,color,.46);rect(z.hi-3,z.y-z.h,3,z.h,color,.46)
    if warn.delayed then rect(z.lo,z.y-11,z.hi-z.lo,3,violet) end
-   if warn.at<=c.t then rect((z.lo+z.hi)/2-6,z.y-z.h,12,z.h,color,.68) end
+   if warn.at<=c.t then
+    rect((z.lo+z.hi)/2-6,z.y-z.h,12,z.h,color,.68)
+    -- Attack colour: the tested band, only on ticks that test it. inside() accepts feet up to
+    -- 5 px below the line, which is above the floor only for a platform band.
+    local top,height=z.y-z.h,z.h+(z.y<spec.floorY and 5 or 0)
+    rect(z.lo,top,z.hi-z.lo,3,strike);rect(z.lo,top+height-3,z.hi-z.lo,3,strike)
+    rect(z.lo,top,3,height,strike);rect(z.hi-3,top,3,height,strike)
+   end
    v.warnings[#v.warnings+1]={lo=z.lo,hi=z.hi,y=z.y,h=z.h,starts=warn.at}
   end
   if c and (c.id=='WV09' or c.id=='WV12') and c.move and c.move.launches then
@@ -592,6 +602,8 @@ return function(C)
    rect(60,spec.floorY-12,840,6,'#ff8395',.85)
   end
   if c and c.shots then for _,p in ipairs(c.shots) do
+   -- Body overlap test: |dx|<radius less the 8 px body half width, radius above/below.
+   rect(p.drawX-p.radius+8,p.y-p.radius,2*p.radius-16,2*p.radius,strike,.42)
    rect(p.drawX-p.radius,p.y-7,2*p.radius,14,p.type=='jelly' and blue or violet)
    rect(p.drawX-8,p.y-12,19,8,white)
   end end

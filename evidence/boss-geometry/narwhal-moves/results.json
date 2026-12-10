@@ -1,0 +1,1424 @@
+{
+  "fps": 60,
+  "floorY": 480,
+  "attackColour": "#ffb27a",
+  "failed": [],
+  "edgeProbeDamageTicks": {
+    "WV01-L-88": 0,
+    "WV01-L-89": 1,
+    "WV01-L-152": 1,
+    "WV01-L-153": 0,
+    "WV01-R-88": 0,
+    "WV01-R-89": 1,
+    "WV01-R-152": 1,
+    "WV01-R-153": 0
+  },
+  "cases": {
+    "WV01-L": {
+      "frames": 361,
+      "hitPeriods": [
+        [
+          108,
+          119
+        ],
+        [
+          174,
+          185
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          108,
+          119
+        ],
+        [
+          174,
+          185
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV02-L": {
+      "frames": 421,
+      "hitPeriods": [
+        [
+          156,
+          167
+        ],
+        [
+          228,
+          239
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          156,
+          167
+        ],
+        [
+          228,
+          239
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV03-L": {
+      "frames": 481,
+      "hitPeriods": [
+        [
+          96,
+          125
+        ],
+        [
+          300,
+          311
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          96,
+          125
+        ],
+        [
+          300,
+          311
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV04-L": {
+      "frames": 421,
+      "hitPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          180,
+          185
+        ],
+        [
+          252,
+          257
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          180,
+          185
+        ],
+        [
+          252,
+          257
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV04.constellation-L": {
+      "frames": 481,
+      "hitPeriods": [
+        [
+          120,
+          125
+        ],
+        [
+          210,
+          215
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          120,
+          125
+        ],
+        [
+          210,
+          215
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV05-L": {
+      "frames": 721,
+      "hitPeriods": [
+        [
+          510,
+          521
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          510,
+          521
+        ]
+      ],
+      "contactMinusColourStart": [
+        0
+      ],
+      "contactMinusColourEnd": [
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV05-broken-L": {
+      "frames": 140,
+      "presentationOnly": true,
+      "hitTicks": [],
+      "attackColourTicks": [],
+      "failedTicks": 0
+    },
+    "WV04-upper-L": {
+      "frames": 421,
+      "hitPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          180,
+          185
+        ],
+        [
+          252,
+          257
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          180,
+          185
+        ],
+        [
+          252,
+          257
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV07-L": {
+      "frames": 180,
+      "presentationOnly": true,
+      "hitTicks": [],
+      "attackColourTicks": [],
+      "failedTicks": 0
+    },
+    "WV08-L": {
+      "frames": 301,
+      "hitPeriods": [
+        [
+          84,
+          89
+        ],
+        [
+          108,
+          113
+        ],
+        [
+          132,
+          137
+        ],
+        [
+          156,
+          161
+        ],
+        [
+          180,
+          185
+        ],
+        [
+          204,
+          209
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          84,
+          89
+        ],
+        [
+          108,
+          113
+        ],
+        [
+          132,
+          137
+        ],
+        [
+          156,
+          161
+        ],
+        [
+          180,
+          185
+        ],
+        [
+          204,
+          209
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV09-L": {
+      "frames": 361,
+      "hitPeriods": [
+        [
+          90,
+          269
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          90,
+          269
+        ]
+      ],
+      "contactMinusColourStart": [
+        0
+      ],
+      "contactMinusColourEnd": [
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV10-L": {
+      "frames": 337,
+      "hitPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          168,
+          173
+        ],
+        [
+          228,
+          233
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          168,
+          173
+        ],
+        [
+          228,
+          233
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV12-L": {
+      "frames": 457,
+      "hitPeriods": [
+        [
+          84,
+          323
+        ],
+        [
+          348,
+          353
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          84,
+          323
+        ],
+        [
+          348,
+          353
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV12.vishap-L": {
+      "frames": 433,
+      "hitPeriods": [
+        [
+          108,
+          119
+        ],
+        [
+          228,
+          239
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          108,
+          119
+        ],
+        [
+          228,
+          239
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV12.jellyfish-L": {
+      "frames": 481,
+      "hitPeriods": [
+        [
+          90,
+          349
+        ],
+        [
+          384,
+          389
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          90,
+          349
+        ],
+        [
+          384,
+          389
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV10-upper-L": {
+      "frames": 337,
+      "hitPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          168,
+          173
+        ],
+        [
+          228,
+          233
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          168,
+          173
+        ],
+        [
+          228,
+          233
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV12.vishap-upper-L": {
+      "frames": 433,
+      "hitPeriods": [
+        [
+          108,
+          119
+        ],
+        [
+          228,
+          239
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          108,
+          119
+        ],
+        [
+          228,
+          239
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV14-L": {
+      "frames": 180,
+      "presentationOnly": true,
+      "hitTicks": [],
+      "attackColourTicks": [],
+      "failedTicks": 0
+    },
+    "WV15-L": {
+      "frames": 720,
+      "presentationOnly": true,
+      "hitTicks": [],
+      "attackColourTicks": [],
+      "failedTicks": 0
+    },
+    "WV01-R": {
+      "frames": 361,
+      "hitPeriods": [
+        [
+          108,
+          119
+        ],
+        [
+          174,
+          185
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          108,
+          119
+        ],
+        [
+          174,
+          185
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV02-R": {
+      "frames": 421,
+      "hitPeriods": [
+        [
+          156,
+          167
+        ],
+        [
+          228,
+          239
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          156,
+          167
+        ],
+        [
+          228,
+          239
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV03-R": {
+      "frames": 481,
+      "hitPeriods": [
+        [
+          96,
+          125
+        ],
+        [
+          300,
+          311
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          96,
+          125
+        ],
+        [
+          300,
+          311
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV04-R": {
+      "frames": 421,
+      "hitPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          180,
+          185
+        ],
+        [
+          252,
+          257
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          180,
+          185
+        ],
+        [
+          252,
+          257
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV04.constellation-R": {
+      "frames": 481,
+      "hitPeriods": [
+        [
+          120,
+          125
+        ],
+        [
+          210,
+          215
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          120,
+          125
+        ],
+        [
+          210,
+          215
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV05-R": {
+      "frames": 721,
+      "hitPeriods": [
+        [
+          510,
+          521
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          510,
+          521
+        ]
+      ],
+      "contactMinusColourStart": [
+        0
+      ],
+      "contactMinusColourEnd": [
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV05-broken-R": {
+      "frames": 140,
+      "presentationOnly": true,
+      "hitTicks": [],
+      "attackColourTicks": [],
+      "failedTicks": 0
+    },
+    "WV04-upper-R": {
+      "frames": 421,
+      "hitPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          180,
+          185
+        ],
+        [
+          252,
+          257
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          180,
+          185
+        ],
+        [
+          252,
+          257
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV07-R": {
+      "frames": 180,
+      "presentationOnly": true,
+      "hitTicks": [],
+      "attackColourTicks": [],
+      "failedTicks": 0
+    },
+    "WV08-R": {
+      "frames": 301,
+      "hitPeriods": [
+        [
+          84,
+          89
+        ],
+        [
+          108,
+          113
+        ],
+        [
+          132,
+          137
+        ],
+        [
+          156,
+          161
+        ],
+        [
+          180,
+          185
+        ],
+        [
+          204,
+          209
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          84,
+          89
+        ],
+        [
+          108,
+          113
+        ],
+        [
+          132,
+          137
+        ],
+        [
+          156,
+          161
+        ],
+        [
+          180,
+          185
+        ],
+        [
+          204,
+          209
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV09-R": {
+      "frames": 361,
+      "hitPeriods": [
+        [
+          90,
+          269
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          90,
+          269
+        ]
+      ],
+      "contactMinusColourStart": [
+        0
+      ],
+      "contactMinusColourEnd": [
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV10-R": {
+      "frames": 337,
+      "hitPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          168,
+          173
+        ],
+        [
+          228,
+          233
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          168,
+          173
+        ],
+        [
+          228,
+          233
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV12-R": {
+      "frames": 457,
+      "hitPeriods": [
+        [
+          84,
+          323
+        ],
+        [
+          348,
+          353
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          84,
+          323
+        ],
+        [
+          348,
+          353
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV12.vishap-R": {
+      "frames": 433,
+      "hitPeriods": [
+        [
+          108,
+          119
+        ],
+        [
+          228,
+          239
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          108,
+          119
+        ],
+        [
+          228,
+          239
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV12.jellyfish-R": {
+      "frames": 481,
+      "hitPeriods": [
+        [
+          90,
+          349
+        ],
+        [
+          384,
+          389
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          90,
+          349
+        ],
+        [
+          384,
+          389
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV10-upper-R": {
+      "frames": 337,
+      "hitPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          168,
+          173
+        ],
+        [
+          228,
+          233
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          108,
+          113
+        ],
+        [
+          168,
+          173
+        ],
+        [
+          228,
+          233
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV12.vishap-upper-R": {
+      "frames": 433,
+      "hitPeriods": [
+        [
+          108,
+          119
+        ],
+        [
+          228,
+          239
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "attackColourPeriods": [
+        [
+          108,
+          119
+        ],
+        [
+          228,
+          239
+        ],
+        [
+          300,
+          305
+        ]
+      ],
+      "contactMinusColourStart": [
+        0,
+        0,
+        0
+      ],
+      "contactMinusColourEnd": [
+        0,
+        0,
+        0
+      ],
+      "timingErrorTicks": [],
+      "spatialErrorTicks": [],
+      "ticksWithPixelDifference": 0,
+      "maxUnderPx": 0,
+      "maxOverPx": 0,
+      "maxUnderDistancePx": 0,
+      "maxOverDistancePx": 0,
+      "failedTicks": 0
+    },
+    "WV14-R": {
+      "frames": 180,
+      "presentationOnly": true,
+      "hitTicks": [],
+      "attackColourTicks": [],
+      "failedTicks": 0
+    },
+    "WV15-R": {
+      "frames": 720,
+      "presentationOnly": true,
+      "hitTicks": [],
+      "attackColourTicks": [],
+      "failedTicks": 0
+    }
+  }
+}
