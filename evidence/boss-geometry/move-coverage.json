@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 163,
-  "remainingMoves": 134,
+  "measuredMoves": 165,
+  "remainingMoves": 132,
   "groups": [
     {
       "source": "results.json",
@@ -42,6 +42,12 @@
       "source": "wanderer-web/results.json",
       "packed": "wanderer-r469.json",
       "cases": 16
+    },
+    {
+      "boss": "weekly/raiden",
+      "source": "raiden-eyes/results.json",
+      "packed": "raiden-eyes/stage.json",
+      "cases": 4
     },
     {
       "boss": "weekly/shouki",
@@ -171,6 +177,8 @@
     },
     "weekly/raiden": {
       "measured": [
+        "WR05",
+        "WR05.triple",
         "WR10",
         "WR11",
         "WR11.sweep",
@@ -181,8 +189,6 @@
         "WR02",
         "WR03",
         "WR04",
-        "WR05",
-        "WR05.triple",
         "WR06",
         "WR07",
         "WR09",

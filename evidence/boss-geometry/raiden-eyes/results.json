@@ -1,0 +1,44 @@
+{
+  "cases": {
+    "WR05-L": {
+      "frames": 480,
+      "failedTicks": [],
+      "reveal": 60,
+      "activeWindow": [
+        360,
+        372
+      ],
+      "independentEyesPerActiveTick": 1
+    },
+    "WR05-R": {
+      "frames": 480,
+      "failedTicks": [],
+      "reveal": 60,
+      "activeWindow": [
+        360,
+        372
+      ],
+      "independentEyesPerActiveTick": 1
+    },
+    "WR05.triple-L": {
+      "frames": 480,
+      "failedTicks": [],
+      "reveal": 60,
+      "activeWindow": [
+        360,
+        372
+      ],
+      "independentEyesPerActiveTick": 3
+    },
+    "WR05.triple-R": {
+      "frames": 480,
+      "failedTicks": [],
+      "reveal": 60,
+      "activeWindow": [
+        360,
+        372
+      ],
+      "independentEyesPerActiveTick": 3
+    }
+  }
+}
