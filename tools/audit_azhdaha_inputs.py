@@ -37,8 +37,16 @@ def replay(key,basis,reaction,latency,route):
         # All other runs can act only after the selected cue and reaction.
         goal=None
         if route=='cross' and t>=lock:goal=c.zone
-        elif route=='walk' and t>=cue+reaction+latency:
+        elif route in ('walk','dodge') and t>=cue+reaction+latency:
             goal=48 if a.x<=c.origin else spec.width-48
+        if route=='dodge' and t>=cue+reaction+latency:
+            if id=='WZ09':
+                upcoming=any(t<=v[1]<=t+6 and abs(a.x-c.origin)<=(281 if i==6 else 211)+10 for i,v in c.move.windows.items())
+            else:
+                # Use the approaching floor wave and known pulse interval; only dodge near contact.
+                origin=c.origin+c.dir*82
+                upcoming=any(0<=t+6-v[1]<36 and abs(abs(a.x-origin)-211*(t+6-v[1])/36)<35 for v in c.move.windows.values())
+            if upcoming and (a.cd.dodge or 0)<=0:C.action(s,'dodge')
         before=a.hp
         step(s,left=goal is not None and a.x>goal+2,right=goal is not None and a.x<goal-2)
         if a.hp<before:hits.append(dict(tick=t+1,loss=before-a.hp,x=round(a.x,1),age=t+1-lock))
@@ -56,4 +64,8 @@ if __name__=='__main__':
     parser=ArgumentParser()
     parser.add_argument('--out',required=True)
     from pathlib import Path
-    Path(parser.parse_args().out).write_text(json.dumps(rows,indent=2)+'\n',encoding='utf8')
+    parser.add_argument('--dodge-only',action='store_true')
+    args=parser.parse_args()
+    if args.dodge_only:
+        rows=[replay(m,b,r,d,'dodge') for m in ('WZ02','WZ09') for b in ('first','lock') for r in (15,24) for d in (0,15,30)]
+    Path(args.out).write_text(json.dumps(rows,indent=2)+'\n',encoding='utf8')

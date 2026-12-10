@@ -26,6 +26,9 @@ def instrument(src):
     src=src.replace("   if c.id=='WZ02' and c.t<264 then","   f._azRole=f._azWarning\n   if c.id=='WZ02' and c.t<264 then")
     add('for _,o in ipairs(c.objects) do\n    local age=c.t-o.start',
         "f._azRole=o.kind=='impact' and age<36 and f._azWarning or f._azDamage")
+    if 'local active=not fire or age==1 or age==91' in src:
+        add('local active=not fire or age==1 or age==91','f._azRole=active and f._azDamage or f._azWarning')
+        add('    elseif o.kind==\'impact\' then\n     if age==0 then', 'f._azRole=f._azDamage')
     # Reset the capture before the tail, seams and artist's motion commands.
     anchor='  if w.tailing then\n   local x,y=e.x,e.y'
     src=src.replace(anchor,'  f._azRole=nil\n'+anchor)
@@ -43,12 +46,15 @@ START="""function(C,mod)
   local s=C.new(12)
   C.action(s,'story_start');C.enterStoryNode(s,'liyue-harbor');C.enterStoryNode(s,'azhdaha-dragon-seal-arena')
   local w=C.currentWeeklyBoss(s)
+  local requested,form,firstChoice,secondChoice=key:match('^(.-)@(%d)%.(%a+)%.(%a+)$')
+  if requested then key=requested end
   local first=key:find('hydro') and 'hydro' or 'pyro'
   local second=key:find('cryo') and 'cryo' or 'electro'
   w.pair={first,second};w.form=1
   local id=key:sub(1,4)
   if key:find('%.') or id=='WZ11' or id=='WZ12' or id=='WZ14' then w.form=3
   elseif id=='WZ10' then w.form=2 end
+  if requested then w.form=tonumber(form);w.pair={firstChoice,secondChoice} end
   local a=s.actors[1];a.x,a.y,a.ground,a.hp,a.maxhp=side<0 and 380 or 690,480,true,10000,10000
   s.actors[2].hp=0
   begin(s,w,spec,id)
@@ -64,6 +70,12 @@ START="""function(C,mod)
  end
 end"""
 
+def azhdaha_start(lua,core,module_ref=None):
+    path='weekly-azhdaha.lua'
+    src=(subprocess.check_output(['git','show',module_ref+':'+path],cwd=ROOT).decode('utf8') if module_ref
+         else (ROOT/path).read_text(encoding='utf8'))
+    return lua.eval(START)(core,lua.execute(instrument(src)))
+
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out',required=True,type=Path)
@@ -71,10 +83,7 @@ if __name__=='__main__':
     parser.add_argument('--module-ref')
     args=parser.parse_args()
     lua,core=runtime()
-    path='weekly-azhdaha.lua'
-    src=(subprocess.check_output(['git','show',args.module_ref+':'+path],cwd=ROOT).decode('utf8') if args.module_ref
-         else (ROOT/path).read_text(encoding='utf8'))
-    start=lua.eval(START)(core,lua.execute(instrument(src)))
+    start=azhdaha_start(lua,core,args.module_ref)
     data=next(v for v in read('weekly-boss-spawns.json')['weeklyBosses'] if v['controller']=='azhdaha')
     spec=lua.table_from(data,recursive=True)
     keys=args.only or list(data['moves'])

@@ -277,6 +277,16 @@ return function(C)
   else return end
   c.objects[#c.objects+1]=o
  end
+ local function movingBodyBand(c,x)
+  return box(x+c.dir*87,44,c.floor,84)
+ end
+ local function objectBand(c,o,age,sign)
+  if o.kind=='wave' then return box(o.x+sign*211*age/36,23,c.floor,48.4) end
+  if o.kind=='fissure' then return box(o.x+c.dir*155*age/72,24,c.floor,58) end
+  if o.kind=='fire' then return box(o.x,49,c.floor,31) end
+  if o.kind=='ice' then return box(o.x,44,c.floor,32) end
+  if o.kind=='impact' then return box(o.x,61,c.floor,90) end
+ end
  local function impact(s,w,spec,c,o,x,y)
   o.kind='impact';o.x=x;o.y=y;o.start=c.t;o.life=60
   event(s,w,'WZ14:impact',0,o.index)
@@ -287,15 +297,14 @@ return function(C)
    local age=c.t-o.start
    if age>=o.life then table.remove(c.objects,i)
    elseif o.kind=='fissure' then
-    area(s,w,spec,c,1,box(o.x+c.dir*155*age/72,24,c.floor,58),c.move.damage,true)
+    area(s,w,spec,c,1,objectBand(c,o,age),c.move.damage,true)
    elseif o.kind=='wave' then
-    local distance=211*age/36
     for _,sign in ipairs({-1,1}) do
-     area(s,w,spec,c,o.index,box(o.x+sign*distance,23,c.floor,48.4),c.move.damage,true)
+     area(s,w,spec,c,o.index,objectBand(c,o,age,sign),c.move.damage,true)
     end
    elseif o.kind=='fire' then
     if age==1 or age==91 then
-     area(s,w,spec,c,10+o.index*2+(age>90 and 1 or 0),box(o.x,49,c.floor,31),spec.residualDamage,false)
+     area(s,w,spec,c,10+o.index*2+(age>90 and 1 or 0),objectBand(c,o,age),spec.residualDamage,false)
     end
    elseif o.kind=='water' then
     local q=(age%228)/114
@@ -323,9 +332,9 @@ return function(C)
     end
    elseif o.kind=='impact' and age>=36 and age<42 then
     if age==36 then event(s,w,'WZ14:secondary',0,o.index) end
-    area(s,w,spec,c,10+o.index,box(o.x,61,c.floor,90),spec.secondaryDamage,false)
+    area(s,w,spec,c,10+o.index,objectBand(c,o,age),spec.secondaryDamage,false)
    elseif o.kind=='ice' then
-    area(s,w,spec,c,o.group,box(o.x,44,c.floor,32),spec.residualDamage,false)
+    area(s,w,spec,c,o.group,objectBand(c,o,age),spec.residualDamage,false)
    end
   end
  end
@@ -361,7 +370,7 @@ return function(C)
     if win[3]=='spawn' then spawn(c,id=='WZ01' and 1 or i)
     else
      local shapes=spans(c,spec,i)
-     if id=='WZ06' then shapes={box(e.x+c.dir*87,44,c.floor,84)} end
+     if id=='WZ06' then shapes={movingBodyBand(c,e.x)} end
      local group=id=='WZ12' and c.element=='cryo' and math.floor((i-1)/3)+1 or i
      local primary=not (id=='WZ05' and i>1)
      for _,shape in ipairs(shapes) do
@@ -534,7 +543,8 @@ return function(C)
     text(center,c.floor-18,refuge.ticks>0 and '次の安全帯' or '安全帯','#bcf8dc')
    end
    for _,warn in ipairs(warns(c,spec)) do local b=warn.shape
-    rect(b.lo,b.y-8,b.hi-b.lo,8,'#513b44')
+    if warn.now and c.id=='WZ06' then b=movingBodyBand(c,e.x) end
+    rect(b.lo,b.y-b.h,b.hi-b.lo,b.h,warn.now and '#ff885e' or '#fff0b6',warn.now and .38 or .19)
     rect(b.lo+2,b.y-6,b.hi-b.lo-4,4,warn.now and '#ff885e' or '#fff0b6')
     if c.id=='WZ12' and c.element=='electro' then
      rect((b.lo+b.hi)/2-3,b.y-b.h,6,b.h,warn.now and '#d4b2fa' or '#7f5698')
@@ -558,24 +568,35 @@ return function(C)
    elseif c.id=='WZ14' and c.t<126 then
     for _,x in ipairs(c.targets) do rect(x-25,c.floor-4,50,4,'#ffe8b9') end
    end
+   local function fill(b,color,opacity)
+    rect(b.lo,b.y-b.h,b.hi-b.lo,b.h,color,opacity)
+   end
    for _,o in ipairs(c.objects) do
     local age=c.t-o.start
     local x=o.drawX or o.x
     if o.kind=='wave' then
-     for _,sign in ipairs({-1,1}) do rect(x+sign*211*age/36-21,c.floor-14,42,14,color) end
+     for _,sign in ipairs({-1,1}) do fill(objectBand(c,o,age,sign),color,.66) end
     elseif o.kind=='fissure' then
-     rect(x+c.dir*155*age/72-23,c.floor-12,46,12,color)
+     fill(objectBand(c,o,age),color,.66)
     elseif o.kind=='fire' or o.kind=='ice' then
-     rect(x-44,c.floor-8,88,8,color);rect(x-23,c.floor-18,46,8,color)
-    elseif o.kind=='impact' then rect(x-60,c.floor-6,120,6,age>=36 and color or '#ffe2b7')
+     local fire=o.kind=='fire'
+     local active=not fire or age==1 or age==91
+     fill(objectBand(c,o,age),active and color or '#ffe2b7',active and .66 or .18)
+     rect(x-23,c.floor-12,46,8,active and color or '#ffe2b7')
+    elseif o.kind=='impact' then
+     if age==0 then
+      rect(o.drawX-20,o.drawY-8,40,14,color)
+     elseif age<42 then
+      fill(objectBand(c,o,age),age>=36 and color or '#ffe2b7',age>=36 and .66 or .18)
+     end
     elseif o.kind=='water' or o.kind=='bolt' then
      local r=o.kind=='water' and 31 or 26
-     rect(x-r,o.y-r/2,2*r,r,color)
+     rect(x-r,o.y-r,2*r,2*r,color,.66)
      rect(x-r/2,o.y-r*.82,r,r*1.64,color)
      rect(x-r*.40,o.y-r*.57,r*.9,5,'#e6faff')
     else
      local y=o.drawY or o.y
-     rect(x-20,y-13,40,26,color);rect(x-12,y-12,22,5,'#e6faff')
+     rect(x-20,y-8,40,14,color);rect(x-12,y-7,22,5,'#e6faff')
     end
    end
   end
