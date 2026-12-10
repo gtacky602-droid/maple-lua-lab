@@ -30,6 +30,9 @@ def build():
     matches=read(ROOT/'content/stygian-matches.json')['matches']
     weekly_by={b['controller']:b for b in weekly}
     geometry=read(E/'results.json')
+    refreshed=read(E/'capitano-close/geometry/results.json')['casts']
+    keys={r['move'] for r in refreshed}
+    geometry['casts']=[r for r in geometry['casts'] if r['move'] not in keys]+refreshed
     cards={}
     for path in [*sorted((ROOT/'docs/weekly-boss-v1').glob('MANIFEST*.json')),ROOT/'docs/stygian-motion-v1/MANIFEST.json']:
         for row in read(path)['entries']:

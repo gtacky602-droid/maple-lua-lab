@@ -183,19 +183,19 @@
       "moves": {
         "CP01": {
           "title": "氷剣二連",
-          "total": 126,
+          "total": 165,
           "lock": 12,
           "windows": [
             [
-              36,
-              42
+              75,
+              81
             ],
             [
-              54,
-              60
+              93,
+              99
             ]
           ],
-          "recovery": 72,
+          "recovery": 111,
           "shapes": [
             {
               "kind": "rect",
@@ -227,23 +227,23 @@
         },
         "CP02": {
           "title": "黒鋼三連",
-          "total": 204,
+          "total": 228,
           "lock": 24,
           "windows": [
-            [
-              51,
-              57
-            ],
             [
               75,
               81
             ],
             [
-              123,
-              129
+              99,
+              105
+            ],
+            [
+              147,
+              153
             ]
           ],
-          "recovery": 129,
+          "recovery": 153,
           "shapes": [
             {
               "kind": "rect",
@@ -283,7 +283,7 @@
             52,
             0
           ],
-          "lateTell": 90
+          "lateTell": 114
         },
         "CP03": {
           "title": "霜影疾走",

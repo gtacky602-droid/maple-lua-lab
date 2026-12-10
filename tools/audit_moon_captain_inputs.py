@@ -8,7 +8,7 @@ CAPTAIN = ("CP01", "CP02", "CP05")
 CONDITIONS = [(r, d) for r in (15, 24) for d in (0, 15, 30)]
 
 
-def setup(key):
+def setup(key, offset=None, prepare=None):
     moon = key in MOON
     s = C.new(12)
     C.action(s, "story_start")
@@ -36,13 +36,15 @@ def setup(key):
         source_x = w.boss.x
     a = s.actors[1]
     a.x, a.y, a.ground, a.vy, a.inv = (
-        source_x - (150 if key == "WM02" else 80),
+        source_x + (offset if offset is not None else (-150 if key == "WM02" else -80)),
         480,
         True,
         0,
         0,
     )
     s.actors[2].hp = 0
+    if prepare is not None:
+        prepare(w)
     for _ in range(600):
         if w.cast:
             break
