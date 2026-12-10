@@ -1,0 +1,44 @@
+{
+  "matchedKeys": [
+    "hpMoveTraceSha256",
+    "elapsedTicks",
+    "damageEvents",
+    "hurtEvents",
+    "outgoing",
+    "casts",
+    "phases",
+    "terminalState",
+    "actorHp",
+    "bossHp",
+    "partnerControlledSamples"
+  ],
+  "totalFrames": 9005,
+  "bridgeSha256": "4f16c2c8160020ec4fabf06b4abd458ddd12b6b8b7305f18302ce5d44688ffc1",
+  "traces": [
+    {
+      "seed": 222497079,
+      "frames": 1801,
+      "hpMoveTraceSha256": "92a5812aa41614fd0688380a4418c021488fea447b45e9fcc0b221dcb7bdcba1"
+    },
+    {
+      "seed": 174980903,
+      "frames": 1801,
+      "hpMoveTraceSha256": "705a170f6fc2f553c7995f1540b7a5de9f8400a0ec8f4220a93eb9960920255b"
+    },
+    {
+      "seed": 701477353,
+      "frames": 1801,
+      "hpMoveTraceSha256": "0855f04e27695ac33c36f8e24b26d77ad60e74582e9b103be431e6996c318acf"
+    },
+    {
+      "seed": 1468657405,
+      "frames": 1801,
+      "hpMoveTraceSha256": "6664716098fb9c2dbc6e0d1b865b629f3092fc3f9904b7cf992f08676885955d"
+    },
+    {
+      "seed": 2015681892,
+      "frames": 1801,
+      "hpMoveTraceSha256": "0bd3f8632beaab3624fc3516ed5a2a1d73d8307da63e36ca88adef337d0a5bc1"
+    }
+  ]
+}
