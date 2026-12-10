@@ -28,6 +28,11 @@ def main():
         action="store_true",
         help="Pursue the original first-platform spawn and probe from below",
     )
+    p.add_argument(
+        "--amber",
+        choices=["attack", "hold"],
+        help="Run with a living Amber and use the ally-fire menu",
+    )
     p.add_argument("--seeds", type=int, default=30)
     p.add_argument("--start", type=int, default=0)
     p.add_argument("--levels", type=int, nargs="+", default=[13, 38])
@@ -67,6 +72,11 @@ def main():
                             vm.table_from(SKILLS[lv]),
                             args.upper,
                         )
+                        if args.amber:
+                            assert lv == 38 and not args.upper
+                            finish = vm.execute((HERE / "reaction.lua").read_bytes())(
+                                c, s, finish
+                            )
                         env.update(lua=vm, core=c, state=s)
                         samples[sid] = snap, finish
                     out = samples[sid][1 if req["op"] == "end" else 0]()
@@ -118,6 +128,9 @@ def main():
                     if file.exists():
                         continue
                     s = qa("start", level=lv, seed=seed)
+                    if args.amber == "hold":
+                        page.locator("#allyFire").click()
+                        page.locator("h1").first.click()
                     rng = random.Random(seed)
                     held = set()
                     decide = 0
@@ -128,6 +141,7 @@ def main():
                     recovery = 0
                     prev_lock = 0
                     evades = 0
+                    opened_with_wind = False
                     captures = set()
                     probe_at = None
                     for batch in range(550):
@@ -192,6 +206,12 @@ def main():
                             not s["landed"] or s["tick"] < s["landed"] + 42
                         ):
                             intended = None
+                        if args.amber and not opened_with_wind:
+                            intended = None
+                            delay = True
+                            if s["tick"] >= 90:
+                                page.keyboard.press("k")
+                                opened_with_wind = True
                         if intended is not None:
                             page.keyboard.press(str(intended + 1))
                             skill_at = s["tick"] + 6
@@ -282,3 +302,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
