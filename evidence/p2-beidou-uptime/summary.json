@@ -1,0 +1,76 @@
+{
+  "hp": 249000,
+  "seconds": 180,
+  "bossEntity": 990002,
+  "sources": {
+    "solo-30.jsonl.gz": "d9b7476bb21e4b4731084408c9c32eaa9ca58e70cb36bcbb295d10bcd79d1a57",
+    "duo-30.jsonl.gz": "eae741b40691e31827df9d4dc256a151f819d2743f50678e5668353d882e3cd6",
+    "solo-260.jsonl.gz": "f1a08628dbe7a9d67c9c9d9926a47ee9e1430c7815e424bf0a2cd0b66a08d05d",
+    "duo-260.jsonl.gz": "043ef29a767b9ed25d5ca33ec62c6c38fef8cb82ae78e75b485f5198c84b3d15"
+  },
+  "byParty": {
+    "solo": {
+      "games": 20,
+      "wins": 3,
+      "endSecondsMedian": 180.0,
+      "heroDamage": 4781169,
+      "allyDamage": 0
+    },
+    "duo": {
+      "games": 20,
+      "wins": 20,
+      "endSecondsMedian": 130.525,
+      "heroDamage": 3609947,
+      "allyDamage": 1370053
+    }
+  },
+  "paired": {
+    "heroDamageDelta": {
+      "min": -4723,
+      "median": 2576.5,
+      "max": 7802,
+      "sum": 55667
+    },
+    "heroHitDelta": {
+      "min": 10,
+      "median": 12.5,
+      "max": 17,
+      "sum": 253
+    },
+    "netDamageDelta": {
+      "min": 51779,
+      "median": 73381.0,
+      "max": 93537,
+      "sum": 1425720
+    },
+    "duoAllyDamage": {
+      "min": 51108,
+      "median": 70708.5,
+      "max": 90132,
+      "sum": 1370053
+    }
+  },
+  "empiricalSolo20to40HpInclusive": [
+    240972,
+    247867
+  ],
+  "commonHpBounds": {
+    "H<=249000": {
+      "duoWins": [
+        20,
+        20
+      ]
+    },
+    "H>249000": {
+      "soloWins": [
+        0,
+        3
+      ],
+      "duoWins": [
+        0,
+        20
+      ]
+    }
+  },
+  "trialCount": 40
+}
