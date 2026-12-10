@@ -3317,9 +3317,10 @@
     },
     "bodyMotionReview": {
       "candidateMoveIds": [
-        "WG01"
+        "WG01",
+        "WG02"
       ],
-      "remaining": "WG01の四珠は紫翼を発射に合わせ、橙翼を9コマ遅らせた。WG02の炎剣と橙翼の連動は未確認。"
+      "remaining": "WG01の紫翼の発射とWG02の橙翼の振り下ろしを収録Luaで照合。WG03以降は個別未確認。"
     }
   },
   {

@@ -544,6 +544,24 @@ return function(C)
   end
   return wind,fire,settle
  end
+ -- WG02 raises the orange fan at target lock, then snaps it down at impact.
+ local function swordDropWing(c,side)
+  local lock=c.move.locks[1]
+  local hit,last=table.unpack(c.move.windows[1])
+  local t=c.t
+  local function ramp(from,to)
+   local k=math.max(0,math.min(1,(t-from)/(to-from)))
+   return k*k*(3-2*k)
+  end
+  if side<0 then
+   local lift=ramp(lock-22,lock)*(1-ramp(hit-3,hit))
+   local drop=ramp(hit-3,hit)*(1-ramp(last,last+24))
+   return 9*lift+18*drop,32*lift-35*drop
+  end
+  local brace=ramp(lock+3,lock+23)*(1-ramp(hit+1,hit+10))
+  local recoil=ramp(hit+1,hit+10)*(1-ramp(last+4,last+31))
+  return -5*brace+9*recoil,-10*brace+16*recoil
+ end
  -- WG01's four violet orbs launch from the same side. The orange fan follows
  -- the violet fan after a short delay, independently of the idle flap.
  local function fourOrbWing(c,side)
@@ -581,7 +599,8 @@ return function(C)
    local spread=(primary and 1 or .56)*(13*wind+25*fire-10*settle)
    local fall=(slump or 0)*(side<0 and 29 or 42)
    local bank=(primary and 1 or .65)*(18*wind-29*fire+12*settle)-fall
-   if c and c.key=='WG01' then spread,bank=fourOrbWing(c,side) end
+   if c and c.key=='WG01' then spread,bank=fourOrbWing(c,side)
+   elseif c and c.key=='WG02' then spread,bank=swordDropWing(c,side) end
    local sx,sy=h/126*(1+.07*fire),h/117*(1-.12*(slump or 0))
    -- The tail widens the sprite box at the base. Place the wings beside the
    -- upper body, above the coil, while retaining a silhouette gap.
