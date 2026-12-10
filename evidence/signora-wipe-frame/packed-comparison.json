@@ -1,0 +1,139 @@
+{
+  "parent": "MAPLE_R506",
+  "candidate": "MAPLE_R507",
+  "unchangedLua": 56,
+  "changedLua": [
+    "MapleLogic010"
+  ],
+  "oldObservations": {
+    "roster": [
+      {
+        "enabled": true,
+        "bossHp": 1280,
+        "stage": "cryo",
+        "returns": 0,
+        "hpB": 140,
+        "hpA": 140,
+        "label": "both-alive",
+        "hasCue": false
+      },
+      {
+        "enabled": true,
+        "bossHp": 1280,
+        "stage": "cryo",
+        "returns": 0,
+        "hpB": 140,
+        "hpA": 0,
+        "label": "partner-alive",
+        "hasCue": false
+      },
+      {
+        "enabled": true,
+        "bossHp": 1280,
+        "stage": "cryo",
+        "returns": 0,
+        "hpB": 0,
+        "hpA": 1,
+        "label": "traveler-alive",
+        "hasCue": false
+      },
+      {
+        "enabled": true,
+        "bossHp": 1280,
+        "stage": "cryo",
+        "returns": 0,
+        "hpB": 0,
+        "hpA": 0,
+        "label": "cryo-no-survivors",
+        "hasCue": false
+      },
+      {
+        "enabled": true,
+        "bossHp": 1280,
+        "stage": "pyro",
+        "returns": 0,
+        "hpB": 0,
+        "hpA": 0,
+        "label": "pyro-no-survivors",
+        "hasCue": false
+      },
+      {
+        "enabled": false,
+        "bossHp": 1280,
+        "stage": "transform",
+        "returns": 0,
+        "hpB": 0,
+        "hpA": 0,
+        "label": "transform-no-survivors",
+        "hasCue": false
+      }
+    ],
+    "live": [
+      {
+        "enabled": true,
+        "bossHp": 1280,
+        "stage": "cryo",
+        "returns": 0,
+        "hpB": 140,
+        "hpA": 140,
+        "label": "both-alive",
+        "hasCue": false
+      },
+      {
+        "enabled": true,
+        "bossHp": 1280,
+        "stage": "cryo",
+        "returns": 0,
+        "hpB": 140,
+        "hpA": 0,
+        "label": "partner-alive",
+        "hasCue": false
+      },
+      {
+        "enabled": true,
+        "bossHp": 1280,
+        "stage": "cryo",
+        "returns": 0,
+        "hpB": 0,
+        "hpA": 1,
+        "label": "traveler-alive",
+        "hasCue": false
+      },
+      {
+        "tick": 174,
+        "stage": "cryo",
+        "hpA": 0,
+        "hasCue": false,
+        "enabled": true,
+        "returns": 0,
+        "hpB": 0,
+        "bossHp": 1280,
+        "label": "lethal"
+      },
+      {
+        "returns": 1,
+        "hpB": 140,
+        "hpA": 140,
+        "label": "return",
+        "node": "inazuma-town"
+      }
+    ]
+  },
+  "changedObservationFields": [
+    [
+      "roster",
+      "cryo-no-survivors",
+      null
+    ],
+    [
+      "roster",
+      "pyro-no-survivors",
+      null
+    ],
+    [
+      "live",
+      "lethal",
+      174
+    ]
+  ]
+}

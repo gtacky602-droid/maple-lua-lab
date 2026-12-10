@@ -68,11 +68,18 @@ def main():
     for name,duel in [('roster',False),('live',True)]:
         rows=[dict(r.items()) for r in trial(core,LEVELS[43]['maple_reference_total_exp_to_reach'],duel).values()]
         tests[name]=rows
-        if args.out:
-            assert [r['enabled'] for r in rows[:3]]==[True]*3
-            assert all(not r['enabled'] and not r['hasCue'] for r in rows if r['label']=='lethal' or r['label'].endswith('-no-survivors'))
-            if duel:
-                assert rows[-1]['returns']==1 and rows[-2]['returns']==0
+        assert [r['enabled'] for r in rows[:3]] == [True, True, True]
+        if not args.gil:
+            assert all(r['hasCue'] for r in rows[:3])
+        for row in rows[3:]:
+            if row['label'] != 'return':
+                assert row['hpA'] == row['hpB'] == 0
+                assert not row['enabled'] and not row['hasCue']
+        if duel:
+            lethal, returned = rows[-2:]
+            assert lethal['label'] == 'lethal' and lethal['returns'] == 0
+            assert returned['returns'] == 1 and returned['node'] == 'inazuma-town'
+            assert returned['hpA'] == returned['hpB'] == 140
     if args.out:
         args.out.parent.mkdir(parents=True,exist_ok=True)
         args.out.write_text(json.dumps(tests,ensure_ascii=False,indent=2)+'\n','utf8')

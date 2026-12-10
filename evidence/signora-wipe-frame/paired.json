@@ -1,0 +1,892 @@
+{
+  "seed": 222497079,
+  "driverSha256": "4ab186d0a4d83471731d42c21c0b0186c8f40ffcf7229c166743758a26982d68",
+  "proposalSha256": "d112341ef8c105e62fd93a9c6ae1daac15cba5e620eb37acde96b6ae68de6f84",
+  "inputPairs": 18,
+  "missingClockTicksBefore": [
+    6,
+    6,
+    0,
+    0,
+    0,
+    6,
+    6,
+    6,
+    6,
+    0,
+    6,
+    0,
+    6,
+    0,
+    6,
+    0,
+    6,
+    6
+  ],
+  "missingClockTicksAfter": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "returnEventsBefore": 18,
+  "returnEventsAfter": 7,
+  "pairs": [
+    {
+      "input": "expert-ahead-ayaka.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1638,
+        "clockTicks": 1644,
+        "outcome": "loss",
+        "returnTicks": [
+          1639
+        ],
+        "bossHpAtLastRead": 378154,
+        "actorHpAtLastRead": [
+          709,
+          569
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS06",
+          "amount": 160
+        },
+        "hurtTick": 1638,
+        "framesCompared": 274
+      },
+      "after": {
+        "ticks": 1638,
+        "clockTicks": 1638,
+        "outcome": "loss",
+        "returnTicks": [],
+        "bossHpAtLastRead": 377993,
+        "actorHpAtLastRead": [
+          0,
+          0
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS06",
+          "amount": 160
+        },
+        "hurtTick": 1638,
+        "framesCompared": 274
+      },
+      "rawSha256": [
+        "446e9646d731f95e03cb84af2b114fe76fd3765d30dd9d3e9cccbf514b81b293",
+        "497f9578204d2b45fdd50633ede96b59ff340dc65c334613e9c903a6c3411660"
+      ]
+    },
+    {
+      "input": "expert-ahead-solo.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1302,
+        "clockTicks": 1308,
+        "outcome": "loss",
+        "returnTicks": [
+          1303
+        ],
+        "bossHpAtLastRead": 402000,
+        "actorHpAtLastRead": [
+          709,
+          569
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "WS04",
+          "amount": 115
+        },
+        "hurtTick": 1302,
+        "framesCompared": 218
+      },
+      "after": {
+        "ticks": 1302,
+        "clockTicks": 1302,
+        "outcome": "loss",
+        "returnTicks": [],
+        "bossHpAtLastRead": 401383,
+        "actorHpAtLastRead": [
+          0,
+          0
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "WS04",
+          "amount": 115
+        },
+        "hurtTick": 1302,
+        "framesCompared": 218
+      },
+      "rawSha256": [
+        "0131335654caf461ea6c69126b72078503be2fbe4c1e5797d99b52ecdff246cb",
+        "46ca27cc0d4e6428cd0fc3a3ddb56ae69f406fe25005d1f5c3220571dba9666f"
+      ]
+    },
+    {
+      "input": "expert-behind-ayaka.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1416,
+        "clockTicks": 1416,
+        "outcome": "loss",
+        "returnTicks": [
+          1416
+        ],
+        "bossHpAtLastRead": 413526,
+        "actorHpAtLastRead": [
+          492,
+          502
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS04",
+          "amount": 115
+        },
+        "hurtTick": 1415,
+        "framesCompared": 237
+      },
+      "after": {
+        "ticks": 1416,
+        "clockTicks": 1416,
+        "outcome": "loss",
+        "returnTicks": [
+          1416
+        ],
+        "bossHpAtLastRead": 413526,
+        "actorHpAtLastRead": [
+          492,
+          502
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS04",
+          "amount": 115
+        },
+        "hurtTick": 1415,
+        "framesCompared": 237
+      },
+      "rawSha256": [
+        "6761493ece9e667b607c1074f4fd4f52c6b46b54b5e6d8b274190784d65d3099",
+        "c22e56e52a210948bcc27513155e39bd9b5c641b50f0223c68dd9ec72a9a82d7"
+      ]
+    },
+    {
+      "input": "expert-behind-solo.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1038,
+        "clockTicks": 1038,
+        "outcome": "loss",
+        "returnTicks": [
+          1034
+        ],
+        "bossHpAtLastRead": 426888,
+        "actorHpAtLastRead": [
+          492,
+          502
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "floor:cryo",
+          "amount": 44
+        },
+        "hurtTick": 1033,
+        "framesCompared": 174
+      },
+      "after": {
+        "ticks": 1038,
+        "clockTicks": 1038,
+        "outcome": "loss",
+        "returnTicks": [
+          1034
+        ],
+        "bossHpAtLastRead": 426888,
+        "actorHpAtLastRead": [
+          492,
+          502
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "floor:cryo",
+          "amount": 44
+        },
+        "hurtTick": 1033,
+        "framesCompared": 174
+      },
+      "rawSha256": [
+        "cf5d6d59f6cf783e773b584758a2c5fbb452ebebf7b91e3afc37a849d13f5674",
+        "1a1376f55d883c881dba708d13c425c398b07b77b7655d5db5796e56e491c004"
+      ]
+    },
+    {
+      "input": "expert-standard-ayaka.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1584,
+        "clockTicks": 1584,
+        "outcome": "loss",
+        "returnTicks": [
+          1584
+        ],
+        "bossHpAtLastRead": 407992,
+        "actorHpAtLastRead": [
+          569,
+          502
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "temperature:cryo",
+          "amount": 53
+        },
+        "hurtTick": 1583,
+        "framesCompared": 265
+      },
+      "after": {
+        "ticks": 1584,
+        "clockTicks": 1584,
+        "outcome": "loss",
+        "returnTicks": [
+          1584
+        ],
+        "bossHpAtLastRead": 407992,
+        "actorHpAtLastRead": [
+          569,
+          502
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "temperature:cryo",
+          "amount": 53
+        },
+        "hurtTick": 1583,
+        "framesCompared": 265
+      },
+      "rawSha256": [
+        "3b51e1379e178a7a728ca83c4b631c754f68085460f0cf340eae35f1a1cee086",
+        "4c85e685644b147905eacf4e95b9f7eae2b9247d97722b3fd2878e61b31813c0"
+      ]
+    },
+    {
+      "input": "expert-standard-solo.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1092,
+        "clockTicks": 1098,
+        "outcome": "loss",
+        "returnTicks": [
+          1093
+        ],
+        "bossHpAtLastRead": 424000,
+        "actorHpAtLastRead": [
+          569,
+          502
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "WS05",
+          "amount": 98
+        },
+        "hurtTick": 1092,
+        "framesCompared": 183
+      },
+      "after": {
+        "ticks": 1092,
+        "clockTicks": 1092,
+        "outcome": "loss",
+        "returnTicks": [],
+        "bossHpAtLastRead": 424000,
+        "actorHpAtLastRead": [
+          0,
+          0
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "WS05",
+          "amount": 98
+        },
+        "hurtTick": 1092,
+        "framesCompared": 183
+      },
+      "rawSha256": [
+        "f3ada59140dc83aa7295e6e0b15b900f8a552ebb6d829babb08c5e63ab32b1d0",
+        "3b6e2365ed68d846c7799fac9aca14f1b04b1a139687209a03c65309e361860a"
+      ]
+    },
+    {
+      "input": "novice-ahead-ayaka.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1968,
+        "clockTicks": 1974,
+        "outcome": "loss",
+        "returnTicks": [
+          1969
+        ],
+        "bossHpAtLastRead": 373428,
+        "actorHpAtLastRead": [
+          709,
+          569
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS02",
+          "amount": 80
+        },
+        "hurtTick": 1968,
+        "framesCompared": 329
+      },
+      "after": {
+        "ticks": 1968,
+        "clockTicks": 1968,
+        "outcome": "loss",
+        "returnTicks": [],
+        "bossHpAtLastRead": 373428,
+        "actorHpAtLastRead": [
+          0,
+          0
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS02",
+          "amount": 80
+        },
+        "hurtTick": 1968,
+        "framesCompared": 329
+      },
+      "rawSha256": [
+        "a5bb2b94c066ad94ecf9c44a7112cf2d6ad36b28c0ff361bc22ad3309360fec5",
+        "82fda40da31ec8cd9f4a05074cba97289eb482f2a3dc3a68c6b98f9877536573"
+      ]
+    },
+    {
+      "input": "novice-ahead-solo.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1638,
+        "clockTicks": 1644,
+        "outcome": "loss",
+        "returnTicks": [
+          1639
+        ],
+        "bossHpAtLastRead": 402946,
+        "actorHpAtLastRead": [
+          709,
+          569
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "WS06",
+          "amount": 160
+        },
+        "hurtTick": 1638,
+        "framesCompared": 274
+      },
+      "after": {
+        "ticks": 1638,
+        "clockTicks": 1638,
+        "outcome": "loss",
+        "returnTicks": [],
+        "bossHpAtLastRead": 402946,
+        "actorHpAtLastRead": [
+          0,
+          0
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "WS06",
+          "amount": 160
+        },
+        "hurtTick": 1638,
+        "framesCompared": 274
+      },
+      "rawSha256": [
+        "c22831b8abf55ff062ef9748bb7a1cbb729005bb0fe8a155a5ec90fbd74bab63",
+        "9a694c4c1b0461674b8062980e4d8a9efb509eed1a497a453267c64889d07326"
+      ]
+    },
+    {
+      "input": "novice-behind-ayaka.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1968,
+        "clockTicks": 1974,
+        "outcome": "loss",
+        "returnTicks": [
+          1969
+        ],
+        "bossHpAtLastRead": 409709,
+        "actorHpAtLastRead": [
+          492,
+          502
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS02",
+          "amount": 80
+        },
+        "hurtTick": 1968,
+        "framesCompared": 329
+      },
+      "after": {
+        "ticks": 1968,
+        "clockTicks": 1968,
+        "outcome": "loss",
+        "returnTicks": [],
+        "bossHpAtLastRead": 409580,
+        "actorHpAtLastRead": [
+          0,
+          0
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS02",
+          "amount": 80
+        },
+        "hurtTick": 1968,
+        "framesCompared": 329
+      },
+      "rawSha256": [
+        "79ff596e5171925e62894a9d29a0975372557d3e1bab26ebbb82f78178e5f963",
+        "e303f401c6d0eb42e1623843337c6d73823e104785bd4e26b9a473bfa2f820d4"
+      ]
+    },
+    {
+      "input": "novice-behind-solo.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1422,
+        "clockTicks": 1422,
+        "outcome": "loss",
+        "returnTicks": [
+          1419
+        ],
+        "bossHpAtLastRead": 428470,
+        "actorHpAtLastRead": [
+          492,
+          502
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "WS04",
+          "amount": 115
+        },
+        "hurtTick": 1418,
+        "framesCompared": 238
+      },
+      "after": {
+        "ticks": 1422,
+        "clockTicks": 1422,
+        "outcome": "loss",
+        "returnTicks": [
+          1419
+        ],
+        "bossHpAtLastRead": 428470,
+        "actorHpAtLastRead": [
+          492,
+          502
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "WS04",
+          "amount": 115
+        },
+        "hurtTick": 1418,
+        "framesCompared": 238
+      },
+      "rawSha256": [
+        "29231b678d64d6f79cb319ef1c219a2ade8be797eaa1d96661c92c970af50380",
+        "53615c3dac87e319ffccbb1028a8cae2025177080c3bc78d76ae4205e60017f5"
+      ]
+    },
+    {
+      "input": "novice-standard-ayaka.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1968,
+        "clockTicks": 1974,
+        "outcome": "loss",
+        "returnTicks": [
+          1969
+        ],
+        "bossHpAtLastRead": 407503,
+        "actorHpAtLastRead": [
+          569,
+          502
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS02",
+          "amount": 80
+        },
+        "hurtTick": 1968,
+        "framesCompared": 329
+      },
+      "after": {
+        "ticks": 1968,
+        "clockTicks": 1968,
+        "outcome": "loss",
+        "returnTicks": [],
+        "bossHpAtLastRead": 407374,
+        "actorHpAtLastRead": [
+          0,
+          0
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS02",
+          "amount": 80
+        },
+        "hurtTick": 1968,
+        "framesCompared": 329
+      },
+      "rawSha256": [
+        "a776e7221f518481d02c4a2cc53b59e65d402f1706dc78fc2d6a61849820e4cc",
+        "880c32ae0e0afd3b336de76268e22ff73d6a895bd369810092a9ed08986e80a4"
+      ]
+    },
+    {
+      "input": "novice-standard-solo.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1422,
+        "clockTicks": 1422,
+        "outcome": "loss",
+        "returnTicks": [
+          1419
+        ],
+        "bossHpAtLastRead": 426264,
+        "actorHpAtLastRead": [
+          569,
+          502
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "WS04",
+          "amount": 115
+        },
+        "hurtTick": 1418,
+        "framesCompared": 238
+      },
+      "after": {
+        "ticks": 1422,
+        "clockTicks": 1422,
+        "outcome": "loss",
+        "returnTicks": [
+          1419
+        ],
+        "bossHpAtLastRead": 426264,
+        "actorHpAtLastRead": [
+          569,
+          502
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "WS04",
+          "amount": 115
+        },
+        "hurtTick": 1418,
+        "framesCompared": 238
+      },
+      "rawSha256": [
+        "b75b82c6034949ba4fc697f86e64849cc23180789d4baed51fb5d38a9a2646d2",
+        "303e6577c0df3c99db98583ac5382166788ea1959f04cb7a243ae3d438d963a4"
+      ]
+    },
+    {
+      "input": "regular-ahead-ayaka.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1638,
+        "clockTicks": 1644,
+        "outcome": "loss",
+        "returnTicks": [
+          1639
+        ],
+        "bossHpAtLastRead": 369007,
+        "actorHpAtLastRead": [
+          709,
+          569
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS06",
+          "amount": 160
+        },
+        "hurtTick": 1638,
+        "framesCompared": 274
+      },
+      "after": {
+        "ticks": 1638,
+        "clockTicks": 1638,
+        "outcome": "loss",
+        "returnTicks": [],
+        "bossHpAtLastRead": 369007,
+        "actorHpAtLastRead": [
+          0,
+          0
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS06",
+          "amount": 160
+        },
+        "hurtTick": 1638,
+        "framesCompared": 274
+      },
+      "rawSha256": [
+        "4d5653fe997136d59bc42e91337e84ccc1faa301778dc25496aa770d349a659b",
+        "e7e1822241984970d8f6b5f56fa9c08e94829d92a4472955c37ad780f3f42cb5"
+      ]
+    },
+    {
+      "input": "regular-ahead-solo.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1416,
+        "clockTicks": 1416,
+        "outcome": "loss",
+        "returnTicks": [
+          1416
+        ],
+        "bossHpAtLastRead": 392550,
+        "actorHpAtLastRead": [
+          709,
+          569
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "WS04",
+          "amount": 115
+        },
+        "hurtTick": 1415,
+        "framesCompared": 237
+      },
+      "after": {
+        "ticks": 1416,
+        "clockTicks": 1416,
+        "outcome": "loss",
+        "returnTicks": [
+          1416
+        ],
+        "bossHpAtLastRead": 392550,
+        "actorHpAtLastRead": [
+          709,
+          569
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "WS04",
+          "amount": 115
+        },
+        "hurtTick": 1415,
+        "framesCompared": 237
+      },
+      "rawSha256": [
+        "ac48d68f625914305c475bbf686cce3983c106f8ea1e2c7d8371fe2a6259c580",
+        "c0427630b79bb3e6cbfd39fcc524e4f05526599aa2b7c0ba9233215b699424d6"
+      ]
+    },
+    {
+      "input": "regular-behind-ayaka.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1638,
+        "clockTicks": 1644,
+        "outcome": "loss",
+        "returnTicks": [
+          1639
+        ],
+        "bossHpAtLastRead": 407151,
+        "actorHpAtLastRead": [
+          492,
+          502
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS06",
+          "amount": 160
+        },
+        "hurtTick": 1638,
+        "framesCompared": 274
+      },
+      "after": {
+        "ticks": 1638,
+        "clockTicks": 1638,
+        "outcome": "loss",
+        "returnTicks": [],
+        "bossHpAtLastRead": 407151,
+        "actorHpAtLastRead": [
+          0,
+          0
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS06",
+          "amount": 160
+        },
+        "hurtTick": 1638,
+        "framesCompared": 274
+      },
+      "rawSha256": [
+        "a57b087fe8889e62d717379275edf5287c44782ade01510f679a2d19dd3fc176",
+        "0fbbc1ce3ad8b4ab5d79c227f3fe2d50cea29e96da8a8c3be7380d3d0220fb3b"
+      ]
+    },
+    {
+      "input": "regular-behind-solo.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1182,
+        "clockTicks": 1182,
+        "outcome": "loss",
+        "returnTicks": [
+          1180
+        ],
+        "bossHpAtLastRead": 424741,
+        "actorHpAtLastRead": [
+          492,
+          502
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "floor:cryo",
+          "amount": 44
+        },
+        "hurtTick": 1179,
+        "framesCompared": 198
+      },
+      "after": {
+        "ticks": 1182,
+        "clockTicks": 1182,
+        "outcome": "loss",
+        "returnTicks": [
+          1180
+        ],
+        "bossHpAtLastRead": 424741,
+        "actorHpAtLastRead": [
+          492,
+          502
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "floor:cryo",
+          "amount": 44
+        },
+        "hurtTick": 1179,
+        "framesCompared": 198
+      },
+      "rawSha256": [
+        "33ef455be6f066faef065aefac90d6da91f146b8184638b3533e1ea90701ade7",
+        "0b28fa28b90bc2e7b69340c409c6f1db425aab4f68c60ab895b658a06ea5092b"
+      ]
+    },
+    {
+      "input": "regular-standard-ayaka.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1638,
+        "clockTicks": 1644,
+        "outcome": "loss",
+        "returnTicks": [
+          1639
+        ],
+        "bossHpAtLastRead": 402434,
+        "actorHpAtLastRead": [
+          569,
+          502
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS06",
+          "amount": 160
+        },
+        "hurtTick": 1638,
+        "framesCompared": 274
+      },
+      "after": {
+        "ticks": 1638,
+        "clockTicks": 1638,
+        "outcome": "loss",
+        "returnTicks": [],
+        "bossHpAtLastRead": 402434,
+        "actorHpAtLastRead": [
+          0,
+          0
+        ],
+        "hurt": {
+          "actor": 2,
+          "sourceSkill": "WS06",
+          "amount": 160
+        },
+        "hurtTick": 1638,
+        "framesCompared": 274
+      },
+      "rawSha256": [
+        "7be338af6856c3e5e5ba7cf539c72d88ad3954d038eb7005b99c60fa63b4d5b4",
+        "1e81fc723beba4cca39f9825ddf7c134ecff83145a935641c931458b1bafa197"
+      ]
+    },
+    {
+      "input": "regular-standard-solo.json.gz",
+      "seed": 222497079,
+      "before": {
+        "ticks": 1302,
+        "clockTicks": 1308,
+        "outcome": "loss",
+        "returnTicks": [
+          1303
+        ],
+        "bossHpAtLastRead": 420025,
+        "actorHpAtLastRead": [
+          569,
+          502
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "WS04",
+          "amount": 115
+        },
+        "hurtTick": 1302,
+        "framesCompared": 218
+      },
+      "after": {
+        "ticks": 1302,
+        "clockTicks": 1302,
+        "outcome": "loss",
+        "returnTicks": [],
+        "bossHpAtLastRead": 420025,
+        "actorHpAtLastRead": [
+          0,
+          0
+        ],
+        "hurt": {
+          "actor": 1,
+          "sourceSkill": "WS04",
+          "amount": 115
+        },
+        "hurtTick": 1302,
+        "framesCompared": 218
+      },
+      "rawSha256": [
+        "536d3dfe9433f7aecd3fb0f5b5b5a59b9274f307efdd9847c4d6fba405026c1f",
+        "73ccecbc702fc5c0ca13c7cf3c9f82265ba5cc1e759135de95121f3a3591753a"
+      ]
+    }
+  ]
+}
