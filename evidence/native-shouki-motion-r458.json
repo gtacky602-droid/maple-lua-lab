@@ -1,0 +1,35 @@
+{
+  "archive": {
+    "stage": "MAPLE_R458",
+    "sha256": "c75b92da5761335462cefb961180a296fd1cc020ddf614f30a214530b65e370c",
+    "loadTier": "high",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleArt023",
+      "MapleInit004",
+      "MapleLogic010"
+    ],
+    "baseSha256": "0b676fefbdb0e181dc81b236d84d965e967fc4672aded926f3727305269637ca",
+    "sourceCommit": "51e7697ff6f0c3dfa7b7d01d0187e7106146df8e"
+  },
+  "compactCast": "shouki-compact-r457.json",
+  "compactCastSha256": "72fe7987578594217b75cfb0c5cd703d8302f63446404a5f5e7e8c266a9b5ea2",
+  "worstForeground": 4956,
+  "width": 640,
+  "fullSizePartsRetestSha256": "ceefeb03efff71f514c3d53cce014fa9efa11a16d2f2d1b4cd98978418fa7d77",
+  "packedCombatPoseRetestSha256": "a2dfc38636589c00c1f172d4355432da994f055885b58d3e76ac8a57eb31ecb3",
+  "regressions": {
+    "field": {
+      "count": 50,
+      "sha256": "bec78433289cf22a7578cbb1df68f561399974660bd7c817682c58b09f0f4f0d"
+    },
+    "weekly": {
+      "count": 16,
+      "sha256": "1fbdf5eb31dba54d66503d9ad85acd0803832bab6d6f4cb4884e23d53b13f9b4"
+    },
+    "ordinary": {
+      "count": 175,
+      "sha256": "d1a75090d451420d851a8576696770f3b8324f3e8a444e6c57cf8d45eb7bfd24"
+    }
+  }
+}

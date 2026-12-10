@@ -1,0 +1,719 @@
+{
+  "sharedOpaqueColors": {
+    "legacy": [
+      "#010104",
+      "#09060f",
+      "#181121",
+      "#3c2e43",
+      "#584264",
+      "#604b6c",
+      "#764f71",
+      "#774177",
+      "#826270",
+      "#c29e89",
+      "#edca94",
+      "#f7deae",
+      "#fbcf82",
+      "#fbd889",
+      "#fcedc7",
+      "#fcf5e6"
+    ],
+    "h48c32": [
+      "#010104",
+      "#09060f",
+      "#181121",
+      "#3c2e43",
+      "#584264",
+      "#604b6c",
+      "#764f71",
+      "#774177",
+      "#826270",
+      "#c29e89",
+      "#edca94",
+      "#f7deae",
+      "#fbcf82",
+      "#fbd889",
+      "#fcedc7",
+      "#fcf5e6"
+    ],
+    "h32c16": [
+      "#06040a",
+      "#181121",
+      "#3c2e43",
+      "#604b6c",
+      "#68426e",
+      "#764f71",
+      "#a2817d",
+      "#edca94",
+      "#f9db9c",
+      "#fbcf82",
+      "#fcedc7",
+      "#fcf5e6"
+    ]
+  },
+  "sheetSha256": "b9ea15e5c68ae61e913753422b2775f1b71bb243c2876da9d3c79deb6acb5743",
+  "source": "正機の神・巨腕攻撃素材集（順13）.png",
+  "profiles": [
+    {
+      "part": "leftShoulder",
+      "profile": "legacy",
+      "cropRGB": 8346,
+      "foregroundRGB": 8131,
+      "opaqueColors": 16,
+      "transparentIndex": 0,
+      "dimensions": [
+        36,
+        51
+      ],
+      "rowMergedRuns": 614,
+      "largest2d": 608,
+      "exactOptimized": 440,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 621,
+        "exactOptimized": 444
+      }
+    },
+    {
+      "part": "leftShoulder",
+      "profile": "h48c32",
+      "cropRGB": 8346,
+      "foregroundRGB": 8131,
+      "opaqueColors": 16,
+      "transparentIndex": 0,
+      "dimensions": [
+        28,
+        40
+      ],
+      "rowMergedRuns": 430,
+      "largest2d": 432,
+      "exactOptimized": 327,
+      "differentPixels": 0,
+      "method": "overpaint-area",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 422,
+        "exactOptimized": 316
+      }
+    },
+    {
+      "part": "leftShoulder",
+      "profile": "h32c16",
+      "cropRGB": 8346,
+      "foregroundRGB": 8131,
+      "opaqueColors": 12,
+      "transparentIndex": 0,
+      "dimensions": [
+        20,
+        28
+      ],
+      "rowMergedRuns": 219,
+      "largest2d": 218,
+      "exactOptimized": 155,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 12,
+        "rowMergedRuns": 221,
+        "exactOptimized": 159
+      }
+    },
+    {
+      "part": "rightShoulder",
+      "profile": "legacy",
+      "cropRGB": 8356,
+      "foregroundRGB": 8145,
+      "opaqueColors": 16,
+      "transparentIndex": 0,
+      "dimensions": [
+        36,
+        49
+      ],
+      "rowMergedRuns": 585,
+      "largest2d": 585,
+      "exactOptimized": 427,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 590,
+        "exactOptimized": 445
+      }
+    },
+    {
+      "part": "rightShoulder",
+      "profile": "h48c32",
+      "cropRGB": 8356,
+      "foregroundRGB": 8145,
+      "opaqueColors": 16,
+      "transparentIndex": 0,
+      "dimensions": [
+        28,
+        38
+      ],
+      "rowMergedRuns": 385,
+      "largest2d": 384,
+      "exactOptimized": 279,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 386,
+        "exactOptimized": 293
+      }
+    },
+    {
+      "part": "rightShoulder",
+      "profile": "h32c16",
+      "cropRGB": 8356,
+      "foregroundRGB": 8145,
+      "opaqueColors": 12,
+      "transparentIndex": 0,
+      "dimensions": [
+        20,
+        27
+      ],
+      "rowMergedRuns": 197,
+      "largest2d": 199,
+      "exactOptimized": 143,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 12,
+        "rowMergedRuns": 210,
+        "exactOptimized": 147
+      }
+    },
+    {
+      "part": "leftUpper",
+      "profile": "legacy",
+      "cropRGB": 4965,
+      "foregroundRGB": 4795,
+      "opaqueColors": 15,
+      "transparentIndex": 0,
+      "dimensions": [
+        36,
+        54
+      ],
+      "rowMergedRuns": 573,
+      "largest2d": 570,
+      "exactOptimized": 397,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 597,
+        "exactOptimized": 423
+      }
+    },
+    {
+      "part": "leftUpper",
+      "profile": "h48c32",
+      "cropRGB": 4965,
+      "foregroundRGB": 4795,
+      "opaqueColors": 15,
+      "transparentIndex": 0,
+      "dimensions": [
+        28,
+        42
+      ],
+      "rowMergedRuns": 368,
+      "largest2d": 372,
+      "exactOptimized": 262,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 400,
+        "exactOptimized": 280
+      }
+    },
+    {
+      "part": "leftUpper",
+      "profile": "h32c16",
+      "cropRGB": 4965,
+      "foregroundRGB": 4795,
+      "opaqueColors": 11,
+      "transparentIndex": 0,
+      "dimensions": [
+        20,
+        30
+      ],
+      "rowMergedRuns": 207,
+      "largest2d": 206,
+      "exactOptimized": 149,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 12,
+        "rowMergedRuns": 221,
+        "exactOptimized": 157
+      }
+    },
+    {
+      "part": "rightUpper",
+      "profile": "legacy",
+      "cropRGB": 4919,
+      "foregroundRGB": 4753,
+      "opaqueColors": 15,
+      "transparentIndex": 0,
+      "dimensions": [
+        36,
+        52
+      ],
+      "rowMergedRuns": 570,
+      "largest2d": 559,
+      "exactOptimized": 381,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 611,
+        "exactOptimized": 419
+      }
+    },
+    {
+      "part": "rightUpper",
+      "profile": "h48c32",
+      "cropRGB": 4919,
+      "foregroundRGB": 4753,
+      "opaqueColors": 15,
+      "transparentIndex": 0,
+      "dimensions": [
+        28,
+        41
+      ],
+      "rowMergedRuns": 373,
+      "largest2d": 375,
+      "exactOptimized": 271,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 442,
+        "exactOptimized": 315
+      }
+    },
+    {
+      "part": "rightUpper",
+      "profile": "h32c16",
+      "cropRGB": 4919,
+      "foregroundRGB": 4753,
+      "opaqueColors": 11,
+      "transparentIndex": 0,
+      "dimensions": [
+        20,
+        29
+      ],
+      "rowMergedRuns": 189,
+      "largest2d": 189,
+      "exactOptimized": 132,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 12,
+        "rowMergedRuns": 226,
+        "exactOptimized": 153
+      }
+    },
+    {
+      "part": "leftElbow",
+      "profile": "legacy",
+      "cropRGB": 3573,
+      "foregroundRGB": 3437,
+      "opaqueColors": 16,
+      "transparentIndex": 0,
+      "dimensions": [
+        36,
+        33
+      ],
+      "rowMergedRuns": 402,
+      "largest2d": 397,
+      "exactOptimized": 281,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 417,
+        "exactOptimized": 302
+      }
+    },
+    {
+      "part": "leftElbow",
+      "profile": "h48c32",
+      "cropRGB": 3573,
+      "foregroundRGB": 3437,
+      "opaqueColors": 16,
+      "transparentIndex": 0,
+      "dimensions": [
+        28,
+        25
+      ],
+      "rowMergedRuns": 259,
+      "largest2d": 259,
+      "exactOptimized": 189,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 280,
+        "exactOptimized": 200
+      }
+    },
+    {
+      "part": "leftElbow",
+      "profile": "h32c16",
+      "cropRGB": 3573,
+      "foregroundRGB": 3437,
+      "opaqueColors": 12,
+      "transparentIndex": 0,
+      "dimensions": [
+        20,
+        18
+      ],
+      "rowMergedRuns": 127,
+      "largest2d": 126,
+      "exactOptimized": 92,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 12,
+        "rowMergedRuns": 161,
+        "exactOptimized": 120
+      }
+    },
+    {
+      "part": "rightElbow",
+      "profile": "legacy",
+      "cropRGB": 3659,
+      "foregroundRGB": 3370,
+      "opaqueColors": 16,
+      "transparentIndex": 0,
+      "dimensions": [
+        36,
+        33
+      ],
+      "rowMergedRuns": 398,
+      "largest2d": 398,
+      "exactOptimized": 265,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 429,
+        "exactOptimized": 303
+      }
+    },
+    {
+      "part": "rightElbow",
+      "profile": "h48c32",
+      "cropRGB": 3659,
+      "foregroundRGB": 3370,
+      "opaqueColors": 16,
+      "transparentIndex": 0,
+      "dimensions": [
+        28,
+        25
+      ],
+      "rowMergedRuns": 253,
+      "largest2d": 253,
+      "exactOptimized": 176,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 272,
+        "exactOptimized": 205
+      }
+    },
+    {
+      "part": "rightElbow",
+      "profile": "h32c16",
+      "cropRGB": 3659,
+      "foregroundRGB": 3370,
+      "opaqueColors": 12,
+      "transparentIndex": 0,
+      "dimensions": [
+        20,
+        18
+      ],
+      "rowMergedRuns": 131,
+      "largest2d": 131,
+      "exactOptimized": 96,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 12,
+        "rowMergedRuns": 147,
+        "exactOptimized": 109
+      }
+    },
+    {
+      "part": "leftForearm",
+      "profile": "legacy",
+      "cropRGB": 6553,
+      "foregroundRGB": 6387,
+      "opaqueColors": 16,
+      "transparentIndex": 0,
+      "dimensions": [
+        36,
+        59
+      ],
+      "rowMergedRuns": 669,
+      "largest2d": 659,
+      "exactOptimized": 463,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 718,
+        "exactOptimized": 496
+      }
+    },
+    {
+      "part": "leftForearm",
+      "profile": "h48c32",
+      "cropRGB": 6553,
+      "foregroundRGB": 6387,
+      "opaqueColors": 16,
+      "transparentIndex": 0,
+      "dimensions": [
+        28,
+        46
+      ],
+      "rowMergedRuns": 433,
+      "largest2d": 432,
+      "exactOptimized": 315,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 477,
+        "exactOptimized": 338
+      }
+    },
+    {
+      "part": "leftForearm",
+      "profile": "h32c16",
+      "cropRGB": 6553,
+      "foregroundRGB": 6387,
+      "opaqueColors": 12,
+      "transparentIndex": 0,
+      "dimensions": [
+        20,
+        33
+      ],
+      "rowMergedRuns": 221,
+      "largest2d": 214,
+      "exactOptimized": 147,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 12,
+        "rowMergedRuns": 261,
+        "exactOptimized": 171
+      }
+    },
+    {
+      "part": "rightForearm",
+      "profile": "legacy",
+      "cropRGB": 6446,
+      "foregroundRGB": 6271,
+      "opaqueColors": 16,
+      "transparentIndex": 0,
+      "dimensions": [
+        36,
+        58
+      ],
+      "rowMergedRuns": 625,
+      "largest2d": 611,
+      "exactOptimized": 448,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 688,
+        "exactOptimized": 456
+      }
+    },
+    {
+      "part": "rightForearm",
+      "profile": "h48c32",
+      "cropRGB": 6446,
+      "foregroundRGB": 6271,
+      "opaqueColors": 15,
+      "transparentIndex": 0,
+      "dimensions": [
+        28,
+        45
+      ],
+      "rowMergedRuns": 403,
+      "largest2d": 400,
+      "exactOptimized": 292,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 445,
+        "exactOptimized": 316
+      }
+    },
+    {
+      "part": "rightForearm",
+      "profile": "h32c16",
+      "cropRGB": 6446,
+      "foregroundRGB": 6271,
+      "opaqueColors": 12,
+      "transparentIndex": 0,
+      "dimensions": [
+        20,
+        32
+      ],
+      "rowMergedRuns": 210,
+      "largest2d": 211,
+      "exactOptimized": 147,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 12,
+        "rowMergedRuns": 234,
+        "exactOptimized": 161
+      }
+    },
+    {
+      "part": "leftFist",
+      "profile": "legacy",
+      "cropRGB": 5679,
+      "foregroundRGB": 5476,
+      "opaqueColors": 15,
+      "transparentIndex": 0,
+      "dimensions": [
+        36,
+        36
+      ],
+      "rowMergedRuns": 461,
+      "largest2d": 453,
+      "exactOptimized": 319,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 515,
+        "exactOptimized": 371
+      }
+    },
+    {
+      "part": "leftFist",
+      "profile": "h48c32",
+      "cropRGB": 5679,
+      "foregroundRGB": 5476,
+      "opaqueColors": 16,
+      "transparentIndex": 0,
+      "dimensions": [
+        28,
+        28
+      ],
+      "rowMergedRuns": 303,
+      "largest2d": 301,
+      "exactOptimized": 218,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 352,
+        "exactOptimized": 260
+      }
+    },
+    {
+      "part": "leftFist",
+      "profile": "h32c16",
+      "cropRGB": 5679,
+      "foregroundRGB": 5476,
+      "opaqueColors": 11,
+      "transparentIndex": 0,
+      "dimensions": [
+        20,
+        20
+      ],
+      "rowMergedRuns": 162,
+      "largest2d": 162,
+      "exactOptimized": 113,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 12,
+        "rowMergedRuns": 183,
+        "exactOptimized": 139
+      }
+    },
+    {
+      "part": "rightFist",
+      "profile": "legacy",
+      "cropRGB": 6203,
+      "foregroundRGB": 6025,
+      "opaqueColors": 15,
+      "transparentIndex": 0,
+      "dimensions": [
+        36,
+        39
+      ],
+      "rowMergedRuns": 516,
+      "largest2d": 505,
+      "exactOptimized": 368,
+      "differentPixels": 0,
+      "method": "overpaint-area",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 586,
+        "exactOptimized": 433
+      }
+    },
+    {
+      "part": "rightFist",
+      "profile": "h48c32",
+      "cropRGB": 6203,
+      "foregroundRGB": 6025,
+      "opaqueColors": 15,
+      "transparentIndex": 0,
+      "dimensions": [
+        28,
+        31
+      ],
+      "rowMergedRuns": 350,
+      "largest2d": 345,
+      "exactOptimized": 243,
+      "differentPixels": 0,
+      "method": "overpaint-area",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 16,
+        "rowMergedRuns": 391,
+        "exactOptimized": 284
+      }
+    },
+    {
+      "part": "rightFist",
+      "profile": "h32c16",
+      "cropRGB": 6203,
+      "foregroundRGB": 6025,
+      "opaqueColors": 11,
+      "transparentIndex": 0,
+      "dimensions": [
+        20,
+        22
+      ],
+      "rowMergedRuns": 170,
+      "largest2d": 167,
+      "exactOptimized": 118,
+      "differentPixels": 0,
+      "method": "overpaint-runs",
+      "partLocalPaletteTrial": {
+        "opaqueColors": 12,
+        "rowMergedRuns": 204,
+        "exactOptimized": 148
+      }
+    }
+  ],
+  "comparisonNote": "Historical torso art includes the waist and all attached limbs. Separate v2 palms depict open hands, not the closed giant fists. No same-size, same-use prior sprite identified."
+}

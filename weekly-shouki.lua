@@ -570,8 +570,8 @@ return function(C)
   local function pulse(side,age)
    local wind=ease((age+40)/26)*(1-ease((age+14)/17))
    local impact=ease((age+13)/17)*(1-ease((age-4)/24))
-   side[1]=side[1]+35*wind+92*impact
-   side[2]=side[2]-118*wind+154*impact
+   side[1]=side[1]+6*wind+12*impact
+   side[2]=side[2]-14*wind+18*impact
   end
   for i,window in ipairs(c.move.windows) do
    local age=c.t-window[1]
@@ -586,6 +586,81 @@ return function(C)
    return (u<.5 and 1 or -1)*side[1]*arm,side[2]*arm
   end
  end
+ local function drawGiantArms(frame,s,w,c,spec,profile,shapeFor,suppressed)
+  if not c or not c.dir or (c.id~='WN01' and c.id~='WN02') then return end
+  local parts=C.shoukiGiantArmSheetArt
+  local visible={}
+  local function drawArm(side,box,window,index)
+   local t=c.t
+   local first,last=window[1],window[2]
+   -- WN02 reuses the right arm for the closing two-hand strike. Split the
+   -- 42-tick gap evenly so one arm is never drawn twice on the same frame.
+   local lead=(c.id=='WN02' and index==3 and side>0) and 21 or 38
+   local rest=(c.id=='WN02' and index==2) and 21 or 28
+   if t<=first-lead or t>=last+rest then return end
+   local wind=ease((t-first+lead)/(lead-13))
+   local strike=ease((t-first+13)/13)
+   local release=ease((t-last)/rest)
+   local outside=side<0 and -232 or 1192
+   local sideName=side<0 and 'left' or 'right'
+   local homeX=480+side*285
+   local homeY=spec.floorY-270
+   local both=c.id=='WN02' and index==3
+   local contactWidth=both and 42 or math.min(156,(box.hi-box.lo)*.94)
+   local fistWidth=162+(contactWidth-162)*strike
+   local fist=parts[sideName..'Fist']
+   local fistHeight=fistWidth*fist.box[4]/fist.box[3]
+   local aimX=(box.lo+box.hi)/2+(both and side*21 or 0)
+   local peakX=homeX+side*73
+   local fistX=outside+(peakX-outside)*wind
+   fistX=fistX+(aimX-fistX)*strike
+   fistX=fistX+(outside-fistX)*release-s.camera
+   local floor=spec.floorY
+   local fistY=floor-84-258*wind
+   fistY=fistY+(floor-2-fistHeight/2-fistY)*strike
+   fistY=fistY-84*release
+   local shoulderX=homeX+side*(12*wind-32*strike)*(1-release)-s.camera
+   local shoulderY=homeY-32*wind*(1-release)+54*strike*(1-release)
+   local elbowX=.53*shoulderX+.47*fistX+side*49
+   local elbowY=.53*shoulderY+.47*fistY-27
+   local presence=wind*(1-release)
+   local firstDraw=#frame.draws+1
+   local function plate(name,x,y,width,angle)
+    C.drawSocketArt(frame,parts[sideName..name],x,y,math.max(.01,width*presence),1,-angle,'rect',profile)
+   end
+   local function link(x1,y1,x2,y2,plateName,width,thickness)
+    local dx,dy=x2-x1,y2-y1
+    local length=math.sqrt(dx*dx+dy*dy)
+    if length<1 then return end
+    local angle=math.atan(dy,dx)
+    -- A narrow inner joint remains connected when the plates spread apart.
+    for _,stripe in ipairs({{thickness,'#392e49'},{thickness*.47,'#b88c5f'}}) do
+     local h=stripe[1]*presence
+     frame.draws[#frame.draws+1]={kind='rect',x=x1+math.sin(angle)*h/2,y=y1-math.cos(angle)*h/2,
+      w=length,h=h,rotation=angle,color=stripe[2]}
+    end
+    plate(plateName,(x1+x2)/2,(y1+y2)/2,math.min(width,length*.92),angle-math.pi/2)
+   end
+   link(shoulderX,shoulderY,elbowX,elbowY,'Upper',110,43)
+   link(elbowX,elbowY,fistX,fistY,'Forearm',128,46)
+   plate('Elbow',elbowX,elbowY,70,0)
+   plate('Shoulder',shoulderX,shoulderY,129,-side*(.18*wind-.30*strike)*(1-release))
+   plate('Fist',fistX,fistY,fistWidth,side*.22*(1-strike))
+   visible[#visible+1]={side=side,index=index,x=fistX,y=fistY,width=fistWidth,height=fistHeight,
+    shoulderX=shoulderX,shoulderY=shoulderY,firstDraw=firstDraw,lastDraw=#frame.draws}
+
+  end
+  for i,window in ipairs(c.move.windows) do
+   if c.t>window[1]-38 and c.t<window[2]+28 then
+    local box=shapeFor(spec,c,i)
+    if c.id=='WN01' then drawArm(c.dir,box,window,i)
+    elseif i==3 then drawArm(-1,box,window,i);drawArm(1,box,window,i)
+    elseif not suppressed(w,i) then drawArm(i==1 and -1 or 1,box,window,i) end
+   end
+  end
+  return visible
+ end
+
  function controller.observe(f,s,w,spec,mode,profile)
   local b,e,c,name=f.weeklyBoss,w.primary,w.cast,w.stage
   local label={rise='装甲起動',overload='過負荷停止',trial='滅度機と胸部弱点',failure='刹那生滅',collapse='神機崩落'}
@@ -644,6 +719,7 @@ return function(C)
   else
    C.drawFieldDisplayArt(bodyFrame,art,e.x-s.camera,y,spec.artHeight,mode,profile,false)
   end
+  b.giantArms=drawGiantArms(bodyFrame,s,w,c,spec,profile,castShape,armSuppressed)
   table.move(f.draws,1,#f.draws,#bodyFrame.draws+1,bodyFrame.draws)
   f.draws=bodyFrame.draws
   for _,p in ipairs(w.floors) do

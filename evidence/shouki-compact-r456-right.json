@@ -1,0 +1,72 @@
+{
+  "selected": {
+    "WN01": {
+      "frames": 299,
+      "minWidth": 640,
+      "worst640": {
+        "tick": 115,
+        "count": 3984,
+        "headroom": 1520
+      },
+      "hp": [
+        [
+          1,
+          140
+        ],
+        [
+          90,
+          124
+        ],
+        [
+          168,
+          108
+        ]
+      ],
+      "jointHpSha256": "a1ce8e6c2abaa64b5d2e1a498c0123a087e692b4e4aa5c4d67e750c9a9aab709",
+      "samples": [
+        [
+          75,
+          3046,
+          640
+        ],
+        [
+          90,
+          3234,
+          640
+        ]
+      ]
+    },
+    "WN02": {
+      "frames": 263,
+      "minWidth": 640,
+      "worst640": {
+        "tick": 91,
+        "count": 4824,
+        "headroom": 680
+      },
+      "hp": [
+        [
+          1,
+          140
+        ],
+        [
+          120,
+          127
+        ]
+      ],
+      "jointHpSha256": "605cc1a60bae03bd3d2c536fab22d0efffd31ebb4c2b9eb119c753782a006d41",
+      "samples": [
+        [
+          120,
+          3241,
+          640
+        ],
+        [
+          168,
+          4238,
+          640
+        ]
+      ]
+    }
+  }
+}
