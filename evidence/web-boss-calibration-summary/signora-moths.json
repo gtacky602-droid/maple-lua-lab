@@ -1,0 +1,66 @@
+{
+  "build": "78d125569deeb294e590c03279af59d3601d7064",
+  "seed": 1103,
+  "skill": "novice",
+  "controls": "Move to visible moth at floor level, then face and attack cocoon; repeat. No state mutation during combat.",
+  "beforeSha256": "c31efc29999b292b8bbe2b9da487a2ba2c25837dc0f393f610f5dd4cff640450",
+  "afterSha256": "4cd567bb560c9e9c9e9249931728bb6d4fda36e15be18a21bc986f8f09cedb96",
+  "beforeDriverSha256": "7a8e20d929b9d8e3a5ebf77496905ec4525959e17b248258b398fe556803abc0",
+  "afterDriverSha256": "5711e2877711b5e97f5b4082a350c3d87fb8f9a70e2419ddad30fe34e81c432e",
+  "rows": [
+    {
+      "gear": "early",
+      "party": "solo",
+      "before": "loss",
+      "beforeTicks": 6018,
+      "after": "win",
+      "afterTicks": 2166,
+      "mothTrips": 4
+    },
+    {
+      "gear": "early",
+      "party": "amber",
+      "before": "timeout",
+      "beforeTicks": 25200,
+      "after": "win",
+      "afterTicks": 882,
+      "mothTrips": 4
+    },
+    {
+      "gear": "current",
+      "party": "solo",
+      "before": "loss",
+      "beforeTicks": 7722,
+      "after": "win",
+      "afterTicks": 1122,
+      "mothTrips": 4
+    },
+    {
+      "gear": "current",
+      "party": "amber",
+      "before": "timeout",
+      "beforeTicks": 25200,
+      "after": "win",
+      "afterTicks": 858,
+      "mothTrips": 4
+    },
+    {
+      "gear": "advanced",
+      "party": "solo",
+      "before": "loss",
+      "beforeTicks": 7722,
+      "after": "win",
+      "afterTicks": 1122,
+      "mothTrips": 4
+    },
+    {
+      "gear": "advanced",
+      "party": "amber",
+      "before": "timeout",
+      "beforeTicks": 25200,
+      "after": "win",
+      "afterTicks": 858,
+      "mothTrips": 4
+    }
+  ]
+}

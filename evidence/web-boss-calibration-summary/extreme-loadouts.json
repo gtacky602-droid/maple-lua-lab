@@ -1,0 +1,206 @@
+{
+  "seed": 1103,
+  "gear": "advanced",
+  "skill": "expert",
+  "party": "solo",
+  "rows": [
+    {
+      "boss": "farka",
+      "lv": 152,
+      "itemLevel": 169,
+      "rarity": 5,
+      "gearDropSource": {
+        "node": "sne-churin-apprentice-bout",
+        "enemyId": "snow-apprentice-sparring",
+        "sourceLevel": 149,
+        "dropDelta": 0
+      },
+      "hero": {
+        "hp": 24474,
+        "atk": 28818,
+        "maxHp": 24474
+      },
+      "bossInitialHp": 5520,
+      "hits": {
+        "1/skill1/990001": 1,
+        "1/skill2/990001": 1,
+        "1/normal/990001": 2
+      },
+      "damage": {
+        "1/skill1/990001": 1932,
+        "1/skill2/990001": 1932,
+        "1/normal/990001": 1656
+      },
+      "outcome": "win",
+      "seconds": 31.85
+    },
+    {
+      "boss": "beidou",
+      "lv": 165,
+      "itemLevel": 170,
+      "rarity": 5,
+      "gearDropSource": {
+        "node": "sne-churin-bragin-bout",
+        "enemyId": "snow-bragin-sparring",
+        "sourceLevel": 150,
+        "dropDelta": 0
+      },
+      "hero": {
+        "hp": 25263,
+        "atk": 29805,
+        "maxHp": 25263
+      },
+      "bossInitialHp": 2860,
+      "hits": {
+        "1/skill2/990002": 1
+      },
+      "damage": {
+        "1/skill2/990002": 2860
+      },
+      "outcome": "win",
+      "seconds": 2.4
+    },
+    {
+      "boss": "wanderer",
+      "lv": 157,
+      "itemLevel": 169,
+      "rarity": 5,
+      "gearDropSource": {
+        "node": "sne-churin-apprentice-bout",
+        "enemyId": "snow-apprentice-sparring",
+        "sourceLevel": 149,
+        "dropDelta": 0
+      },
+      "hero": {
+        "hp": 24474,
+        "atk": 28818,
+        "maxHp": 24474
+      },
+      "bossInitialHp": 4850,
+      "hits": {
+        "1/skill2/990007": 1,
+        "1/normal/990007": 3
+      },
+      "damage": {
+        "1/skill2/990007": 1600,
+        "1/normal/990007": 3250
+      },
+      "outcome": "win",
+      "seconds": 31.95
+    },
+    {
+      "boss": "capitano",
+      "lv": 195,
+      "itemLevel": 206,
+      "rarity": 5,
+      "gearDropSource": {
+        "node": "frost-commander-first-wave",
+        "enemyId": "frost-console-first-commander-east",
+        "sourceLevel": 186,
+        "dropDelta": 0
+      },
+      "hero": {
+        "hp": 76577,
+        "atk": 105445,
+        "maxHp": 76577
+      },
+      "bossInitialHp": 5400,
+      "hits": {
+        "1/skill1/990003": 1,
+        "1/normal/990003": 2
+      },
+      "damage": {
+        "1/skill1/990003": 1890,
+        "1/normal/990003": 3510
+      },
+      "outcome": "win",
+      "seconds": 8.85
+    },
+    {
+      "boss": "xbalanque",
+      "lv": 188,
+      "itemLevel": 206,
+      "rarity": 5,
+      "gearDropSource": {
+        "node": "frost-commander-first-wave",
+        "enemyId": "frost-console-first-commander-east",
+        "sourceLevel": 186,
+        "dropDelta": 0
+      },
+      "hero": {
+        "hp": 76577,
+        "atk": 105445,
+        "maxHp": 76577
+      },
+      "bossInitialHp": 4480,
+      "hits": {
+        "1/skill1/990004": 2,
+        "1/skill2/990004": 1
+      },
+      "damage": {
+        "1/skill1/990004": 2912,
+        "1/skill2/990004": 1568
+      },
+      "outcome": "win",
+      "seconds": 7.85
+    },
+    {
+      "boss": "rerir",
+      "lv": 193,
+      "itemLevel": 206,
+      "rarity": 5,
+      "gearDropSource": {
+        "node": "frost-commander-first-wave",
+        "enemyId": "frost-console-first-commander-east",
+        "sourceLevel": 186,
+        "dropDelta": 0
+      },
+      "hero": {
+        "hp": 76577,
+        "atk": 105445,
+        "maxHp": 76577
+      },
+      "bossInitialHp": 5500,
+      "hits": {
+        "1/skill2/990005": 1,
+        "1/normal/990005": 3
+      },
+      "damage": {
+        "1/skill2/990005": 1925,
+        "1/normal/990005": 10055
+      },
+      "outcome": "win",
+      "seconds": 13.75
+    },
+    {
+      "boss": "ronova",
+      "lv": 200,
+      "itemLevel": 208,
+      "rarity": 5,
+      "gearDropSource": {
+        "node": "frost-commander-second-wave",
+        "enemyId": "frost-console-second-commander-east",
+        "sourceLevel": 188,
+        "dropDelta": 0
+      },
+      "hero": {
+        "hp": 80898,
+        "atk": 111407,
+        "maxHp": 80898
+      },
+      "bossInitialHp": 12300,
+      "hits": {
+        "1/skill1/990006": 2,
+        "1/normal/990006": 2,
+        "1/skill2/990006": 1
+      },
+      "damage": {
+        "1/skill1/990006": 3076,
+        "1/normal/990006": 7380,
+        "1/skill2/990006": 1844
+      },
+      "outcome": "win",
+      "seconds": 85.517
+    }
+  ]
+}
