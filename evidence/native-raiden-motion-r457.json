@@ -1,0 +1,31 @@
+{
+  "build": {
+    "stage": "MAPLE_R457",
+    "sha256": "0b676fefbdb0e181dc81b236d84d965e967fc4672aded926f3727305269637ca",
+    "loadTier": "high",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleLogic010"
+    ],
+    "baseSha256": "d18a96391a172c63c4657daabacdd103cd2a66561b41fa0476e1e925ce4e220f",
+    "sourceCommit": "89e5496f11bb54c81abe75e5ff58d9c5fc298b08"
+  },
+  "castBudget": "raiden-standalone-r456.json",
+  "testedFrames": 1531,
+  "maxForeground": 4457,
+  "width": 640,
+  "regressions": {
+    "field": {
+      "count": 50,
+      "sha256": "bec78433289cf22a7578cbb1df68f561399974660bd7c817682c58b09f0f4f0d"
+    },
+    "weekly": {
+      "count": 16,
+      "sha256": "1fbdf5eb31dba54d66503d9ad85acd0803832bab6d6f4cb4884e23d53b13f9b4"
+    },
+    "ordinary": {
+      "count": 175,
+      "sha256": "d1a75090d451420d851a8576696770f3b8324f3e8a444e6c57cf8d45eb7bfd24"
+    }
+  }
+}
