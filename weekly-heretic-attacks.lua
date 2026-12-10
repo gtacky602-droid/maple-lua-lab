@@ -171,7 +171,7 @@ return function(C)
   end
   for i,win in ipairs(c.move.windows) do
    local lead=math.max(0,win[1]-85)
-   if key=='WH07' then lead=90 end
+   if key=='WH07' then lead=c.move.wallWarningStart or 90 end
    if c.t>=lead and c.t<win[2] then
     for _,z in ipairs(zones(spec,c,i)) do z.active=c.t>=win[1];out[#out+1]=z end
    end
