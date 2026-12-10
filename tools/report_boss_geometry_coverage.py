@@ -22,7 +22,10 @@ def report():
         raise ValueError("The common frame audit contains failures")
     cards = {boss: {key for key, passed in flags.items() if passed} for boss, flags in base["coverage"].items()}
     groups = [{"source": "results.json", "cases": len(base["casts"])}]
-    for boss, (matrix_path, packed_path, failed_key) in ADDITIONAL.items():
+    groups_to_check = list(ADDITIONAL.items()) + [
+        ("weekly/shouki", ("shouki-remaining/results.json", "shouki-r483.json", "candidateFailed")),
+    ]
+    for boss, (matrix_path, packed_path, failed_key) in groups_to_check:
         rows = load(matrix_path)["cases"]
         packed = load(packed_path)["geometry"]
         if packed["cases"] != len(rows) or packed[failed_key] or any(item["failedTicks"] for item in rows.values()):

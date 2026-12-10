@@ -1,5 +1,5 @@
 -- Listen at the controller's real per-actor contact predicate, leaving HP handling intact.
-return function(controller,packed)
+return function(controller,packed,allBoxes)
  local seen={}
  local function search(fn)
   if seen[fn] then return end
@@ -23,16 +23,20 @@ return function(controller,packed)
  local target,idx,check=search(controller.finish)
  assert(target,'missing Shouki hit predicate')
  local box=nil
+ local boxes={}
+ local touched={}
  debug.setupvalue(target,idx,function(a,b)
   local l,r,t,base=b.lo,b.hi,b.y-b.h,b.y+5
   local function sample(x,y) return check({hp=1,x=x,y=y},b) end
   assert(sample(l,t) and sample(r,base) and not sample(l-.01,t) and not sample(r+.01,t)
          and not sample(l,t-.01) and not sample(r,base+.01))
   box={l,t,r,base}
+  if not touched[b] then boxes[#boxes+1]=box;touched[b]=true end
   return check(a,b)
  end)
  return function(s,w,spec)
-  box=nil;controller.finish(s,w,spec,1/60)
+  box=nil;boxes={};touched={};controller.finish(s,w,spec,1/60)
+  if allBoxes then return boxes end
   return box
  end
 end
