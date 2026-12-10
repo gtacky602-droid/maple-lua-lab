@@ -545,13 +545,17 @@ return function(C)
   end
  end
  local function drawWaveReach(f,s,p,y)
-  local left=p.drawX-24-s.camera
+  local left=math.max(0,p.drawX-24)-s.camera
+  local right=math.min(960,p.drawX+24)-s.camera
+  local width=right-left
+  if width<=0 then return end
+  local edge=math.min(width,2)
   local top=y-54
   local function line(x1,y1,w,h)
    f.draws[#f.draws+1]={kind='rect',x=x1,y=y1,w=w,h=h,color='#dfbfff'}
   end
-  line(left,top,48,2);line(left,y+4,48,2)
-  line(left,top,2,60);line(left+46,top,2,60)
+  line(left,top,width,2);line(left,y+4,width,2)
+  line(left,top,edge,60);line(right-edge,top,edge,60)
  end
  function controller.observe(f,s,w,spec,mode,profile)
   local b,e,c,stage=f.weeklyBoss,w.primary,w.cast,w.stage
