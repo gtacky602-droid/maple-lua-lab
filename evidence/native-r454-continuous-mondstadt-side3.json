@@ -1,0 +1,73 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "previous": "native-r454-continuous-mondstadt-side2.json",
+  "quest": "mond-bennett-cave",
+  "frames": [
+    {
+      "file": "1279-r454-s3-accepted.png",
+      "sha256": "d45c08d080a9c9ee1ddb9849512b09a5aa62ea5ad5e00aec872b457dfafb9c52",
+      "observed": "受注 0/4"
+    },
+    {
+      "file": "1288-r454-s3-cave-entry.png",
+      "sha256": "cc26a41e41d9679d8708827a45b5aaf8061a8ee64e833db8732ca5d70c62704e",
+      "observed": "風裂き洞窟の上段に到着"
+    },
+    {
+      "file": "1290-r454-s3-cave-talk.png",
+      "sha256": "9595c04bed2368ec3a7a982976dbfae1fb65a52d71c5b2d9db48c1f3ece739ab",
+      "observed": "ベネットと会話 1/4"
+    },
+    {
+      "file": "1303-r454-s3-chest-side.png",
+      "sha256": "9acc681e6f850542653a3d56afac6ad9302b6ea5130c232c3fb6d7e50f049751",
+      "observed": "上段の宝箱に到着"
+    },
+    {
+      "file": "1304-r454-s3-opened.png",
+      "sha256": "a682d269a14edf35ab2bc4b9fe694ea4f656488e3f98a3845959f51427c81899",
+      "observed": "開封 2/4"
+    },
+    {
+      "file": "1305-r454-s3-floor-collapse.png",
+      "sha256": "1062af5d2b5f4cc2180db60b0ed5de58f9d55daeb1e70beef1db39fee9717d00",
+      "observed": "鉱脈に移り3/4。中央は上段を案内"
+    },
+    {
+      "file": "1306-r454-s3-mine-ore-side.png",
+      "sha256": "df9e1fe72d17474a469aa251b246040d9ded608e05735443eda67868472a6be3",
+      "observed": "鉱脈の強化鉱石の前でも、中央は上段を案内"
+    },
+    {
+      "file": "1307-r454-s3-ore-collected.png",
+      "sha256": "ed57abd5934a248903dddfc0c87487e35565b8c299b427cb5c5c708e423cfca0",
+      "observed": "鉱石を取って4/4"
+    },
+    {
+      "file": "1309-r454-s3-open-shortcut.png",
+      "sha256": "3cafe96e2818f0f6e5803a64da065623b5c219c6187e3a282ca0973aa4d2f9f2",
+      "observed": "抜け道から旧道の下段へ到達"
+    },
+    {
+      "file": "1310b-r454-s3-warp-ready.png",
+      "sha256": "8dd83139089c022d3461ef75a085ab3911a463854919e8c8aa7947b7630c5ca0",
+      "observed": "次の撮影時は城門広場、HP140/140、発動/移動で報告。戻る瞬間は直接撮影していない"
+    },
+    {
+      "file": "1312b-r454-s3-reported-hud.png",
+      "sha256": "55db42f6c8e237b32d43daf7f3fac14138953b05befb8d750f25757397c634fa",
+      "observed": "城門広場で達成、Lv17・EXP58.88%・HP140/140"
+    }
+  ],
+  "issue": "段階3で、現在地の鉱脈にある鉱石のそばでも上段へ戻るよう表示される。",
+  "report": {
+    "level": 17,
+    "expPercent": 58.88,
+    "health": [
+      140,
+      140
+    ]
+  }
+}

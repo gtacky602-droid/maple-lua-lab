@@ -1,0 +1,411 @@
+{
+  "candidate": {
+    "stage": "CAVE_GUIDE_QA",
+    "loadTier": "high",
+    "sha256": "c999f871743301a5e135bf22b99349bf3ea2a8193b7957f87e0bcd3e55f2d727",
+    "baseStage": "MAPLE_R467",
+    "baseSha256": "a3a657d16adf3b2e397100c52f54dc374c1450c1ee91c657bc7c00089f12f658",
+    "sourceCommit": "4d3212917e0c125f248000a4ab7d687590d33810",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleLogic001",
+      "MapleView"
+    ]
+  },
+  "uiStates": 18,
+  "states": {
+    "baseline": [
+      {
+        "case": "unaccepted elsewhere",
+        "node": "mond-road",
+        "status": null,
+        "count": 0,
+        "action": "travel",
+        "destination": "mond-town",
+        "caption": "目的地「モンド・城門広場」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      {
+        "case": "accept at hub",
+        "node": "mond-town",
+        "status": null,
+        "count": 0,
+        "action": "accept",
+        "destination": null,
+        "caption": "発動／移動で受注　ベネット「強い風で丘の岩がずれて、洞窟が見つかったんだ。奥に宝箱が見えた。足元に気をつけて行こうぜ！」",
+        "nearby": null
+      },
+      {
+        "case": "elsewhere 0",
+        "node": "mond-road",
+        "status": "active",
+        "count": 0,
+        "action": "travel",
+        "destination": "mond-bennett-ledge",
+        "caption": "目的地「モンド・風裂き洞窟の上段」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      {
+        "case": "at site 0",
+        "node": "mond-bennett-ledge",
+        "status": "active",
+        "count": 0,
+        "action": "objective",
+        "destination": null,
+        "caption": "ベネット「強い風で丘の岩がずれて、洞窟が見つかったんだ。奥に宝箱が見えた。足元に気をつけて行こうぜ！」",
+        "nearby": "◆　モンド・風裂き洞窟の上段　◆"
+      },
+      {
+        "case": "elsewhere 1",
+        "node": "mond-road",
+        "status": "active",
+        "count": 1,
+        "action": "travel",
+        "destination": "mond-bennett-ledge",
+        "caption": "目的地「モンド・風裂き洞窟の上段」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      {
+        "case": "at site 1",
+        "node": "mond-bennett-ledge",
+        "status": "active",
+        "count": 1,
+        "action": "objective",
+        "destination": null,
+        "caption": "ベネット「強い風で丘の岩がずれて、洞窟が見つかったんだ。奥に宝箱が見えた。足元に気をつけて行こうぜ！」",
+        "nearby": "◆　モンド・風裂き洞窟の上段　◆"
+      },
+      {
+        "case": "elsewhere 2",
+        "node": "mond-road",
+        "status": "active",
+        "count": 2,
+        "action": "travel",
+        "destination": "mond-bennett-ledge",
+        "caption": "目的地「モンド・風裂き洞窟の上段」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      {
+        "case": "at site 2",
+        "node": "mond-bennett-ledge",
+        "status": "active",
+        "count": 2,
+        "action": "objective",
+        "destination": null,
+        "caption": "ベネット「強い風で丘の岩がずれて、洞窟が見つかったんだ。奥に宝箱が見えた。足元に気をつけて行こうぜ！」",
+        "nearby": null
+      },
+      {
+        "case": "elsewhere 3",
+        "node": "mond-road",
+        "status": "active",
+        "count": 3,
+        "action": "travel",
+        "destination": "mond-bennett-ledge",
+        "caption": "目的地「モンド・風裂き洞窟の上段」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      {
+        "case": "at site 3",
+        "node": "mond-bennett-depth",
+        "status": "active",
+        "count": 3,
+        "action": "travel",
+        "destination": "mond-bennett-ledge",
+        "caption": "目的地「モンド・風裂き洞窟の上段」　Vで地図、門のそばで進む",
+        "nearby": "◆　モンド・風裂き洞窟の鉱脈　◆"
+      },
+      {
+        "case": "falling",
+        "node": "mond-bennett-ledge",
+        "status": "active",
+        "count": 3,
+        "action": "objective",
+        "destination": null,
+        "caption": "ベネット「強い風で丘の岩がずれて、洞窟が見つかったんだ。奥に宝箱が見えた。足元に気をつけて行こうぜ！」",
+        "nearby": null
+      },
+      {
+        "case": "upper after reopening shaft",
+        "node": "mond-bennett-ledge",
+        "status": "active",
+        "count": 3,
+        "action": "objective",
+        "destination": null,
+        "caption": "ベネット「強い風で丘の岩がずれて、洞窟が見つかったんだ。奥に宝箱が見えた。足元に気をつけて行こうぜ！」",
+        "nearby": null
+      },
+      {
+        "case": "ore collected",
+        "node": "mond-bennett-depth",
+        "status": "active",
+        "count": 4,
+        "action": "travel",
+        "destination": "mond-town",
+        "caption": "目的地「モンド・城門広場」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      {
+        "case": "report at hub",
+        "node": "mond-town",
+        "status": "active",
+        "count": 4,
+        "action": "report",
+        "destination": null,
+        "caption": "発動／移動で報告",
+        "nearby": null
+      },
+      {
+        "case": "reported at hub",
+        "node": "mond-town",
+        "status": "complete",
+        "count": 4,
+        "action": "done",
+        "destination": null,
+        "caption": "達成済み　ベネット「宝箱は空だったけど、道は当たりだったな！」",
+        "nearby": null
+      },
+      {
+        "case": "reported in mine",
+        "node": "mond-bennett-depth",
+        "status": "complete",
+        "count": 4,
+        "action": "done",
+        "destination": null,
+        "caption": "達成済み　ベネット「宝箱は空だったけど、道は当たりだったな！」",
+        "nearby": null
+      },
+      {
+        "case": "before denied warp",
+        "node": "mond-road",
+        "status": "active",
+        "count": 3,
+        "action": "travel",
+        "destination": "mond-bennett-ledge",
+        "caption": "目的地「モンド・風裂き洞窟の上段」　Vで地図、門のそばで進む",
+        "nearby": null,
+        "deniedWarpCaption": "到達済みの拠点・ワープ地点か、登録済みの休憩場所を選んでください。　Vで地図"
+      },
+      {
+        "case": "mine after denied warp",
+        "node": "mond-bennett-depth",
+        "status": "active",
+        "count": 3,
+        "action": "travel",
+        "destination": "mond-bennett-ledge",
+        "caption": "到達済みの拠点・ワープ地点か、登録済みの休憩場所を選んでください。　Vで地図",
+        "nearby": "◆　モンド・風裂き洞窟の鉱脈　◆",
+        "twoZPressesOreGain": 1,
+        "twoReportPressesReward": {
+          "xp": 967,
+          "mora": 160
+        }
+      }
+    ],
+    "candidate": [
+      {
+        "case": "unaccepted elsewhere",
+        "node": "mond-road",
+        "status": null,
+        "count": 0,
+        "action": "travel",
+        "destination": "mond-town",
+        "caption": "目的地「モンド・城門広場」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      {
+        "case": "accept at hub",
+        "node": "mond-town",
+        "status": null,
+        "count": 0,
+        "action": "accept",
+        "destination": null,
+        "caption": "発動／移動で受注　ベネット「強い風で丘の岩がずれて、洞窟が見つかったんだ。奥に宝箱が見えた。足元に気をつけて行こうぜ！」",
+        "nearby": null
+      },
+      {
+        "case": "elsewhere 0",
+        "node": "mond-road",
+        "status": "active",
+        "count": 0,
+        "action": "travel",
+        "destination": "mond-bennett-ledge",
+        "caption": "目的地「モンド・風裂き洞窟の上段」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      {
+        "case": "at site 0",
+        "node": "mond-bennett-ledge",
+        "status": "active",
+        "count": 0,
+        "action": "objective",
+        "destination": null,
+        "caption": "入口でベネットから洞窟の話を聞こう。",
+        "nearby": "Z　ベネットに洞窟の道を聞く"
+      },
+      {
+        "case": "elsewhere 1",
+        "node": "mond-road",
+        "status": "active",
+        "count": 1,
+        "action": "travel",
+        "destination": "mond-bennett-ledge",
+        "caption": "目的地「モンド・風裂き洞窟の上段」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      {
+        "case": "at site 1",
+        "node": "mond-bennett-ledge",
+        "status": "active",
+        "count": 1,
+        "action": "objective",
+        "destination": null,
+        "caption": "落石を避け、上段にある宝箱を開けよう。",
+        "nearby": "Z　宝箱を開ける"
+      },
+      {
+        "case": "elsewhere 2",
+        "node": "mond-road",
+        "status": "active",
+        "count": 2,
+        "action": "travel",
+        "destination": "mond-bennett-ledge",
+        "caption": "目的地「モンド・風裂き洞窟の上段」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      {
+        "case": "at site 2",
+        "node": "mond-bennett-ledge",
+        "status": "active",
+        "count": 2,
+        "action": "objective",
+        "destination": null,
+        "caption": "宝箱は空っぽだった。来た道を引き返そう。",
+        "nearby": null
+      },
+      {
+        "case": "elsewhere 3",
+        "node": "mond-road",
+        "status": "active",
+        "count": 3,
+        "action": "travel",
+        "destination": "mond-bennett-depth",
+        "caption": "目的地「モンド・風裂き洞窟の鉱脈」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      {
+        "case": "at site 3",
+        "node": "mond-bennett-depth",
+        "status": "active",
+        "count": 3,
+        "action": "objective",
+        "destination": null,
+        "caption": "崩れた床の下に、光る鉱石が見える。",
+        "nearby": "Z　光る鉱石を拾う"
+      },
+      {
+        "case": "falling",
+        "node": "mond-bennett-ledge",
+        "status": "active",
+        "count": 3,
+        "action": "objective",
+        "destination": null,
+        "caption": "床が崩れて落下中です。着地すると下層の鉱石を拾えます。",
+        "nearby": null
+      },
+      {
+        "case": "upper after reopening shaft",
+        "node": "mond-bennett-ledge",
+        "status": "active",
+        "count": 3,
+        "action": "travel",
+        "destination": "mond-bennett-depth",
+        "caption": "目的地「モンド・風裂き洞窟の鉱脈」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      {
+        "case": "ore collected",
+        "node": "mond-bennett-depth",
+        "status": "active",
+        "count": 4,
+        "action": "travel",
+        "destination": "mond-town",
+        "caption": "旧道への抜け道が開いた。城門広場のベネットに報告しよう。　目的地「モンド・城門広場」",
+        "nearby": null
+      },
+      {
+        "case": "report at hub",
+        "node": "mond-town",
+        "status": "active",
+        "count": 4,
+        "action": "report",
+        "destination": null,
+        "caption": "発動／移動で報告",
+        "nearby": null
+      },
+      {
+        "case": "reported at hub",
+        "node": "mond-town",
+        "status": "complete",
+        "count": 4,
+        "action": "done",
+        "destination": null,
+        "caption": "達成済み　ベネット「宝箱は空だったけど、道は当たりだったな！」",
+        "nearby": null
+      },
+      {
+        "case": "reported in mine",
+        "node": "mond-bennett-depth",
+        "status": "complete",
+        "count": 4,
+        "action": "done",
+        "destination": null,
+        "caption": "達成済み　ベネット「宝箱は空だったけど、道は当たりだったな！」",
+        "nearby": null
+      },
+      {
+        "case": "before denied warp",
+        "node": "mond-road",
+        "status": "active",
+        "count": 3,
+        "action": "travel",
+        "destination": "mond-bennett-depth",
+        "caption": "目的地「モンド・風裂き洞窟の鉱脈」　Vで地図、門のそばで進む",
+        "nearby": null,
+        "deniedWarpCaption": "到達済みの拠点・ワープ地点か、登録済みの休憩場所を選んでください。　Vで地図"
+      },
+      {
+        "case": "mine after denied warp",
+        "node": "mond-bennett-depth",
+        "status": "active",
+        "count": 3,
+        "action": "objective",
+        "destination": null,
+        "caption": "崩れた床の下に、光る鉱石が見える。",
+        "nearby": "Z　光る鉱石を拾う",
+        "twoZPressesOreGain": 1,
+        "twoReportPressesReward": {
+          "xp": 967,
+          "mora": 160
+        }
+      }
+    ]
+  },
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinary": {
+      "areas": [
+        "mond-hill",
+        "liyue-field",
+        "sumeru-field",
+        "fontaine-field",
+        "natlan-field",
+        "nod-field",
+        "snezhnaya-field"
+      ],
+      "matchingFrames": 175
+    }
+  },
+  "fixedVersionSeenOnDevice": false
+}
