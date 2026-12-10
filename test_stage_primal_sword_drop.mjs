@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {installPrimalFourOrbWings} from './native/primal-four-orb-wings.mjs';
+import {installPrimalSwordDropWings} from './native/primal-sword-drop-wings.mjs';
+const [base,out]=process.argv.slice(2);assert(base && out && !fs.existsSync(out));
+const read=p=>fs.readFileSync(p,'utf8').replaceAll('\r\n','\n');
+const canonical=read('weekly-primal-fire.lua');
+const orig=read(path.join(base,'MapleLogic011.lua'));
+const orb=orig.includes('local function fourOrbWing(c,side)') ? orig : installPrimalFourOrbWings(orig,canonical);
+const both=installPrimalSwordDropWings(orb,canonical);
+assert.throws(()=>installPrimalSwordDropWings(both,canonical));
+fs.mkdirSync(out,{recursive:true});
+fs.writeFileSync(path.join(out,'MapleLogic011.lua'),both);
+fs.copyFileSync(path.join(base,'MapleView.lua'),path.join(out,'MapleView.lua'));
