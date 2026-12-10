@@ -1,0 +1,114 @@
+{
+  "roster": [
+    {
+      "stage": "cryo",
+      "returns": 0,
+      "enabled": true,
+      "label": "both-alive",
+      "hasCue": true,
+      "bossHp": 1280,
+      "hpB": 140,
+      "hpA": 140
+    },
+    {
+      "stage": "cryo",
+      "returns": 0,
+      "enabled": true,
+      "label": "partner-alive",
+      "hasCue": true,
+      "bossHp": 1280,
+      "hpB": 140,
+      "hpA": 0
+    },
+    {
+      "stage": "cryo",
+      "returns": 0,
+      "enabled": true,
+      "label": "traveler-alive",
+      "hasCue": true,
+      "bossHp": 1280,
+      "hpB": 0,
+      "hpA": 1
+    },
+    {
+      "stage": "cryo",
+      "returns": 0,
+      "enabled": false,
+      "label": "cryo-no-survivors",
+      "hasCue": false,
+      "bossHp": 1280,
+      "hpB": 0,
+      "hpA": 0
+    },
+    {
+      "stage": "pyro",
+      "returns": 0,
+      "enabled": false,
+      "label": "pyro-no-survivors",
+      "hasCue": false,
+      "bossHp": 1280,
+      "hpB": 0,
+      "hpA": 0
+    },
+    {
+      "stage": "transform",
+      "returns": 0,
+      "enabled": false,
+      "label": "transform-no-survivors",
+      "hasCue": false,
+      "bossHp": 1280,
+      "hpB": 0,
+      "hpA": 0
+    }
+  ],
+  "live": [
+    {
+      "stage": "cryo",
+      "returns": 0,
+      "enabled": true,
+      "label": "both-alive",
+      "hasCue": true,
+      "bossHp": 1280,
+      "hpB": 140,
+      "hpA": 140
+    },
+    {
+      "stage": "cryo",
+      "returns": 0,
+      "enabled": true,
+      "label": "partner-alive",
+      "hasCue": true,
+      "bossHp": 1280,
+      "hpB": 140,
+      "hpA": 0
+    },
+    {
+      "stage": "cryo",
+      "returns": 0,
+      "enabled": true,
+      "label": "traveler-alive",
+      "hasCue": true,
+      "bossHp": 1280,
+      "hpB": 0,
+      "hpA": 1
+    },
+    {
+      "stage": "cryo",
+      "returns": 0,
+      "hpA": 0,
+      "enabled": false,
+      "label": "lethal",
+      "hasCue": false,
+      "tick": 174,
+      "hpB": 0,
+      "bossHp": 1280
+    },
+    {
+      "label": "return",
+      "returns": 1,
+      "node": "inazuma-town",
+      "hpB": 140,
+      "hpA": 140
+    }
+  ]
+}

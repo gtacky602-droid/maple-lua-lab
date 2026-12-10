@@ -565,9 +565,9 @@ return function(C)
   v.deviceLabel=element=='cryo' and '炎心' or '霜眼'
   v.devices={math.max(0,w.devices[1]-w.clock),math.max(0,w.devices[2]-w.clock)}
   v.deviceHold=0;v.deviceTotal=spec.temperature.hold
-  v.deviceEnabled=w.stage~='transform' and w.phase~='clear'
   local current=actor(s)
-  if v.deviceEnabled and current.hp>0 then
+  v.deviceEnabled=current~=nil and w.stage~='transform' and w.phase~='clear'
+  if v.deviceEnabled then
    local conf,nearest=spec.temperature,math.huge
    for i,x in ipairs(conf.deviceX) do
     local distance=math.abs(current.x-x)
