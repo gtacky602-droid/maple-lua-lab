@@ -29,6 +29,22 @@ export function installWeeklyMotionArt(source, canonicalArt) {
   return replace(source,anchor,'do\n'+bodyRows+poses+'end\n'+anchor);
 }
 
+// Only the compositor's own immutable tile is eligible for this override.
+// The weak keys let frame descriptors expire without retaining whole frames.
+export function installWeeklyPoseTileBindings(source) {
+  const line='j(f,cell.tile,(x1+x2)/2,bottom,bottom-top,mode,profile,flip,nil,nil,opacity,nil,nil,x2-x1)';
+  source=replace(source,' local poseGrids=setmetatable'," C.nativeWeeklyPoseTiles=setmetatable({},{__mode='k'})\n local poseGrids=setmetatable");
+  source=replace(source,"profile=profile or 'legacy'\n  local width=h*art.box[3]/art.box[4]",
+    "profile=profile or 'legacy'\n  if mode~='rect' and not art.profiles[profile] then profile=art.profiles.h48c32 and 'h48c32' or art.profiles.h32c16 and 'h32c16' or 'legacy' end\n  local width=h*art.box[3]/art.box[4]");
+  return replace(source,line,line+"\n    if mode~='rect' then C.nativeWeeklyPoseTiles[f.draws[#f.draws]]=cell.tile end");
+}
+
+export function installWeeklyPoseTileView(source) {
+  const line='local function poseArt(d)\nlocal sheet=sheets[d.source]';
+  assert(!source.includes('local tile=C.nativeWeeklyPoseTiles'));
+  return replace(source,line,'local function poseArt(d)\nlocal tile=C.nativeWeeklyPoseTiles and C.nativeWeeklyPoseTiles[d]\nif tile then return tile end\nlocal sheet=sheets[d.source]');
+}
+
 // MapleLogic009 is already minified and includes native-only FX. Replace just two
 // body draw sites and the WD03 head site; the existing areas, HUD and FX survive.
 export function installWeeklyMotionControllers(source, andrius, dvalin) {
