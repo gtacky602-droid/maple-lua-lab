@@ -73,10 +73,10 @@ return function(C)
   elseif move.id=='TS03' then
    add(75,885,443,480,64,84)
   elseif move.id=='TS04' then
-   front(176,400,48,62)
+   front(176,400,move.warning,move.recover)
   elseif move.id=='TS05' then
-   front(195,405,48,58)
-   add(origin-110,origin+110,430,480,108,120)
+   front(195,405,move.warning,move.warning+10)
+   add(origin-110,origin+110,430,480,move.recover-12,move.recover)
   elseif move.id=='TS06' then
    stripe(cross-95,42,54,66)
    stripe(cross+95,42,98,110)

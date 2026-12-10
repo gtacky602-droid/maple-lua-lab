@@ -1,0 +1,142 @@
+"""Replay both pendulums from the visible floor outline with normal directional input."""
+
+from argparse import ArgumentParser
+from collections import Counter
+from pathlib import Path
+import json
+
+from audit_boss_reaction_routes import C, LEVELS, ROOT, step
+
+CONDITIONS = [(r, d) for r in (15, 24) for d in (0, 15, 30)]
+
+
+def trial(move, offset, route, reaction, delay, first=None):
+    state = C.new(12)
+    C.action(state, "story_start")
+    C.grantExp(state, LEVELS[29]["maple_reference_total_exp_to_reach"], "quest")
+    C.enterStoryNode(state, "liyue-harbor")
+    C.action(state, "story_accept:surveyor-inspection")
+    C.enterStoryNode(state, "tide-calibration-hall")
+    slot = state.weeklySlots["original-tide-surveyor"]
+    slot.intro, slot.transition, slot.stage, slot.sequence = (
+        0,
+        0,
+        2,
+        1 if move == "TS04" else 2,
+    )
+    actor = state.actors[1]
+    actor.x, actor.y, actor.vy, actor.inv, actor.ground = (
+        slot.primary.x + offset,
+        480,
+        0,
+        0,
+        True,
+    )
+    state.actors[2].hp = 0
+    step(state)
+    cast = slot.cast
+    assert cast.move.id == move
+    policy, recover, total = cast.move.warning, cast.move.recover, cast.move.total
+    try:
+        if first is not None:
+            gap = first - cast.zones[1].at
+            for z in cast.zones.values():
+                z.at, z.untilTick = z.at + gap, z.untilTick + gap
+            cast.move.warning, cast.move.recover, cast.move.total = (
+                policy + gap,
+                recover + gap,
+                total + gap,
+            )
+        scene = C.frame(state, "rect", "standard")
+        zone = scene.weeklyBoss.zones[1]
+        assert not zone.active and any(
+            draw.kind == "rect"
+            and draw.color == "#ffc55f26"
+            and draw.x == zone.left
+            and draw.w == zone.right - zone.left
+            for draw in scene.draws.values()
+        )
+        start = cast.tick
+        impact = cast.zones[1].at
+        initial = actor.hp
+        direction = -1 if actor.x - zone.left < zone.right - actor.x else 1
+        hits = []
+        for tick in range(start, cast.move.recover):
+            active = route != "idle" and tick >= start + reaction + delay
+            # One frame sets the facing through standard directional movement before pressing dodge.
+            if route == "dodge" and tick == start + reaction + delay + 1:
+                C.action(state, "dodge")
+            previous = actor.hp
+            step(
+                state, left=active and direction == -1, right=active and direction == 1
+            )
+            if actor.hp < previous:
+                hits.append([tick + 1, previous - actor.hp, round(actor.x, 2)])
+        return dict(
+            move=move,
+            offset=offset,
+            route=route,
+            reaction=reaction,
+            delay=delay,
+            cue=start,
+            impact=impact,
+            zone=[zone.left, zone.right],
+            direction=direction,
+            hpBefore=initial,
+            hpAfter=actor.hp,
+            hits=hits,
+        )
+    finally:
+        cast.move.warning, cast.move.recover, cast.move.total = policy, recover, total
+
+
+def run(output, first=None):
+    results = []
+    for move in ("TS04", "TS05"):
+        # Include the center of the hazard where the nearest safe edge is farthest.
+        danger = 176 if move == "TS04" else 195
+        offsets = sorted(
+            {
+                sign * v
+                for sign in (-1, 1)
+                for v in {
+                    1,
+                    20,
+                    40,
+                    80,
+                    danger // 2,
+                    (danger + 1) // 2,
+                    120,
+                    160,
+                    danger,
+                }
+            }
+        )
+        for off in offsets:
+            for route, r, d in [("idle", 0, 0)] + [
+                (route, r, d) for route in ("walk", "dodge") for r, d in CONDITIONS
+            ]:
+                results.append(trial(move, off, route, r, d, first))
+    assert all(row["hits"] for row in results if row["route"] == "idle")
+    print(Counter((r["move"], r["route"], bool(r["hits"])) for r in results))
+    output.write_text(
+        json.dumps(results, separators=(",", ":")) + "\n", encoding="utf8"
+    )
+
+
+if __name__ == "__main__":
+    p = ArgumentParser()
+    p.add_argument("output", type=Path)
+    p.add_argument("--first", type=int)
+    p.add_argument(
+        "--packed", type=Path, help="Measure the byte-verified scripts in this stage"
+    )
+    args = p.parse_args()
+    if args.packed:
+        import audit_boss_reaction_routes as engine
+        from audit_capitano_close_timing import packed_runtime
+
+        ctx, lua = packed_runtime(args.packed, args.packed.parent, args.packed.stem)
+        C = engine.C = ctx.C
+        engine.L, engine.empty = lua, lua.table()
+    run(args.output, args.first)
