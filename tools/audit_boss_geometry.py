@@ -19,6 +19,7 @@ CAPTAIN = tuple(f'CP{i:02}' for i in range(1, 10))
 RONOVA = ('RN04', 'RN05', 'RN07', 'RN11')
 FARKA = ('FK01','FK02','FK03','FK04','FK05','FK06','FK07-A','FK07-B')
 MOON = tuple(f'WM{i:02}' for i in range(1,9))
+HERETIC = ('WH04','WH05','WH06','WH07','WH08','WH11','WH12','WH17','WH18')
 XBALANQUE = ('XB01','XB02','XB03','XB04','XB05','XB06','XB07-A','XB07-B','XB07-C','XB08')
 
 
@@ -190,7 +191,8 @@ def inventory(weekly, matches):
     for boss in weekly:
         coverage['weekly/' + boss['controller']] = {
             k: (k in ('WA10', 'WD03') or boss['controller'] in ('loom','surveyor') or
-                boss['controller']=='false_moon' and k in MOON) for k in sorted(boss['moves'])}
+                boss['controller']=='false_moon' and k in MOON or
+                boss['controller']=='heretic' and k in HERETIC) for k in sorted(boss['moves'])}
     for encounter in read('stygian-encounters.json')['encounters']:
         boss = encounter['id']
         ids = set(keys(matches[boss])) | set(matches[boss].get('moves', {}))
@@ -249,6 +251,8 @@ def main():
                 if boss['controller'] == 'loom':
                     moves.extend(f'{move}-break{shuttle}' for move in ('LW01','LW04') for shuttle in (1,2))
                 suites.append((boss, moves))
+            elif boss['controller']=='heretic':
+                suites.append((boss,HERETIC))
             elif boss['controller']=='false_moon':
                 s = core.new(12)
                 core.action(s,'story_start')
