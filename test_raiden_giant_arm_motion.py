@@ -16,7 +16,7 @@ def digest(obj):
     return hashlib.sha256(json.dumps(obj,sort_keys=True).encode()).hexdigest()
 
 
-def collect(lua,C,key,record_counts,ctx=None,canvas=None):
+def setup_cast(lua,C,key):
     s=C.new(12)
     C.action(s,'story_start')
     C.grantExp(s,LEVELS[47]['maple_reference_total_exp_to_reach'],'quest')
@@ -37,6 +37,11 @@ def collect(lua,C,key,record_counts,ctx=None,canvas=None):
     assert c.id=='WR10'
     c.id,c.key,c.move=key[:4],key,spec.moves[key]
     if key=='WR15': c.location,c.charges=440,0
+    return s,w,spec,c,a
+
+
+def collect(lua,C,key,record_counts,ctx=None,canvas=None):
+    s,w,spec,c,a=setup_cast(lua,C,key)
     windows=native(c.move.windows)
     ticks={1,*[t for first,last in windows for t in (first-9,first,last-1,last+13)]}
     rows=[]
