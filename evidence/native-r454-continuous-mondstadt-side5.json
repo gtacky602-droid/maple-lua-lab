@@ -1,0 +1,77 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "previous": "native-r454-continuous-mondstadt-side4.json",
+  "quest": "mond-windmill",
+  "frames": [
+    {
+      "file": "1340-r454-s5-accept-roofs.png",
+      "sha256": "9cc72db597c34110c7822eaa7094c3ee9c5f2c41231ca10f497e943327b552c9",
+      "observed": "城門広場でアンバーの依頼を受注 0/4"
+    },
+    {
+      "file": "1343-r454-s5-enter-rooftops.png",
+      "sha256": "120e9a4e9fbe10e35b8502e48752b7b5997cc6823745aed11e4eb7fd661711e0",
+      "observed": "風車へ続く屋根に到着"
+    },
+    {
+      "file": "1346-r454-s5-red-mark.png",
+      "sha256": "13bd09ea1a3f8fda73d84bd2f3d1abf0c2288c4aeab0497abbb66cf8236f0b9b",
+      "observed": "赤い目印を調査 1/4"
+    },
+    {
+      "file": "1350-r454-s5-blue-inspected.png",
+      "sha256": "9ddd7b629e42b31bfbd31f9e1c73ceea067517b8c02e26a53293f555f6b54909",
+      "observed": "上の屋根の青い目印を調査 2/4"
+    },
+    {
+      "file": "1352-r454-s5-draft-landing.png",
+      "sha256": "2446f8032b1692602dc4d5ad88ad821192a2460fb0f52383da0a875163e57c7a",
+      "observed": "最初の上昇気流で風車の足場に着地"
+    },
+    {
+      "file": "1353-r454-s5-yellow-mark.png",
+      "sha256": "e469e1ffae07b506246c25bb90fe3f29dc7a86320a281877e96b51fdc2a05c85",
+      "observed": "黄色い目印を調査 3/4"
+    },
+    {
+      "file": "1355-r454-s5-second-draft-landing.png",
+      "sha256": "359c9aeb31c74c99e4e682bd59ad1b070674ae99209a0e488490efce27910b5c",
+      "observed": "2つ目の気流で高台に着地"
+    },
+    {
+      "file": "1357-r454-s5-enter-lookout.png",
+      "sha256": "71d7d46bf7db73d78640de22646df7a5910c12c4ac1bb0110a15d496e8db23ce",
+      "observed": "風車の展望台に到着 3/4"
+    },
+    {
+      "file": "1359b-r454-s5-lookout-complete.png",
+      "sha256": "95ce020373a11a6fd41b748c64d0e4ed1b59a5184d8558ea3504ebdecf94cfc6",
+      "observed": "展望台で目印を拾い 4/4"
+    },
+    {
+      "file": "1361-r454-s5-warp-to-town.png",
+      "sha256": "4e9d68f2eebf27c203e9560e8f6bf1eb946908c907770d16086dc218f8357660",
+      "observed": "城門広場の報告場所に到着"
+    },
+    {
+      "file": "1362-r454-s5-reported.png",
+      "sha256": "4bf63bf7eb30cf3ca9637a750f70a83ee385bc5d18fb596de4bf673c8062197b",
+      "observed": "屋根巡回の達成通知"
+    },
+    {
+      "file": "1363-r454-s5-close-report.png",
+      "sha256": "41929d24fb076bc36f70a50ce758756246e6845c6813616ab7e46923b8204800",
+      "observed": "城門広場でLv18・EXP81.27%・HP140/140"
+    }
+  ],
+  "report": {
+    "level": 18,
+    "expPercent": 81.27,
+    "health": [
+      140,
+      140
+    ]
+  }
+}

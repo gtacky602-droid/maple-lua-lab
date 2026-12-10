@@ -1,0 +1,73 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "previous": "native-r454-continuous-mondstadt-side3.json",
+  "quest": "mond-night-banner-quest",
+  "frames": [
+    {
+      "file": "1314b-r454-s4-accepted.png",
+      "sha256": "084a318cee1e23e793b7f49a9689d874ae972ac9c9cf68410399eff50da9f5f1",
+      "observed": "城門広場で受注 0/7"
+    },
+    {
+      "file": "1318-r454-s4-talk.png",
+      "sha256": "49fdad8029eb01343db702dc18c2514df1728634c92983217dd25792fa011637",
+      "observed": "フィッシュルとオズから聞き込み 1/7"
+    },
+    {
+      "file": "1320-r454-s4-night-arrival.png",
+      "sha256": "185a400e392163315437460e3a7a48ebf607b37096427b8077dd753a2761876e",
+      "observed": "月影の風見丘へ到着"
+    },
+    {
+      "file": "1322-r454-s4-shadow-inspected.png",
+      "sha256": "6bae4222e3e4bdbbffc1d03ab5f032bcc0e57bdece9249c50eb3497dd60da6dc",
+      "observed": "石垣の影を調査 2/7"
+    },
+    {
+      "file": "1325-r454-s4-wind-inspected.png",
+      "sha256": "742f70575697f67ce5da9de77ac3283808bbdbfe1add6c29a76360e48a491070",
+      "observed": "石段の上で風向きを調査 3/7"
+    },
+    {
+      "file": "1327-r454-s4-cloth-inspected.png",
+      "sha256": "96763dc233f805ebba042fdaf28ea8bc2dcacb61a4e6f35498e20638c0caa66e",
+      "observed": "黒い布を回収 4/7"
+    },
+    {
+      "file": "1328-r454-s4-approach-banner.png",
+      "sha256": "5309739d00a501b8f0acead0eb5efd09b53edfe7cfc669894dfd58ec2f4833f2",
+      "observed": "依頼の風スライムが石段の上にいる"
+    },
+    {
+      "file": "1330-r454-s4-banner-location.png",
+      "sha256": "71a39800ae2d24d4446ffb762193a32807d1ff3e2a8d309637d5c59ad1f68b78",
+      "observed": "風スライムを退け、石段の下の幟を回収する指示 5/7"
+    },
+    {
+      "file": "1333-r454-s4-high-platform.png",
+      "sha256": "db0a241ed4db728df451793991294d732a70e647becf009a5c7a12de0d9de612",
+      "observed": "回収後に高台で修繕する指示 6/7"
+    },
+    {
+      "file": "1335-r454-s4-post-repaired.png",
+      "sha256": "cb815111a4edf70bc051e634f918eea4674528e189ea6a47b9787d672412c325",
+      "observed": "高台に幟を戻し、城門広場へ向かう 7/7"
+    },
+    {
+      "file": "1337b-r454-s4-hub-button.png",
+      "sha256": "765b774e2a348441bb4f32423946c189bd54abd086c7ef4b924f51e60ea5c17b",
+      "observed": "城門広場の報告画面"
+    },
+    {
+      "file": "1338-r454-s4-fischl-report.png",
+      "sha256": "ecb5c0b45c0c306abfc63cfcc97aceaef8936b90fd31ac4db6e11f3d397073a3",
+      "observed": "依頼達成、Lv18・EXP3.42%"
+    }
+  ],
+  "report": {
+    "level": 18,
+    "expPercent": 3.42
+  }
+}
