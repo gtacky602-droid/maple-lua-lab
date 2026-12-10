@@ -104,4 +104,3 @@ with b.LabServer(('127.0.0.1',0),b.Quiet,daily_path=':memory:',ranking_path=':me
         dest.write_text(json.dumps(result,separators=(',',':'))+'\n',encoding='utf8')
         print(row['key'],result.get('fatal'),result.get('error',''),flush=True)
     browser.close();host.shutdown()
-

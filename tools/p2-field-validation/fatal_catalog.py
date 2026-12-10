@@ -53,4 +53,3 @@ if __name__=='__main__':
     cells=list(csv.DictReader((STYG/'all-270-cells.csv').open(encoding='utf-8-sig')))
     assert len(cells)==270 and len(unknown)==sum(int(c['unknownDeaths']) for c in cells)==124
     print(Counter(r['boss'] for r in unknown))
-
