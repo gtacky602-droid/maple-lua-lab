@@ -1,0 +1,196 @@
+{
+  "stage": {
+    "stage": "MAPLE_R484",
+    "loadTier": "high",
+    "sha256": "07d057dfd229c37edc18f970f0e80e3c1be012e3573a376d4c969817d6bf3054",
+    "baseStage": "MAPLE_R483",
+    "baseSha256": "ca714e0701c43ff7e36cf58eae0f9d10e7f138de357cc7e1e47b01a161d20d64",
+    "sourceCommit": "af198c84a701cfd6c0f13e620f305ae82f53ccfc",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleLogic010"
+    ]
+  },
+  "geometry": {
+    "cases": 8,
+    "failedFrames": 0,
+    "frames": 2592,
+    "activeFrames": 168,
+    "maximumPaintedFraction": 0.4371,
+    "before": {
+      "old-web": {
+        "WR10-left": {
+          "failedFrames": 24,
+          "maxMissingPx": 34510,
+          "maxExtraPx": 0
+        },
+        "WR10-right": {
+          "failedFrames": 24,
+          "maxMissingPx": 34510,
+          "maxExtraPx": 0
+        },
+        "WR11-left": {
+          "failedFrames": 12,
+          "maxMissingPx": 14432,
+          "maxExtraPx": 0
+        },
+        "WR11-right": {
+          "failedFrames": 12,
+          "maxMissingPx": 14432,
+          "maxExtraPx": 0
+        },
+        "WR11.sweep-left": {
+          "failedFrames": 24,
+          "maxMissingPx": 38280,
+          "maxExtraPx": 0
+        },
+        "WR11.sweep-right": {
+          "failedFrames": 24,
+          "maxMissingPx": 38280,
+          "maxExtraPx": 0
+        },
+        "WR13-left": {
+          "failedFrames": 24,
+          "maxMissingPx": 22684,
+          "maxExtraPx": 0
+        },
+        "WR13-right": {
+          "failedFrames": 24,
+          "maxMissingPx": 22684,
+          "maxExtraPx": 0
+        }
+      },
+      "r482": {
+        "WR10-left": {
+          "failedFrames": 24,
+          "maxMissingPx": 12138,
+          "maxExtraPx": 0
+        },
+        "WR10-right": {
+          "failedFrames": 24,
+          "maxMissingPx": 12138,
+          "maxExtraPx": 0
+        },
+        "WR11-left": {
+          "failedFrames": 12,
+          "maxMissingPx": 9512,
+          "maxExtraPx": 0
+        },
+        "WR11-right": {
+          "failedFrames": 12,
+          "maxMissingPx": 9512,
+          "maxExtraPx": 0
+        },
+        "WR11.sweep-left": {
+          "failedFrames": 24,
+          "maxMissingPx": 8712,
+          "maxExtraPx": 0
+        },
+        "WR11.sweep-right": {
+          "failedFrames": 24,
+          "maxMissingPx": 8712,
+          "maxExtraPx": 0
+        },
+        "WR13-left": {
+          "failedFrames": 24,
+          "maxMissingPx": 15688,
+          "maxExtraPx": 0
+        },
+        "WR13-right": {
+          "failedFrames": 24,
+          "maxMissingPx": 15688,
+          "maxExtraPx": 0
+        }
+      }
+    }
+  },
+  "movement": {
+    "inputs": {
+      "trials": 572,
+      "matched": [
+        "contour-web-inputs",
+        "contour-r482-inputs",
+        "contour-r484r2-inputs"
+      ],
+      "WR10": {
+        "reachable": 66,
+        "cells": 66,
+        "stationaryDamaged": 6,
+        "stationaryTotal": 11
+      },
+      "WR11": {
+        "reachable": 66,
+        "cells": 66,
+        "stationaryDamaged": 9,
+        "stationaryTotal": 11
+      },
+      "WR11.sweep": {
+        "reachable": 66,
+        "cells": 66,
+        "stationaryDamaged": 8,
+        "stationaryTotal": 11
+      },
+      "WR13": {
+        "reachable": 66,
+        "cells": 66,
+        "stationaryDamaged": 10,
+        "stationaryTotal": 11
+      }
+    },
+    "floor": {
+      "trials": 564,
+      "matched": [
+        "contour-web-floor",
+        "contour-r482-floor",
+        "contour-r484r2-floor"
+      ],
+      "WR10": {
+        "reachable": 47,
+        "cells": 47,
+        "stationaryDamaged": 26,
+        "stationaryTotal": 47
+      },
+      "WR11": {
+        "reachable": 47,
+        "cells": 47,
+        "stationaryDamaged": 32,
+        "stationaryTotal": 47
+      },
+      "WR11.sweep": {
+        "reachable": 47,
+        "cells": 47,
+        "stationaryDamaged": 26,
+        "stationaryTotal": 47
+      },
+      "WR13": {
+        "reachable": 47,
+        "cells": 47,
+        "stationaryDamaged": 41,
+        "stationaryTotal": 47
+      }
+    },
+    "contacts": {
+      "trials": 144,
+      "matched": [
+        "web-contacts",
+        "r482-contacts",
+        "r484r2-contacts"
+      ]
+    },
+    "flower": {
+      "trials": 28,
+      "matched": [
+        "web-flower",
+        "r482-flower",
+        "r484r2-flower"
+      ]
+    }
+  },
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinaryAreas": 7,
+    "ordinaryFrames": 175
+  },
+  "nativeSoloObserved": false
+}

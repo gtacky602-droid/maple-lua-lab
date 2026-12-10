@@ -1,11 +1,17 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 148,
-  "remainingMoves": 149,
+  "measuredMoves": 152,
+  "remainingMoves": 145,
   "groups": [
     {
       "source": "results.json",
       "cases": 212
+    },
+    {
+      "boss": "weekly/raiden",
+      "source": "raiden-arms/results.json",
+      "packed": "raiden-arms/stage.json",
+      "cases": 8
     },
     {
       "boss": "weekly/childe",
@@ -158,7 +164,12 @@
       ]
     },
     "weekly/raiden": {
-      "measured": [],
+      "measured": [
+        "WR10",
+        "WR11",
+        "WR11.sweep",
+        "WR13"
+      ],
       "remaining": [
         "WR01",
         "WR02",
@@ -169,11 +180,7 @@
         "WR06",
         "WR07",
         "WR09",
-        "WR10",
-        "WR11",
-        "WR11.sweep",
         "WR12",
-        "WR13",
         "WR14",
         "WR15",
         "WR16",
