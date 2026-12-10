@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 133,
-  "remainingMoves": 164,
+  "measuredMoves": 134,
+  "remainingMoves": 163,
   "groups": [
     {
       "source": "results.json",
@@ -12,6 +12,12 @@
       "source": "childe-web/results.json",
       "packed": "childe-r472.json",
       "cases": 30
+    },
+    {
+      "boss": "weekly/shouki",
+      "source": "shouki-arm-web/results.json",
+      "packed": "shouki-r481.json",
+      "cases": 10
     },
     {
       "boss": "weekly/knave",
@@ -169,10 +175,11 @@
       ]
     },
     "weekly/shouki": {
-      "measured": [],
+      "measured": [
+        "WN02"
+      ],
       "remaining": [
         "WN01",
-        "WN02",
         "WN03",
         "WN04",
         "WN05",
