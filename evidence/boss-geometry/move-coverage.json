@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 205,
-  "remainingMoves": 92,
+  "measuredMoves": 210,
+  "remainingMoves": 87,
   "groups": [
     {
       "source": "results.json",
@@ -150,6 +150,12 @@
       "source": "false-moon-remaining/results.json",
       "packed": "false-moon-remaining/stage.json",
       "cases": 36
+    },
+    {
+      "boss": "weekly/andrius",
+      "source": "andrius-remaining/results.json",
+      "packed": "andrius-remaining/stage.json",
+      "cases": 20
     }
   ],
   "byBoss": {
@@ -170,19 +176,18 @@
     "weekly/andrius": {
       "measured": [
         "WA01",
+        "WA02",
         "WA03",
         "WA04",
         "WA05",
-        "WA07",
-        "WA10"
-      ],
-      "remaining": [
-        "WA02",
         "WA06",
+        "WA07",
         "WA08",
         "WA09",
+        "WA10",
         "WA11"
-      ]
+      ],
+      "remaining": []
     },
     "weekly/surveyor": {
       "measured": [
