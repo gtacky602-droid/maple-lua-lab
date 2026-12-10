@@ -1,0 +1,22 @@
+{
+  "build": {
+    "stage": "MAPLE_R493",
+    "loadTier": "high",
+    "sha256": "567af7a9419485481aedee820b9171078ee60ee876c57e1ea5cfe43eb5fb73aa",
+    "baseStage": "MAPLE_R492",
+    "baseSha256": "2e0c75a8fe91eb72084ee91c34c9c521a3fc688e4a99f51c8ce0832b3e5df9b6",
+    "sourceCommit": "1aaeb6426bad176aab7e2cc787ecd0108d7169e8",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleLogic012"
+    ]
+  },
+  "geometry": {
+    "cases": 44,
+    "frames": 4288,
+    "failedFrames": 0
+  },
+  "inputs": 1100,
+  "fittedForegrounds": 15,
+  "changedActorPixels": 0
+}

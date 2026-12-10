@@ -1,11 +1,17 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 168,
-  "remainingMoves": 129,
+  "measuredMoves": 173,
+  "remainingMoves": 124,
   "groups": [
     {
       "source": "results.json",
       "cases": 212
+    },
+    {
+      "boss": "stygian/beidou",
+      "source": "beidou-duel/results.json",
+      "packed": "beidou-duel/stage.json",
+      "cases": 44
     },
     {
       "boss": "weekly/signora",
@@ -404,14 +410,14 @@
       "remaining": []
     },
     "stygian/beidou": {
-      "measured": [],
-      "remaining": [
+      "measured": [
         "baited",
         "overhead",
         "quiet",
         "sweep",
         "wake"
-      ]
+      ],
+      "remaining": []
     },
     "stygian/wanderer": {
       "measured": [
