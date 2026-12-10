@@ -1,0 +1,2294 @@
+[
+  {
+    "move": "WZ02",
+    "basis": "first",
+    "route": "idle",
+    "reaction": 0,
+    "latency": 0,
+    "start": 446,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": null,
+        "hero": 446.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 110,
+    "cue": 0,
+    "lock": 48,
+    "hits": [
+      {
+        "tick": 84,
+        "loss": 10,
+        "x": 446.0,
+        "age": 36
+      },
+      {
+        "tick": 174,
+        "loss": 10,
+        "x": 446.0,
+        "age": 126
+      },
+      {
+        "tick": 264,
+        "loss": 10,
+        "x": 446.0,
+        "age": 216
+      }
+    ]
+  },
+  {
+    "move": "WZ02",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 0,
+    "start": 446,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": null,
+        "hero": 327.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ02",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 15,
+    "start": 446,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": null,
+        "hero": 379.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ02",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 30,
+    "start": 446,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": null,
+        "hero": 432.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ02",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 0,
+    "start": 446,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": null,
+        "hero": 358.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ02",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 15,
+    "start": 446,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": null,
+        "hero": 411.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ02",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 30,
+    "start": 446,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": null,
+        "hero": 446.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 130,
+    "cue": 0,
+    "lock": 48,
+    "hits": [
+      {
+        "tick": 115,
+        "loss": 10,
+        "x": 232.5,
+        "age": 67
+      }
+    ]
+  },
+  {
+    "move": "WZ02",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 0,
+    "start": 446,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": null,
+        "hero": 446.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 130,
+    "cue": 48,
+    "lock": 48,
+    "hits": [
+      {
+        "tick": 102,
+        "loss": 10,
+        "x": 309.5,
+        "age": 54
+      }
+    ]
+  },
+  {
+    "move": "WZ02",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 15,
+    "start": 446,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": null,
+        "hero": 446.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 130,
+    "cue": 48,
+    "lock": 48,
+    "hits": [
+      {
+        "tick": 84,
+        "loss": 10,
+        "x": 425.0,
+        "age": 36
+      }
+    ]
+  },
+  {
+    "move": "WZ02",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 30,
+    "start": 446,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": null,
+        "hero": 446.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 130,
+    "cue": 48,
+    "lock": 48,
+    "hits": [
+      {
+        "tick": 84,
+        "loss": 10,
+        "x": 446.0,
+        "age": 36
+      }
+    ]
+  },
+  {
+    "move": "WZ02",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 0,
+    "start": 446,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": null,
+        "hero": 446.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 130,
+    "cue": 48,
+    "lock": 48,
+    "hits": [
+      {
+        "tick": 89,
+        "loss": 10,
+        "x": 386.5,
+        "age": 41
+      }
+    ]
+  },
+  {
+    "move": "WZ02",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 15,
+    "start": 446,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": null,
+        "hero": 446.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 130,
+    "cue": 48,
+    "lock": 48,
+    "hits": [
+      {
+        "tick": 84,
+        "loss": 10,
+        "x": 446.0,
+        "age": 36
+      }
+    ]
+  },
+  {
+    "move": "WZ02",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 30,
+    "start": 446,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": null,
+        "hero": 446.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 130,
+    "cue": 48,
+    "lock": 48,
+    "hits": [
+      {
+        "tick": 84,
+        "loss": 10,
+        "x": 446.0,
+        "age": 36
+      }
+    ]
+  },
+  {
+    "move": "WZ04",
+    "basis": "first",
+    "route": "idle",
+    "reaction": 0,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04",
+    "basis": "lock",
+    "route": "cross",
+    "reaction": 0,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 521.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 126,
+    "cue": 42,
+    "lock": 42,
+    "hits": [
+      {
+        "tick": 90,
+        "loss": 14,
+        "x": 682.5,
+        "age": 48
+      }
+    ]
+  },
+  {
+    "move": "WZ04",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 420.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 472.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 451.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 504.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 42,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 42,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 42,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 42,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 42,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 42,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04.infused",
+    "basis": "first",
+    "route": "idle",
+    "reaction": 0,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04.infused",
+    "basis": "lock",
+    "route": "cross",
+    "reaction": 0,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 521.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 98,
+    "cue": 42,
+    "lock": 42,
+    "hits": [
+      {
+        "tick": 90,
+        "loss": 14,
+        "x": 682.5,
+        "age": 48
+      },
+      {
+        "tick": 126,
+        "loss": 14,
+        "x": 682.5,
+        "age": 84
+      },
+      {
+        "tick": 174,
+        "loss": 14,
+        "x": 682.5,
+        "age": 132
+      }
+    ]
+  },
+  {
+    "move": "WZ04.infused",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 420.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04.infused",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 472.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04.infused",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04.infused",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 451.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04.infused",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 504.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04.infused",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04.infused",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 42,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04.infused",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 42,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04.infused",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 42,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04.infused",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 42,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04.infused",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 42,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ04.infused",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 42,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 42,
+    "lock": 42,
+    "hits": []
+  },
+  {
+    "move": "WZ05",
+    "basis": "first",
+    "route": "idle",
+    "reaction": 0,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05",
+    "basis": "lock",
+    "route": "cross",
+    "reaction": 0,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 521.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 127,
+    "cue": 48,
+    "lock": 48,
+    "hits": [
+      {
+        "tick": 84,
+        "loss": 13,
+        "x": 644.0,
+        "age": 36
+      }
+    ]
+  },
+  {
+    "move": "WZ05",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 399.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 451.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 504.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 430.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 483.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.electro",
+    "basis": "first",
+    "route": "idle",
+    "reaction": 0,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.electro",
+    "basis": "lock",
+    "route": "cross",
+    "reaction": 0,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 521.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 125,
+    "cue": 48,
+    "lock": 48,
+    "hits": [
+      {
+        "tick": 84,
+        "loss": 13,
+        "x": 644.0,
+        "age": 36
+      },
+      {
+        "tick": 144,
+        "loss": 2,
+        "x": 682.5,
+        "age": 96
+      }
+    ]
+  },
+  {
+    "move": "WZ05.electro",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 399.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.electro",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 451.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.electro",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 504.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.electro",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 430.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.electro",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 483.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.electro",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.electro",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.electro",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.electro",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.electro",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.electro",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.electro",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.cryo",
+    "basis": "first",
+    "route": "idle",
+    "reaction": 0,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.cryo",
+    "basis": "lock",
+    "route": "cross",
+    "reaction": 0,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 521.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 125,
+    "cue": 48,
+    "lock": 48,
+    "hits": [
+      {
+        "tick": 84,
+        "loss": 13,
+        "x": 644.0,
+        "age": 36
+      },
+      {
+        "tick": 144,
+        "loss": 2,
+        "x": 682.5,
+        "age": 96
+      }
+    ]
+  },
+  {
+    "move": "WZ05.cryo",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 399.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.cryo",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 451.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.cryo",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 504.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.cryo",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 430.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.cryo",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 483.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.cryo",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.cryo",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.cryo",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.cryo",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.cryo",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 0,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.cryo",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 15,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ05.cryo",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 30,
+    "start": 518,
+    "marks": [
+      {
+        "tick": 48,
+        "locked_zone": 683,
+        "hero": 518.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 48,
+    "lock": 48,
+    "hits": []
+  },
+  {
+    "move": "WZ09",
+    "basis": "first",
+    "route": "idle",
+    "reaction": 0,
+    "latency": 0,
+    "start": 528,
+    "marks": [
+      {
+        "tick": 60,
+        "locked_zone": null,
+        "hero": 528.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 50,
+    "cue": 0,
+    "lock": 60,
+    "hits": [
+      {
+        "tick": 90,
+        "loss": 15,
+        "x": 528.0,
+        "age": 30
+      },
+      {
+        "tick": 132,
+        "loss": 15,
+        "x": 528.0,
+        "age": 72
+      },
+      {
+        "tick": 174,
+        "loss": 15,
+        "x": 528.0,
+        "age": 114
+      },
+      {
+        "tick": 216,
+        "loss": 15,
+        "x": 528.0,
+        "age": 156
+      },
+      {
+        "tick": 258,
+        "loss": 15,
+        "x": 528.0,
+        "age": 198
+      },
+      {
+        "tick": 348,
+        "loss": 15,
+        "x": 528.0,
+        "age": 288
+      }
+    ]
+  },
+  {
+    "move": "WZ09",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 0,
+    "start": 528,
+    "marks": [
+      {
+        "tick": 60,
+        "locked_zone": null,
+        "hero": 367.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 60,
+    "hits": []
+  },
+  {
+    "move": "WZ09",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 15,
+    "start": 528,
+    "marks": [
+      {
+        "tick": 60,
+        "locked_zone": null,
+        "hero": 419.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 125,
+    "cue": 0,
+    "lock": 60,
+    "hits": [
+      {
+        "tick": 90,
+        "loss": 15,
+        "x": 318.0,
+        "age": 30
+      }
+    ]
+  },
+  {
+    "move": "WZ09",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 30,
+    "start": 528,
+    "marks": [
+      {
+        "tick": 60,
+        "locked_zone": null,
+        "hero": 472.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 125,
+    "cue": 0,
+    "lock": 60,
+    "hits": [
+      {
+        "tick": 90,
+        "loss": 15,
+        "x": 370.5,
+        "age": 30
+      }
+    ]
+  },
+  {
+    "move": "WZ09",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 0,
+    "start": 528,
+    "marks": [
+      {
+        "tick": 60,
+        "locked_zone": null,
+        "hero": 398.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 140,
+    "cue": 0,
+    "lock": 60,
+    "hits": []
+  },
+  {
+    "move": "WZ09",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 15,
+    "start": 528,
+    "marks": [
+      {
+        "tick": 60,
+        "locked_zone": null,
+        "hero": 451.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 125,
+    "cue": 0,
+    "lock": 60,
+    "hits": [
+      {
+        "tick": 90,
+        "loss": 15,
+        "x": 349.5,
+        "age": 30
+      }
+    ]
+  },
+  {
+    "move": "WZ09",
+    "basis": "first",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 30,
+    "start": 528,
+    "marks": [
+      {
+        "tick": 60,
+        "locked_zone": null,
+        "hero": 503.5,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 125,
+    "cue": 0,
+    "lock": 60,
+    "hits": [
+      {
+        "tick": 90,
+        "loss": 15,
+        "x": 402.0,
+        "age": 30
+      }
+    ]
+  },
+  {
+    "move": "WZ09",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 0,
+    "start": 528,
+    "marks": [
+      {
+        "tick": 60,
+        "locked_zone": null,
+        "hero": 528.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 110,
+    "cue": 60,
+    "lock": 60,
+    "hits": [
+      {
+        "tick": 90,
+        "loss": 15,
+        "x": 475.5,
+        "age": 30
+      },
+      {
+        "tick": 132,
+        "loss": 15,
+        "x": 328.5,
+        "age": 72
+      }
+    ]
+  },
+  {
+    "move": "WZ09",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 15,
+    "start": 528,
+    "marks": [
+      {
+        "tick": 60,
+        "locked_zone": null,
+        "hero": 528.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 110,
+    "cue": 60,
+    "lock": 60,
+    "hits": [
+      {
+        "tick": 90,
+        "loss": 15,
+        "x": 528.0,
+        "age": 30
+      },
+      {
+        "tick": 132,
+        "loss": 15,
+        "x": 381.0,
+        "age": 72
+      }
+    ]
+  },
+  {
+    "move": "WZ09",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 15,
+    "latency": 30,
+    "start": 528,
+    "marks": [
+      {
+        "tick": 60,
+        "locked_zone": null,
+        "hero": 528.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 110,
+    "cue": 60,
+    "lock": 60,
+    "hits": [
+      {
+        "tick": 90,
+        "loss": 15,
+        "x": 528.0,
+        "age": 30
+      },
+      {
+        "tick": 132,
+        "loss": 15,
+        "x": 433.5,
+        "age": 72
+      }
+    ]
+  },
+  {
+    "move": "WZ09",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 0,
+    "start": 528,
+    "marks": [
+      {
+        "tick": 60,
+        "locked_zone": null,
+        "hero": 528.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 110,
+    "cue": 60,
+    "lock": 60,
+    "hits": [
+      {
+        "tick": 90,
+        "loss": 15,
+        "x": 507.0,
+        "age": 30
+      },
+      {
+        "tick": 132,
+        "loss": 15,
+        "x": 360.0,
+        "age": 72
+      }
+    ]
+  },
+  {
+    "move": "WZ09",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 15,
+    "start": 528,
+    "marks": [
+      {
+        "tick": 60,
+        "locked_zone": null,
+        "hero": 528.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 110,
+    "cue": 60,
+    "lock": 60,
+    "hits": [
+      {
+        "tick": 90,
+        "loss": 15,
+        "x": 528.0,
+        "age": 30
+      },
+      {
+        "tick": 132,
+        "loss": 15,
+        "x": 412.5,
+        "age": 72
+      }
+    ]
+  },
+  {
+    "move": "WZ09",
+    "basis": "lock",
+    "route": "walk",
+    "reaction": 24,
+    "latency": 30,
+    "start": 528,
+    "marks": [
+      {
+        "tick": 60,
+        "locked_zone": null,
+        "hero": 528.0,
+        "origin": 528
+      }
+    ],
+    "hp_before": 140,
+    "hp_after": 95,
+    "cue": 60,
+    "lock": 60,
+    "hits": [
+      {
+        "tick": 90,
+        "loss": 15,
+        "x": 528.0,
+        "age": 30
+      },
+      {
+        "tick": 132,
+        "loss": 15,
+        "x": 465.0,
+        "age": 72
+      },
+      {
+        "tick": 174,
+        "loss": 15,
+        "x": 318.0,
+        "age": 114
+      }
+    ]
+  }
+]

@@ -192,7 +192,7 @@ def inventory(weekly, matches):
     coverage = {}
     for boss in weekly:
         coverage['weekly/' + boss['controller']] = {
-            k: (k in ('WA10', 'WD03') or boss['controller'] in ('loom','surveyor') or
+            k: (k in ('WA10', 'WD03') or boss['controller'] in ('loom','surveyor','azhdaha') or
                 boss['controller']=='false_moon' and k in MOON or
                 boss['controller']=='signora' and k in SIGNORA or boss['controller']=='heretic' and k in HERETIC) for k in sorted(boss['moves'])}
     for encounter in read('stygian-encounters.json')['encounters']:
@@ -258,8 +258,15 @@ def main():
         for controller, moves in needed:
             boss = next(b for b in packed_ctx.refs[547].values() if b.controller == controller)
             suites.append((native(boss), moves))
+    azhdaha=None
     if not args.packed:
         for boss in weekly:
+            if boss['controller']=='azhdaha':
+                if not args.only or any(m.startswith('WZ') for m in args.only):
+                    from audit_azhdaha_geometry import azhdaha_start
+                    azhdaha=azhdaha_start(lua,core,args.module_ref)
+                    suites.append((boss,list(boss['moves'])))
+                continue
             if boss['controller'] in ('loom','surveyor'):
                 moves = list(boss['moves'])
                 if boss['controller'] == 'loom':
@@ -281,7 +288,7 @@ def main():
         farka['cards'] = {c['id']: dict(c, variants={v['name']: v for v in c.get('variants', [])})
                           for c in cards['entries'] if c['boss'] == 'farka'}
         suites.append((farka, FARKA))
-    audits = [audit(start, lua.table_from(spec, recursive=True), move, direction, args.out, args)
+    audits = [audit(azhdaha if move.startswith('WZ') else start, lua.table_from(spec, recursive=True), move, direction, args.out, args)
               for spec, moves in suites
               for move in moves if not args.only or move in args.only for direction in (-1, 1)]
     measured = {a['move'] for a in audits}

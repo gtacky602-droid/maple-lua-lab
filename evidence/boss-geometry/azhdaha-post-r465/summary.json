@@ -1,0 +1,192 @@
+{
+  "casts": {
+    "WZ01": {
+      "frames": 216,
+      "max_before": 5184,
+      "max_after": 5196,
+      "min_width": 176,
+      "raw640_before": 11451,
+      "raw640_after": 11492,
+      "hp_cases_with_hits": 2
+    },
+    "WZ03": {
+      "frames": 204,
+      "max_before": 5176,
+      "max_after": 5208,
+      "min_width": 176,
+      "raw640_before": 11394,
+      "raw640_after": 11565,
+      "hp_cases_with_hits": 2
+    },
+    "WZ05": {
+      "frames": 270,
+      "max_before": 5170,
+      "max_after": 5198,
+      "min_width": 176,
+      "raw640_before": 11434,
+      "raw640_after": 11552,
+      "hp_cases_with_hits": 0
+    },
+    "WZ07": {
+      "frames": 360,
+      "max_before": 5499,
+      "max_after": 5499,
+      "min_width": 176,
+      "raw640_before": 11439,
+      "raw640_after": 11521,
+      "hp_cases_with_hits": 2
+    },
+    "WZ05.cryo": {
+      "frames": 270,
+      "max_before": 5178,
+      "max_after": 5206,
+      "min_width": 176,
+      "raw640_before": 11479,
+      "raw640_after": 11583,
+      "hp_cases_with_hits": 0
+    },
+    "WZ02": {
+      "frames": 372,
+      "max_before": 5172,
+      "max_after": 5202,
+      "min_width": 176,
+      "raw640_before": 11441,
+      "raw640_after": 11517,
+      "hp_cases_with_hits": 2
+    },
+    "WZ04": {
+      "frames": 204,
+      "max_before": 5171,
+      "max_after": 5192,
+      "min_width": 176,
+      "raw640_before": 11434,
+      "raw640_after": 11495,
+      "hp_cases_with_hits": 0
+    },
+    "WZ06": {
+      "frames": 258,
+      "max_before": 5184,
+      "max_after": 5202,
+      "min_width": 176,
+      "raw640_before": 11392,
+      "raw640_after": 11526,
+      "hp_cases_with_hits": 2
+    },
+    "WZ08": {
+      "frames": 480,
+      "max_before": 5146,
+      "max_after": 5146,
+      "min_width": 176,
+      "raw640_before": 11399,
+      "raw640_after": 11474,
+      "hp_cases_with_hits": 2
+    },
+    "WZ05.electro": {
+      "frames": 270,
+      "max_before": 5185,
+      "max_after": 5220,
+      "min_width": 176,
+      "raw640_before": 11485,
+      "raw640_after": 11593,
+      "hp_cases_with_hits": 0
+    },
+    "WZ09": {
+      "frames": 540,
+      "max_before": 4776,
+      "max_after": 4916,
+      "min_width": 640,
+      "raw640_before": 4776,
+      "raw640_after": 4916,
+      "hp_cases_with_hits": 2
+    },
+    "WZ10": {
+      "frames": 492,
+      "max_before": 5173,
+      "max_after": 5239,
+      "min_width": 176,
+      "raw640_before": 11431,
+      "raw640_after": 11695,
+      "hp_cases_with_hits": 2
+    },
+    "WZ11": {
+      "frames": 408,
+      "max_before": 5168,
+      "max_after": 5180,
+      "min_width": 176,
+      "raw640_before": 11441,
+      "raw640_after": 11487,
+      "hp_cases_with_hits": 4
+    },
+    "WZ04.infused": {
+      "frames": 288,
+      "max_before": 5174,
+      "max_after": 5197,
+      "min_width": 176,
+      "raw640_before": 11469,
+      "raw640_after": 11528,
+      "hp_cases_with_hits": 0
+    },
+    "WZ10.hydro": {
+      "frames": 492,
+      "max_before": 5163,
+      "max_after": 5170,
+      "min_width": 176,
+      "raw640_before": 11433,
+      "raw640_after": 11484,
+      "hp_cases_with_hits": 3
+    },
+    "WZ12": {
+      "frames": 660,
+      "max_before": 5139,
+      "max_after": 5139,
+      "min_width": 176,
+      "raw640_before": 11397,
+      "raw640_after": 11397,
+      "hp_cases_with_hits": 4
+    },
+    "WZ14": {
+      "frames": 360,
+      "max_before": 5169,
+      "max_after": 5194,
+      "min_width": 176,
+      "raw640_before": 11440,
+      "raw640_after": 11527,
+      "hp_cases_with_hits": 0
+    },
+    "WZ11.cryo": {
+      "frames": 408,
+      "max_before": 5179,
+      "max_after": 5243,
+      "min_width": 176,
+      "raw640_before": 11459,
+      "raw640_after": 11776,
+      "hp_cases_with_hits": 2
+    },
+    "WZ12.cryo": {
+      "frames": 660,
+      "max_before": 5139,
+      "max_after": 5139,
+      "min_width": 176,
+      "raw640_before": 11397,
+      "raw640_after": 11397,
+      "hp_cases_with_hits": 4
+    }
+  },
+  "limit": 5504,
+  "baseline_scripts": {
+    "MapleLogic010.lua": "3ae4eea489a307d39637914fc952fdc06ef836cac2bd204d00375c9b17d728d5",
+    "MapleView.lua": "94034a8c3038d48bd03b643fffd754522df61a7cdd2767f613b70ecdcf7b35ac"
+  },
+  "candidate_scripts": {
+    "MapleLogic010.lua": "b587e55460d9a1c19a884bd7b99d80483514a4ca04640010a6f00f4f57c1fd4b",
+    "MapleView.lua": "94034a8c3038d48bd03b643fffd754522df61a7cdd2767f613b70ecdcf7b35ac"
+  },
+  "composited_frames": 7212,
+  "state_frames": 28848,
+  "peak": 5499,
+  "min_remaining": 5,
+  "min_width": 176,
+  "width_downgrades": 0,
+  "per_tick_hit_mask_equality_cases": 38,
+  "geometry_active_frames": 2882
+}
