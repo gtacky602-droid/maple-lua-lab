@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 186,
-  "remainingMoves": 111,
+  "measuredMoves": 187,
+  "remainingMoves": 110,
   "groups": [
     {
       "source": "results.json",
@@ -80,6 +80,12 @@
       "cases": 16
     },
     {
+      "boss": "weekly/andrius",
+      "source": "andrius-swipe/results.json",
+      "packed": "andrius-swipe/stage.json",
+      "cases": 2
+    },
+    {
       "boss": "stygian/ronova",
       "source": "ronova-finale/results.json",
       "packed": "ronova-finale/stage.json",
@@ -139,12 +145,12 @@
     },
     "weekly/andrius": {
       "measured": [
+        "WA01",
         "WA04",
         "WA05",
         "WA10"
       ],
       "remaining": [
-        "WA01",
         "WA02",
         "WA03",
         "WA06",

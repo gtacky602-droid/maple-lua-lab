@@ -1,0 +1,101 @@
+{
+  "directory": "C:\\Users\\tacky\\.codex\\worktrees\\maple-p2-web-validation\\maple-lua-lab\\evidence\\p2-wolf-human-policy\\blade-followup\\oneway",
+  "trials": [
+    {
+      "file": "145700-regular-r24-l15-s1851.json.gz",
+      "sha256": "cdc2e30f1f729549cc4aebefcb48d772737a06710c499098dd4b547c1f1e3510",
+      "seed": 597440565,
+      "end": "loss",
+      "reaction": 24,
+      "lag": 15,
+      "lastHit": {
+        "t": 400.54999999996437,
+        "source": "WA01",
+        "actor": 2,
+        "v": 68
+      },
+      "lastCue": {
+        "seen": 24006,
+        "decided": 24030,
+        "delivered": 24045,
+        "castTick": 36,
+        "shade": null,
+        "bounds": null,
+        "move": "WA01",
+        "cue": "WA01-floor"
+      }
+    },
+    {
+      "file": "145700-regular-r24-l15-s1852.json.gz",
+      "sha256": "ad49a7c2b1c17699405800c2a1b1970f7cff2cd4bdf2bd6f6992329b99db8a5a",
+      "seed": 1350701258,
+      "end": "loss",
+      "reaction": 24,
+      "lag": 15,
+      "lastHit": {
+        "t": 403.149999999962,
+        "source": "WA01",
+        "actor": 2,
+        "v": 68
+      },
+      "lastCue": {
+        "seen": 24162,
+        "decided": 24186,
+        "delivered": 24201,
+        "castTick": 36,
+        "shade": null,
+        "bounds": null,
+        "move": "WA01",
+        "cue": "WA01-floor"
+      }
+    },
+    {
+      "file": "90100-regular-r24-l15-s1851.json.gz",
+      "sha256": "902e9b22debd7600755b4ef24cededd4f98208ca56796fec444b2ece161b56a4",
+      "seed": 597440565,
+      "end": "loss",
+      "reaction": 24,
+      "lag": 15,
+      "lastHit": {
+        "t": 156.6500000000168,
+        "source": "WA01",
+        "actor": 2,
+        "v": 68
+      },
+      "lastCue": {
+        "seen": 9372,
+        "decided": 9396,
+        "delivered": 9411,
+        "castTick": 36,
+        "shade": null,
+        "bounds": null,
+        "move": "WA01",
+        "cue": "WA01-floor"
+      }
+    },
+    {
+      "file": "90100-regular-r24-l15-s1852.json.gz",
+      "sha256": "d44b204254bab99b11960ad4f4959c7bbf9ece285aac5790d24c5af37e83ebb5",
+      "seed": 1350701258,
+      "end": "loss",
+      "reaction": 24,
+      "lag": 15,
+      "lastHit": {
+        "t": 156.6500000000168,
+        "source": "WA01",
+        "actor": 2,
+        "v": 68
+      },
+      "lastCue": {
+        "seen": 9372,
+        "decided": 9396,
+        "delivered": 9411,
+        "castTick": 36,
+        "shade": null,
+        "bounds": null,
+        "move": "WA01",
+        "cue": "WA01-floor"
+      }
+    }
+  ]
+}
