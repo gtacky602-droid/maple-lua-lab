@@ -35,3 +35,21 @@ export function installQuarryKeeperLanterns(source, canonical) {
     .replace(anchor, () => anchor + '\n' + call)
     .replaceAll('\n', newline);
 }
+
+export function installQuarryKeeperSheet(source, canonical) {
+  const draw='function C.drawEnemyIdleArt(f,s,e,d,c)';
+  const old=" if e.spawnId=='liyue-quarry-storage-keeper' then drawQuarryKeeperLanterns(f,s,e) end";
+  const previous=' local quarryKeeperLantern=';
+  const start=' local quarryKeeperLights=';
+  const reference=' function C.drawEnemyIdleArt';
+  const lua=source.replaceAll('\r\n','\n');
+  assert.equal(lua.split(draw).length,2);
+  assert.equal(lua.split(previous).length,2);
+  assert.equal(lua.split(old).length,2);
+  assert.equal(canonical.split(start).length,2);
+  const art=start+canonical.split(start)[1].split(reference)[0];
+  const head=lua.slice(0,lua.indexOf(previous));
+  const tail=lua.slice(lua.indexOf(draw)+draw.length);
+  return head+art+draw+"\n if e.spawnId=='liyue-quarry-storage-keeper' then return drawQuarryKeeperSheet(f,s,e,c) end"
+    +tail.replace(old+'\n','');
+}
