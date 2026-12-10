@@ -76,7 +76,7 @@ return function(C,M)
   targetable(w,not (key=='WT03' or key=='WT05' or key=='WT09' or key=='WT18'))
   if key=='WT03' then
    c.pawns={}
-   for i,u in ipairs(spec.charge.pawnU) do c.pawns[i]={x=fromU(spec,u),next=90+i*44} end
+   for i,u in ipairs(spec.charge.pawnU) do c.pawns[i]={x=fromU(spec,u),home=fromU(spec,u),next=90+i*44} end
    c.shield=#c.pawns;c.failures=0;c.next=0
   elseif key=='WT05' then
    c.g=c.move.shield_units;c.last=weakKeys();c.casts=weakKeys()
@@ -208,15 +208,30 @@ return function(C,M)
   local a,party=M.target(s)
   if a and a.hp>0 then return {start=t,seen={},actor=a,party=party} end
  end
- local function chargeGoal(w,spec,a)
+ -- WT03 always starts from the left edge and only runs right. WT17 restarts from wherever the
+ -- previous charge stopped (GAME_BEFORE_THE_GATE.md: 空振りなら到達点から次の誘導), so it heads
+ -- toward the target on either side.
+ local function chargeGoal(w,spec,a,both)
   local from=w.king.x
   local max=spec.charge.rangeU*spec.board.unit
-  return math.max(from,board(spec,from+clamp(a.x-from,-max,max)))
+  local goal=board(spec,from+clamp(a.x-from,-max,max))
+  return both and goal or math.max(from,goal)
  end
- local function chargeLock(w,spec,run)
+ local queenFront=.74
+ -- The king's front edge meets the frozen queen: the only WT17 success test (no lure-position rule).
+ local function reachesQueen(w,spec,goal)
+  return goal>=w.king.x and goal+spec.board.unit*queenFront>=w.queen.x
+ end
+ local pawnFront=.29
+ local function pawnReach(spec)
+  local cfg=spec.charge
+  local from=fromU(spec,cfg.kingStartU)
+  return from,math.min(from+cfg.rangeU*spec.board.unit,board(spec,spec.board.right))+spec.board.unit*pawnFront
+ end
+ local function chargeLock(w,spec,run,both)
   local from=w.king.x
   run.origin=from
-  run.goal=chargeGoal(w,spec,run.actor)
+  run.goal=chargeGoal(w,spec,run.actor,both)
   run.prior=from;w.king.dir=run.goal>=from and 1 or -1
  end
  local function chargeMove(s,w,spec,c,run,i,length)
@@ -224,15 +239,15 @@ return function(C,M)
   local lo,hi=math.min(run.prior,x),math.max(run.prior,x)
   local impact
   if c.key=='WT03' then
-   local front=spec.board.unit*.29
+   local front=spec.board.unit*pawnFront
    for _,pawn in ipairs(c.pawns) do
     if not pawn.broken and pawn.x>=lo and pawn.x<=hi+front then impact=pawn;break end
    end
   else
-   local front=spec.board.unit*.74
-   if run.goal>=fromU(spec,c.move.lure_min_x_U) and w.queen.x>=lo and w.queen.x<=hi+front then impact=w.queen end
+   local front=spec.board.unit*queenFront
+   if w.queen.x>=lo and w.queen.x<=hi+front then impact=w.queen end
   end
-  local separation=c.key=='WT03' and 12 or spec.board.unit*.74
+  local separation=c.key=='WT03' and 12 or spec.board.unit*queenFront
   w.king.x=impact and math.min(x,impact.x-separation) or x
   if impact then return impact end
   M.damage(s,w,spec,c,{M.band(lo-13,hi+13,spec.floorY,.9*spec.board.unit,M.gold)},
@@ -242,13 +257,30 @@ return function(C,M)
  local function pawnTick(s,w,spec,c)
   local cfg=spec.charge
   if not c.run and c.t>=c.next then
+   -- GAME_BEFORE_THE_GATE.md WT03: with no pawn left on any reachable line, do not charge.
+   -- Keep the broken count and move only the surviving pawns back to their home squares.
+   local lo,hi=pawnReach(spec)
+   local route=false
+   for _,pawn in ipairs(c.pawns) do
+    if not pawn.broken and pawn.x>=lo and pawn.x<=hi then route=true;break end
+   end
+   if not route then
+    for _,pawn in ipairs(c.pawns) do
+     if not pawn.broken then
+      pawn.x=clamp(pawn.home,lo+spec.board.unit,hi)
+      pawn.attack=nil;pawn.next=math.max(pawn.next,c.t+cfg.pawnWarn)
+     end
+    end
+    log(s,w,'WT03:replace',0,c.shield);c.next=c.t+50
+    return
+   end
    c.run=newRun(s,c.t);w.king.x=fromU(spec,cfg.kingStartU)
    if c.run then log(s,w,'WT04',c.run.actor.id,c.shield) end
   end
   local run=c.run
   if run then
    local t=c.t-run.start
-   if t<=cfg.lock and not present(s,run.party,run.actor) then
+   if t<cfg.lock and not present(s,run.party,run.actor) then
     c.run=newRun(s,c.t)
     if c.run then log(s,w,'WT04',c.run.actor.id,c.shield) end
    elseif t==cfg.lock then chargeLock(w,spec,run);log(s,w,'WT04:lock',run.actor.id,run.goal)
@@ -290,7 +322,7 @@ return function(C,M)
  end
  local function summonRun(s,w,spec,c)
   if c.t>c.move.last_retry_start_tick then return end
-  w.king.x=fromU(spec,spec.charge.royalKingU)
+  -- The king was placed at 2U when WT17 began; retries start where the last charge stopped.
   c.run=newRun(s,c.t)
   if c.run then log(s,w,'WT17:lead',c.run.actor.id,c.t) end
  end
@@ -328,10 +360,11 @@ return function(C,M)
   if run and c.t<c.move.deadline_ticks then
    local t=c.t-run.start
    local window=c.move.charge_window_offset
-   if t<=c.move.lock_offset and not present(s,run.party,run.actor) then
+   -- Preparation is [s,s+210): a target lost at s+210 or later keeps the locked line.
+   if t<c.move.lock_offset and not present(s,run.party,run.actor) then
     c.run=nil;summonRun(s,w,spec,c)
    elseif t==c.move.lock_offset then
-    chargeLock(w,spec,run);log(s,w,'WT17:lock',run.actor.id,run.goal)
+    chargeLock(w,spec,run,true);log(s,w,'WT17:lock',run.actor.id,run.goal)
    elseif t>=window[1] and t<window[2] then
     if chargeMove(s,w,spec,c,run,t-window[1],window[2]-window[1]) then
      contribute(run.party,w,run.actor.id)
@@ -746,7 +779,7 @@ return function(C,M)
      v.run.chargeIn=math.max(0,c.move.charge_window_offset[1]-v.run.t)
     else
      v.run.lockIn=math.max(0,c.move.lock_offset-v.run.t)
-     v.run.ready=chargeGoal(w,spec,run.actor)>=v.lure
+     v.run.ready=reachesQueen(w,spec,chargeGoal(w,spec,run.actor,true))
     end
    end
    local marked=run.goal or run.actor.x
