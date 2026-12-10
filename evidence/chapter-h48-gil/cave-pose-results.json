@@ -1,0 +1,312 @@
+{
+  "background": "inazuma-sea-cave-native-preview-v1.png",
+  "backgroundSha256": "c2ecde556685da9b3e96bbf8f310de04506e9e828405add2bde8214cca6acc14",
+  "footPositions": {
+    "shadow": [
+      220,
+      331
+    ],
+    "light": [
+      665,
+      335
+    ]
+  },
+  "renderWidth": 640,
+  "stageSha256": "0d16d4f68e793845b4342b161aa60cc9dfad350e24f28c6b57b98d0a76f24eb7",
+  "variants": [
+    "bee9c098ec231ee14d79e080693d21d62f28adae888c4e091b3e10cc26af0d0d",
+    "cc3faf1d1f20d63b3f7c5e9c43c13dcb260fcbe9917ea5c660d38214171cad02",
+    "3ba11acf32af705e888a1d8bea9bd8d9a04c2ae891008eef6b95fe58f91eb043"
+  ],
+  "poses": {
+    "idle": {
+      "shadow": [
+        {
+          "edgePixels": 788,
+          "edgeBackgroundDeltaEP10": 19.912,
+          "edgeBackgroundDeltaEMedian": 34.224,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 788,
+          "edgeBackgroundDeltaEP10": 19.912,
+          "edgeBackgroundDeltaEMedian": 34.224,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 788,
+          "edgeBackgroundDeltaEP10": 19.912,
+          "edgeBackgroundDeltaEMedian": 34.224,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        }
+      ],
+      "light": [
+        {
+          "edgePixels": 788,
+          "edgeBackgroundDeltaEP10": 12.168,
+          "edgeBackgroundDeltaEMedian": 25.703,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 788,
+          "edgeBackgroundDeltaEP10": 12.168,
+          "edgeBackgroundDeltaEMedian": 25.703,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 788,
+          "edgeBackgroundDeltaEP10": 12.168,
+          "edgeBackgroundDeltaEMedian": 25.703,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        }
+      ]
+    },
+    "fold": {
+      "shadow": [
+        {
+          "edgePixels": 582,
+          "edgeBackgroundDeltaEP10": 20.085,
+          "edgeBackgroundDeltaEMedian": 37.331,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 582,
+          "edgeBackgroundDeltaEP10": 20.085,
+          "edgeBackgroundDeltaEMedian": 37.331,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 582,
+          "edgeBackgroundDeltaEP10": 20.085,
+          "edgeBackgroundDeltaEMedian": 37.331,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        }
+      ],
+      "light": [
+        {
+          "edgePixels": 582,
+          "edgeBackgroundDeltaEP10": 12.676,
+          "edgeBackgroundDeltaEMedian": 25.774,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 582,
+          "edgeBackgroundDeltaEP10": 12.676,
+          "edgeBackgroundDeltaEMedian": 25.774,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 582,
+          "edgeBackgroundDeltaEP10": 12.676,
+          "edgeBackgroundDeltaEMedian": 25.774,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        }
+      ]
+    },
+    "swayLeft": {
+      "shadow": [
+        {
+          "edgePixels": 841,
+          "edgeBackgroundDeltaEP10": 19.355,
+          "edgeBackgroundDeltaEMedian": 30.972,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 841,
+          "edgeBackgroundDeltaEP10": 19.355,
+          "edgeBackgroundDeltaEMedian": 30.972,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 841,
+          "edgeBackgroundDeltaEP10": 19.355,
+          "edgeBackgroundDeltaEMedian": 30.972,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        }
+      ],
+      "light": [
+        {
+          "edgePixels": 841,
+          "edgeBackgroundDeltaEP10": 12.259,
+          "edgeBackgroundDeltaEMedian": 24.372,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 841,
+          "edgeBackgroundDeltaEP10": 12.259,
+          "edgeBackgroundDeltaEMedian": 24.372,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 841,
+          "edgeBackgroundDeltaEP10": 12.259,
+          "edgeBackgroundDeltaEMedian": 24.372,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        }
+      ]
+    },
+    "swayRight": {
+      "shadow": [
+        {
+          "edgePixels": 796,
+          "edgeBackgroundDeltaEP10": 19.507,
+          "edgeBackgroundDeltaEMedian": 32.525,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 796,
+          "edgeBackgroundDeltaEP10": 19.507,
+          "edgeBackgroundDeltaEMedian": 32.525,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 796,
+          "edgeBackgroundDeltaEP10": 19.507,
+          "edgeBackgroundDeltaEMedian": 32.525,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        }
+      ],
+      "light": [
+        {
+          "edgePixels": 796,
+          "edgeBackgroundDeltaEP10": 13.069,
+          "edgeBackgroundDeltaEMedian": 25.299,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 796,
+          "edgeBackgroundDeltaEP10": 13.069,
+          "edgeBackgroundDeltaEMedian": 25.299,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 796,
+          "edgeBackgroundDeltaEP10": 13.069,
+          "edgeBackgroundDeltaEMedian": 25.299,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        }
+      ]
+    },
+    "cracked": {
+      "shadow": [
+        {
+          "edgePixels": 828,
+          "edgeBackgroundDeltaEP10": 20.288,
+          "edgeBackgroundDeltaEMedian": 34.571,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 828,
+          "edgeBackgroundDeltaEP10": 20.288,
+          "edgeBackgroundDeltaEMedian": 34.571,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 828,
+          "edgeBackgroundDeltaEP10": 20.288,
+          "edgeBackgroundDeltaEMedian": 34.571,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        }
+      ],
+      "light": [
+        {
+          "edgePixels": 828,
+          "edgeBackgroundDeltaEP10": 14.074,
+          "edgeBackgroundDeltaEMedian": 25.076,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 828,
+          "edgeBackgroundDeltaEP10": 14.074,
+          "edgeBackgroundDeltaEMedian": 25.076,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 828,
+          "edgeBackgroundDeltaEP10": 14.074,
+          "edgeBackgroundDeltaEMedian": 25.076,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        }
+      ]
+    },
+    "settled": {
+      "shadow": [
+        {
+          "edgePixels": 759,
+          "edgeBackgroundDeltaEP10": 18.304,
+          "edgeBackgroundDeltaEMedian": 38.513,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 759,
+          "edgeBackgroundDeltaEP10": 18.304,
+          "edgeBackgroundDeltaEMedian": 38.513,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 759,
+          "edgeBackgroundDeltaEP10": 18.304,
+          "edgeBackgroundDeltaEMedian": 38.513,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        }
+      ],
+      "light": [
+        {
+          "edgePixels": 759,
+          "edgeBackgroundDeltaEP10": 14.301,
+          "edgeBackgroundDeltaEMedian": 27.0,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 759,
+          "edgeBackgroundDeltaEP10": 14.301,
+          "edgeBackgroundDeltaEMedian": 27.0,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        },
+        {
+          "edgePixels": 759,
+          "edgeBackgroundDeltaEP10": 14.301,
+          "edgeBackgroundDeltaEMedian": 27.0,
+          "edgePixelsWithLowerContrast": 0,
+          "maxAbsoluteEdgeContrastChange": 0.0
+        }
+      ]
+    }
+  },
+  "nativeSolo": false
+}
