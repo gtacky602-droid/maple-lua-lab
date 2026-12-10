@@ -1,0 +1,3430 @@
+{
+  "scope": "Gate eligibility uses the Lua atlas planner from Mondstadt, with a healthy traveler at the encounter level. Each selected spawn and both actors' five equipped artifact profiles were independently checked in Lua. Drop trials start after the on-kill drop chance succeeds; two actors need two separate drops.",
+  "rows": [
+    {
+      "boss": "boss-29090101",
+      "level": 84,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 52,
+        "itemLevel": 72,
+        "rarity": 3
+      },
+      "source": {
+        "node": "sites-hunt-7164",
+        "enemyId": "sites-hunt-7164-1",
+        "sourceLevel": 55,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "dragonspine-camp",
+          "mond-wp-6601",
+          "mond-wp-6594",
+          "mond-wp-6608",
+          "mond-wp-6609",
+          "sites-hunt-7164"
+        ]
+      },
+      "itemLevel": 75,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          32
+        ],
+        "amber": [
+          63,
+          133,
+          16,
+          179,
+          55
+        ]
+      }
+    },
+    {
+      "boss": "boss-29090101",
+      "level": 84,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 69,
+        "itemLevel": 89,
+        "rarity": 4
+      },
+      "source": {
+        "node": "sumeru-entry",
+        "enemyId": "sumeru-entry-1",
+        "sourceLevel": 60,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry"
+        ]
+      },
+      "itemLevel": 80,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          135,
+          75,
+          29,
+          17
+        ],
+        "amber": [
+          146,
+          138,
+          81,
+          88,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "boss-29090101",
+      "level": 84,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 74,
+        "itemLevel": 94,
+        "rarity": 5
+      },
+      "source": {
+        "node": "sumeru-north-bank-terraces",
+        "enemyId": "sumeru-north-bank-terraces-1",
+        "sourceLevel": 74,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sum-wp-28738",
+          "sum-wp-28745",
+          "sumeru-north-bank-terraces"
+        ]
+      },
+      "itemLevel": 94,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          5007,
+          776,
+          1772,
+          346
+        ],
+        "amber": [
+          1065,
+          13318,
+          4482,
+          6064,
+          468
+        ]
+      }
+    },
+    {
+      "boss": "boss-29040101",
+      "level": 32,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 3
+      },
+      "source": {
+        "node": "mond-road",
+        "enemyId": "mond-road-1",
+        "sourceLevel": 1,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road"
+        ]
+      },
+      "itemLevel": 21,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          19
+        ],
+        "amber": [
+          38,
+          133,
+          16,
+          29,
+          32
+        ]
+      }
+    },
+    {
+      "boss": "boss-29040101",
+      "level": 32,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "sites-hunt-7157",
+        "enemyId": "sites-hunt-7157-1",
+        "sourceLevel": 13,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "sites-hunt-7157"
+        ]
+      },
+      "itemLevel": 33,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "boss-29040101",
+      "level": 32,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "liyue-entry",
+        "enemyId": "liyue-entry-1",
+        "sourceLevel": 20,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry"
+        ]
+      },
+      "itemLevel": 40,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "boss-29030101",
+      "level": 28,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 3
+      },
+      "source": {
+        "node": "mond-road",
+        "enemyId": "mond-road-1",
+        "sourceLevel": 1,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road"
+        ]
+      },
+      "itemLevel": 21,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          19
+        ],
+        "amber": [
+          38,
+          133,
+          16,
+          29,
+          32
+        ]
+      }
+    },
+    {
+      "boss": "boss-29030101",
+      "level": 28,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "sites-hunt-7157",
+        "enemyId": "sites-hunt-7157-1",
+        "sourceLevel": 13,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "sites-hunt-7157"
+        ]
+      },
+      "itemLevel": 33,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "boss-29030101",
+      "level": 28,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "liyue-entry",
+        "enemyId": "liyue-entry-1",
+        "sourceLevel": 20,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry"
+        ]
+      },
+      "itemLevel": 40,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "boss-29080101",
+      "level": 68,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 3
+      },
+      "source": {
+        "node": "sites-hunt-7121",
+        "enemyId": "sites-hunt-7121-1",
+        "sourceLevel": 38,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-wp-32",
+          "oceanid-approach",
+          "sites-hunt-7121"
+        ]
+      },
+      "itemLevel": 58,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          19
+        ],
+        "amber": [
+          38,
+          133,
+          16,
+          29,
+          32
+        ]
+      }
+    },
+    {
+      "boss": "boss-29080101",
+      "level": 68,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 52,
+        "itemLevel": 72,
+        "rarity": 4
+      },
+      "source": {
+        "node": "spine-lee-walk",
+        "enemyId": "spine-lee-beetle-1",
+        "sourceLevel": 52,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "dragonspine-camp",
+          "spine-observation-shelf",
+          "spine-wind-notch",
+          "spine-lee-walk"
+        ]
+      },
+      "itemLevel": 72,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          135,
+          75,
+          29,
+          17
+        ],
+        "amber": [
+          146,
+          138,
+          81,
+          88,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "boss-29080101",
+      "level": 68,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 52,
+        "itemLevel": 72,
+        "rarity": 5
+      },
+      "source": {
+        "node": "sites-hunt-12794",
+        "enemyId": "sites-hunt-12794-1",
+        "sourceLevel": 59,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "maguu-approach",
+          "sites-hunt-12794"
+        ]
+      },
+      "itemLevel": 79,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          5007,
+          776,
+          1772,
+          346
+        ],
+        "amber": [
+          1065,
+          13318,
+          4482,
+          6064,
+          468
+        ]
+      }
+    },
+    {
+      "boss": "boss-29150101",
+      "level": 144,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 115,
+        "itemLevel": 135,
+        "rarity": 3
+      },
+      "source": {
+        "node": "natlan-east-valley-rocks",
+        "enemyId": "natlan-east-valley-rocks-1",
+        "sourceLevel": 115,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "nat-wp-72413",
+          "nat-wp-72414",
+          "natlan-east-valley-rocks"
+        ]
+      },
+      "itemLevel": 135,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          125,
+          210,
+          32
+        ],
+        "amber": [
+          63,
+          514,
+          199,
+          235,
+          219
+        ]
+      }
+    },
+    {
+      "boss": "boss-29150101",
+      "level": 144,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 130,
+        "itemLevel": 150,
+        "rarity": 4
+      },
+      "source": {
+        "node": "nod-field",
+        "enemyId": "nod-field-1",
+        "sourceLevel": 120,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field"
+        ]
+      },
+      "itemLevel": 140,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          55
+        ],
+        "amber": [
+          63,
+          133,
+          16,
+          29,
+          72
+        ]
+      }
+    },
+    {
+      "boss": "boss-29150101",
+      "level": 144,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 133,
+        "itemLevel": 153,
+        "rarity": 5
+      },
+      "source": {
+        "node": "nod-west-frost-slope",
+        "enemyId": "nod-west-frost-slope-1",
+        "sourceLevel": 133,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-wp-88139",
+          "nod-wp-88140",
+          "nod-wp-88144",
+          "nod-west-frost-slope"
+        ]
+      },
+      "itemLevel": 153,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          288,
+          75,
+          190,
+          17
+        ],
+        "amber": [
+          82,
+          138,
+          124,
+          242,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "level": 44,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 3
+      },
+      "source": {
+        "node": "sites-hunt-7157",
+        "enemyId": "sites-hunt-7157-1",
+        "sourceLevel": 13,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "sites-hunt-7157"
+        ]
+      },
+      "itemLevel": 33,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          19
+        ],
+        "amber": [
+          38,
+          133,
+          16,
+          29,
+          32
+        ]
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "level": 44,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "liyue-entry",
+        "enemyId": "liyue-entry-1",
+        "sourceLevel": 20,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry"
+        ]
+      },
+      "itemLevel": 40,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "boss-29050101",
+      "level": 44,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "liyue-quarry-scree",
+        "enemyId": "liyue-quarry-scree-1",
+        "sourceLevel": 34,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-wp-104",
+          "liyue-quarry-scree"
+        ]
+      },
+      "itemLevel": 54,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "boss-29091101",
+      "level": 104,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 74,
+        "itemLevel": 94,
+        "rarity": 3
+      },
+      "source": {
+        "node": "sumeru-north-bank-terraces",
+        "enemyId": "sumeru-north-bank-terraces-1",
+        "sourceLevel": 74,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sum-wp-28738",
+          "sum-wp-28745",
+          "sumeru-north-bank-terraces"
+        ]
+      },
+      "itemLevel": 94,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          32
+        ],
+        "amber": [
+          63,
+          133,
+          16,
+          179,
+          55
+        ]
+      }
+    },
+    {
+      "boss": "boss-29091101",
+      "level": 104,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 84,
+        "itemLevel": 104,
+        "rarity": 4
+      },
+      "source": {
+        "node": "branch-hunt-64836",
+        "enemyId": "branch-hunt-64836-1",
+        "sourceLevel": 84,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "chenyu-camp",
+          "liyue-wp-64825",
+          "liyue-wp-64842",
+          "liyue-wp-64836",
+          "branch-hunt-64836"
+        ]
+      },
+      "itemLevel": 104,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          43,
+          10,
+          3,
+          19
+        ],
+        "amber": [
+          95,
+          133,
+          16,
+          29,
+          55
+        ]
+      }
+    },
+    {
+      "boss": "boss-29091101",
+      "level": 104,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 95,
+        "itemLevel": 115,
+        "rarity": 5
+      },
+      "source": {
+        "node": "fontaine-beryl-foothills",
+        "enemyId": "fontaine-beryl-foothills-1",
+        "sourceLevel": 95,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "sites-hunt-50034",
+          "fon-wp-50035",
+          "fon-wp-50037",
+          "sites-corridor-beryl-ledge",
+          "fon-wp-50036",
+          "fontaine-beryl-foothills"
+        ]
+      },
+      "itemLevel": 115,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1764,
+          458,
+          242,
+          17
+        ],
+        "amber": [
+          933,
+          138,
+          548,
+          1302,
+          36
+        ]
+      }
+    },
+    {
+      "boss": "boss-29020101",
+      "level": 24,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 3
+      },
+      "source": {
+        "node": "mond-road",
+        "enemyId": "mond-road-1",
+        "sourceLevel": 1,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road"
+        ]
+      },
+      "itemLevel": 21,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          19
+        ],
+        "amber": [
+          38,
+          133,
+          16,
+          29,
+          32
+        ]
+      }
+    },
+    {
+      "boss": "boss-29020101",
+      "level": 24,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "mond-road",
+        "enemyId": "mond-road-1",
+        "sourceLevel": 1,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road"
+        ]
+      },
+      "itemLevel": 21,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "boss-29020101",
+      "level": 24,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "sites-hunt-7157",
+        "enemyId": "sites-hunt-7157-1",
+        "sourceLevel": 13,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "sites-hunt-7157"
+        ]
+      },
+      "itemLevel": 33,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "boss-29060201",
+      "level": 48,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 3
+      },
+      "source": {
+        "node": "liyue-entry",
+        "enemyId": "liyue-entry-1",
+        "sourceLevel": 20,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry"
+        ]
+      },
+      "itemLevel": 40,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          19
+        ],
+        "amber": [
+          38,
+          133,
+          16,
+          29,
+          32
+        ]
+      }
+    },
+    {
+      "boss": "boss-29060201",
+      "level": 48,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "liyue-quarry-scree",
+        "enemyId": "liyue-quarry-scree-1",
+        "sourceLevel": 34,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-wp-104",
+          "liyue-quarry-scree"
+        ]
+      },
+      "itemLevel": 54,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "boss-29060201",
+      "level": 48,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "sites-hunt-7121",
+        "enemyId": "sites-hunt-7121-1",
+        "sourceLevel": 38,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-wp-32",
+          "oceanid-approach",
+          "sites-hunt-7121"
+        ]
+      },
+      "itemLevel": 58,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "boss-29070101",
+      "level": 64,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 3
+      },
+      "source": {
+        "node": "liyue-quarry-scree",
+        "enemyId": "liyue-quarry-scree-1",
+        "sourceLevel": 34,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-wp-104",
+          "liyue-quarry-scree"
+        ]
+      },
+      "itemLevel": 54,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          19
+        ],
+        "amber": [
+          38,
+          133,
+          16,
+          29,
+          32
+        ]
+      }
+    },
+    {
+      "boss": "boss-29070101",
+      "level": 64,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 52,
+        "itemLevel": 72,
+        "rarity": 4
+      },
+      "source": {
+        "node": "inazuma-road",
+        "enemyId": "inazuma-road-2",
+        "sourceLevel": 40,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road"
+        ]
+      },
+      "itemLevel": 60,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          135,
+          75,
+          29,
+          17
+        ],
+        "amber": [
+          146,
+          138,
+          81,
+          88,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "boss-29070101",
+      "level": 64,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 52,
+        "itemLevel": 72,
+        "rarity": 5
+      },
+      "source": {
+        "node": "sites-hunt-7164",
+        "enemyId": "sites-hunt-7164-1",
+        "sourceLevel": 55,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "dragonspine-camp",
+          "mond-wp-6601",
+          "mond-wp-6594",
+          "mond-wp-6608",
+          "mond-wp-6609",
+          "sites-hunt-7164"
+        ]
+      },
+      "itemLevel": 75,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          5007,
+          776,
+          1772,
+          346
+        ],
+        "amber": [
+          1065,
+          13318,
+          4482,
+          6064,
+          468
+        ]
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "level": 20,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 3
+      },
+      "source": {
+        "node": "mond-road",
+        "enemyId": "mond-road-1",
+        "sourceLevel": 1,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road"
+        ]
+      },
+      "itemLevel": 21,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          19
+        ],
+        "amber": [
+          38,
+          133,
+          16,
+          29,
+          32
+        ]
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "level": 20,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "mond-road",
+        "enemyId": "mond-road-1",
+        "sourceLevel": 1,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road"
+        ]
+      },
+      "itemLevel": 21,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "boss-29010101",
+      "level": 20,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "sites-hunt-7157",
+        "enemyId": "sites-hunt-7157-1",
+        "sourceLevel": 13,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "sites-hunt-7157"
+        ]
+      },
+      "itemLevel": 33,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "boss-29130201",
+      "level": 132,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 95,
+        "itemLevel": 115,
+        "rarity": 3
+      },
+      "source": {
+        "node": "natlan-entry",
+        "enemyId": "natlan-entry-1",
+        "sourceLevel": 100,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry"
+        ]
+      },
+      "itemLevel": 120,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          125,
+          210,
+          32
+        ],
+        "amber": [
+          63,
+          514,
+          199,
+          235,
+          219
+        ]
+      }
+    },
+    {
+      "boss": "boss-29130201",
+      "level": 132,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 110,
+        "itemLevel": 130,
+        "rarity": 4
+      },
+      "source": {
+        "node": "natlan-terrace-red-clay",
+        "enemyId": "natlan-terrace-red-clay-1",
+        "sourceLevel": 110,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "nat-wp-72413",
+          "nat-wp-72414",
+          "nat-wp-72440",
+          "natlan-terrace-red-clay"
+        ]
+      },
+      "itemLevel": 130,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          43,
+          10,
+          3,
+          19
+        ],
+        "amber": [
+          95,
+          133,
+          16,
+          29,
+          55
+        ]
+      }
+    },
+    {
+      "boss": "boss-29130201",
+      "level": 132,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 115,
+        "itemLevel": 135,
+        "rarity": 5
+      },
+      "source": {
+        "node": "nod-field",
+        "enemyId": "nod-field-1",
+        "sourceLevel": 120,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field"
+        ]
+      },
+      "itemLevel": 140,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          288,
+          75,
+          190,
+          17
+        ],
+        "amber": [
+          82,
+          138,
+          124,
+          242,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "boss-29122000",
+      "level": 112,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 82,
+        "itemLevel": 102,
+        "rarity": 3
+      },
+      "source": {
+        "node": "branch-hunt-64846",
+        "enemyId": "branch-hunt-64846-1",
+        "sourceLevel": 82,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "chenyu-camp",
+          "chenyu-depth",
+          "liyue-wp-64846",
+          "branch-hunt-64846"
+        ]
+      },
+      "itemLevel": 102,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          125,
+          210,
+          32
+        ],
+        "amber": [
+          63,
+          514,
+          199,
+          235,
+          219
+        ]
+      }
+    },
+    {
+      "boss": "boss-29122000",
+      "level": 112,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 91,
+        "itemLevel": 111,
+        "rarity": 4
+      },
+      "source": {
+        "node": "fontaine-beryl-bank",
+        "enemyId": "fontaine-beryl-bank-1",
+        "sourceLevel": 91,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "sites-hunt-50034",
+          "fon-wp-50035",
+          "fontaine-beryl-bank"
+        ]
+      },
+      "itemLevel": 111,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          43,
+          10,
+          3,
+          19
+        ],
+        "amber": [
+          95,
+          133,
+          16,
+          29,
+          55
+        ]
+      }
+    },
+    {
+      "boss": "boss-29122000",
+      "level": 112,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 95,
+        "itemLevel": 115,
+        "rarity": 5
+      },
+      "source": {
+        "node": "natlan-entry",
+        "enemyId": "natlan-entry-1",
+        "sourceLevel": 100,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry"
+        ]
+      },
+      "itemLevel": 120,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1764,
+          458,
+          242,
+          17
+        ],
+        "amber": [
+          933,
+          138,
+          548,
+          1302,
+          36
+        ]
+      }
+    },
+    {
+      "boss": "boss-29091001",
+      "level": 88,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 52,
+        "itemLevel": 72,
+        "rarity": 3
+      },
+      "source": {
+        "node": "sites-hunt-12794",
+        "enemyId": "sites-hunt-12794-1",
+        "sourceLevel": 59,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "maguu-approach",
+          "sites-hunt-12794"
+        ]
+      },
+      "itemLevel": 79,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          32
+        ],
+        "amber": [
+          63,
+          133,
+          16,
+          179,
+          55
+        ]
+      }
+    },
+    {
+      "boss": "boss-29091001",
+      "level": 88,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 69,
+        "itemLevel": 89,
+        "rarity": 4
+      },
+      "source": {
+        "node": "sumeru-north-forest-floor",
+        "enemyId": "sumeru-north-forest-floor-1",
+        "sourceLevel": 69,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sum-wp-28740",
+          "sum-wp-28741",
+          "sumeru-north-forest-floor"
+        ]
+      },
+      "itemLevel": 89,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          135,
+          75,
+          29,
+          17
+        ],
+        "amber": [
+          146,
+          138,
+          81,
+          88,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "boss-29091001",
+      "level": 88,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 78,
+        "itemLevel": 98,
+        "rarity": 5
+      },
+      "source": {
+        "node": "branch-hunt-64842",
+        "enemyId": "branch-hunt-64842-1",
+        "sourceLevel": 78,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "chenyu-camp",
+          "liyue-wp-64825",
+          "liyue-wp-64842",
+          "branch-hunt-64842"
+        ]
+      },
+      "itemLevel": 98,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          5007,
+          776,
+          1772,
+          346
+        ],
+        "amber": [
+          1065,
+          13318,
+          4482,
+          6064,
+          468
+        ]
+      }
+    },
+    {
+      "boss": "original-tide-surveyor",
+      "level": 30,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 3
+      },
+      "source": {
+        "node": "mond-road",
+        "enemyId": "mond-road-1",
+        "sourceLevel": 1,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road"
+        ]
+      },
+      "itemLevel": 21,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          19
+        ],
+        "amber": [
+          38,
+          133,
+          16,
+          29,
+          32
+        ]
+      }
+    },
+    {
+      "boss": "original-tide-surveyor",
+      "level": 30,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "sites-hunt-7157",
+        "enemyId": "sites-hunt-7157-1",
+        "sourceLevel": 13,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "sites-hunt-7157"
+        ]
+      },
+      "itemLevel": 33,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "original-tide-surveyor",
+      "level": 30,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "liyue-entry",
+        "enemyId": "liyue-entry-1",
+        "sourceLevel": 20,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry"
+        ]
+      },
+      "itemLevel": 40,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "original-twin-shuttle-loom",
+      "level": 34,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 3
+      },
+      "source": {
+        "node": "mond-road",
+        "enemyId": "mond-road-1",
+        "sourceLevel": 1,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road"
+        ]
+      },
+      "itemLevel": 21,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          19
+        ],
+        "amber": [
+          38,
+          133,
+          16,
+          29,
+          32
+        ]
+      }
+    },
+    {
+      "boss": "original-twin-shuttle-loom",
+      "level": 34,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "sites-hunt-7157",
+        "enemyId": "sites-hunt-7157-1",
+        "sourceLevel": 13,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "sites-hunt-7157"
+        ]
+      },
+      "itemLevel": 33,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "original-twin-shuttle-loom",
+      "level": 34,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 34,
+        "itemLevel": 54,
+        "rarity": 4
+      },
+      "source": {
+        "node": "liyue-entry",
+        "enemyId": "liyue-entry-1",
+        "sourceLevel": 20,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry"
+        ]
+      },
+      "itemLevel": 40,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          82,
+          1917,
+          776,
+          242,
+          17
+        ],
+        "amber": [
+          1065,
+          968,
+          811,
+          1737,
+          346
+        ]
+      }
+    },
+    {
+      "boss": "farka",
+      "level": 152,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 115,
+        "itemLevel": 135,
+        "rarity": 3
+      },
+      "source": {
+        "node": "nod-field",
+        "enemyId": "nod-field-1",
+        "sourceLevel": 120,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field"
+        ]
+      },
+      "itemLevel": 140,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          728,
+          455,
+          263,
+          235,
+          32
+        ],
+        "amber": [
+          930,
+          4139,
+          864,
+          561,
+          219
+        ]
+      }
+    },
+    {
+      "boss": "farka",
+      "level": 152,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 133,
+        "itemLevel": 153,
+        "rarity": 4
+      },
+      "source": {
+        "node": "nod-west-frost-slope",
+        "enemyId": "nod-west-frost-slope-1",
+        "sourceLevel": 133,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-wp-88139",
+          "nod-wp-88140",
+          "nod-wp-88144",
+          "nod-west-frost-slope"
+        ]
+      },
+      "itemLevel": 153,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          55
+        ],
+        "amber": [
+          63,
+          133,
+          16,
+          29,
+          72
+        ]
+      }
+    },
+    {
+      "boss": "farka",
+      "level": 152,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 149,
+        "itemLevel": 169,
+        "rarity": 5
+      },
+      "source": {
+        "node": "sites-hunt-88122",
+        "enemyId": "sites-hunt-88122-1",
+        "sourceLevel": 140,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-wp-88139",
+          "sites-hunt-88122"
+        ]
+      },
+      "itemLevel": 160,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          288,
+          75,
+          190,
+          17
+        ],
+        "amber": [
+          82,
+          138,
+          124,
+          242,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "beidou",
+      "level": 165,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 133,
+        "itemLevel": 153,
+        "rarity": 3
+      },
+      "source": {
+        "node": "winter-frontier-switchback",
+        "enemyId": "winter-frontier-switchback-1",
+        "sourceLevel": 136,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-town",
+          "winter-frontier-switchback"
+        ]
+      },
+      "itemLevel": 156,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          728,
+          455,
+          263,
+          235,
+          32
+        ],
+        "amber": [
+          930,
+          4139,
+          864,
+          561,
+          219
+        ]
+      }
+    },
+    {
+      "boss": "beidou",
+      "level": 165,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 149,
+        "itemLevel": 169,
+        "rarity": 4
+      },
+      "source": {
+        "node": "white-pass-woods",
+        "enemyId": "white-pass-woods-1",
+        "sourceLevel": 148,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-town",
+          "snezhnaya-entry",
+          "snezhnaya-hub",
+          "snezhnaya-field",
+          "white-pass-cut",
+          "white-pass-woods"
+        ]
+      },
+      "itemLevel": 168,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          55
+        ],
+        "amber": [
+          63,
+          133,
+          16,
+          29,
+          72
+        ]
+      }
+    },
+    {
+      "boss": "beidou",
+      "level": 165,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 150,
+        "itemLevel": 170,
+        "rarity": 5
+      },
+      "source": {
+        "node": "white-pass-ridge",
+        "enemyId": "white-pass-ridge-1",
+        "sourceLevel": 155,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-town",
+          "snezhnaya-entry",
+          "snezhnaya-hub",
+          "snezhnaya-field",
+          "white-pass-cut",
+          "white-pass-woods",
+          "white-pass-ridge"
+        ]
+      },
+      "itemLevel": 175,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          288,
+          75,
+          190,
+          17
+        ],
+        "amber": [
+          82,
+          138,
+          124,
+          242,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "wanderer",
+      "level": 157,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 130,
+        "itemLevel": 150,
+        "rarity": 3
+      },
+      "source": {
+        "node": "nod-north-spruce-shelves",
+        "enemyId": "nod-north-spruce-shelves-1",
+        "sourceLevel": 130,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-wp-88139",
+          "nod-wp-88140",
+          "nod-wp-88145",
+          "nod-north-spruce-shelves"
+        ]
+      },
+      "itemLevel": 150,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          728,
+          455,
+          263,
+          235,
+          32
+        ],
+        "amber": [
+          930,
+          4139,
+          864,
+          561,
+          219
+        ]
+      }
+    },
+    {
+      "boss": "wanderer",
+      "level": 157,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 133,
+        "itemLevel": 153,
+        "rarity": 4
+      },
+      "source": {
+        "node": "winter-frontier-switchback",
+        "enemyId": "winter-frontier-switchback-1",
+        "sourceLevel": 136,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-town",
+          "winter-frontier-switchback"
+        ]
+      },
+      "itemLevel": 156,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          3,
+          55
+        ],
+        "amber": [
+          63,
+          133,
+          16,
+          29,
+          72
+        ]
+      }
+    },
+    {
+      "boss": "wanderer",
+      "level": 157,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 149,
+        "itemLevel": 169,
+        "rarity": 5
+      },
+      "source": {
+        "node": "white-pass-woods",
+        "enemyId": "white-pass-woods-1",
+        "sourceLevel": 148,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-town",
+          "snezhnaya-entry",
+          "snezhnaya-hub",
+          "snezhnaya-field",
+          "white-pass-cut",
+          "white-pass-woods"
+        ]
+      },
+      "itemLevel": 168,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          288,
+          75,
+          190,
+          17
+        ],
+        "amber": [
+          82,
+          138,
+          124,
+          242,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "capitano",
+      "level": 195,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 150,
+        "itemLevel": 170,
+        "rarity": 3
+      },
+      "source": {
+        "node": "aurora-ice-shelf",
+        "enemyId": "aurora-ice-shelf-1-1",
+        "sourceLevel": 165,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-town",
+          "snezhnaya-entry",
+          "snezhnaya-hub",
+          "sne-wp-100695",
+          "white-pass-station",
+          "aurora-ice-cut",
+          "aurora-ice-shelf"
+        ]
+      },
+      "itemLevel": 185,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          179,
+          32
+        ],
+        "amber": [
+          63,
+          133,
+          125,
+          210,
+          55
+        ]
+      }
+    },
+    {
+      "boss": "capitano",
+      "level": 195,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 186,
+        "itemLevel": 206,
+        "rarity": 5
+      },
+      "source": {
+        "node": "aurora-mineral-terraces",
+        "enemyId": "aurora-mineral-terraces-1-1",
+        "sourceLevel": 175,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-town",
+          "snezhnaya-entry",
+          "snezhnaya-hub",
+          "sne-wp-100695",
+          "white-pass-station",
+          "aurora-ice-cut",
+          "aurora-ice-shelf",
+          "aurora-steam-channel",
+          "aurora-mineral-terraces"
+        ]
+      },
+      "itemLevel": 195,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          43,
+          16,
+          3,
+          17
+        ],
+        "amber": [
+          82,
+          138,
+          22,
+          29,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "capitano",
+      "level": 195,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 186,
+        "itemLevel": 206,
+        "rarity": 5
+      },
+      "source": {
+        "node": "dawn-vein-deep",
+        "enemyId": "dawn-vein-deep-1-1",
+        "sourceLevel": 185,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-town",
+          "snezhnaya-entry",
+          "snezhnaya-hub",
+          "sne-wp-100695",
+          "white-pass-station",
+          "aurora-ice-cut",
+          "aurora-ice-shelf",
+          "aurora-steam-channel",
+          "aurora-mineral-terraces",
+          "dawn-vein-mine",
+          "dawn-vein-deep"
+        ]
+      },
+      "itemLevel": 205,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          43,
+          16,
+          3,
+          17
+        ],
+        "amber": [
+          82,
+          138,
+          22,
+          29,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "xbalanque",
+      "level": 188,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 150,
+        "itemLevel": 170,
+        "rarity": 3
+      },
+      "source": {
+        "node": "sites-hunt-100706",
+        "enemyId": "sites-hunt-100706-1",
+        "sourceLevel": 159,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-town",
+          "snezhnaya-entry",
+          "snezhnaya-hub",
+          "snezhnaya-field",
+          "white-pass-cut",
+          "sites-hunt-100706"
+        ]
+      },
+      "itemLevel": 179,
+      "rarity": 3,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          728,
+          455,
+          263,
+          235,
+          32
+        ],
+        "amber": [
+          930,
+          4139,
+          864,
+          561,
+          219
+        ]
+      }
+    },
+    {
+      "boss": "xbalanque",
+      "level": 188,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 150,
+        "itemLevel": 170,
+        "rarity": 4
+      },
+      "source": {
+        "node": "aurora-steam-channel",
+        "enemyId": "aurora-steam-channel-1-1",
+        "sourceLevel": 170,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-town",
+          "snezhnaya-entry",
+          "snezhnaya-hub",
+          "sne-wp-100695",
+          "white-pass-station",
+          "aurora-ice-cut",
+          "aurora-ice-shelf",
+          "aurora-steam-channel"
+        ]
+      },
+      "itemLevel": 190,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          43,
+          16,
+          3,
+          17
+        ],
+        "amber": [
+          82,
+          138,
+          22,
+          29,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "xbalanque",
+      "level": 188,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 186,
+        "itemLevel": 206,
+        "rarity": 5
+      },
+      "source": {
+        "node": "sites-nsp-02",
+        "enemyId": "sites-nsp-02-1",
+        "sourceLevel": 177,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-special-camp",
+          "sites-nsp-02"
+        ]
+      },
+      "itemLevel": 197,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          43,
+          16,
+          3,
+          17
+        ],
+        "amber": [
+          82,
+          138,
+          22,
+          29,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "rerir",
+      "level": 193,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 150,
+        "itemLevel": 170,
+        "rarity": 3
+      },
+      "source": {
+        "node": "aurora-ice-shelf",
+        "enemyId": "aurora-ice-shelf-1-1",
+        "sourceLevel": 165,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-town",
+          "snezhnaya-entry",
+          "snezhnaya-hub",
+          "sne-wp-100695",
+          "white-pass-station",
+          "aurora-ice-cut",
+          "aurora-ice-shelf"
+        ]
+      },
+      "itemLevel": 185,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          179,
+          32
+        ],
+        "amber": [
+          63,
+          133,
+          125,
+          210,
+          55
+        ]
+      }
+    },
+    {
+      "boss": "rerir",
+      "level": 193,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 186,
+        "itemLevel": 206,
+        "rarity": 5
+      },
+      "source": {
+        "node": "aurora-mineral-terraces",
+        "enemyId": "aurora-mineral-terraces-1-1",
+        "sourceLevel": 175,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-town",
+          "snezhnaya-entry",
+          "snezhnaya-hub",
+          "sne-wp-100695",
+          "white-pass-station",
+          "aurora-ice-cut",
+          "aurora-ice-shelf",
+          "aurora-steam-channel",
+          "aurora-mineral-terraces"
+        ]
+      },
+      "itemLevel": 195,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          43,
+          16,
+          3,
+          17
+        ],
+        "amber": [
+          82,
+          138,
+          22,
+          29,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "rerir",
+      "level": 193,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 186,
+        "itemLevel": 206,
+        "rarity": 5
+      },
+      "source": {
+        "node": "sites-nsp-05",
+        "enemyId": "sites-nsp-05-1",
+        "sourceLevel": 184,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-special-camp",
+          "sites-nsp-02",
+          "sites-nsp-03",
+          "sites-nsp-05"
+        ]
+      },
+      "itemLevel": 204,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          43,
+          16,
+          3,
+          17
+        ],
+        "amber": [
+          82,
+          138,
+          22,
+          29,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "ronova",
+      "level": 200,
+      "gear": "early",
+      "legacy": {
+        "sourceLevel": 186,
+        "itemLevel": 206,
+        "rarity": 4
+      },
+      "source": {
+        "node": "aurora-steam-channel",
+        "enemyId": "aurora-steam-channel-1-1",
+        "sourceLevel": 170,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-town",
+          "snezhnaya-entry",
+          "snezhnaya-hub",
+          "sne-wp-100695",
+          "white-pass-station",
+          "aurora-ice-cut",
+          "aurora-ice-shelf",
+          "aurora-steam-channel"
+        ]
+      },
+      "itemLevel": 190,
+      "rarity": 4,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          30,
+          15,
+          10,
+          179,
+          32
+        ],
+        "amber": [
+          63,
+          133,
+          125,
+          210,
+          55
+        ]
+      }
+    },
+    {
+      "boss": "ronova",
+      "level": 200,
+      "gear": "current",
+      "legacy": {
+        "sourceLevel": 186,
+        "itemLevel": 206,
+        "rarity": 5
+      },
+      "source": {
+        "node": "dawn-vein-mine",
+        "enemyId": "dawn-vein-mine-1-1",
+        "sourceLevel": 180,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-town",
+          "snezhnaya-entry",
+          "snezhnaya-hub",
+          "sne-wp-100695",
+          "white-pass-station",
+          "aurora-ice-cut",
+          "aurora-ice-shelf",
+          "aurora-steam-channel",
+          "aurora-mineral-terraces",
+          "dawn-vein-mine"
+        ]
+      },
+      "itemLevel": 200,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          43,
+          16,
+          3,
+          17
+        ],
+        "amber": [
+          82,
+          138,
+          22,
+          29,
+          19
+        ]
+      }
+    },
+    {
+      "boss": "ronova",
+      "level": 200,
+      "gear": "advanced",
+      "legacy": {
+        "sourceLevel": 188,
+        "itemLevel": 208,
+        "rarity": 5
+      },
+      "source": {
+        "node": "dawn-glass-ridge",
+        "enemyId": "dawn-glass-ridge-1-1",
+        "sourceLevel": 190,
+        "dropDelta": 0,
+        "gateRoute": [
+          "mond-road",
+          "mond-border",
+          "liyue-entry",
+          "liyue-harbor",
+          "liyue-ferry",
+          "inazuma-port",
+          "inazuma-road",
+          "inazuma-town",
+          "sumeru-entry",
+          "sumeru-hub",
+          "sumeru-field",
+          "fontaine-entry",
+          "fontaine-hub",
+          "fontaine-field",
+          "natlan-entry",
+          "natlan-hub",
+          "natlan-quarry-road",
+          "natlan-field",
+          "natlan-port",
+          "natlan-voyage",
+          "nod-port",
+          "nod-field",
+          "nod-town",
+          "snezhnaya-entry",
+          "snezhnaya-hub",
+          "sne-wp-100695",
+          "white-pass-station",
+          "aurora-ice-cut",
+          "aurora-ice-shelf",
+          "aurora-steam-channel",
+          "aurora-mineral-terraces",
+          "dawn-vein-mine",
+          "dawn-vein-deep",
+          "dawn-glass-ridge"
+        ]
+      },
+      "itemLevel": 210,
+      "rarity": 5,
+      "firstMatchingDropBySlot": {
+        "traveler": [
+          38,
+          43,
+          16,
+          3,
+          17
+        ],
+        "amber": [
+          82,
+          138,
+          22,
+          29,
+          19
+        ]
+      }
+    }
+  ]
+}
