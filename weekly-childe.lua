@@ -544,6 +544,18 @@ return function(C)
    if c.ring then
     rect(c.ring-37,e.y-61,74,9,'#b595f2');rect(c.ring-20,e.y-78,40,11,'#e4dbff')
    end
+   if c.id=='WC10' and not c.cancelled and c.tick>=156 and c.tick<174 and c.land then
+    local fade=1-(c.tick-156)/18
+    for i=-2,2 do rect(c.land+i*22-3,c.floor-44+math.abs(i)*6,6,34,'#e4dbff',.72*fade) end
+   elseif c.id=='WC12' and c.points and c.tick>=180 and c.tick<390 then
+    for _,px in ipairs(c.points) do
+     rect(px-32,c.floor-220,64,14,'#583c8b',.72);rect(px-18,c.floor-214,36,6,'#e4dbff',.68)
+    end
+   elseif c.id=='WC02' and c.points and c.tick>=90 and c.tick<150 then
+    for _,px in ipairs(c.points) do
+     rect(px-10,c.rainY-92,20,92,'#71bffe',.42);rect(px-4,c.rainY-92,8,92,'#e6f8ff',.65)
+    end
+   end
   end
   local lean,dip,pull,release=childePose(w,c)
   local bodyArt=C.childeWeeklyArt[w.form==3 and 'foul' or 'human']

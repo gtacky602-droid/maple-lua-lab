@@ -753,7 +753,22 @@ return function(C)
    v.objects[#v.objects+1]={kind=o.kind,id=o.id,x=o.x,units=o.hp,max=o.maxhp}
   end
   for _,p in ipairs(c.shots) do
+   local tailDir=p.dx>=0 and -1 or 1
+   rect(p.x+tailDir*(p.r+12),p.y-3,14,6,p.color,.45)
    rect(p.x-p.r,p.y-7,2*p.r,14,p.color);rect(p.x-6,p.y-5,12,10,pale)
+  end
+  if c.key=='WG07' and c.t>=120 and c.t<204 then
+   local closing=c.t>=186
+   rect(c.mark-34,e.y-76,12,72,violet,.78);rect(c.mark+22,e.y-76,12,72,violet,.78)
+   if closing then rect(c.mark-22,e.y-64,44,18,pale,.82) end
+  elseif c.key=='WG08' and c.t>=42 and c.t<198 then
+   for i=1,3 do
+    local sx=project(w,spec,c.mark+(i-2)*126,32)
+    rect(sx-26,e.y-6,52,4,'#382144',.72)
+   end
+  elseif c.key=='WG10' and c.t>=150 and c.t<220 then
+   rect(e.x+(c.breathDir or c.dir)*36-10,e.y-108,20,16,ember,.86)
+   rect(e.x+(c.breathDir or c.dir)*36-5,e.y-104,10,8,pale,.92)
   end
   if c.key=='WG05' and c.trial and c.t<c.move.projectiles[1].spawn_ticks[1] then
    v.largeOrbWarning=true

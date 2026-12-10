@@ -537,9 +537,16 @@ return function(C)
     drawWaveZone(layer,c,spec.floorY,s.camera,rect)
    elseif m=='blades' and c.startX then
     text(layer,e.x,270,'低 → 高 → 低（1.5秒間隔）',wind)
-    for i,spawn in ipairs({96,186,276})do if t<spawn then
-     local y=i==2 and 355 or 452;line(layer,math.min(c.startX,c.finishX),math.max(c.startX,c.finishX),y,wind..'66')
-    end end
+    for i,spawn in ipairs({96,186,276})do
+     local dy=i==2 and 246 or 258
+     rect(layer,e.x-18+i*12,dy,7,7,t<spawn and wind or pale)
+     if t<spawn then
+      local y=i==2 and 355 or 452;line(layer,math.min(c.startX,c.finishX),math.max(c.startX,c.finishX),y,wind..'66')
+     end
+    end
+   elseif m=='dash' and t>=108 and t<138 then
+    local q=1-(t-108)/30
+    for dx=-48,48,24 do rect(layer,e.x+dx-8,472,16,4,ice..string.format('%02x',math.floor(170*q))) end
    elseif m=='interlude' then
     if t>=60 and t<174 then line(layer,120,840,476,ice);text(layer,72,420,'→',pale,35)end
     if t>=228 and t<342 then line(layer,120,840,476,ice);text(layer,888,420,'←',pale,35)end
