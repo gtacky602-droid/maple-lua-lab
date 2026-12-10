@@ -53,3 +53,20 @@ export function installQuarryKeeperSheet(source, canonical) {
   return head+art+draw+"\n if e.spawnId=='liyue-quarry-storage-keeper' then return drawQuarryKeeperSheet(f,s,e,c) end"
     +tail.replace(old+'\n','');
 }
+
+export function installWatchtowerSheet(source, canonical) {
+  const draw='function C.drawEnemyIdleArt(f,s,e,d,c)';
+  const old=" if e.spawnId=='mond-watchtower-1' then drawWatchtowerShield(f,s,e) end";
+  const previous=' local watchtowerShield=';
+  const start=' local function watchtowerPose(';
+  const next=' local quarryKeeperLights=';
+  const lua=source.replaceAll('\r\n','\n');
+  assert.equal(lua.split(draw).length,2);
+  assert.equal(lua.split(previous).length,2);
+  assert.equal(lua.split(old).length,2);
+  assert.equal(canonical.split(start).length,2);
+  const art=start+canonical.split(start)[1].split(next)[0];
+  const trimmed=lua.slice(0,lua.indexOf(previous))+art+lua.slice(lua.indexOf(next,lua.indexOf(previous)));
+  return trimmed.replace(draw, draw+"\n if e.spawnId=='mond-watchtower-1' then return drawWatchtowerSheet(f,s,e,c) end")
+    .replace(old+'\n','');
+}

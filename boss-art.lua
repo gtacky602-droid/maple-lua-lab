@@ -489,29 +489,36 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
   local left=a.dir<0 and art.left
   C.drawTallerHumanArt(f,left or art,a.x-s.camera,a.y,art.height,mode,profile,a.dir<0 and not left,nil,s.t)
  end
- local watchtowerShield=(function()
-  local outline,shadow,wood,lit,brass,linen,teal=
-   '#221a20','#503337','#865235','#bd8250','#d3a65e','#efdeaa','#3e8d85'
-  return {
-   {-3,0,20,3,outline},{-7,3,28,33,outline},{-4,36,22,5,outline},
-   {1,41,12,3,outline},{-5,5,24,30,shadow},{-2,3,17,3,brass},
-   {-3,8,6,26,wood},{4,7,6,30,lit},{11,8,6,26,wood},{3,35,11,4,wood},
-   {-4,12,22,3,brass},{-4,28,22,3,brass},
-   {-4,11,3,5,linen},{15,11,3,5,linen},{-4,27,3,5,linen},{15,27,3,5,linen},
-   {5,17,4,9,linen},{2,19,10,4,linen},{6,20,2,3,teal},
-   {15,30,6,4,teal},{18,33,5,8,teal},{18,38,2,4,linen}
-  }
- end)()
- local function drawWatchtowerShield(f,s,e)
-  local lift=e.warning>0 and -4 or math.floor(math.sin(s.t*4)+.5)
-  local x,y=math.floor(e.x-s.camera),math.floor(e.y-54+lift)
-  for _,piece in ipairs(watchtowerShield) do
-   local dx,dy,w,h,color=table.unpack(piece)
-   local side=15+dx
-   local left=e.dir and e.dir<0 and x-side-w or x+side
-   f.draws[#f.draws+1]={kind='rect',x=left,y=y+dy,w=w,h=h,color=color}
-  end
+ local function watchtowerPose(e)
+  if e.warning>0 then return e.hp>e.maxhp*.4 and 'brace' or 'raise' end
+  if e.cd>3.04 then return 'swing' end
+  if e.cd>2.68 then return 'stagger' end
+  return 'idle'
  end
+
+ local function drawWatchtowerSheet(f,s,e,profile)
+  local player=s.actors[s.active]
+  local direction=player and (player.x<e.x and -1 or 1) or (e.dir or 1)
+  local flipped=direction<0
+  local pose=watchtowerPose(e)
+  local art=C.watchtowerSheetArt
+  local body=art[pose]
+  local shield=e.hp<=e.maxhp*.4 and art.scuffed or art.shield
+  local center=e.x-s.camera
+  local quality=profile=='h64c32' and 'h48c32' or profile
+  local shift=pose=='brace' and 39 or pose=='raise' and 29 or 32
+  local shieldX=center+direction*shift
+  local shieldY=e.y-6+(pose=='stagger' and 6 or pose=='brace' and -6 or math.sin(s.t*4))
+  if pose=='swing' then
+   C.drawFieldDisplayArt(f,shield,center-direction*17,shieldY,58,'rect',quality,flipped)
+  end
+  C.drawFieldDisplayArt(f,body,center,e.y,body.box[4],'rect',quality,flipped)
+  if pose~='swing' then
+   C.drawFieldDisplayArt(f,shield,shieldX,shieldY,66,'rect',quality,flipped)
+  end
+  return pose
+ end
+
  local quarryKeeperLights={
   idle={{.218,.322},{.795,.322}},
   dormant={{.291,.355},{.491,.318}},
@@ -556,12 +563,12 @@ return function(C,data,shell,core,farka,poses,pyro,electroShell,electroCore,geo)
  end
 
  function C.drawEnemyIdleArt(f,s,e,mode,profile)
+  if e.spawnId=='mond-watchtower-1' then return drawWatchtowerSheet(f,s,e,profile) end
   if e.spawnId=='liyue-quarry-storage-keeper' then return drawQuarryKeeperSheet(f,s,e,profile) end
   local layout,art=C.enemyArtLayout[e.art],C.enemyIdleArt[e.art]
   if not (C.drawOrdinaryEnemyMotion and C.drawOrdinaryEnemyMotion(f,s,e,art,layout,mode,profile)) then
    draw(f,art,e.x-s.camera,e.y-layout.hover,layout.height,mode,profile,false)
   end
-  if e.spawnId=='mond-watchtower-1' then drawWatchtowerShield(f,s,e) end
  end
  function C.drawDanukiArt(f,x,y,mode,profile) draw(f,C.danukiArt,x,y,56,mode,profile,false) end
  function C.drawFieldRegisvine(f,data,x,y,h,flip,pose,mode,profile)
