@@ -91,7 +91,21 @@ def measure(directory, stage):
     denied = quest_text()
     assert s.story.node == ROAD and denied != prior["caption"] and "地図" in denied
     prior["deniedWarpCaption"] = denied
-    sample("mine after denied warp", DEPTH, "active", 3, near=q.cave.ore)
+    landing = sample("mine after denied warp", DEPTH, "active", 3, near=q.cave.ore)
+    events = lua.globals().events
+    ore_before = s.inventory.upgradeOre
+    for _ in range(2):
+        events.KeyboardCraftspersonKey12Down()
+        events.KeyboardCraftspersonKey12Up()
+    assert s.story.quests[QUEST].count == 4 and s.inventory.upgradeOre == ore_before + 1
+    ctx.C.enterStoryNode(s, TOWN)
+    xp, mora = s.progression.questXp, s.mora
+    buttons.Use.click()
+    buttons.Use.click()
+    reward = [s.progression.questXp - xp, s.mora - mora]
+    assert s.story.quests[QUEST].status == "complete" and reward == [q.xp, q.mora]
+    landing["twoZPressesOreGain"] = s.inventory.upgradeOre - ore_before
+    landing["twoReportPressesReward"] = dict(xp=reward[0], mora=reward[1])
     return cases
 
 

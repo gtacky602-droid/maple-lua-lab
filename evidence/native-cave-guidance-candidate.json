@@ -194,7 +194,12 @@
         "action": "travel",
         "destination": "mond-bennett-ledge",
         "caption": "到達済みの拠点・ワープ地点か、登録済みの休憩場所を選んでください。　Vで地図",
-        "nearby": "◆　モンド・風裂き洞窟の鉱脈　◆"
+        "nearby": "◆　モンド・風裂き洞窟の鉱脈　◆",
+        "twoZPressesOreGain": 1,
+        "twoReportPressesReward": {
+          "xp": 967,
+          "mora": 160
+        }
       }
     ],
     "candidate": [
@@ -377,7 +382,12 @@
         "action": "objective",
         "destination": null,
         "caption": "崩れた床の下に、光る鉱石が見える。",
-        "nearby": "Z　光る鉱石を拾う"
+        "nearby": "Z　光る鉱石を拾う",
+        "twoZPressesOreGain": 1,
+        "twoReportPressesReward": {
+          "xp": 967,
+          "mora": 160
+        }
       }
     ]
   },
