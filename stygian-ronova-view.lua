@@ -323,6 +323,29 @@ return function(C,G,M)
    local down=s.actors[v.lastDown.actor]
    for i=0,3 do rect(down.x-14+i*9,down.y-26-i%2*11,5,17,white,.56) end
   end
+  if v.pose=='RN09' then
+   local age=c.t-c.recover
+   for i=1,3 do
+    local fx=b.x+(i-2)*38+math.sin((age+i*14)/10)*10
+    local fy=y-86+((age*1.4+i*19)%78)
+    rect(fx-4,fy,8,4,white,.62)
+   end
+  end
+  if c and c.key=='RN12' and c.t>=30 and c.t<c.recover then
+   for i=1,6 do rect(80+i*130,36,3,spec.arena.floor-52,gold,.14,true) end
+  end
+  if c and (c.key=='RN07' or c.key=='RN10') and c.data.active_windows then
+   for _,w in ipairs(c.data.active_windows) do
+    if c.t>=w[2] and c.t<w[2]+12 then
+     local fade=1-(c.t-w[2])/12
+     rect(c.mark-32,spec.arena.floor-14,64,8,pink,.55*fade)
+    end
+   end
+  end
+  if r.wipe and r.wipe.wait and r.wipe.wait>0 then
+   local q=1-r.wipe.wait/120
+   outline(rect,spec.arena.playerX,spec.arena.floor-38,24+12*(1-q),38,gold,.72)
+  end
   if v.aidVisible then rect(other.x-14,other.y-5,28,4,v.aidReady and safe or gold,.92) end
   f.commands=#f.draws
  end

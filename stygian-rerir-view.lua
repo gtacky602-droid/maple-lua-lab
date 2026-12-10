@@ -345,7 +345,23 @@ return function(C,G,M)
    fogDraw(rect,b,c,v,spec.arena.floor)
    local hints=M.cues(run,c)
    v.areas={};v.shots=#c.shots
-   if hints.road then rect(math.min(hints.road.from,hints.road.to),472,math.abs(hints.road.from-hints.road.to),3,pink,.8) end
+   if hints.road then
+    rect(math.min(hints.road.from,hints.road.to),472,math.abs(hints.road.from-hints.road.to),3,pink,.8)
+    if c.key=='RR02' and not s.reducedMotion then
+     for i=1,2 do
+      local gx=hints.road.from+(hints.road.to-hints.road.from)*(i*.32)
+      rect(gx-16,spec.arena.floor-118,32,102,crimson,i==1 and .22 or .12,true)
+     end
+    end
+   end
+   if (c.key=='RR07' or c.key=='RR10') and c.data.active_windows then
+    for _,w in ipairs(c.data.active_windows) do
+     if c.t>=w[2] and c.t<w[2]+12 then
+      local fade=1-(c.t-w[2])/12
+      rect(b.x+b.dir*42-28,spec.arena.floor-64,56,10,pink,.55*fade)
+     end
+    end
+   end
    for _,entry in ipairs(hints.areas) do
     local z=entry.shape
     local visible=true
