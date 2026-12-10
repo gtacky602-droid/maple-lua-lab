@@ -92,6 +92,25 @@ return function(C,G,M)
    if active then rect(x-4,y+open+12,8,2,'#fff6d9') end
   end
  end
+ local function drawBolt(rect,segment)
+  local x0,y0,x1,y1,r=table.unpack(segment)
+  local left,right=math.ceil(math.min(x0,x1)-r-.5),math.floor(math.max(x0,x1)+r-.5)
+  local top,bottom=math.ceil(math.min(y0,y1)-r-.5),math.floor(math.max(y0,y1)+r-.5)
+  -- Equal adjacent scanlines share a rectangle. Use world pixel centres on the swept capsule.
+  local prevLeft,prevRight,first,shade
+  for y=top,bottom+1 do
+   local lo,hi=left,right
+   if y>bottom then hi=lo-1 else
+    while lo<=hi and G.distance2(lo+.5,y+.5,x0,y0,x1,y1)>r*r do lo=lo+1 end
+    while hi>=lo and G.distance2(hi+.5,y+.5,x0,y0,x1,y1)>r*r do hi=hi-1 end
+   end
+   local color=y+.5<(y0+y1)/2 and '#ff91a8' or '#b94363'
+   if lo~=prevLeft or hi~=prevRight or color~=shade then
+    if first and prevLeft<=prevRight then rect(prevLeft,first,prevRight-prevLeft+1,y-first,shade) end
+    prevLeft,prevRight,first,shade=lo,hi,y,color
+   end
+  end
+ end
  local function battleCues(rect,r,c,v)
   local b=r.boss
   local floor=r.spec.arena.floor
@@ -122,11 +141,9 @@ return function(C,G,M)
     rect(p.x-p.radius,floor-27,p.radius*2,25,ink,.88)
     rect(p.x-p.radius,floor-30,p.radius*2,4,pink,.97)
     rect(p.x-p.radius,floor-7,p.radius*2,4,crimson)
-   else
-    line(rect,p.x-p.dx*4,p.y-p.dy*4,p.x+p.dx*3,p.y+p.dy*3,ink,8)
-    line(rect,p.x,p.y,p.x+p.dx*3,p.y+p.dy*3,pink,4)
    end
   end
+  for _,segment in ipairs(c.boltFrame or {}) do drawBolt(rect,segment) end
   v.areas={}
   for _,z in ipairs(M.hazards(r,c)) do
    local g=z.shape
