@@ -1,0 +1,81 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "previous": "native-r454-continuous-liyue-main2.json",
+  "quest": "liyue-market-opening",
+  "report": {
+    "level": 34,
+    "expPercent": 86.47,
+    "playerHp": 162,
+    "playerMaxHp": 162,
+    "keeperNumericalHpObserved": false
+  },
+  "frames": [
+    {
+      "file": "1457-r454-market-opening-start.png",
+      "sha256": "f389b57db85210557e0da3e1d6e72084188aeac17b7b10c4c23afa3d94305ec3",
+      "observed": "璃月の港で依頼を追跡。開始時0/3。"
+    },
+    {
+      "file": "1459-r454-quarry-lift-arrival.png",
+      "sha256": "2c3e664b396e6824990f52de00863dbe14ab70b9921890496dc82e7578229b5c",
+      "observed": "港の昇降台から石切り場の詰所に到着。"
+    },
+    {
+      "file": "1462-r454-quarry-upper-ledge.png",
+      "sha256": "2d82cc1f71524668b86d0e704a5fe1544917e281c70a7a65ecf9d9e62d94bc5b",
+      "observed": "詰所の上段へジャンプ。"
+    },
+    {
+      "file": "1463-r454-upper-storage-gate-gate.png",
+      "sha256": "fe52e8a38431c21af1e2bd7342a67b57be9d26ffd47ccb433a5e5f0401154966",
+      "observed": "上段の門を通り、保管区画へ。"
+    },
+    {
+      "file": "1465-r454-cart-upper-ledge.png",
+      "sha256": "23fa75886d97b96054e50111ba8cdec419edcc8fe642b7edf3d8e8257d4f0bd2",
+      "observed": "荷車の留め具がある上段に到達。"
+    },
+    {
+      "file": "1466-r454-release-latch-gate.png",
+      "sha256": "e9411e122c050ba9204926cb4b7ff4d81c8e7945942fb97c3ef8ffcaddb8b21c",
+      "observed": "留め具の付近でZを入力して荷車を出発させた。"
+    },
+    {
+      "file": "1467-r454-cart-first-stop.png",
+      "sha256": "2928834dda438f3a54750d62fb6a46765c3ef0925bf11ab254df5eb315889d5b",
+      "observed": "分岐への到着後は1/3。"
+    },
+    {
+      "file": "1468-r454-keeper-view-walk-2.png",
+      "sha256": "aa1131f09febbdbb1faab8bd47ea7848a18cacf588df3abccb283a84c261ef4e",
+      "observed": "石切り場の番人と頭上の名前、進捗1/3、プレイヤーHP162/162。番人自身の数値HPは判読できず。"
+    },
+    {
+      "file": "1468-r454-keeper-view-walk-3.png",
+      "sha256": "691e2441dfc7d8ebb0d06052eb38aa6ebcd44430706be4ff12e6f21e04c81420",
+      "observed": "接近後に進捗が2/3へ進んだ。最後の一撃の発生源は画面から特定できない。"
+    },
+    {
+      "file": "1469-r454-dispatch-loaded-cart-gate.png",
+      "sha256": "2d06ca76e2a54c2c0694c18ddd379168568999c7f014056c3f47dd3cc3a37bec",
+      "observed": "分岐でZを入力。2/3の時点でも留め具の古い案内が残っている。"
+    },
+    {
+      "file": "1470-r454-market-dispatch-confirmed.png",
+      "sha256": "56b505fc851e815aa8adfc6861019bd856ce93586e9aef488a490995b4bd2ad8",
+      "observed": "港への搬送後3/3。"
+    },
+    {
+      "file": "1471-r454-market-cart-exit-gate.png",
+      "sha256": "b23120121a38ea2be7fb9308ddfc374c031c8e3ccf9b9cdc875693ff74f233f0",
+      "observed": "帰路の門で港へ。"
+    },
+    {
+      "file": "1473-r454-market-first-clear.png",
+      "sha256": "976765dcd6eda4737161f63359a83967ab72cb5c5f4074dcbff99241ac156e91",
+      "observed": "初回報告後、Lv34、EXP86.47%、HP162/162。"
+    }
+  ]
+}
