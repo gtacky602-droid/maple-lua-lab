@@ -673,9 +673,23 @@ return function(C,M)
   end
   if not transient[c.key] and c.key~='WT03' and c.key~='WT05' then
    v.warnings=M.warnings(w,spec,c)
-   for _,z in ipairs(v.warnings) do
+   for index=1,#v.warnings do
+    local z=v.warnings[c.key=='WT01' and #v.warnings-index+1 or index]
     local alpha=c.t>=z.at and 1 or .69
-    rect(z.lo,z.y-2,z.hi-z.lo,3,z.color,alpha);rect(z.lo,z.y-z.h,2,z.h,z.color,alpha);rect(z.hi-2,z.y-z.h,2,z.h,z.color,alpha)
+    if c.key=='WT01' then
+     local left,right=math.max(0,z.lo),math.min(960,z.hi)
+     local top,bottom=z.y-z.h,z.y+5
+     local color=c.t>=z.at and '#ff865c' or '#ffdd83'
+     if c.t<z.at then
+      local count=z.at==c.move.windows[1][1] and 1 or z.at==c.move.windows[2][1] and 2 or 3
+      local mid=(left+right)/2
+      for dot=1,count do rect(mid+(dot-(count+1)/2)*10-3,top-9,6,5,'#fff3aa') end
+     end
+     rect(left,top,right-left,2,color);rect(left,bottom-2,right-left,2,color)
+     rect(left,top,2,bottom-top,color);rect(right-2,top,2,bottom-top,color)
+    else
+     rect(z.lo,z.y-2,z.hi-z.lo,3,z.color,alpha);rect(z.lo,z.y-z.h,2,z.h,z.color,alpha);rect(z.hi-2,z.y-z.h,2,z.h,z.color,alpha)
+    end
    end
    for _,p in ipairs(c.shots) do rect(p.x-9,p.y-6,18,12,p.color);rect(p.x-5,p.y-6,6,5,'#fff6e8') end
    if c.whirl and c.t>=96 and c.t<300 then

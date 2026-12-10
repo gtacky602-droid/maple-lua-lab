@@ -670,6 +670,21 @@
     "geometry": true
   },
   {
+    "encounter": "weekly/game_before_gate",
+    "move": "WT01",
+    "title": "駒王の三歩",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": null,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 31,
+    "damage_key": "damage.normal",
+    "authored_first_active": 72,
+    "measured_cue_lead_ticks": 60,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
     "encounter": "weekly/loom",
     "move": "LW04",
     "title": "上糸・中央の返し縫い",
@@ -1897,21 +1912,6 @@
     "authored_first_active": 180,
     "measured_cue_lead_ticks": null,
     "input_coverage": "six_input_conditions",
-    "geometry": false
-  },
-  {
-    "encounter": "weekly/game_before_gate",
-    "move": "WT01",
-    "title": "駒王の三歩",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": null,
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 31,
-    "damage_key": "damage.normal",
-    "authored_first_active": 72,
-    "measured_cue_lead_ticks": null,
-    "input_coverage": "unmeasured_input",
     "geometry": false
   },
   {
