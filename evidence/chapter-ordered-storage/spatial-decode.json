@@ -1,0 +1,71 @@
+{
+  "base": [
+    {
+      "sha256": "d9b0478d0f845cf6f2fb4bf56fc9350944894fad533611072cfb40585949fab8",
+      "count": 18000,
+      "ms": 43.00000000000015,
+      "allocKiB": 7199.125,
+      "retainedKiB": 2782.3125
+    },
+    {
+      "sha256": "d9b0478d0f845cf6f2fb4bf56fc9350944894fad533611072cfb40585949fab8",
+      "count": 18000,
+      "ms": 72.00000000000006,
+      "allocKiB": 7199.125,
+      "retainedKiB": 2782.3125
+    },
+    {
+      "sha256": "d9b0478d0f845cf6f2fb4bf56fc9350944894fad533611072cfb40585949fab8",
+      "count": 18000,
+      "ms": 69.00000000000084,
+      "allocKiB": 7199.125,
+      "retainedKiB": 2782.3125
+    }
+  ],
+  "explicit": [
+    {
+      "sha256": "e10d3e6eb1963822fdaa9e8c438842a9da765191cd2c0ba8ef7992a8d882867a",
+      "count": 12636,
+      "ms": 57.99999999999983,
+      "allocKiB": 4048.25,
+      "retainedKiB": 2005.90625
+    },
+    {
+      "sha256": "e10d3e6eb1963822fdaa9e8c438842a9da765191cd2c0ba8ef7992a8d882867a",
+      "count": 12636,
+      "ms": 46.99999999999882,
+      "allocKiB": 4048.25,
+      "retainedKiB": 2005.90625
+    },
+    {
+      "sha256": "e10d3e6eb1963822fdaa9e8c438842a9da765191cd2c0ba8ef7992a8d882867a",
+      "count": 12636,
+      "ms": 51.9999999999996,
+      "allocKiB": 4048.25,
+      "retainedKiB": 2005.90625
+    }
+  ],
+  "packed": [
+    {
+      "sha256": "e10d3e6eb1963822fdaa9e8c438842a9da765191cd2c0ba8ef7992a8d882867a",
+      "count": 12636,
+      "ms": 32.00000000000003,
+      "allocKiB": 4104.765625,
+      "retainedKiB": 2005.90625
+    },
+    {
+      "sha256": "e10d3e6eb1963822fdaa9e8c438842a9da765191cd2c0ba8ef7992a8d882867a",
+      "count": 12636,
+      "ms": 54.00000000000027,
+      "allocKiB": 4104.765625,
+      "retainedKiB": 2005.90625
+    },
+    {
+      "sha256": "e10d3e6eb1963822fdaa9e8c438842a9da765191cd2c0ba8ef7992a8d882867a",
+      "count": 12636,
+      "ms": 95.00000000000242,
+      "allocKiB": 4104.765625,
+      "retainedKiB": 2005.9765625
+    }
+  ]
+}

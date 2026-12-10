@@ -1,0 +1,470 @@
+{
+  "stage": "MAPLE_R487",
+  "sha256": "8456e3a0fb5c81f18359b212bf6a973aa90c1393a4065a9cd0af41d5f7fb72d7",
+  "baseStage": "MAPLE_R486",
+  "baseSha256": "57ee94de7e7b51994433f5489c1303b5827272367a69c2edff952643ea8049f1",
+  "localGIL": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r487-canopy-ordered-guide/MAPLE_R487.gil",
+  "gilBytes": 21604666,
+  "parentBytes": 21606928,
+  "deltaBytes": -2262,
+  "loadTier": "high",
+  "scripts": 57,
+  "changed": [
+    "MapleArt023",
+    "MapleCodec"
+  ],
+  "regressions": {
+    "H48_COMPARE_PAIR": {
+      "field": 50,
+      "weekly": 16,
+      "ordinaryFrames": 175,
+      "areas": [
+        "mond-hill",
+        "liyue-field",
+        "sumeru-field",
+        "fontaine-field",
+        "natlan-field",
+        "nod-field",
+        "snezhnaya-field"
+      ]
+    },
+    "MAPLE_R487": {
+      "field": 50,
+      "weekly": 16,
+      "ordinaryFrames": 175,
+      "areas": [
+        "mond-hill",
+        "liyue-field",
+        "sumeru-field",
+        "fontaine-field",
+        "natlan-field",
+        "nod-field",
+        "snezhnaya-field"
+      ]
+    }
+  },
+  "cost": {
+    "r485-stock": {
+      "stage": "MAPLE_R485",
+      "mode": "rect",
+      "profile": "h48c32",
+      "poses": {
+        "idle": {
+          "frames": 110,
+          "body": 3193,
+          "peakForeground": 4695,
+          "writes": 93281,
+          "minWidth": 640
+        },
+        "sporeWarning": {
+          "frames": 134,
+          "body": 2717,
+          "peakForeground": 4388,
+          "writes": 24035,
+          "minWidth": 640
+        },
+        "sporeRelease": {
+          "frames": 124,
+          "body": 2926,
+          "peakForeground": 4534,
+          "writes": 43103,
+          "minWidth": 640
+        },
+        "recover": {
+          "frames": 534,
+          "body": 3302,
+          "peakForeground": 4808,
+          "writes": 70195,
+          "minWidth": 640
+        },
+        "jump": {
+          "frames": 158,
+          "body": 2844,
+          "peakForeground": 4525,
+          "writes": 724650,
+          "minWidth": 640
+        },
+        "landing": {
+          "frames": 40,
+          "body": 3018,
+          "peakForeground": 4680,
+          "writes": 77682,
+          "minWidth": 640
+        }
+      },
+      "frameCount": 1100,
+      "totalWrites": 1032946,
+      "peakWrites": 18636,
+      "peakForeground": 4808,
+      "semanticSha256": "0b38734da653ab62774857a759222cf41f37af4d338a751945e24592b1862fe4"
+    },
+    "r485-pair": {
+      "stage": "H48_COMPARE_PAIR",
+      "mode": "rect",
+      "profile": "h48c32",
+      "poses": {
+        "idle": {
+          "frames": 110,
+          "body": 2362,
+          "peakForeground": 4477,
+          "writes": 83693,
+          "minWidth": 640
+        },
+        "sporeWarning": {
+          "frames": 134,
+          "body": 1841,
+          "peakForeground": 4028,
+          "writes": 20231,
+          "minWidth": 640
+        },
+        "sporeRelease": {
+          "frames": 124,
+          "body": 2050,
+          "peakForeground": 4254,
+          "writes": 33326,
+          "minWidth": 640
+        },
+        "recover": {
+          "frames": 534,
+          "body": 2254,
+          "peakForeground": 4468,
+          "writes": 58395,
+          "minWidth": 640
+        },
+        "jump": {
+          "frames": 158,
+          "body": 1974,
+          "peakForeground": 4185,
+          "writes": 602662,
+          "minWidth": 640
+        },
+        "landing": {
+          "frames": 40,
+          "body": 2155,
+          "peakForeground": 4380,
+          "writes": 68823,
+          "minWidth": 640
+        }
+      },
+      "frameCount": 1100,
+      "totalWrites": 867130,
+      "peakWrites": 17596,
+      "peakForeground": 4477,
+      "semanticSha256": "0b38734da653ab62774857a759222cf41f37af4d338a751945e24592b1862fe4"
+    },
+    "r487": {
+      "stage": "MAPLE_R487",
+      "mode": "rect",
+      "profile": "h48c32",
+      "poses": {
+        "idle": {
+          "frames": 110,
+          "body": 2362,
+          "peakForeground": 4477,
+          "writes": 83693,
+          "minWidth": 640
+        },
+        "sporeWarning": {
+          "frames": 134,
+          "body": 1841,
+          "peakForeground": 4028,
+          "writes": 20231,
+          "minWidth": 640
+        },
+        "sporeRelease": {
+          "frames": 124,
+          "body": 2050,
+          "peakForeground": 4254,
+          "writes": 33326,
+          "minWidth": 640
+        },
+        "recover": {
+          "frames": 534,
+          "body": 2254,
+          "peakForeground": 4468,
+          "writes": 58395,
+          "minWidth": 640
+        },
+        "jump": {
+          "frames": 158,
+          "body": 1974,
+          "peakForeground": 4185,
+          "writes": 602662,
+          "minWidth": 640
+        },
+        "landing": {
+          "frames": 40,
+          "body": 2155,
+          "peakForeground": 4380,
+          "writes": 68823,
+          "minWidth": 640
+        }
+      },
+      "frameCount": 1100,
+      "totalWrites": 867130,
+      "peakWrites": 17596,
+      "peakForeground": 4477,
+      "semanticSha256": "0b38734da653ab62774857a759222cf41f37af4d338a751945e24592b1862fe4"
+    }
+  },
+  "projectedProtection": {
+    "frames": 1100,
+    "bodySamples": 1100,
+    "distinct": 38,
+    "framesWithProtectedError": 0,
+    "worstProtected": 0,
+    "worstSilhouette": 0
+  },
+  "r485GilControls": [
+    {
+      "kind": "BASE",
+      "sha256": "aad5740c52f0d57d3299d62ac29acf3fdc47298452dbc63215ddffb5b9f59eb3",
+      "bytes": 21606154,
+      "delta": 0,
+      "changed": [],
+      "loadTier": "high",
+      "readback": 57
+    },
+    {
+      "kind": "SHIP",
+      "sha256": "2ebdfc0a0c129c22a3f4b0ef6a3f68908cbcf1ed2f0dffaacbd116f1861a3654",
+      "bytes": 21602169,
+      "delta": -3985,
+      "changed": [
+        "MapleArt023"
+      ],
+      "loadTier": "high",
+      "readback": 57
+    },
+    {
+      "kind": "PAIR",
+      "sha256": "575a1eba9e7de1c818272397adfca00a98025ec1d04a305b9b926973fb3ee4ec",
+      "bytes": 21603892,
+      "delta": -2262,
+      "changed": [
+        "MapleArt023",
+        "MapleCodec"
+      ],
+      "loadTier": "high",
+      "readback": 57
+    }
+  ],
+  "r485ColdDecode": {
+    "base": [
+      {
+        "sha256": "d9b0478d0f845cf6f2fb4bf56fc9350944894fad533611072cfb40585949fab8",
+        "count": 18000,
+        "ms": 40.99999999999993,
+        "allocKiB": 7199.4296875,
+        "retainedKiB": 2782.6328125,
+        "poseMs": {
+          "idle": 6.000000000000005,
+          "recover": 6.999999999999895,
+          "jump": 8.000000000000007,
+          "sporeRelease": 6.999999999999895,
+          "sporeWarning": 6.000000000000005,
+          "landing": 7.000000000000117
+        }
+      },
+      {
+        "sha256": "d9b0478d0f845cf6f2fb4bf56fc9350944894fad533611072cfb40585949fab8",
+        "count": 18000,
+        "ms": 59.00000000000016,
+        "allocKiB": 7199.4296875,
+        "retainedKiB": 2782.6328125,
+        "poseMs": {
+          "recover": 11.00000000000012,
+          "landing": 14.000000000000234,
+          "jump": 11.00000000000012,
+          "idle": 6.999999999999673,
+          "sporeWarning": 9.000000000000341,
+          "sporeRelease": 6.999999999999673
+        }
+      },
+      {
+        "sha256": "d9b0478d0f845cf6f2fb4bf56fc9350944894fad533611072cfb40585949fab8",
+        "count": 18000,
+        "ms": 42.99999999999926,
+        "allocKiB": 7199.4296875,
+        "retainedKiB": 2782.6328125,
+        "poseMs": {
+          "sporeWarning": 7.0000000000014495,
+          "idle": 5.999999999998451,
+          "jump": 6.999999999999673,
+          "landing": 9.000000000000341,
+          "sporeRelease": 6.000000000000227,
+          "recover": 7.999999999999119
+        }
+      }
+    ],
+    "explicit": [
+      {
+        "sha256": "e10d3e6eb1963822fdaa9e8c438842a9da765191cd2c0ba8ef7992a8d882867a",
+        "count": 12636,
+        "ms": 40.000000000000036,
+        "allocKiB": 4048.5546875,
+        "retainedKiB": 2006.2265625,
+        "poseMs": {
+          "idle": 8.000000000000007,
+          "jump": 4.999999999999893,
+          "recover": 8.000000000000007,
+          "landing": 7.000000000000117,
+          "sporeWarning": 6.000000000000227,
+          "sporeRelease": 5.999999999999783
+        }
+      },
+      {
+        "sha256": "e10d3e6eb1963822fdaa9e8c438842a9da765191cd2c0ba8ef7992a8d882867a",
+        "count": 12636,
+        "ms": 51.000000000000156,
+        "allocKiB": 4048.5546875,
+        "retainedKiB": 2006.2265625,
+        "poseMs": {
+          "sporeWarning": 11.00000000000012,
+          "recover": 8.999999999999453,
+          "idle": 9.000000000000341,
+          "sporeRelease": 6.999999999999673,
+          "jump": 8.000000000000007,
+          "landing": 7.000000000000561
+        }
+      },
+      {
+        "sha256": "e10d3e6eb1963822fdaa9e8c438842a9da765191cd2c0ba8ef7992a8d882867a",
+        "count": 12636,
+        "ms": 55.99999999999916,
+        "allocKiB": 4048.5546875,
+        "retainedKiB": 2006.2265625,
+        "poseMs": {
+          "recover": 7.999999999999119,
+          "idle": 9.999999999999787,
+          "landing": 8.000000000000895,
+          "jump": 10.999999999999233,
+          "sporeRelease": 9.999999999999787,
+          "sporeWarning": 9.000000000000341
+        }
+      }
+    ],
+    "packed": [
+      {
+        "sha256": "e10d3e6eb1963822fdaa9e8c438842a9da765191cd2c0ba8ef7992a8d882867a",
+        "count": 12636,
+        "ms": 78.00000000000028,
+        "allocKiB": 10500.828125,
+        "retainedKiB": 2006.296875,
+        "poseMs": {
+          "jump": 14.99999999999968,
+          "sporeRelease": 14.000000000000234,
+          "landing": 12.000000000000455,
+          "idle": 11.00000000000012,
+          "recover": 11.00000000000012,
+          "sporeWarning": 14.99999999999968
+        }
+      },
+      {
+        "sha256": "e10d3e6eb1963822fdaa9e8c438842a9da765191cd2c0ba8ef7992a8d882867a",
+        "count": 12636,
+        "ms": 57.000000000000384,
+        "allocKiB": 10500.828125,
+        "retainedKiB": 2006.296875,
+        "poseMs": {
+          "landing": 9.999999999999787,
+          "sporeRelease": 7.999999999999119,
+          "recover": 9.000000000000341,
+          "sporeWarning": 7.0000000000014495,
+          "jump": 9.000000000000341,
+          "idle": 13.999999999999346
+        }
+      },
+      {
+        "sha256": "e10d3e6eb1963822fdaa9e8c438842a9da765191cd2c0ba8ef7992a8d882867a",
+        "count": 12636,
+        "ms": 63.00000000000061,
+        "allocKiB": 10500.828125,
+        "retainedKiB": 2006.2265625,
+        "poseMs": {
+          "recover": 9.999999999999787,
+          "sporeWarning": 10.999999999999233,
+          "jump": 11.000000000001009,
+          "idle": 11.000000000001009,
+          "landing": 9.999999999999787,
+          "sporeRelease": 9.999999999999787
+        }
+      }
+    ]
+  },
+  "fallbacks": {
+    "idle/h32c16": {
+      "height": 74,
+      "runs": 2020,
+      "sha256": "5365e1c2845d2b532379be04ef7abd39065686f4766ee0c75891495a1c31e768",
+      "width": 79
+    },
+    "idle/legacy": {
+      "height": 149,
+      "runs": 7858,
+      "sha256": "1c16f05bfcbdbc2e285cdcc018c466457fbcfd21d27012f5941e7c7c32e76c17",
+      "width": 159
+    },
+    "jump/h32c16": {
+      "height": 74,
+      "runs": 2392,
+      "sha256": "119a0cc72957efa6f2d7391200dd11b48f0b7ce76a0de36786bdcb4add795dea",
+      "width": 79
+    },
+    "jump/legacy": {
+      "height": 149,
+      "runs": 4787,
+      "sha256": "fa4bc75cd90b5f5c3b4b7c74db356c6e2fd10dcb7e6585e42c692d04917f534e",
+      "width": 159
+    },
+    "landing/h32c16": {
+      "height": 74,
+      "runs": 2453,
+      "sha256": "55340885a3ffc6dfe48f90469ef2e65fb0639dca3eec4bb3b1cbe77c4e48b458",
+      "width": 79
+    },
+    "landing/legacy": {
+      "height": 149,
+      "runs": 5643,
+      "sha256": "11a96577cf84caa7435e4e0a3dbdd38d24089bd2afa0b9fe7a735219784b2d5a",
+      "width": 159
+    },
+    "recover/h32c16": {
+      "height": 74,
+      "runs": 2590,
+      "sha256": "7427d082758adb6f0c3df64ecfbbaea6f6a39f7a9f0e819ffc7cdc79447ea078",
+      "width": 79
+    },
+    "recover/legacy": {
+      "height": 149,
+      "runs": 5822,
+      "sha256": "d3a097b1457c29ea61fcc3c4ffac61faaaa97dd5fa8a3f6c60e64adfeca55a3d",
+      "width": 159
+    },
+    "sporeRelease/h32c16": {
+      "height": 74,
+      "runs": 2157,
+      "sha256": "eab901d1e8f94dc5283be16f7e643eebe13213703030681f88513adff67f3e5f",
+      "width": 79
+    },
+    "sporeRelease/legacy": {
+      "height": 149,
+      "runs": 4744,
+      "sha256": "2bea0820566605df88f4e3241222a3215dad8b514aabaf29b63f91ccd843b05e",
+      "width": 159
+    },
+    "sporeWarning/h32c16": {
+      "height": 74,
+      "runs": 2312,
+      "sha256": "3239c1d29b750cb3bedbf0a7aea0bf83aad14cb0638061a47adacbd795ad6ad9",
+      "width": 79
+    },
+    "sporeWarning/legacy": {
+      "height": 149,
+      "runs": 4471,
+      "sha256": "b3e2d3223791b4fda5dcf9705707fce3d178850c70655570ce8936e90e26df4f",
+      "width": 159
+    }
+  },
+  "nativeSolo": "unobserved"
+}

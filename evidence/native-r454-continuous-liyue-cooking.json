@@ -1,0 +1,78 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "previous": "native-r454-continuous-liyue-beidou.json",
+  "quest": "liyue-harbor-meal",
+  "nextQuest": "liyue-book-rescue",
+  "report": {
+    "level": 35,
+    "expPercent": 42.34,
+    "health": [
+      140,
+      140
+    ]
+  },
+  "frames": [
+    {
+      "file": "1493-r454-cooking-accepted.png",
+      "sha256": "ee2abbde0df93f36993c04255b5ce93db87e281fbbcc13fef0f5aac96872926f",
+      "observed": "港で香菱に依頼され、料理の材料集めを0/4で開始。"
+    },
+    {
+      "file": "1495-r454-cooking-river-gate.png",
+      "sha256": "b72b50d5f9f753b89addda349382dca143842f6690d1251608f77cffd108ec23",
+      "observed": "川沿いの荷運び道に入場。"
+    },
+    {
+      "file": "1496-r454-cooking-fish-gate.png",
+      "sha256": "a703a8bf71b855fe65930dcb7d30192dc22ac3c3018a5311ea7aad722e93035e",
+      "observed": "川魚採取後1/4、HP84/140。"
+    },
+    {
+      "file": "1497-r454-cooking-cliff-lift-gate-read.png",
+      "sha256": "c09d6e690ba611a70a079017e3c2b19f373ae1ac0e90b58162969f9ee18284bc",
+      "observed": "昇降台で山腹の桟道に移動。"
+    },
+    {
+      "file": "1499-r454-herb-upper-step.png",
+      "sha256": "152186f946c374b9b2a96db8ac80837416b63c88900ede3d1380075d93394367",
+      "observed": "足場を二段上がったところでHP112/140。"
+    },
+    {
+      "file": "1500-r454-collect-herb-gate.png",
+      "sha256": "9d5796f36d12a62b9e10a263864642fdab01023ae5657461b58a6c38044624a5",
+      "observed": "香草を採取し2/4。"
+    },
+    {
+      "file": "1502-r454-cooking-hunting-gate-gate.png",
+      "sha256": "f2f7fff2a7e81f5d4b7893ed7f33326992f5bca7f4aa0110b2cb82d7e644bc00",
+      "observed": "港を経て岩間の狩場へ。"
+    },
+    {
+      "file": "1503-r454-cooking-mushroom-gate.png",
+      "sha256": "65597c24339adfd504cab676a75f60a200790f46f583ee3794c21bf38ddd00f1",
+      "observed": "キノコを採取し3/4。"
+    },
+    {
+      "file": "1505-r454-cooking-stall-gate.png",
+      "sha256": "728ee6aba95dcff5e52edc0633e4810e2c30c33b5b2cbeff530077b77a734a38",
+      "observed": "市場を開いた後の屋台に「香草の香り」の選択肢が表示。"
+    },
+    {
+      "file": "1506b-r454-meal-ready.png",
+      "sha256": "714e0783b39eba88a3d9f759a25517525cf8e96a072f813f5544436cf01096a9",
+      "observed": "調理後は4/4で港の報告が可能。"
+    },
+    {
+      "file": "1507-r454-meal-report-menu.png",
+      "sha256": "95bab48a3c1888104d11f8c19f2a1b3862251ae1d0d19436581dbfa7a16e190a",
+      "observed": "19番「山のごちそう、港の一皿」で4/4。"
+    },
+    {
+      "file": "1508-r454-herbal-meal-reported.png",
+      "sha256": "3aef4b0e40ebe8d56ca4fe6ccea94ba42325005b1530d7f3f8ffb8ec1bf44f8c",
+      "observed": "達成後Lv35・EXP42.34%・HP140/140。"
+    }
+  ]
+}

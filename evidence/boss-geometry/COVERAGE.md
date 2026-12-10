@@ -2,7 +2,7 @@
 
 本番Luaを呼んで危険表示と被弾形状を測定した範囲。1行が1体。通常入力での退避は [入力試験](reaction-routes.md)、画素差と発動区間は [全コマの集計](results.json) にある。
 
-週ボス16体と幽境7体の計297技のうち、152技を検査済み。残り145技。共通検査の99技・212ケースに、放浪者6技・16ケース、タルタリヤ12技・30ケース、召使16技・36ケース、正機の神15技（R481の10ケースとR483の44ケース）、雷電将軍4技・8ケースを加えた。技の数はボスごとのIDで重複を除き、左右・派生の試行数は別に記録した。攻撃のない構えは判定が出ないことを検査した。[技IDと参照した検査結果](move-coverage.json)
+週ボス16体と幽境7体の計297技のうち、165技を検査済み。残り132技。共通検査の99技・212ケースに、放浪者6技・16ケース、タルタリヤ12技・30ケース、召使16技・36ケース、正機の神15技（R481の10ケースとR483の44ケース）、雷電将軍6技・12ケース、レリル11技・26ケースを加えた。技の数はボスごとのIDで重複を除き、左右・派生の試行数は別に記録した。攻撃のない構えは判定が出ないことを検査した。[技IDと参照した検査結果](move-coverage.json)
 
 | ボス | 対象数 | 測定済み | 未測定 |
 |---|---:|---|---|
@@ -13,7 +13,7 @@
 | weekly/childe | 12 | [WC01〜WC12、左右・条件分岐](childe.md) | — |
 | weekly/azhdaha | 19 | WZ01、WZ02、WZ03、WZ04、WZ04.infused、WZ05、WZ05.cryo、WZ05.electro、WZ06、WZ07、WZ08、WZ09、WZ10、WZ10.hydro、WZ11、WZ11.cryo、WZ12、WZ12.cryo、WZ14 | — |
 | weekly/signora | 17 | WS01、WS02、WS02.seeking、WS03、WS04、WS05、WS06、WS07、WS10、WS10.long、WS11、WS12、WS13、WS13.giant、WS14 | WS05.pyro、WS09 |
-| weekly/raiden | 18 | [装甲4技の8判定窓](raiden-arms/README.md) | WR01、WR02、WR03、WR04、WR05、WR05.triple、WR06、WR07、WR09、WR12、WR14、WR15、WR16、WR17 |
+| weekly/raiden | 18 | [装甲4技の8判定窓](raiden-arms/README.md)・[雷眼2技](raiden-eyes/README.md) | WR01、WR02、WR03、WR04、WR06、WR07、WR09、WR12、WR14、WR15、WR16、WR17 |
 | weekly/shouki | 15 | WN01、WN02、WN03、WN04、WN05、WN07、WN08、WN09、WN10、WN11、WN12、WN13、WN14、WN16、WN17 | — |
 | weekly/apep | 18 | — | WP01、WP01_PRIME、WP02、WP02_SHORT、WP03、WP04、WP05、WP07、WP07_RANGED、WP09、WP11、WP12、WP13、WP14、WP15、WP16、WP17、WP18 |
 | weekly/narwhal | 15 | — | WV01、WV02、WV03、WV04、WV04.constellation、WV05、WV07、WV08、WV09、WV10、WV12、WV12.jellyfish、WV12.vishap、WV14、WV15 |
@@ -27,7 +27,7 @@
 | stygian/wanderer | 6 | [WD01〜WD06、風標成功・失敗、左右](wanderer.md) | — |
 | stygian/capitano | 9 | CP01、CP02、CP03、CP04、CP05、CP06、CP07、CP08、CP09 | — |
 | stygian/xbalanque | 8 | XB01、XB02、XB03、XB04、XB05、XB06、XB07、XB08 | — |
-| stygian/rerir | 13 | — | RR01、RR02、RR03、RR04、RR05、RR06、RR07、RR08、RR09、RR10、RR11、RR12、RR13 |
+| stygian/rerir | 13 | [11技・極限通常操作](rerir-spikes/README.md) | RR09、RR13 |
 | stygian/ronova | 12 | RN04、RN05、RN07、RN11 | RN01、RN02、RN03、RN06、RN08、RN09、RN10、RN12 |
 
 ## 2026-12-10の大技・入力試験
