@@ -2,7 +2,7 @@
 from copy import deepcopy
 import json
 
-from experience import LEVELS
+from experience import LEVELS, stygian_mode
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 
@@ -10,6 +10,9 @@ lua,core=runtime()
 hub,deck='liyue-harbor','liyue-stygian-deck'
 quest='stygian-beidou-commission'
 rules=json.loads((ROOT/'content/stygian-matches.json').read_text(encoding='utf8'))['matches']['beidou']
+rules['modes']=[stygian_mode('beidou',rank['id']) for rank in rules['modes']]
+normal=rules['modes'][0]
+drops=normal['artifacts']['count']
 advance=lua.eval('function(C,s,n,input) for i=1,n do C.step(s,1/60,input) end end')
 
 
@@ -148,13 +151,13 @@ until(s,lambda:b.phase=='recover')
 mora,before=s.mora,len(s.inventory['items'])
 core.resolveCast(s,cast(s,b,key='SK03',power=10000))
 step(s,1)
-assert run.status=='clear' and run.reward.first and s.mora==mora+1210 and len(s.inventory['items'])==before+1
+assert run.status=='clear' and run.reward.first and s.mora==mora+normal['mora']+normal['firstMora'] and len(s.inventory['items'])==before+drops+1
 assert s.inventory['items'][before+1].setId=='troupe'
 assert s.story.quests[quest].count==1
 entry=native(s.endgame.stygian)['beidou:normal']
 assert entry['clears']==1 and entry['mainSkill']=='SK03' and entry['companion']=='amber'
 step(s,120)
-assert s.mora==mora+1210 and len(s.inventory['items'])==before+1
+assert s.mora==mora+normal['mora']+normal['firstMora'] and len(s.inventory['items'])==before+drops+1
 act(s,'endgame_exit')
 assert s.story.node==deck and s.endgameRun is None
 core.enterStoryNode(s,hub)
@@ -185,7 +188,8 @@ until(s,lambda:run.boss.phase=='recover')
 mora=s.mora
 core.resolveCast(s,cast(s,run.boss,key='SK02',power=10000))
 step(s,1)
-assert run.status=='clear' and not run.reward.first and not run.reward.bag and s.mora==mora+780
+assert run.status=='clear' and not run.reward.first and not run.reward.bag and s.mora==mora+normal['mora']
+assert len(s.inventory.ground)==drops
 assert s.inventory.ground[1].item.setId=='gladiator' and s.inventory.ground[1].zone=='town'
 assert s.endgame.stygian['beidou:normal'].clears==2
 snapshot(s)
@@ -201,7 +205,8 @@ for rank in rules['modes'][1:]:
     core.resolveCast(s,cast(s,run.boss,power=10000))
     step(s,1)
     assert run.status=='clear' and run.reward.mora==rank['mora']+rank['firstMora']
-    assert run.reward.rank==rank['rarity']
+    assert len(run.reward.artifacts)==rank['artifacts']['count']+1
+    assert run.reward.rank==max(item.rarity for item in run.reward.artifacts.values())
     entry=snapshot(s)['endgame']['stygian']['beidou:'+rank['id']]
     assert entry['clears']==1
     act(s,'endgame_exit')

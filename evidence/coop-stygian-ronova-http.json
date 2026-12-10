@@ -17,20 +17,88 @@
     "clearBeforeWipe": true,
     "rewards": [
       {
+        "firstArtifact": {
+          "setId": "troupe",
+          "chosen": false,
+          "bag": true,
+          "slot": 1,
+          "first": true,
+          "itemLv": 185,
+          "rarity": 5
+        },
+        "artifacts": [
+          {
+            "setId": "troupe",
+            "bag": true,
+            "slot": 2,
+            "itemLv": 185,
+            "rarity": 4
+          },
+          {
+            "setId": "troupe",
+            "bag": true,
+            "slot": 4,
+            "itemLv": 185,
+            "rarity": 5
+          },
+          {
+            "setId": "troupe",
+            "chosen": false,
+            "bag": true,
+            "slot": 1,
+            "first": true,
+            "itemLv": 185,
+            "rarity": 5
+          }
+        ],
+        "mora": 2044980,
+        "set": "黄金の劇団",
         "first": true,
         "bag": true,
         "xp": 14558781,
-        "mora": 54300,
-        "rank": 5,
-        "set": "黄金の劇団"
+        "rank": 5
       },
       {
+        "firstArtifact": {
+          "setId": "gladiator",
+          "chosen": false,
+          "bag": true,
+          "slot": 1,
+          "first": true,
+          "itemLv": 185,
+          "rarity": 5
+        },
+        "artifacts": [
+          {
+            "setId": "gladiator",
+            "bag": true,
+            "slot": 4,
+            "itemLv": 185,
+            "rarity": 4
+          },
+          {
+            "setId": "gladiator",
+            "bag": true,
+            "slot": 2,
+            "itemLv": 185,
+            "rarity": 4
+          },
+          {
+            "setId": "gladiator",
+            "chosen": false,
+            "bag": true,
+            "slot": 1,
+            "first": true,
+            "itemLv": 185,
+            "rarity": 5
+          }
+        ],
+        "mora": 2044980,
+        "set": "剣闘士のフィナーレ",
         "first": true,
         "bag": true,
         "xp": 14558781,
-        "mora": 54300,
-        "rank": 5,
-        "set": "剣闘士のフィナーレ"
+        "rank": 5
       }
     ],
     "savedClears": 1

@@ -1,6 +1,7 @@
 """Run a room through Wanderer's separate marks and gates and a shared opening."""
 import json
 
+from experience import first_clear_mora
 from runtime import ROOT, native
 from test_coop_local import Client, LOCK, SESSIONS, lab
 from test_coop_stygian_farka import fixture, open_arena, place, strike
@@ -113,7 +114,7 @@ def play(url):
     paid = [client.frame(checkpoint=True) for client in (host, guest)]
     rewards = [f['endgameRun']['matchReward'] for f in paid]
     assert [r['set'] for r in rewards] == ['黄金の劇団', '剣闘士のフィナーレ']
-    assert all(r['first'] and r['mora'] == 8400 for r in rewards)
+    assert all(r['first'] and r['mora'] == first_clear_mora('wanderer', 'normal') for r in rewards)
     assert paid[0]['checkpoint']['endgame']['stygian'][KEY]['mainSkill'] == 'support'
     assert paid[0]['story']['quests'][QUEST]['count'] == 1 and QUEST not in paid[1]['story']['quests']
     for client, f in zip((host, guest), paid):

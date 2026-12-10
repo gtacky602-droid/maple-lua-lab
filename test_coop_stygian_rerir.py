@@ -1,6 +1,7 @@
 """Exercise shared fog, personal collection, the interlude and settlement in real rooms."""
 import json
 
+from experience import first_clear_mora, stygian_mode
 from runtime import ROOT, native
 from test_coop_local import Client, LOCK, SESSIONS, lab
 from test_coop_stygian_farka import fixture, open_arena, place, strike
@@ -168,7 +169,7 @@ def play(url):
     paid = [client.frame(checkpoint=True) for client in (host, guest)]
     rewards = [f['endgameRun']['matchReward'] for f in paid]
     assert [reward['set'] for reward in rewards] == ['黄金の劇団', '剣闘士のフィナーレ']
-    assert all(reward['first'] and reward['mora'] == 22300 for reward in rewards)
+    assert all(reward['first'] and reward['mora'] == first_clear_mora('rerir', 'normal') for reward in rewards)
     assert all(f['checkpoint']['endgame']['stygian'][KEY]['clears'] == 1 for f in paid)
     assert paid[1]['checkpoint']['endgame']['stygian'][KEY]['mainSkill'] == 'support'
     assert paid[1]['story']['quests'][QUEST]['count'] == 1 and QUEST not in paid[0]['story']['quests']
@@ -197,7 +198,7 @@ def play(url):
         advance(lambda: run.status == 'clear')
     saved = host.frame(checkpoint=True)
     repeat = saved['endgameRun']['matchReward']
-    assert not repeat['first'] and repeat['mora'] == 12500
+    assert not repeat['first'] and repeat['mora'] == stygian_mode('rerir', 'normal')['mora']
     restored = host.frame(restore=saved['checkpoint'])
     assert restored['story']['node'] == HUB and restored['endgame']['stygian'][KEY]['clears'] == 2
     return dict(players=2, hpByAct=[2180, 2470], lampsDeduplicated=True, interludeWithoutRewards=True,

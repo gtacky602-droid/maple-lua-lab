@@ -1,0 +1,60 @@
+{
+  "rarity": {
+    "weekly:入門": {
+      "items": 2,
+      "samples": 20000,
+      "star5": 0.0109,
+      "design": 0.01
+    },
+    "weekly:標準": {
+      "items": 2,
+      "samples": 20000,
+      "star5": 0.1188,
+      "design": 0.12
+    },
+    "weekly:上級": {
+      "items": 2,
+      "samples": 20000,
+      "star5": 0.7498,
+      "design": 0.75
+    },
+    "weekly:最上級": {
+      "items": 2,
+      "samples": 20000,
+      "star5": 0.8523,
+      "design": 0.85
+    },
+    "stygian:通常": {
+      "items": 2,
+      "samples": 20000,
+      "star5": 0.7514,
+      "design": 0.75
+    },
+    "stygian:ハード": {
+      "items": 3,
+      "samples": 19998,
+      "star5": 0.7981,
+      "design": 0.8
+    },
+    "stygian:マスター": {
+      "items": 3,
+      "samples": 19998,
+      "star5": 0.8965,
+      "design": 0.9
+    },
+    "stygian:極限": {
+      "items": 4,
+      "samples": 20000,
+      "star5": 0.9492,
+      "design": 0.95
+    }
+  },
+  "firstClearFloor": {
+    "below160": 4,
+    "from160": 5
+  },
+  "firstSlotChosen": true,
+  "nativeDefault": "traveler empty slot, else lowest rarity/itemLv equipped",
+  "fullBagHeldInTown": true,
+  "saveRoundTrip": true
+}

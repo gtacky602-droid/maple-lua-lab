@@ -297,7 +297,8 @@ async function fightAndReport(earned){
  const reward=earned&&{xp:picked.xp+picked.firstXp,mora:picked.mora+picked.firstMora,first:true};
  if(earned){
   assert.equal(defeated.endgame.weekly[expert].clears,1);
-  assert.deepEqual(defeated.weeklyBoss.reward,reward);
+  assert.deepEqual((({xp,mora,first})=>({xp,mora,first}))(defeated.weeklyBoss.reward),reward);
+  assert.equal(Object.keys(defeated.weeklyBoss.reward.artifacts).length,reward.first?3:2);
   assert.equal(defeated.progression.overflowXp-first.progression.overflowXp,reward.xp);
   assert.equal(defeated.mora-first.mora,reward.mora);
  }else assert.equal(defeated.endgame.bosses[id].clears,1);

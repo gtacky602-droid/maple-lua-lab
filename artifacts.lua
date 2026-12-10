@@ -238,17 +238,67 @@ return function(C,imprint,artifactSets)
   return true
  end
  function C.artifactSalePrice(item) return item.itemLv*item.rarity*10 end
+ local function dropLevel(s,level)
+  local chance=roll(s,100);local delta=chance<=5 and -6 or chance<=15 and -4 or chance<=35 and -2 or chance<=65 and 0 or chance<=85 and 2 or chance<=95 and 4 or 6
+  return math.min(220,level+20+delta)
+ end
  function C.dropHuntArtifact(s,e)
   setup(s)
-  local chance=roll(s,100);local delta=chance<=5 and -6 or chance<=15 and -4 or chance<=35 and -2 or chance<=65 and 0 or chance<=85 and 2 or chance<=95 and 4 or 6
-  local level=e.level or 1;local r=roll(s,100);local rank
+  local level=e.level or 1
+  local itemLv=dropLevel(s,level);local r=roll(s,100);local rank
   if level<40 then rank=r<=96 and 3 or 4 elseif level<80 then rank=r<=65 and 3 or r<=99 and 4 or 5 elseif level<120 then rank=r<=25 and 3 or r<=90 and 4 or 5 elseif level<160 then rank=r<=5 and 3 or r<=70 and 4 or 5 else rank=r<=45 and 4 or 5 end
-  C.dropArtifact(s,roll(s,5),math.min(220,level+20+delta),rank,e.x or 200,e.y or 480)
+  C.dropArtifact(s,roll(s,5),itemLv,rank,e.x or 200,e.y or 480)
   s.inventory.message='聖遺物が落ちました。近づくと回収します。'
+ end
+ -- Boss drops follow docs/balance/BOSS_ARTIFACT_DROPS_V01: a fixed count per clear with
+ -- per-item rarity odds by difficulty, plus one first-clear item in a slot the player picks.
+ local function bossRank(s,odds,floor)
+  local r=roll(s,10000)
+  local five=math.floor(odds.star5*10000+.5);local four=math.floor(odds.star4*10000+.5)
+  local rank=r<=five and 5 or r<=five+four and 4 or 3
+  return math.max(rank,floor or 3)
+ end
+ function C.firstClearRarityFloor(level) return level>=160 and 5 or 4 end
+ function C.defaultFirstClearSlot(s)
+  -- Native builds have no slot picker: choose the traveler's empty slot, else the weakest one.
+  setup(s)
+  local best,bestRank,bestLevel
+  for slot=1,5 do
+   local rank,level=0,0
+   for _,item in ipairs(s.inventory.items) do
+    if item.slot==slot and item.owner==1 then rank,level=item.rarity,item.itemLv;break end
+   end
+   if not best or rank<bestRank or (rank==bestRank and level<bestLevel) then best,bestRank,bestLevel=slot,rank,level end
+  end
+  return best
+ end
+ function C.grantBossArtifacts(s,reward)
+  setup(s)
+  local granted,bonus={},nil
+  local function give(slot,rank,itemLv)
+   local preset={setId=reward.setId or s.inventory.targetSet,
+                 subpair=slot==3 and 'hp_crit' or (roll(s,100)<=75 and 'atk_crit' or 'hp_crit')}
+   local item={slot=slot,rarity=rank,itemLv=itemLv,setId=preset.setId}
+   item.bag=C.giveArtifact(s,slot,itemLv,rank,preset)
+   if not item.bag then C.dropArtifact(s,slot,itemLv,rank,180,480,preset,'town') end
+   granted[#granted+1]=item
+   return item
+  end
+  for _=1,reward.count do
+   local itemLv=reward.itemLevel or dropLevel(s,reward.level)
+   give(roll(s,5),bossRank(s,reward.odds),itemLv)
+  end
+  if reward.first then
+   local slot=reward.firstSlot or C.defaultFirstClearSlot(s)
+   local itemLv=reward.itemLevel or dropLevel(s,reward.level)
+   bonus=give(slot,bossRank(s,reward.odds,C.firstClearRarityFloor(reward.level)),itemLv)
+   bonus.first,bonus.chosen=true,reward.firstSlot~=nil
+  end
+  return granted,bonus
  end
  C.onKill=function(s,e)
   if onKill then onKill(s,e) end
-  if not s.campaign then return end
+  if not s.campaign or e.bossArtifactsSettled then return end
   setup(s)
   if roll(s,100)<=(e.boss and 25 or 1) then C.dropHuntArtifact(s,e) end
  end

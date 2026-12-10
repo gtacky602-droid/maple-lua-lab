@@ -15,9 +15,13 @@
   ],
   "landingLockSlot": 1,
   "sharedSafeLane": {
-    "right": 550.4,
-    "left": 409.6
+    "left": 409.6,
+    "right": 550.4
   },
+  "individualSafeLane": [
+    true,
+    false
+  ],
   "fireBandsHitGroups": [
     2,
     3
@@ -28,29 +32,113 @@
   "comboSecondChild": "XB02",
   "rewards": [
     {
-      "mora": 2530,
-      "first": true,
-      "set": "黄金の劇団",
       "xp": 1161407,
+      "artifacts": [
+        {
+          "bag": true,
+          "slot": 3,
+          "itemLv": 112,
+          "rarity": 5,
+          "setId": "troupe"
+        },
+        {
+          "bag": true,
+          "slot": 2,
+          "itemLv": 112,
+          "rarity": 5,
+          "setId": "troupe"
+        },
+        {
+          "bag": true,
+          "rarity": 5,
+          "slot": 1,
+          "itemLv": 112,
+          "chosen": false,
+          "first": true,
+          "setId": "troupe"
+        }
+      ],
+      "mora": 1141718,
+      "firstArtifact": {
+        "bag": true,
+        "rarity": 5,
+        "slot": 1,
+        "itemLv": 112,
+        "chosen": false,
+        "first": true,
+        "setId": "troupe"
+      },
+      "rank": 5,
       "bag": true,
-      "rank": 4
+      "first": true,
+      "set": "黄金の劇団"
     },
     {
-      "mora": 2530,
-      "first": true,
-      "set": "剣闘士のフィナーレ",
       "xp": 1161407,
+      "artifacts": [
+        {
+          "bag": true,
+          "slot": 5,
+          "itemLv": 112,
+          "rarity": 5,
+          "setId": "gladiator"
+        },
+        {
+          "bag": true,
+          "slot": 3,
+          "itemLv": 112,
+          "rarity": 5,
+          "setId": "gladiator"
+        },
+        {
+          "bag": true,
+          "rarity": 5,
+          "slot": 1,
+          "itemLv": 112,
+          "chosen": false,
+          "first": true,
+          "setId": "gladiator"
+        }
+      ],
+      "mora": 1141718,
+      "firstArtifact": {
+        "bag": true,
+        "rarity": 5,
+        "slot": 1,
+        "itemLv": 112,
+        "chosen": false,
+        "first": true,
+        "setId": "gladiator"
+      },
+      "rank": 5,
       "bag": true,
-      "rank": 4
+      "first": true,
+      "set": "剣闘士のフィナーレ"
     }
   ],
   "repeatReward": {
-    "mora": 1640,
-    "first": false,
-    "set": "黄金の劇団",
     "xp": 1043955,
+    "artifacts": [
+      {
+        "bag": true,
+        "slot": 4,
+        "itemLv": 112,
+        "rarity": 4,
+        "setId": "troupe"
+      },
+      {
+        "bag": true,
+        "slot": 5,
+        "itemLv": 112,
+        "rarity": 5,
+        "setId": "troupe"
+      }
+    ],
+    "mora": 761145,
+    "rank": 5,
     "bag": true,
-    "rank": 4
+    "first": false,
+    "set": "黄金の劇団"
   },
   "personalQuest": true,
   "savedClears": 2

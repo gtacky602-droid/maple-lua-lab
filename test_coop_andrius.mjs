@@ -102,7 +102,8 @@ try{
   JSON.stringify(results));
  const defeated=await Promise.all(pages.map(frame));
  const reward={xp:rank.xp+rank.firstXp,mora:rank.mora+rank.firstMora,first:true};
- assert.deepEqual(defeated.map(f=>f.weeklyBoss.reward),[reward,reward]);
+ assert.deepEqual(defeated.map(f=>(({xp,mora,first})=>({xp,mora,first}))(f.weeklyBoss.reward)),[reward,reward]);
+ assert.ok(defeated.every(f=>Object.keys(f.weeklyBoss.reward.artifacts).length===(reward.first?3:2)));
  assert.deepEqual(defeated.map((f,i)=>[f.mora-before[i].mora,f.progression.killXp-before[i].progression.killXp]),
   [[reward.mora,reward.xp],[reward.mora,reward.xp]]);
  const questCounts=defeated.map(f=>f.story.quests[quest]?.count??null);

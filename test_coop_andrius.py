@@ -249,7 +249,11 @@ def check_http(url):
         save=frame['checkpoint']
         xp=MODE['xp']+(MODE['firstXp'] if first else 0)
         mora=MODE['mora']+(MODE['firstMora'] if first else 0)
-        assert frame['weeklyBoss']['reward']==dict(xp=xp,mora=mora,first=first)
+        reward=frame['weeklyBoss']['reward']
+        assert {key:reward[key] for key in ('xp','mora','first')}==dict(xp=xp,mora=mora,first=first)
+        # Each member rolls their own 2 drops; only the first clear adds the picked-slot item.
+        assert len(reward['artifacts'])==MODE['artifacts']['count']+(1 if first else 0)
+        assert ('firstArtifact' in reward)==first
         assert save['weeklyBosses'][BOSS]['hp']==0 and save['weeklyBosses'][BOSS]['waitTicks']>0
         assert save['endgame']['weekly'][RANK_KEY]['clears']==index+1
         assert save['progression']['killXp']==xp and save['mora']==mora

@@ -62,7 +62,8 @@ try {
   assert.ok(play.won && play.returns === 0 && play.falls === 0);
   const victory = await frame();
   const payout = {first,xp:mode.xp+(first?mode.firstXp:0),mora:mode.mora+(first?mode.firstMora:0)};
-  assert.deepEqual(victory.weeklyBoss.reward,payout);
+  assert.deepEqual((({xp,mora,first})=>({xp,mora,first}))(victory.weeklyBoss.reward),payout);
+  assert.equal(Object.keys(victory.weeklyBoss.reward.artifacts).length,payout.first?3:2);
   assert.equal(victory.progression.total-before.progression.total,payout.xp);
   assert.equal(victory.mora-before.mora,payout.mora);
   assert.equal(victory.endgame.weekly[ranked].clears,first?1:2);

@@ -10,6 +10,7 @@ duels=read('content/stygian-matches.json')['matches']
 engine=runtime()
 fight=engine[0].execute((ROOT/'tools/earned_boss_driver.lua').read_text('utf8'))
 source='evidence/field-expedition-save.json'
+first_drop=read(source)['inventory']['nextId']
 rows=[]
 pending=[]
 for kind,spec in [('weekly',w) for w in weekly if not w.get('original')]+[('stygian',v|{'id':k}) for k,v in duels.items()]:
@@ -17,6 +18,23 @@ for kind,spec in [('weekly',w) for w in weekly if not w.get('original')]+[('styg
     s=trip.state
     node,id=spec['node'],spec['id']
     try:
+        # Each clear now adds 2-5 artifacts to a full bag; sell them in town so the
+        # held list stays under the 16-item attack lock (BOSS_ARTIFACT_DROPS_V01).
+        bag=s.inventory
+        if len(bag.ground)>3:
+            trip.warp('mond-town')
+            # The expedition bag starts full, so free eight spare slots once before recovering.
+            spares=sorted((item for item in bag['items'].values() if item.owner==0 and not item.locked),
+                          key=lambda item:(item.rarity,item.itemLv,item.id))
+            for item in spares[:max(0,len(bag['items'])-72)]:
+                trip.act('artifact_sell:'+str(item.id))
+            for _ in range(8):
+                trip.act('artifact_recover')
+                for item in list(bag['items'].values()):
+                    if item.id>=first_drop and item.owner==0 and not item.locked:
+                        trip.act('artifact_sell:'+str(item.id))
+                if not any(drop.item.id>=first_drop for drop in bag.ground.values()):
+                    break
         if kind=='weekly':
             origin,gate=next((n['id'],g) for n in graph['nodes'] for g in n['exits'] if g['to']==node)
             trip.travel(origin)

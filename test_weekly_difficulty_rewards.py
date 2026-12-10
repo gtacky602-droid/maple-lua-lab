@@ -2,7 +2,7 @@
 from copy import deepcopy
 import json
 
-from experience import CAP, LEVELS, WEEKLY_MODE_IDS
+from experience import BOSS_ARTIFACT_DRAFT, CAP, LEVELS, WEEKLY_MODE_IDS
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 
@@ -33,8 +33,8 @@ def at_gate(state, spec):
     actor.x, actor.y = edge['x'], edge.get('y', 480)
 
 
-def start(state, spec, rank):
-    core.action(state, f'weekly_start:{spec["id"]}:{rank}')
+def start(state, spec, rank, part=None):
+    core.action(state, f'weekly_start:{spec["id"]}:{rank}' + (f':{part}' if part else ''))
     assert state.story.node == spec['node'], (spec['id'], rank, state.storyNotice)
     slot = state.weeklySlots[spec['id']]
     assert slot.mode.id == rank
@@ -74,6 +74,14 @@ work.mkdir(exist_ok=True)
 probe = lua.table(atk=100, id=1)
 target = lua.table(defense=0)
 tiers = list(zip(WEEKLY_MODE_IDS, (40, 100, 160, 180), (130, 100, 80, 62), strict=True))
+# BOSS_ARTIFACT_DROPS_V01 「週ボス：4難度」: 2 items per clear, ★5 1/12/75/85%.
+DROPS = dict(zip(WEEKLY_MODE_IDS, BOSS_ARTIFACT_DRAFT['weekly'], strict=True))
+assert [DROPS[id]['items'] for id in WEEKLY_MODE_IDS] == [2, 2, 2, 2]
+assert [DROPS[id]['rarity']['star5'] for id in WEEKLY_MODE_IDS] == [.01, .12, .75, .85]
+
+
+def bag_items(state):
+    return [*state.inventory['items'].values(), *(drop.item for drop in state.inventory.ground.values())]
 results = {}
 for spec in specs:
     id = spec['id']
@@ -89,8 +97,14 @@ for spec in specs:
         choice = core.frame(state).weeklyDesk.modes[index + 1]
         assert choice.level == max(spec['level'], minimum) and choice.available
         assert choice.record is None
+        assert choice.artifacts.count == 2 and choice.artifacts.star5 == DROPS[mode]['rarity']['star5']
+        floor = 5 if choice.level >= 160 else 4
+        assert choice.firstFloor == floor
+        part = (len(results) + index) % 5 + 1
         before = reward_totals(state)
-        slot = start(state, spec, mode)
+        held = len(bag_items(state))
+        slot = start(state, spec, mode, part)
+        assert slot.firstSlot == part
         assert core.frame(state).weeklyBoss.difficulty == choice.name
         assert core.enemyHitDamage(state, probe, target, 1, 'physical')[0] == attack
         assert slot.primary.hp == slot.primary.maxhp == spec['hp']
@@ -101,6 +115,12 @@ for spec in specs:
         assert_reward(state, before, xp, mora)
         reward = core.frame(state).weeklyBoss.reward
         assert (reward.xp, reward.mora, reward.first) == (xp, mora, True)
+        items = bag_items(state)
+        assert len(items) == held + 3, (id, mode, len(items) - held)
+        assert len(reward.artifacts) == 3 and reward.firstArtifact.slot == part and reward.firstArtifact.chosen
+        assert reward.firstArtifact.rarity >= floor
+        assert all(abs(item.itemLv - min(220, choice.level + 20)) <= 6 for item in items[held:])
+        held_slot, held_rarity = reward.firstArtifact.slot, reward.firstArtifact.rarity
         assert state.endgame.weekly[f'{id}:{mode}'].clears == 1
         assert state.endgame.bosses[id] is None
         assert not any(state.endgame.weekly[f'{id}:{lower}'] for lower in WEEKLY_MODE_IDS[:index])
@@ -114,15 +134,19 @@ for spec in specs:
         assert state.story.node == entrances[spec['node']][0]
         reset_cooldown(state, spec)
         before = reward_totals(state)
+        held = len(bag_items(state))
         slot = start(state, spec, mode)
         assert core.defeatEnemy(state, slot.primary, 1)
         assert_reward(state, before, choice.xp, choice.mora)
         assert core.frame(state).weeklyBoss.reward.first is False
+        assert len(bag_items(state)) == held + 2 and core.frame(state).weeklyBoss.reward.firstArtifact is None
         assert state.endgame.weekly[f'{id}:{mode}'].clears == 2
         reset_cooldown(state, spec)
         results[f'{id}:{mode}'] = dict(level=choice.level, damagePercent=attack,
                                       xp=choice.xp, firstXp=choice.firstXp,
-                                      mora=choice.mora, firstMora=choice.firstMora)
+                                      mora=choice.mora, firstMora=choice.firstMora,
+                                      artifacts=2, firstSlot=held_slot, firstRarity=held_rarity,
+                                      firstRarityFloor=floor)
 
 assert len(results) == 56
 
@@ -165,5 +189,6 @@ for invalid in (f'{id}:bogus', 'original-tide-surveyor:entry'):
 (ROOT / 'evidence/weekly-difficulty-rewards-lua.json').write_text(json.dumps(
     dict(modes=results, rankedPortalVerified=True, sameHpAndDistinctDamage=True,
          lockedLevelAndRemoteRejected=True, firstAndRepeatWithRestore=True, preservesLegacyRecords=True,
-         cooldownBeforeRankedReentry=True, leaveWithoutReward=True), ensure_ascii=False, indent=2) + '\n', encoding='utf8')
+         cooldownBeforeRankedReentry=True, leaveWithoutReward=True,
+         artifactsPerClear=2, firstClearSlotChosen=True), ensure_ascii=False, indent=2) + '\n', encoding='utf8')
 print(f'{len(results)} ranked weekly portals and first/repeat reward pairs passed')

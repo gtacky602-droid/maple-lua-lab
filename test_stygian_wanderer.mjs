@@ -55,6 +55,11 @@ try{
  assert.ok(await page.locator('#stygianStart').isDisabled());
  await page.locator('#stygianMode').selectOption('normal');
  await page.locator('#stygianSet').selectOption('troupe');
+ const firstClearPayout=(await page.evaluate(()=>window.lab.frame.stygianDesk)).modes.find(row=>row.id==='normal');
+ // First clear: the slot selector is offered and the reward line names both drops.
+ assert.ok(await page.locator('#stygianFirstSlotField').isVisible());
+ await page.locator('#stygianFirstSlot').selectOption('4');
+ assert.match(await page.locator('#stygianReward').textContent(),new RegExp(`聖遺物${firstClearPayout.artifacts.count}個（1個ごとに★5 .+部位を選べる聖遺物1個`));
  await page.locator('#stygianStart').click();
  await wait(()=>window.lab.frame.endgameRun?.match==='wanderer');
  await canvas.click();
@@ -125,7 +130,10 @@ try{
  assert.equal(victory.endgame.stygian['wanderer:normal'].clears,1);
  assert.equal(victory.story.quests[quest].count,1);
  assert.equal(victory.returns,0);
- assert.equal(victory.endgameRun.matchReward.mora,8400);
+ assert.equal(victory.endgameRun.matchReward.mora,firstClearPayout.mora+firstClearPayout.firstMora);
+ assert.equal(Object.keys(victory.endgameRun.matchReward.artifacts).length,firstClearPayout.artifacts.count+1);
+ assert.equal(victory.endgameRun.matchReward.firstArtifact.slot,4);
+ assert.ok(victory.endgameRun.matchReward.firstArtifact.chosen&&victory.endgameRun.matchReward.firstArtifact.rarity>=firstClearPayout.firstFloor);
  await capture('clear');
  await page.getByRole('button',{name:'挑戦入口に戻る',exact:true}).click();
  await wait(()=>window.lab.frame.stygianDesk);

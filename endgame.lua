@@ -141,16 +141,20 @@ return function(C,abyss,weekly,matches,controllers)
    record.mainSkill=best
    C.endgameGoalEvent(s,'boss')
   end
-  local slot=(record.clears-1)%5+1
-  local preset={setId=run.set,subpair=slot==3 and 'hp_crit' or 'atk_crit'}
   local mora=run.rules.mora+(first and run.rules.firstMora or 0)
   local xp=run.rules.xp+(first and run.rules.firstXp or 0)
   C.grantExp(s,xp,'kill')
   s.mora=s.mora+mora
-  local equipped=C.giveArtifact(s,slot,run.rules.itemLevel,run.rules.rarity,preset)
-  if not equipped then C.dropArtifact(s,slot,run.rules.itemLevel,run.rules.rarity,180,480,preset,'town') end
+  local drops=run.rules.artifacts
+  local items,bonus=C.grantBossArtifacts(s,{count=drops.count,odds=drops,level=run.rules.level,
+   itemLevel=run.rules.itemLevel,setId=run.set,first=first,firstSlot=run.firstSlot or nil})
+  local equipped,rank=true,3
+  for _,item in ipairs(items) do
+   equipped=equipped and item.bag
+   rank=math.max(rank,item.rarity)
+  end
   run.status,run.elapsed,run.reward='clear',elapsed,
-   {xp=xp,mora=mora,set=sets[run.set],first=first,bag=equipped,rank=run.rules.rarity}
+   {xp=xp,mora=mora,set=sets[run.set],first=first,bag=equipped,rank=rank,artifacts=items,firstArtifact=bonus}
   C.storyBossDefeated(s,spec.challenge)
   s.campaign.message=run.rules.name..'の模擬戦を突破しました。'
  end
@@ -170,8 +174,10 @@ return function(C,abyss,weekly,matches,controllers)
   local shared=room.stygianRun
   if not shared then return end
   local set=s.endgameRun.set
-  local personal={shared=shared,set=set,skills={}}
-  shared.set,shared.skills=nil,nil
+  -- false keeps a member without a pick from inheriting the host's slot through __index.
+  local firstSlot=s.endgameRun.firstSlot or false
+  local personal={shared=shared,set=set,firstSlot=firstSlot,skills={}}
+  shared.set,shared.skills,shared.firstSlot=nil,nil,nil
   s.endgameRun=setmetatable(personal,{__index=shared})
   local controller=controllers[shared.match]
   if controller.attachCoop then controller.attachCoop(s.endgameRun) end
@@ -300,14 +306,16 @@ return function(C,abyss,weekly,matches,controllers)
    end
    return
   end
-  local match,level,chosenSet=key:match('^stygian_start:(%a+):(%a+):(%a+)$')
+  local match,level,chosenSet,part=key:match('^stygian_start:(%a+):(%a+):(%a+):([1-5])$')
+  if not match then match,level,chosenSet=key:match('^stygian_start:(%a+):(%a+):(%a+)$') end
   if match then
    local spec=matches[match]
    if spec and sets[chosenSet] and not s.paused and s.story and s.story.active and s.story.node==spec.node and
       s.campaign.zone=='story:'..spec.node and s.actors[s.active].hp>0 and not s.lift and not s.voyage then
     for _,rule in ipairs(spec.modes) do
      if rule.id==level and s.progression.level>=rule.level then
-      s.endgameRun={kind='stygian',match=match,origin=spec.node,start=s.t,status='fighting',rules=rule,set=chosenSet}
+      s.endgameRun={kind='stygian',match=match,origin=spec.node,start=s.t,status='fighting',rules=rule,set=chosenSet,
+       firstSlot=tonumber(part)}
       controllers[match].spawn(s,s.endgameRun,spec)
       break
      end
@@ -440,12 +448,12 @@ return function(C,abyss,weekly,matches,controllers)
    end
   elseif s.story and s.story.active and byNode[s.story.node] then
    local id=byNode[s.story.node];local spec=matches[id]
-   f.stygianDesk={id=id,name=spec.name,modes={}}
+   f.stygianDesk={id=id,name=spec.name,modes={},firstSlot=C.defaultFirstClearSlot(s)}
    for _,r in ipairs(spec.modes) do
     local record=s.endgame and s.endgame.stygian and s.endgame.stygian[id..':'..r.id]
     f.stygianDesk.modes[#f.stygianDesk.modes+1]={id=r.id,name=r.name,level=r.level,available=s.progression.level>=r.level,
      hp=r.hp,secondHp=r.secondHp,draftHp=r.draftHp,xp=r.xp,firstXp=r.firstXp,mora=r.mora,firstMora=r.firstMora,
-     itemLevel=r.itemLevel,rarity=r.rarity,record=record}
+     itemLevel=r.itemLevel,artifacts=r.artifacts,firstFloor=C.firstClearRarityFloor(r.level),record=record}
    end
   elseif s.story and s.story.active and s.story.node=='mond-town' then
    f.endgameDesk={weekly={},abyss={}}

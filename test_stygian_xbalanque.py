@@ -1,7 +1,7 @@
 """Exercise Xbalanque's fixed card timings, composite ownership, and save lifecycle."""
 import json
 
-from experience import LEVELS
+from experience import LEVELS, first_clear_mora
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 
@@ -222,7 +222,7 @@ assert run.status=='fighting' and len(combo.child.shots)==1 and frame(s).endgame
 cast(s,b)
 assert run.cast is None and b.hp==0
 step(s,1)
-assert run.status=='clear' and run.reward.mora==2530 and run.reward.first
+assert run.status=='clear' and run.reward.mora==first_clear_mora('xbalanque','normal') and run.reward.first
 assert s.endgame.stygian['xbalanque:normal'].bestTicks>370*60
 assert s.story.quests[quest].count==1
 step(s,120)

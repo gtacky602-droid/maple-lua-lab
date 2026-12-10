@@ -381,6 +381,25 @@ export function stygianFinaleText(fight){
   `${labels.title} ｜ 4段の被ダメージなし`;
 }
 
+const ARTIFACT_PARTS=['','花','羽','時計','杯','冠'];
+const percent=rate=>`${Math.round(rate*1000)/10}%`;
+export function artifactOdds(pick){
+ const drops=pick.artifacts;
+ return drops?`聖遺物${drops.count}個（1個ごとに★5 ${percent(drops.star5)}）`:'';
+}
+export function firstArtifactText(pick){
+ return `部位を選べる聖遺物1個（★${pick.firstFloor}${pick.firstFloor>=5?'確定':'以上'}）`;
+}
+export function artifactResult(reward){
+ const items=Object.values(reward?.artifacts??{});
+ if(!items.length)return '';
+ const label=item=>`${ARTIFACT_PARTS[item.slot]}★${item.rarity}`;
+ const regular=items.filter(item=>!item.first).map(label);
+ const bonus=items.find(item=>item.first);
+ const held=items.some(item=>!item.bag)?'（バッグ満杯。町で空きを作り、聖遺物バッグの「未回収品を取り寄せる」で受取）':'';
+ return ` ｜ 聖遺物 ${regular.join('・')}${bonus?` ｜ 初回 ${label(bonus)}`:''}${held}`;
+}
+
 export function initEndgameUI(action){
  const renderArtifactDomain=initArtifactDomainUI(action);
  const get=id=>document.getElementById(id);
@@ -410,11 +429,19 @@ export function initEndgameUI(action){
  let previousDesk='';
  const amount=value=>value.toLocaleString();
  const hpLabel=pick=>`HP ${amount(pick.hp)}${pick.draftHp?'（比較版）':''}`;
+ const weeklySlotField=get('weeklyFirstSlotField'),weeklySlot=get('weeklyFirstSlot');
+ const duelSlotField=get('stygianFirstSlotField'),duelSlot=get('stygianFirstSlot');
+ // The player's own pick wins over the suggested empty/weakest slot once they touch the selector.
+ let weeklySlotPicked=false,duelSlotPicked=false;
+ weeklySlot.onchange=()=>{weeklySlotPicked=true};
+ duelSlot.onchange=()=>{duelSlotPicked=true};
  function updateWeeklySelection(){
   const pick=weeklyChallenge?.modes.find(mode=>mode.id===weeklyDifficulty.value);
   if(!pick)return;
   weeklyStart.disabled=!pick.available;
-  const rewards=`勝利 ${amount(pick.xp)} EXP・${amount(pick.mora)}モラ${pick.record?'':` ｜ 初回追加 ${amount(pick.firstXp)} EXP・${amount(pick.firstMora)}モラ`}`;
+  weeklySlotField.hidden=!!pick.record||!pick.artifacts;
+  if(!weeklySlotPicked&&weeklyChallenge.firstSlot)weeklySlot.value=String(weeklyChallenge.firstSlot);
+  const rewards=`勝利 ${amount(pick.xp)} EXP・${amount(pick.mora)}モラ${pick.artifacts?`・${artifactOdds(pick)}`:''}${pick.record?'':` ｜ 初回追加 ${amount(pick.firstXp)} EXP・${amount(pick.firstMora)}モラ${pick.artifacts?`・${firstArtifactText(pick)}`:''}`}`;
   const pending=weeklyChallenge.wait>0?` ｜ 再出現まで ${weeklyChallenge.wait}秒`:'';
   weeklyDetails.textContent=`必要Lv${pick.level} ｜ ${hpLabel(pick)} ｜ こちらの与ダメージ×${pick.attackFactor} ｜ ${rewards}${pending}`;
   weeklyAttackWarning.hidden=!weeklyChallenge.attackBlocked;
@@ -427,16 +454,18 @@ export function initEndgameUI(action){
  };
  weeklyStart.onclick=()=>{
   if(!weeklyChallenge||weeklyStart.disabled)return;
-  action(`weekly_start:${weeklyChallenge.id}:${weeklyDifficulty.value}`);
+  action(`weekly_start:${weeklyChallenge.id}:${weeklyDifficulty.value}${weeklySlotField.hidden?'':`:${weeklySlot.value}`}`);
   weeklyStart.blur();
  };
  function updateDuelSelection(){
   const pick=duel?.modes.find(mode=>mode.id===duelMode.value);
   if(!pick)return;
   duelStart.disabled=!pick.available;
+  duelSlotField.hidden=!!pick.record;
+  if(!duelSlotPicked&&duel.firstSlot)duelSlot.value=String(duel.firstSlot);
   const hp=pick.secondHp?`第一幕 ${hpLabel(pick)}・第二幕 HP ${amount(pick.secondHp)}`:hpLabel(pick);
   get('stygianReward').textContent=pick.available
-   ? `${hp} ｜ 勝利 ${amount(pick.xp)}EXP・${amount(pick.mora)}モラ・★${pick.rarity} 聖遺物Lv${pick.itemLevel}${pick.record?'':` ｜ 初回は+${amount(pick.firstXp)}EXP・+${amount(pick.firstMora)}モラ`}`
+   ? `${hp} ｜ 勝利 ${amount(pick.xp)}EXP・${amount(pick.mora)}モラ・${artifactOdds(pick)} Lv${pick.itemLevel}${pick.record?'':` ｜ 初回は+${amount(pick.firstXp)}EXP・+${amount(pick.firstMora)}モラ・${firstArtifactText(pick)}`}`
    : `Lv${pick.level}で挑戦できます ｜ ${hp}`;
   const history=get('stygianRecord');
   history.hidden=!pick.record;
@@ -447,7 +476,7 @@ export function initEndgameUI(action){
  duelMode.onchange=updateDuelSelection;
  duelStart.onclick=()=>{
   if(!duel||duelStart.disabled)return;
-  action(`stygian_start:${duel.id}:${duelMode.value}:${get('stygianSet').value}`);
+  action(`stygian_start:${duel.id}:${duelMode.value}:${get('stygianSet').value}${duelSlotField.hidden?'':`:${duelSlot.value}`}`);
   duelStart.blur();
  };
 
@@ -487,7 +516,7 @@ export function initEndgameUI(action){
   }
   const weeklyReward=frame.weeklyBoss?.reward;
   weeklyResult.hidden=!weeklyReward;
-  const resultText=weeklyReward?`${frame.weeklyBoss.difficulty?frame.weeklyBoss.difficulty+' ':''}勝利 ｜ ${amount(weeklyReward.xp)} EXP・${amount(weeklyReward.mora)}モラ${weeklyReward.first?' ｜ 初回追加分を含む':''}`:'';
+  const resultText=weeklyReward?`${frame.weeklyBoss.difficulty?frame.weeklyBoss.difficulty+' ':''}勝利 ｜ ${amount(weeklyReward.xp)} EXP・${amount(weeklyReward.mora)}モラ${weeklyReward.first?' ｜ 初回追加分を含む':''}${artifactResult(weeklyReward)}`:'';
   if(weeklyResult.textContent!==resultText)weeklyResult.textContent=resultText;
   const fight=frame.endgameRun;
   run.hidden=!fight;desk.hidden=!frame.endgameDesk||!!frame.growthTrial;
@@ -548,7 +577,7 @@ export function initEndgameUI(action){
    next.hidden=fight.kind!=='abyss'||fight.status!=='between';
    const prize=fight.matchReward;
    const result=fight.match?(fight.status==='clear'
-    ? (prize?`勝利 ｜ ${prize.xp.toLocaleString()}EXP・${prize.mora.toLocaleString()}モラ・★${prize.rank} ${prize.set}${prize.bag?'':'（バッグ満杯。町で空きを作り、聖遺物バッグの「未回収品を取り寄せる」で受取）'}`:'勝利 ｜ 個人報酬の対象外')
+    ? (prize?`勝利 ｜ ${prize.xp.toLocaleString()}EXP・${prize.mora.toLocaleString()}モラ・${prize.set}${artifactResult(prize)}`:'勝利 ｜ 個人報酬の対象外')
     :fight.status==='spectate'?'味方の挑戦を観戦しています。'
     :fight.gathering!==undefined?`同じ難度で仲間を待っています ｜ あと${fight.gathering}秒`
     : fight.status==='failed'?(fight.phase==='spectate'?fight.hint

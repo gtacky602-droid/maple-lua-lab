@@ -81,7 +81,8 @@ try{
  assert.ok(play.won&&!play.returns,JSON.stringify(play));
  const after=await frame();
  const expectedReward={xp:picked.xp+picked.firstXp,mora:picked.mora+picked.firstMora,first:true};
- assert.deepEqual(after.weeklyBoss.reward,expectedReward);
+ assert.deepEqual((({xp,mora,first})=>({xp,mora,first}))(after.weeklyBoss.reward),expectedReward);
+  assert.equal(Object.keys(after.weeklyBoss.reward.artifacts).length,expectedReward.first?3:2);
  assert.equal(after.progression.baseXp-before.progression.baseXp,expectedReward.xp);
  assert.equal(after.progression.overflowXp-before.progression.overflowXp,expectedReward.xp);
  assert.equal(after.mora-before.mora,expectedReward.mora);

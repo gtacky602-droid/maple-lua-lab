@@ -111,6 +111,7 @@ try {
  await guest.locator('#coopCode').fill(code);
  await guest.locator('#coopJoin').click();
  await guest.waitForFunction(code => window.lab.frame.coop.code === code, code);
+ const payout = (await host.evaluate(() => window.lab.frame.stygianDesk)).modes.find(row => row.id === 'normal');
  await host.locator('#stygianStart').click();
  await host.waitForFunction(() => window.lab.frame.endgameRun?.gathering > 0);
  await guest.locator('#stygianStart').click();
@@ -133,7 +134,8 @@ try {
  const settled = await Promise.all([frame(host), frame(guest)]);
  const rewards = settled.map(f => f.endgameRun.matchReward);
  assert.deepEqual(rewards.map(r => r.set), ['黄金の劇団', '剣闘士のフィナーレ']);
- assert.ok(rewards.every(r => r.first && r.mora === 54300));
+ assert.ok(rewards.every(r => r.first && r.mora === payout.mora + payout.firstMora
+  && Object.keys(r.artifacts).length === payout.artifacts.count + 1));
  const trails = await Promise.all([host, guest].map(page => page.evaluate(() => window.ronovaTrail)));
  assert.deepEqual(trails[0].judgment, trails[1].judgment);
  assert.ok(trails.every(t => t.approved === 1 && t.lampSpends === 0 && t.road === 4));

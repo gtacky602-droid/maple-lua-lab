@@ -121,7 +121,7 @@ return function(C,configs,controllers)
   if not spec or not spec.coop then return end
   local live=s.weeklySlots[spec.id]
   room.weeklySpec,room.weeklySlot,room.platforms=spec,live,s.platforms
-  local personal={generation=live.generation,waitUntil=live.waitUntil,mode=live.mode}
+  local personal={generation=live.generation,waitUntil=live.waitUntil,mode=live.mode,firstSlot=live.firstSlot}
   spawn(s,spec,personal)
   if live.waitUntil then personal.primary.hp=0;personal.phase='respawn' end
   s.weeklySlots[spec.id]=personal
@@ -180,6 +180,11 @@ return function(C,configs,controllers)
   local slot=spec and spec.coop and s.weeklySlots and s.weeklySlots[spec.id]
   return slot and slot.mode and slot.mode.id
  end
+ function C.weeklyCoopFirstSlot(s)
+  local spec=current(s)
+  local slot=spec and spec.coop and s.weeklySlots and s.weeklySlots[spec.id]
+  return slot and slot.mode and slot.firstSlot
+ end
  function C.weeklyCoopSite(s)
   local spec=current(s)
   return spec and spec.coop and spec.innerNode and spec.node or nil
@@ -189,11 +194,11 @@ return function(C,configs,controllers)
   local controller=spec and spec.coop and controllers[spec.controller]
   if slot and controller and controller.coopVariant then return controller.coopVariant(slot) end
  end
- function C.enterCoopNode(s,id,rank)
+ function C.enterCoopNode(s,id,rank,firstSlot)
   local spec=byNode[id]
   if rank and spec and spec.coop then
    for _,mode in ipairs(spec.modes or {}) do
-    if mode.id==rank and s.progression.level>=mode.level then s.weeklyEntry={node=id,mode=mode};break end
+    if mode.id==rank and s.progression.level>=mode.level then s.weeklyEntry={node=id,mode=mode,firstSlot=firstSlot};break end
    end
   end
   C.enterStoryNode(s,id)
@@ -205,7 +210,7 @@ return function(C,configs,controllers)
    local spec=byId[key]
    if byNode[id]~=spec then
     cleanup(s,spec,slot)
-    slot.mode=nil;slot.reward=nil
+    slot.mode=nil;slot.reward=nil;slot.firstSlot=nil
     if not slot.waitUntil then spawn(s,spec,slot);slot.attached=false end
    end
   end
@@ -216,14 +221,15 @@ return function(C,configs,controllers)
   local mode=s.weeklyEntry and s.weeklyEntry.node==id and s.weeklyEntry.mode
   local fresh=not slot
   if fresh then slot={generation=1};s.weeklySlots[spec.id]=slot end
-  if mode then slot.mode=mode end
+  if mode then slot.mode,slot.firstSlot=mode,s.weeklyEntry.firstSlot end
   if fresh or (mode and mode.draftHp and not slot.waitUntil) then spawn(s,spec,slot) end
   if not slot.waitUntil then attach(s,slot,spec) end
  end
  function C.action(s,key)
   local slot,spec=C.currentWeeklyBoss(s)
   local controller=spec and controllers[spec.controller]
-  local id,rank=key:match('^weekly_start:([%w%-]+):(%a+)$')
+  local id,rank,part=key:match('^weekly_start:([%w%-]+):(%a+):([1-5])$')
+  if not id then id,rank=key:match('^weekly_start:([%w%-]+):(%a+)$') end
   if id then
    local target=byId[id]
    if not target or not target.modes or not s.story or not s.story.active or not s.progression
@@ -233,7 +239,7 @@ return function(C,configs,controllers)
    for _,mode in ipairs(target.modes) do
     if mode.id==rank then
      if s.progression.level<mode.level then s.storyNotice='必要レベル '..mode.level..' に達していません。';return end
-     s.weeklyEntry={node=target.node,mode=mode}
+     s.weeklyEntry={node=target.node,mode=mode,firstSlot=tonumber(part)}
      action(s,'story_portal:'..target.node)
      s.weeklyEntry=nil
      return
@@ -288,6 +294,12 @@ return function(C,configs,controllers)
     local mode=slot.mode
     local first=C.recordWeeklyClear(s,spec.id,mode.id,started)
     slot.reward={xp=e.fixedKillXp,mora=e.rewardMora,first=first}
+    if mode.artifacts and s.campaign then
+     -- Guaranteed drops replace the generic boss roll for ranked entries.
+     e.bossArtifactsSettled=true
+     slot.reward.artifacts,slot.reward.firstArtifact=C.grantBossArtifacts(s,{count=mode.artifacts.count,
+      odds=mode.artifacts,level=mode.level,first=first,firstSlot=slot.firstSlot})
+    end
    elseif C.recordChallengeBoss then C.recordChallengeBoss(s,spec.id,started) end
    C.storyBossDefeated(s,spec.storyChallenge)
   end
@@ -344,12 +356,13 @@ return function(C,configs,controllers)
    local history=s.endgame and s.endgame.weekly
    f.weeklyDesk={id=target.id,name=target.name,remaining=remaining,modes={},
     storyRecord=s.endgame and s.endgame.bosses and s.endgame.bosses[target.id],
-    resistance=controllers[target.controller].entranceResistance}
+    resistance=controllers[target.controller].entranceResistance,firstSlot=C.defaultFirstClearSlot(s)}
    for _,rank in ipairs(target.modes) do
     f.weeklyDesk.modes[#f.weeklyDesk.modes+1]={id=rank.id,name=rank.name,level=rank.level,
      available=portal.available and not s.paused and remaining==0 and s.progression.level>=rank.level,
      attackFactor=rank.attackFactor,hp=rank.draftHp or target.hp,draftHp=rank.draftHp~=nil,
      xp=rank.xp,firstXp=rank.firstXp,mora=rank.mora,firstMora=rank.firstMora,
+     artifacts=rank.artifacts,firstFloor=C.firstClearRarityFloor(rank.level),
      record=history and history[target.id..':'..rank.id]}
    end
   end

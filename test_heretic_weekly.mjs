@@ -282,7 +282,8 @@ async function play(){
  if(earned){
   firstReward={xp:rank.xp+rank.firstXp,mora:rank.mora+rank.firstMora,first:true};
   assert.equal(done.endgame.weekly[expert].clears,1);
-  assert.deepEqual(done.weeklyBoss.reward,firstReward);
+  assert.deepEqual((({xp,mora,first})=>({xp,mora,first}))(done.weeklyBoss.reward),firstReward);
+  assert.equal(Object.keys(done.weeklyBoss.reward.artifacts).length,firstReward.first?3:2);
   assert.equal(done.progression.overflowXp-opening.progression.overflowXp,firstReward.xp);
   assert.equal(done.mora-opening.mora,firstReward.mora);
  }else assert.equal(done.endgame.bosses[id].clears,1);

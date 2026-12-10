@@ -109,7 +109,7 @@ class CoopRooms:
         room = env.get('coop_room')
         if room and action.startswith('stygian_start:'):
             args = action.split(':')
-            if len(args) == 4:
+            if len(args) in (4, 5):  # optional first-clear slot pick
                 world = room.worlds.get((location(env), 'stygian', args[2]))
                 if (world and len(world.members)
                         and (world.stygianRun.launched or world.stygianRun.status != 'fighting')):
@@ -147,7 +147,7 @@ class CoopRooms:
             if source.azhdahaPair:
                 state.azhdahaPair = room.lua.table_from(native(source.azhdahaPair))
             entrance = env['core'].weeklyCoopSite(source) or site
-            room.core.enterCoopNode(state, entrance, rank)
+            room.core.enterCoopNode(state, entrance, rank, env['core'].weeklyCoopFirstSlot(source))
             if source.travelerTrial and state.travelerTrial:
                 # The suspended companion's HP is separate from its in-trial HP of zero.
                 state.travelerTrial.allyHp = source.travelerTrial.allyHp

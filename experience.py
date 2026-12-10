@@ -6,6 +6,8 @@ CURVE_ID = 'maplesea-reference-v02'
 MODEL_PATH = Path(__file__).resolve().parent / 'docs/balance/EXPERIENCE_MONSTER_QUEST_V02.json'
 MODEL = json.loads(MODEL_PATH.read_text(encoding='utf8'))
 BOSS_REWARD_DRAFT = json.loads(MODEL_PATH.with_name('BOSS_FARM_REWARDS_V01.json').read_text(encoding='utf8'))
+BOSS_ARTIFACT_DRAFT = json.loads(MODEL_PATH.with_name('BOSS_ARTIFACT_DROPS_V01.json').read_text(encoding='utf8'))
+STYGIAN_MODE_IDS = ('normal', 'hard', 'master', 'extreme')
 WEEKLY_MODE_IDS = ('entry', 'standard', 'advanced', 'expert')
 CAP = MODEL['cap']
 LEVELS = MODEL['levels']
@@ -83,13 +85,43 @@ def farm_reward_exp(level, tier):
     return xp, first_xp, kills_per_minute
 
 
+def farm_reward_mora(level, tier, kills_per_minute):
+    """Repeat and first-clear Mora from BOSS_FARM_REWARDS_V01: round(10*L^1.3) per kill at the farm pace."""
+    mora_per_minute = int(10 * level ** 1.3 + .5) * kills_per_minute
+    return (int(mora_per_minute * tier['stable_cycle_minutes'] + .5),
+            int(mora_per_minute * tier['first_bonus_mora_minutes'] + .5))
+
+
+def boss_artifacts(tier):
+    """Guaranteed artifact count and per-item rarity odds from BOSS_ARTIFACT_DROPS_V01."""
+    odds = tier['rarity']
+    if abs(odds['star3'] + odds['star4'] + odds['star5'] - 1) > 1e-9:
+        raise ValueError(f"Artifact rarity odds do not sum to 1 for {tier['tier']}")
+    return dict(count=tier['items'], star3=odds['star3'], star4=odds['star4'], star5=odds['star5'])
+
+
 def resolve_stygian_exp(matches):
-    """Apply the draft farm cadence at each encounter's current entry level."""
-    tiers = dict(zip(('normal', 'hard', 'master', 'extreme'), BOSS_REWARD_DRAFT['stygian_difficulties'], strict=True))
+    """Apply the draft farm cadence (EXP, Mora, artifacts) at each encounter's current entry level."""
+    tiers = dict(zip(STYGIAN_MODE_IDS, BOSS_REWARD_DRAFT['stygian_difficulties'], strict=True))
+    drops = dict(zip(STYGIAN_MODE_IDS, BOSS_ARTIFACT_DRAFT['stygian'], strict=True))
     for spec in matches.values():
         for mode in spec['modes']:
-            mode['xp'], mode['firstXp'], _ = farm_reward_exp(mode['level'], tiers[mode['id']])
+            tier = tiers[mode['id']]
+            mode['xp'], mode['firstXp'], pace = farm_reward_exp(mode['level'], tier)
+            mode['mora'], mode['firstMora'] = farm_reward_mora(mode['level'], tier, pace)
+            mode['artifacts'] = boss_artifacts(drops[mode['id']])
     return matches
+
+
+def stygian_mode(match, mode_id):
+    """Resolved rewards of one Stygian difficulty, for checks that compare a settlement."""
+    matches = json.loads((Path(__file__).resolve().parent / 'content/stygian-matches.json').read_text(encoding='utf8'))
+    return next(mode for mode in resolve_stygian_exp(matches['matches'])[match]['modes'] if mode['id'] == mode_id)
+
+
+def first_clear_mora(match, mode_id):
+    mode = stygian_mode(match, mode_id)
+    return mode['mora'] + mode['firstMora']
 
 
 def resolve_weekly_rewards(specs):
@@ -97,14 +129,14 @@ def resolve_weekly_rewards(specs):
         if spec.get('original'):
             continue
         modes = []
-        for id, factor, tier in zip(WEEKLY_MODE_IDS, (1.30, 1.00, .80, .62),
-                                    BOSS_REWARD_DRAFT['weekly_difficulties'], strict=True):
+        for id, factor, tier, drop in zip(WEEKLY_MODE_IDS, (1.30, 1.00, .80, .62),
+                                          BOSS_REWARD_DRAFT['weekly_difficulties'],
+                                          BOSS_ARTIFACT_DRAFT['weekly'], strict=True):
             level = max(spec['level'], tier['enemy_level_proposal'])
             xp, first_xp, pace = farm_reward_exp(level, tier)
-            mora_per_minute = int(10 * level ** 1.3 + .5) * pace
+            mora, first_mora = farm_reward_mora(level, tier, pace)
             modes.append(dict(id=id, name=tier['difficulty'], level=level, attackFactor=factor,
-                              xp=xp, firstXp=first_xp,
-                              mora=int(mora_per_minute * tier['stable_cycle_minutes'] + .5),
-                              firstMora=int(mora_per_minute * tier['first_bonus_mora_minutes'] + .5)))
+                              xp=xp, firstXp=first_xp, mora=mora, firstMora=first_mora,
+                              artifacts=boss_artifacts(drop)))
         spec['modes'] = modes
     return specs

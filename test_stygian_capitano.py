@@ -1,7 +1,7 @@
 """Exercise the nine fixed cards and the real Stygian lifecycle in the Lua runtime."""
 import json
 
-from experience import LEVELS
+from experience import LEVELS, first_clear_mora
 from runtime import ROOT, native, runtime
 from savegame import validate_save
 
@@ -222,7 +222,7 @@ t=s.t
 fixture_cast(s,b)
 assert b.hp==0 and not run.cast
 step(s,1)
-assert run.status=='clear' and run.reward.first and run.reward.mora==4200
+assert run.status=='clear' and run.reward.first and run.reward.mora==first_clear_mora('capitano','normal')
 assert s.story.quests[quest].count==1 and s.endgame.stygian['capitano:normal'].clears==1
 step(s,120)
 assert run.defeatAge==120 and s.t<t+.1 and not run.cast
