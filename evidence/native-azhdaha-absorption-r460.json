@@ -1,0 +1,360 @@
+{
+  "stage": {
+    "stage": "MAPLE_R460",
+    "loadTier": "high",
+    "sha256": "826737d308641fdb2ab38ca0cd42ac6e695a458ea16b17767c117172ab89eaf1",
+    "baseSha256": "4b5dc39d0dadd0b41fc8b3d04ac59d830ccc64fe9848645560a4837014d82b7b",
+    "sourceCommit": "13020a7a4e12c5ea63e36608d0754c1c87b275af",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleLogic010"
+    ]
+  },
+  "wz09": {
+    "frames": 2160,
+    "forms": [
+      {
+        "element": "pyro",
+        "ticks": 540,
+        "recover": 396,
+        "windows": [
+          [
+            90,
+            96,
+            "damage"
+          ],
+          [
+            132,
+            138,
+            "damage"
+          ],
+          [
+            174,
+            180,
+            "damage"
+          ],
+          [
+            216,
+            222,
+            "damage"
+          ],
+          [
+            258,
+            264,
+            "damage"
+          ],
+          [
+            348,
+            360,
+            "damage"
+          ]
+        ],
+        "locks": [
+          [
+            60,
+            528,
+            -1,
+            480
+          ]
+        ],
+        "hp": [
+          [
+            0,
+            140
+          ],
+          [
+            90,
+            125
+          ],
+          [
+            132,
+            110
+          ],
+          [
+            174,
+            95
+          ],
+          [
+            216,
+            80
+          ],
+          [
+            258,
+            65
+          ],
+          [
+            348,
+            50
+          ]
+        ],
+        "traceSHA256": "5aca9405b95a2941e3b926b90281cb0b08940c134172759f4cde984fb7f1caf0",
+        "worst640": [
+          266,
+          4781
+        ],
+        "minWidth": 640
+      },
+      {
+        "element": "electro",
+        "ticks": 540,
+        "recover": 396,
+        "windows": [
+          [
+            90,
+            96,
+            "damage"
+          ],
+          [
+            132,
+            138,
+            "damage"
+          ],
+          [
+            174,
+            180,
+            "damage"
+          ],
+          [
+            216,
+            222,
+            "damage"
+          ],
+          [
+            258,
+            264,
+            "damage"
+          ],
+          [
+            348,
+            360,
+            "damage"
+          ]
+        ],
+        "locks": [
+          [
+            60,
+            528,
+            -1,
+            480
+          ]
+        ],
+        "hp": [
+          [
+            0,
+            140
+          ],
+          [
+            90,
+            125
+          ],
+          [
+            132,
+            110
+          ],
+          [
+            174,
+            95
+          ],
+          [
+            216,
+            80
+          ],
+          [
+            258,
+            65
+          ],
+          [
+            348,
+            50
+          ]
+        ],
+        "traceSHA256": "c6226fa64b0da2151e5418bd4b057cd9b4da1bd2864137976822f759cccda555",
+        "worst640": [
+          266,
+          4787
+        ],
+        "minWidth": 640
+      },
+      {
+        "element": "hydro",
+        "ticks": 540,
+        "recover": 396,
+        "windows": [
+          [
+            90,
+            96,
+            "damage"
+          ],
+          [
+            132,
+            138,
+            "damage"
+          ],
+          [
+            174,
+            180,
+            "damage"
+          ],
+          [
+            216,
+            222,
+            "damage"
+          ],
+          [
+            258,
+            264,
+            "damage"
+          ],
+          [
+            348,
+            360,
+            "damage"
+          ]
+        ],
+        "locks": [
+          [
+            60,
+            528,
+            -1,
+            480
+          ]
+        ],
+        "hp": [
+          [
+            0,
+            140
+          ],
+          [
+            90,
+            125
+          ],
+          [
+            132,
+            110
+          ],
+          [
+            174,
+            95
+          ],
+          [
+            216,
+            80
+          ],
+          [
+            258,
+            65
+          ],
+          [
+            348,
+            50
+          ]
+        ],
+        "traceSHA256": "d6f42dc16ccc84beac0f6bd8a40b3927656aba44e4932973c10419e188eeb851",
+        "worst640": [
+          266,
+          4781
+        ],
+        "minWidth": 640
+      },
+      {
+        "element": "cryo",
+        "ticks": 540,
+        "recover": 396,
+        "windows": [
+          [
+            90,
+            96,
+            "damage"
+          ],
+          [
+            132,
+            138,
+            "damage"
+          ],
+          [
+            174,
+            180,
+            "damage"
+          ],
+          [
+            216,
+            222,
+            "damage"
+          ],
+          [
+            258,
+            264,
+            "damage"
+          ],
+          [
+            348,
+            360,
+            "damage"
+          ]
+        ],
+        "locks": [
+          [
+            60,
+            528,
+            -1,
+            480
+          ]
+        ],
+        "hp": [
+          [
+            0,
+            140
+          ],
+          [
+            90,
+            125
+          ],
+          [
+            132,
+            110
+          ],
+          [
+            174,
+            95
+          ],
+          [
+            216,
+            80
+          ],
+          [
+            258,
+            65
+          ],
+          [
+            348,
+            50
+          ]
+        ],
+        "traceSHA256": "8d9db78f575559cb504769a1df3463c0b8177521ab336637243c0d9dd64f21f7",
+        "worst640": [
+          266,
+          4787
+        ],
+        "minWidth": 640
+      }
+    ],
+    "peak": 4787,
+    "limit": 5504,
+    "motionSha256": "f549b92d5acd1d498f8f5037a25e55680b2e5496aa9d8adeaed829f50b2d6a10"
+  },
+  "regressions": {
+    "field": {
+      "count": 50,
+      "sha256": "bec78433289cf22a7578cbb1df68f561399974660bd7c817682c58b09f0f4f0d"
+    },
+    "weekly": {
+      "count": 16,
+      "sha256": "1fbdf5eb31dba54d66503d9ad85acd0803832bab6d6f4cb4884e23d53b13f9b4"
+    },
+    "ordinary": {
+      "count": 175,
+      "sha256": "d1a75090d451420d851a8576696770f3b8324f3e8a444e6c57cf8d45eb7bfd24"
+    }
+  },
+  "nativeSoloChecked": false
+}
