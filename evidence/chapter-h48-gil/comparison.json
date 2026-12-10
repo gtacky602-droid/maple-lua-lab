@@ -1,0 +1,114 @@
+{
+  "base": "R454_CANOPY_PROTECTED.gil",
+  "baseSha256": "0d16d4f68e793845b4342b161aa60cc9dfad350e24f28c6b57b98d0a76f24eb7",
+  "baseBytes": 21552742,
+  "baseErrors": [],
+  "variants": [
+    {
+      "name": "H48_COMPARE_BASE",
+      "applyCanopy": false,
+      "lantern": "shipped",
+      "sha256": "bee9c098ec231ee14d79e080693d21d62f28adae888c4e091b3e10cc26af0d0d",
+      "gilBytes": 21552737,
+      "deltaVsControl": 0,
+      "deltaVsOriginal": -5,
+      "loadTier": "high",
+      "readbackCount": 57,
+      "changedScripts": [],
+      "changedPoseRecords": 0,
+      "luaSourceBytes": 354319,
+      "luaDeltaBytes": 0,
+      "luaSha256": "bb9b3eb7d55ec0ad613801e8fb2069ed851bee82aa1f086b8c8637c10dcb67b4"
+    },
+    {
+      "name": "H48_COMPARE_BRCH",
+      "applyCanopy": true,
+      "lantern": "shipped",
+      "sha256": "96df72651fab4d31304b7892e3a01716df21458ffed30d3d1abae68634bbd716",
+      "gilBytes": 21551812,
+      "deltaVsControl": -925,
+      "deltaVsOriginal": -930,
+      "loadTier": "high",
+      "readbackCount": 57,
+      "changedScripts": [
+        "MapleArt023"
+      ],
+      "changedPoseRecords": 6,
+      "luaSourceBytes": 353394,
+      "luaDeltaBytes": -925,
+      "luaSha256": "bfdb6f3cb1bf0c894db5104b7cad8a0b430db7289102e82c62084c3fb4ad29b6"
+    },
+    {
+      "name": "H48_COMPARE_LAMP",
+      "applyCanopy": false,
+      "lantern": "candidate",
+      "sha256": "cc3faf1d1f20d63b3f7c5e9c43c13dcb260fcbe9917ea5c660d38214171cad02",
+      "gilBytes": 21552307,
+      "deltaVsControl": -430,
+      "deltaVsOriginal": -435,
+      "loadTier": "high",
+      "readbackCount": 57,
+      "changedScripts": [
+        "MapleArt023"
+      ],
+      "changedPoseRecords": 6,
+      "luaSourceBytes": 353889,
+      "luaDeltaBytes": -430,
+      "luaSha256": "705d0b5b4b0917e48b75de52728b36ce603cc0f94cd42a94df26fa7397c40013"
+    },
+    {
+      "name": "H48_COMPARE_HALO",
+      "applyCanopy": false,
+      "lantern": "halo2",
+      "sha256": "3ba11acf32af705e888a1d8bea9bd8d9a04c2ae891008eef6b95fe58f91eb043",
+      "gilBytes": 21552267,
+      "deltaVsControl": -470,
+      "deltaVsOriginal": -475,
+      "loadTier": "high",
+      "readbackCount": 57,
+      "changedScripts": [
+        "MapleArt023"
+      ],
+      "changedPoseRecords": 6,
+      "luaSourceBytes": 353849,
+      "luaDeltaBytes": -470,
+      "luaSha256": "bb8fd82b3eac0d8f36b01c7806c311f34eccb8174ecda7b2b6f95ab284c28cde"
+    },
+    {
+      "name": "H48_COMPARE_BOTH",
+      "applyCanopy": true,
+      "lantern": "candidate",
+      "sha256": "555bb49b8bcbada4309cfe37660e69b38f01bfbcde5c06f10544478d7092b28d",
+      "gilBytes": 21551382,
+      "deltaVsControl": -1355,
+      "deltaVsOriginal": -1360,
+      "loadTier": "high",
+      "readbackCount": 57,
+      "changedScripts": [
+        "MapleArt023"
+      ],
+      "changedPoseRecords": 12,
+      "luaSourceBytes": 352964,
+      "luaDeltaBytes": -1355,
+      "luaSha256": "a67664195af7dc04d384db103cc136366debdd74ea5c91c3a490297a62c78052"
+    },
+    {
+      "name": "H48_COMPARE_PAIR",
+      "applyCanopy": true,
+      "lantern": "halo2",
+      "sha256": "bc2a4edac556a8781c409a772f1cc5ece1d8ab13d88b1a60bec69de27914885f",
+      "gilBytes": 21551342,
+      "deltaVsControl": -1395,
+      "deltaVsOriginal": -1400,
+      "loadTier": "high",
+      "readbackCount": 57,
+      "changedScripts": [
+        "MapleArt023"
+      ],
+      "changedPoseRecords": 12,
+      "luaSourceBytes": 352924,
+      "luaDeltaBytes": -1395,
+      "luaSha256": "784ead0a2537c33701fe57493074ab79a36f61db4d9d9b4d1f1d07194ec7c6b4"
+    }
+  ]
+}
