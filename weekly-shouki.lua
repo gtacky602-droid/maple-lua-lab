@@ -47,12 +47,13 @@ return function(C)
  local function releaseAim(w)
   w.aim=nil;w.shot=nil
  end
- local function cleanupCast(s,w)
-  clearParts(s,w.targets);w.targets={};w.cast=nil;w.floors={};w.blocks={};w.floorClock=weakKeys()
+ local function cleanupCast(s,w,keepEnv)
+  clearParts(s,w.targets);w.targets={};w.cast=nil
+  if not keepEnv then w.floors={};w.blocks={};w.floorClock=weakKeys() end
   w.windUntil=0;w.healUntil=0;w.assists=weakKeys();releaseAim(w)
  end
  local function posture(s,w,spec,name,card)
-  cleanupCast(s,w)
+  cleanupCast(s,w,name=='overload')
   w.stage=name;w.phase=name;w.stageTick=0;w.rest=spec.restTicks
   local lock=name=='rise' or name=='trial' or name=='failure' or name=='collapse' or name=='overload'
   w.primary.invulnerable=lock;w.primary.noAutoTarget=lock
@@ -79,13 +80,29 @@ return function(C)
   w.blocks[#w.blocks+1]={x=best,y=y,value=value,id=w.serial,expires=w.clock+spec.charge.blockTtl}
   w.lastSupply=w.clock;event(s,w,'WN18:supply',0,value)
  end
- local function addFloor(w,spec,x,width,element,ttl)
-  x=clamp(x,width/2+spec.hazards.floorMargin,960-width/2-spec.hazards.floorMargin)
-  for i=#w.floors,1,-1 do
-   if math.abs(x-w.floors[i].x)<(width+w.floors[i].width)/2 then table.remove(w.floors,i) end
+ local function hasSafeBand(floors,left,right,minBand)
+  local segs={}
+  for _,f in ipairs(floors) do segs[#segs+1]={f.x-f.width/2,f.x+f.width/2} end
+  table.sort(segs,function(a,b) return a[1]<b[1] end)
+  local cursor,best=left,0
+  for _,seg in ipairs(segs) do
+   if seg[1]>cursor then best=math.max(best,seg[1]-cursor) end
+   if seg[2]>cursor then cursor=seg[2] end
   end
-  if #w.floors>=spec.hazards.cap then table.remove(w.floors,1) end
-  w.floors[#w.floors+1]={x=x,width=width,element=element,expires=w.clock+ttl}
+  if right>cursor then best=math.max(best,right-cursor) end
+  return best>=minBand
+ end
+ local function addFloor(w,spec,x,width,element,ttl)
+  local margin=spec.hazards.floorMargin
+  x=clamp(x,width/2+margin,960-width/2-margin)
+  local nextFloors={}
+  for _,f in ipairs(w.floors) do
+   if math.abs(x-f.x)>=(width+f.width)/2 then nextFloors[#nextFloors+1]=f end
+  end
+  if #nextFloors>=spec.hazards.cap then table.remove(nextFloors,1) end
+  nextFloors[#nextFloors+1]={x=x,width=width,element=element,expires=w.clock+ttl}
+  if not hasSafeBand(nextFloors,margin,960-margin,1.2*88) then return end
+  w.floors=nextFloors
  end
  local function environment(s,w,spec)
   for i=#w.blocks,1,-1 do

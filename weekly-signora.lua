@@ -182,17 +182,39 @@ return function(C)
  local function inDevice(a,spec,index,radius)
   return a and a.hp>0 and math.abs(a.y-spec.floorY)<30 and math.abs(a.x-spec.temperature.deviceX[index])<=radius
  end
+ local function hasSafeBand(floors,y,left,right,minBand)
+  local segs={}
+  for _,f in ipairs(floors) do
+   if f.y==y then segs[#segs+1]={f.x-f.width/2,f.x+f.width/2} end
+  end
+  table.sort(segs,function(a,b) return a[1]<b[1] end)
+  local cursor,best=left,0
+  for _,seg in ipairs(segs) do
+   if seg[1]>cursor then best=math.max(best,seg[1]-cursor) end
+   if seg[2]>cursor then cursor=seg[2] end
+  end
+  if right>cursor then best=math.max(best,right-cursor) end
+  return best>=minBand
+ end
  local function addFloor(s,w,spec,x,y,width)
   local conf=spec.temperature
   if y==spec.floorY then for _,edge in ipairs(conf.deviceX) do
    if math.abs(edge-x)<conf.deviceRange+width/2 then return end
   end end
-  for i=#w.floors,1,-1 do
-   local f=w.floors[i]
-   if f.y==y and math.abs(f.x-x)<(f.width+width)/2 then table.remove(w.floors,i) end
+  local nextFloors={}
+  for _,f in ipairs(w.floors) do
+   if not (f.y==y and math.abs(f.x-x)<(f.width+width)/2) then nextFloors[#nextFloors+1]=f end
   end
-  if #w.floors>=conf.floorLimit then table.remove(w.floors,1) end
-  w.floors[#w.floors+1]={x=x,y=y,width=width,expires=w.clock+conf.floorTtl}
+  if #nextFloors>=conf.floorLimit then table.remove(nextFloors,1) end
+  nextFloors[#nextFloors+1]={x=x,y=y,width=width,expires=w.clock+conf.floorTtl}
+  local left,right=55,905
+  if y~=spec.floorY then
+   for _,p in ipairs(s.platforms) do
+    if p.y==y and x>=p.x and x<=p.x+p.w then left,right=p.x,p.x+p.w;break end
+   end
+  end
+  if not hasSafeBand(nextFloors,y,left,right,1.2*88) then return end
+  w.floors=nextFloors
   log(s,w,'floor-set',0,x)
  end
  local function updateClimate(party,w,spec,input,element,releases)

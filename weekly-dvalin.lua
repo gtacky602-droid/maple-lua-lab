@@ -114,7 +114,7 @@ return function(C)
  end
  local function nextCast(s,w,spec,id)
   if not id then
-   local order=w.cycle==0 and spec.opening or spec.rotation
+   local order=w.cycle==0 and spec.opening or (w.cycle==1 and spec.secondCycle or spec.rotation)
    id=order[w.index];w.index=w.index%#order+1
   end
   local m=spec.moves[id]
@@ -166,6 +166,7 @@ return function(C)
   if w.phase=='available' then w.phase='notice' end
   local n=math.max(1,math.floor(dt*60+.5))
   if w.phase=='notice' then w.notice=w.notice-n;if w.notice<=0 then w.phase='combat' end;return end
+  if w.breakTail then w.breakTail.ticks=w.breakTail.ticks-n;if w.breakTail.ticks<=0 then w.breakTail=nil end end
   if not w.cast then nextCast(s,w,spec) end
   local c=w.cast;c.tick=c.tick+n;local m,t=c.move,c.tick
   if t==m.lock then lock(s,w,spec,c,target(s)) end
@@ -224,6 +225,10 @@ return function(C)
  function dragon.finish(s,w,spec)
   if w.phase~='combat' or not w.cast then return end
   if w.guard<=0 and w.cast.move.kind~='exposure' then
+   local tail={}
+   for _,p in ipairs(w.projectiles) do tail[#tail+1]={x=p.x,y=p.y,r=p.r or 12} end
+   if w.cast.beamX then tail[#tail+1]={x=w.cast.beamX,y=440,r=22} end
+   w.breakTail=#tail>0 and {ticks=12,items=tail} or nil
    w.projectiles={};w.breaks=w.breaks+1
    if w.hazard then w.hazard.warning=60 end
    nextCast(s,w,spec,'WD08');updateParts(w,spec);return
@@ -544,6 +549,13 @@ return function(C)
     end
    end
    for _,ball in pairs(c.bolts)do if not ball.ended then orb(layer,ball.x,ball.y,28,mode,profile)end end
+  end
+  if w.breakTail then
+   local q=w.breakTail.ticks/12
+   for _,item in ipairs(w.breakTail.items) do
+    local rad=math.max(4,math.floor(item.r*q))
+    rect(layer,item.x-rad,item.y-rad,rad*2,rad*2,teal..'55')
+   end
   end
   if w.hazard and not(c and c.move.kind=='exposure')then
    local floor=spec.platforms[w.hazard.zone]
