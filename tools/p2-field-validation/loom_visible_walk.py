@@ -4,6 +4,18 @@ from pathlib import Path
 from loom_overtime import GAME, OUT, ORIGINAL
 
 ROOT=Path(__file__).resolve().parents[2]
+def exclusive_run(lock_path, operation):
+    # Separate launchers can meet at the same seed. Windows releases the byte
+    # lock if Chrome exits or its controlling worker is interrupted.
+    import msvcrt
+    with lock_path.open("a+b") as file:
+        if not file.tell():file.write(b"0");file.flush()
+        file.seek(0)
+        try:msvcrt.locking(file.fileno(),msvcrt.LK_NBLCK,1)
+        except OSError:return
+        try:operation()
+        finally:file.seek(0);msvcrt.locking(file.fileno(),msvcrt.LK_UNLCK,1)
+
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--sol',type=Path,required=True)
     p.add_argument('--party',choices=('beidou','solo'),required=True);p.add_argument('--reaction',type=int,choices=(15,24),required=True)
@@ -39,5 +51,8 @@ script=script.replace(anchor,policy+"\\n"+anchor)
 a.out.mkdir(parents=True,exist_ok=True)""")
     base=replace(base,'        result=dict(variant=', '        assert receipt["actors"]==reference["setup"]["actors"]\n        result=dict(originalDriver=sourceHash,actualBossHP=trialHp,variant=')
     sys.argv=[str(GAME/'tools/measure_p2_loom_cells.py'),'--game-root',str(GAME),'--sol',str(o.sol),'--out',str(destination),'--gear','standard','--party',o.party,'--cap','660']
-    exec(compile(base,sys.argv[0],'exec'),dict(__name__='__main__',__file__=sys.argv[0],trialSeed=o.seed,trialName=name,trialHp=o.hp,original=ORIGINAL,reaction=o.reaction,delay=o.delay,policy=Path(__file__).with_name('loom_visible_walk.js').read_text('utf-8-sig')))
+    def run():
+        if (destination/name).exists():return
+        exec(compile(base,sys.argv[0],'exec'),dict(__name__='__main__',__file__=sys.argv[0],trialSeed=o.seed,trialName=name,trialHp=o.hp,original=ORIGINAL,reaction=o.reaction,delay=o.delay,policy=Path(__file__).with_name('loom_visible_walk.js').read_text('utf-8-sig')))
+    exclusive_run(OUT/'work'/f'{o.hp}-{name}.lock',run)
 if __name__=='__main__':main()

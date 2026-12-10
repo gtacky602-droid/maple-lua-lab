@@ -1,5 +1,277 @@
 [
   {
+    "file": "visible-walk/177520/solo-r15-d15-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 15,
+    "hp": 177520,
+    "outcome": "win",
+    "seconds": 408.85,
+    "remainingBossHP": 0,
+    "actorHP": [
+      317,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 3,
+    "moveHurt": {
+      "LW04": 3
+    },
+    "cueCount": 87,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 75,
+      "LW02": 11
+    },
+    "movesExecuted": {
+      "jump": 13,
+      "right": 3,
+      "left": 3
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 9,
+    "coreOpenings": 27,
+    "damageByTarget": {
+      "99000003": 648,
+      "99000004": 648,
+      "99000002": 177520
+    },
+    "coreDamageByActor": {
+      "1": 177520
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 153,
+      "99000002": 36,
+      "99000004": 169.0
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 16,
+      "99000003": 16
+    },
+    "motionTrace": "c78c9b1ca9e19d6ac8478110c672f4b8e4874cd70acda0895f6cc3ff020d2720"
+  },
+  {
+    "file": "visible-walk/177520/solo-r15-d15-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 15,
+    "hp": 177520,
+    "outcome": "win",
+    "seconds": 475.3,
+    "remainingBossHP": 0,
+    "actorHP": [
+      366,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 2,
+    "moveHurt": {
+      "LW04": 2
+    },
+    "cueCount": 92,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 82,
+      "LW02": 9
+    },
+    "movesExecuted": {
+      "jump": 9,
+      "left": 1,
+      "right": 3
+    },
+    "appliedAfterDueTicks": [
+      0,
+      6
+    ],
+    "escapeBeforeActive": 7,
+    "coreOpenings": 32,
+    "damageByTarget": {
+      "99000003": 768,
+      "99000004": 768,
+      "99000002": 177520
+    },
+    "coreDamageByActor": {
+      "1": 177520
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 66,
+      "99000002": 36.0,
+      "99000004": 160.0
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 23,
+      "99000003": 20
+    },
+    "motionTrace": "6c4380957371026a763db6a9d24d9817a0475a07761d35598ed94855b19dd957"
+  },
+  {
+    "file": "visible-walk/177520/solo-r15-d15-222497079.json.gz",
+    "seed": 222497079,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 15,
+    "hp": 177520,
+    "outcome": "win",
+    "seconds": 463.45,
+    "remainingBossHP": 0,
+    "actorHP": [
+      415,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 1,
+    "moveHurt": {
+      "LW04": 1
+    },
+    "cueCount": 94,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 84,
+      "LW02": 9
+    },
+    "movesExecuted": {
+      "jump": 8,
+      "right": 6,
+      "left": 1
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 10,
+    "coreOpenings": 31,
+    "damageByTarget": {
+      "99000003": 744,
+      "99000004": 744,
+      "99000002": 177520
+    },
+    "coreDamageByActor": {
+      "1": 177520
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 155.5,
+      "99000002": 36,
+      "99000004": 147
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 17,
+      "99000003": 24
+    },
+    "motionTrace": "cd8be1c1aa7dddb6e53891bcf1262cb09642fcc99355402c516c7d26ccddeec9"
+  },
+  {
+    "file": "visible-walk/177520/solo-r24-d0-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 24,
+    "inputDelay": 0,
+    "hp": 177520,
+    "outcome": "win",
+    "seconds": 393.5,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 71,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 66,
+      "LW02": 4
+    },
+    "movesExecuted": {
+      "left": 5,
+      "jump": 5,
+      "right": 3
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 10,
+    "coreOpenings": 27,
+    "damageByTarget": {
+      "99000003": 648,
+      "99000004": 648,
+      "99000002": 177520
+    },
+    "coreDamageByActor": {
+      "1": 177520
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 105.0,
+      "99000004": 144,
+      "99000002": 34
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 14,
+      "99000003": 14
+    },
+    "motionTrace": "90205a7afeb8ac2bbb62b88a6daa8b725bb45bfa311c3911f0ce8a822a1d3ddb"
+  },
+  {
+    "file": "visible-walk/177520/solo-r24-d0-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 24,
+    "inputDelay": 0,
+    "hp": 177520,
+    "outcome": "win",
+    "seconds": 474.9,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 97,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 85,
+      "LW02": 11
+    },
+    "movesExecuted": {
+      "left": 7,
+      "jump": 11,
+      "right": 6
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 18,
+    "coreOpenings": 31,
+    "damageByTarget": {
+      "99000003": 744,
+      "99000004": 744,
+      "99000002": 177520
+    },
+    "coreDamageByActor": {
+      "1": 177520
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 129,
+      "99000004": 143.0,
+      "99000002": 36
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000003": 16,
+      "99000004": 17
+    },
+    "motionTrace": "a48cb0e585152c86a602005010e2ea41cc9adc7792aee29d4e92c1343ebbdfa8"
+  },
+  {
     "file": "visible-walk/177520/solo-r24-d30-222497079.json.gz",
     "seed": 222497079,
     "gear": "standard",
@@ -53,6 +325,493 @@
       "99000003": 22
     },
     "motionTrace": "62f5f44f9b15c94b83648173e6ad55987e3b6220d1ffb61ae129c5138fea43bb"
+  },
+  {
+    "file": "visible-walk/228240/solo-r15-d0-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 0,
+    "hp": 228240,
+    "outcome": "win",
+    "seconds": 471.45,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 97,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 82,
+      "LW02": 14
+    },
+    "movesExecuted": {
+      "left": 7,
+      "right": 11,
+      "jump": 5
+    },
+    "appliedAfterDueTicks": [
+      0,
+      3
+    ],
+    "escapeBeforeActive": 17,
+    "coreOpenings": 31,
+    "damageByTarget": {
+      "99000003": 744,
+      "99000004": 744,
+      "99000002": 228240
+    },
+    "coreDamageByActor": {
+      "1": 228240
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 90,
+      "99000004": 97,
+      "99000002": 36
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 20,
+      "99000003": 13
+    },
+    "motionTrace": "9f677483300cd0c964f6edc9afcfaebe3df32e3532ed85090ae7b24d0554eea3"
+  },
+  {
+    "file": "visible-walk/228240/solo-r15-d0-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 0,
+    "hp": 228240,
+    "outcome": "win",
+    "seconds": 473.45,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 96,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 82,
+      "LW02": 13
+    },
+    "movesExecuted": {
+      "left": 11,
+      "right": 8,
+      "jump": 6
+    },
+    "appliedAfterDueTicks": [
+      0,
+      3
+    ],
+    "escapeBeforeActive": 18,
+    "coreOpenings": 31,
+    "damageByTarget": {
+      "99000003": 744,
+      "99000004": 744,
+      "99000002": 228240
+    },
+    "coreDamageByActor": {
+      "1": 228240
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 100,
+      "99000004": 177.0,
+      "99000002": 34
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 14,
+      "99000003": 19
+    },
+    "motionTrace": "63780e78f985dc0b2913030def0c6756d52196bac5462d93ddedf0eea0ed34f0"
+  },
+  {
+    "file": "visible-walk/228240/solo-r15-d0-222497079.json.gz",
+    "seed": 222497079,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 0,
+    "hp": 228240,
+    "outcome": "win",
+    "seconds": 441.7,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 89,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 75,
+      "LW02": 13
+    },
+    "movesExecuted": {
+      "left": 11,
+      "jump": 3,
+      "right": 8
+    },
+    "appliedAfterDueTicks": [
+      0,
+      3
+    ],
+    "escapeBeforeActive": 19,
+    "coreOpenings": 29,
+    "damageByTarget": {
+      "99000003": 696,
+      "99000004": 696,
+      "99000002": 228240
+    },
+    "coreDamageByActor": {
+      "1": 228240
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 157.5,
+      "99000004": 152.0,
+      "99000002": 34
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 17,
+      "99000003": 14
+    },
+    "motionTrace": "2c54cf00281b4a80736f344a483e3337825bdc4493e3f18fd46db7e7d6c251be"
+  },
+  {
+    "file": "visible-walk/228240/solo-r15-d15-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 15,
+    "hp": 228240,
+    "outcome": "win",
+    "seconds": 533.55,
+    "remainingBossHP": 0,
+    "actorHP": [
+      268,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 4,
+    "moveHurt": {
+      "LW04": 4
+    },
+    "cueCount": 115,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 99,
+      "LW02": 15
+    },
+    "movesExecuted": {
+      "jump": 16,
+      "right": 3,
+      "left": 5
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 13,
+    "coreOpenings": 35,
+    "damageByTarget": {
+      "99000003": 840,
+      "99000004": 840,
+      "99000002": 228240
+    },
+    "coreDamageByActor": {
+      "1": 228240
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 128.0,
+      "99000002": 36,
+      "99000004": 169.0
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 22,
+      "99000003": 21
+    },
+    "motionTrace": "aebd3a15b9b4de75dfd04e47026eb096a73f1815a1202981d29d5350305a0f77"
+  },
+  {
+    "file": "visible-walk/228240/solo-r15-d15-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 15,
+    "hp": 228240,
+    "outcome": "win",
+    "seconds": 597.25,
+    "remainingBossHP": 0,
+    "actorHP": [
+      366,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 2,
+    "moveHurt": {
+      "LW04": 2
+    },
+    "cueCount": 120,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 106,
+      "LW02": 13
+    },
+    "movesExecuted": {
+      "jump": 13,
+      "left": 4,
+      "right": 4
+    },
+    "appliedAfterDueTicks": [
+      0,
+      6
+    ],
+    "escapeBeforeActive": 12,
+    "coreOpenings": 40,
+    "damageByTarget": {
+      "99000003": 960,
+      "99000004": 960,
+      "99000002": 228240
+    },
+    "coreDamageByActor": {
+      "1": 228240
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 80.0,
+      "99000002": 36.0,
+      "99000004": 163
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 26,
+      "99000003": 25
+    },
+    "motionTrace": "ad47a823dbc27df4713a1030c9ff9c0ebe5bb4d2e7b9bcbd0ff89bf3357c6e6d"
+  },
+  {
+    "file": "visible-walk/228240/solo-r15-d15-222497079.json.gz",
+    "seed": 222497079,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 15,
+    "hp": 228240,
+    "outcome": "win",
+    "seconds": 591.9,
+    "remainingBossHP": 0,
+    "actorHP": [
+      415,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 1,
+    "moveHurt": {
+      "LW04": 1
+    },
+    "cueCount": 120,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 106,
+      "LW02": 13
+    },
+    "movesExecuted": {
+      "jump": 11,
+      "right": 6,
+      "left": 3
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 14,
+    "coreOpenings": 39,
+    "damageByTarget": {
+      "99000003": 936,
+      "99000004": 936,
+      "99000002": 228240
+    },
+    "coreDamageByActor": {
+      "1": 228240
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 151,
+      "99000002": 36,
+      "99000004": 160
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 23,
+      "99000003": 27
+    },
+    "motionTrace": "994e2f10e7afde3ccc0f272150c7635291b5dee7db1d9918ce159523f977b524"
+  },
+  {
+    "file": "visible-walk/228240/solo-r24-d0-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 24,
+    "inputDelay": 0,
+    "hp": 228240,
+    "outcome": "win",
+    "seconds": 514.5,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 95,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 87,
+      "LW02": 7
+    },
+    "movesExecuted": {
+      "left": 7,
+      "jump": 8,
+      "right": 5
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 15,
+    "coreOpenings": 34,
+    "damageByTarget": {
+      "99000003": 816,
+      "99000004": 816,
+      "99000002": 228240
+    },
+    "coreDamageByActor": {
+      "1": 228240
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 129,
+      "99000004": 144.5,
+      "99000002": 34.0
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 16,
+      "99000003": 18
+    },
+    "motionTrace": "6979122eabde4639ce13b3c0f53b5974837c4069a7b8b8a5ae02c173d0becc00"
+  },
+  {
+    "file": "visible-walk/228240/solo-r24-d0-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 24,
+    "inputDelay": 0,
+    "hp": 228240,
+    "outcome": "win",
+    "seconds": 601.15,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 124,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 109,
+      "LW02": 14
+    },
+    "movesExecuted": {
+      "left": 9,
+      "jump": 14,
+      "right": 6
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 22,
+    "coreOpenings": 39,
+    "damageByTarget": {
+      "99000003": 936,
+      "99000004": 936,
+      "99000002": 228240
+    },
+    "coreDamageByActor": {
+      "1": 228240
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 139,
+      "99000004": 141.0,
+      "99000002": 36
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000003": 22,
+      "99000004": 20
+    },
+    "motionTrace": "707351cf2265f5f74900ce691752c8237f07570cf0617e302b7c8c7315e8fbdc"
+  },
+  {
+    "file": "visible-walk/228240/solo-r24-d0-222497079.json.gz",
+    "seed": 222497079,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 24,
+    "inputDelay": 0,
+    "hp": 228240,
+    "outcome": "win",
+    "seconds": 443.8,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 83,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 74,
+      "LW02": 8
+    },
+    "movesExecuted": {
+      "right": 5,
+      "left": 3,
+      "jump": 8
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 13,
+    "coreOpenings": 30,
+    "damageByTarget": {
+      "99000003": 720,
+      "99000004": 720,
+      "99000002": 228240
+    },
+    "coreDamageByActor": {
+      "1": 228240
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 154,
+      "99000002": 35.0,
+      "99000004": 139
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 17,
+      "99000003": 15
+    },
+    "motionTrace": "30bc6a1976c233c910e3452c7c7c9c48395cdb508143140b059692192a815633"
   },
   {
     "file": "visible-walk/228240/solo-r24-d30-222497079.json.gz",
@@ -110,6 +869,112 @@
     "motionTrace": "dd750e95ff30b04ce8ce189e76462d43d142c067db8163d68ba954552f2e6755"
   },
   {
+    "file": "visible-walk/253600/beidou-r15-d0-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "beidou",
+    "reaction": 15,
+    "inputDelay": 0,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 272.45,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      422
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 41,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 39,
+      "LW02": 1
+    },
+    "movesExecuted": {
+      "left": 2
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 2,
+    "coreOpenings": 20,
+    "damageByTarget": {
+      "99000003": 480,
+      "99000004": 480,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "2": 87524,
+      "1": 166076
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 0,
+      "99000004": 180.5,
+      "99000002": 33.0
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 17,
+      "99000003": 11
+    },
+    "motionTrace": "2b53a06cc4823681b65f4b27a19eaf6584aeb464fc889790b16ba776828d0b47"
+  },
+  {
+    "file": "visible-walk/253600/beidou-r15-d0-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "beidou",
+    "reaction": 15,
+    "inputDelay": 0,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 263.7,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      422
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 38,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 36,
+      "LW02": 1
+    },
+    "movesExecuted": {
+      "left": 1,
+      "right": 1
+    },
+    "appliedAfterDueTicks": [
+      0,
+      3
+    ],
+    "escapeBeforeActive": 2,
+    "coreOpenings": 19,
+    "damageByTarget": {
+      "99000003": 456,
+      "99000004": 456,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "2": 86485,
+      "1": 167115
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 0,
+      "99000004": 202,
+      "99000002": 24
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 14,
+      "99000003": 14
+    },
+    "motionTrace": "54af5c598d37e66fd16aec115aebbfc35d1e5e5636d42cf8e1424127cba711ae"
+  },
+  {
     "file": "visible-walk/253600/beidou-r15-d0-222497079.json.gz",
     "seed": 222497079,
     "gear": "standard",
@@ -164,6 +1029,106 @@
     "motionTrace": "51a8048f2d382f6df2e7efeadb8b77fc2984da8de29708f3d807435a64a1cd5e"
   },
   {
+    "file": "visible-walk/253600/beidou-r15-d15-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "beidou",
+    "reaction": 15,
+    "inputDelay": 15,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 252.5,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      422
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 34,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 33
+    },
+    "movesExecuted": {},
+    "appliedAfterDueTicks": [],
+    "escapeBeforeActive": 0,
+    "coreOpenings": 18,
+    "damageByTarget": {
+      "99000003": 456,
+      "99000004": 456,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "2": 84416,
+      "1": 169184
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 0,
+      "99000002": 19.5
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 18,
+      "99000003": 9
+    },
+    "motionTrace": "bebb0d473652ed5c7d0f917fa19e646dc3813e496b160220b0490a30e63b05f2"
+  },
+  {
+    "file": "visible-walk/253600/beidou-r15-d15-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "beidou",
+    "reaction": 15,
+    "inputDelay": 15,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 283.65,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      422
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 44,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 42,
+      "LW02": 1
+    },
+    "movesExecuted": {
+      "right": 1,
+      "left": 2,
+      "jump": 1
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 2,
+    "coreOpenings": 20,
+    "damageByTarget": {
+      "99000003": 504,
+      "99000004": 504,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "2": 92445,
+      "1": 161155
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 54.5,
+      "99000002": 28.5,
+      "99000004": 30
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 17,
+      "99000003": 14
+    },
+    "motionTrace": "cc18b22e36d34036ac955d12cfa55bb17de12e7e593656f6d895ab9e1ff794a2"
+  },
+  {
     "file": "visible-walk/253600/beidou-r15-d15-222497079.json.gz",
     "seed": 222497079,
     "gear": "standard",
@@ -213,6 +1178,106 @@
       "99000003": 11
     },
     "motionTrace": "d6bc1224734c1cba3c9af68cbc51befc814a1d9dc390cf50bf8bc0dda266aeb1"
+  },
+  {
+    "file": "visible-walk/253600/beidou-r15-d30-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "beidou",
+    "reaction": 15,
+    "inputDelay": 30,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 252.5,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      422
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 34,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 33
+    },
+    "movesExecuted": {},
+    "appliedAfterDueTicks": [],
+    "escapeBeforeActive": 0,
+    "coreOpenings": 18,
+    "damageByTarget": {
+      "99000003": 456,
+      "99000004": 456,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "2": 84416,
+      "1": 169184
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 0,
+      "99000002": 19.5
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 18,
+      "99000003": 9
+    },
+    "motionTrace": "bebb0d473652ed5c7d0f917fa19e646dc3813e496b160220b0490a30e63b05f2"
+  },
+  {
+    "file": "visible-walk/253600/beidou-r15-d30-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "beidou",
+    "reaction": 15,
+    "inputDelay": 30,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 259.45,
+    "remainingBossHP": 0,
+    "actorHP": [
+      415,
+      422
+    ],
+    "deathCause": null,
+    "hurtEvents": 1,
+    "moveHurt": {
+      "LW04": 1
+    },
+    "cueCount": 35,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 33,
+      "LW02": 1
+    },
+    "movesExecuted": {
+      "jump": 1
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 0,
+    "coreOpenings": 17,
+    "damageByTarget": {
+      "99000003": 456,
+      "99000004": 456,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "2": 86560,
+      "1": 167040
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 75.0,
+      "99000002": 21,
+      "99000004": 30
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 14,
+      "99000003": 13
+    },
+    "motionTrace": "bfe67c55795dd4187d924388b77f73bb7082186f31609b0f2029b6434492f4dd"
   },
   {
     "file": "visible-walk/253600/beidou-r15-d30-222497079.json.gz",
@@ -267,6 +1332,111 @@
     "motionTrace": "e7b095ce885476e4d866befcc8c5efaceb878a35b67b2c1602b334fad3a2b28c"
   },
   {
+    "file": "visible-walk/253600/beidou-r24-d0-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "beidou",
+    "reaction": 24,
+    "inputDelay": 0,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 286.35,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      422
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 43,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 42
+    },
+    "movesExecuted": {
+      "left": 2,
+      "right": 1
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 2,
+    "coreOpenings": 21,
+    "damageByTarget": {
+      "99000003": 504,
+      "99000004": 504,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "2": 93845,
+      "1": 159755
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 18.0,
+      "99000004": 119.0,
+      "99000002": 33
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000003": 13,
+      "99000004": 17
+    },
+    "motionTrace": "4f0880fb70bcff7b593f5ce10c6bfe97c62e5b701f78fa1d9c2947e5e9bc2a27"
+  },
+  {
+    "file": "visible-walk/253600/beidou-r24-d0-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "beidou",
+    "reaction": 24,
+    "inputDelay": 0,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 263.4,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      422
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 40,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 38,
+      "LW02": 1
+    },
+    "movesExecuted": {
+      "left": 1,
+      "jump": 1
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 2,
+    "coreOpenings": 19,
+    "damageByTarget": {
+      "99000003": 456,
+      "99000004": 456,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "2": 87465,
+      "1": 166135
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 0,
+      "99000004": 184.0,
+      "99000002": 24
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000003": 14,
+      "99000004": 14
+    },
+    "motionTrace": "51b45fd9d8fb47565f59bb4e7d59a0803cc0ddc49ac0949cf8a676e533582655"
+  },
+  {
     "file": "visible-walk/253600/beidou-r24-d0-222497079.json.gz",
     "seed": 222497079,
     "gear": "standard",
@@ -316,6 +1486,107 @@
       "99000003": 15
     },
     "motionTrace": "6c1b5d63d7a04e3238f78f446a63cf54fc4773c035f10b3d3d32f3e68295d744"
+  },
+  {
+    "file": "visible-walk/253600/beidou-r24-d15-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "beidou",
+    "reaction": 24,
+    "inputDelay": 15,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 252.5,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      422
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 34,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 33
+    },
+    "movesExecuted": {},
+    "appliedAfterDueTicks": [],
+    "escapeBeforeActive": 0,
+    "coreOpenings": 18,
+    "damageByTarget": {
+      "99000003": 456,
+      "99000004": 456,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "2": 84416,
+      "1": 169184
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 0,
+      "99000002": 19.5
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 18,
+      "99000003": 9
+    },
+    "motionTrace": "bebb0d473652ed5c7d0f917fa19e646dc3813e496b160220b0490a30e63b05f2"
+  },
+  {
+    "file": "visible-walk/253600/beidou-r24-d15-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "beidou",
+    "reaction": 24,
+    "inputDelay": 15,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 269.95,
+    "remainingBossHP": 0,
+    "actorHP": [
+      415,
+      422
+    ],
+    "deathCause": null,
+    "hurtEvents": 1,
+    "moveHurt": {
+      "LW04": 1
+    },
+    "cueCount": 40,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 38,
+      "LW02": 1
+    },
+    "movesExecuted": {
+      "jump": 2,
+      "left": 1
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 1,
+    "coreOpenings": 19,
+    "damageByTarget": {
+      "99000003": 480,
+      "99000004": 480,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "2": 87980,
+      "1": 165620
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 96,
+      "99000002": 21,
+      "99000004": 22.5
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 13,
+      "99000003": 14
+    },
+    "motionTrace": "b477cbe3fbd3afde49539363ab9fbb24aa489b4089fd7507d68e83df08e0c998"
   },
   {
     "file": "visible-walk/253600/beidou-r24-d15-222497079.json.gz",
@@ -369,6 +1640,1141 @@
       "99000003": 11
     },
     "motionTrace": "80f8d38a46f17387bba312a91ded15d4aa2f3c42fb35d4889a9407db5320d78f"
+  },
+  {
+    "file": "visible-walk/253600/beidou-r24-d30-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "beidou",
+    "reaction": 24,
+    "inputDelay": 30,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 252.5,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      422
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 34,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 33
+    },
+    "movesExecuted": {},
+    "appliedAfterDueTicks": [],
+    "escapeBeforeActive": 0,
+    "coreOpenings": 18,
+    "damageByTarget": {
+      "99000003": 456,
+      "99000004": 456,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "2": 84416,
+      "1": 169184
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 0,
+      "99000002": 19.5
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 18,
+      "99000003": 9
+    },
+    "motionTrace": "bebb0d473652ed5c7d0f917fa19e646dc3813e496b160220b0490a30e63b05f2"
+  },
+  {
+    "file": "visible-walk/253600/beidou-r24-d30-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "beidou",
+    "reaction": 24,
+    "inputDelay": 30,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 308.05,
+    "remainingBossHP": 0,
+    "actorHP": [
+      415,
+      422
+    ],
+    "deathCause": null,
+    "hurtEvents": 1,
+    "moveHurt": {
+      "LW04": 1
+    },
+    "cueCount": 44,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 43
+    },
+    "movesExecuted": {
+      "jump": 1
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 0,
+    "coreOpenings": 22,
+    "damageByTarget": {
+      "99000003": 552,
+      "99000004": 552,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "2": 101555,
+      "1": 152045
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 5,
+      "99000002": 22.5,
+      "99000004": 30
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 16,
+      "99000003": 17
+    },
+    "motionTrace": "8a4b45404b68afdfb6248e975ddd5b90ec267e329c094ce5b8d8cf88a1a85ec5"
+  },
+  {
+    "file": "visible-walk/253600/beidou-r24-d30-222497079.json.gz",
+    "seed": 222497079,
+    "gear": "standard",
+    "party": "beidou",
+    "reaction": 24,
+    "inputDelay": 30,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 305.45,
+    "remainingBossHP": 0,
+    "actorHP": [
+      415,
+      422
+    ],
+    "deathCause": null,
+    "hurtEvents": 1,
+    "moveHurt": {
+      "LW04": 1
+    },
+    "cueCount": 42,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 41
+    },
+    "movesExecuted": {
+      "jump": 1
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 0,
+    "coreOpenings": 22,
+    "damageByTarget": {
+      "99000003": 552,
+      "99000004": 552,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "2": 101930,
+      "1": 151670
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 5,
+      "99000002": 36.0
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 16,
+      "99000003": 13
+    },
+    "motionTrace": "195867bb0bfe07bbffb79445934c537ab4817eaf65f2c9a9729413b0cc916da2"
+  },
+  {
+    "file": "visible-walk/253600/solo-r15-d0-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 0,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 512.8,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 104,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 88,
+      "LW02": 15
+    },
+    "movesExecuted": {
+      "left": 7,
+      "right": 13,
+      "jump": 5
+    },
+    "appliedAfterDueTicks": [
+      0,
+      3
+    ],
+    "escapeBeforeActive": 18,
+    "coreOpenings": 33,
+    "damageByTarget": {
+      "99000003": 792,
+      "99000004": 792,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "1": 253600
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 90,
+      "99000004": 95.5,
+      "99000002": 36
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 21,
+      "99000003": 15
+    },
+    "motionTrace": "9d81cdd8a57094985ec8b6e9ce78aef53651a1d9fd3b5ec52805c31ce3b3b022"
+  },
+  {
+    "file": "visible-walk/253600/solo-r15-d0-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 0,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 528.1,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 104,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 90,
+      "LW02": 13
+    },
+    "movesExecuted": {
+      "left": 11,
+      "right": 9,
+      "jump": 7
+    },
+    "appliedAfterDueTicks": [
+      0,
+      3,
+      15
+    ],
+    "escapeBeforeActive": 19,
+    "coreOpenings": 34,
+    "damageByTarget": {
+      "99000003": 816,
+      "99000004": 816,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "1": 253600
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 103,
+      "99000004": 177.0,
+      "99000002": 34.0
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 16,
+      "99000003": 20
+    },
+    "motionTrace": "e1d10813a6afbf759a2fb4c75e4cc09a3f764b1fea6e7a2e1c82246e0c105eec"
+  },
+  {
+    "file": "visible-walk/253600/solo-r15-d0-222497079.json.gz",
+    "seed": 222497079,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 0,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 483.5,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 96,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 81,
+      "LW02": 14
+    },
+    "movesExecuted": {
+      "left": 12,
+      "jump": 3,
+      "right": 9
+    },
+    "appliedAfterDueTicks": [
+      0,
+      3
+    ],
+    "escapeBeforeActive": 21,
+    "coreOpenings": 31,
+    "damageByTarget": {
+      "99000003": 744,
+      "99000004": 744,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "1": 253600
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 150,
+      "99000004": 153,
+      "99000002": 34
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 18,
+      "99000003": 15
+    },
+    "motionTrace": "4eb9c8ddcd11aba8405e7aeae4c552de6df4f8c207c52f8732b744dd668aeddb"
+  },
+  {
+    "file": "visible-walk/253600/solo-r15-d15-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 15,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 585.45,
+    "remainingBossHP": 0,
+    "actorHP": [
+      268,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 4,
+    "moveHurt": {
+      "LW04": 4
+    },
+    "cueCount": 125,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 108,
+      "LW02": 16
+    },
+    "movesExecuted": {
+      "jump": 17,
+      "right": 3,
+      "left": 5
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 14,
+    "coreOpenings": 38,
+    "damageByTarget": {
+      "99000003": 912,
+      "99000004": 912,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "1": 253600
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 128.0,
+      "99000002": 36.0,
+      "99000004": 169.0
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 25,
+      "99000003": 22
+    },
+    "motionTrace": "a6135f469cfc30f6d07fff57b149ab1d9db54e6d49ac161ac5126d2a773c3fcf"
+  },
+  {
+    "file": "visible-walk/253600/solo-r15-d15-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 15,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 653.4,
+    "remainingBossHP": 0,
+    "actorHP": [
+      317,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 3,
+    "moveHurt": {
+      "LW04": 3
+    },
+    "cueCount": 130,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 115,
+      "LW02": 14
+    },
+    "movesExecuted": {
+      "jump": 15,
+      "left": 4,
+      "right": 5
+    },
+    "appliedAfterDueTicks": [
+      0,
+      6
+    ],
+    "escapeBeforeActive": 13,
+    "coreOpenings": 43,
+    "damageByTarget": {
+      "99000003": 1032,
+      "99000004": 1032,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "1": 253600
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 92.5,
+      "99000002": 36,
+      "99000004": 157
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 27,
+      "99000003": 26
+    },
+    "motionTrace": "37a7afe1d91311850f88dd94b5949e161ab2bd93b40026fb4eab08cab6795685"
+  },
+  {
+    "file": "visible-walk/253600/solo-r15-d15-222497079.json.gz",
+    "seed": 222497079,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 15,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 657.7,
+    "remainingBossHP": 0,
+    "actorHP": [
+      415,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 1,
+    "moveHurt": {
+      "LW04": 1
+    },
+    "cueCount": 134,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 118,
+      "LW02": 15
+    },
+    "movesExecuted": {
+      "jump": 15,
+      "right": 6,
+      "left": 3
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 17,
+    "coreOpenings": 43,
+    "damageByTarget": {
+      "99000003": 1032,
+      "99000004": 1032,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "1": 253600
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 151,
+      "99000002": 36,
+      "99000004": 150
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 25,
+      "99000003": 29
+    },
+    "motionTrace": "5a4d6831e2a575b0168a05b822fffa7ee53c35ca10aacd22649a0e72afc25669"
+  },
+  {
+    "file": "visible-walk/253600/solo-r15-d30-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 30,
+    "hp": 253600,
+    "outcome": "loss",
+    "seconds": 273.4,
+    "remainingBossHP": 95507,
+    "actorHP": [
+      0,
+      0
+    ],
+    "deathCause": {
+      "actor": 1,
+      "source": 99000002,
+      "amount": 49,
+      "t": 273.40000000008,
+      "observedMove": "LW04",
+      "sourceSkill": "LW04"
+    },
+    "hurtEvents": 10,
+    "moveHurt": {
+      "LW04": 10
+    },
+    "cueCount": 54,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 51,
+      "LW02": 2
+    },
+    "movesExecuted": {
+      "jump": 10,
+      "left": 1
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 0,
+    "coreOpenings": 18,
+    "damageByTarget": {
+      "99000003": 456,
+      "99000004": 432,
+      "99000002": 158093
+    },
+    "coreDamageByActor": {
+      "1": 158093
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 90.5,
+      "99000002": 36.0,
+      "99000004": 96.5
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 11,
+      "99000003": 11
+    },
+    "motionTrace": "7375012ceeb02290b382611408aaa553146d1c2bc50a973a39de68883a4ea6a8"
+  },
+  {
+    "file": "visible-walk/253600/solo-r15-d30-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 30,
+    "hp": 253600,
+    "outcome": "loss",
+    "seconds": 290.0,
+    "remainingBossHP": 96220,
+    "actorHP": [
+      0,
+      0
+    ],
+    "deathCause": {
+      "actor": 1,
+      "source": 99000002,
+      "amount": 49,
+      "t": 290.0000000000649,
+      "observedMove": "LW04",
+      "sourceSkill": "LW04"
+    },
+    "hurtEvents": 10,
+    "moveHurt": {
+      "LW04": 10
+    },
+    "cueCount": 58,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 53,
+      "LW02": 4
+    },
+    "movesExecuted": {
+      "jump": 10
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 0,
+    "coreOpenings": 19,
+    "damageByTarget": {
+      "99000003": 480,
+      "99000004": 456,
+      "99000002": 157380
+    },
+    "coreDamageByActor": {
+      "1": 157380
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 115,
+      "99000002": 36,
+      "99000004": 91
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 12,
+      "99000003": 12
+    },
+    "motionTrace": "6d1473ff5bb372c300fc5bbc4be93bb748a3b71cb843572656db9a54bbf8c1b3"
+  },
+  {
+    "file": "visible-walk/253600/solo-r15-d30-222497079.json.gz",
+    "seed": 222497079,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 15,
+    "inputDelay": 30,
+    "hp": 253600,
+    "outcome": "loss",
+    "seconds": 299.65,
+    "remainingBossHP": 89412,
+    "actorHP": [
+      0,
+      0
+    ],
+    "deathCause": {
+      "actor": 1,
+      "source": 99000002,
+      "amount": 49,
+      "t": 299.65000000005614,
+      "observedMove": "LW04",
+      "sourceSkill": "LW04"
+    },
+    "hurtEvents": 10,
+    "moveHurt": {
+      "LW04": 10
+    },
+    "cueCount": 55,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 53,
+      "LW02": 1
+    },
+    "movesExecuted": {
+      "jump": 10,
+      "right": 2
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 0,
+    "coreOpenings": 20,
+    "damageByTarget": {
+      "99000003": 480,
+      "99000004": 504,
+      "99000002": 164188
+    },
+    "coreDamageByActor": {
+      "1": 164188
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 103,
+      "99000002": 36.0,
+      "99000004": 84
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 10,
+      "99000003": 15
+    },
+    "motionTrace": "201aee80e51e6ac56e1dc2e3844b3821ac5a1bed596d4601bfbc98cb3e95d06e"
+  },
+  {
+    "file": "visible-walk/253600/solo-r24-d0-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 24,
+    "inputDelay": 0,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 593.65,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 112,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 103,
+      "LW02": 8
+    },
+    "movesExecuted": {
+      "left": 7,
+      "jump": 10,
+      "right": 5
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 16,
+    "coreOpenings": 40,
+    "damageByTarget": {
+      "99000003": 960,
+      "99000004": 960,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "1": 253600
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 107.0,
+      "99000004": 144,
+      "99000002": 35.0
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 21,
+      "99000003": 21
+    },
+    "motionTrace": "3b6926b61de5e1f70f71377fb25b8b2e703194e9245b8f97066d23ccd8b229ec"
+  },
+  {
+    "file": "visible-walk/253600/solo-r24-d0-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 24,
+    "inputDelay": 0,
+    "hp": 253600,
+    "outcome": "timeout",
+    "seconds": 660.0,
+    "remainingBossHP": 4765,
+    "actorHP": [
+      464,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 136,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 119,
+      "LW02": 16
+    },
+    "movesExecuted": {
+      "left": 10,
+      "jump": 15,
+      "right": 6
+    },
+    "appliedAfterDueTicks": [
+      0,
+      12
+    ],
+    "escapeBeforeActive": 24,
+    "coreOpenings": 43,
+    "damageByTarget": {
+      "99000003": 1032,
+      "99000004": 1032,
+      "99000002": 248835
+    },
+    "coreDamageByActor": {
+      "1": 248835
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 139,
+      "99000004": 141.0,
+      "99000002": 36.0
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000003": 25,
+      "99000004": 21,
+      "99000002": 1
+    },
+    "motionTrace": "bead7f3061637d2633b3e74440c497e865705093b13b7c83ba9a0647442fa27c"
+  },
+  {
+    "file": "visible-walk/253600/solo-r24-d0-222497079.json.gz",
+    "seed": 222497079,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 24,
+    "inputDelay": 0,
+    "hp": 253600,
+    "outcome": "win",
+    "seconds": 484.1,
+    "remainingBossHP": 0,
+    "actorHP": [
+      464,
+      0
+    ],
+    "deathCause": null,
+    "hurtEvents": 0,
+    "moveHurt": {},
+    "cueCount": 89,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 80,
+      "LW02": 8
+    },
+    "movesExecuted": {
+      "right": 5,
+      "left": 3,
+      "jump": 8
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 13,
+    "coreOpenings": 33,
+    "damageByTarget": {
+      "99000003": 792,
+      "99000004": 792,
+      "99000002": 253600
+    },
+    "coreDamageByActor": {
+      "1": 253600
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 154,
+      "99000002": 34,
+      "99000004": 139
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 20,
+      "99000003": 15
+    },
+    "motionTrace": "7467209b52474d82c47ea73a9f79027b3feb5bc9f9cf7ba33e52e98b7785d7a6"
+  },
+  {
+    "file": "visible-walk/253600/solo-r24-d15-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 24,
+    "inputDelay": 15,
+    "hp": 253600,
+    "outcome": "loss",
+    "seconds": 303.5,
+    "remainingBossHP": 107003,
+    "actorHP": [
+      0,
+      0
+    ],
+    "deathCause": {
+      "actor": 1,
+      "source": 99000002,
+      "amount": 49,
+      "t": 303.50000000005264,
+      "observedMove": "LW04",
+      "sourceSkill": "LW04"
+    },
+    "hurtEvents": 10,
+    "moveHurt": {
+      "LW04": 10
+    },
+    "cueCount": 59,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 54,
+      "LW02": 4
+    },
+    "movesExecuted": {
+      "jump": 11,
+      "left": 1
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 0,
+    "coreOpenings": 20,
+    "damageByTarget": {
+      "99000003": 504,
+      "99000004": 480,
+      "99000002": 146597
+    },
+    "coreDamageByActor": {
+      "1": 146597
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 97,
+      "99000002": 36.0,
+      "99000004": 99.5
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 15,
+      "99000003": 9
+    },
+    "motionTrace": "f491574670a99511dea0e10d3e0dbf011f8f494ba101bf3cbaa77ea263aa225c"
+  },
+  {
+    "file": "visible-walk/253600/solo-r24-d15-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 24,
+    "inputDelay": 15,
+    "hp": 253600,
+    "outcome": "loss",
+    "seconds": 453.8,
+    "remainingBossHP": 74561,
+    "actorHP": [
+      464,
+      422
+    ],
+    "deathCause": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 99000002,
+        "amount": 49,
+        "t": 453.7833333332493,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "LW04"
+      }
+    },
+    "hurtEvents": 10,
+    "moveHurt": {
+      "LW04": 10
+    },
+    "cueCount": 87,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 79,
+      "LW02": 7
+    },
+    "movesExecuted": {
+      "jump": 11,
+      "right": 4,
+      "left": 2
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 4,
+    "coreOpenings": 30,
+    "damageByTarget": {
+      "99000003": 744,
+      "99000004": 720,
+      "99000002": 179039
+    },
+    "coreDamageByActor": {
+      "1": 179039
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 99,
+      "99000002": 36.0,
+      "99000004": 94.0
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 21,
+      "99000003": 16
+    },
+    "motionTrace": "53638b39d26dc265927948b0859cea1fe0e180856d6277a37a9b6465bd497fab"
+  },
+  {
+    "file": "visible-walk/253600/solo-r24-d15-222497079.json.gz",
+    "seed": 222497079,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 24,
+    "inputDelay": 15,
+    "hp": 253600,
+    "outcome": "loss",
+    "seconds": 306.65,
+    "remainingBossHP": 133148,
+    "actorHP": [
+      0,
+      0
+    ],
+    "deathCause": {
+      "actor": 1,
+      "source": 99000002,
+      "amount": 49,
+      "t": 306.6500000000498,
+      "observedMove": "LW04",
+      "sourceSkill": "LW04"
+    },
+    "hurtEvents": 10,
+    "moveHurt": {
+      "LW04": 10
+    },
+    "cueCount": 60,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 54,
+      "LW02": 5
+    },
+    "movesExecuted": {
+      "jump": 10,
+      "right": 2
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 1,
+    "coreOpenings": 20,
+    "damageByTarget": {
+      "99000003": 504,
+      "99000004": 480,
+      "99000002": 120452
+    },
+    "coreDamageByActor": {
+      "1": 120452
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 99,
+      "99000002": 36.0,
+      "99000004": 101.0
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 12,
+      "99000003": 13
+    },
+    "motionTrace": "2309b955719af3da7d82cd40665e13093a47c981a34f936d7ea1b9e1d3c77fa2"
+  },
+  {
+    "file": "visible-walk/253600/solo-r24-d30-1154207361.json.gz",
+    "seed": 1154207361,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 24,
+    "inputDelay": 30,
+    "hp": 253600,
+    "outcome": "loss",
+    "seconds": 473.95,
+    "remainingBossHP": 36684,
+    "actorHP": [
+      0,
+      0
+    ],
+    "deathCause": {
+      "actor": 1,
+      "source": 99000002,
+      "amount": 49,
+      "t": 473.9499999998976,
+      "observedMove": "LW04",
+      "sourceSkill": "LW04"
+    },
+    "hurtEvents": 10,
+    "moveHurt": {
+      "LW04": 10
+    },
+    "cueCount": 87,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 86
+    },
+    "movesExecuted": {
+      "right": 5,
+      "left": 1,
+      "jump": 4
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 0,
+    "coreOpenings": 32,
+    "damageByTarget": {
+      "99000003": 792,
+      "99000004": 768,
+      "99000002": 216916
+    },
+    "coreDamageByActor": {
+      "1": 216916
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 63,
+      "99000002": 36.0,
+      "99000004": 69.0
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 22,
+      "99000003": 24
+    },
+    "motionTrace": "e1a58d05794ea0f1c728d965646deecdbcc26377fb50d0c3129d081ff16b5cda"
+  },
+  {
+    "file": "visible-walk/253600/solo-r24-d30-187520409.json.gz",
+    "seed": 187520409,
+    "gear": "standard",
+    "party": "solo",
+    "reaction": 24,
+    "inputDelay": 30,
+    "hp": 253600,
+    "outcome": "loss",
+    "seconds": 272.45,
+    "remainingBossHP": 97022,
+    "actorHP": [
+      464,
+      422
+    ],
+    "deathCause": {
+      "reason": "encounter-failed",
+      "lastObservedHurt": {
+        "actor": 1,
+        "source": 99000002,
+        "amount": 49,
+        "t": 272.4333333334142,
+        "observedMove": "transition-unattributed",
+        "sourceSkill": "LW04"
+      }
+    },
+    "hurtEvents": 10,
+    "moveHurt": {
+      "LW04": 10
+    },
+    "cueCount": 52,
+    "cueMoves": {
+      "LW01": 1,
+      "LW04": 51
+    },
+    "movesExecuted": {
+      "left": 3,
+      "right": 1,
+      "jump": 8
+    },
+    "appliedAfterDueTicks": [
+      0
+    ],
+    "escapeBeforeActive": 1,
+    "coreOpenings": 18,
+    "damageByTarget": {
+      "99000003": 456,
+      "99000004": 432,
+      "99000002": 156578
+    },
+    "coreDamageByActor": {
+      "1": 156578
+    },
+    "medianFirstHeroHitAfterTargetTicks": {
+      "99000003": 91,
+      "99000002": 36.0,
+      "99000004": 94
+    },
+    "targetWindowsWithoutHeroHit": {
+      "99000004": 14,
+      "99000003": 14
+    },
+    "motionTrace": "495a29dab90a615b3b435fe91eecd2361557c197c59b4d05a84948378b45a8f4"
   },
   {
     "file": "visible-walk/253600/solo-r24-d30-222497079.json.gz",

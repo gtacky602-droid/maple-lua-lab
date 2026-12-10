@@ -1,0 +1,900 @@
+{
+  "matrix": {
+    "177520": {
+      "solo": {
+        "overall": {
+          "trials": 6,
+          "outcomes": {
+            "win": 6
+          },
+          "over480": 0,
+          "winningSeconds": [
+            393.5,
+            454.95,
+            475.3
+          ]
+        },
+        "inputs": {
+          "15+15": {
+            "trials": 3,
+            "outcomes": {
+              "win": 3
+            },
+            "over480": 0,
+            "winningSeconds": [
+              408.85,
+              463.45,
+              475.3
+            ]
+          },
+          "24+0": {
+            "trials": 2,
+            "outcomes": {
+              "win": 2
+            },
+            "over480": 0,
+            "winningSeconds": [
+              393.5,
+              434.2,
+              474.9
+            ]
+          },
+          "24+30": {
+            "trials": 1,
+            "outcomes": {
+              "win": 1
+            },
+            "over480": 0,
+            "winningSeconds": [
+              446.45,
+              446.45,
+              446.45
+            ]
+          }
+        }
+      }
+    },
+    "228240": {
+      "solo": {
+        "overall": {
+          "trials": 10,
+          "outcomes": {
+            "win": 10
+          },
+          "over480": 6,
+          "winningSeconds": [
+            441.7,
+            524.025,
+            601.15
+          ]
+        },
+        "inputs": {
+          "15+0": {
+            "trials": 3,
+            "outcomes": {
+              "win": 3
+            },
+            "over480": 0,
+            "winningSeconds": [
+              441.7,
+              471.45,
+              473.45
+            ]
+          },
+          "15+15": {
+            "trials": 3,
+            "outcomes": {
+              "win": 3
+            },
+            "over480": 3,
+            "winningSeconds": [
+              533.55,
+              591.9,
+              597.25
+            ]
+          },
+          "24+0": {
+            "trials": 3,
+            "outcomes": {
+              "win": 3
+            },
+            "over480": 2,
+            "winningSeconds": [
+              443.8,
+              514.5,
+              601.15
+            ]
+          },
+          "24+30": {
+            "trials": 1,
+            "outcomes": {
+              "win": 1
+            },
+            "over480": 1,
+            "winningSeconds": [
+              581.4,
+              581.4,
+              581.4
+            ]
+          }
+        }
+      }
+    },
+    "253600": {
+      "solo": {
+        "overall": {
+          "trials": 18,
+          "outcomes": {
+            "win": 9,
+            "loss": 8,
+            "timeout": 1
+          },
+          "over480": 10,
+          "winningSeconds": [
+            483.5,
+            585.45,
+            657.7
+          ]
+        },
+        "inputs": {
+          "15+0": {
+            "trials": 3,
+            "outcomes": {
+              "win": 3
+            },
+            "over480": 3,
+            "winningSeconds": [
+              483.5,
+              512.8,
+              528.1
+            ]
+          },
+          "15+15": {
+            "trials": 3,
+            "outcomes": {
+              "win": 3
+            },
+            "over480": 3,
+            "winningSeconds": [
+              585.45,
+              653.4,
+              657.7
+            ]
+          },
+          "15+30": {
+            "trials": 3,
+            "outcomes": {
+              "loss": 3
+            },
+            "over480": 0,
+            "winningSeconds": null
+          },
+          "24+0": {
+            "trials": 3,
+            "outcomes": {
+              "win": 2,
+              "timeout": 1
+            },
+            "over480": 3,
+            "winningSeconds": [
+              484.1,
+              538.875,
+              593.65
+            ]
+          },
+          "24+15": {
+            "trials": 3,
+            "outcomes": {
+              "loss": 3
+            },
+            "over480": 0,
+            "winningSeconds": null
+          },
+          "24+30": {
+            "trials": 3,
+            "outcomes": {
+              "loss": 2,
+              "win": 1
+            },
+            "over480": 1,
+            "winningSeconds": [
+              649.35,
+              649.35,
+              649.35
+            ]
+          }
+        }
+      },
+      "beidou": {
+        "overall": {
+          "trials": 18,
+          "outcomes": {
+            "win": 18
+          },
+          "over480": 0,
+          "winningSeconds": [
+            252.3,
+            266.825,
+            308.05
+          ]
+        },
+        "inputs": {
+          "15+0": {
+            "trials": 3,
+            "outcomes": {
+              "win": 3
+            },
+            "over480": 0,
+            "winningSeconds": [
+              263.7,
+              272.45,
+              290.4
+            ]
+          },
+          "15+15": {
+            "trials": 3,
+            "outcomes": {
+              "win": 3
+            },
+            "over480": 0,
+            "winningSeconds": [
+              252.5,
+              253.3,
+              283.65
+            ]
+          },
+          "15+30": {
+            "trials": 3,
+            "outcomes": {
+              "win": 3
+            },
+            "over480": 0,
+            "winningSeconds": [
+              252.5,
+              259.45,
+              305.45
+            ]
+          },
+          "24+0": {
+            "trials": 3,
+            "outcomes": {
+              "win": 3
+            },
+            "over480": 0,
+            "winningSeconds": [
+              263.4,
+              286.35,
+              292.4
+            ]
+          },
+          "24+15": {
+            "trials": 3,
+            "outcomes": {
+              "win": 3
+            },
+            "over480": 0,
+            "winningSeconds": [
+              252.3,
+              252.5,
+              269.95
+            ]
+          },
+          "24+30": {
+            "trials": 3,
+            "outcomes": {
+              "win": 3
+            },
+            "over480": 0,
+            "winningSeconds": [
+              252.5,
+              305.45,
+              308.05
+            ]
+          }
+        }
+      }
+    }
+  },
+  "paired": [
+    {
+      "party": "beidou",
+      "reaction": 15,
+      "inputDelay": 0,
+      "seed": 187520409,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 263.7,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 15,
+      "inputDelay": 0,
+      "seed": 222497079,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 290.4,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 15,
+      "inputDelay": 0,
+      "seed": 1154207361,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 272.45,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 15,
+      "inputDelay": 15,
+      "seed": 187520409,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 283.65,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 15,
+      "inputDelay": 15,
+      "seed": 222497079,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 253.3,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 15,
+      "inputDelay": 15,
+      "seed": 1154207361,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 252.5,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 15,
+      "inputDelay": 30,
+      "seed": 187520409,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 259.45,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 15,
+      "inputDelay": 30,
+      "seed": 222497079,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 305.45,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 15,
+      "inputDelay": 30,
+      "seed": 1154207361,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 252.5,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 24,
+      "inputDelay": 0,
+      "seed": 187520409,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 263.4,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 24,
+      "inputDelay": 0,
+      "seed": 222497079,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 292.4,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 24,
+      "inputDelay": 0,
+      "seed": 1154207361,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 286.35,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 24,
+      "inputDelay": 15,
+      "seed": 187520409,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 269.95,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 24,
+      "inputDelay": 15,
+      "seed": 222497079,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 252.3,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 24,
+      "inputDelay": 15,
+      "seed": 1154207361,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 252.5,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 24,
+      "inputDelay": 30,
+      "seed": 187520409,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 308.05,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 24,
+      "inputDelay": 30,
+      "seed": 222497079,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 305.45,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "beidou",
+      "reaction": 24,
+      "inputDelay": 30,
+      "seed": 1154207361,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 252.5,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "inputDelay": 0,
+      "seed": 187520409,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 528.1,
+          "bossHP": 0
+        },
+        {
+          "hp": 228240,
+          "outcome": "win",
+          "seconds": 473.45,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "inputDelay": 0,
+      "seed": 222497079,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 483.5,
+          "bossHP": 0
+        },
+        {
+          "hp": 228240,
+          "outcome": "win",
+          "seconds": 441.7,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "inputDelay": 0,
+      "seed": 1154207361,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 512.8,
+          "bossHP": 0
+        },
+        {
+          "hp": 228240,
+          "outcome": "win",
+          "seconds": 471.45,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "inputDelay": 15,
+      "seed": 187520409,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 653.4,
+          "bossHP": 0
+        },
+        {
+          "hp": 228240,
+          "outcome": "win",
+          "seconds": 597.25,
+          "bossHP": 0
+        },
+        {
+          "hp": 177520,
+          "outcome": "win",
+          "seconds": 475.3,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "inputDelay": 15,
+      "seed": 222497079,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 657.7,
+          "bossHP": 0
+        },
+        {
+          "hp": 228240,
+          "outcome": "win",
+          "seconds": 591.9,
+          "bossHP": 0
+        },
+        {
+          "hp": 177520,
+          "outcome": "win",
+          "seconds": 463.45,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "inputDelay": 15,
+      "seed": 1154207361,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 585.45,
+          "bossHP": 0
+        },
+        {
+          "hp": 228240,
+          "outcome": "win",
+          "seconds": 533.55,
+          "bossHP": 0
+        },
+        {
+          "hp": 177520,
+          "outcome": "win",
+          "seconds": 408.85,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "inputDelay": 30,
+      "seed": 187520409,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "loss",
+          "seconds": 290.0,
+          "bossHP": 96220
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "inputDelay": 30,
+      "seed": 222497079,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "loss",
+          "seconds": 299.65,
+          "bossHP": 89412
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 15,
+      "inputDelay": 30,
+      "seed": 1154207361,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "loss",
+          "seconds": 273.4,
+          "bossHP": 95507
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "inputDelay": 0,
+      "seed": 187520409,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "timeout",
+          "seconds": 660.0,
+          "bossHP": 4765
+        },
+        {
+          "hp": 228240,
+          "outcome": "win",
+          "seconds": 601.15,
+          "bossHP": 0
+        },
+        {
+          "hp": 177520,
+          "outcome": "win",
+          "seconds": 474.9,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "inputDelay": 0,
+      "seed": 222497079,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 484.1,
+          "bossHP": 0
+        },
+        {
+          "hp": 228240,
+          "outcome": "win",
+          "seconds": 443.8,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "inputDelay": 0,
+      "seed": 1154207361,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 593.65,
+          "bossHP": 0
+        },
+        {
+          "hp": 228240,
+          "outcome": "win",
+          "seconds": 514.5,
+          "bossHP": 0
+        },
+        {
+          "hp": 177520,
+          "outcome": "win",
+          "seconds": 393.5,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "inputDelay": 15,
+      "seed": 187520409,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "loss",
+          "seconds": 453.8,
+          "bossHP": 74561
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "inputDelay": 15,
+      "seed": 222497079,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "loss",
+          "seconds": 306.65,
+          "bossHP": 133148
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "inputDelay": 15,
+      "seed": 1154207361,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "loss",
+          "seconds": 303.5,
+          "bossHP": 107003
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "inputDelay": 30,
+      "seed": 187520409,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "loss",
+          "seconds": 272.45,
+          "bossHP": 97022
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "inputDelay": 30,
+      "seed": 222497079,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "win",
+          "seconds": 649.35,
+          "bossHP": 0
+        },
+        {
+          "hp": 228240,
+          "outcome": "win",
+          "seconds": 581.4,
+          "bossHP": 0
+        },
+        {
+          "hp": 177520,
+          "outcome": "win",
+          "seconds": 446.45,
+          "bossHP": 0
+        }
+      ]
+    },
+    {
+      "party": "solo",
+      "reaction": 24,
+      "inputDelay": 30,
+      "seed": 1154207361,
+      "observations": [
+        {
+          "hp": 253600,
+          "outcome": "loss",
+          "seconds": 473.95,
+          "bossHP": 36684
+        }
+      ]
+    }
+  ]
+}
