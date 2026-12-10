@@ -27,3 +27,7 @@
 接触判定から取得した攻撃形状と実際に発行した攻撃色／矢の矩形を960×540の画素中心で比較した。キャラクターの足元の判定補正（左右9px、床下5px）や弾の標的となる身長は攻撃形状に含まない。各矢の各コマでは、実際の移動と被弾関数に上下左右8個の境界内外座標も入力した。水鯨の跳躍、武器とキャラクターのドット、解除灯は演出として別に描画される。
 
 [Web元版の毎コマと重ね描き](childe-web-baseline/results.json) · [Web候補の毎コマと重ね描き](childe-web/results.json) · [突進元版](childe-web-baseline/WC09-normal-L.png) · [突進候補](childe-web/WC09-normal-L.png)。白は両方一致、赤は見えない命中、青は命中しない着色。候補の全916攻撃コマで不可視・範囲外とも0px²。色の発生／消失のずれも0コマ。原神実機の視認性や回避率は未確認。
+
+R469の収録MapleLogic009にも同じ表示差分を適用し、全30ケースで元版・候補ともWebの測定値と一致した。[収録Luaのハッシュと集計](childe-r469.json) · [元版](childe-r469-baseline/results.json) · [候補](childe-r469-candidate/results.json)。R462から継続しているWC04の既存試験では近遠・左右の696コマでHP、床、姿勢の分岐と危険表示以外の描画命令が一致した。合成後の描画幅は全コマ640、最大1733／5504矩形。[WC04の予算とHP](childe-wc04-r469.json) · [WC04の実合成比較](childe-wc04-r469.png)。
+
+収録は native/childe-hazard-geometry.mjs の installChildeHazardGeometry(MapleLogic009, weeklyChildeLua) を1回適用する。技・判定・描画時刻は共有し、画像から攻撃判定を生成しない。
