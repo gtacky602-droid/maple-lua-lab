@@ -103,7 +103,7 @@ return function(C)
   local n,critical=C.enemyHitDamage(s,cast,e,mult,element,resistance)
   n=math.min(n,e.hp);s.hits=s.hits+1;s.damage=s.damage+n
   C.combatNumber(s,e,critical and (n..'!') or n,color)
-  C.combatEvent(s,'hit',cast.id,e.id,n)
+  C.combatEvent(s,'hit',cast.id,e.id,n,cast.key)
   local event=s.events[#s.events];event.element=element;event.critical=not not critical;event.reaction=cast.reaction or false
   contribution(s,w,cast)
   if n==e.hp then C.defeatEnemy(s,e,cast.id);return true end

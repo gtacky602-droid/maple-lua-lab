@@ -92,7 +92,7 @@ return function(C)
   if n<=0 then return 0 end
   s.hits=s.hits+1;s.damage=s.damage+n
   C.combatNumber(s,e,critical and (n..'!') or n,color)
-  C.combatEvent(s,'hit',cast.id,e.id,n)
+  C.combatEvent(s,'hit',cast.id,e.id,n,cast.key)
   local event=s.events[#s.events];event.element=element;event.critical=not not critical;event.reaction=cast.reaction or false
   return n
  end

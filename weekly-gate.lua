@@ -120,7 +120,7 @@ return function(C,M)
   if e.hp<=0 then e.underground=true;e.noAutoTarget=true;clearAuras(e) end
   s.hits=s.hits+1;s.damage=s.damage+n
   C.combatNumber(s,e,critical and n..'!' or n,color)
-  C.combatEvent(s,'hit',cast.id,e.id,n)
+  C.combatEvent(s,'hit',cast.id,e.id,n,cast.key)
   local event=s.events[#s.events]
   event.element=element;event.reaction=cast.reaction or false;event.critical=not not critical
   contribute(s,w,cast.id)

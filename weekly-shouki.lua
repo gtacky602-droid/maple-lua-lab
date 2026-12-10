@@ -179,7 +179,7 @@ return function(C)
   if amount<=0 then return false end
   s.hits=s.hits+1;s.damage=s.damage+amount
   C.combatNumber(s,e,critical and amount..'!' or amount,color)
-  C.combatEvent(s,'hit',cast.id,e.id,amount)
+  C.combatEvent(s,'hit',cast.id,e.id,amount,cast.key)
   local last=s.events[#s.events];last.element=element;last.critical=not not critical;last.reaction=cast.reaction or false
   contribution(s,w,cast.id)
   if e.hp==amount then C.defeatEnemy(s,e,cast.id);return true end

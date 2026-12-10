@@ -94,7 +94,7 @@ return function(C)
   if amount<=0 then return false end
   s.hits=s.hits+1;s.damage=s.damage+amount
   C.combatNumber(s,e,critical and tostring(amount)..'!' or amount,color)
-  C.combatEvent(s,'hit',cast.id,e.id,amount)
+  C.combatEvent(s,'hit',cast.id,e.id,amount,cast.key)
   local last=s.events[#s.events];last.element=element;last.critical=not not critical;last.reaction=cast.reaction or false
   if s.coop then C.coopContact(s,e,cast.id) end
   if amount==e.hp then C.defeatEnemy(s,e,cast.id)

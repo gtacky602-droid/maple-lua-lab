@@ -16,9 +16,9 @@ function C.new(density)
  end end
  return s
 end
-local function event(s,kind,a,e,n)
+local function event(s,kind,a,e,n,skill)
  s.seq=s.seq+1
- s.events[#s.events+1]={seq=s.seq,t=s.t,kind=kind,actor=a or 0,target=e or 0,value=n or 0}
+ s.events[#s.events+1]={seq=s.seq,t=s.t,kind=kind,actor=a or 0,target=e or 0,value=n or 0,skill=skill}
  if #s.events>240 then table.remove(s.events,1) end
 end
 local function number(s,e,n,color)
@@ -135,7 +135,7 @@ local function hit(s,a,e,mult,color,element)
  if n<=0 then return false end
  local remaining=max(e.minhp or 0,e.hp-n);s.hits=s.hits+1;s.damage=s.damage+n
  if not e.underground then number(s,e,critical and (tostring(n)..'!') or n,color) end
- event(s,'hit',a.id,e.id,n);s.events[#s.events].element=element;s.events[#s.events].critical=not not critical;s.events[#s.events].reaction=a.reaction or false
+ event(s,'hit',a.id,e.id,n,a.key);s.events[#s.events].element=element;s.events[#s.events].critical=not not critical;s.events[#s.events].reaction=a.reaction or false
  local actual=(e.spawnId or e.growthEvidence) and not e.noRewards
  if actual and (a.growthAI or s.growthAIActor==a.id) and C.noteGrowth then C.noteGrowth(s,'ai-hit') end
  if C.noteGrowthHit and (actual or s.growthPracticeMarks and e.growthPracticeTarget) then C.noteGrowthHit(s,a) end
