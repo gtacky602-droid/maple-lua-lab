@@ -40,10 +40,38 @@ return function(C,G,M)
    rect(startX-3,startY-2,7,7,'#c8a198')
   elseif c and not c.lamp and c.t<c.data.recovery[1] and (c.key~='RR05' or c.t>=48) then
    local foot=c.key=='RR01' and c.t>=c.windows[4].first-18
-   local sy=b.y-(foot and 28 or 59)
+   if foot then return end
+   local sy=b.y-59
    for i=0,2 do
     local length=active and 28 or 12
     pixelsLine(rect,startX,sy+i*7,startX+b.dir*length,sy+i*7-9,active and pink or crimson,4,.88)
+   end
+  end
+ end
+ -- A single mark represents the next window even when future windows overlap.
+ local function meleeMark(rect,c,entries)
+  if c.key~='RR01' and c.key~='RR02' then return end
+  local e=entries[1]
+  if not e then return end
+  local z=e.shape
+  local dir=c.dir
+  local width=math.floor(math.min(32,z.right-z.left-10))
+  if width<18 then return end
+  local x=dir>0 and z.left+5 or z.right-5
+  local foot=c.key=='RR01' and e.index>=4
+  local y=math.floor(foot and z.bottom-17 or z.top+(z.bottom-z.top)*.48)
+  local color=e.active and '#ffa7ba' or '#bb475b'
+  local function bar(u,dy,w,h)
+   rect(math.floor(dir>0 and x+u or x-u-w),y+dy,w,h,color)
+  end
+  if foot then
+   -- A low heel sweeps down, then skims the floor.
+   bar(0,-8,5,6);bar(4,-4,6,6);bar(9,0,6,6)
+   bar(14,4,width-15,4);bar(width-6,-2,5,7)
+  else
+   for i=0,2 do
+    local reach=width-5*i
+    bar(0,5*i,reach-6,2);bar(reach-7,5*i-2,6,3)
    end
   end
  end
@@ -325,7 +353,7 @@ return function(C,G,M)
      visible=finalTrialOutline(rect,c,entry,progress)
     else
      local draw=rect
-     if not entry.active and (c.key=='RR01' or c.key=='RR06' or c.key=='RR10') then
+     if c.key=='RR01' or c.key=='RR02' or (not entry.active and (c.key=='RR06' or c.key=='RR10')) then
       -- The packed foreground paints translucent fills solid. Keep the four edges visible.
       draw=function(x,y,w,h,color,opacity,fill)
        if not fill then rect(x,y,w,h,color,opacity) end
@@ -337,6 +365,7 @@ return function(C,G,M)
      v.areas[#v.areas+1]={left=z.left,right=z.right,top=z.top,bottom=z.bottom,index=entry.index,active=entry.active,final=entry.final}
     end
    end
+   meleeMark(rect,c,hints.areas)
    if progress and run.status=='fighting' then pickups(rect,s,c,progress) end
    shots(rect,hints.rays,c.shots,spec.arena.floor)
    if progress and progress.collected==3 and c.t>=120 and c.t<1020 and run.status=='fighting' and s.actors[s.active].hp>0 then
