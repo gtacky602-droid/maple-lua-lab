@@ -5,7 +5,7 @@ import gzip
 import hashlib
 import json
 from pathlib import Path
-from audit_raiden_arm_geometry import raster
+from audit_raiden_arm_geometry import raster, check_enclosure_controls, enclosed_region
 
 
 def read(p):
@@ -16,7 +16,8 @@ def digest(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
 
 
-def verify(stage_dir, work, out):
+def verify(stage_dir, work, out, stage_receipt=None):
+    check_enclosure_controls()
     prefix = "MAPLE_R484"
     ev = stage_dir / "evidence"
     stage = read(ev / (prefix + "-build.json"))
@@ -64,6 +65,21 @@ def verify(stage_dir, work, out):
             for ch, trace_rows in traces.items():
                 tick, hits, groups, missing, extra = trace_rows[idx]
                 assert (tick, hits) == (idx, base[1]), (ch, key, tick)
+                if hits:
+                    truth = raster([[l, t, r - l, b - t] for _, l, t, r, b in hits])
+                    region = enclosed_region(
+                        raster(
+                            [
+                                rect
+                                for start, rs in groups
+                                if start <= tick
+                                for rect in rs
+                            ]
+                        )
+                    )
+                    assert missing == int((truth & ~region).sum()) and extra == int(
+                        (region & ~truth).sum()
+                    )
                 if ch not in ("web", "r484"):
                     continue
                 assert missing == extra == 0, (ch, key, tick, missing, extra)
@@ -151,7 +167,7 @@ def verify(stage_dir, work, out):
     }
     data = json.dumps(report, indent=2) + "\n"
     (out / "stage.json").write_text(data)
-    (ev / "RESULTS.json").write_text(data)
+    (stage_receipt or (ev / "RESULTS.json")).write_text(data)
     print(
         geometry["frames"],
         geometry["activeFrames"],
@@ -164,5 +180,6 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     for n in ("stage", "work", "out"):
         p.add_argument(n, type=Path)
+    p.add_argument("--stage-receipt", type=Path)
     a = p.parse_args()
-    verify(a.stage, a.work, a.out)
+    verify(a.stage, a.work, a.out, a.stage_receipt)
