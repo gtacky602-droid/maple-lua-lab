@@ -12,7 +12,7 @@ export function installAzhdahaStompArt(source,canonical) {
     ["else C.drawFieldDisplayArt(body,art,x,y,h,mode,profile,flip) end",
      "elseif c and c.id=='WZ04' and mode~='rect' then C.drawBossPose(body,castArt(art),x,y,h,mode,'legacy',function() return 0,0 end,nil,5,flip) else C.drawFieldDisplayArt(body,art,x,y,h,mode,profile,flip) end"],
     ["for _,aR in ipairs({-1,1})do j(x+aR*211*U/36-23,c.floor-48.4,46,48.4,n,.66)end",
-     "for _,aR in ipairs({-1,1})do local center=x+aR*211*U/36;j(center-23,c.floor-48.4,46,48.4,n,.66);stompTip(j,center+aR*23,c.floor,aR,c.element) end"],
+     "for _,aR in ipairs({-1,1})do local center=x+aR*211*U/36;j(center-23,c.floor-48.4,46,48.4,n,.66) end;for _,aR in ipairs({-1,1})do local center=x+aR*211*U/36;stompTip(j,center+aR*23,c.floor,aR,c.element) end"],
   ];
   for(const [anchor,value] of edits) {
     assert.equal(source.split(anchor).length,2,anchor);
