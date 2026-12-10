@@ -1,0 +1,119 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-ongoing-beta-playtest",
+  "previous": "native-r454-continuous-inazuma-main1.json",
+  "checkpoint": "稲妻メイン2・3、章ボスと離島への帰還",
+  "solo": true,
+  "reports": [
+    {
+      "name": "くぐって、戻って、もう一度？",
+      "level": 45,
+      "expPercent": 45.89,
+      "hp": [
+        140,
+        140
+      ]
+    },
+    {
+      "name": "今宵、化かし合いの大勝負！",
+      "level": 52,
+      "expPercent": 64.35,
+      "hp": [
+        140,
+        140
+      ]
+    }
+  ],
+  "manifest": {
+    "file": "R454-INAZUMA-MAIN23-SHA.json",
+    "sha256": "0eca62e9ad2523f0588ceddc924412ac41f16ab9a7cec44cb7002d0239fc5cc3",
+    "imageJudgmentPairs": 103
+  },
+  "frames": [
+    {
+      "file": "r454-beta-ina-m2-accept.png",
+      "sha256": "7a745f72f567bd4a661b690cba03209b185aeb92370c022acac4fce4bf038b8a",
+      "judgment": "r454-beta-ina-m2-accept-judgment.json",
+      "judgmentSha256": "088e344ac338af05c2e9e7ad905c78a480db1e5f2a81c14a9bdebda6f4f4b409",
+      "observed": "案内を確認、0/5"
+    },
+    {
+      "file": "r454-beta-ina2-statue-check.png",
+      "sha256": "1f33883541adb837821475d7859adce3b712b559b7ae7e136030a56724ac440d",
+      "judgment": "r454-beta-ina2-statue-check-judgment.json",
+      "judgmentSha256": "11523d166c4742b3be1972f0cb4169ee586efb7bbfd9099c550a0730d94c850e",
+      "observed": "依頼2/5"
+    },
+    {
+      "file": "r454-beta-ina2-water-check.png",
+      "sha256": "6309b0798545884c2ec519c7c3d7e3f14f062fee04e8d413db028b6bcb684824",
+      "judgment": "r454-beta-ina2-water-check-judgment.json",
+      "judgmentSha256": "a1e9bb72003bedfbcc19e71ffba42f47c46ef06c7cb99fb7ef62f751b646dc96",
+      "observed": "依頼3/5"
+    },
+    {
+      "file": "r454-beta-ina2-strike3.png",
+      "sha256": "5a0dbfe4f03fc331dc7c9b26bbdc19b3e69a04e18ce9fdfca5c3eb8e6ab797a6",
+      "judgment": "r454-beta-ina2-strike3-judgment.json",
+      "judgmentSha256": "eedd67473ac938eb7adbecf3b581e528ed7a3ba8eb35e51f00ef58dfe7c5e971",
+      "observed": "依頼4/5"
+    },
+    {
+      "file": "r454-beta-ina2-tanuki-check.png",
+      "sha256": "65ca5a25df41f7a302ce8870d956900b3e182db54a87acec0c4329032b610ba8",
+      "judgment": "r454-beta-ina2-tanuki-check-judgment.json",
+      "judgmentSha256": "5c08447109d7c70319e4057787632dedac7b15b760c753b2b22055cfb6a97abc",
+      "observed": "依頼5/5"
+    },
+    {
+      "file": "r454-beta-ina2-reported.png",
+      "sha256": "0031f7db899c84233fd327b00149a4eed8a46cfcdb8b9c43c216ea872f8443ad",
+      "judgment": "r454-beta-ina2-reported-judgment.json",
+      "judgmentSha256": "2b5a1cf535aa426e34ed0bd807aa59bc2405c24d9cc5d0485b09e8d24ea64dc1",
+      "observed": "離島でメイン2達成、Lv45・EXP45.89%、HP140/140"
+    },
+    {
+      "file": "r454-beta-ina3-accept.png",
+      "sha256": "a21c9d645b4206ea937e7e632e2a90445e82dacd1c87ab0963cfd58fab804c4e",
+      "judgment": "r454-beta-ina3-accept-judgment.json",
+      "judgmentSha256": "f58479b8be57fbab8ba341aa0b9012073482c8a062d7c62b0db8c300ba3cd97b",
+      "observed": "メイン3受注、依頼0/5"
+    },
+    {
+      "file": "r454-beta-ina3-reveal.png",
+      "sha256": "a59b40d48afe5617df0b63c39ebfacd5c2bff7d60d538259a541ef7b35b38884",
+      "judgment": "r454-beta-ina3-reveal-judgment.json",
+      "judgmentSha256": "6d662d2c94704a1f6d147a2a66d5b06d506ac7ecbb094d71e589fab748afbee5",
+      "observed": "千化け大灯籠・残りの化け力28/28、旅人HP70/140、依頼3/5"
+    },
+    {
+      "file": "r454-beta-ina3-real-hit.png",
+      "sha256": "b994771f3bb280b03be32b233c06c9203f60ec427620f6a463e791362269be15",
+      "judgment": "r454-beta-ina3-real-hit-judgment.json",
+      "judgmentSha256": "ab832265aa3115d570fe468b12edce92a1502bf564df90a29b41b608a93a1eca",
+      "observed": "勝負あり。海へ抜ける洞穴、依頼4/5、旅人Lv49・HP70/140"
+    },
+    {
+      "file": "r454-beta-ina3-cape.png",
+      "sha256": "5709c8b28c46561135995bf8a10dee31ae49c0d277b589bcf81adde0f435a0a2",
+      "judgment": "r454-beta-ina3-cape-judgment.json",
+      "judgmentSha256": "00e0bb2f36b011eeee512aa4a2e91d7fa1b7702f30d99599d1ea4e170b42c8e4",
+      "observed": "潮見の岬へ入る、4/5"
+    },
+    {
+      "file": "r454-beta-ina3-view-check.png",
+      "sha256": "eeffa5d2ca9c42aa050f0bf96fc2aa2d230f6cd7af4c178180cf86d3d80e6801",
+      "judgment": "r454-beta-ina3-view-check-judgment.json",
+      "judgmentSha256": "1f26ba38c9bd951ca2ecb6cd8b2fcb8897e8849899d76e144663bf379e50516e",
+      "observed": "海と町の灯りを調べ、依頼5/5・HP70/140"
+    },
+    {
+      "file": "r454-beta-ina3-reported.png",
+      "sha256": "d3b147b7c28292afffa29a484924c3786325789a4a2012c6f4f8a545ec87dce6",
+      "judgment": "r454-beta-ina3-reported-judgment.json",
+      "judgmentSha256": "a829c8b5bc94ce1fd40be15ccb0805198ec029f8777ad6bd50a9e21652410d09",
+      "observed": "離島へ戻りメイン3を報告。依頼達成、Lv52・EXP64.35%、HP140/140"
+    }
+  ]
+}
