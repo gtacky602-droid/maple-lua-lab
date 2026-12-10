@@ -136,7 +136,10 @@ defeat(s)
 assert s.story.quests[third].count==1
 gate(s,1720,terrace,391)
 move(s,850)
-assert any(d.source=='canopy-fungus-source-v1.png' and d.h==149 for d in frame(s).draws.values())
+initial=frame(s)
+assert initial.fieldBoss.chapterBossPose=='idle' and initial.fieldBoss.y==480
+body=next(d for d in initial.draws.values() if d.kind=='rect_runs' and d.w==159)
+assert body.y+body.h==480 and 147<=body.h<=151
 boss=next(e for e in s.enemies.values() if e.boss)
 assert boss.hp==375
 battle=exercise_ruin_guardian(lua,core,s,'original-canopy-fungus')

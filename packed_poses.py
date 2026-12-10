@@ -2,6 +2,8 @@
 import base64
 import json
 from functools import lru_cache, partial
+from itertools import groupby
+import zlib
 
 
 def record_reader(encoded):
@@ -45,3 +47,40 @@ def load_pose_pack(lua, root, filename):
             art.profiles[key] = deferred_grid(lua, prepare, grid)
         result[name] = art
     return result
+
+
+@lru_cache(maxsize=24)
+def bitmap_grid(profile_width, profile_height, color_count, encoded):
+    """Turn the shared indexed bitmap into vertically merged equal-color runs."""
+    data = zlib.decompress(base64.b64decode(encoded, validate=True), wbits=-15)
+    palette_end = color_count * 3
+    colors = [None] + ['#' + data[i:i + 3].hex() for i in range(0, palette_end, 3)]
+    pixels = data[palette_end:]
+    assert len(pixels) == profile_width * profile_height
+    runs, previous = [], {}
+    for y in range(profile_height):
+        current, x = {}, 0
+        row = pixels[y * profile_width:(y + 1) * profile_width]
+        for color, group in groupby(row):
+            width = len(list(group))
+            if color:
+                key = (x, width, color)
+                rect = previous.get(key)
+                if rect is None:
+                    rect = [x, y, width, 1, colors[color]]
+                    runs.append(rect)
+                else:
+                    rect[3] += 1
+                current[key] = rect
+            x += width
+        previous = current
+    return dict(width=profile_width, height=profile_height, runs=runs)
+
+
+def load_bitmap_poses(lua, path):
+    art = {}
+    for name, pose in shared_pack(path)['poses'].items():
+        profiles = {key: bitmap_grid(row['width'], row['height'], row['colors'], row['data'])
+                    for key, row in pose['profile'].items()}
+        art[name] = dict(anchorX=pose['anchorX'], box=pose['box'], profiles=profiles)
+    return lua.table_from(art, recursive=True)

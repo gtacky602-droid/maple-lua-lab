@@ -70,6 +70,38 @@ return function(C,art)
   end
  end
 
+ local canopyMotes={{-47,-113,0},{-21,-143,1.4},{18,-137,2.8},{44,-110,4.2}}
+ local function drawCanopy(f,s,b,spec,cast,profile)
+  local pose,dy,h='idle',0,spec.artHeight
+  if b.recovering then
+   pose='recover'
+  elseif cast then
+   local active=cast.tick>=cast.zones[1].first
+   if cast.move.id=='CF01' then
+    pose=active and 'sporeRelease' or 'sporeWarning'
+   elseif active then
+    pose='landing'
+   else
+    pose='jump'
+    local phase=math.min(1,cast.tick/cast.zones[1].first)
+    dy=-math.floor(math.sin(phase*math.pi)*28+.5)
+   end
+  else
+   h=h+math.floor(math.sin(s.t*3)*2+.5)
+  end
+  local x,y=b.x-s.camera,b.y+dy
+  f.chapterBossPose=pose
+  local quality=profile=='h64c32' and 'h48c32' or profile
+  C.drawFieldDisplayArt(f,C.canopySheetArt[pose],x,y,h,'rect',quality,b.facing>0,nil,nil,nil,159)
+  for _,mote in ipairs(canopyMotes) do
+   local phase=s.t*2+mote[3]
+   local px=math.floor(x+mote[1]+math.sin(phase)*4+.5)
+   local py=math.floor(y+mote[2]+math.cos(phase)*4+.5)
+   f.draws[#f.draws+1]={kind='rect',x=px,y=py,w=4,h=3,color='#a88b39'}
+   f.draws[#f.draws+1]={kind='rect',x=px+1,y=py,w=2,h=2,color='#ffe78b'}
+  end
+ end
+
  function guardian.draw(f,s,b,spec,cast,mode,profile)
   local function rect(x,y,w,h,color)
    f.draws[#f.draws+1]={kind='rect',x=x,y=y,w=w,h=h,color=color}
@@ -93,7 +125,11 @@ return function(C,art)
    end
   end
   local x=b.x-s.camera
-  C.drawFieldDisplayArt(f,art.idle or art,x,b.y,spec.artHeight,mode,profile,b.facing>0)
+  if spec.controller=='canopyFungus' and C.canopySheetArt then
+   drawCanopy(f,s,b,spec,cast,profile)
+  else
+   C.drawFieldDisplayArt(f,art.idle or art,x,b.y,spec.artHeight,mode,profile,b.facing>0)
+  end
   if b.recovering then rect(x-24,y-4,48,4,'#ffe5a5') end
  end
 

@@ -132,14 +132,15 @@ async function compare(){
   await key('KeyP');
   await wait(()=>window.lab.frame.paused);
   const png=await frame();
-  assert.ok(png.draws.some(d=>d.source==='canopy-fungus-source-v1.png'&&d.h===149));
+  assert.equal(png.fieldBoss.chapterBossPose,'idle');
+  assert.ok(png.draws.some(d=>d.kind==='rect_runs'&&d.w===159&&d.y+d.h===480));
   await page.locator('.game').screenshot({path:prefix+'-fungus-png.png'});
   const menu=page.locator('#renderMode');
   await menu.selectOption('rect');
-  await wait(n=>window.lab.frame.commands>n*20,png.commands);
+  await wait(()=>window.lab.frame.draws.some(d=>d.kind==='rect_runs'&&d.w===159&&d.gridWidth===159));
   const standard=await frame();
   await menu.selectOption('h32c16');
-  await wait(n=>window.lab.frame.commands<n*.65,standard.commands);
+  await wait(()=>window.lab.frame.draws.some(d=>d.kind==='rect_runs'&&d.w===159&&d.gridWidth===79));
   const light=await frame();
   assert.equal(standard.t,png.t);
   assert.equal(light.t,png.t);
