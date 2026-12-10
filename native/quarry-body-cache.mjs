@@ -25,4 +25,3 @@ export function installQuarryView(source){
  const main="frame=C.frame(s,'sprite','h64c32')";
  return unique(source,main,"C.nativeQuarryBody=true\n"+main+"\nC.nativeQuarryBody=nil");
 }
-

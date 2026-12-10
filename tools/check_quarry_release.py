@@ -32,4 +32,3 @@ def main():
     out={'build':{k:v for k,v in receipt.items() if k!='scriptHashes'},'parentBytes':a.parent.stat().st_size,'standardBytes':a.stage.stat().st_size,'deltaBytes':a.stage.stat().st_size-a.parent.stat().st_size,'regressions':{**tests,'ordinary':ordinary}}
     (a.evidence/'release.json').write_text(json.dumps(out,indent=2)+'\n',encoding='utf8')
 if __name__=='__main__':main()
-
