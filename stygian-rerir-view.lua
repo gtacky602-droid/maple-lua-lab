@@ -118,6 +118,32 @@ return function(C,G,M)
    ring(rect,a.x,a.y-40,39,47,gold,.8)
   end
  end
+ local function spike(rect,p)
+  -- Rasterize the segment just travelled. The contact solver sweeps this same radius.
+  local x0,y0=p.x-p.dx,p.y-p.dy
+  local r=p.radius
+  local xMin=math.ceil(math.min(x0,p.x)-r-.5)
+  local xMax=math.floor(math.max(x0,p.x)+r-.5)
+  local yMin=math.ceil(math.min(y0,p.y)-r-.5)
+  local yMax=math.floor(math.max(y0,p.y)+r-.5)
+  local previousL,previousR,firstY
+  local function flush(y)
+   if previousL then rect(previousL,firstY,previousR-previousL+1,y-firstY,'#e687a7') end
+  end
+  for y=yMin,yMax do
+   local left,right
+   for x=xMin,xMax do
+    if G.distance2(x+.5,y+.5,x0,y0,p.x,p.y)<=r*r then
+     left=left or x;right=x
+    end
+   end
+   if left~=previousL or right~=previousR then
+    flush(y);previousL,previousR,firstY=left,right,y
+   end
+  end
+  flush(yMax+1)
+  rect(math.floor(p.x)-2,math.floor(p.y)-1,4,2,'#fff0ce')
+ end
  local function shots(rect,rays,shots,floor)
   for _,ray in ipairs(rays) do
    local ttl=ray.dy>0 and math.min(ray.life,(floor-ray.y)/ray.dy) or ray.life
@@ -127,8 +153,7 @@ return function(C,G,M)
   end
   for _,p in ipairs(shots) do
    if p.kind=='spike' then
-    pixelsLine(rect,p.x-p.dx*4,p.y-p.dy*4,p.x+p.dx*3,p.y+p.dy*3,ink,8)
-    pixelsLine(rect,p.x,p.y,p.x+p.dx*4,p.y+p.dy*4,pink,4)
+    spike(rect,p)
    else
     rect(p.x-10,p.y-10,20,20,crimson)
     rect(p.x-7,p.y-12,14,24,crimson)
