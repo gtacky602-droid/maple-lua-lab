@@ -36,6 +36,7 @@ def main():
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--seeds", type=int, default=5)
     p.add_argument("--tier-grid", action="store_true")
+    p.add_argument("--grid-only", action="store_true")
     args = p.parse_args()
     args.output.mkdir(exist_ok=True, parents=True)
     cfg = content("stygian-matches.json")["matches"]["xbalanque"]
@@ -101,7 +102,12 @@ def main():
                 range(args.seeds), profiles, [15, 24], [0, 15, 30], PARTIES
             ):
                 # Sample all six conditions in the two target cohorts; the separate grid uses one common seed.
-                if (skill, gear) != focus and index:
+                if (
+                    (skill, gear) != focus
+                    and index
+                    or args.grid_only
+                    and (skill, gear) == focus
+                ):
                     continue
                 seed = seed_for(1103 + index)
                 rec = dict(

@@ -21,8 +21,8 @@
   "jump_root_height_px": 149.6,
   "landing_only_contact_tick": 84,
   "parent_card_lengths": {
-    "A": 318,
-    "B": 456,
+    "A": 392,
+    "B": 517,
     "C": 420
   },
   "child_recoveries_and_exact_offsets": true,
@@ -34,6 +34,7 @@
     390
   ],
   "central_safe_width_U": 1.6,
+  "lane_indicator_requires_body_clearance": true,
   "finale_recovery": 180,
   "three_ordinary_cards_between_finales": true,
   "no_limit_late_record_restores": true,

@@ -11,6 +11,7 @@ ORIGINAL = {"XB01": 36, "XB02": 42, "XB03": 48}
 
 def adjusted(w, key, shift):
     old = w.spec.moves[key]
+    shift = ORIGINAL[key] + shift - old.windows[1][1]
     card = L.table_from(dict(old.items()))
     card.windows = L.table_from(
         [[p[1] + shift, p[2] + shift] for p in old.windows.values()], recursive=True
@@ -52,19 +53,25 @@ def chain(variant, version, mode, offset, r, d, idle, route="far"):
     w.index = list(w.rules.p3Order.values()).index("XB07:" + variant) + 1
     a.x, a.y, a.ground, a.inv = w.boss.x + offset, 480, True, 0
     with ExitStack() as stack:
-        if version == "shared":
-            for k, first in SELECTED.items():
+        if version in ("baseline", "shared"):
+            target = SELECTED if version == "shared" else ORIGINAL
+            for k, first in target.items():
                 stack.callback(adjusted(w, k, first - ORIGINAL[k]))
             patterns = w.spec.moves["XB07"].variants
             original = patterns[variant]
             kids = list(original.children.values())
             one, two = [v.key for v in kids]
-            delays = [SELECTED.get(k, 0) - ORIGINAL.get(k, 0) for k in (one, two)]
+            delays = [target.get(k, 0) - ORIGINAL.get(k, 0) for k in (one, two)]
             pattern = L.table_from(dict(original.items()))
-            pattern.total = original.total + sum(delays)
-            pattern.recovery = original.recovery + sum(delays)
+            old_total, old_recovery, old_at = {
+                "A": (318, 210, 108),
+                "B": (456, 348, 156),
+                "C": (420, 312, 180),
+            }[variant]
+            pattern.total = old_total + sum(delays)
+            pattern.recovery = old_recovery + sum(delays)
             pattern.children = L.table_from(
-                [{"key": one, "at": 0}, {"key": two, "at": kids[1].at + delays[0]}],
+                [{"key": one, "at": 0}, {"key": two, "at": old_at + delays[0]}],
                 recursive=True,
             )
             patterns[variant] = pattern
