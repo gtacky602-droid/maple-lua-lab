@@ -1,0 +1,66 @@
+{
+  "stage": "R450_RECT_AUDIT",
+  "sha256": "e42b897de561f09aece1afaff9760f1b1f2ffd2f79c46219b7eceac093cffd2c",
+  "baseStage": "MAPLE_R448",
+  "baseSha256": "f5c808f7801f54a025888f1f79039e03f18c6d600767bf4a1504d960036f7c26",
+  "loadTier": "high",
+  "readbackScripts": 57,
+  "editorHigh": {
+    "file": "1077-r450-rect-audit-high.png",
+    "sha256": "2dd52fc0b2628b0fb1fc5c4d8fed117197b22f49ab8c9bf060ac7f1fee7b6545",
+    "editorReadout": "4000 / 4000"
+  },
+  "scope": "Private solo diagnostic using the actual R448 renderer. Paused on three fixed native states after initialization. Body sprites and raster path are unchanged.",
+  "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "interpretation": "Editor load 4000/4000 is a level load setting. It does not count live pixel rectangles. The measured scenes used shared scenery and foreground control pools. FG is the actual active same-frame foreground control count after the view compositor, BG is the background rectangle count.",
+  "samples": [
+    {
+      "scene": "canopy",
+      "pose": "idle",
+      "file": "1079-r450-audit-canopy-5.png",
+      "sha256": "67a6e77f6dd86fba62cac1b6d8042793333bc5790f88c5d7df4c57d5d4c0aa2c",
+      "frameMode": "sprite",
+      "frameProfile": "h64c32",
+      "bodyMode": "rect",
+      "bodyProfile": "h48c32",
+      "rawBodyRects": 4754,
+      "foregroundActive": 5471,
+      "foregroundCap": 5504,
+      "foregroundRasterWidth": 624,
+      "backgroundRects": 4096,
+      "foregroundAndBackground": 9567
+    },
+    {
+      "scene": "lantern shell",
+      "pose": "swayRight",
+      "file": "1080-r450-audit-lantern-shell.png",
+      "sha256": "d806c48b754658705ed6b8f9b78f27f74b716af79ffa7ea5340c9c5527f6ab40",
+      "frameMode": "sprite",
+      "frameProfile": "h64c32",
+      "bodyMode": "rect",
+      "bodyProfile": "h48c32",
+      "rawBodyRects": 1482,
+      "foregroundActive": 3389,
+      "foregroundCap": 5504,
+      "foregroundRasterWidth": 640,
+      "backgroundRects": 4608,
+      "foregroundAndBackground": 7997
+    },
+    {
+      "scene": "lantern final",
+      "pose": "cracked",
+      "file": "1081-r450-audit-lantern-final.png",
+      "sha256": "c9e54325ca1905f4f152248f50484232f8893a0d50f6f32c13fc6f673556663e",
+      "frameMode": "sprite",
+      "frameProfile": "h64c32",
+      "bodyMode": "rect",
+      "bodyProfile": "h48c32",
+      "rawBodyRects": 1445,
+      "foregroundActive": 3399,
+      "foregroundCap": 5504,
+      "foregroundRasterWidth": 640,
+      "backgroundRects": 4608,
+      "foregroundAndBackground": 8007
+    }
+  ]
+}

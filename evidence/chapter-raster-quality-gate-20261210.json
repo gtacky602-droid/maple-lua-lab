@@ -1,0 +1,48 @@
+{
+  "evidenceRoot": "outputs/maple-native-r450-rect-audit/evidence",
+  "comparisons": {
+    "canopy": {
+      "metrics": "canopy-exact-candidate/metrics.json",
+      "sha256": "0eedc3ee849eb22a20087836f1d86f1781edcfcb7feafdc568a13d7e2d4e4141",
+      "profiles": 18,
+      "h48InputRange": [
+        4478,
+        5097
+      ],
+      "h48CandidateRange": [
+        3286,
+        3728
+      ],
+      "budgetFailures": [
+        "idle/h48c32",
+        "idle/h32c16",
+        "sporeWarning/h48c32",
+        "sporeWarning/h32c16",
+        "sporeRelease/h48c32",
+        "sporeRelease/h32c16",
+        "jump/h48c32",
+        "jump/h32c16",
+        "landing/h48c32",
+        "landing/h32c16",
+        "recover/h48c32",
+        "recover/h32c16"
+      ],
+      "pixelMismatches": 0
+    },
+    "lantern": {
+      "metrics": "lantern-exact-candidate/metrics.json",
+      "sha256": "ca1f2303035e399b85de4c9ee6f281f007be0da4b570b2fd67125f4261a675a8",
+      "profiles": 18,
+      "h48InputRange": [
+        1260,
+        1512
+      ],
+      "h48CandidateRange": [
+        940,
+        1109
+      ],
+      "budgetFailures": [],
+      "pixelMismatches": 0
+    }
+  }
+}
