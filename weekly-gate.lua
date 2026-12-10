@@ -125,7 +125,20 @@ return function(C,M)
   event.element=element;event.reaction=cast.reaction or false;event.critical=not not critical
   contribute(s,w,cast.id)
   syncHP(w,spec)
+  local prevFrozen=e.frozen or 0
   if e.hp>0 and C.afterElementHit then C.afterElementHit(s,cast,e,cast.applicationElement or element,element,n) end
+  if c and (c.key=='WT16' or c.key=='WT17') and e==c.body and c.freeze<100 and c.t<=c.freezeBy then
+   local froze=(e.frozen or 0)>prevFrozen
+   if froze then
+    local a=s.actors[cast.id]
+    c.freezeLast=c.freezeLast or weakKeys()
+    if a and w.clock>=(c.freezeLast[a] or -math.huge)+24 then
+     c.freezeLast[a]=w.clock
+     c.freeze=math.min(100,c.freeze+25)
+     log(s,w,'WT20:freeze',a.id,c.freeze)
+    end
+   end
+  end
   return true
  end
  local function royal(s,w,spec)

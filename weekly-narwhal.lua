@@ -190,7 +190,7 @@ return function(C)
    function(state,cast,obj)
     local impact=cast.impactEvent or state.t
     if w.cast~=c or w.special~=obj or obj.hp<=0 or c.t>=rule.close or cast.reaction or obj.spent[cast]==impact then return false end
-    obj.spent[cast]=impact;obj.hp=obj.hp-1
+    obj.spent[cast]=impact;obj.hp=cast.arkhe and 0 or (obj.hp-1)
     contribution(state,w,cast.id)
     ownLog(state,w,'WV05:eye-hit',cast.id,rule.hits-obj.hp)
     if obj.hp==0 then
@@ -224,7 +224,7 @@ return function(C)
     local a=state.actors[cast.id]
     if w.cast~=c or w.special~=obj or not a or obj.hp<=0 or c.t>=rule.close or not fresh(cast,state,obj.opened)
        or obj.spent[cast] or w.clock<(obj.owners[a] or -math.huge)+rule.gap then return false end
-    obj.spent[cast]=true;obj.owners[a]=w.clock;obj.hp=obj.hp-1
+    obj.spent[cast]=true;obj.owners[a]=w.clock;obj.hp=cast.arkhe and 0 or (obj.hp-1)
     contribution(state,w,cast.id)
     ownLog(state,w,'WV11:kernel-hit',cast.id,rule.casts-obj.hp)
     if obj.hp==0 then

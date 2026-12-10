@@ -158,7 +158,11 @@ return function(C)
    c.finish=clamp(c.origin+c.dir*math.min(176,math.max(0,math.abs(x-c.origin)-52)),94,866)
   elseif c.id=='WC09' then
    local goal=clamp(c.origin+c.dir*245,94,866)
-   c.segments[lockIndex]={start=c.origin,finish=goal}
+   if math.abs(goal-c.origin)<106 then
+    c.segments[lockIndex]={start=c.origin,finish=c.origin,aborted=true}
+   else
+    c.segments[lockIndex]={start=c.origin,finish=goal}
+   end
   elseif c.id=='WC10' then
    c.land=dropX(x)
   elseif c.id=='WC11' and lockIndex==1 then
@@ -325,9 +329,14 @@ return function(C)
     else
      local shape=shapeFor(c,i)
      if id=='WC09' then
-      local p=c.segments[i];local q=(t-window[1]+1)/(window[2]-window[1])
-      local x=mix(p.start,p.finish,q)
-      shape=lane(c,e.x,x);body(e,x,c.floor)
+      local p=c.segments[i]
+      if p and p.aborted then
+       shape=nil
+      else
+       local q=(t-window[1]+1)/(window[2]-window[1])
+       local x=mix(p.start,p.finish,q)
+       shape=lane(c,e.x,x);body(e,x,c.floor)
+      end
      elseif id=='WC11' then
       local q=(t-window[1])/(window[2]-window[1]-1)
       c.ring=mix(c.origin,c.finish,i==1 and q or 1-q)
