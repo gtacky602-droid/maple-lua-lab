@@ -1,0 +1,50 @@
+{
+  "geometry": {
+    "cases": 2,
+    "failedFrames": 0,
+    "frames": 276
+  },
+  "routes": {
+    "old": {
+      "conditions": 156,
+      "safeAny": 66,
+      "safeByPolicy": {
+        "idle": 48,
+        "walk": 56,
+        "jump": 66,
+        "dodge": 66
+      }
+    },
+    "packed": {
+      "conditions": 156,
+      "safeAny": 156,
+      "safeByPolicy": {
+        "idle": 48,
+        "walk": 130,
+        "jump": 138,
+        "dodge": 156
+      }
+    },
+    "web": {
+      "conditions": 156,
+      "safeAny": 156,
+      "safeByPolicy": {
+        "idle": 48,
+        "walk": 130,
+        "jump": 138,
+        "dodge": 156
+      }
+    }
+  },
+  "edgeSamples": 24,
+  "spinRegression": {
+    "frames": 384,
+    "orderedCueAndHPHash": "83ea23a626a408376c2e7b140a5ec7b54be397d3a389b7075f305b82fbcd75e2"
+  },
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinaryAreas": 7,
+    "ordinaryFrames": 175
+  }
+}

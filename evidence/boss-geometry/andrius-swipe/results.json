@@ -1,0 +1,56 @@
+{
+  "cases": {
+    "WA01-L": {
+      "failedTicks": 0,
+      "frames": 138,
+      "firstOldCue": 36,
+      "firstNewCue": 1,
+      "active": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "oldMissingPixelsPerActiveFrame": 10650,
+      "oldExtraPixelsPerActiveFrame": 0,
+      "newMissing": 0,
+      "newExtra": 0,
+      "sampledWorstScreenError": 0.333,
+      "screenMaxRuns": 5455
+    },
+    "WA01-R": {
+      "failedTicks": 0,
+      "frames": 138,
+      "firstOldCue": 36,
+      "firstNewCue": 1,
+      "active": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "oldMissingPixelsPerActiveFrame": 10650,
+      "oldExtraPixelsPerActiveFrame": 0,
+      "newMissing": 0,
+      "newExtra": 0,
+      "sampledWorstScreenError": 0.333,
+      "screenMaxRuns": 5425
+    }
+  }
+}
