@@ -1,0 +1,80 @@
+{
+  "entry": true,
+  "manualMatrix": true,
+  "twoPhases": true,
+  "reservedAndCancelled": true,
+  "keyboardTerminal": true,
+  "terminalHitArmor": true,
+  "manualTrialParts": 4,
+  "terminalHitCore": true,
+  "exposureTicks": 599,
+  "trialNotices": {
+    "aim": {
+      "ticks": 642,
+      "hint": "胸部へ射撃を確定（H） ｜ 残り10.7秒"
+    },
+    "flight": {
+      "ticks": 567,
+      "hint": "端末弾が飛行中 ｜ 残り9.5秒"
+    }
+  },
+  "art": {
+    "upper": 1160,
+    "upperWidth": 1392.6417704011064,
+    "torsoSourceEnd": 737,
+    "torsoBottom": 480,
+    "floor": 480,
+    "waistClearance": 0,
+    "armored": 1160,
+    "trial": 1160,
+    "collapse": 1160,
+    "upperLeft": -216.32088520055322,
+    "upperTop": -680,
+    "armoredTop": -680,
+    "machineBehindParty": true,
+    "shieldCore": {
+      "y": 298.69986168741355,
+      "x": 480,
+      "exposed": true
+    },
+    "trialCore": {
+      "y": 298.69986168741355,
+      "x": 480,
+      "exposed": false
+    },
+    "downBounds": {
+      "parts": 29,
+      "top": -110.6898720544522,
+      "bottom": 480
+    }
+  },
+  "clearReportRestore": true,
+  "remainingHp": 945,
+  "viewport390": true,
+  "scene": {
+    "key": "godmakingHall",
+    "file": "godmaking-hall-background-v1.png",
+    "state": "ready"
+  },
+  "upperCommands": {
+    "png": 39,
+    "standard": 7320,
+    "light": 2540
+  },
+  "upperTransfer": {
+    "rawGzip": 43963,
+    "packedGzip": 30564,
+    "pixelMatch": true
+  },
+  "downTransfer": {
+    "rawGzip": 60425,
+    "packedGzip": 40165,
+    "pixelMatch": true
+  },
+  "commands": {
+    "png": 43,
+    "standard": 8163,
+    "light": 2972
+  },
+  "errors": []
+}
