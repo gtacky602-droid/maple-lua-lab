@@ -1,0 +1,83 @@
+{
+  "sourceAssets": {
+    "canopy-fungus-sheet-poses-v2.json": "2857fc4912bf0ce79094a915942385f5ed8a8d5d2fd7f6ded129a4a3906bc020",
+    "canopy-fungus-sheet-poses-v2-protected.json": "cb9d41a986bcb557b8d97f33abbf0a5586fcdca1fa2c1f71cc9bba4efd4ffdfb"
+  },
+  "sameBattleAndProgression": true,
+  "test": "test_sumeru_canopy.py",
+  "receipts": {
+    "original-canopy-fungus-lifecycle-lua.json": {
+      "checkpoint": "sumeru-hub",
+      "arena": "sumeru-observatory-terrace",
+      "quest": "sumeru-observatory-map",
+      "questCount": 4,
+      "savedCooldownTicks": 3600,
+      "respawnedAtFullHp": true,
+      "retryRewards": {
+        "kills": 1,
+        "mora": 507,
+        "killXp": 64914,
+        "questXp": 0
+      },
+      "restoredClearCount": 2,
+      "scope": "Chapter scenario performs the first fight and report. Follow-up uses real portals at fixture coordinates, a simulated cooldown, and Lua defeat settlement."
+    },
+    "sumeru-canopy-lua.json": {
+      "leafAfterReload": true,
+      "walkedLeafBridge": true,
+      "riverFallRecovery": true,
+      "wrongAdjustmentRejected": true,
+      "bothRoutesConverge": true,
+      "liftRoundTrip": true,
+      "battle": {
+        "moves": [
+          "CF01",
+          "CF02"
+        ],
+        "warningAt": 67,
+        "jumpAvoidance": true,
+        "targetedAreaStaysFixed": true,
+        "singleHit": 17,
+        "recoveryFactor": 1.35,
+        "warningZones": [
+          {
+            "left": 637,
+            "first": 67,
+            "active": false,
+            "top": 429,
+            "right": 853
+          },
+          {
+            "left": 1007,
+            "first": 108,
+            "active": false,
+            "top": 429,
+            "right": 1223
+          }
+        ]
+      },
+      "bossClearSaved": true,
+      "observatoryHeals": true,
+      "savedSurvey": true,
+      "oldGate": true,
+      "oneTimePayouts": true,
+      "rewards": [
+        [
+          437849,
+          1600,
+          2
+        ],
+        [
+          526257,
+          2200,
+          3
+        ],
+        [
+          1033165,
+          3800,
+          4
+        ]
+      ]
+    }
+  }
+}

@@ -32,7 +32,7 @@
 
 ## 組み込み
 
-候補は [可逆圧縮済みビットマップ](canopy-fungus-sheet-poses-v2.json)。SHA-256は `cb9d41a986bcb557b8d97f33abbf0a5586fcdca1fa2c1f71cc9bba4efd4ffdfb`。正規の元アセットと候補を native/canopy-protected-h48.mjs の installCanopyProtectedH48(source,base,candidate) へ渡す。MapleArt023の6行のみを置換し、元バイト・姿勢名・アンカー・変更対象外プロファイルが違うと停止する。R449およびR450からの適用を検査した。6行の合計は元より6550バイト小さい。
+共有ラボは [輪郭・顔・足元を保護したビットマップ](../../assets/canopy-fungus-sheet-poses-v2-protected.json) を読み込む。SHA-256は `cb9d41a986bcb557b8d97f33abbf0a5586fcdca1fa2c1f71cc9bba4efd4ffdfb`。原神版は元アセットと更新版を native/canopy-protected-h48.mjs の installCanopyProtectedH48(source,base,candidate) へ渡す。MapleArt023の6行を置換し、元バイト・姿勢名・アンカー・対象外の画質が違うと停止する。R450診断版とMAPLE_R452標準版を起点に適用を検査した。
 
 再現手順（ラボのルートから）。R450のGIL・readback・R393ハーネスおよび従来のLupa実行環境を使用する。最後の検査コマンドは元のGILを読み出し、対象モジュールだけをモック実行時に差し替える。
 
