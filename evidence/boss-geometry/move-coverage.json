@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 188,
-  "remainingMoves": 109,
+  "measuredMoves": 189,
+  "remainingMoves": 108,
   "groups": [
     {
       "source": "results.json",
@@ -81,6 +81,12 @@
     },
     {
       "boss": "weekly/andrius",
+      "source": "andrius-leap/results.json",
+      "packed": "andrius-leap/stage.json",
+      "cases": 4
+    },
+    {
+      "boss": "weekly/andrius",
       "source": "andrius-wave/results.json",
       "packed": "andrius-wave/stage.json",
       "cases": 4
@@ -152,6 +158,7 @@
     "weekly/andrius": {
       "measured": [
         "WA01",
+        "WA03",
         "WA04",
         "WA05",
         "WA07",
@@ -159,7 +166,6 @@
       ],
       "remaining": [
         "WA02",
-        "WA03",
         "WA06",
         "WA08",
         "WA09",
