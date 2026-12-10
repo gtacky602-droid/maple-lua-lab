@@ -1,0 +1,2942 @@
+{
+  "idle": {
+    "best": {
+      "label": "row-0.8-tail-0.048",
+      "runs": 2890,
+      "passVisual": true,
+      "colorsP95": [
+        8.981,
+        5.6484
+      ],
+      "colorsMedian": [
+        0.0,
+        0.0
+      ],
+      "guardMargin": 2,
+      "rgbaEqualLocked": 1241,
+      "transparentCells": 5905,
+      "decodedRGBAEqualsRectangles": true,
+      "rgbaSha256": "18c6a558868aba2f9404dfae76e5e86c9eba627e4e15fff3aaaa04aca20dc32c"
+    },
+    "trials": [
+      {
+        "label": "previous",
+        "runs": 3055,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          0.0
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "78a8c0368b944939bbfecb9bff2fb22c3fb110e370e70065d13cbcd28c53cbb5"
+      },
+      {
+        "label": "row-1.0",
+        "runs": 2985,
+        "passVisual": true,
+        "colorsP95": [
+          8.9341,
+          4.8301
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "704328e5cf764c6b76c368bd7b0bcac23fbeb7b009c7e7b670ac64cb6387c0d2"
+      },
+      {
+        "label": "row-0.95",
+        "runs": 2954,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          5.1862
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "6496ac9817d4d9d5b3ea1c4be43ad5a0ca9096ddfb0ae6e8fde298e3f94099e6"
+      },
+      {
+        "label": "row-0.95-tail-0.042",
+        "runs": 2962,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          4.8301
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "8a85591aeeba9f972c9552746e6cfe270eaad2d55d67d38a3c581616fe66a1e7"
+      },
+      {
+        "label": "row-0.95-tail-0.048",
+        "runs": 2954,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          5.1862
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "6496ac9817d4d9d5b3ea1c4be43ad5a0ca9096ddfb0ae6e8fde298e3f94099e6"
+      },
+      {
+        "label": "row-0.9",
+        "runs": 2924,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          5.1862
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "1941993e6bd73ca3985e33e7b76f2ba2735e42a20437ff12d471a2e8357f6dc2"
+      },
+      {
+        "label": "row-0.9-tail-0.042",
+        "runs": 2951,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          4.8301
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "70bda13df569f0f33e278e8a668f2ea43408cff562f3699ecbffd1dcfc2722dc"
+      },
+      {
+        "label": "row-0.9-tail-0.048",
+        "runs": 2925,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          5.1862
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "431a1c090c1801a88485aab4e53a6da13129566c3aa29563c25313eaf73a8c61"
+      },
+      {
+        "label": "row-0.85",
+        "runs": 2914,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          5.1862
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "9454f0f71a66cfcc6aa811b58b6d47595b9461f1fecb53329fe30aab6bca8927"
+      },
+      {
+        "label": "row-0.85-tail-0.042",
+        "runs": 2949,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          4.7274
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "76d2a4682c2014a8bd992bb3716ae43eaed0fba7250c076d17ec942571a3c685"
+      },
+      {
+        "label": "row-0.85-tail-0.048",
+        "runs": 2919,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          5.1862
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "59e12a4e418e361707112553502a5627371cc4d680032b1945b227b2634a39d5"
+      },
+      {
+        "label": "row-0.8",
+        "runs": 2816,
+        "passVisual": false,
+        "colorsP95": [
+          10.2265,
+          7.1329
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "c050707cd831a574147f191f35086897cd82c9f58ecc53d81feb3f2759a613d1"
+      },
+      {
+        "label": "row-0.8-tail-0.042",
+        "runs": 2923,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          4.8301
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "ee286de95c1e0ddf9b211a57ff0611839d6e08f35a3b2e21a94e3507ed17a072"
+      },
+      {
+        "label": "row-0.8-tail-0.048",
+        "runs": 2890,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          5.6484
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "18c6a558868aba2f9404dfae76e5e86c9eba627e4e15fff3aaaa04aca20dc32c"
+      },
+      {
+        "label": "row-0.7",
+        "runs": 2689,
+        "passVisual": false,
+        "colorsP95": [
+          12.6266,
+          8.9341
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "85addf7e6f7cf223b98cc427915fedb3f0cc386a89e1ec0f6754a89fb4c0304b"
+      },
+      {
+        "label": "row-0.7-tail-0.042",
+        "runs": 2906,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          5.6484
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "02798018e45e40add26f494985889c4966a3ac484cc09a0fd4d868d6b57b7b0b"
+      },
+      {
+        "label": "row-0.7-tail-0.048",
+        "runs": 2855,
+        "passVisual": false,
+        "colorsP95": [
+          9.4979,
+          5.8079
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "b020eeb1a4a2a6ea038d00b37b5f2ad483c08272a2e199283d6317997873a12c"
+      },
+      {
+        "label": "row-0.6",
+        "runs": 2666,
+        "passVisual": false,
+        "colorsP95": [
+          12.7275,
+          9.4979
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "c7d09c64d510393a6305e6b9feb92123c36f23584ecd3edbeb4a87a81cdb8992"
+      },
+      {
+        "label": "row-0.6-tail-0.042",
+        "runs": 2906,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          5.6484
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "b399625c0cd705d41a9aecf82e8baf318c3d1f86566be0f28e694b62c9c3588d"
+      },
+      {
+        "label": "row-0.6-tail-0.048",
+        "runs": 2852,
+        "passVisual": false,
+        "colorsP95": [
+          9.4979,
+          5.8079
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "f34ea6ba09694103662560a3f26ce5cb592cc5dad3c6b48cde55cf113de8e23b"
+      },
+      {
+        "label": "row-0.3",
+        "runs": 2575,
+        "passVisual": false,
+        "colorsP95": [
+          13.8936,
+          13.1186
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "c597db500ad5f292ece9495da05be3f15dcf3d686c2ab10740249b9b30d1e14d"
+      },
+      {
+        "label": "row-0.3-tail-0.042",
+        "runs": 2932,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          5.7938
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "6c21441a366437236adc5c95c0e008f4df52112c80fe26be1d13b011fee2a63e"
+      },
+      {
+        "label": "row-0.3-tail-0.048",
+        "runs": 2885,
+        "passVisual": false,
+        "colorsP95": [
+          9.4979,
+          6.1134
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "90e2e087316d84f8de970f4a9d34f7a0b5221599e4687456e8298446322ff13b"
+      },
+      {
+        "label": "row-0.0",
+        "runs": 2438,
+        "passVisual": false,
+        "colorsP95": [
+          16.7045,
+          16.6869
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "ecffcc62df489332c9c97a9e45497a77965223e83f56af86fbe60ec116c694e6"
+      },
+      {
+        "label": "row-0.0-tail-0.042",
+        "runs": 3010,
+        "passVisual": true,
+        "colorsP95": [
+          8.9341,
+          5.7938
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "8ee8f2e6b941d3db4a803546461f13c031eb5e4cc19804d2ee11bc85a6823ae8"
+      },
+      {
+        "label": "row-0.0-tail-0.048",
+        "runs": 2992,
+        "passVisual": true,
+        "colorsP95": [
+          8.981,
+          5.8079
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1241,
+        "transparentCells": 5905,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "3705f38e493e845bfb7ddcae9f49996a3408aa743f5c1ff37a7efb0bdee03bcb"
+      }
+    ]
+  },
+  "sporeWarning": {
+    "best": {
+      "label": "row-0.6-tail-0.048",
+      "runs": 2309,
+      "passVisual": true,
+      "colorsP95": [
+        8.9784,
+        7.7589
+      ],
+      "colorsMedian": [
+        0.0,
+        0.0
+      ],
+      "guardMargin": 2,
+      "rgbaEqualLocked": 1115,
+      "transparentCells": 5009,
+      "decodedRGBAEqualsRectangles": true,
+      "rgbaSha256": "03a29384f980bda86ecb4dc5bc19d946bd4895a402794704c548a633214d8c50"
+    },
+    "trials": [
+      {
+        "label": "previous",
+        "runs": 2503,
+        "passVisual": true,
+        "colorsP95": [
+          8.9271,
+          0.0
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "e10a05bfacc919abcfb119934d8c10c7bf41c54ac99bb60ef63ca3f45d61795a"
+      },
+      {
+        "label": "row-1.0",
+        "runs": 2508,
+        "passVisual": true,
+        "colorsP95": [
+          8.8114,
+          6.7846
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "2f76544eabbc7c4af287960eec8b8860d13ff6728097ad31ddddda52891da632"
+      },
+      {
+        "label": "row-0.95",
+        "runs": 2447,
+        "passVisual": true,
+        "colorsP95": [
+          8.8127,
+          6.6837
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "cf3c798e9a8be96eafd2de64b46fb59a7a4b6dce9ea3120c946adbd8f24000d1"
+      },
+      {
+        "label": "row-0.95-tail-0.042",
+        "runs": 2447,
+        "passVisual": true,
+        "colorsP95": [
+          8.8127,
+          6.6837
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "cf3c798e9a8be96eafd2de64b46fb59a7a4b6dce9ea3120c946adbd8f24000d1"
+      },
+      {
+        "label": "row-0.95-tail-0.048",
+        "runs": 2447,
+        "passVisual": true,
+        "colorsP95": [
+          8.8127,
+          6.6837
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "cf3c798e9a8be96eafd2de64b46fb59a7a4b6dce9ea3120c946adbd8f24000d1"
+      },
+      {
+        "label": "row-0.9",
+        "runs": 2420,
+        "passVisual": true,
+        "colorsP95": [
+          8.8835,
+          6.6837
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "c3da0c9e524a84b224e5b6fb15dc65cd695418d9044e25af81c3e17bc4c984be"
+      },
+      {
+        "label": "row-0.9-tail-0.042",
+        "runs": 2420,
+        "passVisual": true,
+        "colorsP95": [
+          8.8835,
+          6.6837
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "c3da0c9e524a84b224e5b6fb15dc65cd695418d9044e25af81c3e17bc4c984be"
+      },
+      {
+        "label": "row-0.9-tail-0.048",
+        "runs": 2420,
+        "passVisual": true,
+        "colorsP95": [
+          8.8835,
+          6.6837
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "c3da0c9e524a84b224e5b6fb15dc65cd695418d9044e25af81c3e17bc4c984be"
+      },
+      {
+        "label": "row-0.85",
+        "runs": 2413,
+        "passVisual": true,
+        "colorsP95": [
+          8.8835,
+          6.6837
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "ba20c15fd9dabb2be98d65e4e7edf9ea60a0e8cc36f397a09d127d0573906546"
+      },
+      {
+        "label": "row-0.85-tail-0.042",
+        "runs": 2413,
+        "passVisual": true,
+        "colorsP95": [
+          8.8835,
+          6.6837
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "ba20c15fd9dabb2be98d65e4e7edf9ea60a0e8cc36f397a09d127d0573906546"
+      },
+      {
+        "label": "row-0.85-tail-0.048",
+        "runs": 2413,
+        "passVisual": true,
+        "colorsP95": [
+          8.8835,
+          6.6837
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "ba20c15fd9dabb2be98d65e4e7edf9ea60a0e8cc36f397a09d127d0573906546"
+      },
+      {
+        "label": "row-0.8",
+        "runs": 2353,
+        "passVisual": true,
+        "colorsP95": [
+          8.9271,
+          7.1983
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "82576845d6cf34235f5604fdf69d7dc2b1440d402d4975c291dc3fecbacfe58d"
+      },
+      {
+        "label": "row-0.8-tail-0.042",
+        "runs": 2374,
+        "passVisual": true,
+        "colorsP95": [
+          8.8835,
+          7.1983
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "988240106e42a67eeffd9360cce30b6a1cfdfa5acd6a9822a0e2b0bb5c4e8514"
+      },
+      {
+        "label": "row-0.8-tail-0.048",
+        "runs": 2353,
+        "passVisual": true,
+        "colorsP95": [
+          8.9271,
+          7.1983
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "82576845d6cf34235f5604fdf69d7dc2b1440d402d4975c291dc3fecbacfe58d"
+      },
+      {
+        "label": "row-0.7",
+        "runs": 2281,
+        "passVisual": false,
+        "colorsP95": [
+          10.4315,
+          7.8815
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "121c742db423282c2f8c81528761e53e442206764aaadd00629d17d4b4e9b526"
+      },
+      {
+        "label": "row-0.7-tail-0.042",
+        "runs": 2352,
+        "passVisual": true,
+        "colorsP95": [
+          8.8835,
+          7.5949
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "a86aaa6d6d8107e59908132452262a000e0fc18b5baf094f7a052bd8e6662e4a"
+      },
+      {
+        "label": "row-0.7-tail-0.048",
+        "runs": 2317,
+        "passVisual": true,
+        "colorsP95": [
+          8.9784,
+          7.7301
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "db3233f8fe4c313231c8265f9f37ef70d2876a84bc9fc505c7035313d0d6ebf6"
+      },
+      {
+        "label": "row-0.6",
+        "runs": 2257,
+        "passVisual": false,
+        "colorsP95": [
+          10.6145,
+          8.0551
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "e46e9eea4b49a2f69b3d1d3b450cd161906f80f1aaa2dc2a44f45d2de8cca9c7"
+      },
+      {
+        "label": "row-0.6-tail-0.042",
+        "runs": 2344,
+        "passVisual": true,
+        "colorsP95": [
+          8.8835,
+          7.5949
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "8f4aed88e5c58f5eb015fd83386e0213024bb634c76b3e3eb8e1bd65b42b8c86"
+      },
+      {
+        "label": "row-0.6-tail-0.048",
+        "runs": 2309,
+        "passVisual": true,
+        "colorsP95": [
+          8.9784,
+          7.7589
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "03a29384f980bda86ecb4dc5bc19d946bd4895a402794704c548a633214d8c50"
+      },
+      {
+        "label": "row-0.3",
+        "runs": 2173,
+        "passVisual": false,
+        "colorsP95": [
+          12.3765,
+          8.8835
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "a137d35b84953f3c5f64bf785d30fc47046a1733e286060487a49f27e3c9e8fc"
+      },
+      {
+        "label": "row-0.3-tail-0.042",
+        "runs": 2382,
+        "passVisual": true,
+        "colorsP95": [
+          8.8835,
+          7.5949
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "974c4e5bfdedfb8d443ac5974572c13a9bbafc02045800adec076eb661a9b5c3"
+      },
+      {
+        "label": "row-0.3-tail-0.048",
+        "runs": 2332,
+        "passVisual": true,
+        "colorsP95": [
+          8.9002,
+          7.7083
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "c1903e197022d376b1be1742113a56a35d527376e9529844333eeb8bf90412f9"
+      },
+      {
+        "label": "row-0.0",
+        "runs": 2086,
+        "passVisual": false,
+        "colorsP95": [
+          15.2093,
+          14.2646
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "b2ca07293e637bbd3603b78e7b126a1f5d74588b8811f38676dc8587d136abbc"
+      },
+      {
+        "label": "row-0.0-tail-0.042",
+        "runs": 2460,
+        "passVisual": true,
+        "colorsP95": [
+          8.8835,
+          7.1983
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "9fc2ac118ea8a5fa88dfad6b56703a6f0fe613603d674c6785958563c02a37c3"
+      },
+      {
+        "label": "row-0.0-tail-0.048",
+        "runs": 2439,
+        "passVisual": true,
+        "colorsP95": [
+          8.8835,
+          7.1983
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1115,
+        "transparentCells": 5009,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "df0bb9358b5d18793696e454f5c95e43034d6a4e30675a78ffc67c5f6eb81d0c"
+      }
+    ]
+  },
+  "sporeRelease": {
+    "best": {
+      "label": "row-0.8-tail-0.048",
+      "runs": 2616,
+      "passVisual": true,
+      "colorsP95": [
+        8.9364,
+        4.9677
+      ],
+      "colorsMedian": [
+        0.0,
+        0.0
+      ],
+      "guardMargin": 4,
+      "rgbaEqualLocked": 1034,
+      "transparentCells": 5734,
+      "decodedRGBAEqualsRectangles": true,
+      "rgbaSha256": "b9a5bf23ed8ccd06f99d9f5b824ad82c2520612803d1870f0a184d2c7702fca7"
+    },
+    "trials": [
+      {
+        "label": "previous",
+        "runs": 2780,
+        "passVisual": true,
+        "colorsP95": [
+          8.9364,
+          0.0
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "fc6463a1fb740cd85a38885781de94b88fab440980732558e5b9b4cafade2453"
+      },
+      {
+        "label": "row-1.0",
+        "runs": 2732,
+        "passVisual": true,
+        "colorsP95": [
+          8.6232,
+          4.2835
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "6b152fda8a295bceed2200a3fe06b7d1c3936c3aa81792656d87600e9d0af6e2"
+      },
+      {
+        "label": "row-0.95",
+        "runs": 2700,
+        "passVisual": true,
+        "colorsP95": [
+          8.6232,
+          4.1806
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "0e977f7f0bf0a1d2ae0f268a2e20ad8680db4f4ce7d3d0de47a157a443a8c80e"
+      },
+      {
+        "label": "row-0.95-tail-0.042",
+        "runs": 2700,
+        "passVisual": true,
+        "colorsP95": [
+          8.6232,
+          4.1806
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "0e977f7f0bf0a1d2ae0f268a2e20ad8680db4f4ce7d3d0de47a157a443a8c80e"
+      },
+      {
+        "label": "row-0.95-tail-0.048",
+        "runs": 2700,
+        "passVisual": true,
+        "colorsP95": [
+          8.6232,
+          4.1806
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "0e977f7f0bf0a1d2ae0f268a2e20ad8680db4f4ce7d3d0de47a157a443a8c80e"
+      },
+      {
+        "label": "row-0.9",
+        "runs": 2679,
+        "passVisual": true,
+        "colorsP95": [
+          8.9364,
+          4.2835
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "7fba0727a5adfbc2f6fad5d356056f05ea543b9e9b9e86e786dbd149933a47e9"
+      },
+      {
+        "label": "row-0.9-tail-0.042",
+        "runs": 2682,
+        "passVisual": true,
+        "colorsP95": [
+          8.9364,
+          4.2835
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "c44fdbd0289b0ae2c46397d76dd655c510b5465c94732745c7fdf6f7db70df94"
+      },
+      {
+        "label": "row-0.9-tail-0.048",
+        "runs": 2679,
+        "passVisual": true,
+        "colorsP95": [
+          8.9364,
+          4.2835
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "7fba0727a5adfbc2f6fad5d356056f05ea543b9e9b9e86e786dbd149933a47e9"
+      },
+      {
+        "label": "row-0.85",
+        "runs": 2672,
+        "passVisual": true,
+        "colorsP95": [
+          8.9364,
+          4.2835
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "9a31cc7ad518059d3fc7297777538f8a464ec9a168195d28817fa54ffaec72f3"
+      },
+      {
+        "label": "row-0.85-tail-0.042",
+        "runs": 2684,
+        "passVisual": true,
+        "colorsP95": [
+          8.8425,
+          4.2835
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "9abb9046906c9851f210a51932cae623bd4e321195c5d568fbf55314f65d1960"
+      },
+      {
+        "label": "row-0.85-tail-0.048",
+        "runs": 2672,
+        "passVisual": true,
+        "colorsP95": [
+          8.9364,
+          4.2835
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "9a31cc7ad518059d3fc7297777538f8a464ec9a168195d28817fa54ffaec72f3"
+      },
+      {
+        "label": "row-0.8",
+        "runs": 2574,
+        "passVisual": false,
+        "colorsP95": [
+          9.4583,
+          6.2175
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "b76ee32bf4256cf74f77368b912e112faef2aa955827f7406e49c49c11dcf9df"
+      },
+      {
+        "label": "row-0.8-tail-0.042",
+        "runs": 2646,
+        "passVisual": true,
+        "colorsP95": [
+          8.9364,
+          4.513
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "5f129d643df983b31d528a4769ccac72a945563320012234678483524f2a04c7"
+      },
+      {
+        "label": "row-0.8-tail-0.048",
+        "runs": 2616,
+        "passVisual": true,
+        "colorsP95": [
+          8.9364,
+          4.9677
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "b9a5bf23ed8ccd06f99d9f5b824ad82c2520612803d1870f0a184d2c7702fca7"
+      },
+      {
+        "label": "row-0.7",
+        "runs": 2459,
+        "passVisual": false,
+        "colorsP95": [
+          11.3595,
+          7.1723
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "254df7f1affa2d4441dbdd19d76a0f22f933074d7e2628babd2ae0652a37fe6b"
+      },
+      {
+        "label": "row-0.7-tail-0.042",
+        "runs": 2645,
+        "passVisual": true,
+        "colorsP95": [
+          8.9364,
+          4.9677
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "826bf19631faa657e7ae2fe0cf5723b2b4cce94541a4d7c7d3eb7e24519bc1ff"
+      },
+      {
+        "label": "row-0.7-tail-0.048",
+        "runs": 2591,
+        "passVisual": false,
+        "colorsP95": [
+          9.2226,
+          5.7175
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "f76414f10a0328dfb6bb7bfd38b192570bca3a819fa1784f64b271dcb7c7c1ea"
+      },
+      {
+        "label": "row-0.6",
+        "runs": 2432,
+        "passVisual": false,
+        "colorsP95": [
+          12.6188,
+          8.5137
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "5d4c3be0e514f70f0412843e865d67ba2a09da46597596ae637ff840977b48d0"
+      },
+      {
+        "label": "row-0.6-tail-0.042",
+        "runs": 2637,
+        "passVisual": true,
+        "colorsP95": [
+          8.9364,
+          5.7175
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "3d80b13c1622fe835e7466afd13871feb6c983bfb62fdf2418ce39570484b4bf"
+      },
+      {
+        "label": "row-0.6-tail-0.048",
+        "runs": 2584,
+        "passVisual": false,
+        "colorsP95": [
+          9.0366,
+          6.2175
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "602f887244f6b2f39f8d88f6a0d38bb6294fe1eae405943952233dfd15dd3d43"
+      },
+      {
+        "label": "row-0.3",
+        "runs": 2362,
+        "passVisual": false,
+        "colorsP95": [
+          12.93,
+          9.825
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "788fe856b464ffafb521257dba67578837ec5d6e4208dd33994d7ee7b2edaa7e"
+      },
+      {
+        "label": "row-0.3-tail-0.042",
+        "runs": 2659,
+        "passVisual": true,
+        "colorsP95": [
+          8.9364,
+          5.7175
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "d58442816e8f09207596b3f3552ca33de55e30341e0af307f76ab7403d703258"
+      },
+      {
+        "label": "row-0.3-tail-0.048",
+        "runs": 2619,
+        "passVisual": true,
+        "colorsP95": [
+          8.9364,
+          6.2175
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "4e864217e8787b1488440c530b9efe8cff41418ffc17ba187667ad5934a40900"
+      },
+      {
+        "label": "row-0.0",
+        "runs": 2278,
+        "passVisual": false,
+        "colorsP95": [
+          14.4374,
+          14.2267
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "914d573b9000e4e297bf8c770cd3a1b19da401d38b7c8f5c380ccc7a1f9f3d80"
+      },
+      {
+        "label": "row-0.0-tail-0.042",
+        "runs": 2732,
+        "passVisual": true,
+        "colorsP95": [
+          8.7919,
+          4.8245
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "5cafd76fedffde46b474f2a6a88691285f5c328523acfc69602d30b3e7b09686"
+      },
+      {
+        "label": "row-0.0-tail-0.048",
+        "runs": 2701,
+        "passVisual": true,
+        "colorsP95": [
+          8.9364,
+          5.2489
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 4,
+        "rgbaEqualLocked": 1034,
+        "transparentCells": 5734,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "cd9698e69de66b5fb84160e2c8eaf3714bacd81223a9508421478f94fc488b90"
+      }
+    ]
+  },
+  "jump": {
+    "best": {
+      "label": "row-0.6-tail-0.048",
+      "runs": 2463,
+      "passVisual": true,
+      "colorsP95": [
+        8.9336,
+        6.5665
+      ],
+      "colorsMedian": [
+        0.0,
+        0.0
+      ],
+      "guardMargin": 2,
+      "rgbaEqualLocked": 1037,
+      "transparentCells": 4548,
+      "decodedRGBAEqualsRectangles": true,
+      "rgbaSha256": "26aade4a01c2c2aa8a80adea4b9cd754e07dee2b0768c5980be461068f3f1b17"
+    },
+    "trials": [
+      {
+        "label": "previous",
+        "runs": 2648,
+        "passVisual": true,
+        "colorsP95": [
+          8.8936,
+          0.0
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "89042d2f09d646ae98bec7932965c6c0a36a4033c34ee29fd9fc79689921cfe0"
+      },
+      {
+        "label": "row-1.0",
+        "runs": 2657,
+        "passVisual": true,
+        "colorsP95": [
+          8.8726,
+          4.5544
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "10e77a65c1a3d761478d8e2def823581dceffb60588fbc2d127272f3c9cdaab7"
+      },
+      {
+        "label": "row-0.95",
+        "runs": 2627,
+        "passVisual": true,
+        "colorsP95": [
+          8.8726,
+          4.3811
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "d467093789637e79fdfda182b99b43f7edca0d44f79b193ab46de799eb07a7d3"
+      },
+      {
+        "label": "row-0.95-tail-0.042",
+        "runs": 2627,
+        "passVisual": true,
+        "colorsP95": [
+          8.8726,
+          4.3811
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "d467093789637e79fdfda182b99b43f7edca0d44f79b193ab46de799eb07a7d3"
+      },
+      {
+        "label": "row-0.95-tail-0.048",
+        "runs": 2627,
+        "passVisual": true,
+        "colorsP95": [
+          8.8726,
+          4.3811
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "d467093789637e79fdfda182b99b43f7edca0d44f79b193ab46de799eb07a7d3"
+      },
+      {
+        "label": "row-0.9",
+        "runs": 2595,
+        "passVisual": true,
+        "colorsP95": [
+          8.8726,
+          4.3811
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "cc1ddc8bf6043aa9ca3915ccdf7b523fcac41495e72c0dbe82a5011f4a0153cd"
+      },
+      {
+        "label": "row-0.9-tail-0.042",
+        "runs": 2595,
+        "passVisual": true,
+        "colorsP95": [
+          8.8726,
+          4.3811
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "cc1ddc8bf6043aa9ca3915ccdf7b523fcac41495e72c0dbe82a5011f4a0153cd"
+      },
+      {
+        "label": "row-0.9-tail-0.048",
+        "runs": 2595,
+        "passVisual": true,
+        "colorsP95": [
+          8.8726,
+          4.3811
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "cc1ddc8bf6043aa9ca3915ccdf7b523fcac41495e72c0dbe82a5011f4a0153cd"
+      },
+      {
+        "label": "row-0.85",
+        "runs": 2582,
+        "passVisual": true,
+        "colorsP95": [
+          8.8754,
+          4.3811
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "fd749575c35eced147024dc9cba685de2ff1fc131d6f7a7e13b5d21fce2c2ea8"
+      },
+      {
+        "label": "row-0.85-tail-0.042",
+        "runs": 2582,
+        "passVisual": true,
+        "colorsP95": [
+          8.8754,
+          4.3811
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "fd749575c35eced147024dc9cba685de2ff1fc131d6f7a7e13b5d21fce2c2ea8"
+      },
+      {
+        "label": "row-0.85-tail-0.048",
+        "runs": 2582,
+        "passVisual": true,
+        "colorsP95": [
+          8.8754,
+          4.3811
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "fd749575c35eced147024dc9cba685de2ff1fc131d6f7a7e13b5d21fce2c2ea8"
+      },
+      {
+        "label": "row-0.8",
+        "runs": 2484,
+        "passVisual": true,
+        "colorsP95": [
+          8.9424,
+          5.865
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "293a4b3176809f123099eb14d1240aacbdc3cc9a3b479f1359b48636e1ee944f"
+      },
+      {
+        "label": "row-0.8-tail-0.042",
+        "runs": 2527,
+        "passVisual": true,
+        "colorsP95": [
+          8.8936,
+          4.5544
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "8a6e04c30c6366b7360addc58b0ebdcbc893196f8fad6f5731e5dd3e0cb3f8e7"
+      },
+      {
+        "label": "row-0.8-tail-0.048",
+        "runs": 2493,
+        "passVisual": true,
+        "colorsP95": [
+          8.9307,
+          5.3431
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "9bafa31c6410b194e4d961bf0569e2f1aadd39750736495a83b02f998350406e"
+      },
+      {
+        "label": "row-0.7",
+        "runs": 2406,
+        "passVisual": false,
+        "colorsP95": [
+          9.5658,
+          7.6476
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "1c313e4b590b89350401798c21d311d80ae73771d1154881a4cfba3c4bf9e533"
+      },
+      {
+        "label": "row-0.7-tail-0.042",
+        "runs": 2514,
+        "passVisual": true,
+        "colorsP95": [
+          8.8754,
+          5.3431
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "40deff497a1e7b660bc129f98d5e2dbf4ee8a05d9de18004978789a8f10c6afb"
+      },
+      {
+        "label": "row-0.7-tail-0.048",
+        "runs": 2468,
+        "passVisual": true,
+        "colorsP95": [
+          8.9424,
+          6.156
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "e70f6fde4222f1d6eac54c50f84b378c7d08348d616c0d76965aa461064b179c"
+      },
+      {
+        "label": "row-0.6",
+        "runs": 2370,
+        "passVisual": false,
+        "colorsP95": [
+          10.6989,
+          8.2501
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "3145fa9f71ceb929e4d8b6b1aaa9debefd1b4dc21581b50597dea0d630a27c1a"
+      },
+      {
+        "label": "row-0.6-tail-0.042",
+        "runs": 2504,
+        "passVisual": true,
+        "colorsP95": [
+          8.8936,
+          5.865
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "4f3847337a2ba3bdb2474b0e42b1549fd6fc771ed32a737602ad4080ed2a6d03"
+      },
+      {
+        "label": "row-0.6-tail-0.048",
+        "runs": 2463,
+        "passVisual": true,
+        "colorsP95": [
+          8.9336,
+          6.5665
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "26aade4a01c2c2aa8a80adea4b9cd754e07dee2b0768c5980be461068f3f1b17"
+      },
+      {
+        "label": "row-0.3",
+        "runs": 2304,
+        "passVisual": false,
+        "colorsP95": [
+          12.3058,
+          8.8936
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "4bdd077e23a797e6333ccd1e4c8dd68392900d3a00fbc07330cdf8805b2841b4"
+      },
+      {
+        "label": "row-0.3-tail-0.042",
+        "runs": 2530,
+        "passVisual": true,
+        "colorsP95": [
+          8.8754,
+          5.9377
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "41ff2c6196f21a95fea8ca3771d83833781a8a9ec253bccf0b7247f059f436b7"
+      },
+      {
+        "label": "row-0.3-tail-0.048",
+        "runs": 2482,
+        "passVisual": true,
+        "colorsP95": [
+          8.8936,
+          6.156
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "1ae62e41e19d7e8a32355f1b416177db8963d37cbb28c21220abf56bf8212faf"
+      },
+      {
+        "label": "row-0.0",
+        "runs": 2225,
+        "passVisual": false,
+        "colorsP95": [
+          13.1985,
+          12.738
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "5defe20551beab2df5225e69fdd0715670489340b3e0f9223640daa4a4babfdb"
+      },
+      {
+        "label": "row-0.0-tail-0.042",
+        "runs": 2597,
+        "passVisual": true,
+        "colorsP95": [
+          8.8754,
+          5.865
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "9046a1f311364fc9190b00b9a69a7b6edc22af648343b6f18dbf6eb285d489d4"
+      },
+      {
+        "label": "row-0.0-tail-0.048",
+        "runs": 2579,
+        "passVisual": true,
+        "colorsP95": [
+          8.8754,
+          5.865
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1037,
+        "transparentCells": 4548,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "daac8fa7011f5e14747dff68174dd9fc09d19c6715e6d29d7ffd3d235bc4f297"
+      }
+    ]
+  },
+  "landing": {
+    "best": {
+      "label": "row-0.6-tail-0.048",
+      "runs": 2579,
+      "passVisual": true,
+      "colorsP95": [
+        8.95,
+        6.5992
+      ],
+      "colorsMedian": [
+        0.0,
+        0.0
+      ],
+      "guardMargin": 2,
+      "rgbaEqualLocked": 1126,
+      "transparentCells": 4184,
+      "decodedRGBAEqualsRectangles": true,
+      "rgbaSha256": "21543095e33bfcf7a9bf3cef96d843494191426bdbf41493dea24ed1658c7810"
+    },
+    "trials": [
+      {
+        "label": "previous",
+        "runs": 2794,
+        "passVisual": true,
+        "colorsP95": [
+          8.95,
+          0.0
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "7e9404747eff07b88bdcf0b61561151367e6046995b4f827dafedd05a74b7b02"
+      },
+      {
+        "label": "row-1.0",
+        "runs": 2797,
+        "passVisual": true,
+        "colorsP95": [
+          8.7316,
+          3.8027
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "5115d056cdc4712a14a5c4f1a954c77d12958ed0d175261ffac304ab308bef0d"
+      },
+      {
+        "label": "row-0.95",
+        "runs": 2770,
+        "passVisual": true,
+        "colorsP95": [
+          8.7582,
+          3.55
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "9e01b824a4dfe7ed17b8f19306bcc4b9ebdc73cbca437a5e507ad26cca1746ca"
+      },
+      {
+        "label": "row-0.95-tail-0.042",
+        "runs": 2770,
+        "passVisual": true,
+        "colorsP95": [
+          8.7582,
+          3.55
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "9e01b824a4dfe7ed17b8f19306bcc4b9ebdc73cbca437a5e507ad26cca1746ca"
+      },
+      {
+        "label": "row-0.95-tail-0.048",
+        "runs": 2770,
+        "passVisual": true,
+        "colorsP95": [
+          8.7582,
+          3.55
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "9e01b824a4dfe7ed17b8f19306bcc4b9ebdc73cbca437a5e507ad26cca1746ca"
+      },
+      {
+        "label": "row-0.9",
+        "runs": 2749,
+        "passVisual": true,
+        "colorsP95": [
+          8.7582,
+          3.6461
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "afd3025b25731823fa0652bac02e8d5f8d236fe77db8fdaad23f7253be96e66f"
+      },
+      {
+        "label": "row-0.9-tail-0.042",
+        "runs": 2749,
+        "passVisual": true,
+        "colorsP95": [
+          8.7582,
+          3.6461
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "afd3025b25731823fa0652bac02e8d5f8d236fe77db8fdaad23f7253be96e66f"
+      },
+      {
+        "label": "row-0.9-tail-0.048",
+        "runs": 2749,
+        "passVisual": true,
+        "colorsP95": [
+          8.7582,
+          3.6461
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "afd3025b25731823fa0652bac02e8d5f8d236fe77db8fdaad23f7253be96e66f"
+      },
+      {
+        "label": "row-0.85",
+        "runs": 2745,
+        "passVisual": true,
+        "colorsP95": [
+          8.7582,
+          3.8027
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "f6c90a8c45615cf5a32ea7daa9260deced3629af0a5eadb60024907736acd626"
+      },
+      {
+        "label": "row-0.85-tail-0.042",
+        "runs": 2745,
+        "passVisual": true,
+        "colorsP95": [
+          8.7582,
+          3.8027
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "f6c90a8c45615cf5a32ea7daa9260deced3629af0a5eadb60024907736acd626"
+      },
+      {
+        "label": "row-0.85-tail-0.048",
+        "runs": 2745,
+        "passVisual": true,
+        "colorsP95": [
+          8.7582,
+          3.8027
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "f6c90a8c45615cf5a32ea7daa9260deced3629af0a5eadb60024907736acd626"
+      },
+      {
+        "label": "row-0.8",
+        "runs": 2634,
+        "passVisual": true,
+        "colorsP95": [
+          8.95,
+          5.0355
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "e9aa2142750b635131c2ada8acbc021a10804db08522320bd19c39cc634f7707"
+      },
+      {
+        "label": "row-0.8-tail-0.042",
+        "runs": 2663,
+        "passVisual": true,
+        "colorsP95": [
+          8.95,
+          5.0355
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "da1099f44f6e4160d7a841c963b274c875504e263df2bd41ddcad7ec824603ad"
+      },
+      {
+        "label": "row-0.8-tail-0.048",
+        "runs": 2634,
+        "passVisual": true,
+        "colorsP95": [
+          8.95,
+          5.0355
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "e9aa2142750b635131c2ada8acbc021a10804db08522320bd19c39cc634f7707"
+      },
+      {
+        "label": "row-0.7",
+        "runs": 2560,
+        "passVisual": false,
+        "colorsP95": [
+          10.1545,
+          6.5992
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "ed1624492ae8b79abd5c71c142b2d9ace3b6541a59fb43aa72536bd93f72c837"
+      },
+      {
+        "label": "row-0.7-tail-0.042",
+        "runs": 2629,
+        "passVisual": true,
+        "colorsP95": [
+          8.95,
+          5.4334
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "94a83bffa625ce20cdb9bb6449c83d11b9402b6345821bfbfc4919e8691e2c0d"
+      },
+      {
+        "label": "row-0.7-tail-0.048",
+        "runs": 2591,
+        "passVisual": true,
+        "colorsP95": [
+          8.95,
+          6.1954
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "0345c94e6c61e4cb4940740446558d20e0402d1a2d3796add3efdae0cf4ba108"
+      },
+      {
+        "label": "row-0.6",
+        "runs": 2531,
+        "passVisual": false,
+        "colorsP95": [
+          10.263,
+          7.7495
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "764015cf9a9052d84c120fb77afd208c2eb672d53c4108cdcf678d07533a5dcc"
+      },
+      {
+        "label": "row-0.6-tail-0.042",
+        "runs": 2612,
+        "passVisual": true,
+        "colorsP95": [
+          8.95,
+          5.7246
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "738eed275cf36ebaad6b025d92322f12d0e1a9ff085c9934abc2c08ee0e1fe76"
+      },
+      {
+        "label": "row-0.6-tail-0.048",
+        "runs": 2579,
+        "passVisual": true,
+        "colorsP95": [
+          8.95,
+          6.5992
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "21543095e33bfcf7a9bf3cef96d843494191426bdbf41493dea24ed1658c7810"
+      },
+      {
+        "label": "row-0.3",
+        "runs": 2456,
+        "passVisual": false,
+        "colorsP95": [
+          11.7122,
+          8.6271
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "997ec7d3ecbd85a939c0eef90e652640313e49af63d9a79ea3a677cc13c38740"
+      },
+      {
+        "label": "row-0.3-tail-0.042",
+        "runs": 2652,
+        "passVisual": true,
+        "colorsP95": [
+          8.95,
+          5.4334
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "405282463f9e915f3b38457cf3670777a12a113bd4bd004d6f7eaa8cd091524b"
+      },
+      {
+        "label": "row-0.3-tail-0.048",
+        "runs": 2594,
+        "passVisual": true,
+        "colorsP95": [
+          8.95,
+          6.5992
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "9354a0ce3ac651ba305682bd5f6aedd42efa7f26b16c031045fd0dddc6cc86ab"
+      },
+      {
+        "label": "row-0.0",
+        "runs": 2389,
+        "passVisual": false,
+        "colorsP95": [
+          12.9846,
+          11.7122
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "40c0886ea3d2798d8574d17ae025fa2b81bd6637ea614cee205fb27605270e27"
+      },
+      {
+        "label": "row-0.0-tail-0.042",
+        "runs": 2705,
+        "passVisual": true,
+        "colorsP95": [
+          8.95,
+          5.0355
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "e4b6fbd1dc4e01a5187e3ace15013cd9cc4d07ecc9c5b7b0b9071dadc5e16678"
+      },
+      {
+        "label": "row-0.0-tail-0.048",
+        "runs": 2675,
+        "passVisual": true,
+        "colorsP95": [
+          8.95,
+          5.4998
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1126,
+        "transparentCells": 4184,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "7598883b1cabdc1b165a960d77ee0c287c124b2dc3479d56dce09236b349214f"
+      }
+    ]
+  },
+  "recover": {
+    "best": {
+      "label": "row-0.3-tail-0.048",
+      "runs": 2907,
+      "passVisual": true,
+      "colorsP95": [
+        8.9405,
+        6.4307
+      ],
+      "colorsMedian": [
+        0.0,
+        0.0
+      ],
+      "guardMargin": 2,
+      "rgbaEqualLocked": 1247,
+      "transparentCells": 3724,
+      "decodedRGBAEqualsRectangles": true,
+      "rgbaSha256": "1ef84667a931f86f29ea319793b6c15b70413e73d858b7dc691560d6d2edf342"
+    },
+    "trials": [
+      {
+        "label": "previous",
+        "runs": 3083,
+        "passVisual": true,
+        "colorsP95": [
+          8.5915,
+          0.0
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "0e5fbc19d6989172473f8d04dd43f9e2aeff7906a5b9f5f9b5f3afce59bcac73"
+      },
+      {
+        "label": "row-1.0",
+        "runs": 3112,
+        "passVisual": true,
+        "colorsP95": [
+          8.5231,
+          4.9415
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "eb95e6e3577b775d80017f4f47e6573ab7a8fef468c56e4b293602e78d916c7d"
+      },
+      {
+        "label": "row-0.95",
+        "runs": 3073,
+        "passVisual": true,
+        "colorsP95": [
+          8.5231,
+          0.0
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "d86d76c50290d56c6a8fb078a020754c56c7fb83da9ee09d1950a4da48a62801"
+      },
+      {
+        "label": "row-0.95-tail-0.042",
+        "runs": 3073,
+        "passVisual": true,
+        "colorsP95": [
+          8.5231,
+          0.0
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "d86d76c50290d56c6a8fb078a020754c56c7fb83da9ee09d1950a4da48a62801"
+      },
+      {
+        "label": "row-0.95-tail-0.048",
+        "runs": 3073,
+        "passVisual": true,
+        "colorsP95": [
+          8.5231,
+          0.0
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "d86d76c50290d56c6a8fb078a020754c56c7fb83da9ee09d1950a4da48a62801"
+      },
+      {
+        "label": "row-0.9",
+        "runs": 3032,
+        "passVisual": true,
+        "colorsP95": [
+          8.5231,
+          5.1673
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "6b0be3299def137168380f4588d56a4c1bdd863dd0cd24a9767a0c4afebf23ae"
+      },
+      {
+        "label": "row-0.9-tail-0.042",
+        "runs": 3034,
+        "passVisual": true,
+        "colorsP95": [
+          8.5231,
+          5.1673
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "22439c298d6f73dd4b7369c8ed0a1342cdf64e7fb1d9291d643c5b7f171681bd"
+      },
+      {
+        "label": "row-0.9-tail-0.048",
+        "runs": 3032,
+        "passVisual": true,
+        "colorsP95": [
+          8.5231,
+          5.1673
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "6b0be3299def137168380f4588d56a4c1bdd863dd0cd24a9767a0c4afebf23ae"
+      },
+      {
+        "label": "row-0.85",
+        "runs": 3016,
+        "passVisual": true,
+        "colorsP95": [
+          8.5231,
+          5.1673
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "913bf05973144e917b10275e6b8a4035785456265812b8f4dd0c19c63b884c95"
+      },
+      {
+        "label": "row-0.85-tail-0.042",
+        "runs": 3022,
+        "passVisual": true,
+        "colorsP95": [
+          8.5231,
+          5.1673
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "54c4ca84a1dd8c149452dcc0573e4202ea77ac1303b33a43d6c00d9d6147ce79"
+      },
+      {
+        "label": "row-0.85-tail-0.048",
+        "runs": 3016,
+        "passVisual": true,
+        "colorsP95": [
+          8.5231,
+          5.1673
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "913bf05973144e917b10275e6b8a4035785456265812b8f4dd0c19c63b884c95"
+      },
+      {
+        "label": "row-0.8",
+        "runs": 2901,
+        "passVisual": false,
+        "colorsP95": [
+          9.5527,
+          6.4307
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "3a78217390b912f84768959905b146127640e01cad54baec31758758016059fd"
+      },
+      {
+        "label": "row-0.8-tail-0.042",
+        "runs": 2986,
+        "passVisual": true,
+        "colorsP95": [
+          8.5231,
+          5.4324
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "9cad466077115e2d7bbb87003b441c87ebc0437d712d707467bc23164928ac3f"
+      },
+      {
+        "label": "row-0.8-tail-0.048",
+        "runs": 2950,
+        "passVisual": true,
+        "colorsP95": [
+          8.8552,
+          5.511
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "6703c82c19f9f04c8686ff197c816b13cc6482c09662e561318439f727bc5381"
+      },
+      {
+        "label": "row-0.7",
+        "runs": 2752,
+        "passVisual": false,
+        "colorsP95": [
+          12.0301,
+          8.0291
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "c5d39dac7a5cf6a4e74d0d5b7ec14d23cbdd01d7dd1f8f42b909a339e0077a69"
+      },
+      {
+        "label": "row-0.7-tail-0.042",
+        "runs": 2938,
+        "passVisual": true,
+        "colorsP95": [
+          8.5915,
+          5.4324
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "599ea47a76e2c10be25796f36c6a90f236ef2d319e02ccbaefe27c0292dc8665"
+      },
+      {
+        "label": "row-0.7-tail-0.048",
+        "runs": 2891,
+        "passVisual": false,
+        "colorsP95": [
+          9.2744,
+          5.5264
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "84a76ff75bb2a6693bd0d96651b9c6ace045bd13279a08042e914f08aec86b0b"
+      },
+      {
+        "label": "row-0.6",
+        "runs": 2717,
+        "passVisual": false,
+        "colorsP95": [
+          12.2088,
+          8.3828
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "02e86bbd6c48a3a79da3c4c7dae5aff26b43491bf561842a0a6d48f2d6993476"
+      },
+      {
+        "label": "row-0.6-tail-0.042",
+        "runs": 2924,
+        "passVisual": true,
+        "colorsP95": [
+          8.5915,
+          5.511
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "fb3580ea84f5eb913098c45736dd8ec4e465f4219009cee3d85fe5bf94a038de"
+      },
+      {
+        "label": "row-0.6-tail-0.048",
+        "runs": 2879,
+        "passVisual": false,
+        "colorsP95": [
+          9.2744,
+          5.5264
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "04f6bf66aff86d52a265e494160d808d470a26ce351f5020a61bf8989ca9c4e8"
+      },
+      {
+        "label": "row-0.3",
+        "runs": 2620,
+        "passVisual": false,
+        "colorsP95": [
+          14.2486,
+          11.5017
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "609b26702e6209d7615c22c8cf0f4f793f8e81c963a8d71d5449b9a44ded5ffb"
+      },
+      {
+        "label": "row-0.3-tail-0.042",
+        "runs": 2962,
+        "passVisual": true,
+        "colorsP95": [
+          8.5915,
+          5.5264
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "00f999dc36294d66da514e8437bb739377a7a15a34e6781c1531d159705e9408"
+      },
+      {
+        "label": "row-0.3-tail-0.048",
+        "runs": 2907,
+        "passVisual": true,
+        "colorsP95": [
+          8.9405,
+          6.4307
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "1ef84667a931f86f29ea319793b6c15b70413e73d858b7dc691560d6d2edf342"
+      },
+      {
+        "label": "row-0.0",
+        "runs": 2536,
+        "passVisual": false,
+        "colorsP95": [
+          15.1907,
+          14.8901
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "c45901c957eaccc82c488745c789cf1f027293c9e0115104ef9728f96e334edd"
+      },
+      {
+        "label": "row-0.0-tail-0.042",
+        "runs": 3036,
+        "passVisual": true,
+        "colorsP95": [
+          8.5231,
+          5.4324
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "d8a27b5f48fc28b5abbc59271469139683b9a94cfe7bb607f72009e2106d2d4f"
+      },
+      {
+        "label": "row-0.0-tail-0.048",
+        "runs": 3008,
+        "passVisual": true,
+        "colorsP95": [
+          8.5915,
+          5.511
+        ],
+        "colorsMedian": [
+          0.0,
+          0.0
+        ],
+        "guardMargin": 2,
+        "rgbaEqualLocked": 1247,
+        "transparentCells": 3724,
+        "decodedRGBAEqualsRectangles": true,
+        "rgbaSha256": "60765cf962842f6d4f5fd42a0f364e180fc86f0061a06f18e786e1762df29edd"
+      }
+    ]
+  }
+}

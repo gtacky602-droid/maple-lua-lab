@@ -172,7 +172,7 @@ return function(C, loadModule, packed)
     ordinary=0,serial=0,remainder=0,rules={attackScale=1},spec=spec}
    local move,variant=key:match('^(XB%d%d)%-?(%u?)$')
    if variant=='' then variant=nil end
-   local initiate=up(up(up(xd.finish,'tick'),'nextMove'),'start')
+   local initiate=up(up(up(xd.finish,packed and 'aP' or 'tick'),packed and 'W' or 'nextMove'),packed and 'ac' or 'start')
    initiate(s,run,spec,move,variant)
    local total=run.cast.total
    return function(t)

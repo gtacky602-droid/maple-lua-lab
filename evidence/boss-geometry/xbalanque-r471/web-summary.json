@@ -1,0 +1,4678 @@
+{
+ "attempts": 624,
+ "simulationHz": 60,
+ "focus": {
+  "normal": [
+   "regular",
+   "current"
+  ],
+  "extreme": [
+   "expert",
+   "advanced"
+  ]
+ },
+ "levels": {
+  "normal": 112,
+  "extreme": 188
+ },
+ "focusSeeds": 5,
+ "otherCellsSeeds": 1,
+ "sources": {
+  "full-before-normal.ndjson": {
+   "sha256": "aac0f8ddf27e0e96d1c5e71e4be8acb212837c79e8a619c963e5f81ebdc4b219",
+   "attempts": 60,
+   "runtime": "2affd057d58fae1484dcef4723ac232f85037c55",
+   "driver": "b1bac90ef3d9cb50c0a21c22ef25cfba6751a231adcdeff143fddb01f4766446"
+  },
+  "full-before-extreme.ndjson": {
+   "sha256": "0e8b5299763a7a08d0d473bdd1eb55079cd49dac1a7c05f48d88e41b2a5d3e82",
+   "attempts": 60,
+   "runtime": "2affd057d58fae1484dcef4723ac232f85037c55",
+   "driver": "b1bac90ef3d9cb50c0a21c22ef25cfba6751a231adcdeff143fddb01f4766446"
+  },
+  "full-after-normal.ndjson": {
+   "sha256": "98d97c25b2275a71700ac4a35a3502bcdd41b590758ca74202d580f56d06caaf",
+   "attempts": 60,
+   "runtime": "9baa9daa2f695b069b1936039c211e1c48c00855",
+   "driver": "b1bac90ef3d9cb50c0a21c22ef25cfba6751a231adcdeff143fddb01f4766446"
+  },
+  "full-after-extreme.ndjson": {
+   "sha256": "81bf483a2a6af5f62d162aced18e8dd42ef6b9a34427a3532db07347181e5f03",
+   "attempts": 60,
+   "runtime": "9baa9daa2f695b069b1936039c211e1c48c00855",
+   "driver": "b1bac90ef3d9cb50c0a21c22ef25cfba6751a231adcdeff143fddb01f4766446"
+  },
+  "grid-before-normal.ndjson": {
+   "sha256": "7d7b65f7019cebe861e036a08c0d929065a3d480bb5335eea3336964af2a5013",
+   "attempts": 96,
+   "runtime": "2affd057d58fae1484dcef4723ac232f85037c55",
+   "driver": "b1bac90ef3d9cb50c0a21c22ef25cfba6751a231adcdeff143fddb01f4766446"
+  },
+  "grid-before-extreme.ndjson": {
+   "sha256": "30f70210ee9ab60bcb73e0af99607f7a34cd537e36a1e9326c3777c55b77a02b",
+   "attempts": 96,
+   "runtime": "2affd057d58fae1484dcef4723ac232f85037c55",
+   "driver": "b1bac90ef3d9cb50c0a21c22ef25cfba6751a231adcdeff143fddb01f4766446"
+  },
+  "grid-after-normal.ndjson": {
+   "sha256": "00dcfdffb4117fbcc43c8cdd1cde0392b98a1e2b14d6cf58aa063869ff4283ce",
+   "attempts": 96,
+   "runtime": "ddd63f90d84a172ba1c79cf709b8ed30c5069f85",
+   "driver": "b1bac90ef3d9cb50c0a21c22ef25cfba6751a231adcdeff143fddb01f4766446"
+  },
+  "grid-after-extreme.ndjson": {
+   "sha256": "80778cd086095c7462435f4599e129d7f72d55b653e94dfb91329ef817cd0ef0",
+   "attempts": 96,
+   "runtime": "ddd63f90d84a172ba1c79cf709b8ed30c5069f85",
+   "driver": "b1bac90ef3d9cb50c0a21c22ef25cfba6751a231adcdeff143fddb01f4766446"
+  }
+ },
+ "cohorts": [
+  {
+   "mode": "extreme",
+   "group": "all",
+   "pairedSeeds": 156,
+   "before": {
+    "outcomes": {
+     "win": 156
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 156
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "group": "focus",
+   "pairedSeeds": 60,
+   "before": {
+    "outcomes": {
+     "win": 60
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 60
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "normal",
+   "group": "all",
+   "pairedSeeds": 156,
+   "before": {
+    "outcomes": {
+     "win": 156
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 156
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "group": "focus",
+   "pairedSeeds": 60,
+   "before": {
+    "outcomes": {
+     "win": 60
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 60
+    },
+    "medianSeconds": 9.033
+   }
+  }
+ ],
+ "cells": [
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "expert",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.883
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.483
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "novice",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "extreme",
+   "skill": "regular",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 7.85
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.583
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "expert",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.817
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.933
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.933
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.933
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.95
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 12.617
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 12.617
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.933
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.933
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.933
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.95
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 12.617
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 12.617
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.933
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.933
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.933
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.95
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 12.617
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.417
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 12.617
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "novice",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.617
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.983
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.983
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.317
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.983
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.35
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "advanced",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.933
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.933
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.933
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "current",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 9.017
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "current",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 5,
+   "before": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 5
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.933
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.933
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.933
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "early",
+   "party": "amber",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.267
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 15,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 0,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 15,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.05
+   }
+  },
+  {
+   "mode": "normal",
+   "skill": "regular",
+   "gear": "early",
+   "party": "solo",
+   "reaction": 24,
+   "delay": 30,
+   "pairedSeeds": 1,
+   "before": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 8.45
+   },
+   "after": {
+    "outcomes": {
+     "win": 1
+    },
+    "medianSeconds": 9.05
+   }
+  }
+ ]
+}

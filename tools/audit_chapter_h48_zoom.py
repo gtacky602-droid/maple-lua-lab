@@ -72,7 +72,7 @@ def isolated(ctx, lua, art, g, boss, scale, flip, res):
     return image
 
 
-def board(rows, output):
+def board(rows, output, candidate_label="indexed candidate"):
     width, height = 240, 178
     canvas = Image.new("RGB", (width * 3, (height + 21) * len(rows)), "#2d303a")
     draw = ImageDraw.Draw(canvas)
@@ -80,7 +80,7 @@ def board(rows, output):
         top = i * (height + 21)
         draw.text(
             (6, top + 3),
-            key + "   shipped | indexed candidate | display delta",
+            key + "   shipped | " + candidate_label + " | display delta",
             fill="white",
         )
         aa, bb = np.array(a), np.array(b)
@@ -102,12 +102,14 @@ def board(rows, output):
     canvas.save(output)
 
 
-def run(gil, output):
+def run(gil, output, only=None):
     ctx, lua, s = startup(gil)
     metrics = {}
     refs = {}
     scene = []
     for boss, (_, filename) in FILES.items():
+        if only and only != boss:
+            continue
         before = json.loads((ASSETS / filename).read_text(encoding="utf8"))
         after = json.loads((output / (boss + "-h48.json")).read_text(encoding="utf8"))
         root = ctx.C[boss + "SheetArt"]
@@ -174,6 +176,9 @@ def run(gil, output):
                                 flip=flip,
                                 projectedLockedPixels=protected_count,
                                 changedAtProjectedLock=protected_diff,
+                                overpaintChangedAtProjectedLock=int((
+                                    np.any(np.array(a) != np.array(combined), axis=2) & projected
+                                ).sum()),
                                 indexed=delta(a, b),
                                 exactOverpaint=delta(a, e),
                                 candidateOverpaint=delta(a, combined),
@@ -192,6 +197,8 @@ def run(gil, output):
         board(panels, output / (boss + "-r454-zoom.png"))
         metrics[boss] = outline
     for case in ["Canopy", "LanternShell", "LanternFinal"]:
+        if only and ((case == "Canopy") != (only == "canopy")):
+            continue
         if s.rectAuditCase != case:
             for key in ["KeyboardDropKey", "KeyboardInteractKey"]:
                 events = lua.globals().events
@@ -245,5 +252,6 @@ if __name__ == "__main__":
     p = ArgumentParser(description=__doc__)
     p.add_argument("gil", type=Path)
     p.add_argument("output", type=Path)
+    p.add_argument("--only", choices=tuple(FILES))
     args = p.parse_args()
-    run(args.gil.resolve(), args.output)
+    run(args.gil.resolve(), args.output, args.only)

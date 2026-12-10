@@ -684,21 +684,21 @@
       "moves": {
         "XB01": {
           "title": "双焔拳",
-          "total": 108,
+          "total": 148,
           "locks": [
             12
           ],
           "windows": [
             [
-              36,
-              42
+              76,
+              82
             ],
             [
-              54,
-              60
+              94,
+              100
             ]
           ],
-          "recovery": 66,
+          "recovery": 106,
           "shapes": [
             {
               "kind": "rect",
@@ -723,25 +723,25 @@
         },
         "XB02": {
           "title": "烈陽連拳",
-          "total": 156,
+          "total": 190,
           "locks": [
             18
           ],
           "windows": [
             [
-              42,
-              48
+              76,
+              82
             ],
             [
-              66,
-              72
+              100,
+              106
             ],
             [
-              90,
-              96
+              124,
+              130
             ]
           ],
-          "recovery": 102,
+          "recovery": 136,
           "shapes": [
             {
               "kind": "rect",
@@ -772,29 +772,29 @@
             0.1
           ],
           "damage": 27,
-          "raiseTell": 54
+          "raiseTell": 88
         },
         "XB03": {
           "title": "灼光弾",
-          "total": 240,
+          "total": 267,
           "locks": [
             18
           ],
           "windows": [
             [
-              48,
-              138
+              75,
+              165
             ],
             [
-              72,
-              162
+              99,
+              189
             ],
             [
-              96,
-              186
+              123,
+              213
             ]
           ],
-          "recovery": 192,
+          "recovery": 219,
           "shapes": [],
           "projectile": {
             "height": 0.7,
@@ -891,38 +891,38 @@
         },
         "XB07": {
           "title": "烈日連携",
-          "total": 318,
+          "total": 392,
           "locks": [
             12,
-            126
+            166
           ],
           "windows": [
             [
-              36,
-              42
+              76,
+              82
             ],
             [
-              54,
-              60
+              94,
+              100
             ],
             [
-              150,
-              156
+              224,
+              230
             ],
             [
-              174,
-              180
+              248,
+              254
             ],
             [
-              198,
-              204
+              272,
+              278
             ]
           ],
-          "recovery": 210,
+          "recovery": 284,
           "variants": {
             "A": {
-              "total": 318,
-              "recovery": 210,
+              "total": 392,
+              "recovery": 284,
               "children": [
                 {
                   "key": "XB01",
@@ -930,13 +930,13 @@
                 },
                 {
                   "key": "XB02",
-                  "at": 108
+                  "at": 148
                 }
               ]
             },
             "B": {
-              "total": 456,
-              "recovery": 348,
+              "total": 517,
+              "recovery": 409,
               "children": [
                 {
                   "key": "XB02",
@@ -944,7 +944,7 @@
                 },
                 {
                   "key": "XB03",
-                  "at": 156
+                  "at": 190
                 }
               ]
             },

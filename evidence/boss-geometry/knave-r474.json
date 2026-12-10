@@ -1,0 +1,157 @@
+{
+  "build": {
+    "stage": "MAPLE_R474",
+    "loadTier": "high",
+    "sha256": "16474fba8ab68c7b78847f4f0c3ef382347d63914d363effcb064660a3ec5abf",
+    "baseStage": "MAPLE_R473",
+    "baseSha256": "cd9448f3e15002ad1c832f542bf990980a5551d1dab989d83c54c61e1e0713e3",
+    "sourceCommit": "69141d50dd36ff43d1006305caf387e367fe404d",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleLogic011"
+    ]
+  },
+  "verifiedReadback": 57,
+  "containerValid": true,
+  "geometry": {
+    "cases": 36,
+    "frames": 12312,
+    "activeFrames": 940,
+    "oldFailedContactFrames": 936,
+    "candidateFailedContactFrames": 0,
+    "maximumUnpaintedPx": 0,
+    "maximumOverdrawPx": 0,
+    "timingErrorFrames": 0,
+    "originalSha256": "e251d5a8e3b2f342a6f33ced004b75c1148c559c438a8ad14e8deb62abdf6e88",
+    "candidateSha256": "10e2cfa5f3d50ea52c5874fab779eb2e655f25a2556d706f9bc7253026d12a7c"
+  },
+  "compositor": {
+    "baseline": {
+      "WK03": {
+        "minWidth": 640,
+        "peak640": [
+          125,
+          2143
+        ],
+        "samples": 59,
+        "hp": [
+          [
+            0,
+            140
+          ]
+        ]
+      },
+      "WK10": {
+        "minWidth": 640,
+        "peak640": [
+          333,
+          2143
+        ],
+        "samples": 37,
+        "hp": [
+          [
+            0,
+            140
+          ],
+          [
+            324,
+            107
+          ]
+        ]
+      },
+      "WK18": {
+        "minWidth": 640,
+        "peak640": [
+          240,
+          3771
+        ],
+        "samples": 39,
+        "hp": [
+          [
+            0,
+            140
+          ],
+          [
+            330,
+            101
+          ],
+          [
+            402,
+            62
+          ]
+        ]
+      }
+    },
+    "candidate": {
+      "WK03": {
+        "minWidth": 640,
+        "peak640": [
+          104,
+          2158
+        ],
+        "samples": 59,
+        "hp": [
+          [
+            0,
+            140
+          ]
+        ]
+      },
+      "WK10": {
+        "minWidth": 640,
+        "peak640": [
+          333,
+          2407
+        ],
+        "samples": 37,
+        "hp": [
+          [
+            0,
+            140
+          ],
+          [
+            324,
+            107
+          ]
+        ]
+      },
+      "WK18": {
+        "minWidth": 640,
+        "peak640": [
+          240,
+          3781
+        ],
+        "samples": 39,
+        "hp": [
+          [
+            0,
+            140
+          ],
+          [
+            330,
+            101
+          ],
+          [
+            402,
+            62
+          ]
+        ]
+      }
+    }
+  },
+  "regressions": {
+    "field": {
+      "count": 50,
+      "sha256": "bec78433289cf22a7578cbb1df68f561399974660bd7c817682c58b09f0f4f0d"
+    },
+    "weekly": {
+      "count": 16,
+      "sha256": "a36c1e96b5127446ce6e90a6faa91e2fa4bea3a593e0785a8498fa1ec86c5ffa"
+    },
+    "ordinary": {
+      "count": 175,
+      "sha256": "d1a75090d451420d851a8576696770f3b8324f3e8a444e6c57cf8d45eb7bfd24"
+    }
+  },
+  "nativeSoloChecked": false
+}

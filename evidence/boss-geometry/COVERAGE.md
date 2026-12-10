@@ -10,14 +10,14 @@
 | weekly/andrius | 11 | WA10 | WA01、WA02、WA03、WA04、WA05、WA06、WA07、WA08、WA09、WA11 |
 | weekly/surveyor | 9 | TS01、TS02、TS03、TS04、TS05、TS06、TS07、TS08、TS09 | — |
 | weekly/loom | 4 | LW01、LW02、LW03、LW04 | — |
-| weekly/childe | 12 | — | WC01、WC02、WC03、WC04、WC05、WC06、WC07、WC08、WC09、WC10、WC11、WC12 |
+| weekly/childe | 12 | [WC01〜WC12、左右・条件分岐](childe.md) | — |
 | weekly/azhdaha | 19 | WZ01、WZ02、WZ03、WZ04、WZ04.infused、WZ05、WZ05.cryo、WZ05.electro、WZ06、WZ07、WZ08、WZ09、WZ10、WZ10.hydro、WZ11、WZ11.cryo、WZ12、WZ12.cryo、WZ14 | — |
 | weekly/signora | 17 | WS01、WS02、WS02.seeking、WS03、WS04、WS05、WS06、WS07、WS10、WS10.long、WS11、WS12、WS13、WS13.giant、WS14 | WS05.pyro、WS09 |
 | weekly/raiden | 18 | — | WR01、WR02、WR03、WR04、WR05、WR05.triple、WR06、WR07、WR09、WR10、WR11、WR11.sweep、WR12、WR13、WR14、WR15、WR16、WR17 |
 | weekly/shouki | 15 | — | WN01、WN02、WN03、WN04、WN05、WN07、WN08、WN09、WN10、WN11、WN12、WN13、WN14、WN16、WN17 |
 | weekly/apep | 18 | — | WP01、WP01_PRIME、WP02、WP02_SHORT、WP03、WP04、WP05、WP07、WP07_RANGED、WP09、WP11、WP12、WP13、WP14、WP15、WP16、WP17、WP18 |
 | weekly/narwhal | 15 | — | WV01、WV02、WV03、WV04、WV04.constellation、WV05、WV07、WV08、WV09、WV10、WV12、WV12.jellyfish、WV12.vishap、WV14、WV15 |
-| weekly/knave | 16 | — | WK01、WK02、WK03、WK04、WK05、WK06、WK07、WK10、WK11、WK12、WK13、WK14、WK15、WK16、WK17、WK18 |
+| weekly/knave | 16 | [WK01〜WK18の攻撃・変身・露出、左右と中断](knave.md) | — |
 | weekly/primal_fire | 17 | — | WG01、WG02、WG03、WG04、WG05、WG06、WG07、WG08、WG09、WG10、WG11、WG12、WG13、WG14、WG15、WG16、WG17 |
 | weekly/game_before_gate | 20 | — | WT01、WT02、WT03、WT04、WT05、WT06、WT07、WT08、WT09、WT10、WT11、WT12、WT13、WT14、WT15、WT16、WT17、WT18、WT19、WT20 |
 | weekly/false_moon | 18 | WM01、WM02、WM03、WM04、WM05、WM06、WM07、WM08 | WM09、WM10、WM11、WM12、WM13、WM14、WM15、WM16、WM17、WM18 |
@@ -165,3 +165,5 @@ R466から負荷要求レベル「高」で書き出したR467のLua57本を読�
 |XB04|0/2|6/6|6/6|78コマ・49ダメージ|
 
 最も遅い入力は54コマで、XB01・XB02・XB03はこの開始位置で入力到着前に初撃を受ける。XB04は背後を選ぶと全12件を回避できた。次の調整候補は前3技。複合技XB07の子技としても使われるため、単体技の予告を変更する際は連鎖の入力検査も必要になる。[各操作と命中コマ・位置・ダメージ](xbalanque-close-inputs.json)
+R471のシュバランケは左右の単発と連係20ケースで再計測。旧版・新版の遅延6条件と全戦結果を保存した。[収録Lua](../native-xbalanque-warnings-r471.json)・[重ね描き](xbalanque-r471/geometry/results.json)・[Web通し](xbalanque-r471/web-summary.json)。
+R473の測潮機関士TS04・TS05は左右4ケース810コマで攻撃色と判定が一致。予兆の実測は86・89コマ。左右36地点で歩行・通常回避の遅延6条件を確認した。[通常入力の比較](../native-surveyor-pendulum-r473.json)・[重ね描き](surveyor-pendulum/geometry/results.json)。

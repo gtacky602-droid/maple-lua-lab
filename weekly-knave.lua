@@ -480,6 +480,10 @@ return function(C)
   end
   C.drawTallerHumanArt(back,art,e.x-s.camera,e.y,height,mode,profile,e.dir<0,nil,w.clock/60,pose,5)
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws);f.draws=back.draws
+  local hazardLayer={}
+  local function fillHazard(x,y,width,height)
+   hazardLayer[#hazardLayer+1]={kind='rect',x=x-s.camera,y=y,w=width,h=height,color='#773447',opacity=.48}
+  end
   local function rect(x,y,width,height,color,opacity)
    f.draws[#f.draws+1]={kind='rect',x=x-s.camera,y=y,w=width,h=height,color=color,opacity=opacity}
   end
@@ -490,8 +494,10 @@ return function(C)
   b.warnings=warnings(spec,c)
   for _,z in ipairs(b.warnings) do
    local opacity=c.t>=z.at and 1 or .62
-   rect(z.lo,z.y-2,z.hi-z.lo,3,red,opacity)
-   rect(z.lo,z.y-z.height,2,z.height,red,opacity);rect(z.hi-2,z.y-z.height,2,z.height,red,opacity)
+   local top,bottom=z.y-z.height,z.y+5
+   if c.t>=z.at then fillHazard(z.lo,top,z.hi-z.lo,bottom-top) end
+   rect(z.lo,bottom-3,z.hi-z.lo,3,red,opacity)
+   rect(z.lo,top,2,bottom-top,red,opacity);rect(z.hi-2,top,2,bottom-top,red,opacity)
    if c.t>=z.at then rect(z.lo,z.y-z.height,z.hi-z.lo,3,cream) end
   end
   if c then
@@ -511,12 +517,17 @@ return function(C)
     rect(b.lo,b.y-b.height*.54,b.hi-b.lo,7,red,.56)
    end
    for _,p in ipairs(c.shots) do
-    rect(p.x-17,p.y-7,34,14,dark);rect(p.x-11,p.y-10,22,20,red);rect(p.x-4,p.y-4,8,8,cream)
+    local x=p.x-p.dx -- strike sampled this position before advancing the projectile
+    fillHazard(x-.22*U,p.y-22,.44*U,49)
+    rect(x-17,p.y-7,34,14,dark);rect(x-11,p.y-10,22,20,red);rect(x-4,p.y-4,8,8,cream)
    end
    if b.window then rect(e.x-11,e.y-height-13,22,5,cream);rect(e.x-5,e.y-height-18,10,5,red) end
    if c.key=='WK17' and c.t<36 then
     for i=1,7 do rect(e.x+(i-4)*(c.t+8),e.y-54-math.abs(i-4)*7,5,5,cream) end
    end
+  end
+  if #hazardLayer>0 then
+   table.move(f.draws,1,#f.draws,#hazardLayer+1,hazardLayer);f.draws=hazardLayer
   end
  end
  return controller

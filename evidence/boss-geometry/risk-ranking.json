@@ -165,26 +165,6 @@
     "geometry": false
   },
   {
-    "encounter": "stygian/xbalanque",
-    "move": "XB07",
-    "title": "烈日連携",
-    "rank_band": 2,
-    "outgoing_damage_by_mode": {
-      "normal": 44,
-      "hard": 50,
-      "master": 55,
-      "extreme": 61
-    },
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 44,
-    "damage_key": "max child base damage: XB01,XB02,XB03,XB05,XB06",
-    "authored_first_active": 36,
-    "measured_cue_lead_ticks": 36,
-    "input_coverage": "six_input_conditions",
-    "geometry": true
-  },
-  {
     "encounter": "weekly/heretic",
     "move": "WH15",
     "title": "模倣・王と后",
@@ -271,6 +251,26 @@
     "damage_key": "moves.XB08.damage",
     "authored_first_active": 144,
     "measured_cue_lead_ticks": 72,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
+    "encounter": "stygian/xbalanque",
+    "move": "XB07",
+    "title": "烈日連携",
+    "rank_band": 2,
+    "outgoing_damage_by_mode": {
+      "normal": 44,
+      "hard": 50,
+      "master": 55,
+      "extreme": 61
+    },
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 44,
+    "damage_key": "max child base damage: XB01,XB02,XB03,XB05,XB06",
+    "authored_first_active": 76,
+    "measured_cue_lead_ticks": 75,
     "input_coverage": "six_input_conditions",
     "geometry": true
   },
@@ -500,86 +500,6 @@
     "geometry": true
   },
   {
-    "encounter": "stygian/xbalanque",
-    "move": "XB07-A",
-    "title": "烈日連携 A",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": {
-      "normal": 27,
-      "hard": 31,
-      "master": 34,
-      "extreme": 38
-    },
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 27,
-    "damage_key": "max child base damage: XB01,XB02",
-    "authored_first_active": null,
-    "measured_cue_lead_ticks": 36,
-    "input_coverage": "six_input_conditions",
-    "geometry": true
-  },
-  {
-    "encounter": "stygian/xbalanque",
-    "move": "XB01",
-    "title": "双焔拳",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": {
-      "normal": 23,
-      "hard": 26,
-      "master": 29,
-      "extreme": 32
-    },
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 23,
-    "damage_key": "moves.XB01.damage",
-    "authored_first_active": 36,
-    "measured_cue_lead_ticks": 36,
-    "input_coverage": "six_input_conditions",
-    "geometry": true
-  },
-  {
-    "encounter": "stygian/xbalanque",
-    "move": "XB07-B",
-    "title": "烈日連携 B",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": {
-      "normal": 29,
-      "hard": 33,
-      "master": 36,
-      "extreme": 40
-    },
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 29,
-    "damage_key": "max child base damage: XB02,XB03",
-    "authored_first_active": null,
-    "measured_cue_lead_ticks": 42,
-    "input_coverage": "six_input_conditions",
-    "geometry": true
-  },
-  {
-    "encounter": "stygian/xbalanque",
-    "move": "XB02",
-    "title": "烈陽連拳",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": {
-      "normal": 27,
-      "hard": 31,
-      "master": 34,
-      "extreme": 38
-    },
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 27,
-    "damage_key": "moves.XB02.damage",
-    "authored_first_active": 42,
-    "measured_cue_lead_ticks": 42,
-    "input_coverage": "six_input_conditions",
-    "geometry": true
-  },
-  {
     "encounter": "weekly/dvalin",
     "move": "WD03",
     "title": "蒼嵐の吐息",
@@ -591,36 +511,6 @@
     "damage_key": "moves.WD03.damage",
     "authored_first_active": null,
     "measured_cue_lead_ticks": 42,
-    "input_coverage": "unmeasured_input",
-    "geometry": true
-  },
-  {
-    "encounter": "weekly/surveyor",
-    "move": "TS04",
-    "title": "振り子払い",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": null,
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 18,
-    "damage_key": "moves.TS04.damage",
-    "authored_first_active": null,
-    "measured_cue_lead_ticks": 47,
-    "input_coverage": "unmeasured_input",
-    "geometry": true
-  },
-  {
-    "encounter": "weekly/surveyor",
-    "move": "TS05",
-    "title": "二連振り子",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": null,
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 17,
-    "damage_key": "moves.TS05.damage",
-    "authored_first_active": null,
-    "measured_cue_lead_ticks": 47,
     "input_coverage": "unmeasured_input",
     "geometry": true
   },
@@ -687,26 +577,6 @@
     "authored_first_active": null,
     "measured_cue_lead_ticks": 48,
     "input_coverage": "unmeasured_input",
-    "geometry": true
-  },
-  {
-    "encounter": "stygian/xbalanque",
-    "move": "XB03",
-    "title": "灼光弾",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": {
-      "normal": 29,
-      "hard": 33,
-      "master": 36,
-      "extreme": 40
-    },
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 29,
-    "damage_key": "moves.XB03.damage",
-    "authored_first_active": 48,
-    "measured_cue_lead_ticks": 48,
-    "input_coverage": "six_input_conditions",
     "geometry": true
   },
   {
@@ -1270,6 +1140,46 @@
     "geometry": true
   },
   {
+    "encounter": "stygian/xbalanque",
+    "move": "XB03",
+    "title": "灼光弾",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": {
+      "normal": 29,
+      "hard": 33,
+      "master": 36,
+      "extreme": 40
+    },
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 29,
+    "damage_key": "moves.XB03.damage",
+    "authored_first_active": 75,
+    "measured_cue_lead_ticks": 75,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
+    "encounter": "stygian/xbalanque",
+    "move": "XB07-B",
+    "title": "烈日連携 B",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": {
+      "normal": 29,
+      "hard": 33,
+      "master": 36,
+      "extreme": 40
+    },
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 29,
+    "damage_key": "max child base damage: XB02,XB03",
+    "authored_first_active": null,
+    "measured_cue_lead_ticks": 75,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
     "encounter": "stygian/capitano",
     "move": "CP01",
     "title": "氷剣二連",
@@ -1286,6 +1196,66 @@
     "damage_key": "moves.CP01.damage",
     "authored_first_active": 75,
     "measured_cue_lead_ticks": 75,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
+    "encounter": "stygian/xbalanque",
+    "move": "XB02",
+    "title": "烈陽連拳",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": {
+      "normal": 27,
+      "hard": 31,
+      "master": 34,
+      "extreme": 38
+    },
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 27,
+    "damage_key": "moves.XB02.damage",
+    "authored_first_active": 76,
+    "measured_cue_lead_ticks": 76,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
+    "encounter": "stygian/xbalanque",
+    "move": "XB07-A",
+    "title": "烈日連携 A",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": {
+      "normal": 27,
+      "hard": 31,
+      "master": 34,
+      "extreme": 38
+    },
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 27,
+    "damage_key": "max child base damage: XB01,XB02",
+    "authored_first_active": null,
+    "measured_cue_lead_ticks": 76,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
+    "encounter": "stygian/xbalanque",
+    "move": "XB01",
+    "title": "双焔拳",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": {
+      "normal": 23,
+      "hard": 26,
+      "master": 29,
+      "extreme": 32
+    },
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 23,
+    "damage_key": "moves.XB01.damage",
+    "authored_first_active": 76,
+    "measured_cue_lead_ticks": 76,
     "input_coverage": "six_input_conditions",
     "geometry": true
   },
@@ -1472,6 +1442,36 @@
     "authored_first_active": 108,
     "measured_cue_lead_ticks": 85,
     "input_coverage": "unmeasured_input",
+    "geometry": true
+  },
+  {
+    "encounter": "weekly/surveyor",
+    "move": "TS04",
+    "title": "振り子払い",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": null,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 18,
+    "damage_key": "moves.TS04.damage",
+    "authored_first_active": null,
+    "measured_cue_lead_ticks": 86,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
+    "encounter": "weekly/surveyor",
+    "move": "TS05",
+    "title": "二連振り子",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": null,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 17,
+    "damage_key": "moves.TS05.damage",
+    "authored_first_active": null,
+    "measured_cue_lead_ticks": 89,
+    "input_coverage": "six_input_conditions",
     "geometry": true
   },
   {

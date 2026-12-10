@@ -1,8 +1,10 @@
-async ({bossId,kind,node,innerNode=null,entity,skill,gear,party,seed,sid,maxTicks,collectMoths=false,readMechanics=false,compactFrames=false,eventTrace=false}) => {
+async ({bossId,kind,node,innerNode=null,entity,skill,gear,party,seed,sid,maxTicks,collectMoths=false,readMechanics=false,compactFrames=false,eventTrace=false,timingProfile=null}) => {
   // Decisions use the same observations that the browser receives. No writes to Lua during a fight.
   let revision = "", seq = 0, elapsedTicks = 0, lastHurt = null, previous = null;
   let move = "unidentified", phase = "", outcome = null, roll = seed, targetX = null;
   let actions = [], input = {}, snapshot = null, lastBossHp = null, start = null, initialReturns = null;
+  let warning = null;
+  const responseLog = [];
   const moves = {}, casts = {}, phases = [], outgoing = {}, outgoingHits = {}, hurtEvents = [], mechanicInputs = [];
   let lastObjective = null;
   const parityFrames=[], damageEvents=[], terminalEvents=[];
@@ -106,7 +108,7 @@ async ({bossId,kind,node,innerNode=null,entity,skill,gear,party,seed,sid,maxTick
     }
   }
   while (true) {
-    const steps = previous ? Math.min(6,maxTicks-elapsedTicks) : 0;
+    const steps = previous ? Math.min(timingProfile ? 3 : 6,maxTicks-elapsedTicks) : 0;
     const headers={"Content-Type":"application/json"};
     if(compactFrames){headers["X-Lab-Benchmark"]="projection-v1";headers["X-Lab-Event-After"]=String(seq)}
     const r = await fetch("/api/frame",{method:"POST",headers,
@@ -172,11 +174,38 @@ async ({bossId,kind,node,innerNode=null,entity,skill,gear,party,seed,sid,maxTick
     else if(elapsedTicks>=maxTicks) outcome="timeout";
     if(outcome){
       return {bossId,kind,skill,gear,party,seed,elapsedTicks,outcome,deathCause:outcome==="loss"?(v.lastDown?{reason:"encounter-down",details:v.lastDown,observedMove:current}:v.apep?.failed?{reason:"apep-heart-defense-failed"}:a.hp<=0 && lastHurt?.actor===1 && f.t-lastHurt.t<0.12?lastHurt:{reason:"encounter-failed",lastObservedHurt:lastHurt}):null,
+        ...(timingProfile ? {timingProfile,responseLog} : {}),
         simulatedSeconds:f.t-start,actorHp:[a.hp,ally.hp],bossHp:lastBossHp,opening:snapshot,moves,phases,casts,outgoing,outgoingHits,hurtEvents,mechanicInputs,
         ...(eventTrace ? {comparedFrames:parityFrames.length,hpMoveTraceSha256:await sha256(parityFrames),
           damageEvents,terminalEvents}: {})};
     }
     previous={move:current,x:f.boss?.x??v.x};
     if(elapsedTicks%reactions[skill]===0) plan(f,v,a); else actions=[];
+    if(timingProfile && bossId==="xbalanque"){
+      const child = v.child || v.card;
+      const clock = v.childTick ?? v.tick;
+      if(!["XB01","XB02","XB03"].includes(child) || !Number.isFinite(clock)){
+        warning=null;
+        continue;
+      }
+      const identity=[v.card,child,elapsedTicks-clock].join("/");
+      if(warning?.identity!==identity && (Object.keys(v.areas??{}).length||Object.keys(v.rays??{}).length)){
+        const bx=f.boss?.x??v.x;
+        if(!Number.isFinite(bx)) throw new Error("Missing Xbalanque position");
+        warning={identity,child,observedAt:elapsedTicks,observedCastTick:clock,
+          due:elapsedTicks+timingProfile.reaction+timingProfile.delay,
+          goal:bx+(a.x<=bx?48:-48),deliveredAt:null};
+        responseLog.push(warning);
+      }
+      if(warning && warning.identity===identity){
+        actions=actions.filter(action=>action!=="jump"&&action!=="dodge");
+        if(elapsedTicks>=warning.due){
+          if(warning.deliveredAt===null) warning.deliveredAt=elapsedTicks;
+          if (Math.abs(a.x-warning.goal)>3){
+            input.left=a.x>warning.goal;input.right=a.x<warning.goal;
+          }
+        }
+      }
+    }
   }
 }

@@ -211,7 +211,20 @@ return function(C)
   return a.hp>0 and a.x+9>=shape.lo and a.x-9<=shape.hi
     and a.y<=shape.y+5 and a.y>shape.y-shape.height
  end
+ -- Hit shapes last for one simulation step, including an arrow's contact frame.
+ local activeShapes=setmetatable({},{__mode='k'})
+ local function rememberHit(c,left,top,right,bottom)
+  local list=activeShapes[c]
+  if not list then list={};activeShapes[c]=list end
+  list[#list+1]={left,top,right-left,bottom-top}
+ end
+ local function drawHitShapes(f,c,camera)
+  for _,z in ipairs(activeShapes[c] or {}) do
+   f.draws[#f.draws+1]={kind='rect',x=z[1]-camera,y=z[2],w=z[3],h=z[4],color='#ed956e',opacity=.30}
+  end
+ end
  local function wave(s,w,c,index,shape,element)
+  rememberHit(c,shape.lo,shape.y-shape.height,shape.hi,shape.y)
   for _,a in ipairs(s.actors) do if contains(shape,a) then hurt(s,w,c,index,a,element,c.move.damage) end end
  end
  local function shapeFor(c,index,previewX)
@@ -241,6 +254,7 @@ return function(C)
    if t>=p.endTick or p.x<0 or p.x>960 then table.remove(c.arrows,index)
    else
     local x=p.x+c.dir*p.speed
+    rememberHit(c,math.min(p.x,x)-p.radius,p.y-p.radius,math.max(p.x,x)+p.radius,p.y+p.radius)
     for _,a in ipairs(s.actors) do
      if a.hp>0 and a.x+9>=math.min(x,p.x)-p.radius and a.x-9<=math.max(x,p.x)+p.radius
        and a.y-8>=p.y-p.radius and a.y-82<=p.y+p.radius then
@@ -282,6 +296,7 @@ return function(C)
    return
   end
   local c=w.cast;c.tick=c.tick+1;local t=c.tick
+  activeShapes[c]=nil
   local id=c.id
   if id=='WC10' and t<=84 and not c.cancelled and
       (w.marks[c.target]~='electro' or not castTarget(s,c)) then
@@ -483,14 +498,24 @@ return function(C)
   if e.hp<=0 then return end
   local ink=(w.form>1 and '#b595f2' or '#71bffe')
   if c then
+   drawHitShapes(f,c,s.camera)
    for _,warn in ipairs(warnings(c,previewX)) do local b=warn.shape
-    rect(b.lo,b.y-6,b.hi-b.lo,6,'#352942')
-    rect(b.lo+3,b.y-4,math.max(1,b.hi-b.lo-6),3,warn.active and '#fa8d72' or '#ffe5ac')
+    if not warn.active then
+     local top=b.y-b.height
+     rect(b.lo,top,b.hi-b.lo,2,'#c1ab91')
+     rect(b.lo,top,2,b.height,'#c1ab91')
+     rect(b.hi-2,top,2,b.height,'#c1ab91')
+     rect(b.lo,b.y-6,b.hi-b.lo,6,'#352942')
+     rect(b.lo+3,b.y-4,math.max(1,b.hi-b.lo-6),3,'#ffe5ac')
+    end
    end
-   if c.id=='WC01' or c.id=='WC03' then
-    if c.tick<60 then
-     local x=c.dir==1 and c.origin or 0;local width=c.dir==1 and 960-c.origin or c.origin
-     rect(x,c.floor-(c.id=='WC03' and 26 or 79),width,2,'#f9deb2')
+   for index,win in ipairs(c.move.windows) do
+    if win[3]=='spawn' and c.tick>=math.max(0,win[1]-(index==1 and 60 or 30)) and c.tick<win[1] then
+     local low=c.id=='WC03'
+     local y=c.floor-(low and 26 or 79)
+     local x=c.dir==1 and c.origin+28 or 0
+     local width=c.dir==1 and 960-x or c.origin-28
+     rect(x,y,width,2,'#f9deb2')
     end
    end
    for _,p in ipairs(c.arrows) do

@@ -50,7 +50,7 @@ def play(url):
             place(party.actors[1], fireballs.child.origin + fireballs.child.dir * 155)
             party.actors[1].inv = 0
         before = [p.actors[1].hp for p in (s, t)]
-        at('XB03', 119)
+        at('XB03', 146)
         counts = [contacts(p, 'XB03', fireballs) for p in (s, t)]
         assert counts == [[1, 2, 3], [1, 2, 3]]
         assert all(p.actors[1].hp < previous for p, previous in zip((s, t), before))
@@ -110,8 +110,8 @@ def play(url):
 
         for party in (s, t):
             party.actors[1].inv = 400
-        combo = at('XB07', 108, 'A')
-        assert combo.childIndex == 2 and combo.child.key == 'XB02' and combo.child.offset == 108
+        combo = at('XB07', 148, 'A')
+        assert combo.childIndex == 2 and combo.child.key == 'XB02' and combo.child.offset == 148
         pair = [native(core.frame(p, 'sprite').endgameRun) for p in (s, t)]
         assert all(f['variant'] == 'A' and f['childTick'] == 0 for f in pair)
         assert pair[0]['targetSlot'] == pair[1]['targetSlot'] and pair[0]['areas'] == pair[1]['areas']

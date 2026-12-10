@@ -1,0 +1,50 @@
+{
+  "stage": {
+    "stage": "MAPLE_R472",
+    "loadTier": "high",
+    "sha256": "083ce7bbec66af13b697b37af918623321f234c5dc8ab9eae1a3a55b9445af14",
+    "baseStage": "MAPLE_R471",
+    "baseSha256": "519acc8410b9cbc5a2cd66fb9fe6d19b87edc456d34eaa5198be5615ff75efb6",
+    "sourceCommit": "9c3aedf993796a3a1bf51b3c04ac3e36c51d4efe",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleLogic009"
+    ]
+  },
+  "verifiedReadback": 57,
+  "geometry": {
+    "cases": 30,
+    "frames": 8652,
+    "activeFrames": 916,
+    "oldFailed": 916,
+    "newFailed": 0,
+    "maxMissingPx": 0,
+    "maxExtraPx": 0,
+    "timingErrorFrames": 0,
+    "webEquivalent": true,
+    "oldJson": "15dee5db283f3e46a6d56da2a04fb894b8ea3e8cdd67e6ddf759baf34be8a66a",
+    "newJson": "ccbeff6eb8df72159a70a19773dcca993019be152af21cf4e8e31a47688fafa0"
+  },
+  "wc04": {
+    "frames": 696,
+    "peakAt640": 1733,
+    "minWidth": 640,
+    "sha256": "b2e642ab80914720106e01671ded16b7951533e0f995e7c45d692c03a9f797a5"
+  },
+  "regressions": {
+    "field": {
+      "count": 50,
+      "sha256": "bec78433289cf22a7578cbb1df68f561399974660bd7c817682c58b09f0f4f0d"
+    },
+    "weekly": {
+      "count": 16,
+      "sha256": "a36c1e96b5127446ce6e90a6faa91e2fa4bea3a593e0785a8498fa1ec86c5ffa"
+    },
+    "ordinary": {
+      "count": 175,
+      "sha256": "d1a75090d451420d851a8576696770f3b8324f3e8a444e6c57cf8d45eb7bfd24"
+    }
+  },
+  "nativeSoloChecked": false,
+  "containerVerified": true
+}
