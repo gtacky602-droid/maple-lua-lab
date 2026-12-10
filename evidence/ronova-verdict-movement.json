@@ -1,0 +1,376 @@
+{
+  "mode": "extreme",
+  "tickRate": 60,
+  "fixedStart": "Select each original card before tick zero with the normal match scheduler.",
+  "movement": "Standard left/right input after tick zero; no dodge or position override during the card.",
+  "checks": {
+    "RN05": {
+      "firstLethalTick": 132,
+      "stationaryFailureTick": 132,
+      "routes": [
+        {
+          "start": 48,
+          "controlled": "player",
+          "lockX": 70,
+          "endX": 118.0,
+          "safeAtTick": 122,
+          "timeSpareTicks": 10,
+          "warningAtTick": 0
+        },
+        {
+          "start": 206,
+          "controlled": "player",
+          "lockX": 206.0,
+          "endX": 251.5,
+          "safeAtTick": 115,
+          "timeSpareTicks": 17,
+          "warningAtTick": 0
+        },
+        {
+          "start": 370,
+          "controlled": "player",
+          "lockX": 370.0,
+          "endX": 415.5,
+          "safeAtTick": 115,
+          "timeSpareTicks": 17,
+          "warningAtTick": 0
+        },
+        {
+          "start": 480,
+          "controlled": "player",
+          "lockX": 480.0,
+          "endX": 434.5,
+          "safeAtTick": 115,
+          "timeSpareTicks": 17,
+          "warningAtTick": 0
+        },
+        {
+          "start": 595,
+          "controlled": "player",
+          "lockX": 595.0,
+          "endX": 549.5,
+          "safeAtTick": 115,
+          "timeSpareTicks": 17,
+          "warningAtTick": 0
+        },
+        {
+          "start": 754,
+          "controlled": "player",
+          "lockX": 754.0,
+          "endX": 708.5,
+          "safeAtTick": 115,
+          "timeSpareTicks": 17,
+          "warningAtTick": 0
+        },
+        {
+          "start": 912,
+          "controlled": "player",
+          "lockX": 890,
+          "endX": 842.0,
+          "safeAtTick": 122,
+          "timeSpareTicks": 10,
+          "warningAtTick": 0
+        },
+        {
+          "start": 48,
+          "controlled": "companion",
+          "lockX": 70,
+          "endX": 118.0,
+          "safeAtTick": 122,
+          "timeSpareTicks": 10,
+          "warningAtTick": 0
+        },
+        {
+          "start": 206,
+          "controlled": "companion",
+          "lockX": 206.0,
+          "endX": 251.5,
+          "safeAtTick": 115,
+          "timeSpareTicks": 17,
+          "warningAtTick": 0
+        },
+        {
+          "start": 370,
+          "controlled": "companion",
+          "lockX": 370.0,
+          "endX": 415.5,
+          "safeAtTick": 115,
+          "timeSpareTicks": 17,
+          "warningAtTick": 0
+        },
+        {
+          "start": 480,
+          "controlled": "companion",
+          "lockX": 480.0,
+          "endX": 434.5,
+          "safeAtTick": 115,
+          "timeSpareTicks": 17,
+          "warningAtTick": 0
+        },
+        {
+          "start": 595,
+          "controlled": "companion",
+          "lockX": 595.0,
+          "endX": 549.5,
+          "safeAtTick": 115,
+          "timeSpareTicks": 17,
+          "warningAtTick": 0
+        },
+        {
+          "start": 754,
+          "controlled": "companion",
+          "lockX": 754.0,
+          "endX": 708.5,
+          "safeAtTick": 115,
+          "timeSpareTicks": 17,
+          "warningAtTick": 0
+        },
+        {
+          "start": 912,
+          "controlled": "companion",
+          "lockX": 890,
+          "endX": 842.0,
+          "safeAtTick": 122,
+          "timeSpareTicks": 10,
+          "warningAtTick": 0
+        }
+      ]
+    },
+    "RN06": {
+      "firstLethalTick": 708,
+      "stationaryFailureTick": 708,
+      "routes": [
+        {
+          "start": 48,
+          "controlled": "player",
+          "objectiveAtTick": 0,
+          "collectedAtTick": 258,
+          "timeSpareTicks": 402
+        },
+        {
+          "start": 206,
+          "controlled": "player",
+          "objectiveAtTick": 0,
+          "collectedAtTick": 213,
+          "timeSpareTicks": 447
+        },
+        {
+          "start": 370,
+          "controlled": "player",
+          "objectiveAtTick": 0,
+          "collectedAtTick": 254,
+          "timeSpareTicks": 406
+        },
+        {
+          "start": 480,
+          "controlled": "player",
+          "objectiveAtTick": 0,
+          "collectedAtTick": 285,
+          "timeSpareTicks": 375
+        },
+        {
+          "start": 595,
+          "controlled": "player",
+          "objectiveAtTick": 0,
+          "collectedAtTick": 252,
+          "timeSpareTicks": 408
+        },
+        {
+          "start": 754,
+          "controlled": "player",
+          "objectiveAtTick": 0,
+          "collectedAtTick": 213,
+          "timeSpareTicks": 447
+        },
+        {
+          "start": 912,
+          "controlled": "player",
+          "objectiveAtTick": 0,
+          "collectedAtTick": 258,
+          "timeSpareTicks": 402
+        },
+        {
+          "start": 48,
+          "controlled": "companion",
+          "objectiveAtTick": 0,
+          "collectedAtTick": 258,
+          "timeSpareTicks": 402
+        },
+        {
+          "start": 206,
+          "controlled": "companion",
+          "objectiveAtTick": 0,
+          "collectedAtTick": 213,
+          "timeSpareTicks": 447
+        },
+        {
+          "start": 370,
+          "controlled": "companion",
+          "objectiveAtTick": 0,
+          "collectedAtTick": 254,
+          "timeSpareTicks": 406
+        },
+        {
+          "start": 480,
+          "controlled": "companion",
+          "objectiveAtTick": 0,
+          "collectedAtTick": 285,
+          "timeSpareTicks": 375
+        },
+        {
+          "start": 595,
+          "controlled": "companion",
+          "objectiveAtTick": 0,
+          "collectedAtTick": 252,
+          "timeSpareTicks": 408
+        },
+        {
+          "start": 754,
+          "controlled": "companion",
+          "objectiveAtTick": 0,
+          "collectedAtTick": 213,
+          "timeSpareTicks": 447
+        },
+        {
+          "start": 912,
+          "controlled": "companion",
+          "objectiveAtTick": 0,
+          "collectedAtTick": 258,
+          "timeSpareTicks": 402
+        }
+      ]
+    },
+    "RN08": {
+      "firstLethalTick": 840,
+      "stationaryFailureTick": 840,
+      "routes": [
+        {
+          "start": 48,
+          "controlled": "player",
+          "collectedAtTick": 450,
+          "gateX": 736,
+          "gateAtTick": 612,
+          "insideAtTick": 612,
+          "timeSpareTicks": 228
+        },
+        {
+          "start": 206,
+          "controlled": "player",
+          "collectedAtTick": 405,
+          "gateX": 736,
+          "gateAtTick": 612,
+          "insideAtTick": 612,
+          "timeSpareTicks": 228
+        },
+        {
+          "start": 370,
+          "controlled": "player",
+          "collectedAtTick": 446,
+          "gateX": 736,
+          "gateAtTick": 612,
+          "insideAtTick": 612,
+          "timeSpareTicks": 228
+        },
+        {
+          "start": 480,
+          "controlled": "player",
+          "collectedAtTick": 477,
+          "gateX": 736,
+          "gateAtTick": 612,
+          "insideAtTick": 612,
+          "timeSpareTicks": 228
+        },
+        {
+          "start": 595,
+          "controlled": "player",
+          "collectedAtTick": 444,
+          "gateX": 224,
+          "gateAtTick": 612,
+          "insideAtTick": 612,
+          "timeSpareTicks": 228
+        },
+        {
+          "start": 754,
+          "controlled": "player",
+          "collectedAtTick": 405,
+          "gateX": 224,
+          "gateAtTick": 612,
+          "insideAtTick": 612,
+          "timeSpareTicks": 228
+        },
+        {
+          "start": 912,
+          "controlled": "player",
+          "collectedAtTick": 450,
+          "gateX": 224,
+          "gateAtTick": 612,
+          "insideAtTick": 612,
+          "timeSpareTicks": 228
+        },
+        {
+          "start": 48,
+          "controlled": "companion",
+          "collectedAtTick": 450,
+          "gateX": 736,
+          "gateAtTick": 612,
+          "insideAtTick": 612,
+          "timeSpareTicks": 228
+        },
+        {
+          "start": 206,
+          "controlled": "companion",
+          "collectedAtTick": 405,
+          "gateX": 736,
+          "gateAtTick": 612,
+          "insideAtTick": 612,
+          "timeSpareTicks": 228
+        },
+        {
+          "start": 370,
+          "controlled": "companion",
+          "collectedAtTick": 446,
+          "gateX": 736,
+          "gateAtTick": 612,
+          "insideAtTick": 612,
+          "timeSpareTicks": 228
+        },
+        {
+          "start": 480,
+          "controlled": "companion",
+          "collectedAtTick": 477,
+          "gateX": 736,
+          "gateAtTick": 612,
+          "insideAtTick": 612,
+          "timeSpareTicks": 228
+        },
+        {
+          "start": 595,
+          "controlled": "companion",
+          "collectedAtTick": 444,
+          "gateX": 224,
+          "gateAtTick": 612,
+          "insideAtTick": 612,
+          "timeSpareTicks": 228
+        },
+        {
+          "start": 754,
+          "controlled": "companion",
+          "collectedAtTick": 405,
+          "gateX": 224,
+          "gateAtTick": 612,
+          "insideAtTick": 612,
+          "timeSpareTicks": 228
+        },
+        {
+          "start": 912,
+          "controlled": "companion",
+          "collectedAtTick": 450,
+          "gateX": 224,
+          "gateAtTick": 612,
+          "insideAtTick": 612,
+          "timeSpareTicks": 228
+        }
+      ]
+    }
+  }
+}
