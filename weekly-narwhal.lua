@@ -574,6 +574,23 @@ return function(C)
    if warn.at<=c.t then rect((z.lo+z.hi)/2-6,z.y-z.h,12,z.h,color,.68) end
    v.warnings[#v.warnings+1]={lo=z.lo,hi=z.hi,y=z.y,h=z.h,starts=warn.at}
   end
+  if c and (c.id=='WV09' or c.id=='WV12') and c.move and c.move.launches then
+   for _,at in ipairs(c.move.launches) do
+    if c.t<at and at-c.t<=36 then
+     local ox=shadow and shadow.x or spec.center
+     local od=shadow and shadow.dir or 1
+     for step=1,9 do
+      local rx=ox+od*(step*34)
+      if rx>=20 and rx<=940 then rect(rx-6,spec.floorY-46,12,3,violet,.68) end
+     end
+     break
+    end
+   end
+  end
+  if b.incoming then
+   rect(60,spec.floorY-140,840,6,'#ff8395',.85)
+   rect(60,spec.floorY-12,840,6,'#ff8395',.85)
+  end
   if c and c.shots then for _,p in ipairs(c.shots) do
    rect(p.drawX-p.radius,p.y-7,2*p.radius,14,p.type=='jelly' and blue or violet)
    rect(p.drawX-8,p.y-12,19,8,white)

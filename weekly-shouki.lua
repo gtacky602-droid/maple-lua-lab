@@ -844,9 +844,14 @@ return function(C)
   table.move(f.draws,1,#f.draws,#bodyFrame.draws+1,bodyFrame.draws)
   f.draws=bodyFrame.draws
   for _,p in ipairs(w.floors) do
-   rect(p.x-p.width/2,y-5,p.width,10,p.element=='pyro' and '#ff9966' or '#99eaff')
-   rect(p.x-p.width/2,y-7,p.width,6,colors[p.element])
-   for dx=4,p.width-4,13 do rect(p.x-p.width/2+dx,y-11,(p.element=='cryo' and 6 or 4),7,colors[p.element]) end
+   local rem=p.expires-w.clock
+   local fade=rem<=12 and math.max(.15,rem/12) or 1
+   local h=math.max(2,math.floor(10*fade))
+   rect(p.x-p.width/2,y-math.floor(h/2),p.width,h,p.element=='pyro' and '#ff9966' or '#99eaff',fade)
+   rect(p.x-p.width/2,y-math.max(2,math.floor(7*fade)),p.width,math.max(2,math.floor(6*fade)),colors[p.element],fade)
+   if rem>12 then
+    for dx=4,p.width-4,13 do rect(p.x-p.width/2+dx,y-11,(p.element=='cryo' and 6 or 4),7,colors[p.element]) end
+   end
   end
   drawImpactMarks(w,c,spec,castShape,rect)
   b.warnings={}
@@ -876,6 +881,10 @@ return function(C)
      rect(c.origin-spread-2,high-2,5,4,color)
      rect(c.origin+spread-2,high-2,5,4,color)
      rect(c.origin-2,high-spread,4,5,color)
+     for step=1,8 do
+      local rx=c.origin+c.dir*(step*34)
+      if rx>=20 and rx<=940 then rect(rx-5,high-1,10,2,color,.62) end
+     end
     end
    end
   end

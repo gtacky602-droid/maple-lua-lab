@@ -807,7 +807,20 @@ return function(C)
    end
    if c.id=='WS07' then
     for _,warn in ipairs(bounds) do iceEdge(rect,warn.shape,warn.active) end
-   elseif c.id=='WS14' then windRoute(rect,c) end
+   elseif c.id=='WS14' then windRoute(rect,c)
+   elseif (c.id=='WS02' or c.id=='WS04' or c.id=='WS11' or c.id=='WS13') and c.move.launches then
+    local py=c.id=='WS11' and c.floor-30 or c.floor-52
+    for _,at in ipairs(c.move.launches) do
+     if c.t<at and at-c.t<=48 then
+      local col=element=='cryo' and '#9fe9ff' or '#ff9d6e'
+      for step=1,9 do
+       local rx=c.origin+c.dir*(step*32)
+       if rx>=20 and rx<=940 then rect(rx-6,py-1,12,3,col,.65) end
+      end
+      break
+     end
+    end
+   end
    if c.id=='WS04' and c.t>=117 and c.t<147 then text(c.origin+c.dir*205,c.floor-65,'↶ 折り返し','#e9faff') end
    if c.id=='WS05' and c.t<102 then rect(c.dest-38,c.floor-6,76,6,pale[element]) end
    for _,p in ipairs(c.projectiles) do
