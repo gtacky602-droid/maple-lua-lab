@@ -480,6 +480,7 @@ return function(C,M)
   end
   if previousAvoid then return previousAvoid(s,a) end
  end
+ local framedLandings={WT01=true,WT08=true,WT13=true,WT15=true}
  local function painter(f,s)
   return function(x,y,width,height,color,opacity)
    if width<=0 or height<=0 then return end
@@ -674,9 +675,9 @@ return function(C,M)
   if not transient[c.key] and c.key~='WT03' and c.key~='WT05' then
    v.warnings=M.warnings(w,spec,c)
    for index=1,#v.warnings do
-    local z=v.warnings[c.key=='WT01' and #v.warnings-index+1 or index]
+    local z=v.warnings[framedLandings[c.key] and #v.warnings-index+1 or index]
     local alpha=c.t>=z.at and 1 or .69
-    if c.key=='WT01' then
+    if framedLandings[c.key] then
      local left,right=math.max(0,z.lo),math.min(960,z.hi)
      local top,bottom=z.y-z.h,z.y+5
      local color=c.t>=z.at and '#ff865c' or '#ffdd83'

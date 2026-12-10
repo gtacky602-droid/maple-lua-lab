@@ -7,7 +7,7 @@ import audit_boss_reaction_routes as engine
 from audit_capitano_close_timing import packed_runtime
 
 
-def setup(x):
+def setup(x, key="WT01", upper=False):
     C = engine.C
     s = C.new(12)
     C.action(s, "story_start")
@@ -19,9 +19,17 @@ def setup(x):
     s.actors[2].hp = 0
     a.x, a.y, a.vy, a.ground, a.inv = x, spec.floorY, 0, True, 0
     w.pawnsDone, w.rest, w.cast, w.stage = True, 0, None, "king"
-    w.index = list(spec.kingOrder.values()).index("WT01") + 1
+    if key in ("WT08", "WT13", "WT15"):
+        w.stage = "queen" if key == "WT08" else "royal"
+        w.king.hp, w.queen.hp = spec.kingHp, spec.queenHp
+        order = spec.queenOrder if w.stage == "queen" else spec.royalOrder
+    else:
+        order = spec.kingOrder
+    if upper:
+        a.y = spec.board.top
+    w.index = list(order.values()).index(key) + 1
     engine.step(s)
-    assert w.cast.key == "WT01"
+    assert w.cast.key == key
     return s, w, spec, a
 
 

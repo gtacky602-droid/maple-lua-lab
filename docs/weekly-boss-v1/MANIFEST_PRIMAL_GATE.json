@@ -51,7 +51,7 @@
     {"id":"WT10","title":"王剣・体当り・旋斬","boss":"game_before_gate","kind":"fixed","total_ticks":330,"lock_ticks":[42],"active_windows":[[84,90],[144,150],[210,222]],"recovery":[258,330],"hit_cap":3},
     {"id":"WT11","title":"跳馬落剣と城列","boss":"game_before_gate","kind":"fixed","total_ticks":420,"lock_ticks":[54,174],"active_windows":[[120,132]],"recovery":[336,420],"projectiles":[{"spawn_ticks":[210,246],"ttl_ticks":72}],"hit_cap":3},
     {"id":"WT12","title":"女王の雷槍と水馬","boss":"game_before_gate","kind":"fixed","total_ticks":330,"lock_ticks":[42,132],"active_windows":[[90,102],[186,198]],"recovery":[240,330],"hit_cap":2},
-    {"id":"WT13","title":"水兵の内外環","boss":"game_before_gate","kind":"fixed","total_ticks":300,"lock_ticks":[42],"active_windows":[[108,120],[198,210]],"recovery":[240,300],"hit_cap":2},
+    {"id":"WT13","title":"水兵の内外環","boss":"game_before_gate","kind":"fixed","total_ticks":300,"lock_ticks":[41],"active_windows":[[108,120],[198,210]],"recovery":[240,300],"hit_cap":2},
     {"id":"WT14","title":"水渦と火炎追走","boss":"game_before_gate","kind":"fixed","total_ticks":480,"lock_ticks":[48,180],"active_windows":[[228,288]],"recovery":[324,480],"hit_cap":1,"control_regions":[{"active":[96,300],"speed_floor_ratio":0.7,"forced_movement":false}]},
     {"id":"WT15","title":"轟音の礼砲","boss":"game_before_gate","kind":"fixed","total_ticks":360,"lock_ticks":[60],"active_windows":[[150,162],[228,240]],"recovery":[276,360],"hit_cap":2},
     {"id":"WT16","title":"キングのチェックメイト","boss":"game_before_gate","kind":"event_state","deadline_ticks":720,"freeze_required":100,"on_success":"WT18","failure_window":[720,726],"failure_end":840,"normal_damage_failure":true},
