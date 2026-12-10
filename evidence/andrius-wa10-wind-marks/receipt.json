@@ -1,0 +1,281 @@
+{
+  "stage": "MAPLE_R514",
+  "sha256": "71420603bfae40fc8c304c8461f03623481036524c301e44686949704fbb79c5",
+  "baseSha256": "3604096eabaea655f47ef6dfc2ec06a42bf530199195dd44b43ffec7b7ce0bf7",
+  "loadTier": "high",
+  "scripts": 57,
+  "changed": [
+    "MapleLogic009"
+  ],
+  "regression": {
+    "field": 50,
+    "weekly": 16,
+    "ordinary": 175
+  },
+  "geometry": {
+    "web": [
+      {
+        "facing": -1,
+        "frames_checked": 252,
+        "hit_periods": [
+          {
+            "start": 108,
+            "end": 119,
+            "preceding_warning_start": 1,
+            "warning_to_hit_seconds": 1.7833
+          },
+          {
+            "start": 138,
+            "end": 149,
+            "preceding_warning_start": 120,
+            "warning_to_hit_seconds": 0.3
+          },
+          {
+            "start": 168,
+            "end": 179,
+            "preceding_warning_start": 150,
+            "warning_to_hit_seconds": 0.3
+          }
+        ]
+      },
+      {
+        "facing": 1,
+        "frames_checked": 252,
+        "hit_periods": [
+          {
+            "start": 108,
+            "end": 119,
+            "preceding_warning_start": 1,
+            "warning_to_hit_seconds": 1.7833
+          },
+          {
+            "start": 138,
+            "end": 149,
+            "preceding_warning_start": 120,
+            "warning_to_hit_seconds": 0.3
+          },
+          {
+            "start": 168,
+            "end": 179,
+            "preceding_warning_start": 150,
+            "warning_to_hit_seconds": 0.3
+          }
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "facing": -1,
+        "frames_checked": 252,
+        "hit_periods": [
+          {
+            "start": 108,
+            "end": 119,
+            "preceding_warning_start": 1,
+            "warning_to_hit_seconds": 1.7833
+          },
+          {
+            "start": 138,
+            "end": 149,
+            "preceding_warning_start": 120,
+            "warning_to_hit_seconds": 0.3
+          },
+          {
+            "start": 168,
+            "end": 179,
+            "preceding_warning_start": 150,
+            "warning_to_hit_seconds": 0.3
+          }
+        ]
+      },
+      {
+        "facing": 1,
+        "frames_checked": 252,
+        "hit_periods": [
+          {
+            "start": 108,
+            "end": 119,
+            "preceding_warning_start": 1,
+            "warning_to_hit_seconds": 1.7833
+          },
+          {
+            "start": 138,
+            "end": 149,
+            "preceding_warning_start": 120,
+            "warning_to_hit_seconds": 0.3
+          },
+          {
+            "start": 168,
+            "end": 179,
+            "preceding_warning_start": 150,
+            "warning_to_hit_seconds": 0.3
+          }
+        ]
+      }
+    ]
+  },
+  "waves": [
+    {
+      "direction": -1,
+      "start": 108,
+      "end": 119,
+      "minVisibleRasterPixelsLeftMiddleRight": [
+        69,
+        45,
+        106
+      ]
+    },
+    {
+      "direction": -1,
+      "start": 138,
+      "end": 149,
+      "minVisibleRasterPixelsLeftMiddleRight": [
+        326,
+        80,
+        402
+      ]
+    },
+    {
+      "direction": -1,
+      "start": 168,
+      "end": 179,
+      "minVisibleRasterPixelsLeftMiddleRight": [
+        499,
+        99,
+        877
+      ]
+    },
+    {
+      "direction": 1,
+      "start": 108,
+      "end": 119,
+      "minVisibleRasterPixelsLeftMiddleRight": [
+        69,
+        46,
+        106
+      ]
+    },
+    {
+      "direction": 1,
+      "start": 138,
+      "end": 149,
+      "minVisibleRasterPixelsLeftMiddleRight": [
+        301,
+        74,
+        273
+      ]
+    },
+    {
+      "direction": 1,
+      "start": 168,
+      "end": 179,
+      "minVisibleRasterPixelsLeftMiddleRight": [
+        745,
+        101,
+        561
+      ]
+    }
+  ],
+  "stationaryDamageCases": [
+    {
+      "case": "inside",
+      "x": 480,
+      "feet": 480,
+      "frames": 252,
+      "ticks": [
+        [
+          108,
+          140,
+          128
+        ],
+        [
+          168,
+          128,
+          116
+        ]
+      ],
+      "hp_trace_sha256": "41e30ff9a8c3f8c3366e543e4d56933096532aa47e1be96cda7c5445d732add6"
+    },
+    {
+      "case": "left-edge-overlap",
+      "x": 235,
+      "feet": 480,
+      "frames": 252,
+      "ticks": [
+        [
+          108,
+          140,
+          128
+        ],
+        [
+          168,
+          128,
+          116
+        ]
+      ],
+      "hp_trace_sha256": "41e30ff9a8c3f8c3366e543e4d56933096532aa47e1be96cda7c5445d732add6"
+    },
+    {
+      "case": "right-edge-overlap",
+      "x": 725,
+      "feet": 480,
+      "frames": 252,
+      "ticks": [
+        [
+          108,
+          140,
+          128
+        ],
+        [
+          168,
+          128,
+          116
+        ]
+      ],
+      "hp_trace_sha256": "41e30ff9a8c3f8c3366e543e4d56933096532aa47e1be96cda7c5445d732add6"
+    },
+    {
+      "case": "outside",
+      "x": 810,
+      "feet": 480,
+      "frames": 252,
+      "ticks": [],
+      "hp_trace_sha256": "01d367de3b3e63cc13cfc594f65427fcedf5030a4475218a251ee9d0ee87abb4"
+    },
+    {
+      "case": "upper-platform",
+      "x": 480,
+      "feet": 356.8,
+      "frames": 252,
+      "ticks": [],
+      "hp_trace_sha256": "01d367de3b3e63cc13cfc594f65427fcedf5030a4475218a251ee9d0ee87abb4"
+    }
+  ],
+  "rawEvidenceDirectory": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-native-r514-andrius-wind-marks",
+  "realGameVerified": false,
+  "frameComparison": {
+    "pairedFrames": 384,
+    "identicalFields": [
+      "dir",
+      "t",
+      "origin",
+      "camera",
+      "heroHP",
+      "allyHP",
+      "bossHP"
+    ],
+    "profiles": {
+      "R513": {
+        "maxRects": 5504,
+        "minWidth": 496,
+        "maxWidth": 608
+      },
+      "R514": {
+        "maxRects": 5504,
+        "minWidth": 496,
+        "maxWidth": 608
+      }
+    }
+  },
+  "inputSheetSHA256": "f854e1ebbbabfef80d72e4880d3d0bc0f7ee6b64b6da88f64f9f8cf9390640a3"
+}
