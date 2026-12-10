@@ -2,6 +2,8 @@ return function(C,D)
  local controller={}
  local previousAvoid=C.aiAvoidTarget
  local mint,gold,shadow='#c2ecc2','#f4dd98','#534f3a'
+ -- Attack colour: drawn only on ticks that test a hit, around exactly the tested area.
+ local strike='#ffb27a'
  local function clamp(x,lo,hi) return math.max(lo,math.min(hi,x)) end
  local function ownLog(s,w,key,actor,n) C.combatEvent(s,'apep:'..key,actor or 0,w.primary.id,n or 0) end
  local function log(s,w,key,actor,n)
@@ -399,6 +401,10 @@ return function(C,D)
    for i=0,n do rect(x1+(x2-x1)*i/n,y1+(y2-y1)*i/n,size,size,color) end
   end
   local y=spec.floorY
+  local function frame(x,top,width,height)
+   rect(x,top,width,3,strike);rect(x,top+height-3,width,3,strike)
+   rect(x,top,3,height,strike);rect(x+width-3,top,3,height,strike)
+  end
   local pose,fold=guardianPose(c,stage,w.stageTick,spec)
   if stage=='dark' or stage=='expose' and w.stageTick<52 then
    if not e.underground or stage=='expose' then
@@ -436,7 +442,8 @@ return function(C,D)
    local a=hint.b;local on=hint.at<=c.t
    rect(a.lo,a.y-5,a.hi-a.lo,5,on and mint or gold)
    rect(a.lo,a.y-a.h,3,a.h,shadow);rect(a.hi-3,a.y-a.h,3,a.h,shadow)
-   if on then rect((a.lo+a.hi)/2-8,a.y-a.h,16,a.h,stage=='dark' and '#b7a786' or mint,.70) end
+   -- inside() accepts feet up to 5 px below the band line; that strip is above the floor only on a platform.
+   if on then rect((a.lo+a.hi)/2-8,a.y-a.h,16,a.h,stage=='dark' and '#b7a786' or mint,.70);frame(a.lo,a.y-a.h,a.hi-a.lo,a.h+(a.y<y and 5 or 0)) end
    b.warnings[#b.warnings+1]={lo=a.lo,hi=a.hi,y=a.y,h=a.h,at=hint.at}
   end
   if c and c.id=='WP14' and c.move and c.move.launches then
@@ -451,6 +458,8 @@ return function(C,D)
    end
   end
   if c then for _,p in ipairs(c.shots) do
+   -- Body overlap test: |dx|<21 less the 8 px body half width, and 14 px above/below.
+   rect(p.x-13,p.y-14,26,28,strike,.42)
    rect(p.x-10,p.y-4,16,7,mint);rect(p.x-3,p.y-8,8,16,gold)
   end end
   if w.wave and w.wave.t>=spec.dome.show then
@@ -466,7 +475,21 @@ return function(C,D)
      rect(x+rule.safeHalf-3,y-rule.safeHeight,3,rule.safeHeight,mint,.65)
     else paintHeart(x,y,.36,rect) end
    end
-   if w.phase=='active' then
+   local t,pulse=w.wave.t-spec.moves.WP16.total,false
+   for _,window in ipairs(spec.moves.WP17.windows) do if t==window[1] then pulse=true end end
+   if pulse then
+    -- Only the first tick of each window tests the pulse. Outline the whole reachable
+    -- area (hero x20-940 with an 8 px body) and leave each dome box open.
+    local top=y-rule.safeHeight
+    rect(12,0,936,3,strike);rect(12,0,3,y,strike);rect(945,0,3,y,strike)
+    local edge=12
+    for _,x in ipairs(rule.x) do
+     rect(edge,y-3,x-rule.safeHalf-edge,3,strike)
+     rect(x-rule.safeHalf-3,top-3,3,rule.safeHeight+3,strike);rect(x+rule.safeHalf,top-3,3,rule.safeHeight+3,strike)
+     rect(x-rule.safeHalf-3,top-3,2*rule.safeHalf+6,3,strike)
+     edge=x+rule.safeHalf
+    end
+    rect(edge,y-3,948-edge,3,strike)
     local left=15
     for _,x in ipairs(rule.x) do
      rect(left,y-46,x-rule.safeHalf-left,7,gold);rect(left,y-37,x-rule.safeHalf-left,4,mint)
