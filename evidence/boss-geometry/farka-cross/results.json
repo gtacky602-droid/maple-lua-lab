@@ -1,0 +1,388 @@
+{
+  "cases": {
+    "FK04-L-solo-480": {
+      "frames": 183,
+      "failedTicks": 0,
+      "activeTicks": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "maxCueRectangles": 620,
+      "firstCue": 30,
+      "lead": 121,
+      "oldLead": 54,
+      "controlHits": [
+        [
+          151,
+          54,
+          140,
+          119,
+          402.0,
+          480
+        ]
+      ]
+    },
+    "FK04-R-solo-480": {
+      "frames": 183,
+      "failedTicks": 0,
+      "activeTicks": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "maxCueRectangles": 620,
+      "firstCue": 30,
+      "lead": 121,
+      "oldLead": 54,
+      "controlHits": [
+        [
+          151,
+          54,
+          140,
+          119,
+          558.0,
+          480
+        ]
+      ]
+    },
+    "FK04-L-solo-75": {
+      "frames": 183,
+      "failedTicks": 0,
+      "activeTicks": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "maxCueRectangles": 133,
+      "firstCue": 30,
+      "lead": 121,
+      "oldLead": 54,
+      "controlHits": [
+        [
+          151,
+          54,
+          140,
+          119,
+          40.0,
+          480
+        ]
+      ]
+    },
+    "FK04-R-solo-885": {
+      "frames": 183,
+      "failedTicks": 0,
+      "activeTicks": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "maxCueRectangles": 133,
+      "firstCue": 30,
+      "lead": 121,
+      "oldLead": 54,
+      "controlHits": [
+        [
+          151,
+          54,
+          140,
+          119,
+          920.0,
+          480
+        ]
+      ]
+    },
+    "FK04-L-chain-480": {
+      "frames": 129,
+      "failedTicks": 0,
+      "activeTicks": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "maxCueRectangles": 620,
+      "firstCue": 1,
+      "lead": 96,
+      "oldLead": 54,
+      "controlHits": [
+        [
+          97,
+          54,
+          140,
+          119,
+          402.0,
+          480
+        ]
+      ]
+    },
+    "FK04-R-chain-480": {
+      "frames": 129,
+      "failedTicks": 0,
+      "activeTicks": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "maxCueRectangles": 620,
+      "firstCue": 1,
+      "lead": 96,
+      "oldLead": 54,
+      "controlHits": [
+        [
+          97,
+          54,
+          140,
+          119,
+          558.0,
+          480
+        ]
+      ]
+    },
+    "FK04-L-chain-75": {
+      "frames": 129,
+      "failedTicks": 0,
+      "activeTicks": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "maxCueRectangles": 133,
+      "firstCue": 1,
+      "lead": 96,
+      "oldLead": 54,
+      "controlHits": [
+        [
+          97,
+          54,
+          140,
+          119,
+          40.0,
+          480
+        ]
+      ]
+    },
+    "FK04-R-chain-885": {
+      "frames": 129,
+      "failedTicks": 0,
+      "activeTicks": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "maxCueRectangles": 133,
+      "firstCue": 1,
+      "lead": 96,
+      "oldLead": 54,
+      "controlHits": [
+        [
+          97,
+          54,
+          140,
+          119,
+          920.0,
+          480
+        ]
+      ]
+    }
+  },
+  "fitted": {
+    "old-solo-1-0": {
+      "runs": 3175,
+      "width": 640,
+      "colorRuns": {
+        "#d2a65a": 0,
+        "#ffad73": 0,
+        "#80e8d7": 0
+      }
+    },
+    "old-solo-1-54": {
+      "runs": 3182,
+      "width": 640,
+      "colorRuns": {
+        "#d2a65a": 0,
+        "#ffad73": 0,
+        "#80e8d7": 0
+      }
+    },
+    "old-solo-1-66": {
+      "runs": 3976,
+      "width": 640,
+      "colorRuns": {
+        "#d2a65a": 0,
+        "#ffad73": 0,
+        "#80e8d7": 0
+      }
+    },
+    "packed-solo-1--1": {
+      "runs": 5187,
+      "width": 640,
+      "colorRuns": {
+        "#d2a65a": 349,
+        "#ffad73": 0,
+        "#80e8d7": 0
+      }
+    },
+    "packed-solo-1-0": {
+      "runs": 4054,
+      "width": 640,
+      "colorRuns": {
+        "#d2a65a": 349,
+        "#ffad73": 0,
+        "#80e8d7": 0
+      }
+    },
+    "packed-solo-1-54": {
+      "runs": 4227,
+      "width": 640,
+      "colorRuns": {
+        "#d2a65a": 167,
+        "#ffad73": 186,
+        "#80e8d7": 0
+      }
+    },
+    "packed-solo-1-66": {
+      "runs": 4161,
+      "width": 640,
+      "colorRuns": {
+        "#d2a65a": 0,
+        "#ffad73": 0,
+        "#80e8d7": 169
+      }
+    },
+    "old-chain-1-0": {
+      "runs": 3904,
+      "width": 640,
+      "colorRuns": {
+        "#d2a65a": 0,
+        "#ffad73": 0,
+        "#80e8d7": 0
+      }
+    },
+    "old-chain-1-54": {
+      "runs": 3182,
+      "width": 640,
+      "colorRuns": {
+        "#d2a65a": 0,
+        "#ffad73": 0,
+        "#80e8d7": 0
+      }
+    },
+    "old-chain-1-66": {
+      "runs": 3976,
+      "width": 640,
+      "colorRuns": {
+        "#d2a65a": 0,
+        "#ffad73": 0,
+        "#80e8d7": 0
+      }
+    },
+    "packed-chain-1--1": {
+      "runs": 5173,
+      "width": 640,
+      "colorRuns": {
+        "#d2a65a": 349,
+        "#ffad73": 0,
+        "#80e8d7": 0
+      }
+    },
+    "packed-chain-1-0": {
+      "runs": 4780,
+      "width": 640,
+      "colorRuns": {
+        "#d2a65a": 349,
+        "#ffad73": 0,
+        "#80e8d7": 0
+      }
+    },
+    "packed-chain-1-54": {
+      "runs": 4227,
+      "width": 640,
+      "colorRuns": {
+        "#d2a65a": 167,
+        "#ffad73": 186,
+        "#80e8d7": 0
+      }
+    },
+    "packed-chain-1-66": {
+      "runs": 4161,
+      "width": 640,
+      "colorRuns": {
+        "#d2a65a": 0,
+        "#ffad73": 0,
+        "#80e8d7": 169
+      }
+    }
+  }
+}
