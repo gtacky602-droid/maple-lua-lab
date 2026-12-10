@@ -316,6 +316,36 @@ return function(C)
   end
   return avoid and avoid(s,a)
  end
+ local function breathCue(f,c,t,mouthX,mouthY,draw)
+  if not c.left or t>=234 then return end
+  local x=c.beamX or (c.dir<0 and c.right or c.left)
+  local active=t>=90
+  local ink=active and '#49ff89' or '#a6ffb1'
+  -- Only the thin dotted guide reaches outside the target, and only during the tell.
+  if not active then
+   for i=0,5 do
+    local q=i/6
+    draw(f,mouthX+(x-mouthX)*q-3,mouthY+(465-mouthY)*q-3,6,6,ink)
+   end
+  end
+  -- Four corners cover the true width and height. The landing chevrons stay inside.
+  for side=-1,1,2 do
+   local edge=x+side*38
+   local left=side<0 and edge or edge-4
+   local cap=side<0 and edge or edge-13
+   draw(f,left,390,4,16,ink)
+   draw(f,cap,390,13,4,ink)
+   draw(f,left,464,4,16,ink)
+   draw(f,cap,476,13,4,ink)
+   for i=0,2 do
+    draw(f,x+side*(8+5*i)-3,471-i*4,6,5,ink)
+   end
+  end
+  if active then
+   draw(f,x-3,450,6,25,'#cdffe2')
+   draw(f,x-10,461,20,5,'#cdffe2')
+  end
+ end
  local function rect(f,x,y,w,h,color)f.draws[#f.draws+1]={kind='rect',x=x,y=y,w=w,h=h,color=color}end
  local function text(f,x,y,label,color,size)f.draws[#f.draws+1]={kind='text',x=x,y=y,text=label,color=color,size=size or 12}end
  local function orb(f,x,y,size,mode,profile)
@@ -445,6 +475,9 @@ return function(C)
      headY=headY-7*inhale+exhale*(6+6*sweep)
     end
     C.drawDvalinWeeklyArt(layer,headX,headY,'head',115,mode,profile,flip)
+    if m.kind=='breath' then
+     breathCue(foreground,c,t,headX+(flip and 38 or -38),headY-41,rect)
+    end
    end
    if expose(w) then
     C.drawDvalinWeeklyArt(foreground,w.crystalX,spec.crystalY,'crystal',spec.crystalHeight,mode,profile,false)
