@@ -341,6 +341,7 @@ return function(C)
   if move.unattackable then shielded(w.primary,c.t>=move.unattackable[1] and c.t<move.unattackable[2]) end
   w.phase=c.t>=move.recovery and 'recover' or 'warning'
   for i,win in ipairs(move.windows) do
+   if c.t==win[1] and c.key=='WK18' and i==#move.windows then C.triggerShake(s,'S2') end
    if c.t>=win[1] and c.t<win[2] then
     c.groups[i]=c.groups[i] or {};strike(s,w,spec,c,shapes(spec,c,i),c.groups[i]);w.phase='active'
    end

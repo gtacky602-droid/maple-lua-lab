@@ -475,6 +475,7 @@ return function(C)
  end
  local function tick(s,w,spec)
   w.clock=w.clock+1;w.stageTick=w.stageTick+1
+  if w.stage=='rise' and w.stageTick==180 then C.triggerShake(s,'S2') end
   local name,t,e=w.stage,w.stageTick,w.primary
   aimStep(s,w,spec)
   if name~=w.stage then return end

@@ -103,6 +103,7 @@ return function(C,M)
   local c=run.cast
   if c then
    c.t=c.t+1
+   if c.key=='CP09' and c.t==348 then C.triggerShake(s,'S2') end
    M.tick(s,run,spec,c)
    if run.pendingStage and c.t>=c.data.recovery then stageShift(s,run);return end
    if c.t>=c.data.total then

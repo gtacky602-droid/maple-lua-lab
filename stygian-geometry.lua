@@ -81,27 +81,67 @@ local G={}
  end
  function G.drawShape(rect,z,color,active,lock)
   local lo,hi,top,base=z.left,z.right,z.top,z.bottom
-  if hi-lo<1 then return end
+  local w,h=hi-lo,base-top
+  if w<1 or h<1 then return end
   if z.kind=='rect' then
-   rect(lo,top,hi-lo,base-top,color,active and .21 or .08,true)
-   rect(lo,base-3,hi-lo,3,color,.91);rect(lo,top,hi-lo,2,color,.56)
+   rect(lo,top,w,h,color,active and .21 or .08,true)
+   if not active and w>=18 and h>=14 then
+    local step=16
+    for sx=lo+6,hi-8,step do
+     local sy=top+4+((sx-lo)%math.max(8,math.min(h-8,step)))
+     local len=math.min(8,hi-sx-2,base-sy-2)
+     if len>=3 then rect(sx,sy,len,2,'#f4eedc',.32) end
+    end
+   end
+   rect(lo,base-3,w,3,color,.91);rect(lo,top,w,2,color,.56)
    for x=lo+4,hi-4,18 do rect(x,base-8,6,3,color,.85) end
-   rect(lo,top,lock and 3 or 2,base-top,color,.78);rect(hi-2,top,2,base-top,color,.78)
+   rect(lo,top,lock and 3 or 2,h,color,.78);rect(hi-2,top,2,h,color,.78)
+   if lock and w>=12 and h>=12 then
+    rect(lo+3,top+2,w-6,2,'#f4eedc',.68)
+    rect(lo+3,base-5,w-6,2,'#f4eedc',.68)
+    rect(lo+3,top+2,2,h-4,'#f4eedc',.68)
+    rect(hi-5,top+2,2,h-4,'#f4eedc',.68)
+   end
    return
   end
   for y=top,base-1,6 do
    local lx,hx
-   local h=math.min(6,base-y)
-   local mid=y+h/2
+   local rh=math.min(6,base-y)
+   local mid=y+rh/2
    for x=lo,hi,4 do
     if includes(z,x,mid) then lx=lx or x;hx=x end
    end
    if lx then
     local left,right=math.max(lo,lx-2),math.min(hi,hx+2)
     local edge=math.min(2,right-left)
-    rect(left,y,right-left,h,color,active and .25 or .09,true)
-    rect(left,y,edge,h,color,.7);rect(right-edge,y,edge,h,color,.7)
+    rect(left,y,right-left,rh,color,active and .25 or .09,true)
+    rect(left,y,edge,rh,color,.7);rect(right-edge,y,edge,rh,color,.7)
+    if lock and right-left>=10 then
+     rect(left+edge,y,1,rh,'#f4eedc',.55);rect(right-edge-1,y,1,rh,'#f4eedc',.55)
+    end
    end
+  end
+ end
+ function G.drawImpact(rect,kind,x,y,dir,age,U)
+  U=U or 88
+  if age<0 then return end
+  if kind=='SLASH' and age<12 then
+   local a=age<2 and .95 or age<6 and .72 or .35*(1-(age-6)/6)
+   local len=(age<2 and .42 or .58)*U
+   rect(x+(dir>=0 and 0 or -len),y-3,len,age<2 and 4 or 3,age<2 and '#ffffff' or '#f4eedc',a)
+  elseif kind=='BLUNT' and age<18 then
+   local q=age/18;local rx=(.14+.11*q)*U;local ry=(.09+.06*q)*U
+   local a=age<2 and .95 or age<12 and .65 or .4*(1-(age-12)/6)
+   rect(x-rx,y-ry,rx*2,ry*2,age<2 and '#ffffff' or '#ffe8b6',a)
+  elseif kind=='PIERCE' and age<14 then
+   local a=age<2 and .95 or age<10 and .7 or .35*(1-(age-10)/4)
+   local len=.32*U;local th=age<2 and 6 or 4
+   rect(x+(dir>=0 and 0 or -len),y-th/2,len,th,age<2 and '#ffffff' or '#e6f8ff',a)
+  elseif kind=='BURST' and age<18 then
+   local q=math.min(1,age/10);local r=(.08+.34*q)*U
+   local a=age<12 and .72 or .45*(1-(age-12)/6)
+   rect(x-r,y-r,r*2,2,'#fff3e4',a);rect(x-r,y+r-2,r*2,2,'#fff3e4',a)
+   rect(x-r,y-r,2,r*2,'#fff3e4',a);rect(x+r-2,y-r,2,r*2,'#fff3e4',a)
   end
  end
  function G.boltContact(x,y,nextX,nextY,radius,a)

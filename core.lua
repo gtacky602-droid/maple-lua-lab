@@ -631,9 +631,22 @@ function C.advanceEnemies(s,dt,actors,decoys,owners)
  end
 end
 
+function C.triggerShake(s,kind)
+ if not s or s.reducedMotion then return end
+ local amp,ticks=kind=='S2' and 2 or 1,kind=='S2' and 10 or 6
+ local cur=s.shake
+ if not cur or amp>cur.amp or (amp==cur.amp and ticks>cur.ticks) then
+  s.shake={amp=amp,ticks=ticks,max=ticks,kind=kind=='S2' and 'S2' or 'S1'}
+ end
+end
+
 function C.step(s,dt,input)
  if s.paused then return end
  dt=clamp(dt,0,1/30);input=input or {};s.t=s.t+dt;s.swap=max(0,s.swap-dt)
+ if s.shake then
+  s.shake.ticks=s.shake.ticks-1
+  if s.shake.ticks<=0 then s.shake=nil end
+ end
  s.decoys=s.decoys or {}
  for i=#s.decoys,1,-1 do local d=s.decoys[i];d.life=d.life-dt;if d.life<=0 or s.actors[d.owner].hp<=0 then table.remove(s.decoys,i) end end
  local pending=s.pending
@@ -853,6 +866,12 @@ function C.frame(s,mode,profile)
   else add({kind='effect',x=e.x-s.camera,y=e.y,w=e.w,h=e.h,color=e.color,alpha=e.life/.3}) end
  end
  for _,n in ipairs(s.numbers) do add({kind='text',x=n.x-s.camera,y=n.y-(.8-n.life)*35,text=n.text,color=n.color,size=19}) end
- return {draws=draws,rectBatches=artFrame.rectBatches,camera=s.camera,platforms=s.platforms,t=s.t,active=s.active,gauge=s.gauge,actors=s.actors,hits=s.hits,kills=s.kills,mora=s.mora,damage=s.damage,returns=s.returns,visible=visible,total=#s.enemies,commands=#draws,numbers=#s.numbers,auto=s.auto,holdAllyFire=s.holdAllyFire,paused=s.paused,events=s.events}
+ local shakeX,shakeY=0,0
+ if s.shake and not s.reducedMotion and s.shake.ticks>0 then
+  local phase=(s.shake.ticks%2==0) and 1 or -1
+  shakeX=phase*s.shake.amp
+  shakeY=(s.shake.ticks%3==0) and s.shake.amp or 0
+ end
+ return {draws=draws,rectBatches=artFrame.rectBatches,camera=s.camera,shakeX=shakeX,shakeY=shakeY,platforms=s.platforms,t=s.t,active=s.active,gauge=s.gauge,actors=s.actors,hits=s.hits,kills=s.kills,mora=s.mora,damage=s.damage,returns=s.returns,visible=visible,total=#s.enemies,commands=#draws,numbers=#s.numbers,auto=s.auto,holdAllyFire=s.holdAllyFire,paused=s.paused,events=s.events}
 end
 return C

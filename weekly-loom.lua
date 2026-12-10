@@ -171,9 +171,26 @@ return function(C)
   local width=right-left
   local y=math.floor((area.top+area.bottom)/2)
   local source=area.sourceIndex
-  if not source and move~='LW03' and move~='LW04' then return end
   local live=tick>=area.at
   local fade=live and tick>=area.untilTick-3
+  if not source and move=='LW02' then
+   local cx=math.floor((area.left+area.right)/2)
+   local top,bottom=area.top+4,area.bottom-4
+   local height=math.max(8,bottom-top)
+   if live and not fade then
+    rect(draws,cx-4,top,3,height,white)
+    rect(draws,cx+1,top,3,height,red)
+   else
+    local count=math.max(4,math.floor(height/20))
+    for n=0,count-1 do
+     local py=top+n*height/count
+     rect(draws,cx-4,py,3,fade and 5 or 9,white)
+     rect(draws,cx+1,py+2,3,fade and 4 or 7,red)
+    end
+   end
+   return
+  end
+  if not source and move~='LW03' and move~='LW04' then return end
   local crossing=not source and move=='LW04'
   local paired=source==2 or move=='LW03'
   local ink=paired and red or white

@@ -323,6 +323,7 @@ return function(C)
   end
   w.phase=t>=c.recovery and 'recovery' or 'tell'
   for i,window in ipairs(c.move.windows) do
+   if t==window[1] and id=='WC05' and i==2 and not c.cancelled then C.triggerShake(s,'S2') end
    if t>=window[1] and t<window[2] and not c.cancelled and (id~='WC06' or c.counter) then
     w.phase='active'
     if window[3]=='spawn' then spawnArrow(c,i,t)
