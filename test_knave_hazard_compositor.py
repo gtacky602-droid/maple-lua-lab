@@ -33,7 +33,7 @@ def run(gil,stage,rows,canvas,row):
             if count>peak[1]:peak=[t,count]
             if t==picture:
                 canvas.paste(pixels(final,width).resize((320,180),Image.Resampling.NEAREST),(320*column,204*row+20))
-                ImageDraw.Draw(canvas).text((320*column+5,204*row+4),f'{["R472","Knave candidate"][row]}  {key} {t}  width {width}')
+                ImageDraw.Draw(canvas).text((320*column+5,204*row+4),f'{[gil.stem,"Knave candidate"][row]}  {key} {t}  width {width}')
         result[key]={'minWidth':min(widths),'peak640':peak,'samples':len(sample),'hp':hp}
     return result
 
