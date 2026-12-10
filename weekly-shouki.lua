@@ -526,6 +526,30 @@ return function(C)
   for _,a in ipairs(s.actors) do if a.hp>0 then return end end
   cleanupCast(s,w);w.rechallenge=true;w.primary.invulnerable=true
  end
+ local function threatRim(b,draw)
+  local right=math.min(960,b.hi)
+  local left=math.max(0,b.lo)
+  local top=math.max(0,b.y-b.h)
+  local bottom=math.min(540,b.y+5)
+  if left>=right or top>=bottom then return end
+  local sw=math.min(3,right-left)
+  local sh=math.min(3,bottom-top)
+  draw(left,top,right-left,sh,'#f8a9db')
+  draw(left,top,sw,bottom-top,'#f8a9db')
+  draw(right-sw,top,sw,bottom-top,'#f8a9db')
+  draw(left,bottom-sh,right-left,sh,'#f8a9db')
+ end
+ local function coreTargetRim(x,y,draw)
+  local color='#a1ffe3'
+  draw(x-23,y-25,46,2,color)
+  draw(x-23,y-25,2,50,color)
+  draw(x+21,y-25,2,50,color)
+  draw(x-23,y+23,46,2,color)
+ end
+ local function boltRim(p,draw)
+  threatRim({lo=p.drawX-p.radius,hi=p.drawX+p.radius,
+    y=p.y+p.radius,h=p.radius*2+45},draw)
+ end
  local function armWaveRim(b,active,draw)
   local left,right,top,bottom=b.lo,b.hi,b.y-b.h,b.y+5
   local color=active and '#e4a8ff' or '#ad8bce'
@@ -738,6 +762,7 @@ return function(C)
   table.move(f.draws,1,#f.draws,#bodyFrame.draws+1,bodyFrame.draws)
   f.draws=bodyFrame.draws
   for _,p in ipairs(w.floors) do
+   rect(p.x-p.width/2,y-5,p.width,10,p.element=='pyro' and '#ff9966' or '#99eaff')
    rect(p.x-p.width/2,y-7,p.width,6,colors[p.element])
    for dx=4,p.width-4,13 do rect(p.x-p.width/2+dx,y-11,(p.element=='cryo' and 6 or 4),7,colors[p.element]) end
   end
@@ -745,6 +770,7 @@ return function(C)
   for _,hint in ipairs(warnings(spec,c,w)) do
    local bnd=hint.b
    local on=hint.start<=c.t
+   if on and c.id=='WN12' then bnd=band(e.x+c.dir*35,57,y,106) end
    local color=colors[hint.element]
    if c.id=='WN02' then armWaveRim(bnd,on,rect) else
     rect(bnd.lo,bnd.y-bnd.h,bnd.hi-bnd.lo,3,color,on and .9 or .52)
@@ -752,9 +778,26 @@ return function(C)
     rect(bnd.hi-3,bnd.y-bnd.h,3,bnd.h,color,.46)
     rect(bnd.lo,bnd.y-4,bnd.hi-bnd.lo,4,on and color or colors.gold)
    end
+   if on and c.id~='WN02' then threatRim(bnd,rect) end
    b.warnings[#b.warnings+1]={lo=bnd.lo,hi=bnd.hi,y=bnd.y,h=bnd.h,starts=hint.start}
   end
+  if c and (c.id=='WN03' or c.id=='WN10') then
+   for i,launchAt in ipairs(c.move.launches) do
+    local left=launchAt-c.t
+    local wind=c.id=='WN03'
+    local lead=wind and 60 or 18
+    if left>0 and left<=lead then
+     local high=wind and y-27 or y+c.lanes[i]
+     local spread=4+left*.55
+     local color=wind and '#a1f6d9' or '#e9c7ff'
+     rect(c.origin-spread-2,high-2,5,4,color)
+     rect(c.origin+spread-2,high-2,5,4,color)
+     rect(c.origin-2,high-spread,4,5,color)
+    end
+   end
+  end
   if c then for _,p in ipairs(c.shots) do
+   boltRim(p,rect)
    rect(p.drawX-p.radius,p.y-4,p.radius*2,8,colors[c.element]);rect(p.drawX-4,p.y-8,8,16,'#f4f1ff')
   end end
   if name=='p1' or name=='overload' then
@@ -793,6 +836,7 @@ return function(C)
    local exposed=name~='trial' or w.trialLeft==0
    local color=exposed and colors.charge or colors.electro
    state.core={x=x,y=cy,exposed=exposed}
+   if exposed then coreTargetRim(x,cy,rect) end
    rect(x-18,cy-19,36,38,color,.22)
    rect(x-19,cy-21,38,4,color);rect(x-19,cy+17,38,4,color)
    rect(x-21,cy-17,4,34,color);rect(x+17,cy-17,4,34,color)
@@ -804,6 +848,9 @@ return function(C)
    for i=1,10 do rect(ax+(x-ax)*i/10-2,ay+(cy-ay)*i/10,4,4,colors.charge) end
   end
   if w.shot then rect(w.shot.x-7,w.shot.y-4,14,8,colors.charge) end
+  if name=='failure' and w.stageTick==spec.moves.WN16.windows[1][1] then
+   threatRim({lo=0,hi=960,y=y,h=480},rect)
+  end
   if name=='failure' and w.stageTick<186 then
    local spread=math.floor(math.min(1,w.stageTick/180)*410+30)
    rect(480-spread,y-40,spread*2,5,colors.electro)

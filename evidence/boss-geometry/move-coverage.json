@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 134,
-  "remainingMoves": 163,
+  "measuredMoves": 148,
+  "remainingMoves": 149,
   "groups": [
     {
       "source": "results.json",
@@ -30,6 +30,12 @@
       "source": "wanderer-web/results.json",
       "packed": "wanderer-r469.json",
       "cases": 16
+    },
+    {
+      "boss": "weekly/shouki",
+      "source": "shouki-remaining/results.json",
+      "packed": "shouki-r483.json",
+      "cases": 44
     }
   ],
   "byBoss": {
@@ -176,10 +182,8 @@
     },
     "weekly/shouki": {
       "measured": [
-        "WN02"
-      ],
-      "remaining": [
         "WN01",
+        "WN02",
         "WN03",
         "WN04",
         "WN05",
@@ -193,7 +197,8 @@
         "WN14",
         "WN16",
         "WN17"
-      ]
+      ],
+      "remaining": []
     },
     "weekly/apep": {
       "measured": [],
