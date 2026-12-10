@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 248,
-  "remainingMoves": 49,
+  "measuredMoves": 263,
+  "remainingMoves": 34,
   "groups": [
     {
       "source": "results.json",
@@ -126,6 +126,12 @@
       "source": "raiden-post-waves/results.json",
       "packed": "raiden-post-waves/stage.json",
       "cases": 2
+    },
+    {
+      "boss": "weekly/primal_fire",
+      "source": "primal-fire-moves/results.json",
+      "packed": "primal-fire-moves/stage.json",
+      "cases": 50
     },
     {
       "boss": "weekly/raiden",
@@ -403,10 +409,6 @@
     },
     "weekly/primal_fire": {
       "measured": [
-        "WG14",
-        "WG15"
-      ],
-      "remaining": [
         "WG01",
         "WG02",
         "WG03",
@@ -420,9 +422,12 @@
         "WG11",
         "WG12",
         "WG13",
+        "WG14",
+        "WG15",
         "WG16",
         "WG17"
-      ]
+      ],
+      "remaining": []
     },
     "weekly/game_before_gate": {
       "measured": [

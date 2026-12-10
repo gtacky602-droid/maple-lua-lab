@@ -39,6 +39,7 @@ def report():
         ("weekly/game_before_gate", ("gate-ring-landings/results.json", "gate-ring-landings/stage.json", "failedFrames")),
         ("stygian/rerir", ("rerir-trials/results.json", "rerir-trials/stage.json", "failedTicks")),
         ("weekly/raiden", ("raiden-post-waves/results.json", "raiden-post-waves/stage.json", "failedFrames")),
+        ("weekly/primal_fire", ("primal-fire-moves/results.json", "primal-fire-moves/stage.json", "failedFrames")),
         ("weekly/raiden", ("raiden-eyes/results.json", "raiden-eyes/stage.json", "failedFrames")),
         ("weekly/narwhal", ("narwhal-moves/results.json", "narwhal-moves/stage.json", "failedFrames")),
         ("weekly/shouki", ("shouki-remaining/results.json", "shouki-r483.json", "candidateFailed")),
