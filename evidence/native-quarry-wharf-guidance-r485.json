@@ -1,0 +1,346 @@
+{
+  "stage": {
+    "stage": "MAPLE_R485",
+    "loadTier": "high",
+    "sha256": "a8c74f268d9d429a58f397b2a13128937847dc83cbe1e966240df9c07e4429a9",
+    "baseStage": "MAPLE_R484",
+    "baseSha256": "07d057dfd229c37edc18f970f0e80e3c1be012e3573a376d4c969817d6bf3054",
+    "sourceCommit": "dbd496b946130a06957a0324adb2e8bff63bd876",
+    "readbackScripts": 57,
+    "changedScripts": [
+      "MapleView"
+    ]
+  },
+  "localGIL": "C:/Users/tacky/Documents/genshin/outputs/maple-native-quarry-wharf-guidance/MAPLE_R485.gil",
+  "containersValid": [
+    "R484",
+    "R485"
+  ],
+  "unchangedScripts": 56,
+  "regressions": {
+    "field": {
+      "passed": 50,
+      "sourceSha256": "bec78433289cf22a7578cbb1df68f561399974660bd7c817682c58b09f0f4f0d"
+    },
+    "weekly": {
+      "passed": 16,
+      "sourceSha256": "a36c1e96b5127446ce6e90a6faa91e2fa4bea3a593e0785a8498fa1ec86c5ffa"
+    },
+    "ordinary": {
+      "basis": "MAPLE_R391",
+      "matchingFrames": 175,
+      "areas": [
+        "mond-hill",
+        "liyue-field",
+        "sumeru-field",
+        "fontaine-field",
+        "natlan-field",
+        "nod-field",
+        "snezhnaya-field"
+      ],
+      "sourceSha256": "d1a75090d451420d851a8576696770f3b8324f3e8a444e6c57cf8d45eb7bfd24"
+    }
+  },
+  "nativeR454Screenshots": {
+    "1467-r454-cart-first-stop.png": "2928834dda438f3a54750d62fb6a46765c3ef0925bf11ab254df5eb315889d5b",
+    "1469-r454-dispatch-loaded-cart-gate.png": "2d06ca76e2a54c2c0694c18ddd379168568999c7f014056c3f47dd3cc3a37bec",
+    "1477-r454-beidou-start.png": "e0f0ed91a3b5cc3856cc18550566fcf695cae5c64bcbf2883dc72ae64e51ee9d"
+  },
+  "R485NativeSoloObserved": false,
+  "questNoticeCases": {
+    "market-harbor": {
+      "R484": {
+        "notice": "目的地「璃月・奥の保管区画」　Vで地図、門のそばで進む",
+        "nearby": "璃月・港の荷車道　｜　必要レベル 20"
+      },
+      "R485": {
+        "notice": "港の昇降台で詰所へ。上段の門から保管区画に入る。　目的地「璃月・奥の保管区画」",
+        "nearby": "璃月・港の荷車道　｜　必要レベル 20"
+      }
+    },
+    "market-quarry": {
+      "R484": {
+        "notice": "目的地「璃月・奥の保管区画」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      "R485": {
+        "notice": "詰所の上段にある門へ。　目的地「璃月・奥の保管区画」",
+        "nearby": null
+      }
+    },
+    "latch": {
+      "R484": {
+        "notice": "北斗「茶葉も器も、あの荷車の中だ。保管区画の上段に上がって、留め具を外そう。」",
+        "nearby": null
+      },
+      "R485": {
+        "notice": "足場を二段上り、荷車の留め具のそばでZを押す。",
+        "nearby": "Z　荷車の留め具を外す"
+      }
+    },
+    "cart-to-junction": {
+      "R484": {
+        "notice": "北斗「茶葉も器も、あの荷車の中だ。保管区画の上段に上がって、留め具を外そう。」",
+        "nearby": null
+      },
+      "R485": {
+        "notice": "荷車が分岐まで走行中。到着すると足場が下りる。",
+        "nearby": null
+      }
+    },
+    "keeper": {
+      "R484": {
+        "notice": "北斗「茶葉も器も、あの荷車の中だ。保管区画の上段に上がって、留め具を外そう。」",
+        "nearby": null
+      },
+      "R485": {
+        "notice": "分岐の奥に現れた石切り場の番人を倒す。",
+        "nearby": null
+      }
+    },
+    "dispatch": {
+      "R484": {
+        "notice": "北斗「茶葉も器も、あの荷車の中だ。保管区画の上段に上がって、留め具を外そう。」",
+        "nearby": null
+      },
+      "R485": {
+        "notice": "線路の分岐にあるレバーのそばでZを押し、荷車を港へ送り出す。",
+        "nearby": "Z　荷車を港へ送り出す"
+      }
+    },
+    "cart-to-market": {
+      "R484": {
+        "notice": "北斗「茶葉も器も、あの荷車の中だ。保管区画の上段に上がって、留め具を外そう。」",
+        "nearby": null
+      },
+      "R485": {
+        "notice": "荷車を港へ搬送中。到着したら帰路の門へ。",
+        "nearby": null
+      }
+    },
+    "market-return": {
+      "R484": {
+        "notice": "目的地「璃月・港の広場」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      "R485": {
+        "notice": "目的地「璃月・港の広場」　Vで地図、門のそばで進む",
+        "nearby": null
+      }
+    },
+    "market-report": {
+      "R484": {
+        "notice": "発動／移動で報告",
+        "nearby": "璃月・港の荷車道　｜　必要レベル 20"
+      },
+      "R485": {
+        "notice": "発動／移動で報告",
+        "nearby": "璃月・港の荷車道　｜　必要レベル 20"
+      }
+    },
+    "market-complete": {
+      "R484": {
+        "notice": "達成済み　北斗「茶も料理もそろった。ひと息ついたら、今度は海の向こうの話をしようか。」",
+        "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。"
+      },
+      "R485": {
+        "notice": "達成済み　北斗「茶も料理もそろった。ひと息ついたら、今度は海の向こうの話をしようか。」",
+        "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。"
+      }
+    },
+    "crux-harbor": {
+      "R484": {
+        "notice": "目的地「璃月・岩間の狩場」　Vで地図、門のそばで進む",
+        "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。"
+      },
+      "R485": {
+        "notice": "港から南十字の荷受け場へ。　目的地「璃月・南十字の荷受け場」",
+        "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。"
+      }
+    },
+    "crux-wrong-field": {
+      "R484": {
+        "notice": "北斗「桟橋、岩場、低い足場に荷物が残ってる。港に着いたばかりだけど、ひと仕事付き合ってくれないか？」",
+        "nearby": "↑　璃月・海辺に出る長橋"
+      },
+      "R485": {
+        "notice": "港から南十字の荷受け場へ。　目的地「璃月・南十字の荷受け場」",
+        "nearby": "↑　璃月・海辺に出る長橋"
+      }
+    },
+    "crux-first": {
+      "R484": {
+        "notice": "目的地「璃月・岩間の狩場」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      "R485": {
+        "notice": "桟橋の樽、岩場の木箱、足場の帆布を回収。荷物の見張りを倒し、そばでZを押す。",
+        "nearby": "桟橋の樽の見張りを倒す"
+      }
+    },
+    "collected-pier": {
+      "R484": {
+        "notice": "目的地「璃月・岩間の狩場」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      "R485": {
+        "notice": "岩場の木箱、足場の帆布を回収。荷物の見張りを倒し、そばでZを押す。",
+        "nearby": "岩場の木箱の見張りを倒す"
+      }
+    },
+    "collected-rocks": {
+      "R484": {
+        "notice": "目的地「璃月・岩間の狩場」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      "R485": {
+        "notice": "桟橋の樽、足場の帆布を回収。荷物の見張りを倒し、そばでZを押す。",
+        "nearby": "足場の帆布の見張りを倒す"
+      }
+    },
+    "collected-ledge": {
+      "R484": {
+        "notice": "目的地「璃月・岩間の狩場」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      "R485": {
+        "notice": "桟橋の樽、岩場の木箱を回収。荷物の見張りを倒し、そばでZを押す。",
+        "nearby": "桟橋の樽の見張りを倒す"
+      }
+    },
+    "crux-retreat": {
+      "R484": {
+        "notice": "目的地「璃月・岩間の狩場」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      "R485": {
+        "notice": "帰りの桟橋を塞ぐ魔物を退ける。",
+        "nearby": null
+      }
+    },
+    "crux-return": {
+      "R484": {
+        "notice": "目的地「璃月・港の広場」　Vで地図、門のそばで進む",
+        "nearby": null
+      },
+      "R485": {
+        "notice": "目的地「璃月・港の広場」　Vで地図、門のそばで進む",
+        "nearby": null
+      }
+    },
+    "crux-report": {
+      "R484": {
+        "notice": "発動／移動で報告",
+        "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。"
+      },
+      "R485": {
+        "notice": "発動／移動で報告",
+        "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。"
+      }
+    },
+    "crux-joined": {
+      "R484": {
+        "notice": "発動／移動で北斗を同行に選ぶ",
+        "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。"
+      },
+      "R485": {
+        "notice": "発動／移動で北斗を同行に選ぶ",
+        "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。"
+      }
+    },
+    "legacy-harbor": {
+      "R484": {
+        "notice": "目的地「璃月・岩間の狩場」　Vで地図、門のそばで進む",
+        "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。"
+      },
+      "R485": {
+        "notice": "目的地「璃月・岩間の狩場」　Vで地図、門のそばで進む",
+        "nearby": "璃月・港の荷車道　｜　依頼「荷車だって、近道したい！」を報告してください。"
+      }
+    },
+    "legacy-rock-field": {
+      "R484": {
+        "notice": "北斗「桟橋、岩場、低い足場に荷物が残ってる。港に着いたばかりだけど、ひと仕事付き合ってくれないか？」",
+        "nearby": "↑　璃月・海辺に出る長橋"
+      },
+      "R485": {
+        "notice": "北斗「桟橋、岩場、低い足場に荷物が残ってる。港に着いたばかりだけど、ひと仕事付き合ってくれないか？」",
+        "nearby": "↑　璃月・海辺に出る長橋"
+      }
+    }
+  },
+  "packedQuestPlaythroughs": {
+    "m01": {
+      "level_gate": true,
+      "arrival_without_previous_chapter": true,
+      "wrong_and_remote_delivery_rejected": true,
+      "stocked_three_stalls": true,
+      "guarded_recovery_with_jump": true,
+      "beidou_quest_available_at_acceptance": true,
+      "existing_quest_and_gear_kept": true,
+      "partial_and_complete_restore": true,
+      "reward": {
+        "xp": 10929,
+        "mora": 300
+      },
+      "invalid_cargo_saves_rejected": 4
+    },
+    "m02": {
+      "routes": [
+        {
+          "branch": "liyue-river-trail",
+          "clue": "cart-ruts",
+          "ordinary_combat": true,
+          "rescue_restored": true
+        },
+        {
+          "branch": "liyue-cliff-planks",
+          "clue": "rest-tag",
+          "ordinary_combat": true,
+          "rescue_restored": true
+        }
+      ],
+      "M01_prerequisite": true,
+      "lifts_roundtrip": true,
+      "timing_pause_and_no_movement": true,
+      "partial_save": true,
+      "one_time_reward": {
+        "xp": 35235,
+        "mora": 380
+      }
+    },
+    "m03": {
+      "M02_prerequisite": true,
+      "latch_elevation_required": true,
+      "rail_moves_while_player_controls_remain_available": true,
+      "rail_pauses": true,
+      "moving_cart_resumes_at_previous_committed_station": true,
+      "released_bridge_reachable_with_normal_jump": true,
+      "changed_enemy_placements": true,
+      "keeper_defeated_with_normal_attack": true,
+      "return_gate_opens_after_dispatch": true,
+      "market_and_safe_revisit_persist": true,
+      "requires_beidou_join": false,
+      "first_clear_xp": 73057,
+      "one_time_reward": {
+        "xp": 67646,
+        "mora": 500
+      }
+    },
+    "s01": {
+      "available_before_m01_report": true,
+      "three_guarded_items_and_elevation": true,
+      "partial_recovery_and_return_enemy_restore": true,
+      "beidou_story_npc": true,
+      "report_does_not_replace_current_companion": true,
+      "story_join_selection_persists": true,
+      "safe_revisit": true,
+      "legacy_active_and_complete": true,
+      "reward_once": {
+        "xp": 3825,
+        "mora": 150
+      }
+    }
+  },
+  "nativeAtlas": "Native map selection retained the location. Tested enemy composition at field entry with a copy of the packed save. Web map preview and counts were checked separately in Web Lua."
+}
