@@ -307,6 +307,11 @@ return function(C)
      rect(draws,area.left,area.bottom-3,area.right-area.left,3,color)
      rect(draws,area.left,area.top,area.right-area.left,2,color)
      waterPulse(draws,cast.move.id,cast.tick,area)
+     if cast.move.id~='TS03' and cast.move.id~='TS07' then
+      local mid=math.floor((area.left+area.right)/2)
+      local span=math.max(8,math.floor((area.right-area.left)*.6))
+      rect(draws,mid-math.floor(span/2),area.bottom-8,span,3,live and '#fff3cc' or mint)
+     end
      info.zones[#info.zones+1]={left=area.left,right=area.right,top=area.top,bottom=area.bottom,active=live}
     end
    end

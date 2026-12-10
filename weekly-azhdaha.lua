@@ -629,9 +629,12 @@ return function(C)
      rect(x-23,c.floor-12,46,8,active and color or '#ffe2b7')
     elseif o.kind=='impact' then
      if age==0 then
-      rect(o.drawX-20,o.drawY-8,40,14,color)
+      rect(o.drawX-18,o.drawY-16,36,22,'#5e4038')
+      rect(o.drawX-12,o.drawY-10,24,14,color)
+      rect(o.drawX-6,o.drawY-6,12,6,'#fff1be')
      elseif age<42 then
       fill(objectBand(c,o,age),age>=36 and color or '#ffe2b7',age>=36 and .66 or .18)
+      if age>=36 then rect(x-28,c.floor-14,56,6,'#fff1be',.72) end
      end
     elseif o.kind=='water' or o.kind=='bolt' then
      local r=o.kind=='water' and 31 or 26
@@ -640,7 +643,8 @@ return function(C)
      rect(x-r*.40,o.y-r*.57,r*.9,5,'#e6faff')
     else
      local y=o.drawY or o.y
-     rect(x-20,y-8,40,14,color);rect(x-12,y-7,22,5,'#e6faff')
+     rect(x-22,y-6,44,10,'#4e3e46')
+     rect(x-16,y-10,32,14,color);rect(x-8,y-8,16,5,'#e6faff')
     end
    end
   end
