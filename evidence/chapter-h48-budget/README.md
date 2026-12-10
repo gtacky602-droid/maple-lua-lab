@@ -44,7 +44,7 @@ R454の3場面で、保護範囲を追加しない候補の画面全体の前景
 - 各ボスの `*-display.png` は現行・候補・差分を横に並べた素材比較。`*-r454-zoom.png` は同じ順序のR454描画で、橙が色の変わった部分。
 - `*-metrics.json` に各姿勢の全候補、`source-checks.json` に素材ハッシュと固定画素数、`r454-zoom.json` に96条件と3場面を収録した。`canopy-size-color-tradeoff.json` は強い圧縮の対照試験。
 - `protected-margin-comparison.json` は固定範囲ごとの比較。`lantern-halo2/` に灯籠の周囲2px保護候補、48条件の詳細、拡大差分画像を収録した。カラー画像の本体はすべて証拠フォルダ内の試験候補。
-- 元版は `7745081e`。R454パッケージのSHA-256は `0d16d4f68e793845b4342b161aa60cc9dfad350e24f28c6b57b98d0a76f24eb7`。
+- 元版は `7745081e`。診断版 R454_CANOPY_PROTECTED のSHA-256は `0d16d4f68e793845b4342b161aa60cc9dfad350e24f28c6b57b98d0a76f24eb7`。
 
 Python、NumPy、Numba、Pillow、SciPy、scikit-imageと既存のR454読戻し環境を使う。以下は各出力を新規の作業フォルダに生成する例。
 
