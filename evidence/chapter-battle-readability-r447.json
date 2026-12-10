@@ -1,0 +1,109 @@
+{
+  "evidenceRoot": "outputs/maple-native-r447-chapter-readability/evidence",
+  "archives": {
+    "MAPLE_R447": {
+      "sha256": "994ee703c8f6d192ed035a74fba8c25deab51ac81cd75f7c15ac83744261c0fb",
+      "loadTier": "high",
+      "sourceCommit": "327dc09b691b9098c699a9aee59daed1d5dabc0a",
+      "readbackScripts": 57,
+      "changedScripts": [
+        "MapleArt023",
+        "MapleLogic000",
+        "MapleLogic001"
+      ]
+    },
+    "R447_LANTERN_LIGHT": {
+      "sha256": "6e70270fef3000845f45e20e6f8db73b1ab861b815ac367bce157520dab37026",
+      "loadTier": "high",
+      "sourceCommit": "327dc09b691b9098c699a9aee59daed1d5dabc0a",
+      "readbackScripts": 57,
+      "changedScripts": [
+        "MapleView"
+      ]
+    },
+    "R447_CANOPY_LABELS": {
+      "sha256": "3073054506655d6b0800631f877188fe5ff979a246fbe6c428d51423e210c2c3",
+      "loadTier": "high",
+      "sourceCommit": "327dc09b691b9098c699a9aee59daed1d5dabc0a",
+      "readbackScripts": 57,
+      "changedScripts": [
+        "MapleView"
+      ]
+    }
+  },
+  "outline": {
+    "nativeInterface": "MapleWorld",
+    "textControls": [
+      "Info",
+      "Notice"
+    ],
+    "color": "#151825",
+    "opacity": 1,
+    "positionUnchanged": true
+  },
+  "curves": {
+    "cause": "R444 MapleLogic000 sent the Amber cast range as a 360–400 px translucent orange effect; MapleView.effectRing painted it as a tilted ellipse. R446 removed these large rings but a 160 px ring came from Baron Bunny placement.",
+    "R447": "Use a short moving gold arrow for attacks and brief sparks at Baron Bunny's placement. Applied within the four chapter arenas.",
+    "originalFrame": "1000-r444-final-transition-00.png",
+    "intermediateFrame": "1030-r446-final-light-cue-00.png",
+    "packed": {
+      "file": "battle-readability-packed.json",
+      "sha256": "e702d5709cc275b8efa031bb159f8061f7ce1498d8d7e082cd4f7e5fe0969fd3"
+    }
+  },
+  "regressions": {
+    "field": {
+      "file": "MAPLE_R447/field-regression/summary.json",
+      "sha256": "bec78433289cf22a7578cbb1df68f561399974660bd7c817682c58b09f0f4f0d",
+      "passed": 50
+    },
+    "weekly": {
+      "file": "MAPLE_R447/weekly-regression/summary.json",
+      "sha256": "1fbdf5eb31dba54d66503d9ad85acd0803832bab6d6f4cb4884e23d53b13f9b4",
+      "passed": 16
+    },
+    "ordinary": {
+      "file": "MAPLE_R447/ordinary-regression.json",
+      "sha256": "d1a75090d451420d851a8576696770f3b8324f3e8a444e6c57cf8d45eb7bfd24",
+      "passed": 175
+    }
+  },
+  "native": {
+    "evidenceRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+    "frames": [
+      {
+        "file": "1039-r447-cave-high.png",
+        "sha256": "d4d595b7a3a2fc705b3414e1651f6e2897b8adb9518b03a030952f12eb8616bd",
+        "observation": "R447_LANTERN_LIGHT high 4000/4000"
+      },
+      {
+        "file": "1045-r447-cave-shell.png",
+        "sha256": "96abd44498d23e38dc2742f0ec775a1e6d3f002e2018c654cce0889312fec6a3",
+        "observation": "Initial lantern 46/46, brighter warm firebox, outlined notice"
+      },
+      {
+        "file": "1047-r447-cave-final-01.png",
+        "sha256": "b52c8674564264871e9df7e4946722ca8e7ef7bba01098f639485b53751dcbcd",
+        "observation": "Final lantern 28/28, increased height, visible window and tail, player 140/140; no long range ellipse"
+      },
+      {
+        "file": "1047-r447-cave-final-05.png",
+        "sha256": "e1b5abed471ecfabb476ee239bf91643d474e17b16beedaed27382e8198c0808",
+        "observation": "Amber's compact arrow between the bow and the lantern. The player HUD remains 140/140."
+      },
+      {
+        "file": "1054-r447-canopy-high.png",
+        "sha256": "0201f1876916aa8c371818b463581feac1107b20774cbc6bce00ad0b9b74137d",
+        "observation": "R447_CANOPY_LABELS high 4000/4000"
+      },
+      {
+        "file": "1060-r447-canopy-caption.png",
+        "sha256": "7aee6022165775901a5cf86a5eed4b90a3b7a165b1698006c3dffcf49a40d45a",
+        "observation": "Canopy name, HP 202/375 and the save notice are readable against the bright sky with the dark outline. The phase notice uses the same native Notice control."
+      }
+    ],
+    "caveSequence": "cave-native-sequence.png",
+    "nativeComparison": "lantern-native-before-after.png",
+    "canopyCaptionComparison": "canopy-caption-comparison.png"
+  }
+}

@@ -226,6 +226,28 @@ local function targets(s,a,range,limit,includePartners,left,right)
  while #out>limit do table.remove(out) end
  return out
 end
+local chapterCueNodes={
+ ['mond-watchtower']=true,
+ ['liyue-quarry-storage']=true,
+ ['inazuma-sea-cave']=true,
+ ['sumeru-observatory-terrace']=true
+}
+
+local function amberChapterCue(s,id)
+ return s.story and chapterCueNodes[s.story.node] and id==2 and (s.companion or 'amber')=='amber'
+end
+
+local function amberUsesBow(s,id,key)
+ return amberChapterCue(s,id) and (key=='normal' or key=='skill1' or key=='skill2')
+end
+
+local function queueAmberArrow(s,x,y,dir,target,color)
+ local endX=target and target.x or x+dir*96
+ local endY=target and target.y-44 or y-49
+ s.effects[#s.effects+1]={x=x+dir*14,y=y-51,endX=endX,endY=endY,
+  dir=dir,life=.18,color=color,amberArrow=true}
+end
+
 local function pulse(s,cast)
  cast.impactEvent=(cast.impactEvent or 0)+1
  local touched=false
@@ -282,6 +304,10 @@ local function pulse(s,cast)
  end
  if waveLeft then
   s.effects[#s.effects+1]={x=waveLeft,y=cast.y,w=waveRight-waveLeft,life=.19,color=cast.color,groundWave=true,phase=cast.impactEvent}
+ elseif amberUsesBow(s,cast.id,cast.key) then
+  if cast.key=='skill2' and selected[1] then
+   queueAmberArrow(s,cast.x,cast.y,cast.dir,selected[1],cast.color)
+  end
  elseif not (chainLightning or stakeLightning) and (cast.interval==.3 or cast.travelSpeed or cast.element=='electro') then
   s.effects[#s.effects+1]={x=cast.radial and cast.x or cast.x+cast.dir*cast.range/2,y=cast.y-40,w=cast.radial and cast.range*2 or cast.range,h=60,life=.3,color=cast.color}
  end
@@ -366,9 +392,11 @@ function C.attack(s,a,key)
  if definition then range=definition.range;limit=definition.targets;mult=definition.mult;hits=definition.hits;ct=definition.ct;lock=definition.lock;interval=definition.interval;color=definition.color;delay=definition.delay or 0 end
  local ts=targets(s,a,range,limit)
  a.cd[key]=ct;a.lock=lock;a.walk=0
- if key=='SK10' then
+ if amberUsesBow(s,a.id,key) then
+  queueAmberArrow(s,a.x,a.y,a.dir,ts[1],color)
+ elseif key=='SK10' then
   s.effects[#s.effects+1]={x=a.x,y=a.y-45,w=20,h=20,life=.2,color=color}
- elseif key~='SK12' and key~='SK07' and key~='SK15' then
+ elseif key~='SK12' and key~='SK07' and key~='SK15' and not (key=='skill3' and amberChapterCue(s,a.id)) then
   s.effects[#s.effects+1]={x=a.x+a.dir*range/2,y=a.y-40,w=range,h=60,life=.3,color=color}
  end
  local cast={id=a.id,startedAt=s.t,atk=a.atk,elementBonus=a.elementBonus,x=a.x,y=a.y,dir=a.dir,range=range,limit=limit,mult=mult,color=color,
@@ -405,6 +433,9 @@ function C.attack(s,a,key)
  if key=='skill3' then
   cast.x=clamp(a.x+a.dir*150,20,(s.worldwidth or 2880)-20);cast.radial=true
   s.decoys=s.decoys or {};s.decoys[#s.decoys+1]={x=cast.x,y=a.y,life=4,owner=a.id,id=-1,inv=0}
+  if amberChapterCue(s,a.id) then
+   s.effects[#s.effects+1]={x=cast.x,y=a.y-20,life=.16,amberDecoyCue=true,color=color}
+  end
  elseif key=='skill4' then a.inv=max(a.inv,.45);a.vy=-360;a.ground=false;a.leap=.45 end
  if C.onCastBuilt then C.onCastBuilt(s,a,cast,delay,lock,definition) end
  if cast.travelSpeed then cast.lastPulseX=cast.x end
@@ -714,6 +745,31 @@ local function drawGroundWave(add,e,camera)
  end
 end
 
+local function drawAmberArrow(add,e,camera)
+ local progress=1-e.life/.18
+ local dx,dy=e.endX-e.x,e.endY-e.y
+ local x=e.x+dx*progress-camera
+ local y=e.y+dy*progress-14*math.sin(math.pi*progress)
+ local length=math.min(27,math.abs(dx)*progress+8)
+ local dir=dx==0 and e.dir or (dx<0 and -1 or 1)
+ local opacity=math.min(1,e.life/.06)
+ for index=0,3 do
+  local u=index/3
+  add({kind='rect',x=x-dir*u*length-3,y=y-u*dy*.08-1,w=7,h=index==0 and 3 or 2,
+   color=index==0 and '#fff2be' or e.color,opacity=opacity*(1-u*.65)})
+ end
+ add({kind='rect',x=x-dir*3-1,y=y-3,w=3,h=7,color='#ffda88',opacity=opacity})
+end
+
+local function drawAmberDecoyCue(add,e,camera)
+ local progress=1-e.life/.16
+ for side=-1,1,2 do
+  local x=e.x-camera+side*(14+progress*12)
+  add({kind='rect',x=x-2,y=e.y-8-progress*10,w=5,h=5,color='#ffcf86',opacity=1-progress})
+  add({kind='rect',x=x+side*3-1,y=e.y+5-progress*8,w=3,h=3,color=e.color,opacity=1-progress})
+ end
+end
+
 local function drawSeedTrail(add,e,camera)
  local opacity=e.life/.20
  for i=1,4 do
@@ -790,6 +846,8 @@ function C.frame(s,mode,profile)
  end
  for _,e in ipairs(s.effects) do
   if e.groundWave then drawGroundWave(add,e,s.camera)
+  elseif e.amberDecoyCue then drawAmberDecoyCue(add,e,s.camera)
+  elseif e.amberArrow then drawAmberArrow(add,e,s.camera)
   elseif e.seedTrail then drawSeedTrail(add,e,s.camera)
   elseif e.endX then drawLightning(add,e,s.camera)
   else add({kind='effect',x=e.x-s.camera,y=e.y,w=e.w,h=e.h,color=e.color,alpha=e.life/.3}) end

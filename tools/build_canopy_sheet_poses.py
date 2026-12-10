@@ -61,13 +61,17 @@ def body_pixels(sheet, box, motes):
     return body, colors
 
 
-def sample_pose(sheet, bounds, motes, profiles=PROFILES, display_box=(0, 0, 159, 149)):
+def sample_pose(sheet, bounds, motes, profiles=PROFILES, display_box=(0, 0, 159, 149),
+                color_transform=None):
     body, colors = body_pixels(sheet, bounds, motes)
     left, top = min(x for x, _ in body), min(y for _, y in body)
     right, bottom = max(x for x, _ in body) + 1, max(y for _, y in body) + 1
     floor = bottom - max(2, round((bottom - top) * 0.04))
     feet = [x for x, y in body if y >= floor]
     anchor = ((min(feet) + max(feet) + 1) / 2 - left) / (right - left)
+    if color_transform:
+        colors = {point: color_transform(point, colors[point], body, (left, top, right, bottom))
+                  for point in body}
     poses = {}
     for name, (width, height, limit) in profiles.items():
         points = [
