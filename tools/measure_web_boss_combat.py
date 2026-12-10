@@ -135,16 +135,19 @@ def main():
     parser.add_argument("--arm-companion",action="store_true")
     parser.add_argument("--compact-frames",action="store_true")
     parser.add_argument("--read-mechanics",action="store_true")
+    parser.add_argument("--collect-moths",action="store_true",help="Use the crimson moth route during the Signora cocoon benchmark.")
     parser.add_argument("--capture-roster", action="store_true")
     parser.add_argument("--output", type=Path, default=OUT)
     args = parser.parse_args()
+    if args.collect_moths and not args.read_mechanics:
+        parser.error("--collect-moths requires --read-mechanics")
     args.output.mkdir(parents=True, exist_ok=True)
     attempts = args.output / "attempts.ndjson"
     cases = roster()
     dump(args.output / "scope.json", [dict(case, skill=skill, gear=gear, party=party)
          for case, skill, gear, party in itertools.product(cases, SKILLS, GEAR, PARTIES)])
     script = (HARNESS_ROOT / "tools/web_boss_driver.js").read_text(encoding="utf-8")
-    fingerprint = hashlib.sha256((Path(__file__).read_bytes() + script.encode("utf-8") + bytes([args.read_mechanics,args.arm_companion]))).hexdigest()
+    fingerprint = hashlib.sha256((Path(__file__).read_bytes() + script.encode("utf-8") + bytes([args.read_mechanics,args.arm_companion,args.collect_moths]))).hexdigest()
     with LabServer(("127.0.0.1", args.port), Quiet, daily_path=":memory:", ranking_path=":memory:") as server, sync_playwright() as pw:
         threading.Thread(target=server.serve_forever, daemon=True).start()
         browser = pw.chromium.launch(channel="chrome", headless=True, args=["--disable-gpu"])
@@ -198,8 +201,8 @@ def main():
                 sid = page.evaluate("async () => (await (await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session")
                 try:
                     settings = setup(sid, case, gear, party, seed, args.arm_companion)
-                    row = page.evaluate(script, dict(**case, eventTrace=args.event_trace, compactFrames=args.compact_frames, skill=skill, gear=gear, party=party, readMechanics=args.read_mechanics, seed=seed, sid=sid, maxTicks=args.seconds*60))
-                    row.update(seedScheme=args.seed_scheme,encoding="projection-v1" if args.compact_frames else "full-response",policy="mechanic-aware" if args.read_mechanics else "baseline",harnessHash=fingerprint,build=BUILD, mode=case["mode"],setup=settings, maxTicks=args.seconds*60, channel="headless-chrome-fetch-api-frame")
+                    row = page.evaluate(script, dict(**case, collectMoths=args.collect_moths, eventTrace=args.event_trace, compactFrames=args.compact_frames, skill=skill, gear=gear, party=party, readMechanics=args.read_mechanics, seed=seed, sid=sid, maxTicks=args.seconds*60))
+                    row.update(collectMoths=args.collect_moths, seedScheme=args.seed_scheme,encoding="projection-v1" if args.compact_frames else "full-response",policy="mechanic-aware" if args.read_mechanics else "baseline",harnessHash=fingerprint,build=BUILD, mode=case["mode"],setup=settings, maxTicks=args.seconds*60, channel="headless-chrome-fetch-api-frame")
                     with attempts.open("a",encoding="utf-8") as f:
                         f.write(json.dumps(row, ensure_ascii=False)+"\n")
                     print(case["bossId"],skill,gear,party,row["outcome"],row["elapsedTicks"],flush=True)

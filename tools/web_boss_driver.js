@@ -1,4 +1,4 @@
-async ({bossId,kind,node,innerNode=null,entity,skill,gear,party,seed,sid,maxTicks,readMechanics=false,compactFrames=false,eventTrace=false}) => {
+async ({bossId,kind,node,innerNode=null,entity,skill,gear,party,seed,sid,maxTicks,collectMoths=false,readMechanics=false,compactFrames=false,eventTrace=false}) => {
   // Decisions use the same observations that the browser receives. No writes to Lua during a fight.
   let revision = "", seq = 0, elapsedTicks = 0, lastHurt = null, previous = null;
   let move = "unidentified", phase = "", outcome = null, roll = seed, targetX = null;
@@ -62,6 +62,17 @@ async ({bossId,kind,node,innerNode=null,entity,skill,gear,party,seed,sid,maxTick
       } else if (boss.apepStage==="shelter") {
         const domes=Object.values(boss.apep.domes??{}).sort((l,r)=>Math.abs(a.x-l.x)-Math.abs(a.x-r.x));
         if(domes.length) dest=domes[0].x;
+      }
+      if (collectMoths && boss.signoraStage==="seal" && boss.seal) {
+        const moths = Object.values(boss.seal.moths ?? {}).sort((left,right)=>Math.abs(left.x-a.x)-Math.abs(right.x-a.x));
+        const destination = boss.seal.carrying ? boss.x : (moths[0]?.x ?? a.x);
+        const delta = destination-a.x, carrying = boss.seal.carrying;
+        const hint = carrying ? "spend-moth-at-cocoon" : "collect-crimson-moth";
+        if(lastObjective!==hint) mechanicInputs.push({tick:elapsedTicks,hint,to:destination,from:a.x});
+        lastObjective=hint;
+        const dir = Math.abs(delta)>(carrying?74:8) ? Math.sign(delta) : carrying && a.dir*delta<0 ? Math.sign(delta) : 0;
+        input={attack:carrying && Math.abs(delta)<112 && a.dir*delta>=0,left:dir<0,right:dir>0};
+        return;
       }
       if (boss.shuttles) {
         const live=Object.values(boss.shuttles).filter(part=>!part.broken);
