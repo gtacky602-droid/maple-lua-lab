@@ -1,11 +1,17 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 152,
-  "remainingMoves": 145,
+  "measuredMoves": 163,
+  "remainingMoves": 134,
   "groups": [
     {
       "source": "results.json",
       "cases": 212
+    },
+    {
+      "boss": "stygian/rerir",
+      "source": "rerir-spikes/results.json",
+      "packed": "rerir-spikes/stage.json",
+      "cases": 26
     },
     {
       "boss": "weekly/raiden",
@@ -429,8 +435,7 @@
       "remaining": []
     },
     "stygian/rerir": {
-      "measured": [],
-      "remaining": [
+      "measured": [
         "RR01",
         "RR02",
         "RR03",
@@ -439,10 +444,12 @@
         "RR06",
         "RR07",
         "RR08",
-        "RR09",
         "RR10",
         "RR11",
-        "RR12",
+        "RR12"
+      ],
+      "remaining": [
+        "RR09",
         "RR13"
       ]
     },
