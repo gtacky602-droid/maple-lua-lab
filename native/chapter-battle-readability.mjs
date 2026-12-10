@@ -20,7 +20,7 @@ export function updateLanternSheetLighting(source, art) {
 
 export function installAmberArrowCue(source, canonical) {
   const pulse='local function bO(s,g)';
-  const helpers=section(canonical,'local function amberUsesBow','local function pulse');
+  const helpers=section(canonical,'local chapterCueNodes=','local function pulse');
   source=replaceOnce(source,pulse,helpers+pulse);
   const ring="elseif not(F or stakeLightning)and(g.interval==.3 or g.travelSpeed or g.element=='electro')then";
   source=replaceOnce(source,ring,[

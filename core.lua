@@ -226,8 +226,15 @@ local function targets(s,a,range,limit,includePartners,left,right)
  while #out>limit do table.remove(out) end
  return out
 end
+local chapterCueNodes={
+ ['mond-watchtower']=true,
+ ['liyue-quarry-storage']=true,
+ ['inazuma-sea-cave']=true,
+ ['sumeru-observatory-terrace']=true
+}
+
 local function amberUsesBow(s,id,key)
- return id==2 and (s.companion or 'amber')=='amber' and
+ return s.story and chapterCueNodes[s.story.node] and id==2 and (s.companion or 'amber')=='amber' and
   (key=='normal' or key=='skill1' or key=='skill2')
 end
 
