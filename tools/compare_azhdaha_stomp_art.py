@@ -28,6 +28,10 @@ def main():
     for key,side,tick,tips,_,actual in ticks:
         for x,y,w,h,_ in tips:
             assert any(left<=x and top<=y and x+w<=left+width+.00001 and y+h<=top+height+.00001 for left,top,width,height in actual),(key,side,tick,x,y,actual)
+    visible=read(a.after/'visibility.json.gz')
+    assert len(visible)==sum(bool(row[3]) for row in ticks)
+    for key,side,tick,pixels in visible:
+        assert sum(pixels[:3])>0 and sum(pixels[3:])>0,(key,side,tick,pixels)
     costs={}
     for name,root in [('before',a.before),('after',a.after)]:
         rows=read(root/'costs.json.gz')
@@ -70,7 +74,7 @@ def main():
         return max(y for y in range(399,479) for x in range(215,276) if image.getpixel((x,y))!=image.getpixel((8,420)))
     result={'frames':len(new),'webGeometryCases':len(web),'changedCombatFrames':0,'tipMismatchFrames':0,
             'tipActiveFrames':sum(bool(row[3]) for row in ticks),'maxTipRectangles':6,'floor':sorted({r[5] for r in new}),
-            'cost':costs,'tipColorPixelsInRightDetail':tip_colors,'forefootBottomY':{t:toe(t) for t in [50,72,83,84]},'combatHash':hashlib.sha256((a.after/'combat.json.gz').read_bytes()).hexdigest()}
+            'bothEndsVisibleFrames':len(visible),'cost':costs,'tipColorPixelsInRightDetail':tip_colors,'forefootBottomY':{t:toe(t) for t in [50,72,83,84]},'combatHash':hashlib.sha256((a.after/'combat.json.gz').read_bytes()).hexdigest()}
     (a.out/'comparison.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf8')
     print(result)
 if __name__=='__main__':main()

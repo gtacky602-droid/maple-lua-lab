@@ -31,8 +31,24 @@ def main():
       end
       return tips,body,active
     end""")
+    coverage=vm.eval("""function(runs,tips)
+      local out={}
+      for _,tip in ipairs(tips) do
+       local x,y,w,h,color=table.unpack(tip)
+       local px=0
+       for _,r in ipairs(runs) do
+        if r[5]==color then
+         local overlap=math.max(0,math.min(x+w,r[1]+r[3])-math.max(x,r[1]))
+         overlap=overlap*math.max(0,math.min(y+h,r[2]+r[4])-math.max(y,r[2]))
+         px=px+overlap
+        end
+       end
+       out[#out+1]=px
+      end
+      return out
+    end""")
     colors=vm.table_from({c:True for c in COLORS})
-    state=[];frames=[];samples=[];costs=[]
+    state=[];frames=[];samples=[];costs=[];visible=[]
     for k in KEYS:
         for side in [-1,1]:
             s,w,c,*_=fixture(ctx,spec,k,side)
@@ -47,11 +63,12 @@ def main():
                 if sample or a.all_fit:
                     ctx.cold(); runs,width=ctx.fit(f,5504)
                     costs.append([k,side,tick,width,len(runs)])
+                    if len(tips): visible.append([k,side,tick,native(coverage(runs,tips))])
                 if sample:
                     name=f'{k}-{side}-{tick}.png'
                     samples.append([k,side,tick,width,len(runs),name])
                     if side==-1:native_image(runs,width).save(a.out/name)
-    for name,rows in [('combat',state),('frames',frames),('samples',samples),('costs',costs)]:
+    for name,rows in [('combat',state),('frames',frames),('samples',samples),('costs',costs),('visibility',visible)]:
         data=json.dumps(rows,separators=(',',':')).encode()
         (a.out/(name+'.json.gz')).write_bytes(gzip.compress(data,mtime=0))
     print(len(state),len(samples))

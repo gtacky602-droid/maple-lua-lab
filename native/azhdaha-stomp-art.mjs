@@ -11,8 +11,6 @@ export function installAzhdahaStompArt(source,canonical) {
      "C.drawBossPose(body,art,x,y,h,mode,profile,pose,nil,c.id=='WZ02' and 9 or 5,flip)"],
     ["else C.drawFieldDisplayArt(body,art,x,y,h,mode,profile,flip) end",
      "elseif c and c.id=='WZ04' and mode~='rect' then C.drawBossPose(body,castArt(art),x,y,h,mode,'legacy',function() return 0,0 end,nil,5,flip) else C.drawFieldDisplayArt(body,art,x,y,h,mode,profile,flip) end"],
-    ["j(b.lo+2,b.y-6,b.hi-b.lo-4,4,ah.now and'#ff885e'or'#fff0b6')",
-     "j(b.lo+2,b.y-6,b.hi-b.lo-4,4,ah.now and'#ff885e'or'#fff0b6')\nif c.id=='WZ04' and ah.now then stompTip(j,b.lo,b.y,-1,c.element);stompTip(j,b.hi,b.y,1,c.element) end"],
     ["for _,aR in ipairs({-1,1})do j(x+aR*211*U/36-23,c.floor-48.4,46,48.4,n,.66)end",
      "for _,aR in ipairs({-1,1})do local center=x+aR*211*U/36;j(center-23,c.floor-48.4,46,48.4,n,.66);stompTip(j,center+aR*23,c.floor,aR,c.element) end"],
   ];
@@ -32,6 +30,7 @@ export function installAzhdahaStompArt(source,canonical) {
   assert.equal(old.split(loop).length,2);
   assert(old.endsWith("   end\n  end\n"));
   const tell=old.replace(loop,loop+"\n    if not ah.now then").replace(/   end\n  end\n$/,"    end\n   end\n  end\n");
-  return source.slice(0,i)+tell+source.slice(j);
+  const active="  if c and c.id=='WZ04' then\n   for _,cue in ipairs(aH(c,spec)) do\n    if cue.now then local b=cue.shape;stompTip(j,b.lo,b.y,-1,c.element);stompTip(j,b.hi,b.y,1,c.element) end\n   end\n  end\n";
+  return source.slice(0,i)+tell+active+source.slice(j);
 }
 

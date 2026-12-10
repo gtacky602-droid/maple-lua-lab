@@ -574,12 +574,13 @@ return function(C)
     rect(center-48,c.floor-4,96,3,'#7bdabe')
     text(center,c.floor-18,refuge.ticks>0 and '次の安全帯' or '安全帯','#bcf8dc')
    end
+   local activeRear
    for _,warn in ipairs(warns(c,spec)) do local b=warn.shape
     if warn.now and c.id=='WZ06' then b=movingBodyBand(c,e.x) end
     rect(b.lo,b.y-b.h,b.hi-b.lo,b.h,warn.now and '#ff885e' or '#fff0b6',warn.now and .38 or .19)
     rect(b.lo+2,b.y-6,b.hi-b.lo-4,4,warn.now and '#ff885e' or '#fff0b6')
     if c.id=='WZ04' and warn.now then
-     stompTip(rect,b.lo,b.y,-1,c.element);stompTip(rect,b.hi,b.y,1,c.element)
+     activeRear=b
     end
     if c.id=='WZ12' and c.element=='electro' then
      rect((b.lo+b.hi)/2-3,b.y-b.h,6,b.h,warn.now and '#d4b2fa' or '#7f5698')
@@ -588,6 +589,10 @@ return function(C)
      local left=b.lo<s.camera
      text(s.camera+(left and 37 or 920),407,left and '‹ 危険' or '危険 ›','#ffdfaf')
     end
+   end
+   if activeRear then
+    stompTip(rect,activeRear.lo,activeRear.y,-1,c.element)
+    stompTip(rect,activeRear.hi,activeRear.y,1,c.element)
    end
    if c.id=='WZ02' and c.t<264 then
     local left=c.t<84 and 3 or c.t<174 and 2 or 1
