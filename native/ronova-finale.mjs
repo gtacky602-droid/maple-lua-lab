@@ -9,10 +9,11 @@ export function installRonovaFinale(source){
   const gate="if c.t>=612 and c.t<846 then\nfor x=52,912,23 do\nif not p.gateX or math.abs(p.gateX-x)>.7*r.spec.arena.unit then\nd(x,k-7,7,7,e,.78)\nif c.t>=840 then d(x,k-162,7,155,e,.46,true)end\nend\nend\nend";
   for(const [old,newText] of [
     ["local function ar(r,c,p)\nif r.status=='clear'then return'最後の審問を終えた'end",hint+floor+"local function ar(r,c,p)\nif r.status=='clear'then return'最後の審問を終えた'end"],
+    ["if c.t<240 then return'終告 1","if c.t<840 and p.downGeneration~=r.generation then return '今回の裁定は対象外' end\nif c.t<240 then return'終告 1"],
     ["return p.gateX and'終告 3","if c.t>=840 then return verdictHint(p.finalVerdict) end\nreturn p.gateX and'終告 3"],
     ["c.t<612 and 2 or c.t<846 and 3","c.t<612 and 2 or c.t<840 and 3"],
-    ["if p.gateX and c.t<846 then","if p.gateX and c.t<=840 then"],
-    [gate,"if c.t>=612 and c.t<=840 then verdictFloor(d,r.spec,p.gateX,c.t) end"]
+    ["if p.gateX and c.t<846 then","local exempt=p.downGeneration~=r.generation and (c.t<840 or p.finalVerdict=='prior-down')\nif not exempt and p.gateX and c.t<=840 then"],
+    [gate,"if not exempt and c.t>=612 and c.t<=840 then verdictFloor(d,r.spec,p.gateX,c.t) end"]
   ]){
     assert.equal(source.split(old).length,2,old);
     source=source.replace(old,()=>newText);

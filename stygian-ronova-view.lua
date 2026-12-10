@@ -71,6 +71,7 @@ return function(C,G,M)
   end
   if c.key=='RN07' then return '左右の帳の間にある門へ移動する' end
   if c.key=='RN08' then
+   if c.t<840 and p.downGeneration~=r.generation then return '今回の裁定は対象外' end
    if c.t<240 then return '終告 1　羽の射線から離れる' end
    if c.t<612 then return '終告 2　門を開くために影を二つ拾う' end
    if c.t>=840 then return verdictHint(p.finalVerdict) end
@@ -224,12 +225,13 @@ return function(C,G,M)
   if c.key=='RN08' then
    v.beat=c.t<240 and 1 or c.t<612 and 2 or c.t<840 and 3 or 4
    for i=1,4 do rect(435+i*17,49,11,6,i==v.beat and white or ink,.9) end
-   if p.gateX and c.t<=840 then
+   local exempt=p.downGeneration~=r.generation and (c.t<840 or p.finalVerdict=='prior-down')
+   if not exempt and p.gateX and c.t<=840 then
     local w=.7*r.spec.arena.unit
     v.gate={x=p.gateX,width=w,inside=M.gate(s,r,c)}
     gate(rect,p.gateX,w,floor,true)
    end
-   if c.t>=612 and c.t<=840 then verdictFloor(rect,r.spec,p.gateX,c.t) end
+   if not exempt and c.t>=612 and c.t<=840 then verdictFloor(rect,r.spec,p.gateX,c.t) end
   elseif c.key=='RN12' and c.t>=30 and c.t<c.recover then
    v.road={passed=p.passed,total=#r.spec.arena.road}
    local current=r.spec.arena.road[p.passed+1]
