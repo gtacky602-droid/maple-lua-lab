@@ -570,21 +570,6 @@
     "geometry": true
   },
   {
-    "encounter": "weekly/surveyor",
-    "move": "TS06",
-    "title": "左右の検査光",
-    "rank_band": 4,
-    "outgoing_damage_by_mode": null,
-    "hard_down": false,
-    "failure_condition": null,
-    "damage": 16,
-    "damage_key": "moves.TS06.damage",
-    "authored_first_active": null,
-    "measured_cue_lead_ticks": 53,
-    "input_coverage": "unmeasured_input",
-    "geometry": true
-  },
-  {
     "encounter": "weekly/heretic",
     "move": "WH07",
     "title": "氷壁の圧迫",
@@ -1296,6 +1281,21 @@
     "damage_key": "moves.CP03.damage",
     "authored_first_active": 81,
     "measured_cue_lead_ticks": 81,
+    "input_coverage": "six_input_conditions",
+    "geometry": true
+  },
+  {
+    "encounter": "weekly/surveyor",
+    "move": "TS06",
+    "title": "左右の検査光",
+    "rank_band": 4,
+    "outgoing_damage_by_mode": null,
+    "hard_down": false,
+    "failure_condition": null,
+    "damage": 16,
+    "damage_key": "moves.TS06.damage",
+    "authored_first_active": null,
+    "measured_cue_lead_ticks": 82,
     "input_coverage": "six_input_conditions",
     "geometry": true
   },

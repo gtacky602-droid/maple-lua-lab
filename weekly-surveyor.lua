@@ -78,8 +78,8 @@ return function(C)
    front(195,405,move.warning,move.warning+10)
    add(origin-110,origin+110,430,480,move.recover-12,move.recover)
   elseif move.id=='TS06' then
-   stripe(cross-95,42,54,66)
-   stripe(cross+95,42,98,110)
+   stripe(cross-95,42,move.warning,move.warning+12)
+   stripe(cross+95,42,move.recover-12,move.recover)
   elseif move.id=='TS07' then
    add(52,908,444,480,66,80)
    add(118,842,327,390,146,158)
