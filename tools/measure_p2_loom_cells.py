@@ -1,5 +1,6 @@
 """Battle the actual tandem shuttles and boss core with Sol's opt-in Lv34 equipment."""
 import argparse
+from contextlib import nullcontext
 import gzip
 import hashlib
 import json
@@ -19,9 +20,13 @@ p.add_argument("--reuse-formal",action="store_true")
 p.add_argument("--stygian-mode",choices=("normal","hard"))
 p.add_argument("--farka-cue",type=int,nargs=2,metavar=("REACTION","DELAY"))
 p.add_argument("--cue-policy",choices=("retreat","near-edge","control"),default="retreat")
+p.add_argument("--farka-display", choices=("frozen","r510"), help="Use the archived Farka drawing and enable pre-cast observation")
+p.add_argument("--cue-skill",choices=("regular","expert"),default="regular")
 p.add_argument("--sample-ticks",type=int,choices=(1,3),default=3)
 p.add_argument("--seed",type=int,default=222497079)
 a=p.parse_args()
+if (a.farka_display or a.cue_skill!="regular") and not a.farka_cue:
+    p.error("--farka-display and --cue-skill require --farka-cue")
 root=a.game_root;sys.path[:0]=[str(root/"tools"),str(root),str(a.sol)]
 import measure_p2_boss_web as b
 import p2_web_trial
@@ -77,7 +82,20 @@ if a.farka_cue:
     script=script.replace("timingProfile ? 3 : 6",f"timingProfile ? {a.sample_ticks} : 6")
     point='    if(timingProfile && bossId==="xbalanque"){'
     assert script.count(point)==1
-    script=script.replace(point,Path(__file__).with_name("farka_visible_walk.js").read_text(encoding="utf-8-sig")+"\n"+point)
+    controller = Path(__file__).with_name("farka_visible_walk.js").read_text(encoding="utf-8-sig")
+    if a.farka_display:
+        terminal = "...(timingProfile ? {timingProfile,responseLog} : {}),"
+        assert script.count(terminal) == 1
+        script = script.replace(terminal, terminal + "terminalState:{status:v.status,remaining:v.remaining,phase:v.phase,returns:f.returns,initialReturns},")
+        old = "    const areas = Object.values(v.areas ?? {});"
+        assert controller.count(old) == 1
+        controller = controller.replace(old, """
+    const castAreas = Object.values(v.areas ?? {});
+    const forecast = v.slashPreview && !castAreas.some(z => z.active);
+    const areas = forecast ? [v.slashPreview] : castAreas;
+    const observedMove = forecast ? "FK01" : current;
+""").replace("warning.move !== current", "warning.move !== observedMove").replace("move:current, actor:body.id", "move:observedMove, forecast:Boolean(forecast), actor:body.id")
+    script=script.replace(point, controller+"\n"+point)
 anchor="    let holdInteract = false;"
 assert script.count(anchor)==1
 if identity=="original-twin-shuttle-loom": script=script.replace(anchor,"""    if (boss.stage==="sealed") {
@@ -90,19 +108,30 @@ if identity=="original-twin-shuttle-loom": script=script.replace(anchor,"""    i
     }
 """+anchor)
 a.out.mkdir(parents=True,exist_ok=True)
-with b.LabServer(("127.0.0.1",0),b.Quiet,daily_path=":memory:",ranking_path=":memory:",p2_trial=True) as host,b.sync_playwright() as pw:
+display_context = nullcontext(None)
+if a.farka_display:
+    from p2_farka_recorded_display import mount_farka_scripts
+    display_context = mount_farka_scripts(root, a.farka_display)
+with display_context as shown, b.LabServer(("127.0.0.1",0),b.Quiet,daily_path=":memory:",ranking_path=":memory:",p2_trial=True) as host,b.sync_playwright() as pw:
     threading.Thread(target=host.serve_forever,daemon=True).start()
     chrome=pw.chromium.launch(channel="chrome",headless=True,args=["--disable-gpu"])
     page=chrome.new_page();page.route("**/probe",lambda route:route.fulfill(status=200,body="<title>Loom</title>",content_type="text/html"))
     page.goto(f"http://127.0.0.1:{host.server_port}/probe")
     for skill,decision in [("novice",36),("regular",21),("expert",12)]:
-        if a.farka_cue and skill!="regular": continue
+        if a.farka_cue and skill!=a.cue_skill: continue
         if a.reuse_formal and identity in ("boss-29020101","original-tide-surveyor") and a.gear=="standard" and party==ally and skill in ("regular","expert"):
             continue
         if a.reuse_formal and proposal_id=="beidou:hard" and a.gear=="ahead" and party==ally and skill=="expert":
             continue
         file=a.out/f"{skill}-{a.gear}-{party}.json.gz"
-        if file.exists(): continue
+        if file.exists():
+            if shown:
+                recorded = json.loads(gzip.decompress(file.read_bytes()))
+                assert recorded["farkaDisplay"] == shown[0]
+                assert recorded["driverSha256"] == hashlib.sha256(script.encode()).hexdigest()
+                assert recorded["result"]["seed"] == a.seed and recorded["result"]["gear"] == a.gear
+                assert recorded["result"]["timingProfile"] == dict(reaction=a.farka_cue[0],delay=a.farka_cue[1],policy=a.cue_policy)
+            continue
         seed=a.seed
         sid=page.evaluate("async()=>(await(await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session")
         with b.LOCK:
@@ -125,6 +154,11 @@ with b.LabServer(("127.0.0.1",0),b.Quiet,daily_path=":memory:",ranking_path=":me
         assert row["outcome"] in ["win","loss","timeout"]
         result=dict(variant="p2",setup=receipt,result=row,proposal=proposal,sourceSha256=hashlib.sha256(values).hexdigest(),
                     driverSha256=hashlib.sha256(script.encode()).hexdigest(),capSeconds=a.cap)
+        if shown:
+            metadata, used = shown
+            assert used == set(metadata['luaSha256Normalized'])
+            result['farkaDisplay'] = metadata
+            assert row['terminalState'].get('returns') is not None
         file.write_bytes(gzip.compress(json.dumps(result,ensure_ascii=False,separators=(",",":")).encode(),mtime=0))
         print(skill,a.gear,a.party,row["outcome"],round(row["simulatedSeconds"],2),flush=True)
     chrome.close();host.shutdown()
