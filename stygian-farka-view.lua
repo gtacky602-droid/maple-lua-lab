@@ -120,20 +120,75 @@ return function(C,G,M)
   rect(x,g.bottom-3,w,3,amber,.95)
   for mark=x+5,g.right-6,18 do rect(mark,g.bottom-8,5,3,white,.95) end
  end
+ -- Trace the two-pixel rim of the same diagonal capsule used by G.bodyContact.
+ local function crossRows(c,g,index)
+  c.crossRims=c.crossRims or {}
+  local old=c.crossRims[index]
+  if old and old.x==g.x and old.y==g.y and old.dir==g.direction then return old.rows end
+  local x0,x1=g.x+g.direction*g.u0*g.unit,g.x+g.direction*g.u1*g.unit
+  local y0,y1=g.y-g.v0*g.unit,g.y-g.v1*g.unit
+  local radius=g.radius*g.unit
+  local left,right=math.ceil(g.left-.5),math.floor(g.right-.5)
+  local rows={}
+  for y=math.ceil(g.top-.5),math.floor(g.bottom-.5) do
+   local py=y+.5
+   local q=math.max(0,math.min(1,(py-y0)/(y1-y0)))
+   local seed=math.max(left,math.min(right,math.floor(x0+(x1-x0)*q)))
+   local function span(r)
+    local function inside(x) return G.distance2(x+.5,py,x0,y0,x1,y1)<=r*r end
+    if right<left or not inside(seed) then return end
+    local a,b=left,seed
+    while a<b do local m=math.floor((a+b)/2);if inside(m) then b=m else a=m+1 end end
+    local lo=a
+    a,b=seed,right
+    while a<b do local m=math.ceil((a+b)/2);if inside(m) then a=m else b=m-1 end end
+    return lo,a+1
+   end
+   local lo,hi=span(radius)
+   if lo then
+    local mid,far=span(radius-2)
+    if not mid then rows[#rows+1]={lo,y,hi-lo,1}
+    else
+     if mid>lo then rows[#rows+1]={lo,y,mid-lo,1} end
+     if hi>far then rows[#rows+1]={far,y,hi-far,1} end
+    end
+   end
+  end
+  c.crossRims[index]={x=g.x,y=g.y,dir=g.direction,rows=rows}
+  return rows
+ end
+ local function crossCue(rect,r,c,v)
+  local windows=c.card.active_windows
+  if c.t>=windows[#windows][2] then return end
+  local a,b=M.geometry(r,c,1),M.geometry(r,c,2)
+  v.crossPreview={left=math.min(a.left,b.left),right=math.max(a.right,b.right),
+   top=math.min(a.top,b.top),bottom=math.max(a.bottom,b.bottom),dir=c.dir,serial=c.serial,
+   chain=c.chain==true or c.offset>0}
+  local first=c.t>=windows[1][1] and c.t<windows[1][2] and 2 or 1
+  for _,i in ipairs({first,3-first}) do
+   local g=i==1 and a or b
+   if c.t<windows[i][2] then
+    local color=c.t<windows[i][1] and '#d2a65a' or i==1 and '#ffad73' or '#80e8d7'
+    for _,p in ipairs(crossRows(c,g,i)) do rect(p[1],p[2],p[3],p[4],color) end
+   end
+  end
+ end
  local function cues(rect,r,c,v)
   v.areas={}
   for _,z in ipairs(M.cues(r,c)) do
    local g=z.area
    local color=z.high and ink or amber
-   if z.preview then slashOutline(rect,g) else G.drawShape(rect,g,color,false,c.t>=c.lock) end
-   if z.active then
-    if g.kind=='rect' then
-     rect(g.left+3,g.top+3,g.right-g.left-6,g.bottom-g.top-6,z.high and wind or fire,.31,true)
-     rect(g.left+3,g.bottom-6,g.right-g.left-6,3,white,.94)
-    else
-     local x0,x1=g.x+g.direction*g.u0*g.unit,g.x+g.direction*g.u1*g.unit
-     local y0,y1=g.y-g.v0*g.unit,g.y-g.v1*g.unit
-     line(rect,x0,y0,x1,y1,z.index==1 and fire or wind,7,.95)
+   if c.key~='FK04' then
+    if z.preview then slashOutline(rect,g) else G.drawShape(rect,g,color,false,c.t>=c.lock) end
+    if z.active then
+     if g.kind=='rect' then
+      rect(g.left+3,g.top+3,g.right-g.left-6,g.bottom-g.top-6,z.high and wind or fire,.31,true)
+      rect(g.left+3,g.bottom-6,g.right-g.left-6,3,white,.94)
+     else
+      local x0,x1=g.x+g.direction*g.u0*g.unit,g.x+g.direction*g.u1*g.unit
+      local y0,y1=g.y-g.v0*g.unit,g.y-g.v1*g.unit
+      line(rect,x0,y0,x1,y1,z.index==1 and fire or wind,7,.95)
+     end
     end
    end
    v.areas[#v.areas+1]={left=g.left,right=g.right,top=g.top,bottom=g.bottom,active=z.active,index=z.index}
@@ -194,7 +249,12 @@ return function(C,G,M)
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws)
   f.draws=back.draws
   if c then cues(painter(f,s.camera),r,c,v) end
-  if r.slashPreview then
+  local cross=c and c.key=='FK04' and c or parent and parent.crossPreview or r.slashPreview and r.slashPreview.key=='FK04' and r.slashPreview
+  if cross then
+   crossCue(painter(f,s.camera),r,cross,v)
+   if v.crossPreview then v.hint=hints.FK04 end
+  end
+  if r.slashPreview and r.slashPreview.key=='FK01' then
    local g=M.cues(r,r.slashPreview)[1].area
    slashOutline(painter(f,s.camera),g)
    v.slashPreview={left=g.left,right=g.right,top=g.top,bottom=g.bottom}
