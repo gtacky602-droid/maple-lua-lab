@@ -1,0 +1,2225 @@
+{
+  "hashes": {
+    "MAPLE_R460": "826737d308641fdb2ab38ca0cd42ac6e695a458ea16b17767c117172ab89eaf1",
+    "MAPLE_R461": "229c980c7f0b78c343a7d31ebd8bec1a3af1379d3983f08a6300bf0e94e0430c"
+  },
+  "conditionsPerStage": 56,
+  "dodgeSuccess": {
+    "before": 8,
+    "after": 9
+  },
+  "before": {
+    "TS01": [
+      {
+        "move": "TS01",
+        "reaction": 0,
+        "latency": 0,
+        "route": "idle",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [
+          {
+            "tick": 54,
+            "damage": 12,
+            "x": 480.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 0,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 15,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 30,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [
+          {
+            "tick": 54,
+            "damage": 12,
+            "x": 508.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 0,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 15,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 30,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [
+          {
+            "tick": 54,
+            "damage": 12,
+            "x": 490.5
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 0,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 15,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [
+          {
+            "tick": 54,
+            "damage": 12,
+            "x": 529.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 30,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [
+          {
+            "tick": 54,
+            "damage": 12,
+            "x": 480.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 0,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 15,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 30,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [
+          {
+            "tick": 54,
+            "damage": 12,
+            "x": 508.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 0,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 15,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 30,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [
+          {
+            "tick": 54,
+            "damage": 12,
+            "x": 490.5
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 0,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 15,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [
+          {
+            "tick": 54,
+            "damage": 12,
+            "x": 529.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 30,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [
+          {
+            "tick": 54,
+            "damage": 12,
+            "x": 480.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 0,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 15,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 30,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 0,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 15,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 30,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 0,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 15,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 30,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 54,
+        "hits": [
+          {
+            "tick": 54,
+            "damage": 12,
+            "x": 480.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      }
+    ],
+    "TS02": [
+      {
+        "move": "TS02",
+        "reaction": 0,
+        "latency": 0,
+        "route": "idle",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [
+          {
+            "tick": 66,
+            "damage": 16,
+            "x": 480.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 124,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 0,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 15,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 30,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [
+          {
+            "tick": 66,
+            "damage": 16,
+            "x": 550.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 124,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 0,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 15,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 30,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [
+          {
+            "tick": 66,
+            "damage": 16,
+            "x": 532.5
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 124,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 0,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 15,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 30,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [
+          {
+            "tick": 66,
+            "damage": 16,
+            "x": 518.5
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 124,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 0,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 15,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 30,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [
+          {
+            "tick": 66,
+            "damage": 16,
+            "x": 550.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 124,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 0,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 15,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 30,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [
+          {
+            "tick": 66,
+            "damage": 16,
+            "x": 532.5
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 124,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 0,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 15,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 30,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [
+          {
+            "tick": 66,
+            "damage": 16,
+            "x": 518.5
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 124,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 0,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 15,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 30,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 0,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 15,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 30,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 0,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 15,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 30,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      }
+    ]
+  },
+  "after": {
+    "TS01": [
+      {
+        "move": "TS01",
+        "reaction": 0,
+        "latency": 0,
+        "route": "idle",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [
+          {
+            "tick": 60,
+            "damage": 12,
+            "x": 480.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 0,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 15,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 30,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [
+          {
+            "tick": 60,
+            "damage": 12,
+            "x": 529.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 0,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 15,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 30,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [
+          {
+            "tick": 60,
+            "damage": 12,
+            "x": 511.5
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 0,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 15,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 30,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [
+          {
+            "tick": 60,
+            "damage": 12,
+            "x": 497.5
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 0,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 15,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 30,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [
+          {
+            "tick": 60,
+            "damage": 12,
+            "x": 529.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 0,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 15,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 30,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [
+          {
+            "tick": 60,
+            "damage": 12,
+            "x": 511.5
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 0,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 15,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 30,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [
+          {
+            "tick": 60,
+            "damage": 12,
+            "x": 497.5
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 128,
+        "marked": true
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 0,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 15,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 15,
+        "latency": 30,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 0,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 15,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 20,
+        "latency": 30,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 0,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 15,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS01",
+        "reaction": 24,
+        "latency": 30,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          430,
+          530,
+          330,
+          480
+        ],
+        "impact": 60,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      }
+    ],
+    "TS02": [
+      {
+        "move": "TS02",
+        "reaction": 0,
+        "latency": 0,
+        "route": "idle",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [
+          {
+            "tick": 66,
+            "damage": 16,
+            "x": 480.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 124,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 0,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 15,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 30,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [
+          {
+            "tick": 66,
+            "damage": 16,
+            "x": 550.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 124,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 0,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 15,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 30,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [
+          {
+            "tick": 66,
+            "damage": 16,
+            "x": 532.5
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 124,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 0,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 15,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 30,
+        "route": "walk",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [
+          {
+            "tick": 66,
+            "damage": 16,
+            "x": 518.5
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 124,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 0,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 15,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 30,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [
+          {
+            "tick": 66,
+            "damage": 16,
+            "x": 550.0
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 124,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 0,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 15,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 30,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [
+          {
+            "tick": 66,
+            "damage": 16,
+            "x": 532.5
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 124,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 0,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 15,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 30,
+        "route": "jump",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [
+          {
+            "tick": 66,
+            "damage": 16,
+            "x": 518.5
+          }
+        ],
+        "hp_before": 140,
+        "hp_after": 124,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 0,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 15,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 15,
+        "latency": 30,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 0,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 15,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 20,
+        "latency": 30,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 0,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 15,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      },
+      {
+        "move": "TS02",
+        "reaction": 24,
+        "latency": 30,
+        "route": "dodge",
+        "cue": 1,
+        "rect": [
+          400,
+          560,
+          330,
+          480
+        ],
+        "impact": 66,
+        "hits": [],
+        "hp_before": 140,
+        "hp_after": 140,
+        "marked": false
+      }
+    ]
+  }
+}
