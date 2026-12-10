@@ -1,4 +1,4 @@
--- Exact screen-coordinate cache, bounded to the most recent placement per fitted width.
+-- Only the latest full-width placement is retained. Lower widths draw directly.
 -- Rect projection intentionally shares the original arithmetic, including the 0.05 expansion.
 local quarrySlots={}
 local function quarryBody(d,width,height,rect,mark,cells)
@@ -12,7 +12,7 @@ local function quarryBody(d,width,height,rect,mark,cells)
   end
   return
  end
- if not repeated then
+ if not repeated and width==640 then
   slot={x=d.x,y=d.y,flip=d.flip,profile=p,w=d.w,h=d.h,height=height}
   quarrySlots[width]=slot
  end
