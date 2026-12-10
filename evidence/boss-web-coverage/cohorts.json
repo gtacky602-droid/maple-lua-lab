@@ -1,0 +1,490 @@
+{
+  "summary": {
+    "diagnostic-bait-jump/p2": {
+      "cells": 1,
+      "attempts": 3,
+      "wins": 0,
+      "losses": 3,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "diagnostic-hp317300/p2": {
+      "cells": 1,
+      "attempts": 30,
+      "wins": 8,
+      "losses": 0,
+      "gameTimeouts": 22,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "diagnostic-wait-walk/p2": {
+      "cells": 1,
+      "attempts": 30,
+      "wins": 0,
+      "losses": 0,
+      "gameTimeouts": 30,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "diagnostic-wolf-floor-expert/p2": {
+      "cells": 1,
+      "attempts": 30,
+      "wins": 0,
+      "losses": 30,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "early-unarmed-matrix/standard": {
+      "cells": 414,
+      "attempts": 414,
+      "wins": 328,
+      "losses": 41,
+      "gameTimeouts": 0,
+      "observationCensored": 45,
+      "unresolved": 0
+    },
+    "early-unarmed-repeat/standard": {
+      "cells": 14,
+      "attempts": 168,
+      "wins": 120,
+      "losses": 24,
+      "gameTimeouts": 0,
+      "observationCensored": 24,
+      "unresolved": 0
+    },
+    "five-site-default/p2": {
+      "cells": 5,
+      "attempts": 150,
+      "wins": 0,
+      "losses": 150,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "five-site-default/standard": {
+      "cells": 5,
+      "attempts": 150,
+      "wins": 150,
+      "losses": 0,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "legacy-equipped/standard": {
+      "cells": 414,
+      "attempts": 2070,
+      "wins": 2004,
+      "losses": 51,
+      "gameTimeouts": 0,
+      "observationCensored": 15,
+      "unresolved": 0
+    },
+    "loom-targeted/p2": {
+      "cells": 18,
+      "attempts": 18,
+      "wins": 11,
+      "losses": 2,
+      "gameTimeouts": 0,
+      "observationCensored": 5,
+      "unresolved": 0
+    },
+    "r473-matrix/standard": {
+      "cells": 414,
+      "attempts": 2070,
+      "wins": 1994,
+      "losses": 76,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "r473-mixed/standard": {
+      "cells": 78,
+      "attempts": 2420,
+      "wins": 2414,
+      "losses": 6,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "r496-paired/standard": {
+      "cells": 40,
+      "attempts": 1280,
+      "wins": 1274,
+      "losses": 6,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "surveyor-counter/p2": {
+      "cells": 2,
+      "attempts": 6,
+      "wins": 6,
+      "losses": 0,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "surveyor-cue/p2": {
+      "cells": 2,
+      "attempts": 6,
+      "wins": 0,
+      "losses": 6,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "surveyor-holdout/p2": {
+      "cells": 2,
+      "attempts": 8,
+      "wins": 8,
+      "losses": 0,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "surveyor-located/p2": {
+      "cells": 2,
+      "attempts": 4,
+      "wins": 0,
+      "losses": 4,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "surveyor-locked/p2": {
+      "cells": 2,
+      "attempts": 6,
+      "wins": 0,
+      "losses": 0,
+      "gameTimeouts": 0,
+      "observationCensored": 6,
+      "unresolved": 0
+    },
+    "wolf-platform-lag0/p2": {
+      "cells": 1,
+      "attempts": 30,
+      "wins": 30,
+      "losses": 0,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "wolf-platform-lag15/p2": {
+      "cells": 1,
+      "attempts": 3,
+      "wins": 3,
+      "losses": 0,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "wolf-platform-lag30/p2": {
+      "cells": 1,
+      "attempts": 3,
+      "wins": 0,
+      "losses": 3,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "wolf-through-dev-15-60/p2": {
+      "cells": 1,
+      "attempts": 1,
+      "wins": 1,
+      "losses": 0,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "wolf-through-dev-24-60/p2": {
+      "cells": 1,
+      "attempts": 1,
+      "wins": 1,
+      "losses": 0,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "wolf-through-holdout-61-0-true/p2": {
+      "cells": 1,
+      "attempts": 1,
+      "wins": 1,
+      "losses": 0,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "wolf-through-holdout-61-30-false/p2": {
+      "cells": 1,
+      "attempts": 1,
+      "wins": 1,
+      "losses": 0,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "wolf-through-holdout-61-30-true/p2": {
+      "cells": 1,
+      "attempts": 1,
+      "wins": 1,
+      "losses": 0,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "wolf-through-holdout-62-30-true/p2": {
+      "cells": 1,
+      "attempts": 1,
+      "wins": 1,
+      "losses": 0,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "wolf-through-holdout-63-30-true/p2": {
+      "cells": 1,
+      "attempts": 1,
+      "wins": 1,
+      "losses": 0,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "wolf-through-old-policy-0-true-60/p2": {
+      "cells": 1,
+      "attempts": 1,
+      "wins": 1,
+      "losses": 0,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "wolf-through-old-policy-30-false-60/p2": {
+      "cells": 1,
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    },
+    "wolf-through-old-policy-30-true-60/p2": {
+      "cells": 1,
+      "attempts": 1,
+      "wins": 0,
+      "losses": 1,
+      "gameTimeouts": 0,
+      "observationCensored": 0,
+      "unresolved": 0
+    }
+  },
+  "records": {
+    "archive-weekly-matrix": {
+      "source": "c5b91b92:evidence/web-boss-combat/weekly-matrix/attempts.ndjson",
+      "sha256": "e1d7cf07387ac68e1c2a2e8a65e91e8e389d0baf82dc76c5049b1d8c3ac86d43"
+    },
+    "archive-stygian-matrix": {
+      "source": "c5b91b92:evidence/web-boss-combat/stygian-matrix/attempts.ndjson",
+      "sha256": "eb065d6b7846465167c217f6d6ac9dc6323e3bfdedfa0c6ed173ccaa90612325"
+    },
+    "archive-stygian-expert": {
+      "source": "c5b91b92:evidence/web-boss-combat/stygian-expert/attempts.ndjson",
+      "sha256": "4ec2e213beb133f233b178d2e84a307828b39f1ea1f47656e2fffd404cda5e71"
+    },
+    "legacy": {
+      "source": "evidence\\web-boss-calibration-summary\\trial-index.json",
+      "sha256": "0a8b96861f20f9519875ec795c97ae781e7de72fb1f60cf56dc265f5fe5a8320"
+    },
+    "r473-matrix": {
+      "source": "073120ce:evidence/web-boss-calibration-r473/trials.json",
+      "sha256": "ff801c915345c9b7a48e6bc6e745cf5d20fac1455ba521d8b6d428a368cfe2cf"
+    },
+    "r473-mixed": {
+      "source": "073120ce:evidence/web-boss-calibration-r473/mixed-trials.json",
+      "sha256": "072c17fdf450d8360f08b5ec8660bf8af9307a0171cdd1f32f12fee13a900242"
+    },
+    "r496": {
+      "source": "073120ce:evidence/web-boss-paired-r496/trials.json.gz",
+      "sha256": "14f2235429ab2f387bba898c3a72cd475d0b29fc10bebad2c7aa2a7b58d3bca2"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\p2-andrius-expert.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\p2-andrius-expert.jsonl.gz",
+      "sha256": "2b1457c7d3dbc1ece88195986afa19b4e1400e8ad43976d79cb984341bbd0cef"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\p2-andrius-regular.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\p2-andrius-regular.jsonl.gz",
+      "sha256": "4a0c16865312eb2ecb60068297dea1e622e2d70ab25ac77623ca3644cabeb761"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\p2-beidou-hard-expert.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\p2-beidou-hard-expert.jsonl.gz",
+      "sha256": "d4e96cfe866ee955fc22485d1cc0aa2ebc23b7c34981882b42e889fb29416873"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\standard-andrius-expert.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\standard-andrius-expert.jsonl.gz",
+      "sha256": "3a9e715dab11a6f9b928ec8e5864666abe37b0da7c928fcd4c5e8922f966ef75"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\standard-andrius-regular.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\standard-andrius-regular.jsonl.gz",
+      "sha256": "7fdda83429fccbc96a9ed64e8954f39d0c2960643f33b4d30a45dc7999eec2cc"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\standard-beidou-hard-expert.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\standard-beidou-hard-expert.jsonl.gz",
+      "sha256": "1d7ec2ac37ba74c321f615254c91da2c2023d9bc391658895abbab3a9a24ba5a"
+    },
+    "C:\\Users\\tacky\\.codex\\worktrees\\maple-p2-web-validation\\maple-lua-lab\\evidence\\p2-web-five\\surveyor-timings\\surveyor-p2-expert.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\.codex\\worktrees\\maple-p2-web-validation\\maple-lua-lab\\evidence\\p2-web-five\\surveyor-timings\\surveyor-p2-expert.jsonl.gz",
+      "sha256": "6d34c2042b1d972edbdca9df24cea233d656c5085fab605ddc51ef0e3743cc91"
+    },
+    "C:\\Users\\tacky\\.codex\\worktrees\\maple-p2-web-validation\\maple-lua-lab\\evidence\\p2-web-five\\surveyor-timings\\surveyor-p2-regular.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\.codex\\worktrees\\maple-p2-web-validation\\maple-lua-lab\\evidence\\p2-web-five\\surveyor-timings\\surveyor-p2-regular.jsonl.gz",
+      "sha256": "30de13d2f0a3be910c1e11a073c2690609acfbc9b866ade84d48745fe369082c"
+    },
+    "C:\\Users\\tacky\\.codex\\worktrees\\maple-p2-web-validation\\maple-lua-lab\\evidence\\p2-web-five\\surveyor-timings\\surveyor-standard-expert.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\.codex\\worktrees\\maple-p2-web-validation\\maple-lua-lab\\evidence\\p2-web-five\\surveyor-timings\\surveyor-standard-expert.jsonl.gz",
+      "sha256": "1c8064cf75faec15cc4a815ad8b7ab5b40a39966b57de260bd09d2474f0f48c3"
+    },
+    "C:\\Users\\tacky\\.codex\\worktrees\\maple-p2-web-validation\\maple-lua-lab\\evidence\\p2-web-five\\surveyor-timings\\surveyor-standard-regular.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\.codex\\worktrees\\maple-p2-web-validation\\maple-lua-lab\\evidence\\p2-web-five\\surveyor-timings\\surveyor-standard-regular.jsonl.gz",
+      "sha256": "35a6041a7db510cbc97b8c98fbb25dde3ffa6aecaca646f4f6e9b10843fed4e2"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\probes\\bait-jump.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\probes\\bait-jump.gz",
+      "sha256": "460cf88d2b1ecd0456bead760149d0a69d2b3de0f480437b65cbff413c83fa04"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\probes\\hp317300.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\probes\\hp317300.gz",
+      "sha256": "4d44a6486f52a8999b36abfbf8fefd9895075441a0f3f6fed370035388280f46"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\probes\\wait-walk.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\probes\\wait-walk.gz",
+      "sha256": "4869ef890042902b86c74983024078e74b615f2a5083c182c25d2c6b3d704162"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\probes\\wolf-floor-expert.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\probes\\wolf-floor-expert.gz",
+      "sha256": "d8f93de6edbf8e9521041331ad9c1799c9be61e2b8a13e209d6d8da94e31a4cf"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\counter-surveyor-p2-expert.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\counter-surveyor-p2-expert.jsonl.gz",
+      "sha256": "2483777d2c333b83ebe25132cd7d0e6b273b402e1069cf29c0f7e2bd28748234"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\counter-surveyor-p2-regular.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\counter-surveyor-p2-regular.jsonl.gz",
+      "sha256": "b302dc065ca22459f8934aa14f7ca3bea836b975cd6ce55660fa8e2f9f38fdb2"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\cue-surveyor-p2-expert.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\cue-surveyor-p2-expert.jsonl.gz",
+      "sha256": "61a397f9cea665754363e70df6ea272058a0402397d28d47d2d1002e708538e9"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\cue-surveyor-p2-regular.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\cue-surveyor-p2-regular.jsonl.gz",
+      "sha256": "9139c45d780b7eaf3c518c2e65a3cd65823003095205193403f7ad1efc20617e"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\holdout-surveyor-p2-expert.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\holdout-surveyor-p2-expert.jsonl.gz",
+      "sha256": "73eec7dbd8a2b50187199ee984a7ff07f7027164e2f38f0e5bf2fede97b2af1d"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\holdout-surveyor-p2-regular.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\holdout-surveyor-p2-regular.jsonl.gz",
+      "sha256": "e6d3cfb339030a606ff1a7e23c7c3ffe74c17285152b61f8c22a7d9f3f685542"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\located-surveyor-p2-expert.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\located-surveyor-p2-expert.jsonl.gz",
+      "sha256": "8f72440d0d6c4f37246858187d0d1125de9bb6f770520c686fcc98cfc2fe3d9c"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\located-surveyor-p2-regular.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\located-surveyor-p2-regular.jsonl.gz",
+      "sha256": "ac4e788282c34630bc51735ae6365070b6b1ccfdd8d2274343c2e57677c24e40"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\locked-surveyor-p2-expert.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\locked-surveyor-p2-expert.jsonl.gz",
+      "sha256": "bd5b5d9683abbdb27b824a245e42d502ef63490b7b9ba2469c9ad5d42c74685e"
+    },
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\locked-surveyor-p2-regular.jsonl.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-web-validation\\locked-surveyor-p2-regular.jsonl.gz",
+      "sha256": "e58b6260561a930da4894a9114637ac22bd36d3852915df6e51818ed2ef0bc95"
+    },
+    "expert-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\expert-ahead-beidou.json.gz",
+      "sha256": "91194eccb1b24bfb77956557e1d6aaf3f9a9c93af205d0f6422bf63a5c0624ce"
+    },
+    "expert-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\expert-ahead-solo.json.gz",
+      "sha256": "c176fcecdcffb70f6797f40304abb139b234616e8fdf976bf6386abd979d616d"
+    },
+    "expert-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\expert-behind-beidou.json.gz",
+      "sha256": "598a3621fd168ac2ab2490ce8d6d58f4d1538b49f51652871ddd2e78cad45375"
+    },
+    "expert-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\expert-behind-solo.json.gz",
+      "sha256": "2ee3f7e843f88aed31bbb08f0ba62a3e380683aaea45f503743856f7d9888139"
+    },
+    "expert-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\expert-standard-beidou.json.gz",
+      "sha256": "ba52f9b34582c0d6e7653d36ba455a297e1e6d55a5cccb7184bab92a859c89b3"
+    },
+    "expert-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\expert-standard-solo.json.gz",
+      "sha256": "f42b593a0fc7eefe6c63b0116e89104d351480acf8450813d892c70e1bfab1d1"
+    },
+    "novice-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\novice-ahead-beidou.json.gz",
+      "sha256": "789dc652e941cbe342659894978d71bd2db02e64f438fb020b8b8e95ee16ef44"
+    },
+    "novice-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\novice-ahead-solo.json.gz",
+      "sha256": "1d5af1e73b651fbfecde45b6324677071f1a1e1acc853c326b21f68a37bef854"
+    },
+    "novice-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\novice-behind-beidou.json.gz",
+      "sha256": "3f732601a6b35d20452d781ee07d280e887ce3f3ca588b6e14d3d7fe0787360f"
+    },
+    "novice-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\novice-behind-solo.json.gz",
+      "sha256": "ffbfa434ca8536bcb21733e2a7f36c7e1011adb7175f77b1c64c113ca7e9f001"
+    },
+    "novice-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\novice-standard-beidou.json.gz",
+      "sha256": "a5a27efd8e53add1ec51254cb28b60abef3dacde055ec2d607e30588f493c012"
+    },
+    "novice-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\novice-standard-solo.json.gz",
+      "sha256": "82bf4e77cdf10d38a0abeb1d71d305aab4f587c2ad71250477b02791214793e5"
+    },
+    "regular-ahead-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\regular-ahead-beidou.json.gz",
+      "sha256": "61c231b8cb694734672deee9aabefbe10d46f259b3356325cb41427f8e26a400"
+    },
+    "regular-ahead-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\regular-ahead-solo.json.gz",
+      "sha256": "d07f9ffa5b201e26f83934dece7adb7c86979426949f6e7be4b7812d919ebd17"
+    },
+    "regular-behind-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\regular-behind-beidou.json.gz",
+      "sha256": "2359365da50d766dd8b433965cf404cff112e96ddba4d615305e47f6b17989bf"
+    },
+    "regular-behind-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\regular-behind-solo.json.gz",
+      "sha256": "b6df3d41ceb3948eb6c5d5a11b79866c21420ab137be5a98e72631b7114dc070"
+    },
+    "regular-standard-beidou.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\regular-standard-beidou.json.gz",
+      "sha256": "756379a59bf9481e4ff310020862c00728a1016bfe6225c7feda0fb903febb86"
+    },
+    "regular-standard-solo.json.gz": {
+      "source": "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-web-boss-coverage-audit\\loom\\regular-standard-solo.json.gz",
+      "sha256": "105c38b609b5bd967b56d7771e3b282b88c3ad7752610b3a550c426831e22b0c"
+    },
+    "wolf-holdout": {
+      "source": "evidence\\p2-andrius-inputs\\holdout\\trials.jsonl.gz",
+      "sha256": "dd717eef5f7fc3e47be3e0456a64fa6f8d5cd9799f3f42bee6d3c8617c9e11ec"
+    },
+    "wolf-through": {
+      "source": "evidence\\p2-andrius-through-502\\observations.jsonl.gz",
+      "sha256": "3b35f47af523389e898472d1b8d473642f36d6dae56e3515f8de765d023d4333"
+    }
+  },
+  "pairedOverlapsVerified": 1280
+}
