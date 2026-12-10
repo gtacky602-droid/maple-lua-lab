@@ -234,13 +234,13 @@ return function(C,G)
  end
  local function warnAt(c,w)
   if c.path then return w.first-(w.sequence==4 and 48 or 120) end
-  if c.key=='RR01' and w.sequence>3 then return 96 end
+  if c.key=='RR01' and w.sequence>3 then return c.windows[4].first-18 end
   if c.key=='RR05' then return 48 end
   if c.key=='RR08' then
    if c.variant=='A' then return 174 end
    return w.sequence==1 and 132 or 192
   end
-  if c.key=='RR10' then return 108 end
+  if c.key=='RR10' then return 60 end
   if c.key=='RR11' and w.sequence>1 then return c.windows[w.index-1].last end
   return 0
  end

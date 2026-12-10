@@ -1,0 +1,76 @@
+{
+  "cracked": {
+    "iterations": [
+      {
+        "pass": 0,
+        "views": 172,
+        "mismatchedSamples": 6,
+        "worst": 2,
+        "runs": 1200
+      },
+      {
+        "pass": 1,
+        "views": 172,
+        "mismatchedSamples": 0,
+        "worst": 0,
+        "runs": 1200
+      }
+    ],
+    "sourceComparison": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 6.6413,
+      "changedCanvasPixels": 463,
+      "rectanglesBefore": 1445,
+      "rectanglesAfter": 1200,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    }
+  },
+  "settled": {
+    "iterations": [
+      {
+        "pass": 0,
+        "views": 9,
+        "mismatchedSamples": 1,
+        "worst": 1,
+        "runs": 1200
+      },
+      {
+        "pass": 1,
+        "views": 9,
+        "mismatchedSamples": 0,
+        "worst": 0,
+        "runs": 1200
+      }
+    ],
+    "sourceComparison": {
+      "maskIou": 1.0,
+      "anchorErrorPx": 0.0,
+      "groundErrorPx": 0.0,
+      "deltaEMedian": 0.0,
+      "deltaEP95": 0.0,
+      "changedCanvasPixels": 109,
+      "rectanglesBefore": 1260,
+      "rectanglesAfter": 1200,
+      "checks": {
+        "outline": true,
+        "anchor": true,
+        "ground": true,
+        "color": true,
+        "rectangles": true,
+        "size": true,
+        "countRegression": true
+      }
+    }
+  }
+}

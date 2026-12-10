@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "BASE",
+    "sha256": "960d8a319bfa63126de7392ce252c9241bf7c112d6ca731c9f7b5a0b822ed10e",
+    "bytes": 21604672,
+    "delta": 0,
+    "changed": [],
+    "loadTier": "high",
+    "readback": 57
+  },
+  {
+    "kind": "LAMP",
+    "sha256": "fde9d09aab91cd0b2786d79d3046e9956e159f48f21c0b30f05e1ef36defb253",
+    "bytes": 21604192,
+    "delta": -480,
+    "changed": [
+      "MapleArt023"
+    ],
+    "loadTier": "high",
+    "readback": 57
+  }
+]

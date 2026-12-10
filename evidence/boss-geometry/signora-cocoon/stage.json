@@ -1,0 +1,42 @@
+{
+  "stage": "MAPLE_R489",
+  "loadTier": "high",
+  "sha256": "89bfc4a29eb45154cf5bf827c412c1b4092e118e43ead38cc2d21fcc18104b69",
+  "baseStage": "MAPLE_R488",
+  "baseSha256": "f73feedf59be9e9fd88c42abc2b532f5fc64f4dfdd2aab5ca2cceffd804a1342",
+  "sourceCommit": "4e5eb2cdf0d5254aec92a226cd11470386dd6c63",
+  "readbackScripts": 57,
+  "changedScripts": [
+    "MapleLogic010"
+  ],
+  "geometry": {
+    "cases": 4,
+    "failedFrames": 0,
+    "pressureCases": 2,
+    "frames": 1358
+  },
+  "regressions": {
+    "field": {
+      "passed": 50,
+      "sha256": "bec78433289cf22a7578cbb1df68f561399974660bd7c817682c58b09f0f4f0d"
+    },
+    "weekly": {
+      "passed": 16,
+      "sha256": "a36c1e96b5127446ce6e90a6faa91e2fa4bea3a593e0785a8498fa1ec86c5ffa"
+    },
+    "ordinary": {
+      "matchingFrames": 175,
+      "areas": [
+        "mond-hill",
+        "liyue-field",
+        "sumeru-field",
+        "fontaine-field",
+        "natlan-field",
+        "nod-field",
+        "snezhnaya-field"
+      ],
+      "basis": "MAPLE_R391"
+    }
+  },
+  "nativeSoloVerified": false
+}

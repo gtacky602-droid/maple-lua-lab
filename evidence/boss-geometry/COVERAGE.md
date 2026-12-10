@@ -2,7 +2,7 @@
 
 本番Luaを呼んで危険表示と被弾形状を測定した範囲。1行が1体。通常入力での退避は [入力試験](reaction-routes.md)、画素差と発動区間は [全コマの集計](results.json) にある。
 
-週ボス16体と幽境7体の計297技のうち、165技を検査済み。残り132技。共通検査の99技・212ケースに、放浪者6技・16ケース、タルタリヤ12技・30ケース、召使16技・36ケース、正機の神15技（R481の10ケースとR483の44ケース）、雷電将軍6技・12ケース、レリル11技・26ケースを加えた。技の数はボスごとのIDで重複を除き、左右・派生の試行数は別に記録した。攻撃のない構えは判定が出ないことを検査した。[技IDと参照した検査結果](move-coverage.json)
+週ボス16体と幽境7体の計297技のうち、167技を検査済み。残り130技。共通検査の99技・212ケースに、放浪者6技・16ケース、タルタリヤ12技・30ケース、召使16技・36ケース、正機の神15技（R481の10ケースとR483の44ケース）、雷電将軍6技・12ケース、レリル11技・26ケース、淑女の転位と変身2技・4ケースを加えた。技の数はボスごとのIDで重複を除き、左右・派生の試行数は別に記録した。攻撃のない構えは判定が出ないことを検査した。[技IDと参照した検査結果](move-coverage.json)
 
 | ボス | 対象数 | 測定済み | 未測定 |
 |---|---:|---|---|
@@ -12,7 +12,7 @@
 | weekly/loom | 4 | [LW01〜LW04、杼の破壊、固定照準、上下段の被弾](loom-branches/README.md) | — |
 | weekly/childe | 12 | [WC01〜WC12、左右・条件分岐](childe.md) | — |
 | weekly/azhdaha | 19 | WZ01、WZ02、WZ03、WZ04、WZ04.infused、WZ05、WZ05.cryo、WZ05.electro、WZ06、WZ07、WZ08、WZ09、WZ10、WZ10.hydro、WZ11、WZ11.cryo、WZ12、WZ12.cryo、WZ14 | — |
-| weekly/signora | 17 | WS01、WS02、WS02.seeking、WS03、WS04、WS05、WS06、WS07、WS10、WS10.long、WS11、WS12、WS13、WS13.giant、WS14 | WS05.pyro、WS09 |
+| weekly/signora | 17 | WS01、WS02、WS02.seeking、WS03、WS04、WS05、WS06、WS07、WS10、WS10.long、WS11、WS12、WS13、WS13.giant、WS14・[WS05.pyroとWS09、繭の圧力は別枠](signora-cocoon/README.md) | — |
 | weekly/raiden | 18 | [装甲4技の8判定窓](raiden-arms/README.md)・[雷眼2技](raiden-eyes/README.md) | WR01、WR02、WR03、WR04、WR06、WR07、WR09、WR12、WR14、WR15、WR16、WR17 |
 | weekly/shouki | 15 | WN01、WN02、WN03、WN04、WN05、WN07、WN08、WN09、WN10、WN11、WN12、WN13、WN14、WN16、WN17 | — |
 | weekly/apep | 18 | — | WP01、WP01_PRIME、WP02、WP02_SHORT、WP03、WP04、WP05、WP07、WP07_RANGED、WP09、WP11、WP12、WP13、WP14、WP15、WP16、WP17、WP18 |
@@ -173,3 +173,5 @@ R476のTS06は初撃・二発目ともに通常操作で回避可能。左右の
 R478のWH07は左右720コマで表示・判定の時間差0。新旧同じ102条件の入力に加え、最大遅延・床93地点を検査した。[氷壁の移動と予告](heretic-ice-walls/README.md)。
 R480は若陀WZ12雷の安全なレーンだけを早期表示。Web・旧収録・新収録の3版で黄の危険予告と橙の判定は一致した。氷の標的と計2,529試行を照合。[画面と入力](azhdaha-waves/README.md)。
 異端者WH08・WH12はR479収録Luaの通常回避で各120/120条件、最大遅延の床各93/93地点を通過。[入力・歩行・無操作の比較](heretic-fixed-zones/README.md)。
+
+R490のレリルRR01・RR06・RR10は、最大遅延0.9秒でも各555/555の床配置で通常歩行の退避経路を確認。向き固定と判定形状を保ち、予告中の旅人を輪郭の内側に見せた。[収録Lua・再戦・最終前景](rerir-frontal/README.md)

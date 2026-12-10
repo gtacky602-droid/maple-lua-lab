@@ -1,0 +1,470 @@
+{
+  "stage": "MAPLE_R491",
+  "base": "MAPLE_R490",
+  "sha256": "ffb98c12e10bdf97233c8287e25e0ddfc717bb3b0a49f44496c8abe4a3efaf7a",
+  "baseSha256": "96c069ea603fc862ee26cc6e699e3f1714a67a91fd7bdeaaf37e46794d776695",
+  "loadTier": "high",
+  "readbackScripts": 57,
+  "changedScripts": [
+    "MapleArt023"
+  ],
+  "gil": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r491-lantern-protected/MAPLE_R491.gil",
+  "bytes": 21606641,
+  "parentBytes": 21607121,
+  "deltaVsParent": -480,
+  "cases": {
+    "LanternShell": {
+      "parent": {
+        "stage": "MAPLE_R490",
+        "mode": "rect",
+        "profile": "h48c32",
+        "poses": {
+          "swayRight": {
+            "frames": 18,
+            "body": 1482,
+            "peakForeground": 3389,
+            "writes": 33529,
+            "minWidth": 640
+          },
+          "idle": {
+            "frames": 209,
+            "body": 1288,
+            "peakForeground": 2914,
+            "writes": 15244,
+            "minWidth": 640
+          },
+          "swayLeft": {
+            "frames": 12,
+            "body": 1326,
+            "peakForeground": 2905,
+            "writes": 4288,
+            "minWidth": 640
+          },
+          "idle+idle+idle": {
+            "frames": 516,
+            "body": 3864,
+            "peakForeground": 4033,
+            "writes": 43885,
+            "minWidth": 640
+          },
+          "idle+idle+swayLeft": {
+            "frames": 57,
+            "body": 3902,
+            "peakForeground": 4032,
+            "writes": 18551,
+            "minWidth": 640
+          },
+          "idle+idle+swayRight": {
+            "frames": 58,
+            "body": 4058,
+            "peakForeground": 3993,
+            "writes": 17580,
+            "minWidth": 640
+          },
+          "idle+swayLeft+idle": {
+            "frames": 57,
+            "body": 3902,
+            "peakForeground": 3883,
+            "writes": 15117,
+            "minWidth": 640
+          },
+          "idle+swayRight+idle": {
+            "frames": 58,
+            "body": 4058,
+            "peakForeground": 3994,
+            "writes": 16414,
+            "minWidth": 640
+          },
+          "swayLeft+idle+idle": {
+            "frames": 56,
+            "body": 3902,
+            "peakForeground": 3846,
+            "writes": 6141,
+            "minWidth": 640
+          },
+          "swayRight+idle+idle": {
+            "frames": 59,
+            "body": 4058,
+            "peakForeground": 4019,
+            "writes": 9307,
+            "minWidth": 640
+          }
+        },
+        "frameCount": 1100,
+        "totalWrites": 180056,
+        "peakWrites": 13556,
+        "peakForeground": 4033,
+        "semanticSha256": "7b03f82727882a3df7af2ff4291ccc7c454018bef222ca6ad55d48c54131700f"
+      },
+      "final": {
+        "stage": "MAPLE_R491",
+        "mode": "rect",
+        "profile": "h48c32",
+        "poses": {
+          "swayRight": {
+            "frames": 18,
+            "body": 1200,
+            "peakForeground": 3111,
+            "writes": 31633,
+            "minWidth": 640
+          },
+          "idle": {
+            "frames": 209,
+            "body": 1200,
+            "peakForeground": 2826,
+            "writes": 14689,
+            "minWidth": 640
+          },
+          "swayLeft": {
+            "frames": 12,
+            "body": 1200,
+            "peakForeground": 2779,
+            "writes": 3956,
+            "minWidth": 640
+          },
+          "idle+idle+idle": {
+            "frames": 516,
+            "body": 3600,
+            "peakForeground": 3894,
+            "writes": 43585,
+            "minWidth": 640
+          },
+          "idle+idle+swayLeft": {
+            "frames": 57,
+            "body": 3600,
+            "peakForeground": 3853,
+            "writes": 18234,
+            "minWidth": 640
+          },
+          "idle+idle+swayRight": {
+            "frames": 58,
+            "body": 3600,
+            "peakForeground": 3703,
+            "writes": 15539,
+            "minWidth": 640
+          },
+          "idle+swayLeft+idle": {
+            "frames": 57,
+            "body": 3600,
+            "peakForeground": 3721,
+            "writes": 15293,
+            "minWidth": 640
+          },
+          "idle+swayRight+idle": {
+            "frames": 58,
+            "body": 3600,
+            "peakForeground": 3709,
+            "writes": 15584,
+            "minWidth": 640
+          },
+          "swayLeft+idle+idle": {
+            "frames": 56,
+            "body": 3600,
+            "peakForeground": 3713,
+            "writes": 8574,
+            "minWidth": 640
+          },
+          "swayRight+idle+idle": {
+            "frames": 59,
+            "body": 3600,
+            "peakForeground": 3795,
+            "writes": 7713,
+            "minWidth": 640
+          }
+        },
+        "frameCount": 1100,
+        "totalWrites": 174800,
+        "peakWrites": 12444,
+        "peakForeground": 3894,
+        "semanticSha256": "7b03f82727882a3df7af2ff4291ccc7c454018bef222ca6ad55d48c54131700f"
+      },
+      "masks": {
+        "frames": 1100,
+        "bodySamples": 2822,
+        "distinct": 12,
+        "framesWithProtectedError": 0,
+        "worstProtected": 0,
+        "worstSilhouette": 0
+      }
+    },
+    "LanternClose": {
+      "parent": {
+        "stage": "MAPLE_R490",
+        "mode": "rect",
+        "profile": "h48c32",
+        "poses": {
+          "swayRight": {
+            "frames": 32,
+            "body": 1482,
+            "peakForeground": 3335,
+            "writes": 40860,
+            "minWidth": 640
+          },
+          "idle": {
+            "frames": 164,
+            "body": 1288,
+            "peakForeground": 3148,
+            "writes": 13323,
+            "minWidth": 640
+          },
+          "fold": {
+            "frames": 24,
+            "body": 1512,
+            "peakForeground": 3332,
+            "writes": 4611,
+            "minWidth": 640
+          },
+          "swayLeft": {
+            "frames": 19,
+            "body": 1326,
+            "peakForeground": 3202,
+            "writes": 4200,
+            "minWidth": 640
+          },
+          "idle+idle+idle": {
+            "frames": 516,
+            "body": 3864,
+            "peakForeground": 4907,
+            "writes": 194687,
+            "minWidth": 640
+          },
+          "idle+idle+swayLeft": {
+            "frames": 57,
+            "body": 3902,
+            "peakForeground": 4915,
+            "writes": 34885,
+            "minWidth": 640
+          },
+          "idle+idle+swayRight": {
+            "frames": 58,
+            "body": 4058,
+            "peakForeground": 4681,
+            "writes": 20317,
+            "minWidth": 640
+          },
+          "idle+swayLeft+idle": {
+            "frames": 57,
+            "body": 3902,
+            "peakForeground": 4481,
+            "writes": 10133,
+            "minWidth": 640
+          },
+          "idle+swayRight+idle": {
+            "frames": 58,
+            "body": 4058,
+            "peakForeground": 4686,
+            "writes": 15691,
+            "minWidth": 640
+          },
+          "swayLeft+idle+idle": {
+            "frames": 56,
+            "body": 3902,
+            "peakForeground": 4544,
+            "writes": 18364,
+            "minWidth": 640
+          },
+          "swayRight+idle+idle": {
+            "frames": 59,
+            "body": 4058,
+            "peakForeground": 4660,
+            "writes": 21335,
+            "minWidth": 640
+          }
+        },
+        "frameCount": 1100,
+        "totalWrites": 378406,
+        "peakWrites": 13340,
+        "peakForeground": 4915,
+        "semanticSha256": "926c8f58400fa0dc26a1259f6e37c9fee7f399e098a3652ce48cda9dca270749"
+      },
+      "final": {
+        "stage": "MAPLE_R491",
+        "mode": "rect",
+        "profile": "h48c32",
+        "poses": {
+          "swayRight": {
+            "frames": 32,
+            "body": 1200,
+            "peakForeground": 3076,
+            "writes": 37749,
+            "minWidth": 640
+          },
+          "idle": {
+            "frames": 164,
+            "body": 1200,
+            "peakForeground": 3070,
+            "writes": 12732,
+            "minWidth": 640
+          },
+          "fold": {
+            "frames": 24,
+            "body": 1200,
+            "peakForeground": 3096,
+            "writes": 3999,
+            "minWidth": 640
+          },
+          "swayLeft": {
+            "frames": 19,
+            "body": 1200,
+            "peakForeground": 3091,
+            "writes": 3768,
+            "minWidth": 640
+          },
+          "idle+idle+idle": {
+            "frames": 516,
+            "body": 3600,
+            "peakForeground": 4729,
+            "writes": 156876,
+            "minWidth": 640
+          },
+          "idle+idle+swayLeft": {
+            "frames": 57,
+            "body": 3600,
+            "peakForeground": 4697,
+            "writes": 25589,
+            "minWidth": 640
+          },
+          "idle+idle+swayRight": {
+            "frames": 58,
+            "body": 3600,
+            "peakForeground": 4354,
+            "writes": 14741,
+            "minWidth": 640
+          },
+          "idle+swayLeft+idle": {
+            "frames": 57,
+            "body": 3600,
+            "peakForeground": 4296,
+            "writes": 9189,
+            "minWidth": 640
+          },
+          "idle+swayRight+idle": {
+            "frames": 58,
+            "body": 3600,
+            "peakForeground": 4386,
+            "writes": 11045,
+            "minWidth": 640
+          },
+          "swayLeft+idle+idle": {
+            "frames": 56,
+            "body": 3600,
+            "peakForeground": 4336,
+            "writes": 14783,
+            "minWidth": 640
+          },
+          "swayRight+idle+idle": {
+            "frames": 59,
+            "body": 3600,
+            "peakForeground": 4337,
+            "writes": 15351,
+            "minWidth": 640
+          }
+        },
+        "frameCount": 1100,
+        "totalWrites": 305822,
+        "peakWrites": 12304,
+        "peakForeground": 4729,
+        "semanticSha256": "926c8f58400fa0dc26a1259f6e37c9fee7f399e098a3652ce48cda9dca270749"
+      },
+      "masks": {
+        "frames": 1100,
+        "bodySamples": 2822,
+        "distinct": 14,
+        "framesWithProtectedError": 0,
+        "worstProtected": 0,
+        "worstSilhouette": 0
+      }
+    },
+    "LanternFinal": {
+      "parent": {
+        "stage": "MAPLE_R490",
+        "mode": "rect",
+        "profile": "h48c32",
+        "poses": {
+          "cracked": {
+            "frames": 164,
+            "body": 1445,
+            "peakForeground": 3404,
+            "writes": 83251,
+            "minWidth": 640
+          },
+          "settled": {
+            "frames": 85,
+            "body": 1260,
+            "peakForeground": 3097,
+            "writes": 8316,
+            "minWidth": 640
+          },
+          "offscreen": {
+            "frames": 851,
+            "body": 0,
+            "peakForeground": 1813,
+            "writes": 1032,
+            "minWidth": 640
+          }
+        },
+        "frameCount": 1100,
+        "totalWrites": 92599,
+        "peakWrites": 13596,
+        "peakForeground": 3404,
+        "semanticSha256": "914e1d9fa1b58708151c5c08a5bb5113366c4324b0cffcab7dd191bf566f1ded"
+      },
+      "final": {
+        "stage": "MAPLE_R491",
+        "mode": "rect",
+        "profile": "h48c32",
+        "poses": {
+          "cracked": {
+            "frames": 164,
+            "body": 1200,
+            "peakForeground": 3179,
+            "writes": 72034,
+            "minWidth": 640
+          },
+          "settled": {
+            "frames": 85,
+            "body": 1200,
+            "peakForeground": 3056,
+            "writes": 8251,
+            "minWidth": 640
+          },
+          "offscreen": {
+            "frames": 851,
+            "body": 0,
+            "peakForeground": 1813,
+            "writes": 990,
+            "minWidth": 640
+          }
+        },
+        "frameCount": 1100,
+        "totalWrites": 81275,
+        "peakWrites": 12716,
+        "peakForeground": 3179,
+        "semanticSha256": "914e1d9fa1b58708151c5c08a5bb5113366c4324b0cffcab7dd191bf566f1ded"
+      },
+      "masks": {
+        "frames": 1100,
+        "bodySamples": 249,
+        "distinct": 165,
+        "framesWithProtectedError": 0,
+        "worstProtected": 0,
+        "worstSilhouette": 0
+      }
+    }
+  },
+  "regression": {
+    "field": 50,
+    "weekly": 16,
+    "ordinaryFrames": 175,
+    "ordinaryLocations": [
+      "mond-hill",
+      "liyue-field",
+      "sumeru-field",
+      "fontaine-field",
+      "natlan-field",
+      "nod-field",
+      "snezhnaya-field"
+    ]
+  },
+  "nativeSolo": "not observed"
+}
