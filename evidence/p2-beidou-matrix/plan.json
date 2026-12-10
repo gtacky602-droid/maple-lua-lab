@@ -1,0 +1,91 @@
+{
+  "hp": 317300,
+  "cap": 595,
+  "seconds": 180,
+  "stage": "37dd35fd0c45cc352426ae9fc2fd3c92d741308a",
+  "gear": {
+    "behind": {
+      "weapon": 0,
+      "allyWeapon": 0,
+      "hero": null,
+      "ally": null
+    },
+    "standard": {
+      "weapon": 5,
+      "allyWeapon": 0,
+      "hero": [
+        78,
+        4,
+        4,
+        2
+      ],
+      "ally": null
+    },
+    "ahead": {
+      "weapon": 10,
+      "allyWeapon": 5,
+      "hero": [
+        84,
+        4,
+        16,
+        5
+      ],
+      "ally": [
+        78,
+        4,
+        4,
+        2
+      ]
+    }
+  },
+  "policies": {
+    "novice": {
+      "decision": 36,
+      "guard": "stock",
+      "cue": "stock",
+      "dodge": 0.18
+    },
+    "regular": {
+      "decision": 21,
+      "guard": "wait",
+      "cue": 24,
+      "dodge": 0.6
+    },
+    "expert": {
+      "decision": 12,
+      "guard": "wait",
+      "cue": 12,
+      "dodge": 0.92
+    }
+  },
+  "grid_seed_indices": [
+    10,
+    11,
+    12
+  ],
+  "independent_expert_ahead_seed_indices": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "seed_formula": "1+bigendian_uint64(sha256(ascii(\"maple-boss-benchmark:\"+decimal(7244183+index)))[:8])%2147483646",
+  "prior_fit_seed_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ]
+}
