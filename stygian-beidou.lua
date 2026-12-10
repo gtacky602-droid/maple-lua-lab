@@ -245,6 +245,35 @@ return function(C,G)
   end
   rect(x-11,y-3,22,7,gold)
  end
+ local function guardBranchArt(rect,b,phase)
+  local kind=b.move and b.move.key
+  if phase~='tell' or b.tick>=48 or (kind~='baited' and kind~='quiet') then return end
+  local open=b.tick>=16
+  local function pixel(u,v,w,h,color)
+   local x=b.x+b.dir*43
+   rect(x+(b.dir>0 and u or -u-w),b.y-138+v,w,h,color)
+  end
+  if kind=='baited' then
+   local flame,light='#ffab36','#ffe291'
+   pixel(-5,-2,10,5,flame);pixel(-2,-7,5,14,flame)
+   pixel(-2,-2,5,5,light);pixel(2,-6,4,3,light)
+   pixel(-7,-7,4,3,flame);pixel(6,-10,4,4,flame)
+   if open then
+    pixel(-11,-11,3,3,light);pixel(11,-15,3,4,light)
+    pixel(10,2,5,3,flame);pixel(4,8,3,3,light)
+   end
+  else
+   local rim,shine='#994cd2','#dca7ff'
+   local offset=open and 4 or 0
+   pixel(-7,-9,10+offset,3,shine);pixel(2+offset,-7,6,3,shine)
+   pixel(6+offset,-5,4,4,rim);pixel(8+offset,-2,4,5,rim)
+   pixel(6+offset,3,5,4,rim);pixel(1+offset,6,7,3,shine)
+   pixel(-7,8,10+offset,3,shine)
+   if open then pixel(-1,-3,5,3,rim);pixel(2,-1,4,4,shine);pixel(-1,3,5,2,rim) end
+  end
+ end
+
+
  function D.observe(f,s,run,spec,mode,profile)
   local b=run.boss
   local cleared=run.status=='clear'
@@ -304,6 +333,7 @@ return function(C,G)
    f.endgameRun.area={left=move.lo,right=move.hi,top=move.ground-move.height,ground=move.ground}
    paintArea(rect,outline,move,n,b.tick,spec.timing,red,violet)
   end
+  guardBranchArt(rect,b,n)
   table.move(f.draws,1,#f.draws,#rear.draws+1,rear.draws);f.draws=rear.draws
   f.commands=#f.draws
  end
