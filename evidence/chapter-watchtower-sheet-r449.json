@@ -1,0 +1,224 @@
+{
+  "native": {
+    "screenRoot": "outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+    "stage": "R449_WATCHTOWER_ART",
+    "solo": true,
+    "frames": [
+      {
+        "file": "1108-r449-watchtower-high.png",
+        "sha256": "9005e7048b395edb102bf6d677cbb646d18b319f5832fe9481e52fc08ddcf48e",
+        "observation": "負荷要求レベル高 4000 / 4000"
+      },
+      {
+        "file": "1114-r449-watchtower-first-live.png",
+        "sha256": "098e328748e9136967d9085542e28b9598453aa3196e467d13a9f2a442390c3d",
+        "observation": "丘の見張り台。街道の大親分の木盾・身ぐるみ・接地。主人公Lv9、HP140/140、依頼0/1。"
+      },
+      {
+        "file": "1116-r449-watchtower-boss-range.png",
+        "sha256": "ccce4efdabf7dc041f8741efc76e695a44cca8bb6a8b26dadb47f52f3900b0af",
+        "observation": "近づくと街道の大親分 HP45/45。主人公HP140/140。地上で木盾を構える。"
+      },
+      {
+        "file": "1119-r449-watchtower-face-to-face.png",
+        "sha256": "21553eeebe9c9c5b92ad89f5c8db5dc28f02833b4ae04edebdd01445c1460a05",
+        "observation": "主人公が大親分に接近。街道の大親分HP37/45、主人公HP140/140。姿勢が変わり、足元は床に揃う。"
+      },
+      {
+        "file": "1120-r449-watchtower-shield-combat.png",
+        "sha256": "5796adbe601a6955b4798ab211cf19f0cfdae4295ba50d831f80375c32292004",
+        "observation": "通常攻撃後に大親分HP29/45、主人公HP98/140。攻撃の姿勢と木盾を表示。"
+      }
+    ]
+  },
+  "evidenceRoot": "outputs/maple-native-r449-watchtower-sheet/evidence",
+  "archives": {
+    "MAPLE_R449": {
+      "loadTier": "high",
+      "sha256": "fe8611e503b95167ebbede4ba932cf8e55ed26a7b2f192f7b6c488fadaf64c11",
+      "sourceCommit": "4467a789b7a09a1969e7b8b9c78fbea655b220c2",
+      "readbackScripts": 57,
+      "changedScripts": [
+        "MapleArt023",
+        "MapleInit004",
+        "MapleLogic005"
+      ]
+    },
+    "R449_WATCHTOWER_ART": {
+      "loadTier": "high",
+      "sha256": "0cea5ccedfef0e114fc386a8961811cae3f0a834831a429a0faad17f4f69bb84",
+      "sourceCommit": "4467a789b7a09a1969e7b8b9c78fbea655b220c2",
+      "readbackScripts": 57,
+      "changedScripts": [
+        "MapleView"
+      ]
+    }
+  },
+  "regressions": {
+    "field": {
+      "file": "summary.json",
+      "sha256": "bec78433289cf22a7578cbb1df68f561399974660bd7c817682c58b09f0f4f0d",
+      "passed": 50
+    },
+    "weekly": {
+      "file": "summary.json",
+      "sha256": "1fbdf5eb31dba54d66503d9ad85acd0803832bab6d6f4cb4884e23d53b13f9b4",
+      "passed": 16
+    },
+    "ordinary": {
+      "file": "ordinary-regression.json",
+      "sha256": "d1a75090d451420d851a8576696770f3b8324f3e8a444e6c57cf8d45eb7bfd24",
+      "passed": 175
+    }
+  },
+  "packed": {
+    "stage": "MAPLE_R449",
+    "base": "MAPLE_R448",
+    "maxHp": 45,
+    "bodyAndShieldSeparate": true,
+    "ordinaryEnemyArtAndBattleDataUnchanged": true,
+    "samples": {
+      "idle/legacy": {
+        "bodyRuns": 3920,
+        "shieldRuns": 1418,
+        "bodyHeight": 111,
+        "y": 480,
+        "damagedShield": false
+      },
+      "idle/h48c32": {
+        "bodyRuns": 2455,
+        "shieldRuns": 725,
+        "bodyHeight": 111,
+        "y": 480,
+        "damagedShield": false
+      },
+      "idle/h32c16": {
+        "bodyRuns": 1220,
+        "shieldRuns": 354,
+        "bodyHeight": 111,
+        "y": 480,
+        "damagedShield": false
+      },
+      "idle/h64c32": {
+        "bodyRuns": 2455,
+        "shieldRuns": 725,
+        "bodyHeight": 111,
+        "y": 480,
+        "damagedShield": false
+      },
+      "brace/legacy": {
+        "bodyRuns": 3713,
+        "shieldRuns": 1418,
+        "bodyHeight": 100,
+        "y": 480,
+        "damagedShield": false
+      },
+      "brace/h48c32": {
+        "bodyRuns": 2259,
+        "shieldRuns": 725,
+        "bodyHeight": 100,
+        "y": 480,
+        "damagedShield": false
+      },
+      "brace/h32c16": {
+        "bodyRuns": 1119,
+        "shieldRuns": 354,
+        "bodyHeight": 100,
+        "y": 480,
+        "damagedShield": false
+      },
+      "brace/h64c32": {
+        "bodyRuns": 2259,
+        "shieldRuns": 725,
+        "bodyHeight": 100,
+        "y": 480,
+        "damagedShield": false
+      },
+      "raise/legacy": {
+        "bodyRuns": 4244,
+        "shieldRuns": 1547,
+        "bodyHeight": 126,
+        "y": 480,
+        "damagedShield": true
+      },
+      "raise/h48c32": {
+        "bodyRuns": 2291,
+        "shieldRuns": 758,
+        "bodyHeight": 126,
+        "y": 480,
+        "damagedShield": true
+      },
+      "raise/h32c16": {
+        "bodyRuns": 1125,
+        "shieldRuns": 374,
+        "bodyHeight": 126,
+        "y": 480,
+        "damagedShield": true
+      },
+      "raise/h64c32": {
+        "bodyRuns": 2291,
+        "shieldRuns": 758,
+        "bodyHeight": 126,
+        "y": 480,
+        "damagedShield": true
+      },
+      "swing/legacy": {
+        "bodyRuns": 4060,
+        "shieldRuns": 1418,
+        "bodyHeight": 108,
+        "y": 480,
+        "damagedShield": false
+      },
+      "swing/h48c32": {
+        "bodyRuns": 2522,
+        "shieldRuns": 725,
+        "bodyHeight": 108,
+        "y": 480,
+        "damagedShield": false
+      },
+      "swing/h32c16": {
+        "bodyRuns": 1253,
+        "shieldRuns": 354,
+        "bodyHeight": 108,
+        "y": 480,
+        "damagedShield": false
+      },
+      "swing/h64c32": {
+        "bodyRuns": 2522,
+        "shieldRuns": 725,
+        "bodyHeight": 108,
+        "y": 480,
+        "damagedShield": false
+      },
+      "stagger/legacy": {
+        "bodyRuns": 4095,
+        "shieldRuns": 1418,
+        "bodyHeight": 98,
+        "y": 480,
+        "damagedShield": false
+      },
+      "stagger/h48c32": {
+        "bodyRuns": 2429,
+        "shieldRuns": 725,
+        "bodyHeight": 98,
+        "y": 480,
+        "damagedShield": false
+      },
+      "stagger/h32c16": {
+        "bodyRuns": 1212,
+        "shieldRuns": 354,
+        "bodyHeight": 98,
+        "y": 480,
+        "damagedShield": false
+      },
+      "stagger/h64c32": {
+        "bodyRuns": 2429,
+        "shieldRuns": 725,
+        "bodyHeight": 98,
+        "y": 480,
+        "damagedShield": false
+      }
+    }
+  },
+  "reviewSource": "a6d07f8e6ea916ac9f968bc7badf2eebe933b83c"
+}

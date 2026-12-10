@@ -435,6 +435,7 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
     bell_gate=ruin_guardian(core,core.bellGateFieldArt)
     core.canopySheetArt=load_bitmap_poses(lua, ROOT/'assets/canopy-fungus-sheet-poses-v2.json')
     core.quarryKeeperSheetArt=load_bitmap_poses(lua, ROOT/'assets/quarry-keeper-sheet-poses-v1.json')
+    core.watchtowerSheetArt=load_bitmap_poses(lua, ROOT/'assets/watchtower-sheet-poses-v1.json')
     canopy_fungus=ruin_guardian(core,core.canopyFungusFieldArt)
     river_racer=field_display(core,core.riverRacerFieldArt)
     river_racer.damageFactor=duel.damageFactor
