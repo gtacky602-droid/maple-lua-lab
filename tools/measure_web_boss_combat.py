@@ -36,7 +36,7 @@ def roster():
     for row in content("encounters.json")["encounters"]:
         if row["kind"] == "weekly":
             spec = weekly[row["id"]]
-            result.append(dict(bossId=row["id"], kind="weekly", node=spec["node"], level=spec["level"], entity=spec["entity"], mode="weekly-standard"))
+            result.append(dict(bossId=row["id"], kind="weekly", node=spec["node"], innerNode=spec.get("innerNode"), level=spec["level"], entity=spec["entity"], mode="weekly-standard"))
     for row in content("stygian-encounters.json")["encounters"]:
         spec = stygian[row["id"]]
         level = next(r["level"] for r in spec["modes"] if r["id"] == "extreme")

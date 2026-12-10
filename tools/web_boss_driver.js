@@ -1,4 +1,4 @@
-async ({bossId,kind,node,entity,skill,gear,party,seed,sid,maxTicks,readMechanics=false,compactFrames=false,eventTrace=false}) => {
+async ({bossId,kind,node,innerNode=null,entity,skill,gear,party,seed,sid,maxTicks,readMechanics=false,compactFrames=false,eventTrace=false}) => {
   // Decisions use the same observations that the browser receives. No writes to Lua during a fight.
   let revision = "", seq = 0, elapsedTicks = 0, lastHurt = null, previous = null;
   let move = "unidentified", phase = "", outcome = null, roll = seed, targetX = null;
@@ -156,7 +156,7 @@ async ({bossId,kind,node,entity,skill,gear,party,seed,sid,maxTicks,readMechanics
     if (kind==="weekly" && v.phase==="respawn" || kind==="stygian" && v.status==="clear") outcome="win";
     else if(v.apep?.failed) outcome="loss";
     else if(f.returns>initialReturns || a.hp<=0 && ally.hp<=0 || v.status==="failed") outcome="loss";
-    else if(f.story.node!==node) outcome="departed";
+    else if(f.story.node!==node && !(f.story.node===innerNode && v.id===bossId)) outcome="departed";
     else if(party==="solo" && ally.hp>0) outcome="solo-ally-revived";
     else if(elapsedTicks>=maxTicks) outcome="timeout";
     if(outcome){
