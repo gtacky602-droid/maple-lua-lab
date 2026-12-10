@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {installAzhdahaAbsorptionMotion} from './native/azhdaha-absorption-motion.mjs';
+const [base,out]=process.argv.slice(2);assert(base && out && !fs.existsSync(out));
+const read=p=>fs.readFileSync(p,'utf8').replaceAll('\r\n','\n');
+const before=read(path.join(base,'MapleLogic010.lua'));
+const apply=s=>installAzhdahaAbsorptionMotion(s,read('weekly-azhdaha.lua'));
+const after=apply(before);assert.throws(()=>apply(after));
+fs.mkdirSync(out,{recursive:true});
+fs.writeFileSync(path.join(out,'MapleLogic010.lua'),after);
+fs.copyFileSync(path.join(base,'MapleView.lua'),path.join(out,'MapleView.lua'));
