@@ -317,7 +317,19 @@ return function(C,M)
     if c.t<w[1] then rect(b.x-18+i*9,b.y-175,5,5,M.ice,.88) end
    end
   end
-  if d.plate and c.t>=d.plate.appear and c.t<d.plate.burst then
+  if c.key=='CP09' and c.t<d.recovery then
+   v.beat=c.t<150 and 1 or c.t<294 and 2 or 3
+   for i=1,3 do rect(438+i*19,41,12,8,i==v.beat and M.pale or M.edge,.9) end
+   if c.t>=360 and c.t<384 then
+    local fade=1-(c.t-360)/24
+    for i=-2,2 do rect(b.x+i*24-4,spec.arena.floor-16-(24-(c.t-360)),8,8,M.ice,.65*fade) end
+   end
+  end
+  if d.plate and c.t>=30 and c.t<d.plate.appear then
+   local U=spec.arena.unit;local x=c.boardX;local base=spec.arena.floor
+   local w,h=d.plate.width*U,d.plate.height*U
+   rect(x-w/2,base-h,w,2,M.warning,.72);rect(x-w/2,base-h,2,h,M.warning,.58);rect(x+w/2-2,base-h,2,h,M.warning,.58)
+  elseif d.plate and c.t>=d.plate.appear and c.t<d.plate.burst then
    local U=spec.arena.unit;local x=c.boardX;local base=spec.arena.floor
    local w,h=d.plate.width*U,d.plate.height*U
    rect(x-w/2,base-h,w,h,M.ice,.24,true);rect(x-w/2,base-h,2,h,M.pale,.84)

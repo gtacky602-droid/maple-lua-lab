@@ -198,7 +198,10 @@ return function(C,G,M)
    if c.key=='FK03' then
     local width=1.15*r.spec.arena.unit
     oval(rect,c.destination,c.floor-11,width,10,amber,.9)
-    if c.t>=30 then oval(rect,c.destination,c.floor-17,width-7,8,amber,.91) end
+    if c.t>=30 then
+     local shrink=math.max(0,1-(c.t-30)/72)
+     oval(rect,c.destination,c.floor-17,width*(.55+.45*shrink),8,white,.85)
+    end
     rect(c.destination-8,c.floor-14,16,3,white,.94)
     if c.t>=102 then
      for i=1,2 do oval(rect,c.destination,c.floor-18,width-10*i,9,i==1 and wind or fire,.94) end
@@ -207,12 +210,24 @@ return function(C,G,M)
     local x0,x1=math.min(c.x,c.destination),math.max(c.x,c.destination)
     rect(x0,c.floor-10,x1-x0,4,amber,.86)
     rect(c.destination-10,c.floor-7,20,3,white,.87)
+    if c.key=='FK05' and c.t>=54 and c.t<108 then
+     for i=1,2 do
+      local gx=c.x+(c.destination-c.x)*(i*.35)
+      rect(gx-16,c.floor-112,32,96,wind,i==1 and .22 or .12,true)
+     end
+    end
    end
+  elseif c.key=='FK03' and c.destination and c.t>=c.card.active_windows[1][2] and c.t<c.card.active_windows[1][2]+12 then
+   local fade=1-(c.t-c.card.active_windows[1][2])/12
+   oval(rect,c.destination,c.floor-14,1.15*r.spec.arena.unit*(1+.15*(1-fade)),8,wind,.6*fade)
   end
   if c.key=='FK01' then
    for i,w in ipairs(c.card.active_windows) do
     rect(r.boss.x-34+i*10,r.boss.y-169,6,4,c.t>=w[1] and ink or white,.93)
    end
+  elseif c.key=='FK07' and c.t<c.card.recovery[1] then
+   rect(r.boss.x-14,r.boss.y-174,10,6,wind,.92)
+   rect(r.boss.x+4,r.boss.y-174,10,6,fire,.92)
   end
  end
  return function(f,s,r,spec,mode,profile)

@@ -303,6 +303,27 @@ return function(C,G,M)
   if cues.land then
    v.landing=cues.land
    rect(cues.land-13,v.ground-5,26,3,M.white)
+   if c.key=='XB05' then
+    local rad=42
+    rect(cues.land-rad,v.ground-8,rad*2,3,M.fire,.78)
+    rect(cues.land-rad+8,v.ground-12,(rad-8)*2,2,M.white,.68)
+   end
+  end
+  if c.key=='XB03' and c.t<d.recovery then
+   for i,w in ipairs(d.windows) do
+    rect(b.x-22+i*11,b.y-108,7,5,c.t>=w[1] and M.fire or M.white,.9)
+   end
+  elseif c.key=='XB06' and c.t<d.recovery then
+   local first=d.windows[1]
+   if first and c.t<first[1] then
+    local shrink=math.max(6,math.floor(28*(1-c.t/first[1])))
+    rect(b.x+b.dir*18-shrink,b.y-52-shrink/2,shrink*2,shrink,M.fire,.55)
+   elseif first and c.t>=first[2] and c.t<first[2]+12 then
+    local fade=1-(c.t-first[2])/12
+    rect(b.x+b.dir*24-22,b.y-60,44,18,M.warn,.5*fade)
+   end
+  elseif c.key=='XB07' and c.t<d.recovery then
+   rect(b.x-10,b.y-112,8,6,M.fire,.92);rect(b.x+2,b.y-112,8,6,M.white,.92)
   end
   for _,z in ipairs(cues) do
    local g=z.area
