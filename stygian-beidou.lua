@@ -82,7 +82,7 @@ return function(C,G)
   party.skills[ability]=(party.skills[ability] or 0)+amount
   s.damage=s.damage+amount;s.hits=s.hits+1
   C.combatNumber(s,b,crit and amount..'!' or amount,color)
-  C.combatEvent(s,'hit',cast.id,b.id,amount)
+  C.combatEvent(s,'hit',cast.id,b.id,amount,cast.key)
   local event=s.events[#s.events]
   event.element=element;event.critical=not not crit;event.reaction=cast.reaction or false
   if b.phase=='recover' then log(s,b,'opening-hit',cast.id,amount);C.noteGrowth(s,'stygian-opening') end

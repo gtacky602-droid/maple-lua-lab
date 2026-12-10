@@ -94,7 +94,7 @@ return function(C,M)
   if amount<=0 then return false end
   s.hits=s.hits+1;s.damage=s.damage+amount
   C.combatNumber(s,e,crit and amount..'!' or amount,color)
-  C.combatEvent(s,'hit',cast.id,e.id,amount)
+  C.combatEvent(s,'hit',cast.id,e.id,amount,cast.key)
   local event=s.events[#s.events]
   event.element=element;event.reaction=cast.reaction or false;event.critical=not not crit
   contribute(s,w,cast.id)

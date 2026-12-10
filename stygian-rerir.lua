@@ -30,7 +30,7 @@ return function(C,G,M,render)
   personal.skills[ability]=(personal.skills[ability] or 0)+amount
   s.damage=s.damage+amount;s.hits=s.hits+1
   C.combatNumber(s,b,critical and amount..'!' or amount,color)
-  C.combatEvent(s,'hit',cast.id,b.id,amount)
+  C.combatEvent(s,'hit',cast.id,b.id,amount,cast.key)
   local e=s.events[#s.events]
   e.element,e.critical,e.reaction=element,not not critical,cast.reaction or false
   local c=run.cast

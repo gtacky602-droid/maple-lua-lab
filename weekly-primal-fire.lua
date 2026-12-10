@@ -78,7 +78,7 @@ return function(C)
   if n<=0 then return false end
   s.hits=s.hits+1;s.damage=s.damage+n
   C.combatNumber(s,e,critical and n..'!' or n,color)
-  C.combatEvent(s,'hit',cast.id,e.id,n)
+  C.combatEvent(s,'hit',cast.id,e.id,n,cast.key)
   local hit=s.events[#s.events];hit.element=element;hit.reaction=cast.reaction or false;hit.critical=not not critical
   contribution(s,w,cast.id)
   if n==e.hp then C.defeatEnemy(s,e,cast.id)

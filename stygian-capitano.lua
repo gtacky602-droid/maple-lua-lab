@@ -21,7 +21,7 @@ return function(C,M)
   personal.skills[ability]=(personal.skills[ability] or 0)+amount
   s.damage=s.damage+amount;s.hits=s.hits+1
   C.combatNumber(s,b,crit and amount..'!' or amount,color)
-  C.combatEvent(s,'hit',cast.id,b.id,amount)
+  C.combatEvent(s,'hit',cast.id,b.id,amount,cast.key)
   local hit=s.events[#s.events]
   hit.element=element;hit.critical=not not crit;hit.reaction=cast.reaction or false
   if run.cast and run.cast.t>=run.cast.data.recovery then C.noteGrowth(s,'stygian-opening') end
