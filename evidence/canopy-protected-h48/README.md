@@ -42,3 +42,16 @@ python -X utf8 tools/select_canopy_cleanup.py assets/canopy-fungus-sheet-poses-v
 node test_canopy_protected_h48.mjs <R450のMapleArt023.lua> assets/canopy-fungus-sheet-poses-v2.json work/selected.json work/selected-MapleArt023.lua
 python -X utf8 tools/verify_canopy_protected.py <R450のGIL> work/selected-MapleArt023.lua assets/canopy-fungus-sheet-poses-v2.json work/selected.json work/accepted
 ```
+## R454の原神ソロ
+
+診断版R454_CANOPY_PROTECTEDで、負荷要求レベル「高（4000 / 4000）」と3場面を撮影した。
+
+| 場面 | 素材の矩形数 | 前景使用数 / 5,504 | 描画幅 |
+|---|---:|---:|---:|
+| 枝傘の待機 | 4,754 → 3,193 | 5,471 → 4,536 | 624 → 640 px |
+| 灯籠の外殻 | 1,482 | 3,389 | 640 px |
+| 灯籠の決勝 | 1,445 | 3,399 | 640 px |
+
+枝傘の正面寄りの側面で目と傘の輪郭、足元を確認した。ボスHPは375/375、主人公HPは98/140。灯籠の外殻46/46、決勝28/28も表示された。灯籠の素材と前景使用数はR450と一致した。
+
+標準版MAPLE_R454は高で書き出し、Lua57本を読み戻した。差分はMapleArt023のみ。GILはMAPLE_R452より6,550バイト小さく、既存のフィールド50件、週ボス16件、通常敵7地点175コマが通過した。[原神の撮影と回帰](native-r454.json)
